@@ -1,6 +1,6 @@
 # Mappa dell'informatica — Area T: Calcolo quantistico e paradigmi non convenzionali (dettaglio)
 
-**Versione:** 1.0 · **Data:** 27/09/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 1.2 · **Data:** 17/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre:** `mappa-informatica.md`. **Convenzioni e formato delle righe:** vedi `mappa-informatica-A.md`, §Convenzioni.
 **Ambito:** calcolo quantistico (qubit, circuiti, algoritmi, complessità, hardware, correzione degli errori, programmazione, comunicazione) e altri paradigmi di calcolo non convenzionali (DNA, neuromorfico, ottico, analogico, reversibile). L'area è quasi tutta di livello `[3–4]`, ma ha alcune porte d'ingresso divulgative a livello `[2]`: T1.1, T2.1, T5.3, T6.6, T8.1.
 
@@ -44,6 +44,7 @@
 - **T5.1** La classe BQP · [4] · ⟵ T4.2, F5.2
 - **T5.2** Vantaggio quantistico: esperimenti e controversie · [4] · ⟵ T5.1
 - **T5.3** Che cosa i computer quantistici sanno (e non sanno) fare: miti e realtà · [2–3] · ⟵ T2.1
+- **T5.4** Calcolo ibrido quantistico-classico e integrazione con il supercalcolo · [4] · ⟵ T4.7, M5.1 · (v1.2, aggiornamento 2026)
 
 ## T6 Hardware quantistico
 - **T6.1** I requisiti di DiVincenzo · [4] · ⟵ T3.4
@@ -52,22 +53,26 @@
 - **T6.4** Qubit fotonici · [4] · ⟵ T6.1, C14.3
 - **T6.5** Decoerenza e rumore; l'era NISQ · [4] · ⟵ T2.4
 - **T6.6** Stato dell'arte e piani dei produttori · [2–3] · ⟵ T5.3
+- **T6.7** Piattaforme emergenti: qubit topologici, qubit "a gatto", spin nel silicio · [4] · ⟵ T6.1 · (v1.2, aggiornamento 2026)
 
 ## T7 Correzione degli errori quantistici
 - **T7.1** Errori quantistici: bit flip e phase flip · [4] · ⟵ T6.5, T3.2
 - **T7.2** Codici a ripetizione quantistici e codice di Shor · [4] · ⟵ T7.1, B10.3.2
 - **T7.3** Codici di superficie e qubit logici · [4] · ⟵ T7.2
 - **T7.4** Calcolo tollerante ai guasti e teorema della soglia · [4] · ⟵ T7.3
+- **T7.5** Codici qLDPC e correzione degli errori sotto soglia negli esperimenti recenti · [4] · ⟵ T7.4 · (v1.2, aggiornamento 2026)
 
 ## T8 Programmazione quantistica
 - **T8.1** Editor visuali e simulatori di circuiti (Quirk, IBM Quantum Composer) · [2–3] · ⟵ T2.1, D1.2
 - **T8.2** Programmare con Qiskit o Cirq · [4] · ⟵ T3.4, G2.2.10
 - **T8.3** Eseguire su hardware reale nel cloud · [4] · ⟵ T8.2, T6.5
+- **T8.4** Compilazione dei circuiti quantistici: mappatura sui qubit fisici, ottimizzazione · [4] · ⟵ T8.2, T3.5 · (v1.2, aggiornamento 2026)
 
 ## T9 Comunicazione quantistica
 - **T9.1** Distribuzione quantistica delle chiavi: protocollo BB84 · [4] · ⟵ T2.4, T2.7, N3.3.1
 - **T9.2** Protocolli basati sull'entanglement (E91) · [4] · ⟵ T9.1, T2.6
 - **T9.3** Reti quantistiche e ripetitori · [4] · ⟵ T9.2, T3.6
+- **T9.4** Comunicazione quantistica via satellite; infrastruttura europea EuroQCI · [4] · ⟵ T9.1 · (v1.2, aggiornamento 2026)
 
 ## T10 Paradigmi di calcolo non convenzionali
 

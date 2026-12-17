@@ -1,7 +1,7 @@
 # Mappa dell'informatica — alberatura propedeutica
 
-**Versione:** 0.5 (aree dettagliate + nodi di approfondimento per il videogioco) · **Data:** 27/09/2026 · **Autore:** Pietro Fabbri (con Claude)
-**Stato:** alberatura di primo livello, confrontata con ACM CCS 2012, ACM/IEEE/AAAI CS2023, SWEBOK v4, categorie arXiv cs e proposta CINI (vedi §Verifica di copertura). I prerequisiti sono indicati solo per i collegamenti principali. Il grafo completo delle propedeuticità si farà in una fase successiva.
+**Versione:** 0.6 (aggiornamento 2026: frontiere, norme, aree meno dettagliate) · **Data:** 17/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Stato:** alberatura di primo livello, confrontata con ACM CCS 2012, ACM/IEEE/AAAI CS2023, SWEBOK v4, categorie arXiv cs e proposta CINI (vedi §Verifica di copertura). In questo documento madre i prerequisiti sono indicati solo per i collegamenti principali; il grafo completo delle propedeuticità (un nodo per riga, con tutti i prerequisiti diretti) è nei 23 file di area ed è convalidato da `valida-mappa.py` (vedi §Stato del dettaglio e del grafo). Repository: <https://github.com/pietrofabbri/informatica-knowledge>.
 
 ---
 
@@ -61,7 +61,7 @@
 
 ## A. Fondamenti matematici e logici
 
-> **Dettaglio completo:** `mappa-informatica-A.md` (v1.0, 218 nodi con prerequisiti diretti).
+> **Dettaglio completo:** `mappa-informatica-A.md` (v1.2, 226 nodi con prerequisiti diretti).
 
 - **A1 Aritmetica e algebra** `[1]`
   - A1.1 Insiemi numerici: naturali, interi, razionali, reali
@@ -121,7 +121,7 @@
 
 ## B. Informazione e rappresentazione `[1]`
 
-> **Dettaglio completo:** `mappa-informatica-B.md` (v1.0, 132 nodi con prerequisiti diretti).
+> **Dettaglio completo:** `mappa-informatica-B.md` (v1.1, 151 nodi con prerequisiti diretti).
 
 - **B1 Concetti base**: informazione, dato, segnale; analogico vs digitale; discretizzazione
 - **B2 Rappresentazione dei numeri** ⟵ A1
@@ -205,7 +205,7 @@
 
 ## E. Algoritmi e strutture dati
 
-> **Dettaglio completo:** `mappa-informatica-E.md` (v1.0, 138 nodi con prerequisiti diretti).
+> **Dettaglio completo:** `mappa-informatica-E.md` (v1.1, 160 nodi con prerequisiti diretti).
 
 - **E1 Pensiero computazionale** `[1]`: scomposizione, riconoscimento di schemi, astrazione, algoritmo; attività unplugged
 - **E2 Rappresentazione degli algoritmi**: linguaggio naturale, diagrammi di flusso, pseudocodice, blocchi
@@ -236,7 +236,7 @@
 
 ## F. Informatica teorica `[3–4]`
 
-> **Dettaglio completo:** `mappa-informatica-F.md` (v1.0, 93 nodi con prerequisiti diretti).
+> **Dettaglio completo:** `mappa-informatica-F.md` (v1.1, 94 nodi con prerequisiti diretti).
 
 - **F1 Automi a stati finiti, espressioni regolari, linguaggi regolari** (`[2]` a livello intuitivo) ⟶ D3, G7, P3
 - **F2 Grammatiche formali e gerarchia di Chomsky**; automi a pila, linguaggi liberi dal contesto ⟶ G7, P2, P6
@@ -257,7 +257,7 @@
 
 ## G. Linguaggi e paradigmi di programmazione
 
-> **Dettaglio completo:** `mappa-informatica-G.md` (v1.0, 185 nodi con prerequisiti diretti).
+> **Dettaglio completo:** `mappa-informatica-G.md` (v1.1, 196 nodi con prerequisiti diretti).
 
 - **G1 Concetti base** ⟵ E3, E4: variabili, tipi, input/output, operatori, funzioni, parametri, visibilità (scope)
 - **G2 Primo linguaggio**
@@ -298,7 +298,7 @@
 
 ## H. Ingegneria del software `[2–3]`
 
-> **Dettaglio completo:** `mappa-informatica-H.md` (v1.0, 110 nodi con prerequisiti diretti).
+> **Dettaglio completo:** `mappa-informatica-H.md` (v1.1, 112 nodi con prerequisiti diretti).
 
 - **H1 Ciclo di vita del software**: requisiti, analisi, progettazione, sviluppo, test, rilascio, manutenzione
 - **H2 Modelli di processo**: a cascata, iterativo, agile (Scrum, Kanban), DevOps
@@ -323,7 +323,7 @@
 
 ## I. Sistemi operativi e software di sistema
 
-> **Dettaglio completo:** `mappa-informatica-I.md` (v1.0, 80 nodi con prerequisiti diretti).
+> **Dettaglio completo:** `mappa-informatica-I.md` (v1.1, 81 nodi con prerequisiti diretti).
 
 - **I1 Ruolo del sistema operativo**: kernel, modalità utente/kernel, chiamate di sistema ⟵ D9
 - **I2 Processi e thread; scheduling**
@@ -342,7 +342,7 @@
 
 ## J. Reti e telecomunicazioni
 
-> **Dettaglio completo:** `mappa-informatica-J.md` (v1.0, 86 nodi con prerequisiti diretti).
+> **Dettaglio completo:** `mappa-informatica-J.md` (v1.1, 88 nodi con prerequisiti diretti).
 
 - **J1 Fondamenti di comunicazione**: segnali, banda, modulazione, multiplexing ⟵ C14, A6.5, A8.3
 - **J2 Tipi e topologie di rete**: PAN, LAN, MAN, WAN; commutazione di circuito e di pacchetto
@@ -363,7 +363,7 @@
 
 ## K. Web e sviluppo di applicazioni
 
-> **Dettaglio completo:** `mappa-informatica-K.md` (v1.0, 84 nodi con prerequisiti diretti).
+> **Dettaglio completo:** `mappa-informatica-K.md` (v1.1, 88 nodi con prerequisiti diretti).
 
 - **K1 Come funziona il web**: client-server, URL, browser, richieste HTTP ⟵ J7
 - **K2 HTML**: struttura, semantica, form ⟵ B4
@@ -382,7 +382,7 @@
 
 ## L. Dati e basi di dati
 
-> **Dettaglio completo:** `mappa-informatica-L.md` (v1.0, 109 nodi con prerequisiti diretti).
+> **Dettaglio completo:** `mappa-informatica-L.md` (v1.1, 126 nodi con prerequisiti diretti).
 
 - **L1 Dato, informazione, conoscenza; ciclo di vita del dato**
 - **L2 Fogli di calcolo** `[1]`: formule, riferimenti, grafici ⟶ L9
@@ -404,7 +404,7 @@
 
 ## M. Calcolo parallelo, distribuito e ad alte prestazioni `[3–4]`
 
-> **Dettaglio completo:** `mappa-informatica-M.md` (v1.0, 51 nodi con prerequisiti diretti).
+> **Dettaglio completo:** `mappa-informatica-M.md` (v1.2, 63 nodi con prerequisiti diretti).
 
 - **M1 Motivazioni e limiti**: fine dello scaling di Dennard (⟵ C9.2), legge di Amdahl, legge di Gustafson
 - **M2 Programmazione parallela**: memoria condivisa (thread, OpenMP), scambio di messaggi (MPI), GPU (CUDA) ⟵ D11
@@ -419,7 +419,7 @@
 
 ## N. Sicurezza informatica e crittografia
 
-> **Dettaglio completo:** `mappa-informatica-N.md` (v1.0, 101 nodi con prerequisiti diretti).
+> **Dettaglio completo:** `mappa-informatica-N.md` (v1.2, 109 nodi con prerequisiti diretti).
 
 - **N1 Concetti di base**: riservatezza, integrità, disponibilità (triade CIA); minacce, vulnerabilità, rischio
 - **N2 Crittografia classica** `[1]`: cifrario di Cesare, Vigenère, analisi delle frequenze ⟵ A7.1
@@ -445,7 +445,7 @@
 
 ## O. Intelligenza artificiale
 
-> **Dettaglio completo:** `mappa-informatica-O.md` (v1.0, 122 nodi con prerequisiti diretti).
+> **Dettaglio completo:** `mappa-informatica-O.md` (v1.2, 137 nodi con prerequisiti diretti).
 
 - **O1 Storia, definizioni, test di Turing; IA debole e forte** ⟶ U2
 - **O2 IA simbolica**
@@ -479,7 +479,7 @@
 
 ## P. Linguistica computazionale ed elaborazione del linguaggio naturale
 
-> **Dettaglio completo:** `mappa-informatica-P.md` (v1.0, 63 nodi con prerequisiti diretti).
+> **Dettaglio completo:** `mappa-informatica-P.md` (v1.2, 66 nodi con prerequisiti diretti).
 
 - **P1 Fondamenti di linguistica**: fonologia, morfologia, sintassi, semantica, pragmatica
 - **P2 Linguaggi formali e linguaggi naturali a confronto** ⟵ F2
@@ -496,7 +496,7 @@
 
 ## Q. Grafica, multimedia, visione artificiale e interazione
 
-> **Dettaglio completo:** `mappa-informatica-Q.md` (v1.0, 95 nodi con prerequisiti diretti).
+> **Dettaglio completo:** `mappa-informatica-Q.md` (v1.1, 96 nodi con prerequisiti diretti).
 
 - **Q1 Grafica 2D**: primitive, rasterizzazione, trasformazioni geometriche ⟵ A5.2, B6
 - **Q2 Grafica 3D**: mesh, proiezione, illuminazione, shading, rendering, ray tracing; pipeline grafica su GPU ⟵ D11
@@ -543,7 +543,7 @@
 
 ## S. Informatica applicata alle scienze
 
-> **Dettaglio completo:** `mappa-informatica-S.md` (v1.0, 105 nodi con prerequisiti diretti).
+> **Dettaglio completo:** `mappa-informatica-S.md` (v1.1, 112 nodi con prerequisiti diretti).
 
 - **S1 Calcolo scientifico e simulazione** ⟵ A10: modellizzazione, metodi Monte Carlo (⟵ A7), simulazioni ad agenti
 - **S2 Bioinformatica e informatica genetica**
@@ -574,7 +574,7 @@
 
 ## T. Calcolo quantistico e paradigmi non convenzionali `[3–4]` (introduzione divulgativa possibile a `[2]`)
 
-> **Dettaglio completo:** `mappa-informatica-T.md` (v1.0, 54 nodi con prerequisiti diretti).
+> **Dettaglio completo:** `mappa-informatica-T.md` (v1.2, 59 nodi con prerequisiti diretti).
 
 - **T1 Prerequisiti**: numeri complessi e algebra lineare (⟵ A5.4), probabilità (⟵ A7), postulati della meccanica quantistica (⟵ C15)
 - **T2 Il qubit**: sovrapposizione, sfera di Bloch, misura; entanglement
@@ -595,7 +595,7 @@
 
 ## U. Storia, società, etica, diritto ed economia (trasversale)
 
-> **Dettaglio completo:** `mappa-informatica-U.md` (v1.0, 96 nodi con prerequisiti diretti).
+> **Dettaglio completo:** `mappa-informatica-U.md` (v1.2, 105 nodi con prerequisiti diretti).
 
 - **U1 Storia dell'informatica**: abaco; Pascal e Leibniz; Babbage e Ada Lovelace; Boole; Hollerith; Turing; ENIAC e von Neumann; transistor (1947); circuito integrato; microprocessore (1971); personal computer; Internet; Web (1989); smartphone; IA contemporanea
 - **U2 Filosofia dell'informatica e della mente**: che cos'è calcolare, argomento della stanza cinese ⟵ F3, O1
@@ -613,7 +613,7 @@
 
 ## V. Sistemi informativi e informatica gestionale `[2–3]`
 
-> **Dettaglio completo:** `mappa-informatica-V.md` (v1.0, 40 nodi con prerequisiti diretti).
+> **Dettaglio completo:** `mappa-informatica-V.md` (v1.2, 49 nodi con prerequisiti diretti).
 
 - **V1 Sistema informativo e sistema informatico**: componenti, flussi informativi, ruoli nell'organizzazione
 - **V2 Processi aziendali**: modellazione (BPMN), gestione dei processi (BPM) ⟵ H3
@@ -628,7 +628,7 @@
 
 ## W. Didattica dell'informatica (meta-ramo)
 
-> **Dettaglio completo:** `mappa-informatica-W.md` (v1.0, 37 nodi con prerequisiti diretti).
+> **Dettaglio completo:** `mappa-informatica-W.md` (v1.2, 48 nodi con prerequisiti diretti).
 
 - **W1 Pensiero computazionale come competenza** ⟵ E1
 - **W2 Informatica unplugged**
@@ -637,6 +637,7 @@
 - **W5 Curricoli e quadri di riferimento** (Indicazioni nazionali, DigComp, CSTA K-12)
 - **W6 Valutazione nella programmazione**
 - **W7 Gamification e piattaforme di apprendimento**
+- **W8 Insegnare l'informatica al tempo dell'IA** (linee guida, quadri di competenze sull'IA, valutazione) ⟵ O6, O11
 
 ---
 
@@ -757,12 +758,12 @@ AI→O · AR→D · CC→F5 · CE→S1, S8, S15 · CG→E12 · CL→P · CR→N 
 
 ---
 
-## Stato del dettaglio e del grafo (v0.4, 27/09/2026)
+## Stato del dettaglio e del grafo (aggiornato alla v0.6, 17/12/2026)
 
 Tutte le 23 aree hanno un file di dettaglio. Qui sopra resta l'alberatura sintetica; la versione di riferimento di ogni nodo è quella del file di area.
 
 **Numeri del grafo** (calcolati da `valida-mappa.py`):
-- **2375 nodi** e 3748 archi di prerequisito diretto (99 nodi di approfondimento aggiunti nella v0.5).
+- **2443 nodi** e 3864 archi di prerequisito (con i riferimenti a nodi intermedi espansi nei loro figli). Storico: 2375 nodi nella v0.5 (che aveva aggiunto 99 nodi di approfondimento), 2443 nella v0.6 (+68).
 - **40 nodi radice**: sono i punti d'ingresso, cioè i nodi senza prerequisiti.
 - **Catena di prerequisiti più lunga: 23 passi.**
 - **Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello** (nessun nodo ha un livello più basso di un suo prerequisito). All'inizio il controllo ne aveva trovate 136: sono state corrette tutte, restringendo i riferimenti troppo generici oppure alzando il livello del nodo.
@@ -775,15 +776,43 @@ Tutte le 23 aree hanno un file di dettaglio. Qui sopra resta l'alberatura sintet
 | `valida-mappa.py` | validatore ed esportatore: `python3 valida-mappa.py mappa-informatica-?.md --esporta` |
 | `grafo-informatica.json`, `-nodi.csv`, `-archi.csv` | il grafo esportato, pronto per Graphviz, Gephi, D3 o una piattaforma |
 
-**Nodi aggiunti durante il dettaglio** (non presenti nell'alberatura sintetica): A1.5, A3.5, A9.4, E6.8, G5.11, O5.5, R6.6, W8.
+**Nodi aggiunti durante il dettaglio** (non presenti nell'alberatura sintetica): A1.5, A3.5, A9.4, E6.8, G5.11, O5.5, R6.6. (W8 è stato riportato nell'alberatura nella v0.6.)
 
 **Prossimi passi:**
 1. **Revisione umana per area**: controllare nodi, formulazioni e livelli, a partire dalle aree insegnate (B, D, E, G, I, J, K, L).
-2. **Mappatura sugli indirizzi**: aggiungere a ogni nodo i tag indirizzo/anno (liceo scienze applicate, ITI informatica, IPSIA).
+2. **Mappatura sugli indirizzi**: aggiungere a ogni nodo i tag indirizzo/anno (liceo scienze applicate, istituto tecnico Informatica e telecomunicazioni nel nuovo ordinamento dal 2026/27, IPSIA), confrontandoli con le nuove Indicazioni per i licei quando saranno adottate in via definitiva.
 3. **Visualizzazione interattiva del grafo**: esplorare prerequisiti e sviluppi di un nodo, filtrare per area e livello.
-4. **Verifica annuale** della copertura con le nuove edizioni delle tassonomie di riferimento.
+4. **Verifica periodica**: ogni 3–4 mesi le aree a evoluzione rapida (O, P, N, T, U); ogni anno, in estate, la copertura con le tassonomie e i documenti ministeriali.
+5. **Profondità più uniforme**: M, V, W e T restano le aree meno dettagliate anche dopo la v0.6.
+
+## Aggiornamento v0.6 (17/12/2026)
+
+**Che cosa è cambiato.** 68 nodi nuovi, marcati `(v1.2, aggiornamento 2026)` nei file di area; una correzione di titolo (`N10.3`); W8 riportato nell'alberatura; conteggi e stato del documento allineati ai file; il JSON esportato riporta ora la versione della mappa.
+
+| Area | Nodi nuovi | Temi |
+|---|---|---|
+| O | O6.12–O6.19, O7.6–O7.8, O11.6–O11.7, O14.5 | modelli di ragionamento, multimodalità nativa, protocolli per collegare modelli e strumenti (MCP), ingegneria del contesto, agenti che usano il computer, modelli piccoli sul dispositivo, dati sintetici, programmare conversando con l'IA; supervisione umana degli agenti e comportamenti indesiderati; alfabetizzazione all'IA e rischi educativi; valutazione degli agenti |
+| P | P7.7, P8.9, P9.6 | modelli per l'italiano, valutazione dei testi generati, assistenti vocali in tempo reale |
+| N | N6.9, N9.6, N10.5, N13.6, N13.7, N14.7 | codice generato e vulnerabilità, truffe con voci sintetiche, crittoagilità (HQC, FN-DSA), sicurezza degli agenti, filiera dei modelli, Cyber Resilience Act |
+| T | T5.4, T6.7, T7.5, T8.4, T9.4 | calcolo ibrido con l'HPC, nuove piattaforme di qubit, codici qLDPC e correzione sotto soglia, compilazione dei circuiti, comunicazione quantistica via satellite |
+| U | U3.10, U4.13–U4.16, U5.9, U6.8, U7.11 | chatbot di compagnia, AI Act dopo il Digital Omnibus, legge italiana 132/2025, European Accessibility Act, contenuti sintetici, sovranità tecnologica, impatto dei data center, DigComp 3.0 |
+| M | M2.8–M2.9, M3.11–M3.12, M4.9–M4.12, M5.6, M6.5, M7.7, M8.6 | addestramento distribuito, acceleratori da Python, flussi di dati, transazioni distribuite, cloud-native e IaC, cloud sovrano, fabbriche di IA, flotte di dispositivi, euro digitale, impronta del codice |
+| V | V2.6, V3.6, V4.5, V5.6, V6.7–V6.8, V7.6, V8.6–V8.7 | agenti nei processi, gestionali in cloud, governance dei dati, pagamenti istantanei, IT-Wallet ed EUDI, sanità digitale, DORA, rendicontazione di sostenibilità, valutare progetti di IA |
+| W | W4.7, W5.7–W5.10, W8.3–W8.8 | misconcezioni sull'IA; Indicazioni 2025 per il primo ciclo, Indicazioni per i licei (in approvazione), riforma degli istituti tecnici; DigComp 3.0; AI4K12, quadri UNESCO, linee guida MIM, attività e valutazione con l'IA, formazione dei colleghi |
+
+**Fonti consultate per l'aggiornamento** (verificate il 17/12/2026):
+- Legge 23 settembre 2025, n. 132, in vigore dal 10/10/2025: <https://www.normattiva.it/eli/id/2025/09/25/25G00143/ORIGINAL>
+- Digital Omnibus sull'IA (modifica dell'AI Act): approvato dal Parlamento europeo il 16/06/2026 e dal Consiglio il 29/06/2026; obblighi per i sistemi ad alto rischio dell'Allegato III dal 02/12/2027 e per quelli legati ai prodotti dell'Allegato I dal 02/08/2028: <https://www.europarl.europa.eu/news/en/press-room/20260611IPR45207/ai-act-ep-approves-simplification-measures-and-nudifier-app-ban>
+- DigComp 3.0 (Commissione europea, JRC, 27/11/2025): <https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/european-commission-updates-its-digital-competence-framework-digcomp-2025-11-27_en>
+- NIST, crittografia post-quantistica: HQC selezionato a marzo 2025 come secondo meccanismo di incapsulamento; FN-DSA (FIPS 206) ancora in bozza: <https://www.nist.gov/node/1877116>
+- Nuove Indicazioni nazionali per i licei: bozza pubblicata dal MIM il 22/04/2026, schema di decreto all'esame per i pareri (CSPI, Consiglio di Stato) nell'autunno 2026.
+- Riforma degli istituti tecnici: DM 71 del 29/04/2026, in vigore dalle classi prime del 2026/27; "Informatica e telecomunicazioni" diventa ITT6, con articolazioni Informatica e Telecomunicazioni.
+- Linee guida MIM per l'introduzione dell'IA nelle istituzioni scolastiche (09/08/2025).
+
+**Da ricontrollare al prossimo aggiornamento:** adozione definitiva delle Indicazioni per i licei e delle Linee guida per gli istituti tecnici (impatto sui tag per indirizzo); decreti attuativi della legge 132/2025; pubblicazione definitiva di FIPS 206 e della bozza HQC; stato dei portafogli EUDI.
 
 ## Registro modifiche
+- **v0.6 (17/12/2026)**: 68 nodi nuovi in O, P, N, T, U, M, V, W (vedi §Aggiornamento v0.6); `N10.3` corretto (SLH-DSA mancava; citati FN-DSA e HQC); W8 aggiunto all'alberatura; intestazione, conteggi per area e §Stato allineati ai file di dettaglio; il validatore scrive nel JSON la versione della mappa (prima scriveva "1.0"); convenzione dei marcatori di versione documentata in `mappa-informatica-A.md` e versioni nelle intestazioni dei file di area allineate ai marcatori (i file con nodi "(v1.1, approfondimento)" risultavano ancora v1.0); aggiunto `README.md`; pubblicazione su GitHub. Grafo: 2443 nodi, 3864 archi, nessun ciclo, nessun riferimento rotto, nessuna inversione di livello.
 - **v0.5 (27/09/2026)**: aggiunti 99 nodi di approfondimento, marcati "(v1.1, approfondimento)" nei file di area, per il videogioco "I 5 duchi". `S14.4` (modelli epidemici) ora richiede `A6.4.1` e `S1.4` invece di `A6.4.3`. Il grafo resta aciclico e senza inversioni di livello.
 - **v0.4 (27/09/2026)**: dettaglio di tutte le aree B–W (v1.0); validatore esteso con controllo dei riferimenti in uscita e dei livelli, ed esportazione del grafo in JSON e CSV.
 - **v0.3 (27/09/2026)**: verifica di copertura con 5 tassonomie; aggiunta l'area V e 60 nodi.

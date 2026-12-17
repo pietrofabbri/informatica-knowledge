@@ -1,6 +1,6 @@
 # Mappa dell'informatica — Area A: Fondamenti matematici e logici (dettaglio)
 
-**Versione:** 1.0 · **Data:** 27/09/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 1.2 · **Data:** 17/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre:** `mappa-informatica.md` (alberatura generale, convenzioni, verifica di copertura).
 **Perché si parte da qui:** A è la radice del grafo. Quasi tutti i suoi nodi hanno prerequisiti soltanto interni all'area. Le poche eccezioni sono tre dipendenze esterne, elencate in fondo.
 
@@ -23,6 +23,7 @@ Ogni nodo è una riga con questo formato, pensato per essere estratto automatica
   Un intervallo come `[1–2]` indica un nodo che si può affrontare a due livelli di profondità.
 - **⟵ prerequisiti diretti**: solo quelli *immediati*, sia interni sia esterni all'area. Quelli ereditati per transitività si omettono: se X richiede Y e Y richiede Z, in X si scrive solo Y. `⟵ —` indica un nodo radice, senza prerequisiti.
 - **⟶ sblocca**: i collegamenti verso altre aree, cioè gli archi uscenti più significativi. È facoltativo.
+- **Marcatori in coda alla riga** (non letti dal validatore): `(v1.1, approfondimento)` = nodo aggiunto nella v0.5 della mappa; `(v1.2, aggiornamento 2026)` = nodo aggiunto nella v0.6 (aggiornamento annuale delle frontiere e delle norme). Il numero `v1.x` è la versione del file di area in cui il nodo è entrato.
 - **Un nodo intermedio (es. A5.3) richiede tutti i suoi figli**: padroneggiare A5.3 significa padroneggiare A5.3.1…A5.3.n. I prerequisiti si scrivono solo sui nodi foglia.
 
 **Ambito.** L'area A comprende la matematica *nella misura in cui serve all'informatica*. Non è un curricolo completo di matematica: per esempio la geometria euclidea classica compare solo dove serve (vettori, grafica).

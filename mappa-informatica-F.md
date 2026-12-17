@@ -1,6 +1,6 @@
 # Mappa dell'informatica — Area F: Informatica teorica (dettaglio)
 
-**Versione:** 1.0 · **Data:** 27/09/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 1.1 · **Data:** 27/09/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre:** `mappa-informatica.md`. **Convenzioni e formato delle righe:** vedi `mappa-informatica-A.md`, §Convenzioni.
 **Ambito:** automi, linguaggi formali, calcolabilità, complessità, lambda calcolo, tipi, semantica, metodi formali, teoria dell'apprendimento, concorrenza, SAT. Quasi tutta l'area è di livello universitario; alcune porte d'ingresso (automi, macchina di Turing, P vs NP) si possono affrontare a livello `[2]` in forma intuitiva.
 

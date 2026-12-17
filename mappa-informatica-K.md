@@ -1,6 +1,6 @@
 # Mappa dell'informatica — Area K: Web e sviluppo di applicazioni (dettaglio)
 
-**Versione:** 1.0 · **Data:** 27/09/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 1.1 · **Data:** 27/09/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre:** `mappa-informatica.md`. **Convenzioni e formato delle righe:** vedi `mappa-informatica-A.md`, §Convenzioni.
 **Ambito:** il web come piattaforma: HTML, CSS, JavaScript, accessibilità, framework front-end, back-end e API, pubblicazione, app mobili, web semantico, prestazioni, SEO e privacy, grafica per il web. I protocolli sottostanti sono nell'area J, la sicurezza approfondita nell'area N.
 

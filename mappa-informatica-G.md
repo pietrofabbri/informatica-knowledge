@@ -1,6 +1,6 @@
 # Mappa dell'informatica — Area G: Linguaggi e paradigmi di programmazione (dettaglio)
 
-**Versione:** 1.0 · **Data:** 27/09/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 1.1 · **Data:** 27/09/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre:** `mappa-informatica.md`. **Convenzioni e formato delle righe:** vedi `mappa-informatica-A.md`, §Convenzioni.
 **Ambito:** programmare in concreto: concetti di base in un linguaggio reale, primi linguaggi (blocchi, Python), paradigmi, gestione della memoria, principali famiglie di linguaggi, sistemi di tipi, implementazione dei linguaggi (compilatori e interpreti), metaprogrammazione, storia. I concetti algoritmici indipendenti dal linguaggio sono nell'area E, i fondamenti teorici nell'area F.
 

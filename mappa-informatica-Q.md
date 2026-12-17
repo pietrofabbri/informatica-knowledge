@@ -1,6 +1,6 @@
 # Mappa dell'informatica — Area Q: Grafica, multimedia, visione e interazione (dettaglio)
 
-**Versione:** 1.0 · **Data:** 27/09/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 1.1 · **Data:** 27/09/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre:** `mappa-informatica.md`. **Convenzioni e formato delle righe:** vedi `mappa-informatica-A.md`, §Convenzioni.
 **Ambito:** grafica 2D e 3D, animazione e videogiochi, elaborazione delle immagini, visione artificiale, audio e musica digitale, realtà virtuale e aumentata, interazione uomo-macchina, visualizzazione dei dati, modellazione geometrica, calcolo ubiquo, collaborazione, creatività computazionale, metodi di valutazione in HCI.
 

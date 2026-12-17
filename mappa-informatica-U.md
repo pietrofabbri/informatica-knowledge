@@ -1,6 +1,6 @@
 # Mappa dell'informatica — Area U: Storia, società, etica, diritto ed economia (dettaglio)
 
-**Versione:** 1.0 · **Data:** 27/09/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 1.2 · **Data:** 17/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre:** `mappa-informatica.md`. **Convenzioni e formato delle righe:** vedi `mappa-informatica-A.md`, §Convenzioni.
 **Ambito:** l'informatica come fatto storico, sociale, giuridico, economico ed etico. L'area è trasversale: molti nodi hanno livello `[1]` e pochi prerequisiti tecnici. Si possono quindi collocare in qualunque anno, anche in educazione civica.
 
@@ -48,6 +48,7 @@
 - **U3.7** Armi autonome e tecnologie a duplice uso · [3] · ⟵ U3.4
 - **U3.8** Etica della ricerca informatica e trattamento di dati sensibili · [3] · ⟵ U3.1, U4.1
 - **U3.9** Hacking etico e divulgazione responsabile delle vulnerabilità · [2–3] · ⟵ U3.1, N1.3
+- **U3.10** Chatbot di compagnia: relazioni, dipendenza, tutela dei minori · [1–2] · ⟵ U7.6, O6.4 · (v1.2, aggiornamento 2026)
 
 ## U4 Diritto
 - **U4.1** Protezione dei dati personali: GDPR, principi, basi giuridiche, diritti dell'interessato · [1–2] · ⟵ U3.1
@@ -62,6 +63,10 @@
 - **U4.10** Codice dell'amministrazione digitale; firma digitale, PEC, SPID · [2] · ⟵ U4.1 · ⟶ V6
 - **U4.11** Contratti digitali, commercio elettronico, tutela del consumatore · [2] · ⟵ U4.1
 - **U4.12** IA e diritto d'autore: addestramento sui dati, opere generate · [3] · ⟵ U4.3, U4.8
+- **U4.13** Calendario di applicazione dell'AI Act e modifiche del Digital Omnibus (2026) · [3] · ⟵ U4.8 · (v1.2, aggiornamento 2026)
+- **U4.14** Legge italiana sull'IA (legge 23 settembre 2025, n. 132) e decreti attuativi · [2–3] · ⟵ U4.8 · (v1.2, aggiornamento 2026)
+- **U4.15** European Accessibility Act: obblighi di accessibilità per prodotti e servizi (dal 28/06/2025) · [2–3] · ⟵ U8.3, U4.11 · (v1.2, aggiornamento 2026)
+- **U4.16** Contenuti sintetici: obblighi di trasparenza, etichettatura, deepfake illeciti · [2–3] · ⟵ U4.8, U7.5 · (v1.2, aggiornamento 2026)
 
 ## U5 Economia digitale
 - **U5.1** Economia delle piattaforme: effetti di rete, mercati a due versanti · [2] · ⟵ U1.16
@@ -72,6 +77,7 @@
 - **U5.6** Geopolitica dei semiconduttori e delle reti · [2–3] · ⟵ C8.6
 - **U5.7** Criptovalute: aspetti economici · [3] · ⟵ U5.4, M7.2
 - **U5.8** Economia dell'open source · [3] · ⟵ U4.4, U5.4
+- **U5.9** Concentrazione del mercato dell'IA e sovranità tecnologica europea · [2–3] · ⟵ U5.1, U5.6 · (v1.2, aggiornamento 2026)
 
 ## U6 Sostenibilità
 - **U6.1** Impronta ambientale del digitale: produzione, uso, fine vita · [1] · ⟵ —
@@ -81,6 +87,7 @@
 - **U6.5** Obsolescenza programmata, anche indotta dal software · [1–2] · ⟵ U6.4
 - **U6.6** Il digitale al servizio della sostenibilità (smart grid, monitoraggio ambientale) · [2] · ⟵ U6.1 · ⟶ S6
 - **U6.7** Sobrietà digitale: pratiche individuali · [1] · ⟵ U6.1
+- **U6.8** Data center per l'IA: energia, acqua, territorio · [2] · ⟵ U6.2 · (v1.2, aggiornamento 2026)
 
 ## U7 Cittadinanza digitale
 - **U7.1** Identità digitale e reputazione online · [1] · ⟵ —
@@ -93,6 +100,7 @@
 - **U7.8** Divario digitale (di accesso e di competenze) · [1–2] · ⟵ —
 - **U7.9** Partecipazione civica digitale · [2] · ⟵ U7.3
 - **U7.10** Quadro europeo DigComp 2.2 · [1–2] · ⟵ U7.1
+- **U7.11** Quadro europeo DigComp 3.0 (2025): l'IA in tutte le 21 competenze · [1–2] · ⟵ U7.10 · (v1.2, aggiornamento 2026)
 
 ## U8 Inclusione e questione di genere
 - **U8.1** Il divario di genere nelle STEM e nell'informatica · [1] · ⟵ U1.19

@@ -1,5 +1,6 @@
 {
- "versione": "1.0",
+ "versione": "0.6",
+ "formato": "nodi con prerequisiti diretti ed espansi",
  "nodi": [
   {
    "id": "A1.1.1",
@@ -19577,9 +19578,10 @@
     "N6.5",
     "N6.6",
     "N6.7",
-    "N6.8"
+    "N6.8",
+    "N6.9"
    ],
-   "profondita": 17
+   "profondita": 18
   },
   {
    "id": "H17.3",
@@ -22467,7 +22469,8 @@
    "prereq_espansi": [
     "T9.1",
     "T9.2",
-    "T9.3"
+    "T9.3",
+    "T9.4"
    ],
    "profondita": 19
   },
@@ -26453,6 +26456,42 @@
    "profondita": 16
   },
   {
+   "id": "M2.8",
+   "area": "M",
+   "titolo": "Addestramento distribuito: parallelismo di dati, di modello e di pipeline",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "M2.6",
+    "O5.1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-M.md",
+   "prereq_espansi": [
+    "M2.6",
+    "O5.1.8"
+   ],
+   "profondita": 19
+  },
+  {
+   "id": "M2.9",
+   "area": "M",
+   "titolo": "Programmare gli acceleratori da Python ad alto livello (JAX, Triton)",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "M2.4",
+    "M2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-M.md",
+   "prereq_espansi": [
+    "M2.4",
+    "M2.5"
+   ],
+   "profondita": 17
+  },
+  {
    "id": "M3.1",
    "area": "M",
    "titolo": "Sistemi distribuiti: definizione, obiettivi, trasparenze",
@@ -26627,6 +26666,38 @@
    "profondita": 14
   },
   {
+   "id": "M3.11",
+   "area": "M",
+   "titolo": "Elaborazione di flussi di dati (stream processing)",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "M3.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-M.md",
+   "prereq_espansi": [
+    "M3.10"
+   ],
+   "profondita": 15
+  },
+  {
+   "id": "M3.12",
+   "area": "M",
+   "titolo": "Transazioni distribuite: commit a due fasi, saghe",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "M3.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-M.md",
+   "prereq_espansi": [
+    "M3.4"
+   ],
+   "profondita": 10
+  },
+  {
    "id": "M4.1",
    "area": "M",
    "titolo": "Il cloud: caratteristiche e modelli di servizio (IaaS, PaaS, SaaS)",
@@ -26757,6 +26828,78 @@
    "profondita": 0
   },
   {
+   "id": "M4.9",
+   "area": "M",
+   "titolo": "Infrastruttura come codice nel cloud",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "M4.3",
+    "H7.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-M.md",
+   "prereq_espansi": [
+    "H7.6",
+    "M4.3"
+   ],
+   "profondita": 21
+  },
+  {
+   "id": "M4.10",
+   "area": "M",
+   "titolo": "Kubernetes gestito e architetture cloud-native",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "M4.3",
+    "I9.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-M.md",
+   "prereq_espansi": [
+    "I9.5",
+    "M4.3"
+   ],
+   "profondita": 17
+  },
+  {
+   "id": "M4.11",
+   "area": "M",
+   "titolo": "Affidabilità dei servizi cloud: zone di disponibilità, backup, interruzioni su larga scala",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "M4.4",
+    "H14.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-M.md",
+   "prereq_espansi": [
+    "H14.1",
+    "M4.4"
+   ],
+   "profondita": 21
+  },
+  {
+   "id": "M4.12",
+   "area": "M",
+   "titolo": "Cloud sovrano e regole europee sul cambio di fornitore (Data Act)",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "M4.7",
+    "U4.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-M.md",
+   "prereq_espansi": [
+    "M4.7",
+    "U4.9"
+   ],
+   "profondita": 10
+  },
+  {
    "id": "M5.1",
    "area": "M",
    "titolo": "Supercalcolatori: cluster e interconnessioni",
@@ -26841,6 +26984,24 @@
    "profondita": 15
   },
   {
+   "id": "M5.6",
+   "area": "M",
+   "titolo": "Fabbriche di IA europee e supercalcolo per l'IA",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "M5.4",
+    "M5.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-M.md",
+   "prereq_espansi": [
+    "M5.1",
+    "M5.4"
+   ],
+   "profondita": 15
+  },
+  {
    "id": "M6.1",
    "area": "M",
    "titolo": "Dal cloud al bordo della rete: edge e fog computing",
@@ -26907,6 +27068,22 @@
     "M6.2"
    ],
    "profondita": 14
+  },
+  {
+   "id": "M6.5",
+   "area": "M",
+   "titolo": "Gestire flotte di dispositivi: aggiornamenti remoti, configurazione, monitoraggio",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "M6.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-M.md",
+   "prereq_espansi": [
+    "M6.2"
+   ],
+   "profondita": 10
   },
   {
    "id": "M7.1",
@@ -27013,6 +27190,24 @@
    "profondita": 13
   },
   {
+   "id": "M7.7",
+   "area": "M",
+   "titolo": "Stablecoin, valute digitali delle banche centrali, euro digitale",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "M7.3",
+    "U5.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-M.md",
+   "prereq_espansi": [
+    "M7.3",
+    "U5.7"
+   ],
+   "profondita": 16
+  },
+  {
    "id": "M8.1",
    "area": "M",
    "titolo": "Consumo energetico del calcolo: misure e stime",
@@ -27099,6 +27294,22 @@
     "M8.3"
    ],
    "profondita": 14
+  },
+  {
+   "id": "M8.6",
+   "area": "M",
+   "titolo": "Stimare l'impronta energetica del proprio codice",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "M8.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-M.md",
+   "prereq_espansi": [
+    "M8.2"
+   ],
+   "profondita": 12
   },
   {
    "id": "N1.1",
@@ -28109,6 +28320,24 @@
    "profondita": 3
   },
   {
+   "id": "N6.9",
+   "area": "N",
+   "titolo": "Codice generato dall'IA e vulnerabilità; pacchetti inesistenti suggeriti dai modelli",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "H10.3",
+    "N6.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-N.md",
+   "prereq_espansi": [
+    "H10.3",
+    "N6.1"
+   ],
+   "profondita": 17
+  },
+  {
    "id": "N7.1",
    "area": "N",
    "titolo": "Malware: virus, worm, trojan, ransomware (concetti)",
@@ -28419,6 +28648,24 @@
    "profondita": 3
   },
   {
+   "id": "N9.6",
+   "area": "N",
+   "titolo": "Truffe con voci e volti sintetici; parole di verifica concordate in famiglia",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "N9.2",
+    "U7.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-N.md",
+   "prereq_espansi": [
+    "N9.2",
+    "U7.5"
+   ],
+   "profondita": 3
+  },
+  {
    "id": "N10.1",
    "area": "N",
    "titolo": "La minaccia quantistica a RSA e alle curve ellittiche",
@@ -28457,7 +28704,7 @@
   {
    "id": "N10.3",
    "area": "N",
-   "titolo": "Standard NIST (ML-KEM, ML-DSA) e migrazione",
+   "titolo": "Standard NIST (ML-KEM, ML-DSA, SLH-DSA; in arrivo FN-DSA e HQC) e migrazione",
    "liv_min": 4,
    "liv_max": 4,
    "prereq": [
@@ -28485,6 +28732,22 @@
     "N10.1"
    ],
    "profondita": 14
+  },
+  {
+   "id": "N10.5",
+   "area": "N",
+   "titolo": "Crittoagilità e algoritmi di riserva (HQC, FN-DSA)",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "N10.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-N.md",
+   "prereq_espansi": [
+    "N10.3"
+   ],
+   "profondita": 16
   },
   {
    "id": "N11.1",
@@ -28787,6 +29050,42 @@
    "profondita": 13
   },
   {
+   "id": "N13.6",
+   "area": "N",
+   "titolo": "Sicurezza degli agenti: privilegi minimi, isolamento, iniezioni indirette",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "N13.3",
+    "O6.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-N.md",
+   "prereq_espansi": [
+    "N13.3",
+    "O6.14"
+   ],
+   "profondita": 19
+  },
+  {
+   "id": "N13.7",
+   "area": "N",
+   "titolo": "Filiera dei modelli di IA: pesi, dataset, dipendenze",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "H7.7",
+    "N13.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-N.md",
+   "prereq_espansi": [
+    "H7.7",
+    "N13.2"
+   ],
+   "profondita": 18
+  },
+  {
    "id": "N14.1",
    "area": "N",
    "titolo": "Gestione del rischio informatico",
@@ -28885,6 +29184,22 @@
     "N14.5"
    ],
    "profondita": 4
+  },
+  {
+   "id": "N14.7",
+   "area": "N",
+   "titolo": "Cyber Resilience Act: requisiti di sicurezza per i prodotti con elementi digitali",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "N14.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-N.md",
+   "prereq_espansi": [
+    "N14.4"
+   ],
+   "profondita": 5
   },
   {
    "id": "O1.1",
@@ -30377,6 +30692,148 @@
    "profondita": 4
   },
   {
+   "id": "O6.12",
+   "area": "O",
+   "titolo": "Modelli di ragionamento: catene di pensiero e calcolo al momento della risposta",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "O6.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-O.md",
+   "prereq_espansi": [
+    "O6.2"
+   ],
+   "profondita": 17
+  },
+  {
+   "id": "O6.13",
+   "area": "O",
+   "titolo": "Modelli multimodali nativi: testo, immagini, audio e video nello stesso modello",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "O6.2",
+    "O5.4.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-O.md",
+   "prereq_espansi": [
+    "O5.4.4",
+    "O6.2"
+   ],
+   "profondita": 19
+  },
+  {
+   "id": "O6.14",
+   "area": "O",
+   "titolo": "Collegare i modelli a strumenti e dati: chiamata di funzioni e protocolli standard (MCP)",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "O6.7",
+    "K7.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-O.md",
+   "prereq_espansi": [
+    "K7.3",
+    "O6.7"
+   ],
+   "profondita": 18
+  },
+  {
+   "id": "O6.15",
+   "area": "O",
+   "titolo": "Ingegneria del contesto: finestre lunghe, memoria, istruzioni di sistema",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "O6.4",
+    "O6.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-O.md",
+   "prereq_espansi": [
+    "O6.2",
+    "O6.4"
+   ],
+   "profondita": 17
+  },
+  {
+   "id": "O6.16",
+   "area": "O",
+   "titolo": "Agenti che usano il computer e il browser",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "O6.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-O.md",
+   "prereq_espansi": [
+    "O6.7"
+   ],
+   "profondita": 18
+  },
+  {
+   "id": "O6.17",
+   "area": "O",
+   "titolo": "Modelli linguistici piccoli ed esecuzione sul dispositivo",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "O6.10",
+    "M6.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-O.md",
+   "prereq_espansi": [
+    "M6.3",
+    "O6.10"
+   ],
+   "profondita": 19
+  },
+  {
+   "id": "O6.18",
+   "area": "O",
+   "titolo": "Dati sintetici e addestramento su dati generati da altri modelli",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "O6.2",
+    "O4.3.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-O.md",
+   "prereq_espansi": [
+    "O4.3.6",
+    "O6.2"
+   ],
+   "profondita": 17
+  },
+  {
+   "id": "O6.19",
+   "area": "O",
+   "titolo": "Programmare conversando con l'IA (\"vibe coding\"): possibilità e limiti",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "O6.4",
+    "H10.1"
+   ],
+   "sblocca": [
+    "W8"
+   ],
+   "file": "mappa-informatica-O.md",
+   "prereq_espansi": [
+    "H10.1",
+    "O6.4"
+   ],
+   "profondita": 9
+  },
+  {
    "id": "O7.1",
    "area": "O",
    "titolo": "Robustezza e generalizzazione fuori distribuzione",
@@ -30459,6 +30916,60 @@
     "O7.4"
    ],
    "profondita": 19
+  },
+  {
+   "id": "O7.6",
+   "area": "O",
+   "titolo": "Supervisione umana dei sistemi agentici: permessi, conferme, tracciabilità",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "O6.7",
+    "O10.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-O.md",
+   "prereq_espansi": [
+    "O10.3",
+    "O6.7"
+   ],
+   "profondita": 18
+  },
+  {
+   "id": "O7.7",
+   "area": "O",
+   "titolo": "Comportamenti indesiderati dei modelli avanzati: reward hacking, piaggeria, inganno",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "O7.4",
+    "O6.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-O.md",
+   "prereq_espansi": [
+    "O6.12",
+    "O7.4"
+   ],
+   "profondita": 19
+  },
+  {
+   "id": "O7.8",
+   "area": "O",
+   "titolo": "Monitorare il ragionamento dei modelli",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "O7.3",
+    "O6.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-O.md",
+   "prereq_espansi": [
+    "O6.12",
+    "O7.3"
+   ],
+   "profondita": 18
   },
   {
    "id": "O8.1",
@@ -30781,6 +31292,44 @@
    "profondita": 12
   },
   {
+   "id": "O11.6",
+   "area": "O",
+   "titolo": "Alfabetizzazione all'IA come obbligo e come diritto (AI Act art. 4, legge 132/2025)",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "O11.5",
+    "U4.8"
+   ],
+   "sblocca": [
+    "W8"
+   ],
+   "file": "mappa-informatica-O.md",
+   "prereq_espansi": [
+    "O11.5",
+    "U4.8"
+   ],
+   "profondita": 13
+  },
+  {
+   "id": "O11.7",
+   "area": "O",
+   "titolo": "Rischi educativi dell'IA: delega cognitiva, dipendenza, dati dei minori",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "O11.2",
+    "U4.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-O.md",
+   "prereq_espansi": [
+    "O11.2",
+    "U4.2"
+   ],
+   "profondita": 5
+  },
+  {
    "id": "O12.1",
    "area": "O",
    "titolo": "Agenti autonomi e loro interazione",
@@ -30995,6 +31544,24 @@
    "file": "mappa-informatica-O.md",
    "prereq_espansi": [
     "O14.3"
+   ],
+   "profondita": 18
+  },
+  {
+   "id": "O14.5",
+   "area": "O",
+   "titolo": "Valutare gli agenti: compiti lunghi e benchmark agentici",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "O14.3",
+    "O6.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-O.md",
+   "prereq_espansi": [
+    "O14.3",
+    "O6.7"
    ],
    "profondita": 18
   },
@@ -31765,6 +32332,22 @@
    "profondita": 18
   },
   {
+   "id": "P7.7",
+   "area": "P",
+   "titolo": "Modelli linguistici per l'italiano e per le lingue europee",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "P7.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-P.md",
+   "prereq_espansi": [
+    "P7.4"
+   ],
+   "profondita": 18
+  },
+  {
    "id": "P8.1",
    "area": "P",
    "titolo": "Traduzione automatica: a regole, statistica, neurale",
@@ -31901,6 +32484,24 @@
    "profondita": 1
   },
   {
+   "id": "P8.9",
+   "area": "P",
+   "titolo": "Valutare testi generati e traduzioni: BLEU, COMET, modelli come giudici",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "P8.1",
+    "O14.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-P.md",
+   "prereq_espansi": [
+    "O14.3",
+    "P8.1"
+   ],
+   "profondita": 18
+  },
+  {
    "id": "P9.1",
    "area": "P",
    "titolo": "Il segnale vocale: fonemi e spettrogramma",
@@ -31989,6 +32590,24 @@
    "prereq_espansi": [
     "P9.2",
     "P9.3"
+   ],
+   "profondita": 20
+  },
+  {
+   "id": "P9.6",
+   "area": "P",
+   "titolo": "Assistenti vocali in tempo reale: dal parlato al parlato",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "P9.4",
+    "P9.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-P.md",
+   "prereq_espansi": [
+    "P9.2",
+    "P9.4"
    ],
    "profondita": 20
   },
@@ -37700,6 +38319,24 @@
    "profondita": 12
   },
   {
+   "id": "T5.4",
+   "area": "T",
+   "titolo": "Calcolo ibrido quantistico-classico e integrazione con il supercalcolo",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "T4.7",
+    "M5.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-T.md",
+   "prereq_espansi": [
+    "M5.1",
+    "T4.7"
+   ],
+   "profondita": 20
+  },
+  {
    "id": "T6.1",
    "area": "T",
    "titolo": "I requisiti di DiVincenzo",
@@ -37798,6 +38435,22 @@
    "profondita": 13
   },
   {
+   "id": "T6.7",
+   "area": "T",
+   "titolo": "Piattaforme emergenti: qubit topologici, qubit \"a gatto\", spin nel silicio",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "T6.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-T.md",
+   "prereq_espansi": [
+    "T6.1"
+   ],
+   "profondita": 19
+  },
+  {
    "id": "T7.1",
    "area": "T",
    "titolo": "Errori quantistici: bit flip e phase flip",
@@ -37866,6 +38519,22 @@
    "profondita": 19
   },
   {
+   "id": "T7.5",
+   "area": "T",
+   "titolo": "Codici qLDPC e correzione degli errori sotto soglia negli esperimenti recenti",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "T7.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-T.md",
+   "prereq_espansi": [
+    "T7.4"
+   ],
+   "profondita": 20
+  },
+  {
    "id": "T8.1",
    "area": "T",
    "titolo": "Editor visuali e simulatori di circuiti (Quirk, IBM Quantum Composer)",
@@ -37915,6 +38584,24 @@
    "file": "mappa-informatica-T.md",
    "prereq_espansi": [
     "T6.5",
+    "T8.2"
+   ],
+   "profondita": 19
+  },
+  {
+   "id": "T8.4",
+   "area": "T",
+   "titolo": "Compilazione dei circuiti quantistici: mappatura sui qubit fisici, ottimizzazione",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "T8.2",
+    "T3.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-T.md",
+   "prereq_espansi": [
+    "T3.5",
     "T8.2"
    ],
    "profondita": 19
@@ -37974,6 +38661,22 @@
     "T9.2"
    ],
    "profondita": 18
+  },
+  {
+   "id": "T9.4",
+   "area": "T",
+   "titolo": "Comunicazione quantistica via satellite; infrastruttura europea EuroQCI",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "T9.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-T.md",
+   "prereq_espansi": [
+    "T9.1"
+   ],
+   "profondita": 17
   },
   {
    "id": "T10.1.1",
@@ -38746,6 +39449,24 @@
    "profondita": 2
   },
   {
+   "id": "U3.10",
+   "area": "U",
+   "titolo": "Chatbot di compagnia: relazioni, dipendenza, tutela dei minori",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "U7.6",
+    "O6.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-U.md",
+   "prereq_espansi": [
+    "O6.4",
+    "U7.6"
+   ],
+   "profondita": 3
+  },
+  {
    "id": "U4.1",
    "area": "U",
    "titolo": "Protezione dei dati personali: GDPR, principi, basi giuridiche, diritti dell'interessato",
@@ -38940,6 +39661,74 @@
    "profondita": 12
   },
   {
+   "id": "U4.13",
+   "area": "U",
+   "titolo": "Calendario di applicazione dell'AI Act e modifiche del Digital Omnibus (2026)",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "U4.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-U.md",
+   "prereq_espansi": [
+    "U4.8"
+   ],
+   "profondita": 12
+  },
+  {
+   "id": "U4.14",
+   "area": "U",
+   "titolo": "Legge italiana sull'IA (legge 23 settembre 2025, n. 132) e decreti attuativi",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "U4.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-U.md",
+   "prereq_espansi": [
+    "U4.8"
+   ],
+   "profondita": 12
+  },
+  {
+   "id": "U4.15",
+   "area": "U",
+   "titolo": "European Accessibility Act: obblighi di accessibilità per prodotti e servizi (dal 28/06/2025)",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "U8.3",
+    "U4.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-U.md",
+   "prereq_espansi": [
+    "U4.11",
+    "U8.3"
+   ],
+   "profondita": 3
+  },
+  {
+   "id": "U4.16",
+   "area": "U",
+   "titolo": "Contenuti sintetici: obblighi di trasparenza, etichettatura, deepfake illeciti",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "U4.8",
+    "U7.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-U.md",
+   "prereq_espansi": [
+    "U4.8",
+    "U7.5"
+   ],
+   "profondita": 12
+  },
+  {
    "id": "U5.1",
    "area": "U",
    "titolo": "Economia delle piattaforme: effetti di rete, mercati a due versanti",
@@ -39072,6 +39861,24 @@
    "profondita": 15
   },
   {
+   "id": "U5.9",
+   "area": "U",
+   "titolo": "Concentrazione del mercato dell'IA e sovranità tecnologica europea",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "U5.1",
+    "U5.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-U.md",
+   "prereq_espansi": [
+    "U5.1",
+    "U5.6"
+   ],
+   "profondita": 14
+  },
+  {
    "id": "U6.1",
    "area": "U",
    "titolo": "Impronta ambientale del digitale: produzione, uso, fine vita",
@@ -39182,6 +39989,22 @@
     "U6.1"
    ],
    "profondita": 1
+  },
+  {
+   "id": "U6.8",
+   "area": "U",
+   "titolo": "Data center per l'IA: energia, acqua, territorio",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "U6.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-U.md",
+   "prereq_espansi": [
+    "U6.2"
+   ],
+   "profondita": 12
   },
   {
    "id": "U7.1",
@@ -39330,6 +40153,22 @@
     "U7.1"
    ],
    "profondita": 1
+  },
+  {
+   "id": "U7.11",
+   "area": "U",
+   "titolo": "Quadro europeo DigComp 3.0 (2025): l'IA in tutte le 21 competenze",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "U7.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-U.md",
+   "prereq_espansi": [
+    "U7.10"
+   ],
+   "profondita": 2
   },
   {
    "id": "U8.1",
@@ -39865,6 +40704,24 @@
    "profondita": 17
   },
   {
+   "id": "V2.6",
+   "area": "V",
+   "titolo": "Automazione dei processi con agenti di IA",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "V2.4",
+    "O6.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-V.md",
+   "prereq_espansi": [
+    "O6.7",
+    "V2.4"
+   ],
+   "profondita": 18
+  },
+  {
    "id": "V3.1",
    "area": "V",
    "titolo": "ERP: moduli e integrazione",
@@ -39951,6 +40808,26 @@
    "profondita": 16
   },
   {
+   "id": "V3.6",
+   "area": "V",
+   "titolo": "Gestionali in cloud e integrazione tramite API",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "V3.1",
+    "M4.1",
+    "K7.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-V.md",
+   "prereq_espansi": [
+    "K7.3",
+    "M4.1",
+    "V3.1"
+   ],
+   "profondita": 14
+  },
+  {
    "id": "V4.1",
    "area": "V",
    "titolo": "Indicatori di prestazione (KPI) e cruscotti",
@@ -40018,6 +40895,24 @@
    "file": "mappa-informatica-V.md",
    "prereq_espansi": [
     "O4.1.2",
+    "V4.2"
+   ],
+   "profondita": 12
+  },
+  {
+   "id": "V4.5",
+   "area": "V",
+   "titolo": "Governance e qualità dei dati nelle organizzazioni",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "V4.2",
+    "L10.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-V.md",
+   "prereq_espansi": [
+    "L10.3",
     "V4.2"
    ],
    "profondita": 12
@@ -40105,6 +41000,22 @@
     "V5.1"
    ],
    "profondita": 15
+  },
+  {
+   "id": "V5.6",
+   "area": "V",
+   "titolo": "Bonifici istantanei, euro digitale e nuovi strumenti di pagamento",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "V5.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-V.md",
+   "prereq_espansi": [
+    "V5.3"
+   ],
+   "profondita": 16
   },
   {
    "id": "V6.1",
@@ -40203,6 +41114,38 @@
    "profondita": 4
   },
   {
+   "id": "V6.7",
+   "area": "V",
+   "titolo": "Portafogli digitali: IT-Wallet e portafoglio europeo di identità digitale (EUDI)",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "V6.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-V.md",
+   "prereq_espansi": [
+    "V6.2"
+   ],
+   "profondita": 6
+  },
+  {
+   "id": "V6.8",
+   "area": "V",
+   "titolo": "Sanità digitale: fascicolo sanitario elettronico, telemedicina, spazio europeo dei dati sanitari",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "V6.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-V.md",
+   "prereq_espansi": [
+    "V6.1"
+   ],
+   "profondita": 4
+  },
+  {
    "id": "V7.1",
    "area": "V",
    "titolo": "Allineare strategia aziendale e informatica",
@@ -40289,6 +41232,24 @@
    "profondita": 22
   },
   {
+   "id": "V7.6",
+   "area": "V",
+   "titolo": "Resilienza operativa digitale e rischio dei fornitori ICT (regolamento DORA)",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "V7.5",
+    "N14.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-V.md",
+   "prereq_espansi": [
+    "N14.1",
+    "V7.5"
+   ],
+   "profondita": 23
+  },
+  {
    "id": "V8.1",
    "area": "V",
    "titolo": "La trasformazione digitale: che cosa cambia nelle organizzazioni",
@@ -40373,6 +41334,40 @@
     "V8.1"
    ],
    "profondita": 13
+  },
+  {
+   "id": "V8.6",
+   "area": "V",
+   "titolo": "Rendicontazione di sostenibilità e strumenti digitali",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "V8.1",
+    "U6.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-V.md",
+   "prereq_espansi": [
+    "U6.1",
+    "V8.1"
+   ],
+   "profondita": 5
+  },
+  {
+   "id": "V8.7",
+   "area": "V",
+   "titolo": "Valutare un progetto di IA in azienda: casi d'uso, costi, rischi, ritorno",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "V8.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-V.md",
+   "prereq_espansi": [
+    "V8.5"
+   ],
+   "profondita": 14
   },
   {
    "id": "W1.1",
@@ -40671,6 +41666,24 @@
    "profondita": 9
   },
   {
+   "id": "W4.7",
+   "area": "W",
+   "titolo": "Misconcezioni sull'IA: antropomorfismo, onniscienza, \"ricerca nel web\"",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "W4.1",
+    "O6.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-W.md",
+   "prereq_espansi": [
+    "O6.5",
+    "W4.1"
+   ],
+   "profondita": 7
+  },
+  {
    "id": "W5.1",
    "area": "W",
    "titolo": "Indicazioni nazionali e linee guida italiane per l'informatica",
@@ -40763,6 +41776,72 @@
     "W5.1"
    ],
    "profondita": 8
+  },
+  {
+   "id": "W5.7",
+   "area": "W",
+   "titolo": "Indicazioni nazionali 2025 per il primo ciclo: l'informatica dalla primaria (dal 2026/27)",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "W5.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-W.md",
+   "prereq_espansi": [
+    "W5.1"
+   ],
+   "profondita": 1
+  },
+  {
+   "id": "W5.8",
+   "area": "W",
+   "titolo": "Nuove Indicazioni nazionali per i licei (bozza dell'aprile 2026, iter di approvazione in corso)",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "W5.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-W.md",
+   "prereq_espansi": [
+    "W5.1"
+   ],
+   "profondita": 1
+  },
+  {
+   "id": "W5.9",
+   "area": "W",
+   "titolo": "Riforma degli istituti tecnici (DM 71/2026, dalle classi prime del 2026/27): indirizzo Informatica e telecomunicazioni",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "W5.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-W.md",
+   "prereq_espansi": [
+    "W5.1"
+   ],
+   "profondita": 1
+  },
+  {
+   "id": "W5.10",
+   "area": "W",
+   "titolo": "DigComp 3.0 nei curricoli d'istituto",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "W5.4",
+    "U7.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-W.md",
+   "prereq_espansi": [
+    "U7.11",
+    "W5.4"
+   ],
+   "profondita": 3
   },
   {
    "id": "W6.1",
@@ -40983,6 +42062,114 @@
     "W8.1"
    ],
    "profondita": 13
+  },
+  {
+   "id": "W8.3",
+   "area": "W",
+   "titolo": "Grandi idee dell'IA per la scuola (AI4K12)",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "O1.1",
+    "W1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-W.md",
+   "prereq_espansi": [
+    "O1.1",
+    "W1.1"
+   ],
+   "profondita": 4
+  },
+  {
+   "id": "W8.4",
+   "area": "W",
+   "titolo": "Quadri UNESCO di competenze sull'IA per studenti e docenti (2024)",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "W8.3",
+    "O11.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-W.md",
+   "prereq_espansi": [
+    "O11.6",
+    "W8.3"
+   ],
+   "profondita": 14
+  },
+  {
+   "id": "W8.5",
+   "area": "W",
+   "titolo": "Linee guida MIM per l'introduzione dell'IA nelle scuole (agosto 2025) e normativa collegata",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "W8.2",
+    "U4.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-W.md",
+   "prereq_espansi": [
+    "U4.14",
+    "W8.2"
+   ],
+   "profondita": 14
+  },
+  {
+   "id": "W8.6",
+   "area": "W",
+   "titolo": "Attività in cui l'IA sostiene il ragionamento invece di sostituirlo",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "W8.1",
+    "O11.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-W.md",
+   "prereq_espansi": [
+    "O11.7",
+    "W8.1"
+   ],
+   "profondita": 6
+  },
+  {
+   "id": "W8.7",
+   "area": "W",
+   "titolo": "Valutare in presenza dell'IA generativa: processo, colloquio, consegne verificabili",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "W6.4",
+    "W8.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-W.md",
+   "prereq_espansi": [
+    "W6.4",
+    "W8.6"
+   ],
+   "profondita": 7
+  },
+  {
+   "id": "W8.8",
+   "area": "W",
+   "titolo": "Formare i colleghi sull'IA: contenuti, formati, materiali",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "W8.4",
+    "W8.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-W.md",
+   "prereq_espansi": [
+    "W8.4",
+    "W8.5"
+   ],
+   "profondita": 15
   }
  ]
 }

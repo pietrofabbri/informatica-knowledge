@@ -1,6 +1,6 @@
 # Mappa dell'informatica — Area J: Reti e telecomunicazioni (dettaglio)
 
-**Versione:** 1.0 · **Data:** 27/09/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 1.1 · **Data:** 27/09/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre:** `mappa-informatica.md`. **Convenzioni e formato delle righe:** vedi `mappa-informatica-A.md`, §Convenzioni.
 **Ambito:** dalla comunicazione di base ai protocolli di Internet, strato per strato; reti mobili, programmazione di rete, gestione, reti moderne e quantistiche, standard. Il livello fisico dei mezzi trasmissivi è nell'area C; la crittografia dei protocolli sicuri è nell'area N.
 

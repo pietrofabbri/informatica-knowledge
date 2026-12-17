@@ -1119,7 +1119,7 @@ H16.2,H,"Costruire, comprare o riusare",3,3,15,H16.1
 H16.3,H,Valore del software e ritorno dell'investimento,3,3,15,H16.1
 H16.4,H,Economia del debito tecnico,3,4,21,H16.1 H13.5
 H17.1,H,Requisiti di sicurezza e modellazione delle minacce,3,3,15,H11.1 N1
-H17.2,H,Linee guida per lo sviluppo sicuro (OWASP),3,3,17,H17.1 N6
+H17.2,H,Linee guida per lo sviluppo sicuro (OWASP),3,3,18,H17.1 N6
 H17.3,H,"Test di sicurezza nel ciclo continuo (SAST, DAST)",3,4,19,H17.2 H7.3
 H17.4,H,Gestione delle vulnerabilità delle dipendenze,3,3,15,H7.7
 H18.1,H,"Lavorare in gruppo: ruoli, comunicazione, conflitti",2,2,15,H1.4
@@ -1523,6 +1523,8 @@ M2.4,M,Programmazione delle GPU: CUDA e OpenCL,3,4,15,D11.4 M1.5
 M2.5,M,"Parallelismo in Python: multiprocessing, NumPy, Numba",3,3,16,G3.8.1 M1.5
 M2.6,M,"Schemi paralleli: map, reduce, pipeline, stencil",3,3,13,M1.5 E11.2
 M2.7,M,Debugging e profilazione di programmi paralleli,3,4,16,M2.1 I12.2
+M2.8,M,"Addestramento distribuito: parallelismo di dati, di modello e di pipeline",4,4,19,M2.6 O5.1.8
+M2.9,M,"Programmare gli acceleratori da Python ad alto livello (JAX, Triton)",4,4,17,M2.4 M2.5
 M3.1,M,"Sistemi distribuiti: definizione, obiettivi, trasparenze",3,3,5,J2.5
 M3.2,M,Modelli di guasto e ipotesi di sincronia,3,4,6,M3.1
 M3.3,M,"Il tempo: orologi fisici, orologi logici di Lamport, orologi vettoriali",3,4,13,M3.1 J7.9
@@ -1533,6 +1535,8 @@ M3.7,M,Tolleranza ai guasti bizantini,4,4,15,M3.6
 M3.8,M,Mutua esclusione ed elezione distribuite,4,4,14,M3.3 E11.4
 M3.9,M,Tabelle hash distribuite e reti sovrapposte,4,4,14,M3.1 E6.5.1 J10.6
 M3.10,M,Code di messaggi e sistemi publish-subscribe,3,3,14,M3.1 G3.6.4
+M3.11,M,Elaborazione di flussi di dati (stream processing),3,4,15,M3.10
+M3.12,M,"Transazioni distribuite: commit a due fasi, saghe",3,4,10,M3.4
 M4.1,M,"Il cloud: caratteristiche e modelli di servizio (IaaS, PaaS, SaaS)",2,2,7,J2.5 I9.1
 M4.2,M,"Modelli di distribuzione: pubblico, privato, ibrido",2,2,8,M4.1
 M4.3,M,"Servizi di base: calcolo, archiviazione a oggetti, rete",3,3,8,M4.1
@@ -1541,26 +1545,34 @@ M4.5,M,Serverless e funzioni come servizio,3,3,9,M4.3
 M4.6,M,Costi del cloud (FinOps),3,3,9,M4.3
 M4.7,M,Sovranità dei dati; il cloud per la pubblica amministrazione,2,3,9,M4.2 U4.1
 M4.8,M,"Il cloud nella vita scolastica: suite collaborative, archiviazione condivisa",1,1,0,
+M4.9,M,Infrastruttura come codice nel cloud,3,4,21,M4.3 H7.6
+M4.10,M,Kubernetes gestito e architetture cloud-native,3,4,17,M4.3 I9.5
+M4.11,M,"Affidabilità dei servizi cloud: zone di disponibilità, backup, interruzioni su larga scala",3,3,21,M4.4 H14.1
+M4.12,M,Cloud sovrano e regole europee sul cambio di fornitore (Data Act),3,3,10,M4.7 U4.9
 M5.1,M,Supercalcolatori: cluster e interconnessioni,3,3,14,M2.3
 M5.2,M,La classifica TOP500; FLOPS e benchmark LINPACK,2,3,11,M1.1
 M5.3,M,Code di lavoro e schedulatori (Slurm),3,4,15,M5.1 I2.6
 M5.4,M,"Il supercalcolo in Italia e in Europa (Leonardo, EuroHPC)",2,2,12,M5.2
 M5.5,M,Calcolo exascale e sfide energetiche,4,4,15,M5.1 C13.4
+M5.6,M,Fabbriche di IA europee e supercalcolo per l'IA,3,3,15,M5.4 M5.1
 M6.1,M,Dal cloud al bordo della rete: edge e fog computing,3,3,8,M4.1
 M6.2,M,Elaborare vicino ai sensori: latenza e privacy,3,3,9,M6.1
 M6.3,M,"IA sui dispositivi (edge AI, TinyML)",3,4,18,M6.2 O5.1.7
 M6.4,M,Il continuo di calcolo dal dispositivo al cloud,4,4,14,M6.2 M4.4
+M6.5,M,"Gestire flotte di dispositivi: aggiornamenti remoti, configurazione, monitoraggio",3,4,10,M6.2
 M7.1,M,Registri distribuiti: idea e casi d'uso,2,2,5,J2.5
 M7.2,M,La catena di blocchi collegati da hash,2,3,12,M7.1 N3.2.1
 M7.3,M,Transazioni firmate e portafogli,3,3,13,M7.2 N3.4.1
 M7.4,M,Meccanismi di consenso: proof of work e proof of stake,3,3,13,M7.2 M3.1
 M7.5,M,Contratti intelligenti,3,4,14,M7.4 G1.8
 M7.6,M,"Limiti: scalabilità, consumo energetico, usi impropri",2,3,13,M7.2
+M7.7,M,"Stablecoin, valute digitali delle banche centrali, euro digitale",3,3,16,M7.3 U5.7
 M8.1,M,Consumo energetico del calcolo: misure e stime,2,3,10,C13.1
 M8.2,M,Algoritmi e software efficienti dal punto di vista energetico,3,3,11,M8.1 E9.3
 M8.3,M,"Data center efficienti: raffreddamento, energie rinnovabili, PUE",3,3,11,C13.4
 M8.4,M,Impronta di carbonio dell'addestramento dei modelli di IA,3,3,18,M8.1 O9.3 O9.5
 M8.5,M,Pianificare il calcolo in base all'energia disponibile,4,4,14,M8.3 M4.4
+M8.6,M,Stimare l'impronta energetica del proprio codice,3,3,12,M8.2
 N1.1,N,"Sicurezza informatica: riservatezza, integrità, disponibilità",1,1,0,
 N1.2,N,"Autenticità, non ripudio, responsabilità",2,2,1,N1.1
 N1.3,N,"Minacce, vulnerabilità, attacchi, rischio",1,2,1,N1.1
@@ -1621,6 +1633,7 @@ N6.5,N,Buffer overflow e corruzione della memoria,3,3,15,G4.5 D7.4
 N6.6,N,"Mitigazioni: ASLR, canary, DEP, linguaggi sicuri per la memoria",3,4,16,N6.5 I4.8
 N6.7,N,Gestire in modo sicuro i segreti nel codice,2,3,3,N6.1
 N6.8,N,Divulgazione responsabile e bug bounty,3,3,3,N6.1
+N6.9,N,Codice generato dall'IA e vulnerabilità; pacchetti inesistenti suggeriti dai modelli,3,3,17,H10.3 N6.1
 N7.1,N,"Malware: virus, worm, trojan, ransomware (concetti)",1,2,2,N1.3
 N7.2,N,Antivirus e rilevamento,2,2,3,N7.1
 N7.3,N,"Attacchi di rete: intercettazione, spoofing, man-in-the-middle, DoS e DDoS",2,3,9,N1.3 J3.4
@@ -1639,10 +1652,12 @@ N9.2,N,Phishing: riconoscerlo e difendersi,1,1,2,N9.1
 N9.3,N,"Igiene digitale: aggiornamenti, backup, password",1,1,2,N9.1
 N9.4,N,Sicurezza dei dispositivi mobili e delle reti pubbliche,1,2,3,N9.3
 N9.5,N,Consapevolezza e formazione nelle organizzazioni,2,3,3,N9.2
+N9.6,N,Truffe con voci e volti sintetici; parole di verifica concordate in famiglia,1,2,3,N9.2 U7.5
 N10.1,N,La minaccia quantistica a RSA e alle curve ellittiche,3,3,13,N3.3.3 T5.3
 N10.2,N,"Famiglie post-quantistiche: reticoli, hash, codici",4,4,14,N10.1 A11.4
-N10.3,N,"Standard NIST (ML-KEM, ML-DSA) e migrazione",4,4,15,N10.2
+N10.3,N,"Standard NIST (ML-KEM, ML-DSA, SLH-DSA; in arrivo FN-DSA e HQC) e migrazione",4,4,15,N10.2
 N10.4,N,"""Raccogli ora, decifra dopo""",3,3,14,N10.1
+N10.5,N,"Crittoagilità e algoritmi di riserva (HQC, FN-DSA)",4,4,16,N10.3
 N11.1,N,Tracciamento e profilazione online: come funzionano,2,2,2,U7.2
 N11.2,N,"Anonimato, pseudonimato, reidentificazione",3,3,3,N11.1 L1.1
 N11.3,N,k-anonimato,3,3,4,N11.2
@@ -1658,12 +1673,15 @@ N13.2,N,Avvelenamento dei dati e backdoor,4,4,17,O4.3
 N13.3,N,Prompt injection e sicurezza degli agenti,3,3,18,O6.7
 N13.4,N,Estrazione del modello e attacchi alla privacy (membership inference),4,4,17,O4.3 N11.2
 N13.5,N,L'IA per difendere e per attaccare,3,3,13,O4.3.3 N7.4
+N13.6,N,"Sicurezza degli agenti: privilegi minimi, isolamento, iniezioni indirette",3,4,19,N13.3 O6.14
+N13.7,N,"Filiera dei modelli di IA: pesi, dataset, dipendenze",4,4,18,H7.7 N13.2
 N14.1,N,Gestione del rischio informatico,3,3,2,N1.3
 N14.2,N,Politiche di sicurezza e classificazione delle informazioni,3,3,3,N14.1
 N14.3,N,"Standard: ISO/IEC 27001, framework NIST",3,3,4,N14.2
 N14.4,N,"Normativa: NIS2, sicurezza del trattamento nel GDPR, ruolo dell'Agenzia per la cybersicurezza nazionale",3,3,4,N14.2 U4.9
 N14.5,N,Risposta agli incidenti,3,3,3,N14.1
 N14.6,N,Continuità operativa e disaster recovery,3,3,4,N14.5 I11.3
+N14.7,N,Cyber Resilience Act: requisiti di sicurezza per i prodotti con elementi digitali,3,3,5,N14.4
 O1.1,O,Che cos'è l'intelligenza artificiale: definizioni e approcci,1,1,0,
 O1.2,O,Storia dell'IA e principali svolte,1,2,7,O1.1 U1.17
 O1.3,O,Il test di Turing,1,2,1,O1.1
@@ -1750,11 +1768,22 @@ O6.8,O,"Modelli di diffusione per immagini, audio, video",4,4,18,O5.2.1 A7.3.3
 O6.9,O,Autoencoder variazionali e reti generative avversarie,4,4,17,O5.1.5 A8.4.2
 O6.10,O,Modelli aperti e chiusi; esecuzione in locale,2,3,3,O6.4
 O6.11,O,Valutare i contenuti generati; filigrane e provenienza,3,3,4,O6.5
+O6.12,O,Modelli di ragionamento: catene di pensiero e calcolo al momento della risposta,3,4,17,O6.2
+O6.13,O,"Modelli multimodali nativi: testo, immagini, audio e video nello stesso modello",4,4,19,O6.2 O5.4.4
+O6.14,O,Collegare i modelli a strumenti e dati: chiamata di funzioni e protocolli standard (MCP),3,4,18,O6.7 K7.3
+O6.15,O,"Ingegneria del contesto: finestre lunghe, memoria, istruzioni di sistema",3,3,17,O6.4 O6.2
+O6.16,O,Agenti che usano il computer e il browser,3,4,18,O6.7
+O6.17,O,Modelli linguistici piccoli ed esecuzione sul dispositivo,3,4,19,O6.10 M6.3
+O6.18,O,Dati sintetici e addestramento su dati generati da altri modelli,4,4,17,O6.2 O4.3.6
+O6.19,O,"Programmare conversando con l'IA (""vibe coding""): possibilità e limiti",2,2,9,O6.4 H10.1
 O7.1,O,Robustezza e generalizzazione fuori distribuzione,3,4,6,O4.3.2
 O7.2,O,"Spiegabilità: importanza delle caratteristiche, SHAP",3,4,15,O4.1.7
 O7.3,O,Interpretabilità meccanicistica,4,4,17,O7.2 O5.4.3
 O7.4,O,Allineamento ai valori umani,4,4,18,O6.3
 O7.5,O,Valutazione dei rischi dei modelli più avanzati,4,4,19,O7.4 O14.1
+O7.6,O,"Supervisione umana dei sistemi agentici: permessi, conferme, tracciabilità",3,4,18,O6.7 O10.3
+O7.7,O,"Comportamenti indesiderati dei modelli avanzati: reward hacking, piaggeria, inganno",4,4,19,O7.4 O6.12
+O7.8,O,Monitorare il ragionamento dei modelli,4,4,18,O7.3 O6.12
 O8.1,O,"Algoritmi genetici: popolazione, selezione, incrocio, mutazione",2,3,6,A9.3.1
 O8.2,O,Programmazione genetica ed evoluzione di strategie,3,4,7,O8.1
 O8.3,O,"Intelligenza di sciame: colonie di formiche, sciami di particelle",3,3,6,A9.3.1
@@ -1774,6 +1803,8 @@ O11.2,O,Integrità accademica e uso trasparente,1,2,4,O11.1
 O11.3,O,Sistemi di tutoraggio intelligenti e apprendimento adattivo,3,3,4,O11.1 O4.1.2
 O11.4,O,Analisi dei dati di apprendimento (learning analytics),3,3,7,L9.4
 O11.5,O,Politiche scolastiche sull'uso dell'IA,2,3,12,O11.2 O10.1 U4.8
+O11.6,O,"Alfabetizzazione all'IA come obbligo e come diritto (AI Act art. 4, legge 132/2025)",2,3,13,O11.5 U4.8
+O11.7,O,"Rischi educativi dell'IA: delega cognitiva, dipendenza, dati dei minori",2,3,5,O11.2 U4.2
 O12.1,O,Agenti autonomi e loro interazione,3,3,2,O1.5
 O12.2,O,Coordinamento e cooperazione,3,4,3,O12.1
 O12.3,O,Negoziazione e aste fra agenti,4,4,15,O12.1 F11.5
@@ -1787,6 +1818,7 @@ O14.1,O,Benchmark e loro limiti,3,3,6,O4.3.3
 O14.2,O,Valutazione umana e preferenze,3,3,7,O14.1
 O14.3,O,Valutare i modelli linguistici; contaminazione dei dati di test,3,4,17,O14.1 O6.2
 O14.4,O,Red teaming,4,4,18,O14.3
+O14.5,O,Valutare gli agenti: compiti lunghi e benchmark agentici,4,4,18,O14.3 O6.7
 P1.1,P,Che cos'è la linguistica; i livelli di analisi,1,2,0,
 P1.2,P,Fonetica e fonologia,2,2,1,P1.1
 P1.3,P,"Morfologia: morfemi, flessione, derivazione",2,2,1,P1.1
@@ -1832,6 +1864,7 @@ P7.3,P,Transformer per il linguaggio: BERT e GPT,4,4,17,O5.4.3 P3.7
 P7.4,P,Grandi modelli linguistici e loro competenze linguistiche,3,4,17,O6.2
 P7.5,P,Modelli multilingue e lingue con poche risorse,4,4,18,P7.4 P1.7
 P7.6,P,"Che cosa ""sanno"" i modelli linguistici: sonde e interpretabilità",4,4,18,P7.4 O7.3
+P7.7,P,Modelli linguistici per l'italiano e per le lingue europee,3,4,18,P7.4
 P8.1,P,"Traduzione automatica: a regole, statistica, neurale",3,3,17,P5.1 O6.2
 P8.2,P,Analisi del sentiment,2,3,14,P3.6 O4.1.2
 P8.3,P,Classificazione di documenti e filtri antispam,2,3,14,P3.6 O4.1.2
@@ -1840,11 +1873,13 @@ P8.5,P,Riassunto automatico,3,4,18,P7.4
 P8.6,P,Sistemi di domanda-risposta e chatbot,3,3,18,P7.4 O6.6
 P8.7,P,Semplificazione del testo e indici di leggibilità (Gulpease),2,2,14,P4.2
 P8.8,P,Uso critico di traduttori automatici e strumenti di scrittura,1,2,1,P1.1
+P8.9,P,"Valutare testi generati e traduzioni: BLEU, COMET, modelli come giudici",3,4,18,P8.1 O14.3
 P9.1,P,Il segnale vocale: fonemi e spettrogramma,3,3,11,P1.2 A6.5.1 B7.2
 P9.2,P,Riconoscimento automatico del parlato,4,4,19,P9.1 O5.4.4
 P9.3,P,Sintesi vocale,4,4,19,P9.1 O6.8
 P9.4,P,Architettura degli assistenti vocali,3,3,19,P9.1 P8.6
 P9.5,P,Riconoscimento del parlante; voci clonate e rischi,4,4,20,P9.2 P9.3
+P9.6,P,Assistenti vocali in tempo reale: dal parlato al parlato,4,4,20,P9.4 P9.2
 P10.1,P,L'informatica umanistica: panoramica,2,2,2,P4.1
 P10.2,P,Codifica dei testi: TEI-XML,3,3,9,B11.3 P10.1
 P10.3,P,Stilometria e attribuzione d'autore,3,3,14,P4.2 O4.1.2
@@ -2175,22 +2210,27 @@ T4.9,T,Apprendimento automatico quantistico,4,4,20,T4.7 O4.1.2
 T5.1,T,La classe BQP,4,4,20,T4.2 F5.2
 T5.2,T,Vantaggio quantistico: esperimenti e controversie,4,4,21,T5.1
 T5.3,T,Che cosa i computer quantistici sanno (e non sanno) fare: miti e realtà,2,3,12,T2.1
+T5.4,T,Calcolo ibrido quantistico-classico e integrazione con il supercalcolo,4,4,20,T4.7 M5.1
 T6.1,T,I requisiti di DiVincenzo,4,4,18,T3.4
 T6.2,T,Qubit superconduttori,4,4,19,T6.1
 T6.3,T,Ioni intrappolati e atomi neutri,4,4,19,T6.1
 T6.4,T,Qubit fotonici,4,4,19,T6.1 C14.3
 T6.5,T,Decoerenza e rumore; l'era NISQ,4,4,15,T2.4
 T6.6,T,Stato dell'arte e piani dei produttori,2,3,13,T5.3
+T6.7,T,"Piattaforme emergenti: qubit topologici, qubit ""a gatto"", spin nel silicio",4,4,19,T6.1
 T7.1,T,Errori quantistici: bit flip e phase flip,4,4,16,T6.5 T3.2
 T7.2,T,Codici a ripetizione quantistici e codice di Shor,4,4,17,T7.1 B10.3.2
 T7.3,T,Codici di superficie e qubit logici,4,4,18,T7.2
 T7.4,T,Calcolo tollerante ai guasti e teorema della soglia,4,4,19,T7.3
+T7.5,T,Codici qLDPC e correzione degli errori sotto soglia negli esperimenti recenti,4,4,20,T7.4
 T8.1,T,"Editor visuali e simulatori di circuiti (Quirk, IBM Quantum Composer)",2,3,12,T2.1 D1.2
 T8.2,T,Programmare con Qiskit o Cirq,4,4,18,T3.4 G2.2.10
 T8.3,T,Eseguire su hardware reale nel cloud,4,4,19,T8.2 T6.5
+T8.4,T,"Compilazione dei circuiti quantistici: mappatura sui qubit fisici, ottimizzazione",4,4,19,T8.2 T3.5
 T9.1,T,Distribuzione quantistica delle chiavi: protocollo BB84,4,4,16,T2.4 T2.7 N3.3.1
 T9.2,T,Protocolli basati sull'entanglement (E91),4,4,17,T9.1 T2.6
 T9.3,T,Reti quantistiche e ripetitori,4,4,18,T9.2 T3.6
+T9.4,T,Comunicazione quantistica via satellite; infrastruttura europea EuroQCI,4,4,17,T9.1
 T10.1.1,T,L'esperimento di Adleman (1994),3,3,8,S2.2.1 A4.3.7
 T10.1.2,T,Memorizzare dati nel DNA,3,3,8,S2.2.1 B10.3.2
 T10.2.1,T,Reti neurali a impulsi,4,4,16,S3.2 O5.1.1
@@ -2237,6 +2277,7 @@ U3.6,U,"Principi e linee guida per un'IA etica (UE, UNESCO, OCSE)",2,3,10,U3.3 U
 U3.7,U,Armi autonome e tecnologie a duplice uso,3,3,2,U3.4
 U3.8,U,Etica della ricerca informatica e trattamento di dati sensibili,3,3,2,U3.1 U4.1
 U3.9,U,Hacking etico e divulgazione responsabile delle vulnerabilità,2,3,2,U3.1 N1.3
+U3.10,U,"Chatbot di compagnia: relazioni, dipendenza, tutela dei minori",1,2,3,U7.6 O6.4
 U4.1,U,"Protezione dei dati personali: GDPR, principi, basi giuridiche, diritti dell'interessato",1,2,1,U3.1
 U4.2,U,Privacy a scuola e tutela dei minori online,1,1,2,U4.1
 U4.3,U,Diritto d'autore e opere digitali,1,2,0,
@@ -2249,6 +2290,10 @@ U4.9,U,"Altre norme UE sul digitale: DSA, DMA, Data Act, NIS2",3,3,2,U4.1
 U4.10,U,"Codice dell'amministrazione digitale; firma digitale, PEC, SPID",2,2,2,U4.1
 U4.11,U,"Contratti digitali, commercio elettronico, tutela del consumatore",2,2,2,U4.1
 U4.12,U,"IA e diritto d'autore: addestramento sui dati, opere generate",3,3,12,U4.3 U4.8
+U4.13,U,Calendario di applicazione dell'AI Act e modifiche del Digital Omnibus (2026),3,3,12,U4.8
+U4.14,U,"Legge italiana sull'IA (legge 23 settembre 2025, n. 132) e decreti attuativi",2,3,12,U4.8
+U4.15,U,European Accessibility Act: obblighi di accessibilità per prodotti e servizi (dal 28/06/2025),2,3,3,U8.3 U4.11
+U4.16,U,"Contenuti sintetici: obblighi di trasparenza, etichettatura, deepfake illeciti",2,3,12,U4.8 U7.5
 U5.1,U,"Economia delle piattaforme: effetti di rete, mercati a due versanti",2,2,13,U1.16
 U5.2,U,"Modelli di business digitali: pubblicità, abbonamento, freemium",1,2,13,U1.16
 U5.3,U,Economia dei dati: i dati come risorsa,2,2,14,U5.2
@@ -2257,6 +2302,7 @@ U5.5,U,Automazione e lavoro; competenze richieste,2,2,13,U1.16
 U5.6,U,Geopolitica dei semiconduttori e delle reti,2,3,10,C8.6
 U5.7,U,Criptovalute: aspetti economici,3,3,15,U5.4 M7.2
 U5.8,U,Economia dell'open source,3,3,15,U4.4 U5.4
+U5.9,U,Concentrazione del mercato dell'IA e sovranità tecnologica europea,2,3,14,U5.1 U5.6
 U6.1,U,"Impronta ambientale del digitale: produzione, uso, fine vita",1,1,0,
 U6.2,U,"Consumi energetici di data center, reti, IA",2,2,11,U6.1 C13.4
 U6.3,U,Materie prime critiche e condizioni di estrazione,2,2,1,U6.1
@@ -2264,6 +2310,7 @@ U6.4,U,"Rifiuti elettronici (RAEE), riuso, diritto alla riparazione",1,1,1,U6.1
 U6.5,U,"Obsolescenza programmata, anche indotta dal software",1,2,2,U6.4
 U6.6,U,"Il digitale al servizio della sostenibilità (smart grid, monitoraggio ambientale)",2,2,1,U6.1
 U6.7,U,Sobrietà digitale: pratiche individuali,1,1,1,U6.1
+U6.8,U,"Data center per l'IA: energia, acqua, territorio",2,2,12,U6.2
 U7.1,U,Identità digitale e reputazione online,1,1,0,
 U7.2,U,Impronta digitale e tracciamento,1,1,1,U7.1
 U7.3,U,Valutare le fonti; disinformazione e misinformazione,1,1,0,
@@ -2274,6 +2321,7 @@ U7.7,U,"Cyberbullismo, comportamento online, netiquette",1,1,1,U7.1
 U7.8,U,Divario digitale (di accesso e di competenze),1,2,0,
 U7.9,U,Partecipazione civica digitale,2,2,1,U7.3
 U7.10,U,Quadro europeo DigComp 2.2,1,2,1,U7.1
+U7.11,U,Quadro europeo DigComp 3.0 (2025): l'IA in tutte le 21 competenze,1,2,2,U7.10
 U8.1,U,Il divario di genere nelle STEM e nell'informatica,1,1,5,U1.19
 U8.2,U,Stereotipi e percezione della disciplina,1,1,6,U8.1
 U8.3,U,Accessibilità come diritto; disabilità e tecnologie assistive,1,2,0,
@@ -2307,36 +2355,45 @@ V2.2,V,La notazione BPMN,2,3,16,V2.1 H3.4
 V2.3,V,Analisi e reingegnerizzazione dei processi,3,3,17,V2.2
 V2.4,V,"Automazione dei processi: flussi di lavoro, RPA",3,3,17,V2.2
 V2.5,V,Process mining,4,4,17,V2.2 L9.4
+V2.6,V,Automazione dei processi con agenti di IA,3,4,18,V2.4 O6.7
 V3.1,V,ERP: moduli e integrazione,2,3,8,V1.2 L4.3
 V3.2,V,CRM,2,3,9,V3.1
 V3.3,V,Gestione della catena di fornitura e del magazzino,2,3,9,V3.1
 V3.4,V,Contabilità e fatturazione elettronica (Sistema di Interscambio),2,2,9,V1.4 B11.3
 V3.5,V,Scegliere e introdurre un gestionale,3,3,16,V3.1 H16.2
+V3.6,V,Gestionali in cloud e integrazione tramite API,3,3,14,V3.1 M4.1 K7.3
 V4.1,V,Indicatori di prestazione (KPI) e cruscotti,2,2,6,V1.3 L2.4
 V4.2,V,Business intelligence,3,3,11,V4.1 L8.3
 V4.3,V,Sistemi di supporto alle decisioni,3,3,12,V4.2 A9.1.1
 V4.4,V,Analisi predittiva nelle organizzazioni,3,4,12,V4.2 O4.1.2
+V4.5,V,Governance e qualità dei dati nelle organizzazioni,3,3,12,V4.2 L10.3
 V5.1,V,"Modelli di commercio elettronico: B2C, B2B, C2C, marketplace",1,2,14,U5.2
 V5.2,V,Architettura di un negozio online,2,3,15,V5.1 K7.1
 V5.3,V,"Pagamenti digitali: carte, portafogli elettronici, circuiti",2,2,15,V5.1
 V5.4,V,"Sicurezza dei pagamenti (PSD2, autenticazione forte)",3,3,16,V5.3 N5.3
 V5.5,V,Logistica e marketing digitale,2,2,15,V5.1
+V5.6,V,"Bonifici istantanei, euro digitale e nuovi strumenti di pagamento",2,3,16,V5.3
 V6.1,V,Servizi pubblici digitali; il piano triennale per l'informatica nella PA,2,2,3,U4.10
 V6.2,V,"Identità e domicilio digitale (SPID, CIE, PEC)",1,2,5,N5.5
 V6.3,V,PagoPA e app IO,1,2,6,V6.2
 V6.4,V,"Interoperabilità fra amministrazioni (API, piattaforma PDND)",3,3,14,V6.1 K7.3
 V6.5,V,Il registro elettronico e il digitale nella scuola,1,1,0,
 V6.6,V,Open government e trasparenza,2,2,4,V6.1 L10.1
+V6.7,V,Portafogli digitali: IT-Wallet e portafoglio europeo di identità digitale (EUDI),2,2,6,V6.2
+V6.8,V,"Sanità digitale: fascicolo sanitario elettronico, telemedicina, spazio europeo dei dati sanitari",2,3,4,V6.1
 V7.1,V,Allineare strategia aziendale e informatica,3,3,6,V1.3
 V7.2,V,Architettura d'impresa (TOGAF),3,4,16,V7.1 H12.1
 V7.3,V,Gestione dei servizi IT (ITIL),3,3,21,V7.1 H14.1
 V7.4,V,Governance IT (COBIT); portafoglio dei progetti,3,4,9,V7.1 H9.1
 V7.5,V,"Esternalizzazione, contratti, livelli di servizio",3,3,22,V7.3
+V7.6,V,Resilienza operativa digitale e rischio dei fornitori ICT (regolamento DORA),3,4,23,V7.5 N14.1
 V8.1,V,La trasformazione digitale: che cosa cambia nelle organizzazioni,2,2,4,V1.1
 V8.2,V,Gestione del cambiamento e formazione degli utenti,3,3,5,V8.1
 V8.3,V,Innovazione e modelli di business digitali,3,3,14,V8.1 U5.2
 V8.4,V,Startup e sviluppo di prodotti digitali (lean startup),2,3,17,V8.1 H2.3
 V8.5,V,Adozione dell'IA nelle organizzazioni,3,3,13,V8.1 O10.4
+V8.6,V,Rendicontazione di sostenibilità e strumenti digitali,3,3,5,V8.1 U6.1
+V8.7,V,"Valutare un progetto di IA in azienda: casi d'uso, costi, rischi, ritorno",3,3,14,V8.5
 W1.1,W,"Definizioni del pensiero computazionale (Wing, 2006) e dibattito",3,3,3,E1.5
 W1.2,W,"Concetti, pratiche e prospettive (modello di Brennan e Resnick)",3,3,4,W1.1
 W1.3,W,Pensiero computazionale e altre discipline,3,3,4,W1.1
@@ -2355,12 +2412,17 @@ W4.3,W,Misconcezioni su ricorsione e riferimenti,3,4,14,E5.3 G1.10
 W4.4,W,"La ""macchina nozionale"" e il tracciamento dell'esecuzione",3,3,7,W4.1 E2.5
 W4.5,W,Leggere il codice prima di scriverlo (metodo PRIMM),3,3,8,W4.4
 W4.6,W,Problemi di Parsons e altri esercizi guidati,3,3,9,W4.5
+W4.7,W,"Misconcezioni sull'IA: antropomorfismo, onniscienza, ""ricerca nel web""",3,3,7,W4.1 O6.5
 W5.1,W,Indicazioni nazionali e linee guida italiane per l'informatica,3,3,0,
 W5.2,W,"Proposta CINI e progetto ""Programma il futuro""",3,3,1,W5.1
 W5.3,W,"Quadri internazionali: CSTA K-12, curricolo inglese di Computing",3,3,1,W5.1
 W5.4,W,DigComp e DigCompEdu,2,3,2,U7.10
 W5.5,W,Curricoli universitari (ACM/IEEE CS2023),3,4,2,W5.3
 W5.6,W,Progettare un curricolo verticale con una mappa delle propedeuticità,3,3,8,W5.1 A4.3.4
+W5.7,W,Indicazioni nazionali 2025 per il primo ciclo: l'informatica dalla primaria (dal 2026/27),3,3,1,W5.1
+W5.8,W,"Nuove Indicazioni nazionali per i licei (bozza dell'aprile 2026, iter di approvazione in corso)",3,3,1,W5.1
+W5.9,W,"Riforma degli istituti tecnici (DM 71/2026, dalle classi prime del 2026/27): indirizzo Informatica e telecomunicazioni",3,3,1,W5.1
+W5.10,W,DigComp 3.0 nei curricoli d'istituto,3,3,3,W5.4 U7.11
 W6.1,W,Valutare progetti di programmazione: rubriche,3,3,1,W5.1
 W6.2,W,Correzione automatica e feedback,3,3,16,W6.1 H6.2
 W6.3,W,Valutazione formativa e autovalutazione,3,3,2,W6.1
@@ -2374,3 +2436,9 @@ W7.5,W,Progettare una piattaforma gamificata: architettura e contenuti,3,4,13,W7
 W7.6,W,"Rischi della gamification: motivazione estrinseca, competizione",3,3,3,W7.2
 W8.1,W,Che cosa cambia nell'insegnamento della programmazione con l'IA generativa,3,3,3,O6.4 W5.1
 W8.2,W,Linee guida d'istituto sull'uso dell'IA nella didattica,3,3,13,W8.1 O11.5
+W8.3,W,Grandi idee dell'IA per la scuola (AI4K12),3,3,4,O1.1 W1.1
+W8.4,W,Quadri UNESCO di competenze sull'IA per studenti e docenti (2024),3,3,14,W8.3 O11.6
+W8.5,W,Linee guida MIM per l'introduzione dell'IA nelle scuole (agosto 2025) e normativa collegata,3,3,14,W8.2 U4.14
+W8.6,W,Attività in cui l'IA sostiene il ragionamento invece di sostituirlo,3,3,6,W8.1 O11.7
+W8.7,W,"Valutare in presenza dell'IA generativa: processo, colloquio, consegne verificabili",3,3,7,W6.4 W8.6
+W8.8,W,"Formare i colleghi sull'IA: contenuti, formati, materiali",3,3,15,W8.4 W8.5

@@ -1,6 +1,6 @@
 # Mappa dell'informatica — Area O: Intelligenza artificiale (dettaglio)
 
-**Versione:** 1.0 · **Data:** 27/09/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 1.2 · **Data:** 17/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre:** `mappa-informatica.md`. **Convenzioni e formato delle righe:** vedi `mappa-informatica-A.md`, §Convenzioni.
 **Ambito:** IA simbolica, ragionamento in condizioni di incertezza, apprendimento automatico, reti neurali, IA generativa, sicurezza e interpretabilità, calcolo evolutivo, hardware, etica, IA nell'educazione, sistemi multi-agente, affective computing, valutazione. L'elaborazione del linguaggio è nell'area P, la visione artificiale in Q, la robotica in R. Alcuni nodi d'uso consapevole (O1.6, O6.4, O6.5, O11.1) sono di livello `[1]`.
 
@@ -131,6 +131,14 @@
 - **O6.9** Autoencoder variazionali e reti generative avversarie · [4] · ⟵ O5.1.5, A8.4.2
 - **O6.10** Modelli aperti e chiusi; esecuzione in locale · [2–3] · ⟵ O6.4
 - **O6.11** Valutare i contenuti generati; filigrane e provenienza · [3] · ⟵ O6.5
+- **O6.12** Modelli di ragionamento: catene di pensiero e calcolo al momento della risposta · [3–4] · ⟵ O6.2 · (v1.2, aggiornamento 2026)
+- **O6.13** Modelli multimodali nativi: testo, immagini, audio e video nello stesso modello · [4] · ⟵ O6.2, O5.4.4 · (v1.2, aggiornamento 2026)
+- **O6.14** Collegare i modelli a strumenti e dati: chiamata di funzioni e protocolli standard (MCP) · [3–4] · ⟵ O6.7, K7.3 · (v1.2, aggiornamento 2026)
+- **O6.15** Ingegneria del contesto: finestre lunghe, memoria, istruzioni di sistema · [3] · ⟵ O6.4, O6.2 · (v1.2, aggiornamento 2026)
+- **O6.16** Agenti che usano il computer e il browser · [3–4] · ⟵ O6.7 · (v1.2, aggiornamento 2026)
+- **O6.17** Modelli linguistici piccoli ed esecuzione sul dispositivo · [3–4] · ⟵ O6.10, M6.3 · (v1.2, aggiornamento 2026)
+- **O6.18** Dati sintetici e addestramento su dati generati da altri modelli · [4] · ⟵ O6.2, O4.3.6 · (v1.2, aggiornamento 2026)
+- **O6.19** Programmare conversando con l'IA ("vibe coding"): possibilità e limiti · [2] · ⟵ O6.4, H10.1 · ⟶ W8 · (v1.2, aggiornamento 2026)
 
 ## O7 Sicurezza e affidabilità dell'IA
 - **O7.1** Robustezza e generalizzazione fuori distribuzione · [3–4] · ⟵ O4.3.2
@@ -138,6 +146,9 @@
 - **O7.3** Interpretabilità meccanicistica · [4] · ⟵ O7.2, O5.4.3
 - **O7.4** Allineamento ai valori umani · [4] · ⟵ O6.3
 - **O7.5** Valutazione dei rischi dei modelli più avanzati · [4] · ⟵ O7.4, O14.1
+- **O7.6** Supervisione umana dei sistemi agentici: permessi, conferme, tracciabilità · [3–4] · ⟵ O6.7, O10.3 · (v1.2, aggiornamento 2026)
+- **O7.7** Comportamenti indesiderati dei modelli avanzati: reward hacking, piaggeria, inganno · [4] · ⟵ O7.4, O6.12 · (v1.2, aggiornamento 2026)
+- **O7.8** Monitorare il ragionamento dei modelli · [4] · ⟵ O7.3, O6.12 · (v1.2, aggiornamento 2026)
 
 ## O8 Calcolo evolutivo e intelligenza di sciame
 - **O8.1** Algoritmi genetici: popolazione, selezione, incrocio, mutazione · [2–3] · ⟵ A9.3.1
@@ -165,6 +176,8 @@
 - **O11.3** Sistemi di tutoraggio intelligenti e apprendimento adattivo · [3] · ⟵ O11.1, O4.1.2
 - **O11.4** Analisi dei dati di apprendimento (learning analytics) · [3] · ⟵ L9.4
 - **O11.5** Politiche scolastiche sull'uso dell'IA · [2–3] · ⟵ O11.2, O10.1, U4.8
+- **O11.6** Alfabetizzazione all'IA come obbligo e come diritto (AI Act art. 4, legge 132/2025) · [2–3] · ⟵ O11.5, U4.8 · ⟶ W8 · (v1.2, aggiornamento 2026)
+- **O11.7** Rischi educativi dell'IA: delega cognitiva, dipendenza, dati dei minori · [2–3] · ⟵ O11.2, U4.2 · (v1.2, aggiornamento 2026)
 
 ## O12 Sistemi multi-agente
 - **O12.1** Agenti autonomi e loro interazione · [3] · ⟵ O1.5
@@ -184,3 +197,4 @@
 - **O14.2** Valutazione umana e preferenze · [3] · ⟵ O14.1
 - **O14.3** Valutare i modelli linguistici; contaminazione dei dati di test · [3–4] · ⟵ O14.1, O6.2
 - **O14.4** Red teaming · [4] · ⟵ O14.3
+- **O14.5** Valutare gli agenti: compiti lunghi e benchmark agentici · [4] · ⟵ O14.3, O6.7 · (v1.2, aggiornamento 2026)

@@ -1,6 +1,6 @@
 # Mappa dell'informatica — Area H: Ingegneria del software (dettaglio)
 
-**Versione:** 1.0 · **Data:** 27/09/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 1.1 · **Data:** 27/09/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre:** `mappa-informatica.md`. **Convenzioni e formato delle righe:** vedi `mappa-informatica-A.md`, §Convenzioni.
 **Ambito:** costruire software di qualità in gruppo e nel tempo: ciclo di vita, processi, modellazione, progettazione, controllo di versione, test, rilascio, documentazione, gestione di progetto, requisiti, architettura, manutenzione, operazioni, metriche, economia, sicurezza, pratica professionale. La struttura segue le aree di conoscenza di SWEBOK v4 (vedi la verifica di copertura nel documento madre).
 

@@ -1,6 +1,6 @@
 # Mappa dell'informatica — Area S: Informatica applicata alle scienze (dettaglio)
 
-**Versione:** 1.0 · **Data:** 27/09/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 1.1 · **Data:** 27/09/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre:** `mappa-informatica.md`. **Convenzioni e formato delle righe:** vedi `mappa-informatica-A.md`, §Convenzioni.
 **Ambito:** le intersezioni fra informatica e altre discipline: calcolo scientifico, bioinformatica e informatica genetica, neuroscienze, chimica, fisica, scienze della Terra, medicina, economia, scienze sociali, discipline umanistiche, vita artificiale, calcolo simbolico, scienze cognitive, sistemi complessi, ingegneria, diritto. Ogni ramo contiene anche i minimi prerequisiti disciplinari non informatici (per esempio la biologia molecolare in S2.1).
 

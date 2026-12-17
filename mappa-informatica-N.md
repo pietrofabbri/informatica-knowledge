@@ -1,6 +1,6 @@
 # Mappa dell'informatica — Area N: Sicurezza informatica e crittografia (dettaglio)
 
-**Versione:** 1.0 · **Data:** 27/09/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 1.2 · **Data:** 17/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre:** `mappa-informatica.md`. **Convenzioni e formato delle righe:** vedi `mappa-informatica-A.md`, §Convenzioni.
 **Ambito:** concetti di sicurezza, crittografia dalla classica alla post-quantistica, protocolli sicuri, autenticazione, sicurezza del software, delle reti, dell'hardware e dell'IA, fattore umano, privacy, informatica forense, governance. I nodi offensivi sono trattati a livello concettuale e difensivo.
 
@@ -87,6 +87,7 @@
 - **N6.6** Mitigazioni: ASLR, canary, DEP, linguaggi sicuri per la memoria · [3–4] · ⟵ N6.5, I4.8
 - **N6.7** Gestire in modo sicuro i segreti nel codice · [2–3] · ⟵ N6.1
 - **N6.8** Divulgazione responsabile e bug bounty · [3] · ⟵ N6.1
+- **N6.9** Codice generato dall'IA e vulnerabilità; pacchetti inesistenti suggeriti dai modelli · [3] · ⟵ H10.3, N6.1 · (v1.2, aggiornamento 2026)
 
 ## N7 Sicurezza di reti e sistemi
 - **N7.1** Malware: virus, worm, trojan, ransomware (concetti) · [1–2] · ⟵ N1.3
@@ -111,12 +112,14 @@
 - **N9.3** Igiene digitale: aggiornamenti, backup, password · [1] · ⟵ N9.1
 - **N9.4** Sicurezza dei dispositivi mobili e delle reti pubbliche · [1–2] · ⟵ N9.3
 - **N9.5** Consapevolezza e formazione nelle organizzazioni · [2–3] · ⟵ N9.2
+- **N9.6** Truffe con voci e volti sintetici; parole di verifica concordate in famiglia · [1–2] · ⟵ N9.2, U7.5 · (v1.2, aggiornamento 2026)
 
 ## N10 Crittografia post-quantistica
 - **N10.1** La minaccia quantistica a RSA e alle curve ellittiche · [3] · ⟵ N3.3.3, T5.3
 - **N10.2** Famiglie post-quantistiche: reticoli, hash, codici · [4] · ⟵ N10.1, A11.4
-- **N10.3** Standard NIST (ML-KEM, ML-DSA) e migrazione · [4] · ⟵ N10.2
+- **N10.3** Standard NIST (ML-KEM, ML-DSA, SLH-DSA; in arrivo FN-DSA e HQC) e migrazione · [4] · ⟵ N10.2
 - **N10.4** "Raccogli ora, decifra dopo" · [3] · ⟵ N10.1
+- **N10.5** Crittoagilità e algoritmi di riserva (HQC, FN-DSA) · [4] · ⟵ N10.3 · (v1.2, aggiornamento 2026)
 
 ## N11 Tecnologie per la privacy
 - **N11.1** Tracciamento e profilazione online: come funzionano · [2] · ⟵ U7.2
@@ -138,6 +141,8 @@
 - **N13.3** Prompt injection e sicurezza degli agenti · [3] · ⟵ O6.7
 - **N13.4** Estrazione del modello e attacchi alla privacy (membership inference) · [4] · ⟵ O4.3, N11.2
 - **N13.5** L'IA per difendere e per attaccare · [3] · ⟵ O4.3.3, N7.4
+- **N13.6** Sicurezza degli agenti: privilegi minimi, isolamento, iniezioni indirette · [3–4] · ⟵ N13.3, O6.14 · (v1.2, aggiornamento 2026)
+- **N13.7** Filiera dei modelli di IA: pesi, dataset, dipendenze · [4] · ⟵ H7.7, N13.2 · (v1.2, aggiornamento 2026)
 
 ## N14 Governance della sicurezza
 - **N14.1** Gestione del rischio informatico · [3] · ⟵ N1.3
@@ -146,3 +151,4 @@
 - **N14.4** Normativa: NIS2, sicurezza del trattamento nel GDPR, ruolo dell'Agenzia per la cybersicurezza nazionale · [3] · ⟵ N14.2, U4.9
 - **N14.5** Risposta agli incidenti · [3] · ⟵ N14.1
 - **N14.6** Continuità operativa e disaster recovery · [3] · ⟵ N14.5, I11.3
+- **N14.7** Cyber Resilience Act: requisiti di sicurezza per i prodotti con elementi digitali · [3] · ⟵ N14.4 · (v1.2, aggiornamento 2026)

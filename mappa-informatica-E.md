@@ -1,6 +1,6 @@
 # Mappa dell'informatica — Area E: Algoritmi e strutture dati (dettaglio)
 
-**Versione:** 1.0 · **Data:** 27/09/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 1.1 · **Data:** 27/09/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre:** `mappa-informatica.md`. **Convenzioni e formato delle righe:** vedi `mappa-informatica-A.md`, §Convenzioni.
 **Ambito:** dal pensiero computazionale del primo biennio fino agli algoritmi avanzati. I concetti di programmazione sono trattati qui in forma indipendente dal linguaggio; la loro realizzazione in un linguaggio specifico è nell'area G.
 

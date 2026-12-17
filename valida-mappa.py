@@ -4,10 +4,12 @@ Uso:  python3 valida-mappa.py mappa-informatica-?.md [--esporta]
 Controlli: ID duplicati, prerequisiti inesistenti, riferimenti "sblocca" inesistenti,
 cicli, radici, archi verso aree non dettagliate, inversioni di livello
 (nodo con livello minimo inferiore al livello minimo di un suo prerequisito).
-Con --esporta scrive grafo-informatica.json e grafo-informatica-archi.csv / -nodi.csv.
+Con --dettagli elenca le inversioni di livello.
+Con --esporta scrive (nella cartella corrente) grafo-informatica.json e grafo-informatica-archi.csv / -nodi.csv.
 Formato riga: - **ID** Titolo · [livello] · ⟵ prerequisiti · ⟶ sblocca
 Un riferimento a un nodo intermedio (es. A5.3) vale come "tutti i suoi figli"."""
 import re, sys, json, csv
+VERSIONE_MAPPA = '0.6'  # versione della mappa (documento madre); aggiornarla a ogni rilascio
 files = [f for f in sys.argv[1:] if not f.startswith('--')]
 export = '--esporta' in sys.argv
 ID = r'\b([A-W]\d+(?:\.\d+)*)'
@@ -57,7 +59,7 @@ for a in sorted(areas):
     print(f"  Area {a}: {len(k)} nodi")
 if export:
     for n in nodes: nodes[n]['prereq_espansi'] = g[n]; nodes[n]['profondita'] = depth[n]
-    json.dump({'versione': '1.0', 'nodi': list(nodes.values())}, open('grafo-informatica.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    json.dump({'versione': VERSIONE_MAPPA, 'formato': 'nodi con prerequisiti diretti ed espansi', 'nodi': list(nodes.values())}, open('grafo-informatica.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     with open('grafo-informatica-nodi.csv', 'w', newline='', encoding='utf-8') as fh:
         w = csv.writer(fh); w.writerow(['id', 'area', 'titolo', 'liv_min', 'liv_max', 'profondita', 'prerequisiti_diretti'])
         for d in nodes.values(): w.writerow([d['id'], d['area'], d['titolo'], d['liv_min'], d['liv_max'], d['profondita'], ' '.join(d['prereq'])])

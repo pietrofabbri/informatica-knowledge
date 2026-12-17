@@ -1,6 +1,6 @@
 # Mappa dell'informatica — Area I: Sistemi operativi e software di sistema (dettaglio)
 
-**Versione:** 1.0 · **Data:** 27/09/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 1.1 · **Data:** 27/09/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre:** `mappa-informatica.md`. **Convenzioni e formato delle righe:** vedi `mappa-informatica-A.md`, §Convenzioni.
 **Ambito:** come il software di sistema gestisce le risorse della macchina: processi, concorrenza, memoria, file, I/O, interfacce, virtualizzazione, avvio, amministrazione, prestazioni e affidabilità. Alcuni nodi d'uso (file e cartelle, riga di comando) sono di livello `[1]` e servono presto come prerequisiti pratici.
 

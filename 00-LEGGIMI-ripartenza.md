@@ -1,6 +1,7 @@
 # Knowledge tree dell'informatica: pacchetto di ripartenza
 
-**Data del pacchetto:** 02/12/2026 · **Autore:** Pietro Fabbri (con Claude) · **Versione della mappa:** 0.5
+**Data del pacchetto:** 17/12/2026 · **Autore:** Pietro Fabbri (con Claude) · **Versione della mappa:** 0.6
+**Repository:** <https://github.com/pietrofabbri/informatica-knowledge> (copia di riferimento; ogni versione è un commit)
 
 Questo file serve a riprendere il lavoro in una nuova conversazione, con qualsiasi AI, senza il contesto della chat in cui il progetto è nato. **Va letto per primo.**
 
@@ -15,10 +16,11 @@ Usi previsti:
 - *skill tree* di piattaforme o giochi didattici;
 - orientamento.
 
-## 2. Contenuto dello zip
+## 2. Contenuto del repository
 
 | File | Contenuto |
 |---|---|
+| `README.md` | presentazione breve per la pagina GitHub |
 | `00-LEGGIMI-ripartenza.md` | questo file |
 | `mappa-informatica.md` | **documento madre**: scopo, convenzioni, alberatura sintetica delle 23 aree, verifica di copertura con 5 tassonomie, stato, registro modifiche |
 | `mappa-informatica-A.md` … `mappa-informatica-W.md` | **dettaglio per area**: un nodo per riga, con livello, prerequisiti diretti e collegamenti in uscita. Il file A contiene anche la descrizione completa del formato (§Convenzioni) |
@@ -44,18 +46,18 @@ Usi previsti:
 | J | Reti e telecomunicazioni | 88 |
 | K | Web e sviluppo di applicazioni | 88 |
 | L | Dati e basi di dati | 126 |
-| M | Calcolo parallelo, distribuito, HPC, cloud | 51 |
-| N | Sicurezza informatica e crittografia | 103 |
-| O | Intelligenza artificiale | 123 |
-| P | Linguistica computazionale ed elaborazione del linguaggio naturale | 63 |
+| M | Calcolo parallelo, distribuito, HPC, cloud | 63 |
+| N | Sicurezza informatica e crittografia | 109 |
+| O | Intelligenza artificiale | 137 |
+| P | Linguistica computazionale ed elaborazione del linguaggio naturale | 66 |
 | Q | Grafica, multimedia, visione, interazione | 96 |
 | R | Robotica, automazione, embedded, IoT | 88 |
 | S | Informatica applicata alle scienze (bioinformatica e informatica genetica incluse) | 112 |
-| T | Calcolo quantistico e paradigmi non convenzionali | 54 |
-| U | Storia, società, etica, diritto, economia | 97 |
-| V | Sistemi informativi e informatica gestionale | 40 |
-| W | Didattica dell'informatica | 37 |
-| | **Totale** | **2375** |
+| T | Calcolo quantistico e paradigmi non convenzionali | 59 |
+| U | Storia, società, etica, diritto, economia | 105 |
+| V | Sistemi informativi e informatica gestionale | 49 |
+| W | Didattica dell'informatica | 48 |
+| | **Totale** | **2443** |
 
 ## 4. Formato di un nodo (sintesi; il dettaglio è in `mappa-informatica-A.md`)
 
@@ -67,18 +69,18 @@ Usi previsti:
 - **Livello:** `[1]` primo biennio, `[2]` triennio, `[3]` università, `[4]` specialistico. Un intervallo come `[1–2]` indica un nodo trattabile a due profondità.
 - **⟵** elenca solo i prerequisiti **diretti** (quelli transitivi si omettono); `⟵ —` indica un nodo radice. Un riferimento a un nodo intermedio (es. `D2`) vale come "tutti i suoi figli".
 - **⟶** è facoltativo e indica gli sbocchi più significativi in altre aree.
-- I nodi aggiunti nella v0.5 come approfondimenti hanno in coda la dicitura `(v1.1, approfondimento)`.
+- I nodi aggiunti nella v0.5 come approfondimenti hanno in coda la dicitura `(v1.1, approfondimento)`; quelli aggiunti nella v0.6 la dicitura `(v1.2, aggiornamento 2026)`.
 
-## 5. Stato attuale (verificato il 02/12/2026)
+## 5. Stato attuale (verificato il 17/12/2026)
 
 Esito di `python3 valida-mappa.py mappa-informatica-?.md`:
-- 2375 nodi, 3748 archi di prerequisito (espansi);
+- 2443 nodi, 3864 archi di prerequisito (espansi);
 - nessun duplicato, nessun prerequisito inesistente, nessun riferimento "sblocca" rotto;
 - **nessun ciclo**;
 - nessuna inversione di livello (nessun nodo ha un livello più basso di un suo prerequisito);
 - catena di prerequisiti più lunga: 23 passi; 40 nodi radice.
 
-**Copertura.** L'alberatura è stata confrontata con cinque tassonomie: ACM CCS 2012, ACM/IEEE/AAAI CS2023, SWEBOK v4, categorie arXiv cs.\*, proposta CINI per la scuola. Ogni loro voce ha almeno un nodo corrispondente; le tabelle sono nel documento madre, §Verifica di copertura. Copertura non significa completezza assoluta: le frontiere (IA, quantistica, sicurezza) vanno ricontrollate ogni anno.
+**Copertura.** L'alberatura è stata confrontata con cinque tassonomie: ACM CCS 2012, ACM/IEEE/AAAI CS2023, SWEBOK v4, categorie arXiv cs.\*, proposta CINI per la scuola. Ogni loro voce ha almeno un nodo corrispondente; le tabelle sono nel documento madre, §Verifica di copertura. Copertura non significa completezza assoluta: le frontiere (IA, linguaggio, sicurezza, quantistica, norme) vanno ricontrollate ogni 3–4 mesi; la v0.6 ha fatto il primo di questi controlli (vedi documento madre, §Aggiornamento v0.6, con le fonti).
 
 ## 6. Come si lavora sulla mappa
 
@@ -87,7 +89,8 @@ Esito di `python3 valida-mappa.py mappa-informatica-?.md`:
    - `--dettagli` elenca le inversioni di livello;
    - `--esporta` rigenera JSON e CSV.
 3. Correggere finché il validatore non segnala più problemi: niente cicli, niente riferimenti rotti, zero inversioni.
-4. Aggiornare il registro modifiche del documento madre e, se servono, i conteggi.
+4. Aggiornare il registro modifiche del documento madre, i conteggi (documento madre e §3 di questo file), `VERSIONE_MAPPA` in `valida-mappa.py` e la versione/data nell'intestazione dei file di area toccati.
+5. Rigenerare le esportazioni con `--esporta` ed eseguire un commit per versione sul repository.
 
 **Criteri adottati nel lavoro fatto finora:**
 - quando un riferimento generico a un gruppo (es. `F4`) crea cicli o inversioni di livello, lo si restringe al nodo specifico (es. `F4.2`);
@@ -101,16 +104,17 @@ Esito di `python3 valida-mappa.py mappa-informatica-?.md`:
 | 0.3 | 27/09/2026 | Verifica di copertura con 5 tassonomie; aggiunta l'area V (sistemi informativi) e circa 60 nodi (EDA, SAT, teoria dell'apprendimento, ingegneria del software secondo SWEBOK, scienze cognitive, informatica giuridica…). |
 | 0.4 | 27/09/2026 | Dettaglio di tutte le aree A–W con prerequisiti diretti; validatore; esportazione del grafo; correzione di 136 inversioni di livello. |
 | 0.5 | 27/09/2026 | Aggiunti 99 nodi di approfondimento, nati per il videogioco didattico "I 5 duchi" ma validi come parte della mappa; correzione di `S14.4`. |
+| 0.6 | 17/12/2026 | Primo aggiornamento periodico: 68 nodi nuovi (IA generativa e agenti, sicurezza degli agenti, crittografia post-quantistica, norme 2025–2026, DigComp 3.0, Indicazioni nazionali e riforma dei tecnici, approfondimento di M, V, W); correzioni di documentazione; pubblicazione su GitHub. |
 
 Il videogioco "I 5 duchi" è un progetto separato che usa questa mappa. **Non fa parte di questo pacchetto.**
 
 ## 8. Prossimi passi possibili
 
 1. **Revisione umana per area**: formulazioni, livelli, prerequisiti. Si parte dalle aree insegnate: B, D, E, G, I, J, K, L.
-2. **Mappatura sugli indirizzi**: tag indirizzo e anno su ogni nodo (liceo scienze applicate, ITI informatica, IPSIA), ed eventualmente sulle nuove Indicazioni nazionali 2026 quando sarà disponibile la sezione di Informatica.
+2. **Mappatura sugli indirizzi**: tag indirizzo e anno su ogni nodo (liceo scienze applicate, istituto tecnico Informatica e telecomunicazioni nel nuovo ordinamento, IPSIA), da confrontare con le nuove Indicazioni per i licei quando saranno adottate in via definitiva e con le Linee guida per i tecnici.
 3. **Visualizzazione interattiva** del grafo: cliccando un nodo si vedono prerequisiti e sviluppi, con filtri per area e livello. I dati pronti sono nel JSON.
 4. **Profondità più uniforme**: alcune aree (M, T, V, W) sono meno dettagliate delle altre.
-5. **Verifica annuale** della copertura con le nuove edizioni delle tassonomie.
+5. **Verifica periodica**: aree O, P, N, T, U ogni 3–4 mesi; copertura con le tassonomie e i documenti ministeriali ogni estate.
 
 ## 9. Istruzioni per l'AI che riprende il lavoro
 

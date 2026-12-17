@@ -1,6 +1,6 @@
 # Mappa dell'informatica — Area B: Informazione e rappresentazione (dettaglio)
 
-**Versione:** 1.0 · **Data:** 27/09/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 1.1 · **Data:** 27/09/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre:** `mappa-informatica.md`. **Convenzioni e formato delle righe:** vedi `mappa-informatica-A.md`, §Convenzioni.
 **Ambito:** come si rappresentano con i bit numeri, testo, colori, immagini, suoni, video e dati strutturati; compressione e correzione degli errori. È l'area d'ingresso tipica del primo biennio.
 

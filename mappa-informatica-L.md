@@ -1,6 +1,6 @@
 # Mappa dell'informatica — Area L: Dati e basi di dati (dettaglio)
 
-**Versione:** 1.0 · **Data:** 27/09/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 1.1 · **Data:** 27/09/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre:** `mappa-informatica.md`. **Convenzioni e formato delle righe:** vedi `mappa-informatica-A.md`, §Convenzioni.
 **Ambito:** dal foglio di calcolo al DBMS relazionale, SQL, NoSQL, data warehouse e big data, data science, open data, motori di ricerca, sistemi di raccomandazione, conservazione digitale, dati distribuiti, sicurezza dei dati. L'apprendimento automatico sui dati è nell'area O.
 

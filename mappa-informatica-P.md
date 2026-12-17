@@ -1,6 +1,6 @@
 # Mappa dell'informatica — Area P: Linguistica computazionale ed elaborazione del linguaggio naturale (dettaglio)
 
-**Versione:** 1.0 · **Data:** 27/09/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 1.2 · **Data:** 17/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre:** `mappa-informatica.md`. **Convenzioni e formato delle righe:** vedi `mappa-informatica-A.md`, §Convenzioni.
 **Ambito:** l'incontro fra linguistica e informatica: fondamenti linguistici, linguaggi formali e naturali, elaborazione del testo, corpora, modelli statistici e neurali, analisi linguistica, applicazioni, tecnologie della voce, informatica umanistica. I modelli neurali generali sono nell'area O.
 
@@ -64,6 +64,7 @@
 - **P7.4** Grandi modelli linguistici e loro competenze linguistiche · [3–4] · ⟵ O6.2
 - **P7.5** Modelli multilingue e lingue con poche risorse · [4] · ⟵ P7.4, P1.7
 - **P7.6** Che cosa "sanno" i modelli linguistici: sonde e interpretabilità · [4] · ⟵ P7.4, O7.3
+- **P7.7** Modelli linguistici per l'italiano e per le lingue europee · [3–4] · ⟵ P7.4 · (v1.2, aggiornamento 2026)
 
 ## P8 Applicazioni
 - **P8.1** Traduzione automatica: a regole, statistica, neurale · [3] · ⟵ P5.1, O6.2
@@ -74,6 +75,7 @@
 - **P8.6** Sistemi di domanda-risposta e chatbot · [3] · ⟵ P7.4, O6.6
 - **P8.7** Semplificazione del testo e indici di leggibilità (Gulpease) · [2] · ⟵ P4.2
 - **P8.8** Uso critico di traduttori automatici e strumenti di scrittura · [1–2] · ⟵ P1.1
+- **P8.9** Valutare testi generati e traduzioni: BLEU, COMET, modelli come giudici · [3–4] · ⟵ P8.1, O14.3 · (v1.2, aggiornamento 2026)
 
 ## P9 Tecnologie della voce
 - **P9.1** Il segnale vocale: fonemi e spettrogramma · [3] · ⟵ P1.2, A6.5.1, B7.2
@@ -81,6 +83,7 @@
 - **P9.3** Sintesi vocale · [4] · ⟵ P9.1, O6.8
 - **P9.4** Architettura degli assistenti vocali · [3] · ⟵ P9.1, P8.6
 - **P9.5** Riconoscimento del parlante; voci clonate e rischi · [4] · ⟵ P9.2, P9.3
+- **P9.6** Assistenti vocali in tempo reale: dal parlato al parlato · [4] · ⟵ P9.4, P9.2 · (v1.2, aggiornamento 2026)
 
 ## P10 Informatica umanistica e stilometria
 - **P10.1** L'informatica umanistica: panoramica · [2] · ⟵ P4.1
