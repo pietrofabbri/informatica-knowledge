@@ -1,0 +1,119 @@
+# Knowledge tree dell'informatica: pacchetto di ripartenza
+
+**Data del pacchetto:** 02/12/2026 · **Autore:** Pietro Fabbri (con Claude) · **Versione della mappa:** 0.5
+
+Questo file serve a riprendere il lavoro in una nuova conversazione, con qualsiasi AI, senza il contesto della chat in cui il progetto è nato. **Va letto per primo.**
+
+---
+
+## 1. Che cos'è
+
+È una mappa completa dell'informatica e delle sue intersezioni con altre discipline, organizzata come **grafo orientato aciclico (DAG) delle propedeuticità**: ogni nodo è un argomento, ogni arco dice "per capire questo serve prima quello".
+
+Usi previsti:
+- progettazione didattica: curricoli verticali per indirizzo e per anno;
+- *skill tree* di piattaforme o giochi didattici;
+- orientamento.
+
+## 2. Contenuto dello zip
+
+| File | Contenuto |
+|---|---|
+| `00-LEGGIMI-ripartenza.md` | questo file |
+| `mappa-informatica.md` | **documento madre**: scopo, convenzioni, alberatura sintetica delle 23 aree, verifica di copertura con 5 tassonomie, stato, registro modifiche |
+| `mappa-informatica-A.md` … `mappa-informatica-W.md` | **dettaglio per area**: un nodo per riga, con livello, prerequisiti diretti e collegamenti in uscita. Il file A contiene anche la descrizione completa del formato (§Convenzioni) |
+| `valida-mappa.py` | validatore ed esportatore (Python 3, solo libreria standard) |
+| `grafo-informatica.json` | grafo esportato: tutti i nodi con titolo, area, livelli, prerequisiti diretti ed espansi, profondità |
+| `grafo-informatica-nodi.csv`, `grafo-informatica-archi.csv` | lo stesso grafo in CSV (per Gephi, Graphviz, D3, fogli di calcolo) |
+
+**Fonte di verità:** i file `.md`. JSON e CSV si rigenerano dai `.md` con il validatore e non vanno modificati a mano.
+
+## 3. Le 23 aree
+
+| ID | Area | Nodi |
+|---|---|---|
+| A | Fondamenti matematici e logici | 226 |
+| B | Informazione e rappresentazione | 151 |
+| C | Fisica, elettronica e tecnologia dell'hardware (legge di Moore inclusa) | 100 |
+| D | Architettura degli elaboratori | 89 |
+| E | Algoritmi e strutture dati | 160 |
+| F | Informatica teorica | 94 |
+| G | Linguaggi e paradigmi di programmazione | 196 |
+| H | Ingegneria del software | 112 |
+| I | Sistemi operativi e software di sistema | 81 |
+| J | Reti e telecomunicazioni | 88 |
+| K | Web e sviluppo di applicazioni | 88 |
+| L | Dati e basi di dati | 126 |
+| M | Calcolo parallelo, distribuito, HPC, cloud | 51 |
+| N | Sicurezza informatica e crittografia | 103 |
+| O | Intelligenza artificiale | 123 |
+| P | Linguistica computazionale ed elaborazione del linguaggio naturale | 63 |
+| Q | Grafica, multimedia, visione, interazione | 96 |
+| R | Robotica, automazione, embedded, IoT | 88 |
+| S | Informatica applicata alle scienze (bioinformatica e informatica genetica incluse) | 112 |
+| T | Calcolo quantistico e paradigmi non convenzionali | 54 |
+| U | Storia, società, etica, diritto, economia | 97 |
+| V | Sistemi informativi e informatica gestionale | 40 |
+| W | Didattica dell'informatica | 37 |
+| | **Totale** | **2375** |
+
+## 4. Formato di un nodo (sintesi; il dettaglio è in `mappa-informatica-A.md`)
+
+```
+- **ID** Titolo · [livello] · ⟵ prerequisiti diretti · ⟶ nodi che sblocca in altre aree
+```
+
+- **ID stabili:** lettera dell'area + numeri (`B2.1.4`). Non si rinumerano mai; i nodi nuovi si aggiungono in coda al proprio ramo.
+- **Livello:** `[1]` primo biennio, `[2]` triennio, `[3]` università, `[4]` specialistico. Un intervallo come `[1–2]` indica un nodo trattabile a due profondità.
+- **⟵** elenca solo i prerequisiti **diretti** (quelli transitivi si omettono); `⟵ —` indica un nodo radice. Un riferimento a un nodo intermedio (es. `D2`) vale come "tutti i suoi figli".
+- **⟶** è facoltativo e indica gli sbocchi più significativi in altre aree.
+- I nodi aggiunti nella v0.5 come approfondimenti hanno in coda la dicitura `(v1.1, approfondimento)`.
+
+## 5. Stato attuale (verificato il 02/12/2026)
+
+Esito di `python3 valida-mappa.py mappa-informatica-?.md`:
+- 2375 nodi, 3748 archi di prerequisito (espansi);
+- nessun duplicato, nessun prerequisito inesistente, nessun riferimento "sblocca" rotto;
+- **nessun ciclo**;
+- nessuna inversione di livello (nessun nodo ha un livello più basso di un suo prerequisito);
+- catena di prerequisiti più lunga: 23 passi; 40 nodi radice.
+
+**Copertura.** L'alberatura è stata confrontata con cinque tassonomie: ACM CCS 2012, ACM/IEEE/AAAI CS2023, SWEBOK v4, categorie arXiv cs.\*, proposta CINI per la scuola. Ogni loro voce ha almeno un nodo corrispondente; le tabelle sono nel documento madre, §Verifica di copertura. Copertura non significa completezza assoluta: le frontiere (IA, quantistica, sicurezza) vanno ricontrollate ogni anno.
+
+## 6. Come si lavora sulla mappa
+
+1. Modificare o aggiungere righe nei file di area, rispettando il formato del §4.
+2. Eseguire `python3 valida-mappa.py mappa-informatica-?.md`. Opzioni:
+   - `--dettagli` elenca le inversioni di livello;
+   - `--esporta` rigenera JSON e CSV.
+3. Correggere finché il validatore non segnala più problemi: niente cicli, niente riferimenti rotti, zero inversioni.
+4. Aggiornare il registro modifiche del documento madre e, se servono, i conteggi.
+
+**Criteri adottati nel lavoro fatto finora:**
+- quando un riferimento generico a un gruppo (es. `F4`) crea cicli o inversioni di livello, lo si restringe al nodo specifico (es. `F4.2`);
+- un prerequisito "pesante" si rimuove solo se non è davvero necessario. Esempio: per i modelli epidemici `S14.4` basta la simulazione `A6.4.1`, `S1.4`, non serve lo studio della stabilità dei sistemi `A6.4.3`.
+
+## 7. Storia del progetto (sintesi)
+
+| Versione | Data | Cosa |
+|---|---|---|
+| 0.1–0.2 | 27/09/2026 | Prima alberatura, poi estesa a 21 aree. |
+| 0.3 | 27/09/2026 | Verifica di copertura con 5 tassonomie; aggiunta l'area V (sistemi informativi) e circa 60 nodi (EDA, SAT, teoria dell'apprendimento, ingegneria del software secondo SWEBOK, scienze cognitive, informatica giuridica…). |
+| 0.4 | 27/09/2026 | Dettaglio di tutte le aree A–W con prerequisiti diretti; validatore; esportazione del grafo; correzione di 136 inversioni di livello. |
+| 0.5 | 27/09/2026 | Aggiunti 99 nodi di approfondimento, nati per il videogioco didattico "I 5 duchi" ma validi come parte della mappa; correzione di `S14.4`. |
+
+Il videogioco "I 5 duchi" è un progetto separato che usa questa mappa. **Non fa parte di questo pacchetto.**
+
+## 8. Prossimi passi possibili
+
+1. **Revisione umana per area**: formulazioni, livelli, prerequisiti. Si parte dalle aree insegnate: B, D, E, G, I, J, K, L.
+2. **Mappatura sugli indirizzi**: tag indirizzo e anno su ogni nodo (liceo scienze applicate, ITI informatica, IPSIA), ed eventualmente sulle nuove Indicazioni nazionali 2026 quando sarà disponibile la sezione di Informatica.
+3. **Visualizzazione interattiva** del grafo: cliccando un nodo si vedono prerequisiti e sviluppi, con filtri per area e livello. I dati pronti sono nel JSON.
+4. **Profondità più uniforme**: alcune aree (M, T, V, W) sono meno dettagliate delle altre.
+5. **Verifica annuale** della copertura con le nuove edizioni delle tassonomie.
+
+## 9. Istruzioni per l'AI che riprende il lavoro
+
+- Lavora sui file `.md`, che sono la fonte di verità, e convalida sempre con lo script prima di consegnare.
+- Non rinumerare gli ID esistenti e non cancellare nodi senza una richiesta esplicita.
+- La documentazione deve restare rigorosa, completa e portabile, cioè leggibile da un'altra AI senza contesto. Ogni modifica va registrata nel registro modifiche del documento madre.
