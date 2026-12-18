@@ -1,6 +1,6 @@
 # Knowledge tree dell'informatica: pacchetto di ripartenza
 
-**Data del pacchetto:** 18/12/2026 · **Autore:** Pietro Fabbri (con Claude) · **Versione della mappa:** 0.6.1
+**Data del pacchetto:** 18/12/2026 · **Autore:** Pietro Fabbri (con Claude) · **Versione della mappa:** 0.6.2
 **Mappa interattiva:** <https://pietrofabbri.github.io/informatica-knowledge/> (rigenerata a ogni push) · **Licenze:** contenuti CC BY-SA 4.0, codice MIT
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge> (copia di riferimento; ogni versione è un commit)
 
@@ -23,7 +23,7 @@ Usi previsti:
 |---|---|
 | `README.md` | presentazione breve per la pagina GitHub |
 | `LICENSE`, `LICENSE-codice` | testi delle licenze: CC BY-SA 4.0 per i contenuti, MIT per il codice |
-| `sito/index.html` | visualizzatore interattivo (pagina singola, legge `grafo-informatica.json`; libreria force-graph da jsDelivr) |
+| `sito/index.html` | visualizzatore interattivo (pagina singola, legge `grafo-informatica.json`; libreria force-graph da jsDelivr). Quattro viste: **Strati** (colonne = passi di prerequisiti dalla base, righe = aree; colore = gruppo di aree, tono = livello, grandezza = quanti argomenti sblocca; clic su un nodo per vederne prerequisiti e sviluppi), **Matrice tra aree** (quanti legami vanno da ogni area a ogni altra; clic su una casella per vederli sugli strati), **Rete** (grafo a forze) e **Percorso del nodo** (tutti i prerequisiti a strati, dall'alto in basso). I 23 nomi delle aree e i 6 gruppi di colore sono scritti in cima allo script: se si aggiunge un'area vanno aggiornati lì. |
 | `.github/workflows/pubblica-mappa.yml` | GitHub Action: valida, rigenera il grafo e pubblica il visualizzatore su GitHub Pages |
 | `00-LEGGIMI-ripartenza.md` | questo file |
 | `mappa-informatica.md` | **documento madre**: scopo, convenzioni, alberatura sintetica delle 23 aree, verifica di copertura con 5 tassonomie, stato, registro modifiche |
@@ -110,6 +110,7 @@ Esito di `python3 valida-mappa.py mappa-informatica-?.md`:
 | 0.5 | 27/09/2026 | Aggiunti 99 nodi di approfondimento, nati per il videogioco didattico "I 5 duchi" ma validi come parte della mappa; correzione di `S14.4`. |
 | 0.6 | 17/12/2026 | Primo aggiornamento periodico: 68 nodi nuovi (IA generativa e agenti, sicurezza degli agenti, crittografia post-quantistica, norme 2025–2026, DigComp 3.0, Indicazioni nazionali e riforma dei tecnici, approfondimento di M, V, W); correzioni di documentazione; pubblicazione su GitHub. |
 | 0.6.1 | 18/12/2026 | Licenze (CC BY-SA 4.0 per i contenuti, MIT per il codice); visualizzatore interattivo `sito/index.html` pubblicato su GitHub Pages da una GitHub Action; il validatore esce con codice 1 se trova problemi. Contenuto della mappa invariato. |
+| 0.6.2 | 18/12/2026 | Visualizzatore riprogettato: viste Strati e Matrice tra aree; codifica con posizione, tinta (6 gruppi di aree, palette validata per daltonismo), tono (livello) e grandezza (argomenti sbloccati); pannello con le cifre del nodo e grafici a barre. Contenuto della mappa invariato. |
 
 Il videogioco "I 5 duchi" è un progetto separato che usa questa mappa. **Non fa parte di questo pacchetto.**
 

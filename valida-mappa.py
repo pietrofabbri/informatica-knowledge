@@ -10,7 +10,7 @@ Con --esporta scrive (nella cartella corrente) grafo-informatica.json e grafo-in
 Formato riga: - **ID** Titolo · [livello] · ⟵ prerequisiti · ⟶ sblocca
 Un riferimento a un nodo intermedio (es. A5.3) vale come "tutti i suoi figli"."""
 import re, sys, json, csv
-VERSIONE_MAPPA = '0.6.1'  # versione della mappa (documento madre); aggiornarla a ogni rilascio
+VERSIONE_MAPPA = '0.6.2'  # versione della mappa (documento madre); aggiornarla a ogni rilascio
 files = [f for f in sys.argv[1:] if not f.startswith('--')]
 export = '--esporta' in sys.argv
 ID = r'\b([A-W]\d+(?:\.\d+)*)'
