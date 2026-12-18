@@ -5,11 +5,12 @@ Controlli: ID duplicati, prerequisiti inesistenti, riferimenti "sblocca" inesist
 cicli, radici, archi verso aree non dettagliate, inversioni di livello
 (nodo con livello minimo inferiore al livello minimo di un suo prerequisito).
 Con --dettagli elenca le inversioni di livello.
+Codice di uscita: 0 se non ci sono problemi, 1 se ci sono duplicati, riferimenti rotti, cicli o inversioni.
 Con --esporta scrive (nella cartella corrente) grafo-informatica.json e grafo-informatica-archi.csv / -nodi.csv.
 Formato riga: - **ID** Titolo · [livello] · ⟵ prerequisiti · ⟶ sblocca
 Un riferimento a un nodo intermedio (es. A5.3) vale come "tutti i suoi figli"."""
 import re, sys, json, csv
-VERSIONE_MAPPA = '0.6'  # versione della mappa (documento madre); aggiornarla a ogni rilascio
+VERSIONE_MAPPA = '0.6.1'  # versione della mappa (documento madre); aggiornarla a ogni rilascio
 files = [f for f in sys.argv[1:] if not f.startswith('--')]
 export = '--esporta' in sys.argv
 ID = r'\b([A-W]\d+(?:\.\d+)*)'
@@ -70,3 +71,7 @@ if export:
     print("Esportati: grafo-informatica.json, grafo-informatica-nodi.csv, grafo-informatica-archi.csv")
 if inv and '--dettagli' in sys.argv:
     for n, q in inv: print(f"  {n} [{nodes[n]['liv_min']}] ⟵ {q} [{nodes[q]['liv_min']}]")
+# Esito: codice di uscita 1 se c'è qualcosa da correggere (lo usa la GitHub Action per fermare la pubblicazione)
+if dup or missing or bad_out or cycles or inv:
+    print("ESITO: ci sono problemi da correggere"); sys.exit(1)
+print("ESITO: nessun problema")

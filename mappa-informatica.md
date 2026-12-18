@@ -1,6 +1,6 @@
 # Mappa dell'informatica — alberatura propedeutica
 
-**Versione:** 0.6 (aggiornamento 2026: frontiere, norme, aree meno dettagliate) · **Data:** 17/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.6.1 (licenze e mappa interattiva; contenuti come la 0.6) · **Data:** 18/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Stato:** alberatura di primo livello, confrontata con ACM CCS 2012, ACM/IEEE/AAAI CS2023, SWEBOK v4, categorie arXiv cs e proposta CINI (vedi §Verifica di copertura). In questo documento madre i prerequisiti sono indicati solo per i collegamenti principali; il grafo completo delle propedeuticità (un nodo per riga, con tutti i prerequisiti diretti) è nei 23 file di area ed è convalidato da `valida-mappa.py` (vedi §Stato del dettaglio e del grafo). Repository: <https://github.com/pietrofabbri/informatica-knowledge>.
 
 ---
@@ -775,13 +775,15 @@ Tutte le 23 aree hanno un file di dettaglio. Qui sopra resta l'alberatura sintet
 | `mappa-informatica-A.md` … `-W.md` | dettaglio per area: un nodo per riga, con livello, prerequisiti diretti e collegamenti in uscita |
 | `valida-mappa.py` | validatore ed esportatore: `python3 valida-mappa.py mappa-informatica-?.md --esporta` |
 | `grafo-informatica.json`, `-nodi.csv`, `-archi.csv` | il grafo esportato, pronto per Graphviz, Gephi, D3 o una piattaforma |
+| `sito/index.html` + `.github/workflows/pubblica-mappa.yml` | mappa interattiva, pubblicata su <https://pietrofabbri.github.io/informatica-knowledge/> a ogni push |
+| `LICENSE`, `LICENSE-codice` | CC BY-SA 4.0 per i contenuti, MIT per il codice |
 
 **Nodi aggiunti durante il dettaglio** (non presenti nell'alberatura sintetica): A1.5, A3.5, A9.4, E6.8, G5.11, O5.5, R6.6. (W8 è stato riportato nell'alberatura nella v0.6.)
 
 **Prossimi passi:**
 1. **Revisione umana per area**: controllare nodi, formulazioni e livelli, a partire dalle aree insegnate (B, D, E, G, I, J, K, L).
 2. **Mappatura sugli indirizzi**: aggiungere a ogni nodo i tag indirizzo/anno (liceo scienze applicate, istituto tecnico Informatica e telecomunicazioni nel nuovo ordinamento dal 2026/27, IPSIA), confrontandoli con le nuove Indicazioni per i licei quando saranno adottate in via definitiva.
-3. **Visualizzazione interattiva del grafo**: esplorare prerequisiti e sviluppi di un nodo, filtrare per area e livello.
+3. **Visualizzazione interattiva del grafo**: realizzata nella v0.6.1 (<https://pietrofabbri.github.io/informatica-knowledge/>); da estendere con il filtro per indirizzo e anno.
 4. **Verifica periodica**: ogni 3–4 mesi le aree a evoluzione rapida (O, P, N, T, U); ogni anno, in estate, la copertura con le tassonomie e i documenti ministeriali.
 5. **Profondità più uniforme**: M, V, W e T restano le aree meno dettagliate anche dopo la v0.6.
 
@@ -812,6 +814,7 @@ Tutte le 23 aree hanno un file di dettaglio. Qui sopra resta l'alberatura sintet
 **Da ricontrollare al prossimo aggiornamento:** adozione definitiva delle Indicazioni per i licei e delle Linee guida per gli istituti tecnici (impatto sui tag per indirizzo); decreti attuativi della legge 132/2025; pubblicazione definitiva di FIPS 206 e della bozza HQC; stato dei portafogli EUDI.
 
 ## Registro modifiche
+- **v0.6.1 (18/12/2026)**: licenze (`LICENSE`: CC BY-SA 4.0 per i contenuti; `LICENSE-codice`: MIT per il codice); visualizzatore interattivo `sito/index.html` (ricerca, filtri per area e livello, dettaglio del nodo, percorso completo dei prerequisiti a strati, elenco in ordine di studio copiabile, link diretti con `#ID`); GitHub Action `pubblica-mappa.yml` che valida e pubblica su GitHub Pages; `valida-mappa.py` esce con codice 1 se trova problemi. Contenuto della mappa invariato.
 - **v0.6 (17/12/2026)**: 68 nodi nuovi in O, P, N, T, U, M, V, W (vedi §Aggiornamento v0.6); `N10.3` corretto (SLH-DSA mancava; citati FN-DSA e HQC); W8 aggiunto all'alberatura; intestazione, conteggi per area e §Stato allineati ai file di dettaglio; il validatore scrive nel JSON la versione della mappa (prima scriveva "1.0"); convenzione dei marcatori di versione documentata in `mappa-informatica-A.md` e versioni nelle intestazioni dei file di area allineate ai marcatori (i file con nodi "(v1.1, approfondimento)" risultavano ancora v1.0); aggiunto `README.md`; pubblicazione su GitHub. Grafo: 2443 nodi, 3864 archi, nessun ciclo, nessun riferimento rotto, nessuna inversione di livello.
 - **v0.5 (27/09/2026)**: aggiunti 99 nodi di approfondimento, marcati "(v1.1, approfondimento)" nei file di area, per il videogioco "I 5 duchi". `S14.4` (modelli epidemici) ora richiede `A6.4.1` e `S1.4` invece di `A6.4.3`. Il grafo resta aciclico e senza inversioni di livello.
 - **v0.4 (27/09/2026)**: dettaglio di tutte le aree B–W (v1.0); validatore esteso con controllo dei riferimenti in uscita e dei livelli, ed esportazione del grafo in JSON e CSV.

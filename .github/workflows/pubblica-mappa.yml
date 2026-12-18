@@ -1,0 +1,54 @@
+# Valida la mappa e pubblica il visualizzatore interattivo su GitHub Pages.
+# Parte a ogni push su main e si può lanciare a mano (scheda Actions → "Run workflow").
+# Requisito una tantum: Settings → Pages → Build and deployment → Source: "GitHub Actions".
+name: Pubblica la mappa
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  costruisci:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Valida la mappa e rigenera il grafo
+        run: |
+          mkdir -p _site
+          cd _site
+          python3 ../valida-mappa.py ../mappa-informatica-?.md --esporta --dettagli | tee validazione.txt
+
+      - name: Prepara il sito
+        run: |
+          cp sito/index.html _site/
+          cp LICENSE LICENSE-codice _site/
+          touch _site/.nojekyll
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  pubblica:
+    needs: costruisci
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4

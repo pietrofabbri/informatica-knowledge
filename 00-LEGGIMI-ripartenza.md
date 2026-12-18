@@ -1,6 +1,7 @@
 # Knowledge tree dell'informatica: pacchetto di ripartenza
 
-**Data del pacchetto:** 17/12/2026 · **Autore:** Pietro Fabbri (con Claude) · **Versione della mappa:** 0.6
+**Data del pacchetto:** 18/12/2026 · **Autore:** Pietro Fabbri (con Claude) · **Versione della mappa:** 0.6.1
+**Mappa interattiva:** <https://pietrofabbri.github.io/informatica-knowledge/> (rigenerata a ogni push) · **Licenze:** contenuti CC BY-SA 4.0, codice MIT
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge> (copia di riferimento; ogni versione è un commit)
 
 Questo file serve a riprendere il lavoro in una nuova conversazione, con qualsiasi AI, senza il contesto della chat in cui il progetto è nato. **Va letto per primo.**
@@ -21,6 +22,9 @@ Usi previsti:
 | File | Contenuto |
 |---|---|
 | `README.md` | presentazione breve per la pagina GitHub |
+| `LICENSE`, `LICENSE-codice` | testi delle licenze: CC BY-SA 4.0 per i contenuti, MIT per il codice |
+| `sito/index.html` | visualizzatore interattivo (pagina singola, legge `grafo-informatica.json`; libreria force-graph da jsDelivr) |
+| `.github/workflows/pubblica-mappa.yml` | GitHub Action: valida, rigenera il grafo e pubblica il visualizzatore su GitHub Pages |
 | `00-LEGGIMI-ripartenza.md` | questo file |
 | `mappa-informatica.md` | **documento madre**: scopo, convenzioni, alberatura sintetica delle 23 aree, verifica di copertura con 5 tassonomie, stato, registro modifiche |
 | `mappa-informatica-A.md` … `mappa-informatica-W.md` | **dettaglio per area**: un nodo per riga, con livello, prerequisiti diretti e collegamenti in uscita. Il file A contiene anche la descrizione completa del formato (§Convenzioni) |
@@ -90,7 +94,7 @@ Esito di `python3 valida-mappa.py mappa-informatica-?.md`:
    - `--esporta` rigenera JSON e CSV.
 3. Correggere finché il validatore non segnala più problemi: niente cicli, niente riferimenti rotti, zero inversioni.
 4. Aggiornare il registro modifiche del documento madre, i conteggi (documento madre e §3 di questo file), `VERSIONE_MAPPA` in `valida-mappa.py` e la versione/data nell'intestazione dei file di area toccati.
-5. Rigenerare le esportazioni con `--esporta` ed eseguire un commit per versione sul repository.
+5. Rigenerare le esportazioni con `--esporta` ed eseguire un commit per versione sul repository. Il push su `main` avvia la GitHub Action, che rivalida tutto e aggiorna la mappa interattiva; se il validatore esce con codice 1 la pubblicazione si ferma.
 
 **Criteri adottati nel lavoro fatto finora:**
 - quando un riferimento generico a un gruppo (es. `F4`) crea cicli o inversioni di livello, lo si restringe al nodo specifico (es. `F4.2`);
@@ -105,6 +109,7 @@ Esito di `python3 valida-mappa.py mappa-informatica-?.md`:
 | 0.4 | 27/09/2026 | Dettaglio di tutte le aree A–W con prerequisiti diretti; validatore; esportazione del grafo; correzione di 136 inversioni di livello. |
 | 0.5 | 27/09/2026 | Aggiunti 99 nodi di approfondimento, nati per il videogioco didattico "I 5 duchi" ma validi come parte della mappa; correzione di `S14.4`. |
 | 0.6 | 17/12/2026 | Primo aggiornamento periodico: 68 nodi nuovi (IA generativa e agenti, sicurezza degli agenti, crittografia post-quantistica, norme 2025–2026, DigComp 3.0, Indicazioni nazionali e riforma dei tecnici, approfondimento di M, V, W); correzioni di documentazione; pubblicazione su GitHub. |
+| 0.6.1 | 18/12/2026 | Licenze (CC BY-SA 4.0 per i contenuti, MIT per il codice); visualizzatore interattivo `sito/index.html` pubblicato su GitHub Pages da una GitHub Action; il validatore esce con codice 1 se trova problemi. Contenuto della mappa invariato. |
 
 Il videogioco "I 5 duchi" è un progetto separato che usa questa mappa. **Non fa parte di questo pacchetto.**
 
@@ -112,7 +117,7 @@ Il videogioco "I 5 duchi" è un progetto separato che usa questa mappa. **Non fa
 
 1. **Revisione umana per area**: formulazioni, livelli, prerequisiti. Si parte dalle aree insegnate: B, D, E, G, I, J, K, L.
 2. **Mappatura sugli indirizzi**: tag indirizzo e anno su ogni nodo (liceo scienze applicate, istituto tecnico Informatica e telecomunicazioni nel nuovo ordinamento, IPSIA), da confrontare con le nuove Indicazioni per i licei quando saranno adottate in via definitiva e con le Linee guida per i tecnici.
-3. **Visualizzazione interattiva** del grafo: cliccando un nodo si vedono prerequisiti e sviluppi, con filtri per area e livello. I dati pronti sono nel JSON.
+3. **Visualizzazione interattiva**: fatta nella v0.6.1. Miglioramenti possibili: filtro per indirizzo e anno (quando ci saranno i tag), esportazione del percorso in PDF, vista per singola area.
 4. **Profondità più uniforme**: alcune aree (M, T, V, W) sono meno dettagliate delle altre.
 5. **Verifica periodica**: aree O, P, N, T, U ogni 3–4 mesi; copertura con le tassonomie e i documenti ministeriali ogni estate.
 
