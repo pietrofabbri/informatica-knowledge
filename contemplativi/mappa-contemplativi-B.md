@@ -1,6 +1,6 @@
 # Mappa degli studi contemplativi — Area B: Famiglie di pratiche
 
-**Versione:** 1.0 · **Data:** 22/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 1.1 · **Data:** 22/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre e convenzioni:** `mappa-contemplativi.md`. Rispetto alle altre mappe ogni nodo ha in più `▸` il tipo di contenuto.
 **Ambito:** le pratiche ordinate per tipo, indipendentemente dalla tradizione: quiete, osservazione, cuore, parola, corpo, tempi e luoghi.
 
@@ -77,3 +77,45 @@
 - **B7.5** Natura come luogo di contemplazione · [1] · ⟵ A1.2 · ▸ pratica
 - **B7.6** Spazi: chiostri, giardini, sale, celle · [1–2] · ⟵ A1.5 · ▸ pratica
 - **B7.7** Calendari, feste, ore del giorno · [1–2] · ⟵ A1.5 · ▸ pratica
+
+## B8 Silenzio e solitudine
+- **B8.1** Tipi di silenzio: assenza di suono, di parola, di pensiero · [1–2] · ⟵ B2.9 · ◇ psi, lin · ▸ pratica
+- **B8.2** Silenzio scelto e silenzio imposto · [2] · ⟵ B8.1 · ◇ psi, fil · ▸ pratica
+- **B8.3** Stare soli senza sentirsi soli · [2] · ⟵ A1.2 · ◇ psi · ▸ pratica
+- **B8.4** Il silenzio nella conversazione · [1–2] · ⟵ B4.6 · ◇ lin · ▸ pratica
+- **B8.5** Giorno senza schermi · [1] · ⟵ A1.2 · ⇄ inf:U7.6 · ◇ psi · ▸ pratica
+- **B8.6** Suoni del luogo: ascoltare un paesaggio sonoro · [1] · ⟵ B2.7 · ⇄ inf:B7.1 · ▸ pratica
+- **B8.7** Dal rumore al silenzio: preparare un ambiente · [1–2] · ⟵ B8.1 · ▸ pratica
+
+## B9 Contemplazione spontanea
+- **B9.1** Momenti non cercati di presenza · [1] · ⟵ A1.2 · ◇ psi · ▸ pratica
+- **B9.2** Stupore e meraviglia · [1] · ⟵ B9.1 · ◇ psi, fil · ▸ pratica
+- **B9.3** Guardare il cielo, il mare, il fuoco · [1] · ⟵ B9.2 · ▸ pratica
+- **B9.4** Fantasticare: quando la mente vaga bene · [1–2] · ⟵ B2.4 · ◇ psi · ▸ pratica
+- **B9.5** Gioco e immersione · [1] · ⟵ B9.1 · ◇ psi · ▸ pratica
+- **B9.6** Contemplare un bambino, un animale, una persona cara · [1] · ⟵ B9.1 · ◇ psi · ▸ pratica
+- **B9.7** Incontro con un'opera che ferma · [1–2] · ⟵ B9.2 · ◇ psi · ▸ pratica
+- **B9.8** Soglie della vita: nascite, partenze, morti · [2–3] · ⟵ B9.1 · ◇ psi, fil · ▸ pratica
+- **B9.9** Coltivare le condizioni senza forzare l'esperienza · [2] · ⟵ B9.2, B1.7 · ◇ psi · ▸ pratica
+
+## B10 Anatomia di una pratica
+- **B10.1** Intenzione: perché lo faccio · [1] · ⟵ A1.5 · ◇ psi · ▸ metodo
+- **B10.2** Oggetto, ampiezza e stabilità dell'attenzione · [2] · ⟵ B2.4 · ◇ psi · ▸ metodo
+- **B10.3** Atteggiamento: curiosità, gentilezza, pazienza · [1–2] · ⟵ B10.1 · ◇ psi · ▸ metodo
+- **B10.4** Istruzioni guidate: parole, ritmo, pause · [2] · ⟵ B2.2 · ◇ lin, psi · ▸ metodo
+- **B10.5** Voce registrata, insegnante presente, pratica autonoma · [2] · ⟵ B10.4 · ◇ psi · ▸ metodo
+- **B10.6** Apertura e chiusura: entrare e uscire · [1–2] · ⟵ B10.1 · ▸ metodo
+- **B10.7** Dose, frequenza, progressione · [2–3] · ⟵ B7.1 · ◇ psi · ▸ metodo
+- **B10.8** Occhi aperti, occhi chiusi, luce, posizione · [1] · ⟵ B2.1 · ◇ psi · ▸ metodo
+- **B10.9** Varianti e adattamenti: che cosa si può cambiare · [2] · ⟵ B10.2 · ◇ psi · ▸ metodo
+- **B10.10** Descrivere una pratica in modo che altri possano replicarla · [3] · ⟵ B10.7, A2.1 · ◇ psi · ▸ metodo
+
+## B11 Contemplare idee, forme, conoscenza
+- **B11.1** Restare su un problema senza risolverlo · [2] · ⟵ B3.8 · ⇄ log:F5.5 · ◇ psi · ▸ pratica
+- **B11.2** Contemplare una dimostrazione o una figura · [2] · ⟵ B11.1 · ⇄ log:F5.1 · ◇ fil · ▸ pratica
+- **B11.3** Contemplare l'infinitamente grande e l'infinitamente piccolo · [1–2] · ⟵ B9.2 · ⇄ log:J3.3 · ◇ fil · ▸ pratica
+- **B11.4** Osservare un fenomeno prima di spiegarlo · [1–2] · ⟵ B3.1 · ⇄ log:U4.7 · ◇ psi · ▸ pratica
+- **B11.5** Contemplare una mappa, un grafo, una rete · [1–2] · ⟵ B2.6 · ⇄ inf:Q9.4 · ▸ pratica
+- **B11.6** Frattali, simmetrie, ritmi: forme che trattengono lo sguardo · [2] · ⟵ B2.6 · ⇄ inf:S14.5 · ▸ pratica
+- **B11.7** Mettersi nella prospettiva di altri · [2] · ⟵ B4.6 · ⇄ log:B5.6 · ◇ psi · ▸ pratica
+- **B11.8** Contemplare tempi lunghi: geologia, evoluzione, cosmo · [1–2] · ⟵ B9.2 · ◇ fil · ▸ pratica

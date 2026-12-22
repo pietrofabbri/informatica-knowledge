@@ -2,13 +2,13 @@
 
 Un progetto per collegare logica, informatica, linguistica, psicologia, studi contemplativi e alcuni temi di filosofia. Il disegno generale è in [`PROGETTO.md`](PROGETTO.md).
 
-**[Mappa complessiva](https://pietrofabbri.github.io/informatica-knowledge/insieme/)**: tutte le discipline e i collegamenti tra loro (4529 argomenti, 342 collegamenti). La stessa cosa **[in 3D](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=insieme)**.
+**[Mappa complessiva](https://pietrofabbri.github.io/informatica-knowledge/insieme/)**: tutte le discipline e i collegamenti tra loro (4814 argomenti, 419 collegamenti). La stessa cosa **[in 3D](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=insieme)**.
 
 | Mappa | Argomenti | Mappa 2D | Atlante 3D | Documento madre |
 |---|---|---|---|---|
 | **Informatica** v0.7.2 | 2447 | [apri](https://pietrofabbri.github.io/informatica-knowledge/) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/) | [`mappa-informatica.md`](mappa-informatica.md) |
 | **Logica** v0.1.1 (prima stesura) | 1034 | [apri](https://pietrofabbri.github.io/informatica-knowledge/?mappa=logica) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=logica) | [`logica/mappa-logica.md`](logica/mappa-logica.md) |
-| **Studi contemplativi** v0.1.0 (prima stesura) | 1048 | [apri](https://pietrofabbri.github.io/informatica-knowledge/?mappa=contemplativi) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=contemplativi) | [`contemplativi/mappa-contemplativi.md`](contemplativi/mappa-contemplativi.md) |
+| **Studi contemplativi** v0.2.0 (prima stesura) | 1333 | [apri](https://pietrofabbri.github.io/informatica-knowledge/?mappa=contemplativi) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=contemplativi) | [`contemplativi/mappa-contemplativi.md`](contemplativi/mappa-contemplativi.md) |
 
 Il resto di questa pagina descrive la mappa dell'informatica; le altre usano lo stesso formato.
 

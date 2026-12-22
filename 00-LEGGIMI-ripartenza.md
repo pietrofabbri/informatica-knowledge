@@ -135,6 +135,12 @@ Due viste dello stesso grafo unito, che la Action genera con `valida-mappa.py --
 - **Strada tra due argomenti:** il cammino più breve che usa prerequisiti (nei due versi) e collegamenti. È uno strumento per scoprire connessioni, non un ordine di studio.
 - **Argomenti cerniera:** nodi collegati direttamente, o tramite i nodi a loro collegati, al maggior numero di discipline.
 - **Atlante 3D** (`atlante/?mappa=insieme`): i gruppi diventano le discipline; i collegamenti tra discipline sono gialli. La distanza *tra* discipline è imposta per tenerle riconoscibili; ha significato solo quella tra aree della stessa disciplina, con i limiti già detti.
+- **Divide et impera (solo Atlante con tutte le discipline).** Il numero di oggetti disegnati non dipende da quanti argomenti contiene il progetto, ma da quanto si sta guardando:
+  - *disegno:* ogni ramo è un "grano" (una bolla o un palazzo) che riassume i suoi argomenti; i singoli argomenti compaiono solo nell'area aperta, più quelli legati alla selezione. Regola nella funzione `mostra()`; alla scheda grafica arrivano solo gli oggetti visibili (`scrivi()`, `posto`);
+  - *disposizione:* ogni disciplina si calcola da sola, poi le discipline si affiancano in cerchio e si ruotano per avvicinare le aree collegate (`galassiaAPezzi()`); il costo cresce con il numero di discipline e non con il quadrato di tutte le aree;
+  - *calcolo su richiesta:* ogni forma si calcola la prima volta che si apre (`FAI`).
+  - *Misure* (Chrome senza scheda grafica, 1500×900, vista Galassia iniziale): da 2,46 milioni di triangoli e 465 ms per fotogramma con 4529 argomenti a 0,39 milioni e 144 ms con 4814. Sono misure relative: su un computer con scheda grafica i tempi assoluti sono diversi e non sono stati provati.
+  - *Dati:* si scaricano ancora tutti insieme (circa 170 KB compressi). Dividerli per disciplina converrà quando supereranno circa 1 MB compresso.
 - **Link diretti:** `insieme/#con:G`, `insieme/#con:G2`, `insieme/#log/inf`, `insieme/#via/con:G2.4/inf:O4.1.2`.
 
 ## 7. Storia del progetto (sintesi)
@@ -150,7 +156,7 @@ Due viste dello stesso grafo unito, che la Action genera con `valida-mappa.py --
 | 0.6.2 | 18/12/2026 | Visualizzatore riprogettato: viste Strati e Matrice tra aree; codifica con posizione, tinta (6 gruppi di aree, palette validata per daltonismo), tono (livello) e grandezza (argomenti sbloccati); pannello con le cifre del nodo e grafici a barre. Contenuto della mappa invariato. |
 | 0.7.0 | 22/12/2026 | Atlante 3D (`sito/atlante/`), affiancato alla mappa 2D: Galassia, Torre, Città, Clessidra; gerarchia a quattro gradini; il JSON contiene ora `gruppi` e `rami`. Contenuto della mappa invariato. |
 | 0.7.1 | 22/12/2026 | Il repository diventa a più mappe: nasce la mappa della logica; pagine e validatore validi per ogni mappa; ponti tra discipline. Per l'informatica: 4 nodi nuovi e 3 titoli aggiornati (post-quantistica, decreti sull'IA, Indicazioni per i licei, dimostrazioni con l'IA). |
-| 0.7.2 | 22/12/2026 | Nasce la mappa degli studi contemplativi (1048 nodi); mappa complessiva a ruota e in 3D; nuovo segno `⇄` (tema vicino) e tipo di contenuto `▸`; agganci dell'informatica verso linguistica, psicologia, filosofia. |
+| 0.7.2 | 22/12/2026 | Nasce la mappa degli studi contemplativi (1333 nodi, con i temi non legati a una tradizione); mappa complessiva a ruota e in 3D, che disegna solo il pezzo che si guarda; nuovo segno `⇄` (tema vicino) e tipo di contenuto `▸`; agganci dell'informatica verso linguistica, psicologia, filosofia. |
 
 Il videogioco "I 5 duchi" è un progetto separato che usa questa mappa. **Non fa parte di questo pacchetto.**
 

@@ -13,12 +13,12 @@ Collegare logica, informatica, linguistica, psicologia, studi contemplativi e al
 |---|---|---|---|
 | Informatica | `inf` | attiva, v0.7.2, 2447 nodi | cartella principale, `mappa-informatica.md` |
 | Logica | `log` | attiva, v0.1.1, 1034 nodi, prima stesura da rivedere | `logica/`, `logica/mappa-logica.md` |
-| Studi contemplativi | `con` | attiva, v0.1.0, 1048 nodi, prima stesura da rivedere | `contemplativi/`, `contemplativi/mappa-contemplativi.md` |
-| Linguistica | `lin` | prevista | richiamata da 312 nodi (152 logica, 94 studi contemplativi, 66 informatica) |
-| Psicologia | `psi` | prevista | richiamata da 408 nodi (129, 263, 16) |
-| Filosofia | `fil` | prevista (solo alcuni temi) | richiamata da 532 nodi (269, 247, 16) |
+| Studi contemplativi | `con` | attiva, v0.2.0, 1333 nodi, prima stesura da rivedere | `contemplativi/`, `contemplativi/mappa-contemplativi.md` |
+| Linguistica | `lin` | prevista | richiamata da 340 nodi (152 logica, 122 studi contemplativi, 66 informatica) |
+| Psicologia | `psi` | prevista | richiamata da 583 nodi (129, 438, 16) |
+| Filosofia | `fil` | prevista (solo alcuni temi) | richiamata da 618 nodi (269, 333, 16) |
 
-**Collegamenti già fatti:** 342 (logica e informatica 219, logica e studi contemplativi 101, informatica e studi contemplativi 22). Si vedono nella mappa complessiva: <https://pietrofabbri.github.io/informatica-knowledge/insieme/>.
+**Collegamenti già fatti:** 419 (logica e informatica 219, logica e studi contemplativi 135, informatica e studi contemplativi 65). Si vedono nella mappa complessiva: <https://pietrofabbri.github.io/informatica-knowledge/insieme/>.
 
 ## Perché si parte dalla logica
 

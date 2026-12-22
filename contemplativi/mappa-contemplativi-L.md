@@ -1,6 +1,6 @@
 # Mappa degli studi contemplativi — Area L: Arti del corpo
 
-**Versione:** 1.0 · **Data:** 22/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 1.1 · **Data:** 22/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre e convenzioni:** `mappa-contemplativi.md`. Rispetto alle altre mappe ogni nodo ha in più `▸` il tipo di contenuto.
 **Ambito:** tai chi, qigong, arti marziali, danza, metodi somatici.
 
@@ -61,3 +61,25 @@
 - **L5.7** Training autogeno · [2] · ⟵ B2.5 · ◇ psi · ▸ pratica
 - **L5.8** Rilassamento muscolare progressivo · [1] · ⟵ B2.5 · ◇ psi · ▸ pratica
 - **L5.9** Propriocezione ed enterocezione: educare a sentire · [2] · ⟵ B2.5 · ◇ psi · ▸ pratica
+
+## L6 Corpo che contempla: anatomia e fisiologia
+- **L6.1** Colonna, bacino, appoggi: stare seduti senza dolore · [1–2] · ⟵ B6.1 · ▸ ricerca
+- **L6.2** Seduta a terra, su sedia, in piedi, distesi: pro e contro · [1–2] · ⟵ L6.1 · ▸ ricerca
+- **L6.3** Diaframma e meccanica del respiro · [2] · ⟵ B2.2 · ▸ ricerca
+- **L6.4** Respiro, battito e sistema nervoso autonomo · [3] · ⟵ L6.3 · ⇄ inf:Q12.2 · ◇ psi · ▸ ricerca
+- **L6.5** Iperventilazione e apnea: che cosa succede · [3] · ⟵ L6.4, V1.2 · ◇ psi · ▸ ricerca
+- **L6.6** Tono muscolare, rilascio, tremore · [2–3] · ⟵ L6.1 · ◇ psi · ▸ ricerca
+- **L6.7** Equilibrio, vista, vestibolo · [2–3] · ⟵ L6.1 · ◇ psi · ▸ ricerca
+- **L6.8** Dolori da pratica: prevenire e quando fermarsi · [1–2] · ⟵ L6.2, V1.6 · ▸ ricerca
+- **L6.9** Sonnolenza e vigilanza durante la pratica · [2] · ⟵ L6.1 · ◇ psi · ▸ ricerca
+
+## L7 Movimento quotidiano e sport
+- **L7.1** Correre con attenzione · [1] · ⟵ B6.3 · ◇ psi · ▸ pratica
+- **L7.2** Camminare in città e in montagna · [1] · ⟵ B6.2 · ▸ pratica
+- **L7.3** Nuoto, arrampicata, surf: attenzione e ambiente · [2] · ⟵ L7.1 · ◇ psi · ▸ pratica
+- **L7.4** Preparazione mentale nello sport · [2–3] · ⟵ L7.1 · ◇ psi · ▸ pratica
+- **L7.5** Lavori ripetitivi delle mani: maglia, falegnameria, orto · [1] · ⟵ B6.7 · ▸ pratica
+- **L7.6** Cucinare e mangiare con attenzione · [1] · ⟵ B6.7 · ▸ pratica
+- **L7.7** Suonare uno strumento: ripetizione e ascolto · [1–2] · ⟵ B2.7 · ◇ psi · ▸ pratica
+- **L7.8** Ballare in coppia: ascolto attraverso il contatto · [2] · ⟵ B4.7 · ◇ psi · ▸ pratica
+- **L7.9** Abilità, automatismo, presenza · [3] · ⟵ L7.4 · ⇄ log:U2.3 · ◇ psi, fil · ▸ pratica

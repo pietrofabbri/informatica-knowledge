@@ -26,7 +26,7 @@
 ## J3 Infinito e cardinalità
 - **J3.1** Contare è mettere in corrispondenza · [1] · ⟵ J1.1 · ≈ inf:A3.4.1 · ◇ psi
 - **J3.2** L'albergo di Hilbert · [1–2] · ⟵ J3.1
-- **J3.3** Infinito potenziale e infinito attuale · [2] · ⟵ J3.2 · ◇ fil, con
+- **J3.3** Infinito potenziale e infinito attuale · [2] · ⟵ J3.2 · ◇ fil
 - **J3.4** Insiemi numerabili · [2–3] · ⟵ J3.2, J2.6 · ≈ inf:A3.4.2
 - **J3.5** I reali non sono numerabili · [3] · ⟵ J3.4, F4.3 · ≈ inf:A3.4.3
 - **J3.6** Teorema di Cantor: le parti sono sempre di più · [3] · ⟵ J3.5, J1.5

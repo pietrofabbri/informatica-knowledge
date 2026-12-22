@@ -138,7 +138,7 @@
    "codice": "con",
    "nome": "Studi contemplativi",
    "stato": "attiva",
-   "versione": "0.1.0",
+   "versione": "0.2.0",
    "cartella": "contemplativi",
    "gruppi": [
     {
@@ -1807,6 +1807,83 @@
    "tipo": "corrisponde"
   },
   {
+   "da": "con:A5.2",
+   "titolo_da": "Che cosa si può conoscere contemplando",
+   "a": "log:S1.9",
+   "titolo_a": "Conoscenza a priori e revisione della logica (Quine)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:A5.3",
+   "titolo_da": "Il paradosso dell'autocoscienza: osservare chi osserva",
+   "a": "log:M1.3",
+   "titolo_a": "Introspezione positiva e negativa",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:A5.5",
+   "titolo_da": "Meditare rende migliori? Contemplazione e virtù",
+   "a": "log:B7.6",
+   "titolo_a": "Argomenti morali: dal fatto al valore (il problema è-deve)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:A5.6",
+   "titolo_da": "Metafisica dell'esperienza contemplativa: che cosa se ne può dedurre",
+   "a": "log:P3.7",
+   "titolo_a": "Inferenza alla miglior spiegazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:A5.10",
+   "titolo_da": "Tempo, presente, eternità",
+   "a": "log:M3.9",
+   "titolo_a": "Impermanenza e istante: il tempo nelle analisi buddhiste",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:A6.13",
+   "titolo_da": "Wittgenstein: meraviglia che il mondo esista",
+   "a": "log:S4.6",
+   "titolo_a": "Dire e mostrare: i limiti del linguaggio (Wittgenstein)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:A7.2",
+   "titolo_da": "Quiete, calma, silenzio, vuoto: differenze",
+   "a": "log:S6.4",
+   "titolo_a": "Vuoto, nulla, negazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:A7.4",
+   "titolo_da": "Intuizione, comprensione improvvisa, visione",
+   "a": "log:F5.5",
+   "titolo_a": "Intuizione e scoperta: il momento dell'insight",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:A7.8",
+   "titolo_da": "Costruire un glossario tra lingue e discipline",
+   "a": "inf:K10.3",
+   "titolo_a": "Ontologie (RDFS, OWL)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:A7.8",
+   "titolo_da": "Costruire un glossario tra lingue e discipline",
+   "a": "log:A5.3",
+   "titolo_a": "Definizione nominale, reale, stipulativa, esplicativa",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:A7.9",
+   "titolo_da": "\"Profondo\", \"sottile\", \"alto\": metafore spaziali dell'interiorità",
+   "a": "log:T2.10",
+   "titolo_a": "Metafora e significato non letterale",
+   "tipo": "vicino"
+  },
+  {
    "da": "con:B3.1",
    "titolo_da": "Osservare sensazioni, emozioni, pensieri",
    "a": "log:U4.4",
@@ -1846,6 +1923,69 @@
    "titolo_da": "Dialogo contemplativo e ascolto profondo",
    "a": "log:B5.7",
    "titolo_a": "Ascolto e discussione non violenta: criticare la tesi, non la persona",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:B8.5",
+   "titolo_da": "Giorno senza schermi",
+   "a": "inf:U7.6",
+   "titolo_a": "Benessere digitale, uso problematico, design persuasivo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:B8.6",
+   "titolo_da": "Suoni del luogo: ascoltare un paesaggio sonoro",
+   "a": "inf:B7.1",
+   "titolo_a": "Il suono: onda, frequenza, ampiezza, campo udibile",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:B11.1",
+   "titolo_da": "Restare su un problema senza risolverlo",
+   "a": "log:F5.5",
+   "titolo_a": "Intuizione e scoperta: il momento dell'insight",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:B11.2",
+   "titolo_da": "Contemplare una dimostrazione o una figura",
+   "a": "log:F5.1",
+   "titolo_a": "Euristica: capire, pianificare, eseguire, verificare (Pólya)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:B11.3",
+   "titolo_da": "Contemplare l'infinitamente grande e l'infinitamente piccolo",
+   "a": "log:J3.3",
+   "titolo_a": "Infinito potenziale e infinito attuale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:B11.4",
+   "titolo_da": "Osservare un fenomeno prima di spiegarlo",
+   "a": "log:U4.7",
+   "titolo_a": "Osservazione e interpretazione: separare il dato dal giudizio",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:B11.5",
+   "titolo_da": "Contemplare una mappa, un grafo, una rete",
+   "a": "inf:Q9.4",
+   "titolo_a": "Visualizzare dati multidimensionali, reti, mappe",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:B11.6",
+   "titolo_da": "Frattali, simmetrie, ritmi: forme che trattengono lo sguardo",
+   "a": "inf:S14.5",
+   "titolo_a": "Frattali e dimensione frattale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:B11.7",
+   "titolo_da": "Mettersi nella prospettiva di altri",
+   "a": "log:B5.6",
+   "titolo_a": "Costruire la versione più forte della tesi avversa",
    "tipo": "vicino"
   },
   {
@@ -2171,6 +2311,20 @@
    "tipo": "vicino"
   },
   {
+   "da": "con:L6.4",
+   "titolo_da": "Respiro, battito e sistema nervoso autonomo",
+   "a": "inf:Q12.2",
+   "titolo_a": "Dispositivi indossabili",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:L7.9",
+   "titolo_da": "Abilità, automatismo, presenza",
+   "a": "log:U2.3",
+   "titolo_a": "Processi doppi: intuitivo e deliberato",
+   "tipo": "vicino"
+  },
+  {
    "da": "con:M1.4",
    "titolo_da": "Socrate: stare fermo, domandare, il demone",
    "a": "log:B5.3",
@@ -2346,6 +2500,104 @@
    "tipo": "vicino"
   },
   {
+   "da": "con:S6.3",
+   "titolo_da": "Musica minimale, ambient, drone",
+   "a": "inf:Q6.2",
+   "titolo_a": "Sintesi del suono: oscillatori, inviluppi, sintesi sottrattiva",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:S6.4",
+   "titolo_da": "Installazioni di luce e di spazio",
+   "a": "inf:Q14.5",
+   "titolo_a": "Installazioni interattive e arte digitale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:S6.9",
+   "titolo_da": "Arte generativa e contemplazione di processi",
+   "a": "inf:Q14.2",
+   "titolo_a": "Arte generativa: casualità, regole, rumore di Perlin",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:S6.10",
+   "titolo_da": "Mostrare il sacro in un museo",
+   "a": "inf:S10.1",
+   "titolo_a": "Patrimonio culturale digitale: digitalizzazione, musei, archivi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:S8.5",
+   "titolo_da": "Inquinamento acustico e diritto al silenzio",
+   "a": "inf:B7.1",
+   "titolo_a": "Il suono: onda, frequenza, ampiezza, campo udibile",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:S9.1",
+   "titolo_da": "Tecnologia calma: progettare per non interrompere",
+   "a": "inf:Q12.1",
+   "titolo_a": "Calcolo ubiquo e pervasivo: la visione di Weiser",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:S9.2",
+   "titolo_da": "Progettare un'app che si lascia chiudere",
+   "a": "inf:Q8.4",
+   "titolo_a": "Progettazione centrata sull'utente: personas e scenari",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:S9.3",
+   "titolo_da": "Notifiche, serie, punti: incentivi e pratica",
+   "a": "inf:Q8.10",
+   "titolo_a": "Design persuasivo e dark pattern",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:S9.4",
+   "titolo_da": "Meditazione guidata da un'IA: qualità, errori, rischi",
+   "a": "inf:U3.10",
+   "titolo_a": "Chatbot di compagnia: relazioni, dipendenza, tutela dei minori",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:S9.5",
+   "titolo_da": "Neurofeedback: prove e limiti",
+   "a": "inf:S3.5",
+   "titolo_a": "Interfacce cervello-computer",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:S9.7",
+   "titolo_da": "Riconoscere stati mentali da segnali: che cosa non si può dedurre",
+   "a": "inf:O13.2",
+   "titolo_a": "Riconoscere le emozioni da volto, voce, testo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:S9.8",
+   "titolo_da": "Ambienti sensibili alla presenza",
+   "a": "inf:Q12.4",
+   "titolo_a": "Ambienti intelligenti e sensibili al contesto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:S9.9",
+   "titolo_da": "Comunità di pratica in rete",
+   "a": "inf:Q13.2",
+   "titolo_a": "Comunità online e piattaforme sociali",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:S9.10",
+   "titolo_da": "Lentezza e strumenti digitali: scrivere, leggere, studiare",
+   "a": "inf:S13.6",
+   "titolo_a": "Mente e tecnologia: effetti su memoria, attenzione, apprendimento",
+   "tipo": "vicino"
+  },
+  {
    "da": "con:T1.4",
    "titolo_da": "Limiti dell'introspezione",
    "a": "log:M1.3",
@@ -2437,6 +2689,27 @@
    "tipo": "vicino"
   },
   {
+   "da": "con:T6.1",
+   "titolo_da": "Il problema difficile della coscienza",
+   "a": "inf:U2.4",
+   "titolo_a": "Mente e macchina: funzionalismo, coscienza artificiale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:T6.3",
+   "titolo_da": "Informazione integrata: teoria e critiche",
+   "a": "inf:A8.1.3",
+   "titolo_a": "Entropia congiunta e condizionata; informazione mutua",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:T6.8",
+   "titolo_da": "I meditatori come osservatori esperti: quanto fidarsi",
+   "a": "log:B2.2",
+   "titolo_a": "Argomento di autorità e quando è legittimo",
+   "tipo": "vicino"
+  },
+  {
    "da": "con:U1.2",
    "titolo_da": "Gruppi di controllo passivi e attivi",
    "a": "inf:Q15.3",
@@ -2500,6 +2773,118 @@
    "tipo": "corrisponde"
   },
   {
+   "da": "con:U6.4",
+   "titolo_da": "Variabilità cardiaca: che cosa indica davvero",
+   "a": "inf:Q12.2",
+   "titolo_a": "Dispositivi indossabili",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:U7.2",
+   "titolo_da": "Inferenza attiva e meditazione",
+   "a": "inf:S13.5",
+   "titolo_a": "Modelli bayesiani della cognizione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:U7.4",
+   "titolo_da": "Fenomenologia computazionale",
+   "a": "inf:S13.3",
+   "titolo_a": "Modelli computazionali di percezione, memoria, apprendimento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:U7.5",
+   "titolo_da": "Attenzione nei modelli linguistici e attenzione umana: stesso nome, cose diverse",
+   "a": "inf:O5.4.2",
+   "titolo_a": "Il meccanismo di attenzione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:U7.6",
+   "titolo_da": "Sistemi dinamici: stati, transizioni, attrattori",
+   "a": "inf:S14.1",
+   "titolo_a": "Sistemi complessi: emergenza e non linearità",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:U7.7",
+   "titolo_da": "Simulare agenti che si distraggono",
+   "a": "inf:O12.4",
+   "titolo_a": "Simulazioni ad agenti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:U7.8",
+   "titolo_da": "Reti di sintomi e di pratiche",
+   "a": "inf:S14.3",
+   "titolo_a": "Reti complesse: piccolo mondo, invarianza di scala, dinamiche sulle reti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:U7.9",
+   "titolo_da": "Limiti: un modello che riproduce non sempre spiega",
+   "a": "log:P3.6",
+   "titolo_a": "Conferma ipotetico-deduttiva; tesi di Duhem-Quine",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:U8.1",
+   "titolo_da": "Registrare uno studio prima di farlo",
+   "a": "inf:L9.8",
+   "titolo_a": "Riproducibilità dell'analisi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:U8.2",
+   "titolo_da": "Dati aperti e dati delicati",
+   "a": "inf:L10.1",
+   "titolo_a": "Open data: definizione, licenze, portali nazionali",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:U8.3",
+   "titolo_da": "Annotare testi e resoconti",
+   "a": "inf:P10.2",
+   "titolo_a": "Codifica dei testi: TEI-XML",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:U8.4",
+   "titolo_da": "Analisi automatica di resoconti di esperienza",
+   "a": "inf:P10.4",
+   "titolo_a": "Lettura distante e analisi di grandi collezioni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:U8.5",
+   "titolo_da": "Metodi qualitativi: temi, narrazioni, teoria fondata",
+   "a": "inf:Q15.4",
+   "titolo_a": "Metodi qualitativi: interviste, osservazione, analisi tematica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:U8.7",
+   "titolo_da": "Studi su un singolo caso e autosperimentazione",
+   "a": "log:B2.6",
+   "titolo_a": "Argomento dal segno e dall'esempio",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:U8.8",
+   "titolo_da": "Fare un piccolo esperimento in classe",
+   "a": "log:B7.3",
+   "titolo_a": "Leggere statistiche e grafici in un argomento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:U10.8",
+   "titolo_da": "Costi e benefici per un servizio pubblico",
+   "a": "log:B2.8",
+   "titolo_a": "Argomento pragmatico e ragionamento sui valori",
+   "tipo": "vicino"
+  },
+  {
    "da": "con:V2.5",
    "titolo_da": "Umiltà e certezza",
    "a": "log:B7.4",
@@ -2539,6 +2924,104 @@
    "titolo_da": "Dati personali e app di meditazione",
    "a": "inf:U7.2",
    "titolo_a": "Impronta digitale e tracciamento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:V5.3",
+   "titolo_da": "Titoli, certificati, attestati: che cosa garantiscono",
+   "a": "log:B2.2",
+   "titolo_a": "Argomento di autorità e quando è legittimo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:V5.6",
+   "titolo_da": "Pubblicità onesta di corsi e ritiri",
+   "a": "log:B7.2",
+   "titolo_a": "Valutare fonti e testimonianze",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:V6.1",
+   "titolo_da": "Studiare esperienze intime senza invaderle",
+   "a": "inf:U3.8",
+   "titolo_a": "Etica della ricerca informatica e trattamento di dati sensibili",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:V6.3",
+   "titolo_da": "Brevettare o registrare pratiche tradizionali",
+   "a": "inf:U4.4",
+   "titolo_a": "Licenze software: proprietarie, copyleft (GPL), permissive (MIT, Apache)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:V6.4",
+   "titolo_da": "Dati su respiro, sonno, umore: a chi servono",
+   "a": "inf:S7.5",
+   "titolo_a": "Privacy e sicurezza dei dati sanitari",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:V6.7",
+   "titolo_da": "Coscienza artificiale e contemplazione: domande premature?",
+   "a": "inf:U2.4",
+   "titolo_a": "Mente e macchina: funzionalismo, coscienza artificiale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:V7.1",
+   "titolo_da": "Pratiche accessibili: movimento, vista, udito",
+   "a": "inf:Q8.7",
+   "titolo_a": "Accessibilità e progettazione inclusiva",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:V8.1",
+   "titolo_da": "Economia dell'attenzione",
+   "a": "inf:U3.5",
+   "titolo_a": "Sorveglianza e \"capitalismo della sorveglianza\"",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:V8.5",
+   "titolo_da": "Come si diffonde una pratica: mode, reti, istituzioni",
+   "a": "inf:S14.3",
+   "titolo_a": "Reti complesse: piccolo mondo, invarianza di scala, dinamiche sulle reti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:V8.6",
+   "titolo_da": "Mezzi di comunicazione e immagine della meditazione",
+   "a": "log:B7.3",
+   "titolo_a": "Leggere statistiche e grafici in un argomento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:V8.8",
+   "titolo_da": "Contemplazione, democrazia, disaccordo",
+   "a": "log:B5.7",
+   "titolo_a": "Ascolto e discussione non violenta: criticare la tesi, non la persona",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:V9.4",
+   "titolo_da": "Caso, destino, responsabilità",
+   "a": "log:S6.3",
+   "titolo_a": "Determinismo e argomenti fatalisti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:V9.5",
+   "titolo_da": "Finitezza e desiderio di infinito",
+   "a": "log:J3.3",
+   "titolo_a": "Infinito potenziale e infinito attuale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:V9.8",
+   "titolo_da": "Non sapere: restare nell'incertezza",
+   "a": "log:P4.1",
+   "titolo_a": "Probabilità come grado di credenza",
    "tipo": "vicino"
   },
   {
@@ -2595,6 +3078,62 @@
    "titolo_da": "Traduzione automatica dei testi contemplativi: aiuti ed errori",
    "a": "inf:P8.8",
    "titolo_a": "Uso critico di traduttori automatici e strumenti di scrittura",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:W5.1",
+   "titolo_da": "Matematica: stare con un problema",
+   "a": "log:F5.1",
+   "titolo_a": "Euristica: capire, pianificare, eseguire, verificare (Pólya)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:W5.2",
+   "titolo_da": "Informatica: progettare prima di scrivere codice",
+   "a": "inf:H1.1",
+   "titolo_a": "Programma e prodotto software; le qualità attese",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:W5.3",
+   "titolo_da": "Scienze: osservare e descrivere",
+   "a": "log:U4.7",
+   "titolo_a": "Osservazione e interpretazione: separare il dato dal giudizio",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:W5.11",
+   "titolo_da": "Educazione civica: attenzione, dissenso, ascolto",
+   "a": "log:B5.7",
+   "titolo_a": "Ascolto e discussione non violenta: criticare la tesi, non la persona",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:W6.6",
+   "titolo_da": "Valutare il percorso, non le persone",
+   "a": "log:B7.3",
+   "titolo_a": "Leggere statistiche e grafici in un argomento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:W6.7",
+   "titolo_da": "Documentare e condividere materiali",
+   "a": "inf:U4.4",
+   "titolo_a": "Licenze software: proprietarie, copyleft (GPL), permissive (MIT, Apache)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:W8.4",
+   "titolo_da": "Decidere sotto pressione",
+   "a": "log:U2.3",
+   "titolo_a": "Processi doppi: intuitivo e deliberato",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:W8.5",
+   "titolo_da": "Giustizia, mediazione, conflitto",
+   "a": "log:B5.7",
+   "titolo_a": "Ascolto e discussione non violenta: criticare la tesi, non la persona",
    "tipo": "vicino"
   }
  ]

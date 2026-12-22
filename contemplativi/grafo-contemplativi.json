@@ -2,7 +2,7 @@
  "mappa": "contemplativi",
  "nome": "Studi contemplativi",
  "codice": "con",
- "versione": "0.1.0",
+ "versione": "0.2.0",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -64,6 +64,9 @@
   "A2": "Il campo degli studi contemplativi",
   "A3": "Dibattiti di metodo",
   "A4": "Distinguere le affermazioni",
+  "A5": "Filosofia della contemplazione",
+  "A6": "Contemplare fuori dalle religioni: storia di un'idea",
+  "A7": "Vocabolario comune",
   "B1": "Classificare le pratiche",
   "B2": "Attenzione e quiete",
   "B3": "Osservazione e indagine",
@@ -71,6 +74,10 @@
   "B5": "Parola, suono, immagine",
   "B6": "Corpo e respiro",
   "B7": "Tempi e luoghi",
+  "B8": "Silenzio e solitudine",
+  "B9": "Contemplazione spontanea",
+  "B10": "Anatomia di una pratica",
+  "B11": "Contemplare idee, forme, conoscenza",
   "C1": "Radici vediche",
   "C2": "Yoga classico",
   "C3": "Bhagavad Gītā e vie",
@@ -115,6 +122,8 @@
   "L3": "Arti marziali e contemplazione",
   "L4": "Danza e movimento",
   "L5": "Metodi somatici",
+  "L6": "Corpo che contempla: anatomia e fisiologia",
+  "L7": "Movimento quotidiano e sport",
   "M1": "Filosofia come modo di vivere",
   "M2": "Stoicismo",
   "M3": "Neoplatonismo",
@@ -150,24 +159,48 @@
   "S3": "Esoterismi e nuovi movimenti",
   "S4": "Natura, arte, tecnologia",
   "S5": "Contemplazione e azione",
+  "S6": "Arti contemplative oltre le tradizioni",
+  "S7": "Natura ed ecologia contemplativa",
+  "S8": "Architettura, luoghi, città",
+  "S9": "Tecnologia contemplativa",
   "T1": "Descrivere l'esperienza",
   "T2": "Attenzione, tempo, corpo",
   "T3": "Sé e non sé",
   "T4": "Stati non ordinari",
   "T5": "Emozioni e trasformazione",
+  "T6": "Coscienza: teorie e problemi",
+  "T7": "Lo sviluppo nel tempo",
+  "T8": "Sonno, sogno, soglie",
+  "T9": "Tra persone",
+  "T10": "Emozioni contemplative",
   "U1": "Fare ricerca",
   "U2": "Neuroscienze",
   "U3": "Mente e comportamento",
   "U4": "Salute",
   "U5": "Età evolutiva e scuola",
+  "U6": "Biologia della contemplazione",
+  "U7": "Modelli formali e computazionali",
+  "U8": "Dati, strumenti, ricerca aperta",
+  "U9": "Ricerca su silenzio, solitudine, natura",
+  "U10": "Contesti clinici: uso e limiti",
   "V1": "Sicurezza",
   "V2": "Etica della pratica",
   "V3": "Potere e comunità",
   "V4": "Economia, politica, cultura",
+  "V5": "Professioni, norme, istituzioni",
+  "V6": "Etica della ricerca e della tecnologia",
+  "V7": "Corpi, differenze, accessibilità",
+  "V8": "Sociologia e politica dell'attenzione",
+  "V9": "Grandi domande",
   "W1": "Pedagogia contemplativa",
   "W2": "A scuola",
   "W3": "Costruire una pratica",
-  "W4": "Risorse"
+  "W4": "Risorse",
+  "W5": "Nelle discipline scolastiche",
+  "W6": "Progettare e valutare un percorso",
+  "W7": "Età della vita",
+  "W8": "Lavoro e professioni",
+  "W9": "Questioni aperte"
  },
  "nodi": [
   {
@@ -944,6 +977,786 @@
     "fil"
    ],
    "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "A5.1",
+   "area": "A",
+   "titolo": "La meditazione è una forma di filosofia? Argomenti pro e contro",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-A.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": "dottrina"
+  },
+  {
+   "id": "A5.2",
+   "area": "A",
+   "titolo": "Che cosa si può conoscere contemplando",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A5.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-A.md",
+   "prereq_espansi": [
+    "A5.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil"
+   ],
+   "vicini": [
+    "log:S1.9"
+   ],
+   "tipo": "dottrina"
+  },
+  {
+   "id": "A5.3",
+   "area": "A",
+   "titolo": "Il paradosso dell'autocoscienza: osservare chi osserva",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "T1.4",
+    "B3.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-A.md",
+   "prereq_espansi": [
+    "B3.4",
+    "T1.4"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil",
+    "psi"
+   ],
+   "vicini": [
+    "log:M1.3"
+   ],
+   "tipo": "dottrina"
+  },
+  {
+   "id": "A5.4",
+   "area": "A",
+   "titolo": "Contemplazione e verità: corrispondenza, coerenza, trasformazione",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A5.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-A.md",
+   "prereq_espansi": [
+    "A5.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": "dottrina"
+  },
+  {
+   "id": "A5.5",
+   "area": "A",
+   "titolo": "Meditare rende migliori? Contemplazione e virtù",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A4.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-A.md",
+   "prereq_espansi": [
+    "A4.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil",
+    "psi"
+   ],
+   "vicini": [
+    "log:B7.6"
+   ],
+   "tipo": "dottrina"
+  },
+  {
+   "id": "A5.6",
+   "area": "A",
+   "titolo": "Metafisica dell'esperienza contemplativa: che cosa se ne può dedurre",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "A5.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-A.md",
+   "prereq_espansi": [
+    "A5.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil"
+   ],
+   "vicini": [
+    "log:P3.7"
+   ],
+   "tipo": "dottrina"
+  },
+  {
+   "id": "A5.7",
+   "area": "A",
+   "titolo": "Attenzione e libertà: scegliere a che cosa badare",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil",
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "dottrina"
+  },
+  {
+   "id": "A5.8",
+   "area": "A",
+   "titolo": "Valore del contemplare: fine in sé o mezzo?",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-A.md",
+   "prereq_espansi": [
+    "A1.5"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": "dottrina"
+  },
+  {
+   "id": "A5.9",
+   "area": "A",
+   "titolo": "Contemplazione e vita buona",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A5.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-A.md",
+   "prereq_espansi": [
+    "A5.8"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": "dottrina"
+  },
+  {
+   "id": "A5.10",
+   "area": "A",
+   "titolo": "Tempo, presente, eternità",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "T2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-A.md",
+   "prereq_espansi": [
+    "T2.4"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil"
+   ],
+   "vicini": [
+    "log:M3.9"
+   ],
+   "tipo": "dottrina"
+  },
+  {
+   "id": "A6.1",
+   "area": "A",
+   "titolo": "Dal tempio alla teoria: come nasce la parola",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-A.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "lin",
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": "storia"
+  },
+  {
+   "id": "A6.2",
+   "area": "A",
+   "titolo": "Vita attiva e vita contemplativa: una distinzione e le sue critiche",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A6.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-A.md",
+   "prereq_espansi": [
+    "A6.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": "storia"
+  },
+  {
+   "id": "A6.3",
+   "area": "A",
+   "titolo": "Montaigne, Pascal: stare in una stanza",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A6.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-A.md",
+   "prereq_espansi": [
+    "A6.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil",
+    "lin"
+   ],
+   "vicini": [],
+   "tipo": "storia"
+  },
+  {
+   "id": "A6.4",
+   "area": "A",
+   "titolo": "Spinoza: conoscere come gioia",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A6.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-A.md",
+   "prereq_espansi": [
+    "A6.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": "storia"
+  },
+  {
+   "id": "A6.5",
+   "area": "A",
+   "titolo": "Rousseau: fantasticare passeggiando",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A6.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-A.md",
+   "prereq_espansi": [
+    "A6.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil",
+    "lin"
+   ],
+   "vicini": [],
+   "tipo": "storia"
+  },
+  {
+   "id": "A6.6",
+   "area": "A",
+   "titolo": "Kant e Schopenhauer: contemplazione estetica",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A6.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-A.md",
+   "prereq_espansi": [
+    "A6.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": "storia"
+  },
+  {
+   "id": "A6.7",
+   "area": "A",
+   "titolo": "Nietzsche: contro e a favore della lentezza",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A6.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-A.md",
+   "prereq_espansi": [
+    "A6.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": "storia"
+  },
+  {
+   "id": "A6.8",
+   "area": "A",
+   "titolo": "Bergson: durata e intuizione",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A6.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-A.md",
+   "prereq_espansi": [
+    "A6.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil",
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "storia"
+  },
+  {
+   "id": "A6.9",
+   "area": "A",
+   "titolo": "Heidegger: pensiero che calcola e pensiero che medita",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "A6.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-A.md",
+   "prereq_espansi": [
+    "A6.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": "storia"
+  },
+  {
+   "id": "A6.10",
+   "area": "A",
+   "titolo": "Hannah Arendt: pensare, agire, fermarsi",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A6.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-A.md",
+   "prereq_espansi": [
+    "A6.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": "storia"
+  },
+  {
+   "id": "A6.11",
+   "area": "A",
+   "titolo": "María Zambrano: ragione poetica",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A6.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-A.md",
+   "prereq_espansi": [
+    "A6.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil",
+    "lin"
+   ],
+   "vicini": [],
+   "tipo": "storia"
+  },
+  {
+   "id": "A6.12",
+   "area": "A",
+   "titolo": "Laicizzazione della contemplazione dall'Ottocento a oggi",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A6.2",
+    "A1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-A.md",
+   "prereq_espansi": [
+    "A1.7",
+    "A6.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": "storia"
+  },
+  {
+   "id": "A6.13",
+   "area": "A",
+   "titolo": "Wittgenstein: meraviglia che il mondo esista",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A6.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-A.md",
+   "prereq_espansi": [
+    "A6.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil",
+    "lin"
+   ],
+   "vicini": [
+    "log:S4.6"
+   ],
+   "tipo": "storia"
+  },
+  {
+   "id": "A7.1",
+   "area": "A",
+   "titolo": "Presenza, consapevolezza, vigilanza",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "lin",
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "A7.2",
+   "area": "A",
+   "titolo": "Quiete, calma, silenzio, vuoto: differenze",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "lin"
+   ],
+   "vicini": [
+    "log:S6.4"
+   ],
+   "tipo": "metodo"
+  },
+  {
+   "id": "A7.3",
+   "area": "A",
+   "titolo": "Concentrazione, raccoglimento, assorbimento",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A7.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-A.md",
+   "prereq_espansi": [
+    "A7.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "lin",
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "A7.4",
+   "area": "A",
+   "titolo": "Intuizione, comprensione improvvisa, visione",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A7.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-A.md",
+   "prereq_espansi": [
+    "A7.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "lin",
+    "psi"
+   ],
+   "vicini": [
+    "log:F5.5"
+   ],
+   "tipo": "metodo"
+  },
+  {
+   "id": "A7.5",
+   "area": "A",
+   "titolo": "Equanimità, distacco, indifferenza: non confonderli",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A7.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-A.md",
+   "prereq_espansi": [
+    "A7.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "lin",
+    "psi",
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "A7.6",
+   "area": "A",
+   "titolo": "Accettazione e rassegnazione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A7.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-A.md",
+   "prereq_espansi": [
+    "A7.5"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "lin",
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "A7.7",
+   "area": "A",
+   "titolo": "Trascendenza, autotrascendenza, immanenza",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-A.md",
+   "prereq_espansi": [
+    "A1.8"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "lin",
+    "fil",
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "A7.8",
+   "area": "A",
+   "titolo": "Costruire un glossario tra lingue e discipline",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A1.3",
+    "A7.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-A.md",
+   "prereq_espansi": [
+    "A1.3",
+    "A7.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "lin"
+   ],
+   "vicini": [
+    "inf:K10.3",
+    "log:A5.3"
+   ],
+   "tipo": "metodo"
+  },
+  {
+   "id": "A7.9",
+   "area": "A",
+   "titolo": "\"Profondo\", \"sottile\", \"alto\": metafore spaziali dell'interiorità",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "T1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-A.md",
+   "prereq_espansi": [
+    "T1.6"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "lin"
+   ],
+   "vicini": [
+    "log:T2.10"
+   ],
    "tipo": "metodo"
   },
   {
@@ -2255,6 +3068,803 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
+   "vicini": [],
+   "tipo": "pratica"
+  },
+  {
+   "id": "B8.1",
+   "area": "B",
+   "titolo": "Tipi di silenzio: assenza di suono, di parola, di pensiero",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-B.md",
+   "prereq_espansi": [
+    "B2.9"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi",
+    "lin"
+   ],
+   "vicini": [],
+   "tipo": "pratica"
+  },
+  {
+   "id": "B8.2",
+   "area": "B",
+   "titolo": "Silenzio scelto e silenzio imposto",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B8.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-B.md",
+   "prereq_espansi": [
+    "B8.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi",
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": "pratica"
+  },
+  {
+   "id": "B8.3",
+   "area": "B",
+   "titolo": "Stare soli senza sentirsi soli",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-B.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "pratica"
+  },
+  {
+   "id": "B8.4",
+   "area": "B",
+   "titolo": "Il silenzio nella conversazione",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B4.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-B.md",
+   "prereq_espansi": [
+    "B4.6"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "lin"
+   ],
+   "vicini": [],
+   "tipo": "pratica"
+  },
+  {
+   "id": "B8.5",
+   "area": "B",
+   "titolo": "Giorno senza schermi",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-B.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [
+    "inf:U7.6"
+   ],
+   "tipo": "pratica"
+  },
+  {
+   "id": "B8.6",
+   "area": "B",
+   "titolo": "Suoni del luogo: ascoltare un paesaggio sonoro",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-B.md",
+   "prereq_espansi": [
+    "B2.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:B7.1"
+   ],
+   "tipo": "pratica"
+  },
+  {
+   "id": "B8.7",
+   "area": "B",
+   "titolo": "Dal rumore al silenzio: preparare un ambiente",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B8.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-B.md",
+   "prereq_espansi": [
+    "B8.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica"
+  },
+  {
+   "id": "B9.1",
+   "area": "B",
+   "titolo": "Momenti non cercati di presenza",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-B.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "pratica"
+  },
+  {
+   "id": "B9.2",
+   "area": "B",
+   "titolo": "Stupore e meraviglia",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B9.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-B.md",
+   "prereq_espansi": [
+    "B9.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi",
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": "pratica"
+  },
+  {
+   "id": "B9.3",
+   "area": "B",
+   "titolo": "Guardare il cielo, il mare, il fuoco",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B9.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-B.md",
+   "prereq_espansi": [
+    "B9.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica"
+  },
+  {
+   "id": "B9.4",
+   "area": "B",
+   "titolo": "Fantasticare: quando la mente vaga bene",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-B.md",
+   "prereq_espansi": [
+    "B2.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "pratica"
+  },
+  {
+   "id": "B9.5",
+   "area": "B",
+   "titolo": "Gioco e immersione",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B9.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-B.md",
+   "prereq_espansi": [
+    "B9.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "pratica"
+  },
+  {
+   "id": "B9.6",
+   "area": "B",
+   "titolo": "Contemplare un bambino, un animale, una persona cara",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B9.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-B.md",
+   "prereq_espansi": [
+    "B9.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "pratica"
+  },
+  {
+   "id": "B9.7",
+   "area": "B",
+   "titolo": "Incontro con un'opera che ferma",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B9.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-B.md",
+   "prereq_espansi": [
+    "B9.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "pratica"
+  },
+  {
+   "id": "B9.8",
+   "area": "B",
+   "titolo": "Soglie della vita: nascite, partenze, morti",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B9.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-B.md",
+   "prereq_espansi": [
+    "B9.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi",
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": "pratica"
+  },
+  {
+   "id": "B9.9",
+   "area": "B",
+   "titolo": "Coltivare le condizioni senza forzare l'esperienza",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B9.2",
+    "B1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-B.md",
+   "prereq_espansi": [
+    "B1.7",
+    "B9.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "pratica"
+  },
+  {
+   "id": "B10.1",
+   "area": "B",
+   "titolo": "Intenzione: perché lo faccio",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-B.md",
+   "prereq_espansi": [
+    "A1.5"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "B10.2",
+   "area": "B",
+   "titolo": "Oggetto, ampiezza e stabilità dell'attenzione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-B.md",
+   "prereq_espansi": [
+    "B2.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "B10.3",
+   "area": "B",
+   "titolo": "Atteggiamento: curiosità, gentilezza, pazienza",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B10.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-B.md",
+   "prereq_espansi": [
+    "B10.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "B10.4",
+   "area": "B",
+   "titolo": "Istruzioni guidate: parole, ritmo, pause",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-B.md",
+   "prereq_espansi": [
+    "B2.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "lin",
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "B10.5",
+   "area": "B",
+   "titolo": "Voce registrata, insegnante presente, pratica autonoma",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B10.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-B.md",
+   "prereq_espansi": [
+    "B10.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "B10.6",
+   "area": "B",
+   "titolo": "Apertura e chiusura: entrare e uscire",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B10.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-B.md",
+   "prereq_espansi": [
+    "B10.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "B10.7",
+   "area": "B",
+   "titolo": "Dose, frequenza, progressione",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B7.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-B.md",
+   "prereq_espansi": [
+    "B7.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "B10.8",
+   "area": "B",
+   "titolo": "Occhi aperti, occhi chiusi, luce, posizione",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-B.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "B10.9",
+   "area": "B",
+   "titolo": "Varianti e adattamenti: che cosa si può cambiare",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B10.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-B.md",
+   "prereq_espansi": [
+    "B10.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "B10.10",
+   "area": "B",
+   "titolo": "Descrivere una pratica in modo che altri possano replicarla",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "B10.7",
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-B.md",
+   "prereq_espansi": [
+    "A2.1",
+    "B10.7"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "B11.1",
+   "area": "B",
+   "titolo": "Restare su un problema senza risolverlo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B3.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-B.md",
+   "prereq_espansi": [
+    "B3.8"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [
+    "log:F5.5"
+   ],
+   "tipo": "pratica"
+  },
+  {
+   "id": "B11.2",
+   "area": "B",
+   "titolo": "Contemplare una dimostrazione o una figura",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B11.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-B.md",
+   "prereq_espansi": [
+    "B11.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil"
+   ],
+   "vicini": [
+    "log:F5.1"
+   ],
+   "tipo": "pratica"
+  },
+  {
+   "id": "B11.3",
+   "area": "B",
+   "titolo": "Contemplare l'infinitamente grande e l'infinitamente piccolo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B9.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-B.md",
+   "prereq_espansi": [
+    "B9.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil"
+   ],
+   "vicini": [
+    "log:J3.3"
+   ],
+   "tipo": "pratica"
+  },
+  {
+   "id": "B11.4",
+   "area": "B",
+   "titolo": "Osservare un fenomeno prima di spiegarlo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-B.md",
+   "prereq_espansi": [
+    "B3.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [
+    "log:U4.7"
+   ],
+   "tipo": "pratica"
+  },
+  {
+   "id": "B11.5",
+   "area": "B",
+   "titolo": "Contemplare una mappa, un grafo, una rete",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-B.md",
+   "prereq_espansi": [
+    "B2.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:Q9.4"
+   ],
+   "tipo": "pratica"
+  },
+  {
+   "id": "B11.6",
+   "area": "B",
+   "titolo": "Frattali, simmetrie, ritmi: forme che trattengono lo sguardo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-B.md",
+   "prereq_espansi": [
+    "B2.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:S14.5"
+   ],
+   "tipo": "pratica"
+  },
+  {
+   "id": "B11.7",
+   "area": "B",
+   "titolo": "Mettersi nella prospettiva di altri",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B4.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-B.md",
+   "prereq_espansi": [
+    "B4.6"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [
+    "log:B5.6"
+   ],
+   "tipo": "pratica"
+  },
+  {
+   "id": "B11.8",
+   "area": "B",
+   "titolo": "Contemplare tempi lunghi: geologia, evoluzione, cosmo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B9.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-B.md",
+   "prereq_espansi": [
+    "B9.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil"
+   ],
    "vicini": [],
    "tipo": "pratica"
   },
@@ -12314,6 +13924,415 @@
    "tipo": "pratica"
   },
   {
+   "id": "L6.1",
+   "area": "L",
+   "titolo": "Colonna, bacino, appoggi: stare seduti senza dolore",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B6.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-L.md",
+   "prereq_espansi": [
+    "B6.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "L6.2",
+   "area": "L",
+   "titolo": "Seduta a terra, su sedia, in piedi, distesi: pro e contro",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "L6.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-L.md",
+   "prereq_espansi": [
+    "L6.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "L6.3",
+   "area": "L",
+   "titolo": "Diaframma e meccanica del respiro",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-L.md",
+   "prereq_espansi": [
+    "B2.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "L6.4",
+   "area": "L",
+   "titolo": "Respiro, battito e sistema nervoso autonomo",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "L6.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-L.md",
+   "prereq_espansi": [
+    "L6.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [
+    "inf:Q12.2"
+   ],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "L6.5",
+   "area": "L",
+   "titolo": "Iperventilazione e apnea: che cosa succede",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "L6.4",
+    "V1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-L.md",
+   "prereq_espansi": [
+    "L6.4",
+    "V1.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "L6.6",
+   "area": "L",
+   "titolo": "Tono muscolare, rilascio, tremore",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "L6.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-L.md",
+   "prereq_espansi": [
+    "L6.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "L6.7",
+   "area": "L",
+   "titolo": "Equilibrio, vista, vestibolo",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "L6.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-L.md",
+   "prereq_espansi": [
+    "L6.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "L6.8",
+   "area": "L",
+   "titolo": "Dolori da pratica: prevenire e quando fermarsi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "L6.2",
+    "V1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-L.md",
+   "prereq_espansi": [
+    "L6.2",
+    "V1.6"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "L6.9",
+   "area": "L",
+   "titolo": "Sonnolenza e vigilanza durante la pratica",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "L6.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-L.md",
+   "prereq_espansi": [
+    "L6.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "L7.1",
+   "area": "L",
+   "titolo": "Correre con attenzione",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B6.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-L.md",
+   "prereq_espansi": [
+    "B6.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "pratica"
+  },
+  {
+   "id": "L7.2",
+   "area": "L",
+   "titolo": "Camminare in città e in montagna",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B6.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-L.md",
+   "prereq_espansi": [
+    "B6.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica"
+  },
+  {
+   "id": "L7.3",
+   "area": "L",
+   "titolo": "Nuoto, arrampicata, surf: attenzione e ambiente",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "L7.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-L.md",
+   "prereq_espansi": [
+    "L7.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "pratica"
+  },
+  {
+   "id": "L7.4",
+   "area": "L",
+   "titolo": "Preparazione mentale nello sport",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "L7.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-L.md",
+   "prereq_espansi": [
+    "L7.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "pratica"
+  },
+  {
+   "id": "L7.5",
+   "area": "L",
+   "titolo": "Lavori ripetitivi delle mani: maglia, falegnameria, orto",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B6.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-L.md",
+   "prereq_espansi": [
+    "B6.7"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica"
+  },
+  {
+   "id": "L7.6",
+   "area": "L",
+   "titolo": "Cucinare e mangiare con attenzione",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B6.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-L.md",
+   "prereq_espansi": [
+    "B6.7"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica"
+  },
+  {
+   "id": "L7.7",
+   "area": "L",
+   "titolo": "Suonare uno strumento: ripetizione e ascolto",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-L.md",
+   "prereq_espansi": [
+    "B2.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "pratica"
+  },
+  {
+   "id": "L7.8",
+   "area": "L",
+   "titolo": "Ballare in coppia: ascolto attraverso il contatto",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B4.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-L.md",
+   "prereq_espansi": [
+    "B4.7"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "pratica"
+  },
+  {
+   "id": "L7.9",
+   "area": "L",
+   "titolo": "Abilità, automatismo, presenza",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "L7.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-L.md",
+   "prereq_espansi": [
+    "L7.4"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi",
+    "fil"
+   ],
+   "vicini": [
+    "log:U2.3"
+   ],
+   "tipo": "pratica"
+  },
+  {
    "id": "M1.1",
    "area": "M",
    "titolo": "Esercizi spirituali: la lettura di Pierre Hadot",
@@ -20213,6 +22232,889 @@
    "tipo": "tradizione"
   },
   {
+   "id": "S6.1",
+   "area": "S",
+   "titolo": "Che cosa rende contemplativa un'opera",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "S4.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-S.md",
+   "prereq_espansi": [
+    "S4.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": "pratica"
+  },
+  {
+   "id": "S6.2",
+   "area": "S",
+   "titolo": "Guardare a lungo: durata e profondità dello sguardo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "S4.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-S.md",
+   "prereq_espansi": [
+    "S4.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "pratica"
+  },
+  {
+   "id": "S6.3",
+   "area": "S",
+   "titolo": "Musica minimale, ambient, drone",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "S4.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-S.md",
+   "prereq_espansi": [
+    "S4.5"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [
+    "inf:Q6.2"
+   ],
+   "tipo": "pratica"
+  },
+  {
+   "id": "S6.4",
+   "area": "S",
+   "titolo": "Installazioni di luce e di spazio",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "S6.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-S.md",
+   "prereq_espansi": [
+    "S6.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:Q14.5"
+   ],
+   "tipo": "pratica"
+  },
+  {
+   "id": "S6.5",
+   "area": "S",
+   "titolo": "Teatro, performance, durata",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "S6.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-S.md",
+   "prereq_espansi": [
+    "S6.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica"
+  },
+  {
+   "id": "S6.6",
+   "area": "S",
+   "titolo": "Scultura, vuoto, materia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "S6.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-S.md",
+   "prereq_espansi": [
+    "S6.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica"
+  },
+  {
+   "id": "S6.7",
+   "area": "S",
+   "titolo": "Romanzo e saggio: attenzione nella prosa",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "S4.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-S.md",
+   "prereq_espansi": [
+    "S4.7"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "lin"
+   ],
+   "vicini": [],
+   "tipo": "pratica"
+  },
+  {
+   "id": "S6.8",
+   "area": "S",
+   "titolo": "Diari e quaderni come forma letteraria",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B5.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-S.md",
+   "prereq_espansi": [
+    "B5.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "lin"
+   ],
+   "vicini": [],
+   "tipo": "pratica"
+  },
+  {
+   "id": "S6.9",
+   "area": "S",
+   "titolo": "Arte generativa e contemplazione di processi",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "S6.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-S.md",
+   "prereq_espansi": [
+    "S6.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:Q14.2"
+   ],
+   "tipo": "pratica"
+  },
+  {
+   "id": "S6.10",
+   "area": "S",
+   "titolo": "Mostrare il sacro in un museo",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "S6.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-S.md",
+   "prereq_espansi": [
+    "S6.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil"
+   ],
+   "vicini": [
+    "inf:S10.1"
+   ],
+   "tipo": "pratica"
+  },
+  {
+   "id": "S6.11",
+   "area": "S",
+   "titolo": "Ascoltare musica senza fare altro",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-S.md",
+   "prereq_espansi": [
+    "B2.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "pratica"
+  },
+  {
+   "id": "S7.1",
+   "area": "S",
+   "titolo": "Un posto fisso: tornare a osservare lo stesso luogo",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B7.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-S.md",
+   "prereq_espansi": [
+    "B7.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica"
+  },
+  {
+   "id": "S7.2",
+   "area": "S",
+   "titolo": "Tenere un diario naturalistico",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "S7.1",
+    "B5.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-S.md",
+   "prereq_espansi": [
+    "B5.4",
+    "S7.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica"
+  },
+  {
+   "id": "S7.3",
+   "area": "S",
+   "titolo": "Attenzione e ambienti naturali: teoria del recupero",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "S7.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-S.md",
+   "prereq_espansi": [
+    "S7.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "pratica"
+  },
+  {
+   "id": "S7.4",
+   "area": "S",
+   "titolo": "Notte, buio, stelle",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B9.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-S.md",
+   "prereq_espansi": [
+    "B9.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica"
+  },
+  {
+   "id": "S7.5",
+   "area": "S",
+   "titolo": "Stare da soli nella natura: esperienza guidata e sicurezza",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "S7.1",
+    "V1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-S.md",
+   "prereq_espansi": [
+    "S7.1",
+    "V1.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "pratica"
+  },
+  {
+   "id": "S7.6",
+   "area": "S",
+   "titolo": "Animali e attenzione reciproca",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "S7.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-S.md",
+   "prereq_espansi": [
+    "S7.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi",
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": "pratica"
+  },
+  {
+   "id": "S7.7",
+   "area": "S",
+   "titolo": "Giardino e orto come pratica",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "S7.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-S.md",
+   "prereq_espansi": [
+    "S7.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica"
+  },
+  {
+   "id": "S7.8",
+   "area": "S",
+   "titolo": "Lutto ecologico e ansia climatica",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "S7.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-S.md",
+   "prereq_espansi": [
+    "S7.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "pratica"
+  },
+  {
+   "id": "S7.9",
+   "area": "S",
+   "titolo": "Ecologia contemplativa come campo di studi",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "S7.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-S.md",
+   "prereq_espansi": [
+    "S7.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": "pratica"
+  },
+  {
+   "id": "S7.10",
+   "area": "S",
+   "titolo": "Verde urbano e accesso alla quiete",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "S7.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-S.md",
+   "prereq_espansi": [
+    "S7.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica"
+  },
+  {
+   "id": "S8.1",
+   "area": "S",
+   "titolo": "Spazi che invitano alla quiete: luce, soglia, proporzione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B7.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-S.md",
+   "prereq_espansi": [
+    "B7.6"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "storia"
+  },
+  {
+   "id": "S8.2",
+   "area": "S",
+   "titolo": "Architetture contemplative del Novecento",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "S8.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-S.md",
+   "prereq_espansi": [
+    "S8.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia"
+  },
+  {
+   "id": "S8.3",
+   "area": "S",
+   "titolo": "Stanze del silenzio in ospedali, aeroporti, scuole",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "S8.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-S.md",
+   "prereq_espansi": [
+    "S8.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": "storia"
+  },
+  {
+   "id": "S8.4",
+   "area": "S",
+   "titolo": "Biblioteche, musei, cimiteri",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "S8.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-S.md",
+   "prereq_espansi": [
+    "S8.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia"
+  },
+  {
+   "id": "S8.5",
+   "area": "S",
+   "titolo": "Inquinamento acustico e diritto al silenzio",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B8.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-S.md",
+   "prereq_espansi": [
+    "B8.6"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:B7.1"
+   ],
+   "tipo": "storia"
+  },
+  {
+   "id": "S8.6",
+   "area": "S",
+   "titolo": "Progettare un angolo di quiete a scuola",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "S8.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-S.md",
+   "prereq_espansi": [
+    "S8.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia"
+  },
+  {
+   "id": "S8.7",
+   "area": "S",
+   "titolo": "Architettura e cervello: che cosa si può misurare",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "S8.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-S.md",
+   "prereq_espansi": [
+    "S8.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "storia"
+  },
+  {
+   "id": "S9.1",
+   "area": "S",
+   "titolo": "Tecnologia calma: progettare per non interrompere",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "S4.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-S.md",
+   "prereq_espansi": [
+    "S4.14"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [
+    "inf:Q12.1"
+   ],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "S9.2",
+   "area": "S",
+   "titolo": "Progettare un'app che si lascia chiudere",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "S9.1",
+    "S1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-S.md",
+   "prereq_espansi": [
+    "S1.7",
+    "S9.1"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [
+    "inf:Q8.4"
+   ],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "S9.3",
+   "area": "S",
+   "titolo": "Notifiche, serie, punti: incentivi e pratica",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "S1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-S.md",
+   "prereq_espansi": [
+    "S1.7"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [
+    "inf:Q8.10"
+   ],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "S9.4",
+   "area": "S",
+   "titolo": "Meditazione guidata da un'IA: qualità, errori, rischi",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "S4.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-S.md",
+   "prereq_espansi": [
+    "S4.13"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [
+    "inf:U3.10"
+   ],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "S9.5",
+   "area": "S",
+   "titolo": "Neurofeedback: prove e limiti",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "S4.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-S.md",
+   "prereq_espansi": [
+    "S4.12"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [
+    "inf:S3.5"
+   ],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "S9.6",
+   "area": "S",
+   "titolo": "Stimolazione cerebrale e meditazione: ricerca e cautele",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "S9.5",
+    "V1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-S.md",
+   "prereq_espansi": [
+    "S9.5",
+    "V1.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "S9.7",
+   "area": "S",
+   "titolo": "Riconoscere stati mentali da segnali: che cosa non si può dedurre",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "S4.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-S.md",
+   "prereq_espansi": [
+    "S4.12"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [
+    "inf:O13.2"
+   ],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "S9.8",
+   "area": "S",
+   "titolo": "Ambienti sensibili alla presenza",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "S9.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-S.md",
+   "prereq_espansi": [
+    "S9.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:Q12.4"
+   ],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "S9.9",
+   "area": "S",
+   "titolo": "Comunità di pratica in rete",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "S1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-S.md",
+   "prereq_espansi": [
+    "S1.7"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [
+    "inf:Q13.2"
+   ],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "S9.10",
+   "area": "S",
+   "titolo": "Lentezza e strumenti digitali: scrivere, leggere, studiare",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "S4.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-S.md",
+   "prereq_espansi": [
+    "S4.14"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [
+    "inf:S13.6"
+   ],
+   "tipo": "ricerca"
+  },
+  {
    "id": "T1.1",
    "area": "T",
    "titolo": "Raccontare un'esperienza senza interpretarla subito",
@@ -21137,6 +24039,983 @@
    ],
    "vicini": [],
    "tipo": "dottrina"
+  },
+  {
+   "id": "T6.1",
+   "area": "T",
+   "titolo": "Il problema difficile della coscienza",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "T3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-T.md",
+   "prereq_espansi": [
+    "T3.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil",
+    "psi"
+   ],
+   "vicini": [
+    "inf:U2.4"
+   ],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "T6.2",
+   "area": "T",
+   "titolo": "Spazio di lavoro globale e pratiche dell'attenzione",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "T6.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-T.md",
+   "prereq_espansi": [
+    "T6.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "T6.3",
+   "area": "T",
+   "titolo": "Informazione integrata: teoria e critiche",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "T6.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-T.md",
+   "prereq_espansi": [
+    "T6.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi",
+    "fil"
+   ],
+   "vicini": [
+    "inf:A8.1.3"
+   ],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "T6.4",
+   "area": "T",
+   "titolo": "Teorie di ordine superiore e meta-consapevolezza",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "T6.1",
+    "T2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-T.md",
+   "prereq_espansi": [
+    "T2.2",
+    "T6.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi",
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "T6.5",
+   "area": "T",
+   "titolo": "Esperienza fenomenica minima: la proposta di Metzinger",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "T3.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-T.md",
+   "prereq_espansi": [
+    "T3.4"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil",
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "T6.6",
+   "area": "T",
+   "titolo": "Illusionismo sulla coscienza e resoconti contemplativi",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "T6.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-T.md",
+   "prereq_espansi": [
+    "T6.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "T6.7",
+   "area": "T",
+   "titolo": "Mente incarnata, situata, enattiva",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-T.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi",
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "T6.8",
+   "area": "T",
+   "titolo": "I meditatori come osservatori esperti: quanto fidarsi",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "T1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-T.md",
+   "prereq_espansi": [
+    "T1.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi",
+    "fil"
+   ],
+   "vicini": [
+    "log:B2.2"
+   ],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "T6.9",
+   "area": "T",
+   "titolo": "Panpsichismo e idealismo: perché tornano",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "T6.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-T.md",
+   "prereq_espansi": [
+    "T6.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "T6.10",
+   "area": "T",
+   "titolo": "Livelli e contenuti di coscienza",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "T6.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-T.md",
+   "prereq_espansi": [
+    "T6.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "T7.1",
+   "area": "T",
+   "titolo": "Curve di apprendimento della pratica",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B7.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-T.md",
+   "prereq_espansi": [
+    "B7.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "T7.2",
+   "area": "T",
+   "titolo": "Plateau, regressioni, abbandono",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "T7.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-T.md",
+   "prereq_espansi": [
+    "T7.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "T7.3",
+   "area": "T",
+   "titolo": "Modelli a stadi: a che servono e che cosa nascondono",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "T3.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-T.md",
+   "prereq_espansi": [
+    "T3.6"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "T7.4",
+   "area": "T",
+   "titolo": "Chi smette e perché",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "T7.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-T.md",
+   "prereq_espansi": [
+    "T7.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "T7.5",
+   "area": "T",
+   "titolo": "Effetti dopo la fine: quanto durano",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "T7.1",
+    "T3.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-T.md",
+   "prereq_espansi": [
+    "T3.7",
+    "T7.1"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "T7.6",
+   "area": "T",
+   "titolo": "Esperienze di svolta e conversione",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "T7.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-T.md",
+   "prereq_espansi": [
+    "T7.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi",
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "T7.7",
+   "area": "T",
+   "titolo": "Integrare un'esperienza intensa nella vita ordinaria",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "T7.6",
+    "V1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-T.md",
+   "prereq_espansi": [
+    "T7.6",
+    "V1.3"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "T7.8",
+   "area": "T",
+   "titolo": "Maturità contemplativa: criteri possibili",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "T7.3",
+    "A5.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-T.md",
+   "prereq_espansi": [
+    "A5.5",
+    "T7.3"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi",
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "T8.1",
+   "area": "T",
+   "titolo": "Addormentarsi: che cosa accade all'attenzione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-T.md",
+   "prereq_espansi": [
+    "B2.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "T8.2",
+   "area": "T",
+   "titolo": "Pratica prima di dormire e qualità del sonno",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "T8.1",
+    "U4.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-T.md",
+   "prereq_espansi": [
+    "T8.1",
+    "U4.5"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "T8.3",
+   "area": "T",
+   "titolo": "Riposo profondo senza sonno",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "T8.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-T.md",
+   "prereq_espansi": [
+    "T8.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "T8.4",
+   "area": "T",
+   "titolo": "Sogni e diario dei sogni",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B5.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-T.md",
+   "prereq_espansi": [
+    "B5.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "T8.5",
+   "area": "T",
+   "titolo": "Sogno lucido: ricerca e prudenza",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "T8.4",
+    "V1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-T.md",
+   "prereq_espansi": [
+    "T8.4",
+    "V1.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "T8.6",
+   "area": "T",
+   "titolo": "Coscienza durante il sonno senza sogni: un dibattito",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "T8.3",
+    "T3.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-T.md",
+   "prereq_espansi": [
+    "T3.4",
+    "T8.3"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi",
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "T8.7",
+   "area": "T",
+   "titolo": "Meditazione al posto del sonno? Che cosa dicono i dati",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "T8.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-T.md",
+   "prereq_espansi": [
+    "T8.2"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "T9.1",
+   "area": "T",
+   "titolo": "Attenzione condivisa",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B4.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-T.md",
+   "prereq_espansi": [
+    "B4.6"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "T9.2",
+   "area": "T",
+   "titolo": "Sincronia di respiro, battito, movimento",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "T9.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-T.md",
+   "prereq_espansi": [
+    "T9.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "T9.3",
+   "area": "T",
+   "titolo": "Esperienze collettive: cori, stadi, piazze, riti",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "T9.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-T.md",
+   "prereq_espansi": [
+    "T9.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "T9.4",
+   "area": "T",
+   "titolo": "Effervescenza collettiva (Durkheim) e fusione di gruppo",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "T9.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-T.md",
+   "prereq_espansi": [
+    "T9.3"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi",
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "T9.5",
+   "area": "T",
+   "titolo": "Empatia, contagio emotivo, compassione",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "T5.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-T.md",
+   "prereq_espansi": [
+    "T5.4"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "T9.6",
+   "area": "T",
+   "titolo": "Meditare insieme e meditare da soli",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "T9.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-T.md",
+   "prereq_espansi": [
+    "T9.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "T9.7",
+   "area": "T",
+   "titolo": "Presenza di chi cura, insegna, ascolta",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "T9.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-T.md",
+   "prereq_espansi": [
+    "T9.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "T9.8",
+   "area": "T",
+   "titolo": "Silenzio condiviso in coppia e in famiglia",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B8.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-T.md",
+   "prereq_espansi": [
+    "B8.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "T10.1",
+   "area": "T",
+   "titolo": "Stupore: definizione, effetti, ricerca",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B9.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-T.md",
+   "prereq_espansi": [
+    "B9.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "T10.2",
+   "area": "T",
+   "titolo": "Pace, serenità, contentezza",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A7.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-T.md",
+   "prereq_espansi": [
+    "A7.5"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "T10.3",
+   "area": "T",
+   "titolo": "Gratitudine: che cosa mostrano gli studi",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B4.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-T.md",
+   "prereq_espansi": [
+    "B4.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "T10.4",
+   "area": "T",
+   "titolo": "Commozione ed elevazione morale",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "T10.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-T.md",
+   "prereq_espansi": [
+    "T10.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi",
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "T10.5",
+   "area": "T",
+   "titolo": "Noia: segnale, soglia, risorsa",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "S4.16"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-T.md",
+   "prereq_espansi": [
+    "S4.16"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "T10.6",
+   "area": "T",
+   "titolo": "Paura e sgomento nella contemplazione",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "T10.1",
+    "V1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-T.md",
+   "prereq_espansi": [
+    "T10.1",
+    "V1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "T10.7",
+   "area": "T",
+   "titolo": "Tenerezza e gentilezza verso di sé",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B4.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-T.md",
+   "prereq_espansi": [
+    "B4.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "T10.8",
+   "area": "T",
+   "titolo": "Nostalgia, malinconia, senso del tempo che passa",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "T10.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-T.md",
+   "prereq_espansi": [
+    "T10.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi",
+    "lin"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
   },
   {
    "id": "U1.1",
@@ -22238,6 +26117,998 @@
    "tipo": "ricerca"
   },
   {
+   "id": "U6.1",
+   "area": "U",
+   "titolo": "Cortisolo e asse dello stress: misure difficili",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "U4.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-U.md",
+   "prereq_espansi": [
+    "U4.3"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "U6.2",
+   "area": "U",
+   "titolo": "Infiammazione e sistema immunitario",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "U4.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-U.md",
+   "prereq_espansi": [
+    "U4.3"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "U6.3",
+   "area": "U",
+   "titolo": "Telomeri ed epigenetica: affermazioni e prove",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "U6.2",
+    "U1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-U.md",
+   "prereq_espansi": [
+    "U1.6",
+    "U6.2"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "U6.4",
+   "area": "U",
+   "titolo": "Variabilità cardiaca: che cosa indica davvero",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "L6.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-U.md",
+   "prereq_espansi": [
+    "L6.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [
+    "inf:Q12.2"
+   ],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "U6.5",
+   "area": "U",
+   "titolo": "Dolore, aspettativa, oppioidi endogeni",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "U4.2",
+    "U1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-U.md",
+   "prereq_espansi": [
+    "U1.3",
+    "U4.2"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "U6.6",
+   "area": "U",
+   "titolo": "Genetica e risposta individuale",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "U3.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-U.md",
+   "prereq_espansi": [
+    "U3.11"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "U6.7",
+   "area": "U",
+   "titolo": "Comportamenti simili in altri animali? Quiete, attenzione, lutto",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "T2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-U.md",
+   "prereq_espansi": [
+    "T2.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi",
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "U7.1",
+   "area": "U",
+   "titolo": "Perché costruire un modello di una pratica",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-U.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "U7.2",
+   "area": "U",
+   "titolo": "Inferenza attiva e meditazione",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "U2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-U.md",
+   "prereq_espansi": [
+    "U2.7"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [
+    "inf:S13.5"
+   ],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "U7.3",
+   "area": "U",
+   "titolo": "Peso della precisione: un meccanismo proposto",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "U7.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-U.md",
+   "prereq_espansi": [
+    "U7.2"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "U7.4",
+   "area": "U",
+   "titolo": "Fenomenologia computazionale",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "U7.2",
+    "T1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-U.md",
+   "prereq_espansi": [
+    "T1.2",
+    "U7.2"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi",
+    "fil"
+   ],
+   "vicini": [
+    "inf:S13.3"
+   ],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "U7.5",
+   "area": "U",
+   "titolo": "Attenzione nei modelli linguistici e attenzione umana: stesso nome, cose diverse",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A7.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-U.md",
+   "prereq_espansi": [
+    "A7.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi",
+    "lin"
+   ],
+   "vicini": [
+    "inf:O5.4.2"
+   ],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "U7.6",
+   "area": "U",
+   "titolo": "Sistemi dinamici: stati, transizioni, attrattori",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "U7.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-U.md",
+   "prereq_espansi": [
+    "U7.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [
+    "inf:S14.1"
+   ],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "U7.7",
+   "area": "U",
+   "titolo": "Simulare agenti che si distraggono",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "U7.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-U.md",
+   "prereq_espansi": [
+    "U7.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [
+    "inf:O12.4"
+   ],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "U7.8",
+   "area": "U",
+   "titolo": "Reti di sintomi e di pratiche",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "U7.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-U.md",
+   "prereq_espansi": [
+    "U7.6"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [
+    "inf:S14.3"
+   ],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "U7.9",
+   "area": "U",
+   "titolo": "Limiti: un modello che riproduce non sempre spiega",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "U7.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-U.md",
+   "prereq_espansi": [
+    "U7.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil",
+    "psi"
+   ],
+   "vicini": [
+    "log:P3.6"
+   ],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "U8.1",
+   "area": "U",
+   "titolo": "Registrare uno studio prima di farlo",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "U1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-U.md",
+   "prereq_espansi": [
+    "U1.6"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [
+    "inf:L9.8"
+   ],
+   "tipo": "metodo"
+  },
+  {
+   "id": "U8.2",
+   "area": "U",
+   "titolo": "Dati aperti e dati delicati",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "U8.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-U.md",
+   "prereq_espansi": [
+    "U8.1"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:L10.1"
+   ],
+   "tipo": "metodo"
+  },
+  {
+   "id": "U8.3",
+   "area": "U",
+   "titolo": "Annotare testi e resoconti",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "T1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-U.md",
+   "prereq_espansi": [
+    "T1.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "lin"
+   ],
+   "vicini": [
+    "inf:P10.2"
+   ],
+   "tipo": "metodo"
+  },
+  {
+   "id": "U8.4",
+   "area": "U",
+   "titolo": "Analisi automatica di resoconti di esperienza",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "U8.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-U.md",
+   "prereq_espansi": [
+    "U8.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "lin",
+    "psi"
+   ],
+   "vicini": [
+    "inf:P10.4"
+   ],
+   "tipo": "metodo"
+  },
+  {
+   "id": "U8.5",
+   "area": "U",
+   "titolo": "Metodi qualitativi: temi, narrazioni, teoria fondata",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "T1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-U.md",
+   "prereq_espansi": [
+    "T1.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [
+    "inf:Q15.4"
+   ],
+   "tipo": "metodo"
+  },
+  {
+   "id": "U8.6",
+   "area": "U",
+   "titolo": "Metodi misti: unire racconto e misura",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "U8.5",
+    "U1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-U.md",
+   "prereq_espansi": [
+    "U1.1",
+    "U8.5"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "U8.7",
+   "area": "U",
+   "titolo": "Studi su un singolo caso e autosperimentazione",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "U1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-U.md",
+   "prereq_espansi": [
+    "U1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [
+    "log:B2.6"
+   ],
+   "tipo": "metodo"
+  },
+  {
+   "id": "U8.8",
+   "area": "U",
+   "titolo": "Fare un piccolo esperimento in classe",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "U1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-U.md",
+   "prereq_espansi": [
+    "U1.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [
+    "log:B7.3"
+   ],
+   "tipo": "metodo"
+  },
+  {
+   "id": "U8.9",
+   "area": "U",
+   "titolo": "Ricerca partecipata con le comunità",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "U8.2",
+    "R1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-U.md",
+   "prereq_espansi": [
+    "R1.1",
+    "U8.2"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "U9.1",
+   "area": "U",
+   "titolo": "Effetti del silenzio: che cosa si misura",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "B8.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-U.md",
+   "prereq_espansi": [
+    "B8.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "U9.2",
+   "area": "U",
+   "titolo": "Solitudine scelta e benessere",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "B8.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-U.md",
+   "prereq_espansi": [
+    "B8.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "U9.3",
+   "area": "U",
+   "titolo": "Natura, attenzione, umore",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "S7.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-U.md",
+   "prereq_espansi": [
+    "S7.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "U9.4",
+   "area": "U",
+   "titolo": "Musica, canto corale, benessere",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "B5.2",
+    "U1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-U.md",
+   "prereq_espansi": [
+    "B5.2",
+    "U1.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "U9.5",
+   "area": "U",
+   "titolo": "Scrittura espressiva: effetti medi e dubbi",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "B5.4",
+    "U1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-U.md",
+   "prereq_espansi": [
+    "B5.4",
+    "U1.5"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "U9.6",
+   "area": "U",
+   "titolo": "Preghiera e meditazione laica a confronto",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "B5.7",
+    "U1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-U.md",
+   "prereq_espansi": [
+    "B5.7",
+    "U1.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "U9.7",
+   "area": "U",
+   "titolo": "Cammino e pensiero creativo",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B6.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-U.md",
+   "prereq_espansi": [
+    "B6.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "U9.8",
+   "area": "U",
+   "titolo": "Effetti dell'arte visiva sull'attenzione",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "S6.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-U.md",
+   "prereq_espansi": [
+    "S6.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "U10.1",
+   "area": "U",
+   "titolo": "Chi può proporre che cosa: pratica, sostegno, terapia",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "U4.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-U.md",
+   "prereq_espansi": [
+    "U4.8"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "U10.2",
+   "area": "U",
+   "titolo": "Oncologia e malattie croniche",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "U1.5",
+    "U10.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-U.md",
+   "prereq_espansi": [
+    "U1.5",
+    "U10.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "U10.3",
+   "area": "U",
+   "titolo": "Attenzione e iperattività: risultati e cautele",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "U1.5",
+    "U10.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-U.md",
+   "prereq_espansi": [
+    "U1.5",
+    "U10.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "U10.4",
+   "area": "U",
+   "titolo": "Psicosi: quando adattare, quando evitare",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "V1.3",
+    "U10.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-U.md",
+   "prereq_espansi": [
+    "U10.1",
+    "V1.3"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "U10.5",
+   "area": "U",
+   "titolo": "Demenze e chi assiste",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "U5.5",
+    "U10.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-U.md",
+   "prereq_espansi": [
+    "U10.1",
+    "U5.5"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "U10.6",
+   "area": "U",
+   "titolo": "Gravidanza e parto",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "U10.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-U.md",
+   "prereq_espansi": [
+    "U10.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "U10.7",
+   "area": "U",
+   "titolo": "Logoramento del personale sanitario",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "U10.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-U.md",
+   "prereq_espansi": [
+    "U10.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "U10.8",
+   "area": "U",
+   "titolo": "Costi e benefici per un servizio pubblico",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "U1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-U.md",
+   "prereq_espansi": [
+    "U1.5"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "log:B2.8"
+   ],
+   "tipo": "ricerca"
+  },
+  {
    "id": "V1.1",
    "area": "V",
    "titolo": "La meditazione può avere effetti spiacevoli",
@@ -23008,6 +27879,931 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca"
+  },
+  {
+   "id": "V5.1",
+   "area": "V",
+   "titolo": "Formazione di chi insegna meditazione: standard e lacune",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-V.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "V5.2",
+   "area": "V",
+   "titolo": "Supervisione e aggiornamento",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "V5.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-V.md",
+   "prereq_espansi": [
+    "V5.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "V5.3",
+   "area": "V",
+   "titolo": "Titoli, certificati, attestati: che cosa garantiscono",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "V5.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-V.md",
+   "prereq_espansi": [
+    "V5.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "log:B2.2"
+   ],
+   "tipo": "metodo"
+  },
+  {
+   "id": "V5.4",
+   "area": "V",
+   "titolo": "Professioni sanitarie e insegnamento di pratiche: i confini",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "V5.1",
+    "U4.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-V.md",
+   "prereq_espansi": [
+    "U4.8",
+    "V5.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "V5.5",
+   "area": "V",
+   "titolo": "Assicurazione e responsabilità",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "V5.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-V.md",
+   "prereq_espansi": [
+    "V5.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "V5.6",
+   "area": "V",
+   "titolo": "Pubblicità onesta di corsi e ritiri",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "V5.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-V.md",
+   "prereq_espansi": [
+    "V5.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "log:B7.2"
+   ],
+   "tipo": "metodo"
+  },
+  {
+   "id": "V5.7",
+   "area": "V",
+   "titolo": "Consenso informato per una pratica",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "V1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-V.md",
+   "prereq_espansi": [
+    "V1.8"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "V5.8",
+   "area": "V",
+   "titolo": "Insegnare in un'associazione, in palestra, a scuola",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "V5.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-V.md",
+   "prereq_espansi": [
+    "V5.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "V6.1",
+   "area": "V",
+   "titolo": "Studiare esperienze intime senza invaderle",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "U1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-V.md",
+   "prereq_espansi": [
+    "U1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil",
+    "psi"
+   ],
+   "vicini": [
+    "inf:U3.8"
+   ],
+   "tipo": "dottrina"
+  },
+  {
+   "id": "V6.2",
+   "area": "V",
+   "titolo": "Restituire i risultati a chi ha partecipato",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "V6.1",
+    "U8.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-V.md",
+   "prereq_espansi": [
+    "U8.9",
+    "V6.1"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": "dottrina"
+  },
+  {
+   "id": "V6.3",
+   "area": "V",
+   "titolo": "Brevettare o registrare pratiche tradizionali",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "V4.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-V.md",
+   "prereq_espansi": [
+    "V4.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil"
+   ],
+   "vicini": [
+    "inf:U4.4"
+   ],
+   "tipo": "dottrina"
+  },
+  {
+   "id": "V6.4",
+   "area": "V",
+   "titolo": "Dati su respiro, sonno, umore: a chi servono",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "V4.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-V.md",
+   "prereq_espansi": [
+    "V4.9"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil"
+   ],
+   "vicini": [
+    "inf:S7.5"
+   ],
+   "tipo": "dottrina"
+  },
+  {
+   "id": "V6.5",
+   "area": "V",
+   "titolo": "Pratiche come strumenti di produttività o di controllo",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "V4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-V.md",
+   "prereq_espansi": [
+    "V4.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil",
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "dottrina"
+  },
+  {
+   "id": "V6.6",
+   "area": "V",
+   "titolo": "Potenziare la mente: chi decide che cosa è meglio",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "V6.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-V.md",
+   "prereq_espansi": [
+    "V6.5"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": "dottrina"
+  },
+  {
+   "id": "V6.7",
+   "area": "V",
+   "titolo": "Coscienza artificiale e contemplazione: domande premature?",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "T6.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-V.md",
+   "prereq_espansi": [
+    "T6.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil"
+   ],
+   "vicini": [
+    "inf:U2.4"
+   ],
+   "tipo": "dottrina"
+  },
+  {
+   "id": "V7.1",
+   "area": "V",
+   "titolo": "Pratiche accessibili: movimento, vista, udito",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B10.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-V.md",
+   "prereq_espansi": [
+    "B10.9"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:Q8.7"
+   ],
+   "tipo": "metodo"
+  },
+  {
+   "id": "V7.2",
+   "area": "V",
+   "titolo": "Neurodivergenza e istruzioni flessibili",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "V7.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-V.md",
+   "prereq_espansi": [
+    "V7.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "V7.3",
+   "area": "V",
+   "titolo": "Linguaggio inclusivo nelle istruzioni",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B10.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-V.md",
+   "prereq_espansi": [
+    "B10.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "lin"
+   ],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "V7.4",
+   "area": "V",
+   "titolo": "Genere: chi insegna, chi pratica, chi è citato",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "V4.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-V.md",
+   "prereq_espansi": [
+    "V4.11"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "V7.5",
+   "area": "V",
+   "titolo": "Classe sociale e tempo per contemplare",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "V4.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-V.md",
+   "prereq_espansi": [
+    "V4.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "V7.6",
+   "area": "V",
+   "titolo": "Razza, migrazioni e spazi di pratica",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "V4.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-V.md",
+   "prereq_espansi": [
+    "V4.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "V7.7",
+   "area": "V",
+   "titolo": "Malattia cronica, fatica, dolore: pratiche brevi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "V7.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-V.md",
+   "prereq_espansi": [
+    "V7.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "V7.8",
+   "area": "V",
+   "titolo": "Contemplare in lingua madre",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "V7.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-V.md",
+   "prereq_espansi": [
+    "V7.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "lin"
+   ],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "V8.1",
+   "area": "V",
+   "titolo": "Economia dell'attenzione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "S4.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-V.md",
+   "prereq_espansi": [
+    "S4.14"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi",
+    "fil"
+   ],
+   "vicini": [
+    "inf:U3.5"
+   ],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "V8.2",
+   "area": "V",
+   "titolo": "Accelerazione e risonanza (Hartmut Rosa)",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "V8.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-V.md",
+   "prereq_espansi": [
+    "V8.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "V8.3",
+   "area": "V",
+   "titolo": "Attenzione come bene comune",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "V8.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-V.md",
+   "prereq_espansi": [
+    "V8.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "V8.4",
+   "area": "V",
+   "titolo": "Diritto alla disconnessione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "V8.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-V.md",
+   "prereq_espansi": [
+    "V8.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "V8.5",
+   "area": "V",
+   "titolo": "Come si diffonde una pratica: mode, reti, istituzioni",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "V4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-V.md",
+   "prereq_espansi": [
+    "V4.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:S14.3"
+   ],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "V8.6",
+   "area": "V",
+   "titolo": "Mezzi di comunicazione e immagine della meditazione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "V4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-V.md",
+   "prereq_espansi": [
+    "V4.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "lin"
+   ],
+   "vicini": [
+    "log:B7.3"
+   ],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "V8.7",
+   "area": "V",
+   "titolo": "Benessere individuale e cause sociali del disagio",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "V4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-V.md",
+   "prereq_espansi": [
+    "V4.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi",
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "V8.8",
+   "area": "V",
+   "titolo": "Contemplazione, democrazia, disaccordo",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "V8.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-V.md",
+   "prereq_espansi": [
+    "V8.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil"
+   ],
+   "vicini": [
+    "log:B5.7"
+   ],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "V9.1",
+   "area": "V",
+   "titolo": "Morte: pensarci senza evitarla",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B3.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-V.md",
+   "prereq_espansi": [
+    "B3.7"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil",
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "dottrina"
+  },
+  {
+   "id": "V9.2",
+   "area": "V",
+   "titolo": "Sofferenza e senso",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "T5.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-V.md",
+   "prereq_espansi": [
+    "T5.3"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil",
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "dottrina"
+  },
+  {
+   "id": "V9.3",
+   "area": "V",
+   "titolo": "Male e compassione",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "V9.2",
+    "V2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-V.md",
+   "prereq_espansi": [
+    "V2.4",
+    "V9.2"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": "dottrina"
+  },
+  {
+   "id": "V9.4",
+   "area": "V",
+   "titolo": "Caso, destino, responsabilità",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "T3.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-V.md",
+   "prereq_espansi": [
+    "T3.5"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil"
+   ],
+   "vicini": [
+    "log:S6.3"
+   ],
+   "tipo": "dottrina"
+  },
+  {
+   "id": "V9.5",
+   "area": "V",
+   "titolo": "Finitezza e desiderio di infinito",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "V9.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-V.md",
+   "prereq_espansi": [
+    "V9.1"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil"
+   ],
+   "vicini": [
+    "log:J3.3"
+   ],
+   "tipo": "dottrina"
+  },
+  {
+   "id": "V9.6",
+   "area": "V",
+   "titolo": "Che cosa vuol dire stare bene",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A5.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-V.md",
+   "prereq_espansi": [
+    "A5.9"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil",
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "dottrina"
+  },
+  {
+   "id": "V9.7",
+   "area": "V",
+   "titolo": "Si può contemplare in tempo di guerra?",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "V2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-V.md",
+   "prereq_espansi": [
+    "V2.4"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": "dottrina"
+  },
+  {
+   "id": "V9.8",
+   "area": "V",
+   "titolo": "Non sapere: restare nell'incertezza",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "V2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-V.md",
+   "prereq_espansi": [
+    "V2.5"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil",
+    "psi"
+   ],
+   "vicini": [
+    "log:P4.1"
+   ],
+   "tipo": "dottrina"
   },
   {
    "id": "W1.1",
@@ -23824,6 +29620,980 @@
     "inf:P8.8"
    ],
    "tipo": "metodo"
+  },
+  {
+   "id": "W5.1",
+   "area": "W",
+   "titolo": "Matematica: stare con un problema",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B11.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-W.md",
+   "prereq_espansi": [
+    "B11.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [
+    "log:F5.1"
+   ],
+   "tipo": "metodo"
+  },
+  {
+   "id": "W5.2",
+   "area": "W",
+   "titolo": "Informatica: progettare prima di scrivere codice",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B11.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-W.md",
+   "prereq_espansi": [
+    "B11.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [
+    "inf:H1.1"
+   ],
+   "tipo": "metodo"
+  },
+  {
+   "id": "W5.3",
+   "area": "W",
+   "titolo": "Scienze: osservare e descrivere",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B11.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-W.md",
+   "prereq_espansi": [
+    "B11.4"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "log:U4.7"
+   ],
+   "tipo": "metodo"
+  },
+  {
+   "id": "W5.4",
+   "area": "W",
+   "titolo": "Lettere: lettura lenta di un testo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B5.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-W.md",
+   "prereq_espansi": [
+    "B5.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "lin"
+   ],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "W5.5",
+   "area": "W",
+   "titolo": "Lingue: ascoltare prima di tradurre",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-W.md",
+   "prereq_espansi": [
+    "B2.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "lin"
+   ],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "W5.6",
+   "area": "W",
+   "titolo": "Storia: contemplare un documento, una fotografia",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "S6.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-W.md",
+   "prereq_espansi": [
+    "S6.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "W5.7",
+   "area": "W",
+   "titolo": "Filosofia: esercizi, non solo teorie",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "M1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-W.md",
+   "prereq_espansi": [
+    "M1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "W5.8",
+   "area": "W",
+   "titolo": "Arte e musica: durata dell'attenzione",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "S6.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-W.md",
+   "prereq_espansi": [
+    "S6.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "W5.9",
+   "area": "W",
+   "titolo": "Scienze motorie: respiro e movimento",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B6.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-W.md",
+   "prereq_espansi": [
+    "B6.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "W5.10",
+   "area": "W",
+   "titolo": "Laboratori tecnici: attenzione, sicurezza, cura del gesto",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B6.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-W.md",
+   "prereq_espansi": [
+    "B6.7"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "W5.11",
+   "area": "W",
+   "titolo": "Educazione civica: attenzione, dissenso, ascolto",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B4.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-W.md",
+   "prereq_espansi": [
+    "B4.6"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "log:B5.7"
+   ],
+   "tipo": "metodo"
+  },
+  {
+   "id": "W5.12",
+   "area": "W",
+   "titolo": "Religione o attività alternativa: confronto informato",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "W2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-W.md",
+   "prereq_espansi": [
+    "W2.4"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "W6.1",
+   "area": "W",
+   "titolo": "Obiettivi realistici e non terapeutici",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "W2.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-W.md",
+   "prereq_espansi": [
+    "W2.10"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "W6.2",
+   "area": "W",
+   "titolo": "Unità di quattro settimane: struttura possibile",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "W6.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-W.md",
+   "prereq_espansi": [
+    "W6.1"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "W6.3",
+   "area": "W",
+   "titolo": "Informare famiglie e consiglio di classe",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "W2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-W.md",
+   "prereq_espansi": [
+    "W2.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "W6.4",
+   "area": "W",
+   "titolo": "Alternativa per chi non partecipa",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "W2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-W.md",
+   "prereq_espansi": [
+    "W2.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "W6.5",
+   "area": "W",
+   "titolo": "Rilevare difficoltà e a chi segnalarle",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "V1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-W.md",
+   "prereq_espansi": [
+    "V1.9"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "W6.6",
+   "area": "W",
+   "titolo": "Valutare il percorso, non le persone",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "W6.1",
+    "W1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-W.md",
+   "prereq_espansi": [
+    "W1.8",
+    "W6.1"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [
+    "log:B7.3"
+   ],
+   "tipo": "metodo"
+  },
+  {
+   "id": "W6.7",
+   "area": "W",
+   "titolo": "Documentare e condividere materiali",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "W6.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-W.md",
+   "prereq_espansi": [
+    "W6.2"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:U4.4"
+   ],
+   "tipo": "metodo"
+  },
+  {
+   "id": "W6.8",
+   "area": "W",
+   "titolo": "Errori frequenti di chi inizia a proporlo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "W6.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-W.md",
+   "prereq_espansi": [
+    "W6.1"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "W7.1",
+   "area": "W",
+   "titolo": "Infanzia: gioco, natura, storie",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B9.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-W.md",
+   "prereq_espansi": [
+    "B9.5"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "W7.2",
+   "area": "W",
+   "titolo": "Adolescenza: autonomia, corpo, gruppo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "V1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-W.md",
+   "prereq_espansi": [
+    "V1.9"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "W7.3",
+   "area": "W",
+   "titolo": "Età adulta: tempo scarso e pratiche brevi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "W3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-W.md",
+   "prereq_espansi": [
+    "W3.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "W7.4",
+   "area": "W",
+   "titolo": "Genitori e cura dei figli",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "W7.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-W.md",
+   "prereq_espansi": [
+    "W7.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "W7.5",
+   "area": "W",
+   "titolo": "Vecchiaia: memoria, bilancio, gratitudine",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "U5.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-W.md",
+   "prereq_espansi": [
+    "U5.5"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "W7.6",
+   "area": "W",
+   "titolo": "Fine vita: presenza e accompagnamento",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "U4.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-W.md",
+   "prereq_espansi": [
+    "U4.9"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi",
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "W7.7",
+   "area": "W",
+   "titolo": "Pratica tra generazioni",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "W7.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-W.md",
+   "prereq_espansi": [
+    "W7.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "W8.1",
+   "area": "W",
+   "titolo": "Pause e transizioni nella giornata di lavoro",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "W3.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-W.md",
+   "prereq_espansi": [
+    "W3.9"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "W8.2",
+   "area": "W",
+   "titolo": "Riunioni con un momento di silenzio",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-W.md",
+   "prereq_espansi": [
+    "B2.9"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "W8.3",
+   "area": "W",
+   "titolo": "Cura e professioni d'aiuto",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "T9.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-W.md",
+   "prereq_espansi": [
+    "T9.7"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "W8.4",
+   "area": "W",
+   "titolo": "Decidere sotto pressione",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "W8.3",
+    "L3.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-W.md",
+   "prereq_espansi": [
+    "L3.9",
+    "W8.3"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [
+    "log:U2.3"
+   ],
+   "tipo": "metodo"
+  },
+  {
+   "id": "W8.5",
+   "area": "W",
+   "titolo": "Giustizia, mediazione, conflitto",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "B4.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-W.md",
+   "prereq_espansi": [
+    "B4.6"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi",
+    "fil"
+   ],
+   "vicini": [
+    "log:B5.7"
+   ],
+   "tipo": "metodo"
+  },
+  {
+   "id": "W8.6",
+   "area": "W",
+   "titolo": "Informatici e lavoro concentrato",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "W3.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-W.md",
+   "prereq_espansi": [
+    "W3.9"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "W8.7",
+   "area": "W",
+   "titolo": "Artisti, artigiani, musicisti",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "L7.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-W.md",
+   "prereq_espansi": [
+    "L7.5"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "W8.8",
+   "area": "W",
+   "titolo": "Quando il problema è l'organizzazione e non chi lavora",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "V8.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-W.md",
+   "prereq_espansi": [
+    "V8.7"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi",
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": "metodo"
+  },
+  {
+   "id": "W9.1",
+   "area": "W",
+   "titolo": "Che cosa non sappiamo ancora: una lista ragionata",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "U1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-W.md",
+   "prereq_espansi": [
+    "U1.8"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "W9.2",
+   "area": "W",
+   "titolo": "Quali effetti dipendono dalla pratica e quali dal contesto",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "U1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-W.md",
+   "prereq_espansi": [
+    "U1.3"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "W9.3",
+   "area": "W",
+   "titolo": "Pratiche poco studiate: preghiera, canto, pellegrinaggio, silenzio",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A2.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-W.md",
+   "prereq_espansi": [
+    "A2.8"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "W9.4",
+   "area": "W",
+   "titolo": "Esiste un nucleo comune?",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-W.md",
+   "prereq_espansi": [
+    "A3.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil",
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "W9.5",
+   "area": "W",
+   "titolo": "Può esistere una contemplazione senza valori?",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "V2.1",
+    "S1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-W.md",
+   "prereq_espansi": [
+    "S1.10",
+    "V2.1"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "W9.6",
+   "area": "W",
+   "titolo": "Come unire prima e terza persona",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "U7.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-W.md",
+   "prereq_espansi": [
+    "U7.4"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil",
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
+  },
+  {
+   "id": "W9.7",
+   "area": "W",
+   "titolo": "Che cosa va insegnato a tutti e che cosa no",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "U5.2",
+    "W6.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-W.md",
+   "prereq_espansi": [
+    "U5.2",
+    "W6.1"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [
+    "fil",
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": "ricerca"
   }
  ]
 }

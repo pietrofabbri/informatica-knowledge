@@ -59,7 +59,7 @@
 - **B5.3** Il metodo socratico: domande e confutazione · [2] · ⟵ B1.8, A2.7 · ◇ fil
 - **B5.4** Dialettica aristotelica: opinioni accreditate e luoghi · [3] · ⟵ B5.3 · ◇ fil
 - **B5.5** Tenere un dibattito regolamentato (debate) · [1–2] · ⟵ B1.8 · ◇ lin
-- **B5.6** Costruire la versione più forte della tesi avversa · [2] · ⟵ B1.4, B4.2 · ◇ con
+- **B5.6** Costruire la versione più forte della tesi avversa · [2] · ⟵ B1.4, B4.2
 - **B5.7** Ascolto e discussione non violenta: criticare la tesi, non la persona · [1–2] · ⟵ B4.1 · ◇ psi
 - **B5.8** Disaccordo profondo e disaccordo tra pari · [3–4] · ⟵ B5.2 · ◇ fil
 - **B5.9** Commitment store e sistemi dialogici formali (Hamblin) · [4] · ⟵ B5.2, D4.2

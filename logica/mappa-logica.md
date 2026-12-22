@@ -9,7 +9,7 @@ Una mappa della logica come **grafo orientato aciclico delle propedeuticità**: 
 
 È la seconda mappa di un progetto che vuole collegare logica, informatica, linguistica, psicologia, studi contemplativi e alcuni temi di filosofia. La logica fa da cerniera: per questo ogni nodo può indicare con quali altre discipline va collegato.
 
-**Stato:** 1034 nodi, 1448 archi di prerequisito, 133 rami, 23 aree in 6 gruppi; 219 corrispondenze con la mappa dell'informatica e 101 collegamenti con quella degli studi contemplativi. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**: livelli e prerequisiti vanno controllati area per area.
+**Stato:** 1034 nodi, 1448 archi di prerequisito, 133 rami, 23 aree in 6 gruppi; 219 corrispondenze con la mappa dell'informatica e 135 collegamenti con quella degli studi contemplativi. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**: livelli e prerequisiti vanno controllati area per area.
 
 ## Formato di un nodo
 
@@ -88,7 +88,7 @@ Una mappa della logica come **grafo orientato aciclico delle propedeuticità**: 
 |---|---|
 | Linguistica (`lin`) | 152 |
 | Psicologia (`psi`) | 129 |
-| Studi contemplativi (`con`) | 12 ancora da collegare; 67 hanno già un ponte preciso |
+| Studi contemplativi (`con`) | 10 ancora da collegare; 69 hanno già un ponte preciso |
 | Filosofia (`fil`) | 269 |
 
 ### Nodi agganciati agli studi contemplativi
@@ -379,5 +379,5 @@ Argomentazione (B), psicologia del ragionamento (U), tradizioni nel mondo (V) e 
 
 ## Registro modifiche
 
-- **v0.1.1 (22/12/2026)**: 67 nodi collegati alla nuova mappa degli studi contemplativi (il ponte è scritto in quella mappa, qui è tolto l'aggancio `◇ con`). Nodi e prerequisiti invariati.
+- **v0.1.1 (22/12/2026)**: 69 nodi collegati alla nuova mappa degli studi contemplativi (il ponte è scritto in quella mappa, qui è tolto l'aggancio `◇ con`). Nodi e prerequisiti invariati.
 - **v0.1.0 (22/12/2026)**: prima stesura: 23 aree, 1034 nodi, prerequisiti diretti, livelli, corrispondenze con l'informatica, agganci alle discipline previste, verifica di copertura.

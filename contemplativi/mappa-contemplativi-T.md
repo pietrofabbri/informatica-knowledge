@@ -1,6 +1,6 @@
 # Mappa degli studi contemplativi — Area T: Stati, esperienza, sé
 
-**Versione:** 1.0 · **Data:** 22/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 1.1 · **Data:** 22/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre e convenzioni:** `mappa-contemplativi.md`. Rispetto alle altre mappe ogni nodo ha in più `▸` il tipo di contenuto.
 **Ambito:** come si descrivono gli stati contemplativi e che cosa le tradizioni dicono del sé.
 
@@ -53,3 +53,54 @@
 - **T5.5** Rimpianto, colpa, pentimento · [3] · ⟵ B4.4 · ⇄ log:U1.11 · ◇ psi, fil · ▸ dottrina
 - **T5.6** Cambiare idea e lasciar andare · [2] · ⟵ B3.6 · ⇄ log:M2.4 · ◇ psi · ▸ dottrina
 - **T5.7** Saggezza: si può studiare? · [3] · ⟵ T5.4 · ◇ psi, fil · ▸ dottrina
+
+## T6 Coscienza: teorie e problemi
+- **T6.1** Il problema difficile della coscienza · [3] · ⟵ T3.1 · ⇄ inf:U2.4 · ◇ fil, psi · ▸ ricerca
+- **T6.2** Spazio di lavoro globale e pratiche dell'attenzione · [3–4] · ⟵ T6.1 · ◇ psi · ▸ ricerca
+- **T6.3** Informazione integrata: teoria e critiche · [4] · ⟵ T6.1 · ⇄ inf:A8.1.3 · ◇ psi, fil · ▸ ricerca
+- **T6.4** Teorie di ordine superiore e meta-consapevolezza · [3–4] · ⟵ T6.1, T2.2 · ◇ psi, fil · ▸ ricerca
+- **T6.5** Esperienza fenomenica minima: la proposta di Metzinger · [4] · ⟵ T3.4 · ◇ fil, psi · ▸ ricerca
+- **T6.6** Illusionismo sulla coscienza e resoconti contemplativi · [4] · ⟵ T6.1 · ◇ fil · ▸ ricerca
+- **T6.7** Mente incarnata, situata, enattiva · [3] · ⟵ A2.1 · ◇ psi, fil · ▸ ricerca
+- **T6.8** I meditatori come osservatori esperti: quanto fidarsi · [3–4] · ⟵ T1.4 · ⇄ log:B2.2 · ◇ psi, fil · ▸ ricerca
+- **T6.9** Panpsichismo e idealismo: perché tornano · [4] · ⟵ T6.1 · ◇ fil · ▸ ricerca
+- **T6.10** Livelli e contenuti di coscienza · [3] · ⟵ T6.1 · ◇ psi · ▸ ricerca
+
+## T7 Lo sviluppo nel tempo
+- **T7.1** Curve di apprendimento della pratica · [2–3] · ⟵ B7.1 · ◇ psi · ▸ ricerca
+- **T7.2** Plateau, regressioni, abbandono · [2–3] · ⟵ T7.1 · ◇ psi · ▸ ricerca
+- **T7.3** Modelli a stadi: a che servono e che cosa nascondono · [3] · ⟵ T3.6 · ◇ psi · ▸ ricerca
+- **T7.4** Chi smette e perché · [3] · ⟵ T7.2 · ◇ psi · ▸ ricerca
+- **T7.5** Effetti dopo la fine: quanto durano · [3] · ⟵ T7.1, T3.7 · ◇ psi · ▸ ricerca
+- **T7.6** Esperienze di svolta e conversione · [3] · ⟵ T7.2 · ◇ psi, fil · ▸ ricerca
+- **T7.7** Integrare un'esperienza intensa nella vita ordinaria · [3] · ⟵ T7.6, V1.3 · ◇ psi · ▸ ricerca
+- **T7.8** Maturità contemplativa: criteri possibili · [3–4] · ⟵ T7.3, A5.5 · ◇ psi, fil · ▸ ricerca
+
+## T8 Sonno, sogno, soglie
+- **T8.1** Addormentarsi: che cosa accade all'attenzione · [2] · ⟵ B2.4 · ◇ psi · ▸ ricerca
+- **T8.2** Pratica prima di dormire e qualità del sonno · [3] · ⟵ T8.1, U4.5 · ◇ psi · ▸ ricerca
+- **T8.3** Riposo profondo senza sonno · [3] · ⟵ T8.1 · ◇ psi · ▸ ricerca
+- **T8.4** Sogni e diario dei sogni · [1–2] · ⟵ B5.4 · ◇ psi · ▸ ricerca
+- **T8.5** Sogno lucido: ricerca e prudenza · [3] · ⟵ T8.4, V1.2 · ◇ psi · ▸ ricerca
+- **T8.6** Coscienza durante il sonno senza sogni: un dibattito · [4] · ⟵ T8.3, T3.4 · ◇ psi, fil · ▸ ricerca
+- **T8.7** Meditazione al posto del sonno? Che cosa dicono i dati · [3] · ⟵ T8.2 · ◇ psi · ▸ ricerca
+
+## T9 Tra persone
+- **T9.1** Attenzione condivisa · [2] · ⟵ B4.6 · ◇ psi · ▸ ricerca
+- **T9.2** Sincronia di respiro, battito, movimento · [3] · ⟵ T9.1 · ◇ psi · ▸ ricerca
+- **T9.3** Esperienze collettive: cori, stadi, piazze, riti · [2] · ⟵ T9.1 · ◇ psi · ▸ ricerca
+- **T9.4** Effervescenza collettiva (Durkheim) e fusione di gruppo · [3] · ⟵ T9.3 · ◇ psi, fil · ▸ ricerca
+- **T9.5** Empatia, contagio emotivo, compassione · [2–3] · ⟵ T5.4 · ◇ psi · ▸ ricerca
+- **T9.6** Meditare insieme e meditare da soli · [2–3] · ⟵ T9.1 · ◇ psi · ▸ ricerca
+- **T9.7** Presenza di chi cura, insegna, ascolta · [2–3] · ⟵ T9.1 · ◇ psi · ▸ ricerca
+- **T9.8** Silenzio condiviso in coppia e in famiglia · [1–2] · ⟵ B8.4 · ◇ psi · ▸ ricerca
+
+## T10 Emozioni contemplative
+- **T10.1** Stupore: definizione, effetti, ricerca · [2–3] · ⟵ B9.2 · ◇ psi · ▸ ricerca
+- **T10.2** Pace, serenità, contentezza · [2] · ⟵ A7.5 · ◇ psi · ▸ ricerca
+- **T10.3** Gratitudine: che cosa mostrano gli studi · [2–3] · ⟵ B4.3 · ◇ psi · ▸ ricerca
+- **T10.4** Commozione ed elevazione morale · [3] · ⟵ T10.1 · ◇ psi, fil · ▸ ricerca
+- **T10.5** Noia: segnale, soglia, risorsa · [1–2] · ⟵ S4.16 · ◇ psi · ▸ ricerca
+- **T10.6** Paura e sgomento nella contemplazione · [3] · ⟵ T10.1, V1.1 · ◇ psi · ▸ ricerca
+- **T10.7** Tenerezza e gentilezza verso di sé · [2] · ⟵ B4.2 · ◇ psi · ▸ ricerca
+- **T10.8** Nostalgia, malinconia, senso del tempo che passa · [2] · ⟵ T10.2 · ◇ psi, lin · ▸ ricerca
