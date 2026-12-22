@@ -44,14 +44,14 @@
 - **R4.6** Santería e Palo · [3–4] · ⟵ R4.4 · ▸ tradizione
 - **R4.7** Dogon e Bambara · [3–4] · ⟵ R1.4 · ▸ tradizione
 - **R4.8** Zulu, Xhosa e sangoma · [3] · ⟵ R1.4 · ▸ tradizione
-- **R4.9** Zār e bori: possessione e cura · [3–4] · ⟵ A3.5 · ◇ psi · ▸ tradizione
+- **R4.9** Zār e bori: possessione e cura · [3–4] · ⟵ A3.5 · ▸ tradizione
 - **R4.10** Rastafari: reasoning e livity · [2–3] · ⟵ R1.5 · ◇ lin · ▸ tradizione
 - **R4.11** Bwiti e iboga: contesto · [4] · ⟵ R1.4, V1.4 · ▸ tradizione
 - **R4.12** Ritmo, canto, comunità: contemplare insieme · [2] · ⟵ R4.1, B5.9 · ▸ tradizione
 
 ## R5 Europa popolare
 - **R5.1** Pratiche popolari cristiane e precristiane · [2–3] · ⟵ A3.9 · ▸ tradizione
-- **R5.2** Tarantismo pugliese ed Ernesto De Martino · [2–3] · ⟵ R5.1 · ◇ psi · ▸ tradizione
+- **R5.2** Tarantismo pugliese ed Ernesto De Martino · [2–3] · ⟵ R5.1 · ▸ tradizione
 - **R5.3** Benandanti e culti agrari (Ginzburg) · [3] · ⟵ R5.1 · ▸ tradizione
 - **R5.4** Druidismo antico e moderno · [3] · ⟵ R5.1 · ▸ tradizione
 - **R5.5** Neopaganesimo e Wicca · [3] · ⟵ R5.4 · ▸ tradizione

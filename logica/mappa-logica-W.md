@@ -44,8 +44,8 @@
 ## W4 Insegnare la logica
 - **W4.1** Logica nei curricoli italiani: matematica, filosofia, informatica · [3] · ⟵ A2.2 · ≈ inf:W5.1
 - **W4.2** Dal linguaggio quotidiano ai simboli: un percorso graduale · [3] · ⟵ C2.1 · ◇ lin
-- **W4.3** Misconcezioni sul se... allora e sulla negazione · [3] · ⟵ U1.6, C4.1 · ◇ psi
-- **W4.4** Argomentare e dimostrare: continuità e rottura · [3] · ⟵ F1.1, B1.1 · ◇ psi
+- **W4.3** Misconcezioni sul se... allora e sulla negazione · [3] · ⟵ U1.6, C4.1
+- **W4.4** Argomentare e dimostrare: continuità e rottura · [3] · ⟵ F1.1, B1.1
 - **W4.5** Giochi, rompicapi e storie · [1–2] · ⟵ C8.1
 - **W4.6** Logica attraverso la programmazione · [3] · ⟵ C8.4 · ≈ inf:W1.1
 - **W4.7** Software didattico: Tarski's World, verificatori di prove, Lean · [3] · ⟵ D3.6, F6.3
@@ -53,4 +53,4 @@
 - **W4.9** Debate e comunità di ricerca (philosophy for children) · [2–3] · ⟵ B5.5 · ◇ fil
 - **W4.10** Gare e olimpiadi di logica · [1–2] · ⟵ C8.2
 - **W4.11** Logica nei test di ammissione · [2] · ⟵ C5.2, E3.4
-- **W4.12** Percorsi interdisciplinari: logica, lingua, mente, pratiche contemplative · [3] · ⟵ W4.2, U4.4, S6.7 · ◇ lin, psi, fil
+- **W4.12** Percorsi interdisciplinari: logica, lingua, mente, pratiche contemplative · [3] · ⟵ W4.2, U4.4, S6.7 · ◇ lin, fil

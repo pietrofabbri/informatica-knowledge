@@ -36,7 +36,7 @@
 - **I2.8** Nichiren e la recitazione del Loto · [2–3] · ⟵ G4.1, B5.1 · ▸ tradizione
 - **I2.9** Sōka Gakkai e Risshō Kōsei-kai · [2–3] · ⟵ I2.8 · ▸ tradizione
 - **I2.10** Kaihōgyō: i monaci maratoneti · [3] · ⟵ I2.2, B6.2 · ▸ tradizione
-- **I2.11** Naikan: esame di gratitudine · [2–3] · ⟵ I1.6 · ◇ psi · ▸ tradizione
+- **I2.11** Naikan: esame di gratitudine · [2–3] · ⟵ I1.6 · ▸ tradizione
 - **I2.12** Shugendō: gli asceti della montagna · [3–4] · ⟵ K2.1, I2.3 · ▸ tradizione
 
 ## I3 Zen
@@ -45,7 +45,7 @@
 - **I3.3** Zen Ōbaku · [4] · ⟵ I1.13 · ▸ tradizione
 - **I3.4** Zazen: solo sedersi (shikantaza) · [2–3] · ⟵ I3.2, B6.1 · ◇ psi · ▸ tradizione
 - **I3.5** Kōan · [3] · ⟵ I3.1 · ≈ log:M6.4, log:V4.5 · ◇ lin, fil · ▸ tradizione
-- **I3.6** Kenshō e satori · [3] · ⟵ I3.5, F4.5 · ⇄ log:F5.5 · ◇ psi · ▸ tradizione
+- **I3.6** Kenshō e satori · [3] · ⟵ I3.5, F4.5 · ⇄ log:F5.5 · ▸ tradizione
 - **I3.7** Sesshin e vita in monastero · [2–3] · ⟵ I3.4, B7.2 · ▸ tradizione
 - **I3.8** Dōgen: pratica e risveglio sono uno · [3–4] · ⟵ I3.2 · ◇ fil · ▸ tradizione
 - **I3.9** Essere-tempo (uji) · [4] · ⟵ I3.8 · ⇄ log:M3.9 · ◇ fil · ▸ tradizione

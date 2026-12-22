@@ -48,7 +48,7 @@
 - **U3.7** Armi autonome e tecnologie a duplice uso · [3] · ⟵ U3.4
 - **U3.8** Etica della ricerca informatica e trattamento di dati sensibili · [3] · ⟵ U3.1, U4.1
 - **U3.9** Hacking etico e divulgazione responsabile delle vulnerabilità · [2–3] · ⟵ U3.1, N1.3
-- **U3.10** Chatbot di compagnia: relazioni, dipendenza, tutela dei minori · [1–2] · ⟵ U7.6, O6.4 · (v1.2, aggiornamento 2026) · ◇ psi
+- **U3.10** Chatbot di compagnia: relazioni, dipendenza, tutela dei minori · [1–2] · ⟵ U7.6, O6.4 · (v1.2, aggiornamento 2026)
 
 ## U4 Diritto
 - **U4.1** Protezione dei dati personali: GDPR, principi, basi giuridiche, diritti dell'interessato · [1–2] · ⟵ U3.1
@@ -96,7 +96,7 @@
 - **U7.3** Valutare le fonti; disinformazione e misinformazione · [1] · ⟵ —
 - **U7.4** Bolle di filtro e algoritmi di raccomandazione (livello divulgativo) · [1–2] · ⟵ U7.3
 - **U7.5** Deepfake e contenuti generati dall'IA · [1–2] · ⟵ U7.3
-- **U7.6** Benessere digitale, uso problematico, design persuasivo · [1] · ⟵ U7.1 · ◇ psi
+- **U7.6** Benessere digitale, uso problematico, design persuasivo · [1] · ⟵ U7.1
 - **U7.7** Cyberbullismo, comportamento online, netiquette · [1] · ⟵ U7.1
 - **U7.8** Divario digitale (di accesso e di competenze) · [1–2] · ⟵ —
 - **U7.9** Partecipazione civica digitale · [2] · ⟵ U7.3

@@ -1,6 +1,6 @@
 # Mappa degli studi contemplativi: documento madre
 
-**Versione:** 0.2.0 (aggiunti i temi non legati a una tradizione) · **Data:** 22/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.2.1 (aggiunti i temi non legati a una tradizione) · **Data:** 22/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge>, cartella `contemplativi/`. **Progetto generale:** `../PROGETTO.md`.
 
 ## Che cos'è
@@ -106,7 +106,7 @@ Una mappa delle tradizioni e delle pratiche contemplative, e di ciò che si stud
 |---|---|---|---|
 | Logica | 41 | 94 | |
 | Informatica | 1 | 64 | |
-| Psicologia | | | 438 |
+| Psicologia (scritti nella mappa della psicologia) | 91 | 373 | 32 |
 | Filosofia | | | 333 |
 | Linguistica | | | 122 |
 
@@ -162,9 +162,10 @@ Confronto con tre fonti. Un controllo del genere dice che i grandi temi ci sono,
 1. Revisione umana, a partire dalle aree che l'autore conosce di persona: C (yoga), L (arti del corpo), poi A, B, V, W.
 2. Far leggere O, Q, R, N a chi conosce quelle tradizioni.
 3. Tipo di contenuto nodo per nodo, dove quello del ramo non è adatto.
-4. Mappa della psicologia: è la disciplina con più agganci (438).
+4. Rileggere i 32 nodi ancora in attesa di un collegamento con la psicologia.
 
 ## Registro modifiche
 
+- **v0.2.1 (22/12/2026)**: 406 nodi collegati alla nuova mappa della psicologia (464 collegamenti). Nodi e prerequisiti invariati.
 - **v0.2.0 (22/12/2026)**: 285 nodi in 33 rami nuovi, non legati a una tradizione (A5–A7, B8–B11, L6–L7, S6–S9, T6–T10, U6–U10, V5–V9, W5–W9); 77 collegamenti in più con logica e informatica. Nodi esistenti, livelli e ID invariati.
 - **v0.1.0 (22/12/2026)**: prima stesura: 23 aree, 1048 nodi, tipo di contenuto, ponti con logica e informatica, confronto con tre fonti.

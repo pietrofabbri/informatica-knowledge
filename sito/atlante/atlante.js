@@ -40,6 +40,9 @@ const GIALLO = ['#8a7420', '#f2dc7a'];                      // colore dei colleg
 const livT = n => n.liv_min === n.liv_max ? n.liv_min : `${n.liv_min}–${n.liv_max}`;
 
 function prepara(d) {
+  if (INS) {                                               // ogni disciplina ha sempre lo stesso colore, come nella ruota
+    const posto = { inf: 0, log: 1, con: 2, lin: 3, psi: 4, fil: 5 }, t = [...TINTE], o = [...TONO]; d.gruppi.forEach((g, i) => { TINTE[i] = t[posto[g.codice]]; TONO[i] = o[posto[g.codice]]; });
+  }
   N = d.nodi.slice().sort((a, b) => natsort(a.id, b.id));
   N.forEach((n, i) => { n.i = i; I[n.id] = n; n.dopo = []; n.ramo = ramoDi(n.id); n.liv = Math.max(1, Math.ceil((n.liv_min + n.liv_max) / 2 - .5)); });
   N.forEach(n => n.prima = n.prereq_espansi.map(p => { I[p].dopo.push(n); archi.push([I[p], n]); return I[p]; }));

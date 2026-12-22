@@ -17,12 +17,12 @@
 - **Q1.8** Rābiʿa al-ʿAdawiyya: amore senza calcolo · [2–3] · ⟵ Q1.7 · ▸ tradizione
 
 ## Q2 Formazione del sufismo
-- **Q2.1** Muḥāsibī: esame di sé · [3] · ⟵ Q1.7 · ◇ psi · ▸ tradizione
+- **Q2.1** Muḥāsibī: esame di sé · [3] · ⟵ Q1.7 · ▸ tradizione
 - **Q2.2** Junayd e la sobrietà · [3] · ⟵ Q2.1 · ▸ tradizione
 - **Q2.3** Bisṭāmī e l'ebbrezza · [3] · ⟵ Q2.2 · ▸ tradizione
 - **Q2.4** Ḥallāj: "Io sono il Vero" · [3] · ⟵ Q2.3 · ⇄ log:S2.12 · ◇ lin, fil · ▸ tradizione
-- **Q2.5** Fanāʾ e baqāʾ: estinzione e permanenza · [3–4] · ⟵ Q2.2 · ◇ fil, psi · ▸ tradizione
-- **Q2.6** Stazioni e stati · [3] · ⟵ Q2.2 · ◇ psi · ▸ tradizione
+- **Q2.5** Fanāʾ e baqāʾ: estinzione e permanenza · [3–4] · ⟵ Q2.2 · ◇ fil · ▸ tradizione
+- **Q2.6** Stazioni e stati · [3] · ⟵ Q2.2 · ▸ tradizione
 - **Q2.7** Al-Qushayrī, al-Hujwīrī, al-Sarrāj: i manuali · [3–4] · ⟵ Q2.6 · ▸ tradizione
 - **Q2.8** Al-Ghazālī: crisi e vivificazione · [3] · ⟵ Q2.7 · ≈ log:V5.6 · ◇ fil · ▸ tradizione
 - **Q2.9** L'anima e i suoi gradi (nafs) · [3] · ⟵ Q2.6 · ◇ psi · ▸ tradizione

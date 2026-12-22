@@ -42,7 +42,8 @@
   text { fill:var(--tx); font-size:11.5px; } text.d { font-size:15px; font-weight:650; } text { cursor:pointer; } text.k { fill:var(--tx2); }
   #tip { position:fixed; z-index:9; display:none; pointer-events:none; max-width:290px; background:var(--pan2); border:1px solid var(--line); border-radius:7px; padding:7px 10px; font-size:13px; } #tip small { display:block; color:var(--tx2); font-size:12px; }
   #come { position:absolute; left:16px; bottom:14px; max-width:330px; font-size:13px; } #come summary { cursor:pointer; font-weight:600; } #come p { margin:5px 0 0; color:var(--tx2); }
-  @media (max-width:900px) { #app { grid-template-columns:1fr; grid-template-rows:100vw auto; height:auto; } #pan { border:0; border-top:1px solid var(--line); overflow:visible; } #come { display:none; } text { font-size:9px; } text.d { font-size:12px; } }
+  th:first-child { white-space:nowrap; }
+  @media (max-width:900px) { table { font-size:12px; } th,td { padding-right:5px; } thead th { font-size:11px; } #app { grid-template-columns:1fr; grid-template-rows:100vw auto; height:auto; } #pan { border:0; border-top:1px solid var(--line); overflow:visible; } #come { display:none; } text { font-size:9px; } text.d { font-size:12px; } }
 </style>
 </head>
 <body>

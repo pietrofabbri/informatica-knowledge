@@ -4,7 +4,7 @@
   "codice": "inf",
   "nome": "Informatica",
   "stato": "attiva",
-  "versione": "0.7.2",
+  "versione": "0.7.3",
   "cartella": ".",
   "gruppi": [
    {
@@ -66,7 +66,7 @@
   "codice": "log",
   "nome": "Logica",
   "stato": "attiva",
-  "versione": "0.1.1",
+  "versione": "0.1.2",
   "cartella": "logica",
   "gruppi": [
    {
@@ -132,13 +132,70 @@
  "psicologia": {
   "codice": "psi",
   "nome": "Psicologia",
-  "stato": "prevista"
+  "stato": "attiva",
+  "versione": "0.1.0",
+  "cartella": "psicologia",
+  "gruppi": [
+   {
+    "nome": "Basi e metodo",
+    "aree": {
+     "A": "Storia e teorie",
+     "B": "Metodi di ricerca",
+     "C": "Statistica e misura"
+    }
+   },
+   {
+    "nome": "Cervello e processi di base",
+    "aree": {
+     "D": "Cervello",
+     "E": "Percezione e azione",
+     "F": "Attenzione, coscienza",
+     "G": "Apprendimento",
+     "H": "Memoria"
+    }
+   },
+   {
+    "nome": "Pensiero ed emozioni",
+    "aree": {
+     "I": "Pensiero e decisione",
+     "J": "Linguaggio",
+     "K": "Emozioni",
+     "L": "Motivazione"
+    }
+   },
+   {
+    "nome": "Persona e sviluppo",
+    "aree": {
+     "M": "Sviluppo",
+     "N": "Personalità",
+     "O": "Sé e relazioni"
+    }
+   },
+   {
+    "nome": "Società, scuola, lavoro",
+    "aree": {
+     "P": "Psicologia sociale",
+     "Q": "Cultura e ambiente",
+     "R": "Educazione",
+     "S": "Lavoro, sport, tecnologia"
+    }
+   },
+   {
+    "nome": "Salute e professione",
+    "aree": {
+     "T": "Salute e stress",
+     "U": "Psicopatologia",
+     "V": "Psicoterapia",
+     "W": "Professione, didattica"
+    }
+   }
+  ]
  },
  "contemplativi": {
   "codice": "con",
   "nome": "Studi contemplativi",
   "stato": "attiva",
-  "versione": "0.2.0",
+  "versione": "0.2.1",
   "cartella": "contemplativi",
   "gruppi": [
    {

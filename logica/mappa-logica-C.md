@@ -11,7 +11,7 @@
 - **C1.2** Negazione · [1] · ⟵ C1.1 · ≈ inf:A2.1.2 · ◇ lin
 - **C1.3** Congiunzione · [1] · ⟵ C1.1 · ≈ inf:A2.1.2 · ◇ lin
 - **C1.4** Disgiunzione inclusiva ed esclusiva · [1] · ⟵ C1.1 · ≈ inf:A2.1.3 · ◇ lin
-- **C1.5** Condizionale materiale · [1–2] · ⟵ C1.1 · ≈ inf:A2.1.3 · ◇ lin, psi
+- **C1.5** Condizionale materiale · [1–2] · ⟵ C1.1 · ≈ inf:A2.1.3 · ◇ lin
 - **C1.6** Bicondizionale · [1–2] · ⟵ C1.5 · ≈ inf:A2.1.3
 - **C1.7** Alfabeto e formule ben formate · [2] · ⟵ C1.2, C1.3, C1.4, C1.5, A4.5 · ≈ inf:A2.4.1
 - **C1.8** Parentesi, priorità, connettivo principale · [1–2] · ⟵ C1.3, C1.4, C1.5
@@ -23,7 +23,7 @@
 - **C2.1** Tradurre e, o, non, se... allora · [1–2] · ⟵ C1.2, C1.3, C1.4, C1.5 · ◇ lin
 - **C2.2** Ma, sebbene, a meno che, solo se, né... né · [2] · ⟵ C2.1 · ◇ lin
 - **C2.3** Solo se, se, se e solo se · [2] · ⟵ C2.1, A2.11, C1.6
-- **C2.4** I paradossi dell'implicazione materiale · [2–3] · ⟵ C1.5, C3.2 · ◇ lin, fil, psi
+- **C2.4** I paradossi dell'implicazione materiale · [2–3] · ⟵ C1.5, C3.2 · ◇ lin, fil
 - **C2.5** Che cosa la traduzione perde: tempo, causa, contrasto · [2–3] · ⟵ C2.2 · ◇ lin
 - **C2.6** O inclusivo o esclusivo: significato o implicatura? · [3] · ⟵ C1.4, T2.3 · ◇ lin
 
@@ -43,7 +43,7 @@
 ## C4 Equivalenze e forme normali
 - **C4.1** Leggi di De Morgan e doppia negazione · [1–2] · ⟵ C3.6 · ≈ inf:A2.1.5
 - **C4.2** Commutatività, associatività, distributività, assorbimento · [1–2] · ⟵ C3.6 · ≈ inf:D1.3
-- **C4.3** Contronominale, conversa, inversa · [1–2] · ⟵ C3.6 · ◇ psi
+- **C4.3** Contronominale, conversa, inversa · [1–2] · ⟵ C3.6
 - **C4.4** Esportazione e importazione · [2] · ⟵ C3.6
 - **C4.5** Sostituzione uniforme e sostituzione di equivalenti · [3] · ⟵ C3.6, C1.9
 - **C4.6** Forma normale negativa · [2–3] · ⟵ C4.1
@@ -56,7 +56,7 @@
 
 ## C5 Deduzione naturale
 - **C5.1** Regola di inferenza: passare da premesse a conclusione guardando solo la forma · [2] · ⟵ C3.7 · ≈ inf:A2.1.7
-- **C5.2** Modus ponens e modus tollens · [1–2] · ⟵ C1.5, A2.2 · ≈ inf:A2.1.7 · ◇ psi
+- **C5.2** Modus ponens e modus tollens · [1–2] · ⟵ C1.5, A2.2 · ≈ inf:A2.1.7
 - **C5.3** Sillogismo disgiuntivo e sillogismo ipotetico · [1–2] · ⟵ C5.2, C1.4
 - **C5.4** Regole di introduzione ed eliminazione · [2–3] · ⟵ C5.1, C5.2 · ≈ inf:A2.1.7
 - **C5.5** Assunzioni temporanee e loro scarico · [2–3] · ⟵ C5.4, A1.10
@@ -65,7 +65,7 @@
 - **C5.8** Riduzione all'assurdo · [2–3] · ⟵ C5.5 · ≈ inf:A2.3.3
 - **C5.9** Stile di Fitch e stile di Gentzen · [3] · ⟵ C5.6, C5.7, C5.8
 - **C5.10** Regole derivate · [2–3] · ⟵ C5.4
-- **C5.11** Strategie per trovare una prova · [2–3] · ⟵ C5.6, C5.8 · ◇ psi
+- **C5.11** Strategie per trovare una prova · [2–3] · ⟵ C5.6, C5.8
 
 ## C6 Altri sistemi di prova
 - **C6.1** Sistemi assiomatici alla Hilbert · [3] · ⟵ C5.1, A4.6 · ≈ inf:A2.4.2

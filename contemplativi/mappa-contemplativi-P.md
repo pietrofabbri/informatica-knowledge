@@ -7,7 +7,7 @@
 ---
 
 ## P1 Monachesimo latino
-- **P1.1** Agostino: interiorità e memoria · [2–3] · ⟵ O1.1 · ◇ fil, psi · ▸ tradizione
+- **P1.1** Agostino: interiorità e memoria · [2–3] · ⟵ O1.1 · ◇ fil · ▸ tradizione
 - **P1.2** Cassiano: ponte tra Egitto e Occidente · [3] · ⟵ O1.3 · ▸ tradizione
 - **P1.3** Benedetto: preghiera, lavoro, stabilità · [2] · ⟵ O1.2 · ▸ tradizione
 - **P1.4** Liturgia delle ore · [2] · ⟵ P1.3, B7.7 · ▸ tradizione
@@ -42,10 +42,10 @@
 
 ## P3 Età moderna
 - **P3.1** Ignazio di Loyola: Esercizi spirituali · [2–3] · ⟵ P1.5, B5.5 · ◇ psi · ▸ tradizione
-- **P3.2** Esame e discernimento ignaziano · [2] · ⟵ P3.1 · ◇ psi · ▸ tradizione
+- **P3.2** Esame e discernimento ignaziano · [2] · ⟵ P3.1 · ▸ tradizione
 - **P3.3** Teresa d'Avila: il castello interiore · [2–3] · ⟵ P1.5 · ◇ psi · ▸ tradizione
 - **P3.4** Giovanni della Croce: la notte oscura · [3] · ⟵ P3.3 · ⇄ log:V6.5 · ◇ psi, lin · ▸ tradizione
-- **P3.5** Notte oscura e depressione: distinguere · [3–4] · ⟵ P3.4, V1.3 · ◇ psi · ▸ tradizione
+- **P3.5** Notte oscura e depressione: distinguere · [3–4] · ⟵ P3.4, V1.3 · ▸ tradizione
 - **P3.6** Francesco di Sales · [3] · ⟵ P3.3 · ▸ tradizione
 - **P3.7** Quietismo: Molinos, Guyon, Fénelon · [3–4] · ⟵ P3.4 · ▸ tradizione
 - **P3.8** Lorenzo della Risurrezione: la presenza nelle faccende · [2] · ⟵ P1.3 · ▸ tradizione
@@ -66,7 +66,7 @@
 - **P4.8** Shaker · [3] · ⟵ P4.3 · ▸ tradizione
 - **P4.9** Swedenborg · [3–4] · ⟵ P4.4 · ▸ tradizione
 - **P4.10** Anglicani: poeti metafisici, Evelyn Underhill · [3] · ⟵ P2.11 · ◇ lin · ▸ tradizione
-- **P4.11** Pentecostalismo: preghiera e glossolalia · [3] · ⟵ O1.1 · ◇ lin, psi · ▸ tradizione
+- **P4.11** Pentecostalismo: preghiera e glossolalia · [3] · ⟵ O1.1 · ◇ lin · ▸ tradizione
 - **P4.12** Spirituals e silenzio nelle chiese afroamericane · [2–3] · ⟵ O1.1 · ◇ lin · ▸ tradizione
 - **P4.13** Howard Thurman · [2–3] · ⟵ P4.12 · ▸ tradizione
 

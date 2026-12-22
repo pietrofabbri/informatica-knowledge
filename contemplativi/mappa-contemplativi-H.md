@@ -34,17 +34,17 @@
 - **H2.14** Yoginī e maestre tibetane: Yeshe Tsogyal, Khandro · [3–4] · ⟵ H1.9 · ▸ tradizione
 
 ## H3 Pratiche
-- **H3.1** Śamatha in nove stadi · [3] · ⟵ B2.8, G4.7 · ◇ psi · ▸ pratica
+- **H3.1** Śamatha in nove stadi · [3] · ⟵ B2.8, G4.7 · ▸ pratica
 - **H3.2** Lojong: addestrare la mente · [2–3] · ⟵ G1.2 · ◇ psi · ▸ pratica
-- **H3.3** Tonglen: dare e ricevere · [3] · ⟵ H3.2 · ◇ psi · ▸ pratica
+- **H3.3** Tonglen: dare e ricevere · [3] · ⟵ H3.2 · ▸ pratica
 - **H3.4** Lamrim: contemplazioni graduali · [3] · ⟵ H2.5 · ▸ pratica
 - **H3.5** Dibattito monastico · [2–3] · ⟵ G4.7 · ≈ log:V2.11 · ◇ fil, lin · ▸ pratica
 - **H3.6** Mahāmudrā · [4] · ⟵ H2.2, H1.4 · ◇ psi, fil · ▸ pratica
 - **H3.7** Dzogchen: riconoscere la natura della mente · [4] · ⟵ H2.1, H1.4 · ◇ psi, fil · ▸ pratica
 - **H3.8** Trekchö e tögal: descrizione · [4] · ⟵ H3.7 · ▸ pratica
 - **H3.9** Sei yoga di Nāropa · [4] · ⟵ H1.7 · ▸ pratica
-- **H3.10** Tummo: calore interno · [4] · ⟵ H3.9, V1.4, B6.4 · ◇ psi · ▸ pratica
-- **H3.11** Yoga del sogno e del sonno · [4] · ⟵ H3.9, B6.6 · ◇ psi · ▸ pratica
+- **H3.10** Tummo: calore interno · [4] · ⟵ H3.9, V1.4, B6.4 · ▸ pratica
+- **H3.11** Yoga del sogno e del sonno · [4] · ⟵ H3.9, B6.6 · ▸ pratica
 - **H3.12** Bardo e preparazione alla morte · [3–4] · ⟵ H1.3, B3.7 · ▸ pratica
 - **H3.13** Prostrazioni, circumambulazione, mulini di preghiera · [1–2] · ⟵ B6.3 · ▸ pratica
 - **H3.14** Maṇḍala di sabbia · [2] · ⟵ B5.6 · ▸ pratica

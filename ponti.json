@@ -4,7 +4,7 @@
    "codice": "inf",
    "nome": "Informatica",
    "stato": "attiva",
-   "versione": "0.7.2",
+   "versione": "0.7.3",
    "cartella": ".",
    "gruppi": [
     {
@@ -66,7 +66,7 @@
    "codice": "log",
    "nome": "Logica",
    "stato": "attiva",
-   "versione": "0.1.1",
+   "versione": "0.1.2",
    "cartella": "logica",
    "gruppi": [
     {
@@ -132,13 +132,70 @@
   "psicologia": {
    "codice": "psi",
    "nome": "Psicologia",
-   "stato": "prevista"
+   "stato": "attiva",
+   "versione": "0.1.0",
+   "cartella": "psicologia",
+   "gruppi": [
+    {
+     "nome": "Basi e metodo",
+     "aree": {
+      "A": "Storia e teorie",
+      "B": "Metodi di ricerca",
+      "C": "Statistica e misura"
+     }
+    },
+    {
+     "nome": "Cervello e processi di base",
+     "aree": {
+      "D": "Cervello",
+      "E": "Percezione e azione",
+      "F": "Attenzione, coscienza",
+      "G": "Apprendimento",
+      "H": "Memoria"
+     }
+    },
+    {
+     "nome": "Pensiero ed emozioni",
+     "aree": {
+      "I": "Pensiero e decisione",
+      "J": "Linguaggio",
+      "K": "Emozioni",
+      "L": "Motivazione"
+     }
+    },
+    {
+     "nome": "Persona e sviluppo",
+     "aree": {
+      "M": "Sviluppo",
+      "N": "Personalità",
+      "O": "Sé e relazioni"
+     }
+    },
+    {
+     "nome": "Società, scuola, lavoro",
+     "aree": {
+      "P": "Psicologia sociale",
+      "Q": "Cultura e ambiente",
+      "R": "Educazione",
+      "S": "Lavoro, sport, tecnologia"
+     }
+    },
+    {
+     "nome": "Salute e professione",
+     "aree": {
+      "T": "Salute e stress",
+      "U": "Psicopatologia",
+      "V": "Psicoterapia",
+      "W": "Professione, didattica"
+     }
+    }
+   ]
   },
   "contemplativi": {
    "codice": "con",
    "nome": "Studi contemplativi",
    "stato": "attiva",
-   "versione": "0.2.0",
+   "versione": "0.2.1",
    "cartella": "contemplativi",
    "gruppi": [
     {
@@ -1735,6 +1792,5074 @@
    "a": "inf:W1.1",
    "titolo_a": "Definizioni del pensiero computazionale (Wing, 2006) e dibattito",
    "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:A1.2",
+   "titolo_da": "Psicologia ingenua e psicologia scientifica",
+   "a": "log:B7.1",
+   "titolo_a": "Fatti, opinioni, giudizi di valore",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:A1.6",
+   "titolo_da": "Miti comuni sulla psicologia",
+   "a": "con:W4.2",
+   "titolo_a": "Riconoscere una fonte affidabile sulla meditazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:A1.8",
+   "titolo_da": "Mente e corpo: le posizioni di fondo",
+   "a": "inf:U2.4",
+   "titolo_a": "Mente e macchina: funzionalismo, coscienza artificiale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:A1.8",
+   "titolo_da": "Mente e corpo: le posizioni di fondo",
+   "a": "con:T6.1",
+   "titolo_a": "Il problema difficile della coscienza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:A1.8",
+   "titolo_da": "Mente e corpo: le posizioni di fondo",
+   "a": "con:T6.5",
+   "titolo_a": "Esperienza fenomenica minima: la proposta di Metzinger",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:A2.1",
+   "titolo_da": "L'anima da Aristotele al Medioevo",
+   "a": "con:P1.1",
+   "titolo_a": "Agostino: interiorità e memoria",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:A2.5",
+   "titolo_da": "Introspezione: metodo e crisi",
+   "a": "con:T1.4",
+   "titolo_a": "Limiti dell'introspezione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:A2.5",
+   "titolo_da": "Introspezione: metodo e crisi",
+   "a": "log:M1.3",
+   "titolo_a": "Introspezione positiva e negativa",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:A2.7",
+   "titolo_da": "William James e il funzionalismo",
+   "a": "con:S2.1",
+   "titolo_a": "William James e le varietà dell'esperienza religiosa",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:A2.7",
+   "titolo_da": "William James e il funzionalismo",
+   "a": "con:W1.3",
+   "titolo_a": "Attenzione come tema educativo: Weil, James, Montessori",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:A3.4",
+   "titolo_da": "Psicoanalisi: l'inconscio di Freud",
+   "a": "con:S2.2",
+   "titolo_a": "Freud, Rolland e il sentimento oceanico",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:A3.5",
+   "titolo_da": "Psicologia analitica di Jung",
+   "a": "con:S2.3",
+   "titolo_a": "Jung: immaginazione attiva, Oriente e cautele",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:A3.8",
+   "titolo_da": "Piaget e l'epistemologia genetica",
+   "a": "log:U3.2",
+   "titolo_a": "Piaget e il pensiero formale; che cosa ne resta",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:A3.10",
+   "titolo_da": "Psicologia umanistica: Maslow, Rogers",
+   "a": "con:S2.5",
+   "titolo_a": "Maslow e le esperienze di picco",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:A3.11",
+   "titolo_da": "Psicologia fenomenologica ed esistenziale",
+   "a": "con:S2.10",
+   "titolo_a": "Fenomenologia: epoché e meditazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:A3.12",
+   "titolo_da": "Psicologia transpersonale: proposte e critiche",
+   "a": "con:S2.6",
+   "titolo_a": "Psicologia transpersonale: contributi e critiche",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:A4.1",
+   "titolo_da": "La rivoluzione cognitiva: la mente elabora informazione",
+   "a": "inf:S13.1",
+   "titolo_a": "Le scienze cognitive: la mente come elaborazione di informazione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:A4.2",
+   "titolo_da": "Mente come calcolatore: la metafora e i suoi limiti",
+   "a": "inf:S3.6",
+   "titolo_a": "Reti neurali artificiali e cervello: analogie e differenze",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:A4.2",
+   "titolo_da": "Mente come calcolatore: la metafora e i suoi limiti",
+   "a": "log:I5.15",
+   "titolo_a": "L'argomento di Lucas e Penrose contro il meccanicismo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:A4.2",
+   "titolo_da": "Mente come calcolatore: la metafora e i suoi limiti",
+   "a": "log:I3.7",
+   "titolo_a": "Che cosa dice (e non dice) l'indecidibilità su menti e macchine",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:A4.2",
+   "titolo_da": "Mente come calcolatore: la metafora e i suoi limiti",
+   "a": "log:Q6.1",
+   "titolo_a": "IA simbolica: rappresentare conoscenza con la logica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:A4.5",
+   "titolo_da": "Connessionismo",
+   "a": "inf:S3.6",
+   "titolo_a": "Reti neurali artificiali e cervello: analogie e differenze",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:A4.5",
+   "titolo_da": "Connessionismo",
+   "a": "log:P2.8",
+   "titolo_a": "Problema del frame",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:A4.6",
+   "titolo_da": "Mente incarnata, situata, estesa, enattiva",
+   "a": "con:T6.7",
+   "titolo_a": "Mente incarnata, situata, enattiva",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:A4.6",
+   "titolo_da": "Mente incarnata, situata, estesa, enattiva",
+   "a": "con:S2.11",
+   "titolo_a": "Varela e la neurofenomenologia",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:A4.7",
+   "titolo_da": "Psicologia evoluzionistica: ipotesi e critiche",
+   "a": "log:U2.7",
+   "titolo_a": "Contratti sociali e schemi pragmatici",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:A4.11",
+   "titolo_da": "Cervello come macchina di previsione",
+   "a": "inf:S13.5",
+   "titolo_a": "Modelli bayesiani della cognizione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:A4.11",
+   "titolo_da": "Cervello come macchina di previsione",
+   "a": "con:U2.7",
+   "titolo_a": "Codifica predittiva e meditazione: ipotesi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:A4.12",
+   "titolo_da": "Architetture cognitive",
+   "a": "inf:S13.2",
+   "titolo_a": "Architetture cognitive (ACT-R, SOAR)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:A5.2",
+   "titolo_da": "Libertà e determinismo in psicologia",
+   "a": "con:T3.5",
+   "titolo_a": "Libero arbitrio e non sé",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:A5.2",
+   "titolo_da": "Libertà e determinismo in psicologia",
+   "a": "log:S6.3",
+   "titolo_a": "Determinismo e argomenti fatalisti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:A5.6",
+   "titolo_da": "Costrutti psicologici: esistono o sono etichette?",
+   "a": "log:A5.9",
+   "titolo_a": "Concetto e designazione: come le etichette ritagliano l'esperienza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:A5.6",
+   "titolo_da": "Costrutti psicologici: esistono o sono etichette?",
+   "a": "log:S4.3",
+   "titolo_a": "Impegno ontologico: esistere è essere valore di una variabile",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:A5.7",
+   "titolo_da": "La psicologia è una scienza? Statuto e dibattiti",
+   "a": "log:P3.5",
+   "titolo_a": "Falsificazione (Popper)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:A5.9",
+   "titolo_da": "Il soggetto della ricerca: campioni WEIRD",
+   "a": "log:U3.8",
+   "titolo_a": "Differenze culturali nel ragionamento: evidenze e critiche",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:A5.9",
+   "titolo_da": "Il soggetto della ricerca: campioni WEIRD",
+   "a": "con:U3.9",
+   "titolo_a": "Differenze culturali: pratiche e campioni di ricerca",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:B1.1",
+   "titolo_da": "Dalla domanda all'ipotesi",
+   "a": "log:M6.3",
+   "titolo_a": "Fare buone domande: presupposti e tipi di risposta",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:B1.1",
+   "titolo_da": "Dalla domanda all'ipotesi",
+   "a": "con:W9.1",
+   "titolo_a": "Che cosa non sappiamo ancora: una lista ragionata",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:B1.2",
+   "titolo_da": "Osservare senza interpretare",
+   "a": "log:U4.7",
+   "titolo_a": "Osservazione e interpretazione: separare il dato dal giudizio",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:B1.2",
+   "titolo_da": "Osservare senza interpretare",
+   "a": "con:B11.4",
+   "titolo_a": "Osservare un fenomeno prima di spiegarlo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:B1.2",
+   "titolo_da": "Osservare senza interpretare",
+   "a": "con:A4.1",
+   "titolo_a": "Racconto di un'esperienza e interpretazione dell'esperienza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:B1.3",
+   "titolo_da": "Variabili e definizioni operative",
+   "a": "con:S1.4",
+   "titolo_a": "Definizioni operative di mindfulness",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:B1.4",
+   "titolo_da": "Validità interna ed esterna",
+   "a": "log:A2.1",
+   "titolo_a": "Verità delle premesse e tenuta del ragionamento sono due questioni distinte",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:B1.5",
+   "titolo_da": "Correlazione non è causa",
+   "a": "log:B2.5",
+   "titolo_a": "Argomento causale; correlazione e causa",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:B1.5",
+   "titolo_da": "Correlazione non è causa",
+   "a": "inf:A7.1.6",
+   "titolo_a": "Correlazione e causalità; paradosso di Simpson",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:B1.6",
+   "titolo_da": "Senno di poi, conferme, aneddoti: errori di chi osserva",
+   "a": "log:U1.8",
+   "titolo_a": "Compito 2-4-6 e ricerca di conferme",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:B1.6",
+   "titolo_da": "Senno di poi, conferme, aneddoti: errori di chi osserva",
+   "a": "log:B4.8",
+   "titolo_a": "Generalizzazione indebita e casi scelti apposta",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:B1.7",
+   "titolo_da": "Cercare e leggere un articolo scientifico",
+   "a": "inf:U7.3",
+   "titolo_a": "Valutare le fonti; disinformazione e misinformazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:B1.8",
+   "titolo_da": "Falsificabilità e teorie psicologiche",
+   "a": "log:P3.5",
+   "titolo_a": "Falsificazione (Popper)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:B2.1",
+   "titolo_da": "Esperimento: manipolare, controllare, assegnare a caso",
+   "a": "inf:Q15.3",
+   "titolo_a": "Esperimenti controllati",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:B2.2",
+   "titolo_da": "Gruppi di controllo, placebo, cecità",
+   "a": "con:U1.3",
+   "titolo_a": "Aspettative ed effetto placebo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:B2.2",
+   "titolo_da": "Gruppi di controllo, placebo, cecità",
+   "a": "con:U1.2",
+   "titolo_a": "Gruppi di controllo passivi e attivi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:B2.6",
+   "titolo_da": "Studi longitudinali, trasversali, sequenziali",
+   "a": "con:U1.4",
+   "titolo_a": "Studi longitudinali e studi su esperti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:B2.9",
+   "titolo_da": "Interviste e colloqui di ricerca",
+   "a": "inf:Q15.4",
+   "titolo_a": "Metodi qualitativi: interviste, osservazione, analisi tematica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:B2.9",
+   "titolo_da": "Interviste e colloqui di ricerca",
+   "a": "con:T1.2",
+   "titolo_a": "Intervista microfenomenologica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:B2.9",
+   "titolo_da": "Interviste e colloqui di ricerca",
+   "a": "con:T1.1",
+   "titolo_a": "Raccontare un'esperienza senza interpretarla subito",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:B2.9",
+   "titolo_da": "Interviste e colloqui di ricerca",
+   "a": "con:A2.3",
+   "titolo_a": "Prima persona critica: provare una pratica senza doverci credere",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:B2.9",
+   "titolo_da": "Interviste e colloqui di ricerca",
+   "a": "con:W9.6",
+   "titolo_a": "Come unire prima e terza persona",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:B2.10",
+   "titolo_da": "Studio di caso e disegni a caso singolo",
+   "a": "con:U8.7",
+   "titolo_a": "Studi su un singolo caso e autosperimentazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:B2.12",
+   "titolo_da": "Campionamento dell'esperienza nella vita quotidiana",
+   "a": "con:T1.3",
+   "titolo_a": "Campionamento dell'esperienza",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:B2.15",
+   "titolo_da": "Studi clinici controllati",
+   "a": "con:U1.9",
+   "titolo_a": "Misurare la dose di pratica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:B2.15",
+   "titolo_da": "Studi clinici controllati",
+   "a": "con:U4.6",
+   "titolo_a": "Yoga: che cosa mostrano le revisioni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:B2.15",
+   "titolo_da": "Studi clinici controllati",
+   "a": "con:U4.7",
+   "titolo_a": "Tai chi e qigong: equilibrio, cadute, dolore",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:B3.1",
+   "titolo_da": "Quando la qualità conta più del numero",
+   "a": "con:U8.5",
+   "titolo_a": "Metodi qualitativi: temi, narrazioni, teoria fondata",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:B3.2",
+   "titolo_da": "Analisi tematica",
+   "a": "inf:Q15.4",
+   "titolo_a": "Metodi qualitativi: interviste, osservazione, analisi tematica",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:B3.6",
+   "titolo_da": "Etnografia e osservazione partecipante",
+   "a": "con:A2.9",
+   "titolo_a": "Etnografia: studiare le pratiche dal vivo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:B3.9",
+   "titolo_da": "Metodi misti",
+   "a": "con:U8.6",
+   "titolo_a": "Metodi misti: unire racconto e misura",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:B4.1",
+   "titolo_da": "La crisi della replicabilità",
+   "a": "con:U1.6",
+   "titolo_a": "Crisi di replicabilità",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:B4.1",
+   "titolo_da": "La crisi della replicabilità",
+   "a": "log:B7.8",
+   "titolo_a": "Argomentazione nella scienza: ipotesi, prove, revisione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:B4.2",
+   "titolo_da": "Pratiche discutibili: p-hacking e ipotesi a posteriori",
+   "a": "con:U1.7",
+   "titolo_a": "Conflitti di interesse e ricercatori praticanti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:B4.4",
+   "titolo_da": "Preregistrazione e registered report",
+   "a": "con:U8.1",
+   "titolo_a": "Registrare uno studio prima di farlo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:B4.6",
+   "titolo_da": "Rassegne sistematiche e meta-analisi",
+   "a": "con:U1.5",
+   "titolo_a": "Meta-analisi: come leggerle",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:B4.8",
+   "titolo_da": "Dati e materiali aperti",
+   "a": "inf:L9.8",
+   "titolo_a": "Riproducibilità dell'analisi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:B4.8",
+   "titolo_da": "Dati e materiali aperti",
+   "a": "inf:L10.1",
+   "titolo_a": "Open data: definizione, licenze, portali nazionali",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:B4.11",
+   "titolo_da": "Come leggere una notizia di psicologia sui giornali",
+   "a": "log:B7.3",
+   "titolo_a": "Leggere statistiche e grafici in un argomento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:B4.11",
+   "titolo_da": "Come leggere una notizia di psicologia sui giornali",
+   "a": "con:V8.6",
+   "titolo_a": "Mezzi di comunicazione e immagine della meditazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:B5.1",
+   "titolo_da": "Consenso informato e diritto di ritirarsi",
+   "a": "con:V1.8",
+   "titolo_a": "Selezione, informazione, consenso",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:B5.4",
+   "titolo_da": "Comitati etici",
+   "a": "con:V6.1",
+   "titolo_a": "Studiare esperienze intime senza invaderle",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:B5.5",
+   "titolo_da": "Ricerca con minori e persone vulnerabili",
+   "a": "con:V1.9",
+   "titolo_a": "Pratica con minori: criteri",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:B5.7",
+   "titolo_da": "Dati psicologici e riservatezza",
+   "a": "inf:U4.1",
+   "titolo_a": "Protezione dei dati personali: GDPR, principi, basi giuridiche, diritti dell'interessato",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:B5.7",
+   "titolo_da": "Dati psicologici e riservatezza",
+   "a": "con:V6.4",
+   "titolo_a": "Dati su respiro, sonno, umore: a chi servono",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:C1.4",
+   "titolo_da": "Correlazione",
+   "a": "inf:A7.1.5",
+   "titolo_a": "Correlazione e regressione lineare semplice",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:C1.6",
+   "titolo_da": "Verifica di ipotesi e valore p: che cosa dice e non dice",
+   "a": "log:B7.3",
+   "titolo_a": "Leggere statistiche e grafici in un argomento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:C1.12",
+   "titolo_da": "Approccio bayesiano",
+   "a": "log:P4.2",
+   "titolo_a": "Probabilità condizionata e teorema di Bayes",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:C1.12",
+   "titolo_da": "Approccio bayesiano",
+   "a": "inf:A7.4.4",
+   "titolo_a": "Inferenza bayesiana",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:C1.14",
+   "titolo_da": "Analisi di rete in psicologia",
+   "a": "con:U7.8",
+   "titolo_a": "Reti di sintomi e di pratiche",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:C1.14",
+   "titolo_da": "Analisi di rete in psicologia",
+   "a": "inf:S14.3",
+   "titolo_a": "Reti complesse: piccolo mondo, invarianza di scala, dinamiche sulle reti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:C1.15",
+   "titolo_da": "Causalità con dati non sperimentali",
+   "a": "log:P5.2",
+   "titolo_a": "Diagrammi causali",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:C2.1",
+   "titolo_da": "Che cosa vuol dire misurare un costrutto",
+   "a": "con:T1.5",
+   "titolo_a": "Scale e questionari di mindfulness ed esperienza mistica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:C2.7",
+   "titolo_da": "Analisi fattoriale",
+   "a": "con:B1.4",
+   "titolo_a": "Classificazione empirica delle tecniche (Matko e Sedlmeier)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:C2.9",
+   "titolo_da": "Test adattivi al computer",
+   "a": "inf:S13.4",
+   "titolo_a": "Psicometria computazionale e test adattivi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:C2.11",
+   "titolo_da": "Test equo: differenze di gruppo e discriminazione",
+   "a": "inf:U3.2",
+   "titolo_a": "Bias algoritmico e discriminazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:C3.4",
+   "titolo_da": "Tempi di reazione",
+   "a": "inf:Q8.9",
+   "titolo_a": "Leggi dell'interazione: Fitts e Hick",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:C3.5",
+   "titolo_da": "Tracciamento dello sguardo",
+   "a": "inf:Q15.5",
+   "titolo_a": "Analisi dell'uso: registrazioni, tracciamento dello sguardo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:C3.6",
+   "titolo_da": "Misure fisiologiche: cuore, pelle, respiro",
+   "a": "con:U6.4",
+   "titolo_a": "Variabilità cardiaca: che cosa indica davvero",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:C3.6",
+   "titolo_da": "Misure fisiologiche: cuore, pelle, respiro",
+   "a": "inf:Q12.2",
+   "titolo_a": "Dispositivi indossabili",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:C3.8",
+   "titolo_da": "Diari e autovalutazioni",
+   "a": "con:W3.4",
+   "titolo_a": "Tenere un diario di pratica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:C3.9",
+   "titolo_da": "Dati digitali e comportamento in rete",
+   "a": "inf:Q15.5",
+   "titolo_a": "Analisi dell'uso: registrazioni, tracciamento dello sguardo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:C3.10",
+   "titolo_da": "Analisi automatica del linguaggio in psicologia",
+   "a": "con:U8.4",
+   "titolo_a": "Analisi automatica di resoconti di esperienza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:C3.10",
+   "titolo_da": "Analisi automatica del linguaggio in psicologia",
+   "a": "inf:P8.1",
+   "titolo_a": "Traduzione automatica: a regole, statistica, neurale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:D1.1",
+   "titolo_da": "Neuroni e sinapsi",
+   "a": "inf:S3.1",
+   "titolo_a": "Il neurone biologico e il potenziale d'azione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:D1.4",
+   "titolo_da": "Sistema nervoso autonomo",
+   "a": "con:L6.4",
+   "titolo_a": "Respiro, battito e sistema nervoso autonomo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:D1.4",
+   "titolo_da": "Sistema nervoso autonomo",
+   "a": "con:U2.8",
+   "titolo_a": "Sistema nervoso autonomo e respiro lento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:D1.4",
+   "titolo_da": "Sistema nervoso autonomo",
+   "a": "con:H3.10",
+   "titolo_a": "Tummo: calore interno",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:D1.9",
+   "titolo_da": "Plasticità cerebrale",
+   "a": "inf:S3.3",
+   "titolo_a": "Reti neurali biologiche e plasticità sinaptica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:D1.9",
+   "titolo_da": "Plasticità cerebrale",
+   "a": "con:U2.4",
+   "titolo_a": "Cambiamenti strutturali: risultati e mancate repliche",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:D1.10",
+   "titolo_da": "Geni, ambiente, epigenetica",
+   "a": "con:U6.3",
+   "titolo_a": "Telomeri ed epigenetica: affermazioni e prove",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:D2.2",
+   "titolo_da": "Elettroencefalogramma e potenziali evocati",
+   "a": "con:U2.5",
+   "titolo_a": "Onde gamma e meditatori esperti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:D2.2",
+   "titolo_da": "Elettroencefalogramma e potenziali evocati",
+   "a": "con:U2.10",
+   "titolo_a": "Studi EEG su monaci e yogin: la prima stagione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:D2.3",
+   "titolo_da": "Risonanza magnetica funzionale: che cosa mostra",
+   "a": "con:U2.1",
+   "titolo_a": "Tecniche: EEG, fMRI e che cosa possono dire",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:D2.4",
+   "titolo_da": "Inferenza inversa: dedurre la mente dal cervello",
+   "a": "log:B3.2",
+   "titolo_a": "Affermare il conseguente",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:D2.5",
+   "titolo_da": "Stimolazione magnetica e a corrente",
+   "a": "con:S9.6",
+   "titolo_a": "Stimolazione cerebrale e meditazione: ricerca e cautele",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:D2.7",
+   "titolo_da": "Connettività e grandi reti cerebrali",
+   "a": "con:U2.2",
+   "titolo_a": "Reti attentive e pratica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:D2.7",
+   "titolo_da": "Connettività e grandi reti cerebrali",
+   "a": "con:U2.3",
+   "titolo_a": "Rete di default e pensiero su di sé",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:D2.9",
+   "titolo_da": "Interfacce cervello-computer",
+   "a": "inf:S3.5",
+   "titolo_a": "Interfacce cervello-computer",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:D2.10",
+   "titolo_da": "Neurofeedback",
+   "a": "con:S9.5",
+   "titolo_a": "Neurofeedback: prove e limiti",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:D3.2",
+   "titolo_da": "Fasi del sonno",
+   "a": "con:T8.1",
+   "titolo_a": "Addormentarsi: che cosa accade all'attenzione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:D3.2",
+   "titolo_da": "Fasi del sonno",
+   "a": "con:T2.8",
+   "titolo_a": "Stati di confine: ipnagogia, sogno lucido",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:D3.2",
+   "titolo_da": "Fasi del sonno",
+   "a": "con:T8.3",
+   "titolo_a": "Riposo profondo senza sonno",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:D3.3",
+   "titolo_da": "A che serve dormire",
+   "a": "con:T8.7",
+   "titolo_a": "Meditazione al posto del sonno? Che cosa dicono i dati",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:D3.5",
+   "titolo_da": "Sogni: teorie e ricerca",
+   "a": "con:T8.4",
+   "titolo_a": "Sogni e diario dei sogni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:D3.5",
+   "titolo_da": "Sogni: teorie e ricerca",
+   "a": "con:H3.11",
+   "titolo_a": "Yoga del sogno e del sonno",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:D3.5",
+   "titolo_da": "Sogni: teorie e ricerca",
+   "a": "con:B6.6",
+   "titolo_a": "Veglia, sonno e sogno",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:D3.6",
+   "titolo_da": "Sogno lucido",
+   "a": "con:T8.5",
+   "titolo_a": "Sogno lucido: ricerca e prudenza",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:D3.8",
+   "titolo_da": "Igiene del sonno",
+   "a": "con:T8.2",
+   "titolo_a": "Pratica prima di dormire e qualità del sonno",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:D3.9",
+   "titolo_da": "Coscienza nel sonno senza sogni",
+   "a": "con:T8.6",
+   "titolo_a": "Coscienza durante il sonno senza sogni: un dibattito",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:D4.1",
+   "titolo_da": "Doppie dissociazioni: ragionare dai deficit",
+   "a": "log:P3.7",
+   "titolo_a": "Inferenza alla miglior spiegazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:D4.8",
+   "titolo_da": "Demenze: tipi e segni",
+   "a": "con:U10.5",
+   "titolo_a": "Demenze e chi assiste",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:D5.2",
+   "titolo_da": "Stress: asse ipotalamo-ipofisi-surrene",
+   "a": "con:U6.1",
+   "titolo_a": "Cortisolo e asse dello stress: misure difficili",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:D5.3",
+   "titolo_da": "Neuroscienze sociali",
+   "a": "con:T9.2",
+   "titolo_a": "Sincronia di respiro, battito, movimento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:D5.5",
+   "titolo_da": "Neuroestetica",
+   "a": "con:U9.8",
+   "titolo_a": "Effetti dell'arte visiva sull'attenzione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:D5.5",
+   "titolo_da": "Neuroestetica",
+   "a": "con:S8.7",
+   "titolo_a": "Architettura e cervello: che cosa si può misurare",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:D5.7",
+   "titolo_da": "Sostanze psicoattive: effetti e rischi",
+   "a": "con:V1.4",
+   "titolo_a": "Pratiche intense: respiro forzato, digiuni, buio, sostanze",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:D5.9",
+   "titolo_da": "Enterocezione",
+   "a": "con:U2.9",
+   "titolo_a": "Enterocezione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:D5.9",
+   "titolo_da": "Enterocezione",
+   "a": "con:L5.9",
+   "titolo_a": "Propriocezione ed enterocezione: educare a sentire",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:D5.10",
+   "titolo_da": "Neuroetica",
+   "a": "con:V6.6",
+   "titolo_a": "Potenziare la mente: chi decide che cosa è meglio",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:E1.1",
+   "titolo_da": "Sensazione e percezione: la differenza",
+   "a": "log:V2.5",
+   "titolo_a": "Percezione e concettualizzazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:E1.1",
+   "titolo_da": "Sensazione e percezione: la differenza",
+   "a": "con:G3.8",
+   "titolo_a": "Percezione nuda e concetto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:E1.6",
+   "titolo_da": "Percezione come inferenza",
+   "a": "inf:S13.5",
+   "titolo_a": "Modelli bayesiani della cognizione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:E1.6",
+   "titolo_da": "Percezione come inferenza",
+   "a": "con:U7.2",
+   "titolo_a": "Inferenza attiva e meditazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:E1.6",
+   "titolo_da": "Percezione come inferenza",
+   "a": "con:U7.3",
+   "titolo_a": "Peso della precisione: un meccanismo proposto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:E1.6",
+   "titolo_da": "Percezione come inferenza",
+   "a": "con:U7.4",
+   "titolo_a": "Fenomenologia computazionale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:E1.8",
+   "titolo_da": "L'aspettativa modifica ciò che percepiamo?",
+   "a": "con:G3.2",
+   "titolo_a": "Solo mente: le interpretazioni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:E1.8",
+   "titolo_da": "L'aspettativa modifica ciò che percepiamo?",
+   "a": "con:G3.7",
+   "titolo_a": "Autoconsapevolezza riflessiva (svasaṃvedana)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:E2.3",
+   "titolo_da": "Leggi della Gestalt: figura, sfondo, raggruppamento",
+   "a": "inf:Q8.6",
+   "titolo_a": "Principi di design visivo: gerarchia, allineamento, colore",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:E2.3",
+   "titolo_da": "Leggi della Gestalt: figura, sfondo, raggruppamento",
+   "a": "inf:Q9.2",
+   "titolo_a": "Codifiche visive: posizione, lunghezza, colore, forma",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:E2.7",
+   "titolo_da": "Illusioni ottiche",
+   "a": "log:F1.7",
+   "titolo_a": "Dimostrazioni visive e loro insidie",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:E2.8",
+   "titolo_da": "Riconoscere oggetti",
+   "a": "inf:S13.3",
+   "titolo_a": "Modelli computazionali di percezione, memoria, apprendimento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:E2.10",
+   "titolo_da": "Percezione delle immagini e dei grafici",
+   "a": "inf:Q9.2",
+   "titolo_a": "Codifiche visive: posizione, lunghezza, colore, forma",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:E2.10",
+   "titolo_da": "Percezione delle immagini e dei grafici",
+   "a": "log:T4.4",
+   "titolo_a": "Diagrammi logici: Venn, Peirce, Carroll",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:E3.1",
+   "titolo_da": "Udito e localizzazione dei suoni",
+   "a": "inf:B7.1",
+   "titolo_a": "Il suono: onda, frequenza, ampiezza, campo udibile",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:E3.1",
+   "titolo_da": "Udito e localizzazione dei suoni",
+   "a": "con:B8.6",
+   "titolo_a": "Suoni del luogo: ascoltare un paesaggio sonoro",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:E3.2",
+   "titolo_da": "Percezione della musica",
+   "a": "con:S6.3",
+   "titolo_a": "Musica minimale, ambient, drone",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:E3.2",
+   "titolo_da": "Percezione della musica",
+   "a": "con:S6.11",
+   "titolo_a": "Ascoltare musica senza fare altro",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:E3.3",
+   "titolo_da": "Tatto e contatto",
+   "a": "con:L1.6",
+   "titolo_a": "Spinta con le mani (tuishou): ascoltare attraverso il contatto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:E3.5",
+   "titolo_da": "Dolore: sensazione, significato, contesto",
+   "a": "con:T5.3",
+   "titolo_a": "Dolore fisico e sofferenza",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:E3.5",
+   "titolo_da": "Dolore: sensazione, significato, contesto",
+   "a": "con:U6.5",
+   "titolo_a": "Dolore, aspettativa, oppioidi endogeni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:E3.6",
+   "titolo_da": "Equilibrio e propriocezione",
+   "a": "con:L6.7",
+   "titolo_a": "Equilibrio, vista, vestibolo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:E3.8",
+   "titolo_da": "Sinestesia",
+   "a": "con:T2.7",
+   "titolo_a": "Sinestesie, luci, suoni in meditazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:E3.10",
+   "titolo_da": "Deprivazione sensoriale",
+   "a": "con:T4.6",
+   "titolo_a": "Privazione sensoriale",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:E4.2",
+   "titolo_da": "Mano di gomma e confini del corpo",
+   "a": "con:T2.5",
+   "titolo_a": "Confini del corpo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:E4.3",
+   "titolo_da": "Esperienze fuori dal corpo",
+   "a": "con:T4.3",
+   "titolo_a": "Esperienze di premorte",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:E4.5",
+   "titolo_da": "Percezione del tempo",
+   "a": "con:T2.4",
+   "titolo_a": "Alterazioni del senso del tempo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:E4.5",
+   "titolo_da": "Percezione del tempo",
+   "a": "con:A5.10",
+   "titolo_a": "Tempo, presente, eternità",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:E4.6",
+   "titolo_da": "Realtà virtuale e presenza",
+   "a": "inf:Q7.2",
+   "titolo_a": "Visori, tracciamento, latenza, cinetosi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:E4.6",
+   "titolo_da": "Realtà virtuale e presenza",
+   "a": "con:S4.11",
+   "titolo_a": "Realtà virtuale e ambienti immersivi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:E5.3",
+   "titolo_da": "Imparare un movimento",
+   "a": "con:L5.1",
+   "titolo_a": "Feldenkrais",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:E5.3",
+   "titolo_da": "Imparare un movimento",
+   "a": "con:L5.2",
+   "titolo_a": "Tecnica Alexander",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:E5.4",
+   "titolo_da": "Automatismo e abilità esperta",
+   "a": "con:L7.9",
+   "titolo_a": "Abilità, automatismo, presenza",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:E5.4",
+   "titolo_da": "Automatismo e abilità esperta",
+   "a": "con:J1.8",
+   "titolo_a": "Il cuoco Ding e l'abilità senza pensiero",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:E5.4",
+   "titolo_da": "Automatismo e abilità esperta",
+   "a": "con:L3.5",
+   "titolo_a": "Kendō e spada: mushin, zanshin",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:E5.4",
+   "titolo_da": "Automatismo e abilità esperta",
+   "a": "con:J1.4",
+   "titolo_a": "Wuwei: agire senza forzare",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:E5.5",
+   "titolo_da": "Blocco sotto pressione",
+   "a": "con:L3.9",
+   "titolo_a": "Allenare la calma sotto pressione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:E5.7",
+   "titolo_da": "Legge di Fitts",
+   "a": "inf:Q8.9",
+   "titolo_a": "Leggi dell'interazione: Fitts e Hick",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:E5.8",
+   "titolo_da": "Esperimenti di Libet e volontà",
+   "a": "con:T3.5",
+   "titolo_a": "Libero arbitrio e non sé",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F1.1",
+   "titolo_da": "Che cos'è l'attenzione",
+   "a": "con:A1.2",
+   "titolo_a": "Attenzione e presenza: il minimo comune delle pratiche",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F1.6",
+   "titolo_da": "Attenzione divisa e il mito del multitasking",
+   "a": "inf:S13.6",
+   "titolo_a": "Mente e tecnologia: effetti su memoria, attenzione, apprendimento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F1.6",
+   "titolo_da": "Attenzione divisa e il mito del multitasking",
+   "a": "con:W3.9",
+   "titolo_a": "Lavorare e studiare con attenzione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F1.7",
+   "titolo_da": "Attenzione sostenuta e vigilanza",
+   "a": "con:L6.9",
+   "titolo_a": "Sonnolenza e vigilanza durante la pratica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F1.7",
+   "titolo_da": "Attenzione sostenuta e vigilanza",
+   "a": "con:A7.1",
+   "titolo_a": "Presenza, consapevolezza, vigilanza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F1.7",
+   "titolo_da": "Attenzione sostenuta e vigilanza",
+   "a": "con:B10.8",
+   "titolo_a": "Occhi aperti, occhi chiusi, luce, posizione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F1.8",
+   "titolo_da": "Attenzione volontaria e catturata",
+   "a": "inf:Q8.10",
+   "titolo_a": "Design persuasivo e dark pattern",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F1.8",
+   "titolo_da": "Attenzione volontaria e catturata",
+   "a": "con:V8.1",
+   "titolo_a": "Economia dell'attenzione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F1.8",
+   "titolo_da": "Attenzione volontaria e catturata",
+   "a": "con:S4.14",
+   "titolo_a": "Attenzione nell'epoca degli schermi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F1.9",
+   "titolo_da": "Reti dell'attenzione (Posner)",
+   "a": "con:U2.2",
+   "titolo_a": "Reti attentive e pratica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F1.11",
+   "titolo_da": "Attenzione nei modelli di IA e attenzione umana",
+   "a": "con:U7.5",
+   "titolo_a": "Attenzione nei modelli linguistici e attenzione umana: stesso nome, cose diverse",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:F1.11",
+   "titolo_da": "Attenzione nei modelli di IA e attenzione umana",
+   "a": "inf:O5.4.2",
+   "titolo_a": "Il meccanismo di attenzione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F1.12",
+   "titolo_da": "Recupero dell'attenzione negli ambienti naturali",
+   "a": "con:S7.3",
+   "titolo_a": "Attenzione e ambienti naturali: teoria del recupero",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:F1.12",
+   "titolo_da": "Recupero dell'attenzione negli ambienti naturali",
+   "a": "con:U9.3",
+   "titolo_a": "Natura, attenzione, umore",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F2.2",
+   "titolo_da": "Controllo cognitivo",
+   "a": "con:A5.7",
+   "titolo_a": "Attenzione e libertà: scegliere a che cosa badare",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F2.6",
+   "titolo_da": "Costo del cambio di compito",
+   "a": "con:W8.6",
+   "titolo_a": "Informatici e lavoro concentrato",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F2.7",
+   "titolo_da": "Allenare il cervello con i giochi: quanto si trasferisce",
+   "a": "log:U4.9",
+   "titolo_a": "Si può insegnare a ragionare meglio? Trasferimento e debiasing",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F3.1",
+   "titolo_da": "Vagabondaggio mentale",
+   "a": "con:T2.1",
+   "titolo_a": "Vagabondaggio mentale",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:F3.2",
+   "titolo_da": "Fantasticare: costi e benefici",
+   "a": "con:B9.4",
+   "titolo_a": "Fantasticare: quando la mente vaga bene",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:F3.3",
+   "titolo_da": "Rete di default",
+   "a": "con:U2.3",
+   "titolo_a": "Rete di default e pensiero su di sé",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:F3.4",
+   "titolo_da": "Metacognizione dell'attenzione: accorgersi di essere distratti",
+   "a": "con:T2.2",
+   "titolo_a": "Meta-consapevolezza",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:F3.4",
+   "titolo_da": "Metacognizione dell'attenzione: accorgersi di essere distratti",
+   "a": "con:B2.4",
+   "titolo_a": "Accorgersi della distrazione e tornare",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F3.5",
+   "titolo_da": "Flow: immersione nel compito",
+   "a": "con:S2.7",
+   "titolo_a": "Flow di Csikszentmihalyi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:F3.6",
+   "titolo_da": "Assorbimento come tratto",
+   "a": "con:T2.6",
+   "titolo_a": "Assorbimento e tratti individuali",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:F3.6",
+   "titolo_da": "Assorbimento come tratto",
+   "a": "con:A7.3",
+   "titolo_a": "Concentrazione, raccoglimento, assorbimento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F3.6",
+   "titolo_da": "Assorbimento come tratto",
+   "a": "con:F3.3",
+   "titolo_a": "Jhāna: gli assorbimenti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F3.6",
+   "titolo_da": "Assorbimento come tratto",
+   "a": "con:C2.9",
+   "titolo_a": "Dhāraṇā, dhyāna, samādhi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F3.7",
+   "titolo_da": "Noia",
+   "a": "con:T10.5",
+   "titolo_a": "Noia: segnale, soglia, risorsa",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:F3.7",
+   "titolo_da": "Noia",
+   "a": "con:S4.16",
+   "titolo_a": "Ozio, noia, lentezza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F3.7",
+   "titolo_da": "Noia",
+   "a": "con:W3.5",
+   "titolo_a": "Ostacoli comuni: noia, sonno, agitazione, dubbio",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F4.1",
+   "titolo_da": "Livelli e contenuti della coscienza",
+   "a": "con:T6.10",
+   "titolo_a": "Livelli e contenuti di coscienza",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:F4.2",
+   "titolo_da": "Processi inconsci: che cosa si fa senza accorgersene",
+   "a": "log:U2.3",
+   "titolo_a": "Processi doppi: intuitivo e deliberato",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F4.2",
+   "titolo_da": "Processi inconsci: che cosa si fa senza accorgersene",
+   "a": "con:G3.3",
+   "titolo_a": "Coscienza deposito e semi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F4.5",
+   "titolo_da": "Correlati neurali della coscienza",
+   "a": "con:U2.6",
+   "titolo_a": "Assorbimenti e stati avanzati in laboratorio",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F4.5",
+   "titolo_da": "Correlati neurali della coscienza",
+   "a": "con:T4.7",
+   "titolo_a": "Cessazione e altri fenomeni avanzati nella ricerca recente",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F4.6",
+   "titolo_da": "Spazio di lavoro globale",
+   "a": "con:T6.2",
+   "titolo_a": "Spazio di lavoro globale e pratiche dell'attenzione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:F4.7",
+   "titolo_da": "Informazione integrata",
+   "a": "con:T6.3",
+   "titolo_a": "Informazione integrata: teoria e critiche",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:F4.8",
+   "titolo_da": "Teorie di ordine superiore",
+   "a": "con:T6.4",
+   "titolo_a": "Teorie di ordine superiore e meta-consapevolezza",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:F4.11",
+   "titolo_da": "Coscienza negli animali",
+   "a": "con:U6.7",
+   "titolo_a": "Comportamenti simili in altri animali? Quiete, attenzione, lutto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F4.12",
+   "titolo_da": "Coscienza nelle macchine: come porre la domanda",
+   "a": "inf:U2.4",
+   "titolo_a": "Mente e macchina: funzionalismo, coscienza artificiale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F4.12",
+   "titolo_da": "Coscienza nelle macchine: come porre la domanda",
+   "a": "con:V6.7",
+   "titolo_a": "Coscienza artificiale e contemplazione: domande premature?",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F5.2",
+   "titolo_da": "Meditazione vista dalla psicologia",
+   "a": "con:B1.1",
+   "titolo_a": "Attenzione focalizzata e monitoraggio aperto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F5.2",
+   "titolo_da": "Meditazione vista dalla psicologia",
+   "a": "con:U3.1",
+   "titolo_a": "Meditazione e attenzione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F5.2",
+   "titolo_da": "Meditazione vista dalla psicologia",
+   "a": "con:B2.2",
+   "titolo_a": "Attenzione al respiro naturale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F5.2",
+   "titolo_da": "Meditazione vista dalla psicologia",
+   "a": "con:B1.2",
+   "titolo_a": "Famiglie attentive, costruttive, decostruttive (Dahl, Lutz, Davidson)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F5.2",
+   "titolo_da": "Meditazione vista dalla psicologia",
+   "a": "con:B2.5",
+   "titolo_a": "Scansione del corpo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F5.2",
+   "titolo_da": "Meditazione vista dalla psicologia",
+   "a": "con:B2.8",
+   "titolo_a": "Assorbimento: quando l'attenzione si unifica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F5.2",
+   "titolo_da": "Meditazione vista dalla psicologia",
+   "a": "con:B3.3",
+   "titolo_a": "Consapevolezza senza scelta",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F5.2",
+   "titolo_da": "Meditazione vista dalla psicologia",
+   "a": "con:B10.2",
+   "titolo_a": "Oggetto, ampiezza e stabilità dell'attenzione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F5.2",
+   "titolo_da": "Meditazione vista dalla psicologia",
+   "a": "con:D6.4",
+   "titolo_a": "Meditazione Trascendentale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F5.2",
+   "titolo_da": "Meditazione vista dalla psicologia",
+   "a": "con:F3.1",
+   "titolo_a": "Satipaṭṭhāna: quattro fondamenti della presenza mentale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F5.2",
+   "titolo_da": "Meditazione vista dalla psicologia",
+   "a": "con:F3.2",
+   "titolo_a": "Ānāpānasati: sedici passi sul respiro",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F5.2",
+   "titolo_da": "Meditazione vista dalla psicologia",
+   "a": "con:H3.1",
+   "titolo_a": "Śamatha in nove stadi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F5.2",
+   "titolo_da": "Meditazione vista dalla psicologia",
+   "a": "con:B5.1",
+   "titolo_a": "Ripetizione di una parola o formula",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F5.3",
+   "titolo_da": "Trance e possessione",
+   "a": "con:T4.1",
+   "titolo_a": "Estasi, enstasi, trance: distinzioni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F5.3",
+   "titolo_da": "Trance e possessione",
+   "a": "con:R4.9",
+   "titolo_a": "Zār e bori: possessione e cura",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F5.4",
+   "titolo_da": "Sostanze psichedeliche nella ricerca clinica",
+   "a": "con:T4.4",
+   "titolo_a": "Sostanze psichedeliche e contemplazione: ricerca e cautele",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F5.5",
+   "titolo_da": "Esperienze di premorte",
+   "a": "con:T4.3",
+   "titolo_a": "Esperienze di premorte",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:F5.6",
+   "titolo_da": "Esperienze mistiche e psicologia della religione",
+   "a": "con:T4.2",
+   "titolo_a": "Esperienze mistiche: criteri di Stace e critiche",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:F5.6",
+   "titolo_da": "Esperienze mistiche e psicologia della religione",
+   "a": "con:T3.4",
+   "titolo_a": "Coscienza senza contenuto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F5.6",
+   "titolo_da": "Esperienze mistiche e psicologia della religione",
+   "a": "con:A3.3",
+   "titolo_a": "Eventi di coscienza pura: il dibattito Forman-Katz",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F5.7",
+   "titolo_da": "Dissociazione",
+   "a": "con:T4.5",
+   "titolo_a": "Respirazione olotropica: descrizione e rischi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F5.8",
+   "titolo_da": "Alterazioni del sé",
+   "a": "con:T3.2",
+   "titolo_a": "Dissoluzione del sé: descrizioni a confronto",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:F5.8",
+   "titolo_da": "Alterazioni del sé",
+   "a": "con:Q2.5",
+   "titolo_a": "Fanāʾ e baqāʾ: estinzione e permanenza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:F5.8",
+   "titolo_da": "Alterazioni del sé",
+   "a": "con:F1.5",
+   "titolo_a": "Tre caratteristiche: impermanenza, insoddisfazione, non sé",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:G1.6",
+   "titolo_da": "Programmi di rinforzo",
+   "a": "inf:Q8.10",
+   "titolo_a": "Design persuasivo e dark pattern",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:G1.6",
+   "titolo_da": "Programmi di rinforzo",
+   "a": "con:S9.3",
+   "titolo_a": "Notifiche, serie, punti: incentivi e pratica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:G1.9",
+   "titolo_da": "Errore di predizione: da Rescorla-Wagner all'IA",
+   "a": "inf:O4.4.5",
+   "titolo_a": "Apprendimento per rinforzo profondo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:G2.2",
+   "titolo_da": "Insight",
+   "a": "log:F5.5",
+   "titolo_a": "Intuizione e scoperta: il momento dell'insight",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:G2.2",
+   "titolo_da": "Insight",
+   "a": "con:A7.4",
+   "titolo_a": "Intuizione, comprensione improvvisa, visione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:G2.2",
+   "titolo_da": "Insight",
+   "a": "con:I3.6",
+   "titolo_a": "Kenshō e satori",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:G2.2",
+   "titolo_da": "Insight",
+   "a": "con:W1.9",
+   "titolo_a": "Contemplazione e discipline scientifiche",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:G2.5",
+   "titolo_da": "Apprendimento statistico",
+   "a": "inf:S13.3",
+   "titolo_a": "Modelli computazionali di percezione, memoria, apprendimento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:G2.7",
+   "titolo_da": "Apprendimento nelle altre specie",
+   "a": "log:U3.7",
+   "titolo_a": "Ragionamento negli animali",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:G3.4",
+   "titolo_da": "Spiegare a sé stessi e fare domande",
+   "a": "log:M6.3",
+   "titolo_a": "Fare buone domande: presupposti e tipi di risposta",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:G3.6",
+   "titolo_da": "Illusioni di aver capito: rileggere ed evidenziare",
+   "a": "log:U4.3",
+   "titolo_a": "Metacognizione: sapere di non sapere",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:G3.7",
+   "titolo_da": "Prendere appunti: carta o tastiera",
+   "a": "con:S9.10",
+   "titolo_a": "Lentezza e strumenti digitali: scrivere, leggere, studiare",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:G3.10",
+   "titolo_da": "Trasferimento: usare altrove ciò che si è imparato",
+   "a": "log:U4.9",
+   "titolo_a": "Si può insegnare a ragionare meglio? Trasferimento e debiasing",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:G4.1",
+   "titolo_da": "Come nasce un'abitudine",
+   "a": "con:W3.3",
+   "titolo_a": "Abitudini e contesto",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:G4.2",
+   "titolo_da": "Cambiare un'abitudine",
+   "a": "con:B7.1",
+   "titolo_a": "Regolarità, durata, gradualità",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:G4.3",
+   "titolo_da": "Intenzioni \"se... allora\"",
+   "a": "log:C1.5",
+   "titolo_a": "Condizionale materiale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:G4.4",
+   "titolo_da": "Pratica deliberata: quanto conta",
+   "a": "con:T7.1",
+   "titolo_a": "Curve di apprendimento della pratica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:G4.5",
+   "titolo_da": "Curve di apprendimento e plateau",
+   "a": "con:T7.2",
+   "titolo_a": "Plateau, regressioni, abbandono",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:G4.7",
+   "titolo_da": "Differenze tra esperti e principianti",
+   "a": "log:F5.3",
+   "titolo_a": "Casi particolari, generalizzazione, analogia",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:H1.9",
+   "titolo_da": "Memoria autobiografica",
+   "a": "con:P1.1",
+   "titolo_a": "Agostino: interiorità e memoria",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:H2.3",
+   "titolo_da": "Memoria di lavoro e ragionamento",
+   "a": "log:U3.5",
+   "titolo_a": "Memoria di lavoro e ragionamento",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:H2.3",
+   "titolo_da": "Memoria di lavoro e ragionamento",
+   "a": "con:U3.2",
+   "titolo_a": "Meditazione e memoria di lavoro",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:H4.1",
+   "titolo_da": "Tecniche di memoria: immagini, luoghi, acronimi",
+   "a": "con:B5.8",
+   "titolo_a": "Memorizzazione e ruminazione di testi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:H4.3",
+   "titolo_da": "Memoria e strumenti digitali",
+   "a": "inf:S13.6",
+   "titolo_a": "Mente e tecnologia: effetti su memoria, attenzione, apprendimento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:H4.5",
+   "titolo_da": "Memoria nell'invecchiamento",
+   "a": "con:W7.5",
+   "titolo_a": "Vecchiaia: memoria, bilancio, gratitudine",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I1.1",
+   "titolo_da": "Come classifichiamo il mondo",
+   "a": "log:A5.7",
+   "titolo_a": "Classificare: divisione, partizione, criteri",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:I1.1",
+   "titolo_da": "Come classifichiamo il mondo",
+   "a": "log:A5.1",
+   "titolo_a": "Concetto, intensione ed estensione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I1.2",
+   "titolo_da": "Prototipi ed esemplari",
+   "a": "log:A5.8",
+   "titolo_a": "Concetti senza confini netti: prototipi e somiglianze di famiglia",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:I1.3",
+   "titolo_da": "Concetti sfumati",
+   "a": "log:O2.2",
+   "titolo_a": "Insiemi sfumati",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I1.3",
+   "titolo_da": "Concetti sfumati",
+   "a": "log:O4.6",
+   "titolo_a": "Contestualismo sulla vaghezza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I1.5",
+   "titolo_da": "Rappresentazioni mentali: immagini e proposizioni",
+   "a": "log:T4.5",
+   "titolo_a": "Ragionare con i diagrammi: sistemi formali visivi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I1.6",
+   "titolo_da": "Immaginazione visiva e rotazione mentale",
+   "a": "con:B5.5",
+   "titolo_a": "Visualizzazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I1.8",
+   "titolo_da": "Concetti incarnati",
+   "a": "log:T2.10",
+   "titolo_a": "Metafora e significato non letterale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I1.9",
+   "titolo_da": "Analogia",
+   "a": "log:A3.4",
+   "titolo_a": "Analogia: da somiglianze note ad altre somiglianze",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:I2.1",
+   "titolo_da": "Ragionamento ingenuo e logica",
+   "a": "log:U1.1",
+   "titolo_a": "Quanto siamo bravi a ragionare? Competenza e prestazione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:I2.1",
+   "titolo_da": "Ragionamento ingenuo e logica",
+   "a": "log:S1.2",
+   "titolo_a": "Psicologismo e antipsicologismo (Mill, Frege, Husserl)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I2.1",
+   "titolo_da": "Ragionamento ingenuo e logica",
+   "a": "log:S1.3",
+   "titolo_a": "La logica è normativa per il pensiero?",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I2.1",
+   "titolo_da": "Ragionamento ingenuo e logica",
+   "a": "log:A1.1",
+   "titolo_a": "Che cos'è un ragionamento: ricavare qualcosa da ciò che si sa o si suppone",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I2.1",
+   "titolo_da": "Ragionamento ingenuo e logica",
+   "a": "log:A1.7",
+   "titolo_a": "Inferenza (atto mentale) e argomento (oggetto linguistico)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I2.1",
+   "titolo_da": "Ragionamento ingenuo e logica",
+   "a": "log:S1.1",
+   "titolo_a": "Di che cosa parla la logica: pensiero, linguaggio, mondo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I2.2",
+   "titolo_da": "Compito di Wason",
+   "a": "log:U1.2",
+   "titolo_a": "Compito di selezione di Wason",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:I2.2",
+   "titolo_da": "Compito di Wason",
+   "a": "log:B3.2",
+   "titolo_a": "Affermare il conseguente",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I2.3",
+   "titolo_da": "Effetto del contenuto e della credenza",
+   "a": "log:U1.3",
+   "titolo_a": "Effetti del contenuto e del contesto; regole deontiche",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:I2.3",
+   "titolo_da": "Effetto del contenuto e della credenza",
+   "a": "log:U1.4",
+   "titolo_a": "Effetto della credenza: accettare una conclusione perché credibile",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:I2.4",
+   "titolo_da": "Condizionali nella mente",
+   "a": "log:U1.6",
+   "titolo_a": "Inferenze condizionali: quali facciamo e quali no",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:I2.4",
+   "titolo_da": "Condizionali nella mente",
+   "a": "log:P1.1",
+   "titolo_a": "Se nel linguaggio: indicativi e congiuntivi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I2.4",
+   "titolo_da": "Condizionali nella mente",
+   "a": "log:P1.2",
+   "titolo_a": "Test di Ramsey: supponi l'antecedente e guarda",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I2.4",
+   "titolo_da": "Condizionali nella mente",
+   "a": "log:P1.5",
+   "titolo_a": "Condizionali e probabilità: la tesi di Adams",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I2.4",
+   "titolo_da": "Condizionali nella mente",
+   "a": "log:P1.8",
+   "titolo_a": "Condizionale trivalente di de Finetti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I2.4",
+   "titolo_da": "Condizionali nella mente",
+   "a": "log:B3.3",
+   "titolo_a": "Negare l'antecedente",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I2.4",
+   "titolo_da": "Condizionali nella mente",
+   "a": "log:C5.2",
+   "titolo_a": "Modus ponens e modus tollens",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I2.4",
+   "titolo_da": "Condizionali nella mente",
+   "a": "log:C4.3",
+   "titolo_a": "Contronominale, conversa, inversa",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I2.4",
+   "titolo_da": "Condizionali nella mente",
+   "a": "log:C2.4",
+   "titolo_a": "I paradossi dell'implicazione materiale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I2.5",
+   "titolo_da": "Errori nei sillogismi",
+   "a": "log:U1.5",
+   "titolo_a": "Errori sistematici nei sillogismi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:I2.5",
+   "titolo_da": "Errori nei sillogismi",
+   "a": "log:E3.8",
+   "titolo_a": "Sillogismi con premesse in lingua ordinaria",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I2.5",
+   "titolo_da": "Errori nei sillogismi",
+   "a": "log:E4.6",
+   "titolo_a": "Sillogismi con quantificatori generalizzati (la maggior parte)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I2.6",
+   "titolo_da": "Modelli mentali",
+   "a": "log:U2.2",
+   "titolo_a": "Modelli mentali (Johnson-Laird)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:I2.6",
+   "titolo_da": "Modelli mentali",
+   "a": "log:U1.7",
+   "titolo_a": "Illusioni cognitive nel ragionamento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I2.7",
+   "titolo_da": "Logica mentale",
+   "a": "log:U2.1",
+   "titolo_a": "Logica mentale: regole nella mente",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:I2.8",
+   "titolo_da": "Approccio bayesiano al ragionamento",
+   "a": "log:U2.5",
+   "titolo_a": "Nuovo paradigma bayesiano",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:I2.8",
+   "titolo_da": "Approccio bayesiano al ragionamento",
+   "a": "log:P4.7",
+   "titolo_a": "Conservazione dell'incertezza nelle inferenze (Adams)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I2.9",
+   "titolo_da": "Induzione e generalizzazione",
+   "a": "log:A3.2",
+   "titolo_a": "Induzione: dai casi osservati alla generalizzazione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:I2.9",
+   "titolo_da": "Induzione e generalizzazione",
+   "a": "log:P2.1",
+   "titolo_a": "Conclusioni rivedibili: Tweety vola, ma è un pinguino",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I2.10",
+   "titolo_da": "Spiegare e cercare cause",
+   "a": "log:A3.3",
+   "titolo_a": "Abduzione: l'ipotesi che spiega meglio i fatti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I2.11",
+   "titolo_da": "Controfattuali e rimpianto",
+   "a": "log:U1.11",
+   "titolo_a": "Ragionamento controfattuale e rimpianto",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:I2.11",
+   "titolo_da": "Controfattuali e rimpianto",
+   "a": "con:T5.5",
+   "titolo_a": "Rimpianto, colpa, pentimento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I2.11",
+   "titolo_da": "Controfattuali e rimpianto",
+   "a": "log:P1.3",
+   "titolo_a": "Controfattuali",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I2.11",
+   "titolo_da": "Controfattuali e rimpianto",
+   "a": "log:A1.10",
+   "titolo_a": "Ragionare a partire da un'ipotesi: supporre senza affermare",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I2.12",
+   "titolo_da": "Ragionare in gruppo",
+   "a": "log:U4.10",
+   "titolo_a": "Ragionare in gruppo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:I2.13",
+   "titolo_da": "Funzione argomentativa della ragione",
+   "a": "log:U2.6",
+   "titolo_a": "Teoria argomentativa della ragione (Mercier e Sperber)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:I2.14",
+   "titolo_da": "Basi neurali del ragionamento",
+   "a": "log:U3.4",
+   "titolo_a": "Basi neurali del ragionamento",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:I3.1",
+   "titolo_da": "Euristiche: scorciatoie della mente",
+   "a": "log:U2.8",
+   "titolo_a": "Euristiche e razionalità ecologica (Gigerenzer)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I3.2",
+   "titolo_da": "Disponibilità e rappresentatività",
+   "a": "log:B4.8",
+   "titolo_a": "Generalizzazione indebita e casi scelti apposta",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I3.4",
+   "titolo_da": "Problema di Linda",
+   "a": "log:U1.9",
+   "titolo_a": "Fallacia della congiunzione (il problema di Linda)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:I3.5",
+   "titolo_da": "Trascurare la frequenza di base",
+   "a": "log:U1.10",
+   "titolo_a": "Trascurare la frequenza di base",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:I3.5",
+   "titolo_da": "Trascurare la frequenza di base",
+   "a": "log:P4.2",
+   "titolo_a": "Probabilità condizionata e teorema di Bayes",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I3.5",
+   "titolo_da": "Trascurare la frequenza di base",
+   "a": "log:P4.10",
+   "titolo_a": "Monty Hall, tre prigionieri e altri rompicapi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I3.6",
+   "titolo_da": "Eccesso di fiducia",
+   "a": "con:V2.5",
+   "titolo_a": "Umiltà e certezza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I3.6",
+   "titolo_da": "Eccesso di fiducia",
+   "a": "con:M1.8",
+   "titolo_a": "Scettici: sospendere il giudizio",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I3.7",
+   "titolo_da": "Bias di conferma",
+   "a": "log:U1.8",
+   "titolo_a": "Compito 2-4-6 e ricerca di conferme",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:I3.9",
+   "titolo_da": "Due sistemi: intuitivo e riflessivo",
+   "a": "log:U2.3",
+   "titolo_a": "Processi doppi: intuitivo e deliberato",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:I3.9",
+   "titolo_da": "Due sistemi: intuitivo e riflessivo",
+   "a": "con:U3.8",
+   "titolo_a": "Processi intuitivi e deliberati nella pratica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I3.9",
+   "titolo_da": "Due sistemi: intuitivo e riflessivo",
+   "a": "log:U2.4",
+   "titolo_a": "Intuizioni logiche: revisioni dei modelli a processi doppi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I3.11",
+   "titolo_da": "Razionalità ecologica e critiche ai bias",
+   "a": "log:U2.9",
+   "titolo_a": "Quale norma? Logica, probabilità, razionalità limitata",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:I3.11",
+   "titolo_da": "Razionalità ecologica e critiche ai bias",
+   "a": "log:U2.10",
+   "titolo_a": "Che cosa conta come errore: normativismo e critiche",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:I3.11",
+   "titolo_da": "Razionalità ecologica e critiche ai bias",
+   "a": "log:M1.9",
+   "titolo_a": "Logiche della consapevolezza e razionalità limitata",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I3.11",
+   "titolo_da": "Razionalità ecologica e critiche ai bias",
+   "a": "log:M1.4",
+   "titolo_a": "Onniscienza logica: gli agenti reali non sono ideali",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I3.12",
+   "titolo_da": "Ridurre i bias: che cosa funziona",
+   "a": "log:U4.9",
+   "titolo_a": "Si può insegnare a ragionare meglio? Trasferimento e debiasing",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I3.13",
+   "titolo_da": "Riflessione cognitiva: differenze tra persone",
+   "a": "log:U3.6",
+   "titolo_a": "Differenze individuali e riflessione cognitiva",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:I3.14",
+   "titolo_da": "Ragionamento motivato",
+   "a": "log:U4.2",
+   "titolo_a": "Ragionamento motivato",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:I3.15",
+   "titolo_da": "Vaghezza e probabilità: capire i numeri del rischio",
+   "a": "log:P4.1",
+   "titolo_a": "Probabilità come grado di credenza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I4.1",
+   "titolo_da": "Utilità attesa",
+   "a": "inf:O3.6",
+   "titolo_a": "Teoria delle decisioni per agenti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I4.3",
+   "titolo_da": "Effetto cornice",
+   "a": "log:B6.3",
+   "titolo_a": "Cornici linguistiche e scelta delle parole",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:I4.8",
+   "titolo_da": "Decisioni rapide di esperti",
+   "a": "con:W8.4",
+   "titolo_a": "Decidere sotto pressione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I4.9",
+   "titolo_da": "Emozioni e decisioni",
+   "a": "log:U4.1",
+   "titolo_a": "Emozioni e ragionamento",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:I4.10",
+   "titolo_da": "Spinte gentili (nudge): effetti ed etica",
+   "a": "inf:Q8.10",
+   "titolo_a": "Design persuasivo e dark pattern",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I4.11",
+   "titolo_da": "Dilemmi morali",
+   "a": "log:B7.6",
+   "titolo_a": "Argomenti morali: dal fatto al valore (il problema è-deve)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I5.1",
+   "titolo_da": "Risolvere problemi: stato iniziale, meta, passi",
+   "a": "log:F5.1",
+   "titolo_a": "Euristica: capire, pianificare, eseguire, verificare (Pólya)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I5.1",
+   "titolo_da": "Risolvere problemi: stato iniziale, meta, passi",
+   "a": "log:M5.5",
+   "titolo_a": "Ragionamento pratico: dai fini ai mezzi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I5.1",
+   "titolo_da": "Risolvere problemi: stato iniziale, meta, passi",
+   "a": "log:C5.11",
+   "titolo_a": "Strategie per trovare una prova",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I5.3",
+   "titolo_da": "Incubazione",
+   "a": "con:B11.1",
+   "titolo_a": "Restare su un problema senza risolverlo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I5.3",
+   "titolo_da": "Incubazione",
+   "a": "con:U9.7",
+   "titolo_a": "Cammino e pensiero creativo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I5.4",
+   "titolo_da": "Pensiero divergente e convergente",
+   "a": "con:U3.4",
+   "titolo_a": "Meditazione e creatività",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I5.5",
+   "titolo_da": "Creatività: persona, processo, prodotto, contesto",
+   "a": "inf:Q14.4",
+   "titolo_a": "Una macchina può essere creativa?",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I5.7",
+   "titolo_da": "Pensiero critico: si può insegnare?",
+   "a": "log:B7.4",
+   "titolo_a": "Disposizioni del pensiero critico: curiosità, umiltà, apertura attiva",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:I5.7",
+   "titolo_da": "Pensiero critico: si può insegnare?",
+   "a": "con:U3.3",
+   "titolo_a": "Meditazione e pensiero critico",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:I5.7",
+   "titolo_da": "Pensiero critico: si può insegnare?",
+   "a": "log:U4.6",
+   "titolo_a": "Meditazione e pensiero critico: che cosa mostrano gli studi controllati",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I5.8",
+   "titolo_da": "Saggezza",
+   "a": "con:T5.7",
+   "titolo_a": "Saggezza: si può studiare?",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:I5.8",
+   "titolo_da": "Saggezza",
+   "a": "con:T7.8",
+   "titolo_a": "Maturità contemplativa: criteri possibili",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I5.9",
+   "titolo_da": "Tolleranza dell'incertezza",
+   "a": "con:V9.8",
+   "titolo_a": "Non sapere: restare nell'incertezza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I6.1",
+   "titolo_da": "Metacognizione",
+   "a": "log:U4.3",
+   "titolo_a": "Metacognizione: sapere di non sapere",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:I6.2",
+   "titolo_da": "Teoria della mente",
+   "a": "log:U3.3",
+   "titolo_a": "Teoria della mente",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:I6.2",
+   "titolo_da": "Teoria della mente",
+   "a": "log:M1.11",
+   "titolo_a": "Teoria della mente e credenze annidate",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I6.2",
+   "titolo_da": "Teoria della mente",
+   "a": "log:S4.4",
+   "titolo_a": "Attribuzioni di credenza e contesti opachi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I6.3",
+   "titolo_da": "Ruminazione e rimuginio",
+   "a": "con:T2.9",
+   "titolo_a": "Ruminazione e riflessione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:I6.3",
+   "titolo_da": "Ruminazione e rimuginio",
+   "a": "log:U4.8",
+   "titolo_a": "Ruminazione e ragionamento produttivo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:I6.3",
+   "titolo_da": "Ruminazione e rimuginio",
+   "a": "con:F3.6",
+   "titolo_a": "I cinque impedimenti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I6.3",
+   "titolo_da": "Ruminazione e rimuginio",
+   "a": "con:O1.4",
+   "titolo_a": "Gli otto pensieri",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I6.3",
+   "titolo_da": "Ruminazione e rimuginio",
+   "a": "con:O1.3",
+   "titolo_a": "Evagrio Pontico: pensieri e quiete",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I6.4",
+   "titolo_da": "Prendere distanza dai propri pensieri",
+   "a": "con:T2.3",
+   "titolo_a": "Decentramento e defusione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:I6.4",
+   "titolo_da": "Prendere distanza dai propri pensieri",
+   "a": "log:U4.4",
+   "titolo_a": "Pensieri come eventi mentali: distanziarsi da una credenza",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:I6.4",
+   "titolo_da": "Prendere distanza dai propri pensieri",
+   "a": "con:M2.5",
+   "titolo_a": "Sguardo dall'alto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I6.5",
+   "titolo_da": "Cambiare idea",
+   "a": "log:M2.4",
+   "titolo_a": "Revisione, dissonanza e resistenza al cambiamento",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:I6.5",
+   "titolo_da": "Cambiare idea",
+   "a": "con:T5.6",
+   "titolo_a": "Cambiare idea e lasciar andare",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I6.5",
+   "titolo_da": "Cambiare idea",
+   "a": "log:M2.1",
+   "titolo_a": "Cambiare idea: espansione, contrazione, revisione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I6.6",
+   "titolo_da": "Credenze: come nascono e si mantengono",
+   "a": "log:M1.1",
+   "titolo_a": "Sapere e credere: differenze logiche",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I6.7",
+   "titolo_da": "Teorie del complotto",
+   "a": "log:B7.5",
+   "titolo_a": "Teorie del complotto e argomenti non confutabili",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:I6.8",
+   "titolo_da": "Superstizione e pensiero magico",
+   "a": "log:B4.9",
+   "titolo_a": "Post hoc ergo propter hoc",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I6.9",
+   "titolo_da": "Esperienze anomale e parapsicologia",
+   "a": "con:U1.10",
+   "titolo_a": "Fenomeni eccezionali e parapsicologia: valutare le prove",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:I6.10",
+   "titolo_da": "Pensare con gli strumenti: carta, mappe, computer",
+   "a": "log:B1.9",
+   "titolo_a": "Mappe argomentative al computer",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I6.11",
+   "titolo_da": "Affidare il pensiero all'IA: effetti e domande",
+   "a": "inf:S13.6",
+   "titolo_a": "Mente e tecnologia: effetti su memoria, attenzione, apprendimento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I6.11",
+   "titolo_da": "Affidare il pensiero all'IA: effetti e domande",
+   "a": "log:B7.9",
+   "titolo_a": "Riconoscere ragionamenti plausibili ma errati prodotti da un'IA",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:J1.8",
+   "titolo_da": "Pragmatica: capire le intenzioni",
+   "a": "log:T2.3",
+   "titolo_a": "Implicature conversazionali (Grice)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:J1.8",
+   "titolo_da": "Pragmatica: capire le intenzioni",
+   "a": "log:T3.6",
+   "titolo_a": "Teoria della pertinenza (Sperber e Wilson)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:J1.9",
+   "titolo_da": "Metafora e ironia",
+   "a": "log:T2.10",
+   "titolo_a": "Metafora e significato non letterale",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:J1.9",
+   "titolo_da": "Metafora e ironia",
+   "a": "con:T1.6",
+   "titolo_a": "Metafore dell'esperienza interiore",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:J1.11",
+   "titolo_da": "Lingua e pensiero: l'ipotesi di Sapir-Whorf",
+   "a": "con:A3.2",
+   "titolo_a": "Costruttivismo: l'esperienza è plasmata da lingua e cultura (Katz)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:J2.7",
+   "titolo_da": "Quantificatori e negazione nei bambini",
+   "a": "log:T4.2",
+   "titolo_a": "Quantificatori e negazione nell'acquisizione del linguaggio",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:J2.7",
+   "titolo_da": "Quantificatori e negazione nei bambini",
+   "a": "log:U1.12",
+   "titolo_a": "Errori pratici con la negazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:J2.8",
+   "titolo_da": "Imparare una seconda lingua",
+   "a": "con:W5.5",
+   "titolo_a": "Lingue: ascoltare prima di tradurre",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:J3.3",
+   "titolo_da": "Comprensione del testo a scuola",
+   "a": "con:W5.4",
+   "titolo_a": "Lettere: lettura lenta di un testo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:J3.4",
+   "titolo_da": "Leggere su carta e su schermo",
+   "a": "con:S9.10",
+   "titolo_a": "Lentezza e strumenti digitali: scrivere, leggere, studiare",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:J3.5",
+   "titolo_da": "Scrivere per pensare",
+   "a": "con:B5.4",
+   "titolo_a": "Scrittura contemplativa e diario",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:J3.6",
+   "titolo_da": "Scrittura espressiva",
+   "a": "con:U9.5",
+   "titolo_a": "Scrittura espressiva: effetti medi e dubbi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:J4.6",
+   "titolo_da": "Ascolto attivo",
+   "a": "con:B4.6",
+   "titolo_a": "Dialogo contemplativo e ascolto profondo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:J4.6",
+   "titolo_da": "Ascolto attivo",
+   "a": "log:B5.7",
+   "titolo_a": "Ascolto e discussione non violenta: criticare la tesi, non la persona",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:J4.7",
+   "titolo_da": "Conflitto e comunicazione non violenta",
+   "a": "log:B5.7",
+   "titolo_a": "Ascolto e discussione non violenta: criticare la tesi, non la persona",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:J4.7",
+   "titolo_da": "Conflitto e comunicazione non violenta",
+   "a": "con:W8.5",
+   "titolo_a": "Giustizia, mediazione, conflitto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:J4.8",
+   "titolo_da": "Comunicazione mediata dal computer",
+   "a": "inf:Q13.1",
+   "titolo_a": "Strumenti di collaborazione: documenti condivisi, videoconferenza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:J4.9",
+   "titolo_da": "Silenzio e turni di parola",
+   "a": "con:B8.4",
+   "titolo_a": "Il silenzio nella conversazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:J4.9",
+   "titolo_da": "Silenzio e turni di parola",
+   "a": "con:W1.5",
+   "titolo_a": "Tacere in classe: usi del silenzio",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:J4.9",
+   "titolo_da": "Silenzio e turni di parola",
+   "a": "con:B8.1",
+   "titolo_a": "Tipi di silenzio: assenza di suono, di parola, di pensiero",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:J4.9",
+   "titolo_da": "Silenzio e turni di parola",
+   "a": "con:U9.1",
+   "titolo_a": "Effetti del silenzio: che cosa si misura",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:K1.1",
+   "titolo_da": "Emozioni, umori, sentimenti",
+   "a": "inf:O13.1",
+   "titolo_a": "Modelli psicologici delle emozioni (categoriali e dimensionali)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:K1.4",
+   "titolo_da": "Valutazione cognitiva (appraisal)",
+   "a": "con:M2.4",
+   "titolo_a": "Epitteto: rappresentazioni e assenso",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:K1.4",
+   "titolo_da": "Valutazione cognitiva (appraisal)",
+   "a": "con:F2.4",
+   "titolo_a": "Abhidhamma: analisi degli eventi mentali",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:K1.6",
+   "titolo_da": "Espressioni del volto: universali?",
+   "a": "inf:O13.2",
+   "titolo_a": "Riconoscere le emozioni da volto, voce, testo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:K1.6",
+   "titolo_da": "Espressioni del volto: universali?",
+   "a": "con:S9.7",
+   "titolo_a": "Riconoscere stati mentali da segnali: che cosa non si può dedurre",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:K1.7",
+   "titolo_da": "Modelli dimensionali: valenza e attivazione",
+   "a": "inf:O13.1",
+   "titolo_a": "Modelli psicologici delle emozioni (categoriali e dimensionali)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:K1.13",
+   "titolo_da": "Marcatori somatici",
+   "a": "log:U4.1",
+   "titolo_a": "Emozioni e ragionamento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:K2.1",
+   "titolo_da": "Paura e ansia",
+   "a": "con:T10.6",
+   "titolo_a": "Paura e sgomento nella contemplazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:K2.2",
+   "titolo_da": "Rabbia",
+   "a": "con:V2.4",
+   "titolo_a": "Compassione e indignazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:K2.4",
+   "titolo_da": "Gioia",
+   "a": "con:T10.2",
+   "titolo_a": "Pace, serenità, contentezza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:K2.6",
+   "titolo_da": "Vergogna, colpa, orgoglio",
+   "a": "con:T5.5",
+   "titolo_a": "Rimpianto, colpa, pentimento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:K2.8",
+   "titolo_da": "Stupore",
+   "a": "con:T10.1",
+   "titolo_a": "Stupore: definizione, effetti, ricerca",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:K2.8",
+   "titolo_da": "Stupore",
+   "a": "con:B9.2",
+   "titolo_a": "Stupore e meraviglia",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:K2.9",
+   "titolo_da": "Gratitudine",
+   "a": "con:T10.3",
+   "titolo_a": "Gratitudine: che cosa mostrano gli studi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:K2.9",
+   "titolo_da": "Gratitudine",
+   "a": "con:B4.3",
+   "titolo_a": "Gratitudine",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:K2.10",
+   "titolo_da": "Compassione",
+   "a": "con:T5.4",
+   "titolo_a": "Compassione: affetto, motivazione, virtù",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:K2.10",
+   "titolo_da": "Compassione",
+   "a": "con:B4.2",
+   "titolo_a": "Compassione per altri e per sé",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:K2.10",
+   "titolo_da": "Compassione",
+   "a": "con:B4.1",
+   "titolo_a": "Gentilezza amorevole",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:K2.10",
+   "titolo_da": "Compassione",
+   "a": "con:F3.5",
+   "titolo_a": "Le quattro dimore sublimi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:K2.10",
+   "titolo_da": "Compassione",
+   "a": "con:H3.3",
+   "titolo_a": "Tonglen: dare e ricevere",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:K2.10",
+   "titolo_da": "Compassione",
+   "a": "con:G1.2",
+   "titolo_a": "Bodhicitta: la mente del risveglio",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:K2.11",
+   "titolo_da": "Nostalgia",
+   "a": "con:T10.8",
+   "titolo_a": "Nostalgia, malinconia, senso del tempo che passa",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:K2.12",
+   "titolo_da": "Elevazione morale",
+   "a": "con:T10.4",
+   "titolo_a": "Commozione ed elevazione morale",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:K2.13",
+   "titolo_da": "Lutto",
+   "a": "con:W3.10",
+   "titolo_a": "Pratica, lutto, malattia, passaggi di vita",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:K2.14",
+   "titolo_da": "Serenità ed equanimità",
+   "a": "con:A7.5",
+   "titolo_a": "Equanimità, distacco, indifferenza: non confonderli",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:K2.14",
+   "titolo_da": "Serenità ed equanimità",
+   "a": "con:B4.5",
+   "titolo_a": "Gioia per il bene altrui ed equanimità",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:K3.1",
+   "titolo_da": "Riconoscere e nominare ciò che si prova",
+   "a": "con:B3.1",
+   "titolo_a": "Osservare sensazioni, emozioni, pensieri",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:K3.1",
+   "titolo_da": "Riconoscere e nominare ciò che si prova",
+   "a": "con:B3.2",
+   "titolo_a": "Annotazione mentale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:K3.2",
+   "titolo_da": "Strategie: evitare, distrarsi, rivalutare, reprimere",
+   "a": "con:T5.1",
+   "titolo_a": "Regolare, accogliere, trasformare le emozioni",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:K3.2",
+   "titolo_da": "Strategie: evitare, distrarsi, rivalutare, reprimere",
+   "a": "con:M2.1",
+   "titolo_a": "Distinguere ciò che dipende da noi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:K3.3",
+   "titolo_da": "Rivalutazione cognitiva",
+   "a": "con:M2.8",
+   "titolo_a": "Stoicismo contemporaneo e terapia cognitiva",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:K3.4",
+   "titolo_da": "Accettazione",
+   "a": "con:A7.6",
+   "titolo_a": "Accettazione e rassegnazione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:K3.10",
+   "titolo_da": "Autocompassione",
+   "a": "con:T10.7",
+   "titolo_a": "Tenerezza e gentilezza verso di sé",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:K4.1",
+   "titolo_da": "Felicità: piacere e significato",
+   "a": "con:M1.10",
+   "titolo_a": "Epicuro: il giardino e il piacere sobrio",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:K4.5",
+   "titolo_da": "Benessere psicologico (Ryff)",
+   "a": "con:V9.6",
+   "titolo_a": "Che cosa vuol dire stare bene",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:K4.7",
+   "titolo_da": "Senso della vita",
+   "a": "con:V9.2",
+   "titolo_a": "Sofferenza e senso",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:K4.8",
+   "titolo_da": "Esercizi di gratitudine e altri interventi: effetti medi",
+   "a": "con:U1.1",
+   "titolo_a": "Che cosa misura uno studio sulla meditazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:K4.9",
+   "titolo_da": "Assaporare",
+   "a": "con:B9.1",
+   "titolo_a": "Momenti non cercati di presenza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:K4.11",
+   "titolo_da": "Benessere imposto e positività tossica",
+   "a": "con:V8.7",
+   "titolo_a": "Benessere individuale e cause sociali del disagio",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:L1.4",
+   "titolo_da": "Motivazione intrinseca ed estrinseca",
+   "a": "con:A5.8",
+   "titolo_a": "Valore del contemplare: fine in sé o mezzo?",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:L1.6",
+   "titolo_da": "Quando il premio toglie la voglia",
+   "a": "con:S9.3",
+   "titolo_a": "Notifiche, serie, punti: incentivi e pratica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:L1.9",
+   "titolo_da": "Curiosità e interesse",
+   "a": "con:B10.3",
+   "titolo_a": "Atteggiamento: curiosità, gentilezza, pazienza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:L2.1",
+   "titolo_da": "Porsi obiettivi",
+   "a": "con:B10.1",
+   "titolo_a": "Intenzione: perché lo faccio",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:L2.6",
+   "titolo_da": "Dal proposito al comportamento",
+   "a": "con:T7.4",
+   "titolo_a": "Chi smette e perché",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:L2.6",
+   "titolo_da": "Dal proposito al comportamento",
+   "a": "con:T7.5",
+   "titolo_a": "Effetti dopo la fine: quanto durano",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:L2.8",
+   "titolo_da": "Lasciar perdere un obiettivo",
+   "a": "con:B1.7",
+   "titolo_a": "Sforzo, rilassamento, non fare",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:L2.9",
+   "titolo_da": "Intenzione e pianificazione",
+   "a": "log:M5.3",
+   "titolo_a": "Credenze, desideri, intenzioni (BDI)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:L3.5",
+   "titolo_da": "Gioco",
+   "a": "con:B9.5",
+   "titolo_a": "Gioco e immersione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:L3.5",
+   "titolo_da": "Gioco",
+   "a": "con:W7.1",
+   "titolo_a": "Infanzia: gioco, natura, storie",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:L3.6",
+   "titolo_da": "Desiderio e dipendenza",
+   "a": "con:T5.2",
+   "titolo_a": "Desiderio e attaccamento: le tradizioni a confronto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:L3.6",
+   "titolo_da": "Desiderio e dipendenza",
+   "a": "con:U4.4",
+   "titolo_a": "Dipendenze",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:L3.6",
+   "titolo_da": "Desiderio e dipendenza",
+   "a": "con:F1.3",
+   "titolo_a": "Le quattro nobili verità",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:L3.6",
+   "titolo_da": "Desiderio e dipendenza",
+   "a": "con:C2.14",
+   "titolo_a": "Afflizioni (kleśa) e impronte (saṃskāra)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:L3.9",
+   "titolo_da": "Trascendere sé stessi",
+   "a": "con:A7.7",
+   "titolo_a": "Trascendenza, autotrascendenza, immanenza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:M1.2",
+   "titolo_da": "Continuità e stadi",
+   "a": "con:T7.3",
+   "titolo_a": "Modelli a stadi: a che servono e che cosa nascondono",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:M1.2",
+   "titolo_da": "Continuità e stadi",
+   "a": "con:Q2.6",
+   "titolo_a": "Stazioni e stati",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:M1.2",
+   "titolo_da": "Continuità e stadi",
+   "a": "con:F4.2",
+   "titolo_a": "Sette purificazioni e conoscenze di visione profonda",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:M1.7",
+   "titolo_da": "Sistemi dinamici e sviluppo",
+   "a": "con:U7.6",
+   "titolo_a": "Sistemi dinamici: stati, transizioni, attrattori",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:M2.5",
+   "titolo_da": "Stadi di Piaget e revisioni",
+   "a": "log:U3.2",
+   "titolo_a": "Piaget e il pensiero formale; che cosa ne resta",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:M2.5",
+   "titolo_da": "Stadi di Piaget e revisioni",
+   "a": "log:U3.1",
+   "titolo_a": "Il ragionamento nei bambini",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:M2.7",
+   "titolo_da": "Teoria della mente nei bambini",
+   "a": "log:U3.3",
+   "titolo_a": "Teoria della mente",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:M2.8",
+   "titolo_da": "Attenzione condivisa",
+   "a": "con:T9.1",
+   "titolo_a": "Attenzione condivisa",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:M2.9",
+   "titolo_da": "Gioco simbolico",
+   "a": "con:W7.1",
+   "titolo_a": "Infanzia: gioco, natura, storie",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:M2.14",
+   "titolo_da": "Sviluppo morale: Piaget, Kohlberg, Gilligan",
+   "a": "con:K1.3",
+   "titolo_a": "Mencio: i germogli della bontà",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:M2.15",
+   "titolo_da": "Numeri: come nasce il contare",
+   "a": "log:J3.1",
+   "titolo_a": "Contare è mettere in corrispondenza",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:M2.16",
+   "titolo_da": "Bambini e schermi",
+   "a": "inf:U7.6",
+   "titolo_a": "Benessere digitale, uso problematico, design persuasivo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:M3.4",
+   "titolo_da": "Gruppo dei pari",
+   "a": "con:W7.2",
+   "titolo_a": "Adolescenza: autonomia, corpo, gruppo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:M3.8",
+   "titolo_da": "Social media e benessere: che cosa dicono gli studi",
+   "a": "inf:U7.6",
+   "titolo_a": "Benessere digitale, uso problematico, design persuasivo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:M3.11",
+   "titolo_da": "Ritiro sociale (hikikomori)",
+   "a": "con:B8.2",
+   "titolo_a": "Silenzio scelto e silenzio imposto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:M4.3",
+   "titolo_da": "Genitorialità",
+   "a": "con:W7.4",
+   "titolo_a": "Genitori e cura dei figli",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:M4.4",
+   "titolo_da": "Lavoro e transizioni",
+   "a": "con:W7.3",
+   "titolo_a": "Età adulta: tempo scarso e pratiche brevi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:M4.5",
+   "titolo_da": "Invecchiamento cognitivo",
+   "a": "con:U5.5",
+   "titolo_a": "Anziani e invecchiamento",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:M4.9",
+   "titolo_da": "Bilancio di vita e reminiscenza",
+   "a": "con:W7.5",
+   "titolo_a": "Vecchiaia: memoria, bilancio, gratitudine",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:M4.10",
+   "titolo_da": "Morire: accompagnamento e fasi discusse",
+   "a": "con:W7.6",
+   "titolo_a": "Fine vita: presenza e accompagnamento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:M4.10",
+   "titolo_da": "Morire: accompagnamento e fasi discusse",
+   "a": "con:V9.1",
+   "titolo_a": "Morte: pensarci senza evitarla",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:M4.10",
+   "titolo_da": "Morire: accompagnamento e fasi discusse",
+   "a": "con:B3.7",
+   "titolo_a": "Contemplare la morte",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:M4.12",
+   "titolo_da": "Solitudine negli anziani",
+   "a": "con:B8.3",
+   "titolo_a": "Stare soli senza sentirsi soli",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:N1.2",
+   "titolo_da": "Tipi e tratti",
+   "a": "log:A5.7",
+   "titolo_a": "Classificare: divisione, partizione, criteri",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:N1.8",
+   "titolo_da": "Quanto è stabile la personalità",
+   "a": "con:T3.7",
+   "titolo_a": "Esperienza e trasformazione stabile (stati e tratti)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:N1.9",
+   "titolo_da": "Si può cambiare carattere?",
+   "a": "con:N4.7",
+   "titolo_a": "Musar: lavorare sul carattere",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:N1.13",
+   "titolo_da": "Tratti oscuri: narcisismo, machiavellismo, psicopatia",
+   "a": "con:U3.7",
+   "titolo_a": "Meditazione e ingigantimento dell'ego",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:N2.8",
+   "titolo_da": "Differenze tra gruppi: errori e abusi",
+   "a": "log:B3.2",
+   "titolo_a": "Affermare il conseguente",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:N2.11",
+   "titolo_da": "Intelligenza artificiale e intelligenza umana",
+   "a": "inf:O1.4",
+   "titolo_a": "IA ristretta e generale; IA debole e forte",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:N3.2",
+   "titolo_da": "Valori",
+   "a": "log:B7.1",
+   "titolo_a": "Fatti, opinioni, giudizi di valore",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:N3.5",
+   "titolo_da": "Neurodiversità: un cambio di prospettiva",
+   "a": "con:V7.2",
+   "titolo_a": "Neurodivergenza e istruzioni flessibili",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:N3.8",
+   "titolo_da": "Quanto spiegano le differenze individuali",
+   "a": "con:U3.11",
+   "titolo_a": "Differenze individuali: a chi giova che cosa",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:O1.7",
+   "titolo_da": "Presentarsi agli altri",
+   "a": "inf:U7.1",
+   "titolo_a": "Identità digitale e reputazione online",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:O1.8",
+   "titolo_da": "Conoscere sé stessi: quanto ci riusciamo",
+   "a": "con:K1.9",
+   "titolo_a": "Esame quotidiano di sé",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:O1.8",
+   "titolo_da": "Conoscere sé stessi: quanto ci riusciamo",
+   "a": "con:M2.2",
+   "titolo_a": "Esame di coscienza in Seneca",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:O1.8",
+   "titolo_da": "Conoscere sé stessi: quanto ci riusciamo",
+   "a": "con:P3.2",
+   "titolo_a": "Esame e discernimento ignaziano",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:O1.8",
+   "titolo_da": "Conoscere sé stessi: quanto ci riusciamo",
+   "a": "con:Q2.1",
+   "titolo_a": "Muḥāsibī: esame di sé",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:O1.8",
+   "titolo_da": "Conoscere sé stessi: quanto ci riusciamo",
+   "a": "con:M2.7",
+   "titolo_a": "Attenzione (prosochē)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:O1.9",
+   "titolo_da": "Sé narrativo",
+   "a": "con:T3.1",
+   "titolo_a": "Sé narrativo e sé minimo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:O1.10",
+   "titolo_da": "Sé minimo e senso di sé corporeo",
+   "a": "con:T3.1",
+   "titolo_a": "Sé narrativo e sé minimo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:O1.11",
+   "titolo_da": "L'io è un'illusione? Psicologia e filosofia",
+   "a": "con:F1.6",
+   "titolo_a": "Non sé (anattā)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:O1.11",
+   "titolo_da": "L'io è un'illusione? Psicologia e filosofia",
+   "a": "con:F1.8",
+   "titolo_a": "I cinque aggregati",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:O1.11",
+   "titolo_da": "L'io è un'illusione? Psicologia e filosofia",
+   "a": "con:A5.3",
+   "titolo_a": "Il paradosso dell'autocoscienza: osservare chi osserva",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:O1.11",
+   "titolo_da": "L'io è un'illusione? Psicologia e filosofia",
+   "a": "con:B3.4",
+   "titolo_a": "Indagine su chi osserva",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:O1.12",
+   "titolo_da": "Meccanismi di difesa",
+   "a": "con:V2.3",
+   "titolo_a": "Bypass spirituale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:O1.13",
+   "titolo_da": "Inganno di sé",
+   "a": "log:U4.2",
+   "titolo_a": "Ragionamento motivato",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:O1.14",
+   "titolo_da": "Intimità con sé: stare da soli",
+   "a": "con:U9.2",
+   "titolo_a": "Solitudine scelta e benessere",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:O1.14",
+   "titolo_da": "Intimità con sé: stare da soli",
+   "a": "con:B8.3",
+   "titolo_a": "Stare soli senza sentirsi soli",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:O2.5",
+   "titolo_da": "Identità morale",
+   "a": "con:A5.5",
+   "titolo_a": "Meditare rende migliori? Contemplazione e virtù",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:O2.6",
+   "titolo_da": "Identità religiosa e spirituale",
+   "a": "con:T7.6",
+   "titolo_a": "Esperienze di svolta e conversione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:O2.7",
+   "titolo_da": "Avatar e identità in rete",
+   "a": "inf:U7.1",
+   "titolo_a": "Identità digitale e reputazione online",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:O3.4",
+   "titolo_da": "Attaccamento adulto",
+   "a": "con:S2.8",
+   "titolo_a": "Psicoanalisi e buddhismo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:O3.5",
+   "titolo_da": "Comunicare nella coppia",
+   "a": "con:T9.8",
+   "titolo_a": "Silenzio condiviso in coppia e in famiglia",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:O3.9",
+   "titolo_da": "Perdono",
+   "a": "con:B4.4",
+   "titolo_a": "Perdono",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:O3.10",
+   "titolo_da": "Solitudine e isolamento",
+   "a": "con:B8.3",
+   "titolo_a": "Stare soli senza sentirsi soli",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:O3.10",
+   "titolo_da": "Solitudine e isolamento",
+   "a": "con:T9.6",
+   "titolo_a": "Meditare insieme e meditare da soli",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:O3.11",
+   "titolo_da": "Relazioni con animali",
+   "a": "con:B9.6",
+   "titolo_a": "Contemplare un bambino, un animale, una persona cara",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:O3.11",
+   "titolo_da": "Relazioni con animali",
+   "a": "con:S7.6",
+   "titolo_a": "Animali e attenzione reciproca",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:O3.12",
+   "titolo_da": "Relazioni con chatbot",
+   "a": "inf:U3.10",
+   "titolo_a": "Chatbot di compagnia: relazioni, dipendenza, tutela dei minori",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:O3.12",
+   "titolo_da": "Relazioni con chatbot",
+   "a": "con:S4.13",
+   "titolo_a": "Chatbot e maestri artificiali",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:O3.13",
+   "titolo_da": "Incontro io-tu: la relazione che cura",
+   "a": "con:N4.8",
+   "titolo_a": "Buber e il dialogo io-tu",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:P1.2",
+   "titolo_da": "Attribuzione: persona o situazione",
+   "a": "log:B4.1",
+   "titolo_a": "Attacco alla persona e sue varianti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:P1.4",
+   "titolo_da": "Stereotipi",
+   "a": "log:P2.9",
+   "titolo_a": "Ragionamento per default e stereotipi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:P1.4",
+   "titolo_da": "Stereotipi",
+   "a": "log:T2.11",
+   "titolo_a": "Generici: \"i cani abbaiano\"",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:P1.6",
+   "titolo_da": "Pregiudizio implicito: misura ed effetti",
+   "a": "con:U3.6",
+   "titolo_a": "Pregiudizi e meditazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:P1.11",
+   "titolo_da": "Empatia: sentire e capire",
+   "a": "con:T9.5",
+   "titolo_a": "Empatia, contagio emotivo, compassione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:P1.12",
+   "titolo_da": "Prendere la prospettiva altrui",
+   "a": "con:B11.7",
+   "titolo_a": "Mettersi nella prospettiva di altri",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:P1.12",
+   "titolo_da": "Prendere la prospettiva altrui",
+   "a": "con:G1.5",
+   "titolo_a": "Scambiare sé con gli altri",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:P1.12",
+   "titolo_da": "Prendere la prospettiva altrui",
+   "a": "log:B5.6",
+   "titolo_a": "Costruire la versione più forte della tesi avversa",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:P1.13",
+   "titolo_da": "Ragionare sulle menti in gruppo: conoscenza comune",
+   "a": "log:M1.5",
+   "titolo_a": "Conoscenza condivisa e conoscenza comune",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:P2.2",
+   "titolo_da": "Dissonanza cognitiva",
+   "a": "log:M2.4",
+   "titolo_a": "Revisione, dissonanza e resistenza al cambiamento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:P2.3",
+   "titolo_da": "Due vie della persuasione",
+   "a": "log:B6.1",
+   "titolo_a": "Ethos, logos, pathos",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:P2.4",
+   "titolo_da": "I principi di Cialdini",
+   "a": "log:B4.6",
+   "titolo_a": "Appello alla maggioranza, alla tradizione, all'ignoranza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:P2.5",
+   "titolo_da": "Appello alla paura",
+   "a": "log:B4.7",
+   "titolo_a": "Appello alle emozioni: quando è fallace e quando no",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:P2.6",
+   "titolo_da": "Pubblicità",
+   "a": "inf:Q8.10",
+   "titolo_a": "Design persuasivo e dark pattern",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:P2.7",
+   "titolo_da": "Propaganda e disinformazione",
+   "a": "log:B6.5",
+   "titolo_a": "Riconoscere propaganda e manipolazione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:P2.7",
+   "titolo_da": "Propaganda e disinformazione",
+   "a": "inf:U7.3",
+   "titolo_a": "Valutare le fonti; disinformazione e misinformazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:P2.10",
+   "titolo_da": "Autorevolezza e fonti",
+   "a": "log:B2.2",
+   "titolo_a": "Argomento di autorità e quando è legittimo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:P2.11",
+   "titolo_da": "Resistere alla persuasione",
+   "a": "con:V3.3",
+   "titolo_a": "Segnali d'allarme e tutele",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:P3.8",
+   "titolo_da": "Deindividuazione e folle",
+   "a": "con:T9.3",
+   "titolo_a": "Esperienze collettive: cori, stadi, piazze, riti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:P3.10",
+   "titolo_da": "Leadership",
+   "a": "con:V3.1",
+   "titolo_a": "Autorità del maestro: funzioni e pericoli",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:P3.11",
+   "titolo_da": "Effervescenza collettiva e fusione d'identità",
+   "a": "con:T9.4",
+   "titolo_a": "Effervescenza collettiva (Durkheim) e fusione di gruppo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:P3.12",
+   "titolo_da": "Fascino dei gruppi chiusi e dinamiche settarie",
+   "a": "con:V3.2",
+   "titolo_a": "Abusi nei gruppi spirituali: schemi ricorrenti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:P3.12",
+   "titolo_da": "Fascino dei gruppi chiusi e dinamiche settarie",
+   "a": "con:V3.6",
+   "titolo_a": "Uscire da un gruppo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:P3.13",
+   "titolo_da": "Dinamiche di piccolo gruppo",
+   "a": "con:B4.7",
+   "titolo_a": "Contemplare a coppie e in gruppo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:P4.7",
+   "titolo_da": "Riconciliazione",
+   "a": "con:W8.5",
+   "titolo_a": "Giustizia, mediazione, conflitto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:P4.9",
+   "titolo_da": "Polarizzazione politica",
+   "a": "con:V8.8",
+   "titolo_a": "Contemplazione, democrazia, disaccordo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:P5.1",
+   "titolo_da": "Comportamento prosociale",
+   "a": "con:U3.5",
+   "titolo_a": "Compassione e comportamento prosociale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:P5.4",
+   "titolo_da": "Videogiochi e violenza: lo stato delle prove",
+   "a": "inf:Q3.7",
+   "titolo_a": "Progettazione di videogiochi (game design)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:P5.5",
+   "titolo_da": "Bullismo e cyberbullismo",
+   "a": "inf:U7.7",
+   "titolo_a": "Cyberbullismo, comportamento online, netiquette",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:P5.7",
+   "titolo_da": "Giudizio morale e intuizioni",
+   "a": "log:B7.6",
+   "titolo_a": "Argomenti morali: dal fatto al valore (il problema è-deve)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:P6.2",
+   "titolo_da": "Camere d'eco: quanto sono reali",
+   "a": "inf:U7.4",
+   "titolo_a": "Bolle di filtro e algoritmi di raccomandazione (livello divulgativo)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:P6.3",
+   "titolo_da": "Contagio emotivo in rete",
+   "a": "inf:U3.8",
+   "titolo_a": "Etica della ricerca informatica e trattamento di dati sensibili",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:P6.4",
+   "titolo_da": "Anonimato e disinibizione",
+   "a": "inf:U7.7",
+   "titolo_a": "Cyberbullismo, comportamento online, netiquette",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:P6.5",
+   "titolo_da": "Uso problematico di internet e videogiochi",
+   "a": "inf:U7.6",
+   "titolo_a": "Benessere digitale, uso problematico, design persuasivo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:P6.6",
+   "titolo_da": "Reputazione, visibilità, approvazione",
+   "a": "inf:U7.1",
+   "titolo_a": "Identità digitale e reputazione online",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:P6.7",
+   "titolo_da": "Disconnettersi: effetti misurati",
+   "a": "con:B8.5",
+   "titolo_a": "Giorno senza schermi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:P6.7",
+   "titolo_da": "Disconnettersi: effetti misurati",
+   "a": "con:S9.9",
+   "titolo_a": "Comunità di pratica in rete",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:Q1.4",
+   "titolo_da": "Pensiero olistico e analitico",
+   "a": "log:U3.8",
+   "titolo_a": "Differenze culturali nel ragionamento: evidenze e critiche",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:Q1.4",
+   "titolo_da": "Pensiero olistico e analitico",
+   "a": "log:S3.6",
+   "titolo_a": "Principi logici in culture diverse: universali o locali?",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:Q1.7",
+   "titolo_da": "Etnopsichiatria e sindromi culturali",
+   "a": "con:R5.2",
+   "titolo_a": "Tarantismo pugliese ed Ernesto De Martino",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:Q1.7",
+   "titolo_da": "Etnopsichiatria e sindromi culturali",
+   "a": "con:R4.9",
+   "titolo_a": "Zār e bori: possessione e cura",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:Q1.7",
+   "titolo_da": "Etnopsichiatria e sindromi culturali",
+   "a": "con:L2.9",
+   "titolo_a": "Deviazioni da qigong: una categoria clinica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:Q1.7",
+   "titolo_da": "Etnopsichiatria e sindromi culturali",
+   "a": "con:L4.10",
+   "titolo_a": "Danza e trance nel Mediterraneo: tarantismo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:Q2.1",
+   "titolo_da": "Perché si crede: spiegazioni psicologiche",
+   "a": "con:A2.1",
+   "titolo_a": "Studiare la contemplazione: prima, seconda e terza persona",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:Q2.2",
+   "titolo_da": "Religione, benessere, salute",
+   "a": "con:U4.10",
+   "titolo_a": "Preghiera e salute: che cosa si può studiare",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:Q2.3",
+   "titolo_da": "Conversione",
+   "a": "con:T7.6",
+   "titolo_a": "Esperienze di svolta e conversione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:Q2.4",
+   "titolo_da": "Riti",
+   "a": "con:T9.3",
+   "titolo_a": "Esperienze collettive: cori, stadi, piazze, riti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:Q2.5",
+   "titolo_da": "Spiritualità senza religione",
+   "a": "con:B9.8",
+   "titolo_a": "Soglie della vita: nascite, partenze, morti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:Q2.6",
+   "titolo_da": "Preghiera",
+   "a": "con:U9.6",
+   "titolo_a": "Preghiera e meditazione laica a confronto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:Q2.6",
+   "titolo_da": "Preghiera",
+   "a": "con:N1.4",
+   "titolo_a": "Kavanà: l'intenzione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:Q2.6",
+   "titolo_da": "Preghiera",
+   "a": "con:N4.3",
+   "titolo_a": "Ḥabad: contemplazione (hitbonenut)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:Q2.6",
+   "titolo_da": "Preghiera",
+   "a": "con:P4.11",
+   "titolo_a": "Pentecostalismo: preghiera e glossolalia",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:Q2.7",
+   "titolo_da": "Evitare i problemi con la spiritualità",
+   "a": "con:V2.3",
+   "titolo_a": "Bypass spirituale",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:Q3.6",
+   "titolo_da": "Disuguaglianze e salute mentale",
+   "a": "con:V8.7",
+   "titolo_a": "Benessere individuale e cause sociali del disagio",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:Q3.8",
+   "titolo_da": "Carcere",
+   "a": "con:V4.10",
+   "titolo_a": "Meditazione e yoga in carcere",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:Q4.2",
+   "titolo_da": "Folla, rumore, spazio personale",
+   "a": "con:S8.1",
+   "titolo_a": "Spazi che invitano alla quiete: luce, soglia, proporzione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:Q4.3",
+   "titolo_da": "Natura e benessere",
+   "a": "con:U9.3",
+   "titolo_a": "Natura, attenzione, umore",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:Q4.3",
+   "titolo_da": "Natura e benessere",
+   "a": "con:K2.3",
+   "titolo_a": "Bagno di foresta (shinrin-yoku)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:Q4.3",
+   "titolo_da": "Natura e benessere",
+   "a": "con:L7.3",
+   "titolo_a": "Nuoto, arrampicata, surf: attenzione e ambiente",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:Q4.3",
+   "titolo_da": "Natura e benessere",
+   "a": "con:S7.5",
+   "titolo_a": "Stare da soli nella natura: esperienza guidata e sicurezza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:Q4.6",
+   "titolo_da": "Ansia climatica",
+   "a": "con:S7.8",
+   "titolo_a": "Lutto ecologico e ansia climatica",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:Q4.8",
+   "titolo_da": "Architettura e mente",
+   "a": "con:S8.7",
+   "titolo_a": "Architettura e cervello: che cosa si può misurare",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:R1.1",
+   "titolo_da": "Psicologia dell'educazione: di che si occupa",
+   "a": "con:W1.1",
+   "titolo_a": "Che cos'è la pedagogia contemplativa",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:R1.2",
+   "titolo_da": "Conoscenze precedenti e misconcezioni",
+   "a": "log:W4.3",
+   "titolo_a": "Misconcezioni sul se... allora e sulla negazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:R1.2",
+   "titolo_da": "Conoscenze precedenti e misconcezioni",
+   "a": "log:F2.9",
+   "titolo_a": "Errori tipici nelle dimostrazioni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:R1.6",
+   "titolo_da": "Valutare per apprendere",
+   "a": "con:W1.8",
+   "titolo_a": "Valutare senza giudicare l'interiorità",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:R1.7",
+   "titolo_da": "Autoregolazione dello studio",
+   "a": "con:W5.2",
+   "titolo_a": "Informatica: progettare prima di scrivere codice",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:R1.7",
+   "titolo_da": "Autoregolazione dello studio",
+   "a": "con:W3.1",
+   "titolo_a": "Scegliere una pratica adatta",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:R1.9",
+   "titolo_da": "Imparare con le tecnologie",
+   "a": "inf:W5.4",
+   "titolo_a": "DigComp e DigCompEdu",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:R1.10",
+   "titolo_da": "IA e apprendimento: aiuto o scorciatoia",
+   "a": "inf:S13.6",
+   "titolo_a": "Mente e tecnologia: effetti su memoria, attenzione, apprendimento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:R1.10",
+   "titolo_da": "IA e apprendimento: aiuto o scorciatoia",
+   "a": "inf:W8.2",
+   "titolo_a": "Linee guida d'istituto sull'uso dell'IA nella didattica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:R1.12",
+   "titolo_da": "Imparare la matematica e ansia da matematica",
+   "a": "log:F6.4",
+   "titolo_a": "Che cosa vuol dire capire una dimostrazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:R1.12",
+   "titolo_da": "Imparare la matematica e ansia da matematica",
+   "a": "con:W5.1",
+   "titolo_a": "Matematica: stare con un problema",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:R1.14",
+   "titolo_da": "Che cosa vuol dire \"basato su prove\" a scuola",
+   "a": "con:W9.7",
+   "titolo_a": "Che cosa va insegnato a tutti e che cosa no",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:R1.15",
+   "titolo_da": "Attenzione a scuola",
+   "a": "con:W1.3",
+   "titolo_a": "Attenzione come tema educativo: Weil, James, Montessori",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:R1.15",
+   "titolo_da": "Attenzione a scuola",
+   "a": "con:W5.10",
+   "titolo_a": "Laboratori tecnici: attenzione, sicurezza, cura del gesto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:R2.2",
+   "titolo_da": "Relazione insegnante-studente",
+   "a": "con:U5.4",
+   "titolo_a": "Ruolo dell'insegnante",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:R2.6",
+   "titolo_da": "Benessere e stress degli insegnanti",
+   "a": "con:W2.7",
+   "titolo_a": "Benessere dei docenti",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:R2.10",
+   "titolo_da": "Programmi socio-emotivi: effetti",
+   "a": "con:U5.1",
+   "titolo_a": "Mindfulness a scuola: effetti piccoli e disomogenei",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:R2.11",
+   "titolo_da": "Mindfulness a scuola",
+   "a": "con:U5.1",
+   "titolo_a": "Mindfulness a scuola: effetti piccoli e disomogenei",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:R2.11",
+   "titolo_da": "Mindfulness a scuola",
+   "a": "con:U5.2",
+   "titolo_a": "Lo studio MYRIAD: nessun vantaggio dall'offerta universale",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:R2.11",
+   "titolo_da": "Mindfulness a scuola",
+   "a": "con:U5.3",
+   "titolo_a": "Per chi funziona, per chi no, chi può peggiorare",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:R2.12",
+   "titolo_da": "Debate e discussione",
+   "a": "log:W4.4",
+   "titolo_a": "Argomentare e dimostrare: continuità e rottura",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:R3.4",
+   "titolo_da": "Attenzione e iperattività a scuola",
+   "a": "con:U10.3",
+   "titolo_a": "Attenzione e iperattività: risultati e cautele",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:R3.9",
+   "titolo_da": "Progettazione universale per l'apprendimento",
+   "a": "inf:Q8.7",
+   "titolo_a": "Accessibilità e progettazione inclusiva",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:R3.10",
+   "titolo_da": "Psicologo a scuola: compiti e limiti",
+   "a": "con:W2.10",
+   "titolo_a": "Che cosa non fare: diagnosi, terapia, promesse",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:R3.12",
+   "titolo_da": "Riconoscere un disagio e inviare a chi può aiutare",
+   "a": "con:W6.5",
+   "titolo_a": "Rilevare difficoltà e a chi segnalarle",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:S1.3",
+   "titolo_da": "Bias nella selezione",
+   "a": "inf:U3.2",
+   "titolo_a": "Bias algoritmico e discriminazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:S1.7",
+   "titolo_da": "Stress lavoro-correlato",
+   "a": "con:W8.8",
+   "titolo_a": "Quando il problema è l'organizzazione e non chi lavora",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:S1.7",
+   "titolo_da": "Stress lavoro-correlato",
+   "a": "con:V6.5",
+   "titolo_a": "Pratiche come strumenti di produttività o di controllo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:S1.8",
+   "titolo_da": "Burnout",
+   "a": "con:U10.7",
+   "titolo_a": "Logoramento del personale sanitario",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:S1.14",
+   "titolo_da": "Pause e recupero",
+   "a": "con:W8.1",
+   "titolo_a": "Pause e transizioni nella giornata di lavoro",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:S1.17",
+   "titolo_da": "Riunioni efficaci",
+   "a": "con:W8.2",
+   "titolo_a": "Riunioni con un momento di silenzio",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:S2.5",
+   "titolo_da": "Economia dell'attenzione",
+   "a": "con:V8.1",
+   "titolo_a": "Economia dell'attenzione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:S2.5",
+   "titolo_da": "Economia dell'attenzione",
+   "a": "inf:U3.5",
+   "titolo_a": "Sorveglianza e \"capitalismo della sorveglianza\"",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:S3.1",
+   "titolo_da": "Fattori umani ed ergonomia",
+   "a": "inf:Q8.2",
+   "titolo_a": "Basi di psicologia cognitiva: percezione, attenzione, memoria, modelli mentali",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:S3.4",
+   "titolo_da": "Usabilità",
+   "a": "inf:Q8.3",
+   "titolo_a": "Principi di usabilità ed euristiche di Nielsen",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:S3.5",
+   "titolo_da": "Fidarsi delle macchine",
+   "a": "inf:O7.6",
+   "titolo_a": "Supervisione umana dei sistemi agentici: permessi, conferme, tracciabilità",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:S3.5",
+   "titolo_da": "Fidarsi delle macchine",
+   "a": "log:Q6.10",
+   "titolo_a": "Spiegare una decisione automatica con la logica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:S3.7",
+   "titolo_da": "Interfacce che rispettano l'attenzione",
+   "a": "con:S9.1",
+   "titolo_a": "Tecnologia calma: progettare per non interrompere",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:S3.7",
+   "titolo_da": "Interfacce che rispettano l'attenzione",
+   "a": "con:S9.2",
+   "titolo_a": "Progettare un'app che si lascia chiudere",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:S3.8",
+   "titolo_da": "Psicologia e sicurezza informatica",
+   "a": "inf:N9.1",
+   "titolo_a": "Ingegneria sociale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:S3.9",
+   "titolo_da": "Robot sociali",
+   "a": "inf:R8.2",
+   "titolo_a": "Robot sociali e interazione uomo-robot",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:S3.10",
+   "titolo_da": "Antropomorfismo: vedere menti nelle cose",
+   "a": "inf:O13.3",
+   "titolo_a": "Agenti conversazionali empatici",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:S3.11",
+   "titolo_da": "Usare modelli linguistici come soggetti o come misure",
+   "a": "log:Q6.4",
+   "titolo_a": "Modelli linguistici e ragionamento: che cosa riescono a fare",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:S3.11",
+   "titolo_da": "Usare modelli linguistici come soggetti o come misure",
+   "a": "log:Q6.5",
+   "titolo_a": "Valutare il ragionamento logico di un'IA: coerenza, effetto del contenuto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:S3.12",
+   "titolo_da": "Gamification",
+   "a": "inf:Q8.10",
+   "titolo_a": "Design persuasivo e dark pattern",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:S4.1",
+   "titolo_da": "Psicologia dello sport",
+   "a": "con:L7.4",
+   "titolo_a": "Preparazione mentale nello sport",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:S4.2",
+   "titolo_da": "Preparazione mentale: immagini, routine, dialogo interno",
+   "a": "con:L7.1",
+   "titolo_a": "Correre con attenzione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:S4.5",
+   "titolo_da": "Psicologia dell'arte",
+   "a": "con:B9.7",
+   "titolo_a": "Incontro con un'opera che ferma",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:S4.5",
+   "titolo_da": "Psicologia dell'arte",
+   "a": "con:S6.2",
+   "titolo_a": "Guardare a lungo: durata e profondità dello sguardo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:S4.6",
+   "titolo_da": "Psicologia della musica",
+   "a": "con:U9.4",
+   "titolo_a": "Musica, canto corale, benessere",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:S4.8",
+   "titolo_da": "Studiare musica rende più intelligenti?",
+   "a": "con:L7.7",
+   "titolo_a": "Suonare uno strumento: ripetizione e ascolto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:S4.9",
+   "titolo_da": "Danza e movimento espressivo",
+   "a": "con:L7.8",
+   "titolo_a": "Ballare in coppia: ascolto attraverso il contatto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:S4.9",
+   "titolo_da": "Danza e movimento espressivo",
+   "a": "con:L4.8",
+   "titolo_a": "Authentic Movement",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:T1.7",
+   "titolo_da": "Attività fisica",
+   "a": "con:W5.9",
+   "titolo_a": "Scienze motorie: respiro e movimento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:T1.7",
+   "titolo_da": "Attività fisica",
+   "a": "con:C6.14",
+   "titolo_a": "Yoga terapia",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:T1.8",
+   "titolo_da": "Comunicare in medicina",
+   "a": "con:T9.7",
+   "titolo_a": "Presenza di chi cura, insegna, ascolta",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:T1.9",
+   "titolo_da": "Effetto placebo e nocebo",
+   "a": "con:U1.3",
+   "titolo_a": "Aspettative ed effetto placebo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:T2.3",
+   "titolo_da": "Stress acuto e cronico: effetti sul corpo",
+   "a": "con:U4.3",
+   "titolo_a": "Stress e indicatori biologici",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:T2.6",
+   "titolo_da": "Rilassamento",
+   "a": "con:U3.10",
+   "titolo_a": "Rilassamento e meditazione: la stessa cosa?",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:T2.6",
+   "titolo_da": "Rilassamento",
+   "a": "con:L5.8",
+   "titolo_a": "Rilassamento muscolare progressivo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:T2.6",
+   "titolo_da": "Rilassamento",
+   "a": "con:L5.7",
+   "titolo_a": "Training autogeno",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:T2.6",
+   "titolo_da": "Rilassamento",
+   "a": "con:L6.6",
+   "titolo_a": "Tono muscolare, rilascio, tremore",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:T2.7",
+   "titolo_da": "Respiro e calma",
+   "a": "con:B6.4",
+   "titolo_a": "Regolazione volontaria del respiro",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:T2.7",
+   "titolo_da": "Respiro e calma",
+   "a": "con:L6.5",
+   "titolo_a": "Iperventilazione e apnea: che cosa succede",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:T2.8",
+   "titolo_da": "Riduzione dello stress basata sulla mindfulness",
+   "a": "con:S1.2",
+   "titolo_a": "Jon Kabat-Zinn e la MBSR",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:T3.1",
+   "titolo_da": "Vivere con una malattia cronica",
+   "a": "con:V7.7",
+   "titolo_a": "Malattia cronica, fatica, dolore: pratiche brevi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:T3.2",
+   "titolo_da": "Dolore cronico",
+   "a": "con:U4.2",
+   "titolo_a": "Dolore cronico",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:T3.3",
+   "titolo_da": "Psico-oncologia",
+   "a": "con:U10.2",
+   "titolo_a": "Oncologia e malattie croniche",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:T3.5",
+   "titolo_da": "Cure palliative",
+   "a": "con:U4.9",
+   "titolo_a": "Meditazione e cure palliative",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:T3.6",
+   "titolo_da": "Gravidanza, nascita, depressione dopo il parto",
+   "a": "con:U10.6",
+   "titolo_a": "Gravidanza e parto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:T3.8",
+   "titolo_da": "Chi assiste",
+   "a": "con:W8.3",
+   "titolo_a": "Cura e professioni d'aiuto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:T3.10",
+   "titolo_da": "Sanità digitale e app per la salute mentale",
+   "a": "con:S1.7",
+   "titolo_a": "Applicazioni digitali per la meditazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:T3.10",
+   "titolo_da": "Sanità digitale e app per la salute mentale",
+   "a": "inf:V6.8",
+   "titolo_a": "Sanità digitale: fascicolo sanitario elettronico, telemedicina, spazio europeo dei dati sanitari",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:T3.12",
+   "titolo_da": "Biofeedback",
+   "a": "con:S4.12",
+   "titolo_a": "Biofeedback e sensori: misurare per praticare?",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:U1.4",
+   "titolo_da": "Stigma",
+   "a": "log:B4.1",
+   "titolo_a": "Attacco alla persona e sue varianti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:U1.6",
+   "titolo_da": "Categorie o dimensioni: HiTOP e RDoC",
+   "a": "log:A5.7",
+   "titolo_a": "Classificare: divisione, partizione, criteri",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:U1.10",
+   "titolo_da": "Sintomi come reti",
+   "a": "con:U7.8",
+   "titolo_a": "Reti di sintomi e di pratiche",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:U1.13",
+   "titolo_da": "Cercarsi una diagnosi in rete: aiuti e trappole",
+   "a": "inf:U7.3",
+   "titolo_a": "Valutare le fonti; disinformazione e misinformazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:U2.7",
+   "titolo_da": "Disturbo post-traumatico da stress",
+   "a": "con:V1.5",
+   "titolo_a": "Trauma e pratica: adattamenti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:U3.1",
+   "titolo_da": "Tristezza e depressione: differenze",
+   "a": "con:P3.5",
+   "titolo_a": "Notte oscura e depressione: distinguere",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:U3.2",
+   "titolo_da": "Depressione: teorie",
+   "a": "log:U4.5",
+   "titolo_a": "Distorsioni cognitive in terapia cognitiva: logica e limiti del confronto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:U4.1",
+   "titolo_da": "Psicosi: esperienze e disturbi",
+   "a": "con:U10.4",
+   "titolo_a": "Psicosi: quando adattare, quando evitare",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:U4.3",
+   "titolo_da": "Voci e credenze insolite nella popolazione",
+   "a": "con:T4.8",
+   "titolo_a": "Emergenza spirituale e psicosi: diagnosi differenziale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:U4.8",
+   "titolo_da": "Disturbi del sonno",
+   "a": "con:U4.5",
+   "titolo_a": "Insonnia",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:U4.10",
+   "titolo_da": "Esperienze spirituali e diagnosi",
+   "a": "con:T4.8",
+   "titolo_a": "Emergenza spirituale e psicosi: diagnosi differenziale",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:U5.1",
+   "titolo_da": "Dipendenze: modelli",
+   "a": "con:U4.4",
+   "titolo_a": "Dipendenze",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:U5.3",
+   "titolo_da": "Dipendenze comportamentali",
+   "a": "inf:U7.6",
+   "titolo_a": "Benessere digitale, uso problematico, design persuasivo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:U6.3",
+   "titolo_da": "ADHD",
+   "a": "con:U10.3",
+   "titolo_a": "Attenzione e iperattività: risultati e cautele",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:V1.1",
+   "titolo_da": "Che cos'è una psicoterapia",
+   "a": "con:U10.1",
+   "titolo_a": "Chi può proporre che cosa: pratica, sostegno, terapia",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:V1.3",
+   "titolo_da": "Le terapie si equivalgono? Il verdetto di Dodo",
+   "a": "con:W9.4",
+   "titolo_a": "Esiste un nucleo comune?",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:V1.3",
+   "titolo_da": "Le terapie si equivalgono? Il verdetto di Dodo",
+   "a": "con:W9.2",
+   "titolo_a": "Quali effetti dipendono dalla pratica e quali dal contesto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:V1.7",
+   "titolo_da": "Effetti negativi delle terapie",
+   "a": "con:V1.3",
+   "titolo_a": "Effetti avversi: tipi, frequenza, incertezze",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:V1.7",
+   "titolo_da": "Effetti negativi delle terapie",
+   "a": "con:V1.1",
+   "titolo_a": "La meditazione può avere effetti spiacevoli",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:V1.7",
+   "titolo_da": "Effetti negativi delle terapie",
+   "a": "con:V1.2",
+   "titolo_a": "Controindicazioni, limiti, buon senso",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:V1.7",
+   "titolo_da": "Effetti negativi delle terapie",
+   "a": "con:T7.7",
+   "titolo_a": "Integrare un'esperienza intensa nella vita ordinaria",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:V1.7",
+   "titolo_da": "Effetti negativi delle terapie",
+   "a": "con:F4.4",
+   "titolo_a": "Le conoscenze della sofferenza e la \"notte oscura\" moderna",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:V1.8",
+   "titolo_da": "Terapie senza prove: riconoscerle",
+   "a": "log:B2.2",
+   "titolo_a": "Argomento di autorità e quando è legittimo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:V1.9",
+   "titolo_da": "Quando e come chiedere aiuto",
+   "a": "con:V1.6",
+   "titolo_a": "Quando fermarsi e a chi chiedere aiuto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:V1.9",
+   "titolo_da": "Quando e come chiedere aiuto",
+   "a": "con:U4.8",
+   "titolo_a": "La meditazione non sostituisce le cure",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:V1.12",
+   "titolo_da": "Chatbot terapeutici: prove e rischi",
+   "a": "inf:U3.10",
+   "titolo_a": "Chatbot di compagnia: relazioni, dipendenza, tutela dei minori",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:V1.12",
+   "titolo_da": "Chatbot terapeutici: prove e rischi",
+   "a": "con:S9.4",
+   "titolo_a": "Meditazione guidata da un'IA: qualità, errori, rischi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:V2.3",
+   "titolo_da": "Terapia cognitiva di Beck",
+   "a": "log:U4.5",
+   "titolo_a": "Distorsioni cognitive in terapia cognitiva: logica e limiti del confronto",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:V2.4",
+   "titolo_da": "Terapia razionale-emotiva di Ellis",
+   "a": "con:M2.8",
+   "titolo_a": "Stoicismo contemporaneo e terapia cognitiva",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:V2.5",
+   "titolo_da": "Distorsioni cognitive",
+   "a": "log:U4.5",
+   "titolo_a": "Distorsioni cognitive in terapia cognitiva: logica e limiti del confronto",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:V2.6",
+   "titolo_da": "Terapia dialettico-comportamentale",
+   "a": "con:S1.6",
+   "titolo_a": "Mindfulness, ACT e DBT",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:V2.7",
+   "titolo_da": "ACT: accettazione e impegno",
+   "a": "con:S1.6",
+   "titolo_a": "Mindfulness, ACT e DBT",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:V2.8",
+   "titolo_da": "MBCT",
+   "a": "con:S1.3",
+   "titolo_a": "MBCT: prevenire le ricadute depressive",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:V2.8",
+   "titolo_da": "MBCT",
+   "a": "con:S1.5",
+   "titolo_a": "Altri programmi: MBRP, MSC, CCT, CBCT",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:V2.11",
+   "titolo_da": "Terapia focalizzata sulla compassione",
+   "a": "con:S2.12",
+   "titolo_a": "Trattamenti basati sulla compassione (CFT)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:V3.9",
+   "titolo_da": "Terapia junghiana",
+   "a": "con:S2.3",
+   "titolo_a": "Jung: immaginazione attiva, Oriente e cautele",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:V3.10",
+   "titolo_da": "Interpretare i sogni: teoria e critiche",
+   "a": "con:T8.4",
+   "titolo_a": "Sogni e diario dei sogni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:V4.2",
+   "titolo_da": "Gestalt",
+   "a": "con:S2.9",
+   "titolo_a": "Gestalt: qui e ora",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:V4.10",
+   "titolo_da": "Terapie corporee e bioenergetica: prove disponibili",
+   "a": "con:L5.6",
+   "titolo_a": "Focusing di Gendlin",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:V4.10",
+   "titolo_da": "Terapie corporee e bioenergetica: prove disponibili",
+   "a": "con:L5.4",
+   "titolo_a": "Sensory Awareness: Gindler e Selver",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:V4.11",
+   "titolo_da": "Arteterapia, musicoterapia, danza",
+   "a": "con:L4.8",
+   "titolo_a": "Authentic Movement",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:V4.12",
+   "titolo_da": "Naikan e Morita",
+   "a": "con:I2.11",
+   "titolo_a": "Naikan: esame di gratitudine",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:V4.12",
+   "titolo_da": "Naikan e Morita",
+   "a": "con:K2.5",
+   "titolo_a": "Terapia di Morita",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:V4.13",
+   "titolo_da": "Psicosintesi",
+   "a": "con:S2.4",
+   "titolo_a": "Psicosintesi di Assagioli",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:V4.16",
+   "titolo_da": "Terapie con sostanze psichedeliche",
+   "a": "con:T4.4",
+   "titolo_a": "Sostanze psichedeliche e contemplazione: ricerca e cautele",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:V5.2",
+   "titolo_da": "Sostegno psicologico",
+   "a": "con:U10.1",
+   "titolo_a": "Chi può proporre che cosa: pratica, sostegno, terapia",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:V5.4",
+   "titolo_da": "Psicoeducazione",
+   "a": "con:W6.8",
+   "titolo_a": "Errori frequenti di chi inizia a proporlo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:V5.10",
+   "titolo_da": "Supervisione",
+   "a": "con:V5.2",
+   "titolo_a": "Supervisione e aggiornamento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:V5.11",
+   "titolo_da": "Auto-aiuto e libri: come scegliere",
+   "a": "con:W3.6",
+   "titolo_a": "Trovare insegnanti e gruppi affidabili",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:V5.11",
+   "titolo_da": "Auto-aiuto e libri: come scegliere",
+   "a": "con:B10.4",
+   "titolo_a": "Istruzioni guidate: parole, ritmo, pause",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:V5.11",
+   "titolo_da": "Auto-aiuto e libri: come scegliere",
+   "a": "con:B10.5",
+   "titolo_a": "Voce registrata, insegnante presente, pratica autonoma",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:V5.12",
+   "titolo_da": "Mindfulness in clinica",
+   "a": "con:U4.1",
+   "titolo_a": "Ansia e depressione: effetti medi e limiti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:W1.4",
+   "titolo_da": "Codice deontologico",
+   "a": "inf:U9.4",
+   "titolo_a": "Codici deontologici (ACM, IEEE)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:W1.6",
+   "titolo_da": "Specializzazione in psicoterapia",
+   "a": "con:V5.1",
+   "titolo_a": "Formazione di chi insegna meditazione: standard e lacune",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:W1.7",
+   "titolo_da": "Consenso, minori, genitori separati",
+   "a": "con:V1.8",
+   "titolo_a": "Selezione, informazione, consenso",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:W1.8",
+   "titolo_da": "Lavorare con altri: medici, educatori, insegnanti",
+   "a": "con:V5.4",
+   "titolo_a": "Professioni sanitarie e insegnamento di pratiche: i confini",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:W1.11",
+   "titolo_da": "Benessere di chi cura",
+   "a": "con:U10.7",
+   "titolo_a": "Logoramento del personale sanitario",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:W1.13",
+   "titolo_da": "Uso dell'IA nella professione",
+   "a": "inf:U4.13",
+   "titolo_a": "Calendario di applicazione dell'AI Act e modifiche del Digital Omnibus (regolamento UE 2026/1744)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:W2.8",
+   "titolo_da": "Valutazione del rischio di recidiva",
+   "a": "inf:U3.2",
+   "titolo_a": "Bias algoritmico e discriminazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:W2.9",
+   "titolo_da": "Giustizia riparativa",
+   "a": "con:W8.5",
+   "titolo_a": "Giustizia, mediazione, conflitto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:W3.5",
+   "titolo_da": "Psicologia e IA: studiare le macchine con i metodi della psicologia",
+   "a": "log:Q6.4",
+   "titolo_a": "Modelli linguistici e ragionamento: che cosa riescono a fare",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:W3.5",
+   "titolo_da": "Psicologia e IA: studiare le macchine con i metodi della psicologia",
+   "a": "inf:O7.3",
+   "titolo_a": "Interpretabilità meccanicistica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:W3.6",
+   "titolo_da": "Psicologia matematica",
+   "a": "inf:S13.3",
+   "titolo_a": "Modelli computazionali di percezione, memoria, apprendimento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:W3.6",
+   "titolo_da": "Psicologia matematica",
+   "a": "con:U7.1",
+   "titolo_a": "Perché costruire un modello di una pratica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:W3.6",
+   "titolo_da": "Psicologia matematica",
+   "a": "con:U7.7",
+   "titolo_a": "Simulare agenti che si distraggono",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:W3.6",
+   "titolo_da": "Psicologia matematica",
+   "a": "con:U7.9",
+   "titolo_a": "Limiti: un modello che riproduce non sempre spiega",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:W3.7",
+   "titolo_da": "Psicologia computazionale e psichiatria computazionale",
+   "a": "inf:S13.3",
+   "titolo_a": "Modelli computazionali di percezione, memoria, apprendimento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:W3.8",
+   "titolo_da": "Psicologia comparata ed etologia",
+   "a": "con:U6.7",
+   "titolo_a": "Comportamenti simili in altri animali? Quiete, attenzione, lutto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:W3.9",
+   "titolo_da": "Psicologia contemplativa",
+   "a": "con:A2.1",
+   "titolo_a": "Studiare la contemplazione: prima, seconda e terza persona",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:W3.9",
+   "titolo_da": "Psicologia contemplativa",
+   "a": "con:U1.8",
+   "titolo_a": "\"Mind the hype\": critiche metodologiche",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:W4.2",
+   "titolo_da": "Insegnare con esperimenti semplici",
+   "a": "con:U8.8",
+   "titolo_a": "Fare un piccolo esperimento in classe",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:W4.2",
+   "titolo_da": "Insegnare con esperimenti semplici",
+   "a": "con:B10.10",
+   "titolo_a": "Descrivere una pratica in modo che altri possano replicarla",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:W4.3",
+   "titolo_da": "Smontare un mito in classe",
+   "a": "log:B7.4",
+   "titolo_a": "Disposizioni del pensiero critico: curiosità, umiltà, apertura attiva",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:W4.4",
+   "titolo_da": "Parlare di salute mentale a scuola senza far danni",
+   "a": "con:W6.1",
+   "titolo_a": "Obiettivi realistici e non terapeutici",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:W4.7",
+   "titolo_da": "Psicologia per l'educazione civica digitale",
+   "a": "inf:U7.9",
+   "titolo_a": "Partecipazione civica digitale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:W4.8",
+   "titolo_da": "Usare i dati della classe: attenzioni",
+   "a": "con:W6.6",
+   "titolo_a": "Valutare il percorso, non le persone",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:W4.9",
+   "titolo_da": "Percorso: ragionamento, tra logica e psicologia",
+   "a": "log:W4.12",
+   "titolo_a": "Percorsi interdisciplinari: logica, lingua, mente, pratiche contemplative",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:W4.10",
+   "titolo_da": "Percorso: attenzione, tra psicologia, tecnologia e contemplazione",
+   "a": "con:W2.9",
+   "titolo_a": "Percorso tra tecnologia e attenzione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:W4.11",
+   "titolo_da": "Percorso: emozioni e macchine",
+   "a": "inf:O13.4",
+   "titolo_a": "Questioni etiche e giuridiche del riconoscimento delle emozioni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:W4.12",
+   "titolo_da": "Percorso: mente e tradizioni",
+   "a": "con:W2.8",
+   "titolo_a": "Percorso tra logica, mente e tradizioni",
+   "tipo": "vicino"
   },
   {
    "da": "con:A1.4",

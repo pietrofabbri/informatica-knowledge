@@ -1,0 +1,1048 @@
+id,area,titolo,liv_min,liv_max,profondita,prerequisiti_diretti
+A1.1,A,"Che cosa studia la psicologia: comportamento, mente, relazioni",1,1,0,
+A1.2,A,Psicologia ingenua e psicologia scientifica,1,1,1,A1.1
+A1.3,A,"Psicologo, psicoterapeuta, psichiatra, counselor: chi fa che cosa",1,1,1,A1.1
+A1.4,A,Le aree della disciplina e i loro confini,1,2,1,A1.1
+A1.5,A,"Livelli di spiegazione: biologico, cognitivo, sociale",1,2,1,A1.1
+A1.6,A,Miti comuni sulla psicologia,1,1,2,A1.2
+A1.7,A,"Psicologia e discipline vicine: biologia, sociologia, filosofia, linguistica",2,2,2,A1.4
+A1.8,A,Mente e corpo: le posizioni di fondo,2,3,2,A1.5
+A2.1,A,L'anima da Aristotele al Medioevo,2,3,3,A1.7
+A2.2,A,Razionalismo ed empirismo: idee innate ed esperienza,2,2,3,A1.7
+A2.3,A,"Fisiologia dell'Ottocento e psicofisica: Weber, Fechner",2,3,4,A2.2
+A2.4,A,Wundt e il laboratorio di Lipsia (1879),1,2,1,A1.1
+A2.5,A,Introspezione: metodo e crisi,2,2,2,A2.4
+A2.6,A,Strutturalismo di Titchener,2,3,3,A2.5
+A2.7,A,William James e il funzionalismo,2,2,2,A2.4
+A2.8,A,Darwin e la psicologia comparata,2,2,2,A2.4
+A2.9,A,"Galton, Binet: nascono i test",2,2,2,A2.4
+A2.10,A,"Le psicologhe dimenticate: Calkins, Washburn, Clark",2,2,2,A2.4
+A2.11,A,"Psicologia in Italia: Ardigò, De Sanctis, Gemelli, Musatti",2,3,2,A2.4
+A3.1,A,Psicologia della Gestalt,1,2,2,A2.4
+A3.2,A,Comportamentismo di Watson,1,2,2,A2.4
+A3.3,A,Comportamentismo radicale di Skinner,2,2,3,A3.2
+A3.4,A,Psicoanalisi: l'inconscio di Freud,1,2,1,A1.1
+A3.5,A,Psicologia analitica di Jung,2,2,2,A3.4
+A3.6,A,Psicologia individuale di Adler,2,2,2,A3.4
+A3.7,A,"Scuola storico-culturale: Vygotskij, Lurija, Leont'ev",2,2,2,A2.4
+A3.8,A,Piaget e l'epistemologia genetica,2,2,2,A2.4
+A3.9,A,Kurt Lewin e la teoria del campo,2,2,3,A3.1
+A3.10,A,"Psicologia umanistica: Maslow, Rogers",1,2,1,A1.1
+A3.11,A,Psicologia fenomenologica ed esistenziale,3,3,2,A3.10
+A3.12,A,Psicologia transpersonale: proposte e critiche,3,3,2,A3.10
+A4.1,A,La rivoluzione cognitiva: la mente elabora informazione,2,2,3,A3.2
+A4.2,A,Mente come calcolatore: la metafora e i suoi limiti,2,3,4,A4.1
+A4.3,A,Neisser e la psicologia cognitiva,2,2,4,A4.1
+A4.4,A,Modularità della mente (Fodor),3,3,4,A4.1
+A4.5,A,Connessionismo,3,3,5,A4.2
+A4.6,A,"Mente incarnata, situata, estesa, enattiva",3,3,5,A4.2
+A4.7,A,Psicologia evoluzionistica: ipotesi e critiche,2,3,3,A2.8
+A4.8,A,Prospettiva biopsicosociale,2,2,2,A1.5
+A4.9,A,Costruzionismo e psicologia discorsiva,3,3,3,A3.7
+A4.10,A,Psicologia critica e femminista,3,3,4,A4.9
+A4.11,A,Cervello come macchina di previsione,3,3,5,A4.2
+A4.12,A,Architetture cognitive,3,4,4,A4.1
+A5.1,A,Natura e cultura: una falsa alternativa,1,2,2,A1.5
+A5.2,A,Libertà e determinismo in psicologia,2,3,4,A3.3
+A5.3,A,Persona o situazione,2,3,2,A1.5
+A5.4,A,Spiegare o comprendere,3,3,3,A1.7
+A5.5,A,Riduzionismo: la mente è solo il cervello?,2,3,3,A1.8
+A5.6,A,Costrutti psicologici: esistono o sono etichette?,3,3,2,A1.2
+A5.7,A,La psicologia è una scienza? Statuto e dibattiti,2,3,2,A1.2
+A5.8,A,Pluralismo teorico: perché non c'è una teoria sola,3,3,3,A5.7
+A5.9,A,Il soggetto della ricerca: campioni WEIRD,2,2,2,A1.4
+B1.1,B,Dalla domanda all'ipotesi,1,1,2,A1.2
+B1.2,B,Osservare senza interpretare,1,1,3,B1.1
+B1.3,B,Variabili e definizioni operative,1,2,3,B1.1
+B1.4,B,Validità interna ed esterna,2,2,4,B1.3
+B1.5,B,Correlazione non è causa,1,2,4,B1.3
+B1.6,B,"Senno di poi, conferme, aneddoti: errori di chi osserva",1,2,4,B1.2
+B1.7,B,Cercare e leggere un articolo scientifico,2,2,3,B1.1
+B1.8,B,Falsificabilità e teorie psicologiche,2,3,3,B1.1
+B2.1,B,"Esperimento: manipolare, controllare, assegnare a caso",2,2,5,B1.4
+B2.2,B,"Gruppi di controllo, placebo, cecità",2,2,6,B2.1
+B2.3,B,Disegni entro e tra i soggetti,2,3,6,B2.1
+B2.4,B,Quasi-esperimenti,3,3,6,B2.1
+B2.5,B,Studi correlazionali,2,2,5,B1.5
+B2.6,B,"Studi longitudinali, trasversali, sequenziali",2,3,6,B2.5
+B2.7,B,Osservazione naturalistica e sistematica,1,2,4,B1.2
+B2.8,B,Inchieste e questionari,1,2,4,B1.3
+B2.9,B,Interviste e colloqui di ricerca,2,2,4,B1.2
+B2.10,B,Studio di caso e disegni a caso singolo,2,3,5,B1.4
+B2.11,B,Studi sui gemelli e sulle adozioni,2,3,6,B2.5
+B2.12,B,Campionamento dell'esperienza nella vita quotidiana,3,3,5,B2.8
+B2.13,B,Esperimenti in rete e campioni online,2,3,6,B2.1 B2.8
+B2.14,B,Studi comparati con animali,2,3,6,B2.1
+B2.15,B,Studi clinici controllati,3,3,7,B2.2
+B3.1,B,Quando la qualità conta più del numero,2,3,4,B1.2
+B3.2,B,Analisi tematica,3,3,5,B3.1
+B3.3,B,Teoria fondata (grounded theory),3,3,6,B3.2
+B3.4,B,Analisi fenomenologica interpretativa,3,4,5,B3.1
+B3.5,B,Analisi del discorso e della conversazione,3,4,5,B3.1
+B3.6,B,Etnografia e osservazione partecipante,3,3,5,B3.1
+B3.7,B,Ricerca-azione,3,3,5,B3.1
+B3.8,B,Rigore nella ricerca qualitativa,3,3,6,B3.2
+B3.9,B,Metodi misti,3,3,6,B3.2
+B4.1,B,La crisi della replicabilità,2,3,6,B2.1
+B4.2,B,Pratiche discutibili: p-hacking e ipotesi a posteriori,3,3,7,B4.1
+B4.3,B,Campioni piccoli ed effetti gonfiati,3,3,7,B4.1
+B4.4,B,Preregistrazione e registered report,3,3,8,B4.2
+B4.5,B,Repliche in molti laboratori,3,3,7,B4.1
+B4.6,B,Rassegne sistematiche e meta-analisi,3,3,8,B4.3
+B4.7,B,Distorsione di pubblicazione,3,3,9,B4.6
+B4.8,B,Dati e materiali aperti,2,3,7,B4.1
+B4.9,B,Collaborazioni tra avversari,3,3,8,B4.5
+B4.10,B,Frodi scientifiche: casi e controlli,2,3,7,B4.1
+B4.11,B,Come leggere una notizia di psicologia sui giornali,1,2,5,B1.5
+B5.1,B,Consenso informato e diritto di ritirarsi,2,2,6,B2.1
+B5.2,B,Inganno e spiegazione finale (debriefing),2,2,7,B5.1
+B5.3,B,"Milgram, Zimbardo, Piccolo Albert: che cosa oggi non si farebbe",2,2,8,B5.2
+B5.4,B,Comitati etici,2,3,7,B5.1
+B5.5,B,Ricerca con minori e persone vulnerabili,3,3,8,B5.4
+B5.6,B,Ricerca con animali: argomenti e limiti,2,3,8,B5.4
+B5.7,B,Dati psicologici e riservatezza,2,2,7,B5.1
+C1.1,C,"Scale di misura: nominale, ordinale, a intervalli, a rapporti",1,2,4,B1.3
+C1.2,C,"Medie, variabilità, distribuzioni",1,1,1,A1.1
+C1.3,C,Curva normale e punteggi standard,2,2,2,C1.2
+C1.4,C,Correlazione,2,2,3,C1.3
+C1.5,C,"Campione, popolazione, errore standard",2,2,3,C1.3
+C1.6,C,Verifica di ipotesi e valore p: che cosa dice e non dice,2,3,4,C1.5
+C1.7,C,Grandezza dell'effetto e intervalli di confidenza,3,3,5,C1.6
+C1.8,C,Potenza statistica,3,3,6,C1.7
+C1.9,C,Confronto tra medie: t e analisi della varianza,3,3,5,C1.6
+C1.10,C,Regressione e mediazione,3,3,5,C1.4 C1.6
+C1.11,C,Modelli a effetti misti,4,4,6,C1.10
+C1.12,C,Approccio bayesiano,3,4,5,C1.6
+C1.13,C,Modelli a equazioni strutturali,4,4,6,C1.10
+C1.14,C,Analisi di rete in psicologia,4,4,6,C1.10
+C1.15,C,Causalità con dati non sperimentali,4,4,6,C1.10
+C2.1,C,Che cosa vuol dire misurare un costrutto,2,3,4,B1.3
+C2.2,C,Attendibilità,2,3,5,C2.1 C1.4
+C2.3,C,Validità: tipi e prove,3,3,6,C2.2
+C2.4,C,"Norme, campione di riferimento, punteggi",2,3,3,C1.3
+C2.5,C,Costruire un questionario,3,3,7,C2.3
+C2.6,C,Risposte compiacenti e altre distorsioni,2,2,5,B2.8
+C2.7,C,Analisi fattoriale,3,4,7,C2.3
+C2.8,C,Teoria della risposta all'item,4,4,7,C2.3
+C2.9,C,Test adattivi al computer,4,4,8,C2.8
+C2.10,C,Tradurre e adattare un test a un'altra cultura,3,4,7,C2.3
+C2.11,C,Test equo: differenze di gruppo e discriminazione,3,3,7,C2.3
+C2.12,C,Critiche alla misura in psicologia,3,4,7,C2.3
+C3.1,C,Test di livello e test di personalità,2,2,5,C2.1
+C3.2,C,Test proiettivi: usi e critiche,3,3,6,C3.1
+C3.3,C,Colloquio strutturato e semistrutturato,3,3,5,B2.9
+C3.4,C,Tempi di reazione,2,2,6,B2.1
+C3.5,C,Tracciamento dello sguardo,3,3,6,B2.1
+C3.6,C,"Misure fisiologiche: cuore, pelle, respiro",3,3,6,B2.1
+C3.7,C,Misure implicite: che cosa misurano,3,3,7,C3.4
+C3.8,C,Diari e autovalutazioni,1,2,5,B2.8
+C3.9,C,Dati digitali e comportamento in rete,3,3,7,B2.13
+C3.10,C,Analisi automatica del linguaggio in psicologia,3,4,8,C3.9
+D1.1,D,Neuroni e sinapsi,1,2,2,A1.5
+D1.2,D,Neurotrasmettitori,2,2,3,D1.1
+D1.3,D,Il sistema nervoso centrale e periferico,1,2,3,D1.1
+D1.4,D,Sistema nervoso autonomo,2,2,4,D1.3
+D1.5,D,Ormoni e comportamento,2,2,4,D1.3
+D1.6,D,"Anatomia del cervello: lobi, aree, connessioni",2,2,4,D1.3
+D1.7,D,Due emisferi: specializzazione e miti,2,2,5,D1.6
+D1.8,D,"""Usiamo solo il 10% del cervello"" e altri neuromiti",2,2,5,D1.6
+D1.9,D,Plasticità cerebrale,2,2,3,D1.1
+D1.10,D,"Geni, ambiente, epigenetica",3,3,3,D1.1
+D1.11,D,Genetica del comportamento: ereditabilità e fraintendimenti,3,3,7,D1.10 B2.11
+D1.12,D,Evoluzione del cervello,2,3,5,D1.6
+D2.1,D,"Lesioni e casi celebri: Broca, Gage, H.M.",2,2,5,D1.6
+D2.2,D,Elettroencefalogramma e potenziali evocati,3,3,5,D1.6
+D2.3,D,Risonanza magnetica funzionale: che cosa mostra,3,3,5,D1.6
+D2.4,D,Inferenza inversa: dedurre la mente dal cervello,3,3,6,D2.3
+D2.5,D,Stimolazione magnetica e a corrente,3,4,6,D2.3
+D2.6,D,Registrazioni intracraniche e optogenetica,4,4,6,D2.2
+D2.7,D,Connettività e grandi reti cerebrali,3,4,6,D2.3
+D2.8,D,Studi di associazione cerebro-comportamento e numeri necessari,4,4,8,D2.3 B4.3
+D2.9,D,Interfacce cervello-computer,3,3,6,D2.2
+D2.10,D,Neurofeedback,3,3,6,D2.2
+D3.1,D,Orologi biologici,1,2,2,A1.5
+D3.2,D,Fasi del sonno,1,2,3,D3.1
+D3.3,D,A che serve dormire,1,2,4,D3.2
+D3.4,D,"Sonno, memoria, apprendimento",2,2,5,D3.3
+D3.5,D,Sogni: teorie e ricerca,2,2,4,D3.2
+D3.6,D,Sogno lucido,3,3,5,D3.5
+D3.7,D,Adolescenti e orari scolastici,1,2,5,D3.3
+D3.8,D,Igiene del sonno,1,1,5,D3.3
+D3.9,D,Coscienza nel sonno senza sogni,4,4,5,D3.5
+D4.1,D,Doppie dissociazioni: ragionare dai deficit,3,3,6,D2.1
+D4.2,D,Afasie,3,3,6,D2.1
+D4.3,D,Agnosie,3,3,6,D2.1
+D4.4,D,Negligenza spaziale,3,3,6,D2.1
+D4.5,D,Amnesie,3,3,6,D2.1
+D4.6,D,Sindromi frontali e funzioni esecutive,3,3,6,D2.1
+D4.7,D,Aprassie,3,3,6,D2.1
+D4.8,D,Demenze: tipi e segni,3,3,7,D4.5
+D4.9,D,Trauma cranico e ictus,3,3,7,D4.1
+D4.10,D,Riabilitazione cognitiva,3,4,7,D4.6
+D4.11,D,Valutazione neuropsicologica,3,4,7,D4.1 C2.4
+D4.12,D,Epilessia e cervello diviso,3,3,6,D1.7
+D5.1,D,Il circuito della ricompensa e la dopamina,2,3,4,D1.2
+D5.2,D,Stress: asse ipotalamo-ipofisi-surrene,2,3,5,D1.5
+D5.3,D,Neuroscienze sociali,3,3,6,D2.3
+D5.4,D,Neuroni specchio: scoperta ed estrapolazioni,3,3,7,D5.3
+D5.5,D,Neuroestetica,3,3,6,D2.3
+D5.6,D,Psicofarmacologia: principi,3,3,4,D1.2
+D5.7,D,Sostanze psicoattive: effetti e rischi,2,2,4,D1.2
+D5.8,D,Asse intestino-cervello: promesse e prove,3,3,5,D1.4
+D5.9,D,Enterocezione,3,3,5,D1.4
+D5.10,D,Neuroetica,3,3,7,D2.4
+E1.1,E,Sensazione e percezione: la differenza,1,1,1,A1.1
+E1.2,E,Soglie e psicofisica,2,2,5,A2.3
+E1.3,E,Teoria della detezione del segnale,3,3,6,E1.2
+E1.4,E,Dal basso e dall'alto: dati e aspettative,1,2,2,E1.1
+E1.5,E,Adattamento sensoriale,1,2,2,E1.1
+E1.6,E,Percezione come inferenza,3,3,3,E1.4
+E1.7,E,Percezione diretta: Gibson e le affordance,3,3,3,E1.4
+E1.8,E,L'aspettativa modifica ciò che percepiamo?,3,4,3,E1.4
+E2.1,E,Dall'occhio alla corteccia,2,2,5,E1.1 D1.6
+E2.2,E,Colore,2,2,6,E2.1
+E2.3,E,"Leggi della Gestalt: figura, sfondo, raggruppamento",1,1,3,A3.1
+E2.4,E,Profondità e distanza,1,2,4,E2.3
+E2.5,E,Movimento,2,2,6,E2.1
+E2.6,E,Costanze percettive,2,2,5,E2.4
+E2.7,E,Illusioni ottiche,1,1,4,E2.3
+E2.8,E,Riconoscere oggetti,2,3,6,E2.1
+E2.9,E,Riconoscere volti,2,3,7,E2.8
+E2.10,E,Percezione delle immagini e dei grafici,2,2,4,E2.3
+E3.1,E,Udito e localizzazione dei suoni,2,2,2,E1.1
+E3.2,E,Percezione della musica,2,3,3,E3.1
+E3.3,E,Tatto e contatto,1,2,2,E1.1
+E3.4,E,Olfatto e gusto,1,2,2,E1.1
+E3.5,E,"Dolore: sensazione, significato, contesto",2,2,3,E1.4
+E3.6,E,Equilibrio e propriocezione,2,2,2,E1.1
+E3.7,E,Integrazione tra i sensi,3,3,3,E3.1
+E3.8,E,Sinestesia,3,3,4,E3.7
+E3.9,E,Sostituzione sensoriale,3,3,4,E3.7
+E3.10,E,Deprivazione sensoriale,3,3,3,E1.5
+E4.1,E,Schema corporeo e immagine del corpo,2,3,3,E3.6
+E4.2,E,Mano di gomma e confini del corpo,3,3,4,E4.1
+E4.3,E,Esperienze fuori dal corpo,3,4,5,E4.2
+E4.4,E,Percezione dello spazio e orientamento,2,2,5,E2.4
+E4.5,E,Percezione del tempo,2,3,3,E1.4
+E4.6,E,Realtà virtuale e presenza,3,3,5,E4.2
+E5.1,E,Controllo motorio,3,3,5,D1.6
+E5.2,E,Percezione e azione: due vie,3,3,6,E2.1 E5.1
+E5.3,E,Imparare un movimento,2,2,5,G4.6
+E5.4,E,Automatismo e abilità esperta,2,3,6,E5.3
+E5.5,E,Blocco sotto pressione,2,3,7,E5.4
+E5.6,E,Agentività: sentirsi autori delle proprie azioni,3,3,6,E5.1
+E5.7,E,Legge di Fitts,2,2,7,C3.4
+E5.8,E,Esperimenti di Libet e volontà,3,3,7,E5.6 D2.2
+F1.1,F,Che cos'è l'attenzione,1,1,1,A1.1
+F1.2,F,Attenzione selettiva: filtri e cocktail party,1,2,2,F1.1
+F1.3,F,Gorilla invisibile e cecità attentiva,1,1,3,F1.2
+F1.4,F,Cecità al cambiamento,1,2,4,F1.3
+F1.5,F,Ricerca visiva e integrazione delle caratteristiche,3,3,3,F1.2
+F1.6,F,Attenzione divisa e il mito del multitasking,1,1,2,F1.1
+F1.7,F,Attenzione sostenuta e vigilanza,2,2,2,F1.1
+F1.8,F,Attenzione volontaria e catturata,2,2,3,F1.2
+F1.9,F,Reti dell'attenzione (Posner),3,3,5,F1.7 D1.6
+F1.10,F,Effetto Stroop,2,2,4,F1.8
+F1.11,F,Attenzione nei modelli di IA e attenzione umana,3,3,2,F1.1
+F1.12,F,Recupero dell'attenzione negli ambienti naturali,3,3,3,F1.7
+F2.1,F,"Inibire, aggiornare, cambiare compito",2,2,4,F1.8
+F2.2,F,Controllo cognitivo,3,3,5,F2.1
+F2.3,F,Autocontrollo e gratificazione differita,2,2,5,F2.1
+F2.4,F,Esaurimento dell'io: la forza di volontà si consuma?,3,3,8,F2.3 B4.5
+F2.5,F,Il test del marshmallow: che cosa predice davvero,2,2,6,F2.3
+F2.6,F,Costo del cambio di compito,2,2,5,F2.1
+F2.7,F,Allenare il cervello con i giochi: quanto si trasferisce,2,3,5,F2.1
+F3.1,F,Vagabondaggio mentale,2,2,3,F1.7
+F3.2,F,Fantasticare: costi e benefici,1,2,2,F1.1
+F3.3,F,Rete di default,3,3,7,F3.2 D2.7
+F3.4,F,Metacognizione dell'attenzione: accorgersi di essere distratti,2,3,4,F3.1
+F3.5,F,Flow: immersione nel compito,2,2,3,F1.7
+F3.6,F,Assorbimento come tratto,3,3,4,F3.5
+F3.7,F,Noia,1,2,2,F1.1
+F4.1,F,Livelli e contenuti della coscienza,2,2,3,A1.8
+F4.2,F,Processi inconsci: che cosa si fa senza accorgersene,2,2,4,F4.1
+F4.3,F,Percezione subliminale: effetti reali e leggende,2,2,5,F4.2
+F4.4,F,Visione cieca,3,3,5,F4.2
+F4.5,F,Correlati neurali della coscienza,3,3,6,F4.1 D2.3
+F4.6,F,Spazio di lavoro globale,3,3,7,F4.5
+F4.7,F,Informazione integrata,4,4,7,F4.5
+F4.8,F,Teorie di ordine superiore,4,4,7,F4.5
+F4.9,F,Mettere alla prova le teorie: la collaborazione Cogitate,4,4,9,F4.6 F4.7 B4.9
+F4.10,F,"Disturbi di coscienza: coma, stato vegetativo, minima coscienza",3,3,4,F4.1
+F4.11,F,Coscienza negli animali,3,3,4,F4.1
+F4.12,F,Coscienza nelle macchine: come porre la domanda,3,3,8,F4.6
+F5.1,F,Ipnosi: che cosa è e che cosa non è,2,3,5,F4.2
+F5.2,F,Meditazione vista dalla psicologia,2,2,3,F1.7
+F5.3,F,Trance e possessione,3,3,4,F5.2
+F5.4,F,Sostanze psichedeliche nella ricerca clinica,4,4,8,D5.7 B2.15
+F5.5,F,Esperienze di premorte,3,4,4,F4.1
+F5.6,F,Esperienze mistiche e psicologia della religione,3,3,4,F5.2
+F5.7,F,Dissociazione,3,3,5,F4.2
+F5.8,F,Alterazioni del sé,3,3,6,F5.7
+G1.1,G,Abituazione e sensibilizzazione,2,2,3,A3.2
+G1.2,G,Condizionamento classico (Pavlov),1,2,3,A3.2
+G1.3,G,"Estinzione, generalizzazione, discriminazione",2,2,4,G1.2
+G1.4,G,Condizionamento operante,1,2,3,A3.2
+G1.5,G,Rinforzo e punizione,1,2,4,G1.4
+G1.6,G,Programmi di rinforzo,2,2,5,G1.5
+G1.7,G,Modellaggio e catene di comportamento,2,3,5,G1.5
+G1.8,G,Limiti biologici dell'apprendimento,2,3,4,G1.2
+G1.9,G,Errore di predizione: da Rescorla-Wagner all'IA,3,3,4,G1.2
+G1.10,G,Evitamento e impotenza appresa,2,2,5,G1.5
+G2.1,G,Apprendimento latente e mappe cognitive,2,2,4,G1.4
+G2.2,G,Insight,1,2,3,A3.1
+G2.3,G,Apprendimento per osservazione (Bandura),1,2,5,G1.5
+G2.4,G,Apprendimento implicito,3,3,5,F4.2
+G2.5,G,Apprendimento statistico,3,3,6,G2.4
+G2.6,G,Imparare per scoperta e per istruzione,2,2,4,G2.2
+G2.7,G,Apprendimento nelle altre specie,2,2,5,G1.8
+G3.1,G,Interrogarsi: la pratica del recupero,1,1,2,H1.1
+G3.2,G,Distribuire lo studio nel tempo,1,1,2,H1.1
+G3.3,G,Alternare gli argomenti,1,2,3,G3.2
+G3.4,G,Spiegare a sé stessi e fare domande,1,1,3,G3.1
+G3.5,G,Difficoltà desiderabili,2,2,3,G3.2
+G3.6,G,Illusioni di aver capito: rileggere ed evidenziare,1,1,3,G3.1
+G3.7,G,Prendere appunti: carta o tastiera,1,1,4,G3.4
+G3.8,G,Stili di apprendimento: perché è un mito,1,1,4,G3.4
+G3.9,G,Esempi svolti e carico cognitivo,2,2,4,H2.2
+G3.10,G,Trasferimento: usare altrove ciò che si è imparato,2,3,4,G3.5
+G3.11,G,"Musica, telefono, ambiente di studio",1,1,3,F1.6
+G4.1,G,Come nasce un'abitudine,1,1,4,G1.4
+G4.2,G,Cambiare un'abitudine,1,2,5,G4.1
+G4.3,G,"Intenzioni ""se... allora""",1,2,6,G4.2
+G4.4,G,Pratica deliberata: quanto conta,2,2,5,G4.1
+G4.5,G,Curve di apprendimento e plateau,2,2,5,G4.1
+G4.6,G,Memoria procedurale,2,2,4,H1.3
+G4.7,G,Differenze tra esperti e principianti,2,2,6,G4.4
+H1.1,H,"Codificare, conservare, recuperare",1,1,1,A1.1
+H1.2,H,"Memoria sensoriale, a breve e a lungo termine",1,1,2,H1.1
+H1.3,H,Dichiarativa e procedurale,1,2,3,H1.2
+H1.4,H,Episodica e semantica,2,2,4,H1.3
+H1.5,H,Livelli di elaborazione,2,2,2,H1.1
+H1.6,H,Contesto e stato: ricordare dove si è imparato,2,2,2,H1.1
+H1.7,H,Consolidamento e riconsolidamento,3,3,4,H1.3
+H1.8,H,Ippocampo e memoria,2,3,5,H1.3 D1.6
+H1.9,H,Memoria autobiografica,2,2,5,H1.4
+H1.10,H,Memoria prospettica,2,2,2,H1.1
+H1.11,H,Immaginare il futuro con la memoria,2,3,5,H1.4
+H2.1,H,Il modello di Baddeley,2,2,3,H1.2
+H2.2,H,Quanto possiamo tenere a mente,1,2,3,H1.2
+H2.3,H,Memoria di lavoro e ragionamento,3,3,4,H2.1
+H2.4,H,Allenare la memoria di lavoro: risultati,3,3,4,H2.1
+H3.1,H,Curva dell'oblio (Ebbinghaus),1,1,2,H1.1
+H3.2,H,Interferenza e decadimento,2,2,3,H3.1
+H3.3,H,La memoria ricostruisce: Bartlett,1,2,2,H1.1
+H3.4,H,Falsi ricordi,1,2,3,H3.3
+H3.5,H,Testimoni oculari,2,2,4,H3.4
+H3.6,H,"Ricordi ""recuperati"": il dibattito",3,3,4,H3.4
+H3.7,H,Ricordi vividi di eventi pubblici,2,2,3,H3.3
+H3.8,H,Dimenticare apposta,3,3,4,H3.2
+H3.9,H,I sette peccati della memoria (Schacter),2,2,3,H3.3
+H4.1,H,"Tecniche di memoria: immagini, luoghi, acronimi",1,1,2,H1.1
+H4.2,H,Campioni di memoria: talento o tecnica?,2,2,3,H4.1
+H4.3,H,Memoria e strumenti digitali,1,2,2,H1.1
+H4.4,H,Memoria collettiva,2,3,3,H3.3
+H4.5,H,Memoria nell'invecchiamento,2,2,4,H1.3
+I1.1,I,Come classifichiamo il mondo,1,1,1,A1.1
+I1.2,I,Prototipi ed esemplari,2,2,2,I1.1
+I1.3,I,Concetti sfumati,2,3,3,I1.2
+I1.4,I,Schemi e copioni,2,2,2,I1.1
+I1.5,I,Rappresentazioni mentali: immagini e proposizioni,3,3,2,I1.1
+I1.6,I,Immaginazione visiva e rotazione mentale,2,2,2,I1.1
+I1.7,I,Afantasia: chi non vede immagini nella mente,2,2,3,I1.6
+I1.8,I,Concetti incarnati,3,3,3,I1.5
+I1.9,I,Analogia,2,2,3,I1.4
+I2.1,I,Ragionamento ingenuo e logica,2,2,2,I1.1
+I2.2,I,Compito di Wason,2,2,3,I2.1
+I2.3,I,Effetto del contenuto e della credenza,2,2,4,I2.2
+I2.4,I,Condizionali nella mente,3,3,4,I2.2
+I2.5,I,Errori nei sillogismi,2,2,3,I2.1
+I2.6,I,Modelli mentali,3,3,5,I2.4
+I2.7,I,Logica mentale,3,3,5,I2.4
+I2.8,I,Approccio bayesiano al ragionamento,3,4,5,I2.4
+I2.9,I,Induzione e generalizzazione,2,2,2,I1.1
+I2.10,I,Spiegare e cercare cause,2,3,3,I2.9
+I2.11,I,Controfattuali e rimpianto,2,3,4,I2.10
+I2.12,I,Ragionare in gruppo,2,2,3,I2.1
+I2.13,I,Funzione argomentativa della ragione,3,3,4,I2.12
+I2.14,I,Basi neurali del ragionamento,3,4,6,I2.4 D2.3
+I3.1,I,Euristiche: scorciatoie della mente,1,2,2,I1.1
+I3.2,I,Disponibilità e rappresentatività,2,2,3,I3.1
+I3.3,I,Ancoraggio,1,2,3,I3.1
+I3.4,I,Problema di Linda,2,2,4,I3.2
+I3.5,I,Trascurare la frequenza di base,2,2,4,I3.2
+I3.6,I,Eccesso di fiducia,1,2,3,I3.1
+I3.7,I,Bias di conferma,1,2,3,I3.1
+I3.8,I,Effetto Dunning-Kruger: che cosa mostrano i dati,2,2,4,I3.6
+I3.9,I,Due sistemi: intuitivo e riflessivo,2,2,3,I3.1
+I3.10,I,Quando fidarsi dell'intuito,2,3,4,I3.9
+I3.11,I,Razionalità ecologica e critiche ai bias,3,3,3,I3.1
+I3.12,I,Ridurre i bias: che cosa funziona,2,3,4,I3.7
+I3.13,I,Riflessione cognitiva: differenze tra persone,3,3,4,I3.9
+I3.14,I,Ragionamento motivato,2,2,4,I3.7
+I3.15,I,Vaghezza e probabilità: capire i numeri del rischio,2,2,5,I3.5
+I4.1,I,Utilità attesa,2,3,3,I3.1
+I4.2,I,Teoria del prospetto e avversione alle perdite,2,3,4,I4.1
+I4.3,I,Effetto cornice,1,2,3,I3.1
+I4.4,I,Costi sommersi,1,2,3,I3.1
+I4.5,I,Troppa scelta,1,2,3,I3.1
+I4.6,I,Decidere nel tempo: preferire il presente,2,2,5,I4.2
+I4.7,I,Decisioni in gruppo e pensiero di gruppo,2,2,4,I2.12
+I4.8,I,Decisioni rapide di esperti,3,3,5,I3.10
+I4.9,I,Emozioni e decisioni,2,2,2,K1.1
+I4.10,I,Spinte gentili (nudge): effetti ed etica,2,2,4,I4.3
+I4.11,I,Dilemmi morali,2,2,4,I3.9
+I4.12,I,Economia comportamentale,3,3,5,I4.2
+I5.1,I,"Risolvere problemi: stato iniziale, meta, passi",1,2,2,I1.1
+I5.2,I,Fissità funzionale e blocchi,2,2,3,I5.1
+I5.3,I,Incubazione,2,2,4,I5.2
+I5.4,I,Pensiero divergente e convergente,1,2,3,I5.1
+I5.5,I,"Creatività: persona, processo, prodotto, contesto",2,2,4,I5.4
+I5.6,I,Brainstorming: funziona?,2,2,5,I5.5
+I5.7,I,Pensiero critico: si può insegnare?,2,2,5,I3.12
+I5.8,I,Saggezza,3,3,6,I5.7
+I5.9,I,Tolleranza dell'incertezza,2,2,4,I3.6
+I6.1,I,Metacognizione,2,2,4,G3.6
+I6.2,I,Teoria della mente,2,2,5,M2.7
+I6.3,I,Ruminazione e rimuginio,2,2,5,I6.1
+I6.4,I,Prendere distanza dai propri pensieri,2,3,6,I6.3
+I6.5,I,Cambiare idea,2,2,5,I3.14
+I6.6,I,Credenze: come nascono e si mantengono,2,2,4,I3.7
+I6.7,I,Teorie del complotto,2,2,5,I6.6
+I6.8,I,Superstizione e pensiero magico,2,2,5,I6.6
+I6.9,I,Esperienze anomale e parapsicologia,3,3,7,I6.6 B4.1
+I6.10,I,"Pensare con gli strumenti: carta, mappe, computer",2,2,5,I6.1
+I6.11,I,Affidare il pensiero all'IA: effetti e domande,2,2,6,I6.10
+J1.1,J,Che cosa rende il linguaggio umano speciale,1,2,1,A1.1
+J1.2,J,"Livelli: suoni, parole, frasi, discorso",1,2,2,J1.1
+J1.3,J,Percepire il parlato,2,3,3,J1.2
+J1.4,J,Lessico mentale e accesso alle parole,3,3,3,J1.2
+J1.5,J,Capire le frasi: ambiguità e attese,3,3,4,J1.4
+J1.6,J,Capire un testo,2,2,3,J1.2
+J1.7,J,Produrre il linguaggio: lapsus ed errori,2,3,3,J1.2
+J1.8,J,Pragmatica: capire le intenzioni,2,2,3,J1.2
+J1.9,J,Metafora e ironia,2,3,4,J1.8
+J1.10,J,Linguaggio e cervello,3,3,5,J1.2 D1.6
+J1.11,J,Lingua e pensiero: l'ipotesi di Sapir-Whorf,2,2,2,J1.1
+J1.12,J,Linguaggio interiore,2,3,2,J1.1
+J1.13,J,Bilinguismo: effetti e miti,2,2,2,J1.1
+J2.1,J,Tappe del linguaggio infantile,1,2,2,J1.1
+J2.2,J,"Innato o appreso: Chomsky, Skinner, Tomasello",2,2,3,J2.1
+J2.3,J,Periodo critico,2,2,3,J2.1
+J2.4,J,Parlare ai bambini,1,1,3,J2.1
+J2.5,J,Lingue dei segni,2,2,2,J1.1
+J2.6,J,Comunicazione animale,2,2,2,J1.1
+J2.7,J,Quantificatori e negazione nei bambini,3,3,3,J2.1
+J2.8,J,Imparare una seconda lingua,2,2,4,J2.3
+J3.1,J,Come il cervello impara a leggere,2,2,3,J1.2
+J3.2,J,Metodi per insegnare a leggere,2,3,4,J3.1
+J3.3,J,Comprensione del testo a scuola,2,2,4,J1.6
+J3.4,J,Leggere su carta e su schermo,2,2,5,J3.3
+J3.5,J,Scrivere per pensare,2,2,4,J1.6
+J3.6,J,Scrittura espressiva,2,3,5,J3.5
+J4.1,J,Modelli della comunicazione,1,1,1,A1.1
+J4.2,J,Gli assiomi della scuola di Palo Alto,2,2,2,J4.1
+J4.3,J,Comunicazione non verbale,1,1,2,J4.1
+J4.4,J,"""Il 93% della comunicazione è non verbale"": un malinteso",1,1,3,J4.3
+J4.5,J,Smascherare le bugie: quanto siamo bravi,2,2,3,J4.3
+J4.6,J,Ascolto attivo,1,1,2,J4.1
+J4.7,J,Conflitto e comunicazione non violenta,1,2,3,J4.6
+J4.8,J,Comunicazione mediata dal computer,1,2,2,J4.1
+J4.9,J,Silenzio e turni di parola,2,2,3,J4.3
+J4.10,J,Narrazioni e identità,2,3,2,J4.1
+K1.1,K,"Emozioni, umori, sentimenti",1,1,1,A1.1
+K1.2,K,Componenti di un'emozione,1,2,2,K1.1
+K1.3,K,"James-Lange, Cannon-Bard, Schachter-Singer",2,2,3,K1.2
+K1.4,K,Valutazione cognitiva (appraisal),2,3,3,K1.2
+K1.5,K,Emozioni di base: Ekman,1,2,2,K1.1
+K1.6,K,Espressioni del volto: universali?,2,2,3,K1.5
+K1.7,K,Modelli dimensionali: valenza e attivazione,2,3,3,K1.2
+K1.8,K,Emozioni costruite (Barrett),3,3,4,K1.4
+K1.9,K,Funzioni delle emozioni,1,1,2,K1.1
+K1.10,K,Cervello emotivo,2,3,5,K1.2 D1.6
+K1.11,K,Cultura ed emozioni,2,2,2,K1.1
+K1.12,K,Emozioni negli animali,2,2,3,K1.9
+K1.13,K,Marcatori somatici,3,3,6,K1.10
+K2.1,K,Paura e ansia,1,1,3,K1.9
+K2.2,K,Rabbia,1,1,3,K1.9
+K2.3,K,Tristezza,1,1,3,K1.9
+K2.4,K,Gioia,1,1,3,K1.9
+K2.5,K,Disgusto,1,2,3,K1.9
+K2.6,K,"Vergogna, colpa, orgoglio",2,2,3,K1.9
+K2.7,K,Invidia e gelosia,1,2,3,K1.9
+K2.8,K,Stupore,2,2,3,K1.9
+K2.9,K,Gratitudine,2,2,3,K1.9
+K2.10,K,Compassione,2,2,4,K2.3
+K2.11,K,Nostalgia,2,2,4,K2.3
+K2.12,K,Elevazione morale,3,3,4,K2.8
+K2.13,K,Lutto,2,2,4,K2.3
+K2.14,K,Serenità ed equanimità,2,3,4,K2.4
+K3.1,K,Riconoscere e nominare ciò che si prova,1,1,2,K1.1
+K3.2,K,"Strategie: evitare, distrarsi, rivalutare, reprimere",2,2,3,K3.1
+K3.3,K,Rivalutazione cognitiva,2,2,4,K3.2
+K3.4,K,Accettazione,2,2,4,K3.2
+K3.5,K,Sfogare la rabbia la fa passare?,1,2,4,K2.2
+K3.6,K,Intelligenza emotiva: concetto e misura,2,3,3,K3.1
+K3.7,K,Alessitimia,3,3,3,K3.1
+K3.8,K,Lavoro emotivo,3,3,4,K3.2
+K3.9,K,Regolarsi insieme agli altri,2,2,4,K3.2
+K3.10,K,Autocompassione,2,2,5,K3.4
+K3.11,K,Educazione emotiva a scuola,2,2,3,K3.1
+K4.1,K,Felicità: piacere e significato,1,2,2,K1.1
+K4.2,K,Benessere soggettivo e soldi,2,2,3,K4.1
+K4.3,K,Adattamento edonico,2,2,4,K4.2
+K4.4,K,Psicologia positiva: contributi e critiche,2,3,3,K4.1
+K4.5,K,Benessere psicologico (Ryff),3,3,3,K4.1
+K4.6,K,Resilienza,2,2,3,K4.1
+K4.7,K,Senso della vita,2,2,3,K4.1
+K4.8,K,Esercizi di gratitudine e altri interventi: effetti medi,3,3,9,K4.4 B4.6
+K4.9,K,Assaporare,1,2,3,K4.1
+K4.10,K,Umorismo,1,2,3,K1.9
+K4.11,K,Benessere imposto e positività tossica,2,2,4,K4.4
+L1.1,L,"Che cosa ci muove: bisogni, scopi, incentivi",1,1,1,A1.1
+L1.2,L,Pulsioni e omeostasi,2,2,2,L1.1
+L1.3,L,La piramide di Maslow e le critiche,2,2,3,L1.2
+L1.4,L,Motivazione intrinseca ed estrinseca,1,2,2,L1.1
+L1.5,L,"Autodeterminazione: autonomia, competenza, relazione",2,2,3,L1.4
+L1.6,L,Quando il premio toglie la voglia,2,2,3,L1.4
+L1.7,L,Aspettativa e valore,2,3,2,L1.1
+L1.8,L,Bisogno di riuscita e paura di fallire,2,2,2,L1.1
+L1.9,L,Curiosità e interesse,1,2,2,L1.1
+L1.10,L,Attivazione ottimale,2,2,2,L1.1
+L2.1,L,Porsi obiettivi,1,1,2,L1.1
+L2.2,L,Autoefficacia,2,2,3,L2.1
+L2.3,L,Mentalità di crescita: quanto conta,2,2,4,L2.2
+L2.4,L,Grinta (grit): novità o vecchia coscienziosità?,2,3,5,L2.3
+L2.5,L,Procrastinazione,1,1,3,L2.1
+L2.6,L,Dal proposito al comportamento,2,2,7,L2.1 G4.3
+L2.7,L,Attribuzioni di successo e fallimento,2,2,3,L2.1
+L2.8,L,Lasciar perdere un obiettivo,2,3,3,L2.1
+L2.9,L,Intenzione e pianificazione,2,3,8,L2.6
+L3.1,L,Fame e alimentazione,2,2,3,L1.2
+L3.2,L,Sessualità,2,2,3,L1.2
+L3.3,L,Attaccamento e bisogno di appartenere,2,2,2,L1.1
+L3.4,L,Potere e affiliazione,2,3,3,L1.8
+L3.5,L,Gioco,1,2,3,L1.4
+L3.6,L,Desiderio e dipendenza,2,3,5,D5.1
+L3.7,L,Motivazione allo studio,1,2,3,L1.4
+L3.8,L,Motivazione al lavoro,2,2,3,L1.4
+L3.9,L,Trascendere sé stessi,3,3,4,L1.3
+M1.1,M,Che cosa cambia lungo la vita,1,1,1,A1.1
+M1.2,M,Continuità e stadi,2,2,2,M1.1
+M1.3,M,"Maturazione, esperienza, periodi sensibili",2,2,2,M1.1
+M1.4,M,Compiti di sviluppo,2,2,2,M1.1
+M1.5,M,Erikson: otto crisi,1,2,2,M1.1
+M1.6,M,Modello ecologico di Bronfenbrenner,2,2,2,M1.1
+M1.7,M,Sistemi dinamici e sviluppo,3,4,3,M1.2
+M1.8,M,Fattori di rischio e di protezione,2,2,2,M1.1
+M1.9,M,Sviluppo tipico e atipico,2,2,2,M1.1
+M1.10,M,Psicologia dell'arco di vita,2,3,2,M1.1
+M2.1,M,Prima della nascita,2,2,2,M1.1
+M2.2,M,Le competenze del neonato,1,2,2,M1.1
+M2.3,M,Sviluppo motorio,1,1,2,M1.1
+M2.4,M,Permanenza dell'oggetto,1,2,3,M2.2
+M2.5,M,Stadi di Piaget e revisioni,2,2,3,M1.2 A3.8
+M2.6,M,Zona di sviluppo prossimale (Vygotskij),2,2,3,M1.1 A3.7
+M2.7,M,Teoria della mente nei bambini,2,2,4,M2.5
+M2.8,M,Attenzione condivisa,2,2,3,M2.2
+M2.9,M,Gioco simbolico,1,2,2,M1.1
+M2.10,M,Attaccamento: Bowlby e Ainsworth,2,2,2,M1.1
+M2.11,M,Harlow e il contatto,1,2,2,M1.1
+M2.12,M,Temperamento,2,2,3,M2.2
+M2.13,M,Regolazione delle emozioni nei bambini,2,2,4,M2.12 K3.1
+M2.14,M,"Sviluppo morale: Piaget, Kohlberg, Gilligan",2,2,4,M2.5
+M2.15,M,Numeri: come nasce il contare,2,2,4,M2.4
+M2.16,M,Bambini e schermi,1,2,2,F1.1
+M2.17,M,Amicizie tra bambini,1,2,2,M1.1
+M3.1,M,Pubertà e corpo che cambia,1,1,2,M1.1
+M3.2,M,Cervello adolescente,2,2,4,M3.1 D1.9
+M3.3,M,"Ricerca dell'identità (Erikson, Marcia)",1,2,3,M1.5
+M3.4,M,Gruppo dei pari,1,1,3,M3.1
+M3.5,M,Rischio e sensazioni forti,2,2,5,M3.2
+M3.6,M,Autonomia e famiglia,1,2,3,M3.1
+M3.7,M,Affettività e prime relazioni,1,1,3,M3.1
+M3.8,M,Social media e benessere: che cosa dicono gli studi,2,2,4,M3.4
+M3.9,M,"""Adolescenza difficile per forza"": realtà e stereotipo",1,2,3,M3.1
+M3.10,M,Scelte scolastiche e orientamento,1,2,4,M3.3
+M3.11,M,Ritiro sociale (hikikomori),2,2,4,M3.4
+M4.1,M,Diventare adulti oggi,2,2,4,M3.3
+M4.2,M,Crisi di mezza età: esiste?,2,2,5,M4.1
+M4.3,M,Genitorialità,2,2,3,M1.4
+M4.4,M,Lavoro e transizioni,2,2,5,M4.1
+M4.5,M,Invecchiamento cognitivo,2,2,3,M1.10
+M4.6,M,Riserva cognitiva,2,3,4,M4.5
+M4.7,M,Selettività socio-emotiva,3,3,3,M1.10
+M4.8,M,Pensionamento,2,2,3,M1.10
+M4.9,M,Bilancio di vita e reminiscenza,2,3,3,M1.5
+M4.10,M,Morire: accompagnamento e fasi discusse,2,3,5,K2.13
+M4.11,M,Lutto: modelli attuali,3,3,5,K2.13
+M4.12,M,Solitudine negli anziani,2,2,3,M1.10
+M5.1,M,Famiglia come sistema,2,2,3,M1.6
+M5.2,M,Stili educativi,1,2,2,M1.1
+M5.3,M,Fratelli e ordine di nascita,1,1,2,M1.1
+M5.4,M,Separazione e divorzio,2,2,4,M5.1
+M5.5,M,Adozione e affido,2,3,3,M2.10
+M5.6,M,"Famiglie diverse, sviluppo dei figli",2,2,4,M5.1
+M5.7,M,Conflitto e riparazione,2,2,4,M5.1
+M5.8,M,Padri e madri: ruoli che cambiano,2,2,3,M5.2
+N1.1,N,Che cos'è la personalità,1,1,1,A1.1
+N1.2,N,Tipi e tratti,1,2,2,N1.1
+N1.3,N,I cinque grandi fattori (Big Five),2,2,3,N1.2
+N1.4,N,HEXACO e altri modelli,3,3,4,N1.3
+N1.5,N,Personalità secondo la psicoanalisi,2,3,2,N1.1 A3.4
+N1.6,N,Personalità secondo Rogers,2,2,2,N1.1 A3.10
+N1.7,N,Teoria socio-cognitiva,2,3,6,N1.1 G2.3
+N1.8,N,Quanto è stabile la personalità,2,2,4,N1.3
+N1.9,N,Si può cambiare carattere?,2,2,5,N1.8
+N1.10,N,Il dibattito persona-situazione (Mischel),2,3,3,N1.2 A5.3
+N1.11,N,Biologia della personalità,3,3,8,N1.3 D1.11
+N1.12,N,Personalità negli animali,2,2,4,N1.3
+N1.13,N,"Tratti oscuri: narcisismo, machiavellismo, psicopatia",3,3,4,N1.3
+N1.14,N,"MBTI, enneagramma, test da rivista: perché diffidare",2,2,5,N1.2 C2.1
+N1.15,N,Astrologia ed effetto Barnum,1,1,2,N1.1
+N2.1,N,Che cosa intendiamo per intelligenza,1,1,1,A1.1
+N2.2,N,Quoziente intellettivo: storia e significato,2,2,3,N2.1 C1.3
+N2.3,N,Fattore g e abilità specifiche,2,3,4,N2.2
+N2.4,N,Intelligenza fluida e cristallizzata,2,3,5,N2.3
+N2.5,N,Intelligenze multiple: fascino e prove,1,2,2,N2.1
+N2.6,N,Effetto Flynn,2,2,4,N2.2
+N2.7,N,"Geni, ambiente, povertà",3,3,8,N2.2 D1.11
+N2.8,N,Differenze tra gruppi: errori e abusi,3,3,9,N2.7 C2.11
+N2.9,N,Alto potenziale,2,2,4,N2.2
+N2.10,N,Disabilità intellettiva,2,2,4,N2.2
+N2.11,N,Intelligenza artificiale e intelligenza umana,2,2,2,N2.1
+N2.12,N,Storia nera dei test: eugenetica,2,3,4,N2.2
+N3.1,N,Differenze di sesso e di genere: grandezza ed equivoci,2,2,4,N1.3
+N3.2,N,Valori,2,2,2,N1.1
+N3.3,N,Interessi e vocazioni,1,2,2,N1.1
+N3.4,N,Stili cognitivi,3,3,3,N1.2
+N3.5,N,Neurodiversità: un cambio di prospettiva,2,2,2,N1.1
+N3.6,N,Persone altamente sensibili: costrutto e dibattito,3,3,4,N1.3
+N3.7,N,Mancinismo,2,2,6,D1.7
+N3.8,N,Quanto spiegano le differenze individuali,3,3,5,N1.8 C1.4
+O1.1,O,Io e me: William James,2,2,3,A2.7
+O1.2,O,Riconoscersi allo specchio,1,2,3,M2.2
+O1.3,O,Concetto di sé,1,1,2,N1.1
+O1.4,O,Autostima: benefici reali e promesse,1,2,3,O1.3
+O1.5,O,"Sé reale, ideale, doveroso",2,2,3,O1.3
+O1.6,O,Confronto sociale,1,2,3,O1.3
+O1.7,O,Presentarsi agli altri,1,2,3,O1.3
+O1.8,O,Conoscere sé stessi: quanto ci riusciamo,2,3,3,O1.3
+O1.9,O,Sé narrativo,3,3,3,J4.10
+O1.10,O,Sé minimo e senso di sé corporeo,3,3,4,E4.1
+O1.11,O,L'io è un'illusione? Psicologia e filosofia,3,3,4,O1.9
+O1.12,O,Meccanismi di difesa,2,2,2,A3.4
+O1.13,O,Inganno di sé,2,3,4,O1.8
+O1.14,O,Intimità con sé: stare da soli,2,2,3,O1.3
+O2.1,O,Identità personale e sociale,1,2,3,O1.3
+O2.2,O,Identità di genere: concetti e ricerca,2,2,4,O2.1
+O2.3,O,Orientamento sessuale: che cosa sappiamo,2,2,4,O2.1
+O2.4,O,Identità etnica e culturale,2,2,4,O2.1
+O2.5,O,Identità morale,3,3,4,O2.1
+O2.6,O,Identità religiosa e spirituale,2,3,4,O2.1
+O2.7,O,Avatar e identità in rete,2,2,4,O1.7
+O2.8,O,Stigma e identità,2,2,4,O2.1
+O3.1,O,Amicizia,1,1,1,A1.1
+O3.2,O,Attrazione,1,1,1,A1.1
+O3.3,O,Amore: teorie,1,2,2,O3.2
+O3.4,O,Attaccamento adulto,2,3,3,M2.10
+O3.5,O,Comunicare nella coppia,2,2,3,O3.3
+O3.6,O,Predire le separazioni: Gottman e critiche,3,3,4,O3.5
+O3.7,O,Violenza nelle relazioni: riconoscerla e chiedere aiuto,1,2,3,O3.3
+O3.8,O,Fine di una relazione,1,2,3,O3.3
+O3.9,O,Perdono,2,2,4,K2.2
+O3.10,O,Solitudine e isolamento,1,2,2,O3.1
+O3.11,O,Relazioni con animali,1,2,2,O3.1
+O3.12,O,Relazioni con chatbot,2,2,3,O3.10
+O3.13,O,Incontro io-tu: la relazione che cura,3,3,2,O3.1
+P1.1,P,Prime impressioni,1,1,1,A1.1
+P1.2,P,Attribuzione: persona o situazione,1,2,2,P1.1
+P1.3,P,Errore fondamentale di attribuzione,1,2,3,P1.2
+P1.4,P,Stereotipi,1,1,2,P1.1
+P1.5,P,Pregiudizio e discriminazione,1,2,3,P1.4
+P1.6,P,Pregiudizio implicito: misura ed effetti,3,3,8,P1.5 C3.7
+P1.7,P,Profezie che si autoavverano,1,2,3,P1.4
+P1.8,P,Effetto Pigmalione a scuola,2,2,4,P1.7
+P1.9,P,Minaccia dello stereotipo,2,3,3,P1.4
+P1.10,P,Priming sociale: una caduta istruttiva,3,3,7,F4.2 B4.1
+P1.11,P,Empatia: sentire e capire,1,2,1,A1.1
+P1.12,P,Prendere la prospettiva altrui,2,2,2,P1.11
+P1.13,P,Ragionare sulle menti in gruppo: conoscenza comune,3,3,6,I6.2
+P2.1,P,Atteggiamenti e comportamento,2,2,1,A1.1
+P2.2,P,Dissonanza cognitiva,2,2,2,P2.1
+P2.3,P,Due vie della persuasione,2,2,2,P2.1
+P2.4,P,I principi di Cialdini,2,2,3,P2.3
+P2.5,P,Appello alla paura,2,2,3,P2.3
+P2.6,P,Pubblicità,1,1,2,P1.1
+P2.7,P,Propaganda e disinformazione,2,2,3,P2.3
+P2.8,P,Vaccinare le menti contro la disinformazione,2,3,4,P2.7
+P2.9,P,L'effetto boomerang delle correzioni: raro,2,3,4,P2.7
+P2.10,P,Autorevolezza e fonti,1,2,2,P1.1
+P2.11,P,Resistere alla persuasione,2,2,4,P2.4
+P3.1,P,Norme sociali,1,1,1,A1.1
+P3.2,P,Conformismo: Asch,1,2,2,P3.1
+P3.3,P,Obbedienza: Milgram e riletture,1,2,3,P3.2
+P3.4,P,L'esperimento della prigione di Stanford: che cosa non va,1,2,4,P3.3
+P3.5,P,Influenza delle minoranze,2,2,3,P3.2
+P3.6,P,Effetto spettatore,1,2,2,P3.1
+P3.7,P,Facilitazione e inerzia sociale,2,2,2,P3.1
+P3.8,P,Deindividuazione e folle,2,2,2,P3.1
+P3.9,P,Polarizzazione di gruppo,2,2,5,I4.7
+P3.10,P,Leadership,2,2,2,P3.1
+P3.11,P,Effervescenza collettiva e fusione d'identità,3,3,3,P3.8
+P3.12,P,Fascino dei gruppi chiusi e dinamiche settarie,2,3,4,P3.3
+P3.13,P,Dinamiche di piccolo gruppo,2,2,2,P3.1
+P3.14,P,Cooperare e fidarsi,2,2,2,P3.1
+P4.1,P,Noi e loro: identità sociale (Tajfel),1,2,4,O2.1
+P4.2,P,Conflitto realistico: la Caverna dei ladri,2,2,5,P4.1
+P4.3,P,Ipotesi del contatto,2,2,6,P1.5 P4.2
+P4.4,P,Deumanizzazione,2,3,5,P4.1
+P4.5,P,Autoritarismo e dominanza sociale,3,3,5,P4.1
+P4.6,P,Giustificazione del sistema,3,3,6,P4.5
+P4.7,P,Riconciliazione,3,3,7,P4.3
+P4.8,P,Discriminazione vissuta e salute,2,3,4,P1.5
+P4.9,P,Polarizzazione politica,2,2,6,P4.1 P3.9
+P4.10,P,Genocidi: spiegazioni psicologiche e limiti,3,3,6,P4.4 P3.3
+P5.1,P,Comportamento prosociale,1,2,2,P1.11
+P5.2,P,Altruismo: esiste quello puro?,2,2,3,P5.1
+P5.3,P,Aggressività: teorie,2,2,4,K2.2
+P5.4,P,Videogiochi e violenza: lo stato delle prove,2,2,5,P5.3
+P5.5,P,Bullismo e cyberbullismo,2,2,5,P5.3
+P5.6,P,Bullismo: che cosa funziona per prevenirlo,2,2,6,P5.5
+P5.7,P,Giudizio morale e intuizioni,2,3,5,I4.11
+P5.8,P,Fondamenti morali,3,3,6,P5.7
+P5.9,P,Giustizia e reciprocità,2,2,3,P5.1
+P6.1,P,Reti sociali: quante relazioni reggiamo,2,2,2,O3.1
+P6.2,P,Camere d'eco: quanto sono reali,2,2,7,P4.9
+P6.3,P,Contagio emotivo in rete,2,3,2,K1.1
+P6.4,P,Anonimato e disinibizione,2,2,3,P3.8
+P6.5,P,Uso problematico di internet e videogiochi,2,2,6,L3.6
+P6.6,P,"Reputazione, visibilità, approvazione",1,2,4,O1.7
+P6.7,P,Disconnettersi: effetti misurati,2,2,4,F1.8
+Q1.1,Q,Mente e cultura,2,2,3,A5.9
+Q1.2,Q,Individualismo e collettivismo,2,2,4,Q1.1
+Q1.3,Q,Sé indipendente e interdipendente,2,3,5,Q1.2
+Q1.4,Q,Pensiero olistico e analitico,3,3,4,Q1.1
+Q1.5,Q,Contatto culturale e acculturazione,2,2,4,Q1.1
+Q1.6,Q,Psicologia delle migrazioni,2,3,5,Q1.5
+Q1.7,Q,Etnopsichiatria e sindromi culturali,3,3,4,Q1.1 U1.1
+Q1.8,Q,Psicologie indigene,3,3,4,Q1.1
+Q1.9,Q,Comunicazione interculturale,1,2,2,J4.1
+Q2.1,Q,Perché si crede: spiegazioni psicologiche,2,3,5,I6.6
+Q2.2,Q,"Religione, benessere, salute",3,3,6,Q2.1 B1.5
+Q2.3,Q,Conversione,3,3,6,Q2.1
+Q2.4,Q,Riti,2,2,6,Q2.1
+Q2.5,Q,Spiritualità senza religione,2,2,6,Q2.1
+Q2.6,Q,Preghiera,2,3,6,Q2.1
+Q2.7,Q,Evitare i problemi con la spiritualità,3,3,7,Q2.6
+Q3.1,Q,Psicologia di comunità,2,2,2,A1.4
+Q3.2,Q,Senso di comunità,2,2,3,Q3.1
+Q3.3,Q,Empowerment,2,3,4,Q3.2
+Q3.4,Q,"Prevenzione: universale, selettiva, indicata",2,3,3,Q3.1
+Q3.5,Q,Mutuo aiuto,2,2,3,Q3.1
+Q3.6,Q,Disuguaglianze e salute mentale,2,3,3,Q3.1
+Q3.7,Q,Emergenze e catastrofi: primo soccorso psicologico,2,3,3,Q3.1
+Q3.8,Q,Carcere,3,3,3,Q3.1
+Q3.9,Q,"Quartieri, periferie, servizi",2,2,3,Q3.1
+Q4.1,Q,Psicologia ambientale,2,2,2,A1.4
+Q4.2,Q,"Folla, rumore, spazio personale",1,2,1,A1.1
+Q4.3,Q,Natura e benessere,2,2,3,Q4.1
+Q4.4,Q,Attaccamento ai luoghi,2,2,3,Q4.1
+Q4.5,Q,Comportamenti a favore dell'ambiente,2,2,3,Q4.1
+Q4.6,Q,Ansia climatica,2,2,3,Q4.1
+Q4.7,Q,Perché rimandiamo il problema del clima,2,2,6,Q4.5 I4.6
+Q4.8,Q,Architettura e mente,3,3,2,Q4.2
+R1.1,R,Psicologia dell'educazione: di che si occupa,1,2,2,A1.4
+R1.2,R,Conoscenze precedenti e misconcezioni,2,2,3,I1.4
+R1.3,R,Carico cognitivo in classe,2,2,5,G3.9
+R1.4,R,Istruzione diretta e scoperta guidata,2,3,5,G2.6
+R1.5,R,Feedback,1,2,3,G3.1
+R1.6,R,Valutare per apprendere,2,2,4,R1.5
+R1.7,R,Autoregolazione dello studio,2,2,5,I6.1
+R1.8,R,Apprendimento cooperativo,1,2,1,A1.1
+R1.9,R,Imparare con le tecnologie,2,2,6,R1.3
+R1.10,R,IA e apprendimento: aiuto o scorciatoia,2,2,7,I6.11
+R1.11,R,Compiti a casa,1,2,3,R1.1
+R1.12,R,Imparare la matematica e ansia da matematica,2,2,4,R1.2
+R1.13,R,Neuromiti tra insegnanti,2,2,6,D1.8 G3.8
+R1.14,R,"Che cosa vuol dire ""basato su prove"" a scuola",3,3,9,R1.4 B4.6
+R1.15,R,Attenzione a scuola,1,2,2,F1.1
+R2.1,R,Clima di classe,2,2,3,P3.13
+R2.2,R,Relazione insegnante-studente,2,2,3,R1.1
+R2.3,R,Gestire la classe,2,2,5,G1.5
+R2.4,R,Motivare,2,2,4,L3.7
+R2.5,R,Aspettative degli insegnanti,2,2,5,P1.8
+R2.6,R,Benessere e stress degli insegnanti,2,2,2,T2.1
+R2.7,R,Scuola e famiglia,2,2,4,M5.1
+R2.8,R,Dispersione scolastica,2,2,4,L3.7
+R2.9,R,Educazione affettiva e alla sessualità,2,2,4,M3.7
+R2.10,R,Programmi socio-emotivi: effetti,3,3,9,K3.11 B4.6
+R2.11,R,Mindfulness a scuola,3,3,10,R2.10
+R2.12,R,Debate e discussione,2,2,4,J4.7
+R3.1,R,Inclusione: principi,2,2,3,N3.5
+R3.2,R,"Dislessia, disortografia, discalculia, disgrafia",2,2,4,J3.1
+R3.3,R,Strumenti compensativi e misure dispensative,2,2,5,R3.2
+R3.4,R,Attenzione e iperattività a scuola,2,2,5,F2.1
+R3.5,R,Autismo a scuola,2,2,4,R3.1
+R3.6,R,Disabilità intellettiva a scuola,2,2,5,N2.10
+R3.7,R,Studenti con alto potenziale,2,2,5,N2.9
+R3.8,R,Studenti con background migratorio,2,2,5,Q1.5
+R3.9,R,Progettazione universale per l'apprendimento,2,3,4,R3.1
+R3.10,R,Psicologo a scuola: compiti e limiti,2,2,2,A1.3
+R3.11,R,Piano educativo e lavoro di rete,2,3,4,R3.1
+R3.12,R,Riconoscere un disagio e inviare a chi può aiutare,2,2,5,R3.11
+S1.1,S,Psicologia del lavoro: di che si occupa,2,2,2,A1.4
+S1.2,S,Selezione del personale: quali metodi predicono,3,3,7,S1.1 C2.3
+S1.3,S,Bias nella selezione,3,3,8,S1.2
+S1.4,S,Valutazione delle prestazioni,3,3,3,S1.1
+S1.5,S,Soddisfazione e impegno,2,2,4,L3.8
+S1.6,S,Progettare il lavoro: richieste e risorse,3,3,3,S1.1
+S1.7,S,Stress lavoro-correlato,2,2,2,T2.1
+S1.8,S,Burnout,2,2,3,S1.7
+S1.9,S,Gruppi di lavoro e sicurezza psicologica,2,2,3,P3.13
+S1.10,S,Leadership nelle organizzazioni,2,2,3,P3.10
+S1.11,S,Cultura organizzativa,3,3,3,S1.1
+S1.12,S,Cambiamento e resistenza,3,3,4,S1.11
+S1.13,S,Lavoro a distanza,2,2,3,S1.1
+S1.14,S,Pause e recupero,1,2,2,F1.1
+S1.15,S,Orientamento e carriera,2,2,5,M3.10
+S1.16,S,Disoccupazione,2,2,3,S1.1
+S1.17,S,Riunioni efficaci,2,2,4,S1.9
+S1.18,S,Mobbing e molestie,2,2,3,S1.1
+S2.1,S,Comportamento del consumatore,2,2,3,P2.6
+S2.2,S,Denaro e felicità,2,2,4,K4.2
+S2.3,S,Prezzi e percezione,2,2,4,I3.3
+S2.4,S,Gioco d'azzardo,2,2,6,G1.6
+S2.5,S,Economia dell'attenzione,2,2,4,F1.8
+S2.6,S,Politiche pubbliche basate sul comportamento,3,3,5,I4.10
+S3.1,S,Fattori umani ed ergonomia,2,2,7,E5.4
+S3.2,S,Errore umano: modelli,2,3,8,S3.1
+S3.3,S,"Aviazione, sanità, imparare dagli errori",2,3,9,S3.2
+S3.4,S,Usabilità,2,2,8,S3.1
+S3.5,S,Fidarsi delle macchine,2,3,8,S3.1
+S3.6,S,Guidare e distrarsi,1,1,3,F1.6
+S3.7,S,Interfacce che rispettano l'attenzione,2,3,9,S3.4
+S3.8,S,Psicologia e sicurezza informatica,2,2,4,P2.4
+S3.9,S,Robot sociali,3,3,9,S3.5
+S3.10,S,Antropomorfismo: vedere menti nelle cose,2,2,6,I6.2
+S3.11,S,Usare modelli linguistici come soggetti o come misure,4,4,9,C3.10
+S3.12,S,Gamification,2,2,4,L1.6
+S4.1,S,Psicologia dello sport,1,2,2,A1.4
+S4.2,S,"Preparazione mentale: immagini, routine, dialogo interno",2,2,3,S4.1
+S4.3,S,Squadra,2,2,3,S4.1 P3.13
+S4.4,S,Attività fisica e umore,1,2,2,A1.4
+S4.5,S,Psicologia dell'arte,2,2,4,E2.3
+S4.6,S,Psicologia della musica,2,2,4,E3.2
+S4.7,S,"""Effetto Mozart""",1,1,3,A1.6
+S4.8,S,Studiare musica rende più intelligenti?,2,2,5,S4.6
+S4.9,S,Danza e movimento espressivo,2,2,6,E5.3
+S4.10,S,"Cinema, letteratura, immedesimazione",2,2,2,P1.11
+S4.11,S,Psicologia del viaggio e del turismo,2,2,3,Q4.1
+T1.1,T,Salute: più che assenza di malattia,1,1,1,A1.1
+T1.2,T,Modelli di cambiamento dei comportamenti,2,3,8,L2.6
+T1.3,T,Credenze sulla salute,2,2,5,I6.6
+T1.4,T,Aderenza alle cure,2,3,6,T1.3
+T1.5,T,"Fumo, alcol, sostanze: prevenzione",2,2,5,D5.7
+T1.6,T,Alimentazione e rapporto con il cibo,2,2,4,L3.1
+T1.7,T,Attività fisica,1,1,2,T1.1
+T1.8,T,Comunicare in medicina,2,2,3,J4.6
+T1.9,T,Effetto placebo e nocebo,2,2,7,E1.4 B2.2
+T1.10,T,Dubbi sui vaccini,2,2,6,T1.3 P2.7
+T1.11,T,Prevenzione e promozione della salute,2,2,2,T1.1
+T1.12,T,Colloquio motivazionale,3,3,9,T1.2
+T2.1,T,Che cos'è lo stress,1,1,1,A1.1
+T2.2,T,Valutazione e fronteggiamento (Lazarus),2,2,2,T2.1
+T2.3,T,Stress acuto e cronico: effetti sul corpo,2,2,5,T2.1 D1.4
+T2.4,T,Eventi di vita e micro-stress,2,2,2,T2.1
+T2.5,T,Sostegno sociale,1,2,2,T2.1
+T2.6,T,Rilassamento,1,1,2,T2.1
+T2.7,T,Respiro e calma,1,1,3,T2.6
+T2.8,T,Riduzione dello stress basata sulla mindfulness,2,3,3,T2.2
+T2.9,T,Crescita dopo un trauma: dibattito,3,3,3,T2.2
+T2.10,T,Personalità e malattie: leggende e dati,2,3,6,T2.3
+T2.11,T,Resilienza nelle comunità,2,3,3,T2.5
+T3.1,T,Vivere con una malattia cronica,2,2,2,T1.1
+T3.2,T,Dolore cronico,2,3,4,E3.5
+T3.3,T,Psico-oncologia,3,3,3,T3.1
+T3.4,T,Disturbi somatici,3,3,6,T2.3
+T3.5,T,Cure palliative,3,3,3,T3.1
+T3.6,T,"Gravidanza, nascita, depressione dopo il parto",2,3,2,T1.1
+T3.7,T,Ospedalizzazione dei bambini,2,3,3,T3.1
+T3.8,T,Chi assiste,2,2,3,T3.1
+T3.9,T,Psicologia delle cure primarie,2,3,4,T1.8
+T3.10,T,Sanità digitale e app per la salute mentale,2,2,3,T1.11
+T3.11,T,"Donazione, trapianti, decisioni difficili",3,3,3,T3.1
+T3.12,T,Biofeedback,3,3,4,T2.7
+U1.1,U,Che cosa si intende per disturbo mentale,2,2,3,A4.8
+U1.2,U,Storia della follia e delle istituzioni,2,2,4,U1.1
+U1.3,U,Legge Basaglia (1978) e servizi di salute mentale,1,2,2,A1.3
+U1.4,U,Stigma,1,1,2,A1.3
+U1.5,U,DSM-5-TR e ICD-11,2,3,4,U1.1
+U1.6,U,Categorie o dimensioni: HiTOP e RDoC,3,4,5,U1.5
+U1.7,U,Il futuro del DSM: la proposta del 2026,3,4,6,U1.6
+U1.8,U,Critiche alla diagnosi,3,3,5,U1.5
+U1.9,U,Diatesi e stress,2,2,4,U1.1
+U1.10,U,Sintomi come reti,4,4,7,U1.6 C1.14
+U1.11,U,Epidemiologia dei disturbi mentali,3,3,5,U1.5
+U1.12,U,Comorbilità,3,3,5,U1.5
+U1.13,U,Cercarsi una diagnosi in rete: aiuti e trappole,1,2,3,U1.4
+U1.14,U,Formulazione del caso,3,4,6,U1.8
+U1.15,U,"""Un disagio per tutto"": medicalizzare la vita",3,3,6,U1.8
+U2.1,U,Ansia: quando diventa un disturbo,1,2,4,K2.1
+U2.2,U,Fobie specifiche,1,2,5,U2.1
+U2.3,U,Ansia sociale,1,2,5,U2.1
+U2.4,U,Attacchi di panico,1,2,5,U2.1
+U2.5,U,Ansia generalizzata,2,2,5,U2.1
+U2.6,U,Disturbo ossessivo-compulsivo,2,2,5,U2.1
+U2.7,U,Disturbo post-traumatico da stress,2,2,5,U2.1
+U2.8,U,Trauma complesso,3,3,6,U2.7
+U2.9,U,Disturbo dell'adattamento,2,3,5,U2.1
+U2.10,U,Ansia da esame,1,1,4,K2.1
+U3.1,U,Tristezza e depressione: differenze,1,1,4,K2.3
+U3.2,U,Depressione: teorie,2,2,5,U3.1
+U3.3,U,Depressione negli adolescenti,1,2,5,U3.1
+U3.4,U,"La ""serotonina bassa"": una spiegazione superata",2,2,6,U3.2 D1.2
+U3.5,U,Disturbo bipolare,2,2,5,U3.1
+U3.6,U,Lutto prolungato,3,3,6,M4.11
+U3.7,U,"Suicidio: segnali, miti, come chiedere aiuto",1,2,5,U3.1
+U3.8,U,Prevenire il suicidio: che cosa funziona,3,3,6,U3.7
+U3.9,U,Autolesionismo: capire e a chi rivolgersi,1,2,5,U3.1
+U4.1,U,Psicosi: esperienze e disturbi,2,2,4,U1.1
+U4.2,U,Schizofrenia,2,3,5,U4.1
+U4.3,U,Voci e credenze insolite nella popolazione,3,3,6,U4.2
+U4.4,U,Disturbi dissociativi,3,4,6,F5.7
+U4.5,U,Disturbi di personalità,3,3,5,N1.3 U1.5
+U4.6,U,Disturbo borderline,3,3,6,U4.5
+U4.7,U,Personalità antisociale,3,3,6,U4.5
+U4.8,U,Disturbi del sonno,2,2,5,D3.3
+U4.9,U,Disfunzioni sessuali,3,3,4,L3.2
+U4.10,U,Esperienze spirituali e diagnosi,4,4,7,U4.3
+U5.1,U,Dipendenze: modelli,2,2,6,L3.6
+U5.2,U,Dipendenza da sostanze,2,2,7,U5.1
+U5.3,U,Dipendenze comportamentali,2,2,8,U5.2
+U5.4,U,Riduzione del danno,3,3,8,U5.2
+U5.5,U,Disturbi dell'alimentazione: riconoscere e chiedere aiuto,2,2,5,T1.6
+U5.6,U,Disturbi dell'alimentazione: modelli e cure,3,3,6,U5.5
+U5.7,U,Immagine del corpo e media,1,1,2,E1.1
+U5.8,U,Ansia per la salute,2,3,5,U2.1
+U6.1,U,Disturbi del neurosviluppo: quadro,2,2,3,M1.9
+U6.2,U,Autismo,2,2,4,U6.1
+U6.3,U,ADHD,2,2,4,U6.1
+U6.4,U,Disturbi specifici dell'apprendimento,2,2,5,R3.2
+U6.5,U,Disturbi del linguaggio,2,3,4,U6.1 J2.1
+U6.6,U,Disturbi della condotta,2,3,3,M1.8
+U6.7,U,Ansia e paure nei bambini,1,2,4,K2.1
+U6.8,U,Esperienze avverse nell'infanzia,2,2,3,M1.8
+U6.9,U,Maltrattamento: segnali e obblighi di chi se ne accorge,2,2,4,U6.8
+U6.10,U,Aumento delle diagnosi: perché,2,3,5,U6.3
+V1.1,V,Che cos'è una psicoterapia,1,2,2,A1.3
+V1.2,V,Alleanza terapeutica,2,3,3,V1.1
+V1.3,V,Le terapie si equivalgono? Il verdetto di Dodo,3,4,9,V1.2 B4.6
+V1.4,V,Fattori comuni e specifici,3,3,4,V1.2
+V1.5,V,Come si valuta una psicoterapia,3,3,8,B2.15
+V1.6,V,Trattamenti con prove di efficacia,3,3,9,V1.5
+V1.7,V,Effetti negativi delle terapie,3,3,10,V1.6
+V1.8,V,Terapie senza prove: riconoscerle,2,2,3,V1.1
+V1.9,V,Quando e come chiedere aiuto,1,1,2,A1.3
+V1.10,V,Farmaci e psicoterapia,3,3,10,V1.6 D5.6
+V1.11,V,Terapia in rete e a distanza,3,3,10,V1.6
+V1.12,V,Chatbot terapeutici: prove e rischi,3,3,11,V1.11
+V1.13,V,Adattare la terapia alla cultura,3,3,5,Q1.7
+V1.14,V,Ricerca sul processo e microprocessi,4,4,5,V1.4
+V2.1,V,Esposizione,2,3,5,G1.3 V1.1
+V2.2,V,Attivazione comportamentale,3,3,5,G1.5 V1.1
+V2.3,V,Terapia cognitiva di Beck,2,3,4,V1.1 I3.2
+V2.4,V,Terapia razionale-emotiva di Ellis,2,3,3,V1.1
+V2.5,V,Distorsioni cognitive,2,2,4,I3.2
+V2.6,V,Terapia dialettico-comportamentale,3,3,5,V2.3
+V2.7,V,ACT: accettazione e impegno,3,3,5,V2.3
+V2.8,V,MBCT,3,3,5,V2.3
+V2.9,V,Schema therapy,3,4,5,V2.3
+V2.10,V,Terapia metacognitiva,3,4,5,V2.3 I6.1
+V2.11,V,Terapia focalizzata sulla compassione,3,4,5,V2.3
+V2.12,V,EMDR: efficacia e meccanismo,3,3,6,V2.1
+V2.13,V,Analisi del comportamento applicata: usi e critiche,3,3,6,G1.7
+V3.1,V,Psicoanalisi come cura,2,2,3,A3.4 V1.1
+V3.2,V,Transfert e controtransfert,3,3,4,V3.1
+V3.3,V,"Relazioni oggettuali: Klein, Winnicott",3,4,5,V3.2
+V3.4,V,Kohut e la psicologia del sé,4,4,6,V3.3
+V3.5,V,Approccio relazionale,4,4,5,V3.2
+V3.6,V,Terapie psicodinamiche brevi: prove,3,4,10,V3.2 V1.6
+V3.7,V,Mentalizzazione,3,4,6,M2.10 I6.2
+V3.8,V,Lacan,4,4,4,V3.1
+V3.9,V,Terapia junghiana,3,4,3,A3.5 V1.1
+V3.10,V,Interpretare i sogni: teoria e critiche,2,3,5,V3.1 D3.5
+V4.1,V,Terapia centrata sul cliente,2,2,3,A3.10 V1.1
+V4.2,V,Gestalt,3,3,3,V1.1
+V4.3,V,Analisi transazionale,3,3,3,V1.1
+V4.4,V,Logoterapia ed esistenziale,3,3,4,K4.7 V1.1
+V4.5,V,Terapia sistemico-familiare,3,3,4,M5.1 V1.1
+V4.6,V,Terapia di coppia,3,3,4,O3.5 V1.1
+V4.7,V,Terapia di gruppo,3,3,3,P3.13 V1.1
+V4.8,V,Terapia interpersonale,3,3,10,V1.6
+V4.9,V,Terapie narrative e costruttiviste,3,4,3,J4.10 V1.1
+V4.10,V,Terapie corporee e bioenergetica: prove disponibili,3,4,4,V4.2
+V4.11,V,"Arteterapia, musicoterapia, danza",2,3,3,V1.1
+V4.12,V,Naikan e Morita,3,3,3,V1.1
+V4.13,V,Psicosintesi,3,4,3,V1.1
+V4.14,V,Integrazione tra approcci,4,4,5,V1.4
+V4.15,V,Interventi assistiti con animali,2,3,3,O3.11
+V4.16,V,Terapie con sostanze psichedeliche,4,4,10,F5.4 V1.6
+V5.1,V,Colloquio psicologico,3,3,6,C3.3
+V5.2,V,Sostegno psicologico,2,2,3,V1.1
+V5.3,V,Consulenza (counseling),2,3,3,V1.1
+V5.4,V,Psicoeducazione,2,2,3,V1.1
+V5.5,V,Interventi per genitori,2,3,3,M5.2 V1.1
+V5.6,V,Interventi in emergenza,3,3,4,Q3.7
+V5.7,V,Debriefing dopo un trauma: perché è sconsigliato,3,3,5,V5.6
+V5.8,V,Riabilitazione psichiatrica e inserimento,3,3,3,U1.3
+V5.9,V,Gruppi di mutuo aiuto,2,2,4,Q3.5
+V5.10,V,Supervisione,3,3,4,V1.2
+V5.11,V,Auto-aiuto e libri: come scegliere,1,2,3,V1.9
+V5.12,V,Mindfulness in clinica,3,3,10,V1.6 T2.8
+W1.1,W,Percorso: laurea triennale e magistrale,1,2,2,A1.3
+W1.2,W,Laurea abilitante e tirocinio pratico-valutativo (legge 163/2021),2,2,3,W1.1
+W1.3,W,Albo e Ordine,2,2,4,W1.2
+W1.4,W,Codice deontologico,2,2,5,W1.3
+W1.5,W,Segreto professionale e sue eccezioni,2,2,6,W1.4
+W1.6,W,Specializzazione in psicoterapia,2,2,3,W1.1
+W1.7,W,"Consenso, minori, genitori separati",3,3,6,W1.4
+W1.8,W,"Lavorare con altri: medici, educatori, insegnanti",2,2,5,W1.3
+W1.9,W,Psicologi nel servizio pubblico,2,2,5,W1.3
+W1.10,W,Limiti della competenza e invio,2,2,6,W1.4
+W1.11,W,Benessere di chi cura,2,3,4,S1.8
+W1.12,W,Comunicare la psicologia in pubblico,2,2,6,W1.4 B4.11
+W1.13,W,Uso dell'IA nella professione,2,3,7,W1.5
+W2.1,W,Psicologia e diritto,2,2,2,A1.4
+W2.2,W,Interrogare un testimone,3,3,5,H3.5
+W2.3,W,False confessioni,3,3,6,W2.2
+W2.4,W,Capacità di intendere e di volere,3,3,5,U1.5
+W2.5,W,Affidamento dei figli,3,3,5,M5.4
+W2.6,W,Profilo criminale: cinema e realtà,2,2,3,W2.1
+W2.7,W,Vittimologia,3,3,3,W2.1
+W2.8,W,Valutazione del rischio di recidiva,3,4,7,W2.1 C2.3
+W2.9,W,Giustizia riparativa,2,3,3,W2.1
+W2.10,W,Macchina della verità,1,2,3,A1.6
+W2.11,W,Radicalizzazione,3,3,6,P4.5
+W3.1,W,Psicologia del traffico,2,2,4,S3.6
+W3.2,W,Psicologia militare e della pace,3,3,8,P4.7
+W3.3,W,Psicologia politica,3,3,7,P4.9
+W3.4,W,Psicologia dei media,2,2,4,P2.7
+W3.5,W,Psicologia e IA: studiare le macchine con i metodi della psicologia,3,3,6,B2.1
+W3.6,W,Psicologia matematica,4,4,6,C1.10
+W3.7,W,Psicologia computazionale e psichiatria computazionale,4,4,7,W3.6
+W3.8,W,Psicologia comparata ed etologia,2,3,3,A2.8
+W3.9,W,Psicologia contemplativa,3,3,4,F5.2
+W3.10,W,Psicologia dello spazio e degli ambienti estremi,3,3,3,O3.10
+W4.1,W,Psicologia nel liceo delle scienze umane,1,2,2,A1.4
+W4.2,W,Insegnare con esperimenti semplici,1,1,3,B1.1
+W4.3,W,Smontare un mito in classe,1,1,3,A1.6
+W4.4,W,Parlare di salute mentale a scuola senza far danni,2,2,3,U1.4
+W4.5,W,Cinema e letteratura per la psicologia,1,2,1,A1.1
+W4.6,W,Discutere un esperimento controverso,2,2,9,B5.3
+W4.7,W,Psicologia per l'educazione civica digitale,1,2,3,P2.6
+W4.8,W,Usare i dati della classe: attenzioni,2,2,8,B5.7
+W4.9,W,"Percorso: ragionamento, tra logica e psicologia",2,2,4,I2.2
+W4.10,W,"Percorso: attenzione, tra psicologia, tecnologia e contemplazione",2,2,4,F1.8
+W4.11,W,Percorso: emozioni e macchine,2,2,3,K1.5
+W4.12,W,Percorso: mente e tradizioni,2,3,4,F5.2

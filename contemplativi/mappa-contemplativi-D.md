@@ -61,7 +61,7 @@
 - **D6.1** Ramana Maharshi e la domanda "chi sono io?" · [2–3] · ⟵ C1.3, B3.1 · ◇ fil · ▸ tradizione
 - **D6.2** Nisargadatta Maharaj · [3] · ⟵ C4.8 · ▸ tradizione
 - **D6.3** Yogananda e il Kriya Yoga · [2–3] · ⟵ C6.1 · ▸ tradizione
-- **D6.4** Meditazione Trascendentale · [2] · ⟵ B5.1, C6.1 · ◇ psi · ▸ tradizione
+- **D6.4** Meditazione Trascendentale · [2] · ⟵ B5.1, C6.1 · ▸ tradizione
 - **D6.5** Anandamayi Ma · [3] · ⟵ C3.4 · ▸ tradizione
 - **D6.6** Neem Karoli Baba e Ram Dass · [2–3] · ⟵ C3.4 · ▸ tradizione
 - **D6.7** Siddha Yoga: storia e controversie · [3] · ⟵ D2.3, V3.2 · ▸ tradizione

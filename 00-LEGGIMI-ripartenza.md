@@ -1,7 +1,7 @@
 # Knowledge tree dell'informatica: pacchetto di ripartenza
 
-**Data del pacchetto:** 22/12/2026 · **Autore:** Pietro Fabbri (con Claude) · **Versione della mappa:** 0.7.2
-**Il repository contiene più mappe.** Questo file riguarda soprattutto l'informatica; il progetto generale è in `PROGETTO.md`, la mappa della logica in `logica/mappa-logica.md`, quella degli studi contemplativi in `contemplativi/mappa-contemplativi.md`.
+**Data del pacchetto:** 22/12/2026 · **Autore:** Pietro Fabbri (con Claude) · **Versione della mappa:** 0.7.3
+**Il repository contiene più mappe.** Questo file riguarda soprattutto l'informatica; il progetto generale è in `PROGETTO.md`, la mappa della logica in `logica/mappa-logica.md`, quella degli studi contemplativi in `contemplativi/mappa-contemplativi.md`, quella della psicologia in `psicologia/mappa-psicologia.md`.
 **Mappa interattiva:** <https://pietrofabbri.github.io/informatica-knowledge/> (rigenerata a ogni push) · **Licenze:** contenuti CC BY-SA 4.0, codice MIT
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge> (copia di riferimento; ogni versione è un commit)
 
@@ -26,6 +26,7 @@ Usi previsti:
 | `mappe.json` | elenco delle mappe: codice, versione, cartella, gruppi, nomi brevi delle aree |
 | `logica/` | mappa della logica: documento madre, 23 file di area, grafo esportato |
 | `contemplativi/` | mappa degli studi contemplativi: documento madre, 23 file di area, grafo esportato |
+| `psicologia/` | mappa della psicologia: documento madre, 23 file di area, grafo esportato |
 | `sito/insieme/` | **mappa complessiva** (<https://pietrofabbri.github.io/informatica-knowledge/insieme/>): ruota delle discipline. Vedi §6-ter |
 | `ponti.json` | collegamenti tra le mappe (generato con `--ponti`) |
 | `sito/mappe.js` | parte comune alle tre pagine: scelta della mappa (`?mappa=logica`), ponti, tipi di contenuto |
@@ -157,6 +158,7 @@ Due viste dello stesso grafo unito, che la Action genera con `valida-mappa.py --
 | 0.7.0 | 22/12/2026 | Atlante 3D (`sito/atlante/`), affiancato alla mappa 2D: Galassia, Torre, Città, Clessidra; gerarchia a quattro gradini; il JSON contiene ora `gruppi` e `rami`. Contenuto della mappa invariato. |
 | 0.7.1 | 22/12/2026 | Il repository diventa a più mappe: nasce la mappa della logica; pagine e validatore validi per ogni mappa; ponti tra discipline. Per l'informatica: 4 nodi nuovi e 3 titoli aggiornati (post-quantistica, decreti sull'IA, Indicazioni per i licei, dimostrazioni con l'IA). |
 | 0.7.2 | 22/12/2026 | Nasce la mappa degli studi contemplativi (1333 nodi, con i temi non legati a una tradizione); mappa complessiva a ruota e in 3D, che disegna solo il pezzo che si guarda; nuovo segno `⇄` (tema vicino) e tipo di contenuto `▸`; agganci dell'informatica verso linguistica, psicologia, filosofia. |
+| 0.7.3 | 22/12/2026 | Nasce la mappa della psicologia (1047 nodi) con lo stato delle prove `⚖`; 724 collegamenti nuovi, 549 dei 583 agganci in attesa risolti; colori fissi per disciplina nell'Atlante. |
 
 Il videogioco "I 5 duchi" è un progetto separato che usa questa mappa. **Non fa parte di questo pacchetto.**
 

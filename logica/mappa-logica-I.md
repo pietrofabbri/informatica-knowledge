@@ -32,7 +32,7 @@
 - **I3.4** Problema della parola per i gruppi · [4] · ⟵ I3.2 · ≈ inf:F4.6
 - **I3.5** Decimo problema di Hilbert (teorema MRDP) · [4] · ⟵ I3.2 · ≈ inf:F4.6
 - **I3.6** Piastrellature e corrispondenza di Post · [3–4] · ⟵ I3.2 · ≈ inf:F4.6
-- **I3.7** Che cosa dice (e non dice) l'indecidibilità su menti e macchine · [3] · ⟵ I3.1 · ≈ inf:U2.4 · ◇ fil, psi
+- **I3.7** Che cosa dice (e non dice) l'indecidibilità su menti e macchine · [3] · ⟵ I3.1 · ≈ inf:U2.4 · ◇ fil
 
 ## I4 Gradi e gerarchie
 - **I4.1** Oracoli e riducibilità di Turing · [4] · ⟵ I3.1
@@ -59,7 +59,7 @@
 - **I5.12** Incompletezze concrete: Paris-Harrington e altre · [4] · ⟵ I5.4
 - **I5.13** Fraintendimenti di Gödel: che cosa i teoremi non dicono · [3] · ⟵ I5.11 · ≈ inf:U2.5 · ◇ fil, con
 - **I5.14** Incompletezza e complessità di Kolmogorov (Chaitin) · [4] · ⟵ I5.11 · ≈ inf:F10.3
-- **I5.15** L'argomento di Lucas e Penrose contro il meccanicismo · [3–4] · ⟵ I5.4, I3.7 · ◇ fil, psi
+- **I5.15** L'argomento di Lucas e Penrose contro il meccanicismo · [3–4] · ⟵ I5.4, I3.7 · ◇ fil
 
 ## I6 Logica e complessità
 - **I6.1** Tempo polinomiale e problemi trattabili · [3] · ⟵ I1.3 · ≈ inf:F5.1

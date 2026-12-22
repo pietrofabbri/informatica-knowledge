@@ -9,8 +9,8 @@
 ## O1 Origini
 - **O1.1** Preghiera nel Nuovo Testamento · [1–2] · ⟵ B5.7 · ▸ tradizione
 - **O1.2** Padri e Madri del deserto · [2] · ⟵ O1.1 · ▸ tradizione
-- **O1.3** Evagrio Pontico: pensieri e quiete · [2–3] · ⟵ O1.2 · ◇ psi · ▸ tradizione
-- **O1.4** Gli otto pensieri · [2–3] · ⟵ O1.3 · ◇ psi · ▸ tradizione
+- **O1.3** Evagrio Pontico: pensieri e quiete · [2–3] · ⟵ O1.2 · ▸ tradizione
+- **O1.4** Gli otto pensieri · [2–3] · ⟵ O1.3 · ▸ tradizione
 - **O1.5** Origene e la lettura spirituale · [3] · ⟵ O1.1 · ◇ lin, fil · ▸ tradizione
 - **O1.6** Gregorio di Nissa: la tenebra luminosa · [3] · ⟵ O1.5 · ≈ log:V6.5 · ◇ fil · ▸ tradizione
 - **O1.7** Macario e la preghiera del cuore · [2–3] · ⟵ O1.2 · ▸ tradizione

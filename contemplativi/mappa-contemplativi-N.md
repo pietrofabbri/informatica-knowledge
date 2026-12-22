@@ -10,7 +10,7 @@
 - **N1.1** Preghiera ebraica: Shemà e Amidà · [1–2] · ⟵ B5.7 · ▸ tradizione
 - **N1.2** Shabbat: smettere come pratica · [1] · ⟵ A1.5 · ▸ tradizione
 - **N1.3** Studio della Torah come contemplazione · [2] · ⟵ N1.1, B5.3 · ⇄ log:V6.1 · ◇ lin, fil · ▸ tradizione
-- **N1.4** Kavanà: l'intenzione · [2] · ⟵ N1.1 · ◇ psi · ▸ tradizione
+- **N1.4** Kavanà: l'intenzione · [2] · ⟵ N1.1 · ▸ tradizione
 - **N1.5** Salmi e canto · [1–2] · ⟵ B5.2 · ◇ lin · ▸ tradizione
 - **N1.6** Profezia e visione nella Bibbia ebraica · [2–3] · ⟵ N1.1 · ▸ tradizione
 - **N1.7** Terapeuti ed Esseni · [3] · ⟵ N1.6 · ▸ tradizione
@@ -43,12 +43,12 @@
 ## N4 Ḥasidismo e Musar
 - **N4.1** Baal Shem Tov: gioia e presenza · [2–3] · ⟵ N1.4 · ▸ tradizione
 - **N4.2** Devequt: adesione a Dio · [3] · ⟵ N4.1 · ▸ tradizione
-- **N4.3** Ḥabad: contemplazione (hitbonenut) · [3–4] · ⟵ N4.1 · ◇ psi · ▸ tradizione
+- **N4.3** Ḥabad: contemplazione (hitbonenut) · [3–4] · ⟵ N4.1 · ▸ tradizione
 - **N4.4** Rabbi Naḥman e l'hitbodedut · [2–3] · ⟵ N4.1 · ▸ tradizione
 - **N4.5** Niggun: melodia senza parole · [1–2] · ⟵ B5.2 · ▸ tradizione
 - **N4.6** Kalonymus Shapira: meditazione nel ghetto · [3] · ⟵ N4.2 · ▸ tradizione
-- **N4.7** Musar: lavorare sul carattere · [2] · ⟵ N1.4 · ◇ psi, fil · ▸ tradizione
-- **N4.8** Buber e il dialogo io-tu · [2–3] · ⟵ N4.1 · ◇ fil, psi · ▸ tradizione
+- **N4.7** Musar: lavorare sul carattere · [2] · ⟵ N1.4 · ◇ fil · ▸ tradizione
+- **N4.8** Buber e il dialogo io-tu · [2–3] · ⟵ N4.1 · ◇ fil · ▸ tradizione
 - **N4.9** Mitnagdim e la critica allo ḥasidismo · [3–4] · ⟵ N4.1 · ▸ tradizione
 
 ## N5 Oggi

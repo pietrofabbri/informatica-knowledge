@@ -11,14 +11,14 @@ Collegare logica, informatica, linguistica, psicologia, studi contemplativi e al
 
 | Disciplina | Codice | Stato | Dove |
 |---|---|---|---|
-| Informatica | `inf` | attiva, v0.7.2, 2447 nodi | cartella principale, `mappa-informatica.md` |
-| Logica | `log` | attiva, v0.1.1, 1034 nodi, prima stesura da rivedere | `logica/`, `logica/mappa-logica.md` |
-| Studi contemplativi | `con` | attiva, v0.2.0, 1333 nodi, prima stesura da rivedere | `contemplativi/`, `contemplativi/mappa-contemplativi.md` |
-| Linguistica | `lin` | prevista | richiamata da 340 nodi (152 logica, 122 studi contemplativi, 66 informatica) |
-| Psicologia | `psi` | prevista | richiamata da 583 nodi (129, 438, 16) |
-| Filosofia | `fil` | prevista (solo alcuni temi) | richiamata da 618 nodi (269, 333, 16) |
+| Informatica | `inf` | attiva, v0.7.3, 2447 nodi | cartella principale, `mappa-informatica.md` |
+| Logica | `log` | attiva, v0.1.2, 1034 nodi, prima stesura da rivedere | `logica/`, `logica/mappa-logica.md` |
+| Studi contemplativi | `con` | attiva, v0.2.1, 1333 nodi, prima stesura da rivedere | `contemplativi/`, `contemplativi/mappa-contemplativi.md` |
+| Linguistica | `lin` | prevista | richiamata da 392 nodi (152 logica, 122 studi contemplativi, 66 informatica, 52 psicologia) |
+| Psicologia | `psi` | attiva, v0.1.0, 1047 nodi, prima stesura da rivedere | `psicologia/`, `psicologia/mappa-psicologia.md` |
+| Filosofia | `fil` | prevista (solo alcuni temi) | richiamata da 736 nodi (269 logica, 333 studi contemplativi, 16 informatica, 118 psicologia) |
 
-**Collegamenti già fatti:** 419 (logica e informatica 219, logica e studi contemplativi 135, informatica e studi contemplativi 65). Si vedono nella mappa complessiva: <https://pietrofabbri.github.io/informatica-knowledge/insieme/>.
+**Collegamenti già fatti:** 1143 (psicologia e studi contemplativi 464, logica e informatica 219, psicologia e logica 169, logica e studi contemplativi 135, psicologia e informatica 91, informatica e studi contemplativi 65). Si vedono nella mappa complessiva: <https://pietrofabbri.github.io/informatica-knowledge/insieme/>.
 
 ## Perché si parte dalla logica
 
@@ -43,7 +43,7 @@ Quando nasce una mappa nuova, i suoi agganci `◇` si sostituiscono uno alla vol
 2. **Ogni mappa deve reggersi da sola:** i prerequisiti in altre mappe si usano solo se necessari.
 3. **Gli ID non si rinumerano.** Tra mappe diverse si cita sempre il codice.
 4. **Niente analogie spacciate per identità.** `≈` vale solo se è davvero lo stesso tema. Somiglianze suggestive (per esempio tra tetralemma e logiche a quattro valori) hanno un nodo proprio, che presenta anche le critiche.
-5. **Distinguere tipi di affermazione.** Un teorema, un risultato sperimentale, una dottrina e un'esperienza riferita non hanno lo stesso statuto. Nella mappa degli studi contemplativi ogni nodo ha un tipo di contenuto: `▸ metodo, storia, dottrina, pratica, tradizione, ricerca`. Lo stesso marcatore vale per la psicologia.
+5. **Distinguere tipi di affermazione.** Un teorema, un risultato sperimentale, una dottrina e un'esperienza riferita non hanno lo stesso statuto. Nella mappa degli studi contemplativi ogni nodo ha un tipo di contenuto: `▸ metodo, storia, dottrina, pratica, tradizione, ricerca`. La psicologia usa lo stesso marcatore (con in più `teoria` e `clinica`) e aggiunge `⚖`, lo stato delle prove, sui nodi che riguardano un effetto o una convinzione precisa.
 
 ## Aggiungere una mappa
 
@@ -56,6 +56,6 @@ Quando nasce una mappa nuova, i suoi agganci `◇` si sostituiscono uno alla vol
 
 1. Rivedere la logica (aree A, B, C, E, F).
 2. Rivedere gli studi contemplativi (C e L, poi A, B, V, W).
-3. **Psicologia**, limitata all'inizio a pensiero, attenzione, metacognizione, emozioni, linguaggio: è il ponte tra logica e studi contemplativi, oggi collegati soprattutto per via dottrinale.
+3. Rivedere la psicologia (B, F, G, H, I, K, R) e completarne la verifica di copertura.
 4. **Linguistica**, che in parte esiste già nell'area P dell'informatica.
 5. **Filosofia**, solo i temi richiamati dalle altre mappe.

@@ -8,10 +8,10 @@
 
 ## G1 L'ideale del bodhisattva
 - **G1.1** Nascita del Mahāyāna · [2–3] · ⟵ F2.2 · ▸ dottrina
-- **G1.2** Bodhicitta: la mente del risveglio · [2–3] · ⟵ G1.1 · ◇ psi, fil · ▸ dottrina
+- **G1.2** Bodhicitta: la mente del risveglio · [2–3] · ⟵ G1.1 · ◇ fil · ▸ dottrina
 - **G1.3** Le sei perfezioni · [2] · ⟵ G1.1 · ▸ dottrina
 - **G1.4** Śāntideva · [3] · ⟵ G1.2 · ◇ fil, psi · ▸ dottrina
-- **G1.5** Scambiare sé con gli altri · [3] · ⟵ G1.4 · ◇ psi · ▸ dottrina
+- **G1.5** Scambiare sé con gli altri · [3] · ⟵ G1.4 · ▸ dottrina
 - **G1.6** Bodhisattva celesti: Avalokiteśvara, Mañjuśrī, Tārā · [2] · ⟵ G1.1 · ▸ dottrina
 - **G1.7** Natura di Buddha · [3] · ⟵ G1.1 · ◇ fil · ▸ dottrina
 - **G1.8** Mezzi abili (upāya) · [2–3] · ⟵ G1.1 · ◇ lin, fil · ▸ dottrina
@@ -29,13 +29,13 @@
 
 ## G3 Yogācāra e mente
 - **G3.1** Asaṅga e Vasubandhu · [3] · ⟵ G1.1 · ◇ fil · ▸ dottrina
-- **G3.2** Solo mente: le interpretazioni · [3–4] · ⟵ G3.1 · ◇ fil, psi · ▸ dottrina
-- **G3.3** Coscienza deposito e semi · [3–4] · ⟵ G3.2 · ◇ psi · ▸ dottrina
+- **G3.2** Solo mente: le interpretazioni · [3–4] · ⟵ G3.1 · ◇ fil · ▸ dottrina
+- **G3.3** Coscienza deposito e semi · [3–4] · ⟵ G3.2 · ▸ dottrina
 - **G3.4** Tre nature · [4] · ⟵ G3.2 · ◇ fil · ▸ dottrina
 - **G3.5** Trasformazione della base · [4] · ⟵ G3.3 · ▸ dottrina
 - **G3.6** Pramāṇa: conoscere in modo valido · [4] · ⟵ G3.1 · ≈ log:V2.2, log:V2.4, log:V1.2 · ⇄ log:V1.3 · ◇ fil · ▸ dottrina
-- **G3.7** Autoconsapevolezza riflessiva (svasaṃvedana) · [4] · ⟵ G3.6 · ⇄ log:M1.3 · ◇ fil, psi · ▸ dottrina
-- **G3.8** Percezione nuda e concetto · [4] · ⟵ G3.6 · ≈ log:V2.5, log:V2.6 · ⇄ log:A5.9 · ◇ psi, fil, lin · ▸ dottrina
+- **G3.7** Autoconsapevolezza riflessiva (svasaṃvedana) · [4] · ⟵ G3.6 · ⇄ log:M1.3 · ◇ fil · ▸ dottrina
+- **G3.8** Percezione nuda e concetto · [4] · ⟵ G3.6 · ≈ log:V2.5, log:V2.6 · ⇄ log:A5.9 · ◇ fil, lin · ▸ dottrina
 - **G3.9** La ruota delle ragioni come addestramento · [4] · ⟵ G3.6 · ≈ log:V2.3 · ▸ dottrina
 
 ## G4 Sūtra e scuole

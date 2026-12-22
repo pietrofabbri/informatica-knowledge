@@ -7,9 +7,9 @@
 ---
 
 ## S1 Che cosa è la logica
-- **S1.1** Di che cosa parla la logica: pensiero, linguaggio, mondo · [2–3] · ⟵ A2.2 · ◇ fil, psi
-- **S1.2** Psicologismo e antipsicologismo (Mill, Frege, Husserl) · [3] · ⟵ S1.1 · ◇ fil, psi
-- **S1.3** La logica è normativa per il pensiero? · [3–4] · ⟵ S1.1 · ◇ fil, psi
+- **S1.1** Di che cosa parla la logica: pensiero, linguaggio, mondo · [2–3] · ⟵ A2.2 · ◇ fil
+- **S1.2** Psicologismo e antipsicologismo (Mill, Frege, Husserl) · [3] · ⟵ S1.1 · ◇ fil
+- **S1.3** La logica è normativa per il pensiero? · [3–4] · ⟵ S1.1 · ◇ fil
 - **S1.4** Costanti logiche: dove finisce la logica · [3–4] · ⟵ C5.4, D1.4 · ◇ fil, lin
 - **S1.5** Invarianza per permutazioni (Tarski-Sher) · [4] · ⟵ S1.4, H1.7 · ◇ fil
 - **S1.6** Conseguenza logica: modelli o prove? · [3–4] · ⟵ D3.4, G7.1 · ◇ fil
@@ -38,13 +38,13 @@
 - **S3.3** Cambiare logica è cambiare argomento? (Quine) · [4] · ⟵ S3.1 · ◇ fil
 - **S3.4** Tolleranza di Carnap · [3–4] · ⟵ S3.1 · ◇ fil
 - **S3.5** Scegliere una teoria logica: criteri abduttivi · [4] · ⟵ S3.1, P3.7 · ◇ fil
-- **S3.6** Principi logici in culture diverse: universali o locali? · [3–4] · ⟵ S3.1 · ◇ fil, psi
+- **S3.6** Principi logici in culture diverse: universali o locali? · [3–4] · ⟵ S3.1 · ◇ fil
 
 ## S4 Significato e riferimento
 - **S4.1** Senso e riferimento (Frege) · [3] · ⟵ D1.9 · ◇ fil, lin
 - **S4.2** Nomi propri: descrizioni o etichette · [3] · ⟵ S4.1, D2.7 · ◇ fil, lin
 - **S4.3** Impegno ontologico: esistere è essere valore di una variabile · [3] · ⟵ D1.4 · ◇ fil
-- **S4.4** Attribuzioni di credenza e contesti opachi · [3–4] · ⟵ S4.1, M1.1 · ◇ fil, lin, psi
+- **S4.4** Attribuzioni di credenza e contesti opachi · [3–4] · ⟵ S4.1, M1.1 · ◇ fil, lin
 - **S4.5** Significato come uso; giochi linguistici · [3] · ⟵ A4.4 · ◇ fil, lin
 - **S4.6** Dire e mostrare: i limiti del linguaggio (Wittgenstein) · [3] · ⟵ C3.4 · ◇ fil
 - **S4.7** Proposizioni: che cosa sono · [3–4] · ⟵ A1.2 · ◇ fil, lin

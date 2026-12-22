@@ -30,7 +30,7 @@
 - **E3.5** I modi validi e i nomi medievali (Barbara, Celarent...) · [2] · ⟵ E3.3
 - **E3.6** Riduzione alla prima figura · [3] · ⟵ E3.5, E2.2
 - **E3.7** Dimostrare che un modo è invalido per controesempio · [2] · ⟵ E3.2, A2.3
-- **E3.8** Sillogismi con premesse in lingua ordinaria · [2] · ⟵ E3.1 · ◇ psi, lin
+- **E3.8** Sillogismi con premesse in lingua ordinaria · [2] · ⟵ E3.1 · ◇ lin
 - **E3.9** Soriti e catene di sillogismi · [2] · ⟵ E3.1, A1.9
 
 ## E4 Oltre la sillogistica classica
@@ -39,5 +39,5 @@
 - **E4.3** Sillogistica modale di Aristotele · [4] · ⟵ E3.6, L1.1 · ◇ fil
 - **E4.4** Logica dei termini moderna (Sommers) · [4] · ⟵ E4.1 · ◇ lin
 - **E4.5** Logica naturale: inferenze per monotonia direttamente sulla lingua · [4] · ⟵ E4.1, T3.3 · ◇ lin
-- **E4.6** Sillogismi con quantificatori generalizzati (la maggior parte) · [3–4] · ⟵ E4.1, D7.6 · ◇ lin, psi
+- **E4.6** Sillogismi con quantificatori generalizzati (la maggior parte) · [3–4] · ⟵ E4.1, D7.6 · ◇ lin
 - **E4.7** Dimostrazione scientifica negli Analitici secondi · [3] · ⟵ E3.5 · ◇ fil

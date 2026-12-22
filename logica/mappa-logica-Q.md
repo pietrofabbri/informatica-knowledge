@@ -57,13 +57,13 @@
 - **Q5.7** L'enunciato formale dice davvero ciò che volevamo? · [4] · ⟵ Q5.1, A4.7 · ◇ fil
 
 ## Q6 Logica e intelligenza artificiale
-- **Q6.1** IA simbolica: rappresentare conoscenza con la logica · [2–3] · ⟵ D2.3 · ≈ inf:O2.3.1 · ◇ psi
+- **Q6.1** IA simbolica: rappresentare conoscenza con la logica · [2–3] · ⟵ D2.3 · ≈ inf:O2.3.1
 - **Q6.2** Grafi di conoscenza e ontologie · [3] · ⟵ Q6.1 · ≈ inf:O2.3.3 · ◇ lin
 - **Q6.3** Pianificazione e calcolo delle situazioni · [4] · ⟵ Q6.1, P2.8 · ≈ inf:O2.4.2
-- **Q6.4** Modelli linguistici e ragionamento: che cosa riescono a fare · [2–3] · ⟵ A3.1, B3.2 · ≈ inf:O6.12 · ◇ psi, lin
-- **Q6.5** Valutare il ragionamento logico di un'IA: coerenza, effetto del contenuto · [3] · ⟵ Q6.4, U1.4 · ≈ inf:O14.3 · ◇ psi
+- **Q6.4** Modelli linguistici e ragionamento: che cosa riescono a fare · [2–3] · ⟵ A3.1, B3.2 · ≈ inf:O6.12 · ◇ lin
+- **Q6.5** Valutare il ragionamento logico di un'IA: coerenza, effetto del contenuto · [3] · ⟵ Q6.4, U1.4 · ≈ inf:O14.3
 - **Q6.6** Sistemi neuro-simbolici · [4] · ⟵ Q6.1, Q6.4
 - **Q6.7** Autoformalizzazione: dal testo matematico al codice formale · [4] · ⟵ Q5.7, Q6.4 · ≈ inf:S12.5 · ◇ lin
 - **Q6.8** Dimostratori basati su apprendimento e verifica formale (AlphaProof e successori) · [4] · ⟵ Q6.7
 - **Q6.9** Risultati nuovi ottenuti con IA e verificati formalmente · [4] · ⟵ Q6.8 · ◇ fil
-- **Q6.10** Spiegare una decisione automatica con la logica · [3–4] · ⟵ Q6.1 · ≈ inf:O10.3 · ◇ psi
+- **Q6.10** Spiegare una decisione automatica con la logica · [3–4] · ⟵ Q6.1 · ≈ inf:O10.3

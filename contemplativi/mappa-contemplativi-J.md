@@ -10,11 +10,11 @@
 - **J1.1** Neiye: coltivazione interiore · [3] · ⟵ A1.6 · ▸ storia
 - **J1.2** Laozi e il Daodejing · [2] · ⟵ A1.6 · ◇ fil, lin · ▸ storia
 - **J1.3** Zhuangzi · [2–3] · ⟵ J1.2 · ≈ log:V4.3 · ◇ fil, lin · ▸ storia
-- **J1.4** Wuwei: agire senza forzare · [2] · ⟵ J1.2, B1.7 · ◇ fil, psi · ▸ storia
+- **J1.4** Wuwei: agire senza forzare · [2] · ⟵ J1.2, B1.7 · ◇ fil · ▸ storia
 - **J1.5** Ziran: spontaneità · [2] · ⟵ J1.2 · ◇ fil · ▸ storia
 - **J1.6** Sedere nella dimenticanza (zuowang) · [2–3] · ⟵ J1.3 · ▸ storia
 - **J1.7** Digiuno del cuore-mente (xinzhai) · [3] · ⟵ J1.3 · ▸ storia
-- **J1.8** Il cuoco Ding e l'abilità senza pensiero · [2] · ⟵ J1.3 · ◇ psi, fil · ▸ storia
+- **J1.8** Il cuoco Ding e l'abilità senza pensiero · [2] · ⟵ J1.3 · ◇ fil · ▸ storia
 - **J1.9** Yin e yang, cinque fasi · [1–2] · ⟵ A1.6 · ⇄ log:O3.1 · ◇ fil · ▸ storia
 - **J1.10** Laozi e lingua: il dao che si può dire · [2] · ⟵ J1.2 · ⇄ log:S4.6 · ◇ lin, fil · ▸ storia
 

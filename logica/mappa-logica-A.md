@@ -7,16 +7,16 @@
 ---
 
 ## A1 Ragionamenti e argomenti
-- **A1.1** Che cos'è un ragionamento: ricavare qualcosa da ciò che si sa o si suppone · [1] · ⟵ — · ◇ psi
+- **A1.1** Che cos'è un ragionamento: ricavare qualcosa da ciò che si sa o si suppone · [1] · ⟵ —
 - **A1.2** Enunciato: una frase che può essere vera o falsa · [1] · ⟵ — · ≈ inf:A2.1.1 · ◇ lin
 - **A1.3** Frasi che non sono enunciati: domande, ordini, desideri, promesse · [1] · ⟵ A1.2 · ◇ lin
 - **A1.4** Premesse e conclusione · [1] · ⟵ A1.1, A1.2
 - **A1.5** Parole che segnalano premesse e conclusioni (perché, poiché, quindi, dunque) · [1] · ⟵ A1.4 · ◇ lin
 - **A1.6** Argomentare e spiegare: due attività diverse · [1–2] · ⟵ A1.4 · ◇ fil
-- **A1.7** Inferenza (atto mentale) e argomento (oggetto linguistico) · [2] · ⟵ A1.4 · ◇ psi, lin
+- **A1.7** Inferenza (atto mentale) e argomento (oggetto linguistico) · [2] · ⟵ A1.4 · ◇ lin
 - **A1.8** Premesse implicite ed entimemi · [2] · ⟵ A1.4
 - **A1.9** Argomenti a catena: la conclusione di uno è premessa di un altro · [1–2] · ⟵ A1.4
-- **A1.10** Ragionare a partire da un'ipotesi: supporre senza affermare · [1] · ⟵ A1.4 · ◇ psi
+- **A1.10** Ragionare a partire da un'ipotesi: supporre senza affermare · [1] · ⟵ A1.4
 
 ## A2 Validità e verità
 - **A2.1** Verità delle premesse e tenuta del ragionamento sono due questioni distinte · [1] · ⟵ A1.4
@@ -33,9 +33,9 @@
 
 ## A3 Tipi di inferenza
 - **A3.1** Deduzione: la conclusione segue con necessità · [1–2] · ⟵ A2.2
-- **A3.2** Induzione: dai casi osservati alla generalizzazione · [1–2] · ⟵ A1.4 · ◇ psi, fil
-- **A3.3** Abduzione: l'ipotesi che spiega meglio i fatti · [2] · ⟵ A1.4 · ◇ psi, fil
-- **A3.4** Analogia: da somiglianze note ad altre somiglianze · [1–2] · ⟵ A1.4 · ◇ psi
+- **A3.2** Induzione: dai casi osservati alla generalizzazione · [1–2] · ⟵ A1.4 · ◇ fil
+- **A3.3** Abduzione: l'ipotesi che spiega meglio i fatti · [2] · ⟵ A1.4 · ◇ fil
+- **A3.4** Analogia: da somiglianze note ad altre somiglianze · [1–2] · ⟵ A1.4
 - **A3.5** Deduzione, induzione e abduzione a confronto (Peirce) · [2–3] · ⟵ A3.1, A3.2, A3.3 · ◇ fil
 - **A3.6** Forza di un argomento non deduttivo: gradi, non sì o no · [2] · ⟵ A3.2 · ◇ fil
 - **A3.7** Inferenza materiale: validità che dipende dal significato delle parole (è scapolo, quindi non è sposato) · [3] · ⟵ A2.5 · ◇ lin, fil
@@ -51,15 +51,15 @@
 - **A4.8** Ambiguità lessicale, sintattica e di portata · [1–2] · ⟵ A1.2 · ◇ lin
 
 ## A5 Concetti e definizioni
-- **A5.1** Concetto, intensione ed estensione · [2] · ⟵ A1.2 · ≈ inf:A3.1.1 · ◇ psi, fil, lin
+- **A5.1** Concetto, intensione ed estensione · [2] · ⟵ A1.2 · ≈ inf:A3.1.1 · ◇ fil, lin
 - **A5.2** Definire: genere prossimo e differenza specifica · [2] · ⟵ A5.1 · ◇ fil
 - **A5.3** Definizione nominale, reale, stipulativa, esplicativa · [2–3] · ⟵ A5.2 · ◇ fil
 - **A5.4** Difetti delle definizioni: circolari, troppo ampie, troppo strette, oscure · [2] · ⟵ A5.2
 - **A5.5** Definizioni esplicite, implicite e contestuali · [3] · ⟵ A5.3 · ◇ fil
 - **A5.6** Definizioni ricorsive: caso base e passo · [2–3] · ⟵ A5.2 · ≈ inf:A3.5
-- **A5.7** Classificare: divisione, partizione, criteri · [1–2] · ⟵ A1.2 · ◇ psi
-- **A5.8** Concetti senza confini netti: prototipi e somiglianze di famiglia · [3] · ⟵ A5.1 · ◇ psi, fil, lin
-- **A5.9** Concetto e designazione: come le etichette ritagliano l'esperienza · [3] · ⟵ A5.1 · ◇ psi, lin
+- **A5.7** Classificare: divisione, partizione, criteri · [1–2] · ⟵ A1.2
+- **A5.8** Concetti senza confini netti: prototipi e somiglianze di famiglia · [3] · ⟵ A5.1 · ◇ fil, lin
+- **A5.9** Concetto e designazione: come le etichette ritagliano l'esperienza · [3] · ⟵ A5.1 · ◇ lin
 
 ## A6 Principi logici generali
 - **A6.1** Principio di identità · [2] · ⟵ A1.2 · ◇ fil

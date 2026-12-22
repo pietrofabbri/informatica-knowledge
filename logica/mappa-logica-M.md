@@ -7,23 +7,23 @@
 ---
 
 ## M1 Logica epistemica e doxastica
-- **M1.1** Sapere e credere: differenze logiche · [2] · ⟵ A1.2 · ◇ fil, psi
+- **M1.1** Sapere e credere: differenze logiche · [2] · ⟵ A1.2 · ◇ fil
 - **M1.2** Operatore di conoscenza e sue proprietà · [3–4] · ⟵ L3.2, M1.1 · ◇ fil
-- **M1.3** Introspezione positiva e negativa · [4] · ⟵ M1.2 · ◇ fil, psi
-- **M1.4** Onniscienza logica: gli agenti reali non sono ideali · [3–4] · ⟵ M1.2 · ◇ psi, fil
-- **M1.5** Conoscenza condivisa e conoscenza comune · [2–3] · ⟵ M1.1 · ◇ psi
+- **M1.3** Introspezione positiva e negativa · [4] · ⟵ M1.2 · ◇ fil
+- **M1.4** Onniscienza logica: gli agenti reali non sono ideali · [3–4] · ⟵ M1.2 · ◇ fil
+- **M1.5** Conoscenza condivisa e conoscenza comune · [2–3] · ⟵ M1.1
 - **M1.6** I bambini con il fango in fronte · [2–3] · ⟵ M1.5
 - **M1.7** Logica epistemica dinamica: annunci pubblici · [4] · ⟵ M1.2, M1.6
 - **M1.8** Conoscibilità e paradosso di Fitch · [4] · ⟵ M1.2 · ◇ fil
-- **M1.9** Logiche della consapevolezza e razionalità limitata · [4] · ⟵ M1.4 · ◇ psi
+- **M1.9** Logiche della consapevolezza e razionalità limitata · [4] · ⟵ M1.4
 - **M1.10** Conoscenza nei sistemi distribuiti · [4] · ⟵ M1.5
-- **M1.11** Teoria della mente e credenze annidate · [3] · ⟵ M1.1 · ◇ psi
+- **M1.11** Teoria della mente e credenze annidate · [3] · ⟵ M1.1
 
 ## M2 Revisione delle credenze
-- **M2.1** Cambiare idea: espansione, contrazione, revisione · [3] · ⟵ M1.1, A2.7 · ◇ psi, fil
+- **M2.1** Cambiare idea: espansione, contrazione, revisione · [3] · ⟵ M1.1, A2.7 · ◇ fil
 - **M2.2** Postulati AGM · [4] · ⟵ M2.1
 - **M2.3** Radicamento epistemico e revisione iterata · [4] · ⟵ M2.2
-- **M2.4** Revisione, dissonanza e resistenza al cambiamento · [3] · ⟵ M2.1 · ◇ psi
+- **M2.4** Revisione, dissonanza e resistenza al cambiamento · [3] · ⟵ M2.1
 - **M2.5** Aggregare giudizi: il dilemma discorsivo · [4] · ⟵ A2.7, C3.7 · ◇ fil
 
 ## M3 Logica temporale
@@ -51,9 +51,9 @@
 ## M5 Azione, scelta, interazione
 - **M5.1** Logica dinamica dei programmi (PDL) · [4] · ⟵ L3.6 · ≈ inf:F8.4
 - **M5.2** Logica dell'azione e "far sì che" (STIT) · [4] · ⟵ M3.5 · ◇ fil
-- **M5.3** Credenze, desideri, intenzioni (BDI) · [4] · ⟵ M1.2 · ◇ psi
+- **M5.3** Credenze, desideri, intenzioni (BDI) · [4] · ⟵ M1.2
 - **M5.4** Logica delle coalizioni e tempo alternante (ATL) · [4] · ⟵ M3.5
-- **M5.5** Ragionamento pratico: dai fini ai mezzi · [2–3] · ⟵ A1.4 · ◇ fil, psi
+- **M5.5** Ragionamento pratico: dai fini ai mezzi · [2–3] · ⟵ A1.4 · ◇ fil
 - **M5.6** Logica delle preferenze · [4] · ⟵ L2.1 · ◇ fil
 - **M5.7** Logica e teoria dei giochi: razionalità comune · [4] · ⟵ M1.5 · ≈ inf:A9.4.1
 - **M5.8** Logica imperativa · [3–4] · ⟵ A1.3 · ◇ lin
@@ -61,5 +61,5 @@
 ## M6 Domande e interazione linguistica
 - **M6.1** Logica delle domande (erotetica) · [3] · ⟵ A1.3 · ◇ lin
 - **M6.2** Logica inquisitiva · [4] · ⟵ M6.1, L2.1 · ◇ lin
-- **M6.3** Fare buone domande: presupposti e tipi di risposta · [1–2] · ⟵ A1.3 · ◇ lin, psi
+- **M6.3** Fare buone domande: presupposti e tipi di risposta · [1–2] · ⟵ A1.3 · ◇ lin
 - **M6.4** Il koan e la domanda senza risposta: usi non inferenziali del linguaggio · [3] · ⟵ M6.3 · ◇ lin

@@ -25,12 +25,12 @@
 - **C2.6** Āsana nel testo classico: la seduta · [2] · ⟵ C2.4, B6.1 · ▸ tradizione
 - **C2.7** Prāṇāyāma · [3] · ⟵ C2.4, B6.4 · ▸ tradizione
 - **C2.8** Pratyāhāra: ritirare i sensi · [2–3] · ⟵ C2.4 · ◇ psi · ▸ tradizione
-- **C2.9** Dhāraṇā, dhyāna, samādhi · [3] · ⟵ C2.8, B2.8 · ◇ psi · ▸ tradizione
+- **C2.9** Dhāraṇā, dhyāna, samādhi · [3] · ⟵ C2.8, B2.8 · ▸ tradizione
 - **C2.10** Samādhi con e senza seme · [3–4] · ⟵ C2.9 · ◇ fil, psi · ▸ tradizione
 - **C2.11** I poteri (siddhi) nei testi: come leggerli · [3–4] · ⟵ C2.9 · ▸ tradizione
 - **C2.12** Kaivalya: isolamento della coscienza · [3–4] · ⟵ C2.2, C2.10 · ◇ fil · ▸ tradizione
 - **C2.13** Bhāṣya di Vyāsa e commentari · [4] · ⟵ C2.3 · ▸ tradizione
-- **C2.14** Afflizioni (kleśa) e impronte (saṃskāra) · [3] · ⟵ C2.3 · ◇ psi · ▸ tradizione
+- **C2.14** Afflizioni (kleśa) e impronte (saṃskāra) · [3] · ⟵ C2.3 · ▸ tradizione
 
 ## C3 Bhagavad Gītā e vie
 - **C3.1** La Gītā e il suo contesto · [2] · ⟵ C1.1 · ◇ fil · ▸ dottrina
@@ -79,7 +79,7 @@
 - **C6.11** Yoga integrale di Aurobindo e Mirra Alfassa · [3] · ⟵ C6.1 · ◇ fil · ▸ tradizione
 - **C6.12** Yin, restorative, hot e altri stili recenti · [2] · ⟵ C6.2 · ▸ tradizione
 - **C6.13** Vanda Scaravelli e lo yoga in Italia · [2] · ⟵ C6.5 · ▸ tradizione
-- **C6.14** Yoga terapia · [2–3] · ⟵ C6.2, V1.2 · ◇ psi · ▸ tradizione
+- **C6.14** Yoga terapia · [2–3] · ⟵ C6.2, V1.2 · ▸ tradizione
 - **C6.15** Lo yoga a scuola · [2] · ⟵ C6.2, W2.1 · ◇ psi · ▸ tradizione
 - **C6.16** Yoga, nazionalismo e Giornata internazionale dello yoga · [3] · ⟵ C6.1 · ▸ tradizione
 - **C6.17** Yoga in America Latina, Africa e Sud-est asiatico · [3] · ⟵ C6.2 · ▸ tradizione

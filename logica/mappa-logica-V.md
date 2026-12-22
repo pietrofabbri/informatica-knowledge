@@ -20,7 +20,7 @@
 - **V2.2** Le tre caratteristiche della ragione (Dignāga) · [3] · ⟵ V1.4 · ◇ fil
 - **V2.3** La ruota delle ragioni · [3–4] · ⟵ V2.2 · ◇ fil
 - **V2.4** Dharmakīrti: inferenza e connessione necessaria · [4] · ⟵ V2.2 · ◇ fil
-- **V2.5** Percezione e concettualizzazione · [3] · ⟵ V1.2, A5.9 · ◇ psi, fil
+- **V2.5** Percezione e concettualizzazione · [3] · ⟵ V1.2, A5.9 · ◇ fil
 - **V2.6** Apoha: il significato come esclusione · [4] · ⟵ V2.5, C1.2 · ◇ lin, fil
 - **V2.7** Tetralemma (catuṣkoṭi): è, non è, entrambi, nessuno · [2–3] · ⟵ A6.3, A6.2 · ◇ fil
 - **V2.8** Nāgārjuna: negazione implicativa e non implicativa · [3–4] · ⟵ V2.7 · ◇ fil

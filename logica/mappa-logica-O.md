@@ -18,7 +18,7 @@
 
 ## O2 Logica fuzzy
 - **O2.1** Gradi di verità · [2–3] · ⟵ O1.1 · ≈ inf:A2.6.2 · ◇ lin
-- **O2.2** Insiemi sfumati · [3] · ⟵ O2.1, J1.6 · ≈ inf:A2.6.2 · ◇ psi
+- **O2.2** Insiemi sfumati · [3] · ⟵ O2.1, J1.6 · ≈ inf:A2.6.2
 - **O2.3** T-norme e implicazioni residuate · [4] · ⟵ O2.1, O1.4
 - **O2.4** Logica BL di Hájek; Gödel e prodotto · [4] · ⟵ O2.3
 - **O2.5** Controllo fuzzy · [3] · ⟵ O2.2 · ≈ inf:O3.5
@@ -40,7 +40,7 @@
 - **O4.3** Vaghezza come ignoranza (epistemicismo) · [3–4] · ⟵ O4.1 · ◇ fil
 - **O4.4** Vaghezza con i gradi di verità · [3–4] · ⟵ O4.1, O2.1 · ◇ fil
 - **O4.5** Vaghezza di ordine superiore · [4] · ⟵ O4.2 · ◇ fil
-- **O4.6** Contestualismo sulla vaghezza · [4] · ⟵ O4.1 · ◇ lin, psi
+- **O4.6** Contestualismo sulla vaghezza · [4] · ⟵ O4.1 · ◇ lin
 - **O4.7** Confini del sé e delle cose: il sorite nelle scuole buddhiste · [3] · ⟵ O4.1 · ◇ fil
 
 ## O5 Altre logiche devianti

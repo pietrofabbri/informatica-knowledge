@@ -12,17 +12,18 @@ cicli, radici, archi verso aree non dettagliate, inversioni di livello
 Con --dettagli elenca le inversioni di livello.
 Codice di uscita: 0 se non ci sono problemi, 1 se ci sono duplicati, riferimenti rotti, cicli o inversioni.
 Con --esporta scrive (nella cartella corrente) grafo-<mappa>.json e grafo-<mappa>-archi.csv / -nodi.csv.
-Formato riga: - **ID** Titolo · [livello] · ⟵ prerequisiti · ⟶ sblocca · ≈ nodi corrispondenti in altre mappe · ⇄ temi vicini in altre mappe · ◇ discipline da collegare · ▸ tipo di contenuto
+Formato riga: - **ID** Titolo · [livello] · ⟵ prerequisiti · ⟶ sblocca · ≈ nodi corrispondenti in altre mappe · ⇄ temi vicini in altre mappe · ◇ discipline da collegare · ▸ tipo di contenuto · ⚖ stato delle prove
 Prerequisiti in altre mappe si scrivono con il codice: ⟵ A1.2, inf:F4.2
 Un riferimento a un nodo intermedio (es. A5.3) vale come "tutti i suoi figli"."""
 import re, sys, json, csv, os, glob
 QUI = os.path.dirname(os.path.abspath(__file__))
 MAPPE = {k: v for k, v in json.load(open(os.path.join(QUI, 'mappe.json'), encoding='utf-8')).items() if not k.startswith('_')}
-TIPI = ('metodo', 'storia', 'dottrina', 'pratica', 'tradizione', 'ricerca')   # che genere di contenuto è un nodo (mappe che ne hanno bisogno)
+TIPI = ('metodo', 'storia', 'dottrina', 'pratica', 'tradizione', 'ricerca', 'teoria', 'clinica')   # che genere di contenuto è un nodo (mappe che ne hanno bisogno)
+PROVE = ('replicata', 'discussa', 'ridimensionata', 'smentita in parte', 'non confermata', 'smentita')   # stato delle prove (mappa della psicologia)
 CODICI = {v['codice']: k for k, v in MAPPE.items()}
 EST = r'\b([a-z]{3}):([A-W]\d+(?:\.\d+)*)'
 def leggi_ponti(nome):
-    """id -> (titolo, [corrispondenze 'inf:A2.1'], [prerequisiti esterni], [agganci], [temi vicini], tipo) per una mappa attiva"""
+    """id -> (titolo, [corrispondenze 'inf:A2.1'], [prerequisiti esterni], [agganci], [temi vicini], tipo, prove) per una mappa attiva"""
     out = {}
     for f in sorted(glob.glob(os.path.join(QUI, MAPPE[nome]['cartella'], f'mappa-{nome}-?.md'))):
         for line in open(f, encoding='utf-8'):
@@ -31,14 +32,14 @@ def leggi_ponti(nome):
             r = m.group(2); campo = lambda c: (re.search(c + ' ([^·]*)', r) or [None, ''])[1]
             out[m.group(1)] = (r.split(' · ')[0].strip(), [f'{a}:{b}' for a, b in re.findall(EST, campo('≈'))],
                                [f'{a}:{b}' for a, b in re.findall(EST, campo('⟵'))], [x.strip() for x in campo('◇').split(',') if x.strip()],
-                               [f'{a}:{b}' for a, b in re.findall(EST, campo('⇄'))], campo('▸').strip())
+                               [f'{a}:{b}' for a, b in re.findall(EST, campo('⇄'))], campo('▸').strip(), campo('⚖').strip())
     return out
 if '--elenco' in sys.argv:
     [print(k, v['cartella']) for k, v in MAPPE.items() if v['stato'] == 'attiva']; sys.exit(0)
 if '--ponti' in sys.argv:
     tutte = {k: leggi_ponti(k) for k, v in MAPPE.items() if v['stato'] == 'attiva'}; ponti = []
     for k, nodi in tutte.items():
-        for i, (t, pari, pre, _, vicini, _) in nodi.items():
+        for i, (t, pari, pre, _, vicini, _, _) in nodi.items():
             for tipo, l in (('corrisponde', pari), ('richiede', pre), ('vicino', vicini)):
                 for x in l:
                     c, j = x.split(':'); ponti.append({'da': f"{MAPPE[k]['codice']}:{i}", 'titolo_da': t, 'a': x, 'titolo_a': tutte[CODICI[c]][j][0], 'tipo': tipo})
@@ -55,7 +56,7 @@ if '--insieme' in sys.argv:
         rami.update({c + r: t for r, t in d['rami'].items()})
         for n in d['nodi']:
             est = lambda l: [x if re.match(EST, x) else c + x for x in l]
-            nodi.append({**{q: n[q] for q in ('titolo', 'liv_min', 'liv_max', 'profondita', 'agganci', 'tipo')}, 'id': c + n['id'], 'area': c + n['area'], 'prereq': est(n['prereq']), 'prereq_espansi': est(n['prereq_espansi'])})
+            nodi.append({**{q: n[q] for q in ('titolo', 'liv_min', 'liv_max', 'profondita', 'agganci', 'tipo', 'prove')}, 'id': c + n['id'], 'area': c + n['area'], 'prereq': est(n['prereq']), 'prereq_espansi': est(n['prereq_espansi'])})
     json.dump({'mappa': 'insieme', 'nome': 'Tutte le discipline', 'codice': '', 'versione': ' + '.join(f"{v['nome'].lower()} {v['versione']}" for v in MAPPE.values() if v['stato'] == 'attiva'),
                'gruppi': gruppi, 'rami': rami, 'nodi': nodi}, open('grafo-insieme.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print(f'grafo-insieme.json: {len(nodi)} nodi, {len(gruppi)} discipline'); sys.exit(0)
@@ -83,8 +84,9 @@ for f in files:
 areas = {n[0] for n in nodes}
 def expand(p): return [p] if p in nodes else [k for k in nodes if k.startswith(p + '.')]
 estern = leggi_ponti(MAPPA); cache = {}; ponti_rotti = []; tipi_errati = []
-for n, (_, pari, pre, ganci, vicini, tipo) in estern.items():
+for n, (_, pari, pre, ganci, vicini, tipo, prove) in estern.items():
     if tipo and tipo not in TIPI: tipi_errati.append((n, tipo))
+    if prove and prove not in PROVE: tipi_errati.append((n, prove))
     for x in pari + pre + vicini:
         c, j = x.split(':'); nome = CODICI.get(c)
         if not nome or MAPPE[nome]['stato'] != 'attiva' or j not in cache.setdefault(nome, leggi_ponti(nome)): ponti_rotti.append((n, x))
@@ -111,7 +113,7 @@ print(f"Duplicati: {dup or 'nessuno'}")
 print(f"Prerequisiti inesistenti: {missing or 'nessuno'}")
 print(f"Riferimenti 'sblocca' inesistenti: {bad_out or 'nessuno'}")
 print(f"Ponti verso altre mappe: {sum(len(e[1]) + len(e[2]) + len(e[4]) for e in estern.values())}  rotti: {ponti_rotti or 'nessuno'}")
-print(f"Tipi di contenuto non previsti: {tipi_errati or 'nessuno'}")
+print(f"Tipi di contenuto o stati delle prove non previsti: {tipi_errati or 'nessuno'}")
 print(f"Cicli: {cycles or 'nessuno'}")
 print(f"Radici ({sum(1 for d in nodes.values() if not d['prereq'])}):", [n for n, d in nodes.items() if not d['prereq']])
 print(f"Archi verso aree non dettagliate ({len(external)}):", external)
@@ -121,7 +123,7 @@ for a in sorted(areas):
     k = [n for n in nodes if n[0] == a]
     print(f"  Area {a}: {len(k)} nodi")
 if export:
-    for n in nodes: nodes[n]['prereq_espansi'] = g[n]; nodes[n]['profondita'] = depth[n]; nodes[n]['corrisponde'], nodes[n]['richiede'], nodes[n]['agganci'], nodes[n]['vicini'], nodes[n]['tipo'] = estern[n][1:]
+    for n in nodes: nodes[n]['prereq_espansi'] = g[n]; nodes[n]['profondita'] = depth[n]; nodes[n]['corrisponde'], nodes[n]['richiede'], nodes[n]['agganci'], nodes[n]['vicini'], nodes[n]['tipo'], nodes[n]['prove'] = estern[n][1:]
     json.dump({'mappa': MAPPA, 'nome': CFG['nome'], 'codice': CFG['codice'], 'versione': CFG['versione'], 'formato': 'nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi',
                'gruppi': CFG['gruppi'], 'rami': rami, 'nodi': list(nodes.values())}, open(f'grafo-{MAPPA}.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     with open(f'grafo-{MAPPA}-nodi.csv', 'w', newline='', encoding='utf-8') as fh:

@@ -187,9 +187,9 @@
 - **O12.5** Più modelli linguistici che collaborano · [4] · ⟵ O12.2, O6.7
 
 ## O13 Affective computing
-- **O13.1** Modelli psicologici delle emozioni (categoriali e dimensionali) · [2–3] · ⟵ — · ◇ psi
-- **O13.2** Riconoscere le emozioni da volto, voce, testo · [3–4] · ⟵ O13.1, O5.2.1 · ◇ psi
-- **O13.3** Agenti conversazionali empatici · [4] · ⟵ O13.2, O6.2 · ◇ psi
+- **O13.1** Modelli psicologici delle emozioni (categoriali e dimensionali) · [2–3] · ⟵ —
+- **O13.2** Riconoscere le emozioni da volto, voce, testo · [3–4] · ⟵ O13.1, O5.2.1
+- **O13.3** Agenti conversazionali empatici · [4] · ⟵ O13.2, O6.2
 - **O13.4** Questioni etiche e giuridiche del riconoscimento delle emozioni · [3] · ⟵ O13.2, U4.8
 
 ## O14 Valutazione dell'IA
