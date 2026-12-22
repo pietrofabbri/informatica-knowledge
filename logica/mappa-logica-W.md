@@ -50,7 +50,7 @@
 - **W4.6** Logica attraverso la programmazione · [3] · ⟵ C8.4 · ≈ inf:W1.1
 - **W4.7** Software didattico: Tarski's World, verificatori di prove, Lean · [3] · ⟵ D3.6, F6.3
 - **W4.8** Valutare il ragionamento e non solo il risultato · [3] · ⟵ F2.9
-- **W4.9** Debate e comunità di ricerca (philosophy for children) · [2–3] · ⟵ B5.5 · ◇ fil, con
+- **W4.9** Debate e comunità di ricerca (philosophy for children) · [2–3] · ⟵ B5.5 · ◇ fil
 - **W4.10** Gare e olimpiadi di logica · [1–2] · ⟵ C8.2
 - **W4.11** Logica nei test di ammissione · [2] · ⟵ C5.2, E3.4
-- **W4.12** Percorsi interdisciplinari: logica, lingua, mente, pratiche contemplative · [3] · ⟵ W4.2, U4.4, S6.7 · ◇ lin, psi, con, fil
+- **W4.12** Percorsi interdisciplinari: logica, lingua, mente, pratiche contemplative · [3] · ⟵ W4.2, U4.4, S6.7 · ◇ lin, psi, fil

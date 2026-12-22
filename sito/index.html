@@ -156,7 +156,7 @@ let coppia = null; // selezione dalla matrice: {da, a}
 let G, dopo = null, tipX = 0, tipY = 0;
 
 Mappe.carica('').then(dati => {
-  preparaGruppi(dati); Mappe.scelta($('#scelta')); $('#l3d').href = 'atlante/' + Mappe.url(Mappe.nome);
+  preparaGruppi(dati); Mappe.scelta($('#scelta'), 'insieme/'); $('#l3d').href = 'atlante/' + Mappe.url(Mappe.nome);
   const op = Mappe.opzioni(dati.nodi); if (op) { $('#boxPonte').hidden = false; $('#ponte').innerHTML = op; $('#ponte').onchange = e => { ponte = e.target.value; ridisegna(); }; }
   dati.nodi.forEach(n => { N[n.id] = n; dip[n.id] = []; });
   dati.nodi.forEach(n => n.prereq_espansi.forEach(p => { dip[p].push(n.id); archi.push({ source: p, target: n.id }); }));

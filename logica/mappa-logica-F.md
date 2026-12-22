@@ -54,7 +54,7 @@
 - **F5.2** Lavorare all'indietro dalla tesi · [2] · ⟵ F5.1, F2.1
 - **F5.3** Casi particolari, generalizzazione, analogia · [2] · ⟵ F5.1, A3.4 · ◇ psi
 - **F5.4** Congetture, controesempi e revisione dei concetti (Lakatos) · [3] · ⟵ F5.3, F1.3 · ◇ fil
-- **F5.5** Intuizione e scoperta: il momento dell'insight · [2–3] · ⟵ F5.1 · ◇ psi, con
+- **F5.5** Intuizione e scoperta: il momento dell'insight · [2–3] · ⟵ F5.1 · ◇ psi
 - **F5.6** Scrivere bene una dimostrazione · [2] · ⟵ F2.1 · ◇ lin
 - **F5.7** Perché dimostrare di nuovo ciò che è già dimostrato · [3] · ⟵ F1.6 · ◇ fil
 

@@ -10,7 +10,7 @@
 - **B1.1** Trovare la tesi e le ragioni in un testo · [1] · ⟵ A1.5 · ◇ lin
 - **B1.2** Riscrivere un argomento in forma ordinata · [2] · ⟵ B1.1, A1.8
 - **B1.3** Diagrammi degli argomenti: premesse congiunte, convergenti, in serie · [2] · ⟵ B1.2, A1.9
-- **B1.4** Principio di carità interpretativa · [2] · ⟵ B1.2 · ◇ fil, con
+- **B1.4** Principio di carità interpretativa · [2] · ⟵ B1.2 · ◇ fil
 - **B1.5** Valutare le premesse: accettabili, rilevanti, sufficienti · [2] · ⟵ B1.2, A2.1
 - **B1.6** Modello di Toulmin: dato, garanzia, fondamento, qualificatore, confutazione · [2–3] · ⟵ B1.3 · ◇ lin
 - **B1.7** Onere della prova · [2] · ⟵ B1.5 · ◇ fil
@@ -60,7 +60,7 @@
 - **B5.4** Dialettica aristotelica: opinioni accreditate e luoghi · [3] · ⟵ B5.3 · ◇ fil
 - **B5.5** Tenere un dibattito regolamentato (debate) · [1–2] · ⟵ B1.8 · ◇ lin
 - **B5.6** Costruire la versione più forte della tesi avversa · [2] · ⟵ B1.4, B4.2 · ◇ con
-- **B5.7** Ascolto e discussione non violenta: criticare la tesi, non la persona · [1–2] · ⟵ B4.1 · ◇ con, psi
+- **B5.7** Ascolto e discussione non violenta: criticare la tesi, non la persona · [1–2] · ⟵ B4.1 · ◇ psi
 - **B5.8** Disaccordo profondo e disaccordo tra pari · [3–4] · ⟵ B5.2 · ◇ fil
 - **B5.9** Commitment store e sistemi dialogici formali (Hamblin) · [4] · ⟵ B5.2, D4.2
 
@@ -76,7 +76,7 @@
 - **B7.1** Fatti, opinioni, giudizi di valore · [1] · ⟵ A1.2
 - **B7.2** Valutare fonti e testimonianze · [1–2] · ⟵ B7.1 · ≈ inf:U7.3
 - **B7.3** Leggere statistiche e grafici in un argomento · [2] · ⟵ B1.5 · ≈ inf:Q9.3
-- **B7.4** Disposizioni del pensiero critico: curiosità, umiltà, apertura attiva · [2] · ⟵ B1.8 · ◇ psi, con
+- **B7.4** Disposizioni del pensiero critico: curiosità, umiltà, apertura attiva · [2] · ⟵ B1.8 · ◇ psi
 - **B7.5** Teorie del complotto e argomenti non confutabili · [2] · ⟵ B2.5, B4.8 · ◇ psi
 - **B7.6** Argomenti morali: dal fatto al valore (il problema è-deve) · [2–3] · ⟵ B7.1 · ◇ fil
 - **B7.7** Argomentazione nel diritto: precedenti, interpretazione, prova · [3] · ⟵ B2.3, B1.7 · ≈ inf:S16.4 · ◇ fil

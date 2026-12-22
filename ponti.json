@@ -4,7 +4,7 @@
    "codice": "inf",
    "nome": "Informatica",
    "stato": "attiva",
-   "versione": "0.7.1",
+   "versione": "0.7.2",
    "cartella": ".",
    "gruppi": [
     {
@@ -66,7 +66,7 @@
    "codice": "log",
    "nome": "Logica",
    "stato": "attiva",
-   "versione": "0.1.0",
+   "versione": "0.1.1",
    "cartella": "logica",
    "gruppi": [
     {
@@ -137,7 +137,64 @@
   "contemplativi": {
    "codice": "con",
    "nome": "Studi contemplativi",
-   "stato": "prevista"
+   "stato": "attiva",
+   "versione": "0.1.0",
+   "cartella": "contemplativi",
+   "gruppi": [
+    {
+     "nome": "Basi, ricerca, vita quotidiana",
+     "aree": {
+      "A": "Orientarsi",
+      "B": "Famiglie di pratiche",
+      "T": "Stati, esperienza, sé",
+      "U": "Scienza contemplativa",
+      "V": "Rischi, etica, società",
+      "W": "Didattica e vita"
+     }
+    },
+    {
+     "nome": "Vie dell'India",
+     "aree": {
+      "C": "Veda e yoga",
+      "D": "Tantra e bhakti",
+      "E": "Jainismo, Sikh, altre"
+     }
+    },
+    {
+     "nome": "Buddhismi",
+     "aree": {
+      "F": "Antico e Theravāda",
+      "G": "Mahāyāna",
+      "H": "Vajrayāna",
+      "I": "Asia orientale"
+     }
+    },
+    {
+     "nome": "Cina, Giappone, corpo",
+     "aree": {
+      "J": "Daoismo",
+      "K": "Confucianesimo, Shintō",
+      "L": "Arti del corpo"
+     }
+    },
+    {
+     "nome": "Mediterraneo e monoteismi",
+     "aree": {
+      "M": "Antichità greco-romana",
+      "N": "Ebraismo",
+      "O": "Cristianesimo orientale",
+      "P": "Cristianesimo occidentale",
+      "Q": "Islam e sufismo"
+     }
+    },
+    {
+     "nome": "Popoli e presente",
+     "aree": {
+      "R": "Popoli indigeni, Africa",
+      "S": "Moderno e secolare"
+     }
+    }
+   ]
   },
   "filosofia": {
    "codice": "fil",
@@ -1678,6 +1735,867 @@
    "a": "inf:W1.1",
    "titolo_a": "Definizioni del pensiero computazionale (Wing, 2006) e dibattito",
    "tipo": "corrisponde"
+  },
+  {
+   "da": "con:A1.4",
+   "titolo_da": "Perché definire la meditazione è difficile",
+   "a": "log:A5.8",
+   "titolo_a": "Concetti senza confini netti: prototipi e somiglianze di famiglia",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:A3.4",
+   "titolo_da": "Confrontare senza appiattire: somiglianze di famiglia",
+   "a": "log:V6.3",
+   "titolo_a": "Fare storia comparata senza forzature: anacronismo e carità",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "con:A3.4",
+   "titolo_da": "Confrontare senza appiattire: somiglianze di famiglia",
+   "a": "log:S4.5",
+   "titolo_a": "Significato come uso; giochi linguistici",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:A3.4",
+   "titolo_da": "Confrontare senza appiattire: somiglianze di famiglia",
+   "a": "log:S3.6",
+   "titolo_a": "Principi logici in culture diverse: universali o locali?",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:A3.10",
+   "titolo_da": "Autorità dell'esperienza: che cosa prova un'esperienza?",
+   "a": "log:S1.9",
+   "titolo_a": "Conoscenza a priori e revisione della logica (Quine)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:A4.1",
+   "titolo_da": "Racconto di un'esperienza e interpretazione dell'esperienza",
+   "a": "log:U4.7",
+   "titolo_a": "Osservazione e interpretazione: separare il dato dal giudizio",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "con:A4.3",
+   "titolo_da": "Affermazioni verificabili e affermazioni di senso",
+   "a": "log:P3.5",
+   "titolo_a": "Falsificazione (Popper)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:A4.4",
+   "titolo_da": "Ineffabilità: dire che non si può dire",
+   "a": "log:S4.6",
+   "titolo_a": "Dire e mostrare: i limiti del linguaggio (Wittgenstein)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:A4.5",
+   "titolo_da": "Paradosso come strumento, non come errore",
+   "a": "log:S2.12",
+   "titolo_a": "Che fare con un paradosso: rifiutare una premessa, una regola o il linguaggio",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:A4.6",
+   "titolo_da": "Carità interpretativa e critica insieme",
+   "a": "log:B1.4",
+   "titolo_a": "Principio di carità interpretativa",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "con:B3.1",
+   "titolo_da": "Osservare sensazioni, emozioni, pensieri",
+   "a": "log:U4.4",
+   "titolo_a": "Pensieri come eventi mentali: distanziarsi da una credenza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:B3.4",
+   "titolo_da": "Indagine su chi osserva",
+   "a": "log:M1.3",
+   "titolo_a": "Introspezione positiva e negativa",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:B3.5",
+   "titolo_da": "Meditazione analitica: ragionare come pratica",
+   "a": "log:V2.12",
+   "titolo_a": "Logica e meditazione analitica",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "con:B3.6",
+   "titolo_da": "Contemplare il cambiamento",
+   "a": "log:S6.2",
+   "titolo_a": "Identità, mutamento, persistenza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:B3.8",
+   "titolo_da": "Domanda viva: restare in una domanda",
+   "a": "log:M6.3",
+   "titolo_a": "Fare buone domande: presupposti e tipi di risposta",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:B4.6",
+   "titolo_da": "Dialogo contemplativo e ascolto profondo",
+   "a": "log:B5.7",
+   "titolo_a": "Ascolto e discussione non violenta: criticare la tesi, non la persona",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:C1.8",
+   "titolo_da": "Pāṇini e lo studio rituale della lingua",
+   "a": "log:T4.6",
+   "titolo_a": "La grammatica di Pāṇini come sistema di regole",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "con:C4.2",
+   "titolo_da": "Advaita Vedānta: Gauḍapāda e Śaṅkara",
+   "a": "log:S6.7",
+   "titolo_a": "Non dualità: uso e limiti di un concetto dal punto di vista logico",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:C4.4",
+   "titolo_da": "\"Non questo, non questo\" (neti neti)",
+   "a": "log:V6.5",
+   "titolo_a": "Teologia negativa: parlare per negazioni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:E1.3",
+   "titolo_da": "Molteplicità dei punti di vista",
+   "a": "log:V3.1",
+   "titolo_a": "Anekāntavāda: molteplicità dei punti di vista",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "con:E1.3",
+   "titolo_da": "Molteplicità dei punti di vista",
+   "a": "log:V3.2",
+   "titolo_a": "Syādvāda e predicazione settuplice",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "con:E3.1",
+   "titolo_da": "Ājīvika e Lokāyata: le vie scomparse",
+   "a": "log:S6.3",
+   "titolo_a": "Determinismo e argomenti fatalisti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:F1.5",
+   "titolo_da": "Tre caratteristiche: impermanenza, insoddisfazione, non sé",
+   "a": "log:M3.9",
+   "titolo_a": "Impermanenza e istante: il tempo nelle analisi buddhiste",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:F1.6",
+   "titolo_da": "Non sé (anattā)",
+   "a": "log:S6.2",
+   "titolo_a": "Identità, mutamento, persistenza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:F1.7",
+   "titolo_da": "Originazione dipendente",
+   "a": "log:P5.5",
+   "titolo_a": "Originazione dipendente: un'analisi non lineare delle cause",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "con:F1.11",
+   "titolo_da": "Le domande lasciate senza risposta",
+   "a": "log:M6.4",
+   "titolo_a": "Il koan e la domanda senza risposta: usi non inferenziali del linguaggio",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:F1.13",
+   "titolo_da": "Kālāma Sutta: mettere alla prova gli insegnamenti",
+   "a": "log:B7.4",
+   "titolo_a": "Disposizioni del pensiero critico: curiosità, umiltà, apertura attiva",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:F1.13",
+   "titolo_da": "Kālāma Sutta: mettere alla prova gli insegnamenti",
+   "a": "log:U1.4",
+   "titolo_a": "Effetto della credenza: accettare una conclusione perché credibile",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:F2.5",
+   "titolo_da": "Kathāvatthu",
+   "a": "log:V2.1",
+   "titolo_a": "Kathāvatthu e i primi dibattiti",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "con:F3.12",
+   "titolo_da": "Retta parola",
+   "a": "log:B5.7",
+   "titolo_a": "Ascolto e discussione non violenta: criticare la tesi, non la persona",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:F4.5",
+   "titolo_da": "Liberazione improvvisa e graduale",
+   "a": "log:F5.5",
+   "titolo_a": "Intuizione e scoperta: il momento dell'insight",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:G2.2",
+   "titolo_da": "Vacuità: assenza di esistenza autonoma",
+   "a": "log:S6.4",
+   "titolo_a": "Vuoto, nulla, negazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:G2.2",
+   "titolo_da": "Vacuità: assenza di esistenza autonoma",
+   "a": "log:S6.6",
+   "titolo_a": "Relazioni e interdipendenza: esistono termini senza relazioni?",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:G2.3",
+   "titolo_da": "Nāgārjuna e il Madhyamaka",
+   "a": "log:V2.8",
+   "titolo_a": "Nāgārjuna: negazione implicativa e non implicativa",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "con:G2.4",
+   "titolo_da": "Il tetralemma",
+   "a": "log:V2.7",
+   "titolo_a": "Tetralemma (catuṣkoṭi): è, non è, entrambi, nessuno",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "con:G2.4",
+   "titolo_da": "Il tetralemma",
+   "a": "log:V2.10",
+   "titolo_a": "Letture formali del tetralemma: FDE, quinto valore, critiche",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "con:G2.4",
+   "titolo_da": "Il tetralemma",
+   "a": "log:O3.3",
+   "titolo_a": "Logica a quattro valori di Belnap e Dunn: vero, falso, entrambi, nessuno",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:G2.5",
+   "titolo_da": "Due verità",
+   "a": "log:S2.13",
+   "titolo_a": "Verità convenzionale e verità ultima: un confronto",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "con:G2.6",
+   "titolo_da": "Prāsaṅgika e Svātantrika",
+   "a": "log:V2.9",
+   "titolo_a": "Prasaṅga: confutare senza sostenere una tesi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "con:G2.7",
+   "titolo_da": "Vacuità della vacuità; nessuna tesi",
+   "a": "log:V2.13",
+   "titolo_a": "Vacuità e autoconfutazione: \"non ho nessuna tesi\"",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "con:G2.9",
+   "titolo_da": "Le cose e i loro confini: il carro di Milinda",
+   "a": "log:O4.7",
+   "titolo_a": "Confini del sé e delle cose: il sorite nelle scuole buddhiste",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "con:G2.9",
+   "titolo_da": "Le cose e i loro confini: il carro di Milinda",
+   "a": "log:J5.12",
+   "titolo_a": "Mereologia: parti e tutto senza insiemi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:G3.6",
+   "titolo_da": "Pramāṇa: conoscere in modo valido",
+   "a": "log:V2.2",
+   "titolo_a": "Le tre caratteristiche della ragione (Dignāga)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "con:G3.6",
+   "titolo_da": "Pramāṇa: conoscere in modo valido",
+   "a": "log:V2.4",
+   "titolo_a": "Dharmakīrti: inferenza e connessione necessaria",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "con:G3.6",
+   "titolo_da": "Pramāṇa: conoscere in modo valido",
+   "a": "log:V1.2",
+   "titolo_a": "I mezzi di conoscenza (pramāṇa)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "con:G3.6",
+   "titolo_da": "Pramāṇa: conoscere in modo valido",
+   "a": "log:V1.3",
+   "titolo_a": "L'inferenza a cinque membri del Nyāya",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:G3.7",
+   "titolo_da": "Autoconsapevolezza riflessiva (svasaṃvedana)",
+   "a": "log:M1.3",
+   "titolo_a": "Introspezione positiva e negativa",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:G3.8",
+   "titolo_da": "Percezione nuda e concetto",
+   "a": "log:V2.5",
+   "titolo_a": "Percezione e concettualizzazione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "con:G3.8",
+   "titolo_da": "Percezione nuda e concetto",
+   "a": "log:V2.6",
+   "titolo_a": "Apoha: il significato come esclusione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "con:G3.8",
+   "titolo_da": "Percezione nuda e concetto",
+   "a": "log:A5.9",
+   "titolo_a": "Concetto e designazione: come le etichette ritagliano l'esperienza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:G3.9",
+   "titolo_da": "La ruota delle ragioni come addestramento",
+   "a": "log:V2.3",
+   "titolo_a": "La ruota delle ragioni",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "con:G4.2",
+   "titolo_da": "Avataṃsaka e la rete di Indra",
+   "a": "log:S6.6",
+   "titolo_a": "Relazioni e interdipendenza: esistono termini senza relazioni?",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:H3.5",
+   "titolo_da": "Dibattito monastico",
+   "a": "log:V2.11",
+   "titolo_a": "Il dibattito monastico tibetano come pratica",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "con:I1.16",
+   "titolo_da": "Logica buddhista in Cina e Giappone",
+   "a": "log:V4.4",
+   "titolo_a": "Logica buddhista in Cina e Giappone (yinming)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "con:I3.5",
+   "titolo_da": "Kōan",
+   "a": "log:M6.4",
+   "titolo_a": "Il koan e la domanda senza risposta: usi non inferenziali del linguaggio",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "con:I3.5",
+   "titolo_da": "Kōan",
+   "a": "log:V4.5",
+   "titolo_a": "Paradosso e linguaggio nel Chan e nello Zen",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "con:I3.6",
+   "titolo_da": "Kenshō e satori",
+   "a": "log:F5.5",
+   "titolo_a": "Intuizione e scoperta: il momento dell'insight",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:I3.9",
+   "titolo_da": "Essere-tempo (uji)",
+   "a": "log:M3.9",
+   "titolo_a": "Impermanenza e istante: il tempo nelle analisi buddhiste",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:I3.15",
+   "titolo_da": "Scuola di Kyoto",
+   "a": "log:V4.6",
+   "titolo_a": "Scuola di Kyoto: luogo e contraddizione (Nishida)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "con:J1.3",
+   "titolo_da": "Zhuangzi",
+   "a": "log:V4.3",
+   "titolo_a": "Zhuangzi: dispute e punti di vista",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "con:J1.9",
+   "titolo_da": "Yin e yang, cinque fasi",
+   "a": "log:O3.1",
+   "titolo_a": "Convivere con le contraddizioni senza che tutto segua",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:J1.10",
+   "titolo_da": "Laozi e lingua: il dao che si può dire",
+   "a": "log:S4.6",
+   "titolo_a": "Dire e mostrare: i limiti del linguaggio (Wittgenstein)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:M1.4",
+   "titolo_da": "Socrate: stare fermo, domandare, il demone",
+   "a": "log:B5.3",
+   "titolo_a": "Il metodo socratico: domande e confutazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:M1.8",
+   "titolo_da": "Scettici: sospendere il giudizio",
+   "a": "log:V2.9",
+   "titolo_a": "Prasaṅga: confutare senza sostenere una tesi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:M2.4",
+   "titolo_da": "Epitteto: rappresentazioni e assenso",
+   "a": "log:U4.4",
+   "titolo_a": "Pensieri come eventi mentali: distanziarsi da una credenza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:M3.2",
+   "titolo_da": "Togliere, non aggiungere: scolpire la propria statua",
+   "a": "log:V6.5",
+   "titolo_a": "Teologia negativa: parlare per negazioni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:N1.3",
+   "titolo_da": "Studio della Torah come contemplazione",
+   "a": "log:V6.1",
+   "titolo_a": "Logica nelle tradizioni ebraiche: le regole ermeneutiche",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:N1.9",
+   "titolo_da": "Discussione talmudica a coppie (chavrutà)",
+   "a": "log:B5.1",
+   "titolo_a": "Tipi di dialogo: persuasione, negoziazione, indagine, deliberazione, disputa",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:N2.5",
+   "titolo_da": "Maimonide: contemplazione intellettuale e attributi negativi",
+   "a": "log:V6.5",
+   "titolo_a": "Teologia negativa: parlare per negazioni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:N2.10",
+   "titolo_da": "Ein Sof e il nulla divino",
+   "a": "log:S6.4",
+   "titolo_a": "Vuoto, nulla, negazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:O1.6",
+   "titolo_da": "Gregorio di Nissa: la tenebra luminosa",
+   "a": "log:V6.5",
+   "titolo_a": "Teologia negativa: parlare per negazioni",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "con:O2.1",
+   "titolo_da": "Dionigi Areopagita: teologia mistica",
+   "a": "log:V6.5",
+   "titolo_a": "Teologia negativa: parlare per negazioni",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "con:P1.5",
+   "titolo_da": "Lectio divina: i quattro gradini",
+   "a": "log:V6.4",
+   "titolo_a": "Contemplazione e ragione nella tradizione cristiana",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:P2.18",
+   "titolo_da": "Nicola Cusano: dotta ignoranza e coincidenza degli opposti",
+   "a": "log:O3.6",
+   "titolo_a": "Dialeteismo: esistono contraddizioni vere?",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:P3.4",
+   "titolo_da": "Giovanni della Croce: la notte oscura",
+   "a": "log:V6.5",
+   "titolo_a": "Teologia negativa: parlare per negazioni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:Q2.4",
+   "titolo_da": "Ḥallāj: \"Io sono il Vero\"",
+   "a": "log:S2.12",
+   "titolo_a": "Che fare con un paradosso: rifiutare una premessa, una regola o il linguaggio",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:Q2.8",
+   "titolo_da": "Al-Ghazālī: crisi e vivificazione",
+   "a": "log:V5.6",
+   "titolo_a": "Al-Ghazālī e lo statuto della logica",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "con:S1.7",
+   "titolo_da": "Applicazioni digitali per la meditazione",
+   "a": "inf:U7.6",
+   "titolo_a": "Benessere digitale, uso problematico, design persuasivo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:S2.11",
+   "titolo_da": "Varela e la neurofenomenologia",
+   "a": "inf:U2.4",
+   "titolo_a": "Mente e macchina: funzionalismo, coscienza artificiale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:S4.11",
+   "titolo_da": "Realtà virtuale e ambienti immersivi",
+   "a": "inf:Q7.5",
+   "titolo_a": "Usi didattici, culturali, medici",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:S4.12",
+   "titolo_da": "Biofeedback e sensori: misurare per praticare?",
+   "a": "inf:Q12.2",
+   "titolo_a": "Dispositivi indossabili",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:S4.12",
+   "titolo_da": "Biofeedback e sensori: misurare per praticare?",
+   "a": "inf:S3.5",
+   "titolo_a": "Interfacce cervello-computer",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:S4.13",
+   "titolo_da": "Chatbot e maestri artificiali",
+   "a": "inf:U3.10",
+   "titolo_a": "Chatbot di compagnia: relazioni, dipendenza, tutela dei minori",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:S4.13",
+   "titolo_da": "Chatbot e maestri artificiali",
+   "a": "inf:O13.3",
+   "titolo_a": "Agenti conversazionali empatici",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:S4.14",
+   "titolo_da": "Attenzione nell'epoca degli schermi",
+   "a": "inf:S13.6",
+   "titolo_a": "Mente e tecnologia: effetti su memoria, attenzione, apprendimento",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "con:S4.14",
+   "titolo_da": "Attenzione nell'epoca degli schermi",
+   "a": "inf:Q8.10",
+   "titolo_a": "Design persuasivo e dark pattern",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:S4.15",
+   "titolo_da": "Programmare come pratica di attenzione",
+   "a": "inf:Q14.1",
+   "titolo_a": "Creative coding: Processing, p5.js",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:T1.4",
+   "titolo_da": "Limiti dell'introspezione",
+   "a": "log:M1.3",
+   "titolo_a": "Introspezione positiva e negativa",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:T1.5",
+   "titolo_da": "Scale e questionari di mindfulness ed esperienza mistica",
+   "a": "inf:S13.4",
+   "titolo_a": "Psicometria computazionale e test adattivi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:T1.6",
+   "titolo_da": "Metafore dell'esperienza interiore",
+   "a": "log:T2.10",
+   "titolo_a": "Metafora e significato non letterale",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "con:T1.7",
+   "titolo_da": "Io, qui, ora: gli indicali e il punto di vista",
+   "a": "log:T2.6",
+   "titolo_a": "Indicali: io, qui, ora (Kaplan)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "con:T2.2",
+   "titolo_da": "Meta-consapevolezza",
+   "a": "log:U4.3",
+   "titolo_a": "Metacognizione: sapere di non sapere",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "con:T2.3",
+   "titolo_da": "Decentramento e defusione",
+   "a": "log:U4.4",
+   "titolo_a": "Pensieri come eventi mentali: distanziarsi da una credenza",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "con:T2.4",
+   "titolo_da": "Alterazioni del senso del tempo",
+   "a": "log:M3.9",
+   "titolo_a": "Impermanenza e istante: il tempo nelle analisi buddhiste",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:T2.9",
+   "titolo_da": "Ruminazione e riflessione",
+   "a": "log:U4.8",
+   "titolo_a": "Ruminazione e ragionamento produttivo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "con:T3.3",
+   "titolo_da": "Unione, comunione, non dualità, isolamento: mete diverse",
+   "a": "log:S6.7",
+   "titolo_a": "Non dualità: uso e limiti di un concetto dal punto di vista logico",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "con:T3.5",
+   "titolo_da": "Libero arbitrio e non sé",
+   "a": "log:S6.3",
+   "titolo_a": "Determinismo e argomenti fatalisti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:T5.1",
+   "titolo_da": "Regolare, accogliere, trasformare le emozioni",
+   "a": "log:U4.1",
+   "titolo_a": "Emozioni e ragionamento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:T5.5",
+   "titolo_da": "Rimpianto, colpa, pentimento",
+   "a": "log:U1.11",
+   "titolo_a": "Ragionamento controfattuale e rimpianto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:T5.6",
+   "titolo_da": "Cambiare idea e lasciar andare",
+   "a": "log:M2.4",
+   "titolo_a": "Revisione, dissonanza e resistenza al cambiamento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:U1.2",
+   "titolo_da": "Gruppi di controllo passivi e attivi",
+   "a": "inf:Q15.3",
+   "titolo_a": "Esperimenti controllati",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:U1.6",
+   "titolo_da": "Crisi di replicabilità",
+   "a": "log:B7.8",
+   "titolo_a": "Argomentazione nella scienza: ipotesi, prove, revisione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:U1.10",
+   "titolo_da": "Fenomeni eccezionali e parapsicologia: valutare le prove",
+   "a": "log:P3.5",
+   "titolo_a": "Falsificazione (Popper)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:U2.1",
+   "titolo_da": "Tecniche: EEG, fMRI e che cosa possono dire",
+   "a": "inf:S3.4",
+   "titolo_a": "La codifica neurale dell'informazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:U2.7",
+   "titolo_da": "Codifica predittiva e meditazione: ipotesi",
+   "a": "inf:S13.5",
+   "titolo_a": "Modelli bayesiani della cognizione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:U2.8",
+   "titolo_da": "Sistema nervoso autonomo e respiro lento",
+   "a": "inf:Q12.2",
+   "titolo_a": "Dispositivi indossabili",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:U3.3",
+   "titolo_da": "Meditazione e pensiero critico",
+   "a": "log:U4.6",
+   "titolo_a": "Meditazione e pensiero critico: che cosa mostrano gli studi controllati",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "con:U3.8",
+   "titolo_da": "Processi intuitivi e deliberati nella pratica",
+   "a": "log:U2.3",
+   "titolo_a": "Processi doppi: intuitivo e deliberato",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:U3.9",
+   "titolo_da": "Differenze culturali: pratiche e campioni di ricerca",
+   "a": "log:U3.8",
+   "titolo_a": "Differenze culturali nel ragionamento: evidenze e critiche",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "con:V2.5",
+   "titolo_da": "Umiltà e certezza",
+   "a": "log:B7.4",
+   "titolo_a": "Disposizioni del pensiero critico: curiosità, umiltà, apertura attiva",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:V2.5",
+   "titolo_da": "Umiltà e certezza",
+   "a": "log:M1.9",
+   "titolo_a": "Logiche della consapevolezza e razionalità limitata",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:V3.5",
+   "titolo_da": "Codici etici e responsabilità",
+   "a": "inf:U9.4",
+   "titolo_a": "Codici deontologici (ACM, IEEE)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:V4.3",
+   "titolo_da": "Appropriazione culturale: argomenti e controargomenti",
+   "a": "log:B1.8",
+   "titolo_a": "Obiezioni, controargomenti e repliche",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:V4.9",
+   "titolo_da": "Dati personali e app di meditazione",
+   "a": "inf:U4.1",
+   "titolo_a": "Protezione dei dati personali: GDPR, principi, basi giuridiche, diritti dell'interessato",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:V4.9",
+   "titolo_da": "Dati personali e app di meditazione",
+   "a": "inf:U7.2",
+   "titolo_a": "Impronta digitale e tracciamento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:W1.9",
+   "titolo_da": "Contemplazione e discipline scientifiche",
+   "a": "log:F5.5",
+   "titolo_a": "Intuizione e scoperta: il momento dell'insight",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:W2.5",
+   "titolo_da": "Dialogo e ascolto a coppie",
+   "a": "log:B5.7",
+   "titolo_a": "Ascolto e discussione non violenta: criticare la tesi, non la persona",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:W2.6",
+   "titolo_da": "Comunità di ricerca filosofica",
+   "a": "log:W4.9",
+   "titolo_a": "Debate e comunità di ricerca (philosophy for children)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "con:W2.8",
+   "titolo_da": "Percorso tra logica, mente e tradizioni",
+   "a": "log:W4.12",
+   "titolo_a": "Percorsi interdisciplinari: logica, lingua, mente, pratiche contemplative",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "con:W2.9",
+   "titolo_da": "Percorso tra tecnologia e attenzione",
+   "a": "inf:U7.6",
+   "titolo_a": "Benessere digitale, uso problematico, design persuasivo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:W4.2",
+   "titolo_da": "Riconoscere una fonte affidabile sulla meditazione",
+   "a": "inf:U7.3",
+   "titolo_a": "Valutare le fonti; disinformazione e misinformazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:W4.5",
+   "titolo_da": "Archivi digitali: SuttaCentral, 84000, BDRC, Sefaria",
+   "a": "inf:P10.5",
+   "titolo_a": "Edizioni digitali; riconoscimento ottico di testi storici",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:W4.6",
+   "titolo_da": "Traduzione automatica dei testi contemplativi: aiuti ed errori",
+   "a": "inf:P8.8",
+   "titolo_a": "Uso critico di traduttori automatici e strumenti di scrittura",
+   "tipo": "vicino"
   }
  ]
 }

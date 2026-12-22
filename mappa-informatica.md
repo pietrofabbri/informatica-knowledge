@@ -1,6 +1,6 @@
 # Mappa dell'informatica — alberatura propedeutica
 
-**Versione:** 0.7.1 (aggiornamento di dicembre 2026; collegata alla mappa della logica) · **Data:** 22/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.7.2 (agganci alle altre discipline) · **Data:** 22/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Stato:** alberatura di primo livello, confrontata con ACM CCS 2012, ACM/IEEE/AAAI CS2023, SWEBOK v4, categorie arXiv cs e proposta CINI (vedi §Verifica di copertura). In questo documento madre i prerequisiti sono indicati solo per i collegamenti principali; il grafo completo delle propedeuticità (un nodo per riga, con tutti i prerequisiti diretti) è nei 23 file di area ed è convalidato da `valida-mappa.py` (vedi §Stato del dettaglio e del grafo). Dal 22/12/2026 questa è una delle mappe di un progetto più ampio (`PROGETTO.md`), collegata alla mappa della logica (`logica/`). Repository: <https://github.com/pietrofabbri/informatica-knowledge>.
 
 ---
@@ -826,6 +826,7 @@ Controllo dei punti lasciati aperti dalla v0.6. Nodi nuovi, marcati `(v1.3, aggi
 **Da ricontrollare:** calendario rivisto del NIST; bozza di FIPS 206; pubblicazione delle Indicazioni per i licei; Linee guida per i tecnici.
 
 ## Registro modifiche
+- **v0.7.2 (22/12/2026)**: aggiunti gli agganci `◇` verso linguistica (66 nodi), psicologia (16) e filosofia (16); 22 collegamenti con la mappa degli studi contemplativi; nuova mappa complessiva `sito/insieme/`. Nodi, livelli e prerequisiti invariati.
 - **v0.7.1 (22/12/2026)**: aggiornamento di dicembre (vedi sopra); corretta l'affermazione su FIPS 206; versione, gruppi e nomi brevi spostati in `mappe.json`; il validatore gestisce più mappe e controlla i ponti; le pagine web scelgono la mappa con `?mappa=`.
 - **v0.7.0 (22/12/2026)**: nuovo **Atlante 3D** in `sito/atlante/` (<https://pietrofabbri.github.io/informatica-knowledge/atlante/>), con quattro forme (Galassia, Torre, Città, Clessidra), navigazione gruppo › area › ramo › argomento, crescita per passi e link diretti; descrizione e limiti nel LEGGIMI, §6-bis. `valida-mappa.py` esporta nel JSON `gruppi` e `rami` e segnala i rami senza titolo. La mappa 2D resta com'era, con un link all'Atlante. Contenuto della mappa invariato.
 - **v0.6.2 (18/12/2026)**: visualizzatore riprogettato. Vista **Strati** (x = profondità, y = area; tinta = gruppo di aree con 6 colori della palette categoriale validata, tono = livello, grandezza = numero di argomenti sbloccati anche indirettamente; al clic si evidenziano prerequisiti con i loro archi e, tenui, gli sviluppi); vista **Matrice tra aree** (23×23, legami da area di prerequisito ad area di destinazione, scala blu logaritmica; clic su una casella → legami sugli strati); **Rete** e **Percorso** mantenute; pannello con cifre del nodo, aree di provenienza dei prerequisiti e grafici a barre (argomenti più fondanti, per area, per livello). Contenuto della mappa invariato.

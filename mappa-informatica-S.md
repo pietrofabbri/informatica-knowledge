@@ -71,7 +71,7 @@
 - **S3.3** Reti neurali biologiche e plasticità sinaptica · [4] · ⟵ S3.2
 - **S3.4** La codifica neurale dell'informazione · [4] · ⟵ S3.3, A8.1.3
 - **S3.5** Interfacce cervello-computer · [3–4] · ⟵ S3.1, O4.1.2
-- **S3.6** Reti neurali artificiali e cervello: analogie e differenze · [3] · ⟵ S3.1, O5.1.1
+- **S3.6** Reti neurali artificiali e cervello: analogie e differenze · [3] · ⟵ S3.1, O5.1.1 · ◇ psi
 
 ## S4 Chimica computazionale e scienza dei materiali
 - **S4.1** Rappresentare le molecole (grafi, notazione SMILES) · [3] · ⟵ A4.3.1
@@ -138,12 +138,12 @@
 - **S12.6** Dimostrare teoremi con l'IA e verificarli formalmente (AlphaProof e successori); autoformalizzazione · [4] · ⟵ S12.5, O6.12 · (v1.3, aggiornamento dicembre 2026)
 
 ## S13 Scienze cognitive e psicologia computazionale
-- **S13.1** Le scienze cognitive: la mente come elaborazione di informazione · [2–3] · ⟵ Q8.2
-- **S13.2** Architetture cognitive (ACT-R, SOAR) · [4] · ⟵ S13.1, O2.3.1
-- **S13.3** Modelli computazionali di percezione, memoria, apprendimento · [4] · ⟵ S13.1, O5.1.3
-- **S13.4** Psicometria computazionale e test adattivi · [3–4] · ⟵ A7.4.3
-- **S13.5** Modelli bayesiani della cognizione · [4] · ⟵ S13.1, A7.4.4
-- **S13.6** Mente e tecnologia: effetti su memoria, attenzione, apprendimento · [2–3] · ⟵ S13.1 · ⟶ U7.6
+- **S13.1** Le scienze cognitive: la mente come elaborazione di informazione · [2–3] · ⟵ Q8.2 · ◇ psi
+- **S13.2** Architetture cognitive (ACT-R, SOAR) · [4] · ⟵ S13.1, O2.3.1 · ◇ psi
+- **S13.3** Modelli computazionali di percezione, memoria, apprendimento · [4] · ⟵ S13.1, O5.1.3 · ◇ psi
+- **S13.4** Psicometria computazionale e test adattivi · [3–4] · ⟵ A7.4.3 · ◇ psi
+- **S13.5** Modelli bayesiani della cognizione · [4] · ⟵ S13.1, A7.4.4 · ◇ psi
+- **S13.6** Mente e tecnologia: effetti su memoria, attenzione, apprendimento · [2–3] · ⟵ S13.1 · ⟶ U7.6 · ◇ psi
 
 ## S14 Sistemi complessi e scienza delle reti
 - **S14.1** Sistemi complessi: emergenza e non linearità · [2–3] · ⟵ —

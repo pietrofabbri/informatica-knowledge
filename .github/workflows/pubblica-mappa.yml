@@ -36,10 +36,11 @@ jobs:
             python3 ../valida-mappa.py ../$cartella/mappa-$nome-?.md --esporta --dettagli | tee validazione-$nome.txt
           done
           python3 ../valida-mappa.py --ponti
+          python3 ../valida-mappa.py --insieme
 
       - name: Prepara il sito
         run: |
-          cp -r sito/. _site/   # mappa 2D in /, Atlante 3D in /atlante/
+          cp -r sito/. _site/   # mappa 2D in /, Atlante 3D in /atlante/, mappa complessiva in /insieme/
           cp LICENSE LICENSE-codice _site/
           touch _site/.nojekyll
 

@@ -1,7 +1,7 @@
 # Knowledge tree dell'informatica: pacchetto di ripartenza
 
-**Data del pacchetto:** 22/12/2026 · **Autore:** Pietro Fabbri (con Claude) · **Versione della mappa:** 0.7.1
-**Il repository contiene più mappe.** Questo file riguarda soprattutto l'informatica; il progetto generale è in `PROGETTO.md`, la mappa della logica in `logica/mappa-logica.md`.
+**Data del pacchetto:** 22/12/2026 · **Autore:** Pietro Fabbri (con Claude) · **Versione della mappa:** 0.7.2
+**Il repository contiene più mappe.** Questo file riguarda soprattutto l'informatica; il progetto generale è in `PROGETTO.md`, la mappa della logica in `logica/mappa-logica.md`, quella degli studi contemplativi in `contemplativi/mappa-contemplativi.md`.
 **Mappa interattiva:** <https://pietrofabbri.github.io/informatica-knowledge/> (rigenerata a ogni push) · **Licenze:** contenuti CC BY-SA 4.0, codice MIT
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge> (copia di riferimento; ogni versione è un commit)
 
@@ -25,8 +25,10 @@ Usi previsti:
 | `PROGETTO.md` | obiettivo generale, discipline, tipi di collegamento, come aggiungere una mappa |
 | `mappe.json` | elenco delle mappe: codice, versione, cartella, gruppi, nomi brevi delle aree |
 | `logica/` | mappa della logica: documento madre, 23 file di area, grafo esportato |
+| `contemplativi/` | mappa degli studi contemplativi: documento madre, 23 file di area, grafo esportato |
+| `sito/insieme/` | **mappa complessiva** (<https://pietrofabbri.github.io/informatica-knowledge/insieme/>): ruota delle discipline. Vedi §6-ter |
 | `ponti.json` | collegamenti tra le mappe (generato con `--ponti`) |
-| `sito/mappe.js` | parte comune alle due pagine: scelta della mappa (`?mappa=logica`) e ponti |
+| `sito/mappe.js` | parte comune alle tre pagine: scelta della mappa (`?mappa=logica`), ponti, tipi di contenuto |
 | `README.md` | presentazione breve per la pagina GitHub |
 | `LICENSE`, `LICENSE-codice` | testi delle licenze: CC BY-SA 4.0 per i contenuti, MIT per il codice |
 | `sito/index.html` | visualizzatore interattivo (pagina singola, legge `grafo-informatica.json`; libreria force-graph da jsDelivr). Quattro viste: **Strati** (colonne = passi di prerequisiti dalla base, righe = aree; colore = gruppo di aree, tono = livello, grandezza = quanti argomenti sblocca; clic su un nodo per vederne prerequisiti e sviluppi), **Matrice tra aree** (quanti legami vanno da ogni area a ogni altra; clic su una casella per vederli sugli strati), **Rete** (grafo a forze) e **Percorso del nodo** (tutti i prerequisiti a strati, dall'alto in basso). |
@@ -101,7 +103,7 @@ Esito di `python3 valida-mappa.py mappa-informatica-?.md`:
    - `--esporta` rigenera JSON e CSV.
 3. Correggere finché il validatore non segnala più problemi: niente cicli, niente riferimenti rotti, zero inversioni.
 4. Aggiornare il registro modifiche del documento madre, i conteggi (documento madre e §3 di questo file), la `versione` in `mappe.json` e la versione/data nell'intestazione dei file di area toccati.
-5. Rigenerare le esportazioni con `--esporta` (per la logica, dalla cartella `logica/`: `python3 ../valida-mappa.py mappa-logica-?.md --esporta`) e i ponti con `--ponti`, ed eseguire un commit per versione sul repository. Il push su `main` avvia la GitHub Action, che rivalida tutto e aggiorna la mappa interattiva; se il validatore esce con codice 1 la pubblicazione si ferma.
+5. Rigenerare le esportazioni con `--esporta` (per le altre mappe dalla loro cartella, per esempio `logica/`: `python3 ../valida-mappa.py mappa-logica-?.md --esporta`) e i ponti con `--ponti`, ed eseguire un commit per versione sul repository. Il push su `main` avvia la GitHub Action, che rivalida tutto e aggiorna la mappa interattiva; se il validatore esce con codice 1 la pubblicazione si ferma.
 
 **Criteri adottati nel lavoro fatto finora:**
 - quando un riferimento generico a un gruppo (es. `F4`) crea cicli o inversioni di livello, lo si restringe al nodo specifico (es. `F4.2`);
@@ -125,6 +127,16 @@ Due filoni sugli stessi dati: la mappa 2D (`sito/index.html`) e l'Atlante 3D (`s
 - **Aggiungere una forma:** scrivere una funzione che riempie `F[nome] = {p, s}` (posizione e scala di ogni nodo) e `centri[nome]`, più una voce in `FORME` e in `DIR`.
 - **Limiti noti:** nella Galassia le distanze sono indicative (correlazione di Spearman tra dipendenza e vicinanza: 0,40 su 174 coppie di aree collegate), perché 23 aree non possono stare tutte alla distanza giusta e le sfere sono tenute separate; per i confronti usare lo spessore degli archi o la Matrice tra aree della mappa 2D. Serve WebGL: se manca, la pagina rimanda alla mappa 2D.
 
+## 6-ter. Mappa complessiva: come è fatta
+
+Due viste dello stesso grafo unito, che la Action genera con `valida-mappa.py --insieme` (`grafo-insieme.json`; ogni ID ha davanti il codice della mappa, per esempio `con:G2.4`). Il file non è conservato nel repository.
+
+- **Ruota** (`sito/insieme/`): settori = aree, larghi in proporzione alla radice del numero di argomenti; corde = collegamenti tra discipline diverse, spesse in base al numero; settori vuoti e linee tratteggiate = discipline ancora senza mappa e agganci `◇`. Un clic su un'area la apre nei suoi rami, un clic su una corda elenca i collegamenti. I prerequisiti interni a una disciplina non sono disegnati.
+- **Strada tra due argomenti:** il cammino più breve che usa prerequisiti (nei due versi) e collegamenti. È uno strumento per scoprire connessioni, non un ordine di studio.
+- **Argomenti cerniera:** nodi collegati direttamente, o tramite i nodi a loro collegati, al maggior numero di discipline.
+- **Atlante 3D** (`atlante/?mappa=insieme`): i gruppi diventano le discipline; i collegamenti tra discipline sono gialli. La distanza *tra* discipline è imposta per tenerle riconoscibili; ha significato solo quella tra aree della stessa disciplina, con i limiti già detti.
+- **Link diretti:** `insieme/#con:G`, `insieme/#con:G2`, `insieme/#log/inf`, `insieme/#via/con:G2.4/inf:O4.1.2`.
+
 ## 7. Storia del progetto (sintesi)
 
 | Versione | Data | Cosa |
@@ -138,6 +150,7 @@ Due filoni sugli stessi dati: la mappa 2D (`sito/index.html`) e l'Atlante 3D (`s
 | 0.6.2 | 18/12/2026 | Visualizzatore riprogettato: viste Strati e Matrice tra aree; codifica con posizione, tinta (6 gruppi di aree, palette validata per daltonismo), tono (livello) e grandezza (argomenti sbloccati); pannello con le cifre del nodo e grafici a barre. Contenuto della mappa invariato. |
 | 0.7.0 | 22/12/2026 | Atlante 3D (`sito/atlante/`), affiancato alla mappa 2D: Galassia, Torre, Città, Clessidra; gerarchia a quattro gradini; il JSON contiene ora `gruppi` e `rami`. Contenuto della mappa invariato. |
 | 0.7.1 | 22/12/2026 | Il repository diventa a più mappe: nasce la mappa della logica; pagine e validatore validi per ogni mappa; ponti tra discipline. Per l'informatica: 4 nodi nuovi e 3 titoli aggiornati (post-quantistica, decreti sull'IA, Indicazioni per i licei, dimostrazioni con l'IA). |
+| 0.7.2 | 22/12/2026 | Nasce la mappa degli studi contemplativi (1048 nodi); mappa complessiva a ruota e in 3D; nuovo segno `⇄` (tema vicino) e tipo di contenuto `▸`; agganci dell'informatica verso linguistica, psicologia, filosofia. |
 
 Il videogioco "I 5 duchi" è un progetto separato che usa questa mappa. **Non fa parte di questo pacchetto.**
 

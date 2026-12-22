@@ -4,7 +4,7 @@
   "codice": "inf",
   "nome": "Informatica",
   "stato": "attiva",
-  "versione": "0.7.1",
+  "versione": "0.7.2",
   "cartella": ".",
   "gruppi": [
    {
@@ -66,7 +66,7 @@
   "codice": "log",
   "nome": "Logica",
   "stato": "attiva",
-  "versione": "0.1.0",
+  "versione": "0.1.1",
   "cartella": "logica",
   "gruppi": [
    {
@@ -137,7 +137,64 @@
  "contemplativi": {
   "codice": "con",
   "nome": "Studi contemplativi",
-  "stato": "prevista"
+  "stato": "attiva",
+  "versione": "0.1.0",
+  "cartella": "contemplativi",
+  "gruppi": [
+   {
+    "nome": "Basi, ricerca, vita quotidiana",
+    "aree": {
+     "A": "Orientarsi",
+     "B": "Famiglie di pratiche",
+     "T": "Stati, esperienza, sé",
+     "U": "Scienza contemplativa",
+     "V": "Rischi, etica, società",
+     "W": "Didattica e vita"
+    }
+   },
+   {
+    "nome": "Vie dell'India",
+    "aree": {
+     "C": "Veda e yoga",
+     "D": "Tantra e bhakti",
+     "E": "Jainismo, Sikh, altre"
+    }
+   },
+   {
+    "nome": "Buddhismi",
+    "aree": {
+     "F": "Antico e Theravāda",
+     "G": "Mahāyāna",
+     "H": "Vajrayāna",
+     "I": "Asia orientale"
+    }
+   },
+   {
+    "nome": "Cina, Giappone, corpo",
+    "aree": {
+     "J": "Daoismo",
+     "K": "Confucianesimo, Shintō",
+     "L": "Arti del corpo"
+    }
+   },
+   {
+    "nome": "Mediterraneo e monoteismi",
+    "aree": {
+     "M": "Antichità greco-romana",
+     "N": "Ebraismo",
+     "O": "Cristianesimo orientale",
+     "P": "Cristianesimo occidentale",
+     "Q": "Islam e sufismo"
+    }
+   },
+   {
+    "nome": "Popoli e presente",
+    "aree": {
+     "R": "Popoli indigeni, Africa",
+     "S": "Moderno e secolare"
+    }
+   }
+  ]
  },
  "filosofia": {
   "codice": "fil",

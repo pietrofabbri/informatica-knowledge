@@ -1,9 +1,10 @@
-// Parte comune alle due pagine (mappa 2D e Atlante 3D): quale mappa mostrare e ponti con le altre.
+// Parte comune alle pagine (mappa 2D, Atlante 3D, mappa complessiva): quale mappa mostrare e ponti con le altre.
 // La mappa si sceglie con ?mappa=<nome>; i nomi sono le chiavi di mappe.json. Senza parametro: informatica.
+// ?mappa=insieme (solo Atlante e mappa complessiva): tutte le discipline in un grafo solo, con ID come inf:A2.1.4.
 window.Mappe = (() => {
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const nome = (new URLSearchParams(location.search).get('mappa') || 'informatica').replace(/[^a-z]/g, '');
-  let info = {}, ponti = {}, base = '';
+  let info = {}, ponti = {}, elenco = [], base = '';
   const url = (m, resto = '') => (m === 'informatica' ? '?' : `?mappa=${m}`) + resto;
   async function carica(radice) {
     base = radice;
@@ -12,16 +13,22 @@ window.Mappe = (() => {
     if (p.ok) {
       const j = await p.json(); info = j.mappe; const mio = dati.codice, chi = Object.fromEntries(Object.entries(info).map(([k, v]) => [v.codice, k]));
       const agg = (id, altro, titolo, tipo) => { const [c, i] = altro.split(':'); (ponti[id] ??= []).push({ codice: c, mappa: chi[c], id: i, titolo, tipo }); };
-      j.ponti.forEach(x => { const [a, i] = x.da.split(':'), [b, k] = x.a.split(':'); if (a === mio) agg(i, x.a, x.titolo_a, x.tipo); if (b === mio) agg(k, x.da, x.titolo_da, x.tipo === 'richiede' ? 'serve a' : x.tipo); });
+      elenco = j.ponti;
+      if (nome === 'insieme') j.ponti.forEach(x => {
+        const agg = (da, a, t, tipo) => { const c = a.slice(0, 3); (ponti[da] ??= []).push({ codice: c, mappa: 'insieme', id: a, titolo: t, tipo }); };
+        agg(x.da, x.a, x.titolo_a, x.tipo); agg(x.a, x.da, x.titolo_da, x.tipo === 'richiede' ? 'serve a' : x.tipo);
+      }); else j.ponti.forEach(x => { const [a, i] = x.da.split(':'), [b, k] = x.a.split(':'); if (a === mio) agg(i, x.a, x.titolo_a, x.tipo); if (b === mio) agg(k, x.da, x.titolo_da, x.tipo === 'richiede' ? 'serve a' : x.tipo); });
     }
-    document.title = document.title.replace(/informatica|logica/i, dati.nome.toLowerCase());
+    document.title = document.title.replace(/informatica/i, dati.nome.toLowerCase());
     return dati;
   }
+  const TIPI = { metodo: 'metodo', storia: 'storia', pratica: 'pratica', tradizione: 'tradizione, scuola o maestro', dottrina: 'dottrina: la mappa la descrive, non la sostiene', ricerca: 'ricerca: risultati e dibattiti, sempre provvisori' };
   // codici delle discipline a cui un nodo è collegato: ponti già fatti e agganci previsti
   const discipline = n => new Set([...(ponti[n.id] || []).map(p => p.codice), ...(n.agganci || [])]);
   const diCodice = c => Object.values(info).find(m => m.codice === c)?.nome || c;
-  function scelta(el) {
-    el.innerHTML = Object.entries(info).filter(([, m]) => m.stato === 'attiva').map(([k, m]) => k === nome ? `<b aria-current="page">${esc(m.nome)}</b>` : `<a href="${url(k)}">${esc(m.nome)}</a>`).join(' ');
+  // cambia mappa; insieme = indirizzo della vista con tutte le discipline
+  function scelta(el, insieme, radice = '') {
+    el.innerHTML = (nome === 'insieme' ? '<b aria-current="page">Tutte insieme</b> ' : `<a href="${insieme}">Tutte insieme</a> `) + Object.entries(info).filter(([, m]) => m.stato === 'attiva').map(([k, m]) => k === nome ? `<b aria-current="page">${esc(m.nome)}</b>` : `<a href="${radice}${url(k)}">${esc(m.nome)}</a>`).join(' ');
   }
   function opzioni(nodi, scelto) {
     const cont = {}; nodi.forEach(n => discipline(n).forEach(c => cont[c] = (cont[c] || 0) + 1)); if (!Object.keys(cont).length) return '';
@@ -29,8 +36,9 @@ window.Mappe = (() => {
   }
   // blocco per il pannello di un nodo; hash = come la pagina scrive un nodo nell'indirizzo
   function blocco(n, hash) {
-    const p = ponti[n.id] || [], a = (n.agganci || []).map(diCodice); if (!p.length && !a.length) return ''; const fr = { corrisponde: 'stesso tema', richiede: 'prerequisito', 'serve a': 'serve a' };
-    return '<h3>Ponti con altre discipline</h3>' + p.map(x => `<p class="ponte"><a href="${url(x.mappa, '#' + hash(x.id))}">${esc(diCodice(x.codice))} ${x.id}</a> ${esc(x.titolo)} <span>${fr[x.tipo]}</span></p>`).join('') + (a.length ? `<p class="ponte"><span>Da collegare quando ci sarà la mappa:</span> ${esc(a.join(', ').toLowerCase())}</p>` : '');
+    const p = ponti[n.id] || [], a = (n.agganci || []).map(diCodice); if (!p.length && !a.length && !n.tipo) return ''; const fr = { corrisponde: 'stesso tema', vicino: 'tema vicino', richiede: 'prerequisito', 'serve a': 'serve a' };
+    const tipo = n.tipo ? `<p class="ponte"><span>Tipo di contenuto:</span> ${TIPI[n.tipo] || esc(n.tipo)}</p>` : '';
+    return tipo + (p.length || a.length ? '<h3>Ponti con altre discipline</h3>' : '') + p.map(x => `<p class="ponte"><a href="${url(x.mappa, '#' + hash(x.id))}">${esc(diCodice(x.codice))} ${x.id.replace(/^[a-z]{3}:/, '')}</a> ${esc(x.titolo)} <span>${fr[x.tipo]}</span></p>`).join('') + (a.length ? `<p class="ponte"><span>Ancora da collegare:</span> ${esc(a.join(', ').toLowerCase())}</p>` : '');
   }
-  return { nome, carica, scelta, opzioni, blocco, discipline, url, diCodice };
+  return { get ponti() { return elenco; }, get info() { return info; }, esc, nome, carica, scelta, opzioni, blocco, discipline, url, diCodice };
 })();

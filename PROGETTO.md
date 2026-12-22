@@ -11,12 +11,14 @@ Collegare logica, informatica, linguistica, psicologia, studi contemplativi e al
 
 | Disciplina | Codice | Stato | Dove |
 |---|---|---|---|
-| Informatica | `inf` | attiva, v0.7.1, 2447 nodi | cartella principale, `mappa-informatica.md` |
-| Logica | `log` | attiva, v0.1.0, 1034 nodi, prima stesura da rivedere | `logica/`, `logica/mappa-logica.md` |
-| Linguistica | `lin` | prevista | richiamata da 152 nodi della logica |
-| Psicologia | `psi` | prevista | richiamata da 129 nodi della logica |
-| Studi contemplativi | `con` | prevista | richiamata da 79 nodi della logica |
-| Filosofia | `fil` | prevista (solo alcuni temi) | richiamata da 269 nodi della logica |
+| Informatica | `inf` | attiva, v0.7.2, 2447 nodi | cartella principale, `mappa-informatica.md` |
+| Logica | `log` | attiva, v0.1.1, 1034 nodi, prima stesura da rivedere | `logica/`, `logica/mappa-logica.md` |
+| Studi contemplativi | `con` | attiva, v0.1.0, 1048 nodi, prima stesura da rivedere | `contemplativi/`, `contemplativi/mappa-contemplativi.md` |
+| Linguistica | `lin` | prevista | richiamata da 312 nodi (152 logica, 94 studi contemplativi, 66 informatica) |
+| Psicologia | `psi` | prevista | richiamata da 408 nodi (129, 263, 16) |
+| Filosofia | `fil` | prevista (solo alcuni temi) | richiamata da 532 nodi (269, 247, 16) |
+
+**Collegamenti già fatti:** 342 (logica e informatica 219, logica e studi contemplativi 101, informatica e studi contemplativi 22). Si vedono nella mappa complessiva: <https://pietrofabbri.github.io/informatica-knowledge/insieme/>.
 
 ## Perché si parte dalla logica
 
@@ -27,8 +29,11 @@ Collegare logica, informatica, linguistica, psicologia, studi contemplativi e al
 | Segno | Significato | Esempio |
 |---|---|---|
 | `⟵ inf:F4.2` | prerequisito in un'altra mappa: entra nel ragionamento sulle propedeuticità | (nessuno per ora: la logica è autosufficiente) |
-| `≈ inf:A2.1.4` | stesso tema, o molto vicino | `log:C3.3` ≈ `inf:A2.1.4` (tavole di verità) |
-| `◇ con, psi` | aggancio a una disciplina che non ha ancora una mappa | `log:U4.4` pensieri come eventi mentali |
+| `≈ inf:A2.1.4` | stesso tema | `log:C3.3` ≈ `inf:A2.1.4` (tavole di verità) |
+| `⇄ log:O3.3` | tema vicino: utile da confrontare, ma non la stessa cosa | `con:G2.4` tetralemma ⇄ `log:O3.3` logica a quattro valori |
+| `◇ fil, psi` | aggancio a una disciplina che non ha ancora una mappa, o ancora da precisare | `con:T2.6` assorbimento e tratti individuali |
+
+Un collegamento si scrive una volta sola, nella mappa nata dopo; le pagine lo mostrano da entrambe le parti. Le 219 corrispondenze tra logica e informatica sono nate prima del segno `⇄`: alcune andranno riclassificate.
 
 Quando nasce una mappa nuova, i suoi agganci `◇` si sostituiscono uno alla volta con `≈` o `⟵` verso nodi precisi.
 
@@ -38,7 +43,7 @@ Quando nasce una mappa nuova, i suoi agganci `◇` si sostituiscono uno alla vol
 2. **Ogni mappa deve reggersi da sola:** i prerequisiti in altre mappe si usano solo se necessari.
 3. **Gli ID non si rinumerano.** Tra mappe diverse si cita sempre il codice.
 4. **Niente analogie spacciate per identità.** `≈` vale solo se è davvero lo stesso tema. Somiglianze suggestive (per esempio tra tetralemma e logiche a quattro valori) hanno un nodo proprio, che presenta anche le critiche.
-5. **Distinguere tipi di affermazione.** Un teorema, un risultato sperimentale, una dottrina e un'esperienza riferita non hanno lo stesso statuto. Nelle mappe di psicologia e studi contemplativi converrà aggiungere un marcatore del tipo di evidenza.
+5. **Distinguere tipi di affermazione.** Un teorema, un risultato sperimentale, una dottrina e un'esperienza riferita non hanno lo stesso statuto. Nella mappa degli studi contemplativi ogni nodo ha un tipo di contenuto: `▸ metodo, storia, dottrina, pratica, tradizione, ricerca`. Lo stesso marcatore vale per la psicologia.
 
 ## Aggiungere una mappa
 
@@ -50,7 +55,7 @@ Quando nasce una mappa nuova, i suoi agganci `◇` si sostituiscono uno alla vol
 ## Ordine proposto
 
 1. Rivedere la logica (aree A, B, C, E, F).
-2. **Psicologia**, limitata all'inizio a pensiero, attenzione, metacognizione, emozioni, linguaggio: è il ponte tra logica e studi contemplativi.
-3. **Studi contemplativi**, che senza la psicologia resterebbero collegati solo per via dottrinale.
+2. Rivedere gli studi contemplativi (C e L, poi A, B, V, W).
+3. **Psicologia**, limitata all'inizio a pensiero, attenzione, metacognizione, emozioni, linguaggio: è il ponte tra logica e studi contemplativi, oggi collegati soprattutto per via dottrinale.
 4. **Linguistica**, che in parte esiste già nell'area P dell'informatica.
 5. **Filosofia**, solo i temi richiamati dalle altre mappe.

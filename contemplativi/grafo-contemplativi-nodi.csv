@@ -1,0 +1,1049 @@
+id,area,titolo,liv_min,liv_max,profondita,prerequisiti_diretti
+A1.1,A,"Contemplare, meditare, pregare, riflettere: parole vicine, non sinonimi",1,1,0,
+A1.2,A,Attenzione e presenza: il minimo comune delle pratiche,1,1,1,A1.1
+A1.3,A,"Contemplatio, theōria, dhyāna, bhāvanā, muraqaba: che cosa si perde traducendo",2,3,1,A1.1
+A1.4,A,Perché definire la meditazione è difficile,2,3,2,A1.2
+A1.5,A,"Pratica, tecnica, disciplina, via, stile di vita",1,2,1,A1.1
+A1.6,A,"Tradizione, scuola, lignaggio, movimento: come si trasmette una pratica",1,2,2,A1.5
+A1.7,A,"Religione, spiritualità, secolare: confini mobili",2,2,2,A1.5
+A1.8,A,Mistica: storia di una categoria,2,3,3,A1.7
+A2.1,A,"Studiare la contemplazione: prima, seconda e terza persona",2,3,3,A1.4
+A2.2,A,"Nascita del campo universitario (Roth, Mind and Life, Brown University)",3,3,4,A2.1
+A2.3,A,Prima persona critica: provare una pratica senza doverci credere,2,3,4,A2.1
+A2.4,A,Storia delle religioni e contemplazione,2,3,3,A1.7
+A2.5,A,Antropologia delle pratiche contemplative,2,3,4,A2.1
+A2.6,A,Filologia: leggere testi di pratica,2,3,2,A1.3
+A2.7,A,Teologia comparata e studi interreligiosi,3,4,4,A2.4
+A2.8,A,Sbilanciamento verso il buddhismo e l'Occidente: chi manca nella ricerca,3,3,5,A2.2 A2.5
+A2.9,A,Etnografia: studiare le pratiche dal vivo,3,3,5,A2.5
+A3.1,A,Perennialismo: tutte le vie dicono la stessa cosa?,2,3,4,A1.8
+A3.2,A,Costruttivismo: l'esperienza è plasmata da lingua e cultura (Katz),3,3,5,A3.1
+A3.3,A,Eventi di coscienza pura: il dibattito Forman-Katz,4,4,6,A3.2
+A3.4,A,Confrontare senza appiattire: somiglianze di famiglia,2,3,5,A3.1
+A3.5,A,Punto di vista interno ed esterno (emico ed etico),2,3,5,A2.5
+A3.6,A,Agnosticismo metodologico: descrivere una dottrina senza affermarla né negarla,2,3,6,A3.5
+A3.7,A,Orientalismo e immagini dell'Oriente mistico,2,3,4,A2.4
+A3.8,A,Il Protestant Buddhism e altre reinvenzioni moderne,3,4,5,A3.7
+A3.9,A,Fonti: testi normativi e pratica reale non coincidono,2,3,3,A2.6
+A3.10,A,Autorità dell'esperienza: che cosa prova un'esperienza?,3,3,7,A3.6
+A4.1,A,Racconto di un'esperienza e interpretazione dell'esperienza,1,2,2,A1.2
+A4.2,A,"Dottrina, istruzione pratica, testimonianza, risultato di ricerca",2,2,3,A4.1
+A4.3,A,Affermazioni verificabili e affermazioni di senso,2,3,4,A4.2
+A4.4,A,Ineffabilità: dire che non si può dire,2,3,3,A4.1
+A4.5,A,"Paradosso come strumento, non come errore",2,3,4,A4.4
+A4.6,A,Carità interpretativa e critica insieme,2,2,4,A4.2
+B1.1,B,Attenzione focalizzata e monitoraggio aperto,2,2,2,A1.2
+B1.2,B,"Famiglie attentive, costruttive, decostruttive (Dahl, Lutz, Davidson)",3,3,3,B1.1
+B1.3,B,Pratiche catafatiche e apofatiche: con immagini o senza,3,3,3,B1.1
+B1.4,B,Classificazione empirica delle tecniche (Matko e Sedlmeier),3,4,4,B1.2
+B1.5,B,"L'albero delle pratiche contemplative: quiete, movimento, relazione, creatività, attivismo, rito",1,2,2,A1.5
+B1.6,B,Con oggetto e senza oggetto,2,3,3,B1.1
+B1.7,B,"Sforzo, rilassamento, non fare",2,2,3,B1.1
+B1.8,B,Pratica formale e informale,1,2,2,A1.5
+B2.1,B,Stare seduti in silenzio per pochi minuti,1,1,2,A1.2
+B2.2,B,Attenzione al respiro naturale,1,1,3,B2.1
+B2.3,B,Contare i respiri,1,1,4,B2.2
+B2.4,B,Accorgersi della distrazione e tornare,1,1,4,B2.2
+B2.5,B,Scansione del corpo,1,1,4,B2.2
+B2.6,B,Attenzione a un oggetto visivo,1,2,3,B2.1
+B2.7,B,Ascolto dei suoni,1,1,3,B2.1
+B2.8,B,Assorbimento: quando l'attenzione si unifica,3,3,5,B2.4
+B2.9,B,Silenzio condiviso,1,1,3,B2.1
+B3.1,B,"Osservare sensazioni, emozioni, pensieri",1,2,5,B2.4
+B3.2,B,Annotazione mentale,2,2,6,B3.1
+B3.3,B,Consapevolezza senza scelta,3,3,6,B3.1
+B3.4,B,Indagine su chi osserva,3,3,6,B3.1
+B3.5,B,Meditazione analitica: ragionare come pratica,3,3,6,B3.1
+B3.6,B,Contemplare il cambiamento,2,2,6,B3.1
+B3.7,B,Contemplare la morte,2,3,7,B3.6
+B3.8,B,Domanda viva: restare in una domanda,2,3,6,B3.1
+B4.1,B,Gentilezza amorevole,1,2,4,B2.2
+B4.2,B,Compassione per altri e per sé,2,2,5,B4.1
+B4.3,B,Gratitudine,1,1,2,A1.2
+B4.4,B,Perdono,2,3,6,B4.2
+B4.5,B,Gioia per il bene altrui ed equanimità,2,3,5,B4.1
+B4.6,B,Dialogo contemplativo e ascolto profondo,1,2,4,B2.7
+B4.7,B,Contemplare a coppie e in gruppo,2,2,5,B4.6
+B4.8,B,Servizio come pratica,1,2,2,A1.5
+B5.1,B,Ripetizione di una parola o formula,1,2,4,B2.2
+B5.2,B,Canto e salmodia,1,1,2,A1.5
+B5.3,B,Lettura meditativa,1,2,1,A1.1
+B5.4,B,Scrittura contemplativa e diario,1,1,2,A1.5
+B5.5,B,Visualizzazione,2,3,4,B2.6
+B5.6,B,"Contemplare icone, mandala, diagrammi",2,2,4,B2.6
+B5.7,B,"Preghiera di domanda, di lode, di silenzio",1,2,1,A1.1
+B5.8,B,Memorizzazione e ruminazione di testi,2,2,2,B5.3
+B5.9,B,"Suono, risonanza e musica rituale",2,2,3,B5.2
+B6.1,B,Postura: stabilità e agio,1,1,3,B2.1
+B6.2,B,Camminata meditativa,1,1,4,B2.2
+B6.3,B,Movimento lento e consapevole,1,1,5,B6.2
+B6.4,B,Regolazione volontaria del respiro,2,3,4,B2.2 V1.2
+B6.5,B,Digiuno e sobrietà come pratiche,2,3,4,V1.2
+B6.6,B,"Veglia, sonno e sogno",2,3,4,V1.2
+B6.7,B,Lavoro manuale come pratica,1,1,2,A1.5
+B6.8,B,Danza e movimento estatico,2,2,6,B6.3
+B6.9,B,Pellegrinaggio e cammino,1,1,2,A1.5
+B7.1,B,"Regolarità, durata, gradualità",1,2,3,B2.1
+B7.2,B,Ritiro breve e ritiro lungo,2,3,4,B7.1 V1.2
+B7.3,B,Solitudine ed eremitaggio,2,3,5,B7.2
+B7.4,B,Vita comunitaria e regole,2,2,3,A1.6
+B7.5,B,Natura come luogo di contemplazione,1,1,2,A1.2
+B7.6,B,"Spazi: chiostri, giardini, sale, celle",1,2,2,A1.5
+B7.7,B,"Calendari, feste, ore del giorno",1,2,2,A1.5
+C1.1,C,"Veda: inni, rito, veggenti (ṛṣi)",2,2,3,A1.6
+C1.2,C,Calore ascetico (tapas) e silenzio (mauna),2,3,4,C1.1
+C1.3,C,Upaniṣad: interiorizzare il rito,2,3,4,C1.1
+C1.4,C,Ātman e brahman,3,3,5,C1.3
+C1.5,C,La sillaba Oṃ,2,2,4,C1.1
+C1.6,C,Movimento degli śramaṇa: rinuncianti e cercatori,2,3,4,C1.1
+C1.7,C,Rinuncia e quattro stadi della vita,2,2,4,C1.1
+C1.8,C,Pāṇini e lo studio rituale della lingua,3,3,4,C1.1
+C2.1,C,Yoga prima di Patañjali: Kaṭha Upaniṣad e Mahābhārata,2,3,5,C1.3
+C2.2,C,Sāṃkhya: coscienza e natura,3,3,6,C1.4
+C2.3,C,Yogasūtra di Patañjali: arresto delle fluttuazioni della mente,2,3,6,C2.1
+C2.4,C,Le otto membra dello yoga,2,2,7,C2.3
+C2.5,C,Yama e niyama: le basi etiche,1,2,2,A1.5
+C2.6,C,Āsana nel testo classico: la seduta,2,2,8,C2.4 B6.1
+C2.7,C,Prāṇāyāma,3,3,8,C2.4 B6.4
+C2.8,C,Pratyāhāra: ritirare i sensi,2,3,8,C2.4
+C2.9,C,"Dhāraṇā, dhyāna, samādhi",3,3,9,C2.8 B2.8
+C2.10,C,Samādhi con e senza seme,3,4,10,C2.9
+C2.11,C,I poteri (siddhi) nei testi: come leggerli,3,4,10,C2.9
+C2.12,C,Kaivalya: isolamento della coscienza,3,4,11,C2.2 C2.10
+C2.13,C,Bhāṣya di Vyāsa e commentari,4,4,7,C2.3
+C2.14,C,Afflizioni (kleśa) e impronte (saṃskāra),3,3,7,C2.3
+C3.1,C,La Gītā e il suo contesto,2,2,4,C1.1
+C3.2,C,Karma yoga: agire senza attaccamento al frutto,2,2,5,C3.1
+C3.3,C,Jñāna yoga: via della conoscenza,2,3,5,C3.1
+C3.4,C,Bhakti yoga: via della devozione,2,2,5,C3.1
+C3.5,C,Dhyāna nella Gītā,2,3,5,C3.1
+C4.1,C,I testi fondativi e i Brahmasūtra,3,3,6,C1.4
+C4.2,C,Advaita Vedānta: Gauḍapāda e Śaṅkara,3,3,7,C4.1
+C4.3,C,"Ascolto, riflessione, contemplazione profonda",3,3,8,C4.2
+C4.4,C,"""Non questo, non questo"" (neti neti)",2,3,5,C1.3
+C4.5,C,Viśiṣṭādvaita di Rāmānuja,3,4,7,C4.1
+C4.6,C,Dvaita di Madhva,3,4,7,C4.1
+C4.7,C,Bhedābheda e altre scuole,4,4,7,C4.1
+C4.8,C,Coscienza testimone (sākṣin),3,3,8,C4.2
+C4.9,C,Avadhūta e testi della non dualità radicale,4,4,8,C4.2
+C4.10,C,Vidyāraṇya e il liberato in vita,4,4,8,C4.2
+C5.1,C,Origini tantriche e ascetiche dello haṭha,3,3,6,C2.1 D1.1
+C5.2,C,Amṛtasiddhi e primi testi,4,4,7,C5.1
+C5.3,C,Nāth e Gorakṣanātha,3,3,7,C5.1
+C5.4,C,"Haṭhapradīpikā, Gheraṇḍasaṃhitā, Śivasaṃhitā",3,3,8,C5.3
+C5.5,C,Āsana non sedute: quando e perché nascono,2,3,9,C2.6
+C5.6,C,Bandha e mudrā,3,4,9,C5.4 V1.2
+C5.7,C,Kumbhaka: ritenzione del respiro,4,4,9,C2.7 V1.4
+C5.8,C,"Corpo sottile: nāḍī, cakra, bindu",3,3,7,C5.1
+C5.9,C,Kuṇḍalinī nei testi haṭha,3,4,8,C5.8
+C5.10,C,Khecarīmudrā e pratiche estreme: descrizione storica,4,4,10,C5.6
+C5.11,C,Rājayoga come meta dello haṭha,3,3,10,C5.4 C2.9
+C5.12,C,Yoga nidrā: storia e trasformazioni,3,3,9,C5.4
+C6.1,C,Vivekānanda e il Rāja Yoga (1896),2,2,8,C2.4
+C6.2,C,Cultura fisica e nascita dello yoga posturale (Singleton),2,3,10,C6.1 C5.5
+C6.3,C,Krishnamacharya e i suoi allievi,2,2,11,C6.2
+C6.4,C,Ashtanga Vinyasa di Pattabhi Jois,2,2,12,C6.3
+C6.5,C,Iyengar Yoga,2,2,12,C6.3
+C6.6,C,Viniyoga di Desikachar,2,2,12,C6.3
+C6.7,C,Sivananda e la Divine Life Society,2,2,9,C6.1
+C6.8,C,Bihar School e Satyananda,2,3,10,C6.7
+C6.9,C,Kripalu Yoga,2,3,9,C6.1
+C6.10,C,Kundalini Yoga di Yogi Bhajan: storia e controversie,3,3,9,C6.1 V3.2
+C6.11,C,Yoga integrale di Aurobindo e Mirra Alfassa,3,3,9,C6.1
+C6.12,C,"Yin, restorative, hot e altri stili recenti",2,2,11,C6.2
+C6.13,C,Vanda Scaravelli e lo yoga in Italia,2,2,13,C6.5
+C6.14,C,Yoga terapia,2,3,11,C6.2 V1.2
+C6.15,C,Lo yoga a scuola,2,2,11,C6.2 W2.1
+C6.16,C,"Yoga, nazionalismo e Giornata internazionale dello yoga",3,3,9,C6.1
+C6.17,C,"Yoga in America Latina, Africa e Sud-est asiatico",3,3,11,C6.2
+D1.1,D,Che cos'è un tantra: oltre gli stereotipi,3,3,5,A3.7 C1.1
+D1.2,D,"Iniziazione, maestro, mantra",3,3,6,D1.1
+D1.3,D,Yantra e maṇḍala,3,3,6,D1.1 B5.6
+D1.4,D,Nyāsa: porre il mantra nel corpo,3,4,7,D1.2
+D1.5,D,Pratiche trasgressive: contesto e interpretazioni,4,4,6,D1.1
+D1.6,D,Kuṇḍalinī e cakra nelle fonti tantriche,3,4,8,C5.8
+D1.7,D,Tantra e neotantra moderno,3,3,6,D1.1
+D2.1,D,Pāśupata,4,4,5,C1.6
+D2.2,D,Śaiva Siddhānta,3,4,6,D1.1
+D2.3,D,Śivaismo del Kashmir: panoramica,3,3,6,D1.1
+D2.4,D,Riconoscimento (Pratyabhijñā): Utpaladeva e Abhinavagupta,4,4,7,D2.3
+D2.5,D,Spanda: la vibrazione della coscienza,4,4,7,D2.3
+D2.6,D,Trika e Krama,4,4,7,D2.3
+D2.7,D,Vijñānabhairava: 112 modi di entrare nella presenza,3,3,7,D2.3
+D2.8,D,Estetica e assorbimento: il rasa in Abhinavagupta,4,4,8,D2.4
+D2.9,D,Vīraśaiva e poeti vacana,3,3,7,D2.2
+D2.10,D,Kāpālika e Aghorī,4,4,6,D2.1
+D2.11,D,Siddha tamil e Tirumūlar,4,4,7,D2.2
+D3.1,D,La Dea: potere e conoscenza,3,3,6,D1.1
+D3.2,D,Śrīvidyā e lo Śrīyantra,4,4,7,D3.1 D1.3
+D3.3,D,Kālīkula,4,4,7,D3.1
+D3.4,D,Le dieci Mahāvidyā,4,4,7,D3.1
+D3.5,D,Rāmakṛṣṇa e la visione delle molte vie,2,3,6,C3.4
+D3.6,D,Baul del Bengala,3,3,8,D4.4
+D4.1,D,Āḻvār e Nāyaṉmār: i poeti tamil,3,3,6,C3.4
+D4.2,D,Śrīvaiṣṇava,3,4,8,D4.1 C4.5
+D4.3,D,Bhāgavatapurāṇa e nove forme di bhakti,2,3,6,C3.4
+D4.4,D,Caitanya e il vaiṣṇavismo gauḍīya,3,3,7,D4.3
+D4.5,D,Japa e kīrtana del nome,1,2,5,B5.1
+D4.6,D,Rasa e amore divino,3,4,8,D4.4
+D4.7,D,Vallabha e la via della grazia,4,4,7,D4.3
+D4.8,D,ISKCON,2,3,6,D4.5
+D4.9,D,Mīrābāī e le donne della bhakti,2,3,7,D4.3
+D4.10,D,Tradizione vārkarī: Jñāneśvar e Tukārām,3,3,7,D4.3
+D4.11,D,Swaminarayan,3,4,7,D4.3
+D5.1,D,Kabīr,2,2,6,C3.4
+D5.2,D,Ravidās e Dādū,3,3,7,D5.1
+D5.3,D,Tradizione sant e nirguṇa bhakti,3,3,7,D5.1
+D5.4,D,Radhasoami e Surat Shabd Yoga,3,4,8,D5.3
+D5.5,D,Brahma Kumaris,3,3,8,D5.3
+D5.6,D,"Lāldāsī, Satnāmī e altri gruppi",4,4,8,D5.3
+D6.1,D,"Ramana Maharshi e la domanda ""chi sono io?""",2,3,6,C1.3 B3.1
+D6.2,D,Nisargadatta Maharaj,3,3,9,C4.8
+D6.3,D,Yogananda e il Kriya Yoga,2,3,9,C6.1
+D6.4,D,Meditazione Trascendentale,2,2,9,B5.1 C6.1
+D6.5,D,Anandamayi Ma,3,3,6,C3.4
+D6.6,D,Neem Karoli Baba e Ram Dass,2,3,6,C3.4
+D6.7,D,Siddha Yoga: storia e controversie,3,3,7,D2.3 V3.2
+D6.8,D,Osho Rajneesh: tecniche e controversie,3,3,7,D1.7 V3.2
+D6.9,D,Sathya Sai Baba: devozione e controversie,3,3,6,C3.4 V3.2
+D6.10,D,Mata Amritanandamayi,3,3,6,C3.4
+D6.11,D,Art of Living e Isha Foundation,2,3,9,C6.1
+D6.12,D,Neo-Advaita: insegnamento diretto e critiche,3,3,10,D6.1 D6.2
+D6.13,D,Jiddu Krishnamurti: la verità è una terra senza sentieri,2,3,6,B3.1
+D6.14,D,Anandamarga e altri movimenti sociali,4,4,6,D1.1
+E1.1,E,Mahāvīra e i tīrthaṅkara,2,2,5,C1.6
+E1.2,E,Non violenza (ahiṃsā) come disciplina totale,2,2,6,E1.1
+E1.3,E,Molteplicità dei punti di vista,2,3,6,E1.1
+E1.4,E,Quattro tipi di dhyāna nel jainismo,3,3,6,E1.1
+E1.5,E,Sāmāyika: quarantotto minuti di equanimità,2,2,6,E1.1
+E1.6,E,Kāyotsarga: abbandonare il corpo,2,3,7,E1.5
+E1.7,E,Pratikramaṇa: esame e pentimento,3,3,7,E1.5
+E1.8,E,Dodici riflessioni (anuprekṣā),3,3,7,E1.4
+E1.9,E,Śvetāmbara e Digambara,2,3,6,E1.1
+E1.10,E,Preksha Dhyana (Ācārya Mahāprajña),2,3,7,E1.5
+E1.11,E,"Sallekhanā: il voto di fine vita, dibattito etico e giuridico",4,4,8,E1.7 V1.2
+E1.12,E,Hemacandra e lo Yogaśāstra,3,4,8,E1.4 C2.4
+E1.13,E,Śrīmad Rājcandra e Kanji Swami,4,4,7,E1.9
+E2.1,E,Guru Nanak e i dieci Guru,2,2,3,A1.6
+E2.2,E,Nām simran: ricordare il Nome,2,2,5,E2.1 B5.1
+E2.3,E,Kīrtan e Guru Granth Sahib,2,2,4,E2.1
+E2.4,E,Seva e langar: servizio e mensa comune,2,2,4,E2.1
+E2.5,E,"Vivere da ""santo-soldato"": contemplazione nel mondo",2,3,4,E2.1
+E2.6,E,Udāsī e Nirmalā,4,4,4,E2.1
+E2.7,E,Namdhari e Nirankari,4,4,4,E2.1
+E3.1,E,Ājīvika e Lokāyata: le vie scomparse,3,4,5,C1.6
+E3.2,E,Sincretismi indo-islamici,3,3,7,D5.1 Q5.3
+E3.3,E,Tradizioni adivasi,3,4,5,A3.7
+E3.4,E,Religioni del Nepal e newar,4,4,8,H1.1
+E3.5,E,Parsi in India,3,3,4,R7.1
+E3.6,E,Ambedkar e il Navayāna,3,3,6,F1.3
+F1.1,F,Vita di Siddhattha Gotama: storia e leggenda,1,1,3,A1.6
+F1.2,F,La via di mezzo,1,2,4,F1.1
+F1.3,F,Le quattro nobili verità,1,2,5,F1.2
+F1.4,F,Il nobile ottuplice sentiero,2,2,6,F1.3
+F1.5,F,"Tre caratteristiche: impermanenza, insoddisfazione, non sé",2,2,6,F1.3
+F1.6,F,Non sé (anattā),2,3,7,F1.5
+F1.7,F,Originazione dipendente,3,3,6,F1.3
+F1.8,F,I cinque aggregati,2,3,8,F1.6
+F1.9,F,Karma e rinascita: interpretazioni,2,3,6,F1.3
+F1.10,F,Nibbāna,3,3,7,F1.5
+F1.11,F,Le domande lasciate senza risposta,2,3,4,F1.1
+F1.12,F,I cinque precetti,2,2,7,F1.4
+F1.13,F,Kālāma Sutta: mettere alla prova gli insegnamenti,1,2,4,F1.1
+F2.1,F,Il canone pāli,2,3,4,F1.1
+F2.2,F,Concili e scismi,2,3,5,F2.1
+F2.3,F,"Le scuole antiche: Sarvāstivāda, Mahāsāṃghika e altre",3,4,6,F2.2
+F2.4,F,Abhidhamma: analisi degli eventi mentali,3,4,5,F2.1
+F2.5,F,Kathāvatthu,4,4,6,F2.4
+F2.6,F,Le monache antiche: Therīgāthā,2,3,5,F2.1
+F2.7,F,Vinaya e vita monastica,3,3,5,F2.1
+F3.1,F,Satipaṭṭhāna: quattro fondamenti della presenza mentale,2,3,7,F1.4 B3.1
+F3.2,F,Ānāpānasati: sedici passi sul respiro,3,3,8,F3.1 B2.3
+F3.3,F,Jhāna: gli assorbimenti,3,4,9,F3.2 B2.8
+F3.4,F,Samatha e vipassanā,2,3,8,F3.1
+F3.5,F,Le quattro dimore sublimi,2,2,7,F1.4 B4.1
+F3.6,F,I cinque impedimenti,2,2,8,F3.1
+F3.7,F,I sette fattori del risveglio,3,3,9,F3.4
+F3.8,F,Contemplazioni del corpo e della morte,3,3,8,F3.1 B3.7 V1.2
+F3.9,F,I quaranta oggetti di meditazione,3,4,9,F3.4
+F3.10,F,Meditazione camminata nella tradizione della foresta,2,2,5,B6.2
+F3.11,F,Buona amicizia (kalyāṇamitta),2,2,7,F1.4
+F3.12,F,Retta parola,2,2,7,F1.4
+F4.1,F,Buddhaghosa e il Visuddhimagga,3,4,10,F3.9
+F4.2,F,Sette purificazioni e conoscenze di visione profonda,4,4,11,F4.1
+F4.3,F,I quattro stadi del risveglio,3,3,8,F1.10
+F4.4,F,"Le conoscenze della sofferenza e la ""notte oscura"" moderna",4,4,12,F4.2 V1.3
+F4.5,F,Liberazione improvvisa e graduale,3,3,9,F4.3
+F5.1,F,Rinascita della meditazione laica in Birmania,3,3,8,F3.1
+F5.2,F,Ledi Sayadaw,3,4,9,F5.1
+F5.3,F,Mahāsi Sayadaw e l'annotazione,3,3,9,F5.1 B3.2
+F5.4,F,U Ba Khin e S. N. Goenka,3,3,9,F5.1 B2.5
+F5.5,F,Pa Auk Sayadaw,4,4,10,F5.1 F3.3
+F5.6,F,"U Pandita, Sayadaw U Tejaniya",3,4,10,F5.3
+F5.7,F,Tradizione thailandese della foresta: Ajahn Mun,3,3,6,F2.7
+F5.8,F,Ajahn Chah e i monasteri in Occidente,3,3,7,F5.7
+F5.9,F,Buddhadasa Bhikkhu,3,3,7,F5.7
+F5.10,F,Dhammakaya,3,4,6,F2.7
+F5.11,F,Luang Por Teean: meditazione dinamica del movimento,3,4,6,B6.3
+F5.12,F,Borān kammaṭṭhāna: la tradizione esoterica,4,4,7,F2.3
+F5.13,F,Sri Lanka: riforma e tradizione della foresta,3,4,6,F2.7
+F5.14,F,Cambogia e Laos: pratica e ricostruzione,3,4,6,F2.7
+F5.15,F,Insight Meditation Society e Spirit Rock,3,3,10,F5.3
+F5.16,F,Monachesimo femminile: ordinazione e dibattito,3,3,6,F2.6
+F5.17,F,Santacittarama e il Theravāda in Italia,3,3,8,F5.8
+F5.18,F,Dipa Ma e le maestre laiche,3,3,10,F5.3
+G1.1,G,Nascita del Mahāyāna,2,3,6,F2.2
+G1.2,G,Bodhicitta: la mente del risveglio,2,3,7,G1.1
+G1.3,G,Le sei perfezioni,2,2,7,G1.1
+G1.4,G,Śāntideva,3,3,8,G1.2
+G1.5,G,Scambiare sé con gli altri,3,3,9,G1.4
+G1.6,G,"Bodhisattva celesti: Avalokiteśvara, Mañjuśrī, Tārā",2,2,7,G1.1
+G1.7,G,Natura di Buddha,3,3,7,G1.1
+G1.8,G,Mezzi abili (upāya),2,3,7,G1.1
+G2.1,G,Prajñāpāramitā: Sūtra del Cuore e del Diamante,2,3,7,G1.1
+G2.2,G,Vacuità: assenza di esistenza autonoma,3,3,8,G2.1 F1.7
+G2.3,G,Nāgārjuna e il Madhyamaka,3,3,9,G2.2
+G2.4,G,Il tetralemma,3,3,10,G2.3
+G2.5,G,Due verità,3,3,10,G2.3
+G2.6,G,Prāsaṅgika e Svātantrika,4,4,10,G2.3
+G2.7,G,Vacuità della vacuità; nessuna tesi,3,4,10,G2.3
+G2.8,G,Contemplare la vacuità,3,4,9,G2.2 B3.5
+G2.9,G,Le cose e i loro confini: il carro di Milinda,2,2,8,F1.6
+G3.1,G,Asaṅga e Vasubandhu,3,3,7,G1.1
+G3.2,G,Solo mente: le interpretazioni,3,4,8,G3.1
+G3.3,G,Coscienza deposito e semi,3,4,9,G3.2
+G3.4,G,Tre nature,4,4,9,G3.2
+G3.5,G,Trasformazione della base,4,4,10,G3.3
+G3.6,G,Pramāṇa: conoscere in modo valido,4,4,8,G3.1
+G3.7,G,Autoconsapevolezza riflessiva (svasaṃvedana),4,4,9,G3.6
+G3.8,G,Percezione nuda e concetto,4,4,9,G3.6
+G3.9,G,La ruota delle ragioni come addestramento,4,4,9,G3.6
+G4.1,G,Sūtra del Loto,2,3,8,G1.8
+G4.2,G,Avataṃsaka e la rete di Indra,3,3,9,G2.2
+G4.3,G,Vimalakīrti: il silenzio e il laico,3,3,8,G2.1
+G4.4,G,Laṅkāvatāra,4,4,9,G3.2
+G4.5,G,Diffusione lungo la Via della seta,2,2,7,G1.1
+G4.6,G,Traduzione in cinese e tibetano,3,3,8,G4.5
+G4.7,G,Nālandā e le università buddhiste,2,3,7,G1.1
+G4.8,G,Dibattito di Samye: improvviso o graduale,3,4,10,G4.7 F4.5
+G4.9,G,Bhāvanākrama di Kamalaśīla,4,4,11,G4.8
+H1.1,H,Buddhismo tantrico indiano,3,3,7,G1.1 D1.1
+H1.2,H,Mahāsiddha,3,3,8,H1.1
+H1.3,H,"Rifugio, voto, iniziazione",3,3,8,H1.1
+H1.4,H,Pratiche preliminari (ngöndro),3,3,9,H1.3
+H1.5,H,Yoga della divinità,3,4,9,H1.3 B5.5
+H1.6,H,Maṇḍala e mantra,3,3,8,H1.1 B5.6
+H1.7,H,Stadio di generazione e di completamento,4,4,10,H1.5
+H1.8,H,Rapporto maestro-discepolo: senso e rischi,3,3,9,H1.3 V3.1
+H1.9,H,Dakini e principio femminile,3,4,8,H1.1
+H2.1,H,Nyingma,3,3,8,H1.1
+H2.2,H,"Kagyu: Marpa, Milarepa, Gampopa",3,3,9,H1.2
+H2.3,H,"Karma, Drikung, Drukpa e altri rami Kagyu",4,4,10,H2.2
+H2.4,H,Sakya,3,3,8,H1.1
+H2.5,H,Kadam e Geluk: Atiśa e Tsongkhapa,3,3,10,G2.3 H1.1
+H2.6,H,"Jonang e la ""vacuità d'altro""",4,4,8,G1.7
+H2.7,H,Bön,3,4,3,A1.6
+H2.8,H,Rimé: movimento non settario,3,4,10,H2.1 H2.2 H2.4
+H2.9,H,Chöd e Shijé: Machig Labdrön,4,4,9,H2.1
+H2.10,H,Shangpa Kagyu,4,4,9,H1.2
+H2.11,H,Dalai Lama e buddhismo tibetano in esilio,2,2,8,G1.2
+H2.12,H,"Buddhismo in Bhutan, Sikkim, Ladakh",3,3,10,H2.2
+H2.13,H,"Buddhismo mongolo, buriato, tuvano, calmucco",3,4,11,H2.5
+H2.14,H,"Yoginī e maestre tibetane: Yeshe Tsogyal, Khandro",3,4,9,H1.9
+H3.1,H,Śamatha in nove stadi,3,3,8,B2.8 G4.7
+H3.2,H,Lojong: addestrare la mente,2,3,8,G1.2
+H3.3,H,Tonglen: dare e ricevere,3,3,9,H3.2
+H3.4,H,Lamrim: contemplazioni graduali,3,3,11,H2.5
+H3.5,H,Dibattito monastico,2,3,8,G4.7
+H3.6,H,Mahāmudrā,4,4,10,H2.2 H1.4
+H3.7,H,Dzogchen: riconoscere la natura della mente,4,4,10,H2.1 H1.4
+H3.8,H,Trekchö e tögal: descrizione,4,4,11,H3.7
+H3.9,H,Sei yoga di Nāropa,4,4,11,H1.7
+H3.10,H,Tummo: calore interno,4,4,12,H3.9 V1.4 B6.4
+H3.11,H,Yoga del sogno e del sonno,4,4,12,H3.9 B6.6
+H3.12,H,Bardo e preparazione alla morte,3,4,9,H1.3 B3.7
+H3.13,H,"Prostrazioni, circumambulazione, mulini di preghiera",1,2,6,B6.3
+H3.14,H,Maṇḍala di sabbia,2,2,5,B5.6
+H3.15,H,Yantra yoga e trulkhor,4,4,11,H1.7 B6.3
+H3.16,H,Ritiro al buio: descrizione e rischi,4,4,5,B7.2 V1.4
+H3.17,H,Ritiro di tre anni,3,4,10,H1.4 B7.2
+H4.1,H,Chögyam Trungpa e Shambhala: eredità e controversie,3,3,10,H2.2 V3.2
+H4.2,H,FPMT e Istituto Lama Tzong Khapa di Pomaia,2,2,9,H2.11
+H4.3,H,Namkhai Norbu e la Comunità Dzogchen in Toscana,3,3,9,H2.1
+H4.4,H,"Tergar, Rigpa e altre reti: insegnamento e crisi",3,3,9,H2.1 V3.2
+H4.5,H,"Pema Chödrön, Matthieu Ricard, Mingyur Rinpoche",2,2,9,H2.11
+H4.6,H,"Tibetologia italiana: Desideri, Tucci",3,3,3,A2.6
+I1.1,I,"Tiantai: Zhiyi, fermarsi e vedere",3,3,9,G4.1 B1.1
+I1.2,I,Tremila mondi in un pensiero,4,4,10,I1.1
+I1.3,I,Huayan,3,4,10,G4.2
+I1.4,I,Faxiang,4,4,9,G3.2
+I1.5,I,Zhenyan,3,4,8,H1.1
+I1.6,I,Terra Pura cinese (nianfo),2,3,8,G1.6 B5.1
+I1.7,I,Chan: Bodhidharma e la nascita di una tradizione,2,3,7,G1.1
+I1.8,I,Huineng e il Sūtra della Piattaforma,3,3,8,I1.7
+I1.9,I,Scuola del Nord e del Sud,3,4,9,I1.8
+I1.10,I,Cinque case del Chan,3,4,9,I1.8
+I1.11,I,"Mazu, Linji, Dongshan",3,3,9,I1.8
+I1.12,I,Critica della parola: Dahui e Hongzhi,4,4,10,I1.11
+I1.13,I,Pratica congiunta Chan e Terra Pura,3,3,9,I1.6 I1.7
+I1.14,I,"Riforma moderna: Taixu, Xuyun, Sheng Yen",3,3,8,I1.7
+I1.15,I,"Buddhismo umanistico: Fo Guang Shan, Tzu Chi",2,3,9,I1.6
+I1.16,I,Logica buddhista in Cina e Giappone,4,4,9,G3.6
+I1.17,I,Malattia da meditazione nei testi cinesi e giapponesi,4,4,10,I1.1 V1.3
+I2.1,I,Sei scuole di Nara,4,4,9,G4.6
+I2.2,I,Tendai e il monte Hiei,3,3,10,I1.1
+I2.3,I,Shingon: Kūkai,3,3,9,I1.5
+I2.4,I,Ajikan: contemplare la lettera A,3,3,10,I2.3 B5.6
+I2.5,I,Hōnen e la Jōdo-shū,3,3,9,I1.6
+I2.6,I,Shinran e la Jōdo Shinshū,3,3,10,I2.5
+I2.7,I,Ippen e il nembutsu danzante,4,4,10,I2.5
+I2.8,I,Nichiren e la recitazione del Loto,2,3,9,G4.1 B5.1
+I2.9,I,Sōka Gakkai e Risshō Kōsei-kai,2,3,10,I2.8
+I2.10,I,Kaihōgyō: i monaci maratoneti,3,3,11,I2.2 B6.2
+I2.11,I,Naikan: esame di gratitudine,2,3,9,I1.6
+I2.12,I,Shugendō: gli asceti della montagna,3,4,10,K2.1 I2.3
+I3.1,I,Zen Rinzai: Eisai e Hakuin,2,3,8,I1.7
+I3.2,I,Zen Sōtō: Dōgen,2,3,8,I1.7
+I3.3,I,Zen Ōbaku,4,4,10,I1.13
+I3.4,I,Zazen: solo sedersi (shikantaza),2,3,9,I3.2 B6.1
+I3.5,I,Kōan,3,3,9,I3.1
+I3.6,I,Kenshō e satori,3,3,10,I3.5 F4.5
+I3.7,I,Sesshin e vita in monastero,2,3,10,I3.4 B7.2
+I3.8,I,Dōgen: pratica e risveglio sono uno,3,4,9,I3.2
+I3.9,I,Essere-tempo (uji),4,4,10,I3.8
+I3.10,I,Sanbō Kyōdan e zen per laici,3,3,9,I3.1 I3.2
+I3.11,I,D. T. Suzuki e lo zen in Occidente,2,3,9,I3.1 A3.7
+I3.12,I,"Shunryu Suzuki, Deshimaru, Aitken",2,3,9,I3.2
+I3.13,I,Zen e guerra: la critica di Victoria,3,3,10,I3.11 V3.4
+I3.14,I,Lo zen in Italia: Fudenji e altri centri,2,2,10,I3.12
+I3.15,I,Scuola di Kyoto,4,4,10,I3.8
+I3.16,I,Maestre zen: da Moshan Liaoran a oggi,3,3,10,I1.10
+I4.1,I,Via del tè,1,2,3,B6.7
+I4.2,I,Calligrafia e pittura a inchiostro,2,2,5,B5.6
+I4.3,I,Haiku,1,1,3,B7.5
+I4.4,I,Giardini secchi,1,1,3,B7.6
+I4.5,I,Ikebana,1,2,3,B6.7
+I4.6,I,Shakuhachi e soffio,2,3,4,B5.9
+I4.7,I,Tiro con l'arco (kyūdō),2,2,6,B6.3
+I4.8,I,Cucina del tempio,1,2,3,B6.7
+I4.9,I,"Estetica: wabi, sabi, ma, yūgen",2,2,4,I4.1
+I5.1,I,Seon coreano: Jinul,3,3,8,I1.7
+I5.2,I,Wonhyo,3,4,10,G4.2
+I5.3,I,Hwadu: la frase chiave,3,4,10,I5.1 I3.5
+I5.4,I,Seung Sahn e Kwan Um,3,3,9,I5.1
+I5.5,I,Won Buddhism,3,4,9,I5.1
+I5.6,I,Thiền vietnamita,2,3,8,I1.7
+I5.7,I,Thích Nhất Hạnh e Plum Village,2,2,9,I5.6
+I5.8,I,Buddhismo impegnato,2,2,10,I5.7
+I5.9,I,Trúc Lâm e la tradizione reale,4,4,9,I5.6
+J1.1,J,Neiye: coltivazione interiore,3,3,3,A1.6
+J1.2,J,Laozi e il Daodejing,2,2,3,A1.6
+J1.3,J,Zhuangzi,2,3,4,J1.2
+J1.4,J,Wuwei: agire senza forzare,2,2,4,J1.2 B1.7
+J1.5,J,Ziran: spontaneità,2,2,4,J1.2
+J1.6,J,Sedere nella dimenticanza (zuowang),2,3,5,J1.3
+J1.7,J,Digiuno del cuore-mente (xinzhai),3,3,5,J1.3
+J1.8,J,Il cuoco Ding e l'abilità senza pensiero,2,2,5,J1.3
+J1.9,J,"Yin e yang, cinque fasi",1,2,3,A1.6
+J1.10,J,Laozi e lingua: il dao che si può dire,2,2,4,J1.2
+J2.1,J,Maestri Celesti,2,3,4,J1.2
+J2.2,J,Shangqing: visualizzazioni e viaggio interiore,3,4,5,J2.1 B5.5
+J2.3,J,Lingbao,4,4,5,J2.1
+J2.4,J,Quanzhen: la completa realtà,3,3,8,J2.1 I1.7
+J2.5,J,Zhengyi,3,4,5,J2.1
+J2.6,J,Longmen,4,4,9,J2.4
+J2.7,J,Monte Wudang,2,2,5,J2.1
+J2.8,J,"Il daoismo e le donne: Sun Bu'er, nüdan",4,4,9,J2.4
+J2.9,J,Daoismo contemporaneo in Cina e fuori,3,3,9,J2.4 J2.5
+J3.1,J,Custodire l'Uno,3,3,4,J1.1
+J3.2,J,Osservazione interiore (neiguan),3,4,6,J2.2
+J3.3,J,Alchimia interna (neidan),4,4,9,J2.4
+J3.4,J,"Jing, qi, shen",2,3,4,J1.9
+J3.5,J,I tre campi del cinabro,3,3,5,J3.4
+J3.6,J,Orbita microcosmica: tradizione e cautele,4,4,10,J3.3 V1.2
+J3.7,J,Daoyin: guidare e distendere,1,2,6,B6.3
+J3.8,J,Nutrire la vita (yangsheng),2,2,5,J1.4
+J3.9,J,Alchimia esterna: storia,3,3,5,J2.1
+J3.10,J,"Dieta, sonno, stagioni",2,2,6,J3.8
+J3.11,J,Respiro embrionale: descrizione,4,4,10,J3.3 V1.4
+J3.12,J,Quiete seduta (jingzuo) daoista,2,3,6,B2.1 J1.6
+K1.1,K,Coltivazione di sé nei Dialoghi,2,2,3,A1.6
+K1.2,K,Rito (li) come disciplina dell'attenzione,2,3,4,K1.1
+K1.3,K,Mencio: i germogli della bontà,2,3,4,K1.1
+K1.4,K,Xunzi e l'educazione del desiderio,3,3,4,K1.1
+K1.5,K,"Neoconfucianesimo: Zhou Dunyi, Cheng, Zhu Xi",3,3,8,K1.3 I1.7
+K1.6,K,Sedersi in quiete e mezza giornata di studio,3,3,9,K1.5 B2.1
+K1.7,K,Investigare le cose,3,3,9,K1.5
+K1.8,K,Wang Yangming: conoscere e agire sono uno,3,3,9,K1.5
+K1.9,K,Esame quotidiano di sé,2,2,4,K1.1
+K1.10,K,"Confucianesimo coreano: Yi Hwang, Yi I",4,4,9,K1.5
+K1.11,K,Confucianesimo giapponese,4,4,9,K1.5
+K1.12,K,Nuovo confucianesimo del Novecento,4,4,10,K1.8
+K2.1,K,"Shintō: kami, purezza, luoghi",1,2,3,A1.6
+K2.2,K,Misogi: purificazione con l'acqua,3,3,4,K2.1 V1.2
+K2.3,K,Bagno di foresta (shinrin-yoku),1,1,3,B7.5
+K2.4,K,"Religioni nuove: Tenrikyō, Ōmoto",3,4,4,K2.1
+K2.5,K,Terapia di Morita,3,3,10,I3.4
+K3.1,K,Sciamanesimo coreano (musok),3,3,8,R1.2
+K3.2,K,Donghak e Cheondogyo,4,4,9,K1.5
+K3.3,K,Caodaismo,3,4,9,I5.6
+K3.4,K,Hoahaoismo,4,4,9,I5.6
+K3.5,K,Kejawen e Subud in Indonesia,3,4,6,C3.4 Q4.6
+K3.6,K,Induismo balinese,3,3,6,C3.4
+K3.7,K,Religione popolare cinese,2,3,5,J2.1
+K3.8,K,Yiguandao e società di redenzione,4,4,6,K3.7
+K3.9,K,Culti dei nat e degli spiriti nel Sud-est asiatico,3,3,4,A3.9
+K3.10,K,"Religioni dei popoli dell'altopiano: Hmong, Dai",4,4,8,R1.2
+L1.1,L,Taijiquan: storia documentata e leggende,1,2,4,J1.9
+L1.2,L,Stile Chen,2,2,5,L1.1
+L1.3,L,Stile Yang,1,2,5,L1.1
+L1.4,L,"Stili Wu, Wu (Hao), Sun",2,3,5,L1.1
+L1.5,L,"Principi: radicamento, rilassamento, continuità",2,2,6,L1.1 B6.3
+L1.6,L,Spinta con le mani (tuishou): ascoltare attraverso il contatto,2,3,7,L1.5
+L1.7,L,Xingyiquan e Baguazhang,3,3,5,L1.1
+L1.8,L,Yiquan e postura del palo,3,3,7,L1.5
+L1.9,L,Forme moderne e semplificate (24 posizioni),1,1,6,L1.3
+L2.1,L,Che cos'è il qigong: un nome moderno per pratiche antiche,1,2,7,J3.7
+L2.2,L,Otto pezzi di broccato,1,1,8,L2.1
+L2.3,L,Yijinjing e Xisuijing,2,3,8,L2.1
+L2.4,L,Gioco dei cinque animali,1,1,8,L2.1
+L2.5,L,Zhan zhuang,1,2,8,L2.1
+L2.6,L,Qigong medico,2,3,8,L2.1 U4.7
+L2.7,L,Falun Gong: pratica e vicende politiche,3,3,8,L2.1
+L2.8,L,Febbre del qigong in Cina,3,3,8,L2.1
+L2.9,L,Deviazioni da qigong: una categoria clinica,3,4,9,L2.8 V1.3
+L3.1,L,Shaolin: storia e mito,1,2,6,B6.3
+L3.2,L,Judo e l'educazione secondo Kanō,1,1,6,B6.3
+L3.3,L,Aikidō e Ueshiba,1,2,6,B6.3
+L3.4,L,Karate-dō: via e tecnica,1,2,6,B6.3
+L3.5,L,"Kendō e spada: mushin, zanshin",2,2,10,I3.4
+L3.6,L,Kalaripayattu,2,3,6,B6.3
+L3.7,L,Pencak silat,3,3,6,B6.3
+L3.8,L,Capoeira,1,2,6,B6.3
+L3.9,L,Allenare la calma sotto pressione,2,2,11,L3.5
+L4.1,L,Danza dei dervisci,2,2,8,Q4.4
+L4.2,L,Danze classiche indiane come offerta,2,2,6,C3.4
+L4.3,L,Nō e gesto essenziale,2,3,5,I4.9
+L4.4,L,Butō,3,3,6,L4.3
+L4.5,L,Danza sacra di Gurdjieff,3,4,4,S3.3
+L4.6,L,Danze di pace universale,2,2,6,S3.4
+L4.7,L,Contact improvisation,2,2,6,B4.7
+L4.8,L,Authentic Movement,3,3,7,B6.8
+L4.9,L,5Ritmi e danza estatica contemporanea,2,2,7,B6.8
+L4.10,L,Danza e trance nel Mediterraneo: tarantismo,2,3,6,R5.2
+L5.1,L,Feldenkrais,2,2,6,B6.3
+L5.2,L,Tecnica Alexander,2,2,6,B6.3
+L5.3,L,Eutonia di Gerda Alexander,3,3,5,B2.5
+L5.4,L,Sensory Awareness: Gindler e Selver,3,3,5,B2.5
+L5.5,L,Body-Mind Centering,3,3,6,L5.4
+L5.6,L,Focusing di Gendlin,3,3,6,B3.1
+L5.7,L,Training autogeno,2,2,5,B2.5
+L5.8,L,Rilassamento muscolare progressivo,1,1,5,B2.5
+L5.9,L,Propriocezione ed enterocezione: educare a sentire,2,2,5,B2.5
+M1.1,M,Esercizi spirituali: la lettura di Pierre Hadot,2,3,2,A1.5
+M1.2,M,"Orfici e pitagorici: silenzio, memoria, esame serale",2,3,3,M1.1
+M1.3,M,"Parmenide ed Empedocle: poesia, incubazione, visione",3,3,3,M1.1
+M1.4,M,"Socrate: stare fermo, domandare, il demone",2,2,3,M1.1
+M1.5,M,Platone: contemplazione delle Idee e preparazione alla morte,2,3,4,M1.4
+M1.6,M,Aristotele: la vita contemplativa,3,3,3,M1.1
+M1.7,M,Cinici: ascesi e franchezza,2,2,4,M1.4
+M1.8,M,Scettici: sospendere il giudizio,2,3,4,M1.4
+M1.9,M,Pirrone in India: ipotesi e prove,4,4,5,M1.8 F1.11
+M1.10,M,Epicuro: il giardino e il piacere sobrio,2,2,3,M1.1
+M2.1,M,Distinguere ciò che dipende da noi,2,2,3,M1.1
+M2.2,M,Esame di coscienza in Seneca,2,2,4,M2.1
+M2.3,M,Marco Aurelio: scrivere a se stessi,2,2,4,M2.1 B5.4
+M2.4,M,Epitteto: rappresentazioni e assenso,2,3,4,M2.1
+M2.5,M,Sguardo dall'alto,2,2,5,M2.3
+M2.6,M,Premeditazione dei mali,2,3,4,M2.1 V1.2
+M2.7,M,Attenzione (prosochē),2,3,5,M2.4
+M2.8,M,Stoicismo contemporaneo e terapia cognitiva,2,3,5,M2.4
+M3.1,M,Plotino: ritorno all'Uno,3,3,5,M1.5
+M3.2,M,"Togliere, non aggiungere: scolpire la propria statua",3,3,6,M3.1
+M3.3,M,"Porfirio, Giamblico e la teurgia",4,4,6,M3.1
+M3.4,M,Proclo,4,4,7,M3.3
+M3.5,M,Ipazia e la scuola di Alessandria,2,3,5,M1.5
+M4.1,M,Misteri eleusini,2,3,3,A1.6
+M4.2,M,"Culti di Dioniso, Iside, Mitra",2,3,4,M4.1
+M4.3,M,Corpus Hermeticum: rinascita e silenzio,3,4,6,M3.1
+M4.4,M,Gnosticismi e Nag Hammadi,3,3,7,M4.3
+M4.5,M,Manicheismo,3,4,8,M4.4
+M4.6,M,Mandei,3,4,8,M4.4
+M4.7,M,Tradizioni egizie: rito e contemplazione del cuore,3,3,4,M4.1
+M4.8,M,Oracoli e incubazione,2,3,4,M4.1
+N1.1,N,Preghiera ebraica: Shemà e Amidà,1,2,2,B5.7
+N1.2,N,Shabbat: smettere come pratica,1,1,2,A1.5
+N1.3,N,Studio della Torah come contemplazione,2,2,3,N1.1 B5.3
+N1.4,N,Kavanà: l'intenzione,2,2,3,N1.1
+N1.5,N,Salmi e canto,1,2,3,B5.2
+N1.6,N,Profezia e visione nella Bibbia ebraica,2,3,3,N1.1
+N1.7,N,Terapeuti ed Esseni,3,3,4,N1.6
+N1.8,N,Benedizioni quotidiane,1,1,3,N1.1
+N1.9,N,Discussione talmudica a coppie (chavrutà),2,3,4,N1.3
+N2.1,N,Merkavà e Hekhalot: ascese al trono,3,4,4,N1.6
+N2.2,N,Sefer Yetzirà: lettere e numeri,3,4,5,N2.1
+N2.3,N,Ḥasidei Ashkenaz,4,4,4,N1.4
+N2.4,N,Baḥya ibn Paquda e i doveri del cuore,3,3,7,N1.4 Q2.2
+N2.5,N,Maimonide: contemplazione intellettuale e attributi negativi,3,3,4,N1.3
+N2.6,N,Abraham Maimonide e il pietismo ebraico-sufi in Egitto,4,4,7,N2.5 Q2.2
+N2.7,N,Qabbalà: origini in Provenza e Catalogna,3,3,6,N2.2
+N2.8,N,Zohar,3,4,7,N2.7
+N2.9,N,Le dieci sefirot,3,3,7,N2.7
+N2.10,N,Ein Sof e il nulla divino,4,4,8,N2.9
+N2.11,N,Abraham Abulafia: combinare le lettere,4,4,6,N2.2
+N3.1,N,Mosè Cordovero,4,4,8,N2.8
+N3.2,N,"Isacco Luria: contrazione, rottura, riparazione",3,4,8,N2.8
+N3.3,N,Ḥayyim Vital e le porte della santità,4,4,9,N3.2
+N3.4,N,Meditazioni sulle unificazioni (yichudim),4,4,9,N3.2
+N3.5,N,Sabbatianesimo: crisi e lezioni,4,4,9,N3.2
+N3.6,N,Ramḥal (Luzzatto): etica e mistica in Italia,3,4,9,N3.2
+N3.7,N,"Qabbalà cristiana: Pico, Reuchlin",3,4,7,N2.7
+N3.8,N,Qabbalà sefardita: Shalom Sharabi,4,4,10,N3.4
+N4.1,N,Baal Shem Tov: gioia e presenza,2,3,4,N1.4
+N4.2,N,Devequt: adesione a Dio,3,3,5,N4.1
+N4.3,N,Ḥabad: contemplazione (hitbonenut),3,4,5,N4.1
+N4.4,N,Rabbi Naḥman e l'hitbodedut,2,3,5,N4.1
+N4.5,N,Niggun: melodia senza parole,1,2,3,B5.2
+N4.6,N,Kalonymus Shapira: meditazione nel ghetto,3,3,6,N4.2
+N4.7,N,Musar: lavorare sul carattere,2,2,4,N1.4
+N4.8,N,Buber e il dialogo io-tu,2,3,5,N4.1
+N4.9,N,Mitnagdim e la critica allo ḥasidismo,3,4,5,N4.1
+N5.1,N,Rinnovamento ebraico: Schachter-Shalomi,3,3,5,N4.1
+N5.2,N,Aryeh Kaplan e la riscoperta della meditazione ebraica,3,3,4,N1.4
+N5.3,N,Heschel: stupore e azione,2,3,3,N1.2
+N5.4,N,Simone Weil: attenzione e attesa,2,3,2,A1.2
+N5.5,N,Meditazione ebraica e mindfulness oggi,2,3,9,N1.4 S1.1
+N5.6,N,"Tradizioni ebraiche etiopi, yemenite, italiane",3,3,3,N1.1
+N5.7,N,Caraiti e Samaritani,4,4,3,N1.1
+O1.1,O,Preghiera nel Nuovo Testamento,1,2,2,B5.7
+O1.2,O,Padri e Madri del deserto,2,2,3,O1.1
+O1.3,O,Evagrio Pontico: pensieri e quiete,2,3,4,O1.2
+O1.4,O,Gli otto pensieri,2,3,5,O1.3
+O1.5,O,Origene e la lettura spirituale,3,3,3,O1.1
+O1.6,O,Gregorio di Nissa: la tenebra luminosa,3,3,4,O1.5
+O1.7,O,Macario e la preghiera del cuore,2,3,4,O1.2
+O1.8,O,"Diadoco, Barsanufio, Giovanni Climaco",3,4,5,O1.3
+O1.9,O,Monachesimo di Pacomio e Basilio,2,3,4,O1.2
+O1.10,O,Stiliti e forme estreme di ascesi,3,3,4,O1.2
+O2.1,O,Dionigi Areopagita: teologia mistica,3,3,6,O1.6 M3.1
+O2.2,O,Massimo il Confessore,4,4,7,O2.1
+O2.3,O,Simeone il Nuovo Teologo,3,4,5,O1.7
+O2.4,O,Esicasmo,3,3,6,O1.8
+O2.5,O,Preghiera di Gesù,2,2,5,O1.7 B5.1
+O2.6,O,Preghiera e respiro nell'esicasmo: cautele dei maestri,3,4,7,O2.4 O2.5 V1.2
+O2.7,O,Gregorio Palamas: essenza ed energie,4,4,7,O2.4
+O2.8,O,Filocalia,3,3,7,O2.4
+O2.9,O,Monte Athos,2,2,4,O1.2
+O2.10,O,Icone: teologia dello sguardo,2,2,5,B5.6
+O2.11,O,Racconti di un pellegrino russo,2,2,6,O2.5
+O2.12,O,"Startsy: Serafino di Sarov, Optina",3,3,7,O2.4
+O2.13,O,Nil Sorskij e i non possessori,4,4,7,O2.4
+O2.14,O,Vecchi credenti,4,4,8,O2.13
+O2.15,O,Monachesimo romeno e Paisij Veličkovskij,3,4,8,O2.8
+O2.16,O,"Chiesa ortodossa contemporanea: Sofronio, Bloom",3,3,6,O2.5
+O3.1,O,Isacco di Ninive e la mistica siriaca,3,4,5,O1.3
+O3.2,O,Giovanni di Dalyatha e altri siriaci,4,4,6,O3.1
+O3.3,O,Monachesimo copto,2,3,4,O1.2
+O3.4,O,Matta el Meskin,3,4,5,O3.3
+O3.5,O,Tradizione etiope ed eritrea,3,3,4,O1.2
+O3.6,O,Tradizione armena: Gregorio di Narek,3,4,5,O1.6
+O3.7,O,Tradizione georgiana,4,4,7,O2.4
+O3.8,O,"Chiesa d'Oriente in Persia, India, Cina",3,4,3,O1.1
+O3.9,O,Cristiani di san Tommaso in Kerala,3,3,4,O3.8
+O3.10,O,Maroniti e melchiti,4,4,3,O1.1
+P1.1,P,Agostino: interiorità e memoria,2,3,3,O1.1
+P1.2,P,Cassiano: ponte tra Egitto e Occidente,3,3,5,O1.3
+P1.3,P,"Benedetto: preghiera, lavoro, stabilità",2,2,4,O1.2
+P1.4,P,Liturgia delle ore,2,2,5,P1.3 B7.7
+P1.5,P,Lectio divina: i quattro gradini,2,2,5,P1.3 B5.3
+P1.6,P,Monachesimo irlandese,2,3,4,O1.2
+P1.7,P,"Cluniacensi, Cistercensi, Bernardo",2,3,5,P1.3
+P1.8,P,Certosini: solitudine e silenzio,2,3,6,P1.3 B7.3
+P1.9,P,Camaldolesi e Vallombrosani,3,3,5,P1.3
+P1.10,P,Gregorio Magno: vita attiva e contemplativa,3,3,4,P1.1
+P1.11,P,Canto gregoriano,2,2,6,P1.4
+P1.12,P,Guglielmo di Saint-Thierry,4,4,6,P1.7
+P2.1,P,Ildegarda di Bingen,2,2,5,P1.3
+P2.2,P,"Vittorini: pensare, meditare, contemplare",3,3,6,P1.5
+P2.3,P,Francesco d'Assisi e la contemplazione del creato,1,2,3,O1.1
+P2.4,P,Chiara d'Assisi: lo specchio,2,3,4,P2.3
+P2.5,P,Bonaventura: itinerario della mente,3,3,4,P2.3
+P2.6,P,Tommaso d'Aquino sulla contemplazione,3,3,5,P1.10
+P2.7,P,"Beghine: Hadewijch, Matilde, Margherita Porete",3,3,6,P1.7
+P2.8,P,Meister Eckhart: distacco e fondo dell'anima,3,3,7,O2.1
+P2.9,P,"Taulero, Suso, Teologia tedesca",3,4,8,P2.8
+P2.10,P,Ruusbroec,4,4,7,P2.7
+P2.11,P,Nube della non conoscenza,3,3,7,O2.1
+P2.12,P,Giuliana di Norwich,2,3,5,P1.3
+P2.13,P,"Richard Rolle, Walter Hilton, Margery Kempe",3,4,8,P2.11
+P2.14,P,Caterina da Siena e Angela da Foligno,2,3,4,P2.3
+P2.15,P,Devotio moderna e Imitazione di Cristo,3,3,7,P2.7
+P2.16,P,Jacopone da Todi e la lauda,2,3,4,P2.3
+P2.17,P,Gioacchino da Fiore,3,4,6,P1.7
+P2.18,P,Nicola Cusano: dotta ignoranza e coincidenza degli opposti,3,4,8,P2.8
+P3.1,P,Ignazio di Loyola: Esercizi spirituali,2,3,6,P1.5 B5.5
+P3.2,P,Esame e discernimento ignaziano,2,2,7,P3.1
+P3.3,P,Teresa d'Avila: il castello interiore,2,3,6,P1.5
+P3.4,P,Giovanni della Croce: la notte oscura,3,3,7,P3.3
+P3.5,P,Notte oscura e depressione: distinguere,3,4,8,P3.4 V1.3
+P3.6,P,Francesco di Sales,3,3,7,P3.3
+P3.7,P,"Quietismo: Molinos, Guyon, Fénelon",3,4,8,P3.4
+P3.8,P,Lorenzo della Risurrezione: la presenza nelle faccende,2,2,5,P1.3
+P3.9,P,Caterina da Genova,3,3,5,P2.14
+P3.10,P,Maria Maddalena de' Pazzi e Veronica Giuliani,3,4,7,P3.3
+P3.11,P,Rosario,1,1,5,B5.1
+P3.12,P,Adorazione silenziosa,1,2,3,B2.1
+P3.13,P,"Scuola francese: Bérulle, Olier",4,4,8,P3.6
+P4.1,P,"Lutero: oratio, meditatio, tentatio",2,3,6,P1.5
+P4.2,P,Puritani e meditazione,3,4,7,P4.1
+P4.3,P,Quaccheri: attesa silenziosa,1,2,4,B2.9
+P4.4,P,Jakob Böhme,3,4,9,P2.9
+P4.5,P,Pietismo e Fratelli moravi,3,3,7,P4.1
+P4.6,P,Metodismo: disciplina del metodo,3,3,8,P4.5
+P4.7,P,Anabattisti e Gelassenheit,3,3,7,P4.1
+P4.8,P,Shaker,3,3,5,P4.3
+P4.9,P,Swedenborg,3,4,10,P4.4
+P4.10,P,"Anglicani: poeti metafisici, Evelyn Underhill",3,3,8,P2.11
+P4.11,P,Pentecostalismo: preghiera e glossolalia,3,3,3,O1.1
+P4.12,P,Spirituals e silenzio nelle chiese afroamericane,2,3,3,O1.1
+P4.13,P,Howard Thurman,2,3,4,P4.12
+P5.1,P,Charles de Foucauld,2,3,4,O1.2
+P5.2,P,Teresa di Lisieux ed Edith Stein,2,3,7,P3.3
+P5.3,P,Thomas Merton,2,3,6,P1.7
+P5.4,P,Centering Prayer,3,3,8,P2.11 B5.1
+P5.5,P,John Main e la World Community for Christian Meditation,2,2,6,O2.5
+P5.6,P,Taizé,1,1,3,B5.2
+P5.7,P,"Bede Griffiths, Le Saux, Monchanin: ashram cristiani",3,3,8,C4.2 P1.3
+P5.8,P,"Zen cristiano: Lassalle, Jäger, Kadowaki",3,3,10,I3.10 P3.1
+P5.9,P,Dialogo interreligioso monastico,3,3,7,P5.3
+P5.10,P,"Bose, Romena, Camaldoli e altri luoghi italiani",2,2,5,P1.3
+P5.11,P,Teologia della liberazione e contemplazione nell'azione,3,3,7,P3.1
+P5.12,P,Richard Rohr e la spiritualità contemplativa popolare,2,2,7,P5.3
+P5.13,P,Raimon Panikkar,3,4,9,P5.7
+P5.14,P,Mistica quotidiana di Rahner e de Certeau,3,4,8,P3.2
+Q1.1,Q,Preghiera rituale (salāt) come disciplina del corpo e dell'attenzione,1,2,2,B5.7
+Q1.2,Q,Recitazione del Corano,1,2,3,B5.2
+Q1.3,Q,Tafakkur e tadabbur: riflettere sui segni e sul testo,2,2,4,Q1.2
+Q1.4,Q,Ramadan e i'tikāf: digiuno e ritiro,2,2,5,B6.5
+Q1.5,Q,Iḥsān: come se lo vedessi,2,2,3,Q1.1
+Q1.6,Q,I novantanove nomi,2,2,4,Q1.2
+Q1.7,Q,Asceti dei primi secoli: Ḥasan al-Baṣrī,2,3,4,Q1.5
+Q1.8,Q,Rābiʿa al-ʿAdawiyya: amore senza calcolo,2,3,5,Q1.7
+Q2.1,Q,Muḥāsibī: esame di sé,3,3,5,Q1.7
+Q2.2,Q,Junayd e la sobrietà,3,3,6,Q2.1
+Q2.3,Q,Bisṭāmī e l'ebbrezza,3,3,7,Q2.2
+Q2.4,Q,"Ḥallāj: ""Io sono il Vero""",3,3,8,Q2.3
+Q2.5,Q,Fanāʾ e baqāʾ: estinzione e permanenza,3,4,7,Q2.2
+Q2.6,Q,Stazioni e stati,3,3,7,Q2.2
+Q2.7,Q,"Al-Qushayrī, al-Hujwīrī, al-Sarrāj: i manuali",3,4,8,Q2.6
+Q2.8,Q,Al-Ghazālī: crisi e vivificazione,3,3,9,Q2.7
+Q2.9,Q,L'anima e i suoi gradi (nafs),3,3,8,Q2.6
+Q2.10,Q,Suhrawardī e la filosofia dell'illuminazione,4,4,10,Q2.8
+Q2.11,Q,Ibn ʿArabī: unità dell'essere e immaginazione,4,4,8,Q2.5
+Q2.12,Q,Najm al-Dīn Kubrā: visioni di luci,4,4,8,Q2.6
+Q3.1,Q,Rūmī e il Mathnawī,2,2,6,Q1.8
+Q3.2,Q,ʿAṭṭār: il verbo degli uccelli,2,3,6,Q1.8
+Q3.3,Q,Ḥāfeẓ e Saʿdī,2,3,7,Q3.1
+Q3.4,Q,Yunus Emre,3,3,7,Q3.1
+Q3.5,Q,Ibn al-Fāriḍ,4,4,9,Q2.11
+Q3.6,Q,Traduzioni moderne di Rūmī: che cosa scompare,2,3,7,Q3.1
+Q4.1,Q,Dhikr: ricordo ripetuto,2,2,5,B5.1 Q1.6
+Q4.2,Q,Dhikr silenzioso e vocale,2,3,6,Q4.1
+Q4.3,Q,Murāqaba: vigilanza,3,3,8,Q4.1 Q2.6
+Q4.4,Q,"Samāʿ: ascolto, musica, movimento",2,3,7,Q4.1 B6.8
+Q4.5,Q,Khalwa: ritiro solitario,3,4,6,Q4.1 B7.2
+Q4.6,Q,Maestro e discepolo; catena di trasmissione,2,3,3,A1.6
+Q4.7,Q,Centri sottili (laṭāʾif),4,4,9,Q4.3
+Q4.8,Q,Adab: la cortesia come via,2,2,4,Q4.6
+Q4.9,Q,Visita alle tombe dei santi: pratica e controversie,3,3,4,Q4.6
+Q5.1,Q,Qādiriyya,3,3,4,Q4.6
+Q5.2,Q,Rifāʿiyya,3,4,4,Q4.6
+Q5.3,Q,Chishtiyya,3,3,4,Q4.6
+Q5.4,Q,Suhrawardiyya,4,4,4,Q4.6
+Q5.5,Q,Shādhiliyya e Darqāwiyya,3,4,4,Q4.6
+Q5.6,Q,Naqshbandiyya,3,3,7,Q4.6 Q4.2
+Q5.7,Q,Mevleviyya,2,3,8,Q3.1 Q4.4
+Q5.8,Q,Shaṭṭāriyya e sufismo nel mondo malese,4,4,4,Q4.6
+Q5.9,Q,"Khalwatiyya, Jerrahi",4,4,7,Q4.5
+Q5.10,Q,Bektāshiyya e Alevi,3,4,4,Q4.6
+Q5.11,Q,Tijāniyya,3,4,4,Q4.6
+Q5.12,Q,Murīdiyya in Senegal,3,4,5,Q5.1
+Q5.13,Q,Niʿmatullāhiyya,4,4,4,Q4.6
+Q5.14,Q,Kubrawiyya,4,4,9,Q2.12
+Q5.15,Q,Sanūsiyya e Khatmiyya,4,4,4,Q4.6
+Q5.16,Q,"Gnawa, Issawa, Hamadsha",3,3,5,Q5.1 B5.9
+Q5.17,Q,Malāmatiyya: nascondere la virtù,4,4,7,Q2.2
+Q6.1,Q,Contemplazione nello sciismo: ʿirfān,4,4,9,Q2.11
+Q6.2,Q,Mullā Ṣadrā,4,4,10,Q6.1
+Q6.3,Q,Ismailiti,4,4,5,Q1.3
+Q6.4,Q,Drusi,4,4,6,Q6.3
+Q6.5,Q,Yarsan e Yazidi: religioni distinte dall'islam,4,4,3,A1.6
+Q6.6,Q,Fede bahá'í: preghiera e meditazione in una religione autonoma,2,3,3,Q1.1
+Q6.7,Q,Critica salafita e riforma,3,3,5,Q5.1
+Q6.8,Q,Sufismo in Occidente: Inayat Khan,2,3,4,Q4.6
+Q6.9,Q,"Tradizionalismo: Guénon, Schuon",3,4,5,A3.1
+Q6.10,Q,Donne nel sufismo,3,3,6,Q1.8
+Q6.11,Q,Islam e mindfulness: adattamenti e dibattiti,3,3,11,S1.4
+Q6.12,Q,"Emiro ʿAbd al-Qādir, Aḥmad al-ʿAlawī",3,4,5,Q5.5
+R1.1,R,"Parlare di tradizioni altrui: consenso, proprietà, limiti",2,2,6,A3.5
+R1.2,R,Sciamanesimo: una parola siberiana diventata universale,2,3,7,R1.1 A3.7
+R1.3,R,Neosciamanesimo e appropriazione,3,3,8,R1.2 V4.3
+R1.4,R,Conoscenze riservate: ciò che questa mappa non descrive,2,2,7,R1.1
+R1.5,R,Colonialismo e pratiche vietate,2,3,7,R1.1
+R1.6,R,"Terra, parentela, comunità: contemplazione come relazione",2,2,7,R1.1
+R2.1,R,"Tradizioni evenki, jakute, buriate",3,4,8,R1.2
+R2.2,R,Tengrismo,3,4,8,R1.2
+R2.3,R,Sámi: joik e noaidi,3,3,8,R1.2
+R2.4,R,Inuit e Yupik,3,3,8,R1.2
+R2.5,R,Ainu,3,3,8,R1.2
+R3.1,R,"Lakota: ricerca della visione, capanna del sudore",2,3,8,R1.4
+R3.2,R,Diné (Navajo): camminare nella bellezza,2,3,8,R1.4
+R3.3,R,Haudenosaunee: discorso del ringraziamento,2,2,8,R1.4 B4.3
+R3.4,R,Hopi e Pueblo,3,3,8,R1.4
+R3.5,R,Native American Church,4,4,8,R1.4 V1.4
+R3.6,R,Popoli dell'Amazzonia e ayahuasca: contesto,4,4,8,R1.4 V1.4
+R3.7,R,Mazatechi e María Sabina,4,4,8,R1.4 V1.4
+R3.8,R,Nahua: fiore e canto,3,3,8,R1.4
+R3.9,R,Maya: conteggio dei giorni,3,3,8,R1.4
+R3.10,R,Ande: Pachamama e reciprocità,2,3,8,R1.6
+R3.11,R,Mapuche e Guaraní,3,4,8,R1.6
+R3.12,R,"Anishinaabe, Cree e altri popoli del Nord America",3,3,8,R1.4
+R4.1,R,Ubuntu: persona attraverso le persone,2,2,8,R1.6
+R4.2,R,San: danza di guarigione,3,3,8,R1.4 B6.8
+R4.3,R,"Candomblé, Umbanda",3,3,8,R1.5
+R4.4,R,Ifá e tradizioni yoruba,3,3,8,R1.4
+R4.5,R,Vodun e Vodou: oltre gli stereotipi,3,3,8,R1.5
+R4.6,R,Santería e Palo,3,4,9,R4.4
+R4.7,R,Dogon e Bambara,3,4,8,R1.4
+R4.8,R,"Zulu, Xhosa e sangoma",3,3,8,R1.4
+R4.9,R,Zār e bori: possessione e cura,3,4,6,A3.5
+R4.10,R,Rastafari: reasoning e livity,2,3,8,R1.5
+R4.11,R,Bwiti e iboga: contesto,4,4,8,R1.4 V1.4
+R4.12,R,"Ritmo, canto, comunità: contemplare insieme",2,2,9,R4.1 B5.9
+R5.1,R,Pratiche popolari cristiane e precristiane,2,3,4,A3.9
+R5.2,R,Tarantismo pugliese ed Ernesto De Martino,2,3,5,R5.1
+R5.3,R,Benandanti e culti agrari (Ginzburg),3,3,5,R5.1
+R5.4,R,Druidismo antico e moderno,3,3,5,R5.1
+R5.5,R,Neopaganesimo e Wicca,3,3,6,R5.4
+R5.6,R,"Canto a tenore, polifonie, lamenti funebri",2,2,5,R5.1 B5.2
+R5.7,R,"Celti, Germani, Balti: che cosa sappiamo davvero",3,3,4,A3.9
+R6.1,R,Dadirri: ascolto profondo aborigeno,2,2,8,R1.4 B4.6
+R6.2,R,Il Tempo del Sogno: una traduzione problematica,2,3,8,R1.4
+R6.3,R,Vie dei canti,2,2,9,R6.2
+R6.4,R,"Māori: karakia, mauri, whakapapa",2,3,8,R1.4
+R6.5,R,Hawai'i: ho'oponopono tradizionale e commerciale,3,3,9,R1.3 B4.4
+R6.6,R,Navigazione polinesiana come attenzione,2,2,8,R1.6
+R6.7,R,Melanesia e Papua,3,4,8,R1.4
+R7.1,R,"Zoroastrismo: pensieri, parole, azioni",2,2,3,A1.6
+R7.2,R,Zurvanismo e mitologia iranica,4,4,4,R7.1
+R7.3,R,"Mesopotamia: lamento, preghiera, sogno",3,3,4,A3.9
+R7.4,R,Religioni anatoliche e cananee,4,4,4,A3.9
+S1.1,S,Dalle radici buddhiste alla clinica,2,2,8,F3.1
+S1.2,S,Jon Kabat-Zinn e la MBSR,2,2,9,S1.1 B2.5
+S1.3,S,MBCT: prevenire le ricadute depressive,3,3,10,S1.2
+S1.4,S,Definizioni operative di mindfulness,3,3,10,S1.2
+S1.5,S,"Altri programmi: MBRP, MSC, CCT, CBCT",3,3,10,S1.2
+S1.6,S,"Mindfulness, ACT e DBT",3,3,11,S1.4
+S1.7,S,Applicazioni digitali per la meditazione,2,2,10,S1.2
+S1.8,S,Mindfulness nelle aziende e nell'esercito: usi contestati,2,3,10,S1.2 V4.1
+S1.9,S,McMindfulness: la critica di Purser,3,3,11,S1.8
+S1.10,S,La mindfulness senza etica è la stessa cosa?,3,3,11,S1.4
+S1.11,S,Ellen Langer: mindfulness senza meditazione,2,3,10,S1.2
+S1.12,S,Mindfulness informale nella vita quotidiana,1,1,3,B1.8
+S1.13,S,"Mindfulness in Italia: formatori, standard, associazioni",2,3,10,S1.2
+S2.1,S,William James e le varietà dell'esperienza religiosa,2,3,4,A1.8
+S2.2,S,"Freud, Rolland e il sentimento oceanico",3,3,5,S2.1
+S2.3,S,"Jung: immaginazione attiva, Oriente e cautele",3,3,5,B5.5
+S2.4,S,Psicosintesi di Assagioli,3,3,5,S2.1
+S2.5,S,Maslow e le esperienze di picco,2,3,5,S2.1
+S2.6,S,Psicologia transpersonale: contributi e critiche,3,3,6,S2.5
+S2.7,S,Flow di Csikszentmihalyi,2,2,2,A1.2
+S2.8,S,Psicoanalisi e buddhismo,3,3,8,F1.6
+S2.9,S,Gestalt: qui e ora,2,3,6,B3.1
+S2.10,S,Fenomenologia: epoché e meditazione,3,3,4,A2.1
+S2.11,S,Varela e la neurofenomenologia,3,4,5,S2.10
+S2.12,S,Trattamenti basati sulla compassione (CFT),3,3,6,B4.2
+S3.1,S,Società Teosofica,2,3,5,A3.7
+S3.2,S,Antroposofia di Steiner: esercizi e ambiti,3,3,6,S3.1
+S3.3,S,Gurdjieff e la Quarta via,3,3,3,A1.6
+S3.4,S,Sufismo universale,2,3,5,Q6.8
+S3.5,S,New Age: genealogia,2,3,6,S3.1
+S3.6,S,Ordini iniziatici ed ermetici moderni,3,4,7,M4.3
+S3.7,S,"Alchimia e Rinascimento: Ficino, Bruno",3,3,6,M3.1
+S3.8,S,Rosacroce e massoneria: contemplare simboli,3,4,7,S3.7
+S3.9,S,"Dialogo, cerchi e nuove comunità",2,2,6,B4.7
+S3.10,S,Scientology e altri casi controversi: studiare con strumenti critici,3,3,5,V3.2
+S4.1,S,Trascendentalismo: Thoreau ed Emerson,2,2,3,B7.5
+S4.2,S,Romanticismo e sublime,2,2,3,B7.5
+S4.3,S,Ecologia profonda e spiritualità della terra,2,3,4,S4.2
+S4.4,S,Osservazione contemplativa di un'opera,1,1,4,B2.6
+S4.5,S,"Musica e silenzio: Cage, Oliveros, Pärt",2,2,4,B2.7
+S4.6,S,"Arte astratta e spiritualità: Kandinskij, Rothko, Agnes Martin",2,2,5,S4.4
+S4.7,S,"Poesia e attenzione: Dickinson, Rilke, Pozzi",1,2,2,B5.3
+S4.8,S,Fotografia contemplativa,1,2,5,S4.4
+S4.9,S,Disegno e mandala,2,2,5,B5.6
+S4.10,S,"Cinema lento: Tarkovskij, Ozu, Bresson",2,2,5,S4.4
+S4.11,S,Realtà virtuale e ambienti immersivi,3,3,5,B5.5
+S4.12,S,Biofeedback e sensori: misurare per praticare?,3,3,4,B2.2
+S4.13,S,Chatbot e maestri artificiali,2,3,4,V3.1
+S4.14,S,Attenzione nell'epoca degli schermi,1,2,2,A1.2
+S4.15,S,Programmare come pratica di attenzione,2,2,3,S4.14
+S4.16,S,"Ozio, noia, lentezza",1,2,2,A1.2
+S5.1,S,Gandhi: satyāgraha e disciplina interiore,2,2,7,C3.2 E1.2
+S5.2,S,Martin Luther King e la preparazione interiore,2,2,5,P4.13
+S5.3,S,Capitini e Dolci: nonviolenza in Italia,2,3,8,S5.1
+S5.4,S,Attivismo contemplativo,2,2,3,B4.8
+S5.5,S,"Contemplazione, genere, razza, classe",3,3,4,V4.1
+S5.6,S,Joanna Macy e il lavoro che riconnette,2,3,11,I5.8
+T1.1,T,Raccontare un'esperienza senza interpretarla subito,1,2,3,A4.1
+T1.2,T,Intervista microfenomenologica,3,4,4,T1.1 A2.1
+T1.3,T,Campionamento dell'esperienza,3,3,4,T1.1
+T1.4,T,Limiti dell'introspezione,3,3,4,T1.1
+T1.5,T,Scale e questionari di mindfulness ed esperienza mistica,3,3,4,T1.1
+T1.6,T,Metafore dell'esperienza interiore,2,3,4,T1.1
+T1.7,T,"Io, qui, ora: gli indicali e il punto di vista",3,3,4,T1.1
+T2.1,T,Vagabondaggio mentale,2,2,5,B2.4
+T2.2,T,Meta-consapevolezza,2,3,6,T2.1
+T2.3,T,Decentramento e defusione,2,3,6,B3.1
+T2.4,T,Alterazioni del senso del tempo,3,3,6,B2.8
+T2.5,T,Confini del corpo,3,3,5,B2.5
+T2.6,T,Assorbimento e tratti individuali,3,3,6,B2.8
+T2.7,T,"Sinestesie, luci, suoni in meditazione",3,4,6,B2.8 V1.3
+T2.8,T,"Stati di confine: ipnagogia, sogno lucido",3,3,5,B6.6
+T2.9,T,Ruminazione e riflessione,2,3,6,T2.1
+T3.1,T,Sé narrativo e sé minimo,3,3,4,A2.1
+T3.2,T,Dissoluzione del sé: descrizioni a confronto,3,3,7,T3.1 B3.4
+T3.3,T,"Unione, comunione, non dualità, isolamento: mete diverse",2,3,6,A3.4
+T3.4,T,Coscienza senza contenuto,4,4,7,A3.3
+T3.5,T,Libero arbitrio e non sé,3,3,8,F1.6
+T3.6,T,"Risveglio: una parola, molti significati",2,3,7,T3.3
+T3.7,T,Esperienza e trasformazione stabile (stati e tratti),3,3,8,T3.6
+T4.1,T,"Estasi, enstasi, trance: distinzioni",3,3,4,A1.8
+T4.2,T,Esperienze mistiche: criteri di Stace e critiche,3,3,6,A3.2
+T4.3,T,Esperienze di premorte,3,4,5,T4.1
+T4.4,T,Sostanze psichedeliche e contemplazione: ricerca e cautele,4,4,7,T4.2 V1.4
+T4.5,T,Respirazione olotropica: descrizione e rischi,4,4,7,V1.4 S2.6
+T4.6,T,Privazione sensoriale,3,4,4,V1.2
+T4.7,T,Cessazione e altri fenomeni avanzati nella ricerca recente,4,4,10,F3.3 U2.6
+T4.8,T,Emergenza spirituale e psicosi: diagnosi differenziale,4,4,5,V1.3
+T5.1,T,"Regolare, accogliere, trasformare le emozioni",2,3,6,B3.1
+T5.2,T,Desiderio e attaccamento: le tradizioni a confronto,2,3,6,F1.3 M2.1
+T5.3,T,Dolore fisico e sofferenza,2,3,6,B3.1
+T5.4,T,"Compassione: affetto, motivazione, virtù",2,3,6,B4.2
+T5.5,T,"Rimpianto, colpa, pentimento",3,3,7,B4.4
+T5.6,T,Cambiare idea e lasciar andare,2,2,7,B3.6
+T5.7,T,Saggezza: si può studiare?,3,3,7,T5.4
+U1.1,U,Che cosa misura uno studio sulla meditazione,2,3,4,A4.2
+U1.2,U,Gruppi di controllo passivi e attivi,2,3,5,U1.1
+U1.3,U,Aspettative ed effetto placebo,2,3,6,U1.2
+U1.4,U,Studi longitudinali e studi su esperti,3,3,5,U1.1
+U1.5,U,Meta-analisi: come leggerle,3,3,6,U1.2
+U1.6,U,Crisi di replicabilità,3,3,7,U1.5
+U1.7,U,Conflitti di interesse e ricercatori praticanti,3,3,7,U1.3
+U1.8,U,"""Mind the hype"": critiche metodologiche",3,3,8,U1.6
+U1.9,U,Misurare la dose di pratica,3,3,6,U1.4
+U1.10,U,Fenomeni eccezionali e parapsicologia: valutare le prove,3,3,8,U1.6
+U2.1,U,"Tecniche: EEG, fMRI e che cosa possono dire",3,3,5,U1.1
+U2.2,U,Reti attentive e pratica,3,3,6,U2.1 B1.1
+U2.3,U,Rete di default e pensiero su di sé,3,3,7,U2.2 T2.1
+U2.4,U,Cambiamenti strutturali: risultati e mancate repliche,3,4,8,U2.1 U1.6
+U2.5,U,Onde gamma e meditatori esperti,3,4,6,U2.1
+U2.6,U,Assorbimenti e stati avanzati in laboratorio,4,4,6,U2.1 B2.8
+U2.7,U,Codifica predittiva e meditazione: ipotesi,4,4,8,U2.3
+U2.8,U,Sistema nervoso autonomo e respiro lento,3,3,5,B6.4
+U2.9,U,Enterocezione,3,3,6,L5.9
+U2.10,U,Studi EEG su monaci e yogin: la prima stagione,3,3,6,U2.1
+U3.1,U,Meditazione e attenzione,2,3,6,U1.2 B2.4
+U3.2,U,Meditazione e memoria di lavoro,3,3,7,U3.1
+U3.3,U,Meditazione e pensiero critico,3,3,6,U1.2
+U3.4,U,Meditazione e creatività,3,3,6,U1.2
+U3.5,U,Compassione e comportamento prosociale,3,3,6,U1.2 B4.2
+U3.6,U,Pregiudizi e meditazione,3,3,7,U3.5
+U3.7,U,Meditazione e ingigantimento dell'ego,3,3,6,U1.2
+U3.8,U,Processi intuitivi e deliberati nella pratica,3,3,7,T2.2
+U3.9,U,Differenze culturali: pratiche e campioni di ricerca,3,3,6,A2.8
+U3.10,U,Rilassamento e meditazione: la stessa cosa?,2,3,6,U1.2 L5.8
+U3.11,U,Differenze individuali: a chi giova che cosa,3,3,7,U1.5
+U4.1,U,Ansia e depressione: effetti medi e limiti,2,3,10,U1.2 S1.2
+U4.2,U,Dolore cronico,3,3,7,U1.5
+U4.3,U,Stress e indicatori biologici,3,3,7,U1.5
+U4.4,U,Dipendenze,3,3,11,S1.5
+U4.5,U,Insonnia,3,3,7,U1.5
+U4.6,U,Yoga: che cosa mostrano le revisioni,3,3,7,U1.5
+U4.7,U,"Tai chi e qigong: equilibrio, cadute, dolore",2,3,7,U1.2 L1.5
+U4.8,U,La meditazione non sostituisce le cure,2,2,5,A4.3
+U4.9,U,Meditazione e cure palliative,3,3,8,U1.5 B3.7
+U4.10,U,Preghiera e salute: che cosa si può studiare,3,3,7,U1.3
+U5.1,U,Mindfulness a scuola: effetti piccoli e disomogenei,2,3,6,U1.2
+U5.2,U,Lo studio MYRIAD: nessun vantaggio dall'offerta universale,3,3,7,U5.1
+U5.3,U,"Per chi funziona, per chi no, chi può peggiorare",3,3,8,U5.2
+U5.4,U,Ruolo dell'insegnante,2,3,7,U5.1
+U5.5,U,Anziani e invecchiamento,3,3,6,U1.4
+V1.1,V,La meditazione può avere effetti spiacevoli,1,2,2,A1.2
+V1.2,V,"Controindicazioni, limiti, buon senso",1,2,3,V1.1
+V1.3,V,"Effetti avversi: tipi, frequenza, incertezze",3,3,4,V1.2 A4.2
+V1.4,V,"Pratiche intense: respiro forzato, digiuni, buio, sostanze",3,3,4,V1.2
+V1.5,V,Trauma e pratica: adattamenti,3,3,4,V1.2
+V1.6,V,Quando fermarsi e a chi chiedere aiuto,1,1,3,V1.1
+V1.7,V,Istruzioni tradizionali per le difficoltà,3,3,5,V1.3
+V1.8,V,"Selezione, informazione, consenso",2,3,4,V1.2
+V1.9,V,Pratica con minori: criteri,2,3,5,V1.8
+V2.1,V,"Etica prima, durante o dopo la meditazione?",2,2,2,A1.5
+V2.2,V,Precetti e virtù a confronto,2,2,3,V2.1
+V2.3,V,Bypass spirituale,2,3,3,V2.1
+V2.4,V,Compassione e indignazione,2,3,6,V2.1 B4.2
+V2.5,V,Umiltà e certezza,2,2,4,A4.2
+V2.6,V,Violenza legittimata con argomenti contemplativi,3,3,3,V2.1
+V3.1,V,Autorità del maestro: funzioni e pericoli,2,3,3,A1.6
+V3.2,V,Abusi nei gruppi spirituali: schemi ricorrenti,2,3,4,V3.1
+V3.3,V,Segnali d'allarme e tutele,2,2,4,V3.1
+V3.4,V,Istituzioni contemplative e potere politico,3,3,4,V3.1
+V3.5,V,Codici etici e responsabilità,2,3,5,V3.2
+V3.6,V,Uscire da un gruppo,3,3,5,V3.2
+V3.7,V,"""Setta"" e ""nuovo movimento religioso"": parole e ricerca",3,3,5,V3.2
+V4.1,V,Il mercato del benessere,2,2,3,A1.7
+V4.2,V,Yoga e meditazione come prodotti,2,2,4,V4.1
+V4.3,V,Appropriazione culturale: argomenti e controargomenti,2,3,5,A3.7
+V4.4,V,"Accesso, costi, inclusione",2,2,4,V4.1
+V4.5,V,Stato laico e pratiche contemplative nella scuola pubblica,2,3,3,A1.7
+V4.6,V,Libertà religiosa e minoranze,2,3,4,V4.5
+V4.7,V,Turismo spirituale,2,3,4,V4.1
+V4.8,V,Contemplazione e politica: ritiro o resistenza?,3,3,4,V4.1
+V4.9,V,Dati personali e app di meditazione,2,2,11,S1.7
+V4.10,V,Meditazione e yoga in carcere,3,3,5,V4.4
+V4.11,V,Chi medita? Diffusione e dati demografici,2,3,4,V4.1
+W1.1,W,Che cos'è la pedagogia contemplativa,2,3,5,A2.3
+W1.2,W,Contemplative Education Network e altre reti,2,3,6,W1.1
+W1.3,W,"Attenzione come tema educativo: Weil, James, Montessori",2,3,6,W1.1
+W1.4,W,Parker Palmer: chi è la persona che insegna,3,3,6,W1.1
+W1.5,W,Tacere in classe: usi del silenzio,2,2,6,W1.1 B2.9
+W1.6,W,Leggere e scrivere lentamente,1,2,2,B5.3
+W1.7,W,"Osservare a lungo: arte, natura, dati",1,2,5,S4.4
+W1.8,W,Valutare senza giudicare l'interiorità,3,3,6,W1.1
+W1.9,W,Contemplazione e discipline scientifiche,2,3,6,W1.7
+W2.1,W,Presentare una pratica in modo laico e volontario,2,2,6,V4.5 V1.9
+W2.2,W,Un minuto di quiete,1,1,3,B2.1
+W2.3,W,Movimento e respiro naturale in classe,1,1,6,B6.3
+W2.4,W,Studiare le tradizioni senza proselitismo,2,2,7,A3.6
+W2.5,W,Dialogo e ascolto a coppie,1,2,5,B4.6
+W2.6,W,Comunità di ricerca filosofica,2,3,7,B3.8
+W2.7,W,Benessere dei docenti,2,2,4,V1.2
+W2.8,W,"Percorso tra logica, mente e tradizioni",2,3,8,W2.4 A4.5
+W2.9,W,Percorso tra tecnologia e attenzione,2,2,3,S4.14
+W2.10,W,"Che cosa non fare: diagnosi, terapia, promesse",2,2,7,W2.1
+W3.1,W,Scegliere una pratica adatta,1,2,4,B1.5 V1.2
+W3.2,W,Iniziare con poco,1,1,4,B2.2
+W3.3,W,Abitudini e contesto,1,2,5,W3.2 B7.1
+W3.4,W,Tenere un diario di pratica,1,2,3,B5.4
+W3.5,W,"Ostacoli comuni: noia, sonno, agitazione, dubbio",1,2,5,W3.2
+W3.6,W,Trovare insegnanti e gruppi affidabili,2,2,5,V3.3
+W3.7,W,Praticare in più tradizioni,2,3,6,W3.6 A3.4
+W3.8,W,"Mangiare, camminare, parlare con attenzione",1,1,3,B1.8
+W3.9,W,Lavorare e studiare con attenzione,1,2,4,W3.8
+W3.10,W,"Pratica, lutto, malattia, passaggi di vita",2,3,4,V1.6
+W4.1,W,Leggere un testo classico in traduzione,2,2,2,A1.3
+W4.2,W,Riconoscere una fonte affidabile sulla meditazione,2,2,4,A4.2
+W4.3,W,Citare e rispettare le tradizioni,2,2,7,R1.1
+W4.4,W,"Musei, archivi, luoghi visitabili in Italia",1,1,3,B7.6
+W4.5,W,"Archivi digitali: SuttaCentral, 84000, BDRC, Sefaria",2,2,3,A2.6
+W4.6,W,Traduzione automatica dei testi contemplativi: aiuti ed errori,3,3,3,W4.1

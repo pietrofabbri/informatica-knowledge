@@ -76,15 +76,15 @@
 
 ## Q8 Interazione uomo-macchina (HCI)
 - **Q8.1** L'interazione uomo-macchina: definizione e storia delle interfacce · [2] · ⟵ I7.2
-- **Q8.2** Basi di psicologia cognitiva: percezione, attenzione, memoria, modelli mentali · [2] · ⟵ —
+- **Q8.2** Basi di psicologia cognitiva: percezione, attenzione, memoria, modelli mentali · [2] · ⟵ — · ◇ psi
 - **Q8.3** Principi di usabilità ed euristiche di Nielsen · [2] · ⟵ Q8.1, Q8.2
 - **Q8.4** Progettazione centrata sull'utente: personas e scenari · [2–3] · ⟵ Q8.3
 - **Q8.5** Prototipazione: dagli schizzi ai prototipi interattivi (Figma) · [2] · ⟵ Q8.4
 - **Q8.6** Principi di design visivo: gerarchia, allineamento, colore · [1–2] · ⟵ B5.2.1
 - **Q8.7** Accessibilità e progettazione inclusiva · [2] · ⟵ Q8.3, U8.3
 - **Q8.8** Interfacce conversazionali e vocali · [3] · ⟵ Q8.3
-- **Q8.9** Leggi dell'interazione: Fitts e Hick · [3] · ⟵ Q8.2, A1.2.5
-- **Q8.10** Design persuasivo e dark pattern · [2] · ⟵ Q8.3 · ⟶ U7.6
+- **Q8.9** Leggi dell'interazione: Fitts e Hick · [3] · ⟵ Q8.2, A1.2.5 · ◇ psi
+- **Q8.10** Design persuasivo e dark pattern · [2] · ⟵ Q8.3 · ⟶ U7.6 · ◇ psi
 
 ## Q9 Visualizzazione dei dati
 - **Q9.1** Scegliere il grafico adatto ai dati · [1–2] · ⟵ A7.1.2
@@ -122,12 +122,12 @@
 - **Q14.1** Creative coding: Processing, p5.js · [1–2] · ⟵ Q1.2, G1.7
 - **Q14.2** Arte generativa: casualità, regole, rumore di Perlin · [2–3] · ⟵ Q14.1, E7.5.2
 - **Q14.3** Arte e musica con l'IA · [3] · ⟵ Q14.2, O6.4
-- **Q14.4** Una macchina può essere creativa? · [3] · ⟵ Q14.3, U2.4
+- **Q14.4** Una macchina può essere creativa? · [3] · ⟵ Q14.3, U2.4 · ◇ fil
 - **Q14.5** Installazioni interattive e arte digitale · [2–3] · ⟵ Q14.1, R2
 
 ## Q15 Metodi di valutazione in HCI
 - **Q15.1** Test di usabilità con gli utenti · [2] · ⟵ Q8.3
 - **Q15.2** Questionari standardizzati (SUS) · [2] · ⟵ Q15.1
 - **Q15.3** Esperimenti controllati · [3] · ⟵ Q15.1, A7.4.2
-- **Q15.4** Metodi qualitativi: interviste, osservazione, analisi tematica · [3] · ⟵ Q15.1
+- **Q15.4** Metodi qualitativi: interviste, osservazione, analisi tematica · [3] · ⟵ Q15.1 · ◇ psi
 - **Q15.5** Analisi dell'uso: registrazioni, tracciamento dello sguardo · [3–4] · ⟵ Q15.3

@@ -21,11 +21,11 @@
 - **T2.3** Implicature conversazionali (Grice) · [2–3] · ⟵ A4.4 · ≈ inf:P1.6 · ◇ lin, psi
 - **T2.4** Presupposizioni · [3] · ⟵ D2.7, T2.3 · ◇ lin
 - **T2.5** Atti linguistici · [2–3] · ⟵ A1.3 · ≈ inf:P1.6 · ◇ lin, fil
-- **T2.6** Indicali: io, qui, ora (Kaplan) · [3] · ⟵ A1.2 · ◇ lin, fil, con
+- **T2.6** Indicali: io, qui, ora (Kaplan) · [3] · ⟵ A1.2 · ◇ lin, fil
 - **T2.7** Anafora e frasi con l'asino · [4] · ⟵ D2.5 · ◇ lin
 - **T2.8** Eventi: la semantica di Davidson · [3–4] · ⟵ D2.4 · ◇ lin, fil
 - **T2.9** Negazione nelle lingue: portata, doppia negazione, polarità · [3] · ⟵ D2.8 · ◇ lin
-- **T2.10** Metafora e significato non letterale · [3] · ⟵ T2.3 · ◇ lin, psi, con
+- **T2.10** Metafora e significato non letterale · [3] · ⟵ T2.3 · ◇ lin, psi
 - **T2.11** Generici: "i cani abbaiano" · [3–4] · ⟵ P2.1, D2.3 · ◇ lin, psi
 - **T2.12** Predicati di gusto e disaccordo senza errore · [4] · ⟵ T2.6 · ◇ lin, fil
 
@@ -43,4 +43,4 @@
 - **T4.3** Lingue logiche costruite (Leibniz, Loglan, Lojban) · [2–3] · ⟵ A4.5 · ◇ lin
 - **T4.4** Diagrammi logici: Venn, Peirce, Carroll · [2–3] · ⟵ E1.5 · ◇ lin, psi
 - **T4.5** Ragionare con i diagrammi: sistemi formali visivi · [4] · ⟵ T4.4, C7.1 · ◇ psi
-- **T4.6** La grammatica di Pāṇini come sistema di regole · [3] · ⟵ A4.5 · ≈ inf:F2.1 · ◇ lin, con
+- **T4.6** La grammatica di Pāṇini come sistema di regole · [3] · ⟵ A4.5 · ≈ inf:F2.1 · ◇ lin

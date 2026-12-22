@@ -2,7 +2,7 @@
  "mappa": "logica",
  "nome": "Logica",
  "codice": "log",
- "versione": "0.1.0",
+ "versione": "0.1.1",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -210,7 +210,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A1.2",
@@ -229,7 +231,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A1.3",
@@ -250,7 +254,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A1.4",
@@ -271,7 +277,9 @@
    "profondita": 1,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A1.5",
@@ -292,7 +300,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A1.6",
@@ -313,7 +323,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A1.7",
@@ -335,7 +347,9 @@
    "agganci": [
     "psi",
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A1.8",
@@ -354,7 +368,9 @@
    "profondita": 2,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A1.9",
@@ -373,7 +389,9 @@
    "profondita": 2,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A1.10",
@@ -394,7 +412,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A2.1",
@@ -413,7 +433,9 @@
    "profondita": 2,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A2.2",
@@ -432,7 +454,9 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A2.3",
@@ -451,7 +475,9 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A2.4",
@@ -470,7 +496,9 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A2.5",
@@ -491,7 +519,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A2.6",
@@ -514,7 +544,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A2.7",
@@ -533,7 +565,9 @@
    "profondita": 1,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A2.8",
@@ -554,7 +588,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A2.9",
@@ -575,7 +611,9 @@
     "inf:A2.1.5"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A2.10",
@@ -594,7 +632,9 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A2.11",
@@ -613,7 +653,9 @@
    "profondita": 1,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A3.1",
@@ -632,7 +674,9 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A3.2",
@@ -654,7 +698,9 @@
    "agganci": [
     "psi",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A3.3",
@@ -676,7 +722,9 @@
    "agganci": [
     "psi",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A3.4",
@@ -697,7 +745,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A3.5",
@@ -722,7 +772,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A3.6",
@@ -743,7 +795,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A3.7",
@@ -765,7 +819,9 @@
    "agganci": [
     "lin",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A4.1",
@@ -786,7 +842,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A4.2",
@@ -807,7 +865,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A4.3",
@@ -829,7 +889,9 @@
    "agganci": [
     "lin",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A4.4",
@@ -850,7 +912,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A4.5",
@@ -873,7 +937,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A4.6",
@@ -894,7 +960,9 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A4.7",
@@ -916,7 +984,9 @@
    "agganci": [
     "lin",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A4.8",
@@ -937,7 +1007,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A5.1",
@@ -962,7 +1034,9 @@
     "psi",
     "fil",
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A5.2",
@@ -983,7 +1057,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A5.3",
@@ -1004,7 +1080,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A5.4",
@@ -1023,7 +1101,9 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A5.5",
@@ -1044,7 +1124,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A5.6",
@@ -1065,7 +1147,9 @@
     "inf:A3.5"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A5.7",
@@ -1086,7 +1170,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A5.8",
@@ -1109,7 +1195,9 @@
     "psi",
     "fil",
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A5.9",
@@ -1129,10 +1217,11 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "con",
     "psi",
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A6.1",
@@ -1153,7 +1242,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A6.2",
@@ -1175,7 +1266,9 @@
    "agganci": [
     "fil",
     "con"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A6.3",
@@ -1197,7 +1290,9 @@
    "agganci": [
     "fil",
     "con"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A6.4",
@@ -1218,7 +1313,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A6.5",
@@ -1239,7 +1336,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "A6.6",
@@ -1260,7 +1359,9 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B1.1",
@@ -1281,7 +1382,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B1.2",
@@ -1302,7 +1405,9 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B1.3",
@@ -1323,7 +1428,9 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B1.4",
@@ -1343,9 +1450,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "fil",
-    "con"
-   ]
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B1.5",
@@ -1366,7 +1474,9 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B1.6",
@@ -1387,7 +1497,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B1.7",
@@ -1408,7 +1520,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B1.8",
@@ -1427,7 +1541,9 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B1.9",
@@ -1448,7 +1564,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B2.1",
@@ -1467,7 +1585,9 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B2.2",
@@ -1488,7 +1608,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B2.3",
@@ -1509,7 +1631,9 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B2.4",
@@ -1528,7 +1652,9 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B2.5",
@@ -1553,7 +1679,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B2.6",
@@ -1572,7 +1700,9 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B2.7",
@@ -1593,7 +1723,9 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B2.8",
@@ -1614,7 +1746,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B2.9",
@@ -1636,7 +1770,9 @@
    "agganci": [
     "fil",
     "con"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B3.1",
@@ -1655,7 +1791,9 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B3.2",
@@ -1678,7 +1816,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B3.3",
@@ -1701,7 +1841,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B3.4",
@@ -1720,7 +1862,9 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B3.5",
@@ -1741,7 +1885,9 @@
    "profondita": 14,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B3.6",
@@ -1760,7 +1906,9 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B4.1",
@@ -1781,7 +1929,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B4.2",
@@ -1800,7 +1950,9 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B4.3",
@@ -1819,7 +1971,9 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B4.4",
@@ -1838,7 +1992,9 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B4.5",
@@ -1859,7 +2015,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B4.6",
@@ -1880,7 +2038,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B4.7",
@@ -1902,7 +2062,9 @@
    "agganci": [
     "psi",
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B4.8",
@@ -1925,7 +2087,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B4.9",
@@ -1946,7 +2110,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B4.10",
@@ -1969,7 +2135,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B4.11",
@@ -1988,7 +2156,9 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B4.12",
@@ -2009,7 +2179,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B4.13",
@@ -2028,7 +2200,9 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B4.14",
@@ -2049,7 +2223,9 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B4.15",
@@ -2072,7 +2248,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B5.1",
@@ -2093,7 +2271,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B5.2",
@@ -2116,7 +2296,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B5.3",
@@ -2139,7 +2321,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B5.4",
@@ -2160,7 +2344,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B5.5",
@@ -2181,7 +2367,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B5.6",
@@ -2204,7 +2392,9 @@
    "richiede": [],
    "agganci": [
     "con"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B5.7",
@@ -2224,9 +2414,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "con",
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B5.8",
@@ -2247,7 +2438,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B5.9",
@@ -2268,7 +2461,9 @@
    "profondita": 13,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B6.1",
@@ -2290,7 +2485,9 @@
    "agganci": [
     "lin",
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B6.2",
@@ -2312,7 +2509,9 @@
    "agganci": [
     "lin",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B6.3",
@@ -2334,7 +2533,9 @@
    "agganci": [
     "lin",
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B6.4",
@@ -2357,7 +2558,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B6.5",
@@ -2380,7 +2583,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B6.6",
@@ -2401,7 +2606,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B7.1",
@@ -2420,7 +2627,9 @@
    "profondita": 1,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B7.2",
@@ -2441,7 +2650,9 @@
     "inf:U7.3"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B7.3",
@@ -2462,7 +2673,9 @@
     "inf:Q9.3"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B7.4",
@@ -2482,9 +2695,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "psi",
-    "con"
-   ]
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B7.5",
@@ -2507,7 +2721,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B7.6",
@@ -2528,7 +2744,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B7.7",
@@ -2553,7 +2771,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B7.8",
@@ -2576,7 +2796,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B7.9",
@@ -2599,7 +2821,9 @@
     "inf:O6.5"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B8.1",
@@ -2620,7 +2844,9 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B8.2",
@@ -2639,7 +2865,9 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B8.3",
@@ -2660,7 +2888,9 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "B8.4",
@@ -2681,7 +2911,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C1.1",
@@ -2702,7 +2934,9 @@
     "inf:A2.1.1"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C1.2",
@@ -2725,7 +2959,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C1.3",
@@ -2748,7 +2984,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C1.4",
@@ -2771,7 +3009,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C1.5",
@@ -2795,7 +3035,9 @@
    "agganci": [
     "lin",
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C1.6",
@@ -2816,7 +3058,9 @@
     "inf:A2.1.3"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C1.7",
@@ -2845,7 +3089,9 @@
     "inf:A2.4.1"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C1.8",
@@ -2868,7 +3114,9 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C1.9",
@@ -2891,7 +3139,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C1.10",
@@ -2910,7 +3160,9 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C1.11",
@@ -2933,7 +3185,9 @@
     "inf:A2.3.5"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C2.1",
@@ -2960,7 +3214,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C2.2",
@@ -2981,7 +3237,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C2.3",
@@ -3004,7 +3262,9 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C2.4",
@@ -3029,7 +3289,9 @@
     "lin",
     "fil",
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C2.5",
@@ -3050,7 +3312,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C2.6",
@@ -3073,7 +3337,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C3.1",
@@ -3092,7 +3358,9 @@
    "profondita": 2,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C3.2",
@@ -3117,7 +3385,9 @@
     "inf:A2.1.4"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C3.3",
@@ -3140,7 +3410,9 @@
     "inf:A2.1.4"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C3.4",
@@ -3161,7 +3433,9 @@
     "inf:A2.1.4"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C3.5",
@@ -3182,7 +3456,9 @@
     "inf:F14.1"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C3.6",
@@ -3205,7 +3481,9 @@
     "inf:A2.1.5"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C3.7",
@@ -3228,7 +3506,9 @@
     "inf:A2.1.7"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C3.8",
@@ -3247,7 +3527,9 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C3.9",
@@ -3266,7 +3548,9 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C3.10",
@@ -3287,7 +3571,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C3.11",
@@ -3308,7 +3594,9 @@
     "inf:A4.1.1"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C4.1",
@@ -3329,7 +3617,9 @@
     "inf:A2.1.5"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C4.2",
@@ -3350,7 +3640,9 @@
     "inf:D1.3"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C4.3",
@@ -3371,7 +3663,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C4.4",
@@ -3390,7 +3684,9 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C4.5",
@@ -3411,7 +3707,9 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C4.6",
@@ -3430,7 +3728,9 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C4.7",
@@ -3453,7 +3753,9 @@
     "inf:A2.1.6"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C4.8",
@@ -3472,7 +3774,9 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C4.9",
@@ -3491,7 +3795,9 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C4.10",
@@ -3512,7 +3818,9 @@
     "inf:A2.1.8"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C4.11",
@@ -3531,7 +3839,9 @@
    "profondita": 9,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C4.12",
@@ -3550,7 +3860,9 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C5.1",
@@ -3571,7 +3883,9 @@
     "inf:A2.1.7"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C5.2",
@@ -3596,7 +3910,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C5.3",
@@ -3617,7 +3933,9 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C5.4",
@@ -3640,7 +3958,9 @@
     "inf:A2.1.7"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C5.5",
@@ -3661,7 +3981,9 @@
    "profondita": 9,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C5.6",
@@ -3680,7 +4002,9 @@
    "profondita": 10,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C5.7",
@@ -3699,7 +4023,9 @@
    "profondita": 10,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C5.8",
@@ -3720,7 +4046,9 @@
     "inf:A2.3.3"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C5.9",
@@ -3743,7 +4071,9 @@
    "profondita": 11,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C5.10",
@@ -3762,7 +4092,9 @@
    "profondita": 9,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C5.11",
@@ -3785,7 +4117,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C6.1",
@@ -3808,7 +4142,9 @@
     "inf:A2.4.2"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C6.2",
@@ -3829,7 +4165,9 @@
    "profondita": 9,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C6.3",
@@ -3850,7 +4188,9 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C6.4",
@@ -3869,7 +4209,9 @@
    "profondita": 12,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C6.5",
@@ -3890,7 +4232,9 @@
     "inf:A2.2.5"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C6.6",
@@ -3915,7 +4259,9 @@
    "profondita": 13,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C7.1",
@@ -3938,7 +4284,9 @@
     "inf:A2.4.3"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C7.2",
@@ -3957,7 +4305,9 @@
    "profondita": 12,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C7.3",
@@ -3976,7 +4326,9 @@
    "profondita": 13,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C7.4",
@@ -3997,7 +4349,9 @@
     "inf:A2.4.3"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C7.5",
@@ -4016,7 +4370,9 @@
    "profondita": 15,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C7.6",
@@ -4039,7 +4395,9 @@
     "inf:A2.4.4"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C7.7",
@@ -4060,7 +4418,9 @@
    "profondita": 15,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C7.8",
@@ -4083,7 +4443,9 @@
     "inf:F5.3"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C8.1",
@@ -4102,7 +4464,9 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C8.2",
@@ -4123,7 +4487,9 @@
     "inf:E1.9"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C8.3",
@@ -4144,7 +4510,9 @@
     "inf:D1.2"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C8.4",
@@ -4165,7 +4533,9 @@
     "inf:E4.3"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C8.5",
@@ -4186,7 +4556,9 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C8.6",
@@ -4209,7 +4581,9 @@
     "inf:F14.1"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "C8.7",
@@ -4230,7 +4604,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D1.1",
@@ -4251,7 +4627,9 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D1.2",
@@ -4274,7 +4652,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D1.3",
@@ -4299,7 +4679,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D1.4",
@@ -4322,7 +4704,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D1.5",
@@ -4345,7 +4729,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D1.6",
@@ -4366,7 +4752,9 @@
    "profondita": 10,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D1.7",
@@ -4391,7 +4779,9 @@
     "inf:A2.4.1"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D1.8",
@@ -4412,7 +4802,9 @@
     "inf:F6.1"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D1.9",
@@ -4435,7 +4827,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D1.10",
@@ -4458,7 +4852,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D1.11",
@@ -4477,7 +4873,9 @@
    "profondita": 12,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D2.1",
@@ -4500,7 +4898,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D2.2",
@@ -4521,7 +4921,9 @@
     "inf:A2.2.2"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D2.3",
@@ -4544,7 +4946,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D2.4",
@@ -4567,7 +4971,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D2.5",
@@ -4588,7 +4994,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D2.6",
@@ -4611,7 +5019,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D2.7",
@@ -4633,7 +5043,9 @@
    "agganci": [
     "lin",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D2.8",
@@ -4656,7 +5068,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D2.9",
@@ -4675,7 +5089,9 @@
    "profondita": 14,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D2.10",
@@ -4696,7 +5112,9 @@
     "inf:L4.9"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D3.1",
@@ -4717,7 +5135,9 @@
     "inf:A2.2.4"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D3.2",
@@ -4740,7 +5160,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D3.3",
@@ -4761,7 +5183,9 @@
     "inf:A2.2.4"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D3.4",
@@ -4782,7 +5206,9 @@
     "inf:A2.2.4"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D3.5",
@@ -4803,7 +5229,9 @@
    "profondita": 13,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D3.6",
@@ -4824,7 +5252,9 @@
    "profondita": 10,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D3.7",
@@ -4843,7 +5273,9 @@
    "profondita": 12,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D3.8",
@@ -4862,7 +5294,9 @@
    "profondita": 13,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D3.9",
@@ -4883,7 +5317,9 @@
    "profondita": 14,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D3.10",
@@ -4904,7 +5340,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D4.1",
@@ -4925,7 +5363,9 @@
    "profondita": 11,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D4.2",
@@ -4944,7 +5384,9 @@
    "profondita": 12,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D4.3",
@@ -4965,7 +5407,9 @@
    "profondita": 13,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D4.4",
@@ -4986,7 +5430,9 @@
    "profondita": 12,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D4.5",
@@ -5007,7 +5453,9 @@
    "profondita": 16,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D4.6",
@@ -5028,7 +5476,9 @@
    "profondita": 12,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D4.7",
@@ -5049,7 +5499,9 @@
    "profondita": 13,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D4.8",
@@ -5070,7 +5522,9 @@
     "inf:A2.2.5"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D4.9",
@@ -5091,7 +5545,9 @@
     "inf:A2.2.5"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D4.10",
@@ -5116,7 +5572,9 @@
     "inf:A2.2.5"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D4.11",
@@ -5135,7 +5593,9 @@
    "profondita": 15,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D5.1",
@@ -5160,7 +5620,9 @@
     "inf:A2.4.3"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D5.2",
@@ -5183,7 +5645,9 @@
    "profondita": 15,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D5.3",
@@ -5206,7 +5670,9 @@
     "inf:A2.4.3"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D5.4",
@@ -5225,7 +5691,9 @@
    "profondita": 18,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D5.5",
@@ -5246,7 +5714,9 @@
    "profondita": 16,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D5.6",
@@ -5267,7 +5737,9 @@
    "profondita": 19,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D5.7",
@@ -5290,7 +5762,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D5.8",
@@ -5313,7 +5787,9 @@
     "inf:A2.4.4"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D5.9",
@@ -5336,7 +5812,9 @@
     "inf:A2.4.4"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D5.10",
@@ -5355,7 +5833,9 @@
    "profondita": 19,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D5.11",
@@ -5376,7 +5856,9 @@
    "profondita": 20,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D5.12",
@@ -5395,7 +5877,9 @@
    "profondita": 19,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D6.1",
@@ -5416,7 +5900,9 @@
     "inf:A2.4.2"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D6.2",
@@ -5435,7 +5921,9 @@
    "profondita": 17,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D6.3",
@@ -5458,7 +5946,9 @@
     "inf:A2.5.1"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D6.4",
@@ -5477,7 +5967,9 @@
    "profondita": 17,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D6.5",
@@ -5498,7 +5990,9 @@
    "profondita": 17,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D6.6",
@@ -5517,7 +6011,9 @@
    "profondita": 18,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D7.1",
@@ -5538,7 +6034,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D7.2",
@@ -5557,7 +6055,9 @@
    "profondita": 17,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D7.3",
@@ -5578,7 +6078,9 @@
    "profondita": 18,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D7.4",
@@ -5599,7 +6101,9 @@
     "inf:F1.4"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D7.5",
@@ -5621,7 +6125,9 @@
    "agganci": [
     "lin",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D7.6",
@@ -5642,7 +6148,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D7.7",
@@ -5665,7 +6173,9 @@
     "inf:F6.6"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D7.8",
@@ -5686,7 +6196,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "D7.9",
@@ -5709,7 +6221,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "E1.1",
@@ -5730,7 +6244,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "E1.2",
@@ -5749,7 +6265,9 @@
    "profondita": 2,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "E1.3",
@@ -5768,7 +6286,9 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "E1.4",
@@ -5787,7 +6307,9 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "E1.5",
@@ -5810,7 +6332,9 @@
     "inf:A3.1.1"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "E1.6",
@@ -5829,7 +6353,9 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "E1.7",
@@ -5848,7 +6374,9 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "E2.1",
@@ -5871,7 +6399,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "E2.2",
@@ -5890,7 +6420,9 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "E2.3",
@@ -5911,7 +6443,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "E2.4",
@@ -5932,7 +6466,9 @@
    "profondita": 12,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "E2.5",
@@ -5953,7 +6489,9 @@
    "richiede": [],
    "agganci": [
     "con"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "E3.1",
@@ -5974,7 +6512,9 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "E3.2",
@@ -5993,7 +6533,9 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "E3.3",
@@ -6014,7 +6556,9 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "E3.4",
@@ -6035,7 +6579,9 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "E3.5",
@@ -6054,7 +6600,9 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "E3.6",
@@ -6075,7 +6623,9 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "E3.7",
@@ -6096,7 +6646,9 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "E3.8",
@@ -6118,7 +6670,9 @@
    "agganci": [
     "psi",
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "E3.9",
@@ -6139,7 +6693,9 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "E4.1",
@@ -6160,7 +6716,9 @@
    "profondita": 12,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "E4.2",
@@ -6181,7 +6739,9 @@
    "profondita": 13,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "E4.3",
@@ -6204,7 +6764,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "E4.4",
@@ -6225,7 +6787,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "E4.5",
@@ -6248,7 +6812,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "E4.6",
@@ -6272,7 +6838,9 @@
    "agganci": [
     "lin",
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "E4.7",
@@ -6293,7 +6861,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "F1.1",
@@ -6314,7 +6884,9 @@
     "inf:A2.3.1"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "F1.2",
@@ -6335,7 +6907,9 @@
     "inf:A2.3.1"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "F1.3",
@@ -6356,7 +6930,9 @@
     "inf:A2.3.1"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "F1.4",
@@ -6377,7 +6953,9 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "F1.5",
@@ -6400,7 +6978,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "F1.6",
@@ -6421,7 +7001,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "F1.7",
@@ -6442,7 +7024,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "F1.8",
@@ -6463,7 +7047,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "F1.9",
@@ -6482,7 +7068,9 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "F2.1",
@@ -6505,7 +7093,9 @@
     "inf:A2.3.2"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "F2.2",
@@ -6528,7 +7118,9 @@
     "inf:A2.3.2"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "F2.3",
@@ -6549,7 +7141,9 @@
     "inf:A2.3.3"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "F2.4",
@@ -6568,7 +7162,9 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "F2.5",
@@ -6589,7 +7185,9 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "F2.6",
@@ -6610,7 +7208,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "F2.7",
@@ -6629,7 +7229,9 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "F2.8",
@@ -6650,7 +7252,9 @@
    "profondita": 14,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "F2.9",
@@ -6673,7 +7277,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "F2.10",
@@ -6692,7 +7298,9 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "F3.1",
@@ -6713,7 +7321,9 @@
     "inf:A2.3.4"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "F3.2",
@@ -6732,7 +7342,9 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "F3.3",
@@ -6753,7 +7365,9 @@
     "inf:A2.3.4"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "F3.4",
@@ -6776,7 +7390,9 @@
     "inf:A3.5"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "F3.5",
@@ -6797,7 +7413,9 @@
     "inf:A2.3.5"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "F3.6",
@@ -6818,7 +7436,9 @@
    "profondita": 9,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "F3.7",
@@ -6839,7 +7459,9 @@
    "profondita": 20,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "F3.8",
@@ -6860,7 +7482,9 @@
    "profondita": 11,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "F3.9",
@@ -6883,7 +7507,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "F4.1",
@@ -6902,7 +7528,9 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "F4.2",
@@ -6923,7 +7551,9 @@
     "inf:A2.3.6"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "F4.3",
@@ -6946,7 +7576,9 @@
     "inf:A3.4.3"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "F4.4",
@@ -6967,7 +7599,9 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "F4.5",
@@ -6988,7 +7622,9 @@
     "inf:A7.2.2"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "F4.6",
@@ -7007,7 +7643,9 @@
    "profondita": 9,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "F4.7",
@@ -7026,7 +7664,9 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "F5.1",
@@ -7047,7 +7687,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "F5.2",
@@ -7068,7 +7710,9 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "F5.3",
@@ -7091,7 +7735,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "F5.4",
@@ -7114,7 +7760,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "F5.5",
@@ -7134,9 +7782,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "psi",
-    "con"
-   ]
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "F5.6",
@@ -7157,7 +7806,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "F5.7",
@@ -7178,7 +7829,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "F6.1",
@@ -7199,7 +7852,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "F6.2",
@@ -7220,7 +7875,9 @@
     "inf:F9.3"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "F6.3",
@@ -7241,7 +7898,9 @@
     "inf:S12.5"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "F6.4",
@@ -7263,7 +7922,9 @@
    "agganci": [
     "fil",
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "G1.1",
@@ -7282,7 +7943,9 @@
    "profondita": 12,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "G1.2",
@@ -7305,7 +7968,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "G1.3",
@@ -7326,7 +7991,9 @@
    "profondita": 19,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "G1.4",
@@ -7345,7 +8012,9 @@
    "profondita": 13,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "G1.5",
@@ -7366,7 +8035,9 @@
    "profondita": 13,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "G1.6",
@@ -7385,7 +8056,9 @@
    "profondita": 14,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "G1.7",
@@ -7404,7 +8077,9 @@
    "profondita": 14,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "G2.1",
@@ -7423,7 +8098,9 @@
    "profondita": 14,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "G2.2",
@@ -7442,7 +8119,9 @@
    "profondita": 15,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "G2.3",
@@ -7461,7 +8140,9 @@
    "profondita": 16,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "G2.4",
@@ -7480,7 +8161,9 @@
    "profondita": 17,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "G2.5",
@@ -7499,7 +8182,9 @@
    "profondita": 13,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "G2.6",
@@ -7520,7 +8205,9 @@
    "profondita": 16,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "G2.7",
@@ -7541,7 +8228,9 @@
    "profondita": 16,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "G2.8",
@@ -7560,7 +8249,9 @@
    "profondita": 16,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "G2.9",
@@ -7581,7 +8272,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "G3.1",
@@ -7604,7 +8297,9 @@
    "profondita": 21,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "G3.2",
@@ -7623,7 +8318,9 @@
    "profondita": 20,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "G3.3",
@@ -7644,7 +8341,9 @@
    "profondita": 22,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "G3.4",
@@ -7665,7 +8364,9 @@
    "profondita": 22,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "G3.5",
@@ -7686,7 +8387,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "G3.6",
@@ -7705,7 +8408,9 @@
    "profondita": 24,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "G4.1",
@@ -7724,7 +8429,9 @@
    "profondita": 14,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "G4.2",
@@ -7745,7 +8452,9 @@
    "profondita": 12,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "G4.3",
@@ -7766,7 +8475,9 @@
    "profondita": 16,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "G4.4",
@@ -7787,7 +8498,9 @@
    "profondita": 17,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "G4.5",
@@ -7806,7 +8519,9 @@
    "profondita": 14,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "G5.1",
@@ -7827,7 +8542,9 @@
    "profondita": 14,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "G5.2",
@@ -7846,7 +8563,9 @@
    "profondita": 15,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "G5.3",
@@ -7867,7 +8586,9 @@
    "profondita": 16,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "G5.4",
@@ -7888,7 +8609,9 @@
    "profondita": 22,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "G5.5",
@@ -7909,7 +8632,9 @@
    "profondita": 18,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "G6.1",
@@ -7930,7 +8655,9 @@
    "profondita": 18,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "G6.2",
@@ -7949,7 +8676,9 @@
    "profondita": 19,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "G6.3",
@@ -7970,7 +8699,9 @@
    "profondita": 20,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "G6.4",
@@ -7989,7 +8720,9 @@
    "profondita": 21,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "G7.1",
@@ -8013,7 +8746,9 @@
    "agganci": [
     "fil",
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "G7.2",
@@ -8036,7 +8771,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "G7.3",
@@ -8057,7 +8794,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "G7.4",
@@ -8078,7 +8817,9 @@
    "profondita": 17,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "G7.5",
@@ -8097,7 +8838,9 @@
    "profondita": 15,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "G7.6",
@@ -8118,7 +8861,9 @@
    "profondita": 15,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H1.1",
@@ -8137,7 +8882,9 @@
    "profondita": 13,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H1.2",
@@ -8156,7 +8903,9 @@
    "profondita": 14,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H1.3",
@@ -8177,7 +8926,9 @@
    "profondita": 15,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H1.4",
@@ -8196,7 +8947,9 @@
    "profondita": 16,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H1.5",
@@ -8215,7 +8968,9 @@
    "profondita": 17,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H1.6",
@@ -8234,7 +8989,9 @@
    "profondita": 15,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H1.7",
@@ -8255,7 +9012,9 @@
    "profondita": 16,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H1.8",
@@ -8274,7 +9033,9 @@
    "profondita": 16,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H1.9",
@@ -8293,7 +9054,9 @@
    "profondita": 15,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H2.1",
@@ -8314,7 +9077,9 @@
    "profondita": 19,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H2.2",
@@ -8335,7 +9100,9 @@
    "profondita": 19,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H2.3",
@@ -8356,7 +9123,9 @@
    "profondita": 20,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H2.4",
@@ -8377,7 +9146,9 @@
    "profondita": 19,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H2.5",
@@ -8396,7 +9167,9 @@
    "profondita": 20,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H2.6",
@@ -8415,7 +9188,9 @@
    "profondita": 20,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H3.1",
@@ -8436,7 +9211,9 @@
    "profondita": 20,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H3.2",
@@ -8457,7 +9234,9 @@
    "profondita": 21,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H3.3",
@@ -8476,7 +9255,9 @@
    "profondita": 21,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H3.4",
@@ -8495,7 +9276,9 @@
    "profondita": 22,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H3.5",
@@ -8514,7 +9297,9 @@
    "profondita": 22,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H3.6",
@@ -8533,7 +9318,9 @@
    "profondita": 22,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H3.7",
@@ -8554,7 +9341,9 @@
    "profondita": 22,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H3.8",
@@ -8575,7 +9364,9 @@
    "profondita": 23,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H4.1",
@@ -8596,7 +9387,9 @@
    "profondita": 19,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H4.2",
@@ -8615,7 +9408,9 @@
    "profondita": 20,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H4.3",
@@ -8634,7 +9429,9 @@
    "profondita": 21,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H4.4",
@@ -8655,7 +9452,9 @@
    "profondita": 22,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H4.5",
@@ -8674,7 +9473,9 @@
    "profondita": 16,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H4.6",
@@ -8693,7 +9494,9 @@
    "profondita": 20,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H5.1",
@@ -8714,7 +9517,9 @@
    "profondita": 22,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H5.2",
@@ -8733,7 +9538,9 @@
    "profondita": 23,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H5.3",
@@ -8752,7 +9559,9 @@
    "profondita": 24,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H5.4",
@@ -8771,7 +9580,9 @@
    "profondita": 25,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H5.5",
@@ -8790,7 +9601,9 @@
    "profondita": 25,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H5.6",
@@ -8809,7 +9622,9 @@
    "profondita": 25,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H5.7",
@@ -8828,7 +9643,9 @@
    "profondita": 26,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H6.1",
@@ -8847,7 +9664,9 @@
    "profondita": 23,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H6.2",
@@ -8866,7 +9685,9 @@
    "profondita": 24,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H6.3",
@@ -8887,7 +9708,9 @@
    "profondita": 22,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H6.4",
@@ -8906,7 +9729,9 @@
    "profondita": 20,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H7.1",
@@ -8928,7 +9753,9 @@
    "agganci": [
     "lin",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H7.2",
@@ -8951,7 +9778,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H7.3",
@@ -8972,7 +9801,9 @@
    "profondita": 20,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H8.1",
@@ -8993,7 +9824,9 @@
    "profondita": 19,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H8.2",
@@ -9014,7 +9847,9 @@
    "profondita": 20,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H8.3",
@@ -9035,7 +9870,9 @@
    "profondita": 21,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H8.4",
@@ -9054,7 +9891,9 @@
    "profondita": 21,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H8.5",
@@ -9079,7 +9918,9 @@
     "inf:F5.2"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H8.6",
@@ -9098,7 +9939,9 @@
    "profondita": 22,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H8.7",
@@ -9117,7 +9960,9 @@
    "profondita": 20,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "H8.8",
@@ -9138,7 +9983,9 @@
     "inf:L4.9"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I1.1",
@@ -9159,7 +10006,9 @@
     "inf:E1.5"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I1.2",
@@ -9180,7 +10029,9 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I1.3",
@@ -9201,7 +10052,9 @@
     "inf:F3.1"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I1.4",
@@ -9224,7 +10077,9 @@
     "inf:F3.4"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I1.5",
@@ -9245,7 +10100,9 @@
     "inf:F3.4"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I1.6",
@@ -9268,7 +10125,9 @@
     "inf:F3.4"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I1.7",
@@ -9294,7 +10153,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I1.8",
@@ -9313,7 +10174,9 @@
    "profondita": 10,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I2.1",
@@ -9334,7 +10197,9 @@
     "inf:F3.3"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I2.2",
@@ -9355,7 +10220,9 @@
     "inf:F4.3"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I2.3",
@@ -9374,7 +10241,9 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I2.4",
@@ -9393,7 +10262,9 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I2.5",
@@ -9414,7 +10285,9 @@
    "profondita": 12,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I2.6",
@@ -9437,7 +10310,9 @@
     "inf:F4.3"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I2.7",
@@ -9456,7 +10331,9 @@
    "profondita": 14,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I3.1",
@@ -9479,7 +10356,9 @@
     "inf:F4.2"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I3.2",
@@ -9502,7 +10381,9 @@
     "inf:F4.4"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I3.3",
@@ -9523,7 +10404,9 @@
     "inf:F4.5"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I3.4",
@@ -9544,7 +10427,9 @@
     "inf:F4.6"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I3.5",
@@ -9565,7 +10450,9 @@
     "inf:F4.6"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I3.6",
@@ -9586,7 +10473,9 @@
     "inf:F4.6"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I3.7",
@@ -9610,7 +10499,9 @@
    "agganci": [
     "fil",
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I4.1",
@@ -9629,7 +10520,9 @@
    "profondita": 10,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I4.2",
@@ -9648,7 +10541,9 @@
    "profondita": 11,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I4.3",
@@ -9667,7 +10562,9 @@
    "profondita": 12,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I4.4",
@@ -9688,7 +10585,9 @@
    "profondita": 14,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I4.5",
@@ -9707,7 +10606,9 @@
    "profondita": 15,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I4.6",
@@ -9728,7 +10629,9 @@
     "inf:F10.2"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I4.7",
@@ -9747,7 +10650,9 @@
    "profondita": 13,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I4.8",
@@ -9768,7 +10673,9 @@
    "profondita": 15,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I5.1",
@@ -9789,7 +10696,9 @@
    "profondita": 18,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I5.2",
@@ -9810,7 +10719,9 @@
    "profondita": 19,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I5.3",
@@ -9831,7 +10742,9 @@
    "profondita": 19,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I5.4",
@@ -9854,7 +10767,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I5.5",
@@ -9873,7 +10788,9 @@
    "profondita": 22,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I5.6",
@@ -9894,7 +10811,9 @@
    "profondita": 20,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I5.7",
@@ -9916,7 +10835,9 @@
    "agganci": [
     "fil",
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I5.8",
@@ -9935,7 +10856,9 @@
    "profondita": 22,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I5.9",
@@ -9958,7 +10881,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I5.10",
@@ -9977,7 +10902,9 @@
    "profondita": 23,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I5.11",
@@ -10000,7 +10927,9 @@
     "inf:A2.5.2"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I5.12",
@@ -10019,7 +10948,9 @@
    "profondita": 22,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I5.13",
@@ -10043,7 +10974,9 @@
    "agganci": [
     "fil",
     "con"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I5.14",
@@ -10064,7 +10997,9 @@
     "inf:F10.3"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I5.15",
@@ -10088,7 +11023,9 @@
    "agganci": [
     "fil",
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I6.1",
@@ -10109,7 +11046,9 @@
     "inf:F5.1"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I6.2",
@@ -10132,7 +11071,9 @@
     "inf:F5.3"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I6.3",
@@ -10153,7 +11094,9 @@
     "inf:F5.6"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I6.4",
@@ -10174,7 +11117,9 @@
    "profondita": 20,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "I6.5",
@@ -10195,7 +11140,9 @@
    "profondita": 17,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J1.1",
@@ -10212,7 +11159,9 @@
     "inf:A3.1.1"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J1.2",
@@ -10233,7 +11182,9 @@
     "inf:A3.1.2"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J1.3",
@@ -10258,7 +11209,9 @@
     "inf:A3.1.3"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J1.4",
@@ -10279,7 +11232,9 @@
     "inf:A3.1.1"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J1.5",
@@ -10300,7 +11255,9 @@
     "inf:A3.1.2"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J1.6",
@@ -10321,7 +11278,9 @@
     "inf:A3.1.1"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J1.7",
@@ -10344,7 +11303,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J2.1",
@@ -10365,7 +11326,9 @@
     "inf:A3.2.1"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J2.2",
@@ -10386,7 +11349,9 @@
     "inf:A3.2.3"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J2.3",
@@ -10407,7 +11372,9 @@
     "inf:A3.2.4"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J2.4",
@@ -10428,7 +11395,9 @@
     "inf:A4.4.5"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J2.5",
@@ -10449,7 +11418,9 @@
     "inf:A3.3.1"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J2.6",
@@ -10470,7 +11441,9 @@
     "inf:A3.3.2"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J3.1",
@@ -10493,7 +11466,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J3.2",
@@ -10512,7 +11487,9 @@
    "profondita": 2,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J3.3",
@@ -10534,7 +11511,9 @@
    "agganci": [
     "fil",
     "con"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J3.4",
@@ -10557,7 +11536,9 @@
     "inf:A3.4.2"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J3.5",
@@ -10580,7 +11561,9 @@
     "inf:A3.4.3"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J3.6",
@@ -10601,7 +11584,9 @@
    "profondita": 10,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J3.7",
@@ -10620,7 +11605,9 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J3.8",
@@ -10639,7 +11626,9 @@
    "profondita": 11,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J3.9",
@@ -10658,7 +11647,9 @@
    "profondita": 9,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J4.1",
@@ -10677,7 +11668,9 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J4.2",
@@ -10698,7 +11691,9 @@
    "profondita": 18,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J4.3",
@@ -10717,7 +11712,9 @@
    "profondita": 19,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J4.4",
@@ -10738,7 +11735,9 @@
    "profondita": 19,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J4.5",
@@ -10759,7 +11758,9 @@
    "profondita": 19,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J4.6",
@@ -10778,7 +11779,9 @@
    "profondita": 20,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J4.7",
@@ -10797,7 +11800,9 @@
    "profondita": 21,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J5.1",
@@ -10816,7 +11821,9 @@
    "profondita": 9,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J5.2",
@@ -10837,7 +11844,9 @@
    "profondita": 17,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J5.3",
@@ -10856,7 +11865,9 @@
    "profondita": 18,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J5.4",
@@ -10875,7 +11886,9 @@
    "profondita": 18,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J5.5",
@@ -10896,7 +11909,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J5.6",
@@ -10917,7 +11932,9 @@
    "profondita": 19,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J5.7",
@@ -10936,7 +11953,9 @@
    "profondita": 19,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J5.8",
@@ -10955,7 +11974,9 @@
    "profondita": 20,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J5.9",
@@ -10974,7 +11995,9 @@
    "profondita": 18,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J5.10",
@@ -10995,7 +12018,9 @@
    "profondita": 21,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J5.11",
@@ -11014,7 +12039,9 @@
    "profondita": 18,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J5.12",
@@ -11035,9 +12062,10 @@
    "richiede": [],
    "agganci": [
     "fil",
-    "lin",
-    "con"
-   ]
+    "lin"
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J6.1",
@@ -11058,7 +12086,9 @@
    "profondita": 18,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J6.2",
@@ -11079,7 +12109,9 @@
    "profondita": 20,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J6.3",
@@ -11100,7 +12132,9 @@
    "profondita": 21,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J6.4",
@@ -11121,7 +12155,9 @@
    "profondita": 19,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J6.5",
@@ -11142,7 +12178,9 @@
    "profondita": 22,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J6.6",
@@ -11161,7 +12199,9 @@
    "profondita": 20,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J6.7",
@@ -11180,7 +12220,9 @@
    "profondita": 23,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J6.8",
@@ -11199,7 +12241,9 @@
    "profondita": 23,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J7.1",
@@ -11220,7 +12264,9 @@
    "profondita": 24,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J7.2",
@@ -11239,7 +12285,9 @@
    "profondita": 25,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J7.3",
@@ -11258,7 +12306,9 @@
    "profondita": 26,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J7.4",
@@ -11277,7 +12327,9 @@
    "profondita": 19,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J7.5",
@@ -11298,7 +12350,9 @@
    "profondita": 26,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J7.6",
@@ -11319,7 +12373,9 @@
    "profondita": 26,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J7.7",
@@ -11340,7 +12396,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J8.1",
@@ -11359,7 +12417,9 @@
    "profondita": 10,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J8.2",
@@ -11378,7 +12438,9 @@
    "profondita": 11,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J8.3",
@@ -11397,7 +12459,9 @@
    "profondita": 12,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J8.4",
@@ -11418,7 +12482,9 @@
    "profondita": 11,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J8.5",
@@ -11439,7 +12505,9 @@
    "profondita": 9,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "J8.6",
@@ -11460,7 +12528,9 @@
    "profondita": 21,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "K1.1",
@@ -11481,7 +12551,9 @@
     "inf:D1.3"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "K1.2",
@@ -11502,7 +12574,9 @@
     "inf:A4.4.5"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "K1.3",
@@ -11523,7 +12597,9 @@
    "profondita": 9,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "K1.4",
@@ -11542,7 +12618,9 @@
    "profondita": 10,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "K1.5",
@@ -11561,7 +12639,9 @@
    "profondita": 11,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "K1.6",
@@ -11580,7 +12660,9 @@
    "profondita": 10,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "K1.7",
@@ -11601,7 +12683,9 @@
    "profondita": 12,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "K2.1",
@@ -11622,7 +12706,9 @@
    "profondita": 13,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "K2.2",
@@ -11643,7 +12729,9 @@
    "profondita": 12,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "K2.3",
@@ -11664,7 +12752,9 @@
    "profondita": 10,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "K2.4",
@@ -11685,7 +12775,9 @@
    "profondita": 16,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "K2.5",
@@ -11708,7 +12800,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "K2.6",
@@ -11729,7 +12823,9 @@
    "profondita": 16,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "K2.7",
@@ -11752,7 +12848,9 @@
     "inf:L4.5"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "K2.8",
@@ -11773,7 +12871,9 @@
    "profondita": 17,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "K2.9",
@@ -11794,7 +12894,9 @@
    "profondita": 14,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "K3.1",
@@ -11813,7 +12915,9 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "K3.2",
@@ -11832,7 +12936,9 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "K3.3",
@@ -11853,7 +12959,9 @@
    "profondita": 10,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "K3.4",
@@ -11874,7 +12982,9 @@
    "profondita": 14,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "K3.5",
@@ -11895,7 +13005,9 @@
    "profondita": 14,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "K3.6",
@@ -11914,7 +13026,9 @@
    "profondita": 11,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "K3.7",
@@ -11937,7 +13051,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "K3.8",
@@ -11958,7 +13074,9 @@
    "profondita": 18,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "K4.1",
@@ -11979,7 +13097,9 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "K4.2",
@@ -11998,7 +13118,9 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "K4.3",
@@ -12017,7 +13139,9 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "K4.4",
@@ -12038,7 +13162,9 @@
    "profondita": 12,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "K4.5",
@@ -12059,7 +13185,9 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "K4.6",
@@ -12082,7 +13210,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "L1.1",
@@ -12104,7 +13234,9 @@
    "agganci": [
     "fil",
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "L1.2",
@@ -12125,7 +13257,9 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "L1.3",
@@ -12148,7 +13282,9 @@
     "inf:A2.6.3"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "L1.4",
@@ -12170,7 +13306,9 @@
    "agganci": [
     "fil",
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "L1.5",
@@ -12194,7 +13332,9 @@
    "agganci": [
     "lin",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "L1.6",
@@ -12215,7 +13355,9 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "L1.7",
@@ -12236,7 +13378,9 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "L2.1",
@@ -12262,7 +13406,9 @@
    "agganci": [
     "lin",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "L2.2",
@@ -12281,7 +13427,9 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "L2.3",
@@ -12300,7 +13448,9 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "L2.4",
@@ -12321,7 +13471,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "L2.5",
@@ -12342,7 +13494,9 @@
     "inf:F13.5"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "L2.6",
@@ -12363,7 +13517,9 @@
    "profondita": 16,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "L2.7",
@@ -12382,7 +13538,9 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "L2.8",
@@ -12405,7 +13563,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "L3.1",
@@ -12426,7 +13586,9 @@
    "profondita": 9,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "L3.2",
@@ -12447,7 +13609,9 @@
    "profondita": 10,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "L3.3",
@@ -12468,7 +13632,9 @@
    "profondita": 14,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "L3.4",
@@ -12487,7 +13653,9 @@
    "profondita": 15,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "L3.5",
@@ -12506,7 +13674,9 @@
    "profondita": 15,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "L3.6",
@@ -12525,7 +13695,9 @@
    "profondita": 11,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "L3.7",
@@ -12546,7 +13718,9 @@
    "profondita": 11,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "L3.8",
@@ -12567,7 +13741,9 @@
    "profondita": 16,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "L3.9",
@@ -12586,7 +13762,9 @@
    "profondita": 15,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "L4.1",
@@ -12607,7 +13785,9 @@
    "profondita": 15,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "L4.2",
@@ -12628,7 +13808,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "L4.3",
@@ -12652,7 +13834,9 @@
    "agganci": [
     "fil",
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "L4.4",
@@ -12673,7 +13857,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "L4.5",
@@ -12694,7 +13880,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "L5.1",
@@ -12715,7 +13903,9 @@
    "profondita": 23,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "L5.2",
@@ -12736,7 +13926,9 @@
    "profondita": 24,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "L5.3",
@@ -12755,7 +13947,9 @@
    "profondita": 25,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "L5.4",
@@ -12778,7 +13972,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "L6.1",
@@ -12801,7 +13997,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "L6.2",
@@ -12820,7 +14018,9 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "L6.3",
@@ -12841,7 +14041,9 @@
    "profondita": 11,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "L6.4",
@@ -12862,7 +14064,9 @@
     "inf:F13.5"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "L6.5",
@@ -12881,7 +14085,9 @@
    "profondita": 11,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "M1.1",
@@ -12903,7 +14109,9 @@
    "agganci": [
     "fil",
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "M1.2",
@@ -12926,7 +14134,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "M1.3",
@@ -12947,9 +14157,10 @@
    "richiede": [],
    "agganci": [
     "fil",
-    "con",
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "M1.4",
@@ -12971,7 +14182,9 @@
    "agganci": [
     "psi",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "M1.5",
@@ -12992,7 +14205,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "M1.6",
@@ -13011,7 +14226,9 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "M1.7",
@@ -13032,7 +14249,9 @@
    "profondita": 12,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "M1.8",
@@ -13053,7 +14272,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "M1.9",
@@ -13073,9 +14294,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "psi",
-    "con"
-   ]
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "M1.10",
@@ -13094,7 +14316,9 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "M1.11",
@@ -13115,7 +14339,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "M2.1",
@@ -13139,7 +14365,9 @@
    "agganci": [
     "psi",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "M2.2",
@@ -13158,7 +14386,9 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "M2.3",
@@ -13177,7 +14407,9 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "M2.4",
@@ -13197,9 +14429,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "psi",
-    "con"
-   ]
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "M2.5",
@@ -13222,7 +14455,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "M3.1",
@@ -13244,7 +14479,9 @@
    "agganci": [
     "lin",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "M3.2",
@@ -13267,7 +14504,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "M3.3",
@@ -13290,7 +14529,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "M3.4",
@@ -13311,7 +14552,9 @@
     "inf:A2.6.4"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "M3.5",
@@ -13332,7 +14575,9 @@
     "inf:A2.6.4"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "M3.6",
@@ -13353,7 +14598,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "M3.7",
@@ -13374,7 +14621,9 @@
     "inf:F9.2"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "M3.8",
@@ -13395,7 +14644,9 @@
    "profondita": 18,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "M3.9",
@@ -13415,9 +14666,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "con",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "M4.1",
@@ -13438,7 +14690,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "M4.2",
@@ -13459,7 +14713,9 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "M4.3",
@@ -13480,7 +14736,9 @@
    "profondita": 11,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "M4.4",
@@ -13501,7 +14759,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "M4.5",
@@ -13522,7 +14782,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "M4.6",
@@ -13543,7 +14805,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "M4.7",
@@ -13564,7 +14828,9 @@
    "profondita": 13,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "M4.8",
@@ -13585,7 +14851,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "M4.9",
@@ -13608,7 +14876,9 @@
     "inf:S16.2"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "M5.1",
@@ -13629,7 +14899,9 @@
     "inf:F8.4"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "M5.2",
@@ -13650,7 +14922,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "M5.3",
@@ -13671,7 +14945,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "M5.4",
@@ -13690,7 +14966,9 @@
    "profondita": 10,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "M5.5",
@@ -13712,7 +14990,9 @@
    "agganci": [
     "fil",
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "M5.6",
@@ -13733,7 +15013,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "M5.7",
@@ -13754,7 +15036,9 @@
     "inf:A9.4.1"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "M5.8",
@@ -13775,7 +15059,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "M6.1",
@@ -13796,7 +15082,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "M6.2",
@@ -13819,7 +15107,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "M6.3",
@@ -13840,9 +15130,10 @@
    "richiede": [],
    "agganci": [
     "lin",
-    "psi",
-    "con"
-   ]
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "M6.4",
@@ -13862,9 +15153,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "con",
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "N1.1",
@@ -13885,7 +15177,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "N1.2",
@@ -13907,7 +15201,9 @@
    "agganci": [
     "fil",
     "con"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "N1.3",
@@ -13926,7 +15222,9 @@
    "profondita": 11,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "N1.4",
@@ -13949,7 +15247,9 @@
     "inf:A2.6.5"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "N1.5",
@@ -13968,7 +15268,9 @@
    "profondita": 13,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "N1.6",
@@ -13989,7 +15291,9 @@
    "profondita": 13,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "N1.7",
@@ -14008,7 +15312,9 @@
    "profondita": 14,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "N1.8",
@@ -14027,7 +15333,9 @@
    "profondita": 13,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "N1.9",
@@ -14046,7 +15354,9 @@
    "profondita": 14,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "N1.10",
@@ -14065,7 +15375,9 @@
    "profondita": 13,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "N2.1",
@@ -14086,7 +15398,9 @@
    "profondita": 18,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "N2.2",
@@ -14105,7 +15419,9 @@
    "profondita": 12,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "N2.3",
@@ -14126,7 +15442,9 @@
    "profondita": 13,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "N2.4",
@@ -14145,7 +15463,9 @@
    "profondita": 11,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "N2.5",
@@ -14166,7 +15486,9 @@
    "profondita": 18,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "N2.6",
@@ -14187,7 +15509,9 @@
    "profondita": 19,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "N3.1",
@@ -14211,7 +15535,9 @@
    "agganci": [
     "lin",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "N3.2",
@@ -14230,7 +15556,9 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "N3.3",
@@ -14251,7 +15579,9 @@
    "profondita": 9,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "N3.4",
@@ -14272,7 +15602,9 @@
    "profondita": 9,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "N3.5",
@@ -14293,7 +15625,9 @@
    "profondita": 10,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "N3.6",
@@ -14314,7 +15648,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "N4.1",
@@ -14333,7 +15669,9 @@
    "profondita": 15,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "N4.2",
@@ -14356,7 +15694,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "N4.3",
@@ -14377,7 +15717,9 @@
     "inf:F7.8"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "N4.4",
@@ -14396,7 +15738,9 @@
    "profondita": 17,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "N4.5",
@@ -14415,7 +15759,9 @@
    "profondita": 16,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "N4.6",
@@ -14436,7 +15782,9 @@
     "inf:F8.4"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "N4.7",
@@ -14455,7 +15803,9 @@
    "profondita": 18,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "N5.1",
@@ -14474,7 +15824,9 @@
    "profondita": 13,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "N5.2",
@@ -14493,7 +15845,9 @@
    "profondita": 14,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "N5.3",
@@ -14515,7 +15869,9 @@
    "agganci": [
     "fil",
     "con"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "O1.1",
@@ -14538,7 +15894,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "O1.2",
@@ -14561,7 +15919,9 @@
     "inf:A2.6.1"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "O1.3",
@@ -14580,7 +15940,9 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "O1.4",
@@ -14599,7 +15961,9 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "O1.5",
@@ -14618,7 +15982,9 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "O1.6",
@@ -14639,7 +16005,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "O1.7",
@@ -14660,7 +16028,9 @@
     "inf:L5.7"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "O1.8",
@@ -14681,7 +16051,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "O2.1",
@@ -14704,7 +16076,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "O2.2",
@@ -14729,7 +16103,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "O2.3",
@@ -14750,7 +16126,9 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "O2.4",
@@ -14769,7 +16147,9 @@
    "profondita": 9,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "O2.5",
@@ -14790,7 +16170,9 @@
     "inf:O3.5"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "O2.6",
@@ -14811,7 +16193,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "O3.1",
@@ -14831,9 +16215,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "con",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "O3.2",
@@ -14854,7 +16239,9 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "O3.3",
@@ -14873,9 +16260,9 @@
    "profondita": 9,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "con"
-   ]
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "O3.4",
@@ -14894,7 +16281,9 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "O3.5",
@@ -14917,7 +16306,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "O3.6",
@@ -14937,9 +16328,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "fil",
-    "con"
-   ]
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "O3.7",
@@ -14960,7 +16352,9 @@
     "inf:L1.4"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "O3.8",
@@ -14979,7 +16373,9 @@
    "profondita": 9,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "O4.1",
@@ -15001,7 +16397,9 @@
    "agganci": [
     "lin",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "O4.2",
@@ -15025,7 +16423,9 @@
    "agganci": [
     "fil",
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "O4.3",
@@ -15046,7 +16446,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "O4.4",
@@ -15069,7 +16471,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "O4.5",
@@ -15090,7 +16494,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "O4.6",
@@ -15112,7 +16518,9 @@
    "agganci": [
     "lin",
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "O4.7",
@@ -15132,9 +16540,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "con",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "O5.1",
@@ -15157,7 +16566,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "O5.2",
@@ -15180,7 +16591,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "O5.3",
@@ -15204,7 +16617,9 @@
    "agganci": [
     "lin",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "O5.4",
@@ -15227,7 +16642,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "P1.1",
@@ -15249,7 +16666,9 @@
    "agganci": [
     "lin",
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "P1.2",
@@ -15271,7 +16690,9 @@
    "agganci": [
     "psi",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "P1.3",
@@ -15294,7 +16715,9 @@
     "lin",
     "psi",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "P1.4",
@@ -15318,7 +16741,9 @@
    "agganci": [
     "lin",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "P1.5",
@@ -15341,7 +16766,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "P1.6",
@@ -15360,7 +16787,9 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "P1.7",
@@ -15381,7 +16810,9 @@
    "profondita": 10,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "P1.8",
@@ -15404,7 +16835,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "P1.9",
@@ -15425,7 +16858,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "P1.10",
@@ -15448,7 +16883,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "P2.1",
@@ -15469,7 +16906,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "P2.2",
@@ -15490,7 +16929,9 @@
     "inf:O2.3.1"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "P2.3",
@@ -15511,7 +16952,9 @@
    "profondita": 12,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "P2.4",
@@ -15532,7 +16975,9 @@
    "profondita": 17,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "P2.5",
@@ -15553,7 +16998,9 @@
    "profondita": 12,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "P2.6",
@@ -15574,7 +17021,9 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "P2.7",
@@ -15595,7 +17044,9 @@
     "inf:O2.3.1"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "P2.8",
@@ -15619,7 +17070,9 @@
    "agganci": [
     "fil",
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "P2.9",
@@ -15641,7 +17094,9 @@
    "agganci": [
     "psi",
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "P3.1",
@@ -15662,7 +17117,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "P3.2",
@@ -15685,7 +17142,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "P3.3",
@@ -15706,7 +17165,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "P3.4",
@@ -15727,7 +17188,9 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "P3.5",
@@ -15750,7 +17213,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "P3.6",
@@ -15771,7 +17236,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "P3.7",
@@ -15792,7 +17259,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "P3.8",
@@ -15815,7 +17284,9 @@
     "inf:F12.1"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "P4.1",
@@ -15838,7 +17309,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "P4.2",
@@ -15861,7 +17334,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "P4.3",
@@ -15882,7 +17357,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "P4.4",
@@ -15901,7 +17378,9 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "P4.5",
@@ -15924,7 +17403,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "P4.6",
@@ -15947,7 +17428,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "P4.7",
@@ -15970,7 +17453,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "P4.8",
@@ -15991,7 +17476,9 @@
     "inf:O3.1"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "P4.9",
@@ -16014,7 +17501,9 @@
     "inf:O3.2"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "P4.10",
@@ -16037,7 +17526,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "P5.1",
@@ -16058,7 +17549,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "P5.2",
@@ -16079,7 +17572,9 @@
     "inf:A7.1.6"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "P5.3",
@@ -16102,7 +17597,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "P5.4",
@@ -16125,7 +17622,9 @@
     "inf:O2.3.2"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "P5.5",
@@ -16145,9 +17644,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "con",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q1.1",
@@ -16170,7 +17670,9 @@
     "inf:F14.1"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q1.2",
@@ -16191,7 +17693,9 @@
     "inf:F14.2"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q1.3",
@@ -16212,7 +17716,9 @@
     "inf:F14.2"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q1.4",
@@ -16231,7 +17737,9 @@
    "profondita": 9,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q1.5",
@@ -16250,7 +17758,9 @@
    "profondita": 11,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q1.6",
@@ -16271,7 +17781,9 @@
    "profondita": 16,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q1.7",
@@ -16292,7 +17804,9 @@
    "profondita": 11,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q1.8",
@@ -16313,7 +17827,9 @@
     "inf:F14.6"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q2.1",
@@ -16334,7 +17850,9 @@
    "profondita": 19,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q2.2",
@@ -16353,7 +17871,9 @@
    "profondita": 16,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q2.3",
@@ -16372,7 +17892,9 @@
    "profondita": 17,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q2.4",
@@ -16391,7 +17913,9 @@
    "profondita": 12,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q2.5",
@@ -16414,7 +17938,9 @@
     "inf:F14.3"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q2.6",
@@ -16435,7 +17961,9 @@
    "profondita": 14,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q2.7",
@@ -16456,7 +17984,9 @@
    "profondita": 18,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q2.8",
@@ -16477,7 +18007,9 @@
    "profondita": 13,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q2.9",
@@ -16498,7 +18030,9 @@
    "profondita": 18,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q3.1",
@@ -16519,7 +18053,9 @@
     "inf:G3.4.1"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q3.2",
@@ -16544,7 +18080,9 @@
     "inf:G3.4.2"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q3.3",
@@ -16565,7 +18103,9 @@
    "profondita": 17,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q3.4",
@@ -16586,7 +18126,9 @@
    "profondita": 17,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q3.5",
@@ -16607,7 +18149,9 @@
     "inf:G3.4.4"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q3.6",
@@ -16628,7 +18172,9 @@
     "inf:G3.4.3"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q3.7",
@@ -16649,7 +18195,9 @@
    "profondita": 17,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q3.8",
@@ -16670,7 +18218,9 @@
     "inf:G3.4.2"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q4.1",
@@ -16691,7 +18241,9 @@
     "inf:F8.4"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q4.2",
@@ -16714,7 +18266,9 @@
     "inf:F8.4"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q4.3",
@@ -16735,7 +18289,9 @@
     "inf:F8.5"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q4.4",
@@ -16756,7 +18312,9 @@
     "inf:F9.2"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q4.5",
@@ -16777,7 +18335,9 @@
    "profondita": 21,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q4.6",
@@ -16800,7 +18360,9 @@
     "inf:F9.1"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q4.7",
@@ -16821,7 +18383,9 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q4.8",
@@ -16842,7 +18406,9 @@
     "inf:F9.3"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q5.1",
@@ -16865,7 +18431,9 @@
     "inf:F9.3"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q5.2",
@@ -16886,7 +18454,9 @@
     "inf:F9.3"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q5.3",
@@ -16907,7 +18477,9 @@
     "inf:S12.5"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q5.4",
@@ -16926,7 +18498,9 @@
    "profondita": 19,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q5.5",
@@ -16945,7 +18519,9 @@
    "profondita": 19,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q5.6",
@@ -16968,7 +18544,9 @@
     "inf:F9.6"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q5.7",
@@ -16991,7 +18569,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q6.1",
@@ -17014,7 +18594,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q6.2",
@@ -17037,7 +18619,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q6.3",
@@ -17060,7 +18644,9 @@
     "inf:O2.4.2"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q6.4",
@@ -17086,7 +18672,9 @@
    "agganci": [
     "psi",
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q6.5",
@@ -17111,7 +18699,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q6.6",
@@ -17132,7 +18722,9 @@
    "profondita": 13,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q6.7",
@@ -17157,7 +18749,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q6.8",
@@ -17176,7 +18770,9 @@
    "profondita": 19,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q6.9",
@@ -17197,7 +18793,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "Q6.10",
@@ -17220,7 +18818,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "R1.1",
@@ -17241,7 +18841,9 @@
     "inf:F6.1"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "R1.2",
@@ -17264,7 +18866,9 @@
     "inf:F6.2"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "R1.3",
@@ -17285,7 +18889,9 @@
     "inf:F6.3"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "R1.4",
@@ -17304,7 +18910,9 @@
    "profondita": 13,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "R1.5",
@@ -17323,7 +18931,9 @@
    "profondita": 13,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "R1.6",
@@ -17346,7 +18956,9 @@
     "inf:F8.3"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "R1.7",
@@ -17367,7 +18979,9 @@
    "profondita": 14,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "R2.1",
@@ -17388,7 +19002,9 @@
     "inf:F6.6"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "R2.2",
@@ -17407,7 +19023,9 @@
    "profondita": 14,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "R2.3",
@@ -17428,7 +19046,9 @@
    "profondita": 15,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "R2.4",
@@ -17449,7 +19069,9 @@
     "inf:F7.3"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "R2.5",
@@ -17468,7 +19090,9 @@
    "profondita": 16,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "R3.1",
@@ -17493,7 +19117,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "R3.2",
@@ -17514,7 +19140,9 @@
    "profondita": 15,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "R3.3",
@@ -17533,7 +19161,9 @@
    "profondita": 16,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "R3.4",
@@ -17552,7 +19182,9 @@
    "profondita": 16,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "R4.1",
@@ -17573,7 +19205,9 @@
     "inf:F7.6"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "R4.2",
@@ -17594,7 +19228,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "R4.3",
@@ -17613,7 +19249,9 @@
    "profondita": 17,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "R4.4",
@@ -17634,7 +19272,9 @@
    "profondita": 17,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "R4.5",
@@ -17653,7 +19293,9 @@
    "profondita": 18,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "R4.6",
@@ -17672,7 +19314,9 @@
    "profondita": 19,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "R4.7",
@@ -17693,7 +19337,9 @@
    "profondita": 17,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S1.1",
@@ -17715,7 +19361,9 @@
    "agganci": [
     "fil",
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S1.2",
@@ -17737,7 +19385,9 @@
    "agganci": [
     "fil",
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S1.3",
@@ -17759,7 +19409,9 @@
    "agganci": [
     "fil",
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S1.4",
@@ -17783,7 +19435,9 @@
    "agganci": [
     "fil",
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S1.5",
@@ -17806,7 +19460,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S1.6",
@@ -17829,7 +19485,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S1.7",
@@ -17850,7 +19508,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S1.8",
@@ -17873,7 +19533,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S1.9",
@@ -17894,7 +19556,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S2.1",
@@ -17916,7 +19580,9 @@
    "agganci": [
     "fil",
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S2.2",
@@ -17939,7 +19605,9 @@
     "fil",
     "lin",
     "con"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S2.3",
@@ -17962,7 +19630,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S2.4",
@@ -17986,7 +19656,9 @@
    "agganci": [
     "fil",
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S2.5",
@@ -18011,7 +19683,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S2.6",
@@ -18034,7 +19708,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S2.7",
@@ -18055,7 +19731,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S2.8",
@@ -18078,7 +19756,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S2.9",
@@ -18101,7 +19781,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S2.10",
@@ -18123,7 +19805,9 @@
    "agganci": [
     "fil",
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S2.11",
@@ -18145,7 +19829,9 @@
    "agganci": [
     "fil",
     "con"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S2.12",
@@ -18167,9 +19853,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "fil",
-    "con"
-   ]
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S2.13",
@@ -18189,9 +19876,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "con",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S3.1",
@@ -18214,7 +19902,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S3.2",
@@ -18235,7 +19925,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S3.3",
@@ -18256,7 +19948,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S3.4",
@@ -18277,7 +19971,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S3.5",
@@ -18300,7 +19996,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S3.6",
@@ -18321,9 +20019,10 @@
    "richiede": [],
    "agganci": [
     "fil",
-    "con",
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S4.1",
@@ -18345,7 +20044,9 @@
    "agganci": [
     "fil",
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S4.2",
@@ -18369,7 +20070,9 @@
    "agganci": [
     "fil",
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S4.3",
@@ -18390,7 +20093,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S4.4",
@@ -18415,7 +20120,9 @@
     "fil",
     "lin",
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S4.5",
@@ -18436,9 +20143,10 @@
    "richiede": [],
    "agganci": [
     "fil",
-    "lin",
-    "con"
-   ]
+    "lin"
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S4.6",
@@ -18458,9 +20166,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "fil",
-    "con"
-   ]
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S4.7",
@@ -18482,7 +20191,9 @@
    "agganci": [
     "fil",
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S4.8",
@@ -18503,7 +20214,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S5.1",
@@ -18526,7 +20239,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S5.2",
@@ -18547,7 +20262,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S5.3",
@@ -18568,7 +20285,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S5.4",
@@ -18589,7 +20308,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S5.5",
@@ -18610,7 +20331,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S5.6",
@@ -18633,7 +20356,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S5.7",
@@ -18656,7 +20381,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S6.1",
@@ -18677,7 +20404,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S6.2",
@@ -18697,9 +20426,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "fil",
-    "con"
-   ]
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S6.3",
@@ -18719,9 +20449,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "fil",
-    "con"
-   ]
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S6.4",
@@ -18743,9 +20474,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "fil",
-    "con"
-   ]
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S6.5",
@@ -18768,7 +20500,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S6.6",
@@ -18788,9 +20522,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "fil",
-    "con"
-   ]
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "S6.7",
@@ -18812,9 +20547,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "con",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "T1.1",
@@ -18836,7 +20572,9 @@
    "agganci": [
     "lin",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "T1.2",
@@ -18859,7 +20597,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "T1.3",
@@ -18884,7 +20624,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "T1.4",
@@ -18908,7 +20650,9 @@
    "agganci": [
     "lin",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "T1.5",
@@ -18929,7 +20673,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "T1.6",
@@ -18954,7 +20700,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "T1.7",
@@ -18977,7 +20725,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "T2.1",
@@ -18998,7 +20748,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "T2.2",
@@ -19019,7 +20771,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "T2.3",
@@ -19043,7 +20797,9 @@
    "agganci": [
     "lin",
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "T2.4",
@@ -19066,7 +20822,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "T2.5",
@@ -19090,7 +20848,9 @@
    "agganci": [
     "lin",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "T2.6",
@@ -19111,9 +20871,10 @@
    "richiede": [],
    "agganci": [
     "lin",
-    "fil",
-    "con"
-   ]
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "T2.7",
@@ -19134,7 +20895,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "T2.8",
@@ -19156,7 +20919,9 @@
    "agganci": [
     "lin",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "T2.9",
@@ -19177,7 +20942,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "T2.10",
@@ -19198,9 +20965,10 @@
    "richiede": [],
    "agganci": [
     "lin",
-    "psi",
-    "con"
-   ]
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "T2.11",
@@ -19224,7 +20992,9 @@
    "agganci": [
     "lin",
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "T2.12",
@@ -19246,7 +21016,9 @@
    "agganci": [
     "lin",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "T3.1",
@@ -19269,7 +21041,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "T3.2",
@@ -19290,7 +21064,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "T3.3",
@@ -19311,7 +21087,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "T3.4",
@@ -19332,7 +21110,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "T3.5",
@@ -19355,7 +21135,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "T3.6",
@@ -19377,7 +21159,9 @@
    "agganci": [
     "lin",
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "T4.1",
@@ -19398,7 +21182,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "T4.2",
@@ -19420,7 +21206,9 @@
    "agganci": [
     "lin",
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "T4.3",
@@ -19441,7 +21229,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "T4.4",
@@ -19463,7 +21253,9 @@
    "agganci": [
     "lin",
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "T4.5",
@@ -19486,7 +21278,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "T4.6",
@@ -19508,9 +21302,10 @@
    ],
    "richiede": [],
    "agganci": [
-    "lin",
-    "con"
-   ]
+    "lin"
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "U1.1",
@@ -19531,7 +21326,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "U1.2",
@@ -19554,7 +21351,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "U1.3",
@@ -19577,7 +21376,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "U1.4",
@@ -19597,9 +21398,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "psi",
-    "con"
-   ]
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "U1.5",
@@ -19620,7 +21422,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "U1.6",
@@ -19643,7 +21447,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "U1.7",
@@ -19664,7 +21470,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "U1.8",
@@ -19685,7 +21493,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "U1.9",
@@ -19708,7 +21518,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "U1.10",
@@ -19729,7 +21541,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "U1.11",
@@ -19749,9 +21563,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "psi",
-    "con"
-   ]
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "U1.12",
@@ -19773,7 +21588,9 @@
    "agganci": [
     "psi",
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "U2.1",
@@ -19796,7 +21613,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "U2.2",
@@ -19819,7 +21638,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "U2.3",
@@ -19839,9 +21660,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "psi",
-    "con"
-   ]
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "U2.4",
@@ -19862,7 +21684,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "U2.5",
@@ -19889,7 +21713,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "U2.6",
@@ -19912,7 +21738,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "U2.7",
@@ -19933,7 +21761,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "U2.8",
@@ -19954,7 +21784,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "U2.9",
@@ -19978,7 +21810,9 @@
    "agganci": [
     "psi",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "U2.10",
@@ -20000,7 +21834,9 @@
    "agganci": [
     "psi",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "U3.1",
@@ -20021,7 +21857,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "U3.2",
@@ -20042,7 +21880,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "U3.3",
@@ -20065,7 +21905,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "U3.4",
@@ -20086,7 +21928,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "U3.5",
@@ -20107,7 +21951,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "U3.6",
@@ -20128,7 +21974,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "U3.7",
@@ -20149,7 +21997,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "U3.8",
@@ -20169,9 +22019,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "psi",
-    "con"
-   ]
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "U4.1",
@@ -20191,9 +22042,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "psi",
-    "con"
-   ]
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "U4.2",
@@ -20214,7 +22066,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "U4.3",
@@ -20234,9 +22088,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "psi",
-    "con"
-   ]
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "U4.4",
@@ -20256,9 +22111,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "con",
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "U4.5",
@@ -20281,7 +22137,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "U4.6",
@@ -20303,9 +22161,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "con",
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "U4.7",
@@ -20325,9 +22184,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "con",
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "U4.8",
@@ -20347,9 +22207,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "psi",
-    "con"
-   ]
+    "psi"
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "U4.9",
@@ -20372,7 +22233,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "U4.10",
@@ -20395,7 +22258,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "V1.1",
@@ -20417,7 +22282,9 @@
    "agganci": [
     "con",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "V1.2",
@@ -20437,9 +22304,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "con",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "V1.3",
@@ -20459,9 +22327,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "fil",
-    "con"
-   ]
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "V1.4",
@@ -20484,7 +22353,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "V1.5",
@@ -20507,7 +22378,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "V1.6",
@@ -20531,7 +22404,9 @@
    "agganci": [
     "fil",
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "V1.7",
@@ -20554,7 +22429,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "V2.1",
@@ -20573,9 +22450,9 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "con"
-   ]
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "V2.2",
@@ -20595,9 +22472,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "con",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "V2.3",
@@ -20617,9 +22495,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "con",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "V2.4",
@@ -20639,9 +22518,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "con",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "V2.5",
@@ -20663,10 +22543,11 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "con",
     "psi",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "V2.6",
@@ -20688,10 +22569,11 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "con",
     "lin",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "V2.7",
@@ -20713,9 +22595,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "con",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "V2.8",
@@ -20735,9 +22618,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "con",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "V2.9",
@@ -20759,9 +22643,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "con",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "V2.10",
@@ -20783,9 +22668,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "con",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "V2.11",
@@ -20804,9 +22690,9 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "con"
-   ]
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "V2.12",
@@ -20826,9 +22712,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "con",
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "V2.13",
@@ -20850,9 +22737,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "con",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "V3.1",
@@ -20872,9 +22760,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "con",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "V3.2",
@@ -20896,9 +22785,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "con",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "V3.3",
@@ -20921,7 +22811,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "V4.1",
@@ -20943,7 +22835,9 @@
    "agganci": [
     "fil",
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "V4.2",
@@ -20965,7 +22859,9 @@
    "agganci": [
     "fil",
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "V4.3",
@@ -20985,9 +22881,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "con",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "V4.4",
@@ -21006,9 +22903,9 @@
    "profondita": 9,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "con"
-   ]
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "V4.5",
@@ -21030,9 +22927,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "con",
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "V4.6",
@@ -21052,9 +22950,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "con",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "V5.1",
@@ -21075,7 +22974,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "V5.2",
@@ -21100,7 +23001,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "V5.3",
@@ -21121,7 +23024,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "V5.4",
@@ -21142,7 +23047,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "V5.5",
@@ -21163,7 +23070,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "V5.6",
@@ -21183,9 +23092,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "fil",
-    "con"
-   ]
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "V6.1",
@@ -21206,7 +23116,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "V6.2",
@@ -21228,7 +23140,9 @@
    "agganci": [
     "fil",
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "V6.3",
@@ -21248,9 +23162,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "fil",
-    "con"
-   ]
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "V6.4",
@@ -21270,9 +23185,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "con",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "V6.5",
@@ -21292,10 +23208,11 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "con",
     "fil",
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "W1.1",
@@ -21316,7 +23233,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "W1.2",
@@ -21337,7 +23256,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "W1.3",
@@ -21358,7 +23279,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "W1.4",
@@ -21379,7 +23302,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "W1.5",
@@ -21402,7 +23327,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "W1.6",
@@ -21424,7 +23351,9 @@
    "agganci": [
     "fil",
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "W1.7",
@@ -21447,7 +23376,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "W1.8",
@@ -21468,7 +23399,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "W2.1",
@@ -21491,7 +23424,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "W2.2",
@@ -21513,7 +23448,9 @@
    "agganci": [
     "fil",
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "W2.3",
@@ -21534,7 +23471,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "W2.4",
@@ -21557,7 +23496,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "W2.5",
@@ -21580,7 +23521,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "W2.6",
@@ -21602,7 +23545,9 @@
    "agganci": [
     "fil",
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "W2.7",
@@ -21625,7 +23570,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "W2.8",
@@ -21646,7 +23593,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "W3.1",
@@ -21669,7 +23618,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "W3.2",
@@ -21690,7 +23641,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "W3.3",
@@ -21713,7 +23666,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "W3.4",
@@ -21736,7 +23691,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "W3.5",
@@ -21757,7 +23714,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "W3.6",
@@ -21778,7 +23737,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "W3.7",
@@ -21799,7 +23760,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "W3.8",
@@ -21822,7 +23785,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "W3.9",
@@ -21843,7 +23808,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "W3.10",
@@ -21864,7 +23831,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "W3.11",
@@ -21885,7 +23854,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "W3.12",
@@ -21908,7 +23879,9 @@
     "inf:U1.10"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "W3.13",
@@ -21929,7 +23902,9 @@
    "richiede": [],
    "agganci": [
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "W4.1",
@@ -21950,7 +23925,9 @@
     "inf:W5.1"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "W4.2",
@@ -21971,7 +23948,9 @@
    "richiede": [],
    "agganci": [
     "lin"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "W4.3",
@@ -21994,7 +23973,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "W4.4",
@@ -22017,7 +23998,9 @@
    "richiede": [],
    "agganci": [
     "psi"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "W4.5",
@@ -22036,7 +24019,9 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "W4.6",
@@ -22057,7 +24042,9 @@
     "inf:W1.1"
    ],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "W4.7",
@@ -22078,7 +24065,9 @@
    "profondita": 11,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "W4.8",
@@ -22097,7 +24086,9 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "W4.9",
@@ -22117,9 +24108,10 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "fil",
-    "con"
-   ]
+    "fil"
+   ],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "W4.10",
@@ -22138,7 +24130,9 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "W4.11",
@@ -22159,7 +24153,9 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": []
+   "agganci": [],
+   "vicini": [],
+   "tipo": ""
   },
   {
    "id": "W4.12",
@@ -22185,9 +24181,10 @@
    "agganci": [
     "lin",
     "psi",
-    "con",
     "fil"
-   ]
+   ],
+   "vicini": [],
+   "tipo": ""
   }
  ]
 }

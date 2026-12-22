@@ -9,8 +9,8 @@
 ## O1 Definizioni, storia, agenti
 - **O1.1** Che cos'è l'intelligenza artificiale: definizioni e approcci · [1] · ⟵ —
 - **O1.2** Storia dell'IA e principali svolte · [1–2] · ⟵ O1.1, U1.17
-- **O1.3** Il test di Turing · [1–2] · ⟵ O1.1
-- **O1.4** IA ristretta e generale; IA debole e forte · [2] · ⟵ O1.1
+- **O1.3** Il test di Turing · [1–2] · ⟵ O1.1 · ◇ fil
+- **O1.4** IA ristretta e generale; IA debole e forte · [2] · ⟵ O1.1 · ◇ fil
 - **O1.5** Agenti intelligenti: percezione, azione, ambiente · [2] · ⟵ O1.1
 - **O1.6** L'IA nella vita quotidiana: riconoscerla e usarla con consapevolezza · [1] · ⟵ O1.1 · ⟶ U7
 
@@ -144,7 +144,7 @@
 - **O7.1** Robustezza e generalizzazione fuori distribuzione · [3–4] · ⟵ O4.3.2
 - **O7.2** Spiegabilità: importanza delle caratteristiche, SHAP · [3–4] · ⟵ O4.1.7
 - **O7.3** Interpretabilità meccanicistica · [4] · ⟵ O7.2, O5.4.3
-- **O7.4** Allineamento ai valori umani · [4] · ⟵ O6.3
+- **O7.4** Allineamento ai valori umani · [4] · ⟵ O6.3 · ◇ fil
 - **O7.5** Valutazione dei rischi dei modelli più avanzati · [4] · ⟵ O7.4, O14.1
 - **O7.6** Supervisione umana dei sistemi agentici: permessi, conferme, tracciabilità · [3–4] · ⟵ O6.7, O10.3 · (v1.2, aggiornamento 2026)
 - **O7.7** Comportamenti indesiderati dei modelli avanzati: reward hacking, piaggeria, inganno · [4] · ⟵ O7.4, O6.12 · (v1.2, aggiornamento 2026)
@@ -187,9 +187,9 @@
 - **O12.5** Più modelli linguistici che collaborano · [4] · ⟵ O12.2, O6.7
 
 ## O13 Affective computing
-- **O13.1** Modelli psicologici delle emozioni (categoriali e dimensionali) · [2–3] · ⟵ —
-- **O13.2** Riconoscere le emozioni da volto, voce, testo · [3–4] · ⟵ O13.1, O5.2.1
-- **O13.3** Agenti conversazionali empatici · [4] · ⟵ O13.2, O6.2
+- **O13.1** Modelli psicologici delle emozioni (categoriali e dimensionali) · [2–3] · ⟵ — · ◇ psi
+- **O13.2** Riconoscere le emozioni da volto, voce, testo · [3–4] · ⟵ O13.1, O5.2.1 · ◇ psi
+- **O13.3** Agenti conversazionali empatici · [4] · ⟵ O13.2, O6.2 · ◇ psi
 - **O13.4** Questioni etiche e giuridiche del riconoscimento delle emozioni · [3] · ⟵ O13.2, U4.8
 
 ## O14 Valutazione dell'IA

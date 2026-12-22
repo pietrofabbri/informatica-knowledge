@@ -25,12 +25,12 @@
 - **O2.6** Grado di verità e probabilità: due cose diverse · [3] · ⟵ O2.1 · ◇ fil
 
 ## O3 Logiche paraconsistenti
-- **O3.1** Convivere con le contraddizioni senza che tutto segua · [3] · ⟵ A6.6 · ◇ con, fil
+- **O3.1** Convivere con le contraddizioni senza che tutto segua · [3] · ⟵ A6.6 · ◇ fil
 - **O3.2** Logica del paradosso (LP) · [3–4] · ⟵ O3.1, O1.3
-- **O3.3** Logica a quattro valori di Belnap e Dunn: vero, falso, entrambi, nessuno · [3–4] · ⟵ O3.2 · ◇ con
+- **O3.3** Logica a quattro valori di Belnap e Dunn: vero, falso, entrambi, nessuno · [3–4] · ⟵ O3.2
 - **O3.4** Logiche dell'incoerenza formale (da Costa) · [4] · ⟵ O3.1
 - **O3.5** Logiche discussive (Jaśkowski) · [4] · ⟵ O3.1, L3.2 · ◇ lin
-- **O3.6** Dialeteismo: esistono contraddizioni vere? · [3–4] · ⟵ O3.2 · ◇ fil, con
+- **O3.6** Dialeteismo: esistono contraddizioni vere? · [3–4] · ⟵ O3.2 · ◇ fil
 - **O3.7** Ragionare con basi di dati incoerenti · [4] · ⟵ O3.3 · ≈ inf:L1.4
 - **O3.8** Matematica incoerente · [4] · ⟵ O3.2
 
@@ -41,7 +41,7 @@
 - **O4.4** Vaghezza con i gradi di verità · [3–4] · ⟵ O4.1, O2.1 · ◇ fil
 - **O4.5** Vaghezza di ordine superiore · [4] · ⟵ O4.2 · ◇ fil
 - **O4.6** Contestualismo sulla vaghezza · [4] · ⟵ O4.1 · ◇ lin, psi
-- **O4.7** Confini del sé e delle cose: il sorite nelle scuole buddhiste · [3] · ⟵ O4.1 · ◇ con, fil
+- **O4.7** Confini del sé e delle cose: il sorite nelle scuole buddhiste · [3] · ⟵ O4.1 · ◇ fil
 
 ## O5 Altre logiche devianti
 - **O5.1** Logica quantistica: la distributività in discussione · [3–4] · ⟵ C4.2 · ≈ inf:T2.1 · ◇ fil

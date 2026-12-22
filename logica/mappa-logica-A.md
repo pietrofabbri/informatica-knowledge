@@ -59,7 +59,7 @@
 - **A5.6** Definizioni ricorsive: caso base e passo · [2–3] · ⟵ A5.2 · ≈ inf:A3.5
 - **A5.7** Classificare: divisione, partizione, criteri · [1–2] · ⟵ A1.2 · ◇ psi
 - **A5.8** Concetti senza confini netti: prototipi e somiglianze di famiglia · [3] · ⟵ A5.1 · ◇ psi, fil, lin
-- **A5.9** Concetto e designazione: come le etichette ritagliano l'esperienza · [3] · ⟵ A5.1 · ◇ con, psi, lin
+- **A5.9** Concetto e designazione: come le etichette ritagliano l'esperienza · [3] · ⟵ A5.1 · ◇ psi, lin
 
 ## A6 Principi logici generali
 - **A6.1** Principio di identità · [2] · ⟵ A1.2 · ◇ fil
