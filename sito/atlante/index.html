@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Atlante 3D dell'informatica</title>
+<title>Atlante 3D: informatica</title>
 <style>
   :root { color-scheme:dark; --bg:#13161c; --pan:#1b1f27; --pan2:#252a34; --line:#343a46; --tx:#eef0f3; --tx2:#a9b0bc; --acc:#6aabf1; --prima:#6aabf1; --dopo:#f59a63; }
   * { box-sizing:border-box; }
@@ -38,6 +38,8 @@
   .azioni { display:flex; flex-wrap:wrap; gap:8px; margin:12px 0 4px; }
   .bt { border:1px solid var(--line); border-radius:7px; padding:6px 11px; font-size:13px; }
   .bt:hover { border-color:var(--acc); } .bt.on { background:var(--acc); color:#0c1420; border-color:var(--acc); font-weight:600; }
+  #testa .scelta { font-size:14px; margin:4px 0 6px; color:var(--tx); } .scelta > * { margin-right:12px; }
+  .ponte { font-size:13px; margin:5px 0; line-height:1.4; } .ponte span { color:var(--tx2); }
   /* scena */
   #scena { position:relative; overflow:hidden; min-width:0; }
   #scena canvas { position:absolute; inset:0; display:block; touch-action:none; }
@@ -75,9 +77,10 @@
 <div id="app">
   <section id="pan" aria-label="Esplora per gerarchia">
     <div id="testa">
-      <h1>Atlante 3D dell'informatica</h1>
+      <h1>Atlante 3D</h1>
+      <p class="scelta" id="scelta"></p>
       <p id="info">Caricamento…</p>
-      <input id="cerca" type="search" placeholder="Cerca: ricorsione, TCP, E7.3.1" aria-label="Cerca un argomento" autocomplete="off">
+      <input id="cerca" type="search" placeholder="Cerca una parola o un codice, es. E3.1" aria-label="Cerca un argomento" autocomplete="off">
       <nav id="bric" aria-label="Dove sei"></nav>
     </div>
     <div id="corpo"></div>
@@ -95,6 +98,7 @@
   </main>
 </div>
 <div id="tip"></div>
+<script src="../mappe.js"></script>
 <script type="module" src="atlante.js"></script>
 </body>
 </html>

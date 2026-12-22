@@ -1,4 +1,4 @@
-// Atlante 3D dell'informatica. Legge ../grafo-informatica.json (generato da valida-mappa.py --esporta).
+// Atlante 3D. Legge ../grafo-<mappa>.json (valida-mappa.py --esporta) e ../ponti.json (--ponti); la mappa si sceglie con ?mappa=.
 // Gerarchia: gruppo > area > ramo > argomento. "Fuoco" = il punto della gerarchia che si sta guardando.
 // Le forme sono solo funzioni che danno a ogni nodo posizione e scala: gli stessi oggetti si spostano da una all'altra.
 import * as THREE from 'three';
@@ -27,7 +27,8 @@ const TONO = TINTE.map(h => [mix(h, '#ffffff', .5), mix(h, '#ffffff', .22), C(h)
 // ---------- dati ----------
 let N = [], I = {}, GR = [], AR = {}, RAMI = {}, archi = [], maxP = 0, maxS = 1, ordA = [];
 let fuoco = { t: 'tutto' }, forma = 'galassia', colore = 'gruppo', passo = 23, livOn = new Set([1, 2, 3, 4]);
-let ruoli = null, sopra = null, sopraNodo = null;
+let ponte = "", ruoli = null;   // ponte = codice della disciplina da evidenziare
+let sopra = null, sopraNodo = null;
 const natsort = (a, b) => a.localeCompare(b, 'it', { numeric: true });
 const ramoDi = id => id.match(/^[A-W]\d+/)[0];
 const livT = n => n.liv_min === n.liv_max ? n.liv_min : `${n.liv_min}–${n.liv_max}`;
@@ -264,7 +265,7 @@ function coloreNodo(n) {
     const diretto = d < 0 ? fuoco.n.prima.includes(n) : fuoco.n.dopo.includes(n), r = d < 0 ? PRIMA : DOPO; return diretto ? C(r[0]) : rampa(r.slice(1), (Math.abs(d) - 1) / 9);
   }
   const g = AR[n.area].gi, c = colore === 'gruppo' ? TONO[g][n.liv - 1].clone() : colore === 'livello' ? C(LIV[n.liv - 1]) : colore === 'passi' ? rampa(PASSI, n.profondita / maxP) : rampa(SBL, Math.log1p(n.sbl) / Math.log1p(maxS));
-  return inFuoco(n) ? c : c.lerp(C(SFONDO), .84);
+  return inFuoco(n) && (!ponte || Mappe.discipline(n).has(ponte)) ? c : c.lerp(C(SFONDO), .84);
 }
 function verso(durata = 1100) {
   const f = F[forma], z = V(1e-4, 1e-4, 1e-4); da = cur.p.length ? { p: cur.p.map(v => v.clone()), s: cur.s.map(v => v.clone()), c: cur.c.map(v => v.clone()) } : null;
@@ -387,7 +388,7 @@ function vai(f, nuova) {
 // se non c'è un argomento scelto, la clessidra parte dal più "centrale": molti prerequisiti e molti sviluppi
 function esempio(f) { const v = fuoco; fuoco = f; const q = N.filter(inFuoco); fuoco = v; return q.map(n => [n, catena(n, 'prima').size * n.sbl]).sort((a, b) => b[1] - a[1])[0][0]; }
 function aggiorna() { verso(380); disegnaFlussi(); testoPasso(); }
-function testoPasso() { const k = N.filter(n => visibile(n) && inFuoco(n)).length; $('#passoT').textContent = `${passo === maxP ? 'Tutti i passi' : `Fino a ${passo} passi dalla base`}: ${k.toLocaleString('it')} argomenti`; }
+function testoPasso() { const k = N.filter(n => visibile(n) && inFuoco(n) && (!ponte || Mappe.discipline(n).has(ponte))).length; $('#passoT').textContent = `${passo === maxP ? 'Tutti i passi' : `Fino a ${passo} passi dalla base`}: ${k.toLocaleString('it')} argomenti`; }
 
 const FORME = {
   galassia: ['Galassia', 'Quali aree sono vicine tra loro', [['Distanza', 'Le aree che dipendono molto l\'una dall\'altra tendono a stare vicine. È un\'indicazione di massima: per il confronto guarda lo spessore degli archi. Dentro ogni sfera, un grappolo è un ramo.'], ['Grandezza', 'Quanti argomenti sblocca, anche indirettamente.']]],
@@ -408,7 +409,8 @@ function legenda() {
     h += colore === 'gruppo' ? `<div class="gr">${GR.map((g, i) => `<span><i class="pt" style="background:${TINTE[i]}"></i>${esc(g.nome)}</span>`).join('')}</div>${sc(TONO[0].map(c => '#' + c.getHexString()), 'livello 1', 'livello 4')}` : colore === 'livello' ? sc(LIV, '1 biennio', '4 specialistico') : colore === 'passi' ? sc(PASSI, 'base', maxP + ' passi') : sc(SBL, 'nessuno', maxS.toLocaleString('it'));
     if (fuoco.t !== 'tutto' || forma === 'galassia') h += `<dl><dt>Archi</dt><dd>${fuoco.t === 'tutto' ? 'I flussi più forti tra aree: più spesso, più legami. Vanno dal capo scuro (prerequisito) a quello chiaro.' : '<span style="color:var(--prima)">Blu</span>: ciò che serve prima. <span style="color:var(--dopo)">Arancio</span>: ciò che si apre dopo. Più spesso, più legami.'}</dd></dl>`;
   }
-  $('#legC').innerHTML = h; const s = $('#col'); if (s) s.onchange = () => { colore = s.value; verso(500); legenda(); };
+  const op = nodo ? '' : Mappe.opzioni(N, ponte); if (op) h += `<dl><dt>Evidenzia i ponti verso</dt></dl><select id="ponte" aria-label="Disciplina da evidenziare">${op}</select>`;
+  $('#legC').innerHTML = h; if ($('#ponte')) $('#ponte').onchange = e => { ponte = e.target.value; verso(500); testoPasso(); }; const s = $('#col'); if (s) s.onchange = () => { colore = s.value; verso(500); legenda(); };
 }
 
 // ---------- pannello: la gerarchia a parole ----------
@@ -440,6 +442,7 @@ function pannello() {
       <div class="azioni">${forma === 'clessidra' ? '' : '<button class="bt on" id="aCle">Apri nella clessidra</button>'}<button class="bt" id="aCop">Copia l'ordine di studio</button></div>
       <h3 style="color:var(--prima)">Serve subito prima (${n.prima.length})</h3>${n.prima.map(x => rigaN(x, PRIMA[1])).join('') || '<p class="nota">Niente: è un punto di partenza.</p>'}
       <h3 style="color:var(--dopo)">Si apre subito dopo (${n.dopo.length})</h3>${n.dopo.map(x => rigaN(x, DOPO[1])).join('') || '<p class="nota">Nessun argomento lo richiede direttamente.</p>'}
+      ${Mappe.blocco(n, i => 'clessidra/' + i)}
       ${pr.length ? `<h3>Ordine di studio completo (${pr.length})</h3>${pr.map(x => rigaN(x)).join('')}` : ''}`;
     setTimeout(() => { if ($('#aCle')) $('#aCle').onclick = () => vai(fuoco, 'clessidra'); if ($('#aCop')) $('#aCop').onclick = async e => { const b = e.currentTarget; try { await navigator.clipboard.writeText([...pr, n].map(x => `${x.id}\t${x.titolo}\t${livT(x)}`).join('\n')); b.textContent = 'Copiato'; } catch { b.textContent = 'Copia non consentita dal browser'; } setTimeout(() => b.textContent = "Copia l'ordine di studio", 1800); }; });
   }
@@ -463,9 +466,8 @@ function daHash() {
 }
 const blocco = m => { const a = $('#avviso'); a.style.display = 'grid'; a.innerHTML = `<p>${m}<br><a href="../">Apri la mappa in due dimensioni</a></p>`; $('#info').textContent = ''; };
 try {
-  const r = await fetch('../grafo-informatica.json'); if (!r.ok) throw new Error('dati');
-  const d = await r.json(); prepara(d); $('#passo').max = passo = maxP; $('#passo').value = maxP;
-  $('#info').innerHTML = `${N.length.toLocaleString('it')} argomenti, versione ${d.versione}. <a href="../">Mappa 2D</a>`;
+  const d = await Mappe.carica('../'); prepara(d); Mappe.scelta($('#scelta')); const piatta = '../' + Mappe.url(Mappe.nome); $('#passo').max = passo = maxP; $('#passo').value = maxP;
+  $('#info').innerHTML = `${N.length.toLocaleString('it')} argomenti, versione ${d.versione}. <a href="${piatta}">Mappa 2D</a>`;
   galassia(); torre(); citta();
   try { avviaScena(); } catch { throw new Error('webgl'); }
   if (W <= 900) $('#leg').open = false;

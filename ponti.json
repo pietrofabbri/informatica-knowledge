@@ -1,0 +1,1683 @@
+{
+ "mappe": {
+  "informatica": {
+   "codice": "inf",
+   "nome": "Informatica",
+   "stato": "attiva",
+   "versione": "0.7.1",
+   "cartella": ".",
+   "gruppi": [
+    {
+     "nome": "Fondamenti",
+     "aree": {
+      "A": "Matematica e logica",
+      "B": "Informazione",
+      "F": "Informatica teorica"
+     }
+    },
+    {
+     "nome": "Hardware e sistemi",
+     "aree": {
+      "C": "Fisica ed elettronica",
+      "D": "Architettura",
+      "I": "Sistemi operativi",
+      "R": "Robotica e IoT"
+     }
+    },
+    {
+     "nome": "Reti e sicurezza",
+     "aree": {
+      "J": "Reti",
+      "M": "Parallelo e cloud",
+      "N": "Sicurezza"
+     }
+    },
+    {
+     "nome": "Algoritmi e software",
+     "aree": {
+      "E": "Algoritmi e dati",
+      "G": "Linguaggi",
+      "H": "Ingegneria del software",
+      "K": "Web e app",
+      "L": "Basi di dati",
+      "V": "Sistemi informativi"
+     }
+    },
+    {
+     "nome": "IA, media e scienze",
+     "aree": {
+      "O": "Intelligenza artificiale",
+      "P": "Lingua e NLP",
+      "Q": "Grafica e interazione",
+      "S": "Scienze",
+      "T": "Quantistica"
+     }
+    },
+    {
+     "nome": "Società e didattica",
+     "aree": {
+      "U": "Società, etica, diritto",
+      "W": "Didattica"
+     }
+    }
+   ]
+  },
+  "logica": {
+   "codice": "log",
+   "nome": "Logica",
+   "stato": "attiva",
+   "versione": "0.1.0",
+   "cartella": "logica",
+   "gruppi": [
+    {
+     "nome": "Argomentare",
+     "aree": {
+      "A": "Concetti di base",
+      "B": "Argomentazione",
+      "E": "Sillogistica"
+     }
+    },
+    {
+     "nome": "Logica classica",
+     "aree": {
+      "C": "Enunciati",
+      "D": "Predicati",
+      "F": "Dimostrazioni"
+     }
+    },
+    {
+     "nome": "Metalogica e fondamenti",
+     "aree": {
+      "G": "Teoria della prova",
+      "H": "Teoria dei modelli",
+      "I": "Calcolabilità e Gödel",
+      "J": "Insiemi",
+      "K": "Algebra e categorie"
+     }
+    },
+    {
+     "nome": "Logiche non classiche",
+     "aree": {
+      "L": "Modale",
+      "M": "Tempo, sapere, norme",
+      "N": "Costruttive, lineari",
+      "O": "Più valori",
+      "P": "Condizionali, incertezza"
+     }
+    },
+    {
+     "nome": "Logica e calcolo",
+     "aree": {
+      "Q": "Logica computazionale",
+      "R": "Lambda e tipi"
+     }
+    },
+    {
+     "nome": "Mente, lingua, culture",
+     "aree": {
+      "S": "Filosofia della logica",
+      "T": "Logica e lingua",
+      "U": "Psicologia del ragionare",
+      "V": "Tradizioni nel mondo",
+      "W": "Storia e didattica"
+     }
+    }
+   ]
+  },
+  "linguistica": {
+   "codice": "lin",
+   "nome": "Linguistica",
+   "stato": "prevista"
+  },
+  "psicologia": {
+   "codice": "psi",
+   "nome": "Psicologia",
+   "stato": "prevista"
+  },
+  "contemplativi": {
+   "codice": "con",
+   "nome": "Studi contemplativi",
+   "stato": "prevista"
+  },
+  "filosofia": {
+   "codice": "fil",
+   "nome": "Filosofia",
+   "stato": "prevista"
+  }
+ },
+ "ponti": [
+  {
+   "da": "log:A1.2",
+   "titolo_da": "Enunciato: una frase che può essere vera o falsa",
+   "a": "inf:A2.1.1",
+   "titolo_a": "Enunciati e valori di verità",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:A2.6",
+   "titolo_da": "Conseguenza logica: necessità e formalità",
+   "a": "inf:A2.1.7",
+   "titolo_a": "Conseguenza logica; regole di inferenza (modus ponens, modus tollens); deduzione naturale",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:A2.9",
+   "titolo_da": "Equivalenza: enunciati veri esattamente negli stessi casi",
+   "a": "inf:A2.1.5",
+   "titolo_a": "Equivalenze logiche; leggi di De Morgan",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:A4.5",
+   "titolo_da": "Linguaggi naturali e linguaggi formali",
+   "a": "inf:F2.1",
+   "titolo_a": "Grammatiche formali: terminali, non terminali, produzioni, derivazioni",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:A5.1",
+   "titolo_da": "Concetto, intensione ed estensione",
+   "a": "inf:A3.1.1",
+   "titolo_a": "Insieme e appartenenza; rappresentazioni per elencazione, per proprietà, con diagrammi di Venn",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:A5.6",
+   "titolo_da": "Definizioni ricorsive: caso base e passo",
+   "a": "inf:A3.5",
+   "titolo_a": "Definire per casi base e casi induttivi (numeri naturali, liste, alberi, espressioni)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:B2.5",
+   "titolo_da": "Argomento causale; correlazione e causa",
+   "a": "inf:A7.1.6",
+   "titolo_a": "Correlazione e causalità; paradosso di Simpson",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:B6.5",
+   "titolo_da": "Riconoscere propaganda e manipolazione",
+   "a": "inf:U7.4",
+   "titolo_a": "Bolle di filtro e algoritmi di raccomandazione (livello divulgativo)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:B7.2",
+   "titolo_da": "Valutare fonti e testimonianze",
+   "a": "inf:U7.3",
+   "titolo_a": "Valutare le fonti; disinformazione e misinformazione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:B7.3",
+   "titolo_da": "Leggere statistiche e grafici in un argomento",
+   "a": "inf:Q9.3",
+   "titolo_a": "Grafici ingannevoli e come riconoscerli",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:B7.7",
+   "titolo_da": "Argomentazione nel diritto: precedenti, interpretazione, prova",
+   "a": "inf:S16.4",
+   "titolo_a": "Analisi automatica dei testi giuridici",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:B7.9",
+   "titolo_da": "Riconoscere ragionamenti plausibili ma errati prodotti da un'IA",
+   "a": "inf:O6.5",
+   "titolo_a": "Allucinazioni, limiti, verifica delle risposte",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:C1.1",
+   "titolo_da": "Enunciati semplici e composti",
+   "a": "inf:A2.1.1",
+   "titolo_a": "Enunciati e valori di verità",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:C1.2",
+   "titolo_da": "Negazione",
+   "a": "inf:A2.1.2",
+   "titolo_a": "Connettivi NOT, AND, OR",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:C1.3",
+   "titolo_da": "Congiunzione",
+   "a": "inf:A2.1.2",
+   "titolo_a": "Connettivi NOT, AND, OR",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:C1.4",
+   "titolo_da": "Disgiunzione inclusiva ed esclusiva",
+   "a": "inf:A2.1.3",
+   "titolo_a": "XOR, implicazione, bicondizionale; NAND e NOR",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:C1.5",
+   "titolo_da": "Condizionale materiale",
+   "a": "inf:A2.1.3",
+   "titolo_a": "XOR, implicazione, bicondizionale; NAND e NOR",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:C1.6",
+   "titolo_da": "Bicondizionale",
+   "a": "inf:A2.1.3",
+   "titolo_a": "XOR, implicazione, bicondizionale; NAND e NOR",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:C1.7",
+   "titolo_da": "Alfabeto e formule ben formate",
+   "a": "inf:A2.4.1",
+   "titolo_a": "Sintassi e semantica di un linguaggio logico",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:C1.9",
+   "titolo_da": "Albero sintattico di una formula; sottoformule",
+   "a": "inf:A4.3.3",
+   "titolo_a": "Alberi: radice, foglie, altezza; alberi ricoprenti",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:C1.11",
+   "titolo_da": "Induzione strutturale sulle formule",
+   "a": "inf:A2.3.5",
+   "titolo_a": "Induzione strutturale (su liste, alberi, formule)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:C3.2",
+   "titolo_da": "Tavole di verità dei connettivi",
+   "a": "inf:A2.1.4",
+   "titolo_a": "Tavole di verità; tautologie e contraddizioni",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:C3.3",
+   "titolo_da": "Tavola di verità di una formula composta",
+   "a": "inf:A2.1.4",
+   "titolo_a": "Tavole di verità; tautologie e contraddizioni",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:C3.4",
+   "titolo_da": "Tautologie, contraddizioni, formule contingenti",
+   "a": "inf:A2.1.4",
+   "titolo_a": "Tavole di verità; tautologie e contraddizioni",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:C3.5",
+   "titolo_da": "Soddisfacibilità",
+   "a": "inf:F14.1",
+   "titolo_a": "Il problema SAT; formule in CNF",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:C3.6",
+   "titolo_da": "Equivalenza logica",
+   "a": "inf:A2.1.5",
+   "titolo_a": "Equivalenze logiche; leggi di De Morgan",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:C3.7",
+   "titolo_da": "Conseguenza logica semantica e sua verifica con le tavole",
+   "a": "inf:A2.1.7",
+   "titolo_a": "Conseguenza logica; regole di inferenza (modus ponens, modus tollens); deduzione naturale",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:C3.11",
+   "titolo_da": "Dimensione delle tavole: 2 alla n righe",
+   "a": "inf:A4.1.1",
+   "titolo_a": "Principi della somma e del prodotto; configurazioni possibili con n bit (2ⁿ)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:C4.1",
+   "titolo_da": "Leggi di De Morgan e doppia negazione",
+   "a": "inf:A2.1.5",
+   "titolo_a": "Equivalenze logiche; leggi di De Morgan",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:C4.2",
+   "titolo_da": "Commutatività, associatività, distributività, assorbimento",
+   "a": "inf:D1.3",
+   "titolo_a": "Proprietà e teoremi dell'algebra di Boole; De Morgan",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:C4.7",
+   "titolo_da": "Forma normale disgiuntiva e congiuntiva",
+   "a": "inf:A2.1.6",
+   "titolo_a": "Forme normali congiuntiva e disgiuntiva (CNF, DNF)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:C4.10",
+   "titolo_da": "Completezza funzionale: {¬,∧}, NAND, NOR",
+   "a": "inf:A2.1.8",
+   "titolo_a": "Completezza funzionale (ogni funzione booleana si esprime con i soli NAND)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:C5.1",
+   "titolo_da": "Regola di inferenza: passare da premesse a conclusione guardando solo la forma",
+   "a": "inf:A2.1.7",
+   "titolo_a": "Conseguenza logica; regole di inferenza (modus ponens, modus tollens); deduzione naturale",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:C5.2",
+   "titolo_da": "Modus ponens e modus tollens",
+   "a": "inf:A2.1.7",
+   "titolo_a": "Conseguenza logica; regole di inferenza (modus ponens, modus tollens); deduzione naturale",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:C5.4",
+   "titolo_da": "Regole di introduzione ed eliminazione",
+   "a": "inf:A2.1.7",
+   "titolo_a": "Conseguenza logica; regole di inferenza (modus ponens, modus tollens); deduzione naturale",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:C5.8",
+   "titolo_da": "Riduzione all'assurdo",
+   "a": "inf:A2.3.3",
+   "titolo_a": "Dimostrazione per assurdo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:C6.1",
+   "titolo_da": "Sistemi assiomatici alla Hilbert",
+   "a": "inf:A2.4.2",
+   "titolo_a": "Assiomi e regole di inferenza; derivazioni",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:C6.5",
+   "titolo_da": "Risoluzione proposizionale",
+   "a": "inf:A2.2.5",
+   "titolo_a": "Forma a clausole, unificazione, risoluzione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:C7.1",
+   "titolo_da": "Correttezza: ciò che si dimostra è valido",
+   "a": "inf:A2.4.3",
+   "titolo_a": "Correttezza e completezza (teorema di completezza di Gödel)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:C7.4",
+   "titolo_da": "Completezza: ciò che è valido si dimostra",
+   "a": "inf:A2.4.3",
+   "titolo_a": "Correttezza e completezza (teorema di completezza di Gödel)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:C7.6",
+   "titolo_da": "Decidibilità della logica proposizionale",
+   "a": "inf:A2.4.4",
+   "titolo_a": "Decidibilità della logica proposizionale; semi-decidibilità della logica del primo ordine",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:C7.8",
+   "titolo_da": "Complessità: SAT è NP-completo, la validità è co-NP-completa",
+   "a": "inf:F5.3",
+   "titolo_a": "Riduzioni polinomiali; NP-completezza; teorema di Cook-Levin",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:C8.2",
+   "titolo_da": "Griglie logiche e problemi alla Einstein",
+   "a": "inf:E1.9",
+   "titolo_a": "Rompicapi e giochi di logica come problemi computazionali (labirinti, travasi)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:C8.3",
+   "titolo_da": "Circuiti logici come formule",
+   "a": "inf:D1.2",
+   "titolo_a": "Operatori e porte logiche AND, OR, NOT, NAND, NOR, XOR e i loro simboli",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:C8.4",
+   "titolo_da": "Condizioni composte nei programmi",
+   "a": "inf:E4.3",
+   "titolo_a": "Espressioni aritmetiche, relazionali e logiche; precedenza degli operatori",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:C8.6",
+   "titolo_da": "Sudoku e colorazioni codificati come formule",
+   "a": "inf:F14.1",
+   "titolo_a": "Il problema SAT; formule in CNF",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:D1.2",
+   "titolo_da": "Nomi e predicati a un posto",
+   "a": "inf:A2.2.1",
+   "titolo_a": "Predicati, dominio, variabili libere e vincolate",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:D1.3",
+   "titolo_da": "Relazioni: predicati a più posti",
+   "a": "inf:A2.2.1",
+   "titolo_a": "Predicati, dominio, variabili libere e vincolate",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:D1.4",
+   "titolo_da": "Quantificatore universale ed esistenziale",
+   "a": "inf:A2.2.2",
+   "titolo_a": "Quantificatori ∀ ed ∃; negazione dei quantificatori",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:D1.5",
+   "titolo_da": "Variabili libere e vincolate; portata",
+   "a": "inf:A2.2.1",
+   "titolo_a": "Predicati, dominio, variabili libere e vincolate",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:D1.7",
+   "titolo_da": "Linguaggio del primo ordine: alfabeto e formule",
+   "a": "inf:A2.4.1",
+   "titolo_a": "Sintassi e semantica di un linguaggio logico",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:D1.8",
+   "titolo_da": "Sostituzione e cattura di variabili",
+   "a": "inf:F6.1",
+   "titolo_a": "Sintassi: astrazione e applicazione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:D1.10",
+   "titolo_da": "Dominio del discorso",
+   "a": "inf:A2.2.1",
+   "titolo_a": "Predicati, dominio, variabili libere e vincolate",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:D2.1",
+   "titolo_da": "Tutti, qualche, nessuno",
+   "a": "inf:A2.2.3",
+   "titolo_a": "Formalizzare enunciati del linguaggio naturale",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:D2.2",
+   "titolo_da": "Negare i quantificatori",
+   "a": "inf:A2.2.2",
+   "titolo_a": "Quantificatori ∀ ed ∃; negazione dei quantificatori",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:D2.3",
+   "titolo_da": "Quantificazione ristretta: tutti con il condizionale, qualche con la congiunzione",
+   "a": "inf:A2.2.3",
+   "titolo_a": "Formalizzare enunciati del linguaggio naturale",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:D2.10",
+   "titolo_da": "Dalle domande in lingua alle interrogazioni su una base di dati",
+   "a": "inf:L4.9",
+   "titolo_a": "Calcolo relazionale",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:D3.1",
+   "titolo_da": "Struttura: dominio e interpretazione dei simboli",
+   "a": "inf:A2.2.4",
+   "titolo_a": "Interpretazioni e modelli (semantica di Tarski)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:D3.2",
+   "titolo_da": "Assegnazioni e soddisfazione (Tarski)",
+   "a": "inf:A2.2.4",
+   "titolo_a": "Interpretazioni e modelli (semantica di Tarski)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:D3.3",
+   "titolo_da": "Verità in una struttura; modello di un enunciato",
+   "a": "inf:A2.2.4",
+   "titolo_a": "Interpretazioni e modelli (semantica di Tarski)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:D3.4",
+   "titolo_da": "Validità e conseguenza logica al primo ordine",
+   "a": "inf:A2.2.4",
+   "titolo_a": "Interpretazioni e modelli (semantica di Tarski)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:D4.8",
+   "titolo_da": "Skolemizzazione",
+   "a": "inf:A2.2.5",
+   "titolo_a": "Forma a clausole, unificazione, risoluzione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:D4.9",
+   "titolo_da": "Unificazione",
+   "a": "inf:A2.2.5",
+   "titolo_a": "Forma a clausole, unificazione, risoluzione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:D4.10",
+   "titolo_da": "Risoluzione al primo ordine",
+   "a": "inf:A2.2.5",
+   "titolo_a": "Forma a clausole, unificazione, risoluzione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:D5.1",
+   "titolo_da": "Correttezza al primo ordine",
+   "a": "inf:A2.4.3",
+   "titolo_a": "Correttezza e completezza (teorema di completezza di Gödel)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:D5.3",
+   "titolo_da": "Teorema di completezza di Gödel",
+   "a": "inf:A2.4.3",
+   "titolo_a": "Correttezza e completezza (teorema di completezza di Gödel)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:D5.8",
+   "titolo_da": "Indecidibilità della validità (Church-Turing)",
+   "a": "inf:A2.4.4",
+   "titolo_a": "Decidibilità della logica proposizionale; semi-decidibilità della logica del primo ordine",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:D5.9",
+   "titolo_da": "Semidecidibilità della validità",
+   "a": "inf:A2.4.4",
+   "titolo_a": "Decidibilità della logica proposizionale; semi-decidibilità della logica del primo ordine",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:D6.1",
+   "titolo_da": "Teoria, assiomi, teoremi",
+   "a": "inf:A2.4.2",
+   "titolo_a": "Assiomi e regole di inferenza; derivazioni",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:D6.3",
+   "titolo_da": "Aritmetica di Robinson e aritmetica di Peano",
+   "a": "inf:A2.5.1",
+   "titolo_a": "Aritmetica di Peano",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:D7.4",
+   "titolo_da": "Logica monadica del secondo ordine",
+   "a": "inf:F1.4",
+   "titolo_a": "Teorema di Kleene: equivalenza fra espressioni regolari e automi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:D7.7",
+   "titolo_da": "Logica degli ordini superiori e teoria semplice dei tipi",
+   "a": "inf:F6.6",
+   "titolo_a": "Lambda calcolo tipato semplice",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:E1.5",
+   "titolo_da": "Rappresentare le forme con diagrammi di Venn",
+   "a": "inf:A3.1.1",
+   "titolo_a": "Insieme e appartenenza; rappresentazioni per elencazione, per proprietà, con diagrammi di Venn",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:F1.1",
+   "titolo_da": "Congettura, dimostrazione, teorema",
+   "a": "inf:A2.3.1",
+   "titolo_a": "Che cos'è una dimostrazione: ipotesi, tesi, controesempio",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:F1.2",
+   "titolo_da": "Ipotesi e tesi",
+   "a": "inf:A2.3.1",
+   "titolo_a": "Che cos'è una dimostrazione: ipotesi, tesi, controesempio",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:F1.3",
+   "titolo_da": "Perché gli esempi non bastano e un controesempio sì",
+   "a": "inf:A2.3.1",
+   "titolo_a": "Che cos'è una dimostrazione: ipotesi, tesi, controesempio",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:F2.1",
+   "titolo_da": "Dimostrazione diretta",
+   "a": "inf:A2.3.2",
+   "titolo_a": "Dimostrazione diretta e per contrapposizione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:F2.2",
+   "titolo_da": "Dimostrazione per contrapposizione",
+   "a": "inf:A2.3.2",
+   "titolo_a": "Dimostrazione diretta e per contrapposizione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:F2.3",
+   "titolo_da": "Dimostrazione per assurdo",
+   "a": "inf:A2.3.3",
+   "titolo_a": "Dimostrazione per assurdo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:F3.1",
+   "titolo_da": "Principio di induzione sui naturali",
+   "a": "inf:A2.3.4",
+   "titolo_a": "Induzione matematica (semplice e forte)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:F3.3",
+   "titolo_da": "Induzione forte e principio del minimo",
+   "a": "inf:A2.3.4",
+   "titolo_a": "Induzione matematica (semplice e forte)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:F3.4",
+   "titolo_da": "Definizioni ricorsive e dimostrazioni per induzione",
+   "a": "inf:A3.5",
+   "titolo_a": "Definire per casi base e casi induttivi (numeri naturali, liste, alberi, espressioni)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:F3.5",
+   "titolo_da": "Induzione strutturale",
+   "a": "inf:A2.3.5",
+   "titolo_a": "Induzione strutturale (su liste, alberi, formule)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:F4.2",
+   "titolo_da": "Invarianti",
+   "a": "inf:A2.3.6",
+   "titolo_a": "Invarianti: dimostrare che una proprietà si conserva a ogni passo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:F4.3",
+   "titolo_da": "Diagonalizzazione",
+   "a": "inf:A3.4.3",
+   "titolo_a": "Diagonalizzazione di Cantor; insiemi non numerabili",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:F4.5",
+   "titolo_da": "Metodo probabilistico",
+   "a": "inf:A7.2.2",
+   "titolo_a": "Definizioni di probabilità (classica, frequentista, soggettiva); assiomi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:F6.2",
+   "titolo_da": "Verificare una dimostrazione con un assistente",
+   "a": "inf:F9.3",
+   "titolo_a": "Verifica deduttiva e dimostratori interattivi (Coq/Rocq, Lean, Isabelle)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:F6.3",
+   "titolo_da": "Dimostrare giocando: ambienti didattici per Lean",
+   "a": "inf:S12.5",
+   "titolo_a": "Dimostrazioni matematiche assistite dal calcolatore",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:H8.5",
+   "titolo_da": "Complessità descrittiva: NP è la logica esistenziale del secondo ordine (Fagin)",
+   "a": "inf:F5.2",
+   "titolo_a": "La classe NP: certificati e verifica",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:H8.8",
+   "titolo_da": "Modelli finiti e teoria delle basi di dati",
+   "a": "inf:L4.9",
+   "titolo_a": "Calcolo relazionale",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:I1.1",
+   "titolo_da": "Procedura effettiva: che cosa si può fare seguendo regole",
+   "a": "inf:E1.5",
+   "titolo_a": "Algoritmo: definizione e proprietà (finitezza, non ambiguità, eseguibilità)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:I1.3",
+   "titolo_da": "Macchine di Turing",
+   "a": "inf:F3.1",
+   "titolo_a": "Macchina di Turing: nastro, testina, stati; esempi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:I1.4",
+   "titolo_da": "Funzioni ricorsive primitive",
+   "a": "inf:F3.4",
+   "titolo_a": "Modelli equivalenti: funzioni ricorsive, macchine a registri, lambda calcolo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:I1.5",
+   "titolo_da": "Minimizzazione e funzioni ricorsive generali",
+   "a": "inf:F3.4",
+   "titolo_a": "Modelli equivalenti: funzioni ricorsive, macchine a registri, lambda calcolo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:I1.6",
+   "titolo_da": "Lambda-definibilità",
+   "a": "inf:F3.4",
+   "titolo_a": "Modelli equivalenti: funzioni ricorsive, macchine a registri, lambda calcolo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:I1.7",
+   "titolo_da": "Tesi di Church-Turing",
+   "a": "inf:F3.5",
+   "titolo_a": "Tesi di Church-Turing",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:I1.7",
+   "titolo_da": "Tesi di Church-Turing",
+   "a": "inf:U2.2",
+   "titolo_a": "Che cos'è calcolare; la tesi di Church-Turing come tesi filosofica",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:I2.1",
+   "titolo_da": "Enumerare le macchine; macchina universale",
+   "a": "inf:F3.3",
+   "titolo_a": "La macchina di Turing universale",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:I2.2",
+   "titolo_da": "Insiemi e relazioni decidibili",
+   "a": "inf:F4.3",
+   "titolo_a": "Linguaggi decidibili, semidecidibili, non semidecidibili",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:I2.6",
+   "titolo_da": "Insiemi semidecidibili",
+   "a": "inf:F4.3",
+   "titolo_a": "Linguaggi decidibili, semidecidibili, non semidecidibili",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:I3.1",
+   "titolo_da": "Il problema della fermata",
+   "a": "inf:F4.2",
+   "titolo_a": "Il problema della fermata e la sua indecidibilità",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:I3.2",
+   "titolo_da": "Riduzioni e indecidibilità della logica del primo ordine",
+   "a": "inf:F4.4",
+   "titolo_a": "Riduzioni fra problemi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:I3.3",
+   "titolo_da": "Teorema di Rice",
+   "a": "inf:F4.5",
+   "titolo_a": "Teorema di Rice",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:I3.4",
+   "titolo_da": "Problema della parola per i gruppi",
+   "a": "inf:F4.6",
+   "titolo_a": "Altri problemi indecidibili: corrispondenza di Post, piastrellature, decimo problema di Hilbert",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:I3.5",
+   "titolo_da": "Decimo problema di Hilbert (teorema MRDP)",
+   "a": "inf:F4.6",
+   "titolo_a": "Altri problemi indecidibili: corrispondenza di Post, piastrellature, decimo problema di Hilbert",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:I3.6",
+   "titolo_da": "Piastrellature e corrispondenza di Post",
+   "a": "inf:F4.6",
+   "titolo_a": "Altri problemi indecidibili: corrispondenza di Post, piastrellature, decimo problema di Hilbert",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:I3.7",
+   "titolo_da": "Che cosa dice (e non dice) l'indecidibilità su menti e macchine",
+   "a": "inf:U2.4",
+   "titolo_a": "Mente e macchina: funzionalismo, coscienza artificiale",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:I4.6",
+   "titolo_da": "Casualità algoritmica",
+   "a": "inf:F10.2",
+   "titolo_a": "Incomprimibilità e casualità",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:I5.4",
+   "titolo_da": "Primo teorema di incompletezza",
+   "a": "inf:A2.5.2",
+   "titolo_a": "Teoremi di incompletezza di Gödel e loro legame con il problema della fermata",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:I5.9",
+   "titolo_da": "Secondo teorema di incompletezza",
+   "a": "inf:A2.5.2",
+   "titolo_a": "Teoremi di incompletezza di Gödel e loro legame con il problema della fermata",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:I5.11",
+   "titolo_da": "Incompletezza via problema della fermata",
+   "a": "inf:A2.5.2",
+   "titolo_a": "Teoremi di incompletezza di Gödel e loro legame con il problema della fermata",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:I5.13",
+   "titolo_da": "Fraintendimenti di Gödel: che cosa i teoremi non dicono",
+   "a": "inf:U2.5",
+   "titolo_a": "Limiti della conoscenza computabile: incompletezza, indecidibilità e loro portata filosofica",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:I5.14",
+   "titolo_da": "Incompletezza e complessità di Kolmogorov (Chaitin)",
+   "a": "inf:F10.3",
+   "titolo_a": "Non calcolabilità della complessità di Kolmogorov",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:I6.1",
+   "titolo_da": "Tempo polinomiale e problemi trattabili",
+   "a": "inf:F5.1",
+   "titolo_a": "Classi di complessità temporale; la classe P",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:I6.2",
+   "titolo_da": "SAT e NP-completezza (Cook-Levin)",
+   "a": "inf:F5.3",
+   "titolo_a": "Riduzioni polinomiali; NP-completezza; teorema di Cook-Levin",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:I6.3",
+   "titolo_da": "Formule booleane quantificate e PSPACE",
+   "a": "inf:F5.6",
+   "titolo_a": "Classi di spazio (L, PSPACE) ed EXPTIME; teoremi di gerarchia",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:J1.1",
+   "titolo_da": "Insieme e appartenenza",
+   "a": "inf:A3.1.1",
+   "titolo_a": "Insieme e appartenenza; rappresentazioni per elencazione, per proprietà, con diagrammi di Venn",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:J1.2",
+   "titolo_da": "Sottoinsiemi e insieme vuoto",
+   "a": "inf:A3.1.2",
+   "titolo_a": "Sottoinsiemi, insieme vuoto, insieme delle parti",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:J1.3",
+   "titolo_da": "Unione, intersezione, differenza e i connettivi logici",
+   "a": "inf:A3.1.3",
+   "titolo_a": "Unione, intersezione, differenza, complemento; corrispondenza con i connettivi logici",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:J1.4",
+   "titolo_da": "Diagrammi di Venn",
+   "a": "inf:A3.1.1",
+   "titolo_a": "Insieme e appartenenza; rappresentazioni per elencazione, per proprietà, con diagrammi di Venn",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:J1.5",
+   "titolo_da": "Insieme delle parti",
+   "a": "inf:A3.1.2",
+   "titolo_a": "Sottoinsiemi, insieme vuoto, insieme delle parti",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:J1.6",
+   "titolo_da": "Definire un insieme con una proprietà",
+   "a": "inf:A3.1.1",
+   "titolo_a": "Insieme e appartenenza; rappresentazioni per elencazione, per proprietà, con diagrammi di Venn",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:J2.1",
+   "titolo_da": "Coppie ordinate, prodotto cartesiano, relazioni",
+   "a": "inf:A3.2.1",
+   "titolo_a": "Relazione binaria; rappresentazioni con matrice e con grafo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:J2.2",
+   "titolo_da": "Relazioni di equivalenza e partizioni",
+   "a": "inf:A3.2.3",
+   "titolo_a": "Relazioni di equivalenza, classi, partizioni",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:J2.3",
+   "titolo_da": "Relazioni d'ordine e buona fondazione",
+   "a": "inf:A3.2.4",
+   "titolo_a": "Ordini parziali e totali; diagrammi di Hasse",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:J2.4",
+   "titolo_da": "Reticoli e algebre di Boole come ordini",
+   "a": "inf:A4.4.5",
+   "titolo_a": "Reticoli d'ordine e algebre di Boole come struttura",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:J2.5",
+   "titolo_da": "Funzioni",
+   "a": "inf:A3.3.1",
+   "titolo_a": "Funzione come relazione; dominio, codominio, immagine",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:J2.6",
+   "titolo_da": "Funzioni iniettive, suriettive, biiettive",
+   "a": "inf:A3.3.2",
+   "titolo_a": "Funzioni iniettive, suriettive, biiettive; funzione inversa",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:J3.1",
+   "titolo_da": "Contare è mettere in corrispondenza",
+   "a": "inf:A3.4.1",
+   "titolo_a": "Cardinalità finita; corrispondenza biunivoca",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:J3.4",
+   "titolo_da": "Insiemi numerabili",
+   "a": "inf:A3.4.2",
+   "titolo_a": "Insiemi infiniti numerabili",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:J3.5",
+   "titolo_da": "I reali non sono numerabili",
+   "a": "inf:A3.4.3",
+   "titolo_a": "Diagonalizzazione di Cantor; insiemi non numerabili",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:K1.1",
+   "titolo_da": "Dalla logica all'algebra: Boole",
+   "a": "inf:D1.3",
+   "titolo_a": "Proprietà e teoremi dell'algebra di Boole; De Morgan",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:K1.2",
+   "titolo_da": "Assiomi delle algebre di Boole",
+   "a": "inf:A4.4.5",
+   "titolo_a": "Reticoli d'ordine e algebre di Boole come struttura",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:K2.5",
+   "titolo_da": "Reticoli ortomodulari e logica quantistica",
+   "a": "inf:T2.1",
+   "titolo_a": "Dal bit al qubit: la sovrapposizione (visione intuitiva)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:K2.7",
+   "titolo_da": "Algebre di relazioni",
+   "a": "inf:L4.5",
+   "titolo_a": "Algebra relazionale: selezione, proiezione, join, unione, differenza",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:L1.3",
+   "titolo_da": "Operatori □ e ◇: linguaggio modale",
+   "a": "inf:A2.6.3",
+   "titolo_a": "Logica modale: necessità e possibilità",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:L2.1",
+   "titolo_da": "Mondi, accessibilità, verità in un mondo (Kripke)",
+   "a": "inf:A2.6.3",
+   "titolo_a": "Logica modale: necessità e possibilità",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:L2.5",
+   "titolo_da": "Bisimulazione",
+   "a": "inf:F13.5",
+   "titolo_a": "Bisimulazione ed equivalenze comportamentali",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:L6.1",
+   "titolo_da": "Logiche descrittive e ontologie",
+   "a": "inf:O2.3.3",
+   "titolo_a": "Ontologie e grafi di conoscenza",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:L6.4",
+   "titolo_da": "Logica di Hennessy-Milner",
+   "a": "inf:F13.5",
+   "titolo_a": "Bisimulazione ed equivalenze comportamentali",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:M3.4",
+   "titolo_da": "Tempo lineare: LTL",
+   "a": "inf:A2.6.4",
+   "titolo_a": "Logiche temporali (LTL, CTL)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:M3.5",
+   "titolo_da": "Tempo ramificato: CTL e CTL*",
+   "a": "inf:A2.6.4",
+   "titolo_a": "Logiche temporali (LTL, CTL)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:M3.7",
+   "titolo_da": "Model checking temporale",
+   "a": "inf:F9.2",
+   "titolo_a": "Model checking: sistemi a stati, proprietà temporali, esplosione degli stati",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:M4.9",
+   "titolo_da": "Regole come codice: formalizzare leggi",
+   "a": "inf:S16.2",
+   "titolo_a": "Banche dati giuridiche e norme in formato digitale (Normattiva, Akoma Ntoso)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:M5.1",
+   "titolo_da": "Logica dinamica dei programmi (PDL)",
+   "a": "inf:F8.4",
+   "titolo_a": "Semantica assiomatica: logica di Hoare",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:M5.7",
+   "titolo_da": "Logica e teoria dei giochi: razionalità comune",
+   "a": "inf:A9.4.1",
+   "titolo_a": "Decisioni in condizioni di incertezza; utilità attesa",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:N1.4",
+   "titolo_da": "Regole intuizioniste: senza terzo escluso",
+   "a": "inf:A2.6.5",
+   "titolo_a": "Logica intuizionista",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:N4.2",
+   "titolo_da": "Calcolo di Lambek",
+   "a": "inf:P2.4",
+   "titolo_a": "Grammatiche a dipendenze e grammatiche categoriali",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:N4.3",
+   "titolo_da": "Logica lineare: formule come risorse",
+   "a": "inf:F7.8",
+   "titolo_a": "Tipi lineari e affini (base teorica dell'ownership)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:N4.6",
+   "titolo_da": "Logica della separazione",
+   "a": "inf:F8.4",
+   "titolo_a": "Semantica assiomatica: logica di Hoare",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:O1.1",
+   "titolo_da": "Più di due valori: perché",
+   "a": "inf:A2.6.1",
+   "titolo_a": "Logiche a più valori (a tre valori: il NULL di SQL)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:O1.2",
+   "titolo_da": "Logiche a tre valori di Kleene e Łukasiewicz",
+   "a": "inf:A2.6.1",
+   "titolo_a": "Logiche a più valori (a tre valori: il NULL di SQL)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:O1.7",
+   "titolo_da": "Il NULL di SQL come terzo valore",
+   "a": "inf:L5.7",
+   "titolo_a": "Valori NULL e logica a tre valori",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:O2.1",
+   "titolo_da": "Gradi di verità",
+   "a": "inf:A2.6.2",
+   "titolo_a": "Logica fuzzy: gradi di verità",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:O2.2",
+   "titolo_da": "Insiemi sfumati",
+   "a": "inf:A2.6.2",
+   "titolo_a": "Logica fuzzy: gradi di verità",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:O2.5",
+   "titolo_da": "Controllo fuzzy",
+   "a": "inf:O3.5",
+   "titolo_a": "Logica fuzzy e controllo fuzzy",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:O3.7",
+   "titolo_da": "Ragionare con basi di dati incoerenti",
+   "a": "inf:L1.4",
+   "titolo_a": "Archivi tradizionali e basi di dati; i problemi di ridondanza e incoerenza",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:O5.1",
+   "titolo_da": "Logica quantistica: la distributività in discussione",
+   "a": "inf:T2.1",
+   "titolo_a": "Dal bit al qubit: la sovrapposizione (visione intuitiva)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:P1.10",
+   "titolo_da": "Controfattuali e cause (Lewis, Pearl)",
+   "a": "inf:A7.1.6",
+   "titolo_a": "Correlazione e causalità; paradosso di Simpson",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:P2.2",
+   "titolo_da": "Ipotesi del mondo chiuso",
+   "a": "inf:O2.3.1",
+   "titolo_a": "Regole, frame, reti semantiche",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:P2.7",
+   "titolo_da": "Eredità con eccezioni",
+   "a": "inf:O2.3.1",
+   "titolo_a": "Regole, frame, reti semantiche",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:P2.8",
+   "titolo_da": "Problema del frame",
+   "a": "inf:O2.4.2",
+   "titolo_a": "Pianificazione automatica (STRIPS, PDDL)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:P3.8",
+   "titolo_da": "Teoria formale dell'apprendimento",
+   "a": "inf:F12.1",
+   "titolo_a": "Apprendimento PAC",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:P4.1",
+   "titolo_da": "Probabilità come grado di credenza",
+   "a": "inf:A7.2.2",
+   "titolo_a": "Definizioni di probabilità (classica, frequentista, soggettiva); assiomi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:P4.2",
+   "titolo_da": "Probabilità condizionata e teorema di Bayes",
+   "a": "inf:A7.2.4",
+   "titolo_a": "Teorema di Bayes",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:P4.8",
+   "titolo_da": "Funzioni di credenza e possibilità",
+   "a": "inf:O3.1",
+   "titolo_a": "Rappresentare l'incertezza con la probabilità",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:P4.9",
+   "titolo_da": "Logiche probabilistiche e programmi probabilistici",
+   "a": "inf:O3.2",
+   "titolo_a": "Reti bayesiane",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:P4.10",
+   "titolo_da": "Monty Hall, tre prigionieri e altri rompicapi",
+   "a": "inf:A7.2.4",
+   "titolo_a": "Teorema di Bayes",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:P5.2",
+   "titolo_da": "Diagrammi causali",
+   "a": "inf:A7.1.6",
+   "titolo_a": "Correlazione e causalità; paradosso di Simpson",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:P5.4",
+   "titolo_da": "Logica dell'abduzione",
+   "a": "inf:O2.3.2",
+   "titolo_a": "Inferenza in avanti e all'indietro",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:Q1.1",
+   "titolo_da": "Codificare un problema come formula",
+   "a": "inf:F14.1",
+   "titolo_a": "Il problema SAT; formule in CNF",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:Q1.2",
+   "titolo_da": "Algoritmo DPLL",
+   "a": "inf:F14.2",
+   "titolo_a": "Algoritmi DPLL e CDCL",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:Q1.3",
+   "titolo_da": "Apprendimento di clausole (CDCL)",
+   "a": "inf:F14.2",
+   "titolo_a": "Algoritmi DPLL e CDCL",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:Q1.8",
+   "titolo_da": "Transizione di fase nel SAT casuale",
+   "a": "inf:F14.6",
+   "titolo_a": "Transizione di fase nei problemi casuali",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:Q2.5",
+   "titolo_da": "SMT: teorie combinate",
+   "a": "inf:F14.3",
+   "titolo_a": "Solver SMT e teorie (aritmetica, array)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:Q3.1",
+   "titolo_da": "Fatti, regole, domande",
+   "a": "inf:G3.4.1",
+   "titolo_a": "Fatti, regole, interrogazioni",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:Q3.2",
+   "titolo_da": "Clausole di Horn e risoluzione SLD",
+   "a": "inf:G3.4.2",
+   "titolo_a": "Unificazione e backtracking in Prolog",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:Q3.5",
+   "titolo_da": "Modelli stabili e answer set programming",
+   "a": "inf:G3.4.4",
+   "titolo_a": "Programmazione logica con vincoli; answer set programming",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:Q3.6",
+   "titolo_da": "Datalog e interrogazioni ricorsive",
+   "a": "inf:G3.4.3",
+   "titolo_a": "Datalog",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:Q3.8",
+   "titolo_da": "L'ordine delle clausole e il taglio in Prolog: dove la logica cede al controllo",
+   "a": "inf:G3.4.2",
+   "titolo_a": "Unificazione e backtracking in Prolog",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:Q4.1",
+   "titolo_da": "Specificare con la logica: precondizioni e postcondizioni",
+   "a": "inf:F8.4",
+   "titolo_a": "Semantica assiomatica: logica di Hoare",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:Q4.2",
+   "titolo_da": "Logica di Hoare",
+   "a": "inf:F8.4",
+   "titolo_a": "Semantica assiomatica: logica di Hoare",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:Q4.3",
+   "titolo_da": "Precondizione più debole",
+   "a": "inf:F8.5",
+   "titolo_a": "Precondizione più debole (Dijkstra)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:Q4.4",
+   "titolo_da": "Model checking",
+   "a": "inf:F9.2",
+   "titolo_a": "Model checking: sistemi a stati, proprietà temporali, esplosione degli stati",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:Q4.6",
+   "titolo_da": "Modellare con Alloy, TLA+ e simili",
+   "a": "inf:F9.1",
+   "titolo_a": "Specifica formale (Z, TLA+, Alloy)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:Q4.8",
+   "titolo_da": "Verificare i sistemi di IA: che cosa si può garantire",
+   "a": "inf:F9.3",
+   "titolo_a": "Verifica deduttiva e dimostratori interattivi (Coq/Rocq, Lean, Isabelle)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:Q5.1",
+   "titolo_da": "Nucleo fidato e tattiche",
+   "a": "inf:F9.3",
+   "titolo_a": "Verifica deduttiva e dimostratori interattivi (Coq/Rocq, Lean, Isabelle)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:Q5.2",
+   "titolo_da": "Panorama: Isabelle, Rocq, Lean, Agda, Mizar, HOL Light",
+   "a": "inf:F9.3",
+   "titolo_a": "Verifica deduttiva e dimostratori interattivi (Coq/Rocq, Lean, Isabelle)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:Q5.3",
+   "titolo_da": "Librerie di matematica formalizzata (mathlib)",
+   "a": "inf:S12.5",
+   "titolo_a": "Dimostrazioni matematiche assistite dal calcolatore",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:Q5.6",
+   "titolo_da": "Software verificato: compilatori e nuclei di sistema",
+   "a": "inf:F9.6",
+   "titolo_a": "Casi industriali: aeronautica, ferrovie, cloud",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:Q6.1",
+   "titolo_da": "IA simbolica: rappresentare conoscenza con la logica",
+   "a": "inf:O2.3.1",
+   "titolo_a": "Regole, frame, reti semantiche",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:Q6.2",
+   "titolo_da": "Grafi di conoscenza e ontologie",
+   "a": "inf:O2.3.3",
+   "titolo_a": "Ontologie e grafi di conoscenza",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:Q6.3",
+   "titolo_da": "Pianificazione e calcolo delle situazioni",
+   "a": "inf:O2.4.2",
+   "titolo_a": "Pianificazione automatica (STRIPS, PDDL)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:Q6.4",
+   "titolo_da": "Modelli linguistici e ragionamento: che cosa riescono a fare",
+   "a": "inf:O6.12",
+   "titolo_a": "Modelli di ragionamento: catene di pensiero e calcolo al momento della risposta",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:Q6.5",
+   "titolo_da": "Valutare il ragionamento logico di un'IA: coerenza, effetto del contenuto",
+   "a": "inf:O14.3",
+   "titolo_a": "Valutare i modelli linguistici; contaminazione dei dati di test",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:Q6.7",
+   "titolo_da": "Autoformalizzazione: dal testo matematico al codice formale",
+   "a": "inf:S12.5",
+   "titolo_a": "Dimostrazioni matematiche assistite dal calcolatore",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:Q6.10",
+   "titolo_da": "Spiegare una decisione automatica con la logica",
+   "a": "inf:O10.3",
+   "titolo_a": "Trasparenza e responsabilità dei sistemi di IA",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:R1.1",
+   "titolo_da": "Funzioni come regole di calcolo",
+   "a": "inf:F6.1",
+   "titolo_a": "Sintassi: astrazione e applicazione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:R1.2",
+   "titolo_da": "Astrazione, applicazione, riduzione",
+   "a": "inf:F6.2",
+   "titolo_a": "Beta-riduzione e forme normali",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:R1.3",
+   "titolo_da": "Codificare numeri, booleani, ricorsione",
+   "a": "inf:F6.3",
+   "titolo_a": "Codificare numeri e booleani (numerali di Church)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:R1.6",
+   "titolo_da": "Modelli del lambda calcolo (Scott)",
+   "a": "inf:F8.3",
+   "titolo_a": "Semantica denotazionale",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:R2.1",
+   "titolo_da": "Lambda calcolo tipato semplice",
+   "a": "inf:F6.6",
+   "titolo_a": "Lambda calcolo tipato semplice",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:R2.4",
+   "titolo_da": "Polimorfismo: Sistema F",
+   "a": "inf:F7.3",
+   "titolo_a": "Polimorfismo e inferenza di Hindley-Milner",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:R3.1",
+   "titolo_da": "Corrispondenza di Curry-Howard",
+   "a": "inf:F7.7",
+   "titolo_a": "Corrispondenza di Curry-Howard: proposizioni come tipi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:R4.1",
+   "titolo_da": "Tipi dipendenti",
+   "a": "inf:F7.6",
+   "titolo_a": "Tipi dipendenti",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:T1.6",
+   "titolo_da": "Grammatica categoriale: la sintassi come deduzione",
+   "a": "inf:P2.4",
+   "titolo_a": "Grammatiche a dipendenze e grammatiche categoriali",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:T1.7",
+   "titolo_da": "Semantica vettoriale e semantica logica a confronto",
+   "a": "inf:P6.5",
+   "titolo_a": "Semantica distribuzionale: vettori di parole (word2vec)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:T2.3",
+   "titolo_da": "Implicature conversazionali (Grice)",
+   "a": "inf:P1.6",
+   "titolo_a": "Pragmatica e discorso",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:T2.5",
+   "titolo_da": "Atti linguistici",
+   "a": "inf:P1.6",
+   "titolo_a": "Pragmatica e discorso",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:T3.5",
+   "titolo_da": "Implicazione testuale e inferenza automatica",
+   "a": "inf:P6.7",
+   "titolo_a": "Risorse lessicali: WordNet, dizionari computazionali",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:T4.6",
+   "titolo_da": "La grammatica di Pāṇini come sistema di regole",
+   "a": "inf:F2.1",
+   "titolo_a": "Grammatiche formali: terminali, non terminali, produzioni, derivazioni",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:U1.2",
+   "titolo_da": "Compito di selezione di Wason",
+   "a": "inf:S13.1",
+   "titolo_a": "Le scienze cognitive: la mente come elaborazione di informazione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:U2.5",
+   "titolo_da": "Nuovo paradigma bayesiano",
+   "a": "inf:S13.5",
+   "titolo_a": "Modelli bayesiani della cognizione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:W2.1",
+   "titolo_da": "Leibniz: lingua universale e calcolo",
+   "a": "inf:U1.3",
+   "titolo_a": "Calcolatrici meccaniche: Schickard, Pascal, Leibniz",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:W2.4",
+   "titolo_da": "Boole e De Morgan: l'algebra della logica",
+   "a": "inf:U1.6",
+   "titolo_a": "Boole e la logica algebrica",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:W3.8",
+   "titolo_da": "Turing e Church",
+   "a": "inf:U1.8",
+   "titolo_a": "Fondamenti teorici degli anni '30: Hilbert, Gödel, Church, Turing",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:W3.12",
+   "titolo_da": "Dalla logica al computer",
+   "a": "inf:U1.10",
+   "titolo_a": "ENIAC, EDVAC e l'architettura di von Neumann",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:W4.1",
+   "titolo_da": "Logica nei curricoli italiani: matematica, filosofia, informatica",
+   "a": "inf:W5.1",
+   "titolo_a": "Indicazioni nazionali e linee guida italiane per l'informatica",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "log:W4.6",
+   "titolo_da": "Logica attraverso la programmazione",
+   "a": "inf:W1.1",
+   "titolo_a": "Definizioni del pensiero computazionale (Wing, 2006) e dibattito",
+   "tipo": "corrisponde"
+  }
+ ]
+}

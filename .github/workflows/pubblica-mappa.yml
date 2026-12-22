@@ -1,4 +1,4 @@
-# Valida la mappa e pubblica il visualizzatore interattivo su GitHub Pages.
+# Valida tutte le mappe attive e pubblica i visualizzatori interattivo su GitHub Pages.
 # Parte a ogni push su main e si può lanciare a mano (scheda Actions → "Run workflow").
 # Requisito una tantum: Settings → Pages → Build and deployment → Source: "GitHub Actions".
 name: Pubblica la mappa
@@ -27,11 +27,15 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Valida la mappa e rigenera il grafo
+      - name: Valida le mappe attive (mappe.json) e rigenera i grafi
         run: |
           mkdir -p _site
           cd _site
-          python3 ../valida-mappa.py ../mappa-informatica-?.md --esporta --dettagli | tee validazione.txt
+          set -o pipefail
+          python3 ../valida-mappa.py --elenco | while read -r nome cartella; do
+            python3 ../valida-mappa.py ../$cartella/mappa-$nome-?.md --esporta --dettagli | tee validazione-$nome.txt
+          done
+          python3 ../valida-mappa.py --ponti
 
       - name: Prepara il sito
         run: |

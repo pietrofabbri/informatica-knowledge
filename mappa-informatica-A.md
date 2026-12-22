@@ -23,7 +23,7 @@ Ogni nodo è una riga con questo formato, pensato per essere estratto automatica
   Un intervallo come `[1–2]` indica un nodo che si può affrontare a due livelli di profondità.
 - **⟵ prerequisiti diretti**: solo quelli *immediati*, sia interni sia esterni all'area. Quelli ereditati per transitività si omettono: se X richiede Y e Y richiede Z, in X si scrive solo Y. `⟵ —` indica un nodo radice, senza prerequisiti.
 - **⟶ sblocca**: i collegamenti verso altre aree, cioè gli archi uscenti più significativi. È facoltativo.
-- **Marcatori in coda alla riga** (non letti dal validatore): `(v1.1, approfondimento)` = nodo aggiunto nella v0.5 della mappa; `(v1.2, aggiornamento 2026)` = nodo aggiunto nella v0.6 (aggiornamento annuale delle frontiere e delle norme). Il numero `v1.x` è la versione del file di area in cui il nodo è entrato.
+- **Marcatori in coda alla riga** (non letti dal validatore): `(v1.1, approfondimento)` = nodo aggiunto nella v0.5 della mappa; `(v1.2, aggiornamento 2026)` = nodo aggiunto nella v0.6 (aggiornamento annuale delle frontiere e delle norme); `(v1.3, aggiornamento dicembre 2026)` = nodo aggiunto nella v0.7.1. Il numero `v1.x` è la versione del file di area in cui il nodo è entrato.
 - **Un nodo intermedio (es. A5.3) richiede tutti i suoi figli**: padroneggiare A5.3 significa padroneggiare A5.3.1…A5.3.n. I prerequisiti si scrivono solo sui nodi foglia.
 
 **Ambito.** L'area A comprende la matematica *nella misura in cui serve all'informatica*. Non è un curricolo completo di matematica: per esempio la geometria euclidea classica compare solo dove serve (vettori, grafica).

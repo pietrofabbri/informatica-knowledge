@@ -1,0 +1,147 @@
+{
+ "_nota": "Elenco delle mappe del progetto. Chiave = nome della mappa (come nei file mappa-<nome>-X.md). 'codice' serve per citare un nodo da un'altra mappa (es. inf:A2.1.4). Le discipline con stato 'prevista' non hanno ancora una mappa: i nodi possono solo indicarle come aggancio.",
+ "informatica": {
+  "codice": "inf",
+  "nome": "Informatica",
+  "stato": "attiva",
+  "versione": "0.7.1",
+  "cartella": ".",
+  "gruppi": [
+   {
+    "nome": "Fondamenti",
+    "aree": {
+     "A": "Matematica e logica",
+     "B": "Informazione",
+     "F": "Informatica teorica"
+    }
+   },
+   {
+    "nome": "Hardware e sistemi",
+    "aree": {
+     "C": "Fisica ed elettronica",
+     "D": "Architettura",
+     "I": "Sistemi operativi",
+     "R": "Robotica e IoT"
+    }
+   },
+   {
+    "nome": "Reti e sicurezza",
+    "aree": {
+     "J": "Reti",
+     "M": "Parallelo e cloud",
+     "N": "Sicurezza"
+    }
+   },
+   {
+    "nome": "Algoritmi e software",
+    "aree": {
+     "E": "Algoritmi e dati",
+     "G": "Linguaggi",
+     "H": "Ingegneria del software",
+     "K": "Web e app",
+     "L": "Basi di dati",
+     "V": "Sistemi informativi"
+    }
+   },
+   {
+    "nome": "IA, media e scienze",
+    "aree": {
+     "O": "Intelligenza artificiale",
+     "P": "Lingua e NLP",
+     "Q": "Grafica e interazione",
+     "S": "Scienze",
+     "T": "Quantistica"
+    }
+   },
+   {
+    "nome": "Società e didattica",
+    "aree": {
+     "U": "Società, etica, diritto",
+     "W": "Didattica"
+    }
+   }
+  ]
+ },
+ "logica": {
+  "codice": "log",
+  "nome": "Logica",
+  "stato": "attiva",
+  "versione": "0.1.0",
+  "cartella": "logica",
+  "gruppi": [
+   {
+    "nome": "Argomentare",
+    "aree": {
+     "A": "Concetti di base",
+     "B": "Argomentazione",
+     "E": "Sillogistica"
+    }
+   },
+   {
+    "nome": "Logica classica",
+    "aree": {
+     "C": "Enunciati",
+     "D": "Predicati",
+     "F": "Dimostrazioni"
+    }
+   },
+   {
+    "nome": "Metalogica e fondamenti",
+    "aree": {
+     "G": "Teoria della prova",
+     "H": "Teoria dei modelli",
+     "I": "Calcolabilità e Gödel",
+     "J": "Insiemi",
+     "K": "Algebra e categorie"
+    }
+   },
+   {
+    "nome": "Logiche non classiche",
+    "aree": {
+     "L": "Modale",
+     "M": "Tempo, sapere, norme",
+     "N": "Costruttive, lineari",
+     "O": "Più valori",
+     "P": "Condizionali, incertezza"
+    }
+   },
+   {
+    "nome": "Logica e calcolo",
+    "aree": {
+     "Q": "Logica computazionale",
+     "R": "Lambda e tipi"
+    }
+   },
+   {
+    "nome": "Mente, lingua, culture",
+    "aree": {
+     "S": "Filosofia della logica",
+     "T": "Logica e lingua",
+     "U": "Psicologia del ragionare",
+     "V": "Tradizioni nel mondo",
+     "W": "Storia e didattica"
+    }
+   }
+  ]
+ },
+ "linguistica": {
+  "codice": "lin",
+  "nome": "Linguistica",
+  "stato": "prevista"
+ },
+ "psicologia": {
+  "codice": "psi",
+  "nome": "Psicologia",
+  "stato": "prevista"
+ },
+ "contemplativi": {
+  "codice": "con",
+  "nome": "Studi contemplativi",
+  "stato": "prevista"
+ },
+ "filosofia": {
+  "codice": "fil",
+  "nome": "Filosofia",
+  "stato": "prevista"
+ }
+}

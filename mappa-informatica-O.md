@@ -1,6 +1,6 @@
 # Mappa dell'informatica — Area O: Intelligenza artificiale (dettaglio)
 
-**Versione:** 1.2 · **Data:** 17/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 1.3 · **Data:** 22/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre:** `mappa-informatica.md`. **Convenzioni e formato delle righe:** vedi `mappa-informatica-A.md`, §Convenzioni.
 **Ambito:** IA simbolica, ragionamento in condizioni di incertezza, apprendimento automatico, reti neurali, IA generativa, sicurezza e interpretabilità, calcolo evolutivo, hardware, etica, IA nell'educazione, sistemi multi-agente, affective computing, valutazione. L'elaborazione del linguaggio è nell'area P, la visione artificiale in Q, la robotica in R. Alcuni nodi d'uso consapevole (O1.6, O6.4, O6.5, O11.1) sono di livello `[1]`.
 
@@ -176,7 +176,7 @@
 - **O11.3** Sistemi di tutoraggio intelligenti e apprendimento adattivo · [3] · ⟵ O11.1, O4.1.2
 - **O11.4** Analisi dei dati di apprendimento (learning analytics) · [3] · ⟵ L9.4
 - **O11.5** Politiche scolastiche sull'uso dell'IA · [2–3] · ⟵ O11.2, O10.1, U4.8
-- **O11.6** Alfabetizzazione all'IA come obbligo e come diritto (AI Act art. 4, legge 132/2025) · [2–3] · ⟵ O11.5, U4.8 · ⟶ W8 · (v1.2, aggiornamento 2026)
+- **O11.6** Alfabetizzazione all'IA come obbligo (attenuato dal Digital Omnibus) e come diritto (AI Act art. 4, legge 132/2025) · [2–3] · ⟵ O11.5, U4.8 · ⟶ W8 · (v1.2, aggiornamento 2026)
 - **O11.7** Rischi educativi dell'IA: delega cognitiva, dipendenza, dati dei minori · [2–3] · ⟵ O11.2, U4.2 · (v1.2, aggiornamento 2026)
 
 ## O12 Sistemi multi-agente

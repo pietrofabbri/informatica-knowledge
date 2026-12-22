@@ -1,6 +1,6 @@
 # Mappa dell'informatica — Area U: Storia, società, etica, diritto ed economia (dettaglio)
 
-**Versione:** 1.2 · **Data:** 17/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 1.3 · **Data:** 22/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre:** `mappa-informatica.md`. **Convenzioni e formato delle righe:** vedi `mappa-informatica-A.md`, §Convenzioni.
 **Ambito:** l'informatica come fatto storico, sociale, giuridico, economico ed etico. L'area è trasversale: molti nodi hanno livello `[1]` e pochi prerequisiti tecnici. Si possono quindi collocare in qualunque anno, anche in educazione civica.
 
@@ -63,10 +63,11 @@
 - **U4.10** Codice dell'amministrazione digitale; firma digitale, PEC, SPID · [2] · ⟵ U4.1 · ⟶ V6
 - **U4.11** Contratti digitali, commercio elettronico, tutela del consumatore · [2] · ⟵ U4.1
 - **U4.12** IA e diritto d'autore: addestramento sui dati, opere generate · [3] · ⟵ U4.3, U4.8
-- **U4.13** Calendario di applicazione dell'AI Act e modifiche del Digital Omnibus (2026) · [3] · ⟵ U4.8 · (v1.2, aggiornamento 2026)
+- **U4.13** Calendario di applicazione dell'AI Act e modifiche del Digital Omnibus (regolamento UE 2026/1744) · [3] · ⟵ U4.8 · (v1.2, aggiornamento 2026)
 - **U4.14** Legge italiana sull'IA (legge 23 settembre 2025, n. 132) e decreti attuativi · [2–3] · ⟵ U4.8 · (v1.2, aggiornamento 2026)
 - **U4.15** European Accessibility Act: obblighi di accessibilità per prodotti e servizi (dal 28/06/2025) · [2–3] · ⟵ U8.3, U4.11 · (v1.2, aggiornamento 2026)
 - **U4.16** Contenuti sintetici: obblighi di trasparenza, etichettatura, deepfake illeciti · [2–3] · ⟵ U4.8, U7.5 · (v1.2, aggiornamento 2026)
+- **U4.17** Decreti attuativi della legge sull'IA: d.lgs. 160/2026 (attività di polizia, responsabilità) e d.lgs. 179/2026 (autorità, vigilanza, sanzioni) · [3] · ⟵ U4.14 · (v1.3, aggiornamento dicembre 2026)
 
 ## U5 Economia digitale
 - **U5.1** Economia delle piattaforme: effetti di rete, mercati a due versanti · [2] · ⟵ U1.16

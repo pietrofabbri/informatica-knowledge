@@ -1,6 +1,6 @@
 # Mappa dell'informatica — Area S: Informatica applicata alle scienze (dettaglio)
 
-**Versione:** 1.1 · **Data:** 27/09/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 1.3 · **Data:** 22/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre:** `mappa-informatica.md`. **Convenzioni e formato delle righe:** vedi `mappa-informatica-A.md`, §Convenzioni.
 **Ambito:** le intersezioni fra informatica e altre discipline: calcolo scientifico, bioinformatica e informatica genetica, neuroscienze, chimica, fisica, scienze della Terra, medicina, economia, scienze sociali, discipline umanistiche, vita artificiale, calcolo simbolico, scienze cognitive, sistemi complessi, ingegneria, diritto. Ogni ramo contiene anche i minimi prerequisiti disciplinari non informatici (per esempio la biologia molecolare in S2.1).
 
@@ -135,6 +135,7 @@
 - **S12.3** Geometria dinamica (GeoGebra) · [1] · ⟵ —
 - **S12.4** Librerie numeriche (BLAS, LAPACK, SciPy) · [3] · ⟵ A10.3.1
 - **S12.5** Dimostrazioni matematiche assistite dal calcolatore · [4] · ⟵ F9.3
+- **S12.6** Dimostrare teoremi con l'IA e verificarli formalmente (AlphaProof e successori); autoformalizzazione · [4] · ⟵ S12.5, O6.12 · (v1.3, aggiornamento dicembre 2026)
 
 ## S13 Scienze cognitive e psicologia computazionale
 - **S13.1** Le scienze cognitive: la mente come elaborazione di informazione · [2–3] · ⟵ Q8.2

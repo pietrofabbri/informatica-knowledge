@@ -1,7 +1,7 @@
 # Mappa dell'informatica — alberatura propedeutica
 
-**Versione:** 0.7.0 (Atlante 3D accanto alla mappa 2D; contenuti come la 0.6) · **Data:** 22/12/2026 · **Autore:** Pietro Fabbri (con Claude)
-**Stato:** alberatura di primo livello, confrontata con ACM CCS 2012, ACM/IEEE/AAAI CS2023, SWEBOK v4, categorie arXiv cs e proposta CINI (vedi §Verifica di copertura). In questo documento madre i prerequisiti sono indicati solo per i collegamenti principali; il grafo completo delle propedeuticità (un nodo per riga, con tutti i prerequisiti diretti) è nei 23 file di area ed è convalidato da `valida-mappa.py` (vedi §Stato del dettaglio e del grafo). Repository: <https://github.com/pietrofabbri/informatica-knowledge>.
+**Versione:** 0.7.1 (aggiornamento di dicembre 2026; collegata alla mappa della logica) · **Data:** 22/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Stato:** alberatura di primo livello, confrontata con ACM CCS 2012, ACM/IEEE/AAAI CS2023, SWEBOK v4, categorie arXiv cs e proposta CINI (vedi §Verifica di copertura). In questo documento madre i prerequisiti sono indicati solo per i collegamenti principali; il grafo completo delle propedeuticità (un nodo per riga, con tutti i prerequisiti diretti) è nei 23 file di area ed è convalidato da `valida-mappa.py` (vedi §Stato del dettaglio e del grafo). Dal 22/12/2026 questa è una delle mappe di un progetto più ampio (`PROGETTO.md`), collegata alla mappa della logica (`logica/`). Repository: <https://github.com/pietrofabbri/informatica-knowledge>.
 
 ---
 
@@ -419,7 +419,7 @@
 
 ## N. Sicurezza informatica e crittografia
 
-> **Dettaglio completo:** `mappa-informatica-N.md` (v1.2, 109 nodi con prerequisiti diretti).
+> **Dettaglio completo:** `mappa-informatica-N.md` (v1.3, 111 nodi con prerequisiti diretti).
 
 - **N1 Concetti di base**: riservatezza, integrità, disponibilità (triade CIA); minacce, vulnerabilità, rischio
 - **N2 Crittografia classica** `[1]`: cifrario di Cesare, Vigenère, analisi delle frequenze ⟵ A7.1
@@ -445,7 +445,7 @@
 
 ## O. Intelligenza artificiale
 
-> **Dettaglio completo:** `mappa-informatica-O.md` (v1.2, 137 nodi con prerequisiti diretti).
+> **Dettaglio completo:** `mappa-informatica-O.md` (v1.3, 137 nodi con prerequisiti diretti).
 
 - **O1 Storia, definizioni, test di Turing; IA debole e forte** ⟶ U2
 - **O2 IA simbolica**
@@ -543,7 +543,7 @@
 
 ## S. Informatica applicata alle scienze
 
-> **Dettaglio completo:** `mappa-informatica-S.md` (v1.1, 112 nodi con prerequisiti diretti).
+> **Dettaglio completo:** `mappa-informatica-S.md` (v1.3, 113 nodi con prerequisiti diretti).
 
 - **S1 Calcolo scientifico e simulazione** ⟵ A10: modellizzazione, metodi Monte Carlo (⟵ A7), simulazioni ad agenti
 - **S2 Bioinformatica e informatica genetica**
@@ -595,7 +595,7 @@
 
 ## U. Storia, società, etica, diritto ed economia (trasversale)
 
-> **Dettaglio completo:** `mappa-informatica-U.md` (v1.2, 105 nodi con prerequisiti diretti).
+> **Dettaglio completo:** `mappa-informatica-U.md` (v1.3, 106 nodi con prerequisiti diretti).
 
 - **U1 Storia dell'informatica**: abaco; Pascal e Leibniz; Babbage e Ada Lovelace; Boole; Hollerith; Turing; ENIAC e von Neumann; transistor (1947); circuito integrato; microprocessore (1971); personal computer; Internet; Web (1989); smartphone; IA contemporanea
 - **U2 Filosofia dell'informatica e della mente**: che cos'è calcolare, argomento della stanza cinese ⟵ F3, O1
@@ -628,7 +628,7 @@
 
 ## W. Didattica dell'informatica (meta-ramo)
 
-> **Dettaglio completo:** `mappa-informatica-W.md` (v1.2, 48 nodi con prerequisiti diretti).
+> **Dettaglio completo:** `mappa-informatica-W.md` (v1.3, 48 nodi con prerequisiti diretti).
 
 - **W1 Pensiero computazionale come competenza** ⟵ E1
 - **W2 Informatica unplugged**
@@ -763,7 +763,7 @@ AI→O · AR→D · CC→F5 · CE→S1, S8, S15 · CG→E12 · CL→P · CR→N 
 Tutte le 23 aree hanno un file di dettaglio. Qui sopra resta l'alberatura sintetica; la versione di riferimento di ogni nodo è quella del file di area.
 
 **Numeri del grafo** (calcolati da `valida-mappa.py`):
-- **2443 nodi** e 3864 archi di prerequisito (con i riferimenti a nodi intermedi espansi nei loro figli). Storico: 2375 nodi nella v0.5 (che aveva aggiunto 99 nodi di approfondimento), 2443 nella v0.6 (+68).
+- **2447 nodi** e 3870 archi di prerequisito (con i riferimenti a nodi intermedi espansi nei loro figli). Storico: 2375 nodi nella v0.5 (che aveva aggiunto 99 nodi di approfondimento), 2443 nella v0.6 (+68), 2447 nella v0.7.1 (+4).
 - **40 nodi radice**: sono i punti d'ingresso, cioè i nodi senza prerequisiti.
 - **Catena di prerequisiti più lunga: 23 passi.**
 - **Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello** (nessun nodo ha un livello più basso di un suo prerequisito). All'inizio il controllo ne aveva trovate 136: sono state corrette tutte, restringendo i riferimenti troppo generici oppure alzando il livello del nodo.
@@ -806,14 +806,27 @@ Tutte le 23 aree hanno un file di dettaglio. Qui sopra resta l'alberatura sintet
 - Legge 23 settembre 2025, n. 132, in vigore dal 10/10/2025: <https://www.normattiva.it/eli/id/2025/09/25/25G00143/ORIGINAL>
 - Digital Omnibus sull'IA (modifica dell'AI Act): approvato dal Parlamento europeo il 16/06/2026 e dal Consiglio il 29/06/2026; obblighi per i sistemi ad alto rischio dell'Allegato III dal 02/12/2027 e per quelli legati ai prodotti dell'Allegato I dal 02/08/2028: <https://www.europarl.europa.eu/news/en/press-room/20260611IPR45207/ai-act-ep-approves-simplification-measures-and-nudifier-app-ban>
 - DigComp 3.0 (Commissione europea, JRC, 27/11/2025): <https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/european-commission-updates-its-digital-competence-framework-digcomp-2025-11-27_en>
-- NIST, crittografia post-quantistica: HQC selezionato a marzo 2025 come secondo meccanismo di incapsulamento; FN-DSA (FIPS 206) ancora in bozza: <https://www.nist.gov/node/1877116>
+- NIST, crittografia post-quantistica: HQC selezionato a marzo 2025 come secondo meccanismo di incapsulamento; FN-DSA (FIPS 206) non ancora pubblicato, neppure come bozza pubblica (correzione del 22/12/2026: qui prima si leggeva "ancora in bozza"): <https://www.nist.gov/node/1877116>
 - Nuove Indicazioni nazionali per i licei: bozza pubblicata dal MIM il 22/04/2026, schema di decreto all'esame per i pareri (CSPI, Consiglio di Stato) nell'autunno 2026.
 - Riforma degli istituti tecnici: DM 71 del 29/04/2026, in vigore dalle classi prime del 2026/27; "Informatica e telecomunicazioni" diventa ITT6, con articolazioni Informatica e Telecomunicazioni.
 - Linee guida MIM per l'introduzione dell'IA nelle istituzioni scolastiche (09/08/2025).
 
 **Da ricontrollare al prossimo aggiornamento:** adozione definitiva delle Indicazioni per i licei e delle Linee guida per gli istituti tecnici (impatto sui tag per indirizzo); decreti attuativi della legge 132/2025; pubblicazione definitiva di FIPS 206 e della bozza HQC; stato dei portafogli EUDI.
 
+## Aggiornamento v0.7.1 (22/12/2026)
+
+Controllo dei punti lasciati aperti dalla v0.6. Nodi nuovi, marcati `(v1.3, aggiornamento dicembre 2026)`: N10.6, N10.7, U4.17, S12.6. Titoli aggiornati: O11.6, U4.13, W5.8.
+
+- **Post-quantistica.** Al 22/12/2026 FIPS 206 (FN-DSA) e lo standard HQC non sono stati pubblicati, neppure come bozza. NIST IR 8547 è definitivo dal 27/10/2026: RSA e curve ellittiche sconsigliati dopo il 2030 e vietati dopo il 2035. Il 30/11/2026 Anthropic ha pubblicato risultati teorici su problemi a reticolo; il 03/12 il NIST ha confermato la fiducia nei propri standard e annunciato un calendario più severo. (Nota: Anthropic è l'azienda che produce Claude, l'IA con cui è scritta questa mappa.) Fonti secondarie: <https://fips206.com/>, <https://brandefense.io/pqc/threats/pqc-threat-radar/>, <https://arxiv.org/pdf/2612.16533>.
+- **Legge 132/2025.** Attuata con il d.lgs. 9/9/2026 n. 160 (in vigore dal 30/9/2026) e il d.lgs. 7/10/2026 n. 179 (in vigore dal 23/10/2026): <https://www.painregola.it/decreti-attuativi-legge-132-2025/>.
+- **Indicazioni per i licei.** Parere favorevole con molti rilievi del Consiglio di Stato (n. 2070 del 20/11/2026); mancano firma e pubblicazione; applicazione prevista dalle prime del 2027/28: <https://www.tecnicadellascuola.it/nuove-indicazioni-nazionali-per-i-licei>.
+- **Portafoglio europeo di identità digitale.** Scadenza per gli Stati il 24/12/2026; in Italia IT-Wallet nell'app IO: <https://www.agendadigitale.eu/cittadinanza-digitale/identita-digitale/it-wallet-cosa-devono-fare-i-comuni-prima-delle-scadenze-2027/>.
+- **Non verificato:** la pubblicazione delle Linee guida per gli istituti tecnici (la ricerca non ha dato risultati utili).
+
+**Da ricontrollare:** calendario rivisto del NIST; bozza di FIPS 206; pubblicazione delle Indicazioni per i licei; Linee guida per i tecnici.
+
 ## Registro modifiche
+- **v0.7.1 (22/12/2026)**: aggiornamento di dicembre (vedi sopra); corretta l'affermazione su FIPS 206; versione, gruppi e nomi brevi spostati in `mappe.json`; il validatore gestisce più mappe e controlla i ponti; le pagine web scelgono la mappa con `?mappa=`.
 - **v0.7.0 (22/12/2026)**: nuovo **Atlante 3D** in `sito/atlante/` (<https://pietrofabbri.github.io/informatica-knowledge/atlante/>), con quattro forme (Galassia, Torre, Città, Clessidra), navigazione gruppo › area › ramo › argomento, crescita per passi e link diretti; descrizione e limiti nel LEGGIMI, §6-bis. `valida-mappa.py` esporta nel JSON `gruppi` e `rami` e segnala i rami senza titolo. La mappa 2D resta com'era, con un link all'Atlante. Contenuto della mappa invariato.
 - **v0.6.2 (18/12/2026)**: visualizzatore riprogettato. Vista **Strati** (x = profondità, y = area; tinta = gruppo di aree con 6 colori della palette categoriale validata, tono = livello, grandezza = numero di argomenti sbloccati anche indirettamente; al clic si evidenziano prerequisiti con i loro archi e, tenui, gli sviluppi); vista **Matrice tra aree** (23×23, legami da area di prerequisito ad area di destinazione, scala blu logaritmica; clic su una casella → legami sugli strati); **Rete** e **Percorso** mantenute; pannello con cifre del nodo, aree di provenienza dei prerequisiti e grafici a barre (argomenti più fondanti, per area, per livello). Contenuto della mappa invariato.
 - **v0.6.1 (18/12/2026)**: licenze (`LICENSE`: CC BY-SA 4.0 per i contenuti; `LICENSE-codice`: MIT per il codice); visualizzatore interattivo `sito/index.html` (ricerca, filtri per area e livello, dettaglio del nodo, percorso completo dei prerequisiti a strati, elenco in ordine di studio copiabile, link diretti con `#ID`); GitHub Action `pubblica-mappa.yml` che valida e pubblica su GitHub Pages; `valida-mappa.py` esce con codice 1 se trova problemi. Contenuto della mappa invariato.

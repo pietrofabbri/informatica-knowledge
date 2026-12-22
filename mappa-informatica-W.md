@@ -1,6 +1,6 @@
 # Mappa dell'informatica — Area W: Didattica dell'informatica (dettaglio)
 
-**Versione:** 1.2 · **Data:** 17/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 1.3 · **Data:** 22/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre:** `mappa-informatica.md`. **Convenzioni e formato delle righe:** vedi `mappa-informatica-A.md`, §Convenzioni.
 **Ambito:** meta-ramo per chi insegna: pensiero computazionale, unplugged, linguaggi visuali, misconcezioni, curricoli, valutazione, gamification, didattica al tempo dell'IA. I livelli `[3–4]` indicano la formazione degli insegnanti; alcune attività sono di livello `[1]` perché si fanno con gli studenti.
 
@@ -41,7 +41,7 @@
 - **W5.5** Curricoli universitari (ACM/IEEE CS2023) · [3–4] · ⟵ W5.3
 - **W5.6** Progettare un curricolo verticale con una mappa delle propedeuticità · [3] · ⟵ W5.1, A4.3.4
 - **W5.7** Indicazioni nazionali 2025 per il primo ciclo: l'informatica dalla primaria (dal 2026/27) · [3] · ⟵ W5.1 · (v1.2, aggiornamento 2026)
-- **W5.8** Nuove Indicazioni nazionali per i licei (bozza dell'aprile 2026, iter di approvazione in corso) · [3] · ⟵ W5.1 · (v1.2, aggiornamento 2026)
+- **W5.8** Nuove Indicazioni nazionali per i licei (parere favorevole con rilievi del Consiglio di Stato, 20/11/2026; applicazione prevista dalle prime del 2027/28) · [3] · ⟵ W5.1 · (v1.2, aggiornamento 2026)
 - **W5.9** Riforma degli istituti tecnici (DM 71/2026, dalle classi prime del 2026/27): indirizzo Informatica e telecomunicazioni · [3] · ⟵ W5.1 · (v1.2, aggiornamento 2026)
 - **W5.10** DigComp 3.0 nei curricoli d'istituto · [3] · ⟵ W5.4, U7.11 · (v1.2, aggiornamento 2026)
 

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mappa dell'informatica: grafo delle propedeuticità</title>
+<title>Mappa: informatica, grafo delle propedeuticità</title>
 <style>
   :root {
     color-scheme: light;
@@ -53,6 +53,10 @@
   .barre .n { text-align:right; color:var(--text-2); font-variant-numeric:tabular-nums; }
   .legenda { font-size:12px; color:var(--text-2); line-height:1.5; }
   .legenda svg { vertical-align:middle; }
+  .scelta { margin:4px 0 8px; font-size:14px; } .scelta a { color:var(--accent); } .scelta > * { margin-right:12px; }
+  #ponte { width:100%; font:inherit; font-size:14px; padding:6px 8px; border:1px solid var(--line); border-radius:6px; background:#fff; color:var(--text); }
+  #dettaglio h3 { font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:var(--text-2); margin:20px 0 8px; font-weight:600; }
+  .ponte { font-size:13px; margin:4px 0; line-height:1.4; } .ponte a { color:var(--accent); } .ponte span { color:var(--text-2); }
   footer { font-size:12px; color:var(--text-2); margin-top:24px; line-height:1.5; }
   footer a { color:var(--accent); }
   table.mx { border-collapse:separate; border-spacing:2px; font-size:11px; margin:0 auto; }
@@ -72,13 +76,16 @@
 <body>
 <div id="app">
   <aside id="comandi">
-    <h1>Mappa dell'informatica</h1>
+    <h1>Mappa delle propedeuticità</h1>
+    <p class="scelta" id="scelta"></p>
     <p class="sub" id="info">Caricamento…</p>
-    <p class="sub"><a href="atlante/" style="color:var(--accent)">Apri l'Atlante 3D</a></p>
+    <p class="sub"><a id="l3d" href="atlante/" style="color:var(--accent)">Apri l'Atlante 3D</a></p>
 
     <h2>Cerca un argomento</h2>
-    <input type="search" id="cerca" placeholder="es. ricorsione, TCP, E7.3.1" autocomplete="off">
+    <input type="search" id="cerca" placeholder="Parola o codice, es. E3.1" autocomplete="off">
     <ul id="risultati"></ul>
+
+    <div id="boxPonte" hidden><h2>Evidenzia i ponti verso</h2><select id="ponte" aria-label="Disciplina da evidenziare"></select></div>
 
     <h2>Evidenzia per livello</h2>
     <div class="livelli" id="livelli"></div>
@@ -89,7 +96,7 @@
     <div class="aree" id="aree"></div>
 
     <footer>
-      Fonte: file <code>mappa-informatica-*.md</code> del
+      Fonte: file <code>.md</code> del
       <a href="https://github.com/pietrofabbri/informatica-knowledge">repository</a>,
       rigenerati a ogni modifica. Contenuti con licenza
       <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.it">CC BY-SA 4.0</a>.
@@ -112,36 +119,27 @@
 </div>
 <div id="tip"></div>
 
+<script src="mappe.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/force-graph@1.52.1/dist/force-graph.min.js"></script>
 <script>
 // ---------- costanti ----------
-const AREE = {
-  A:"Fondamenti matematici e logici", B:"Informazione e rappresentazione", C:"Fisica, elettronica, hardware",
-  D:"Architettura degli elaboratori", E:"Algoritmi e strutture dati", F:"Informatica teorica",
-  G:"Linguaggi e paradigmi", H:"Ingegneria del software", I:"Sistemi operativi",
-  J:"Reti e telecomunicazioni", K:"Web e applicazioni", L:"Dati e basi di dati",
-  M:"Parallelo, distribuito, cloud", N:"Sicurezza e crittografia", O:"Intelligenza artificiale",
-  P:"Linguistica computazionale", Q:"Grafica, media, visione, HCI", R:"Robotica, embedded, IoT",
-  S:"Informatica per le scienze", T:"Quantistica e non convenzionale", U:"Storia, società, etica, diritto",
-  V:"Sistemi informativi", W:"Didattica dell'informatica"
-};
+let AREE = {};      // lettera -> nome breve, dal JSON
 // 6 gruppi = 6 colori (slot categoriali 1-6 della palette validata, in ordine fisso).
 // L'area è codificata dalla riga (posizione); il colore è un aiuto, mai l'unico segnale.
-const GRUPPI = [
-  { nome:"Fondamenti", aree:"ABF", col:"#257de0" },
-  { nome:"Hardware e sistemi", aree:"CDIR", col:"#f47230" },
-  { nome:"Reti, distribuito, sicurezza", aree:"JMN", col:"#00b894" },
-  { nome:"Algoritmi e software", aree:"EGHKLV", col:"#f2a600" },
-  { nome:"IA, linguaggio, media, scienze", aree:"OPQST", col:"#ee7fac" },
-  { nome:"Società e didattica", aree:"UW", col:"#008a17" }
-];
-const ORDINE = GRUPPI.map(g => g.aree).join('').split('');
-const GRUPPO = {}; GRUPPI.forEach((g, i) => [...g.aree].forEach(a => GRUPPO[a] = i));
+const COLORI = ['#257de0', '#f47230', '#00b894', '#f2a600', '#ee7fac', '#008a17'];
+let GRUPPI = [], ORDINE = [];
+const GRUPPO = {};
 // tono = livello: dal più chiaro (1) al più scuro (4), stessa tinta del gruppo
 const MIX = { 1:[255,0.45], 2:[255,0.18], 3:[0,0], 4:[0,0.32] };
 const hex2rgb = h => [1,3,5].map(i => parseInt(h.slice(i, i + 2), 16));
 const TONO = {};
-GRUPPI.forEach((g, gi) => { const b = hex2rgb(g.col); TONO[gi] = {}; for (const l of [1,2,3,4]) { const [v, t] = MIX[l]; TONO[gi][l] = `rgb(${b.map(c => Math.round(c * (1 - t) + v * t)).join(',')})`; } });
+function preparaGruppi(dati) {
+  GRUPPI = dati.gruppi.map((g, i) => ({ nome: g.nome, aree: Object.keys(g.aree).join(''), col: COLORI[i] }));
+  dati.gruppi.forEach(g => Object.assign(AREE, g.aree));
+  ORDINE = GRUPPI.map(g => g.aree).join('').split(''); areeOn = new Set(ORDINE);
+  GRUPPI.forEach((g, i) => [...g.aree].forEach(a => GRUPPO[a] = i));
+  GRUPPI.forEach((g, gi) => { const b = hex2rgb(g.col); TONO[gi] = {}; for (const l of [1,2,3,4]) { const [v, t] = MIX[l]; TONO[gi][l] = `rgb(${b.map(c => Math.round(c * (1 - t) + v * t)).join(',')})`; } });
+}
 const coloreArea = a => GRUPPI[GRUPPO[a]].col;
 const livMedio = n => Math.max(1, Math.min(4, Math.round(((n.liv_min || 1) + (n.liv_max || n.liv_min || 1)) / 2 - 0.01)));
 const tono = n => TONO[GRUPPO[n.area]][livMedio(n)];
@@ -152,12 +150,14 @@ const RAMPA = ['#cce3fd','#9dc8f7','#6aabf1','#338ced','#2370cd','#1757ac','#0e3
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 let N = {}, dip = {}, archi = [], nDisc = {}, maxDisc = 1, pos = {}, layout = null;
-let areeOn = new Set(ORDINE), livOn = new Set([1,2,3,4]);
+let ponte = '', areeOn = new Set(), livOn = new Set([1,2,3,4]);
 let scelto = null, vista = 'strati', evid = null; // evid: {nodi: Map id->ruolo, archi: Set "s>t"}
 let coppia = null; // selezione dalla matrice: {da, a}
 let G, dopo = null, tipX = 0, tipY = 0;
 
-fetch('grafo-informatica.json').then(r => r.json()).then(dati => {
+Mappe.carica('').then(dati => {
+  preparaGruppi(dati); Mappe.scelta($('#scelta')); $('#l3d').href = 'atlante/' + Mappe.url(Mappe.nome);
+  const op = Mappe.opzioni(dati.nodi); if (op) { $('#boxPonte').hidden = false; $('#ponte').innerHTML = op; $('#ponte').onchange = e => { ponte = e.target.value; ridisegna(); }; }
   dati.nodi.forEach(n => { N[n.id] = n; dip[n.id] = []; });
   dati.nodi.forEach(n => n.prereq_espansi.forEach(p => { dip[p].push(n.id); archi.push({ source: p, target: n.id }); }));
   const memo = {};
@@ -171,6 +171,7 @@ fetch('grafo-informatica.json').then(r => r.json()).then(dati => {
   const h = decodeURIComponent(location.hash.slice(1));
   mostra('strati');
   if (N[h]) scegli(h, true);
+  addEventListener('hashchange', () => { const k = decodeURIComponent(location.hash.slice(1)); if (N[k] && k !== scelto) scegli(k, true); });
 }).catch(e => { $('#info').textContent = 'Errore nel caricamento del grafo: ' + e; });
 
 const raggio = k => 1.8 + 4.6 * Math.sqrt(nDisc[k] / maxDisc);
@@ -206,7 +207,7 @@ function costruisciFiltri() {
   $('#livelli').addEventListener('change', e => { const l = +e.target.dataset.l; e.target.checked ? livOn.add(l) : livOn.delete(l); ridisegna(); });
 }
 function passaFiltri(n) {
-  if (!areeOn.has(n.area)) return false;
+  if (!areeOn.has(n.area) || (ponte && !Mappe.discipline(n).has(ponte))) return false;
   for (let l = n.liv_min || 1; l <= (n.liv_max || n.liv_min || 4); l++) if (livOn.has(l)) return true;
   return false;
 }
@@ -393,8 +394,8 @@ function inquadra() {
     // tutta la mappa, con spazio a sinistra per i nomi delle aree
     const el = $('#grafo'), W = el.clientWidth, H = el.clientHeight - 50;
     const xMin = -layout.CW * 0.6, xMax = (layout.maxD + 0.6) * layout.CW, yMin = -60, yMax = layout.altezza + 10;
-    let z = Math.min((W - 250) / (xMax - xMin), H / (yMax - yMin));  // 250 px a sinistra per i nomi delle aree
-    G.zoom(z); G.centerAt((xMin + xMax) / 2 - 125 / z, (yMin + yMax) / 2 - 25 / z);
+    const z = Math.min((W - 215) / (xMax - xMin), H / (yMax - yMin));  // spazio a sinistra per i nomi delle aree
+    G.zoom(z); G.centerAt((xMin + xMax) / 2 - 90 / z, (yMin + yMax) / 2 - 25 / z);
   }
 }
 function centra(k, z) {
@@ -472,7 +473,7 @@ function scegli(k, daHash) {
 }
 function deseleziona() {
   scelto = null; coppia = null; evid = null; $('#b-vista-percorso').disabled = true;
-  history.replaceState(null, '', location.pathname);
+  history.replaceState(null, '', location.pathname + location.search);
   pannelloIniziale(); ridisegna();
 }
 
@@ -545,6 +546,7 @@ function dettaglio(k) {
     <ul class="elenco">${n.prereq_espansi.map(voce).join('') || '<li style="cursor:default">Nessuno: è un punto di partenza.</li>'}</ul>
     <h2>Sblocca direttamente (${dip[k].length})</h2>
     <ul class="elenco">${dip[k].map(voce).join('') || '<li style="cursor:default">Nessun argomento lo richiede direttamente.</li>'}</ul>
+    ${Mappe.blocco(n, i => i)}
     ${aree.length ? `<h2>Da quali aree vengono i prerequisiti</h2>${barre(aree)}` : ''}
     <h2>Percorso completo in ordine di studio (${anc.length})</h2>
     <ol class="elenco">${anc.map(voce).join('')}</ol>`;

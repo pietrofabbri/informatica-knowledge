@@ -1,0 +1,1035 @@
+id,area,titolo,liv_min,liv_max,profondita,prerequisiti_diretti
+A1.1,A,Che cos'è un ragionamento: ricavare qualcosa da ciò che si sa o si suppone,1,1,0,
+A1.2,A,Enunciato: una frase che può essere vera o falsa,1,1,0,
+A1.3,A,"Frasi che non sono enunciati: domande, ordini, desideri, promesse",1,1,1,A1.2
+A1.4,A,Premesse e conclusione,1,1,1,A1.1 A1.2
+A1.5,A,"Parole che segnalano premesse e conclusioni (perché, poiché, quindi, dunque)",1,1,2,A1.4
+A1.6,A,Argomentare e spiegare: due attività diverse,1,2,2,A1.4
+A1.7,A,Inferenza (atto mentale) e argomento (oggetto linguistico),2,2,2,A1.4
+A1.8,A,Premesse implicite ed entimemi,2,2,2,A1.4
+A1.9,A,Argomenti a catena: la conclusione di uno è premessa di un altro,1,2,2,A1.4
+A1.10,A,Ragionare a partire da un'ipotesi: supporre senza affermare,1,1,2,A1.4
+A2.1,A,Verità delle premesse e tenuta del ragionamento sono due questioni distinte,1,1,2,A1.4
+A2.2,A,"Validità: se le premesse sono vere, la conclusione non può essere falsa",1,2,3,A2.1
+A2.3,A,Controesempio: un caso con premesse vere e conclusione falsa,1,2,4,A2.2
+A2.4,A,Argomento fondato: valido e con premesse vere,2,2,4,A2.2
+A2.5,A,"Forma logica: stesso schema, contenuti diversi",1,2,4,A2.2
+A2.6,A,Conseguenza logica: necessità e formalità,2,3,5,A2.5
+A2.7,A,Coerenza: enunciati che possono essere veri insieme,1,2,1,A1.2
+A2.8,A,"Contraddittori, contrari, subcontrari",2,2,2,A2.7
+A2.9,A,Equivalenza: enunciati veri esattamente negli stessi casi,1,2,1,A1.2
+A2.10,A,Monotonia: aggiungere premesse non rovina un argomento valido,2,3,6,A2.6
+A2.11,A,Condizione necessaria e condizione sufficiente,1,2,1,A1.2
+A3.1,A,Deduzione: la conclusione segue con necessità,1,2,4,A2.2
+A3.2,A,Induzione: dai casi osservati alla generalizzazione,1,2,2,A1.4
+A3.3,A,Abduzione: l'ipotesi che spiega meglio i fatti,2,2,2,A1.4
+A3.4,A,Analogia: da somiglianze note ad altre somiglianze,1,2,2,A1.4
+A3.5,A,"Deduzione, induzione e abduzione a confronto (Peirce)",2,3,5,A3.1 A3.2 A3.3
+A3.6,A,"Forza di un argomento non deduttivo: gradi, non sì o no",2,2,3,A3.2
+A3.7,A,"Inferenza materiale: validità che dipende dal significato delle parole (è scapolo, quindi non è sposato)",3,3,5,A2.5
+A4.1,A,"Uso e menzione: Roma è una città, ""Roma"" ha quattro lettere",1,2,1,A1.2
+A4.2,A,Tipo e occorrenza di un segno,2,3,2,A4.1
+A4.3,A,Linguaggio oggetto e metalinguaggio,2,3,2,A4.1
+A4.4,A,"Sintassi, semantica e pragmatica",2,2,1,A1.2
+A4.5,A,Linguaggi naturali e linguaggi formali,2,2,2,A4.4
+A4.6,A,Variabili schematiche: parlare di tutti gli enunciati di una certa forma,3,3,5,A4.3 A2.5
+A4.7,A,Perché formalizzare: che cosa si guadagna e che cosa si perde,2,2,3,A4.5
+A4.8,A,"Ambiguità lessicale, sintattica e di portata",1,2,1,A1.2
+A5.1,A,"Concetto, intensione ed estensione",2,2,1,A1.2
+A5.2,A,Definire: genere prossimo e differenza specifica,2,2,2,A5.1
+A5.3,A,"Definizione nominale, reale, stipulativa, esplicativa",2,3,3,A5.2
+A5.4,A,"Difetti delle definizioni: circolari, troppo ampie, troppo strette, oscure",2,2,3,A5.2
+A5.5,A,"Definizioni esplicite, implicite e contestuali",3,3,4,A5.3
+A5.6,A,Definizioni ricorsive: caso base e passo,2,3,3,A5.2
+A5.7,A,"Classificare: divisione, partizione, criteri",1,2,1,A1.2
+A5.8,A,Concetti senza confini netti: prototipi e somiglianze di famiglia,3,3,2,A5.1
+A5.9,A,Concetto e designazione: come le etichette ritagliano l'esperienza,3,3,2,A5.1
+A6.1,A,Principio di identità,2,2,1,A1.2
+A6.2,A,Principio di non contraddizione,2,2,2,A2.7
+A6.3,A,Principio del terzo escluso,2,2,3,A2.8
+A6.4,A,Bivalenza e terzo escluso: perché non sono la stessa cosa,3,3,4,A6.3
+A6.5,A,"Principio di ragion sufficiente (principio metafisico, non logico in senso stretto)",3,3,3,A1.6
+A6.6,A,Ex falso quodlibet: da una contraddizione segue qualunque cosa,2,3,6,A6.2 A2.6
+B1.1,B,Trovare la tesi e le ragioni in un testo,1,1,3,A1.5
+B1.2,B,Riscrivere un argomento in forma ordinata,2,2,4,B1.1 A1.8
+B1.3,B,"Diagrammi degli argomenti: premesse congiunte, convergenti, in serie",2,2,5,B1.2 A1.9
+B1.4,B,Principio di carità interpretativa,2,2,5,B1.2
+B1.5,B,"Valutare le premesse: accettabili, rilevanti, sufficienti",2,2,5,B1.2 A2.1
+B1.6,B,"Modello di Toulmin: dato, garanzia, fondamento, qualificatore, confutazione",2,3,6,B1.3
+B1.7,B,Onere della prova,2,2,6,B1.5
+B1.8,B,"Obiezioni, controargomenti e repliche",1,2,4,B1.1
+B1.9,B,Mappe argomentative al computer,2,2,6,B1.3
+B2.1,B,Schemi argomentativi e domande critiche (Walton),2,3,6,B1.5
+B2.2,B,Argomento di autorità e quando è legittimo,2,2,6,B1.5
+B2.3,B,Argomento per analogia: valutarlo,2,2,6,A3.4 B1.5
+B2.4,B,Argomento dalle conseguenze,2,2,6,B1.5
+B2.5,B,Argomento causale; correlazione e causa,2,2,6,A3.2 B1.5
+B2.6,B,Argomento dal segno e dall'esempio,2,2,6,B1.5
+B2.7,B,Argomento per assurdo nella vita quotidiana,2,2,6,A1.10 B1.5
+B2.8,B,Argomento pragmatico e ragionamento sui valori,2,3,7,B2.4
+B2.9,B,Regresso all'infinito come strumento argomentativo,3,3,7,B2.7
+B3.1,B,Che cos'è una fallacia,1,2,4,A2.2
+B3.2,B,Affermare il conseguente,1,2,5,B3.1 A2.11
+B3.3,B,Negare l'antecedente,1,2,5,B3.1 A2.11
+B3.4,B,"Conversione illecita: da ""tutti gli A sono B"" a ""tutti i B sono A""",1,2,5,B3.1
+B3.5,B,Scambio dei quantificatori,3,3,14,B3.4 D2.5
+B3.6,B,"Fallacie sillogistiche: medio non distribuito, trattamento illecito",2,3,6,E3.3
+B4.1,B,Attacco alla persona e sue varianti,1,1,5,B3.1
+B4.2,B,Uomo di paglia,1,1,5,B3.1
+B4.3,B,Falso dilemma,1,1,5,B3.1
+B4.4,B,Pendio scivoloso,1,2,5,B3.1
+B4.5,B,Petizione di principio e circolarità,2,2,5,B3.1
+B4.6,B,"Appello alla maggioranza, alla tradizione, all'ignoranza",1,2,5,B3.1
+B4.7,B,Appello alle emozioni: quando è fallace e quando no,2,2,5,B3.1
+B4.8,B,Generalizzazione indebita e casi scelti apposta,1,2,5,B3.1 A3.2
+B4.9,B,Post hoc ergo propter hoc,1,2,5,B3.1
+B4.10,B,Equivocazione e anfibolia,2,2,5,B3.1 A4.8
+B4.11,B,Composizione e divisione,2,3,5,B3.1
+B4.12,B,Domanda complessa,2,2,5,B3.1
+B4.13,B,Diversione e cambio di argomento,1,2,5,B3.1
+B4.14,B,Vero scozzese: ridefinire per non essere smentiti,2,2,5,B3.1 A5.4
+B4.15,B,Limiti delle liste di fallacie; la fallacia della fallacia,2,3,6,B4.1 B4.6
+B5.1,B,"Tipi di dialogo: persuasione, negoziazione, indagine, deliberazione, disputa",2,2,5,B1.8
+B5.2,B,Pragma-dialettica: fasi e regole della discussione critica,3,3,7,B5.1 B4.15
+B5.3,B,Il metodo socratico: domande e confutazione,2,2,5,B1.8 A2.7
+B5.4,B,Dialettica aristotelica: opinioni accreditate e luoghi,3,3,6,B5.3
+B5.5,B,Tenere un dibattito regolamentato (debate),1,2,5,B1.8
+B5.6,B,Costruire la versione più forte della tesi avversa,2,2,6,B1.4 B4.2
+B5.7,B,"Ascolto e discussione non violenta: criticare la tesi, non la persona",1,2,6,B4.1
+B5.8,B,Disaccordo profondo e disaccordo tra pari,3,4,8,B5.2
+B5.9,B,Commitment store e sistemi dialogici formali (Hamblin),4,4,13,B5.2 D4.2
+B6.1,B,"Ethos, logos, pathos",2,2,6,B1.5
+B6.2,B,Argomentare per un uditorio (Perelman e Olbrechts-Tyteca),3,3,7,B6.1
+B6.3,B,Cornici linguistiche e scelta delle parole,2,2,7,B6.1
+B6.4,B,Definizioni persuasive,3,3,8,B6.3 A5.3
+B6.5,B,Riconoscere propaganda e manipolazione,1,2,6,B4.6
+B6.6,B,Argomentazione visiva e multimodale,3,3,7,B6.1
+B7.1,B,"Fatti, opinioni, giudizi di valore",1,1,1,A1.2
+B7.2,B,Valutare fonti e testimonianze,1,2,2,B7.1
+B7.3,B,Leggere statistiche e grafici in un argomento,2,2,6,B1.5
+B7.4,B,"Disposizioni del pensiero critico: curiosità, umiltà, apertura attiva",2,2,5,B1.8
+B7.5,B,Teorie del complotto e argomenti non confutabili,2,2,7,B2.5 B4.8
+B7.6,B,Argomenti morali: dal fatto al valore (il problema è-deve),2,3,2,B7.1
+B7.7,B,"Argomentazione nel diritto: precedenti, interpretazione, prova",3,3,7,B2.3 B1.7
+B7.8,B,"Argomentazione nella scienza: ipotesi, prove, revisione",2,2,5,A3.3 B1.8
+B7.9,B,Riconoscere ragionamenti plausibili ma errati prodotti da un'IA,2,2,5,B3.1 B7.2
+B8.1,B,Reti di argomenti astratti: chi attacca chi (Dung),4,4,5,B1.8 J2.1
+B8.2,B,Estensioni: insiemi di argomenti difendibili,4,4,6,B8.1
+B8.3,B,Argomentazione strutturata (ASPIC+),4,4,8,B8.2 P2.1
+B8.4,B,Estrarre argomenti dai testi in modo automatico,4,4,6,B1.3
+C1.1,C,Enunciati semplici e composti,1,1,1,A1.2
+C1.2,C,Negazione,1,1,2,C1.1
+C1.3,C,Congiunzione,1,1,2,C1.1
+C1.4,C,Disgiunzione inclusiva ed esclusiva,1,1,2,C1.1
+C1.5,C,Condizionale materiale,1,2,2,C1.1
+C1.6,C,Bicondizionale,1,2,3,C1.5
+C1.7,C,Alfabeto e formule ben formate,2,2,3,C1.2 C1.3 C1.4 C1.5 A4.5
+C1.8,C,"Parentesi, priorità, connettivo principale",1,2,3,C1.3 C1.4 C1.5
+C1.9,C,Albero sintattico di una formula; sottoformule,2,3,4,C1.7
+C1.10,C,Notazione polacca e altre notazioni,3,3,5,C1.9
+C1.11,C,Induzione strutturale sulle formule,3,3,10,C1.9 F3.5
+C2.1,C,"Tradurre e, o, non, se... allora",1,2,3,C1.2 C1.3 C1.4 C1.5
+C2.2,C,"Ma, sebbene, a meno che, solo se, né... né",2,2,4,C2.1
+C2.3,C,"Solo se, se, se e solo se",2,2,4,C2.1 A2.11 C1.6
+C2.4,C,I paradossi dell'implicazione materiale,2,3,4,C1.5 C3.2
+C2.5,C,"Che cosa la traduzione perde: tempo, causa, contrasto",2,3,5,C2.2
+C2.6,C,O inclusivo o esclusivo: significato o implicatura?,3,3,3,C1.4 T2.3
+C3.1,C,Valutazioni: assegnare valori di verità,1,2,2,C1.1
+C3.2,C,Tavole di verità dei connettivi,1,1,3,C1.2 C1.3 C1.4
+C3.3,C,Tavola di verità di una formula composta,1,1,4,C3.2 C1.8
+C3.4,C,"Tautologie, contraddizioni, formule contingenti",1,2,5,C3.3
+C3.5,C,Soddisfacibilità,2,2,6,C3.4
+C3.6,C,Equivalenza logica,1,2,5,C3.3 A2.9
+C3.7,C,Conseguenza logica semantica e sua verifica con le tavole,2,2,6,C3.3 A2.6
+C3.8,C,Ricerca abbreviata di un controesempio,2,2,7,C3.7
+C3.9,C,Teorema di deduzione semantico,3,3,7,C3.7
+C3.10,C,Verofunzionalità: il valore del tutto dipende solo dai valori delle parti,2,3,5,C3.3
+C3.11,C,Dimensione delle tavole: 2 alla n righe,1,2,5,C3.3
+C4.1,C,Leggi di De Morgan e doppia negazione,1,2,6,C3.6
+C4.2,C,"Commutatività, associatività, distributività, assorbimento",1,2,6,C3.6
+C4.3,C,"Contronominale, conversa, inversa",1,2,6,C3.6
+C4.4,C,Esportazione e importazione,2,2,6,C3.6
+C4.5,C,Sostituzione uniforme e sostituzione di equivalenti,3,3,6,C3.6 C1.9
+C4.6,C,Forma normale negativa,2,3,7,C4.1
+C4.7,C,Forma normale disgiuntiva e congiuntiva,2,2,7,C4.1 C4.2
+C4.8,C,Dualità,3,3,8,C4.7
+C4.9,C,Trasformazione di Tseitin,3,4,8,C4.7
+C4.10,C,"Completezza funzionale: {¬,∧}, NAND, NOR",2,3,8,C4.7
+C4.11,C,Teorema di Post sulle classi di funzioni booleane,4,4,9,C4.10
+C4.12,C,Diagrammi di decisione binaria,3,4,8,C4.7
+C5.1,C,Regola di inferenza: passare da premesse a conclusione guardando solo la forma,2,2,7,C3.7
+C5.2,C,Modus ponens e modus tollens,1,2,4,C1.5 A2.2
+C5.3,C,Sillogismo disgiuntivo e sillogismo ipotetico,1,2,5,C5.2 C1.4
+C5.4,C,Regole di introduzione ed eliminazione,2,3,8,C5.1 C5.2
+C5.5,C,Assunzioni temporanee e loro scarico,2,3,9,C5.4 A1.10
+C5.6,C,Prova condizionale,2,3,10,C5.5
+C5.7,C,Prova per casi,2,3,10,C5.5
+C5.8,C,Riduzione all'assurdo,2,3,10,C5.5
+C5.9,C,Stile di Fitch e stile di Gentzen,3,3,11,C5.6 C5.7 C5.8
+C5.10,C,Regole derivate,2,3,9,C5.4
+C5.11,C,Strategie per trovare una prova,2,3,11,C5.6 C5.8
+C6.1,C,Sistemi assiomatici alla Hilbert,3,3,8,C5.1 A4.6
+C6.2,C,Teorema di deduzione,3,3,9,C6.1 F3.3
+C6.3,C,Alberi semantici (tableaux),2,3,8,C3.8 C4.1
+C6.4,C,Calcolo dei sequenti proposizionale,3,3,12,C5.9
+C6.5,C,Risoluzione proposizionale,3,3,8,C4.7
+C6.6,C,"Confronto tra sistemi: brevità, naturalezza, automazione",3,3,13,C6.1 C6.3 C6.4 C6.5
+C7.1,C,Correttezza: ciò che si dimostra è valido,3,3,11,C5.4 C1.11
+C7.2,C,Coerenza sintattica,3,3,12,C7.1
+C7.3,C,Insiemi massimali coerenti,3,3,13,C7.2
+C7.4,C,Completezza: ciò che è valido si dimostra,3,3,14,C7.3
+C7.5,C,Compattezza proposizionale,3,3,15,C7.4
+C7.6,C,Decidibilità della logica proposizionale,3,3,7,C3.11 C3.7
+C7.7,C,Interpolazione di Craig proposizionale,3,4,15,C7.4 C4.7
+C7.8,C,"Complessità: SAT è NP-completo, la validità è co-NP-completa",3,4,8,C7.6 I6.2
+C8.1,C,Rompicapi di cavalieri e furfanti,1,1,4,C3.2
+C8.2,C,Griglie logiche e problemi alla Einstein,1,1,3,A1.10
+C8.3,C,Circuiti logici come formule,1,2,5,C3.3
+C8.4,C,Condizioni composte nei programmi,1,2,5,C3.3
+C8.5,C,Filtri e ricerche con operatori booleani,1,1,3,C1.3 C1.4
+C8.6,C,Sudoku e colorazioni codificati come formule,3,3,8,C4.7 C3.5
+C8.7,C,Leggere regolamenti e contratti come formule,2,2,5,C2.2
+D1.1,D,Perché la logica proposizionale non basta,2,2,7,C3.7 E1.1
+D1.2,D,Nomi e predicati a un posto,2,2,8,D1.1
+D1.3,D,Relazioni: predicati a più posti,2,2,9,D1.2 J2.1
+D1.4,D,Quantificatore universale ed esistenziale,2,2,9,D1.2
+D1.5,D,Variabili libere e vincolate; portata,2,2,10,D1.4
+D1.6,D,Simboli di funzione e termini,3,3,10,D1.3 J2.5
+D1.7,D,Linguaggio del primo ordine: alfabeto e formule,3,3,11,D1.5 D1.6 C1.7
+D1.8,D,Sostituzione e cattura di variabili,3,3,11,D1.5
+D1.9,D,Identità come relazione logica,2,3,10,D1.3 A6.1
+D1.10,D,Dominio del discorso,2,2,10,D1.4
+D1.11,D,Logica polisorta,3,3,12,D1.7
+D2.1,D,"Tutti, qualche, nessuno",2,2,10,D1.4
+D2.2,D,Negare i quantificatori,2,2,11,D2.1
+D2.3,D,"Quantificazione ristretta: tutti con il condizionale, qualche con la congiunzione",2,2,11,D2.1
+D2.4,D,Quantificatori multipli,2,3,12,D2.3 D1.3
+D2.5,D,L'ordine dei quantificatori: ognuno ama qualcuno,2,3,13,D2.4
+D2.6,D,"Almeno, al massimo, esattamente n",2,3,13,D2.4 D1.9
+D2.7,D,Descrizioni definite (Russell),3,3,14,D2.6
+D2.8,D,Ambiguità di portata nelle lingue,3,3,14,D2.5 A4.8
+D2.9,D,"Tradurre definizioni matematiche (limite, densità, iniettività)",3,3,14,D2.5
+D2.10,D,Dalle domande in lingua alle interrogazioni su una base di dati,2,3,13,D2.4
+D3.1,D,Struttura: dominio e interpretazione dei simboli,3,3,12,D1.7
+D3.2,D,Assegnazioni e soddisfazione (Tarski),3,3,13,D3.1
+D3.3,D,Verità in una struttura; modello di un enunciato,3,3,14,D3.2
+D3.4,D,Validità e conseguenza logica al primo ordine,3,3,15,D3.3
+D3.5,D,Costruire contromodelli finiti,2,3,13,D2.4 A2.3
+D3.6,D,Mondi a blocchi: valutare formule in piccole strutture,2,2,10,D1.4 D1.3
+D3.7,D,Equivalenze con quantificatori,2,3,12,D2.2
+D3.8,D,Forma prenessa,3,3,13,D3.7
+D3.9,D,Lemma di sostituzione; dipendenza solo dalle variabili libere,3,3,14,D3.2 D1.8
+D3.10,D,Dominio vuoto e assunzioni di esistenza,3,3,16,D3.4
+D4.1,D,Regole per il quantificatore universale,3,3,11,C5.4 D1.5
+D4.2,D,Regole per il quantificatore esistenziale,3,3,12,D4.1
+D4.3,D,Restrizioni sulle variabili: perché servono,3,3,13,D4.2 D1.8
+D4.4,D,Regole per l'identità,3,3,12,D1.9 D4.1
+D4.5,D,Tableaux al primo ordine,3,3,16,C6.3 D3.4
+D4.6,D,Sistemi assiomatici al primo ordine,3,3,12,C6.1 D1.7
+D4.7,D,Sequenti al primo ordine,3,3,13,C6.4 D4.2
+D4.8,D,Skolemizzazione,3,3,14,D3.8
+D4.9,D,Unificazione,3,3,11,D1.6
+D4.10,D,Risoluzione al primo ordine,3,3,15,C6.5 D4.8 D4.9
+D4.11,D,Teorema di Herbrand,3,4,15,D4.8
+D5.1,D,Correttezza al primo ordine,3,3,16,C7.1 D4.3 D3.4
+D5.2,D,Costruzione di Henkin,3,3,15,C7.3 D3.3 D4.6
+D5.3,D,Teorema di completezza di Gödel,3,3,17,D5.2 D5.1
+D5.4,D,Teorema di compattezza,3,3,18,D5.3
+D5.5,D,Teorema di Löwenheim-Skolem discendente,3,3,16,D5.2 J3.4
+D5.6,D,Teorema di Löwenheim-Skolem ascendente,3,3,19,D5.4 J3.5
+D5.7,D,Paradosso di Skolem,3,3,17,D5.5 J3.5
+D5.8,D,Indecidibilità della validità (Church-Turing),3,4,18,D5.3 I3.2
+D5.9,D,Semidecidibilità della validità,3,4,18,D5.3 I2.6
+D5.10,D,"Frammenti decidibili: monadico, a due variabili, guardato, di Bernays-Schönfinkel",4,4,19,D5.8
+D5.11,D,Teorema di Lindström,4,4,20,D5.5 H8.1
+D5.12,D,"Che cosa il primo ordine non sa esprimere: finitezza, raggiungibilità",3,3,19,D5.4
+D6.1,D,"Teoria, assiomi, teoremi",3,3,16,D3.4
+D6.2,D,"Teorie di ordini, gruppi, grafi",3,3,17,D6.1
+D6.3,D,Aritmetica di Robinson e aritmetica di Peano,3,3,17,D6.1 F3.3
+D6.4,D,Teorie complete e teorie assiomatizzabili,3,3,17,D6.1
+D6.5,D,Estensioni per definizione ed estensioni conservative,3,4,17,D6.1 A5.5
+D6.6,D,Interpretare una teoria in un'altra,4,4,18,D6.5
+D7.1,D,Logica del secondo ordine: quantificare su proprietà,3,3,16,D3.4
+D7.2,D,Semantica piena e semantica di Henkin,3,4,17,D7.1
+D7.3,D,Che cosa si guadagna e che cosa si perde al secondo ordine,3,4,18,D7.2 D5.3
+D7.4,D,Logica monadica del secondo ordine,4,4,17,D7.1
+D7.5,D,Quantificatori plurali,4,4,17,D7.1
+D7.6,D,"Quantificatori generalizzati: la maggior parte, pochi, infiniti",3,4,14,D3.2
+D7.7,D,Logica degli ordini superiori e teoria semplice dei tipi,4,4,17,D7.1 R2.1
+D7.8,D,Logica libera: nomi che non denotano,4,4,17,D3.10
+D7.9,D,Quantificatori ramificati e logica IF (indipendenza),4,4,16,D7.6 H7.1
+E1.1,E,"Soggetto, copula, predicato",1,2,1,A1.2
+E1.2,E,"Le quattro forme: A, E, I, O",1,2,2,E1.1
+E1.3,E,Quantità e qualità,1,2,3,E1.2
+E1.4,E,Distribuzione dei termini,2,2,4,E1.3
+E1.5,E,Rappresentare le forme con diagrammi di Venn,1,2,5,E1.2 J1.4
+E1.6,E,Diagrammi di Eulero e confronto con Venn,2,2,6,E1.5
+E1.7,E,Singolari e indefiniti nella logica tradizionale,2,3,3,E1.2
+E2.1,E,Quadrato delle opposizioni,2,2,4,E1.3 A2.8
+E2.2,E,"Conversione, obversione, contrapposizione",2,2,4,E1.3
+E2.3,E,Importo esistenziale,2,3,5,E2.1
+E2.4,E,Quadrato aristotelico e quadrato moderno,2,3,12,E2.3 D2.3
+E2.5,E,Esagono delle opposizioni ed estensioni,3,3,5,E2.1
+E3.1,E,"Struttura: termine maggiore, minore, medio",2,2,3,E1.2 A1.4
+E3.2,E,Figure e modi,2,2,4,E3.1
+E3.3,E,Regole del sillogismo,2,2,5,E3.2 E1.4
+E3.4,E,Verificare un sillogismo con i diagrammi di Venn,2,2,6,E3.1 E1.5
+E3.5,E,"I modi validi e i nomi medievali (Barbara, Celarent...)",2,2,6,E3.3
+E3.6,E,Riduzione alla prima figura,3,3,7,E3.5 E2.2
+E3.7,E,Dimostrare che un modo è invalido per controesempio,2,2,5,E3.2 A2.3
+E3.8,E,Sillogismi con premesse in lingua ordinaria,2,2,4,E3.1
+E3.9,E,Soriti e catene di sillogismi,2,2,4,E3.1 A1.9
+E4.1,E,Tradurre la sillogistica nella logica dei predicati,2,3,12,E3.3 D2.3
+E4.2,E,Perché la sillogistica non tratta le relazioni,2,3,13,E4.1 D1.3
+E4.3,E,Sillogistica modale di Aristotele,4,4,8,E3.6 L1.1
+E4.4,E,Logica dei termini moderna (Sommers),4,4,13,E4.1
+E4.5,E,Logica naturale: inferenze per monotonia direttamente sulla lingua,4,4,16,E4.1 T3.3
+E4.6,E,Sillogismi con quantificatori generalizzati (la maggior parte),3,4,15,E4.1 D7.6
+E4.7,E,Dimostrazione scientifica negli Analitici secondi,3,3,7,E3.5
+F1.1,F,"Congettura, dimostrazione, teorema",1,2,4,A2.2
+F1.2,F,Ipotesi e tesi,1,2,5,F1.1
+F1.3,F,Perché gli esempi non bastano e un controesempio sì,1,1,5,A2.3
+F1.4,F,"Assiomi, definizioni, lemmi, corollari",2,2,6,F1.2 A5.2
+F1.5,F,Dimostrazione formale e dimostrazione dei matematici,3,3,9,F1.4 C5.4
+F1.6,F,"Rigore, evidenza, eleganza",2,3,7,F1.4
+F1.7,F,Dimostrazioni visive e loro insidie,1,2,5,F1.1
+F1.8,F,"Il metodo assiomatico, da Euclide a Hilbert",2,3,7,F1.4
+F1.9,F,"Geometrie non euclidee: assiomi diversi, mondi coerenti",2,3,8,F1.8
+F2.1,F,Dimostrazione diretta,2,2,6,F1.2 C5.2
+F2.2,F,Dimostrazione per contrapposizione,2,2,7,F2.1 C4.3
+F2.3,F,Dimostrazione per assurdo,2,2,7,F2.1
+F2.4,F,Dimostrazione per casi,2,2,7,F2.1
+F2.5,F,Dimostrare un se e solo se,2,2,7,F2.1 C1.6
+F2.6,F,Dimostrazioni di esistenza costruttive e non costruttive,2,3,8,F2.3
+F2.7,F,Dimostrazioni di unicità,2,3,7,F2.1
+F2.8,F,Dimostrare enunciati con più quantificatori,3,3,14,F2.1 D2.5
+F2.9,F,Errori tipici nelle dimostrazioni,2,2,7,F2.1 B3.2
+F2.10,F,"Classici: irrazionalità di radice di 2, infinità dei primi",2,2,8,F2.3
+F3.1,F,Principio di induzione sui naturali,2,2,7,F2.1
+F3.2,F,L'effetto domino e i falsi teoremi per induzione,2,2,8,F3.1
+F3.3,F,Induzione forte e principio del minimo,2,3,8,F3.1
+F3.4,F,Definizioni ricorsive e dimostrazioni per induzione,2,3,8,F3.1 A5.6
+F3.5,F,Induzione strutturale,3,3,9,F3.4
+F3.6,F,Induzione ben fondata,3,3,9,F3.3 J2.3
+F3.7,F,Induzione transfinita,3,4,20,F3.6 J4.3
+F3.8,F,Coinduzione,4,4,11,F3.5 K1.6
+F3.9,F,"Induzione matematica e induzione empirica: stesso nome, cose diverse",2,2,8,F3.1 A3.2
+F4.1,F,Principio dei cassetti,2,2,8,F2.3
+F4.2,F,Invarianti,2,3,8,F3.1
+F4.3,F,Diagonalizzazione,3,3,8,F2.3 J2.6
+F4.4,F,Doppio conteggio e biiezioni,3,3,7,F2.1 J2.6
+F4.5,F,Metodo probabilistico,4,4,9,F2.6
+F4.6,F,Discesa infinita,3,3,9,F3.3
+F4.7,F,"Simmetria e ""senza perdita di generalità""",2,3,8,F2.4
+F5.1,F,"Euristica: capire, pianificare, eseguire, verificare (Pólya)",2,2,5,F1.1
+F5.2,F,Lavorare all'indietro dalla tesi,2,2,7,F5.1 F2.1
+F5.3,F,"Casi particolari, generalizzazione, analogia",2,2,6,F5.1 A3.4
+F5.4,F,"Congetture, controesempi e revisione dei concetti (Lakatos)",3,3,7,F5.3 F1.3
+F5.5,F,Intuizione e scoperta: il momento dell'insight,2,3,6,F5.1
+F5.6,F,Scrivere bene una dimostrazione,2,2,7,F2.1
+F5.7,F,Perché dimostrare di nuovo ciò che è già dimostrato,3,3,8,F1.6
+F6.1,F,Dimostrazioni con molti casi: il teorema dei quattro colori,2,3,8,F2.4
+F6.2,F,Verificare una dimostrazione con un assistente,3,3,10,F1.5
+F6.3,F,Dimostrare giocando: ambienti didattici per Lean,2,3,8,F3.1
+F6.4,F,Che cosa vuol dire capire una dimostrazione,3,3,8,F1.6
+G1.1,G,Le derivazioni come oggetti matematici,3,3,12,C5.9
+G1.2,G,Il programma di Hilbert,3,3,13,F1.8 G1.1
+G1.3,G,Prove di coerenza relativa,4,4,19,G1.1 D6.6
+G1.4,G,Regole ammissibili e regole derivabili,3,4,13,G1.1
+G1.5,G,Calcoli dei sequenti classico (LK) e intuizionista (LJ),3,4,13,C6.4 N1.4
+G1.6,G,"Regole strutturali: indebolimento, contrazione, scambio",3,4,14,G1.5
+G1.7,G,Regole invertibili e ricerca di prove,4,4,14,G1.5
+G2.1,G,La regola del taglio: usare un lemma,3,4,14,G1.5
+G2.2,G,Teorema di eliminazione del taglio (Hauptsatz),4,4,15,G2.1
+G2.3,G,Proprietà della sottoformula,4,4,16,G2.2
+G2.4,G,Coerenza come conseguenza dell'eliminazione del taglio,4,4,17,G2.3
+G2.5,G,Normalizzazione in deduzione naturale (Prawitz),4,4,13,G1.1
+G2.6,G,Teorema dell'intervallo (midsequent) e legame con Herbrand,4,4,16,G2.2 D4.11
+G2.7,G,Interpolazione dimostrata con il taglio,4,4,16,G2.2 C7.7
+G2.8,G,Quanto si allungano le prove senza taglio,4,4,16,G2.2
+G2.9,G,"Armonia tra introduzione ed eliminazione (Dummett, tonk)",4,4,14,G2.5
+G3.1,G,Coerenza dell'aritmetica secondo Gentzen,4,4,21,G2.4 D6.3 F3.7
+G3.2,G,L'ordinale ε₀,4,4,20,J4.3
+G3.3,G,Ordinale di una teoria,4,4,22,G3.1 G3.2
+G3.4,G,Teorema di Goodstein e idra: verità non dimostrabili in PA,4,4,22,G3.2 I5.4
+G3.5,G,Predicatività e limite di Feferman-Schütte,4,4,23,G3.3
+G3.6,G,Teorie impredicative e notazioni ordinali,4,4,24,G3.5
+G4.1,G,Traduzioni negative di Gödel e Gentzen,4,4,14,N1.5
+G4.2,G,Realizzabilità di Kleene,4,4,12,N1.3 I2.1
+G4.3,G,Interpretazione Dialectica,4,4,16,G4.1 R2.3
+G4.4,G,Estrarre programmi e limiti dalle prove (proof mining),4,4,17,G4.2 G4.3
+G4.5,G,Metodo epsilon di Hilbert,4,4,14,G1.2
+G5.1,G,Lunghezza delle prove proposizionali,4,4,14,C7.8 C6.6
+G5.2,G,"Sistemi di prova: risoluzione, Frege, Frege esteso",4,4,15,G5.1
+G5.3,G,Limiti inferiori per il principio dei cassetti,4,4,16,G5.2 F4.1
+G5.4,G,Teoremi di accelerazione,4,4,22,G5.1 I5.4
+G5.5,G,Aritmetica limitata,4,4,18,G5.2 D6.3
+G6.1,G,Aritmetica del secondo ordine,4,4,18,D7.1 D6.3
+G6.2,G,Quali assiomi servono per un teorema: matematica inversa,4,4,19,G6.1
+G6.3,G,"I cinque sistemi principali: RCA₀, WKL₀, ACA₀, ATR₀, Π¹₁-CA₀",4,4,20,G6.2 I2.2
+G6.4,G,Fenomeni fuori dalla classificazione: Ramsey per le coppie,4,4,21,G6.3
+G7.1,G,Il significato dei connettivi dato dalle regole,3,4,9,C5.4 A4.4
+G7.2,G,"Validità basata sulle prove (Dummett, Prawitz)",4,4,15,G7.1 G2.9
+G7.3,G,Identità tra prove: quando due prove sono la stessa,4,4,14,G2.5
+G7.4,G,Reti di prova,4,4,17,G7.3 N4.3
+G7.5,G,Inferenza profonda e calcoli ciclici,4,4,15,G1.7
+G7.6,G,"Sequenti etichettati, ipersequenti e altri formalismi",4,4,15,G1.7 L2.1
+H1.1,H,"Sottostrutture, omomorfismi, immersioni",3,3,13,D3.1
+H1.2,H,Isomorfismo,3,3,14,H1.1
+H1.3,H,Equivalenza elementare,3,3,15,H1.2 D3.3
+H1.4,H,Immersioni elementari e criterio di Tarski-Vaught,3,4,16,H1.3
+H1.5,H,Diagramma di una struttura,3,4,17,H1.4
+H1.6,H,Insiemi definibili,3,3,15,D3.3
+H1.7,H,Automorfismi e indefinibilità,3,4,16,H1.6 H1.2
+H1.8,H,Giochi di Ehrenfeucht-Fraïssé,3,4,16,H1.3
+H1.9,H,Isomorfismo parziale e metodo avanti e indietro,3,4,15,H1.2
+H2.1,H,Modelli non standard dell'aritmetica,3,4,19,D5.4 D6.3
+H2.2,H,Assiomatizzabilità di classi di strutture,3,4,19,D5.4 D6.2
+H2.3,H,Teoremi di preservazione (Łoś-Tarski e altri),4,4,20,H2.2 H1.5
+H2.4,H,Ultrafiltri e ultraprodotti; teorema di Łoś,4,4,19,D5.4 K1.4
+H2.5,H,Analisi non standard di Robinson,4,4,20,H2.4
+H2.6,H,Strutture pseudofinite,4,4,20,H2.4
+H3.1,H,Categoricità in una cardinalità; test di Vaught,3,4,20,D5.6 D6.4
+H3.2,H,Ordini densi senza estremi,3,4,21,H3.1 H1.9
+H3.3,H,Eliminazione dei quantificatori,4,4,21,H3.1
+H3.4,H,Campi algebricamente chiusi e principio di Lefschetz,4,4,22,H3.3
+H3.5,H,Campi reali chiusi: la decidibilità della geometria (Tarski),4,4,22,H3.3
+H3.6,H,Aritmetica di Presburger,4,4,22,H3.3
+H3.7,H,Model-completezza,4,4,22,H3.3 H1.4
+H3.8,H,Teorie decidibili e indecidibili a confronto,4,4,23,H3.5 I5.3
+H4.1,H,Tipi e spazi di tipi,4,4,19,D5.4 H1.6
+H4.2,H,Omissione di tipi,4,4,20,H4.1
+H4.3,H,"Modelli atomici, primi, saturi, omogenei",4,4,21,H4.2
+H4.4,H,Teorie ω-categoriche (Ryll-Nardzewski),4,4,22,H4.3 H3.1
+H4.5,H,Limiti di Fraïssé,4,4,16,H1.9
+H4.6,H,Modelli con indiscernibili,4,4,20,H4.1
+H5.1,H,Teorema di Morley,4,4,22,H4.3 H3.1
+H5.2,H,"Teorie stabili, superstabili, ω-stabili",4,4,23,H5.1
+H5.3,H,Rango di Morley e forking,4,4,24,H5.2
+H5.4,H,Programma di classificazione di Shelah,4,4,25,H5.3
+H5.5,H,Teorie semplici e NIP,4,4,25,H5.3
+H5.6,H,Teoria geometrica dei modelli; congettura di Zilber,4,4,25,H5.3
+H5.7,H,Classi elementari astratte,4,4,26,H5.4
+H6.1,H,O-minimalità,4,4,23,H3.5
+H6.2,H,"Applicazioni alla teoria dei numeri (Pila-Wilkie, André-Oort)",4,4,24,H6.1
+H6.3,H,"Campi valutati, p-adici e principio di Ax-Kochen",4,4,22,H2.4 H3.3
+H6.4,H,Logica continua per strutture metriche,4,4,20,H2.4
+H7.1,H,Verità come strategia vincente (Hintikka),3,4,15,D3.3
+H7.2,H,Giochi dialogici di Lorenzen,4,4,16,H7.1 N1.2
+H7.3,H,Giochi infiniti e determinatezza,4,4,20,H7.1 J7.4
+H8.1,H,Logiche astratte: che cosa conta come logica,4,4,19,D5.4 D7.1
+H8.2,H,Teoria dei modelli finiti: perché la compattezza fallisce,4,4,20,H1.8 D5.12
+H8.3,H,Teorema di Trakhtenbrot,4,4,21,H8.2 I3.2
+H8.4,H,Leggi zero-uno,4,4,21,H8.2
+H8.5,H,Complessità descrittiva: NP è la logica esistenziale del secondo ordine (Fagin),4,4,21,H8.2 D7.1 I6.2
+H8.6,H,Logiche con punto fisso e tempo polinomiale,4,4,22,H8.5
+H8.7,H,Logiche infinitarie,4,4,20,H8.1
+H8.8,H,Modelli finiti e teoria delle basi di dati,4,4,21,H8.2
+I1.1,I,Procedura effettiva: che cosa si può fare seguendo regole,1,2,1,A1.1
+I1.2,I,Il problema della decisione (Entscheidungsproblem),3,3,8,I1.1 C7.6
+I1.3,I,Macchine di Turing,2,3,2,I1.1
+I1.4,I,Funzioni ricorsive primitive,3,3,9,I1.1 F3.4
+I1.5,I,Minimizzazione e funzioni ricorsive generali,3,3,10,I1.4
+I1.6,I,Lambda-definibilità,3,4,14,R1.3 I1.5
+I1.7,I,Tesi di Church-Turing,3,3,11,I1.3 I1.5
+I1.8,I,Funzione di Ackermann: calcolabile ma non primitiva,3,3,10,I1.4
+I2.1,I,Enumerare le macchine; macchina universale,3,3,3,I1.3
+I2.2,I,Insiemi e relazioni decidibili,3,3,12,I1.7
+I2.3,I,Teorema smn,3,4,4,I2.1
+I2.4,I,Teorema di ricorsione di Kleene: programmi che parlano di sé,4,4,5,I2.3
+I2.5,I,Codificare la sintassi con i numeri,3,3,12,I1.4 D1.7
+I2.6,I,Insiemi semidecidibili,3,3,13,I2.1 I2.2
+I2.7,I,Teorema di Post: decidibile vuol dire semidecidibile con complemento semidecidibile,3,3,14,I2.6
+I3.1,I,Il problema della fermata,3,3,9,I2.1 F4.3
+I3.2,I,Riduzioni e indecidibilità della logica del primo ordine,3,4,16,I3.1 D3.4
+I3.3,I,Teorema di Rice,3,4,10,I3.1
+I3.4,I,Problema della parola per i gruppi,4,4,17,I3.2
+I3.5,I,Decimo problema di Hilbert (teorema MRDP),4,4,17,I3.2
+I3.6,I,Piastrellature e corrispondenza di Post,3,4,17,I3.2
+I3.7,I,Che cosa dice (e non dice) l'indecidibilità su menti e macchine,3,3,10,I3.1
+I4.1,I,Oracoli e riducibilità di Turing,4,4,10,I3.1
+I4.2,I,Gradi di Turing e salto,4,4,11,I4.1
+I4.3,I,Problema di Post e metodo di priorità,4,4,12,I4.2
+I4.4,I,Gerarchia aritmetica,4,4,14,I4.2 D2.5
+I4.5,I,Gerarchia iperaritmetica e analitica,4,4,15,I4.4
+I4.6,I,Casualità algoritmica,4,4,11,I4.1
+I4.7,I,Analisi calcolabile,4,4,13,I2.2
+I4.8,I,Strutture calcolabili,4,4,15,I4.2 H1.2
+I5.1,I,Rappresentare le funzioni calcolabili nell'aritmetica,3,4,18,D6.3 I1.5
+I5.2,I,Aritmetizzazione della sintassi (numeri di Gödel),3,4,19,I2.5 I5.1
+I5.3,I,Indecidibilità essenziale dell'aritmetica di Robinson,4,4,19,I5.1 I3.2
+I5.4,I,Primo teorema di incompletezza,3,4,21,I5.6
+I5.5,I,Variante di Rosser,4,4,22,I5.4
+I5.6,I,Lemma di diagonalizzazione,3,4,20,I5.2 S2.1
+I5.7,I,Indefinibilità della verità (Tarski),3,4,21,I5.6
+I5.8,I,Condizioni di derivabilità,4,4,22,I5.4
+I5.9,I,Secondo teorema di incompletezza,4,4,23,I5.8
+I5.10,I,Teorema di Löb,4,4,23,I5.8
+I5.11,I,Incompletezza via problema della fermata,3,3,18,I3.1 D6.4
+I5.12,I,Incompletezze concrete: Paris-Harrington e altre,4,4,22,I5.4
+I5.13,I,Fraintendimenti di Gödel: che cosa i teoremi non dicono,3,3,19,I5.11
+I5.14,I,Incompletezza e complessità di Kolmogorov (Chaitin),4,4,19,I5.11
+I5.15,I,L'argomento di Lucas e Penrose contro il meccanicismo,3,4,22,I5.4 I3.7
+I6.1,I,Tempo polinomiale e problemi trattabili,3,3,3,I1.3
+I6.2,I,SAT e NP-completezza (Cook-Levin),3,3,7,I6.1 C3.5
+I6.3,I,Formule booleane quantificate e PSPACE,4,4,8,I6.2
+I6.4,I,Complessità dei frammenti decidibili,4,4,20,I6.3 D5.10
+I6.5,I,Complessità implicita: logiche che caratterizzano classi,4,4,17,I6.1 N4.3
+J1.1,J,Insieme e appartenenza,1,1,0,
+J1.2,J,Sottoinsiemi e insieme vuoto,1,1,1,J1.1
+J1.3,J,"Unione, intersezione, differenza e i connettivi logici",1,1,3,J1.2 C1.3 C1.4
+J1.4,J,Diagrammi di Venn,1,1,4,J1.3
+J1.5,J,Insieme delle parti,1,2,2,J1.2
+J1.6,J,Definire un insieme con una proprietà,1,2,1,J1.1
+J1.7,J,Antinomia di Russell,2,3,8,J1.6 F2.3
+J2.1,J,"Coppie ordinate, prodotto cartesiano, relazioni",1,2,4,J1.3
+J2.2,J,Relazioni di equivalenza e partizioni,2,2,5,J2.1
+J2.3,J,Relazioni d'ordine e buona fondazione,2,3,5,J2.1
+J2.4,J,Reticoli e algebre di Boole come ordini,3,3,6,J2.3
+J2.5,J,Funzioni,1,2,5,J2.1
+J2.6,J,"Funzioni iniettive, suriettive, biiettive",2,2,6,J2.5
+J3.1,J,Contare è mettere in corrispondenza,1,1,1,J1.1
+J3.2,J,L'albergo di Hilbert,1,2,2,J3.1
+J3.3,J,Infinito potenziale e infinito attuale,2,2,3,J3.2
+J3.4,J,Insiemi numerabili,2,3,7,J3.2 J2.6
+J3.5,J,I reali non sono numerabili,3,3,9,J3.4 F4.3
+J3.6,J,Teorema di Cantor: le parti sono sempre di più,3,3,10,J3.5 J1.5
+J3.7,J,Teorema di Cantor-Schröder-Bernstein,3,3,8,J3.4
+J3.8,J,Ipotesi del continuo,3,3,11,J3.6
+J3.9,J,Aritmetica dei cardinali,3,3,9,J3.7
+J4.1,J,Buoni ordini,3,3,6,J2.3
+J4.2,J,Ordinali di von Neumann,3,3,18,J4.1 J5.2
+J4.3,J,Aritmetica ordinale,3,4,19,J4.2
+J4.4,J,Ricorsione transfinita,3,4,19,J4.2 F3.6
+J4.5,J,Cardinali come ordinali iniziali; numeri aleph,3,4,19,J4.2 J3.9
+J4.6,J,"Cofinalità, cardinali regolari e singolari",4,4,20,J4.5
+J4.7,J,Funzione del continuo; teoremi di König ed Easton,4,4,21,J4.6
+J5.1,J,Perché servono gli assiomi,3,3,9,J1.7
+J5.2,J,Assiomi di Zermelo-Fraenkel,3,3,17,J5.1 D6.1
+J5.3,J,Separazione e rimpiazzamento,3,3,18,J5.2
+J5.4,J,Costruire i numeri dentro gli insiemi,3,3,18,J5.2
+J5.5,J,Assioma di scelta,3,3,18,J5.2
+J5.6,J,"Lemma di Zorn, buon ordinamento e altri equivalenti",3,4,19,J5.5 J4.1
+J5.7,J,Conseguenze sorprendenti: Banach-Tarski,3,4,19,J5.5
+J5.8,J,Assioma di fondazione e gerarchia cumulativa,3,4,20,J4.4
+J5.9,J,Classi e teoria NBG,4,4,18,J5.2
+J5.10,J,Insiemi non ben fondati,4,4,21,J5.8 F3.8
+J5.11,J,Nuovi fondamenti di Quine (NF) e altre teorie,4,4,18,J5.2
+J5.12,J,Mereologia: parti e tutto senza insiemi,3,4,17,D6.1
+J6.1,J,Che cosa vuol dire indipendente,3,3,18,J5.2 F1.9
+J6.2,J,L'universo costruibile L di Gödel,4,4,20,J4.4 J6.1
+J6.3,J,Coerenza relativa di scelta e continuo,4,4,21,J6.2 J3.8
+J6.4,J,Forcing: aggiungere insiemi generici,4,4,19,J6.1 K1.4
+J6.5,J,Indipendenza dell'ipotesi del continuo (Cohen),4,4,22,J6.4 J6.3
+J6.6,J,Modelli a valori booleani,4,4,20,J6.4
+J6.7,J,Assioma di Martin e assiomi di forcing,4,4,23,J6.5
+J6.8,J,Invarianti cardinali del continuo,4,4,23,J6.5
+J7.1,J,Cardinali inaccessibili,4,4,24,J4.6 I5.9
+J7.2,J,"Cardinali misurabili, di Woodin, supercompatti",4,4,25,J7.1
+J7.3,J,Gerarchia della forza di coerenza,4,4,26,J7.2
+J7.4,J,Assioma di determinatezza,4,4,19,J5.5
+J7.5,J,Determinatezza proiettiva e grandi cardinali,4,4,26,J7.4 J7.2
+J7.6,J,Programma dei modelli interni,4,4,26,J7.2 J6.2
+J7.7,J,Universo o multiverso degli insiemi,4,4,23,J6.5
+J8.1,J,Spazi polacchi e insiemi boreliani,4,4,10,J3.5
+J8.2,J,Insiemi analitici e proiettivi,4,4,11,J8.1
+J8.3,J,Proprietà di regolarità,4,4,12,J8.2
+J8.4,J,Relazioni di equivalenza boreliane,4,4,11,J8.1 J2.2
+J8.5,J,Combinatoria infinita: teorema di Ramsey,3,4,9,J3.4 F4.1
+J8.6,J,"Alberi: Kőnig, Aronszajn, Suslin",4,4,21,J8.5 J4.6
+K1.1,K,Dalla logica all'algebra: Boole,2,2,7,C4.2
+K1.2,K,Assiomi delle algebre di Boole,2,3,8,K1.1
+K1.3,K,Reticoli distributivi e complementati,3,3,9,K1.2 J2.4
+K1.4,K,"Filtri, ideali, ultrafiltri",3,4,10,K1.3
+K1.5,K,Teorema di rappresentazione di Stone,4,4,11,K1.4
+K1.6,K,Punti fissi su reticoli (Knaster-Tarski),3,4,10,K1.3
+K1.7,K,Algebra di Lindenbaum-Tarski,3,4,12,K1.3 C7.1
+K2.1,K,Algebre di Heyting,4,4,13,K1.7 N1.4
+K2.2,K,Algebre modali e dualità di Jónsson-Tarski,4,4,12,K1.5 L2.1
+K2.3,K,MV-algebre,4,4,10,K1.3 O1.4
+K2.4,K,Reticoli residuati,4,4,16,K1.3 N4.1
+K2.5,K,Reticoli ortomodulari e logica quantistica,4,4,10,K1.3
+K2.6,K,Algebre cilindriche e poliadiche,4,4,16,K1.7 D3.4
+K2.7,K,Algebre di relazioni,3,4,9,K1.2 J2.1
+K2.8,K,Logica algebrica astratta: quando una logica ha un'algebra,4,4,17,K2.1 K2.4
+K2.9,K,Algebra universale: varietà ed equazioni (Birkhoff),4,4,14,K1.2 H1.1
+K3.1,K,"Categorie, funtori, trasformazioni naturali",3,4,6,J2.5
+K3.2,K,"Prodotti, coprodotti, esponenziali",3,4,7,K3.1
+K3.3,K,Quantificatori come aggiunti (Lawvere),4,4,10,K3.2 D1.4
+K3.4,K,Categorie cartesiane chiuse e lambda calcolo,4,4,14,K3.2 R2.1
+K3.5,K,Topos e logica interna,4,4,14,K3.3 K2.1
+K3.6,K,Dottrine e semantica categoriale,4,4,11,K3.3
+K3.7,K,Fondare la matematica sulle categorie,4,4,15,K3.5 J5.1
+K3.8,K,Categorie superiori e teoria omotopica dei tipi,4,4,18,K3.4 R4.3
+K4.1,K,Operatori di conseguenza di Tarski,3,4,6,A2.6 J1.5
+K4.2,K,Relazioni di conseguenza a più conclusioni,4,4,7,K4.1
+K4.3,K,Traduzioni tra logiche,4,4,7,K4.1
+K4.4,K,Combinare logiche: fusione e fibrazione,4,4,12,K4.3 L3.6
+K4.5,K,Istituzioni e logiche come strutture,4,4,7,K3.1 K4.1
+K4.6,K,Geometria logica: diagrammi aristotelici,4,4,9,E2.5 K1.2
+L1.1,L,"Possibile, necessario, contingente",2,2,4,A2.2
+L1.2,L,Quadrato delle modalità,2,2,5,L1.1 E2.1
+L1.3,L,Operatori □ e ◇: linguaggio modale,3,3,5,L1.1 C1.7
+L1.4,L,"Tipi di modalità: logica, fisica, morale, epistemica",2,3,5,L1.1
+L1.5,L,Modalità de re e de dicto,3,3,11,L1.1 D1.5
+L1.6,L,Perché □ non è verofunzionale,3,3,6,L1.3 C3.10
+L1.7,L,Implicazione stretta (Lewis),3,3,6,L1.3 C2.4
+L2.1,L,"Mondi, accessibilità, verità in un mondo (Kripke)",3,3,6,L1.3 J2.1
+L2.2,L,Validità in un modello e in una cornice,3,3,7,L2.1
+L2.3,L,Proprietà di accessibilità e formule corrispondenti,3,4,8,L2.2
+L2.4,L,Che cosa sono i mondi possibili,3,4,7,L2.1
+L2.5,L,Bisimulazione,4,4,7,L2.1
+L2.6,L,Teorema di van Benthem: il frammento modale del primo ordine,4,4,16,L2.5 D3.4
+L2.7,L,Semantica di intorni,4,4,7,L2.1
+L2.8,L,Mondi impossibili,4,4,8,L2.1 O3.1
+L3.1,L,Sistema minimo K e regola di necessitazione,3,4,9,L2.2 C6.1
+L3.2,L,"Sistemi T, D, B, S4, S5",3,4,10,L3.1 L2.3
+L3.3,L,Completezza con il modello canonico,4,4,14,L3.2 C7.3
+L3.4,L,Proprietà del modello finito e decidibilità,4,4,15,L3.3
+L3.5,L,Teorema di Sahlqvist,4,4,15,L3.3
+L3.6,L,Logiche multimodali,4,4,11,L3.2
+L3.7,L,Tableaux e sequenti per logiche modali,4,4,11,L3.2 C6.3
+L3.8,L,Complessità delle logiche modali,4,4,16,L3.4 I6.3
+L3.9,L,Incompletezza rispetto alle cornici,4,4,15,L3.3
+L4.1,L,Domini costanti e domini variabili,4,4,15,L2.1 D3.3
+L4.2,L,Formule di Barcan,4,4,16,L4.1
+L4.3,L,Designatori rigidi e identità necessaria,3,4,12,L1.5 D1.9
+L4.4,L,Teoria delle controparti,4,4,13,L4.3
+L4.5,L,Argomenti ontologici modali: analisi della forma,3,4,11,L3.2
+L5.1,L,"Leggere □ come ""è dimostrabile""",4,4,23,I5.8 L3.2
+L5.2,L,La logica GL e il teorema di Solovay,4,4,24,L5.1 I5.10
+L5.3,L,Punti fissi modali,4,4,25,L5.2
+L5.4,L,Logiche della giustificazione,4,4,24,L5.1 M1.2
+L6.1,L,Logiche descrittive e ontologie,4,4,8,L2.5
+L6.2,L,Logica ibrida: nominare i mondi,4,4,7,L2.1
+L6.3,L,μ-calcolo modale,4,4,11,L2.5 K1.6
+L6.4,L,Logica di Hennessy-Milner,4,4,8,L2.5
+L6.5,L,Logiche spaziali e topologiche,4,4,11,L3.2
+M1.1,M,Sapere e credere: differenze logiche,2,2,1,A1.2
+M1.2,M,Operatore di conoscenza e sue proprietà,3,4,11,L3.2 M1.1
+M1.3,M,Introspezione positiva e negativa,4,4,12,M1.2
+M1.4,M,Onniscienza logica: gli agenti reali non sono ideali,3,4,12,M1.2
+M1.5,M,Conoscenza condivisa e conoscenza comune,2,3,2,M1.1
+M1.6,M,I bambini con il fango in fronte,2,3,3,M1.5
+M1.7,M,Logica epistemica dinamica: annunci pubblici,4,4,12,M1.2 M1.6
+M1.8,M,Conoscibilità e paradosso di Fitch,4,4,12,M1.2
+M1.9,M,Logiche della consapevolezza e razionalità limitata,4,4,13,M1.4
+M1.10,M,Conoscenza nei sistemi distribuiti,4,4,3,M1.5
+M1.11,M,Teoria della mente e credenze annidate,3,3,2,M1.1
+M2.1,M,"Cambiare idea: espansione, contrazione, revisione",3,3,2,M1.1 A2.7
+M2.2,M,Postulati AGM,4,4,3,M2.1
+M2.3,M,Radicamento epistemico e revisione iterata,4,4,4,M2.2
+M2.4,M,"Revisione, dissonanza e resistenza al cambiamento",3,3,3,M2.1
+M2.5,M,Aggregare giudizi: il dilemma discorsivo,4,4,7,A2.7 C3.7
+M3.1,M,"Il tempo nella logica: prima, dopo, sempre, a volte",2,2,1,A1.2
+M3.2,M,Il problema della battaglia navale: i futuri contingenti,2,3,4,M3.1 A6.3
+M3.3,M,Logica dei tempi verbali di Prior,3,4,7,M3.1 L2.1
+M3.4,M,Tempo lineare: LTL,3,4,8,M3.3
+M3.5,M,Tempo ramificato: CTL e CTL*,4,4,9,M3.4
+M3.6,M,Logiche a intervalli,4,4,8,M3.3
+M3.7,M,Model checking temporale,4,4,9,M3.4
+M3.8,M,Teorema di Kamp,4,4,18,M3.4 D7.4
+M3.9,M,Impermanenza e istante: il tempo nelle analisi buddhiste,3,3,2,M3.1
+M4.1,M,"Obbligatorio, permesso, vietato",1,2,1,A1.2
+M4.2,M,Quadrato deontico,2,2,6,M4.1 L1.2
+M4.3,M,Logica deontica standard,3,4,11,L3.2 M4.2
+M4.4,M,"Paradossi: Ross, Chisholm, il buon samaritano",3,4,12,M4.3
+M4.5,M,Norme e verità: il dilemma di Jørgensen,3,4,2,M4.1
+M4.6,M,Conflitti di norme e dilemmi morali,3,3,2,M4.1
+M4.7,M,Logica deontica diadica e obblighi condizionati,4,4,13,M4.4 P1.4
+M4.8,M,"Norme giuridiche: diritti, poteri, eccezioni (Hohfeld)",3,4,3,M4.6
+M4.9,M,Regole come codice: formalizzare leggi,3,4,6,M4.8 C8.7
+M5.1,M,Logica dinamica dei programmi (PDL),4,4,12,L3.6
+M5.2,M,"Logica dell'azione e ""far sì che"" (STIT)",4,4,10,M3.5
+M5.3,M,"Credenze, desideri, intenzioni (BDI)",4,4,12,M1.2
+M5.4,M,Logica delle coalizioni e tempo alternante (ATL),4,4,10,M3.5
+M5.5,M,Ragionamento pratico: dai fini ai mezzi,2,3,2,A1.4
+M5.6,M,Logica delle preferenze,4,4,7,L2.1
+M5.7,M,Logica e teoria dei giochi: razionalità comune,4,4,3,M1.5
+M5.8,M,Logica imperativa,3,4,2,A1.3
+M6.1,M,Logica delle domande (erotetica),3,3,2,A1.3
+M6.2,M,Logica inquisitiva,4,4,7,M6.1 L2.1
+M6.3,M,Fare buone domande: presupposti e tipi di risposta,1,2,2,A1.3
+M6.4,M,Il koan e la domanda senza risposta: usi non inferenziali del linguaggio,3,3,3,M6.3
+N1.1,N,Costruire o dimostrare per assurdo: due idee di esistenza,2,3,9,F2.6
+N1.2,N,L'intuizionismo di Brouwer,3,3,10,N1.1
+N1.3,N,Interpretazione BHK: una prova è una costruzione,3,3,11,N1.2
+N1.4,N,Regole intuizioniste: senza terzo escluso,3,3,12,N1.3 C5.4
+N1.5,N,Rapporto con la logica classica: traduzione di Glivenko,4,4,13,N1.4
+N1.6,N,Semantica di Kripke intuizionista,4,4,13,N1.4 L2.1
+N1.7,N,Semantica topologica e di Beth,4,4,14,N1.6
+N1.8,N,Proprietà della disgiunzione e dell'esistenza,4,4,13,N1.4
+N1.9,N,Logiche intermedie,4,4,14,N1.6
+N1.10,N,Logica minimale,4,4,13,N1.4
+N2.1,N,Aritmetica di Heyting,4,4,18,N1.4 D6.3
+N2.2,N,Analisi costruttiva di Bishop,4,4,12,N1.3
+N2.3,N,Principio di Markov e scuola russa,4,4,13,N1.3 I2.2
+N2.4,N,Sequenze di scelta e principi di continuità,4,4,11,N1.2
+N2.5,N,Teorie costruttive degli insiemi,4,4,18,N1.4 J5.2
+N2.6,N,Scelta e terzo escluso: teorema di Diaconescu,4,4,19,N2.5 J5.5
+N3.1,N,Quando le premesse non c'entrano con la conclusione,2,3,7,C2.4 A6.6
+N3.2,N,Condivisione di variabili,3,4,8,N3.1
+N3.3,N,Sistemi R ed E,4,4,9,N3.2 C6.1
+N3.4,N,Implicazione tautologica (FDE),4,4,9,N3.2 O1.2
+N3.5,N,Semantica di Routley-Meyer,4,4,10,N3.3 L2.1
+N3.6,N,Logica connessiva,4,4,8,N3.1
+N4.1,N,Togliere regole strutturali,4,4,15,G1.6
+N4.2,N,Calcolo di Lambek,4,4,16,N4.1
+N4.3,N,Logica lineare: formule come risorse,4,4,16,N4.1
+N4.4,N,"Connettivi additivi, moltiplicativi, esponenziali",4,4,17,N4.3
+N4.5,N,Logica affine e logica stretta,4,4,16,N4.1
+N4.6,N,Logica della separazione,4,4,17,N4.3
+N4.7,N,Logica dei fasci di risorse (BI),4,4,18,N4.6
+N5.1,N,Negazione costruttiva di Nelson,4,4,13,N1.4
+N5.2,N,Logica bi-intuizionista e dualità prova-confutazione,4,4,14,N1.6
+N5.3,N,Bilateralismo: accettare e rifiutare,4,4,10,G7.1
+O1.1,O,Più di due valori: perché,2,2,4,A6.3
+O1.2,O,Logiche a tre valori di Kleene e Łukasiewicz,3,3,5,O1.1 C3.3
+O1.3,O,Valori designati e conseguenza,3,3,6,O1.2
+O1.4,O,Logica di Łukasiewicz a infiniti valori,4,4,7,O1.3
+O1.5,O,Matrici logiche,4,4,7,O1.3
+O1.6,O,Tesi di Suszko: i valori sono sempre due?,4,4,8,O1.5
+O1.7,O,Il NULL di SQL come terzo valore,2,3,5,O1.1
+O1.8,O,Riempire o lasciare vuoti: gap e glut,3,4,6,O1.2
+O2.1,O,Gradi di verità,2,3,5,O1.1
+O2.2,O,Insiemi sfumati,3,3,6,O2.1 J1.6
+O2.3,O,T-norme e implicazioni residuate,4,4,8,O2.1 O1.4
+O2.4,O,Logica BL di Hájek; Gödel e prodotto,4,4,9,O2.3
+O2.5,O,Controllo fuzzy,3,3,7,O2.2
+O2.6,O,Grado di verità e probabilità: due cose diverse,3,3,6,O2.1
+O3.1,O,Convivere con le contraddizioni senza che tutto segua,3,3,7,A6.6
+O3.2,O,Logica del paradosso (LP),3,4,8,O3.1 O1.3
+O3.3,O,"Logica a quattro valori di Belnap e Dunn: vero, falso, entrambi, nessuno",3,4,9,O3.2
+O3.4,O,Logiche dell'incoerenza formale (da Costa),4,4,8,O3.1
+O3.5,O,Logiche discussive (Jaśkowski),4,4,11,O3.1 L3.2
+O3.6,O,Dialeteismo: esistono contraddizioni vere?,3,4,9,O3.2
+O3.7,O,Ragionare con basi di dati incoerenti,4,4,10,O3.3
+O3.8,O,Matematica incoerente,4,4,9,O3.2
+O4.1,O,Il paradosso del mucchio,1,2,5,C5.2
+O4.2,O,Supervalutazionismo,4,4,7,O4.1 O1.8
+O4.3,O,Vaghezza come ignoranza (epistemicismo),3,4,6,O4.1
+O4.4,O,Vaghezza con i gradi di verità,3,4,6,O4.1 O2.1
+O4.5,O,Vaghezza di ordine superiore,4,4,8,O4.2
+O4.6,O,Contestualismo sulla vaghezza,4,4,6,O4.1
+O4.7,O,Confini del sé e delle cose: il sorite nelle scuole buddhiste,3,3,6,O4.1
+O5.1,O,Logica quantistica: la distributività in discussione,3,4,7,C4.2
+O5.2,O,"Perché ""non lo so"" non è un terzo valore di verità",3,3,7,O1.2 O2.6
+O5.3,O,"Quali proprietà deve avere una negazione? Classica, intuizionista, di De Morgan",3,4,13,O1.8 N1.4
+O5.4,O,Logiche transconsistenti senza transitività o riflessività,4,4,12,K4.1 S2.3
+P1.1,P,Se nel linguaggio: indicativi e congiuntivi,2,3,3,C1.5
+P1.2,P,Test di Ramsey: supponi l'antecedente e guarda,3,3,4,P1.1
+P1.3,P,Controfattuali,2,3,4,P1.1
+P1.4,P,"Semantica della somiglianza (Stalnaker, Lewis)",3,4,7,P1.3 L2.1
+P1.5,P,Condizionali e probabilità: la tesi di Adams,4,4,6,P1.2 P4.2
+P1.6,P,Teoremi di trivialità di Lewis,4,4,7,P1.5
+P1.7,P,Logiche condizionali,4,4,10,P1.4 L3.1
+P1.8,P,Condizionale trivalente di de Finetti,3,4,6,P1.2 O1.2
+P1.9,P,Condizionali biscotto e altri usi non condizionali,3,3,4,P1.1
+P1.10,P,"Controfattuali e cause (Lewis, Pearl)",4,4,8,P1.4
+P2.1,P,"Conclusioni rivedibili: Tweety vola, ma è un pinguino",2,3,7,A2.10
+P2.2,P,Ipotesi del mondo chiuso,3,3,8,P2.1
+P2.3,P,Logica dei default (Reiter),4,4,12,P2.1 D4.1
+P2.4,P,Circoscrizione (McCarthy),4,4,17,P2.1 D7.1
+P2.5,P,Logica autoepistemica,4,4,12,P2.1 M1.2
+P2.6,P,Relazioni di conseguenza preferenziali (KLM),4,4,8,P2.1 K4.1
+P2.7,P,Eredità con eccezioni,3,3,8,P2.1
+P2.8,P,Problema del frame,3,4,8,P2.1
+P2.9,P,Ragionamento per default e stereotipi,3,3,8,P2.1
+P3.1,P,Il problema di Hume,2,2,3,A3.2
+P3.2,P,Paradosso dei corvi,3,3,7,P3.1 C4.3
+P3.3,P,Il nuovo enigma dell'induzione (verblù),3,3,4,P3.1
+P3.4,P,Logica induttiva di Carnap,4,4,5,P3.1 P4.1
+P3.5,P,Falsificazione (Popper),2,2,5,P3.1 C5.2
+P3.6,P,Conferma ipotetico-deduttiva; tesi di Duhem-Quine,3,3,6,P3.5
+P3.7,P,Inferenza alla miglior spiegazione,3,3,3,A3.3
+P3.8,P,Teoria formale dell'apprendimento,4,4,14,P3.1 I2.6
+P4.1,P,Probabilità come grado di credenza,2,3,4,A3.6
+P4.2,P,Probabilità condizionata e teorema di Bayes,2,3,5,P4.1
+P4.3,P,Coerenza e scommesse olandesi (de Finetti),3,4,5,P4.1
+P4.4,P,Teorema di Cox,4,4,6,P4.2
+P4.5,P,Conferma bayesiana,3,3,6,P4.2 P3.5
+P4.6,P,Paradosso della lotteria e della prefazione,3,3,5,P4.1 A2.7
+P4.7,P,Conservazione dell'incertezza nelle inferenze (Adams),4,4,7,P4.1 C3.7
+P4.8,P,Funzioni di credenza e possibilità,4,4,5,P4.1
+P4.9,P,Logiche probabilistiche e programmi probabilistici,4,4,16,P4.2 D3.4
+P4.10,P,"Monty Hall, tre prigionieri e altri rompicapi",2,2,6,P4.2
+P5.1,P,"Causa: regolarità, controfattuale, intervento",3,3,5,P1.3
+P5.2,P,Diagrammi causali,3,4,6,P5.1
+P5.3,P,Spiegazione nomologico-deduttiva e suoi limiti,3,3,5,A1.6 A3.1
+P5.4,P,Logica dell'abduzione,4,4,16,A3.3 D3.4
+P5.5,P,Originazione dipendente: un'analisi non lineare delle cause,3,3,6,P5.1
+Q1.1,Q,Codificare un problema come formula,2,3,8,C4.7 C3.5
+Q1.2,Q,Algoritmo DPLL,3,3,9,Q1.1
+Q1.3,Q,Apprendimento di clausole (CDCL),4,4,10,Q1.2
+Q1.4,Q,Casi facili: 2-SAT e clausole di Horn,3,3,9,Q1.1
+Q1.5,Q,Conteggio di modelli e MaxSAT,4,4,11,Q1.3
+Q1.6,Q,Certificati di insoddisfacibilità e prove enormi,4,4,16,Q1.3 G5.2
+Q1.7,Q,Formule booleane quantificate,4,4,11,Q1.3 I6.3
+Q1.8,Q,Transizione di fase nel SAT casuale,4,4,9,Q1.1
+Q2.1,Q,Universo di Herbrand e procedure di semidecisione,3,4,19,D4.11 D5.9
+Q2.2,Q,Strategie di risoluzione,4,4,16,D4.10
+Q2.3,Q,Ragionare con l'uguaglianza: paramodulazione e sovrapposizione,4,4,17,Q2.2
+Q2.4,Q,Riscrittura di termini e completamento di Knuth-Bendix,4,4,12,D4.9
+Q2.5,Q,SMT: teorie combinate,4,4,17,Q1.3 D6.1
+Q2.6,Q,Cercare controesempi in modo automatico (model finding),3,4,14,D3.5 Q1.1
+Q2.7,Q,Dimostratori per ordini superiori,4,4,18,Q2.3 D7.7
+Q2.8,Q,Induzione automatica,4,4,13,Q2.4 F3.5
+Q2.9,Q,La congettura di Robbins e altri successi,4,4,18,Q2.3 K1.2
+Q3.1,Q,"Fatti, regole, domande",2,3,10,D1.4
+Q3.2,Q,Clausole di Horn e risoluzione SLD,3,3,16,Q3.1 D4.10 Q1.4
+Q3.3,Q,Modello minimo di Herbrand e punto fisso,4,4,17,Q3.2 K1.6
+Q3.4,Q,Negazione come fallimento,3,4,17,Q3.2 P2.2
+Q3.5,Q,Modelli stabili e answer set programming,4,4,18,Q3.4
+Q3.6,Q,Datalog e interrogazioni ricorsive,4,4,18,Q3.3
+Q3.7,Q,Programmazione logica induttiva: imparare regole dagli esempi,4,4,17,Q3.2 A3.2
+Q3.8,Q,L'ordine delle clausole e il taglio in Prolog: dove la logica cede al controllo,3,3,17,Q3.2
+Q4.1,Q,Specificare con la logica: precondizioni e postcondizioni,3,3,15,D2.9
+Q4.2,Q,Logica di Hoare,3,4,16,Q4.1 F4.2
+Q4.3,Q,Precondizione più debole,4,4,17,Q4.2
+Q4.4,Q,Model checking,4,4,9,M3.4
+Q4.5,Q,Sintesi: costruire il programma dalla specifica,4,4,21,Q4.4 H7.3
+Q4.6,Q,"Modellare con Alloy, TLA+ e simili",3,4,14,D3.5 M3.1
+Q4.7,Q,Contratti e asserzioni nel codice,2,3,5,C3.3 A2.11
+Q4.8,Q,Verificare i sistemi di IA: che cosa si può garantire,4,4,17,Q4.2
+Q5.1,Q,Nucleo fidato e tattiche,4,4,16,F1.5 R4.1
+Q5.2,Q,"Panorama: Isabelle, Rocq, Lean, Agda, Mizar, HOL Light",4,4,17,Q5.1
+Q5.3,Q,Librerie di matematica formalizzata (mathlib),4,4,18,Q5.2
+Q5.4,Q,"Grandi formalizzazioni: quattro colori, Feit-Thompson, Keplero, impacchettamento di sfere",4,4,19,Q5.3
+Q5.5,Q,Progetti a blueprint e collaborazione aperta,4,4,19,Q5.3
+Q5.6,Q,Software verificato: compilatori e nuclei di sistema,4,4,17,Q5.1 Q4.2
+Q5.7,Q,L'enunciato formale dice davvero ciò che volevamo?,4,4,17,Q5.1 A4.7
+Q6.1,Q,IA simbolica: rappresentare conoscenza con la logica,2,3,12,D2.3
+Q6.2,Q,Grafi di conoscenza e ontologie,3,3,13,Q6.1
+Q6.3,Q,Pianificazione e calcolo delle situazioni,4,4,13,Q6.1 P2.8
+Q6.4,Q,Modelli linguistici e ragionamento: che cosa riescono a fare,2,3,6,A3.1 B3.2
+Q6.5,Q,"Valutare il ragionamento logico di un'IA: coerenza, effetto del contenuto",3,3,7,Q6.4 U1.4
+Q6.6,Q,Sistemi neuro-simbolici,4,4,13,Q6.1 Q6.4
+Q6.7,Q,Autoformalizzazione: dal testo matematico al codice formale,4,4,18,Q5.7 Q6.4
+Q6.8,Q,Dimostratori basati su apprendimento e verifica formale (AlphaProof e successori),4,4,19,Q6.7
+Q6.9,Q,Risultati nuovi ottenuti con IA e verificati formalmente,4,4,20,Q6.8
+Q6.10,Q,Spiegare una decisione automatica con la logica,3,4,13,Q6.1
+R1.1,R,Funzioni come regole di calcolo,3,3,6,J2.5
+R1.2,R,"Astrazione, applicazione, riduzione",3,3,12,R1.1 D1.8
+R1.3,R,"Codificare numeri, booleani, ricorsione",3,4,13,R1.2
+R1.4,R,Teorema di Church-Rosser,4,4,13,R1.2
+R1.5,R,"Logica combinatoria: S, K, I",3,4,13,R1.2
+R1.6,R,Modelli del lambda calcolo (Scott),4,4,14,R1.3 K1.6
+R1.7,R,Paradosso di Curry nel lambda calcolo,4,4,14,R1.3 S2.3
+R2.1,R,Lambda calcolo tipato semplice,3,4,13,R1.2
+R2.2,R,Normalizzazione forte,4,4,14,R2.1
+R2.3,R,Sistema T di Gödel,4,4,15,R2.2 I1.4
+R2.4,R,Polimorfismo: Sistema F,4,4,15,R2.2
+R2.5,R,Il cubo di Barendregt,4,4,16,R2.4
+R3.1,R,Corrispondenza di Curry-Howard,3,4,14,R2.1 N1.3
+R3.2,R,"Prove come programmi, normalizzare come calcolare",4,4,15,R3.1 G2.5
+R3.3,R,Logica classica e operatori di controllo,4,4,16,R3.2
+R3.4,R,Prove senza rilevanza computazionale,4,4,16,R3.2
+R4.1,R,Tipi dipendenti,4,4,15,R3.1
+R4.2,R,Teoria intuizionista dei tipi di Martin-Löf,4,4,16,R4.1
+R4.3,R,Tipo identità,4,4,17,R4.2
+R4.4,R,Calcolo delle costruzioni induttive,4,4,17,R4.1 R2.5
+R4.5,R,Teoria omotopica dei tipi e univalenza,4,4,18,R4.3
+R4.6,R,Tipi cubici,4,4,19,R4.5
+R4.7,R,Universi e paradosso di Girard,4,4,17,R4.2 J1.7
+S1.1,S,"Di che cosa parla la logica: pensiero, linguaggio, mondo",2,3,4,A2.2
+S1.2,S,"Psicologismo e antipsicologismo (Mill, Frege, Husserl)",3,3,5,S1.1
+S1.3,S,La logica è normativa per il pensiero?,3,4,5,S1.1
+S1.4,S,Costanti logiche: dove finisce la logica,3,4,10,C5.4 D1.4
+S1.5,S,Invarianza per permutazioni (Tarski-Sher),4,4,17,S1.4 H1.7
+S1.6,S,Conseguenza logica: modelli o prove?,3,4,16,D3.4 G7.1
+S1.7,S,Logica del primo o del secondo ordine: quale è la logica?,4,4,19,D7.3
+S1.8,S,La giustificazione della deduzione; Achille e la tartaruga,3,3,5,C5.2 A4.3
+S1.9,S,Conoscenza a priori e revisione della logica (Quine),3,4,6,S1.3
+S2.1,S,Autoriferimento,2,2,3,A4.3
+S2.2,S,Paradosso del mentitore,1,2,1,A1.2
+S2.3,S,Paradosso di Curry,3,3,11,S2.2 C5.6
+S2.4,S,Convenzione T e gerarchia di linguaggi (Tarski),3,3,15,S2.2 D3.3
+S2.5,S,Punti fissi di Kripke,4,4,16,S2.4 O1.8 K1.6
+S2.6,S,Teorie assiomatiche della verità,4,4,18,S2.4 D6.3
+S2.7,S,"Teorie della verità: corrispondenza, coerenza, deflazionismo, pragmatismo",3,3,16,S2.4
+S2.8,S,Paradossi semantici e insiemistici: classificazione di Ramsey,3,3,9,S2.2 J1.7
+S2.9,S,Paradosso di Yablo: serve l'autoriferimento?,4,4,4,S2.2 S2.1
+S2.10,S,Paradosso dell'esame a sorpresa,2,3,2,M1.1
+S2.11,S,Paradossi di Zenone e infinito,2,2,4,J3.3
+S2.12,S,"Che fare con un paradosso: rifiutare una premessa, una regola o il linguaggio",3,3,5,S2.2 A2.3
+S2.13,S,Verità convenzionale e verità ultima: un confronto,3,3,17,S2.7
+S3.1,S,C'è una sola logica corretta?,3,4,13,N1.4 O3.1
+S3.2,S,Pluralismo di Beall e Restall,4,4,14,S3.1
+S3.3,S,Cambiare logica è cambiare argomento? (Quine),4,4,14,S3.1
+S3.4,S,Tolleranza di Carnap,3,4,14,S3.1
+S3.5,S,Scegliere una teoria logica: criteri abduttivi,4,4,14,S3.1 P3.7
+S3.6,S,Principi logici in culture diverse: universali o locali?,3,4,14,S3.1
+S4.1,S,Senso e riferimento (Frege),3,3,11,D1.9
+S4.2,S,Nomi propri: descrizioni o etichette,3,3,15,S4.1 D2.7
+S4.3,S,Impegno ontologico: esistere è essere valore di una variabile,3,3,10,D1.4
+S4.4,S,Attribuzioni di credenza e contesti opachi,3,4,12,S4.1 M1.1
+S4.5,S,Significato come uso; giochi linguistici,3,3,2,A4.4
+S4.6,S,Dire e mostrare: i limiti del linguaggio (Wittgenstein),3,3,6,C3.4
+S4.7,S,Proposizioni: che cosa sono,3,4,1,A1.2
+S4.8,S,Analitico e sintetico,3,3,6,A3.7
+S5.1,S,Logicismo,3,3,18,D6.3 J1.7
+S5.2,S,Formalismo,3,3,14,G1.2
+S5.3,S,Intuizionismo,3,3,11,N1.2
+S5.4,S,"Platonismo, nominalismo, strutturalismo",3,4,19,J5.4
+S5.5,S,L'applicabilità della matematica,3,3,20,S5.4
+S5.6,S,Neologicismo e principio di Hume,4,4,19,S5.1 D7.1
+S5.7,S,Che cosa resta del programma di Hilbert dopo Gödel,4,4,24,S5.2 I5.9
+S6.1,S,Esistenza e quantificatore: l'esistenza è un predicato?,3,3,10,D1.4
+S6.2,S,"Identità, mutamento, persistenza",3,3,11,D1.9
+S6.3,S,Determinismo e argomenti fatalisti,3,3,5,M3.2
+S6.4,S,"Vuoto, nulla, negazione",3,3,3,A6.2 C1.2
+S6.5,S,"Fondazione metafisica: logica del ""in virtù di""",4,4,10,A1.6 L3.1
+S6.6,S,Relazioni e interdipendenza: esistono termini senza relazioni?,3,3,10,D1.3
+S6.7,S,Non dualità: uso e limiti di un concetto dal punto di vista logico,3,3,4,A6.3 S6.4
+T1.1,T,Significato come condizioni di verità,3,3,15,D3.3
+T1.2,T,Composizionalità,3,3,16,T1.1 C1.9
+T1.3,T,Grammatica di Montague,4,4,17,T1.2 R2.1 L2.1
+T1.4,T,Intensioni: funzioni dai mondi ai valori,4,4,16,L2.1 T1.1
+T1.5,T,"Tipi semantici ed entità, valori di verità, funzioni",3,4,17,T1.2
+T1.6,T,Grammatica categoriale: la sintassi come deduzione,4,4,18,T1.5 N4.2
+T1.7,T,Semantica vettoriale e semantica logica a confronto,3,4,16,T1.1
+T2.1,T,"Articoli, plurali, nomi massa",3,4,15,D2.7
+T2.2,T,Tempo verbale e aspetto,3,4,2,M3.1
+T2.3,T,Implicature conversazionali (Grice),2,3,2,A4.4
+T2.4,T,Presupposizioni,3,3,15,D2.7 T2.3
+T2.5,T,Atti linguistici,2,3,2,A1.3
+T2.6,T,"Indicali: io, qui, ora (Kaplan)",3,3,1,A1.2
+T2.7,T,Anafora e frasi con l'asino,4,4,14,D2.5
+T2.8,T,Eventi: la semantica di Davidson,3,4,13,D2.4
+T2.9,T,"Negazione nelle lingue: portata, doppia negazione, polarità",3,3,15,D2.8
+T2.10,T,Metafora e significato non letterale,3,3,3,T2.3
+T2.11,T,"Generici: ""i cani abbaiano""",3,4,12,P2.1 D2.3
+T2.12,T,Predicati di gusto e disaccordo senza errore,4,4,2,T2.6
+T3.1,T,Semantica dinamica: il significato come aggiornamento,4,4,15,T2.7 M1.7
+T3.2,T,Teoria della rappresentazione del discorso (DRT),4,4,15,T2.7
+T3.3,T,Monotonia dei quantificatori nelle lingue,3,4,15,D7.6
+T3.4,T,Universali semantici sui determinanti,4,4,16,T3.3
+T3.5,T,Implicazione testuale e inferenza automatica,3,3,4,A2.2
+T3.6,T,Teoria della pertinenza (Sperber e Wilson),3,3,3,T2.3
+T4.1,T,Connettivi nelle diverse lingue,3,3,4,C2.1
+T4.2,T,Quantificatori e negazione nell'acquisizione del linguaggio,3,3,12,D2.2
+T4.3,T,"Lingue logiche costruite (Leibniz, Loglan, Lojban)",2,3,3,A4.5
+T4.4,T,"Diagrammi logici: Venn, Peirce, Carroll",2,3,6,E1.5
+T4.5,T,Ragionare con i diagrammi: sistemi formali visivi,4,4,12,T4.4 C7.1
+T4.6,T,La grammatica di Pāṇini come sistema di regole,3,3,3,A4.5
+U1.1,U,Quanto siamo bravi a ragionare? Competenza e prestazione,1,2,1,A1.1
+U1.2,U,Compito di selezione di Wason,1,2,5,C5.2
+U1.3,U,Effetti del contenuto e del contesto; regole deontiche,2,2,6,U1.2 M4.1
+U1.4,U,Effetto della credenza: accettare una conclusione perché credibile,2,2,4,A2.2
+U1.5,U,Errori sistematici nei sillogismi,2,2,5,E3.8
+U1.6,U,Inferenze condizionali: quali facciamo e quali no,2,2,6,B3.2 B3.3
+U1.7,U,Illusioni cognitive nel ragionamento,3,3,7,U1.6
+U1.8,U,Compito 2-4-6 e ricerca di conferme,1,2,3,A3.2
+U1.9,U,Fallacia della congiunzione (il problema di Linda),2,2,5,C1.3 P4.1
+U1.10,U,Trascurare la frequenza di base,2,3,6,P4.2
+U1.11,U,Ragionamento controfattuale e rimpianto,3,3,5,P1.3
+U1.12,U,Errori pratici con la negazione,2,2,7,C4.1
+U2.1,U,Logica mentale: regole nella mente,3,3,9,U1.6 C5.4
+U2.2,U,Modelli mentali (Johnson-Laird),3,3,7,U1.5 C3.7
+U2.3,U,Processi doppi: intuitivo e deliberato,2,3,5,U1.4
+U2.4,U,Intuizioni logiche: revisioni dei modelli a processi doppi,3,4,6,U2.3
+U2.5,U,Nuovo paradigma bayesiano,3,4,7,P1.2 U1.6 P4.1
+U2.6,U,Teoria argomentativa della ragione (Mercier e Sperber),3,3,5,B1.8 U1.8
+U2.7,U,Contratti sociali e schemi pragmatici,3,3,7,U1.3
+U2.8,U,Euristiche e razionalità ecologica (Gigerenzer),3,3,7,U1.10
+U2.9,U,"Quale norma? Logica, probabilità, razionalità limitata",3,4,8,U2.5 S1.3
+U2.10,U,Che cosa conta come errore: normativismo e critiche,3,4,9,U2.9
+U3.1,U,Il ragionamento nei bambini,2,3,2,U1.1
+U3.2,U,Piaget e il pensiero formale; che cosa ne resta,3,3,3,U3.1
+U3.3,U,Teoria della mente,3,3,3,U3.1 M1.11
+U3.4,U,Basi neurali del ragionamento,4,4,6,U2.3
+U3.5,U,Memoria di lavoro e ragionamento,3,3,8,U2.2
+U3.6,U,Differenze individuali e riflessione cognitiva,3,3,6,U2.3
+U3.7,U,Ragionamento negli animali,3,3,3,U3.1
+U3.8,U,Differenze culturali nel ragionamento: evidenze e critiche,3,4,5,U1.4
+U4.1,U,Emozioni e ragionamento,3,3,5,U1.4
+U4.2,U,Ragionamento motivato,2,3,5,U1.4
+U4.3,U,Metacognizione: sapere di non sapere,2,2,2,U1.1
+U4.4,U,Pensieri come eventi mentali: distanziarsi da una credenza,2,3,3,U4.3
+U4.5,U,Distorsioni cognitive in terapia cognitiva: logica e limiti del confronto,3,3,6,B4.8 U4.4
+U4.6,U,Meditazione e pensiero critico: che cosa mostrano gli studi controllati,3,3,6,U4.3 U2.3
+U4.7,U,Osservazione e interpretazione: separare il dato dal giudizio,1,2,2,B7.1
+U4.8,U,Ruminazione e ragionamento produttivo,3,3,4,U4.4
+U4.9,U,Si può insegnare a ragionare meglio? Trasferimento e debiasing,3,3,7,U4.3 U3.6
+U4.10,U,Ragionare in gruppo,2,2,6,B5.1 U1.2
+V1.1,V,Dibattito pubblico e regole della discussione nell'India antica,2,3,6,B5.1
+V1.2,V,I mezzi di conoscenza (pramāṇa),3,3,5,A3.1
+V1.3,V,L'inferenza a cinque membri del Nyāya,3,3,6,V1.2
+V1.4,V,Vyāpti: la concomitanza tra ragione e conseguenza,3,3,7,V1.3 A3.2
+V1.5,V,Ragioni apparenti e fallacie nel Nyāya,3,4,7,V1.3 B3.1
+V1.6,V,Navya-Nyāya: un linguaggio tecnico per relazioni e assenze,4,4,10,V1.4 D1.3
+V1.7,V,Confronto tra inferenza indiana e sillogismo: analogie e cautele,3,3,7,V1.3 E3.1
+V2.1,V,Kathāvatthu e i primi dibattiti,3,4,7,V1.1
+V2.2,V,Le tre caratteristiche della ragione (Dignāga),3,3,8,V1.4
+V2.3,V,La ruota delle ragioni,3,4,9,V2.2
+V2.4,V,Dharmakīrti: inferenza e connessione necessaria,4,4,9,V2.2
+V2.5,V,Percezione e concettualizzazione,3,3,6,V1.2 A5.9
+V2.6,V,Apoha: il significato come esclusione,4,4,7,V2.5 C1.2
+V2.7,V,"Tetralemma (catuṣkoṭi): è, non è, entrambi, nessuno",2,3,4,A6.3 A6.2
+V2.8,V,Nāgārjuna: negazione implicativa e non implicativa,3,4,5,V2.7
+V2.9,V,Prasaṅga: confutare senza sostenere una tesi,3,3,7,V2.7 B2.7
+V2.10,V,"Letture formali del tetralemma: FDE, quinto valore, critiche",4,4,10,V2.8 O3.3
+V2.11,V,Il dibattito monastico tibetano come pratica,2,3,7,V1.1
+V2.12,V,Logica e meditazione analitica,3,3,8,V2.9
+V2.13,V,"Vacuità e autoconfutazione: ""non ho nessuna tesi""",3,4,8,V2.9 S2.1
+V3.1,V,Anekāntavāda: molteplicità dei punti di vista,2,3,1,A1.2
+V3.2,V,Syādvāda e predicazione settuplice,3,4,5,V3.1 V2.7
+V3.3,V,"Letture formali: modali, polivalenti, discussive",4,4,12,V3.2 O3.5
+V4.1,V,"Moisti: nomi, somiglianze, argomentazione",3,3,2,A5.7
+V4.2,V,"Gongsun Long: ""un cavallo bianco non è un cavallo""",2,3,2,A5.1
+V4.3,V,Zhuangzi: dispute e punti di vista,3,3,3,V4.1
+V4.4,V,Logica buddhista in Cina e Giappone (yinming),4,4,9,V2.2
+V4.5,V,Paradosso e linguaggio nel Chan e nello Zen,3,3,4,S2.2 M6.4
+V4.6,V,Scuola di Kyoto: luogo e contraddizione (Nishida),4,4,5,S6.7
+V5.1,V,La trasmissione di Aristotele in arabo,3,3,4,E3.1
+V5.2,V,Avicenna: sillogistica modale e temporale,4,4,9,V5.1 E4.3 M3.1
+V5.3,V,Averroè e i commentatori,3,4,5,V5.1
+V5.4,V,Teoria della disputa (munāẓara),3,4,6,B5.1
+V5.5,V,Ragionamento giuridico: analogia (qiyās),3,3,8,B7.7
+V5.6,V,Al-Ghazālī e lo statuto della logica,3,4,5,V5.1
+V6.1,V,Logica nelle tradizioni ebraiche: le regole ermeneutiche,3,3,8,B7.7
+V6.2,V,Ragionamento e dibattito in tradizioni orali,3,3,6,B5.1
+V6.3,V,Fare storia comparata senza forzature: anacronismo e carità,3,3,6,B1.4
+V6.4,V,Contemplazione e ragione nella tradizione cristiana,3,3,7,S4.6
+V6.5,V,Teologia negativa: parlare per negazioni,3,3,7,S4.6
+W1.1,W,"Parmenide, Zenone e le prime dimostrazioni per assurdo",2,2,7,B2.7
+W1.2,W,Aristotele e l'Organon,2,2,4,E3.1
+W1.3,W,Megarici e stoici: la logica degli enunciati,2,3,5,C5.2
+W1.4,W,Boezio e la logica nelle scuole,3,3,5,W1.2
+W1.5,W,Abelardo e la teoria delle conseguenze,3,4,6,W1.4 A2.6
+W1.6,W,Teoria della supposizione,4,4,7,W1.5
+W1.7,W,"Ockham, Buridano e gli insolubili",3,4,6,S2.2 W1.4
+W1.8,W,Raimondo Lullo e l'arte combinatoria,3,3,6,W1.4
+W2.1,W,Leibniz: lingua universale e calcolo,2,3,3,A4.5
+W2.2,W,La logica di Port-Royal,3,3,2,A5.1
+W2.3,W,Kant: logica generale e trascendentale,3,3,3,A6.2
+W2.4,W,Boole e De Morgan: l'algebra della logica,2,2,7,C4.1
+W2.5,W,Peirce e Schröder: relazioni e quantificatori,3,3,10,W2.4 D1.4
+W2.6,W,Frege: l'Ideografia,3,3,10,D1.4
+W2.7,W,Peano e la scuola italiana: simboli e assiomi,2,3,10,D1.4 F3.1
+W2.8,W,Lewis Carroll: giochi e diagrammi,1,2,6,E1.5
+W3.1,W,La crisi dei fondamenti,3,3,11,J1.7 W2.6
+W3.2,W,"Russell, Whitehead e i Principia",3,3,12,W3.1
+W3.3,W,Hilbert e la metamatematica,3,3,14,W3.1 G1.2
+W3.4,W,"Brouwer, Weyl e la polemica sull'infinito",3,3,12,W3.1 N1.2
+W3.5,W,"Wittgenstein, Circolo di Vienna, Carnap",3,3,7,S4.6
+W3.6,W,Scuola di Leopoli-Varsavia,3,3,15,D3.3
+W3.7,W,Gödel,3,3,20,I5.13
+W3.8,W,Turing e Church,2,3,3,I1.3
+W3.9,W,Kripke e la svolta modale,3,3,7,L2.1
+W3.10,W,Cohen e il forcing: una storia,3,4,19,J6.1
+W3.11,W,"Donne nella storia della logica: Ladd-Franklin, Langer, Péter, Barcan Marcus, Rasiowa, J. Robinson",2,3,10,D1.4
+W3.12,W,Dalla logica al computer,2,2,8,W2.4 I1.3
+W3.13,W,La logica in Italia nel Novecento,3,3,11,W2.7
+W4.1,W,"Logica nei curricoli italiani: matematica, filosofia, informatica",3,3,4,A2.2
+W4.2,W,Dal linguaggio quotidiano ai simboli: un percorso graduale,3,3,4,C2.1
+W4.3,W,Misconcezioni sul se... allora e sulla negazione,3,3,7,U1.6 C4.1
+W4.4,W,Argomentare e dimostrare: continuità e rottura,3,3,5,F1.1 B1.1
+W4.5,W,"Giochi, rompicapi e storie",1,2,5,C8.1
+W4.6,W,Logica attraverso la programmazione,3,3,6,C8.4
+W4.7,W,"Software didattico: Tarski's World, verificatori di prove, Lean",3,3,11,D3.6 F6.3
+W4.8,W,Valutare il ragionamento e non solo il risultato,3,3,8,F2.9
+W4.9,W,Debate e comunità di ricerca (philosophy for children),2,3,6,B5.5
+W4.10,W,Gare e olimpiadi di logica,1,2,4,C8.2
+W4.11,W,Logica nei test di ammissione,2,2,7,C5.2 E3.4
+W4.12,W,"Percorsi interdisciplinari: logica, lingua, mente, pratiche contemplative",3,3,5,W4.2 U4.4 S6.7

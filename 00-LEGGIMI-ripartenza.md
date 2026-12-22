@@ -1,6 +1,7 @@
 # Knowledge tree dell'informatica: pacchetto di ripartenza
 
-**Data del pacchetto:** 22/12/2026 · **Autore:** Pietro Fabbri (con Claude) · **Versione della mappa:** 0.7.0
+**Data del pacchetto:** 22/12/2026 · **Autore:** Pietro Fabbri (con Claude) · **Versione della mappa:** 0.7.1
+**Il repository contiene più mappe.** Questo file riguarda soprattutto l'informatica; il progetto generale è in `PROGETTO.md`, la mappa della logica in `logica/mappa-logica.md`.
 **Mappa interattiva:** <https://pietrofabbri.github.io/informatica-knowledge/> (rigenerata a ogni push) · **Licenze:** contenuti CC BY-SA 4.0, codice MIT
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge> (copia di riferimento; ogni versione è un commit)
 
@@ -21,9 +22,14 @@ Usi previsti:
 
 | File | Contenuto |
 |---|---|
+| `PROGETTO.md` | obiettivo generale, discipline, tipi di collegamento, come aggiungere una mappa |
+| `mappe.json` | elenco delle mappe: codice, versione, cartella, gruppi, nomi brevi delle aree |
+| `logica/` | mappa della logica: documento madre, 23 file di area, grafo esportato |
+| `ponti.json` | collegamenti tra le mappe (generato con `--ponti`) |
+| `sito/mappe.js` | parte comune alle due pagine: scelta della mappa (`?mappa=logica`) e ponti |
 | `README.md` | presentazione breve per la pagina GitHub |
 | `LICENSE`, `LICENSE-codice` | testi delle licenze: CC BY-SA 4.0 per i contenuti, MIT per il codice |
-| `sito/index.html` | visualizzatore interattivo (pagina singola, legge `grafo-informatica.json`; libreria force-graph da jsDelivr). Quattro viste: **Strati** (colonne = passi di prerequisiti dalla base, righe = aree; colore = gruppo di aree, tono = livello, grandezza = quanti argomenti sblocca; clic su un nodo per vederne prerequisiti e sviluppi), **Matrice tra aree** (quanti legami vanno da ogni area a ogni altra; clic su una casella per vederli sugli strati), **Rete** (grafo a forze) e **Percorso del nodo** (tutti i prerequisiti a strati, dall'alto in basso). I 23 nomi delle aree e i 6 gruppi di colore sono scritti in cima allo script: se si aggiunge un'area vanno aggiornati lì. |
+| `sito/index.html` | visualizzatore interattivo (pagina singola, legge `grafo-informatica.json`; libreria force-graph da jsDelivr). Quattro viste: **Strati** (colonne = passi di prerequisiti dalla base, righe = aree; colore = gruppo di aree, tono = livello, grandezza = quanti argomenti sblocca; clic su un nodo per vederne prerequisiti e sviluppi), **Matrice tra aree** (quanti legami vanno da ogni area a ogni altra; clic su una casella per vederli sugli strati), **Rete** (grafo a forze) e **Percorso del nodo** (tutti i prerequisiti a strati, dall'alto in basso). |
 | `sito/atlante/index.html`, `sito/atlante/atlante.js` | **Atlante 3D** (<https://pietrofabbri.github.io/informatica-knowledge/atlante/>): pagina separata che dipende solo da `grafo-informatica.json`; three.js 0.188.0 da jsDelivr. Vedi §6-bis |
 | `.github/workflows/pubblica-mappa.yml` | GitHub Action: valida, rigenera il grafo e pubblica il visualizzatore su GitHub Pages |
 | `00-LEGGIMI-ripartenza.md` | questo file |
@@ -52,17 +58,17 @@ Usi previsti:
 | K | Web e sviluppo di applicazioni | 88 |
 | L | Dati e basi di dati | 126 |
 | M | Calcolo parallelo, distribuito, HPC, cloud | 63 |
-| N | Sicurezza informatica e crittografia | 109 |
+| N | Sicurezza informatica e crittografia | 111 |
 | O | Intelligenza artificiale | 137 |
 | P | Linguistica computazionale ed elaborazione del linguaggio naturale | 66 |
 | Q | Grafica, multimedia, visione, interazione | 96 |
 | R | Robotica, automazione, embedded, IoT | 88 |
-| S | Informatica applicata alle scienze (bioinformatica e informatica genetica incluse) | 112 |
+| S | Informatica applicata alle scienze (bioinformatica e informatica genetica incluse) | 113 |
 | T | Calcolo quantistico e paradigmi non convenzionali | 59 |
-| U | Storia, società, etica, diritto, economia | 105 |
+| U | Storia, società, etica, diritto, economia | 106 |
 | V | Sistemi informativi e informatica gestionale | 49 |
 | W | Didattica dell'informatica | 48 |
-| | **Totale** | **2443** |
+| | **Totale** | **2447** |
 
 ## 4. Formato di un nodo (sintesi; il dettaglio è in `mappa-informatica-A.md`)
 
@@ -79,7 +85,7 @@ Usi previsti:
 ## 5. Stato attuale (verificato il 17/12/2026)
 
 Esito di `python3 valida-mappa.py mappa-informatica-?.md`:
-- 2443 nodi, 3864 archi di prerequisito (espansi);
+- 2447 nodi, 3870 archi di prerequisito (espansi);
 - nessun duplicato, nessun prerequisito inesistente, nessun riferimento "sblocca" rotto;
 - **nessun ciclo**;
 - nessuna inversione di livello (nessun nodo ha un livello più basso di un suo prerequisito);
@@ -94,8 +100,8 @@ Esito di `python3 valida-mappa.py mappa-informatica-?.md`:
    - `--dettagli` elenca le inversioni di livello;
    - `--esporta` rigenera JSON e CSV.
 3. Correggere finché il validatore non segnala più problemi: niente cicli, niente riferimenti rotti, zero inversioni.
-4. Aggiornare il registro modifiche del documento madre, i conteggi (documento madre e §3 di questo file), `VERSIONE_MAPPA` in `valida-mappa.py` e la versione/data nell'intestazione dei file di area toccati.
-5. Rigenerare le esportazioni con `--esporta` ed eseguire un commit per versione sul repository. Il push su `main` avvia la GitHub Action, che rivalida tutto e aggiorna la mappa interattiva; se il validatore esce con codice 1 la pubblicazione si ferma.
+4. Aggiornare il registro modifiche del documento madre, i conteggi (documento madre e §3 di questo file), la `versione` in `mappe.json` e la versione/data nell'intestazione dei file di area toccati.
+5. Rigenerare le esportazioni con `--esporta` (per la logica, dalla cartella `logica/`: `python3 ../valida-mappa.py mappa-logica-?.md --esporta`) e i ponti con `--ponti`, ed eseguire un commit per versione sul repository. Il push su `main` avvia la GitHub Action, che rivalida tutto e aggiorna la mappa interattiva; se il validatore esce con codice 1 la pubblicazione si ferma.
 
 **Criteri adottati nel lavoro fatto finora:**
 - quando un riferimento generico a un gruppo (es. `F4`) crea cicli o inversioni di livello, lo si restringe al nodo specifico (es. `F4.2`);
@@ -112,7 +118,7 @@ Due filoni sugli stessi dati: la mappa 2D (`sito/index.html`) e l'Atlante 3D (`s
 | **Città** | Che cosa regge tutto il resto? | altezza = argomenti sbloccati, anche indirettamente (scala a radice quadrata); lastre annidate = gruppo, area, ramo, con superficie proporzionale al numero di argomenti |
 | **Clessidra** | Che cosa serve prima e che cosa si apre dopo un argomento? | orizzontale = passi prima (sinistra) e dopo (destra); larghezza del disco = argomenti a quel passo |
 
-- **Gerarchia:** gruppo › area › ramo › argomento. Il clic scende di un gradino, il doppio clic seleziona l'argomento, Esc risale. I gruppi e i nomi brevi delle aree sono nella costante `GRUPPI` di `valida-mappa.py`: una nuova area va aggiunta lì (e nello script della mappa 2D).
+- **Gerarchia:** gruppo › area › ramo › argomento. Il clic scende di un gradino, il doppio clic seleziona l'argomento, Esc risale. I gruppi e i nomi brevi delle aree sono in `mappe.json`, usato anche dalla mappa 2D: una nuova area va aggiunta solo lì.
 - **Colore:** gruppo e livello, solo livello, passi dalla base oppure argomenti sbloccati. Con un argomento scelto il colore cambia significato: blu = prima, arancio = dopo, più chiaro = più vicino. Palette categoriale verificata per il daltonismo tra colori adiacenti; l'area è sempre indicata anche da posizione ed etichetta.
 - **Crescita:** il cursore mostra gli argomenti raggiungibili entro N passi dalla base; filtri per livello.
 - **Link diretti:** `atlante/#forma/ID`, per esempio `atlante/#clessidra/E5.2`, `atlante/#citta/E`, `atlante/#torre/g3` (gruppi da g0 a g5).
@@ -131,6 +137,7 @@ Due filoni sugli stessi dati: la mappa 2D (`sito/index.html`) e l'Atlante 3D (`s
 | 0.6.1 | 18/12/2026 | Licenze (CC BY-SA 4.0 per i contenuti, MIT per il codice); visualizzatore interattivo `sito/index.html` pubblicato su GitHub Pages da una GitHub Action; il validatore esce con codice 1 se trova problemi. Contenuto della mappa invariato. |
 | 0.6.2 | 18/12/2026 | Visualizzatore riprogettato: viste Strati e Matrice tra aree; codifica con posizione, tinta (6 gruppi di aree, palette validata per daltonismo), tono (livello) e grandezza (argomenti sbloccati); pannello con le cifre del nodo e grafici a barre. Contenuto della mappa invariato. |
 | 0.7.0 | 22/12/2026 | Atlante 3D (`sito/atlante/`), affiancato alla mappa 2D: Galassia, Torre, Città, Clessidra; gerarchia a quattro gradini; il JSON contiene ora `gruppi` e `rami`. Contenuto della mappa invariato. |
+| 0.7.1 | 22/12/2026 | Il repository diventa a più mappe: nasce la mappa della logica; pagine e validatore validi per ogni mappa; ponti tra discipline. Per l'informatica: 4 nodi nuovi e 3 titoli aggiornati (post-quantistica, decreti sull'IA, Indicazioni per i licei, dimostrazioni con l'IA). |
 
 Il videogioco "I 5 duchi" è un progetto separato che usa questa mappa. **Non fa parte di questo pacchetto.**
 

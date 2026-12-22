@@ -1,6 +1,6 @@
 # Mappa dell'informatica — Area N: Sicurezza informatica e crittografia (dettaglio)
 
-**Versione:** 1.2 · **Data:** 17/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 1.3 · **Data:** 22/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre:** `mappa-informatica.md`. **Convenzioni e formato delle righe:** vedi `mappa-informatica-A.md`, §Convenzioni.
 **Ambito:** concetti di sicurezza, crittografia dalla classica alla post-quantistica, protocolli sicuri, autenticazione, sicurezza del software, delle reti, dell'hardware e dell'IA, fattore umano, privacy, informatica forense, governance. I nodi offensivi sono trattati a livello concettuale e difensivo.
 
@@ -120,6 +120,8 @@
 - **N10.3** Standard NIST (ML-KEM, ML-DSA, SLH-DSA; in arrivo FN-DSA e HQC) e migrazione · [4] · ⟵ N10.2
 - **N10.4** "Raccogli ora, decifra dopo" · [3] · ⟵ N10.1
 - **N10.5** Crittoagilità e algoritmi di riserva (HQC, FN-DSA) · [4] · ⟵ N10.3 · (v1.2, aggiornamento 2026)
+- **N10.6** Calendario di abbandono di RSA e curve ellittiche (NIST IR 8547: sconsigliati dopo il 2030, vietati dopo il 2035; annunciata una revisione più severa) · [4] · ⟵ N10.3 · (v1.3, aggiornamento dicembre 2026)
+- **N10.7** Crittoanalisi assistita dall'IA: i risultati di fine 2026 sui problemi su reticoli, che cosa cambia e che cosa no · [4] · ⟵ N10.5, O6.12 · (v1.3, aggiornamento dicembre 2026)
 
 ## N11 Tecnologie per la privacy
 - **N11.1** Tracciamento e profilazione online: come funzionano · [2] · ⟵ U7.2

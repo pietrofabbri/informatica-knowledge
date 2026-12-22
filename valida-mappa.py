@@ -1,28 +1,50 @@
 #!/usr/bin/env python3
-"""Validatore ed esportatore della mappa dell'informatica.
+"""Validatore ed esportatore delle mappe del progetto (informatica, logica, ...).
 Uso:  python3 valida-mappa.py mappa-informatica-?.md [--esporta]
+      python3 valida-mappa.py logica/mappa-logica-?.md [--esporta]
+      python3 valida-mappa.py --ponti      (scrive ponti.json: collegamenti tra tutte le mappe attive)
+      python3 valida-mappa.py --elenco     (nome e cartella delle mappe attive)
+Versione, gruppi e nomi brevi delle aree di ogni mappa stanno in mappe.json, accanto a questo script.
 Controlli: ID duplicati, prerequisiti inesistenti, riferimenti "sblocca" inesistenti,
 cicli, radici, archi verso aree non dettagliate, inversioni di livello
 (nodo con livello minimo inferiore al livello minimo di un suo prerequisito).
 Con --dettagli elenca le inversioni di livello.
 Codice di uscita: 0 se non ci sono problemi, 1 se ci sono duplicati, riferimenti rotti, cicli o inversioni.
-Con --esporta scrive (nella cartella corrente) grafo-informatica.json e grafo-informatica-archi.csv / -nodi.csv.
-Formato riga: - **ID** Titolo · [livello] · ⟵ prerequisiti · ⟶ sblocca
+Con --esporta scrive (nella cartella corrente) grafo-<mappa>.json e grafo-<mappa>-archi.csv / -nodi.csv.
+Formato riga: - **ID** Titolo · [livello] · ⟵ prerequisiti · ⟶ sblocca · ≈ nodi corrispondenti in altre mappe · ◇ discipline da collegare
+Prerequisiti in altre mappe si scrivono con il codice: ⟵ A1.2, inf:F4.2
 Un riferimento a un nodo intermedio (es. A5.3) vale come "tutti i suoi figli"."""
-import re, sys, json, csv
-VERSIONE_MAPPA = '0.7.0'  # versione della mappa (documento madre); aggiornarla a ogni rilascio
-# Livelli alti della gerarchia (gruppo -> area, con nome breve). I rami vengono dai titoli "## E6 ..." dei file di area.
-GRUPPI = [
-    ('Fondamenti', {'A': 'Matematica e logica', 'B': 'Informazione', 'F': 'Informatica teorica'}),
-    ('Hardware e sistemi', {'C': 'Fisica ed elettronica', 'D': 'Architettura', 'I': 'Sistemi operativi', 'R': 'Robotica e IoT'}),
-    ('Reti e sicurezza', {'J': 'Reti', 'M': 'Parallelo e cloud', 'N': 'Sicurezza'}),
-    ('Algoritmi e software', {'E': 'Algoritmi e dati', 'G': 'Linguaggi', 'H': 'Ingegneria del software', 'K': 'Web e app', 'L': 'Basi di dati', 'V': 'Sistemi informativi'}),
-    ('IA, media e scienze', {'O': 'Intelligenza artificiale', 'P': 'Lingua e NLP', 'Q': 'Grafica e interazione', 'S': 'Scienze', 'T': 'Quantistica'}),
-    ('Società e didattica', {'U': 'Società, etica, diritto', 'W': 'Didattica'}),
-]
+import re, sys, json, csv, os, glob
+QUI = os.path.dirname(os.path.abspath(__file__))
+MAPPE = {k: v for k, v in json.load(open(os.path.join(QUI, 'mappe.json'), encoding='utf-8')).items() if not k.startswith('_')}
+CODICI = {v['codice']: k for k, v in MAPPE.items()}
+EST = r'\b([a-z]{3}):([A-W]\d+(?:\.\d+)*)'
+def leggi_ponti(nome):
+    """id -> (titolo, [corrispondenze 'inf:A2.1'], [prerequisiti esterni], [agganci]) per una mappa attiva"""
+    out = {}
+    for f in sorted(glob.glob(os.path.join(QUI, MAPPE[nome]['cartella'], f'mappa-{nome}-?.md'))):
+        for line in open(f, encoding='utf-8'):
+            m = re.match(r'- \*\*([A-W][\d.]+)\*\* (.*)', line)
+            if not m: continue
+            r = m.group(2); campo = lambda c: (re.search(c + ' ([^·]*)', r) or [None, ''])[1]
+            out[m.group(1)] = (r.split(' · ')[0].strip(), [f'{a}:{b}' for a, b in re.findall(EST, campo('≈'))],
+                               [f'{a}:{b}' for a, b in re.findall(EST, campo('⟵'))], [x.strip() for x in campo('◇').split(',') if x.strip()])
+    return out
+if '--elenco' in sys.argv:
+    [print(k, v['cartella']) for k, v in MAPPE.items() if v['stato'] == 'attiva']; sys.exit(0)
+if '--ponti' in sys.argv:
+    tutte = {k: leggi_ponti(k) for k, v in MAPPE.items() if v['stato'] == 'attiva'}; ponti = []
+    for k, nodi in tutte.items():
+        for i, (t, pari, pre, _) in nodi.items():
+            for tipo, l in (('corrisponde', pari), ('richiede', pre)):
+                for x in l:
+                    c, j = x.split(':'); ponti.append({'da': f"{MAPPE[k]['codice']}:{i}", 'titolo_da': t, 'a': x, 'titolo_a': tutte[CODICI[c]][j][0], 'tipo': tipo})
+    json.dump({'mappe': MAPPE, 'ponti': ponti}, open('ponti.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    print(f'ponti.json: {len(ponti)} collegamenti tra mappe'); sys.exit(0)
 files = [f for f in sys.argv[1:] if not f.startswith('--')]
 export = '--esporta' in sys.argv
-ID = r'\b([A-W]\d+(?:\.\d+)*)'
+MAPPA = re.match(r'mappa-(\w+)-', os.path.basename(files[0])).group(1); CFG = MAPPE[MAPPA]
+ID = r'(?<![a-z]:)\b([A-W]\d+(?:\.\d+)*)'
 nodes, dup, rami = {}, [], {}
 for f in files:
     for line in open(f, encoding='utf-8'):
@@ -42,6 +64,12 @@ for f in files:
                           sblocca=re.findall(ID, out.group(1)) if out else [], file=f)
 areas = {n[0] for n in nodes}
 def expand(p): return [p] if p in nodes else [k for k in nodes if k.startswith(p + '.')]
+estern = leggi_ponti(MAPPA); cache = {}; ponti_rotti = []
+for n, (_, pari, pre, ganci) in estern.items():
+    for x in pari + pre:
+        c, j = x.split(':'); nome = CODICI.get(c)
+        if not nome or MAPPE[nome]['stato'] != 'attiva' or j not in cache.setdefault(nome, leggi_ponti(nome)): ponti_rotti.append((n, x))
+    ponti_rotti += [(n, g) for g in ganci if g not in CODICI]
 missing = [(n, p) for n, d in nodes.items() for p in d['prereq'] if p[0] in areas and not expand(p)]
 bad_out = [(n, p) for n, d in nodes.items() for p in d['sblocca'] if p[0] in areas and not expand(p)]
 external = sorted({(n, p) for n, d in nodes.items() for p in d['prereq'] if p[0] not in areas})
@@ -63,6 +91,7 @@ print(f"Rami: {len(rami)}  Rami senza titolo: {senza_titolo or 'nessuno'}")
 print(f"Duplicati: {dup or 'nessuno'}")
 print(f"Prerequisiti inesistenti: {missing or 'nessuno'}")
 print(f"Riferimenti 'sblocca' inesistenti: {bad_out or 'nessuno'}")
+print(f"Ponti verso altre mappe: {sum(len(e[1]) + len(e[2]) for e in estern.values())}  rotti: {ponti_rotti or 'nessuno'}")
 print(f"Cicli: {cycles or 'nessuno'}")
 print(f"Radici ({sum(1 for d in nodes.values() if not d['prereq'])}):", [n for n, d in nodes.items() if not d['prereq']])
 print(f"Archi verso aree non dettagliate ({len(external)}):", external)
@@ -72,20 +101,20 @@ for a in sorted(areas):
     k = [n for n in nodes if n[0] == a]
     print(f"  Area {a}: {len(k)} nodi")
 if export:
-    for n in nodes: nodes[n]['prereq_espansi'] = g[n]; nodes[n]['profondita'] = depth[n]
-    json.dump({'versione': VERSIONE_MAPPA, 'formato': 'nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi',
-               'gruppi': [{'nome': n, 'aree': a} for n, a in GRUPPI], 'rami': rami, 'nodi': list(nodes.values())}, open('grafo-informatica.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-    with open('grafo-informatica-nodi.csv', 'w', newline='', encoding='utf-8') as fh:
+    for n in nodes: nodes[n]['prereq_espansi'] = g[n]; nodes[n]['profondita'] = depth[n]; nodes[n]['corrisponde'], nodes[n]['richiede'], nodes[n]['agganci'] = estern[n][1:]
+    json.dump({'mappa': MAPPA, 'nome': CFG['nome'], 'codice': CFG['codice'], 'versione': CFG['versione'], 'formato': 'nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi',
+               'gruppi': CFG['gruppi'], 'rami': rami, 'nodi': list(nodes.values())}, open(f'grafo-{MAPPA}.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    with open(f'grafo-{MAPPA}-nodi.csv', 'w', newline='', encoding='utf-8') as fh:
         w = csv.writer(fh); w.writerow(['id', 'area', 'titolo', 'liv_min', 'liv_max', 'profondita', 'prerequisiti_diretti'])
         for d in nodes.values(): w.writerow([d['id'], d['area'], d['titolo'], d['liv_min'], d['liv_max'], d['profondita'], ' '.join(d['prereq'])])
-    with open('grafo-informatica-archi.csv', 'w', newline='', encoding='utf-8') as fh:
+    with open(f'grafo-{MAPPA}-archi.csv', 'w', newline='', encoding='utf-8') as fh:
         w = csv.writer(fh); w.writerow(['da_prerequisito', 'a_nodo'])
         for n in g:
             for q in g[n]: w.writerow([q, n])
-    print("Esportati: grafo-informatica.json, grafo-informatica-nodi.csv, grafo-informatica-archi.csv")
+    print(f"Esportati: grafo-{MAPPA}.json, grafo-{MAPPA}-nodi.csv, grafo-{MAPPA}-archi.csv")
 if inv and '--dettagli' in sys.argv:
     for n, q in inv: print(f"  {n} [{nodes[n]['liv_min']}] ⟵ {q} [{nodes[q]['liv_min']}]")
 # Esito: codice di uscita 1 se c'è qualcosa da correggere (lo usa la GitHub Action per fermare la pubblicazione)
-if dup or missing or bad_out or cycles or inv:
+if dup or missing or bad_out or cycles or inv or ponti_rotti or senza_titolo:
     print("ESITO: ci sono problemi da correggere"); sys.exit(1)
 print("ESITO: nessun problema")
