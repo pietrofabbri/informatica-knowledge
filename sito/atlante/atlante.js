@@ -1,0 +1,474 @@
+// Atlante 3D dell'informatica. Legge ../grafo-informatica.json (generato da valida-mappa.py --esporta).
+// Gerarchia: gruppo > area > ramo > argomento. "Fuoco" = il punto della gerarchia che si sta guardando.
+// Le forme sono solo funzioni che danno a ogni nodo posizione e scala: gli stessi oggetti si spostano da una all'altra.
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+let tmp;
+const V = (x = 0, y = 0, z = 0) => new THREE.Vector3(x, y, z);
+tmp = V();
+const FERMO = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const SFONDO = '#13161c';
+
+// ---------- colori ----------
+const TINTE = ['#338ced', '#e76624', '#00a888', '#d28e05', '#e24d8b', '#0aac23']; // palette categoriale scura, in ordine fisso
+const LIV = ['#cce3fd', '#84b9f3', '#338ced', '#1757ac'];                          // chiaro = accessibile, scuro = specialistico
+const PASSI = ['#cce3fd', '#9dc8f7', '#6aabf1', '#338ced', '#2370cd', '#1757ac'];
+const SBL = ['#1757ac', '#2370cd', '#338ced', '#6aabf1', '#9dc8f7', '#cce3fd'];
+const PRIMA = ['#b6d5f8', '#84b9f3', '#519ced', '#2370cd', '#17498f'];             // blu = viene prima; svanisce con la distanza
+const DOPO = ['#ffd0b3', '#f9a775', '#e97a3c', '#b85420', '#7c3a18'];              // arancio = viene dopo
+const C = h => new THREE.Color(h);
+const mix = (a, b, t) => C(a).lerp(C(b), t);
+const rampa = (r, t) => { const x = Math.min(Math.max(t, 0), 1) * (r.length - 1), i = Math.min(Math.floor(x), r.length - 2); return mix(r[i], r[i + 1], x - i); };
+const TONO = TINTE.map(h => [mix(h, '#ffffff', .5), mix(h, '#ffffff', .22), C(h), mix(h, '#000000', .28)]);
+
+// ---------- dati ----------
+let N = [], I = {}, GR = [], AR = {}, RAMI = {}, archi = [], maxP = 0, maxS = 1, ordA = [];
+let fuoco = { t: 'tutto' }, forma = 'galassia', colore = 'gruppo', passo = 23, livOn = new Set([1, 2, 3, 4]);
+let ruoli = null, sopra = null, sopraNodo = null;
+const natsort = (a, b) => a.localeCompare(b, 'it', { numeric: true });
+const ramoDi = id => id.match(/^[A-W]\d+/)[0];
+const livT = n => n.liv_min === n.liv_max ? n.liv_min : `${n.liv_min}–${n.liv_max}`;
+
+function prepara(d) {
+  N = d.nodi.slice().sort((a, b) => natsort(a.id, b.id));
+  N.forEach((n, i) => { n.i = i; I[n.id] = n; n.dopo = []; n.ramo = ramoDi(n.id); n.liv = Math.max(1, Math.ceil((n.liv_min + n.liv_max) / 2 - .5)); });
+  N.forEach(n => n.prima = n.prereq_espansi.map(p => { I[p].dopo.push(n); archi.push([I[p], n]); return I[p]; }));
+  d.gruppi.forEach((g, gi) => { GR.push({ nome: g.nome, aree: Object.keys(g.aree), gi }); Object.entries(g.aree).forEach(([a, nome]) => { AR[a] = { id: a, nome, gi, nodi: [], rami: [] }; ordA.push(a); }); });
+  N.forEach(n => {
+    AR[n.area].nodi.push(n);
+    if (!RAMI[n.ramo]) { RAMI[n.ramo] = { id: n.ramo, nome: d.rami[n.ramo], area: n.area, nodi: [] }; AR[n.area].rami.push(RAMI[n.ramo]); }
+    RAMI[n.ramo].nodi.push(n);
+  });
+  // argomenti sbloccati, anche indirettamente (bitset in ordine di profondità decrescente)
+  const W = Math.ceil(N.length / 32), B = new Map();
+  [...N].sort((a, b) => b.profondita - a.profondita).forEach(n => {
+    const b = new Uint32Array(W);
+    n.dopo.forEach(m => { b[m.i >> 5] |= 1 << (m.i & 31); const q = B.get(m); for (let k = 0; k < W; k++) b[k] |= q[k]; });
+    let c = 0; for (let v of b) { v -= (v >>> 1) & 0x55555555; v = (v & 0x33333333) + ((v >>> 2) & 0x33333333); c += (((v + (v >>> 4)) & 0xF0F0F0F) * 0x1010101) >>> 24; }
+    n.sbl = c; B.set(n, b);
+  });
+  maxP = Math.max(...N.map(n => n.profondita)); maxS = Math.max(...N.map(n => n.sbl));
+  sottorami = d.rami;
+}
+let sottorami = {};
+const raggioN = n => .55 + 1.9 * Math.sqrt(n.sbl / maxS);
+
+// passi (catena più lunga) da x verso i prerequisiti o verso gli sviluppi
+function catena(x, dir) {
+  const dentro = new Set([x]), pila = [x]; while (pila.length) for (const m of pila.pop()[dir]) if (!dentro.has(m)) { dentro.add(m); pila.push(m); }
+  const contro = dir === 'prima' ? 'dopo' : 'prima', d = new Map([[x, 0]]);
+  [...dentro].sort((a, b) => dir === 'prima' ? b.profondita - a.profondita : a.profondita - b.profondita)
+    .forEach(n => { if (n !== x) d.set(n, 1 + Math.max(...n[contro].filter(m => dentro.has(m)).map(m => d.get(m)))); });
+  d.delete(x); return d;
+}
+const inFuoco = n => fuoco.t === 'tutto' || (fuoco.t === 'gruppo' ? AR[n.area].gi === fuoco.id : fuoco.t === 'area' ? n.area === fuoco.id : fuoco.t === 'ramo' ? n.ramo === fuoco.id : ruoli && (n === fuoco.n || ruoli.has(n)));
+const visibile = n => n.profondita <= passo && [1, 2, 3, 4].some(l => livOn.has(l) && l >= n.liv_min && l <= n.liv_max);
+
+// ---------- forme ----------
+const F = {};              // F[forma] = {p:[Vector3], s:[Vector3]}
+const fib = (i, n) => { const y = n === 1 ? 0 : 1 - 2 * (i + .5) / n, r = Math.sqrt(1 - y * y), a = i * 2.399963; return V(Math.cos(a) * r, y, Math.sin(a) * r); };
+let centri = {};           // centri[forma][chiave] per aree, rami, gruppi
+
+function galassia() {
+  // distanza tra aree = quanto dipendono l'una dall'altra (scalamento multidimensionale pesato, deterministico)
+  const k = ordA.length, ix = Object.fromEntries(ordA.map((a, i) => [a, i])), L = ordA.map(() => new Float64Array(k));
+  archi.forEach(([s, t]) => { if (s.area !== t.area) { L[ix[s.area]][ix[t.area]]++; L[ix[t.area]][ix[s.area]]++; } });
+  const r = ordA.map(a => 1.05 * Math.sqrt(AR[a].nodi.length)), aff = L.map((q, i) => [...q].map((v, j) => v / Math.sqrt(AR[ordA[i]].nodi.length * AR[ordA[j]].nodi.length)));
+  const am = Math.max(...aff.flat()), d = V(); let P, meglio = Infinity;
+  const D = aff.map((q, i) => q.map((v, j) => r[i] + r[j] + 5 + 95 * (1 - Math.sqrt(v / am))));
+  const prova = seme => {                                  // più partenze: si tiene quella con meno errore sulle distanze
+  const P = ordA.map((_, i) => fib((i * 7 + seme * 5) % k, k).applyAxisAngle(V(0, 0, 1), seme).multiplyScalar(70));
+  for (let it = 0; it < 900; it++) {
+    const passo = .12 * (1 - it / 1000);
+    for (let i = 0; i < k; i++) for (let j = 0; j < i; j++) {
+      d.subVectors(P[i], P[j]); const l = d.length() || .01, w = aff[i][j] > 0 ? .3 + 1.6 * Math.sqrt(aff[i][j] / am) : .06;
+      const e = (D[i][j] - l) * w * passo; d.multiplyScalar(e / l / 2); P[i].add(d); P[j].sub(d);
+      const ux = P[i].x - P[j].x, uz = P[i].z - P[j].z, pl = Math.hypot(ux, uz) || .01, manca = r[i] + r[j] + 7 - pl;   // in pianta le sfere non si coprono
+      if (manca > 0) { const g = manca * .25 / pl; P[i].x += ux * g; P[i].z += uz * g; P[j].x -= ux * g; P[j].z -= uz * g; }
+    }
+    P.forEach(p => p.y *= .95);                            // schiacciata: si legge come una mappa vista dall'alto
+  }
+  let e = 0; for (let i = 0; i < k; i++) for (let j = 0; j < i; j++) if (aff[i][j] > 0) e += aff[i][j] / am * (P[i].distanceTo(P[j]) - D[i][j]) ** 2;
+  if (e >= meglio) return null; meglio = e; return P; };
+  for (let q = 0; q < 24; q++) P = prova(q) || P;
+  const m = P.reduce((s, p) => s.add(p), V()).divideScalar(k); P.forEach(p => p.sub(m));
+  const p = [], s = [], c = {};
+  ordA.forEach((a, i) => {
+    c[a] = { p: P[i], r: r[i] };
+    AR[a].rami.forEach((b, j) => {
+      const rb = .8 * Math.sqrt(b.nodi.length) + .6, cb = P[i].clone().addScaledVector(fib(j, AR[a].rami.length), Math.max(r[i] - rb * .7, 2));
+      c[b.id] = { p: cb, r: rb };
+      b.nodi.forEach((n, q) => { p[n.i] = cb.clone().addScaledVector(fib(q, b.nodi.length), rb); s[n.i] = V(1, 1, 1).multiplyScalar(raggioN(n) * .74); });
+    });
+  });
+  centri.galassia = c; F.galassia = { p, s }; galassia.prova = { D, P, aff };
+}
+
+const T = { H: 6.2, R0: 14, DR: 13 };                      // torre: altezza di un passo, raggio interno, spessore di un livello
+function torre() {
+  const p = [], s = [], c = {}, gap = .035, pesi = ordA.map(a => Math.sqrt(AR[a].nodi.length)), tot = pesi.reduce((x, y) => x + y), util = Math.PI * 2 - gap * ordA.length;
+  let a0 = 0; T.sett = {};
+  ordA.forEach((a, i) => {
+    const w = pesi[i] / tot * util; T.sett[a] = [a0, a0 + w];
+    const celle = {}; AR[a].nodi.forEach(n => (celle[n.profondita + '-' + n.liv] ??= []).push(n));
+    Object.values(celle).forEach(q => {
+      const r0 = T.R0 + (q[0].liv - 1) * T.DR, arco = w * (r0 + T.DR / 2), righe = Math.max(1, Math.min(4, Math.round(Math.sqrt(q.length * T.DR / arco)))), per = Math.ceil(q.length / righe);
+      q.forEach((n, j) => {
+        const rr = Math.floor(j / per), nr = Math.min(per, q.length - rr * per), an = a0 + w * ((j % per) + .5) / nr, r = r0 + (T.DR - 2) * (rr + .5) / righe + 1;
+        p[n.i] = V(Math.cos(an) * r, n.profondita * T.H, Math.sin(an) * r); s[n.i] = V(1, 1, 1).multiplyScalar(raggioN(n) * .8);
+      });
+    });
+    const am = a0 + w / 2, re = T.R0 + 4 * T.DR + 5; c[a] = { p: V(Math.cos(am) * re, 0, Math.sin(am) * re), r: 8 };
+    a0 += w + gap;
+  });
+  Object.values(RAMI).forEach(b => { const m = b.nodi.reduce((x, n) => x.add(p[n.i]), V()).divideScalar(b.nodi.length); c[b.id] = { p: m, r: 6 }; });
+  centri.torre = c; F.torre = { p, s };
+}
+
+// mappa ad albero "squarified": ogni superficie è proporzionale al numero di argomenti
+function riquadri(voci, x, y, w, h) {
+  const out = [], q = voci.map(v => ({ v, a: v.peso * w * h / voci.reduce((s, u) => s + u.peso, 0) })).sort((a, b) => b.a - a.a);
+  while (q.length) {
+    const lato = Math.min(w, h), riga = []; let som = 0, peggio = Infinity;
+    while (q.length) {
+      const s2 = som + q[0].a, l = s2 / lato, z = Math.max(...[...riga, q[0]].map(e => Math.max(e.a / l / l, l * l / e.a)));
+      if (z > peggio) break; peggio = z; som = s2; riga.push(q.shift());
+    }
+    const l = som / lato; let o = 0;
+    riga.forEach(e => { const m = e.a / l; out.push(w >= h ? { v: e.v, x, y: y + o, w: l, h: m } : { v: e.v, x: x + o, y, w: m, h: l }); o += m; });
+    if (w >= h) { x += l; w -= l; } else { y += l; h -= l; }
+  }
+  return out;
+}
+const lastre = [];
+function citta() {
+  const p = [], s = [], c = {}, stringi = (r, m) => ({ ...r, x: r.x + m, y: r.y + m, w: Math.max(r.w - 2 * m, .4), h: Math.max(r.h - 2 * m, .4) });
+  const lastra = (r, y, sp, col, k) => { lastre.push({ x: r.x + r.w / 2, z: r.y + r.h / 2, w: r.w, d: r.h, y, sp, col, k }); c[k] = { p: V(r.x + r.w / 2, y + sp, r.y + r.h / 2), r: Math.max(r.w, r.h) / 2 }; };
+  riquadri(GR.map(g => ({ g, peso: g.aree.reduce((t, a) => t + AR[a].nodi.length, 0) })), -105, -75, 210, 150).forEach(rg => {
+    const g = rg.v.g, q = stringi(rg, 1.3); lastra(q, -2.4, .8, mix(TINTE[g.gi], SFONDO, .84), 'g' + g.gi);
+    const qi = stringi(q, .8);
+    riquadri(g.aree.map(a => ({ a, peso: AR[a].nodi.length })), qi.x, qi.y, qi.w, qi.h).forEach(ra => {
+      const qa = stringi(ra, .6); lastra(qa, -1.6, .8, mix(TINTE[g.gi], SFONDO, .72), ra.v.a); const qb = stringi(qa, .5);
+      riquadri(AR[ra.v.a].rami.map(b => ({ b, peso: b.nodi.length })), qb.x, qb.y, qb.w, qb.h).forEach(rb => {
+        const qr = stringi(rb, .22); lastra(qr, -.8, .8, mix(TINTE[g.gi], SFONDO, .58), rb.v.b.id);
+        riquadri(rb.v.b.nodi.map(n => ({ n, peso: 1 })), qr.x, qr.y, qr.w, qr.h).forEach(rn => {
+          const n = rn.v.n, h = .5 + 46 * Math.sqrt(n.sbl / maxS), e = Math.min(rn.w, rn.h) * .13;
+          p[n.i] = V(rn.x + rn.w / 2, h / 2, rn.y + rn.h / 2); s[n.i] = V(rn.w / 2 - e, h / 2, rn.h / 2 - e);
+        });
+      });
+    });
+  });
+  centri.citta = c; F.citta = { p, s };
+}
+
+const CX = 13;                                             // clessidra: distanza tra due passi
+let anelli = [];
+function clessidra() {
+  const x = fuoco.n, p = N.map(() => V()), s = N.map(() => V(1e-4, 1e-4, 1e-4)), per = {}; anelli = [];
+  ruoli.forEach((d, n) => (per[d] ??= []).push(n));
+  s[x.i] = V(1, 1, 1).multiplyScalar(2.6);
+  Object.entries(per).forEach(([d, q]) => {
+    d = +d; q.sort((a, b) => ordA.indexOf(a.area) - ordA.indexOf(b.area) || natsort(a.id, b.id));
+    const R = q.length === 1 ? 0 : 9 + 7 * Math.sqrt(q.length);
+    q.forEach((n, j) => { const a = -Math.PI / 2 + Math.PI * 2 * (j + .5) / q.length, r = R * (q.length < 9 ? 1 : Math.sqrt(.12 + .88 * ((j * .618034) % 1))); p[n.i] = V(d * CX, Math.sin(a) * r, Math.cos(a) * r); s[n.i] = V(1, 1, 1).multiplyScalar(1 + raggioN(n) * .6); });
+    anelli.push({ d, R: R + 2.5, n: q.length });
+  });
+  F.clessidra = { p, s };
+}
+
+// ---------- scena ----------
+let ren, cam, ctl, scena, sfere, cubi, guida, flussi, W = 1, H = 1, sporco = true;
+let cur = { p: [], s: [], c: [] }, da = null, mira = null, tM = 1, camT = null;
+const quat = new THREE.Quaternion(), mat = new THREE.Matrix4();
+
+function avviaScena() {
+  const el = $('#scena');
+  ren = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' }); ren.setPixelRatio(Math.min(devicePixelRatio, 2)); ren.setClearColor(SFONDO); el.prepend(ren.domElement);
+  scena = new THREE.Scene(); cam = new THREE.PerspectiveCamera(42, 1, .5, 2500); cam.position.set(0, 150, 230);
+  scena.add(new THREE.HemisphereLight('#ffffff', '#8b93a5', 2.5)); const sole = new THREE.DirectionalLight('#ffffff', 1.3); sole.position.set(60, 140, 90); scena.add(sole);
+  ctl = new OrbitControls(cam, ren.domElement); ctl.enableDamping = !FERMO; ctl.dampingFactor = .12; ctl.maxDistance = 900; ctl.minDistance = 6; ctl.addEventListener('change', () => sporco = true); ctl.addEventListener('start', () => camT = null);
+  const m = () => new THREE.MeshLambertMaterial();
+  sfere = new THREE.InstancedMesh(new THREE.SphereGeometry(1, 20, 14), m(), N.length); cubi = new THREE.InstancedMesh(new THREE.BoxGeometry(2, 2, 2), m(), N.length);
+  [sfere, cubi].forEach(o => { o.frustumCulled = false; scena.add(o); });
+  guida = new THREE.Group(); flussi = new THREE.Group(); scena.add(guida, flussi);
+  const misura = () => { W = el.clientWidth; H = el.clientHeight; ren.setSize(W, H, false); ren.domElement.style.width = W + 'px'; ren.domElement.style.height = H + 'px'; cam.aspect = W / H; if (W > 900) cam.setViewOffset(W, H, 140, 0, W, H); else cam.clearViewOffset(); cam.updateProjectionMatrix();   // scena centrata nella parte libera, a sinistra della legenda
+     sporco = true; };
+  new ResizeObserver(misura).observe(el); misura();
+  eventi(ren.domElement); requestAnimationFrame(giro);
+}
+const svuota = g => { g.traverse(o => { o.geometry?.dispose(); o.material?.dispose?.(); }); g.clear(); };
+const linea = (punti, col, op = 1, seg = false) => new (seg ? THREE.LineSegments : THREE.Line)(new THREE.BufferGeometry().setFromPoints(punti), new THREE.LineBasicMaterial({ color: col, transparent: true, opacity: op, depthWrite: false }));
+const cerchio = (r, y) => Array.from({ length: 129 }, (_, i) => V(Math.cos(i / 64 * Math.PI) * r, y, Math.sin(i / 64 * Math.PI) * r));
+
+function disegnaGuida() {
+  svuota(guida);
+  if (forma === 'galassia') ordA.forEach(a => {
+    const c = centri.galassia[a], acceso = fuoco.t === 'tutto' || (fuoco.t === 'gruppo' ? AR[a].gi === fuoco.id : fuoco.t === 'area' && fuoco.id === a);
+    const o = new THREE.Mesh(new THREE.SphereGeometry(c.r + 1.6, 32, 20), new THREE.MeshBasicMaterial({ color: TINTE[AR[a].gi], transparent: true, opacity: acceso ? .11 : .03, depthWrite: false })); o.position.copy(c.p); guida.add(o);
+  });
+  if (forma === 'torre') {
+    const re = T.R0 + 4 * T.DR;
+    for (let l = 0; l <= 4; l++) guida.add(linea(cerchio(T.R0 + l * T.DR, -3), '#6b7484', .7));
+    for (let d = 0; d <= maxP; d += 5) guida.add(linea(cerchio(re + 1, d * T.H), '#6b7484', d ? .35 : .8));
+    ordA.forEach(a => { const [x, y] = T.sett[a], q = [], g = []; for (let i = 0; i <= 20; i++) { const an = x + (y - x) * i / 20, c = Math.cos(an), s = Math.sin(an); q.push(V(c * (re + 1), -3, s * (re + 1)), V(c * (re + 3), -3, s * (re + 3))); if (i < 20) { const k = i * 2; g.push(k, k + 1, k + 2, k + 1, k + 3, k + 2); } }
+      const geo = new THREE.BufferGeometry().setFromPoints(q); geo.setIndex(g); guida.add(new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ color: TINTE[AR[a].gi], side: THREE.DoubleSide }))); });
+  }
+  if (forma === 'citta') {
+    const o = new THREE.InstancedMesh(new THREE.BoxGeometry(1, 1, 1), new THREE.MeshLambertMaterial(), lastre.length);
+    lastre.forEach((l, i) => { mat.compose(V(l.x, l.y + l.sp / 2, l.z), quat, V(l.w, l.sp, l.d)); o.setMatrixAt(i, mat); const on = fuoco.t === 'tutto' || (fuoco.t !== 'nodo' && (l.k[0] === 'g' ? genitori(fuoco)[1].id === +l.k[1] : fuoco.t === 'gruppo' ? AR[l.k[0]].gi === fuoco.id : fuoco.t === 'area' ? l.k[0] === fuoco.id : l.k === fuoco.id)); o.setColorAt(i, on ? l.col : l.col.clone().lerp(C(SFONDO), .68)); }); guida.add(o);
+  }
+  if (forma === 'clessidra') {
+    anelli.forEach(a => { const g = linea(cerchio(a.R, 0), a.d < 0 ? PRIMA[2] : DOPO[2], .4); g.rotation.z = Math.PI / 2; g.position.x = a.d * CX; guida.add(g); });
+  }
+}
+
+// archi raccolti: un tubo per ogni coppia, spessore = quanti legami; blu entra nel fuoco, arancio ne esce
+function tubo(a, b, r, c0, c1, su, op) {
+  const m = a.clone().add(b).multiplyScalar(.5); m.y += su; const cv = new THREE.QuadraticBezierCurve3(a, m, b), g = new THREE.TubeGeometry(cv, 24, r, 6), n = g.attributes.position.count, col = new Float32Array(n * 3), x = C(c0), y = C(c1), z = C();
+  for (let i = 0; i < n; i++) { z.lerpColors(x, y, Math.floor(i / 7) / 24); z.toArray(col, i * 3); }
+  g.setAttribute('color', new THREE.BufferAttribute(col, 3)); return new THREE.Mesh(g, new THREE.MeshBasicMaterial({ vertexColors: true, transparent: true, opacity: op, depthWrite: false }));
+}
+function disegnaFlussi() {
+  svuota(flussi); flussi.visible = true; const P = F[forma].p;
+  if (fuoco.t === 'nodo') {
+    const x = fuoco.n, q = [], col = [], scuro = C(SFONDO), pieno = forma === 'clessidra';
+    archi.forEach(([s, t]) => {
+      const ds = s === x ? 0 : ruoli.get(s), dt = t === x ? 0 : ruoli.get(t); if (ds === undefined || dt === undefined || !visibile(s) || !visibile(t)) return;
+      if (ds > 0 && !pieno || ds < 0 && dt > 0 || s === x || t === x) return;
+      const c = C(dt <= 0 ? PRIMA[2] : DOPO[2]).lerp(scuro, dt > 0 ? .62 : .3); q.push(P[s.i], P[t.i]); [c.clone().lerp(scuro, .45), c].forEach(e => col.push(e.r, e.g, e.b));
+    });
+    if (q.length) { const g = new THREE.BufferGeometry().setFromPoints(q); g.setAttribute('color', new THREE.Float32BufferAttribute(col, 3)); flussi.add(new THREE.LineSegments(g, new THREE.LineBasicMaterial({ vertexColors: true, transparent: true, opacity: .9, depthWrite: false }))); }
+    const su = forma === 'clessidra' ? 0 : forma === 'citta' ? 26 : 5, r = forma === 'clessidra' ? .16 : .22, cima = n => forma === 'citta' ? V(P[n.i].x, P[n.i].y * 2, P[n.i].z) : P[n.i];
+    x.prima.filter(visibile).forEach(n => flussi.add(tubo(cima(n), cima(x), r, PRIMA[3], PRIMA[0], su, .95))); x.dopo.filter(visibile).forEach(n => flussi.add(tubo(cima(x), cima(n), r, DOPO[0], DOPO[3], su, .95)));
+    return;
+  }
+  const c = centri[forma]; if (!c || (fuoco.t === 'tutto' && forma !== 'galassia')) return;   // l'insieme dei flussi si legge solo nella galassia
+  const fine = fuoco.t === 'ramo', k = n => fine && n.area === RAMI[fuoco.id].area ? n.ramo : n.area, cont = new Map();
+  archi.forEach(([s, t]) => { if (!visibile(s) || !visibile(t)) return; let a, b; if (fuoco.t === 'tutto') { a = s.area; b = t.area; } else { const fs = inFuoco(s), ft = inFuoco(t); if (fs === ft) return; a = fs && fine ? fuoco.id : k(s); b = ft && fine ? fuoco.id : k(t); } if (a !== b) cont.set(a + '>' + b, (cont.get(a + '>' + b) || 0) + 1); });
+  let q = [...cont].sort((x, y) => y[1] - x[1]); q = q.slice(0, fuoco.t === 'tutto' ? 34 : 30);
+  // spessore in proporzione a ciò che si guarda; nella galassia gli archi partono dal bordo delle sfere
+  const fu = N.filter(inFuoco), o = fu.reduce((x, n) => x.add(P[n.i]), V()).divideScalar(fu.length), est = Math.min(1, Math.max(...fu.map(n => P[n.i].distanceTo(o))) / 75);
+  q.forEach(([kk, v]) => {
+    const [a, b] = kk.split('>'), bordo = (u, w) => forma === 'galassia' ? c[u].p.clone().lerp(c[w].p, Math.min(.45, c[u].r / c[u].p.distanceTo(c[w].p))) : c[u].p, A = bordo(a, b), B = bordo(b, a), entra = fuoco.t !== 'tutto' && (fine ? b === fuoco.id : fuoco.t === 'area' ? b === fuoco.id : AR[b].gi === fuoco.id), r = (.1 + .13 * Math.sqrt(v)) * est;
+    const col = fuoco.t === 'tutto' ? ['#3b4250', '#aeb6c4'] : entra ? [PRIMA[3], PRIMA[0]] : [DOPO[0], DOPO[3]], su = forma === 'citta' ? 14 + A.distanceTo(B) * .3 : forma === 'torre' ? -A.distanceTo(B) * .05 : A.distanceTo(B) * .16;
+    flussi.add(tubo(A, B, r, col[0], col[1], su, fuoco.t === 'tutto' ? .5 : .9));
+  });
+}
+
+function coloreNodo(n) {
+  if (fuoco.t === 'nodo') {
+    if (n === fuoco.n) return C('#ffffff'); const d = ruoli.get(n); if (d === undefined) return C('#262b35');
+    const diretto = d < 0 ? fuoco.n.prima.includes(n) : fuoco.n.dopo.includes(n), r = d < 0 ? PRIMA : DOPO; return diretto ? C(r[0]) : rampa(r.slice(1), (Math.abs(d) - 1) / 9);
+  }
+  const g = AR[n.area].gi, c = colore === 'gruppo' ? TONO[g][n.liv - 1].clone() : colore === 'livello' ? C(LIV[n.liv - 1]) : colore === 'passi' ? rampa(PASSI, n.profondita / maxP) : rampa(SBL, Math.log1p(n.sbl) / Math.log1p(maxS));
+  return inFuoco(n) ? c : c.lerp(C(SFONDO), .84);
+}
+function verso(durata = 1100) {
+  const f = F[forma], z = V(1e-4, 1e-4, 1e-4); da = cur.p.length ? { p: cur.p.map(v => v.clone()), s: cur.s.map(v => v.clone()), c: cur.c.map(v => v.clone()) } : null;
+  const basso = i => forma === 'citta' && fuoco.t !== 'tutto' && !inFuoco(N[i]);   // fuori dal fuoco i palazzi si abbassano
+  mira = { p: f.p, s: f.s.map((v, i) => visibile(N[i]) ? (basso(i) ? V(v.x, .3, v.z) : forma === 'citta' || inFuoco(N[i]) ? v : v.clone().multiplyScalar(.4)) : z), c: N.map(coloreNodo) };
+  if (forma === 'citta') mira.p = f.p.map((v, i) => visibile(N[i]) ? (basso(i) ? V(v.x, .3, v.z) : v) : V(v.x, 0, v.z));
+  if (!da || FERMO) { cur = { p: mira.p.map(v => v.clone()), s: mira.s.map(v => v.clone()), c: mira.c.map(v => v.clone()) }; tM = 1; } else { tM = 0; verso.t0 = performance.now(); verso.d = durata; }
+  scrivi(); sporco = true;
+}
+function scrivi() {
+  const cubo = forma === 'citta' && tM > .35; sfere.visible = !cubo; cubi.visible = cubo; const o = cubo ? cubi : sfere;
+  for (let i = 0; i < N.length; i++) { mat.compose(cur.p[i], quat, cur.s[i]); o.setMatrixAt(i, mat); o.setColorAt(i, cur.c[i]); }
+  o.instanceMatrix.needsUpdate = true; o.instanceColor.needsUpdate = true; o.boundingSphere = null;
+}
+const ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+function giro(t) {
+  requestAnimationFrame(giro);
+  if (tM < 1) {
+    tM = Math.min(1, (t - verso.t0) / verso.d); if (tM < 0) tM = 0;
+    for (let i = 0; i < N.length; i++) { const k = ease(Math.min(1, Math.max(0, tM * 1.35 - .35 * N[i].profondita / maxP))); cur.p[i].lerpVectors(da.p[i], mira.p[i], k); cur.s[i].lerpVectors(da.s[i], mira.s[i], k); cur.c[i].lerpColors(da.c[i], mira.c[i], k); }
+    scrivi(); sporco = true;
+  }
+  if (camT) { const k = ease(Math.min(1, (t - camT.t0) / camT.d)); cam.position.lerpVectors(camT.p0, camT.p1, k); ctl.target.lerpVectors(camT.q0, camT.q1, k); sporco = true; if (k >= 1) camT = null; }
+  ctl.update(); if (!sporco) return; sporco = false; ren.render(scena, cam); etichette();
+}
+
+const DIR = { galassia: V(.1, 1.25, .75), torre: V(.25, .5, 1), citta: V(-.25, .8, .85), clessidra: V(.1, .22, 1) };
+function inquadra() {
+  const P = F[forma].p, S = F[forma].s, solo = fuoco.t === 'nodo' && forma !== 'clessidra', pt = [], m = V();
+  N.forEach((n, i) => { if (solo ? (n === fuoco.n || fuoco.n.prima.includes(n) || fuoco.n.dopo.includes(n)) : inFuoco(n)) { const q = S[i]; for (const [a, b] of [[1, 1], [1, -1], [-1, 1], [-1, -1]]) pt.push(V(P[i].x + a * q.x, P[i].y + b * q.y, P[i].z + a * b * q.z)); m.add(P[i]); } });
+  m.divideScalar(pt.length / 4 || 1); if ((fuoco.t === 'tutto' || fuoco.t === 'gruppo') && forma === 'torre') ordA.forEach(a => pt.push(centri.torre[a].p));
+  let dir = DIR[forma].clone(); if (forma === 'torre' && fuoco.t !== 'tutto') { const o = V(m.x, 0, m.z); if (o.length() > 12) dir = o.normalize().setY(.35); }
+  dir.normalize(); const dx = V().crossVectors(V(0, 1, 0), dir).normalize(), su = V().crossVectors(dir, dx), largo = W > 900;
+  // parte libera dello schermo: a destra c'è la legenda, sotto la barra
+  const tv = Math.tan(cam.fov * Math.PI / 360), th = tv * cam.aspect, uh = Math.max(.45, (W - (largo ? 350 : 50)) / W), uv = Math.max(.5, (H - (largo ? 165 : 220)) / H), min = fuoco.t === 'nodo' ? 40 : 16;
+  const q1 = m.clone(); let dist = min;
+  for (let k = 0; k < 14; k++) {
+    let l = 1e9, r = -1e9, b = 1e9, t = -1e9;
+    pt.forEach(p => { tmp.copy(p).sub(q1); const z = Math.max(dist - tmp.dot(dir), 1), x = tmp.dot(dx) / z / th, y = tmp.dot(su) / z / tv; l = Math.min(l, x); r = Math.max(r, x); b = Math.min(b, y); t = Math.max(t, y); });
+    q1.addScaledVector(dx, (l + r) / 2 * dist * th).addScaledVector(su, (b + t) / 2 * dist * tv); dist = Math.max(min, dist * Math.max((r - l) / 2 / uh, (t - b) / 2 / uv));
+  }
+  const p1 = q1.clone().addScaledVector(dir, dist);
+  if (FERMO || !inquadra.gia) { cam.position.copy(p1); ctl.target.copy(q1); inquadra.gia = true; } else camT = { p0: cam.position.clone(), q0: ctl.target.clone(), p1, q1, t0: performance.now(), d: 1100 };
+  sporco = true;
+}
+
+// ---------- etichette (poche, per priorità, mai sovrapposte) ----------
+const vivaio = [];
+function etichette() {
+  const L = [], P = tM < 1 ? cur.p : F[forma].p, nodo = fuoco.t === 'nodo', c = centri[forma];
+  const agg = (p, txt, cls, pr, az, dy = 0, pt) => L.push({ p, txt, cls, pr, az, dy, pt });
+  const eN = (n, pr, cls = '') => agg(forma === 'citta' ? V(P[n.i].x, P[n.i].y + cur.s[n.i].y, P[n.i].z) : P[n.i], `${n.id} ${n.titolo.length > 40 ? n.titolo.slice(0, 38) + '…' : n.titolo}`, cls, pr, () => vai({ t: 'nodo', n }), -13);
+  if (tM >= 1) {
+    if (nodo) { eN(fuoco.n, 1e6, 'scelto'); [...fuoco.n.prima, ...fuoco.n.dopo].filter(visibile).forEach(n => eN(n, 5e4 + n.sbl)); if (forma === 'clessidra') { ruoli.forEach((d, n) => { if (visibile(n)) eN(n, 1000 - Math.abs(d) * 50 + n.sbl / maxS); }); anelli.forEach(a => { if (Math.abs(a.d) % 2 || Math.abs(a.d) === anelli.length) agg(V(a.d * CX, -a.R, 0), a.d < 0 ? `${-a.d} pass${a.d === -1 ? 'o' : 'i'} prima` : `${a.d} pass${a.d === 1 ? 'o' : 'i'} dopo`, 'asse', 6e4 - Math.abs(a.d), null, 12); }); } }
+    if (sopraNodo && !nodo) eN(sopraNodo, 9e5);
+    if (c) {
+      const aree = fuoco.t === 'tutto' || fuoco.t === 'gruppo' ? ordA.filter(a => fuoco.t === 'tutto' || AR[a].gi === fuoco.id) : [];
+      aree.forEach(a => agg(forma === 'galassia' ? c[a].p.clone().setY(c[a].p.y + c[a].r + 1) : c[a].p, `${a} ${AR[a].nome}`, 'area', 1e5 + AR[a].nodi.length, () => vai({ t: 'area', id: a }), 0, TINTE[AR[a].gi]));
+      if (fuoco.t !== 'tutto') ordA.forEach(a => { if (!aree.includes(a) && a !== (fuoco.t === 'area' ? fuoco.id : null)) agg(c[a].p, `${a} ${AR[a].nome}`, 'asse', nodo ? 50 : 300 + AR[a].nodi.length, () => vai({ t: 'area', id: a })); });
+      if (fuoco.t === 'area') AR[fuoco.id].rami.forEach(b => agg(c[b.id].p, `${b.id} ${b.nome}`, 'area', 1e4 + b.nodi.length, () => vai({ t: 'ramo', id: b.id }), forma === 'citta' ? 0 : -8));
+      if (fuoco.t === 'ramo') RAMI[fuoco.id].nodi.filter(visibile).forEach(n => eN(n, 1e4 + n.sbl));
+    }
+    if (forma === 'torre') { const re = T.R0 + 4 * T.DR + 3, a = Math.atan2(cam.position.z - ctl.target.z, cam.position.x - ctl.target.x) + 1.75; for (let d = 0; d <= maxP; d += 5) agg(V(Math.cos(a) * re, d * T.H, Math.sin(a) * re), d ? `${d} passi` : 'base', 'asse', 2e5); }
+  }
+  const occ = []; let u = 0; const mob = W <= 900, max = mob ? 14 : 46; const proib = [$('#forme'), $('#leg'), $('#basso')].map(e => [e.offsetLeft, e.offsetTop, e.offsetLeft + e.offsetWidth, e.offsetTop + e.offsetHeight]);
+  L.sort((a, b) => b.pr - a.pr);
+  for (const l of L) {
+    if (u >= max) break; tmp.copy(l.p).project(cam); if (tmp.z > 1 || Math.abs(tmp.x) > 1 || Math.abs(tmp.y) > 1) continue;
+    const w = (l.txt.length * (l.cls === 'area' || l.cls === 'scelto' ? 7.3 : 6.3)) + (l.pt ? 26 : 13), h = 21, x = Math.min(Math.max((tmp.x + 1) / 2 * W - w / 2, 4), W - w - 4), y0 = (1 - tmp.y) / 2 * H + l.dy - h / 2;
+    // se il posto è occupato prova poco sopra o poco sotto
+    let y = null; for (const o of l.cls === 'area' ? [0, 23, -23, 46] : [0]) if (![...occ, ...proib].some(q => x < q[2] && x + w > q[0] && y0 + o < q[3] + 2 && y0 + o + h > q[1] - 2)) { y = y0 + o; break; }
+    if (y === null) continue; occ.push([x, y, x + w, y + h]);
+    let e = vivaio[u]; if (!e) { e = document.createElement('button'); e.tabIndex = -1; $('#et').append(e); vivaio.push(e); }
+    const cl = 'et ' + l.cls; if (e.className !== cl) e.className = cl; const html = (l.pt ? `<span class="pt" style="background:${l.pt}"></span>` : '') + esc(l.txt); if (e._h !== html) { e.innerHTML = html; e._h = html; }
+    e.onclick = l.az; e.style.pointerEvents = l.az ? '' : 'none'; e.style.display = ''; e.style.transform = `translate(${x + w / 2}px,${y}px) translateX(-50%)`; u++;
+  }
+  for (; u < vivaio.length; u++) vivaio[u].style.display = 'none';
+}
+
+// ---------- puntatore ----------
+const raggio = new THREE.Raycaster();
+function trova(mx, my) {
+  if (forma === 'citta' && tM >= 1) {
+    raggio.setFromCamera(new THREE.Vector2(mx / W * 2 - 1, 1 - my / H * 2), cam); const a = raggio.intersectObject(cubi)[0]; return a && visibile(N[a.instanceId]) ? N[a.instanceId] : null;
+  }
+  let m = null, best = 1e9; const sc = H / 2 / Math.tan(cam.fov * Math.PI / 360);
+  N.forEach((n, i) => { if (!visibile(n) || forma === 'clessidra' && !inFuoco(n)) return; const z = tmp.copy(cur.p[i]).distanceTo(cam.position); tmp.project(cam); if (tmp.z > 1) return; const d = Math.hypot((tmp.x + 1) / 2 * W - mx, (1 - tmp.y) / 2 * H - my), r = Math.max(7, cur.s[i].x * sc / z + 2); if (d < r) { const p = z + d * 2 + (inFuoco(n) ? 0 : 1e4); if (p < best) { best = p; m = n; } } });
+  return m;
+}
+// Un clic scende di un solo gradino nella gerarchia; doppio clic va dritto all'argomento
+const gradino = n => { if (fuoco.t === 'nodo') return { t: 'nodo', n }; if (fuoco.t === 'tutto' || fuoco.t === 'gruppo' || (fuoco.t === 'area' && n.area !== fuoco.id) || (fuoco.t === 'ramo' && n.area !== RAMI[fuoco.id].area)) return { t: 'area', id: n.area }; if (fuoco.t === 'area' || n.ramo !== fuoco.id) return { t: 'ramo', id: n.ramo }; return { t: 'nodo', n }; };
+const nomeF = f => f.t === 'tutto' ? 'Tutta la mappa' : f.t === 'gruppo' ? GR[f.id].nome : f.t === 'area' ? `${f.id} ${AR[f.id].nome}` : f.t === 'ramo' ? `${f.id} ${RAMI[f.id].nome}` : `${f.n.id} ${f.n.titolo}`;
+function eventi(el) {
+  let giu = null, tim = null; const loc = e => { const r = el.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
+  el.addEventListener('pointerdown', e => giu = [e.clientX, e.clientY]);
+  el.addEventListener('pointermove', e => {
+    if (e.buttons || e.pointerType === 'touch') { $('#tip').style.display = 'none'; return; }
+    const n = trova(...loc(e)); el.style.cursor = n ? 'pointer' : 'grab'; if (n !== sopraNodo) { sopraNodo = n; sporco = true; }
+    const t = $('#tip'); if (!n) { t.style.display = 'none'; return; } const g = gradino(n);
+    t.innerHTML = `<b>${n.id}</b> ${esc(n.titolo)}<small>${esc(AR[n.area].nome)} › ${esc(RAMI[n.ramo].nome)}<br>livello ${livT(n)} · ${n.profondita} passi dalla base · sblocca ${n.sbl}</small><small>${g.t === 'nodo' ? 'Clic: seleziona' : `Clic: apri ${esc(nomeF(g))}. Doppio clic: seleziona`}</small>`;
+    t.style.display = 'block'; t.style.left = Math.min(e.clientX + 14, innerWidth - t.offsetWidth - 8) + 'px'; t.style.top = Math.min(e.clientY + 14, innerHeight - t.offsetHeight - 8) + 'px';
+  });
+  el.addEventListener('pointerleave', () => { $('#tip').style.display = 'none'; sopraNodo = null; sporco = true; });
+  el.addEventListener('click', e => { if (!giu || Math.hypot(e.clientX - giu[0], e.clientY - giu[1]) > 5) return; const n = trova(...loc(e)); if (!n) return; clearTimeout(tim); if (e.detail > 1 || fuoco.t === 'nodo') vai({ t: 'nodo', n: e.detail > 1 && el._n ? el._n : n }); else { el._n = n; tim = setTimeout(() => vai(gradino(n)), 230); } });
+  addEventListener('keydown', e => { if (e.key === 'Escape') { if ($('#cerca').value) { $('#cerca').value = ''; pannello(); } else su(); } });
+}
+const genitori = f => { const o = [{ t: 'tutto' }]; if (f.t === 'tutto') return o; const a = f.t === 'nodo' ? f.n.area : f.t === 'ramo' ? RAMI[f.id].area : f.t === 'area' ? f.id : null; o.push({ t: 'gruppo', id: a ? AR[a].gi : f.id }); if (a) o.push({ t: 'area', id: a }); if (f.t === 'ramo' || f.t === 'nodo') o.push({ t: 'ramo', id: f.t === 'ramo' ? f.id : f.n.ramo }); if (f.t === 'nodo') o.push(f); return o; };
+const su = () => { const g = genitori(fuoco); if (g.length > 1) vai(g[g.length - 2]); };
+
+// ---------- navigazione ----------
+function vai(f, nuova) {
+  const prec = forma; if (nuova) forma = nuova;
+  if (forma === 'clessidra' && f.t !== 'nodo') { if (nuova === 'clessidra') f = { t: 'nodo', n: esempio(f) }; else forma = vai.ultima || 'galassia'; }
+  if (forma !== 'clessidra') vai.ultima = forma;
+  fuoco = f; ruoli = null; sopraNodo = null; $('#tip').style.display = 'none';
+  if (f.t === 'nodo') { ruoli = new Map(); catena(f.n, 'prima').forEach((d, n) => ruoli.set(n, -d)); catena(f.n, 'dopo').forEach((d, n) => ruoli.set(n, d)); if (forma === 'clessidra') clessidra(); if (f.n.profondita > passo) { passo = maxP; $('#passo').value = passo; } }
+  $('#cerca').value = ''; verso(prec === forma && forma !== 'clessidra' ? 600 : 1200); disegnaGuida(); disegnaFlussi(); inquadra(); pannello(); legenda(); testoPasso(); bottoni();
+  history.replaceState(null, '', '#' + forma + (f.t === 'tutto' ? '' : '/' + (f.t === 'gruppo' ? 'g' + f.id : f.t === 'nodo' ? f.n.id : f.id)));
+}
+// se non c'è un argomento scelto, la clessidra parte dal più "centrale": molti prerequisiti e molti sviluppi
+function esempio(f) { const v = fuoco; fuoco = f; const q = N.filter(inFuoco); fuoco = v; return q.map(n => [n, catena(n, 'prima').size * n.sbl]).sort((a, b) => b[1] - a[1])[0][0]; }
+function aggiorna() { verso(380); disegnaFlussi(); testoPasso(); }
+function testoPasso() { const k = N.filter(n => visibile(n) && inFuoco(n)).length; $('#passoT').textContent = `${passo === maxP ? 'Tutti i passi' : `Fino a ${passo} passi dalla base`}: ${k.toLocaleString('it')} argomenti`; }
+
+const FORME = {
+  galassia: ['Galassia', 'Quali aree sono vicine tra loro', [['Distanza', 'Le aree che dipendono molto l\'una dall\'altra tendono a stare vicine. È un\'indicazione di massima: per il confronto guarda lo spessore degli archi. Dentro ogni sfera, un grappolo è un ramo.'], ['Grandezza', 'Quanti argomenti sblocca, anche indirettamente.']]],
+  torre: ['Torre', 'Da dove si parte e quanto si sale', [['Altezza', 'Passi di prerequisiti dalla base. In basso si può cominciare subito.'], ['Distanza dal centro', 'Livello: 1 al centro, 4 all\'esterno.'], ['Spicchio', 'L\'area.'], ['Grandezza', 'Quanti argomenti sblocca.']]],
+  citta: ['Città', 'Che cosa regge tutto il resto', [['Altezza', 'Quanti argomenti sblocca, anche indirettamente (scala a radice quadrata: un palazzo alto il doppio ne sblocca il quadruplo).'], ['Quartieri', 'Gruppo, area, ramo: una lastra dentro l\'altra. Più è estesa, più argomenti contiene.']]],
+  clessidra: ['Clessidra', 'Che cosa serve prima, che cosa si apre dopo', [['Orizzontale', 'Al centro l\'argomento scelto. A sinistra i prerequisiti, a destra gli sviluppi, ordinati per passi.'], ['Larghezza del disco', 'Quanti argomenti ci sono a quel passo.']]]
+};
+$('#forme').innerHTML = Object.entries(FORME).map(([k, f]) => `<button data-f="${k}" title="${f[1]}">${f[0]}</button>`).join('');
+$('#forme').onclick = e => { const k = e.target.dataset.f; if (k) vai(fuoco, k); };
+const bottoni = () => document.querySelectorAll('#forme button').forEach(b => b.setAttribute('aria-pressed', b.dataset.f === forma));
+
+function legenda() {
+  const f = FORME[forma], sc = (r, a, b) => `<div class="sc">${r.map(c => `<i style="background:${c}"></i>`).join('')}</div><div class="sc2"><span>${a}</span><span>${b}</span></div>`, nodo = fuoco.t === 'nodo';
+  let h = `<b>${f[1]}</b><dl>${f[2].map(([a, b]) => `<dt>${a}</dt><dd>${b}</dd>`).join('')}<dt>Colore</dt></dl>`;
+  if (nodo) h += `<dd style="margin:0;color:var(--tx2)">Più è chiaro, meno passi lo separano dall'argomento scelto (in bianco).</dd>${sc([...PRIMA].reverse().concat('#ffffff', DOPO), 'viene prima', 'viene dopo')}`;
+  else {
+    h += `<select id="col" aria-label="Che cosa indica il colore">${[['gruppo', 'Gruppo di aree e livello'], ['livello', 'Solo il livello'], ['passi', 'Passi dalla base'], ['sblocca', 'Argomenti sbloccati']].map(([k, t]) => `<option value="${k}" ${k === colore ? 'selected' : ''}>${t}</option>`).join('')}</select>`;
+    h += colore === 'gruppo' ? `<div class="gr">${GR.map((g, i) => `<span><i class="pt" style="background:${TINTE[i]}"></i>${esc(g.nome)}</span>`).join('')}</div>${sc(TONO[0].map(c => '#' + c.getHexString()), 'livello 1', 'livello 4')}` : colore === 'livello' ? sc(LIV, '1 biennio', '4 specialistico') : colore === 'passi' ? sc(PASSI, 'base', maxP + ' passi') : sc(SBL, 'nessuno', maxS.toLocaleString('it'));
+    if (fuoco.t !== 'tutto' || forma === 'galassia') h += `<dl><dt>Archi</dt><dd>${fuoco.t === 'tutto' ? 'I flussi più forti tra aree: più spesso, più legami. Vanno dal capo scuro (prerequisito) a quello chiaro.' : '<span style="color:var(--prima)">Blu</span>: ciò che serve prima. <span style="color:var(--dopo)">Arancio</span>: ciò che si apre dopo. Più spesso, più legami.'}</dd></dl>`;
+  }
+  $('#legC').innerHTML = h; const s = $('#col'); if (s) s.onchange = () => { colore = s.value; verso(500); legenda(); };
+}
+
+// ---------- pannello: la gerarchia a parole ----------
+const dest = []; const az = f => dest.push(f) - 1;
+const riga = (f, id, t, n, b, col) => `<button class="v" data-z="${az(f)}"><span class="id">${id}</span><span>${esc(t)}</span><span class="n">${n}</span>${b === undefined ? '' : `<span class="b" style="width:${Math.max(1.5, b * 100)}%;background:${col}"></span>`}</button>`;
+const rigaN = (n, col) => riga({ t: 'nodo', n }, `<i class="pt" style="background:${col || '#' + TONO[AR[n.area].gi][n.liv - 1].getHexString()}"></i> ${n.id}`, n.titolo, 'liv. ' + livT(n));
+const norm = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+function pannello() {
+  dest.length = 0; const q = norm($('#cerca').value.trim()), g = genitori(fuoco);
+  $('#bric').innerHTML = g.map((f, i) => i === g.length - 1 ? `<span aria-current="page">${esc(f.t === 'nodo' ? f.n.id : f.t === 'tutto' ? 'Tutta la mappa' : nomeF(f))}</span>` : `<button data-z="${az(f)}">${esc(nomeF(f))}</button><span>›</span>`).join('');
+  let h = '';
+  if (q.length > 1) {
+    const r = N.filter(n => norm(n.id).startsWith(q) || norm(n.titolo).includes(q)).sort((a, b) => (norm(b.id) === q) - (norm(a.id) === q) || b.sbl - a.sbl), rb = Object.values(RAMI).filter(b => norm(b.nome).includes(q));
+    h = rb.length || r.length ? (rb.length ? '<h3>Rami</h3>' + rb.slice(0, 8).map(b => riga({ t: 'ramo', id: b.id }, b.id, b.nome, b.nodi.length)).join('') : '') + (r.length ? `<h3>Argomenti (${r.length})</h3>` + r.slice(0, 60).map(n => rigaN(n)).join('') : '') : '<p class="nota">Nessun argomento contiene queste parole. Prova con un termine più breve.</p>';
+  } else if (fuoco.t === 'tutto' || fuoco.t === 'gruppo') {
+    const m = Math.max(...ordA.map(a => AR[a].nodi.length));
+    if (fuoco.t === 'tutto') h = '<p class="nota">Scegli un gruppo o un\'area, qui o nella scena. A ogni clic scendi di un gradino: gruppo, area, ramo, argomento. Con Esc risali.</p>'; else h = `<h2>${esc(GR[fuoco.id].nome)}</h2>`;
+    GR.filter(x => fuoco.t === 'tutto' || x.gi === fuoco.id).forEach(x => h += (fuoco.t === 'tutto' ? `<h3><i class="pt" style="background:${TINTE[x.gi]}"></i><button data-z="${az({ t: 'gruppo', id: x.gi })}">${esc(x.nome)}</button></h3>` : '') + x.aree.map(a => riga({ t: 'area', id: a }, a, AR[a].nome, AR[a].nodi.length, AR[a].nodi.length / m, TINTE[x.gi])).join(''));
+  } else if (fuoco.t === 'area') {
+    const A = AR[fuoco.id], m = Math.max(...A.rami.map(b => b.nodi.length)), da = {}, vs = {}; archi.forEach(([s, t]) => { if (s.area === t.area) return; if (t.area === A.id) da[s.area] = (da[s.area] || 0) + 1; if (s.area === A.id) vs[t.area] = (vs[t.area] || 0) + 1; });
+    const top = (o, col) => { const e = Object.entries(o).sort((a, b) => b[1] - a[1]).slice(0, 5); return e.map(([a, v]) => riga({ t: 'area', id: a }, a, AR[a].nome, v, v / e[0][1], col)).join('') || '<p class="nota">Nessuna.</p>'; };
+    h = `<h2>${A.id} ${esc(A.nome)}</h2><p class="nota">${A.nodi.length} argomenti in ${A.rami.length} rami.</p><h3>Rami</h3>` + A.rami.map(b => riga({ t: 'ramo', id: b.id }, b.id, b.nome, b.nodi.length, b.nodi.length / m, TINTE[A.gi])).join('') + `<h3>Aree su cui si appoggia</h3>${top(da, PRIMA[2])}<h3>Aree a cui serve</h3>${top(vs, DOPO[2])}`;
+  } else if (fuoco.t === 'ramo') {
+    const b = RAMI[fuoco.id]; h = `<h2>${b.id} ${esc(b.nome)}</h2><p class="nota">${b.nodi.length} argomenti.</p>`; let ult = null;
+    b.nodi.forEach(n => { const sr = (n.id.match(/^[A-W]\d+\.\d+(?=\.)/) || [null])[0]; if (sr !== ult && sr) h += `<h3>${sr} ${esc(sottorami[sr] || '')}</h3>`; ult = sr; h += rigaN(n); });
+  } else {
+    const n = fuoco.n, pr = [...ruoli].filter(e => e[1] < 0).map(e => e[0]).sort((a, b) => a.profondita - b.profondita || natsort(a.id, b.id));
+    h = `<h2>${esc(n.titolo)}</h2><p class="nota">${n.id} · livello ${livT(n)}</p><div class="cifre"><div><b>${pr.length}</b><span>prerequisiti in tutto</span></div><div><b>${n.profondita}</b><span>passi dalla base</span></div><div><b>${n.sbl}</b><span>argomenti che sblocca</span></div></div>
+      <div class="azioni">${forma === 'clessidra' ? '' : '<button class="bt on" id="aCle">Apri nella clessidra</button>'}<button class="bt" id="aCop">Copia l'ordine di studio</button></div>
+      <h3 style="color:var(--prima)">Serve subito prima (${n.prima.length})</h3>${n.prima.map(x => rigaN(x, PRIMA[1])).join('') || '<p class="nota">Niente: è un punto di partenza.</p>'}
+      <h3 style="color:var(--dopo)">Si apre subito dopo (${n.dopo.length})</h3>${n.dopo.map(x => rigaN(x, DOPO[1])).join('') || '<p class="nota">Nessun argomento lo richiede direttamente.</p>'}
+      ${pr.length ? `<h3>Ordine di studio completo (${pr.length})</h3>${pr.map(x => rigaN(x)).join('')}` : ''}`;
+    setTimeout(() => { if ($('#aCle')) $('#aCle').onclick = () => vai(fuoco, 'clessidra'); if ($('#aCop')) $('#aCop').onclick = async e => { const b = e.currentTarget; try { await navigator.clipboard.writeText([...pr, n].map(x => `${x.id}\t${x.titolo}\t${livT(x)}`).join('\n')); b.textContent = 'Copiato'; } catch { b.textContent = 'Copia non consentita dal browser'; } setTimeout(() => b.textContent = "Copia l'ordine di studio", 1800); }; });
+  }
+  $('#corpo').innerHTML = h; $('#corpo').scrollTop = 0;
+}
+$('#pan').addEventListener('click', e => { const b = e.target.closest('[data-z]'); if (b) vai(dest[+b.dataset.z]); });
+$('#cerca').addEventListener('input', pannello);
+$('#cerca').addEventListener('keydown', e => { if (e.key === 'Enter') $('#corpo [data-z]')?.click(); });
+
+let tasto = null;
+const ferma = () => { clearInterval(tasto); tasto = null; $('#play').textContent = 'Fai crescere'; };
+$('#passo').oninput = e => { ferma(); passo = +e.target.value; aggiorna(); };
+$('#play').onclick = () => { if (tasto) return ferma(); passo = passo >= maxP ? 0 : passo; $('#passo').value = passo; aggiorna(); $('#play').textContent = 'Pausa'; tasto = setInterval(() => { if (passo >= maxP) return ferma(); passo++; $('#passo').value = passo; aggiorna(); }, 520); };
+$('#livelli').innerHTML = 'Livello ' + [['1', 'primo biennio'], ['2', 'triennio'], ['3', 'università'], ['4', 'specialistico']].map(([l, t]) => `<label title="${t}"><input type="checkbox" checked value="${l}">${l}</label>`).join('');
+$('#livelli').onchange = e => { const l = +e.target.value; e.target.checked ? livOn.add(l) : livOn.delete(l); aggiorna(); };
+
+function daHash() {
+  const [f, k] = decodeURIComponent(location.hash.slice(1)).split('/'), chi = k || (FORME[f] ? '' : f);
+  const x = I[chi] ? { t: 'nodo', n: I[chi] } : RAMI[chi] ? { t: 'ramo', id: chi } : AR[chi] ? { t: 'area', id: chi } : /^g[0-5]$/.test(chi || '') ? { t: 'gruppo', id: +chi[1] } : { t: 'tutto' };
+  vai(x, FORME[f] ? f : x.t === 'nodo' ? 'clessidra' : 'galassia');
+}
+const blocco = m => { const a = $('#avviso'); a.style.display = 'grid'; a.innerHTML = `<p>${m}<br><a href="../">Apri la mappa in due dimensioni</a></p>`; $('#info').textContent = ''; };
+try {
+  const r = await fetch('../grafo-informatica.json'); if (!r.ok) throw new Error('dati');
+  const d = await r.json(); prepara(d); $('#passo').max = passo = maxP; $('#passo').value = maxP;
+  $('#info').innerHTML = `${N.length.toLocaleString('it')} argomenti, versione ${d.versione}. <a href="../">Mappa 2D</a>`;
+  galassia(); torre(); citta();
+  try { avviaScena(); } catch { throw new Error('webgl'); }
+  if (W <= 900) $('#leg').open = false;
+  daHash(); addEventListener('hashchange', daHash);
+  window.__atlante = { galassia, N, archi, stato: () => ({ forma, fuoco, tM }) };
+} catch (e) { console.error(e); blocco(e.message === 'webgl' ? 'Questo browser non riesce a mostrare la grafica 3D.' : 'Non riesco a caricare i dati della mappa. Ricarica la pagina.'); }

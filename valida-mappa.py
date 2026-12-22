@@ -10,13 +10,24 @@ Con --esporta scrive (nella cartella corrente) grafo-informatica.json e grafo-in
 Formato riga: - **ID** Titolo · [livello] · ⟵ prerequisiti · ⟶ sblocca
 Un riferimento a un nodo intermedio (es. A5.3) vale come "tutti i suoi figli"."""
 import re, sys, json, csv
-VERSIONE_MAPPA = '0.6.2'  # versione della mappa (documento madre); aggiornarla a ogni rilascio
+VERSIONE_MAPPA = '0.7.0'  # versione della mappa (documento madre); aggiornarla a ogni rilascio
+# Livelli alti della gerarchia (gruppo -> area, con nome breve). I rami vengono dai titoli "## E6 ..." dei file di area.
+GRUPPI = [
+    ('Fondamenti', {'A': 'Matematica e logica', 'B': 'Informazione', 'F': 'Informatica teorica'}),
+    ('Hardware e sistemi', {'C': 'Fisica ed elettronica', 'D': 'Architettura', 'I': 'Sistemi operativi', 'R': 'Robotica e IoT'}),
+    ('Reti e sicurezza', {'J': 'Reti', 'M': 'Parallelo e cloud', 'N': 'Sicurezza'}),
+    ('Algoritmi e software', {'E': 'Algoritmi e dati', 'G': 'Linguaggi', 'H': 'Ingegneria del software', 'K': 'Web e app', 'L': 'Basi di dati', 'V': 'Sistemi informativi'}),
+    ('IA, media e scienze', {'O': 'Intelligenza artificiale', 'P': 'Lingua e NLP', 'Q': 'Grafica e interazione', 'S': 'Scienze', 'T': 'Quantistica'}),
+    ('Società e didattica', {'U': 'Società, etica, diritto', 'W': 'Didattica'}),
+]
 files = [f for f in sys.argv[1:] if not f.startswith('--')]
 export = '--esporta' in sys.argv
 ID = r'\b([A-W]\d+(?:\.\d+)*)'
-nodes, dup = {}, []
+nodes, dup, rami = {}, [], {}
 for f in files:
     for line in open(f, encoding='utf-8'):
+        h = re.match(r'#{2,3} ([A-W]\d+(?:\.\d+)*) (.+)', line)
+        if h: rami[h.group(1)] = re.sub(r'\s*\*\(.*?\)\*', '', h.group(2)).strip()
         m = re.match(r'- \*\*([A-W][\d.]+)\*\* (.*)', line)
         if not m: continue
         nid, rest = m.group(1), m.group(2)
@@ -47,6 +58,8 @@ for n in g:
     if not state.get(n): dfs(n, [])
 inv = [(n, q) for n in g for q in g[n] if nodes[n]['liv_min'] and nodes[q]['liv_min'] and nodes[n]['liv_min'] < nodes[q]['liv_min']]
 print(f"File: {len(files)}  Nodi: {len(nodes)}  Archi di prerequisito (espansi): {sum(len(v) for v in g.values())}")
+senza_titolo = sorted({re.match(r'[A-W]\d+', n).group() for n in nodes} - set(rami))
+print(f"Rami: {len(rami)}  Rami senza titolo: {senza_titolo or 'nessuno'}")
 print(f"Duplicati: {dup or 'nessuno'}")
 print(f"Prerequisiti inesistenti: {missing or 'nessuno'}")
 print(f"Riferimenti 'sblocca' inesistenti: {bad_out or 'nessuno'}")
@@ -60,7 +73,8 @@ for a in sorted(areas):
     print(f"  Area {a}: {len(k)} nodi")
 if export:
     for n in nodes: nodes[n]['prereq_espansi'] = g[n]; nodes[n]['profondita'] = depth[n]
-    json.dump({'versione': VERSIONE_MAPPA, 'formato': 'nodi con prerequisiti diretti ed espansi', 'nodi': list(nodes.values())}, open('grafo-informatica.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    json.dump({'versione': VERSIONE_MAPPA, 'formato': 'nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi',
+               'gruppi': [{'nome': n, 'aree': a} for n, a in GRUPPI], 'rami': rami, 'nodi': list(nodes.values())}, open('grafo-informatica.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     with open('grafo-informatica-nodi.csv', 'w', newline='', encoding='utf-8') as fh:
         w = csv.writer(fh); w.writerow(['id', 'area', 'titolo', 'liv_min', 'liv_max', 'profondita', 'prerequisiti_diretti'])
         for d in nodes.values(): w.writerow([d['id'], d['area'], d['titolo'], d['liv_min'], d['liv_max'], d['profondita'], ' '.join(d['prereq'])])

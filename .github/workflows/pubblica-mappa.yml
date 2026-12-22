@@ -35,7 +35,7 @@ jobs:
 
       - name: Prepara il sito
         run: |
-          cp sito/index.html _site/
+          cp -r sito/. _site/   # mappa 2D in /, Atlante 3D in /atlante/
           cp LICENSE LICENSE-codice _site/
           touch _site/.nojekyll
 
