@@ -1,6 +1,6 @@
 # Mappa della psicologia — Area J: Linguaggio e comunicazione
 
-**Versione:** 1.0 · **Data:** 22/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 1.1 · **Data:** 23/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre e convenzioni:** `mappa-psicologia.md`. Oltre ai segni delle altre mappe: `▸` tipo di contenuto, `⚖` stato delle prove.
 **Ambito:** linguaggio, lettura, comunicazione.
 
@@ -19,7 +19,7 @@
 - **J1.10** Linguaggio e cervello · [3] · ⟵ J1.2, D1.6 · ◇ lin · ▸ ricerca
 - **J1.11** Lingua e pensiero: l'ipotesi di Sapir-Whorf · [2] · ⟵ J1.1 · ⇄ con:A3.2 · ◇ lin, fil · ▸ ricerca · ⚖ discussa
 - **J1.12** Linguaggio interiore · [2–3] · ⟵ J1.1 · ◇ lin, fil · ▸ ricerca
-- **J1.13** Bilinguismo: effetti e miti · [2] · ⟵ J1.1 · ◇ lin · ▸ ricerca · ⚖ discussa
+- **J1.13** Bilinguismo: effetti e miti · [2] · ⟵ J1.1 · ◇ lin · ▸ ricerca · ⚖ ridimensionata
 
 ## J2 Acquisire il linguaggio
 - **J2.1** Tappe del linguaggio infantile · [1–2] · ⟵ J1.1 · ◇ lin · ▸ ricerca
@@ -35,7 +35,7 @@
 - **J3.1** Come il cervello impara a leggere · [2] · ⟵ J1.2 · ◇ lin · ▸ ricerca
 - **J3.2** Metodi per insegnare a leggere · [2–3] · ⟵ J3.1 · ◇ lin · ▸ ricerca
 - **J3.3** Comprensione del testo a scuola · [2] · ⟵ J1.6 · ⇄ con:W5.4 · ◇ lin · ▸ ricerca
-- **J3.4** Leggere su carta e su schermo · [2] · ⟵ J3.3 · ⇄ con:S9.10 · ◇ lin · ▸ ricerca · ⚖ discussa
+- **J3.4** Leggere su carta e su schermo · [2] · ⟵ J3.3 · ⇄ con:S9.10 · ◇ lin · ▸ ricerca · ⚖ replicata
 - **J3.5** Scrivere per pensare · [2] · ⟵ J1.6 · ⇄ con:B5.4 · ◇ lin · ▸ ricerca
 - **J3.6** Scrittura espressiva · [2–3] · ⟵ J3.5 · ≈ con:U9.5 · ▸ ricerca · ⚖ discussa
 

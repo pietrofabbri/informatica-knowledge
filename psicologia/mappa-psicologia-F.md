@@ -1,6 +1,6 @@
 # Mappa della psicologia — Area F: Attenzione e coscienza
 
-**Versione:** 1.0 · **Data:** 22/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 1.1 · **Data:** 23/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre e convenzioni:** `mappa-psicologia.md`. Oltre ai segni delle altre mappe: `▸` tipo di contenuto, `⚖` stato delle prove.
 **Ambito:** attenzione, controllo, mente che vaga, coscienza.
 
@@ -41,7 +41,7 @@
 ## F4 Coscienza
 - **F4.1** Livelli e contenuti della coscienza · [2] · ⟵ A1.8 · ≈ con:T6.10 · ◇ fil · ▸ teoria
 - **F4.2** Processi inconsci: che cosa si fa senza accorgersene · [2] · ⟵ F4.1 · ⇄ log:U2.3, con:G3.3 · ▸ teoria
-- **F4.3** Percezione subliminale: effetti reali e leggende · [2] · ⟵ F4.2 · ▸ teoria · ⚖ ridimensionata
+- **F4.3** Percezione subliminale: effetti reali e leggende · [2] · ⟵ F4.2 · ▸ teoria · ⚖ discussa
 - **F4.4** Visione cieca · [3] · ⟵ F4.2 · ▸ teoria
 - **F4.5** Correlati neurali della coscienza · [3] · ⟵ F4.1, D2.3 · ⇄ con:U2.6, con:T4.7 · ◇ fil · ▸ teoria
 - **F4.6** Spazio di lavoro globale · [3] · ⟵ F4.5 · ≈ con:T6.2 · ▸ teoria

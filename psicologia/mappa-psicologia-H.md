@@ -1,6 +1,6 @@
 # Mappa della psicologia — Area H: Memoria
 
-**Versione:** 1.0 · **Data:** 22/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 1.1 · **Data:** 23/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre e convenzioni:** `mappa-psicologia.md`. Oltre ai segni delle altre mappe: `▸` tipo di contenuto, `⚖` stato delle prove.
 **Ambito:** come si ricorda, si dimentica e si sbaglia.
 

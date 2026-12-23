@@ -133,7 +133,7 @@
    "codice": "psi",
    "nome": "Psicologia",
    "stato": "attiva",
-   "versione": "0.1.0",
+   "versione": "0.2.0",
    "cartella": "psicologia",
    "gruppi": [
     {
@@ -2494,6 +2494,13 @@
    "tipo": "vicino"
   },
   {
+   "da": "psi:C3.12",
+   "titolo_da": "Sondaggi d'opinione e misura degli atteggiamenti",
+   "a": "log:B7.3",
+   "titolo_a": "Leggere statistiche e grafici in un argomento",
+   "tipo": "vicino"
+  },
+  {
    "da": "psi:D1.1",
    "titolo_da": "Neuroni e sinapsi",
    "a": "inf:S3.1",
@@ -2912,6 +2919,13 @@
    "a": "con:T4.6",
    "titolo_a": "Privazione sensoriale",
    "tipo": "corrisponde"
+  },
+  {
+   "da": "psi:E3.11",
+   "titolo_da": "Disabilità visive e uditive: percezione e adattamento",
+   "a": "inf:Q8.7",
+   "titolo_a": "Accessibilità e progettazione inclusiva",
+   "tipo": "vicino"
   },
   {
    "da": "psi:E4.2",
@@ -5784,6 +5798,13 @@
    "tipo": "corrisponde"
   },
   {
+   "da": "psi:Q4.9",
+   "titolo_da": "Progettare luoghi di cura, scuole, residenze per anziani",
+   "a": "con:S8.3",
+   "titolo_a": "Stanze del silenzio in ospedali, aeroporti, scuole",
+   "tipo": "vicino"
+  },
+  {
    "da": "psi:R1.1",
    "titolo_da": "Psicologia dell'educazione: di che si occupa",
    "a": "con:W1.1",
@@ -6155,6 +6176,13 @@
    "tipo": "vicino"
   },
   {
+   "da": "psi:S4.12",
+   "titolo_da": "Tempo libero e ricreazione",
+   "a": "con:S4.16",
+   "titolo_a": "Ozio, noia, lentezza",
+   "tipo": "vicino"
+  },
+  {
    "da": "psi:T1.7",
    "titolo_da": "Attività fisica",
    "a": "con:W5.9",
@@ -6300,6 +6328,13 @@
    "a": "con:S4.12",
    "titolo_a": "Biofeedback e sensori: misurare per praticare?",
    "tipo": "vicino"
+  },
+  {
+   "da": "psi:T3.14",
+   "titolo_da": "Stress e sistema immunitario",
+   "a": "con:U6.2",
+   "titolo_a": "Infiammazione e sistema immunitario",
+   "tipo": "corrisponde"
   },
   {
    "da": "psi:U1.4",
@@ -6717,6 +6752,13 @@
   {
    "da": "psi:W2.9",
    "titolo_da": "Giustizia riparativa",
+   "a": "con:W8.5",
+   "titolo_a": "Giustizia, mediazione, conflitto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:W2.13",
+   "titolo_da": "Mediazione e risoluzione dei conflitti",
    "a": "con:W8.5",
    "titolo_a": "Giustizia, mediazione, conflitto",
    "tipo": "vicino"

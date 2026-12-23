@@ -1,6 +1,6 @@
 # Mappa della psicologia — Area D: Cervello e comportamento
 
-**Versione:** 1.0 · **Data:** 22/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 1.1 · **Data:** 23/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre e convenzioni:** `mappa-psicologia.md`. Oltre ai segni delle altre mappe: `▸` tipo di contenuto, `⚖` stato delle prove.
 **Ambito:** cervello, sonno, neuropsicologia.
 
@@ -19,6 +19,7 @@
 - **D1.10** Geni, ambiente, epigenetica · [3] · ⟵ D1.1 · ⇄ con:U6.3 · ▸ ricerca
 - **D1.11** Genetica del comportamento: ereditabilità e fraintendimenti · [3] · ⟵ D1.10, B2.11 · ▸ ricerca
 - **D1.12** Evoluzione del cervello · [2–3] · ⟵ D1.6 · ▸ ricerca
+- **D1.13** Sostanze tossiche nell'ambiente e sviluppo del cervello · [3] · ⟵ D1.9 · ▸ ricerca
 
 ## D2 Metodi delle neuroscienze
 - **D2.1** Lesioni e casi celebri: Broca, Gage, H.M. · [2] · ⟵ D1.6 · ▸ metodo

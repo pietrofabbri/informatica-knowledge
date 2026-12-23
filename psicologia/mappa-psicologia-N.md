@@ -1,6 +1,6 @@
 # Mappa della psicologia — Area N: Personalità e differenze individuali
 
-**Versione:** 1.0 · **Data:** 22/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 1.1 · **Data:** 23/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre e convenzioni:** `mappa-psicologia.md`. Oltre ai segni delle altre mappe: `▸` tipo di contenuto, `⚖` stato delle prove.
 **Ambito:** personalità, intelligenza, differenze.
 
@@ -20,7 +20,7 @@
 - **N1.11** Biologia della personalità · [3] · ⟵ N1.3, D1.11 · ▸ teoria
 - **N1.12** Personalità negli animali · [2] · ⟵ N1.3 · ▸ teoria
 - **N1.13** Tratti oscuri: narcisismo, machiavellismo, psicopatia · [3] · ⟵ N1.3 · ⇄ con:U3.7 · ▸ teoria
-- **N1.14** MBTI, enneagramma, test da rivista: perché diffidare · [2] · ⟵ N1.2, C2.1 · ▸ teoria · ⚖ smentita
+- **N1.14** MBTI, enneagramma, test da rivista: perché diffidare · [2] · ⟵ N1.2, C2.1 · ▸ teoria · ⚖ discussa
 - **N1.15** Astrologia ed effetto Barnum · [1] · ⟵ N1.1 · ▸ teoria · ⚖ replicata
 
 ## N2 Intelligenza
@@ -46,3 +46,4 @@
 - **N3.6** Persone altamente sensibili: costrutto e dibattito · [3] · ⟵ N1.3 · ▸ ricerca · ⚖ discussa
 - **N3.7** Mancinismo · [2] · ⟵ D1.7 · ▸ ricerca
 - **N3.8** Quanto spiegano le differenze individuali · [3] · ⟵ N1.8, C1.4 · ⇄ con:U3.11 · ▸ ricerca
+- **N3.9** Ruoli di genere: come si imparano, come cambiano · [2] · ⟵ N3.1 · ◇ fil · ▸ ricerca

@@ -1,6 +1,6 @@
 # Mappa della psicologia — Area T: Psicologia della salute
 
-**Versione:** 1.0 · **Data:** 22/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 1.1 · **Data:** 23/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre e convenzioni:** `mappa-psicologia.md`. Oltre ai segni delle altre mappe: `▸` tipo di contenuto, `⚖` stato delle prove.
 **Ambito:** salute, stress, malattia.
 
@@ -15,10 +15,10 @@
 - **T1.6** Alimentazione e rapporto con il cibo · [2] · ⟵ L3.1 · ▸ ricerca
 - **T1.7** Attività fisica · [1] · ⟵ T1.1 · ⇄ con:W5.9, con:C6.14 · ▸ ricerca
 - **T1.8** Comunicare in medicina · [2] · ⟵ J4.6 · ⇄ con:T9.7 · ▸ ricerca
-- **T1.9** Effetto placebo e nocebo · [2] · ⟵ E1.4, B2.2 · ≈ con:U1.3 · ▸ ricerca · ⚖ replicata
+- **T1.9** Effetto placebo e nocebo · [2] · ⟵ E1.4, B2.2 · ≈ con:U1.3 · ▸ ricerca · ⚖ ridimensionata
 - **T1.10** Dubbi sui vaccini · [2] · ⟵ T1.3, P2.7 · ▸ ricerca
 - **T1.11** Prevenzione e promozione della salute · [2] · ⟵ T1.1 · ▸ ricerca
-- **T1.12** Colloquio motivazionale · [3] · ⟵ T1.2 · ▸ ricerca · ⚖ replicata
+- **T1.12** Colloquio motivazionale · [3] · ⟵ T1.2 · ▸ ricerca · ⚖ discussa
 
 ## T2 Stress
 - **T2.1** Che cos'è lo stress · [1] · ⟵ A1.1 · ▸ ricerca
@@ -46,3 +46,6 @@
 - **T3.10** Sanità digitale e app per la salute mentale · [2] · ⟵ T1.11 · ⇄ con:S1.7, inf:V6.8 · ▸ ricerca · ⚖ discussa
 - **T3.11** Donazione, trapianti, decisioni difficili · [3] · ⟵ T3.1 · ◇ fil · ▸ ricerca
 - **T3.12** Biofeedback · [3] · ⟵ T2.7 · ⇄ con:S4.12 · ▸ ricerca
+- **T3.13** Cuore e psicologia: stress, depressione, riabilitazione · [3] · ⟵ T2.3 · ▸ ricerca
+- **T3.14** Stress e sistema immunitario · [3–4] · ⟵ T2.3 · ≈ con:U6.2 · ▸ ricerca
+- **T3.15** Interventi psicologici nelle malattie fisiche · [3] · ⟵ T3.1 · ▸ ricerca

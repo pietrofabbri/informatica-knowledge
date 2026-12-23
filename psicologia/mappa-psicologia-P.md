@@ -1,6 +1,6 @@
 # Mappa della psicologia — Area P: Psicologia sociale
 
-**Versione:** 1.0 · **Data:** 22/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 1.1 · **Data:** 23/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre e convenzioni:** `mappa-psicologia.md`. Oltre ai segni delle altre mappe: `▸` tipo di contenuto, `⚖` stato delle prove.
 **Ambito:** percezione degli altri, persuasione, gruppi, pregiudizio, vita digitale.
 
@@ -80,4 +80,4 @@
 - **P6.4** Anonimato e disinibizione · [2] · ⟵ P3.8 · ⇄ inf:U7.7 · ▸ ricerca
 - **P6.5** Uso problematico di internet e videogiochi · [2] · ⟵ L3.6 · ≈ inf:U7.6 · ▸ ricerca
 - **P6.6** Reputazione, visibilità, approvazione · [1–2] · ⟵ O1.7 · ⇄ inf:U7.1 · ▸ ricerca
-- **P6.7** Disconnettersi: effetti misurati · [2] · ⟵ F1.8 · ⇄ con:B8.5, con:S9.9 · ▸ ricerca · ⚖ discussa
+- **P6.7** Disconnettersi: effetti misurati · [2] · ⟵ F1.8 · ⇄ con:B8.5, con:S9.9 · ▸ ricerca · ⚖ non confermata

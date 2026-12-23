@@ -1,6 +1,6 @@
 # Mappa della psicologia — Area V: Psicoterapia e interventi
 
-**Versione:** 1.0 · **Data:** 22/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 1.1 · **Data:** 23/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre e convenzioni:** `mappa-psicologia.md`. Oltre ai segni delle altre mappe: `▸` tipo di contenuto, `⚖` stato delle prove.
 **Ambito:** psicoterapie e altri interventi.
 
@@ -80,3 +80,6 @@
 - **V5.10** Supervisione · [3] · ⟵ V1.2 · ⇄ con:V5.2 · ▸ pratica
 - **V5.11** Auto-aiuto e libri: come scegliere · [1–2] · ⟵ V1.9 · ⇄ con:W3.6, con:B10.4, con:B10.5 · ▸ pratica
 - **V5.12** Mindfulness in clinica · [3] · ⟵ V1.6, T2.8 · ⇄ con:U4.1 · ▸ pratica
+- **V5.13** Ipnosi clinica · [3] · ⟵ F5.1, V1.1 · ▸ pratica
+- **V5.14** Logopedia e psicologia: lavorare insieme · [3] · ⟵ U6.5 · ◇ lin · ▸ pratica
+- **V5.15** Tornare al lavoro dopo un disturbo psichico · [3] · ⟵ V5.8 · ▸ pratica

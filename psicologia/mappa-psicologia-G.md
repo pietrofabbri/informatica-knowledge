@@ -1,6 +1,6 @@
 # Mappa della psicologia — Area G: Apprendimento
 
-**Versione:** 1.0 · **Data:** 22/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 1.1 · **Data:** 23/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre e convenzioni:** `mappa-psicologia.md`. Oltre ai segni delle altre mappe: `▸` tipo di contenuto, `⚖` stato delle prove.
 **Ambito:** condizionamento, osservazione, metodo di studio, abitudini.
 
@@ -35,7 +35,7 @@
 - **G3.5** Difficoltà desiderabili · [2] · ⟵ G3.2 · ▸ pratica
 - **G3.6** Illusioni di aver capito: rileggere ed evidenziare · [1] · ⟵ G3.1 · ⇄ log:U4.3 · ▸ pratica
 - **G3.7** Prendere appunti: carta o tastiera · [1] · ⟵ G3.4 · ⇄ con:S9.10 · ▸ pratica · ⚖ discussa
-- **G3.8** Stili di apprendimento: perché è un mito · [1] · ⟵ G3.4 · ▸ pratica · ⚖ smentita
+- **G3.8** Stili di apprendimento: che cosa dicono le prove · [1] · ⟵ G3.4 · ▸ pratica · ⚖ non confermata
 - **G3.9** Esempi svolti e carico cognitivo · [2] · ⟵ H2.2 · ▸ pratica
 - **G3.10** Trasferimento: usare altrove ciò che si è imparato · [2–3] · ⟵ G3.5 · ⇄ log:U4.9 · ▸ pratica
 - **G3.11** Musica, telefono, ambiente di studio · [1] · ⟵ F1.6 · ▸ pratica
@@ -44,7 +44,7 @@
 - **G4.1** Come nasce un'abitudine · [1] · ⟵ G1.4 · ≈ con:W3.3 · ▸ ricerca
 - **G4.2** Cambiare un'abitudine · [1–2] · ⟵ G4.1 · ⇄ con:B7.1 · ▸ ricerca
 - **G4.3** Intenzioni "se... allora" · [1–2] · ⟵ G4.2 · ⇄ log:C1.5 · ▸ ricerca · ⚖ replicata
-- **G4.4** Pratica deliberata: quanto conta · [2] · ⟵ G4.1 · ⇄ con:T7.1 · ▸ ricerca · ⚖ discussa
+- **G4.4** Pratica deliberata: quanto conta · [2] · ⟵ G4.1 · ⇄ con:T7.1 · ▸ ricerca · ⚖ ridimensionata
 - **G4.5** Curve di apprendimento e plateau · [2] · ⟵ G4.1 · ⇄ con:T7.2 · ▸ ricerca
 - **G4.6** Memoria procedurale · [2] · ⟵ H1.3 · ▸ ricerca
 - **G4.7** Differenze tra esperti e principianti · [2] · ⟵ G4.4 · ⇄ log:F5.3 · ▸ ricerca

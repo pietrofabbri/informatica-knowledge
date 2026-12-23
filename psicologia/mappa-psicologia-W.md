@@ -1,6 +1,6 @@
 # Mappa della psicologia — Area W: Professione, applicazioni, didattica
 
-**Versione:** 1.0 · **Data:** 22/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 1.1 · **Data:** 23/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre e convenzioni:** `mappa-psicologia.md`. Oltre ai segni delle altre mappe: `▸` tipo di contenuto, `⚖` stato delle prove.
 **Ambito:** professione in Italia, psicologia giuridica, altri campi, didattica.
 
@@ -20,6 +20,7 @@
 - **W1.11** Benessere di chi cura · [2–3] · ⟵ S1.8 · ⇄ con:U10.7 · ▸ metodo
 - **W1.12** Comunicare la psicologia in pubblico · [2] · ⟵ W1.4, B4.11 · ▸ metodo
 - **W1.13** Uso dell'IA nella professione · [2–3] · ⟵ W1.5 · ⇄ inf:U4.13 · ▸ metodo
+- **W1.14** Disagio e dipendenze tra i professionisti: tutele · [3] · ⟵ W1.11 · ▸ metodo
 
 ## W2 Psicologia giuridica
 - **W2.1** Psicologia e diritto · [2] · ⟵ A1.4 · ▸ pratica
@@ -31,8 +32,12 @@
 - **W2.7** Vittimologia · [3] · ⟵ W2.1 · ▸ pratica
 - **W2.8** Valutazione del rischio di recidiva · [3–4] · ⟵ W2.1, C2.3 · ⇄ inf:U3.2 · ▸ pratica
 - **W2.9** Giustizia riparativa · [2–3] · ⟵ W2.1 · ⇄ con:W8.5 · ▸ pratica
-- **W2.10** Macchina della verità · [1–2] · ⟵ A1.6 · ▸ pratica · ⚖ smentita
+- **W2.10** Macchina della verità · [1–2] · ⟵ A1.6 · ▸ pratica · ⚖ non confermata
 - **W2.11** Radicalizzazione · [3] · ⟵ P4.5 · ▸ pratica
+- **W2.12** Psicologia e diritti civili · [3] · ⟵ W2.1 · ◇ fil · ▸ pratica
+- **W2.13** Mediazione e risoluzione dei conflitti · [2–3] · ⟵ W2.1, J4.7 · ⇄ con:W8.5 · ▸ pratica
+- **W2.14** Prevenire il crimine · [3] · ⟵ W2.8 · ▸ pratica
+- **W2.15** Psicologia della polizia e degli operatori della giustizia · [3] · ⟵ W2.1 · ▸ pratica
 
 ## W3 Altri campi
 - **W3.1** Psicologia del traffico · [2] · ⟵ S3.6 · ▸ ricerca
@@ -45,6 +50,7 @@
 - **W3.8** Psicologia comparata ed etologia · [2–3] · ⟵ A2.8 · ⇄ con:U6.7 · ▸ ricerca
 - **W3.9** Psicologia contemplativa · [3] · ⟵ F5.2 · ⇄ con:A2.1, con:U1.8 · ◇ fil · ▸ ricerca
 - **W3.10** Psicologia dello spazio e degli ambienti estremi · [3] · ⟵ O3.10 · ▸ ricerca
+- **W3.11** Motivazione e vita sociale negli animali · [2–3] · ⟵ W3.8 · ▸ ricerca
 
 ## W4 Insegnare la psicologia
 - **W4.1** Psicologia nel liceo delle scienze umane · [1–2] · ⟵ A1.4 · ▸ metodo

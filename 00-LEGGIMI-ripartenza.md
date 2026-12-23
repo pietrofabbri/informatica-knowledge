@@ -24,7 +24,7 @@ Usi previsti:
 |---|---|
 | `PROGETTO.md` | obiettivo generale, discipline, tipi di collegamento, come aggiungere una mappa |
 | `mappe.json` | elenco delle mappe: codice, versione, cartella, gruppi, nomi brevi delle aree |
-| `logica/` | mappa della logica: documento madre, 23 file di area, grafo esportato |
+| `logica/` | mappa della logica: documento madre, 23 file di area, fonti dei giudizi sulle prove (`fonti-prove.md` e `.json`), grafo esportato |
 | `contemplativi/` | mappa degli studi contemplativi: documento madre, 23 file di area, grafo esportato |
 | `psicologia/` | mappa della psicologia: documento madre, 23 file di area, grafo esportato |
 | `sito/insieme/` | **mappa complessiva** (<https://pietrofabbri.github.io/informatica-knowledge/insieme/>): ruota delle discipline. Vedi §6-ter |
@@ -159,6 +159,7 @@ Due viste dello stesso grafo unito, che la Action genera con `valida-mappa.py --
 | 0.7.1 | 22/12/2026 | Il repository diventa a più mappe: nasce la mappa della logica; pagine e validatore validi per ogni mappa; ponti tra discipline. Per l'informatica: 4 nodi nuovi e 3 titoli aggiornati (post-quantistica, decreti sull'IA, Indicazioni per i licei, dimostrazioni con l'IA). |
 | 0.7.2 | 22/12/2026 | Nasce la mappa degli studi contemplativi (1333 nodi, con i temi non legati a una tradizione); mappa complessiva a ruota e in 3D, che disegna solo il pezzo che si guarda; nuovo segno `⇄` (tema vicino) e tipo di contenuto `▸`; agganci dell'informatica verso linguistica, psicologia, filosofia. |
 | 0.7.3 | 22/12/2026 | Nasce la mappa della psicologia (1047 nodi) con lo stato delle prove `⚖`; 724 collegamenti nuovi, 549 dei 583 agganci in attesa risolti; colori fissi per disciplina nell'Atlante. |
+| 0.7.3 | 23/12/2026 | Psicologia v0.2.0: confronto con le categorie APA (28 nodi nuovi, 1075 in tutto), una fonte con DOI per ognuno dei 131 giudizi `⚖`, 14 giudizi corretti; il validatore controlla le fonti e il sito le mostra. Informatica invariata. |
 
 Il videogioco "I 5 duchi" è un progetto separato che usa questa mappa. **Non fa parte di questo pacchetto.**
 

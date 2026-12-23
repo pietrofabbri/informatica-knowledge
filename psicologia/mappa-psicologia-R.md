@@ -1,6 +1,6 @@
 # Mappa della psicologia — Area R: Educazione e scuola
 
-**Versione:** 1.0 · **Data:** 22/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 1.1 · **Data:** 23/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre e convenzioni:** `mappa-psicologia.md`. Oltre ai segni delle altre mappe: `▸` tipo di contenuto, `⚖` stato delle prove.
 **Ambito:** apprendere a scuola, classe, inclusione.
 
@@ -36,6 +36,7 @@
 - **R2.10** Programmi socio-emotivi: effetti · [3] · ⟵ K3.11, B4.6 · ⇄ con:U5.1 · ▸ ricerca · ⚖ replicata
 - **R2.11** Mindfulness a scuola · [3] · ⟵ R2.10 · ≈ con:U5.1, con:U5.2, con:U5.3 · ▸ ricerca · ⚖ ridimensionata
 - **R2.12** Debate e discussione · [2] · ⟵ J4.7 · ⇄ log:W4.4 · ▸ ricerca
+- **R2.13** Dirigere una scuola: organizzazione e clima · [3] · ⟵ R2.1 · ▸ ricerca
 
 ## R3 Bisogni educativi e inclusione
 - **R3.1** Inclusione: principi · [2] · ⟵ N3.5 · ◇ fil · ▸ pratica

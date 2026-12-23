@@ -1,6 +1,6 @@
 # Mappa della psicologia — Area U: Psicopatologia
 
-**Versione:** 1.0 · **Data:** 22/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 1.1 · **Data:** 23/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre e convenzioni:** `mappa-psicologia.md`. Oltre ai segni delle altre mappe: `▸` tipo di contenuto, `⚖` stato delle prove.
 **Ambito:** disturbi mentali: concetti e quadri. Descrive, non serve per fare diagnosi.
 
@@ -22,6 +22,7 @@
 - **U1.13** Cercarsi una diagnosi in rete: aiuti e trappole · [1–2] · ⟵ U1.4 · ⇄ inf:U7.3 · ▸ teoria
 - **U1.14** Formulazione del caso · [3–4] · ⟵ U1.8 · ▸ teoria
 - **U1.15** "Un disagio per tutto": medicalizzare la vita · [3] · ⟵ U1.8 · ◇ fil · ▸ teoria
+- **U1.16** Dove si cura: ambulatorio, ospedale, comunità, domicilio · [2] · ⟵ U1.3 · ▸ teoria
 
 ## U2 Ansia, trauma, ossessioni
 - **U2.1** Ansia: quando diventa un disturbo · [1–2] · ⟵ K2.1 · ▸ clinica
@@ -67,6 +68,7 @@
 - **U5.6** Disturbi dell'alimentazione: modelli e cure · [3] · ⟵ U5.5 · ▸ clinica
 - **U5.7** Immagine del corpo e media · [1] · ⟵ E1.1 · ▸ clinica
 - **U5.8** Ansia per la salute · [2–3] · ⟵ U2.1 · ▸ clinica
+- **U5.9** Percorsi di riabilitazione dalle dipendenze · [3] · ⟵ U5.2 · ▸ clinica
 
 ## U6 Età evolutiva
 - **U6.1** Disturbi del neurosviluppo: quadro · [2] · ⟵ M1.9 · ▸ clinica
@@ -79,3 +81,5 @@
 - **U6.8** Esperienze avverse nell'infanzia · [2] · ⟵ M1.8 · ▸ clinica
 - **U6.9** Maltrattamento: segnali e obblighi di chi se ne accorge · [2] · ⟵ U6.8 · ▸ clinica
 - **U6.10** Aumento delle diagnosi: perché · [2–3] · ⟵ U6.3 · ▸ clinica · ⚖ discussa
+- **U6.11** Delinquenza minorile · [3] · ⟵ U6.6 · ▸ clinica
+- **U6.12** Balbuzie e altri disturbi della comunicazione · [2–3] · ⟵ U6.5 · ◇ lin · ▸ clinica

@@ -23,7 +23,9 @@ window.Mappe = (() => {
     return dati;
   }
   const TIPI = { metodo: 'metodo', storia: 'storia', pratica: 'pratica', tradizione: 'tradizione, scuola o maestro', dottrina: 'dottrina: la mappa la descrive, non la sostiene', ricerca: 'ricerca: risultati e dibattiti, sempre provvisori', teoria: 'teoria: un modello, con le sue critiche', clinica: 'clinica: descrive, non serve per fare diagnosi' };
-  const PROVE = { replicata: 'effetto ritrovato più volte', discussa: 'risultati contrastanti o interpretazione aperta', ridimensionata: 'effetto più piccolo o più limitato di quanto si racconta', 'smentita in parte': 'la versione popolare è sbagliata, resta un nucleo valido', 'non confermata': 'le repliche ampie non lo hanno ritrovato, o quasi', smentita: 'convinzione diffusa, contraddetta dalle prove' };
+  const LETTURA = { intero: 'letto per intero', riassunto: 'letto il riassunto', estratto: 'letta parte del riassunto', scheda: 'non letto, solo la scheda' };
+  const fonti = n => (n.fonti || []).map(x => `<p class="ponte">${/^10\.[^\s"<>]+$/.test(x.doi) ? `<a href="https://doi.org/${encodeURI(x.doi)}" target="_blank" rel="noopener">${esc(x.autore)} ${esc(String(x.anno))}</a>` : esc(x.autore)}: ${esc(x.esito)}. <span>(${LETTURA[x.lettura] || ''}${x.avviso ? '; ' + esc(x.avviso) : ''})</span></p>`).join('') + (n.giudizio === 'parziale' ? '<p class="ponte"><span>Queste fonti sostengono il giudizio solo in parte.</span></p>' : '');
+  const PROVE = { replicata: 'effetto ritrovato più volte', discussa: 'risultati contrastanti o interpretazione aperta', ridimensionata: 'effetto più piccolo o più limitato di quanto si racconta', 'smentita in parte': 'la versione popolare è sbagliata, resta un nucleo valido', 'non confermata': 'le verifiche non lo hanno ritrovato, o mancano prove adeguate', smentita: 'convinzione diffusa, contraddetta dalle prove' };
   // codici delle discipline a cui un nodo è collegato: ponti già fatti e agganci previsti
   const discipline = n => new Set([...(ponti[n.id] || []).map(p => p.codice), ...(n.agganci || [])]);
   const diCodice = c => Object.values(info).find(m => m.codice === c)?.nome || c;
@@ -38,7 +40,7 @@ window.Mappe = (() => {
   // blocco per il pannello di un nodo; hash = come la pagina scrive un nodo nell'indirizzo
   function blocco(n, hash) {
     const p = ponti[n.id] || [], a = (n.agganci || []).map(diCodice); if (!p.length && !a.length && !n.tipo && !n.prove) return ''; const fr = { corrisponde: 'stesso tema', vicino: 'tema vicino', richiede: 'prerequisito', 'serve a': 'serve a' };
-    const tipo = n.tipo ? `<p class="ponte"><span>Tipo di contenuto:</span> ${TIPI[n.tipo] || esc(n.tipo)}</p>` : '', prove = n.prove ? `<p class="ponte"><span>Stato delle prove:</span> <b>${esc(n.prove)}</b>: ${PROVE[n.prove] || ''}</p>` : '';
+    const tipo = n.tipo ? `<p class="ponte"><span>Tipo di contenuto:</span> ${TIPI[n.tipo] || esc(n.tipo)}</p>` : '', prove = n.prove ? `<p class="ponte"><span>Stato delle prove:</span> <b>${esc(n.prove)}</b>: ${PROVE[n.prove] || ''}</p>${fonti(n)}` : '';
     return tipo + prove + (p.length || a.length ? '<h3>Ponti con altre discipline</h3>' : '') + p.map(x => `<p class="ponte"><a href="${url(x.mappa, '#' + hash(x.id))}">${esc(diCodice(x.codice))} ${x.id.replace(/^[a-z]{3}:/, '')}</a> ${esc(x.titolo)} <span>${fr[x.tipo]}</span></p>`).join('') + (a.length ? `<p class="ponte"><span>Ancora da collegare:</span> ${esc(a.join(', ').toLowerCase())}</p>` : '');
   }
   return { get ponti() { return elenco; }, get info() { return info; }, esc, nome, carica, scelta, opzioni, blocco, discipline, url, diCodice };

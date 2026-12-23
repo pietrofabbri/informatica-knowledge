@@ -1,6 +1,6 @@
 # Mappa della psicologia — Area C: Statistica e misura psicologica
 
-**Versione:** 1.0 · **Data:** 22/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 1.1 · **Data:** 23/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre e convenzioni:** `mappa-psicologia.md`. Oltre ai segni delle altre mappe: `▸` tipo di contenuto, `⚖` stato delle prove.
 **Ambito:** statistica, misura dei costrutti, strumenti.
 
@@ -39,7 +39,7 @@
 
 ## C3 Strumenti
 - **C3.1** Test di livello e test di personalità · [2] · ⟵ C2.1 · ▸ metodo
-- **C3.2** Test proiettivi: usi e critiche · [3] · ⟵ C3.1 · ▸ metodo · ⚖ discussa
+- **C3.2** Test proiettivi: usi e critiche · [3] · ⟵ C3.1 · ▸ metodo · ⚖ ridimensionata
 - **C3.3** Colloquio strutturato e semistrutturato · [3] · ⟵ B2.9 · ▸ metodo
 - **C3.4** Tempi di reazione · [2] · ⟵ B2.1 · ⇄ inf:Q8.9 · ▸ metodo
 - **C3.5** Tracciamento dello sguardo · [3] · ⟵ B2.1 · ⇄ inf:Q15.5 · ▸ metodo
@@ -48,3 +48,5 @@
 - **C3.8** Diari e autovalutazioni · [1–2] · ⟵ B2.8 · ⇄ con:W3.4 · ▸ metodo
 - **C3.9** Dati digitali e comportamento in rete · [3] · ⟵ B2.13 · ⇄ inf:Q15.5 · ▸ metodo
 - **C3.10** Analisi automatica del linguaggio in psicologia · [3–4] · ⟵ C3.9 · ⇄ con:U8.4, inf:P8.1 · ◇ lin · ▸ metodo
+- **C3.11** Scale di sviluppo e prove sensoriali e motorie · [3] · ⟵ C2.4 · ▸ metodo
+- **C3.12** Sondaggi d'opinione e misura degli atteggiamenti · [2] · ⟵ B2.8 · ⇄ log:B7.3 · ▸ metodo

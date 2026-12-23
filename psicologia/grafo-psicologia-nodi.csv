@@ -138,6 +138,8 @@ C3.7,C,Misure implicite: che cosa misurano,3,3,7,C3.4
 C3.8,C,Diari e autovalutazioni,1,2,5,B2.8
 C3.9,C,Dati digitali e comportamento in rete,3,3,7,B2.13
 C3.10,C,Analisi automatica del linguaggio in psicologia,3,4,8,C3.9
+C3.11,C,Scale di sviluppo e prove sensoriali e motorie,3,3,4,C2.4
+C3.12,C,Sondaggi d'opinione e misura degli atteggiamenti,2,2,5,B2.8
 D1.1,D,Neuroni e sinapsi,1,2,2,A1.5
 D1.2,D,Neurotrasmettitori,2,2,3,D1.1
 D1.3,D,Il sistema nervoso centrale e periferico,1,2,3,D1.1
@@ -150,6 +152,7 @@ D1.9,D,Plasticità cerebrale,2,2,3,D1.1
 D1.10,D,"Geni, ambiente, epigenetica",3,3,3,D1.1
 D1.11,D,Genetica del comportamento: ereditabilità e fraintendimenti,3,3,7,D1.10 B2.11
 D1.12,D,Evoluzione del cervello,2,3,5,D1.6
+D1.13,D,Sostanze tossiche nell'ambiente e sviluppo del cervello,3,3,4,D1.9
 D2.1,D,"Lesioni e casi celebri: Broca, Gage, H.M.",2,2,5,D1.6
 D2.2,D,Elettroencefalogramma e potenziali evocati,3,3,5,D1.6
 D2.3,D,Risonanza magnetica funzionale: che cosa mostra,3,3,5,D1.6
@@ -219,6 +222,7 @@ E3.7,E,Integrazione tra i sensi,3,3,3,E3.1
 E3.8,E,Sinestesia,3,3,4,E3.7
 E3.9,E,Sostituzione sensoriale,3,3,4,E3.7
 E3.10,E,Deprivazione sensoriale,3,3,3,E1.5
+E3.11,E,Disabilità visive e uditive: percezione e adattamento,2,2,3,E3.1
 E4.1,E,Schema corporeo e immagine del corpo,2,3,3,E3.6
 E4.2,E,Mano di gomma e confini del corpo,3,3,4,E4.1
 E4.3,E,Esperienze fuori dal corpo,3,4,5,E4.2
@@ -303,7 +307,7 @@ G3.4,G,Spiegare a sé stessi e fare domande,1,1,3,G3.1
 G3.5,G,Difficoltà desiderabili,2,2,3,G3.2
 G3.6,G,Illusioni di aver capito: rileggere ed evidenziare,1,1,3,G3.1
 G3.7,G,Prendere appunti: carta o tastiera,1,1,4,G3.4
-G3.8,G,Stili di apprendimento: perché è un mito,1,1,4,G3.4
+G3.8,G,Stili di apprendimento: che cosa dicono le prove,1,1,4,G3.4
 G3.9,G,Esempi svolti e carico cognitivo,2,2,4,H2.2
 G3.10,G,Trasferimento: usare altrove ciò che si è imparato,2,3,4,G3.5
 G3.11,G,"Musica, telefono, ambiente di studio",1,1,3,F1.6
@@ -620,6 +624,7 @@ N3.5,N,Neurodiversità: un cambio di prospettiva,2,2,2,N1.1
 N3.6,N,Persone altamente sensibili: costrutto e dibattito,3,3,4,N1.3
 N3.7,N,Mancinismo,2,2,6,D1.7
 N3.8,N,Quanto spiegano le differenze individuali,3,3,5,N1.8 C1.4
+N3.9,N,"Ruoli di genere: come si imparano, come cambiano",2,2,5,N3.1
 O1.1,O,Io e me: William James,2,2,3,A2.7
 O1.2,O,Riconoscersi allo specchio,1,2,3,M2.2
 O1.3,O,Concetto di sé,1,1,2,N1.1
@@ -744,6 +749,7 @@ Q3.6,Q,Disuguaglianze e salute mentale,2,3,3,Q3.1
 Q3.7,Q,Emergenze e catastrofi: primo soccorso psicologico,2,3,3,Q3.1
 Q3.8,Q,Carcere,3,3,3,Q3.1
 Q3.9,Q,"Quartieri, periferie, servizi",2,2,3,Q3.1
+Q3.10,Q,"Sostegno da non professionisti: volontari, pari, comunità religiose",2,2,4,Q3.5
 Q4.1,Q,Psicologia ambientale,2,2,2,A1.4
 Q4.2,Q,"Folla, rumore, spazio personale",1,2,1,A1.1
 Q4.3,Q,Natura e benessere,2,2,3,Q4.1
@@ -752,6 +758,8 @@ Q4.5,Q,Comportamenti a favore dell'ambiente,2,2,3,Q4.1
 Q4.6,Q,Ansia climatica,2,2,3,Q4.1
 Q4.7,Q,Perché rimandiamo il problema del clima,2,2,6,Q4.5 I4.6
 Q4.8,Q,Architettura e mente,3,3,2,Q4.2
+Q4.9,Q,"Progettare luoghi di cura, scuole, residenze per anziani",3,3,3,Q4.8
+Q4.10,Q,Partecipare al progetto di quartieri e città,2,2,3,Q4.1
 R1.1,R,Psicologia dell'educazione: di che si occupa,1,2,2,A1.4
 R1.2,R,Conoscenze precedenti e misconcezioni,2,2,3,I1.4
 R1.3,R,Carico cognitivo in classe,2,2,5,G3.9
@@ -779,6 +787,7 @@ R2.9,R,Educazione affettiva e alla sessualità,2,2,4,M3.7
 R2.10,R,Programmi socio-emotivi: effetti,3,3,9,K3.11 B4.6
 R2.11,R,Mindfulness a scuola,3,3,10,R2.10
 R2.12,R,Debate e discussione,2,2,4,J4.7
+R2.13,R,Dirigere una scuola: organizzazione e clima,3,3,4,R2.1
 R3.1,R,Inclusione: principi,2,2,3,N3.5
 R3.2,R,"Dislessia, disortografia, discalculia, disgrafia",2,2,4,J3.1
 R3.3,R,Strumenti compensativi e misure dispensative,2,2,5,R3.2
@@ -809,6 +818,8 @@ S1.15,S,Orientamento e carriera,2,2,5,M3.10
 S1.16,S,Disoccupazione,2,2,3,S1.1
 S1.17,S,Riunioni efficaci,2,2,4,S1.9
 S1.18,S,Mobbing e molestie,2,2,3,S1.1
+S1.19,S,Formare chi dirige,3,3,4,S1.10
+S1.20,S,Sicurezza sul lavoro: comportamenti e clima,2,3,9,S3.2
 S2.1,S,Comportamento del consumatore,2,2,3,P2.6
 S2.2,S,Denaro e felicità,2,2,4,K4.2
 S2.3,S,Prezzi e percezione,2,2,4,I3.3
@@ -838,6 +849,7 @@ S4.8,S,Studiare musica rende più intelligenti?,2,2,5,S4.6
 S4.9,S,Danza e movimento espressivo,2,2,6,E5.3
 S4.10,S,"Cinema, letteratura, immedesimazione",2,2,2,P1.11
 S4.11,S,Psicologia del viaggio e del turismo,2,2,3,Q4.1
+S4.12,S,Tempo libero e ricreazione,1,2,4,K4.9
 T1.1,T,Salute: più che assenza di malattia,1,1,1,A1.1
 T1.2,T,Modelli di cambiamento dei comportamenti,2,3,8,L2.6
 T1.3,T,Credenze sulla salute,2,2,5,I6.6
@@ -873,6 +885,9 @@ T3.9,T,Psicologia delle cure primarie,2,3,4,T1.8
 T3.10,T,Sanità digitale e app per la salute mentale,2,2,3,T1.11
 T3.11,T,"Donazione, trapianti, decisioni difficili",3,3,3,T3.1
 T3.12,T,Biofeedback,3,3,4,T2.7
+T3.13,T,"Cuore e psicologia: stress, depressione, riabilitazione",3,3,6,T2.3
+T3.14,T,Stress e sistema immunitario,3,4,6,T2.3
+T3.15,T,Interventi psicologici nelle malattie fisiche,3,3,3,T3.1
 U1.1,U,Che cosa si intende per disturbo mentale,2,2,3,A4.8
 U1.2,U,Storia della follia e delle istituzioni,2,2,4,U1.1
 U1.3,U,Legge Basaglia (1978) e servizi di salute mentale,1,2,2,A1.3
@@ -888,6 +903,7 @@ U1.12,U,Comorbilità,3,3,5,U1.5
 U1.13,U,Cercarsi una diagnosi in rete: aiuti e trappole,1,2,3,U1.4
 U1.14,U,Formulazione del caso,3,4,6,U1.8
 U1.15,U,"""Un disagio per tutto"": medicalizzare la vita",3,3,6,U1.8
+U1.16,U,"Dove si cura: ambulatorio, ospedale, comunità, domicilio",2,2,3,U1.3
 U2.1,U,Ansia: quando diventa un disturbo,1,2,4,K2.1
 U2.2,U,Fobie specifiche,1,2,5,U2.1
 U2.3,U,Ansia sociale,1,2,5,U2.1
@@ -925,6 +941,7 @@ U5.5,U,Disturbi dell'alimentazione: riconoscere e chiedere aiuto,2,2,5,T1.6
 U5.6,U,Disturbi dell'alimentazione: modelli e cure,3,3,6,U5.5
 U5.7,U,Immagine del corpo e media,1,1,2,E1.1
 U5.8,U,Ansia per la salute,2,3,5,U2.1
+U5.9,U,Percorsi di riabilitazione dalle dipendenze,3,3,8,U5.2
 U6.1,U,Disturbi del neurosviluppo: quadro,2,2,3,M1.9
 U6.2,U,Autismo,2,2,4,U6.1
 U6.3,U,ADHD,2,2,4,U6.1
@@ -935,6 +952,8 @@ U6.7,U,Ansia e paure nei bambini,1,2,4,K2.1
 U6.8,U,Esperienze avverse nell'infanzia,2,2,3,M1.8
 U6.9,U,Maltrattamento: segnali e obblighi di chi se ne accorge,2,2,4,U6.8
 U6.10,U,Aumento delle diagnosi: perché,2,3,5,U6.3
+U6.11,U,Delinquenza minorile,3,3,4,U6.6
+U6.12,U,Balbuzie e altri disturbi della comunicazione,2,3,5,U6.5
 V1.1,V,Che cos'è una psicoterapia,1,2,2,A1.3
 V1.2,V,Alleanza terapeutica,2,3,3,V1.1
 V1.3,V,Le terapie si equivalgono? Il verdetto di Dodo,3,4,9,V1.2 B4.6
@@ -1000,6 +1019,9 @@ V5.9,V,Gruppi di mutuo aiuto,2,2,4,Q3.5
 V5.10,V,Supervisione,3,3,4,V1.2
 V5.11,V,Auto-aiuto e libri: come scegliere,1,2,3,V1.9
 V5.12,V,Mindfulness in clinica,3,3,10,V1.6 T2.8
+V5.13,V,Ipnosi clinica,3,3,6,F5.1 V1.1
+V5.14,V,Logopedia e psicologia: lavorare insieme,3,3,5,U6.5
+V5.15,V,Tornare al lavoro dopo un disturbo psichico,3,3,4,V5.8
 W1.1,W,Percorso: laurea triennale e magistrale,1,2,2,A1.3
 W1.2,W,Laurea abilitante e tirocinio pratico-valutativo (legge 163/2021),2,2,3,W1.1
 W1.3,W,Albo e Ordine,2,2,4,W1.2
@@ -1013,6 +1035,7 @@ W1.10,W,Limiti della competenza e invio,2,2,6,W1.4
 W1.11,W,Benessere di chi cura,2,3,4,S1.8
 W1.12,W,Comunicare la psicologia in pubblico,2,2,6,W1.4 B4.11
 W1.13,W,Uso dell'IA nella professione,2,3,7,W1.5
+W1.14,W,Disagio e dipendenze tra i professionisti: tutele,3,3,5,W1.11
 W2.1,W,Psicologia e diritto,2,2,2,A1.4
 W2.2,W,Interrogare un testimone,3,3,5,H3.5
 W2.3,W,False confessioni,3,3,6,W2.2
@@ -1024,6 +1047,10 @@ W2.8,W,Valutazione del rischio di recidiva,3,4,7,W2.1 C2.3
 W2.9,W,Giustizia riparativa,2,3,3,W2.1
 W2.10,W,Macchina della verità,1,2,3,A1.6
 W2.11,W,Radicalizzazione,3,3,6,P4.5
+W2.12,W,Psicologia e diritti civili,3,3,3,W2.1
+W2.13,W,Mediazione e risoluzione dei conflitti,2,3,4,W2.1 J4.7
+W2.14,W,Prevenire il crimine,3,3,8,W2.8
+W2.15,W,Psicologia della polizia e degli operatori della giustizia,3,3,3,W2.1
 W3.1,W,Psicologia del traffico,2,2,4,S3.6
 W3.2,W,Psicologia militare e della pace,3,3,8,P4.7
 W3.3,W,Psicologia politica,3,3,7,P4.9
@@ -1034,6 +1061,7 @@ W3.7,W,Psicologia computazionale e psichiatria computazionale,4,4,7,W3.6
 W3.8,W,Psicologia comparata ed etologia,2,3,3,A2.8
 W3.9,W,Psicologia contemplativa,3,3,4,F5.2
 W3.10,W,Psicologia dello spazio e degli ambienti estremi,3,3,3,O3.10
+W3.11,W,Motivazione e vita sociale negli animali,2,3,4,W3.8
 W4.1,W,Psicologia nel liceo delle scienze umane,1,2,2,A1.4
 W4.2,W,Insegnare con esperimenti semplici,1,1,3,B1.1
 W4.3,W,Smontare un mito in classe,1,1,3,A1.6

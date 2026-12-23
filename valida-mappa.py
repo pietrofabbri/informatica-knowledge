@@ -56,7 +56,7 @@ if '--insieme' in sys.argv:
         rami.update({c + r: t for r, t in d['rami'].items()})
         for n in d['nodi']:
             est = lambda l: [x if re.match(EST, x) else c + x for x in l]
-            nodi.append({**{q: n[q] for q in ('titolo', 'liv_min', 'liv_max', 'profondita', 'agganci', 'tipo', 'prove')}, 'id': c + n['id'], 'area': c + n['area'], 'prereq': est(n['prereq']), 'prereq_espansi': est(n['prereq_espansi'])})
+            nodi.append({**{q: n[q] for q in ('titolo', 'liv_min', 'liv_max', 'profondita', 'agganci', 'tipo', 'prove', 'fonti', 'giudizio') if q in n}, 'id': c + n['id'], 'area': c + n['area'], 'prereq': est(n['prereq']), 'prereq_espansi': est(n['prereq_espansi'])})
     json.dump({'mappa': 'insieme', 'nome': 'Tutte le discipline', 'codice': '', 'versione': ' + '.join(f"{v['nome'].lower()} {v['versione']}" for v in MAPPE.values() if v['stato'] == 'attiva'),
                'gruppi': gruppi, 'rami': rami, 'nodi': nodi}, open('grafo-insieme.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print(f'grafo-insieme.json: {len(nodi)} nodi, {len(gruppi)} discipline'); sys.exit(0)
@@ -84,6 +84,12 @@ for f in files:
 areas = {n[0] for n in nodes}
 def expand(p): return [p] if p in nodes else [k for k in nodes if k.startswith(p + '.')]
 estern = leggi_ponti(MAPPA); cache = {}; ponti_rotti = []; tipi_errati = []
+FONTI = os.path.join(QUI, MAPPE[MAPPA]['cartella'], 'fonti-prove.json')   # facoltativo: se c'è, ogni nodo con ⚖ deve avere almeno una fonte con DOI, e viceversa
+fonti = json.load(open(FONTI, encoding='utf-8')) if os.path.exists(FONTI) else None
+if fonti is not None:
+    con_prove = {n for n, x in estern.items() if x[6]}
+    tipi_errati += [(n, 'stato delle prove senza fonte, o fonte senza stato') for n in sorted(con_prove ^ set(fonti))]
+    tipi_errati += [(n, 'fonte incompleta') for n, v in fonti.items() if not v['fonti'] or not all(x.get('doi', '').startswith('10.') and x.get('esito') and x.get('lettura') in ('intero', 'riassunto', 'estratto', 'scheda') for x in v['fonti'])]
 for n, (_, pari, pre, ganci, vicini, tipo, prove) in estern.items():
     if tipo and tipo not in TIPI: tipi_errati.append((n, tipo))
     if prove and prove not in PROVE: tipi_errati.append((n, prove))
@@ -124,6 +130,7 @@ for a in sorted(areas):
     print(f"  Area {a}: {len(k)} nodi")
 if export:
     for n in nodes: nodes[n]['prereq_espansi'] = g[n]; nodes[n]['profondita'] = depth[n]; nodes[n]['corrisponde'], nodes[n]['richiede'], nodes[n]['agganci'], nodes[n]['vicini'], nodes[n]['tipo'], nodes[n]['prove'] = estern[n][1:]
+    for n, v in (fonti or {}).items(): nodes[n]['fonti'], nodes[n]['giudizio'] = v['fonti'], v['giudizio']
     json.dump({'mappa': MAPPA, 'nome': CFG['nome'], 'codice': CFG['codice'], 'versione': CFG['versione'], 'formato': 'nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi',
                'gruppi': CFG['gruppi'], 'rami': rami, 'nodi': list(nodes.values())}, open(f'grafo-{MAPPA}.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     with open(f'grafo-{MAPPA}-nodi.csv', 'w', newline='', encoding='utf-8') as fh:

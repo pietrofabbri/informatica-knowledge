@@ -1,6 +1,6 @@
 # Mappa della psicologia — Area O: Sé, identità, relazioni strette
 
-**Versione:** 1.0 · **Data:** 22/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 1.1 · **Data:** 23/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre e convenzioni:** `mappa-psicologia.md`. Oltre ai segni delle altre mappe: `▸` tipo di contenuto, `⚖` stato delle prove.
 **Ambito:** sé, identità, relazioni strette.
 
@@ -10,7 +10,7 @@
 - **O1.1** Io e me: William James · [2] · ⟵ A2.7 · ◇ fil · ▸ teoria
 - **O1.2** Riconoscersi allo specchio · [1–2] · ⟵ M2.2 · ▸ teoria
 - **O1.3** Concetto di sé · [1] · ⟵ N1.1 · ▸ teoria
-- **O1.4** Autostima: benefici reali e promesse · [1–2] · ⟵ O1.3 · ▸ teoria · ⚖ ridimensionata
+- **O1.4** Autostima: benefici reali e promesse · [1–2] · ⟵ O1.3 · ▸ teoria · ⚖ discussa
 - **O1.5** Sé reale, ideale, doveroso · [2] · ⟵ O1.3 · ▸ teoria
 - **O1.6** Confronto sociale · [1–2] · ⟵ O1.3 · ▸ teoria
 - **O1.7** Presentarsi agli altri · [1–2] · ⟵ O1.3 · ⇄ inf:U7.1 · ▸ teoria

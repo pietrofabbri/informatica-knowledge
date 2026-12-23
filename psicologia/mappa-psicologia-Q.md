@@ -1,6 +1,6 @@
 # Mappa della psicologia — Area Q: Cultura, comunità, ambiente
 
-**Versione:** 1.0 · **Data:** 22/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 1.1 · **Data:** 23/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre e convenzioni:** `mappa-psicologia.md`. Oltre ai segni delle altre mappe: `▸` tipo di contenuto, `⚖` stato delle prove.
 **Ambito:** cultura, religione, comunità, ambiente.
 
@@ -36,6 +36,7 @@
 - **Q3.7** Emergenze e catastrofi: primo soccorso psicologico · [2–3] · ⟵ Q3.1 · ▸ pratica
 - **Q3.8** Carcere · [3] · ⟵ Q3.1 · ⇄ con:V4.10 · ▸ pratica
 - **Q3.9** Quartieri, periferie, servizi · [2] · ⟵ Q3.1 · ▸ pratica
+- **Q3.10** Sostegno da non professionisti: volontari, pari, comunità religiose · [2] · ⟵ Q3.5 · ▸ pratica
 
 ## Q4 Ambiente
 - **Q4.1** Psicologia ambientale · [2] · ⟵ A1.4 · ▸ ricerca
@@ -46,3 +47,5 @@
 - **Q4.6** Ansia climatica · [2] · ⟵ Q4.1 · ≈ con:S7.8 · ▸ ricerca
 - **Q4.7** Perché rimandiamo il problema del clima · [2] · ⟵ Q4.5, I4.6 · ▸ ricerca
 - **Q4.8** Architettura e mente · [3] · ⟵ Q4.2 · ≈ con:S8.7 · ▸ ricerca
+- **Q4.9** Progettare luoghi di cura, scuole, residenze per anziani · [3] · ⟵ Q4.8 · ⇄ con:S8.3 · ▸ ricerca
+- **Q4.10** Partecipare al progetto di quartieri e città · [2] · ⟵ Q4.1 · ▸ ricerca

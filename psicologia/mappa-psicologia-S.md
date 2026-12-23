@@ -1,6 +1,6 @@
 # Mappa della psicologia — Area S: Lavoro, economia, sport, tecnologia
 
-**Versione:** 1.0 · **Data:** 22/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 1.1 · **Data:** 23/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre e convenzioni:** `mappa-psicologia.md`. Oltre ai segni delle altre mappe: `▸` tipo di contenuto, `⚖` stato delle prove.
 **Ambito:** lavoro, consumi, errore umano, tecnologia, sport, arti.
 
@@ -25,6 +25,8 @@
 - **S1.16** Disoccupazione · [2] · ⟵ S1.1 · ▸ ricerca
 - **S1.17** Riunioni efficaci · [2] · ⟵ S1.9 · ⇄ con:W8.2 · ▸ ricerca
 - **S1.18** Mobbing e molestie · [2] · ⟵ S1.1 · ▸ ricerca
+- **S1.19** Formare chi dirige · [3] · ⟵ S1.10 · ▸ ricerca
+- **S1.20** Sicurezza sul lavoro: comportamenti e clima · [2–3] · ⟵ S3.2 · ▸ ricerca
 
 ## S2 Economia e consumi
 - **S2.1** Comportamento del consumatore · [2] · ⟵ P2.6 · ▸ ricerca
@@ -55,8 +57,9 @@
 - **S4.4** Attività fisica e umore · [1–2] · ⟵ A1.4 · ▸ ricerca · ⚖ replicata
 - **S4.5** Psicologia dell'arte · [2] · ⟵ E2.3 · ⇄ con:B9.7, con:S6.2 · ◇ fil · ▸ ricerca
 - **S4.6** Psicologia della musica · [2] · ⟵ E3.2 · ⇄ con:U9.4 · ▸ ricerca
-- **S4.7** "Effetto Mozart" · [1] · ⟵ A1.6 · ▸ ricerca · ⚖ smentita
+- **S4.7** "Effetto Mozart" · [1] · ⟵ A1.6 · ▸ ricerca · ⚖ smentita in parte
 - **S4.8** Studiare musica rende più intelligenti? · [2] · ⟵ S4.6 · ⇄ con:L7.7 · ▸ ricerca · ⚖ ridimensionata
 - **S4.9** Danza e movimento espressivo · [2] · ⟵ E5.3 · ⇄ con:L7.8, con:L4.8 · ▸ ricerca
 - **S4.10** Cinema, letteratura, immedesimazione · [2] · ⟵ P1.11 · ◇ lin · ▸ ricerca · ⚖ discussa
 - **S4.11** Psicologia del viaggio e del turismo · [2] · ⟵ Q4.1 · ▸ ricerca
+- **S4.12** Tempo libero e ricreazione · [1–2] · ⟵ K4.9 · ⇄ con:S4.16 · ▸ ricerca

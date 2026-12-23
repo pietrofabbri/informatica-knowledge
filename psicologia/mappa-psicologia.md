@@ -1,13 +1,13 @@
 # Mappa della psicologia: documento madre
 
-**Versione:** 0.1.0 (prima stesura completa) · **Data:** 22/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.2.0 (copertura e fonti controllate) · **Data:** 23/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge>, cartella `psicologia/`. **Progetto generale:** `../PROGETTO.md`.
 
 ## Che cos'è
 
 Una mappa della psicologia come **grafo orientato aciclico delle propedeuticità**: ogni nodo è un argomento, ogni arco dice "per capire questo serve prima quello". Va dalla storia e dai metodi ai processi di base, alla persona, alla società, alla salute e alla professione.
 
-**Stato:** 1047 nodi, 1125 archi di prerequisito, 99 rami, 23 aree in 6 gruppi. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**.
+**Stato:** 1075 nodi, 1155 archi di prerequisito, 99 rami, 23 aree in 6 gruppi. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**.
 
 ## Che cosa la mappa non è
 
@@ -29,36 +29,36 @@ Una mappa della psicologia come **grafo orientato aciclico delle propedeuticità
 
 | Tipo | Significato | Nodi |
 |---|---|---|
-| `metodo` | come si studia, si misura, si lavora, si insegna | 119 |
+| `metodo` | come si studia, si misura, si lavora, si insegna | 122 |
 | `storia` | come è nata la disciplina | 11 |
-| `teoria` | modelli e concetti, con le loro critiche | 136 |
-| `ricerca` | risultati e dibattiti | 635 |
-| `clinica` | disturbi: descrizione, non strumento di diagnosi | 47 |
-| `pratica` | interventi e tecniche | 99 |
+| `teoria` | modelli e concetti, con le loro critiche | 137 |
+| `ricerca` | risultati e dibattiti | 648 |
+| `clinica` | disturbi: descrizione, non strumento di diagnosi | 50 |
+| `pratica` | interventi e tecniche | 107 |
 
 **⚖ Stato delle prove.** Presente solo su 131 nodi, quelli che riguardano un effetto o una convinzione precisa. Dove manca non significa "certo": significa che il nodo è un tema, non un'affermazione.
 
 | Stato | Significato | Nodi |
 |---|---|---|
-| `replicata` | effetto ritrovato più volte, in studi indipendenti | 32 |
-| `discussa` | risultati contrastanti o interpretazione aperta | 62 |
-| `ridimensionata` | effetto reale, ma più piccolo o più limitato di quanto si racconta | 21 |
-| `smentita in parte` | la versione popolare è sbagliata, resta un nucleo valido | 6 |
-| `non confermata` | le repliche ampie non hanno ritrovato l'effetto, o lo hanno trovato vicino a zero | 2 |
-| `smentita` | convinzione diffusa che le prove contraddicono | 8 |
+| `replicata` | effetto ritrovato più volte, in studi indipendenti | 30 |
+| `discussa` | risultati contrastanti o interpretazione aperta | 61 |
+| `ridimensionata` | effetto reale, ma più piccolo o più limitato di quanto si racconta | 24 |
+| `smentita in parte` | la versione popolare è sbagliata, resta un nucleo valido | 7 |
+| `non confermata` | le verifiche non hanno ritrovato l'effetto (o quasi zero), oppure mancano prove adeguate | 5 |
+| `smentita` | convinzione diffusa che le prove contraddicono | 4 |
 
-I giudizi `⚖` sono una **sintesi di Claude**, in gran parte da conoscenza generale. Sono stati confrontati con fonti solo per esaurimento dell'io, priming sociale, studio distribuito e pratica del recupero, stili di apprendimento. Tutti gli altri vanno verificati prima di usarli in un testo o in classe.
+**Ogni giudizio `⚖` ha almeno una fonte**, in [`fonti-prove.md`](fonti-prove.md) (tabella da leggere) e `fonti-prove.json` (stessi dati, usati dal validatore e dal sito). Il validatore rifiuta un `⚖` senza fonte. Limiti da tenere presenti: dei lavori è stato letto al massimo il riassunto, mai il testo intero; 17 sono noti solo dalla scheda bibliografica; per 20 nodi le fonti sostengono il giudizio solo in parte, e il file lo dice. Il giudizio resta una sintesi di Claude.
 
 ## Aree
 
 | Gruppo | Aree (numero di nodi) |
 |---|---|
-| **Basi e metodo** | [A](mappa-psicologia-A.md) Che cos'è la psicologia: storia e teorie (52)<br>[B](mappa-psicologia-B.md) Metodi di ricerca (50)<br>[C](mappa-psicologia-C.md) Statistica e misura psicologica (37) |
-| **Cervello e processi di base** | [D](mappa-psicologia-D.md) Cervello e comportamento (53)<br>[E](mappa-psicologia-E.md) Percezione e azione (42)<br>[F](mappa-psicologia-F.md) Attenzione e coscienza (46)<br>[G](mappa-psicologia-G.md) Apprendimento (35)<br>[H](mappa-psicologia-H.md) Memoria (29) |
+| **Basi e metodo** | [A](mappa-psicologia-A.md) Che cos'è la psicologia: storia e teorie (52)<br>[B](mappa-psicologia-B.md) Metodi di ricerca (50)<br>[C](mappa-psicologia-C.md) Statistica e misura psicologica (39) |
+| **Cervello e processi di base** | [D](mappa-psicologia-D.md) Cervello e comportamento (54)<br>[E](mappa-psicologia-E.md) Percezione e azione (43)<br>[F](mappa-psicologia-F.md) Attenzione e coscienza (46)<br>[G](mappa-psicologia-G.md) Apprendimento (35)<br>[H](mappa-psicologia-H.md) Memoria (29) |
 | **Pensiero ed emozioni** | [I](mappa-psicologia-I.md) Pensiero e decisione (70)<br>[J](mappa-psicologia-J.md) Linguaggio e comunicazione (37)<br>[K](mappa-psicologia-K.md) Emozioni (49)<br>[L](mappa-psicologia-L.md) Motivazione (28) |
-| **Persona e sviluppo** | [M](mappa-psicologia-M.md) Sviluppo (58)<br>[N](mappa-psicologia-N.md) Personalità e differenze individuali (35)<br>[O](mappa-psicologia-O.md) Sé, identità, relazioni strette (35) |
-| **Società, scuola, lavoro** | [P](mappa-psicologia-P.md) Psicologia sociale (64)<br>[Q](mappa-psicologia-Q.md) Cultura, comunità, ambiente (33)<br>[R](mappa-psicologia-R.md) Educazione e scuola (39)<br>[S](mappa-psicologia-S.md) Lavoro, economia, sport, tecnologia (47) |
-| **Salute e professione** | [T](mappa-psicologia-T.md) Psicologia della salute (35)<br>[U](mappa-psicologia-U.md) Psicopatologia (62)<br>[V](mappa-psicologia-V.md) Psicoterapia e interventi (65)<br>[W](mappa-psicologia-W.md) Professione, applicazioni, didattica (46) |
+| **Persona e sviluppo** | [M](mappa-psicologia-M.md) Sviluppo (58)<br>[N](mappa-psicologia-N.md) Personalità e differenze individuali (36)<br>[O](mappa-psicologia-O.md) Sé, identità, relazioni strette (35) |
+| **Società, scuola, lavoro** | [P](mappa-psicologia-P.md) Psicologia sociale (64)<br>[Q](mappa-psicologia-Q.md) Cultura, comunità, ambiente (36)<br>[R](mappa-psicologia-R.md) Educazione e scuola (40)<br>[S](mappa-psicologia-S.md) Lavoro, economia, sport, tecnologia (50) |
+| **Salute e professione** | [T](mappa-psicologia-T.md) Psicologia della salute (38)<br>[U](mappa-psicologia-U.md) Psicopatologia (66)<br>[V](mappa-psicologia-V.md) Psicoterapia e interventi (68)<br>[W](mappa-psicologia-W.md) Professione, applicazioni, didattica (52) |
 
 ## Alberatura
 
@@ -66,11 +66,11 @@ I giudizi `⚖` sono una **sintesi di Claude**, in gran parte da conoscenza gene
 
 **B Metodi di ricerca** (50 nodi): B1 Pensare come un ricercatore; B2 Disegni di ricerca; B3 Metodi qualitativi e misti; B4 Affidabilità della ricerca; B5 Etica della ricerca.
 
-**C Statistica e misura psicologica** (37 nodi): C1 Statistica per la psicologia; C2 Misurare la mente; C3 Strumenti.
+**C Statistica e misura psicologica** (39 nodi): C1 Statistica per la psicologia; C2 Misurare la mente; C3 Strumenti.
 
-**D Cervello e comportamento** (53 nodi): D1 Le basi; D2 Metodi delle neuroscienze; D3 Ritmi, sonno, veglia; D4 Neuropsicologia; D5 Biologia di esperienze complesse.
+**D Cervello e comportamento** (54 nodi): D1 Le basi; D2 Metodi delle neuroscienze; D3 Ritmi, sonno, veglia; D4 Neuropsicologia; D5 Biologia di esperienze complesse.
 
-**E Percezione e azione** (42 nodi): E1 Dai sensi alla percezione; E2 Visione; E3 Altri sensi; E4 Corpo, spazio, tempo; E5 Azione.
+**E Percezione e azione** (43 nodi): E1 Dai sensi alla percezione; E2 Visione; E3 Altri sensi; E4 Corpo, spazio, tempo; E5 Azione.
 
 **F Attenzione e coscienza** (46 nodi): F1 Attenzione; F2 Funzioni esecutive e controllo; F3 Mente che vaga; F4 Coscienza; F5 Stati alterati.
 
@@ -88,35 +88,35 @@ I giudizi `⚖` sono una **sintesi di Claude**, in gran parte da conoscenza gene
 
 **M Sviluppo** (58 nodi): M1 Pensare lo sviluppo; M2 Prima infanzia e infanzia; M3 Adolescenza; M4 Età adulta e vecchiaia; M5 Famiglia.
 
-**N Personalità e differenze individuali** (35 nodi): N1 Personalità; N2 Intelligenza; N3 Differenze.
+**N Personalità e differenze individuali** (36 nodi): N1 Personalità; N2 Intelligenza; N3 Differenze.
 
 **O Sé, identità, relazioni strette** (35 nodi): O1 Il sé; O2 Identità; O3 Relazioni strette.
 
 **P Psicologia sociale** (64 nodi): P1 Pensare gli altri; P2 Atteggiamenti e persuasione; P3 Influenza e gruppi; P4 Rapporti tra gruppi; P5 Aiutare e nuocere; P6 Vita sociale digitale.
 
-**Q Cultura, comunità, ambiente** (33 nodi): Q1 Psicologia culturale; Q2 Religione e spiritualità; Q3 Comunità; Q4 Ambiente.
+**Q Cultura, comunità, ambiente** (36 nodi): Q1 Psicologia culturale; Q2 Religione e spiritualità; Q3 Comunità; Q4 Ambiente.
 
-**R Educazione e scuola** (39 nodi): R1 Imparare a scuola; R2 Classe e relazioni; R3 Bisogni educativi e inclusione.
+**R Educazione e scuola** (40 nodi): R1 Imparare a scuola; R2 Classe e relazioni; R3 Bisogni educativi e inclusione.
 
-**S Lavoro, economia, sport, tecnologia** (47 nodi): S1 Lavoro e organizzazioni; S2 Economia e consumi; S3 Errore umano, sicurezza, tecnologia; S4 Sport, arte, musica.
+**S Lavoro, economia, sport, tecnologia** (50 nodi): S1 Lavoro e organizzazioni; S2 Economia e consumi; S3 Errore umano, sicurezza, tecnologia; S4 Sport, arte, musica.
 
-**T Psicologia della salute** (35 nodi): T1 Comportamenti e salute; T2 Stress; T3 Malattia e cura.
+**T Psicologia della salute** (38 nodi): T1 Comportamenti e salute; T2 Stress; T3 Malattia e cura.
 
-**U Psicopatologia** (62 nodi): U1 Normalità e disturbo; U2 Ansia, trauma, ossessioni; U3 Umore; U4 Psicosi e altri quadri; U5 Dipendenze e corpo; U6 Età evolutiva.
+**U Psicopatologia** (66 nodi): U1 Normalità e disturbo; U2 Ansia, trauma, ossessioni; U3 Umore; U4 Psicosi e altri quadri; U5 Dipendenze e corpo; U6 Età evolutiva.
 
-**V Psicoterapia e interventi** (65 nodi): V1 Curare con le parole; V2 Approcci cognitivo-comportamentali; V3 Approcci psicodinamici; V4 Altri approcci; V5 Interventi oltre la terapia.
+**V Psicoterapia e interventi** (68 nodi): V1 Curare con le parole; V2 Approcci cognitivo-comportamentali; V3 Approcci psicodinamici; V4 Altri approcci; V5 Interventi oltre la terapia.
 
-**W Professione, applicazioni, didattica** (46 nodi): W1 Diventare psicologo in Italia; W2 Psicologia giuridica; W3 Altri campi; W4 Insegnare la psicologia.
+**W Professione, applicazioni, didattica** (52 nodi): W1 Diventare psicologo in Italia; W2 Psicologia giuridica; W3 Altri campi; W4 Insegnare la psicologia.
 
 ## Collegamenti con le altre discipline
 
 | Verso | Stesso tema (≈) | Tema vicino (⇄) | Da collegare (◇) |
 |---|---|---|---|
-| Studi contemplativi | 91 | 373 | |
-| Logica | 49 | 120 | |
-| Informatica | 16 | 75 | |
-| Filosofia | | | 118 |
-| Linguistica | | | 52 |
+| Studi contemplativi | 92 | 376 | |
+| Logica | 49 | 121 | |
+| Informatica | 16 | 76 | |
+| Filosofia | | | 120 |
+| Linguistica | | | 54 |
 
 Le altre mappe avevano 583 nodi in attesa della psicologia: 549 ora puntano a un nodo preciso. Ne restano 34 (2 della logica, 32 degli studi contemplativi), quasi tutti dottrine o pratiche per cui un parallelo psicologico sarebbe forzato: si potranno collegare solo dopo una lettura più attenta.
 
@@ -124,9 +124,13 @@ Le altre mappe avevano 583 nodi in attesa della psicologia: 549 ora puntano a un
 
 ## Verifica di copertura
 
-**Non ancora fatta in modo sistematico.** Il confronto previsto con i codici di classificazione di APA PsycInfo (22 categorie e 135 sottocategorie) non è stato completato: l'elenco completo non è stato letto. La stessa APA avverte che quei codici descrivono il contenuto della banca dati, non la disciplina. È il primo controllo da fare nella prossima revisione, insieme all'indice di un manuale universitario.
+**Fatta il 23/12/2026 con i codici di classificazione di APA PsycInfo.** Le categorie principali e le sottocategorie sono state confrontate una per una, a occhio, con i rami della mappa. Il confronto ha portato 28 nodi nuovi: C3.11, C3.12, D1.13, E3.11, N3.9, Q3.10, Q4.9, Q4.10, R2.13, S1.19, S1.20, S4.12, T3.13, T3.14, T3.15, U1.16, U5.9, U6.11, U6.12, V5.13, V5.14, V5.15, W1.14, W2.12, W2.13, W2.14, W2.15, W3.11.
+
+Limiti: la stessa APA avverte che quei codici descrivono il contenuto della banca dati, non la disciplina. Il confronto dice che nessuna categoria è scoperta, non che ogni ramo sia completo. Resta da fare il confronto con l'indice di un manuale universitario.
 
 ## Fonti
+
+Le fonti dei giudizi `⚖` sono in [`fonti-prove.md`](fonti-prove.md). Qui sotto quelle usate per la struttura e per singoli temi.
 
 - Codici di classificazione APA PsycInfo: <https://www.apa.org/pubs/databases/training/class-codes>
 - Replicabilità: British Psychological Society, <https://bps.org.uk/research-digest/ten-famous-psychology-findings-its-been-difficult-replicate>; esaurimento dell'io, Hagger e altri 2016, <https://osf.io/jymhe/>, e studio in 36 laboratori, <https://pubmed.ncbi.nlm.nih.gov/34520296/>; repliche in psicologia sociale, <https://www.cambridge.org/core/product/644ABEF1EAF738198007E7836AAC81C3/core-reader>
@@ -137,12 +141,13 @@ Le altre mappe avevano 583 nodi in attesa della psicologia: 549 ora puntano a un
 
 ## Prossimi passi
 
-1. Completare la verifica di copertura (vedi sopra).
-2. Controllare i segni `⚖` uno per uno, con una fonte per ciascuno.
+1. Leggere almeno il riassunto dei lavori segnati `scheda` e cercare una seconda fonte per i nodi segnati "in parte".
+2. Confrontare la mappa con l'indice di un manuale universitario.
 3. Revisione umana, a partire da B, F, G, H, I, K, R: le più utili a scuola.
 4. Psicologia dell'educazione e studi contemplativi: verificare che i collegamenti `≈` reggano.
 5. Non verificato: situazione normativa dello psicologo scolastico (R3.10).
 
 ## Registro modifiche
 
+- **v0.2.0 (23/12/2026)**: confronto con le categorie APA e 28 nodi nuovi; una o più fonti per ognuno dei 131 giudizi `⚖`, con DOI verificato; 14 etichette corrette (elenco in `fonti-prove.md`); le fonti compaiono nella scheda del nodo sul sito.
 - **v0.1.0 (22/12/2026)**: prima stesura: 23 aree, 1047 nodi, tipo di contenuto, stato delle prove, ponti con le altre tre mappe.

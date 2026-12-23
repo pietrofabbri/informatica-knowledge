@@ -1,6 +1,6 @@
 # Mappa della psicologia — Area L: Motivazione
 
-**Versione:** 1.0 · **Data:** 22/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 1.1 · **Data:** 23/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre e convenzioni:** `mappa-psicologia.md`. Oltre ai segni delle altre mappe: `▸` tipo di contenuto, `⚖` stato delle prove.
 **Ambito:** bisogni, scopi, autoregolazione.
 
@@ -20,7 +20,7 @@
 
 ## L2 Obiettivi e azione
 - **L2.1** Porsi obiettivi · [1] · ⟵ L1.1 · ⇄ con:B10.1 · ▸ ricerca
-- **L2.2** Autoefficacia · [2] · ⟵ L2.1 · ▸ ricerca · ⚖ replicata
+- **L2.2** Autoefficacia · [2] · ⟵ L2.1 · ▸ ricerca · ⚖ ridimensionata
 - **L2.3** Mentalità di crescita: quanto conta · [2] · ⟵ L2.2 · ▸ ricerca · ⚖ ridimensionata
 - **L2.4** Grinta (grit): novità o vecchia coscienziosità? · [2–3] · ⟵ L2.3 · ▸ ricerca · ⚖ ridimensionata
 - **L2.5** Procrastinazione · [1] · ⟵ L2.1 · ▸ ricerca

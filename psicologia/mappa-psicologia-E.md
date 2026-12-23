@@ -1,6 +1,6 @@
 # Mappa della psicologia — Area E: Percezione e azione
 
-**Versione:** 1.0 · **Data:** 22/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 1.1 · **Data:** 23/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre e convenzioni:** `mappa-psicologia.md`. Oltre ai segni delle altre mappe: `▸` tipo di contenuto, `⚖` stato delle prove.
 **Ambito:** dai sensi all'azione.
 
@@ -39,6 +39,7 @@
 - **E3.8** Sinestesia · [3] · ⟵ E3.7 · ⇄ con:T2.7 · ▸ ricerca
 - **E3.9** Sostituzione sensoriale · [3] · ⟵ E3.7 · ▸ ricerca
 - **E3.10** Deprivazione sensoriale · [3] · ⟵ E1.5 · ≈ con:T4.6 · ▸ ricerca
+- **E3.11** Disabilità visive e uditive: percezione e adattamento · [2] · ⟵ E3.1 · ⇄ inf:Q8.7 · ▸ ricerca
 
 ## E4 Corpo, spazio, tempo
 - **E4.1** Schema corporeo e immagine del corpo · [2–3] · ⟵ E3.6 · ▸ ricerca
