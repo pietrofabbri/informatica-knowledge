@@ -60,6 +60,6 @@
 - **S4.7** "Effetto Mozart" · [1] · ⟵ A1.6 · ▸ ricerca · ⚖ smentita in parte
 - **S4.8** Studiare musica rende più intelligenti? · [2] · ⟵ S4.6 · ⇄ con:L7.7 · ▸ ricerca · ⚖ ridimensionata
 - **S4.9** Danza e movimento espressivo · [2] · ⟵ E5.3 · ⇄ con:L7.8, con:L4.8 · ▸ ricerca
-- **S4.10** Cinema, letteratura, immedesimazione · [2] · ⟵ P1.11 · ◇ lin · ▸ ricerca · ⚖ discussa
+- **S4.10** Cinema, letteratura, immedesimazione · [2] · ⟵ P1.11 · ▸ ricerca · ⚖ discussa
 - **S4.11** Psicologia del viaggio e del turismo · [2] · ⟵ Q4.1 · ▸ ricerca
 - **S4.12** Tempo libero e ricreazione · [1–2] · ⟵ K4.9 · ⇄ con:S4.16 · ▸ ricerca

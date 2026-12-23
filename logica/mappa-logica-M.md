@@ -27,12 +27,12 @@
 - **M2.5** Aggregare giudizi: il dilemma discorsivo · [4] · ⟵ A2.7, C3.7 · ◇ fil
 
 ## M3 Logica temporale
-- **M3.1** Il tempo nella logica: prima, dopo, sempre, a volte · [2] · ⟵ A1.2 · ◇ lin, fil
+- **M3.1** Il tempo nella logica: prima, dopo, sempre, a volte · [2] · ⟵ A1.2 · ◇ fil
 - **M3.2** Il problema della battaglia navale: i futuri contingenti · [2–3] · ⟵ M3.1, A6.3 · ◇ fil
-- **M3.3** Logica dei tempi verbali di Prior · [3–4] · ⟵ M3.1, L2.1 · ◇ lin
+- **M3.3** Logica dei tempi verbali di Prior · [3–4] · ⟵ M3.1, L2.1
 - **M3.4** Tempo lineare: LTL · [3–4] · ⟵ M3.3 · ≈ inf:A2.6.4
 - **M3.5** Tempo ramificato: CTL e CTL* · [4] · ⟵ M3.4 · ≈ inf:A2.6.4
-- **M3.6** Logiche a intervalli · [4] · ⟵ M3.3 · ◇ lin
+- **M3.6** Logiche a intervalli · [4] · ⟵ M3.3
 - **M3.7** Model checking temporale · [4] · ⟵ M3.4 · ≈ inf:F9.2
 - **M3.8** Teorema di Kamp · [4] · ⟵ M3.4, D7.4
 - **M3.9** Impermanenza e istante: il tempo nelle analisi buddhiste · [3] · ⟵ M3.1 · ◇ fil
@@ -56,10 +56,10 @@
 - **M5.5** Ragionamento pratico: dai fini ai mezzi · [2–3] · ⟵ A1.4 · ◇ fil
 - **M5.6** Logica delle preferenze · [4] · ⟵ L2.1 · ◇ fil
 - **M5.7** Logica e teoria dei giochi: razionalità comune · [4] · ⟵ M1.5 · ≈ inf:A9.4.1
-- **M5.8** Logica imperativa · [3–4] · ⟵ A1.3 · ◇ lin
+- **M5.8** Logica imperativa · [3–4] · ⟵ A1.3
 
 ## M6 Domande e interazione linguistica
-- **M6.1** Logica delle domande (erotetica) · [3] · ⟵ A1.3 · ◇ lin
-- **M6.2** Logica inquisitiva · [4] · ⟵ M6.1, L2.1 · ◇ lin
-- **M6.3** Fare buone domande: presupposti e tipi di risposta · [1–2] · ⟵ A1.3 · ◇ lin
-- **M6.4** Il koan e la domanda senza risposta: usi non inferenziali del linguaggio · [3] · ⟵ M6.3 · ◇ lin
+- **M6.1** Logica delle domande (erotetica) · [3] · ⟵ A1.3
+- **M6.2** Logica inquisitiva · [4] · ⟵ M6.1, L2.1
+- **M6.3** Fare buone domande: presupposti e tipi di risposta · [1–2] · ⟵ A1.3
+- **M6.4** Il koan e la domanda senza risposta: usi non inferenziali del linguaggio · [3] · ⟵ M6.3

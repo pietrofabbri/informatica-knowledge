@@ -10,7 +10,7 @@
 - **S1.1** Dalle radici buddhiste alla clinica · [2] · ⟵ F3.1 · ▸ tradizione
 - **S1.2** Jon Kabat-Zinn e la MBSR · [2] · ⟵ S1.1, B2.5 · ▸ tradizione
 - **S1.3** MBCT: prevenire le ricadute depressive · [3] · ⟵ S1.2 · ▸ tradizione
-- **S1.4** Definizioni operative di mindfulness · [3] · ⟵ S1.2 · ◇ lin · ▸ tradizione
+- **S1.4** Definizioni operative di mindfulness · [3] · ⟵ S1.2 · ▸ tradizione
 - **S1.5** Altri programmi: MBRP, MSC, CCT, CBCT · [3] · ⟵ S1.2 · ▸ tradizione
 - **S1.6** Mindfulness, ACT e DBT · [3] · ⟵ S1.4 · ▸ tradizione
 - **S1.7** Applicazioni digitali per la meditazione · [2] · ⟵ S1.2 · ⇄ inf:U7.6 · ▸ tradizione
@@ -48,13 +48,13 @@
 - **S3.10** Scientology e altri casi controversi: studiare con strumenti critici · [3] · ⟵ V3.2 · ▸ tradizione
 
 ## S4 Natura, arte, tecnologia
-- **S4.1** Trascendentalismo: Thoreau ed Emerson · [2] · ⟵ B7.5 · ◇ fil, lin · ▸ pratica
+- **S4.1** Trascendentalismo: Thoreau ed Emerson · [2] · ⟵ B7.5 · ◇ fil · ▸ pratica
 - **S4.2** Romanticismo e sublime · [2] · ⟵ B7.5 · ◇ fil, lin · ▸ pratica
 - **S4.3** Ecologia profonda e spiritualità della terra · [2–3] · ⟵ S4.2 · ◇ fil · ▸ pratica
 - **S4.4** Osservazione contemplativa di un'opera · [1] · ⟵ B2.6 · ▸ pratica
 - **S4.5** Musica e silenzio: Cage, Oliveros, Pärt · [2] · ⟵ B2.7 · ▸ pratica
 - **S4.6** Arte astratta e spiritualità: Kandinskij, Rothko, Agnes Martin · [2] · ⟵ S4.4 · ▸ pratica
-- **S4.7** Poesia e attenzione: Dickinson, Rilke, Pozzi · [1–2] · ⟵ B5.3 · ◇ lin · ▸ pratica
+- **S4.7** Poesia e attenzione: Dickinson, Rilke, Pozzi · [1–2] · ⟵ B5.3 · ▸ pratica
 - **S4.8** Fotografia contemplativa · [1–2] · ⟵ S4.4 · ▸ pratica
 - **S4.9** Disegno e mandala · [2] · ⟵ B5.6 · ▸ pratica
 - **S4.10** Cinema lento: Tarkovskij, Ozu, Bresson · [2] · ⟵ S4.4 · ▸ pratica
@@ -80,8 +80,8 @@
 - **S6.4** Installazioni di luce e di spazio · [2] · ⟵ S6.1 · ⇄ inf:Q14.5 · ▸ pratica
 - **S6.5** Teatro, performance, durata · [2–3] · ⟵ S6.1 · ▸ pratica
 - **S6.6** Scultura, vuoto, materia · [2] · ⟵ S6.1 · ▸ pratica
-- **S6.7** Romanzo e saggio: attenzione nella prosa · [2] · ⟵ S4.7 · ◇ lin · ▸ pratica
-- **S6.8** Diari e quaderni come forma letteraria · [2] · ⟵ B5.4 · ◇ lin · ▸ pratica
+- **S6.7** Romanzo e saggio: attenzione nella prosa · [2] · ⟵ S4.7 · ▸ pratica
+- **S6.8** Diari e quaderni come forma letteraria · [2] · ⟵ B5.4 · ▸ pratica
 - **S6.9** Arte generativa e contemplazione di processi · [2–3] · ⟵ S6.1 · ⇄ inf:Q14.2 · ▸ pratica
 - **S6.10** Mostrare il sacro in un museo · [3] · ⟵ S6.1 · ⇄ inf:S10.1 · ◇ fil · ▸ pratica
 - **S6.11** Ascoltare musica senza fare altro · [1] · ⟵ B2.7 · ▸ pratica

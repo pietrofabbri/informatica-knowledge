@@ -23,8 +23,8 @@
 - **D2.5** Spanda: la vibrazione della coscienza · [4] · ⟵ D2.3 · ◇ fil · ▸ tradizione
 - **D2.6** Trika e Krama · [4] · ⟵ D2.3 · ▸ tradizione
 - **D2.7** Vijñānabhairava: 112 modi di entrare nella presenza · [3] · ⟵ D2.3 · ◇ psi · ▸ tradizione
-- **D2.8** Estetica e assorbimento: il rasa in Abhinavagupta · [4] · ⟵ D2.4 · ◇ fil, lin · ▸ tradizione
-- **D2.9** Vīraśaiva e poeti vacana · [3] · ⟵ D2.2 · ◇ lin · ▸ tradizione
+- **D2.8** Estetica e assorbimento: il rasa in Abhinavagupta · [4] · ⟵ D2.4 · ◇ fil · ▸ tradizione
+- **D2.9** Vīraśaiva e poeti vacana · [3] · ⟵ D2.2 · ▸ tradizione
 - **D2.10** Kāpālika e Aghorī · [4] · ⟵ D2.1 · ▸ tradizione
 - **D2.11** Siddha tamil e Tirumūlar · [4] · ⟵ D2.2 · ▸ tradizione
 
@@ -34,23 +34,23 @@
 - **D3.3** Kālīkula · [4] · ⟵ D3.1 · ▸ tradizione
 - **D3.4** Le dieci Mahāvidyā · [4] · ⟵ D3.1 · ▸ tradizione
 - **D3.5** Rāmakṛṣṇa e la visione delle molte vie · [2–3] · ⟵ C3.4 · ▸ tradizione
-- **D3.6** Baul del Bengala · [3] · ⟵ D4.4 · ◇ lin · ▸ tradizione
+- **D3.6** Baul del Bengala · [3] · ⟵ D4.4 · ▸ tradizione
 
 ## D4 Vaiṣṇava e bhakti
-- **D4.1** Āḻvār e Nāyaṉmār: i poeti tamil · [3] · ⟵ C3.4 · ◇ lin · ▸ tradizione
+- **D4.1** Āḻvār e Nāyaṉmār: i poeti tamil · [3] · ⟵ C3.4 · ▸ tradizione
 - **D4.2** Śrīvaiṣṇava · [3–4] · ⟵ D4.1, C4.5 · ▸ tradizione
 - **D4.3** Bhāgavatapurāṇa e nove forme di bhakti · [2–3] · ⟵ C3.4 · ▸ tradizione
 - **D4.4** Caitanya e il vaiṣṇavismo gauḍīya · [3] · ⟵ D4.3 · ▸ tradizione
 - **D4.5** Japa e kīrtana del nome · [1–2] · ⟵ B5.1 · ▸ tradizione
-- **D4.6** Rasa e amore divino · [3–4] · ⟵ D4.4 · ◇ lin · ▸ tradizione
+- **D4.6** Rasa e amore divino · [3–4] · ⟵ D4.4 · ▸ tradizione
 - **D4.7** Vallabha e la via della grazia · [4] · ⟵ D4.3 · ▸ tradizione
 - **D4.8** ISKCON · [2–3] · ⟵ D4.5 · ▸ tradizione
-- **D4.9** Mīrābāī e le donne della bhakti · [2–3] · ⟵ D4.3 · ◇ lin · ▸ tradizione
+- **D4.9** Mīrābāī e le donne della bhakti · [2–3] · ⟵ D4.3 · ▸ tradizione
 - **D4.10** Tradizione vārkarī: Jñāneśvar e Tukārām · [3] · ⟵ D4.3 · ▸ tradizione
 - **D4.11** Swaminarayan · [3–4] · ⟵ D4.3 · ▸ tradizione
 
 ## D5 Sant e correnti senza immagine
-- **D5.1** Kabīr · [2] · ⟵ C3.4 · ◇ lin · ▸ tradizione
+- **D5.1** Kabīr · [2] · ⟵ C3.4 · ▸ tradizione
 - **D5.2** Ravidās e Dādū · [3] · ⟵ D5.1 · ▸ tradizione
 - **D5.3** Tradizione sant e nirguṇa bhakti · [3] · ⟵ D5.1 · ▸ tradizione
 - **D5.4** Radhasoami e Surat Shabd Yoga · [3–4] · ⟵ D5.3 · ▸ tradizione

@@ -4,7 +4,7 @@
   "codice": "inf",
   "nome": "Informatica",
   "stato": "attiva",
-  "versione": "0.7.3",
+  "versione": "0.7.4",
   "cartella": ".",
   "gruppi": [
    {
@@ -66,7 +66,7 @@
   "codice": "log",
   "nome": "Logica",
   "stato": "attiva",
-  "versione": "0.1.2",
+  "versione": "0.1.3",
   "cartella": "logica",
   "gruppi": [
    {
@@ -127,13 +127,70 @@
  "linguistica": {
   "codice": "lin",
   "nome": "Linguistica",
-  "stato": "prevista"
+  "stato": "attiva",
+  "versione": "0.1.0",
+  "cartella": "linguistica",
+  "gruppi": [
+   {
+    "nome": "Basi e metodo",
+    "aree": {
+     "A": "Linguaggio e segni",
+     "B": "Storia del pensiero",
+     "C": "Metodi e dati"
+    }
+   },
+   {
+    "nome": "Suoni, scritture, segni",
+    "aree": {
+     "D": "Fonetica",
+     "E": "Fonologia, prosodia",
+     "F": "Scrittura e lettura",
+     "G": "Lingue dei segni"
+    }
+   },
+   {
+    "nome": "Grammatica, senso, testo",
+    "aree": {
+     "H": "Morfologia",
+     "I": "Sintassi",
+     "J": "Lessico",
+     "K": "Semantica",
+     "L": "Pragmatica",
+     "M": "Testo e discorso"
+    }
+   },
+   {
+    "nome": "Lingue e tempo",
+    "aree": {
+     "N": "Linguistica storica",
+     "O": "Lingue del mondo",
+     "P": "Tipologia",
+     "Q": "Italiano e dialetti"
+    }
+   },
+   {
+    "nome": "Mente e società",
+    "aree": {
+     "R": "Mente e acquisizione",
+     "S": "Lingua e società",
+     "T": "Cultura e pensiero"
+    }
+   },
+   {
+    "nome": "Applicazioni e scuola",
+    "aree": {
+     "U": "Lingua e computer",
+     "V": "Applicata",
+     "W": "Didattica"
+    }
+   }
+  ]
  },
  "psicologia": {
   "codice": "psi",
   "nome": "Psicologia",
   "stato": "attiva",
-  "versione": "0.2.0",
+  "versione": "0.2.1",
   "cartella": "psicologia",
   "gruppi": [
    {
@@ -195,7 +252,7 @@
   "codice": "con",
   "nome": "Studi contemplativi",
   "stato": "attiva",
-  "versione": "0.2.1",
+  "versione": "0.2.2",
   "cartella": "contemplativi",
   "gruppi": [
    {

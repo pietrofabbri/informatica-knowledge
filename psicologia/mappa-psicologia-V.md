@@ -45,7 +45,7 @@
 - **V3.5** Approccio relazionale · [4] · ⟵ V3.2 · ▸ pratica
 - **V3.6** Terapie psicodinamiche brevi: prove · [3–4] · ⟵ V3.2, V1.6 · ▸ pratica
 - **V3.7** Mentalizzazione · [3–4] · ⟵ M2.10, I6.2 · ▸ pratica
-- **V3.8** Lacan · [4] · ⟵ V3.1 · ◇ fil, lin · ▸ pratica
+- **V3.8** Lacan · [4] · ⟵ V3.1 · ◇ fil · ▸ pratica
 - **V3.9** Terapia junghiana · [3–4] · ⟵ A3.5, V1.1 · ⇄ con:S2.3 · ▸ pratica
 - **V3.10** Interpretare i sogni: teoria e critiche · [2–3] · ⟵ V3.1, D3.5 · ⇄ con:T8.4 · ▸ pratica · ⚖ discussa
 
@@ -58,7 +58,7 @@
 - **V4.6** Terapia di coppia · [3] · ⟵ O3.5, V1.1 · ▸ pratica
 - **V4.7** Terapia di gruppo · [3] · ⟵ P3.13, V1.1 · ▸ pratica
 - **V4.8** Terapia interpersonale · [3] · ⟵ V1.6 · ▸ pratica
-- **V4.9** Terapie narrative e costruttiviste · [3–4] · ⟵ J4.10, V1.1 · ◇ lin, fil · ▸ pratica
+- **V4.9** Terapie narrative e costruttiviste · [3–4] · ⟵ J4.10, V1.1 · ◇ fil · ▸ pratica
 - **V4.10** Terapie corporee e bioenergetica: prove disponibili · [3–4] · ⟵ V4.2 · ⇄ con:L5.6, con:L5.4 · ▸ pratica · ⚖ discussa
 - **V4.11** Arteterapia, musicoterapia, danza · [2–3] · ⟵ V1.1 · ⇄ con:L4.8 · ▸ pratica
 - **V4.12** Naikan e Morita · [3] · ⟵ V1.1 · ≈ con:I2.11, con:K2.5 · ▸ pratica
@@ -81,5 +81,5 @@
 - **V5.11** Auto-aiuto e libri: come scegliere · [1–2] · ⟵ V1.9 · ⇄ con:W3.6, con:B10.4, con:B10.5 · ▸ pratica
 - **V5.12** Mindfulness in clinica · [3] · ⟵ V1.6, T2.8 · ⇄ con:U4.1 · ▸ pratica
 - **V5.13** Ipnosi clinica · [3] · ⟵ F5.1, V1.1 · ▸ pratica
-- **V5.14** Logopedia e psicologia: lavorare insieme · [3] · ⟵ U6.5 · ◇ lin · ▸ pratica
+- **V5.14** Logopedia e psicologia: lavorare insieme · [3] · ⟵ U6.5 · ▸ pratica
 - **V5.15** Tornare al lavoro dopo un disturbo psichico · [3] · ⟵ V5.8 · ▸ pratica

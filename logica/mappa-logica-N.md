@@ -27,7 +27,7 @@
 - **N2.6** Scelta e terzo escluso: teorema di Diaconescu · [4] · ⟵ N2.5, J5.5
 
 ## N3 Logica della rilevanza
-- **N3.1** Quando le premesse non c'entrano con la conclusione · [2–3] · ⟵ C2.4, A6.6 · ◇ lin, fil
+- **N3.1** Quando le premesse non c'entrano con la conclusione · [2–3] · ⟵ C2.4, A6.6 · ◇ fil
 - **N3.2** Condivisione di variabili · [3–4] · ⟵ N3.1
 - **N3.3** Sistemi R ed E · [4] · ⟵ N3.2, C6.1
 - **N3.4** Implicazione tautologica (FDE) · [4] · ⟵ N3.2, O1.2
@@ -36,7 +36,7 @@
 
 ## N4 Logiche sottostrutturali
 - **N4.1** Togliere regole strutturali · [4] · ⟵ G1.6
-- **N4.2** Calcolo di Lambek · [4] · ⟵ N4.1 · ≈ inf:P2.4 · ◇ lin
+- **N4.2** Calcolo di Lambek · [4] · ⟵ N4.1 · ≈ inf:P2.4
 - **N4.3** Logica lineare: formule come risorse · [4] · ⟵ N4.1 · ≈ inf:F7.8
 - **N4.4** Connettivi additivi, moltiplicativi, esponenziali · [4] · ⟵ N4.3
 - **N4.5** Logica affine e logica stretta · [4] · ⟵ N4.1

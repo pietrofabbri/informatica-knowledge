@@ -9,7 +9,7 @@
 ## M1 Filosofia come modo di vivere
 - **M1.1** Esercizi spirituali: la lettura di Pierre Hadot · [2–3] · ⟵ A1.5 · ◇ fil · ▸ tradizione
 - **M1.2** Orfici e pitagorici: silenzio, memoria, esame serale · [2–3] · ⟵ M1.1 · ◇ fil · ▸ tradizione
-- **M1.3** Parmenide ed Empedocle: poesia, incubazione, visione · [3] · ⟵ M1.1 · ◇ fil, lin · ▸ tradizione
+- **M1.3** Parmenide ed Empedocle: poesia, incubazione, visione · [3] · ⟵ M1.1 · ◇ fil · ▸ tradizione
 - **M1.4** Socrate: stare fermo, domandare, il demone · [2] · ⟵ M1.1 · ⇄ log:B5.3 · ◇ fil · ▸ tradizione
 - **M1.5** Platone: contemplazione delle Idee e preparazione alla morte · [2–3] · ⟵ M1.4 · ◇ fil · ▸ tradizione
 - **M1.6** Aristotele: la vita contemplativa · [3] · ⟵ M1.1 · ◇ fil · ▸ tradizione

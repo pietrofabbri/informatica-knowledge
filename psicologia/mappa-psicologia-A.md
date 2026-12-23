@@ -13,7 +13,7 @@
 - **A1.4** Le aree della disciplina e i loro confini · [1–2] · ⟵ A1.1 · ▸ metodo
 - **A1.5** Livelli di spiegazione: biologico, cognitivo, sociale · [1–2] · ⟵ A1.1 · ▸ metodo
 - **A1.6** Miti comuni sulla psicologia · [1] · ⟵ A1.2 · ⇄ con:W4.2 · ▸ metodo
-- **A1.7** Psicologia e discipline vicine: biologia, sociologia, filosofia, linguistica · [2] · ⟵ A1.4 · ◇ fil, lin · ▸ metodo
+- **A1.7** Psicologia e discipline vicine: biologia, sociologia, filosofia, linguistica · [2] · ⟵ A1.4 · ◇ fil · ▸ metodo
 - **A1.8** Mente e corpo: le posizioni di fondo · [2–3] · ⟵ A1.5 · ⇄ inf:U2.4, con:T6.1, con:T6.5 · ◇ fil · ▸ metodo
 
 ## A2 Radici e nascita
@@ -36,7 +36,7 @@
 - **A3.4** Psicoanalisi: l'inconscio di Freud · [1–2] · ⟵ A1.1 · ⇄ con:S2.2 · ◇ fil · ▸ teoria
 - **A3.5** Psicologia analitica di Jung · [2] · ⟵ A3.4 · ≈ con:S2.3 · ▸ teoria
 - **A3.6** Psicologia individuale di Adler · [2] · ⟵ A3.4 · ▸ teoria
-- **A3.7** Scuola storico-culturale: Vygotskij, Lurija, Leont'ev · [2] · ⟵ A2.4 · ◇ lin · ▸ teoria
+- **A3.7** Scuola storico-culturale: Vygotskij, Lurija, Leont'ev · [2] · ⟵ A2.4 · ▸ teoria
 - **A3.8** Piaget e l'epistemologia genetica · [2] · ⟵ A2.4 · ⇄ log:U3.2 · ◇ fil · ▸ teoria
 - **A3.9** Kurt Lewin e la teoria del campo · [2] · ⟵ A3.1 · ▸ teoria
 - **A3.10** Psicologia umanistica: Maslow, Rogers · [1–2] · ⟵ A1.1 · ⇄ con:S2.5 · ◇ fil · ▸ teoria
@@ -47,12 +47,12 @@
 - **A4.1** La rivoluzione cognitiva: la mente elabora informazione · [2] · ⟵ A3.2 · ≈ inf:S13.1 · ▸ teoria
 - **A4.2** Mente come calcolatore: la metafora e i suoi limiti · [2–3] · ⟵ A4.1 · ⇄ inf:S3.6, log:I5.15, log:I3.7, log:Q6.1 · ◇ fil · ▸ teoria
 - **A4.3** Neisser e la psicologia cognitiva · [2] · ⟵ A4.1 · ▸ teoria
-- **A4.4** Modularità della mente (Fodor) · [3] · ⟵ A4.1 · ◇ fil, lin · ▸ teoria
+- **A4.4** Modularità della mente (Fodor) · [3] · ⟵ A4.1 · ◇ fil · ▸ teoria
 - **A4.5** Connessionismo · [3] · ⟵ A4.2 · ⇄ inf:S3.6, log:P2.8 · ▸ teoria
 - **A4.6** Mente incarnata, situata, estesa, enattiva · [3] · ⟵ A4.2 · ≈ con:T6.7 · ⇄ con:S2.11 · ◇ fil · ▸ teoria
 - **A4.7** Psicologia evoluzionistica: ipotesi e critiche · [2–3] · ⟵ A2.8 · ⇄ log:U2.7 · ◇ fil · ▸ teoria
 - **A4.8** Prospettiva biopsicosociale · [2] · ⟵ A1.5 · ▸ teoria
-- **A4.9** Costruzionismo e psicologia discorsiva · [3] · ⟵ A3.7 · ◇ fil, lin · ▸ teoria
+- **A4.9** Costruzionismo e psicologia discorsiva · [3] · ⟵ A3.7 · ◇ fil · ▸ teoria
 - **A4.10** Psicologia critica e femminista · [3] · ⟵ A4.9 · ◇ fil · ▸ teoria
 - **A4.11** Cervello come macchina di previsione · [3] · ⟵ A4.2 · ⇄ inf:S13.5, con:U2.7 · ◇ fil · ▸ teoria
 - **A4.12** Architetture cognitive · [3–4] · ⟵ A4.1 · ≈ inf:S13.2 · ▸ teoria

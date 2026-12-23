@@ -32,7 +32,7 @@
 - **V3.4** Istituzioni contemplative e potere politico · [3] · ⟵ V3.1 · ◇ fil · ▸ ricerca
 - **V3.5** Codici etici e responsabilità · [2–3] · ⟵ V3.2 · ⇄ inf:U9.4 · ◇ fil · ▸ ricerca
 - **V3.6** Uscire da un gruppo · [3] · ⟵ V3.2 · ▸ ricerca
-- **V3.7** "Setta" e "nuovo movimento religioso": parole e ricerca · [3] · ⟵ V3.2 · ◇ lin, fil · ▸ ricerca
+- **V3.7** "Setta" e "nuovo movimento religioso": parole e ricerca · [3] · ⟵ V3.2 · ◇ fil · ▸ ricerca
 
 ## V4 Economia, politica, cultura
 - **V4.1** Il mercato del benessere · [2] · ⟵ A1.7 · ◇ fil · ▸ ricerca
@@ -69,12 +69,12 @@
 ## V7 Corpi, differenze, accessibilità
 - **V7.1** Pratiche accessibili: movimento, vista, udito · [2] · ⟵ B10.9 · ⇄ inf:Q8.7 · ▸ metodo
 - **V7.2** Neurodivergenza e istruzioni flessibili · [2–3] · ⟵ V7.1 · ▸ metodo
-- **V7.3** Linguaggio inclusivo nelle istruzioni · [2] · ⟵ B10.4 · ◇ lin · ▸ metodo
+- **V7.3** Linguaggio inclusivo nelle istruzioni · [2] · ⟵ B10.4 · ▸ metodo
 - **V7.4** Genere: chi insegna, chi pratica, chi è citato · [2–3] · ⟵ V4.11 · ◇ fil · ▸ metodo
 - **V7.5** Classe sociale e tempo per contemplare · [2–3] · ⟵ V4.4 · ◇ fil · ▸ metodo
 - **V7.6** Razza, migrazioni e spazi di pratica · [3] · ⟵ V4.4 · ◇ fil · ▸ metodo
 - **V7.7** Malattia cronica, fatica, dolore: pratiche brevi · [2] · ⟵ V7.1 · ▸ metodo
-- **V7.8** Contemplare in lingua madre · [2] · ⟵ V7.3 · ◇ lin · ▸ metodo
+- **V7.8** Contemplare in lingua madre · [2] · ⟵ V7.3 · ▸ metodo
 
 ## V8 Sociologia e politica dell'attenzione
 - **V8.1** Economia dell'attenzione · [2] · ⟵ S4.14 · ⇄ inf:U3.5 · ◇ fil · ▸ ricerca
@@ -82,7 +82,7 @@
 - **V8.3** Attenzione come bene comune · [2–3] · ⟵ V8.1 · ◇ fil · ▸ ricerca
 - **V8.4** Diritto alla disconnessione · [2] · ⟵ V8.1 · ▸ ricerca
 - **V8.5** Come si diffonde una pratica: mode, reti, istituzioni · [3] · ⟵ V4.1 · ⇄ inf:S14.3 · ▸ ricerca
-- **V8.6** Mezzi di comunicazione e immagine della meditazione · [2] · ⟵ V4.1 · ⇄ log:B7.3 · ◇ lin · ▸ ricerca
+- **V8.6** Mezzi di comunicazione e immagine della meditazione · [2] · ⟵ V4.1 · ⇄ log:B7.3 · ▸ ricerca
 - **V8.7** Benessere individuale e cause sociali del disagio · [2–3] · ⟵ V4.1 · ◇ fil · ▸ ricerca
 - **V8.8** Contemplazione, democrazia, disaccordo · [3] · ⟵ V8.3 · ⇄ log:B5.7 · ◇ fil · ▸ ricerca
 

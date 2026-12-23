@@ -18,7 +18,7 @@
 - **U1.9** Fallacia della congiunzione (il problema di Linda) · [2] · ⟵ C1.3, P4.1
 - **U1.10** Trascurare la frequenza di base · [2–3] · ⟵ P4.2
 - **U1.11** Ragionamento controfattuale e rimpianto · [3] · ⟵ P1.3
-- **U1.12** Errori pratici con la negazione · [2] · ⟵ C4.1 · ◇ lin
+- **U1.12** Errori pratici con la negazione · [2] · ⟵ C4.1
 
 ## U2 Teorie
 - **U2.1** Logica mentale: regole nella mente · [3] · ⟵ U1.6, C5.4

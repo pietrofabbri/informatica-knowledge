@@ -2,7 +2,7 @@
  "mappa": "logica",
  "nome": "Logica",
  "codice": "log",
- "versione": "0.1.2",
+ "versione": "0.1.3",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -228,9 +228,7 @@
     "inf:A2.1.1"
    ],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -252,9 +250,7 @@
    "profondita": 1,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -300,9 +296,7 @@
    "profondita": 2,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -348,9 +342,7 @@
    "profondita": 2,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -526,9 +518,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -835,7 +825,6 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "lin",
     "fil"
    ],
    "vicini": [],
@@ -859,9 +848,7 @@
    "profondita": 1,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -883,9 +870,7 @@
    "profondita": 2,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -908,7 +893,6 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "lin",
     "fil"
    ],
    "vicini": [],
@@ -932,9 +916,7 @@
    "profondita": 1,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -958,9 +940,7 @@
     "inf:F2.1"
    ],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -1007,7 +987,6 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "lin",
     "fil"
    ],
    "vicini": [],
@@ -1031,9 +1010,7 @@
    "profondita": 1,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -1058,8 +1035,7 @@
    ],
    "richiede": [],
    "agganci": [
-    "fil",
-    "lin"
+    "fil"
    ],
    "vicini": [],
    "tipo": "",
@@ -1223,8 +1199,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "fil",
-    "lin"
+    "fil"
    ],
    "vicini": [],
    "tipo": "",
@@ -1247,9 +1222,7 @@
    "profondita": 2,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -1417,9 +1390,7 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -1537,9 +1508,7 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -2112,9 +2081,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -2184,9 +2151,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -2230,9 +2195,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -2326,9 +2289,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -2352,9 +2313,7 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -2426,9 +2385,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -2544,9 +2501,7 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -2569,7 +2524,6 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "lin",
     "fil"
    ],
    "vicini": [],
@@ -2593,9 +2547,7 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -2667,9 +2619,7 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -2981,9 +2931,7 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -3031,9 +2979,7 @@
     "inf:A2.1.2"
    ],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -3057,9 +3003,7 @@
     "inf:A2.1.2"
    ],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -3083,9 +3027,7 @@
     "inf:A2.1.3"
    ],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -3109,9 +3051,7 @@
     "inf:A2.1.3"
    ],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -3217,9 +3157,7 @@
     "inf:A4.3.3"
    ],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -3295,9 +3233,7 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -3319,9 +3255,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -3372,7 +3306,6 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "lin",
     "fil"
    ],
    "vicini": [],
@@ -3396,9 +3329,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -3422,9 +3353,7 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -3666,9 +3595,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -4738,9 +4665,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -4788,9 +4713,7 @@
     "inf:A2.2.1"
    ],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -4816,9 +4739,7 @@
     "inf:A2.2.1"
    ],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -4842,9 +4763,7 @@
     "inf:A2.2.2"
    ],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -4868,9 +4787,7 @@
     "inf:A2.2.1"
    ],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -4996,9 +4913,7 @@
     "inf:A2.2.1"
    ],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -5044,9 +4959,7 @@
     "inf:A2.2.3"
    ],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -5094,9 +5007,7 @@
     "inf:A2.2.3"
    ],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -5120,9 +5031,7 @@
    "profondita": 12,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -5144,9 +5053,7 @@
    "profondita": 13,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -5170,9 +5077,7 @@
    "profondita": 13,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -5195,7 +5100,6 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "lin",
     "fil"
    ],
    "vicini": [],
@@ -5221,9 +5125,7 @@
    "profondita": 14,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -5317,9 +5219,7 @@
     "inf:A2.2.4"
    ],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -6324,7 +6224,6 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "lin",
     "fil"
    ],
    "vicini": [],
@@ -6348,9 +6247,7 @@
    "profondita": 14,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -6424,9 +6321,7 @@
    "profondita": 16,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -6448,9 +6343,7 @@
    "profondita": 1,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -6892,9 +6785,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -7014,9 +6905,7 @@
    "profondita": 13,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -7040,9 +6929,7 @@
    "profondita": 16,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -7066,9 +6953,7 @@
    "profondita": 15,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -8066,9 +7951,7 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -9047,8 +8930,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "fil",
-    "lin"
+    "fil"
    ],
    "vicini": [],
    "tipo": "",
@@ -12506,8 +12388,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "fil",
-    "lin"
+    "fil"
    ],
    "vicini": [],
    "tipo": "",
@@ -13704,9 +13585,7 @@
    "profondita": 9,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -13729,8 +13608,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "fil",
-    "lin"
+    "fil"
    ],
    "vicini": [],
    "tipo": "",
@@ -13804,8 +13682,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "fil",
-    "lin"
+    "fil"
    ],
    "vicini": [],
    "tipo": "",
@@ -13831,7 +13708,6 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "lin",
     "fil"
    ],
    "vicini": [],
@@ -13908,7 +13784,6 @@
    ],
    "richiede": [],
    "agganci": [
-    "lin",
     "fil"
    ],
    "vicini": [],
@@ -14355,8 +14230,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "fil",
-    "lin"
+    "fil"
    ],
    "vicini": [],
    "tipo": "",
@@ -14525,9 +14399,7 @@
     "inf:O2.3.3"
    ],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -15016,7 +14888,6 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "lin",
     "fil"
    ],
    "vicini": [],
@@ -15068,9 +14939,7 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -15140,9 +15009,7 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -15618,9 +15485,7 @@
    "profondita": 2,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -15642,9 +15507,7 @@
    "profondita": 2,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -15668,9 +15531,7 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -15692,9 +15553,7 @@
    "profondita": 2,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -15716,9 +15575,7 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -16114,7 +15971,6 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "lin",
     "fil"
    ],
    "vicini": [],
@@ -16280,9 +16136,7 @@
     "inf:P2.4"
    ],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -16679,9 +16533,7 @@
     "inf:A2.6.2"
    ],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -16917,9 +16769,7 @@
    "profondita": 11,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -17012,7 +16862,6 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "lin",
     "fil"
    ],
    "vicini": [],
@@ -17039,8 +16888,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "fil",
-    "lin"
+    "fil"
    ],
    "vicini": [],
    "tipo": "",
@@ -17137,9 +16985,7 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -17240,7 +17086,6 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "lin",
     "fil"
    ],
    "vicini": [],
@@ -17290,9 +17135,7 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -17339,7 +17182,6 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "lin",
     "fil"
    ],
    "vicini": [],
@@ -17366,7 +17208,6 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "lin",
     "fil"
    ],
    "vicini": [],
@@ -17484,9 +17325,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -17726,9 +17565,7 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -19306,9 +19143,7 @@
     "inf:O2.3.3"
    ],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -19360,9 +19195,7 @@
     "inf:O6.12"
    ],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -19438,9 +19271,7 @@
     "inf:S12.5"
    ],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -20149,8 +19980,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "fil",
-    "lin"
+    "fil"
    ],
    "vicini": [],
    "tipo": "",
@@ -20300,8 +20130,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "fil",
-    "lin"
+    "fil"
    ],
    "vicini": [],
    "tipo": "",
@@ -20326,7 +20155,6 @@
    "richiede": [],
    "agganci": [
     "fil",
-    "lin",
     "con"
    ],
    "vicini": [],
@@ -20379,8 +20207,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "fil",
-    "lin"
+    "fil"
    ],
    "vicini": [],
    "tipo": "",
@@ -20782,8 +20609,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "fil",
-    "lin"
+    "fil"
    ],
    "vicini": [],
    "tipo": "",
@@ -20809,8 +20635,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "fil",
-    "lin"
+    "fil"
    ],
    "vicini": [],
    "tipo": "",
@@ -20860,8 +20685,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "fil",
-    "lin"
+    "fil"
    ],
    "vicini": [],
    "tipo": "",
@@ -20885,8 +20709,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "fil",
-    "lin"
+    "fil"
    ],
    "vicini": [],
    "tipo": "",
@@ -20934,8 +20757,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "fil",
-    "lin"
+    "fil"
    ],
    "vicini": [],
    "tipo": "",
@@ -21331,7 +21153,6 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "lin",
     "fil"
    ],
    "vicini": [],
@@ -21357,9 +21178,7 @@
    "profondita": 16,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -21385,9 +21204,7 @@
    "profondita": 17,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -21412,7 +21229,6 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "lin",
     "fil"
    ],
    "vicini": [],
@@ -21436,9 +21252,7 @@
    "profondita": 17,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -21464,9 +21278,7 @@
     "inf:P2.4"
    ],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -21490,9 +21302,7 @@
     "inf:P6.5"
    ],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -21514,9 +21324,7 @@
    "profondita": 15,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -21538,9 +21346,7 @@
    "profondita": 2,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -21564,9 +21370,7 @@
     "inf:P1.6"
    ],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -21590,9 +21394,7 @@
    "profondita": 15,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -21617,7 +21419,6 @@
    ],
    "richiede": [],
    "agganci": [
-    "lin",
     "fil"
    ],
    "vicini": [],
@@ -21642,7 +21443,6 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "lin",
     "fil"
    ],
    "vicini": [],
@@ -21666,9 +21466,7 @@
    "profondita": 14,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -21691,7 +21489,6 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "lin",
     "fil"
    ],
    "vicini": [],
@@ -21715,9 +21512,7 @@
    "profondita": 15,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -21739,9 +21534,7 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -21765,9 +21558,7 @@
    "profondita": 12,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -21790,7 +21581,6 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "lin",
     "fil"
    ],
    "vicini": [],
@@ -21816,9 +21606,7 @@
    "profondita": 15,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -21840,9 +21628,7 @@
    "profondita": 15,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -21864,9 +21650,7 @@
    "profondita": 15,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -21888,9 +21672,7 @@
    "profondita": 16,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -21914,9 +21696,7 @@
     "inf:P6.7"
    ],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -21938,9 +21718,7 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -21962,9 +21740,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -21986,9 +21762,7 @@
    "profondita": 12,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -22010,9 +21784,7 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -22084,9 +21856,7 @@
     "inf:F2.1"
    ],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -22358,9 +22128,7 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -23154,8 +22922,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "fil",
-    "lin"
+    "fil"
    ],
    "vicini": [],
    "tipo": "",
@@ -23327,7 +23094,6 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "lin",
     "fil"
    ],
    "vicini": [],
@@ -23602,8 +23368,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "fil",
-    "lin"
+    "fil"
    ],
    "vicini": [],
    "tipo": "",
@@ -23627,8 +23392,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "fil",
-    "lin"
+    "fil"
    ],
    "vicini": [],
    "tipo": "",
@@ -23699,9 +23463,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -23920,8 +23682,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "fil",
-    "lin"
+    "fil"
    ],
    "vicini": [],
    "tipo": "",
@@ -23993,8 +23754,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "fil",
-    "lin"
+    "fil"
    ],
    "vicini": [],
    "tipo": "",
@@ -24140,8 +23900,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "fil",
-    "lin"
+    "fil"
    ],
    "vicini": [],
    "tipo": "",
@@ -24241,8 +24000,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "fil",
-    "lin"
+    "fil"
    ],
    "vicini": [],
    "tipo": "",
@@ -24392,9 +24150,7 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -24762,9 +24518,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "lin"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": ""
@@ -25001,7 +24755,6 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "lin",
     "fil"
    ],
    "vicini": [],

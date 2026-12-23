@@ -8,32 +8,32 @@
 
 ## D1 Linguaggio del primo ordine
 - **D1.1** Perché la logica proposizionale non basta · [2] · ⟵ C3.7, E1.1
-- **D1.2** Nomi e predicati a un posto · [2] · ⟵ D1.1 · ≈ inf:A2.2.1 · ◇ lin
-- **D1.3** Relazioni: predicati a più posti · [2] · ⟵ D1.2, J2.1 · ≈ inf:A2.2.1 · ◇ lin
-- **D1.4** Quantificatore universale ed esistenziale · [2] · ⟵ D1.2 · ≈ inf:A2.2.2 · ◇ lin
-- **D1.5** Variabili libere e vincolate; portata · [2] · ⟵ D1.4 · ≈ inf:A2.2.1 · ◇ lin
+- **D1.2** Nomi e predicati a un posto · [2] · ⟵ D1.1 · ≈ inf:A2.2.1
+- **D1.3** Relazioni: predicati a più posti · [2] · ⟵ D1.2, J2.1 · ≈ inf:A2.2.1
+- **D1.4** Quantificatore universale ed esistenziale · [2] · ⟵ D1.2 · ≈ inf:A2.2.2
+- **D1.5** Variabili libere e vincolate; portata · [2] · ⟵ D1.4 · ≈ inf:A2.2.1
 - **D1.6** Simboli di funzione e termini · [3] · ⟵ D1.3, J2.5
 - **D1.7** Linguaggio del primo ordine: alfabeto e formule · [3] · ⟵ D1.5, D1.6, C1.7 · ≈ inf:A2.4.1
 - **D1.8** Sostituzione e cattura di variabili · [3] · ⟵ D1.5 · ≈ inf:F6.1
 - **D1.9** Identità come relazione logica · [2–3] · ⟵ D1.3, A6.1 · ◇ fil
-- **D1.10** Dominio del discorso · [2] · ⟵ D1.4 · ≈ inf:A2.2.1 · ◇ lin
+- **D1.10** Dominio del discorso · [2] · ⟵ D1.4 · ≈ inf:A2.2.1
 - **D1.11** Logica polisorta · [3] · ⟵ D1.7
 
 ## D2 Tradurre con i quantificatori
-- **D2.1** Tutti, qualche, nessuno · [2] · ⟵ D1.4 · ≈ inf:A2.2.3 · ◇ lin
+- **D2.1** Tutti, qualche, nessuno · [2] · ⟵ D1.4 · ≈ inf:A2.2.3
 - **D2.2** Negare i quantificatori · [2] · ⟵ D2.1 · ≈ inf:A2.2.2
-- **D2.3** Quantificazione ristretta: tutti con il condizionale, qualche con la congiunzione · [2] · ⟵ D2.1 · ≈ inf:A2.2.3 · ◇ lin
-- **D2.4** Quantificatori multipli · [2–3] · ⟵ D2.3, D1.3 · ◇ lin
-- **D2.5** L'ordine dei quantificatori: ognuno ama qualcuno · [2–3] · ⟵ D2.4 · ◇ lin
-- **D2.6** Almeno, al massimo, esattamente n · [2–3] · ⟵ D2.4, D1.9 · ◇ lin
-- **D2.7** Descrizioni definite (Russell) · [3] · ⟵ D2.6 · ◇ lin, fil
-- **D2.8** Ambiguità di portata nelle lingue · [3] · ⟵ D2.5, A4.8 · ◇ lin
+- **D2.3** Quantificazione ristretta: tutti con il condizionale, qualche con la congiunzione · [2] · ⟵ D2.1 · ≈ inf:A2.2.3
+- **D2.4** Quantificatori multipli · [2–3] · ⟵ D2.3, D1.3
+- **D2.5** L'ordine dei quantificatori: ognuno ama qualcuno · [2–3] · ⟵ D2.4
+- **D2.6** Almeno, al massimo, esattamente n · [2–3] · ⟵ D2.4, D1.9
+- **D2.7** Descrizioni definite (Russell) · [3] · ⟵ D2.6 · ◇ fil
+- **D2.8** Ambiguità di portata nelle lingue · [3] · ⟵ D2.5, A4.8
 - **D2.9** Tradurre definizioni matematiche (limite, densità, iniettività) · [3] · ⟵ D2.5
 - **D2.10** Dalle domande in lingua alle interrogazioni su una base di dati · [2–3] · ⟵ D2.4 · ≈ inf:L4.9
 
 ## D3 Semantica
 - **D3.1** Struttura: dominio e interpretazione dei simboli · [3] · ⟵ D1.7 · ≈ inf:A2.2.4
-- **D3.2** Assegnazioni e soddisfazione (Tarski) · [3] · ⟵ D3.1 · ≈ inf:A2.2.4 · ◇ lin
+- **D3.2** Assegnazioni e soddisfazione (Tarski) · [3] · ⟵ D3.1 · ≈ inf:A2.2.4
 - **D3.3** Verità in una struttura; modello di un enunciato · [3] · ⟵ D3.2 · ≈ inf:A2.2.4
 - **D3.4** Validità e conseguenza logica al primo ordine · [3] · ⟵ D3.3 · ≈ inf:A2.2.4
 - **D3.5** Costruire contromodelli finiti · [2–3] · ⟵ D2.4, A2.3
@@ -83,8 +83,8 @@
 - **D7.2** Semantica piena e semantica di Henkin · [3–4] · ⟵ D7.1
 - **D7.3** Che cosa si guadagna e che cosa si perde al secondo ordine · [3–4] · ⟵ D7.2, D5.3
 - **D7.4** Logica monadica del secondo ordine · [4] · ⟵ D7.1 · ≈ inf:F1.4
-- **D7.5** Quantificatori plurali · [4] · ⟵ D7.1 · ◇ lin, fil
-- **D7.6** Quantificatori generalizzati: la maggior parte, pochi, infiniti · [3–4] · ⟵ D3.2 · ◇ lin
+- **D7.5** Quantificatori plurali · [4] · ⟵ D7.1 · ◇ fil
+- **D7.6** Quantificatori generalizzati: la maggior parte, pochi, infiniti · [3–4] · ⟵ D3.2
 - **D7.7** Logica degli ordini superiori e teoria semplice dei tipi · [4] · ⟵ D7.1, R2.1 · ≈ inf:F6.6
 - **D7.8** Logica libera: nomi che non denotano · [4] · ⟵ D3.10 · ◇ fil
-- **D7.9** Quantificatori ramificati e logica IF (indipendenza) · [4] · ⟵ D7.6, H7.1 · ◇ lin
+- **D7.9** Quantificatori ramificati e logica IF (indipendenza) · [4] · ⟵ D7.6, H7.1

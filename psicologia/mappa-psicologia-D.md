@@ -46,7 +46,7 @@
 
 ## D4 Neuropsicologia
 - **D4.1** Doppie dissociazioni: ragionare dai deficit · [3] · ⟵ D2.1 · ⇄ log:P3.7 · ▸ ricerca
-- **D4.2** Afasie · [3] · ⟵ D2.1 · ◇ lin · ▸ ricerca
+- **D4.2** Afasie · [3] · ⟵ D2.1 · ▸ ricerca
 - **D4.3** Agnosie · [3] · ⟵ D2.1 · ▸ ricerca
 - **D4.4** Negligenza spaziale · [3] · ⟵ D2.1 · ▸ ricerca
 - **D4.5** Amnesie · [3] · ⟵ D2.1 · ▸ ricerca

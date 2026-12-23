@@ -17,7 +17,7 @@
 - **K1.8** Emozioni costruite (Barrett) · [3] · ⟵ K1.4 · ▸ teoria · ⚖ discussa
 - **K1.9** Funzioni delle emozioni · [1] · ⟵ K1.1 · ▸ teoria
 - **K1.10** Cervello emotivo · [2–3] · ⟵ K1.2, D1.6 · ▸ teoria
-- **K1.11** Cultura ed emozioni · [2] · ⟵ K1.1 · ◇ lin · ▸ teoria
+- **K1.11** Cultura ed emozioni · [2] · ⟵ K1.1 · ▸ teoria
 - **K1.12** Emozioni negli animali · [2] · ⟵ K1.9 · ▸ teoria
 - **K1.13** Marcatori somatici · [3] · ⟵ K1.10 · ⇄ log:U4.1 · ▸ teoria · ⚖ discussa
 

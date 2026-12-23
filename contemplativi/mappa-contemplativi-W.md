@@ -12,7 +12,7 @@
 - **W1.3** Attenzione come tema educativo: Weil, James, Montessori · [2–3] · ⟵ W1.1 · ◇ fil · ▸ metodo
 - **W1.4** Parker Palmer: chi è la persona che insegna · [3] · ⟵ W1.1 · ◇ fil · ▸ metodo
 - **W1.5** Tacere in classe: usi del silenzio · [2] · ⟵ W1.1, B2.9 · ▸ metodo
-- **W1.6** Leggere e scrivere lentamente · [1–2] · ⟵ B5.3 · ◇ lin · ▸ metodo
+- **W1.6** Leggere e scrivere lentamente · [1–2] · ⟵ B5.3 · ▸ metodo
 - **W1.7** Osservare a lungo: arte, natura, dati · [1–2] · ⟵ S4.4 · ▸ metodo
 - **W1.8** Valutare senza giudicare l'interiorità · [3] · ⟵ W1.1 · ◇ fil · ▸ metodo
 - **W1.9** Contemplazione e discipline scientifiche · [2–3] · ⟵ W1.7 · ⇄ log:F5.5 · ▸ metodo
@@ -22,10 +22,10 @@
 - **W2.2** Un minuto di quiete · [1] · ⟵ B2.1 · ▸ metodo
 - **W2.3** Movimento e respiro naturale in classe · [1] · ⟵ B6.3 · ▸ metodo
 - **W2.4** Studiare le tradizioni senza proselitismo · [2] · ⟵ A3.6 · ◇ fil · ▸ metodo
-- **W2.5** Dialogo e ascolto a coppie · [1–2] · ⟵ B4.6 · ⇄ log:B5.7 · ◇ lin · ▸ metodo
+- **W2.5** Dialogo e ascolto a coppie · [1–2] · ⟵ B4.6 · ⇄ log:B5.7 · ▸ metodo
 - **W2.6** Comunità di ricerca filosofica · [2–3] · ⟵ B3.8 · ≈ log:W4.9 · ◇ fil · ▸ metodo
 - **W2.7** Benessere dei docenti · [2] · ⟵ V1.2 · ▸ metodo
-- **W2.8** Percorso tra logica, mente e tradizioni · [2–3] · ⟵ W2.4, A4.5 · ≈ log:W4.12 · ◇ fil, lin · ▸ metodo
+- **W2.8** Percorso tra logica, mente e tradizioni · [2–3] · ⟵ W2.4, A4.5 · ≈ log:W4.12 · ◇ fil · ▸ metodo
 - **W2.9** Percorso tra tecnologia e attenzione · [2] · ⟵ S4.14 · ⇄ inf:U7.6 · ▸ metodo
 - **W2.10** Che cosa non fare: diagnosi, terapia, promesse · [2] · ⟵ W2.1 · ▸ metodo
 
@@ -42,19 +42,19 @@
 - **W3.10** Pratica, lutto, malattia, passaggi di vita · [2–3] · ⟵ V1.6 · ▸ pratica
 
 ## W4 Risorse
-- **W4.1** Leggere un testo classico in traduzione · [2] · ⟵ A1.3 · ◇ lin · ▸ metodo
+- **W4.1** Leggere un testo classico in traduzione · [2] · ⟵ A1.3 · ▸ metodo
 - **W4.2** Riconoscere una fonte affidabile sulla meditazione · [2] · ⟵ A4.2 · ⇄ inf:U7.3 · ▸ metodo
 - **W4.3** Citare e rispettare le tradizioni · [2] · ⟵ R1.1 · ▸ metodo
 - **W4.4** Musei, archivi, luoghi visitabili in Italia · [1] · ⟵ B7.6 · ▸ metodo
-- **W4.5** Archivi digitali: SuttaCentral, 84000, BDRC, Sefaria · [2] · ⟵ A2.6 · ⇄ inf:P10.5 · ◇ lin · ▸ metodo
-- **W4.6** Traduzione automatica dei testi contemplativi: aiuti ed errori · [3] · ⟵ W4.1 · ⇄ inf:P8.8 · ◇ lin · ▸ metodo
+- **W4.5** Archivi digitali: SuttaCentral, 84000, BDRC, Sefaria · [2] · ⟵ A2.6 · ⇄ inf:P10.5 · ▸ metodo
+- **W4.6** Traduzione automatica dei testi contemplativi: aiuti ed errori · [3] · ⟵ W4.1 · ⇄ inf:P8.8 · ▸ metodo
 
 ## W5 Nelle discipline scolastiche
 - **W5.1** Matematica: stare con un problema · [2] · ⟵ B11.1 · ⇄ log:F5.1 · ▸ metodo
 - **W5.2** Informatica: progettare prima di scrivere codice · [2] · ⟵ B11.1 · ⇄ inf:H1.1 · ▸ metodo
 - **W5.3** Scienze: osservare e descrivere · [1] · ⟵ B11.4 · ⇄ log:U4.7 · ▸ metodo
-- **W5.4** Lettere: lettura lenta di un testo · [1–2] · ⟵ B5.3 · ◇ lin · ▸ metodo
-- **W5.5** Lingue: ascoltare prima di tradurre · [1–2] · ⟵ B2.7 · ◇ lin · ▸ metodo
+- **W5.4** Lettere: lettura lenta di un testo · [1–2] · ⟵ B5.3 · ▸ metodo
+- **W5.5** Lingue: ascoltare prima di tradurre · [1–2] · ⟵ B2.7 · ▸ metodo
 - **W5.6** Storia: contemplare un documento, una fotografia · [1–2] · ⟵ S6.2 · ▸ metodo
 - **W5.7** Filosofia: esercizi, non solo teorie · [2] · ⟵ M1.1 · ◇ fil · ▸ metodo
 - **W5.8** Arte e musica: durata dell'attenzione · [1] · ⟵ S6.2 · ▸ metodo

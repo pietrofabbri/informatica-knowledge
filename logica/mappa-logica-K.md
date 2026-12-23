@@ -42,4 +42,4 @@
 - **K4.3** Traduzioni tra logiche · [4] · ⟵ K4.1
 - **K4.4** Combinare logiche: fusione e fibrazione · [4] · ⟵ K4.3, L3.6
 - **K4.5** Istituzioni e logiche come strutture · [4] · ⟵ K3.1, K4.1
-- **K4.6** Geometria logica: diagrammi aristotelici · [4] · ⟵ E2.5, K1.2 · ◇ lin
+- **K4.6** Geometria logica: diagrammi aristotelici · [4] · ⟵ E2.5, K1.2

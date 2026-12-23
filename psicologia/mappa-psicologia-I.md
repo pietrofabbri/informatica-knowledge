@@ -7,21 +7,21 @@
 ---
 
 ## I1 Concetti e categorie
-- **I1.1** Come classifichiamo il mondo · [1] · ⟵ A1.1 · ≈ log:A5.7 · ⇄ log:A5.1 · ◇ lin · ▸ ricerca
-- **I1.2** Prototipi ed esemplari · [2] · ⟵ I1.1 · ≈ log:A5.8 · ◇ lin · ▸ ricerca
+- **I1.1** Come classifichiamo il mondo · [1] · ⟵ A1.1 · ≈ log:A5.7 · ⇄ log:A5.1 · ▸ ricerca
+- **I1.2** Prototipi ed esemplari · [2] · ⟵ I1.1 · ≈ log:A5.8 · ▸ ricerca
 - **I1.3** Concetti sfumati · [2–3] · ⟵ I1.2 · ⇄ log:O2.2, log:O4.6 · ▸ ricerca
 - **I1.4** Schemi e copioni · [2] · ⟵ I1.1 · ▸ ricerca
 - **I1.5** Rappresentazioni mentali: immagini e proposizioni · [3] · ⟵ I1.1 · ⇄ log:T4.5 · ◇ fil · ▸ ricerca
 - **I1.6** Immaginazione visiva e rotazione mentale · [2] · ⟵ I1.1 · ⇄ con:B5.5 · ▸ ricerca
 - **I1.7** Afantasia: chi non vede immagini nella mente · [2] · ⟵ I1.6 · ▸ ricerca
-- **I1.8** Concetti incarnati · [3] · ⟵ I1.5 · ⇄ log:T2.10 · ◇ lin · ▸ ricerca · ⚖ discussa
+- **I1.8** Concetti incarnati · [3] · ⟵ I1.5 · ⇄ log:T2.10 · ▸ ricerca · ⚖ discussa
 - **I1.9** Analogia · [2] · ⟵ I1.4 · ≈ log:A3.4 · ▸ ricerca
 
 ## I2 Ragionamento
 - **I2.1** Ragionamento ingenuo e logica · [2] · ⟵ I1.1 · ≈ log:U1.1 · ⇄ log:S1.2, log:S1.3, log:A1.1, log:A1.7, log:S1.1 · ◇ fil · ▸ ricerca
 - **I2.2** Compito di Wason · [2] · ⟵ I2.1 · ≈ log:U1.2 · ⇄ log:B3.2 · ▸ ricerca · ⚖ replicata
 - **I2.3** Effetto del contenuto e della credenza · [2] · ⟵ I2.2 · ≈ log:U1.3, log:U1.4 · ▸ ricerca
-- **I2.4** Condizionali nella mente · [3] · ⟵ I2.2 · ≈ log:U1.6 · ⇄ log:P1.1, log:P1.2, log:P1.5, log:P1.8, log:B3.3, log:C5.2, log:C4.3, log:C2.4 · ◇ lin · ▸ ricerca
+- **I2.4** Condizionali nella mente · [3] · ⟵ I2.2 · ≈ log:U1.6 · ⇄ log:P1.1, log:P1.2, log:P1.5, log:P1.8, log:B3.3, log:C5.2, log:C4.3, log:C2.4 · ▸ ricerca
 - **I2.5** Errori nei sillogismi · [2] · ⟵ I2.1 · ≈ log:U1.5 · ⇄ log:E3.8, log:E4.6 · ▸ ricerca
 - **I2.6** Modelli mentali · [3] · ⟵ I2.4 · ≈ log:U2.2 · ⇄ log:U1.7 · ▸ ricerca
 - **I2.7** Logica mentale · [3] · ⟵ I2.4 · ≈ log:U2.1 · ▸ ricerca

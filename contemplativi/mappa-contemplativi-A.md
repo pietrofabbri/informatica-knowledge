@@ -7,9 +7,9 @@
 ---
 
 ## A1 Parole e definizioni
-- **A1.1** Contemplare, meditare, pregare, riflettere: parole vicine, non sinonimi · [1] · ⟵ — · ◇ lin, fil · ▸ metodo
+- **A1.1** Contemplare, meditare, pregare, riflettere: parole vicine, non sinonimi · [1] · ⟵ — · ◇ fil · ▸ metodo
 - **A1.2** Attenzione e presenza: il minimo comune delle pratiche · [1] · ⟵ A1.1 · ▸ metodo
-- **A1.3** Contemplatio, theōria, dhyāna, bhāvanā, muraqaba: che cosa si perde traducendo · [2–3] · ⟵ A1.1 · ◇ lin, fil · ▸ metodo
+- **A1.3** Contemplatio, theōria, dhyāna, bhāvanā, muraqaba: che cosa si perde traducendo · [2–3] · ⟵ A1.1 · ◇ fil · ▸ metodo
 - **A1.4** Perché definire la meditazione è difficile · [2–3] · ⟵ A1.2 · ⇄ log:A5.8 · ◇ fil · ▸ metodo
 - **A1.5** Pratica, tecnica, disciplina, via, stile di vita · [1–2] · ⟵ A1.1 · ▸ metodo
 - **A1.6** Tradizione, scuola, lignaggio, movimento: come si trasmette una pratica · [1–2] · ⟵ A1.5 · ◇ fil · ▸ metodo
@@ -22,14 +22,14 @@
 - **A2.3** Prima persona critica: provare una pratica senza doverci credere · [2–3] · ⟵ A2.1 · ◇ fil · ▸ metodo
 - **A2.4** Storia delle religioni e contemplazione · [2–3] · ⟵ A1.7 · ◇ fil · ▸ metodo
 - **A2.5** Antropologia delle pratiche contemplative · [2–3] · ⟵ A2.1 · ◇ fil · ▸ metodo
-- **A2.6** Filologia: leggere testi di pratica · [2–3] · ⟵ A1.3 · ◇ lin · ▸ metodo
+- **A2.6** Filologia: leggere testi di pratica · [2–3] · ⟵ A1.3 · ▸ metodo
 - **A2.7** Teologia comparata e studi interreligiosi · [3–4] · ⟵ A2.4 · ◇ fil · ▸ metodo
 - **A2.8** Sbilanciamento verso il buddhismo e l'Occidente: chi manca nella ricerca · [3] · ⟵ A2.2, A2.5 · ▸ metodo
 - **A2.9** Etnografia: studiare le pratiche dal vivo · [3] · ⟵ A2.5 · ◇ fil · ▸ metodo
 
 ## A3 Dibattiti di metodo
 - **A3.1** Perennialismo: tutte le vie dicono la stessa cosa? · [2–3] · ⟵ A1.8 · ◇ fil · ▸ metodo
-- **A3.2** Costruttivismo: l'esperienza è plasmata da lingua e cultura (Katz) · [3] · ⟵ A3.1 · ◇ fil, lin · ▸ metodo
+- **A3.2** Costruttivismo: l'esperienza è plasmata da lingua e cultura (Katz) · [3] · ⟵ A3.1 · ◇ fil · ▸ metodo
 - **A3.3** Eventi di coscienza pura: il dibattito Forman-Katz · [4] · ⟵ A3.2 · ◇ fil · ▸ metodo
 - **A3.4** Confrontare senza appiattire: somiglianze di famiglia · [2–3] · ⟵ A3.1 · ≈ log:V6.3 · ⇄ log:S4.5, log:S3.6 · ◇ fil · ▸ metodo
 - **A3.5** Punto di vista interno ed esterno (emico ed etico) · [2–3] · ⟵ A2.5 · ◇ fil · ▸ metodo
@@ -43,8 +43,8 @@
 - **A4.1** Racconto di un'esperienza e interpretazione dell'esperienza · [1–2] · ⟵ A1.2 · ≈ log:U4.7 · ◇ fil · ▸ metodo
 - **A4.2** Dottrina, istruzione pratica, testimonianza, risultato di ricerca · [2] · ⟵ A4.1 · ◇ fil · ▸ metodo
 - **A4.3** Affermazioni verificabili e affermazioni di senso · [2–3] · ⟵ A4.2 · ⇄ log:P3.5 · ◇ fil · ▸ metodo
-- **A4.4** Ineffabilità: dire che non si può dire · [2–3] · ⟵ A4.1 · ⇄ log:S4.6 · ◇ fil, lin · ▸ metodo
-- **A4.5** Paradosso come strumento, non come errore · [2–3] · ⟵ A4.4 · ⇄ log:S2.12 · ◇ fil, lin · ▸ metodo
+- **A4.4** Ineffabilità: dire che non si può dire · [2–3] · ⟵ A4.1 · ⇄ log:S4.6 · ◇ fil · ▸ metodo
+- **A4.5** Paradosso come strumento, non come errore · [2–3] · ⟵ A4.4 · ⇄ log:S2.12 · ◇ fil · ▸ metodo
 - **A4.6** Carità interpretativa e critica insieme · [2] · ⟵ A4.2 · ≈ log:B1.4 · ◇ fil · ▸ metodo
 
 ## A5 Filosofia della contemplazione
@@ -60,27 +60,27 @@
 - **A5.10** Tempo, presente, eternità · [3] · ⟵ T2.4 · ⇄ log:M3.9 · ◇ fil · ▸ dottrina
 
 ## A6 Contemplare fuori dalle religioni: storia di un'idea
-- **A6.1** Dal tempio alla teoria: come nasce la parola · [2–3] · ⟵ A1.3 · ◇ lin, fil · ▸ storia
+- **A6.1** Dal tempio alla teoria: come nasce la parola · [2–3] · ⟵ A1.3 · ◇ fil · ▸ storia
 - **A6.2** Vita attiva e vita contemplativa: una distinzione e le sue critiche · [2–3] · ⟵ A6.1 · ◇ fil · ▸ storia
-- **A6.3** Montaigne, Pascal: stare in una stanza · [2] · ⟵ A6.2 · ◇ fil, lin · ▸ storia
+- **A6.3** Montaigne, Pascal: stare in una stanza · [2] · ⟵ A6.2 · ◇ fil · ▸ storia
 - **A6.4** Spinoza: conoscere come gioia · [3] · ⟵ A6.2 · ◇ fil · ▸ storia
-- **A6.5** Rousseau: fantasticare passeggiando · [2] · ⟵ A6.2 · ◇ fil, lin · ▸ storia
+- **A6.5** Rousseau: fantasticare passeggiando · [2] · ⟵ A6.2 · ◇ fil · ▸ storia
 - **A6.6** Kant e Schopenhauer: contemplazione estetica · [3] · ⟵ A6.2 · ◇ fil · ▸ storia
 - **A6.7** Nietzsche: contro e a favore della lentezza · [3] · ⟵ A6.2 · ◇ fil · ▸ storia
 - **A6.8** Bergson: durata e intuizione · [3] · ⟵ A6.2 · ◇ fil, psi · ▸ storia
 - **A6.9** Heidegger: pensiero che calcola e pensiero che medita · [3–4] · ⟵ A6.2 · ◇ fil · ▸ storia
 - **A6.10** Hannah Arendt: pensare, agire, fermarsi · [3] · ⟵ A6.2 · ◇ fil · ▸ storia
-- **A6.11** María Zambrano: ragione poetica · [3] · ⟵ A6.2 · ◇ fil, lin · ▸ storia
+- **A6.11** María Zambrano: ragione poetica · [3] · ⟵ A6.2 · ◇ fil · ▸ storia
 - **A6.12** Laicizzazione della contemplazione dall'Ottocento a oggi · [2–3] · ⟵ A6.2, A1.7 · ◇ fil · ▸ storia
-- **A6.13** Wittgenstein: meraviglia che il mondo esista · [3] · ⟵ A6.2 · ⇄ log:S4.6 · ◇ fil, lin · ▸ storia
+- **A6.13** Wittgenstein: meraviglia che il mondo esista · [3] · ⟵ A6.2 · ⇄ log:S4.6 · ◇ fil · ▸ storia
 
 ## A7 Vocabolario comune
-- **A7.1** Presenza, consapevolezza, vigilanza · [2] · ⟵ A1.2 · ◇ lin · ▸ metodo
-- **A7.2** Quiete, calma, silenzio, vuoto: differenze · [2] · ⟵ A1.1 · ⇄ log:S6.4 · ◇ lin · ▸ metodo
-- **A7.3** Concentrazione, raccoglimento, assorbimento · [2–3] · ⟵ A7.1 · ◇ lin · ▸ metodo
-- **A7.4** Intuizione, comprensione improvvisa, visione · [2–3] · ⟵ A7.1 · ⇄ log:F5.5 · ◇ lin · ▸ metodo
-- **A7.5** Equanimità, distacco, indifferenza: non confonderli · [2] · ⟵ A7.1 · ◇ lin, fil · ▸ metodo
-- **A7.6** Accettazione e rassegnazione · [2] · ⟵ A7.5 · ◇ lin · ▸ metodo
-- **A7.7** Trascendenza, autotrascendenza, immanenza · [3] · ⟵ A1.8 · ◇ lin, fil · ▸ metodo
-- **A7.8** Costruire un glossario tra lingue e discipline · [3] · ⟵ A1.3, A7.1 · ⇄ inf:K10.3, log:A5.3 · ◇ lin · ▸ metodo
-- **A7.9** "Profondo", "sottile", "alto": metafore spaziali dell'interiorità · [2–3] · ⟵ T1.6 · ⇄ log:T2.10 · ◇ lin · ▸ metodo
+- **A7.1** Presenza, consapevolezza, vigilanza · [2] · ⟵ A1.2 · ▸ metodo
+- **A7.2** Quiete, calma, silenzio, vuoto: differenze · [2] · ⟵ A1.1 · ⇄ log:S6.4 · ▸ metodo
+- **A7.3** Concentrazione, raccoglimento, assorbimento · [2–3] · ⟵ A7.1 · ▸ metodo
+- **A7.4** Intuizione, comprensione improvvisa, visione · [2–3] · ⟵ A7.1 · ⇄ log:F5.5 · ▸ metodo
+- **A7.5** Equanimità, distacco, indifferenza: non confonderli · [2] · ⟵ A7.1 · ◇ fil · ▸ metodo
+- **A7.6** Accettazione e rassegnazione · [2] · ⟵ A7.5 · ▸ metodo
+- **A7.7** Trascendenza, autotrascendenza, immanenza · [3] · ⟵ A1.8 · ◇ fil · ▸ metodo
+- **A7.8** Costruire un glossario tra lingue e discipline · [3] · ⟵ A1.3, A7.1 · ⇄ inf:K10.3, log:A5.3 · ▸ metodo
+- **A7.9** "Profondo", "sottile", "alto": metafore spaziali dell'interiorità · [2–3] · ⟵ T1.6 · ⇄ log:T2.10 · ▸ metodo

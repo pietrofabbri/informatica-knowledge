@@ -28,8 +28,8 @@
 ## I2 Giappone
 - **I2.1** Sei scuole di Nara · [4] · ⟵ G4.6 · ▸ tradizione
 - **I2.2** Tendai e il monte Hiei · [3] · ⟵ I1.1 · ▸ tradizione
-- **I2.3** Shingon: Kūkai · [3] · ⟵ I1.5 · ◇ lin · ▸ tradizione
-- **I2.4** Ajikan: contemplare la lettera A · [3] · ⟵ I2.3, B5.6 · ◇ lin · ▸ tradizione
+- **I2.3** Shingon: Kūkai · [3] · ⟵ I1.5 · ▸ tradizione
+- **I2.4** Ajikan: contemplare la lettera A · [3] · ⟵ I2.3, B5.6 · ▸ tradizione
 - **I2.5** Hōnen e la Jōdo-shū · [3] · ⟵ I1.6 · ▸ tradizione
 - **I2.6** Shinran e la Jōdo Shinshū · [3] · ⟵ I2.5 · ◇ fil · ▸ tradizione
 - **I2.7** Ippen e il nembutsu danzante · [4] · ⟵ I2.5 · ▸ tradizione
@@ -44,7 +44,7 @@
 - **I3.2** Zen Sōtō: Dōgen · [2–3] · ⟵ I1.7 · ◇ fil · ▸ tradizione
 - **I3.3** Zen Ōbaku · [4] · ⟵ I1.13 · ▸ tradizione
 - **I3.4** Zazen: solo sedersi (shikantaza) · [2–3] · ⟵ I3.2, B6.1 · ◇ psi · ▸ tradizione
-- **I3.5** Kōan · [3] · ⟵ I3.1 · ≈ log:M6.4, log:V4.5 · ◇ lin, fil · ▸ tradizione
+- **I3.5** Kōan · [3] · ⟵ I3.1 · ≈ log:M6.4, log:V4.5 · ◇ fil · ▸ tradizione
 - **I3.6** Kenshō e satori · [3] · ⟵ I3.5, F4.5 · ⇄ log:F5.5 · ▸ tradizione
 - **I3.7** Sesshin e vita in monastero · [2–3] · ⟵ I3.4, B7.2 · ▸ tradizione
 - **I3.8** Dōgen: pratica e risveglio sono uno · [3–4] · ⟵ I3.2 · ◇ fil · ▸ tradizione
@@ -60,7 +60,7 @@
 ## I4 Arti dello Zen
 - **I4.1** Via del tè · [1–2] · ⟵ B6.7 · ▸ pratica
 - **I4.2** Calligrafia e pittura a inchiostro · [2] · ⟵ B5.6 · ▸ pratica
-- **I4.3** Haiku · [1] · ⟵ B7.5 · ◇ lin · ▸ pratica
+- **I4.3** Haiku · [1] · ⟵ B7.5 · ▸ pratica
 - **I4.4** Giardini secchi · [1] · ⟵ B7.6 · ▸ pratica
 - **I4.5** Ikebana · [1–2] · ⟵ B6.7 · ▸ pratica
 - **I4.6** Shakuhachi e soffio · [2–3] · ⟵ B5.9 · ▸ pratica

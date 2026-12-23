@@ -24,7 +24,7 @@
 ## E2 Sikh
 - **E2.1** Guru Nanak e i dieci Guru · [2] · ⟵ A1.6 · ▸ tradizione
 - **E2.2** Nām simran: ricordare il Nome · [2] · ⟵ E2.1, B5.1 · ▸ tradizione
-- **E2.3** Kīrtan e Guru Granth Sahib · [2] · ⟵ E2.1 · ◇ lin · ▸ tradizione
+- **E2.3** Kīrtan e Guru Granth Sahib · [2] · ⟵ E2.1 · ▸ tradizione
 - **E2.4** Seva e langar: servizio e mensa comune · [2] · ⟵ E2.1 · ▸ tradizione
 - **E2.5** Vivere da "santo-soldato": contemplazione nel mondo · [2–3] · ⟵ E2.1 · ▸ tradizione
 - **E2.6** Udāsī e Nirmalā · [4] · ⟵ E2.1 · ▸ tradizione

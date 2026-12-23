@@ -75,11 +75,11 @@
 - **U6.2** Autismo · [2] · ⟵ U6.1 · ▸ clinica
 - **U6.3** ADHD · [2] · ⟵ U6.1 · ⇄ con:U10.3 · ▸ clinica
 - **U6.4** Disturbi specifici dell'apprendimento · [2] · ⟵ R3.2 · ▸ clinica
-- **U6.5** Disturbi del linguaggio · [2–3] · ⟵ U6.1, J2.1 · ◇ lin · ▸ clinica
+- **U6.5** Disturbi del linguaggio · [2–3] · ⟵ U6.1, J2.1 · ▸ clinica
 - **U6.6** Disturbi della condotta · [2–3] · ⟵ M1.8 · ▸ clinica
 - **U6.7** Ansia e paure nei bambini · [1–2] · ⟵ K2.1 · ▸ clinica
 - **U6.8** Esperienze avverse nell'infanzia · [2] · ⟵ M1.8 · ▸ clinica
 - **U6.9** Maltrattamento: segnali e obblighi di chi se ne accorge · [2] · ⟵ U6.8 · ▸ clinica
 - **U6.10** Aumento delle diagnosi: perché · [2–3] · ⟵ U6.3 · ▸ clinica · ⚖ discussa
 - **U6.11** Delinquenza minorile · [3] · ⟵ U6.6 · ▸ clinica
-- **U6.12** Balbuzie e altri disturbi della comunicazione · [2–3] · ⟵ U6.5 · ◇ lin · ▸ clinica
+- **U6.12** Balbuzie e altri disturbi della comunicazione · [2–3] · ⟵ U6.5 · ▸ clinica

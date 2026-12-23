@@ -15,7 +15,7 @@
 - **Q1.6** Psicologia delle migrazioni · [2–3] · ⟵ Q1.5 · ▸ ricerca
 - **Q1.7** Etnopsichiatria e sindromi culturali · [3] · ⟵ Q1.1, U1.1 · ⇄ con:R5.2, con:R4.9, con:L2.9, con:L4.10 · ▸ ricerca
 - **Q1.8** Psicologie indigene · [3] · ⟵ Q1.1 · ◇ fil · ▸ ricerca
-- **Q1.9** Comunicazione interculturale · [1–2] · ⟵ J4.1 · ◇ lin · ▸ ricerca
+- **Q1.9** Comunicazione interculturale · [1–2] · ⟵ J4.1 · ▸ ricerca
 
 ## Q2 Religione e spiritualità
 - **Q2.1** Perché si crede: spiegazioni psicologiche · [2–3] · ⟵ I6.6 · ⇄ con:A2.1 · ◇ fil · ▸ ricerca

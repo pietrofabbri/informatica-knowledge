@@ -38,7 +38,7 @@
 - **H3.2** Lojong: addestrare la mente · [2–3] · ⟵ G1.2 · ◇ psi · ▸ pratica
 - **H3.3** Tonglen: dare e ricevere · [3] · ⟵ H3.2 · ▸ pratica
 - **H3.4** Lamrim: contemplazioni graduali · [3] · ⟵ H2.5 · ▸ pratica
-- **H3.5** Dibattito monastico · [2–3] · ⟵ G4.7 · ≈ log:V2.11 · ◇ fil, lin · ▸ pratica
+- **H3.5** Dibattito monastico · [2–3] · ⟵ G4.7 · ≈ log:V2.11 · ◇ fil · ▸ pratica
 - **H3.6** Mahāmudrā · [4] · ⟵ H2.2, H1.4 · ◇ psi, fil · ▸ pratica
 - **H3.7** Dzogchen: riconoscere la natura della mente · [4] · ⟵ H2.1, H1.4 · ◇ psi, fil · ▸ pratica
 - **H3.8** Trekchö e tögal: descrizione · [4] · ⟵ H3.7 · ▸ pratica

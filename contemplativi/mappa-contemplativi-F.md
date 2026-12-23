@@ -22,12 +22,12 @@
 - **F1.13** Kālāma Sutta: mettere alla prova gli insegnamenti · [1–2] · ⟵ F1.1 · ⇄ log:B7.4, log:U1.4 · ◇ fil · ▸ dottrina
 
 ## F2 Testi e scuole antiche
-- **F2.1** Il canone pāli · [2–3] · ⟵ F1.1 · ◇ lin · ▸ storia
+- **F2.1** Il canone pāli · [2–3] · ⟵ F1.1 · ▸ storia
 - **F2.2** Concili e scismi · [2–3] · ⟵ F2.1 · ▸ storia
 - **F2.3** Le scuole antiche: Sarvāstivāda, Mahāsāṃghika e altre · [3–4] · ⟵ F2.2 · ▸ storia
 - **F2.4** Abhidhamma: analisi degli eventi mentali · [3–4] · ⟵ F2.1 · ◇ fil · ▸ storia
 - **F2.5** Kathāvatthu · [4] · ⟵ F2.4 · ≈ log:V2.1 · ◇ fil · ▸ storia
-- **F2.6** Le monache antiche: Therīgāthā · [2–3] · ⟵ F2.1 · ◇ lin · ▸ storia
+- **F2.6** Le monache antiche: Therīgāthā · [2–3] · ⟵ F2.1 · ▸ storia
 - **F2.7** Vinaya e vita monastica · [3] · ⟵ F2.1 · ▸ storia
 
 ## F3 Pratiche dei testi pāli
@@ -42,7 +42,7 @@
 - **F3.9** I quaranta oggetti di meditazione · [3–4] · ⟵ F3.4 · ▸ pratica
 - **F3.10** Meditazione camminata nella tradizione della foresta · [2] · ⟵ B6.2 · ▸ pratica
 - **F3.11** Buona amicizia (kalyāṇamitta) · [2] · ⟵ F1.4 · ▸ pratica
-- **F3.12** Retta parola · [2] · ⟵ F1.4 · ⇄ log:B5.7 · ◇ lin · ▸ pratica
+- **F3.12** Retta parola · [2] · ⟵ F1.4 · ⇄ log:B5.7 · ▸ pratica
 
 ## F4 Visuddhimagga e mappe
 - **F4.1** Buddhaghosa e il Visuddhimagga · [3–4] · ⟵ F3.9 · ▸ dottrina

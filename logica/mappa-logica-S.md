@@ -10,7 +10,7 @@
 - **S1.1** Di che cosa parla la logica: pensiero, linguaggio, mondo · [2–3] · ⟵ A2.2 · ◇ fil
 - **S1.2** Psicologismo e antipsicologismo (Mill, Frege, Husserl) · [3] · ⟵ S1.1 · ◇ fil
 - **S1.3** La logica è normativa per il pensiero? · [3–4] · ⟵ S1.1 · ◇ fil
-- **S1.4** Costanti logiche: dove finisce la logica · [3–4] · ⟵ C5.4, D1.4 · ◇ fil, lin
+- **S1.4** Costanti logiche: dove finisce la logica · [3–4] · ⟵ C5.4, D1.4 · ◇ fil
 - **S1.5** Invarianza per permutazioni (Tarski-Sher) · [4] · ⟵ S1.4, H1.7 · ◇ fil
 - **S1.6** Conseguenza logica: modelli o prove? · [3–4] · ⟵ D3.4, G7.1 · ◇ fil
 - **S1.7** Logica del primo o del secondo ordine: quale è la logica? · [4] · ⟵ D7.3 · ◇ fil
@@ -18,10 +18,10 @@
 - **S1.9** Conoscenza a priori e revisione della logica (Quine) · [3–4] · ⟵ S1.3 · ◇ fil
 
 ## S2 Verità e paradossi
-- **S2.1** Autoriferimento · [2] · ⟵ A4.3 · ◇ fil, lin
-- **S2.2** Paradosso del mentitore · [1–2] · ⟵ A1.2 · ◇ fil, lin, con
+- **S2.1** Autoriferimento · [2] · ⟵ A4.3 · ◇ fil
+- **S2.2** Paradosso del mentitore · [1–2] · ⟵ A1.2 · ◇ fil, con
 - **S2.3** Paradosso di Curry · [3] · ⟵ S2.2, C5.6 · ◇ fil
-- **S2.4** Convenzione T e gerarchia di linguaggi (Tarski) · [3] · ⟵ S2.2, D3.3 · ◇ fil, lin
+- **S2.4** Convenzione T e gerarchia di linguaggi (Tarski) · [3] · ⟵ S2.2, D3.3 · ◇ fil
 - **S2.5** Punti fissi di Kripke · [4] · ⟵ S2.4, O1.8, K1.6 · ◇ fil
 - **S2.6** Teorie assiomatiche della verità · [4] · ⟵ S2.4, D6.3 · ◇ fil
 - **S2.7** Teorie della verità: corrispondenza, coerenza, deflazionismo, pragmatismo · [3] · ⟵ S2.4 · ◇ fil
@@ -41,13 +41,13 @@
 - **S3.6** Principi logici in culture diverse: universali o locali? · [3–4] · ⟵ S3.1 · ◇ fil
 
 ## S4 Significato e riferimento
-- **S4.1** Senso e riferimento (Frege) · [3] · ⟵ D1.9 · ◇ fil, lin
-- **S4.2** Nomi propri: descrizioni o etichette · [3] · ⟵ S4.1, D2.7 · ◇ fil, lin
+- **S4.1** Senso e riferimento (Frege) · [3] · ⟵ D1.9 · ◇ fil
+- **S4.2** Nomi propri: descrizioni o etichette · [3] · ⟵ S4.1, D2.7 · ◇ fil
 - **S4.3** Impegno ontologico: esistere è essere valore di una variabile · [3] · ⟵ D1.4 · ◇ fil
-- **S4.4** Attribuzioni di credenza e contesti opachi · [3–4] · ⟵ S4.1, M1.1 · ◇ fil, lin
-- **S4.5** Significato come uso; giochi linguistici · [3] · ⟵ A4.4 · ◇ fil, lin
+- **S4.4** Attribuzioni di credenza e contesti opachi · [3–4] · ⟵ S4.1, M1.1 · ◇ fil
+- **S4.5** Significato come uso; giochi linguistici · [3] · ⟵ A4.4 · ◇ fil
 - **S4.6** Dire e mostrare: i limiti del linguaggio (Wittgenstein) · [3] · ⟵ C3.4 · ◇ fil
-- **S4.7** Proposizioni: che cosa sono · [3–4] · ⟵ A1.2 · ◇ fil, lin
+- **S4.7** Proposizioni: che cosa sono · [3–4] · ⟵ A1.2 · ◇ fil
 - **S4.8** Analitico e sintetico · [3] · ⟵ A3.7 · ◇ fil
 
 ## S5 Filosofia della matematica

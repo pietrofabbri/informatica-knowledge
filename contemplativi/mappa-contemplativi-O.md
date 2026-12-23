@@ -11,7 +11,7 @@
 - **O1.2** Padri e Madri del deserto · [2] · ⟵ O1.1 · ▸ tradizione
 - **O1.3** Evagrio Pontico: pensieri e quiete · [2–3] · ⟵ O1.2 · ▸ tradizione
 - **O1.4** Gli otto pensieri · [2–3] · ⟵ O1.3 · ▸ tradizione
-- **O1.5** Origene e la lettura spirituale · [3] · ⟵ O1.1 · ◇ lin, fil · ▸ tradizione
+- **O1.5** Origene e la lettura spirituale · [3] · ⟵ O1.1 · ◇ fil · ▸ tradizione
 - **O1.6** Gregorio di Nissa: la tenebra luminosa · [3] · ⟵ O1.5 · ≈ log:V6.5 · ◇ fil · ▸ tradizione
 - **O1.7** Macario e la preghiera del cuore · [2–3] · ⟵ O1.2 · ▸ tradizione
 - **O1.8** Diadoco, Barsanufio, Giovanni Climaco · [3–4] · ⟵ O1.3 · ▸ tradizione
@@ -19,7 +19,7 @@
 - **O1.10** Stiliti e forme estreme di ascesi · [3] · ⟵ O1.2 · ▸ tradizione
 
 ## O2 Bisanzio e Slavia
-- **O2.1** Dionigi Areopagita: teologia mistica · [3] · ⟵ O1.6, M3.1 · ≈ log:V6.5 · ◇ fil, lin · ▸ tradizione
+- **O2.1** Dionigi Areopagita: teologia mistica · [3] · ⟵ O1.6, M3.1 · ≈ log:V6.5 · ◇ fil · ▸ tradizione
 - **O2.2** Massimo il Confessore · [4] · ⟵ O2.1 · ◇ fil · ▸ tradizione
 - **O2.3** Simeone il Nuovo Teologo · [3–4] · ⟵ O1.7 · ▸ tradizione
 - **O2.4** Esicasmo · [3] · ⟵ O1.8 · ▸ tradizione
@@ -42,7 +42,7 @@
 - **O3.3** Monachesimo copto · [2–3] · ⟵ O1.2 · ▸ tradizione
 - **O3.4** Matta el Meskin · [3–4] · ⟵ O3.3 · ▸ tradizione
 - **O3.5** Tradizione etiope ed eritrea · [3] · ⟵ O1.2 · ▸ tradizione
-- **O3.6** Tradizione armena: Gregorio di Narek · [3–4] · ⟵ O1.6 · ◇ lin · ▸ tradizione
+- **O3.6** Tradizione armena: Gregorio di Narek · [3–4] · ⟵ O1.6 · ▸ tradizione
 - **O3.7** Tradizione georgiana · [4] · ⟵ O2.4 · ▸ tradizione
 - **O3.8** Chiesa d'Oriente in Persia, India, Cina · [3–4] · ⟵ O1.1 · ▸ tradizione
 - **O3.9** Cristiani di san Tommaso in Kerala · [3] · ⟵ O3.8 · ▸ tradizione

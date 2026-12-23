@@ -11,13 +11,13 @@
 - **P1.2** Cassiano: ponte tra Egitto e Occidente · [3] · ⟵ O1.3 · ▸ tradizione
 - **P1.3** Benedetto: preghiera, lavoro, stabilità · [2] · ⟵ O1.2 · ▸ tradizione
 - **P1.4** Liturgia delle ore · [2] · ⟵ P1.3, B7.7 · ▸ tradizione
-- **P1.5** Lectio divina: i quattro gradini · [2] · ⟵ P1.3, B5.3 · ⇄ log:V6.4 · ◇ lin · ▸ tradizione
+- **P1.5** Lectio divina: i quattro gradini · [2] · ⟵ P1.3, B5.3 · ⇄ log:V6.4 · ▸ tradizione
 - **P1.6** Monachesimo irlandese · [2–3] · ⟵ O1.2 · ▸ tradizione
 - **P1.7** Cluniacensi, Cistercensi, Bernardo · [2–3] · ⟵ P1.3 · ▸ tradizione
 - **P1.8** Certosini: solitudine e silenzio · [2–3] · ⟵ P1.3, B7.3 · ▸ tradizione
 - **P1.9** Camaldolesi e Vallombrosani · [3] · ⟵ P1.3 · ▸ tradizione
 - **P1.10** Gregorio Magno: vita attiva e contemplativa · [3] · ⟵ P1.1 · ▸ tradizione
-- **P1.11** Canto gregoriano · [2] · ⟵ P1.4 · ◇ lin · ▸ tradizione
+- **P1.11** Canto gregoriano · [2] · ⟵ P1.4 · ▸ tradizione
 - **P1.12** Guglielmo di Saint-Thierry · [4] · ⟵ P1.7 · ▸ tradizione
 
 ## P2 Medioevo
@@ -28,7 +28,7 @@
 - **P2.5** Bonaventura: itinerario della mente · [3] · ⟵ P2.3 · ◇ fil · ▸ tradizione
 - **P2.6** Tommaso d'Aquino sulla contemplazione · [3] · ⟵ P1.10 · ◇ fil · ▸ tradizione
 - **P2.7** Beghine: Hadewijch, Matilde, Margherita Porete · [3] · ⟵ P1.7 · ▸ tradizione
-- **P2.8** Meister Eckhart: distacco e fondo dell'anima · [3] · ⟵ O2.1 · ◇ fil, lin · ▸ tradizione
+- **P2.8** Meister Eckhart: distacco e fondo dell'anima · [3] · ⟵ O2.1 · ◇ fil · ▸ tradizione
 - **P2.9** Taulero, Suso, Teologia tedesca · [3–4] · ⟵ P2.8 · ▸ tradizione
 - **P2.10** Ruusbroec · [4] · ⟵ P2.7 · ▸ tradizione
 - **P2.11** Nube della non conoscenza · [3] · ⟵ O2.1 · ▸ tradizione
@@ -36,7 +36,7 @@
 - **P2.13** Richard Rolle, Walter Hilton, Margery Kempe · [3–4] · ⟵ P2.11 · ▸ tradizione
 - **P2.14** Caterina da Siena e Angela da Foligno · [2–3] · ⟵ P2.3 · ▸ tradizione
 - **P2.15** Devotio moderna e Imitazione di Cristo · [3] · ⟵ P2.7 · ▸ tradizione
-- **P2.16** Jacopone da Todi e la lauda · [2–3] · ⟵ P2.3 · ◇ lin · ▸ tradizione
+- **P2.16** Jacopone da Todi e la lauda · [2–3] · ⟵ P2.3 · ▸ tradizione
 - **P2.17** Gioacchino da Fiore · [3–4] · ⟵ P1.7 · ▸ tradizione
 - **P2.18** Nicola Cusano: dotta ignoranza e coincidenza degli opposti · [3–4] · ⟵ P2.8 · ⇄ log:O3.6 · ◇ fil · ▸ tradizione
 
@@ -44,7 +44,7 @@
 - **P3.1** Ignazio di Loyola: Esercizi spirituali · [2–3] · ⟵ P1.5, B5.5 · ◇ psi · ▸ tradizione
 - **P3.2** Esame e discernimento ignaziano · [2] · ⟵ P3.1 · ▸ tradizione
 - **P3.3** Teresa d'Avila: il castello interiore · [2–3] · ⟵ P1.5 · ◇ psi · ▸ tradizione
-- **P3.4** Giovanni della Croce: la notte oscura · [3] · ⟵ P3.3 · ⇄ log:V6.5 · ◇ psi, lin · ▸ tradizione
+- **P3.4** Giovanni della Croce: la notte oscura · [3] · ⟵ P3.3 · ⇄ log:V6.5 · ◇ psi · ▸ tradizione
 - **P3.5** Notte oscura e depressione: distinguere · [3–4] · ⟵ P3.4, V1.3 · ▸ tradizione
 - **P3.6** Francesco di Sales · [3] · ⟵ P3.3 · ▸ tradizione
 - **P3.7** Quietismo: Molinos, Guyon, Fénelon · [3–4] · ⟵ P3.4 · ▸ tradizione
@@ -65,9 +65,9 @@
 - **P4.7** Anabattisti e Gelassenheit · [3] · ⟵ P4.1 · ▸ tradizione
 - **P4.8** Shaker · [3] · ⟵ P4.3 · ▸ tradizione
 - **P4.9** Swedenborg · [3–4] · ⟵ P4.4 · ▸ tradizione
-- **P4.10** Anglicani: poeti metafisici, Evelyn Underhill · [3] · ⟵ P2.11 · ◇ lin · ▸ tradizione
-- **P4.11** Pentecostalismo: preghiera e glossolalia · [3] · ⟵ O1.1 · ◇ lin · ▸ tradizione
-- **P4.12** Spirituals e silenzio nelle chiese afroamericane · [2–3] · ⟵ O1.1 · ◇ lin · ▸ tradizione
+- **P4.10** Anglicani: poeti metafisici, Evelyn Underhill · [3] · ⟵ P2.11 · ▸ tradizione
+- **P4.11** Pentecostalismo: preghiera e glossolalia · [3] · ⟵ O1.1 · ▸ tradizione
+- **P4.12** Spirituals e silenzio nelle chiese afroamericane · [2–3] · ⟵ O1.1 · ▸ tradizione
 - **P4.13** Howard Thurman · [2–3] · ⟵ P4.12 · ▸ tradizione
 
 ## P5 Novecento e oggi

@@ -7,15 +7,15 @@
 ---
 
 ## P1 Condizionali
-- **P1.1** Se nel linguaggio: indicativi e congiuntivi · [2–3] · ⟵ C1.5 · ◇ lin
+- **P1.1** Se nel linguaggio: indicativi e congiuntivi · [2–3] · ⟵ C1.5
 - **P1.2** Test di Ramsey: supponi l'antecedente e guarda · [3] · ⟵ P1.1 · ◇ fil
-- **P1.3** Controfattuali · [2–3] · ⟵ P1.1 · ◇ lin, fil
-- **P1.4** Semantica della somiglianza (Stalnaker, Lewis) · [3–4] · ⟵ P1.3, L2.1 · ◇ lin, fil
+- **P1.3** Controfattuali · [2–3] · ⟵ P1.1 · ◇ fil
+- **P1.4** Semantica della somiglianza (Stalnaker, Lewis) · [3–4] · ⟵ P1.3, L2.1 · ◇ fil
 - **P1.5** Condizionali e probabilità: la tesi di Adams · [4] · ⟵ P1.2, P4.2
 - **P1.6** Teoremi di trivialità di Lewis · [4] · ⟵ P1.5
 - **P1.7** Logiche condizionali · [4] · ⟵ P1.4, L3.1
 - **P1.8** Condizionale trivalente di de Finetti · [3–4] · ⟵ P1.2, O1.2
-- **P1.9** Condizionali biscotto e altri usi non condizionali · [3] · ⟵ P1.1 · ◇ lin
+- **P1.9** Condizionali biscotto e altri usi non condizionali · [3] · ⟵ P1.1
 - **P1.10** Controfattuali e cause (Lewis, Pearl) · [4] · ⟵ P1.4 · ≈ inf:A7.1.6 · ◇ fil
 
 ## P2 Logica non monotona
@@ -27,7 +27,7 @@
 - **P2.6** Relazioni di conseguenza preferenziali (KLM) · [4] · ⟵ P2.1, K4.1
 - **P2.7** Eredità con eccezioni · [3] · ⟵ P2.1 · ≈ inf:O2.3.1
 - **P2.8** Problema del frame · [3–4] · ⟵ P2.1 · ≈ inf:O2.4.2 · ◇ fil
-- **P2.9** Ragionamento per default e stereotipi · [3] · ⟵ P2.1 · ◇ lin
+- **P2.9** Ragionamento per default e stereotipi · [3] · ⟵ P2.1
 
 ## P3 Induzione e conferma
 - **P3.1** Il problema di Hume · [2] · ⟵ A3.2 · ◇ fil

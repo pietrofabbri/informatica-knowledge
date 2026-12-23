@@ -8,11 +8,11 @@
 
 ## Q1 Radici
 - **Q1.1** Preghiera rituale (salāt) come disciplina del corpo e dell'attenzione · [1–2] · ⟵ B5.7 · ▸ tradizione
-- **Q1.2** Recitazione del Corano · [1–2] · ⟵ B5.2 · ◇ lin · ▸ tradizione
+- **Q1.2** Recitazione del Corano · [1–2] · ⟵ B5.2 · ▸ tradizione
 - **Q1.3** Tafakkur e tadabbur: riflettere sui segni e sul testo · [2] · ⟵ Q1.2 · ▸ tradizione
 - **Q1.4** Ramadan e i'tikāf: digiuno e ritiro · [2] · ⟵ B6.5 · ▸ tradizione
 - **Q1.5** Iḥsān: come se lo vedessi · [2] · ⟵ Q1.1 · ▸ tradizione
-- **Q1.6** I novantanove nomi · [2] · ⟵ Q1.2 · ◇ lin · ▸ tradizione
+- **Q1.6** I novantanove nomi · [2] · ⟵ Q1.2 · ▸ tradizione
 - **Q1.7** Asceti dei primi secoli: Ḥasan al-Baṣrī · [2–3] · ⟵ Q1.5 · ▸ tradizione
 - **Q1.8** Rābiʿa al-ʿAdawiyya: amore senza calcolo · [2–3] · ⟵ Q1.7 · ▸ tradizione
 
@@ -20,7 +20,7 @@
 - **Q2.1** Muḥāsibī: esame di sé · [3] · ⟵ Q1.7 · ▸ tradizione
 - **Q2.2** Junayd e la sobrietà · [3] · ⟵ Q2.1 · ▸ tradizione
 - **Q2.3** Bisṭāmī e l'ebbrezza · [3] · ⟵ Q2.2 · ▸ tradizione
-- **Q2.4** Ḥallāj: "Io sono il Vero" · [3] · ⟵ Q2.3 · ⇄ log:S2.12 · ◇ lin, fil · ▸ tradizione
+- **Q2.4** Ḥallāj: "Io sono il Vero" · [3] · ⟵ Q2.3 · ⇄ log:S2.12 · ◇ fil · ▸ tradizione
 - **Q2.5** Fanāʾ e baqāʾ: estinzione e permanenza · [3–4] · ⟵ Q2.2 · ◇ fil · ▸ tradizione
 - **Q2.6** Stazioni e stati · [3] · ⟵ Q2.2 · ▸ tradizione
 - **Q2.7** Al-Qushayrī, al-Hujwīrī, al-Sarrāj: i manuali · [3–4] · ⟵ Q2.6 · ▸ tradizione
@@ -31,12 +31,12 @@
 - **Q2.12** Najm al-Dīn Kubrā: visioni di luci · [4] · ⟵ Q2.6 · ▸ tradizione
 
 ## Q3 Poesia
-- **Q3.1** Rūmī e il Mathnawī · [2] · ⟵ Q1.8 · ◇ lin · ▸ storia
-- **Q3.2** ʿAṭṭār: il verbo degli uccelli · [2–3] · ⟵ Q1.8 · ◇ lin · ▸ storia
-- **Q3.3** Ḥāfeẓ e Saʿdī · [2–3] · ⟵ Q3.1 · ◇ lin · ▸ storia
-- **Q3.4** Yunus Emre · [3] · ⟵ Q3.1 · ◇ lin · ▸ storia
-- **Q3.5** Ibn al-Fāriḍ · [4] · ⟵ Q2.11 · ◇ lin · ▸ storia
-- **Q3.6** Traduzioni moderne di Rūmī: che cosa scompare · [2–3] · ⟵ Q3.1 · ◇ lin · ▸ storia
+- **Q3.1** Rūmī e il Mathnawī · [2] · ⟵ Q1.8 · ▸ storia
+- **Q3.2** ʿAṭṭār: il verbo degli uccelli · [2–3] · ⟵ Q1.8 · ▸ storia
+- **Q3.3** Ḥāfeẓ e Saʿdī · [2–3] · ⟵ Q3.1 · ▸ storia
+- **Q3.4** Yunus Emre · [3] · ⟵ Q3.1 · ▸ storia
+- **Q3.5** Ibn al-Fāriḍ · [4] · ⟵ Q2.11 · ▸ storia
+- **Q3.6** Traduzioni moderne di Rūmī: che cosa scompare · [2–3] · ⟵ Q3.1 · ▸ storia
 
 ## Q4 Pratiche
 - **Q4.1** Dhikr: ricordo ripetuto · [2] · ⟵ B5.1, Q1.6 · ▸ pratica

@@ -7,13 +7,13 @@
 ---
 
 ## T1 Descrivere l'esperienza
-- **T1.1** Raccontare un'esperienza senza interpretarla subito · [1–2] · ⟵ A4.1 · ◇ lin · ▸ metodo
+- **T1.1** Raccontare un'esperienza senza interpretarla subito · [1–2] · ⟵ A4.1 · ▸ metodo
 - **T1.2** Intervista microfenomenologica · [3–4] · ⟵ T1.1, A2.1 · ◇ fil · ▸ metodo
 - **T1.3** Campionamento dell'esperienza · [3] · ⟵ T1.1 · ▸ metodo
 - **T1.4** Limiti dell'introspezione · [3] · ⟵ T1.1 · ⇄ log:M1.3 · ◇ fil · ▸ metodo
 - **T1.5** Scale e questionari di mindfulness ed esperienza mistica · [3] · ⟵ T1.1 · ⇄ inf:S13.4 · ▸ metodo
-- **T1.6** Metafore dell'esperienza interiore · [2–3] · ⟵ T1.1 · ≈ log:T2.10 · ◇ lin · ▸ metodo
-- **T1.7** Io, qui, ora: gli indicali e il punto di vista · [3] · ⟵ T1.1 · ≈ log:T2.6 · ◇ lin, fil · ▸ metodo
+- **T1.6** Metafore dell'esperienza interiore · [2–3] · ⟵ T1.1 · ≈ log:T2.10 · ▸ metodo
+- **T1.7** Io, qui, ora: gli indicali e il punto di vista · [3] · ⟵ T1.1 · ≈ log:T2.6 · ◇ fil · ▸ metodo
 
 ## T2 Attenzione, tempo, corpo
 - **T2.1** Vagabondaggio mentale · [2] · ⟵ B2.4 · ▸ ricerca
@@ -103,4 +103,4 @@
 - **T10.5** Noia: segnale, soglia, risorsa · [1–2] · ⟵ S4.16 · ▸ ricerca
 - **T10.6** Paura e sgomento nella contemplazione · [3] · ⟵ T10.1, V1.1 · ▸ ricerca
 - **T10.7** Tenerezza e gentilezza verso di sé · [2] · ⟵ B4.2 · ▸ ricerca
-- **T10.8** Nostalgia, malinconia, senso del tempo che passa · [2] · ⟵ T10.2 · ◇ lin · ▸ ricerca
+- **T10.8** Nostalgia, malinconia, senso del tempo che passa · [2] · ⟵ T10.2 · ▸ ricerca

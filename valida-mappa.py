@@ -18,7 +18,7 @@ Un riferimento a un nodo intermedio (es. A5.3) vale come "tutti i suoi figli".""
 import re, sys, json, csv, os, glob
 QUI = os.path.dirname(os.path.abspath(__file__))
 MAPPE = {k: v for k, v in json.load(open(os.path.join(QUI, 'mappe.json'), encoding='utf-8')).items() if not k.startswith('_')}
-TIPI = ('metodo', 'storia', 'dottrina', 'pratica', 'tradizione', 'ricerca', 'teoria', 'clinica')   # che genere di contenuto è un nodo (mappe che ne hanno bisogno)
+TIPI = ('metodo', 'storia', 'dottrina', 'pratica', 'tradizione', 'ricerca', 'teoria', 'clinica', 'descrizione')   # che genere di contenuto è un nodo (mappe che ne hanno bisogno)
 PROVE = ('replicata', 'discussa', 'ridimensionata', 'smentita in parte', 'non confermata', 'smentita')   # stato delle prove (mappa della psicologia)
 CODICI = {v['codice']: k for k, v in MAPPE.items()}
 EST = r'\b([a-z]{3}):([A-W]\d+(?:\.\d+)*)'

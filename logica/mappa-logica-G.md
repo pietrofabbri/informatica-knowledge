@@ -55,7 +55,7 @@
 - **G6.4** Fenomeni fuori dalla classificazione: Ramsey per le coppie · [4] · ⟵ G6.3
 
 ## G7 Semantica basata sulle prove
-- **G7.1** Il significato dei connettivi dato dalle regole · [3–4] · ⟵ C5.4, A4.4 · ◇ fil, lin
+- **G7.1** Il significato dei connettivi dato dalle regole · [3–4] · ⟵ C5.4, A4.4 · ◇ fil
 - **G7.2** Validità basata sulle prove (Dummett, Prawitz) · [4] · ⟵ G7.1, G2.9 · ◇ fil
 - **G7.3** Identità tra prove: quando due prove sono la stessa · [4] · ⟵ G2.5 · ◇ fil
 - **G7.4** Reti di prova · [4] · ⟵ G7.3, N4.3

@@ -38,7 +38,7 @@
 - **B3.2** Analisi tematica · [3] · ⟵ B3.1 · ≈ inf:Q15.4 · ▸ metodo
 - **B3.3** Teoria fondata (grounded theory) · [3] · ⟵ B3.2 · ▸ metodo
 - **B3.4** Analisi fenomenologica interpretativa · [3–4] · ⟵ B3.1 · ◇ fil · ▸ metodo
-- **B3.5** Analisi del discorso e della conversazione · [3–4] · ⟵ B3.1 · ◇ lin · ▸ metodo
+- **B3.5** Analisi del discorso e della conversazione · [3–4] · ⟵ B3.1 · ▸ metodo
 - **B3.6** Etnografia e osservazione partecipante · [3] · ⟵ B3.1 · ⇄ con:A2.9 · ▸ metodo
 - **B3.7** Ricerca-azione · [3] · ⟵ B3.1 · ▸ metodo
 - **B3.8** Rigore nella ricerca qualitativa · [3] · ⟵ B3.2 · ▸ metodo

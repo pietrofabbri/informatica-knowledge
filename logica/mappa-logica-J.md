@@ -55,7 +55,7 @@
 - **J5.9** Classi e teoria NBG · [4] · ⟵ J5.2
 - **J5.10** Insiemi non ben fondati · [4] · ⟵ J5.8, F3.8
 - **J5.11** Nuovi fondamenti di Quine (NF) e altre teorie · [4] · ⟵ J5.2
-- **J5.12** Mereologia: parti e tutto senza insiemi · [3–4] · ⟵ D6.1 · ◇ fil, lin
+- **J5.12** Mereologia: parti e tutto senza insiemi · [3–4] · ⟵ D6.1 · ◇ fil
 
 ## J6 Indipendenza
 - **J6.1** Che cosa vuol dire indipendente · [3] · ⟵ J5.2, F1.9

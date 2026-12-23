@@ -23,7 +23,7 @@
 - **G2.2** Insight · [1–2] · ⟵ A3.1 · ≈ log:F5.5 · ⇄ con:A7.4, con:I3.6, con:W1.9 · ▸ ricerca
 - **G2.3** Apprendimento per osservazione (Bandura) · [1–2] · ⟵ G1.5 · ▸ ricerca
 - **G2.4** Apprendimento implicito · [3] · ⟵ F4.2 · ▸ ricerca
-- **G2.5** Apprendimento statistico · [3] · ⟵ G2.4 · ⇄ inf:S13.3 · ◇ lin · ▸ ricerca
+- **G2.5** Apprendimento statistico · [3] · ⟵ G2.4 · ⇄ inf:S13.3 · ▸ ricerca
 - **G2.6** Imparare per scoperta e per istruzione · [2] · ⟵ G2.2 · ▸ ricerca
 - **G2.7** Apprendimento nelle altre specie · [2] · ⟵ G1.8 · ⇄ log:U3.7 · ▸ ricerca
 

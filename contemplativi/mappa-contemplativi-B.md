@@ -9,7 +9,7 @@
 ## B1 Classificare le pratiche
 - **B1.1** Attenzione focalizzata e monitoraggio aperto · [2] · ⟵ A1.2 · ▸ metodo
 - **B1.2** Famiglie attentive, costruttive, decostruttive (Dahl, Lutz, Davidson) · [3] · ⟵ B1.1 · ▸ metodo
-- **B1.3** Pratiche catafatiche e apofatiche: con immagini o senza · [3] · ⟵ B1.1 · ◇ fil, lin · ▸ metodo
+- **B1.3** Pratiche catafatiche e apofatiche: con immagini o senza · [3] · ⟵ B1.1 · ◇ fil · ▸ metodo
 - **B1.4** Classificazione empirica delle tecniche (Matko e Sedlmeier) · [3–4] · ⟵ B1.2 · ▸ metodo
 - **B1.5** L'albero delle pratiche contemplative: quiete, movimento, relazione, creatività, attivismo, rito · [1–2] · ⟵ A1.5 · ▸ metodo
 - **B1.6** Con oggetto e senza oggetto · [2–3] · ⟵ B1.1 · ◇ psi · ▸ metodo
@@ -29,7 +29,7 @@
 
 ## B3 Osservazione e indagine
 - **B3.1** Osservare sensazioni, emozioni, pensieri · [1–2] · ⟵ B2.4 · ⇄ log:U4.4 · ▸ pratica
-- **B3.2** Annotazione mentale · [2] · ⟵ B3.1 · ◇ lin · ▸ pratica
+- **B3.2** Annotazione mentale · [2] · ⟵ B3.1 · ▸ pratica
 - **B3.3** Consapevolezza senza scelta · [3] · ⟵ B3.1 · ▸ pratica
 - **B3.4** Indagine su chi osserva · [3] · ⟵ B3.1 · ⇄ log:M1.3 · ◇ fil · ▸ pratica
 - **B3.5** Meditazione analitica: ragionare come pratica · [3] · ⟵ B3.1 · ≈ log:V2.12 · ◇ fil, psi · ▸ pratica
@@ -43,19 +43,19 @@
 - **B4.3** Gratitudine · [1] · ⟵ A1.2 · ▸ pratica
 - **B4.4** Perdono · [2–3] · ⟵ B4.2 · ◇ fil · ▸ pratica
 - **B4.5** Gioia per il bene altrui ed equanimità · [2–3] · ⟵ B4.1 · ▸ pratica
-- **B4.6** Dialogo contemplativo e ascolto profondo · [1–2] · ⟵ B2.7 · ⇄ log:B5.7 · ◇ lin · ▸ pratica
+- **B4.6** Dialogo contemplativo e ascolto profondo · [1–2] · ⟵ B2.7 · ⇄ log:B5.7 · ▸ pratica
 - **B4.7** Contemplare a coppie e in gruppo · [2] · ⟵ B4.6 · ▸ pratica
 - **B4.8** Servizio come pratica · [1–2] · ⟵ A1.5 · ▸ pratica
 
 ## B5 Parola, suono, immagine
-- **B5.1** Ripetizione di una parola o formula · [1–2] · ⟵ B2.2 · ◇ lin · ▸ pratica
-- **B5.2** Canto e salmodia · [1] · ⟵ A1.5 · ◇ lin · ▸ pratica
-- **B5.3** Lettura meditativa · [1–2] · ⟵ A1.1 · ◇ lin · ▸ pratica
-- **B5.4** Scrittura contemplativa e diario · [1] · ⟵ A1.5 · ◇ lin · ▸ pratica
+- **B5.1** Ripetizione di una parola o formula · [1–2] · ⟵ B2.2 · ▸ pratica
+- **B5.2** Canto e salmodia · [1] · ⟵ A1.5 · ▸ pratica
+- **B5.3** Lettura meditativa · [1–2] · ⟵ A1.1 · ▸ pratica
+- **B5.4** Scrittura contemplativa e diario · [1] · ⟵ A1.5 · ▸ pratica
 - **B5.5** Visualizzazione · [2–3] · ⟵ B2.6 · ▸ pratica
 - **B5.6** Contemplare icone, mandala, diagrammi · [2] · ⟵ B2.6 · ▸ pratica
 - **B5.7** Preghiera di domanda, di lode, di silenzio · [1–2] · ⟵ A1.1 · ▸ pratica
-- **B5.8** Memorizzazione e ruminazione di testi · [2] · ⟵ B5.3 · ◇ lin · ▸ pratica
+- **B5.8** Memorizzazione e ruminazione di testi · [2] · ⟵ B5.3 · ▸ pratica
 - **B5.9** Suono, risonanza e musica rituale · [2] · ⟵ B5.2 · ▸ pratica
 
 ## B6 Corpo e respiro
@@ -79,10 +79,10 @@
 - **B7.7** Calendari, feste, ore del giorno · [1–2] · ⟵ A1.5 · ▸ pratica
 
 ## B8 Silenzio e solitudine
-- **B8.1** Tipi di silenzio: assenza di suono, di parola, di pensiero · [1–2] · ⟵ B2.9 · ◇ lin · ▸ pratica
+- **B8.1** Tipi di silenzio: assenza di suono, di parola, di pensiero · [1–2] · ⟵ B2.9 · ▸ pratica
 - **B8.2** Silenzio scelto e silenzio imposto · [2] · ⟵ B8.1 · ◇ fil · ▸ pratica
 - **B8.3** Stare soli senza sentirsi soli · [2] · ⟵ A1.2 · ▸ pratica
-- **B8.4** Il silenzio nella conversazione · [1–2] · ⟵ B4.6 · ◇ lin · ▸ pratica
+- **B8.4** Il silenzio nella conversazione · [1–2] · ⟵ B4.6 · ▸ pratica
 - **B8.5** Giorno senza schermi · [1] · ⟵ A1.2 · ⇄ inf:U7.6 · ▸ pratica
 - **B8.6** Suoni del luogo: ascoltare un paesaggio sonoro · [1] · ⟵ B2.7 · ⇄ inf:B7.1 · ▸ pratica
 - **B8.7** Dal rumore al silenzio: preparare un ambiente · [1–2] · ⟵ B8.1 · ▸ pratica
@@ -102,7 +102,7 @@
 - **B10.1** Intenzione: perché lo faccio · [1] · ⟵ A1.5 · ▸ metodo
 - **B10.2** Oggetto, ampiezza e stabilità dell'attenzione · [2] · ⟵ B2.4 · ▸ metodo
 - **B10.3** Atteggiamento: curiosità, gentilezza, pazienza · [1–2] · ⟵ B10.1 · ▸ metodo
-- **B10.4** Istruzioni guidate: parole, ritmo, pause · [2] · ⟵ B2.2 · ◇ lin · ▸ metodo
+- **B10.4** Istruzioni guidate: parole, ritmo, pause · [2] · ⟵ B2.2 · ▸ metodo
 - **B10.5** Voce registrata, insegnante presente, pratica autonoma · [2] · ⟵ B10.4 · ▸ metodo
 - **B10.6** Apertura e chiusura: entrare e uscire · [1–2] · ⟵ B10.1 · ▸ metodo
 - **B10.7** Dose, frequenza, progressione · [2–3] · ⟵ B7.1 · ◇ psi · ▸ metodo

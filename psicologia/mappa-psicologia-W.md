@@ -57,7 +57,7 @@
 - **W4.2** Insegnare con esperimenti semplici · [1] · ⟵ B1.1 · ≈ con:U8.8 · ⇄ con:B10.10 · ▸ metodo
 - **W4.3** Smontare un mito in classe · [1] · ⟵ A1.6 · ⇄ log:B7.4 · ▸ metodo
 - **W4.4** Parlare di salute mentale a scuola senza far danni · [2] · ⟵ U1.4 · ⇄ con:W6.1 · ▸ metodo
-- **W4.5** Cinema e letteratura per la psicologia · [1–2] · ⟵ A1.1 · ◇ lin · ▸ metodo
+- **W4.5** Cinema e letteratura per la psicologia · [1–2] · ⟵ A1.1 · ▸ metodo
 - **W4.6** Discutere un esperimento controverso · [2] · ⟵ B5.3 · ◇ fil · ▸ metodo
 - **W4.7** Psicologia per l'educazione civica digitale · [1–2] · ⟵ P2.6 · ⇄ inf:U7.9 · ▸ metodo
 - **W4.8** Usare i dati della classe: attenzioni · [2] · ⟵ B5.7 · ⇄ con:W6.6 · ▸ metodo

@@ -10,7 +10,7 @@
 - **P1.1** Prime impressioni · [1] · ⟵ A1.1 · ▸ ricerca
 - **P1.2** Attribuzione: persona o situazione · [1–2] · ⟵ P1.1 · ⇄ log:B4.1 · ▸ ricerca
 - **P1.3** Errore fondamentale di attribuzione · [1–2] · ⟵ P1.2 · ▸ ricerca · ⚖ discussa
-- **P1.4** Stereotipi · [1] · ⟵ P1.1 · ≈ log:P2.9 · ⇄ log:T2.11 · ◇ lin · ▸ ricerca
+- **P1.4** Stereotipi · [1] · ⟵ P1.1 · ≈ log:P2.9 · ⇄ log:T2.11 · ▸ ricerca
 - **P1.5** Pregiudizio e discriminazione · [1–2] · ⟵ P1.4 · ▸ ricerca
 - **P1.6** Pregiudizio implicito: misura ed effetti · [3] · ⟵ P1.5, C3.7 · ⇄ con:U3.6 · ▸ ricerca · ⚖ discussa
 - **P1.7** Profezie che si autoavverano · [1–2] · ⟵ P1.4 · ▸ ricerca

@@ -11,14 +11,14 @@ Collegare logica, informatica, linguistica, psicologia, studi contemplativi e al
 
 | Disciplina | Codice | Stato | Dove |
 |---|---|---|---|
-| Informatica | `inf` | attiva, v0.7.3, 2447 nodi | cartella principale, `mappa-informatica.md` |
-| Logica | `log` | attiva, v0.1.2, 1034 nodi, prima stesura da rivedere | `logica/`, `logica/mappa-logica.md` |
-| Studi contemplativi | `con` | attiva, v0.2.1, 1333 nodi, prima stesura da rivedere | `contemplativi/`, `contemplativi/mappa-contemplativi.md` |
-| Linguistica | `lin` | prevista | richiamata da 394 nodi (152 logica, 122 studi contemplativi, 66 informatica, 54 psicologia) |
-| Psicologia | `psi` | attiva, v0.2.0, 1075 nodi, copertura e fonti controllate, revisione umana da fare | `psicologia/`, `psicologia/mappa-psicologia.md` |
-| Filosofia | `fil` | prevista (solo alcuni temi) | richiamata da 738 nodi (269 logica, 333 studi contemplativi, 16 informatica, 120 psicologia) |
+| Informatica | `inf` | attiva, v0.7.4, 2447 nodi | cartella principale, `mappa-informatica.md` |
+| Logica | `log` | attiva, v0.1.3, 1034 nodi, prima stesura da rivedere | `logica/`, `logica/mappa-logica.md` |
+| Studi contemplativi | `con` | attiva, v0.2.2, 1333 nodi, prima stesura da rivedere | `contemplativi/`, `contemplativi/mappa-contemplativi.md` |
+| Linguistica | `lin` | attiva, v0.1.0, 923 nodi, prima stesura da rivedere | `linguistica/`, `linguistica/mappa-linguistica.md` |
+| Psicologia | `psi` | attiva, v0.2.1, 1075 nodi, copertura e fonti controllate, revisione umana da fare | `psicologia/`, `psicologia/mappa-psicologia.md` |
+| Filosofia | `fil` | prevista (solo alcuni temi) | richiamata da 797 nodi (333 studi contemplativi, 269 logica, 120 psicologia, 59 linguistica, 16 informatica) |
 
-**Collegamenti già fatti:** 1149 (psicologia e studi contemplativi 468, logica e informatica 219, psicologia e logica 170, logica e studi contemplativi 135, psicologia e informatica 92, informatica e studi contemplativi 65). Si vedono nella mappa complessiva: <https://pietrofabbri.github.io/informatica-knowledge/insieme/>.
+**Collegamenti già fatti:** 1739 (psicologia e studi contemplativi 468, logica e informatica 219, linguistica e studi contemplativi 186, linguistica e logica 184, psicologia e logica 170, logica e studi contemplativi 135, linguistica e informatica 111, linguistica e psicologia 109, psicologia e informatica 92, informatica e studi contemplativi 65). Si vedono nella mappa complessiva: <https://pietrofabbri.github.io/informatica-knowledge/insieme/>.
 
 ## Perché si parte dalla logica
 
@@ -58,5 +58,5 @@ Quando nasce una mappa nuova, i suoi agganci `◇` si sostituiscono uno alla vol
 1. Rivedere la logica (aree A, B, C, E, F).
 2. Rivedere gli studi contemplativi (C e L, poi A, B, V, W).
 3. Rivedere la psicologia (B, F, G, H, I, K, R) e rafforzare le fonti più deboli elencate in `psicologia/fonti-prove.md`.
-4. **Linguistica**, che in parte esiste già nell'area P dell'informatica.
-5. **Filosofia**, solo i temi richiamati dalle altre mappe.
+4. Rivedere la linguistica (A, H, I, J, M, Q, W).
+5. **Filosofia**, ultima mappa prevista: solo i temi richiamati dalle altre mappe.

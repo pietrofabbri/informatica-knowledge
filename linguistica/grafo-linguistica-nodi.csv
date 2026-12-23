@@ -1,0 +1,924 @@
+id,area,titolo,liv_min,liv_max,profondita,prerequisiti_diretti
+A1.1,A,"Che cos'è la linguistica: descrivere, non prescrivere",1,1,0,
+A1.2,A,"Linguaggio, lingua, parola: tre cose diverse",1,1,1,A1.1
+A1.3,A,"I livelli di analisi: suoni, parole, frasi, significati, usi",1,1,1,A1.1
+A1.4,A,"Lingua parlata, scritta, segnata, trasmessa",1,1,2,A1.2
+A1.5,A,Sincronia e diacronia: una lingua oggi e nel tempo,1,2,2,A1.2
+A1.6,A,Grammatica: che cosa vuol dire questa parola,1,1,1,A1.1
+A1.7,A,Le branche della linguistica e i loro confini,1,2,2,A1.3
+A1.8,A,"Discipline vicine: filologia, filosofia, psicologia, informatica, antropologia",2,2,3,A1.7
+A1.9,A,Competenza ed esecuzione; sistema e uso,2,2,2,A1.2
+A1.10,A,Variazione: nessuna lingua è uguale per tutti,1,1,2,A1.2
+A2.1,A,Lingue primitive e lingue evolute: perché la distinzione non regge,1,1,1,A1.1
+A2.2,A,"Lingua e dialetto: una differenza sociale, non di struttura",1,1,3,A1.10
+A2.3,A,"""Le parole degli eschimesi per la neve""",1,1,3,A1.10
+A2.4,A,"""Le lingue si corrompono"": il cambiamento visto come errore",1,1,3,A1.5
+A2.5,A,"""Il congiuntivo sta morendo"": allarmi e dati",1,2,4,A2.4
+A2.6,A,"""I messaggini rovinano l'ortografia""",1,1,3,A1.4
+A2.7,A,"""Le donne parlano più degli uomini""",1,1,3,A1.10
+A2.8,A,"""Certe lingue sono più logiche di altre""",1,2,2,A2.1
+A2.9,A,Tutte le lingue sono ugualmente complesse?,2,3,2,A2.1
+A2.10,A,"L'origine ""vera"" di una parola e il suo significato di oggi",1,1,3,A1.5
+A3.1,A,Segno: significante e significato (Saussure),1,2,2,A1.2
+A3.2,A,"Icona, indice, simbolo (Peirce)",2,2,3,A3.1
+A3.3,A,Arbitrarietà del segno,1,2,3,A3.1
+A3.4,A,Iconicità: quando la forma somiglia al significato,1,2,4,A3.3
+A3.5,A,"""Bouba e kiki"": suoni, forme e impressioni condivise",1,2,5,A3.4
+A3.6,A,Convenzione e codice,1,2,4,A3.3
+A3.7,A,Denotazione e connotazione,2,2,3,A3.1
+A3.8,A,Valore: un segno vale per differenza dagli altri,2,3,3,A3.1
+A3.9,A,Uso e menzione: parlare delle parole,1,2,3,A3.1
+A3.10,A,Metalinguaggio: la lingua che parla di sé,2,2,4,A3.9
+A3.11,A,"Semiotica: segni oltre le parole (Eco, Barthes)",2,3,4,A3.2
+A3.12,A,Doppia articolazione (Martinet),2,2,3,A3.1
+A4.1,A,"Emittente, messaggio, canale: il modello di Shannon e i suoi limiti",1,2,5,A3.6
+A4.2,A,Le funzioni del linguaggio (Jakobson),1,2,6,A4.1
+A4.3,A,Contesto e situazione,1,1,6,A4.1
+A4.4,A,"Gesti, sguardo, distanza: il linguaggio del corpo",1,1,3,A1.4
+A4.5,A,"Paralinguaggio: tono, volume, pause",1,2,4,A4.4
+A4.6,A,Ridondanza ed economia nella lingua,2,2,6,A4.1
+A4.7,A,Fraintendimento e riparazione,1,2,7,A4.3
+A4.8,A,Silenzio: quando non dire comunica,1,2,7,A4.3
+A4.9,A,"Comunicazione multimodale: parola, immagine, suono",2,2,4,A4.4
+A5.1,A,Che cosa rende speciale il linguaggio umano (Hockett),1,2,5,A3.6
+A5.2,A,Produttività: infinite frasi con mezzi finiti,1,2,6,A5.1
+A5.3,A,Ricorsività: strutture dentro strutture,2,2,7,A5.2
+A5.4,A,Parlare di ciò che non c'è: distanza nel tempo e nello spazio,2,2,6,A5.1
+A5.5,A,"Comunicazione animale: api, uccelli, scimmie, balene",1,2,6,A5.1
+A5.6,A,Insegnare il linguaggio alle grandi scimmie: che cosa hanno imparato,2,2,7,A5.5
+A5.7,A,Combinazioni di richiami nei bonobo e in altri animali,3,3,7,A5.5
+A5.8,A,Origini del linguaggio: ipotesi e indizi,2,2,6,A5.1
+A5.9,A,La laringe bassa e la nascita della parola,3,3,7,A5.8
+A5.10,A,"FOXP2: esiste il ""gene del linguaggio""?",2,3,7,A5.8
+A5.11,A,Prima il gesto o prima la voce?,3,3,7,A5.8 A4.4
+A5.12,A,Come nasce una lingua in laboratorio: evoluzione culturale,3,3,7,A5.8
+B1.1,B,Riflettere sulla lingua prima della linguistica,1,2,1,A1.1
+B1.2,B,Pāṇini: una grammatica fatta di regole,2,3,2,B1.1
+B1.3,B,"La lingua del rito: Veda, recitazione e fonetica indiana",3,3,3,B1.2
+B1.4,B,Cratilo: i nomi sono per natura o per convenzione?,2,2,4,B1.1 A3.3
+B1.5,B,"Aristotele e gli Stoici: parti del discorso, significato",2,3,5,B1.4
+B1.6,B,I grammatici alessandrini e Dionisio Trace,2,2,5,B1.4
+B1.7,B,"Varrone, Donato, Prisciano: la grammatica latina",2,2,6,B1.6
+B1.8,B,Sībawayhi e la tradizione grammaticale araba,3,3,2,B1.1
+B1.9,B,Masoreti e grammatici ebrei,3,3,2,B1.1
+B1.10,B,"Cina: rettificare i nomi, dizionari, tavole delle rime",3,3,2,B1.1
+B1.11,B,La tradizione tamil: il Tolkāppiyam,3,3,3,B1.2
+B1.12,B,Bhartṛhari: la frase prima delle parole,3,3,3,B1.2
+B2.1,B,Il mito di Babele e la lingua di Adamo,1,2,2,B1.1
+B2.2,B,I modisti e la grammatica speculativa,3,3,7,B1.7
+B2.3,B,"Dante, De vulgari eloquentia",2,2,7,B1.7
+B2.4,B,Il Rinascimento: le grammatiche dei volgari,2,2,8,B2.3
+B2.5,B,Port-Royal: la grammatica generale e ragionata,2,3,7,B1.7
+B2.6,B,"Lingue filosofiche universali: Wilkins, Leibniz",2,3,3,B2.1
+B2.7,B,"Vico, Herder, Rousseau: linguaggio e umanità",2,3,3,B2.1
+B2.8,B,William Jones e la scoperta della parentela indoeuropea,2,2,9,B2.4
+B2.9,B,Humboldt: ogni lingua una visione del mondo,2,3,4,B2.7
+B2.10,B,"Bopp, Rask, Grimm: nasce la linguistica comparata",2,2,10,B2.8
+B2.11,B,I neogrammatici e le leggi fonetiche,2,3,11,B2.10
+B2.12,B,Ascoli e la linguistica italiana dell'Ottocento,2,3,11,B2.10
+B3.1,B,Saussure e il Corso di linguistica generale,2,2,12,B2.11
+B3.2,B,Relazioni sintagmatiche e associative,2,2,13,B3.1
+B3.3,B,"Circolo di Praga: Trubeckoj, Jakobson",2,3,13,B3.1
+B3.4,B,Hjelmslev e la glossematica,4,4,13,B3.1
+B3.5,B,Boas e Sapir: le lingue native americane,2,3,13,B3.1
+B3.6,B,Bloomfield e il distribuzionalismo,3,3,14,B3.5
+B3.7,B,"Firth, Halliday: la lingua come scelta in un contesto",3,3,13,B3.1
+B3.8,B,Benveniste: l'enunciazione e il soggetto,3,3,13,B3.1
+B3.9,B,Tesnière: valenza e dipendenza,3,3,13,B3.1
+B3.10,B,"Strutturalismo oltre la linguistica: Lévi-Strauss, Barthes, Lacan",2,3,13,B3.1
+B4.1,B,Chomsky e la svolta generativa,2,2,13,B3.1
+B4.2,B,Chomsky contro Skinner,2,2,14,B4.1
+B4.3,B,Principi e parametri; programma minimalista,3,4,14,B4.1
+B4.4,B,"Semantica generativa e ""guerre linguistiche""",4,4,14,B4.1
+B4.5,B,"Wittgenstein, Austin, Grice: la lingua in azione",2,3,13,B3.1
+B4.6,B,Labov: la variazione si può misurare,2,3,13,B3.1
+B4.7,B,Greenberg e la tipologia moderna,2,3,14,B3.5
+B4.8,B,"Linguistica cognitiva: Lakoff, Langacker, Fillmore",3,3,14,B4.1
+B4.9,B,"Approcci basati sull'uso: Bybee, Tomasello",3,3,15,B4.8
+B4.10,B,Tullio De Mauro e la linguistica in Italia,2,2,13,B3.1
+B4.11,B,La svolta dei corpora e dei dati,2,3,14,B4.6
+B4.12,B,I modelli linguistici artificiali e la teoria: il dibattito in corso,3,4,15,B4.11 B4.1
+C1.1,C,"I dati della linguistica: testi, registrazioni, giudizi, esperimenti",1,2,2,A1.3
+C1.2,C,Giudizi di grammaticalità e accettabilità,1,2,3,C1.1
+C1.3,C,L'asterisco: segnare ciò che non si può dire,1,2,4,C1.2
+C1.4,C,Lavoro sul campo: lavorare con chi parla la lingua,2,3,3,C1.1
+C1.5,C,"Elicitare: domande, traduzioni, racconti, stimoli visivi",3,3,4,C1.4
+C1.6,C,Il paradosso dell'osservatore,2,2,4,C1.4
+C1.7,C,Trascrivere il parlato: scelte e convenzioni,2,2,3,C1.1
+C1.8,C,Glossare: traduzione parola per parola con etichette (Leipzig),2,3,4,C1.7
+C1.9,C,"Descrivere una lingua: grammatica, testi, dizionario",3,3,5,C1.4 C1.8
+C1.10,C,Documentare una lingua a rischio: archivi e formati,3,3,6,C1.9
+C1.11,C,Etica: a chi appartengono i dati di una lingua,2,2,4,C1.4
+C1.12,C,Questionari dialettali e atlanti,2,3,4,C1.4
+C2.1,C,Che cos'è un corpus,1,2,3,C1.1
+C2.2,C,Rappresentatività e bilanciamento,2,2,4,C2.1
+C2.3,C,Concordanze: vedere una parola nei suoi contesti,1,2,4,C2.1
+C2.4,C,"Frequenza, liste di parole, parole chiave",1,2,4,C2.1
+C2.5,C,Collocazioni: parole che stanno bene insieme,2,2,5,C2.4
+C2.6,C,"Lemma, forma, occorrenza",1,2,4,C2.1
+C2.7,C,"Annotare: parti del discorso, sintassi, senso",2,3,5,C2.6
+C2.8,C,Accordo tra annotatori,3,3,6,C2.7
+C2.9,C,Universal Dependencies: un'annotazione per molte lingue,3,3,6,C2.7
+C2.10,C,Corpora di parlato e corpora paralleli,2,3,4,C2.1
+C2.11,C,"Corpora italiani: CORIS, itWaC, KIParla, LIP",2,2,4,C2.1
+C2.12,C,Il web come corpus: vantaggi e trappole,2,2,5,C2.2
+C3.1,C,Variabili linguistiche: contare varianti,2,2,3,C1.1
+C3.2,C,Statistica per dati linguistici: idee di base,2,2,4,C3.1
+C3.3,C,Modelli misti: parlanti e parole come fonti di variazione,3,4,5,C3.2
+C3.4,C,Esperimenti di accettabilità,3,3,5,C1.2 C3.2
+C3.5,C,Tempi di lettura e movimenti oculari,3,3,5,C3.2
+C3.6,C,Potenziali cerebrali: N400 e P600,3,3,6,C3.5
+C3.7,C,Distanza tra parole: contare le modifiche,2,2,4,C3.1
+C3.8,C,Alberi filogenetici applicati alle lingue,3,4,5,C3.2
+C3.9,C,Replicabilità in linguistica,3,3,5,C3.2
+C3.10,C,"Dati aperti: Glottolog, WALS, Grambank, PHOIBLE",2,3,4,C3.1
+C4.1,C,Trovare regolarità in una lingua sconosciuta,1,2,2,A1.3
+C4.2,C,Coppie minime: una sola differenza cambia tutto,1,2,3,C4.1
+C4.3,C,Segmentare e confrontare forme,1,2,3,C4.1
+C4.4,C,Distribuzione complementare e contrasto,2,2,4,C4.2
+C4.5,C,"Prove di costituenza: sostituire, spostare, coordinare",1,2,3,C4.1
+C4.6,C,"Problemi alla ""stele di Rosetta""",1,2,4,C4.3
+C4.7,C,Decifrare una scrittura,2,2,5,C4.6
+C4.8,C,Costruire e falsificare una regola,2,2,3,C4.1
+D1.1,D,L'apparato fonatorio,1,2,2,A1.3
+D1.2,D,"Respiro, voce, risonanza",1,2,3,D1.1
+D1.3,D,Consonanti: luogo e modo di articolazione,1,2,3,D1.1
+D1.4,D,Sorde e sonore,1,2,4,D1.3
+D1.5,D,"Vocali: altezza, avanzamento, arrotondamento",1,2,3,D1.1
+D1.6,D,"Suoni nasali, vibranti, laterali, approssimanti",2,2,4,D1.3
+D1.7,D,"Affricate, geminate, consonanti lunghe",2,2,4,D1.3
+D1.8,D,"Clic, eiettive, implosive: aria che non viene dai polmoni",2,3,4,D1.3
+D1.9,D,"Tipi di voce: mormorata, cricchiata, sussurrata",3,3,4,D1.2
+D1.10,D,Coarticolazione: i suoni si sovrappongono,2,3,4,D1.5
+D2.1,D,Perché l'alfabeto non basta,1,1,4,D1.3
+D2.2,D,L'alfabeto fonetico internazionale (IPA),1,2,5,D2.1 D1.5
+D2.3,D,Trascrizione larga e stretta,2,2,6,D2.2
+D2.4,D,Trascrivere l'italiano,1,2,6,D2.2
+D2.5,D,"Segni diacritici, lunghezza, accento, tono",2,3,7,D2.3
+D2.6,D,Trascrizione traslitterata e pronuncia adattata,2,2,5,D2.1
+D3.1,D,"Frequenza, ampiezza, durata nel parlato",2,2,4,D1.2
+D3.2,D,Armoniche e formanti,2,3,5,D3.1
+D3.3,D,Leggere uno spettrogramma,2,3,6,D3.2
+D3.4,D,Praat: analizzare la propria voce,2,2,5,D3.1
+D3.5,D,Il tempo di attacco della voce (VOT),3,3,7,D3.3 D1.4
+D3.6,D,Il modello sorgente-filtro,3,3,6,D3.2
+D3.7,D,Voce e identità: che cosa rivela una voce,2,3,6,D3.2
+D3.8,D,Riconoscimento e sintesi del parlato visti dal linguista,2,3,7,D3.3
+D4.1,D,"Percepire il parlato: un segnale continuo, unità separate",2,2,5,D3.1
+D4.2,D,Percezione categoriale,2,3,6,D4.1
+D4.3,D,Vedere le labbra cambia ciò che sentiamo (effetto McGurk),2,2,6,D4.1
+D4.4,D,Teoria motoria della percezione del parlato,3,4,6,D4.1
+D4.5,D,I suoni che non distinguiamo più: l'orecchio si adatta alla lingua madre,2,2,6,D4.1
+D4.6,D,"Adattarsi a chi parla: accenti, rumore, velocità",2,3,6,D4.1
+D4.7,D,"Orecchio e udito: soglie, sordità, ausili",2,2,6,D4.1
+D4.8,D,Quanta informazione al secondo: velocità del parlato tra lingue,2,3,6,D4.1
+E1.1,E,Fono e fonema,1,2,4,D1.5 C4.2
+E1.2,E,Allofoni: varianti dello stesso fonema,2,2,5,E1.1
+E1.3,E,L'inventario dei fonemi dell'italiano,1,2,5,E1.1
+E1.4,E,Tratti distintivi,2,3,5,E1.1
+E1.5,E,Classi naturali di suoni,2,3,6,E1.4
+E1.6,E,Neutralizzazione e arcifonema,3,3,6,E1.2
+E1.7,E,Inventari a confronto: da una dozzina a oltre cento fonemi,2,2,5,E1.1
+E1.8,E,La diversità dei fonemi racconta l'uscita dall'Africa?,3,3,6,E1.7
+E1.9,E,"Clima, altitudine e suoni delle lingue",3,3,6,E1.7
+E1.10,E,"Dieta, morso e suoni come f e v",3,3,6,E1.7
+E2.1,E,Assimilazione e dissimilazione,2,2,6,E1.2
+E2.2,E,"Cancellazione, inserzione, elisione, troncamento",2,2,7,E2.1
+E2.3,E,Raddoppiamento fonosintattico,2,2,8,E2.2
+E2.4,E,Armonia vocalica,2,3,7,E2.1
+E2.5,E,Regole ordinate e rappresentazioni soggiacenti,3,3,7,E2.1
+E2.6,E,Fonologia autosegmentale,4,4,8,E2.5
+E2.7,E,Teoria dell'ottimalità: vincoli in competizione,3,4,8,E2.5
+E2.8,E,Naturalità e frequenza: perché certi processi ricorrono,3,3,7,E2.1
+E2.9,E,Fonologia degli esemplari,4,4,8,E2.8
+E3.1,E,"La sillaba: attacco, nucleo, coda",1,2,5,E1.1
+E3.2,E,Scala di sonorità e combinazioni possibili,2,2,6,E3.1
+E3.3,E,Accento di parola,1,2,6,E3.1
+E3.4,E,Piede e metrica,2,3,7,E3.3
+E3.5,E,"Lingue ""a tempo di sillaba"" e ""a tempo di accento""",3,3,7,E3.3
+E3.6,E,Clitici: parole senza accento proprio,2,3,7,E3.3
+E3.7,E,Ritmo della poesia e ritmo della lingua,2,2,8,E3.4
+E4.1,E,"Intonazione: domanda, affermazione, sorpresa",1,2,7,E3.3
+E4.2,E,Toni: quando l'altezza cambia la parola,1,2,8,E4.1
+E4.3,E,"Accento tonale: giapponese, svedese, lituano",3,3,9,E4.2
+E4.4,E,Fronti e frasi intonative,3,3,8,E4.1
+E4.5,E,Pause ed enfasi: focalizzare con la voce,2,2,8,E4.1
+E4.6,E,Tono e geni: un legame possibile?,3,4,9,E4.2
+E4.7,E,Fischiare e tamburellare una lingua,2,2,9,E4.2
+E4.8,E,Cantare in una lingua tonale,3,3,9,E4.2
+E4.9,E,Emozione nella voce,2,2,8,E4.1
+F1.1,F,La scrittura non è la lingua,1,1,3,A1.4
+F1.2,F,Grafemi e allografi,1,2,4,F1.1
+F1.3,F,"Logografie, sillabari, alfabeti, abjad, abugida",1,2,4,F1.1
+F1.4,F,"Il cinese: caratteri, chiavi, suoni",2,2,5,F1.3
+F1.5,F,Il giapponese: tre scritture insieme,2,2,6,F1.4
+F1.6,F,L'hangŭl coreano: lettere che disegnano la bocca,2,2,5,F1.3 D1.3
+F1.7,F,L'arabo e l'ebraico: scrivere le consonanti,2,2,5,F1.3
+F1.8,F,Devanāgarī e le scritture dell'India,2,2,5,F1.3
+F1.9,F,"Direzione, spazi, maiuscole, corsivo",1,2,4,F1.1
+F1.10,F,Unicode: tutte le scritture in un codice,2,2,5,F1.2
+F2.1,F,Dai contrassegni al cuneiforme,1,2,5,F1.3
+F2.2,F,"Geroglifici, ieratico, demotico",1,2,6,F2.1
+F2.3,F,L'alfabeto fenicio e i suoi discendenti,1,2,6,F2.1
+F2.4,F,"Greco, etrusco, latino",1,2,7,F2.3
+F2.5,F,"Scritture inventate altrove: Cina, Mesoamerica",2,2,6,F2.1
+F2.6,F,"Rune, ogham, glagolitico, cirillico, armeno",2,2,7,F2.3
+F2.7,F,"Cherokee, vai, n'ko: inventare una scrittura per la propria lingua",2,2,7,F2.3
+F2.8,F,"Champollion, Ventris: grandi decifrazioni",2,2,7,C4.7 F2.2
+F2.9,F,"Scritture non decifrate: Lineare A, valle dell'Indo, rongorongo",2,3,8,F2.8
+F2.10,F,Dal rotolo alla stampa allo schermo,1,2,8,F2.4
+F2.11,F,"Culture orali e culture scritte (Ong, Goody)",2,3,4,F1.1
+F3.1,F,Ortografie trasparenti e opache,1,2,5,F1.2 E1.1
+F3.2,F,L'ortografia italiana e i suoi punti difficili,1,1,6,F3.1
+F3.3,F,"Accento, apostrofo, h, doppie",1,1,7,F3.2
+F3.4,F,Perché l'inglese si scrive così,2,2,6,F3.1
+F3.5,F,Riforme ortografiche,2,2,6,F3.1
+F3.6,F,"Punteggiatura: respiro, sintassi, testo",1,2,7,F3.2
+F3.7,F,Correggere l'ortografia: errori tipici e strumenti,1,2,7,F3.2
+F3.8,F,"Emoji, abbreviazioni, scritture digitate",1,2,4,F1.1
+F3.9,F,"Schwa, asterisco e altri segni nuovi",1,2,7,F3.2
+F4.1,F,Imparare a leggere: dal segno al suono al senso,1,2,6,F3.1
+F4.2,F,Metodi per insegnare a leggere e scrivere,2,3,7,F4.1
+F4.3,F,L'occhio che legge: fissazioni e salti,1,2,7,F4.1
+F4.4,F,"""Sceondo una rcierca"": leggere parole con le lettere mescolate",1,1,8,F4.3
+F4.5,F,Lettura veloce: promesse e limiti,1,2,8,F4.3
+F4.6,F,Caratteri tipografici per la dislessia,2,2,7,F4.1
+F4.7,F,Leggibilità di un testo: formule e limiti,2,2,7,F4.1
+F4.8,F,Capire un testo scritto,1,2,7,F4.1
+F4.9,F,Carta e schermo,1,2,8,F4.8
+F4.10,F,"Leggere lentamente, rileggere, mandare a memoria",1,2,8,F4.8
+F4.11,F,Alfabetismo e analfabetismo funzionale,2,2,8,F4.8
+G1.1,G,Le lingue dei segni sono lingue,1,1,3,A1.4
+G1.2,G,"Una sola lingua dei segni per tutti? No, sono molte",1,1,4,G1.1
+G1.3,G,"Stokoe: configurazione, luogo, movimento, orientamento",2,2,5,G1.1 E1.1
+G1.4,G,Espressione del viso e corpo nella grammatica,2,2,6,G1.3
+G1.5,G,"Lo spazio come grammatica: accordo, luoghi, ruoli",2,3,7,G1.4
+G1.6,G,Classificatori e costruzioni illustrative,3,3,8,G1.5
+G1.7,G,Iconicità nei segni,2,2,6,G1.3 A3.4
+G1.8,G,Alfabeto manuale e prestiti dalle lingue vocali,1,2,4,G1.1
+G1.9,G,Lingue dei segni tattili,2,3,4,G1.1
+G1.10,G,Segni internazionali e interpretazione,2,2,5,G1.2
+G1.11,G,"Trascrivere i segni: glosse, SignWriting",3,3,6,G1.3
+G2.1,G,"L'abate de l'Épée, Gallaudet e le prime scuole",2,2,4,G1.1
+G2.2,G,Milano 1880: l'oralismo,2,2,5,G2.1
+G2.3,G,Comunità sorda e identità,1,2,4,G1.1
+G2.4,G,La LIS: struttura e comunità,2,2,5,G2.3
+G2.5,G,Il riconoscimento della LIS (2021),1,2,5,G2.3
+G2.6,G,"Sordità, impianto cocleare, educazione bilingue",2,3,5,G2.3
+G2.7,G,"Lingue segnate di villaggio: Al-Sayyid, Kata Kolok",3,3,5,G2.3
+G3.1,G,Segni domestici: bambini sordi senza modello,2,3,7,G1.3 A5.8
+G3.2,G,Nicaragua: una lingua nata in una scuola,2,2,8,G3.1
+G3.3,G,Che cosa ci dicono sull'origine della grammatica,3,3,9,G3.2
+G4.1,G,Gesti che accompagnano la parola,1,2,4,A4.4
+G4.2,G,Gesti emblematici: capirsi (e no) tra culture,1,1,5,G4.1
+G4.3,G,I gesti italiani: vocabolario e storia,1,1,6,G4.2
+G4.4,G,Indicare: il gesto prima della parola,1,2,5,G4.1
+G4.5,G,Il gesto aiuta a pensare e imparare,2,3,5,G4.1
+G4.6,G,Lingue segnate monastiche e di silenzio,2,3,6,G4.2
+H1.1,H,Che cos'è una parola? Meno ovvio di quanto sembri,1,2,2,A1.3
+H1.2,H,Morfemi: i mattoni di significato,1,1,3,H1.1
+H1.3,H,"Radice, tema, affissi",1,2,4,H1.2
+H1.4,H,Morfemi liberi e legati; allomorfi,2,2,4,H1.2
+H1.5,H,Parole contenuto e parole funzione,1,2,3,H1.1
+H1.6,H,Morfemi in sottoparole: linguisti e modelli a confronto,3,3,4,H1.2
+H1.7,H,Parole intere o parole smontate? Lessico e regole nella mente,3,3,5,H1.3
+H1.8,H,Produttività: quali regole creano ancora parole,2,3,5,H1.3
+H2.1,H,Flessione e derivazione,1,2,5,H1.3
+H2.2,H,Genere e numero,1,1,6,H2.1
+H2.3,H,Classificatori nominali e classi di nomi,2,3,7,H2.2
+H2.4,H,Caso: chi fa che cosa detto con le desinenze,2,2,6,H2.1
+H2.5,H,"Persona, tempo, modo del verbo",1,2,6,H2.1
+H2.6,H,"Aspetto: azione compiuta, in corso, abituale",2,2,7,H2.5
+H2.7,H,"Voce attiva, media, passiva",2,2,7,H2.5
+H2.8,H,Evidenzialità: dire come lo si sa,2,3,7,H2.5
+H2.9,H,Accordo,1,2,7,H2.2
+H2.10,H,Paradigmi e forme irregolari,1,2,7,H2.5
+H2.11,H,"Suppletivismo: vado, andiamo",2,2,8,H2.10
+H2.12,H,Lemmatizzare e analizzare le forme in automatico,2,2,8,H2.10
+H3.1,H,Prefissi e suffissi,1,1,5,H1.3
+H3.2,H,"Diminutivi, accrescitivi, peggiorativi: l'alterazione",1,2,6,H3.1
+H3.3,H,Composti,1,2,6,H3.1
+H3.4,H,"Parole macedonia, sigle, accorciamenti",1,1,7,H3.3
+H3.5,H,Conversione: cambiare categoria senza cambiare forma,2,2,6,H3.1
+H3.6,H,Riduplicazione,2,2,6,H3.1
+H3.7,H,Univerbazione e polirematiche,2,3,7,H3.3
+H3.8,H,Analogia: parole modellate su altre,2,2,6,H3.1
+H3.9,H,Retroformazione e rianalisi,2,3,7,H3.8
+H3.10,H,Parole d'autore e giochi di parole,1,1,8,H3.4
+H4.1,H,"Lingue isolanti, agglutinanti, flessive, polisintetiche",2,2,6,H2.1
+H4.2,H,Radici a tre consonanti: arabo ed ebraico,2,2,7,H4.1
+H4.3,H,"Parole-frase: groenlandese, mohawk, náhuatl",2,3,7,H4.1
+H4.4,H,"Modelli: a elementi, a processi, a paradigmi",3,4,8,H2.10
+H4.5,H,Morfologia distribuita,4,4,9,H4.4
+H4.6,H,Morfologia delle costruzioni,4,4,9,H4.4
+H4.7,H,Tra morfologia e sintassi: dove sta il confine,3,3,8,H4.3
+I1.1,I,Parti del discorso,1,1,4,H1.5
+I1.2,I,Le categorie sono universali?,3,3,5,I1.1
+I1.3,I,Soggetto e predicato,1,1,5,I1.1
+I1.4,I,"Oggetto, complementi, aggiunti",1,2,6,I1.3
+I1.5,I,Valenza: quanti partecipanti chiede un verbo,2,2,7,I1.4
+I1.6,I,"Ruoli tematici: agente, paziente, strumento",2,2,8,I1.5
+I1.7,I,"Transitivi, intransitivi, inaccusativi",2,3,8,I1.5
+I1.8,I,"Frasi senza soggetto, soggetto sottinteso",1,2,6,I1.3
+I1.9,I,"Soggetto grammaticale, logico, psicologico",2,3,9,I1.6
+I2.1,I,Sintagmi: gruppi di parole,1,2,5,I1.1 C4.5
+I2.2,I,Testa e modificatori,2,2,6,I2.1
+I2.3,I,Alberi a costituenti,1,2,6,I2.1
+I2.4,I,Alberi a dipendenze,2,2,7,I2.2
+I2.5,I,"Ambiguità sintattica: una frase, due strutture",1,2,6,I2.1
+I2.6,I,Ricorsività nella frase,2,2,7,I2.3
+I2.7,I,Le parole collegate tendono a stare vicine,3,3,8,I2.4
+I2.8,I,Schema X-barra,3,4,7,I2.3
+I2.9,I,Analizzare una frase: dall'analisi logica agli alberi,1,2,7,I2.3
+I3.1,I,Frase semplice e frase complessa,1,1,7,I1.4
+I3.2,I,"Dichiarative, interrogative, imperative, esclamative",1,1,8,I3.1
+I3.3,I,Coordinazione e subordinazione,1,2,8,I3.1
+I3.4,I,Frasi relative,1,2,9,I3.3
+I3.5,I,Completive e discorso indiretto,2,2,9,I3.3
+I3.6,I,Periodo ipotetico,1,2,9,I3.3
+I3.7,I,"Condizionali insoliti: ""se hai fame, c'è del pane""",2,3,10,I3.6
+I3.8,I,Negazione nella frase,2,2,8,I3.1
+I3.9,I,Consecutio e scelta del modo,2,2,10,I3.5
+I3.10,I,"Causali, finali, concessive",1,2,9,I3.3
+I4.1,I,"Ordine delle parole: soggetto, verbo, oggetto",1,2,7,I1.4
+I4.2,I,"Dislocazioni: ""il pane, lo compro io""",2,2,8,I4.1
+I4.3,I,"Frasi scisse: ""è lui che...""",2,2,9,I4.2
+I4.4,I,Tema e rema; dato e nuovo,2,2,8,I4.1
+I4.5,I,Focus,2,3,9,I4.4
+I4.6,I,Movimento sintattico e tracce,3,3,8,I4.1 I2.3
+I4.7,I,Isole: da dove non si può estrarre,3,4,9,I4.6
+I4.8,I,"Pronomi, riflessivi, legamento",3,3,7,I2.3
+I4.9,I,Ellissi,2,3,9,I3.3
+I5.1,I,Perché servono teorie diverse,2,3,7,I2.3
+I5.2,I,Grammatica generativa trasformazionale,3,3,9,I5.1 I4.6
+I5.3,I,Universali innati: la grammatica universale,3,3,10,I5.2
+I5.4,I,Minimalismo,4,4,10,I5.2
+I5.5,I,"Grammatiche a vincoli: HPSG, LFG",4,4,8,I5.1
+I5.6,I,Grammatica categoriale,3,4,8,I5.1
+I5.7,I,Grammatica delle costruzioni,3,3,8,I5.1
+I5.8,I,Grammatica a dipendenze,3,3,8,I2.4
+I5.9,I,Grammatica funzionale e sistemico-funzionale,3,3,8,I5.1
+I5.10,I,Cartografia della frase,4,4,11,I5.4
+I5.11,I,Quanto è complessa la sintassi delle lingue naturali?,3,3,10,I5.2
+I5.12,I,Il pirahã e la ricorsività: storia di una polemica,3,3,11,I5.3 A5.3
+J1.1,J,"Lessico, vocabolario, enciclopedia",1,1,3,H1.1
+J1.2,J,Quante parole conosciamo?,1,1,4,J1.1
+J1.3,J,Vocabolario di base e parole rare,1,1,5,J1.2
+J1.4,J,Neologismi e arcaismi,1,1,4,J1.1
+J1.5,J,Parole tecniche e sottocodici,1,2,4,J1.1
+J1.6,J,Gerghi e linguaggi segreti,1,2,5,J1.5
+J1.7,J,"Eufemismi, tabù, parole interdette",1,2,4,J1.1
+J1.8,J,Parolacce e insulti: funzioni e uso,2,2,5,J1.7
+J1.9,J,Onomatopee e ideofoni,1,2,5,J1.1 A3.4
+J1.10,J,"Espressioni idiomatiche, proverbi, fraseologia",1,2,4,J1.1
+J1.11,J,Nomi propri,1,2,4,J1.1
+J1.12,J,"Legge di Zipf: poche parole frequentissime, molte rare",2,2,6,J1.3 C2.4
+J1.13,J,Le parole più usate sono più corte,2,2,7,J1.12
+J2.1,J,Sinonimi: esistono davvero?,1,1,4,J1.1
+J2.2,J,Contrari di tipo diverso,1,2,5,J2.1
+J2.3,J,Iperonimi e iponimi,1,2,5,J2.1
+J2.4,J,Parti e tutto,1,2,6,J2.3
+J2.5,J,Omonimia e polisemia,1,2,5,J2.1
+J2.6,J,Campi semantici,1,2,5,J2.1
+J2.7,J,"Reti di parole: WordNet, FrameNet",2,3,6,J2.3
+J2.8,J,Famiglie lessicali,1,1,5,J2.1
+J2.9,J,Falsi amici,1,1,5,J2.1
+J3.1,J,Leggere una voce di dizionario,1,1,4,J1.1
+J3.2,J,"Tipi di dizionario: d'uso, etimologico, storico, dei sinonimi",1,1,5,J3.1
+J3.3,J,Come si fa un dizionario,2,2,5,J3.1 C2.3
+J3.4,J,"Definire: genere e differenza, esempi, parafrasi",2,2,5,J3.1
+J3.5,J,La Crusca e la storia dei dizionari italiani,2,2,6,J3.2
+J3.6,J,"Chi decide se una parola ""esiste""",1,1,5,J3.1
+J3.7,J,Glossari e terminologia,2,2,6,J3.4
+J3.8,J,Dizionari in rete e collaborativi,1,2,6,J3.2
+J4.1,J,Etimologia: ricostruire la storia di una parola,1,2,4,J1.1 A1.5
+J4.2,J,Paretimologie: storie belle e false,1,1,5,J4.1
+J4.3,J,"Prestiti, calchi, adattamenti",1,2,5,J4.1
+J4.4,J,Anglicismi in italiano: dati e discussioni,1,2,6,J4.3
+J4.5,J,"Parole arabe, germaniche, greche in italiano",1,2,6,J4.3
+J4.6,J,Italianismi nel mondo,1,1,6,J4.3
+J4.7,J,"Cambiamento di significato: allargarsi, restringersi, nobilitarsi",1,2,5,J4.1
+J4.8,J,"""Contemplare"", ""meditare"", ""mindfulness"": storia di parole",2,2,6,J4.7
+J4.9,J,Parole dell'esperienza interiore: distinguere i vicini,2,2,5,J2.1
+J4.10,J,Parole senza traduzione?,1,2,6,J4.3
+J4.11,J,Il nome delle emozioni nelle lingue,2,3,5,J2.1
+J5.1,J,Onomastica: studiare i nomi,1,2,5,J1.11
+J5.2,J,Nomi di persona e cognomi italiani,1,1,6,J5.1
+J5.3,J,Nomi di luogo: strati di lingue,1,2,6,J5.1
+J5.4,J,"Soprannomi, pseudonimi, nomi in rete",1,1,6,J5.1
+J5.5,J,Marchi e nomi commerciali,2,2,6,J5.1
+J5.6,J,Nomi scientifici di piante e animali,2,2,6,J5.1
+J5.7,J,Nomi sacri e nomi che non si pronunciano,2,2,6,J5.1 J1.7
+J5.8,J,Riconoscere nomi in un testo,2,3,6,J5.1
+K1.1,K,"Che cosa vuol dire ""significare""",1,2,3,A3.1
+K1.2,K,Senso e riferimento,2,2,4,K1.1
+K1.3,K,Significato letterale e inteso,1,2,4,K1.1
+K1.4,K,Significato come condizione di verità,2,2,5,K1.2
+K1.5,K,Composizionalità,2,2,6,K1.4
+K1.6,K,"Conseguenza tra frasi: se è vera questa, lo è anche quella",2,2,6,K1.4
+K1.7,K,Significati che autorizzano inferenze,2,3,7,K1.6
+K1.8,K,"Anomalia, contraddizione, tautologia",2,2,6,K1.4
+K1.9,K,Significato come uso,2,3,5,K1.3
+K1.10,K,Significato come rappresentazione mentale,3,3,4,K1.1
+K2.1,K,Semantica lessicale,1,2,6,K1.1 J2.5
+K2.2,K,Tratti semantici,2,3,7,K2.1
+K2.3,K,Prototipi: il passero è più uccello del pinguino,1,2,7,K2.1
+K2.4,K,Categorie e confini sfumati,2,2,8,K2.3
+K2.5,K,Aggettivi graduabili: alto rispetto a chi?,2,3,9,K2.4
+K2.6,K,"Predicati di gusto: ""è buono""",3,3,10,K2.5
+K2.7,K,Semantica dei verbi e degli eventi,3,3,7,K2.1
+K2.8,K,"Cornici: capire ""comprare"" vuol dire conoscere la scena",2,3,7,K2.1
+K2.9,K,Parole nello spazio: semantica distribuzionale,3,3,7,K2.1 C2.5
+K2.10,K,"Generici: ""i cani abbaiano""",3,3,8,K2.3
+K2.11,K,Nomi numerabili e nomi massa; plurali,2,3,7,K2.1
+K3.1,K,Semantica formale: perché usare la logica,3,3,7,K1.5
+K3.2,K,Quantificatori nelle lingue,2,3,6,K1.4
+K3.3,K,"Portata: ""tutti amano qualcuno""",2,3,7,K3.2
+K3.4,K,"Parole che vogliono la negazione: ""mai"", ""alcuno""",3,3,9,K3.2 I3.8
+K3.5,K,Descrizioni e articoli,3,3,8,K3.1
+K3.6,K,Tempo e aspetto,3,3,8,K3.1 H2.6
+K3.7,K,"Modalità: potere, dovere, forse",2,3,6,K1.4
+K3.8,K,Mondi possibili e intensioni,3,4,7,K3.7
+K3.9,K,Tipi semantici,4,4,8,K3.1
+K3.10,K,Significato delle domande,3,3,9,K3.1 I3.2
+K3.11,K,Universali dei quantificatori,4,4,7,K3.2
+K3.12,K,"Dominio sottinteso: ""tutti sono arrivati"" (chi?)",2,3,7,K3.2
+K4.1,K,"Metafora, metonimia, sineddoche",1,1,5,K1.3
+K4.2,K,Metafore concettuali (Lakoff e Johnson),2,2,6,K4.1
+K4.3,K,Metafore spente e metafore vive,1,2,6,K4.1
+K4.4,K,Metafore che orientano le decisioni,2,2,7,K4.2
+K4.5,K,Schemi d'immagine e corpo,3,3,7,K4.2
+K4.6,K,Spazi mentali e fusione concettuale,4,4,7,K4.2
+K4.7,K,Metafore nella scienza e nell'informatica,2,2,7,K4.2
+K4.8,K,"Similitudine, allegoria, simbolo",1,2,6,K4.1
+K4.9,K,Metonimia: il contenente per il contenuto,1,2,6,K4.1
+K4.10,K,Capire una metafora: tempi e meccanismi,3,3,6,K4.1
+L1.1,L,Che cos'è la pragmatica,1,2,5,K1.3
+L1.2,L,"Contesto: chi, dove, quando",1,1,6,L1.1
+L1.3,L,"Deissi: io, qui, ora",1,2,7,L1.2
+L1.4,L,"Atti linguistici: fare cose con le parole (Austin, Searle)",2,2,6,L1.1
+L1.5,L,"Enunciati performativi: ""vi dichiaro...""",2,2,7,L1.4
+L1.6,L,"Atti indiretti: ""hai da accendere?""",2,2,7,L1.4
+L1.7,L,"Promettere, minacciare, scusarsi",2,2,7,L1.4
+L1.8,L,"Enunciati, proposizioni, enunciazioni",2,3,6,L1.1
+L2.1,L,Principio di cooperazione e massime (Grice),2,2,6,L1.1
+L2.2,L,Implicature conversazionali,2,2,7,L2.1
+L2.3,L,"""Alcuni"" vuol dire ""non tutti""?",2,2,8,L2.2
+L2.4,L,"Implicature convenzionali: ""ma"", ""perfino""",3,3,8,L2.2
+L2.5,L,Presupposizioni,2,2,7,L2.1
+L2.6,L,Teoria della pertinenza,3,3,8,L2.2
+L2.7,L,"Ironia, sarcasmo, sottintesi",1,2,5,K1.3
+L2.8,L,"Mentire, ingannare, essere ambigui di proposito",2,2,7,L2.1
+L2.9,L,Pragmatica sperimentale,3,3,9,L2.3
+L2.10,L,Domande tendenziose,2,2,8,L2.5
+L2.11,L,"Parlare per paradossi, tacere, alludere: usi religiosi e poetici",2,3,8,L2.2
+L2.12,L,Dire l'indicibile: negazioni e silenzi,2,3,9,L2.11
+L3.1,L,"Tu, Lei, Voi: gli allocutivi",1,1,8,L1.3
+L3.2,L,"Cortesia e ""faccia"" (Goffman, Brown e Levinson)",2,2,9,L3.1 L2.1
+L3.3,L,"Onorifici: giapponese, coreano, giavanese",2,2,10,L3.2
+L3.4,L,Scortesia e aggressione verbale,2,2,10,L3.2
+L3.5,L,Mitigare e rafforzare,2,2,10,L3.2
+L3.6,L,Pragmatica interculturale: malintesi,1,2,7,L1.2
+L3.7,L,"Complimenti, ringraziamenti, rifiuti nelle culture",1,2,8,L3.6
+L4.1,L,"Anafora: a che cosa si riferisce ""lo""?",1,2,8,L1.3
+L4.2,L,"Segnali discorsivi: ""allora"", ""cioè"", ""insomma""",1,2,6,L1.1
+L4.3,L,Conoscenze condivise,2,2,8,L2.5
+L4.4,L,Semantica dinamica: il significato che aggiorna,4,4,9,L4.3
+L4.5,L,Rappresentare un discorso (DRT),4,4,10,L4.4
+L4.6,L,Connettivi nella lingua e nella logica,2,2,7,L4.2
+L4.7,L,"Asserire, dubitare, discutere",2,3,9,L4.3
+M1.1,M,Che cosa fa di un insieme di frasi un testo,1,1,8,I3.1
+M1.2,M,Coesione: riprese e collegamenti,1,2,9,M1.1
+M1.3,M,Coerenza,1,2,10,M1.2
+M1.4,M,Connettivi e segnali di struttura,1,1,10,M1.2
+M1.5,M,Progressione tematica,2,2,11,M1.3 I4.4
+M1.6,M,"Tipi di testo: narrare, descrivere, spiegare, argomentare, prescrivere",1,1,9,M1.1
+M1.7,M,Generi testuali,1,2,10,M1.6
+M1.8,M,"Titoli, paragrafi, elenchi: la struttura visibile",1,1,9,M1.1
+M1.9,M,Riassumere e parafrasare,1,2,11,M1.3
+M1.10,M,"Testo argomentativo: tesi, ragioni, obiezioni",1,2,10,M1.6
+M1.11,M,Intertestualità,2,2,11,M1.7
+M1.12,M,Raccontare: struttura delle storie orali (Labov),2,2,10,M1.6
+M1.13,M,Relazioni tra parti del discorso (RST),3,3,11,M1.3
+M2.1,M,La conversazione ha regole,1,1,8,A4.7
+M2.2,M,Turni di parola,1,2,9,M2.1
+M2.3,M,Il tempo tra un turno e l'altro,2,2,10,M2.2
+M2.4,M,"Coppie adiacenti: domanda e risposta, saluto e saluto",2,2,10,M2.2
+M2.5,M,"Riparare: ""eh?"", ""cioè?""",2,2,10,M2.2
+M2.6,M,Risposte preferite e non preferite,2,3,11,M2.4
+M2.7,M,Aprire e chiudere,1,2,10,M2.2
+M2.8,M,Il silenzio nella conversazione,2,2,10,M2.2
+M2.9,M,Analisi della conversazione: metodo,3,3,11,M2.4 C1.7
+M2.10,M,"Interazione in classe, in ambulatorio, in tribunale",2,3,11,M2.4
+M2.11,M,Conversare in chat e con le macchine,2,2,10,M2.2
+M2.12,M,"Dialogo, dibattito, ascolto",1,2,10,M2.2
+M3.1,M,Analisi del discorso,2,2,11,M1.7
+M3.2,M,Analisi critica del discorso,3,3,12,M3.1
+M3.3,M,Lingua della politica e della propaganda,1,2,11,M1.7
+M3.4,M,Lingua dei giornali e dei titoli,1,2,11,M1.7
+M3.5,M,Lingua della pubblicità,1,1,11,M1.7
+M3.6,M,Scegliere le parole è scegliere una cornice,2,2,12,M3.1
+M3.7,M,Etichette per gruppi e religioni,2,2,13,M3.6
+M3.8,M,"Discorso d'odio: riconoscerlo, misurarlo",2,2,12,M3.1
+M3.9,M,Lingua della scienza e divulgazione,2,2,12,M3.1
+M4.1,M,Retorica: arte e studio della persuasione,1,2,11,M1.10
+M4.2,M,Figure retoriche,1,1,6,K4.1
+M4.3,M,Che cos'è lo stile,2,2,11,M1.7
+M4.4,M,Stilistica: scelte e scarti,2,3,12,M4.3
+M4.5,M,Misurare lo stile: stilometria,2,3,13,M4.4 C2.4
+M4.6,M,Funzione poetica: la lingua che si fa notare,2,2,7,A4.2
+M4.7,M,"Versi, rime, metrica",1,1,7,E3.3
+M4.8,M,Poesia e attenzione alla parola,1,2,8,M4.7
+M4.9,M,"Poesia mistica: bhakti, sufi, cristiana",2,2,9,M4.8
+M4.10,M,Punto di vista e discorso indiretto libero,2,2,11,M1.12
+M4.11,M,"Diario, lettera, saggio: scrivere in prima persona",1,2,11,M1.7
+M4.12,M,Romanzo e prosa che descrive la mente,2,2,12,M4.10
+M4.13,M,Leggere a distanza molti testi insieme,2,3,14,M4.5
+M4.14,M,Estetica del suono e del gusto: il rasa,3,3,8,M4.6
+M4.15,M,Umorismo e giochi linguistici,1,1,6,J2.5
+N1.1,N,Tutte le lingue cambiano,1,1,3,A1.5
+N1.2,N,"Perché cambiano: uso, contatto, apprendimento, identità",1,2,4,N1.1
+N1.3,N,Mutamento fonetico regolare,2,2,7,N1.1 E2.1
+N1.4,N,Analogia: il cambiamento che regolarizza,2,2,8,N1.3
+N1.5,N,Catene di mutamenti: la grande rotazione vocalica inglese,2,3,8,N1.3
+N1.6,N,Mutamento morfologico e sintattico,2,3,5,N1.2
+N1.7,N,Grammaticalizzazione: da parola a elemento grammaticale,2,3,6,N1.6
+N1.8,N,Mutamento lessicale e semantico,1,2,6,N1.2 J4.7
+N1.9,N,Come si diffonde un'innovazione: la curva a S,2,3,5,N1.2
+N1.10,N,Vedere un mutamento mentre accade,2,3,6,N1.9
+N1.11,N,Le parole frequenti cambiano di meno?,3,3,9,N1.4 C2.4
+N2.1,N,"Somiglianze tra lingue: caso, prestito, parentela",1,2,6,N1.1 J4.3
+N2.2,N,Il metodo comparativo,2,2,8,N2.1 N1.3
+N2.3,N,Ricostruire una protolingua: che cosa vuol dire l'asterisco,2,3,9,N2.2
+N2.4,N,Ricostruzione interna,3,3,9,N2.2
+N2.5,N,Albero genealogico e modello a onde,2,2,9,N2.2
+N2.6,N,Datare le lingue: la glottocronologia a ritmo fisso,3,3,9,N2.2
+N2.7,N,Metodi filogenetici: alberi e date con la statistica,3,4,10,N2.6 C3.8
+N2.8,N,"Parentele lontanissime: nostratico, proto-mondo",3,3,9,N2.2
+N2.9,N,Paleontologia linguistica: dalle parole alla cultura,3,3,10,N2.3
+N2.10,N,Filologia: leggere testi antichi,2,2,7,N2.1
+N2.11,N,"Critica del testo: varianti, copisti, edizioni",2,3,8,N2.10
+N2.12,N,"Lingua, archeologia, genetica: incrociare le prove",3,3,11,N2.9
+N3.1,N,L'indoeuropeo,2,2,10,N2.3
+N3.2,N,La patria degli indoeuropei: steppe o Anatolia?,3,3,12,N3.1 N2.12
+N3.3,N,Dal latino alle lingue romanze,1,2,4,N1.1
+N3.4,N,Latino parlato e latino scritto; l'Appendix Probi,2,2,5,N3.3
+N3.5,N,"Primi documenti dei volgari: Placito capuano, Giuramenti di Strasburgo",1,2,5,N3.3
+N3.6,N,Legge di Grimm e lingue germaniche,2,3,11,N3.1
+N3.7,N,Storia dell'inglese in breve,1,2,5,N1.2
+N3.8,N,Dal sanscrito alle lingue indiane moderne,2,3,11,N3.1
+N3.9,N,L'arabo: lingua scritta comune e varietà parlate,2,2,5,N1.2
+N3.10,N,L'ebraico: una lingua tornata parlata,2,2,5,N1.2
+N3.11,N,Il cinese antico e le lingue sinitiche,2,3,5,N1.2
+N3.12,N,L'espansione delle lingue bantu e austronesiane,3,3,11,N2.9
+O1.1,O,Quante lingue ci sono? Dipende da come si contano,1,1,4,A2.2
+O1.2,O,Le lingue più parlate,1,1,5,O1.1
+O1.3,O,Dove si concentra la diversità linguistica,1,2,5,O1.1
+O1.4,O,Diversità linguistica e diversità biologica,2,2,6,O1.3
+O1.5,O,"Famiglie, rami, lingue isolate",1,2,7,O1.1 N2.1
+O1.6,O,Macroaree e aree linguistiche,2,2,8,O1.5
+O1.7,O,"Lingue franche, ufficiali, veicolari",1,2,6,O1.2
+O1.8,O,"Codici per le lingue: ISO 639, Glottocode",2,2,5,O1.1
+O2.1,O,Lingue indoeuropee,1,2,8,O1.5
+O2.2,O,Lingue romanze,1,1,9,O2.1
+O2.3,O,"Lingue germaniche, slave, celtiche, baltiche",1,2,9,O2.1
+O2.4,O,"Greco, albanese, armeno",2,2,9,O2.1
+O2.5,O,Lingue indoiraniche,2,2,9,O2.1
+O2.6,O,"Lingue uraliche: ungherese, finlandese, sámi",1,2,8,O1.5
+O2.7,O,Basco,1,2,8,O1.5
+O2.8,O,Lingue turche,2,2,8,O1.5
+O2.9,O,"Turco, mongolo, tunguso, coreano, giapponese: una famiglia?",3,3,9,O2.8
+O2.10,O,Lingue sinotibetane,2,2,8,O1.5
+O2.11,O,Giapponese e coreano,1,2,8,O1.5
+O2.12,O,Lingue dravidiche,2,2,8,O1.5
+O2.13,O,"Lingue austroasiatiche, tai-kadai, hmong-mien",2,3,8,O1.5
+O2.14,O,Lingue del Caucaso,2,3,8,O1.5
+O2.15,O,Lingue della Siberia,3,3,8,O1.5
+O3.1,O,Lingue semitiche,1,2,8,O1.5
+O3.2,O,"Berbero, egizio e copto, cuscitico, ciadico",2,2,9,O3.1
+O3.3,O,Lingue niger-congo e bantu,1,2,8,O1.5
+O3.4,O,"Yoruba, igbo, akan: lingue dell'Africa occidentale",2,2,9,O3.3
+O3.5,O,Lingue nilo-sahariane: un raggruppamento incerto,3,3,8,O1.5
+O3.6,O,Lingue con i clic,2,2,8,O1.5 D1.8
+O3.7,O,"Swahili, hausa, amarico: lingue di larga comunicazione",1,2,9,O3.3
+O3.8,O,Sumero e altre lingue antiche del Vicino Oriente,2,2,8,O1.5
+O4.1,O,Lingue austronesiane,1,2,8,O1.5
+O4.2,O,Papua Nuova Guinea: il luogo più ricco di lingue,1,2,6,O1.3
+O4.3,O,Lingue australiane,2,2,8,O1.5
+O4.4,O,Lingue eschimo-aleutine,2,2,8,O1.5
+O4.5,O,Lingue na-dené: il navajo,2,2,8,O1.5
+O4.6,O,"Lingue algonchine, irochesi, sioux",2,2,8,O1.5
+O4.7,O,Maya e náhuatl,1,2,8,O1.5
+O4.8,O,"Quechua, aymara, mapudungun, guaraní",1,2,8,O1.5
+O4.9,O,Lingue dell'Amazzonia,2,3,8,O1.5
+O4.10,O,Quante famiglie nelle Americhe? Un dibattito,3,3,9,O4.6
+O5.1,O,Pidgin,1,2,7,O1.7
+O5.2,O,Lingue creole,2,2,8,O5.1
+O5.3,O,Come nascono i creoli: le teorie,3,3,9,O5.2
+O5.4,O,"Creoli di base inglese, francese, portoghese",2,2,9,O5.2
+O5.5,O,"Lingue miste: michif, media lengua",3,3,8,O5.1
+O5.6,O,"Lingue inventate: esperanto, volapük, interlingua",1,1,2,A1.2
+O5.7,O,"Lingue per la finzione: elfico, klingon, dothraki",1,1,3,O5.6
+O5.8,O,Lojban e lingue logiche,2,3,3,O5.6
+O5.9,O,Inventare una lingua: un progetto,1,2,4,O5.7
+P1.1,P,"Tipologia: classificare per struttura, non per parentela",2,2,7,A1.7 H4.1
+P1.2,P,Campionare le lingue del mondo,3,3,8,P1.1
+P1.3,P,Concetti per confrontare: comparativi o descrittivi?,3,3,9,P1.2
+P1.4,P,WALS e Grambank: leggere una mappa tipologica,2,3,8,P1.1 C3.10
+P1.5,P,"Aree linguistiche: i Balcani, l'Europa, l'Asia meridionale",2,3,8,P1.1
+P1.6,P,"Parentela, contatto, caso: separare le cause",3,4,9,P1.2 N2.1
+P2.1,P,"Ordine di soggetto, verbo e oggetto nel mondo",2,2,8,P1.1 I4.1
+P2.2,P,Lingue con la testa all'inizio o alla fine,2,3,9,P2.1 I2.2
+P2.3,P,"Allineamento: accusativo, ergativo, attivo",3,3,9,P1.1 I1.7
+P2.4,P,Marcare la testa o il dipendente,3,3,10,P2.2
+P2.5,P,"Possesso, inclusivo ed esclusivo, duale",2,2,8,P1.1 H2.2
+P2.6,P,"Sistemi verbali: tempo, aspetto, modo nel mondo",3,3,8,P1.1 H2.6
+P2.7,P,Verbi seriali e catene di frasi,3,3,8,P1.1
+P2.8,P,"Sistemi numerali: basi 10, 20, 60 e altre",1,2,5,O1.1
+P2.9,P,Termini di parentela,2,2,8,P1.1
+P2.10,P,Termini di colore,1,2,5,O1.1
+P2.11,P,"Congiunzioni, disgiunzioni, negazioni nel mondo",3,3,8,P1.1 L4.6
+P3.1,P,"Universali assoluti, implicazionali, tendenze",2,3,8,P1.1
+P3.2,P,Gli universali di Greenberg alla prova dei dati,3,3,9,P3.1 P2.1
+P3.3,P,"""Il mito degli universali"": diversità contro grammatica universale",3,3,11,P3.1 I5.3
+P3.4,P,"Spiegazioni: innatismo, elaborazione, storia, uso",3,3,9,P3.1
+P3.5,P,Le lingue sono efficienti?,3,3,10,P3.4 I2.7
+P3.6,P,"Società grandi, grammatiche semplici?",3,3,10,P3.4 A2.9
+P3.7,P,"Universali semantici: colori, parentela, numeri",3,3,10,P3.4 P2.10
+Q1.1,Q,Dal latino ai volgari italiani,1,2,5,N3.3
+Q1.2,Q,"Dante, Petrarca, Boccaccio: il fiorentino modello",1,2,6,Q1.1
+Q1.3,Q,"Jacopone, Francesco, le laude: volgari del sacro",1,2,6,Q1.1
+Q1.4,Q,"La questione della lingua: Bembo, Trissino, Castiglione",1,2,7,Q1.2
+Q1.5,Q,L'Accademia della Crusca,1,2,8,Q1.4
+Q1.6,Q,Manzoni e l'unità linguistica,1,2,8,Q1.4
+Q1.7,Q,"Dopo l'Unità: scuola, emigrazione, esercito",1,2,9,Q1.6
+Q1.8,Q,Fascismo e lingua,2,2,10,Q1.7
+Q1.9,Q,"Radio, televisione, cinema: l'italiano di tutti",1,1,10,Q1.7
+Q1.10,Q,"Pasolini e il dibattito sul ""nuovo italiano""",2,2,11,Q1.9
+Q1.11,Q,L'italiano in rete,1,1,11,Q1.9
+Q2.1,Q,Suoni dell'italiano e pronunce regionali,1,2,6,E1.3
+Q2.2,Q,"Nomi, articoli, aggettivi",1,1,7,H2.2
+Q2.3,Q,"Pronomi personali e particelle: ci, ne, si",1,2,8,Q2.2
+Q2.4,Q,Il verbo italiano: tempi e modi,1,1,7,H2.5
+Q2.5,Q,Passato prossimo e passato remoto,1,2,8,Q2.4
+Q2.6,Q,Congiuntivo e condizionale,1,2,8,Q2.4
+Q2.7,Q,Ausiliare: essere o avere,2,2,9,Q2.4 I1.7
+Q2.8,Q,Preposizioni,1,1,8,Q2.2
+Q2.9,Q,Italiano standard e neostandard,2,2,11,Q2.6 Q1.9
+Q2.10,Q,Scrivere chiaro in italiano,1,2,10,M1.8
+Q3.1,Q,Italiani regionali,1,1,3,A1.10
+Q3.2,Q,"Il continuum: dialetto, italiano popolare, standard",2,2,4,Q3.1
+Q3.3,Q,Italiano parlato,1,2,4,Q3.1
+Q3.4,Q,Italiano popolare e semicolti,2,2,5,Q3.2
+Q3.5,Q,Italiano dei giovani,1,1,4,Q3.1
+Q3.6,Q,Italiano burocratico,1,2,4,Q3.1
+Q3.7,Q,Italiano dei nuovi italiani e dei migranti,1,2,4,Q3.1
+Q3.8,Q,"Italiano fuori d'Italia: Svizzera, comunità emigrate",2,2,4,Q3.1
+Q4.1,Q,I dialetti italiani non derivano dall'italiano,1,1,6,A2.2 Q1.1
+Q4.2,Q,La carta dei dialetti: isoglosse La Spezia-Rimini e Roma-Ancona,1,2,7,Q4.1
+Q4.3,Q,"Dialetti gallo-italici: emiliano-romagnolo, ferrarese",1,2,8,Q4.2
+Q4.4,Q,Veneto,1,2,8,Q4.2
+Q4.5,Q,Toscano e dialetti mediani,1,2,8,Q4.2
+Q4.6,Q,Dialetti meridionali e siciliano,1,2,8,Q4.2
+Q4.7,Q,Sardo,1,2,7,Q4.1
+Q4.8,Q,Friulano e ladino,1,2,7,Q4.1
+Q4.9,Q,Le dodici minoranze della legge 482 del 1999,1,2,7,Q4.1
+Q4.10,Q,"Arbëresh, griko, grecanico, walser, cimbro",2,2,8,Q4.9
+Q4.11,Q,Romaní e altre lingue escluse dalla legge,2,2,8,Q4.9
+Q4.12,Q,Quanti parlano dialetto oggi,1,2,7,Q4.1
+Q4.13,Q,"Poesia, teatro e canzone in dialetto",1,1,7,Q4.1
+Q4.14,Q,"Atlanti linguistici italiani: AIS, ALI, VIVALDI",2,3,8,Q4.2 C1.12
+R1.1,R,"Le tappe: lallazione, prime parole, frasi",1,2,6,A5.1
+R1.2,R,Percepire i suoni prima di parlare,2,2,7,R1.1
+R1.3,R,Trovare le parole nel flusso del parlato,2,3,8,R1.2
+R1.4,R,Imparare il significato delle parole,2,2,7,R1.1
+R1.5,R,"""Aprito"", ""piangiuto"": gli errori che rivelano regole",1,2,7,R1.1
+R1.6,R,Imparare la sintassi,2,3,8,R1.5
+R1.7,R,"""Tutti"", ""non"", ""o"" nei bambini",3,3,9,R1.6
+R1.8,R,Parlare ai bambini: la voce che i neonati preferiscono,1,2,7,R1.1
+R1.9,R,Quante parole sente un bambino: il divario dei 30 milioni,2,2,8,R1.8
+R1.10,R,Povertà dello stimolo: l'argomento e le repliche,3,3,9,R1.6
+R1.11,R,Imparare a conversare,2,2,7,R1.1
+R1.12,R,Imparare più lingue insieme,1,2,7,R1.1
+R1.13,R,Periodo critico,2,2,7,R1.1
+R2.1,R,Accedere alle parole nella mente,2,3,5,J1.2
+R2.2,R,Capire una frase mentre arriva,2,3,7,I2.5
+R2.3,R,Frasi che fanno inciampare (garden path),2,2,8,R2.2
+R2.4,R,Prevedere la parola successiva,3,3,8,R2.2
+R2.5,R,"Il cervello anticipa anche l'articolo? La storia di ""a"" e ""an""",3,4,9,R2.4 C3.6
+R2.6,R,Riusare la struttura appena sentita,3,3,8,R2.2
+R2.7,R,Dall'idea alla parola: pianificare ciò che si dice,2,3,6,A4.1
+R2.8,R,Lapsus e parole sulla punta della lingua,1,2,4,J1.1
+R2.9,R,Linguaggio interiore,2,2,7,R2.7
+R2.10,R,Memoria e linguaggio,2,3,8,R2.2
+R3.1,R,Dove sta il linguaggio nel cervello,2,2,6,A5.1
+R3.2,R,L'area di Broca: più di quanto dica il manuale,2,3,7,R3.1
+R3.3,R,"Afasie: che cosa si perde, che cosa resta",2,3,7,R3.1
+R3.4,R,Linguaggio e pensiero nel cervello: separati?,3,3,7,R3.1
+R3.5,R,Lettura e cervello,2,2,7,R3.1 F4.1
+R3.6,R,"Due lingue, un cervello",2,3,7,R3.1
+R3.7,R,Decodificare il linguaggio dall'attività cerebrale,4,4,7,R3.1
+R4.1,R,Che cosa vuol dire essere bilingui,1,1,3,A1.10
+R4.2,R,Alternare le lingue nella stessa frase,1,2,4,R4.1
+R4.3,R,Crescere bilingui crea confusione o ritardi?,1,1,4,R4.1
+R4.4,R,Bilinguismo e demenza,2,3,4,R4.1
+R4.5,R,Lingua d'eredità e logorio della prima lingua,2,2,4,R4.1
+R4.6,R,Decidere in una lingua straniera,3,3,4,R4.1
+R4.7,R,Interlingua: la lingua di chi impara,2,2,4,R4.1
+R4.8,R,Influsso di una lingua sull'altra,2,2,5,R4.7
+R5.1,R,Disturbo primario del linguaggio,2,3,7,R1.1
+R5.2,R,Dislessia e disortografia,2,2,7,F4.1
+R5.3,R,Balbuzie,2,2,7,R1.1
+R5.4,R,Linguaggio nell'autismo,2,3,7,R1.1
+R5.5,R,Linguaggio e invecchiamento,2,3,5,J1.2
+R5.6,R,Linguistica clinica: descrivere per aiutare,3,3,8,R5.1
+R5.7,R,Comunicazione aumentativa alternativa,2,2,8,R5.1
+S1.1,S,"Sociolinguistica: chi parla come, con chi",1,2,3,A1.10
+S1.2,S,Le dimensioni della variazione,1,2,4,S1.1
+S1.3,S,Labov nei grandi magazzini di New York,2,2,5,S1.2
+S1.4,S,Classe sociale e prestigio,2,2,5,S1.2
+S1.5,S,Prestigio nascosto e solidarietà,2,2,6,S1.4
+S1.6,S,Età: generazioni che parlano diverso,1,2,5,S1.2
+S1.7,S,Genere e modi di parlare,2,2,5,S1.2 A2.7
+S1.8,S,"Registro: formale, informale",1,1,5,S1.2
+S1.9,S,Reti sociali e comunità di pratica,2,3,6,S1.3
+S1.10,S,Costruire un'identità parlando,2,2,7,S1.5
+S2.1,S,Accenti: che cosa pensiamo di chi li ha,1,2,5,S1.2
+S2.2,S,Discriminazione linguistica,1,2,6,S2.1
+S2.3,S,Un accento straniero rende meno credibili?,2,3,6,S2.1
+S2.4,S,"Norma, errore, uso",1,2,1,A1.1
+S2.5,S,Standardizzazione: come nasce una lingua comune,2,2,2,S2.4
+S2.6,S,Purismo,1,2,2,S2.4
+S2.7,S,Ideologie linguistiche,3,3,3,S2.5
+S2.8,S,Riconoscere l'origine di chi parla: usi e abusi,2,3,6,S2.1
+S3.1,S,Genere grammaticale e genere delle persone,1,2,7,H2.2
+S3.2,S,Il maschile usato per tutti fa pensare agli uomini?,2,2,8,S3.1
+S3.3,S,Nomi di professione al femminile,1,1,8,S3.1
+S3.4,S,Proposte per un linguaggio inclusivo: vantaggi e problemi,1,2,8,S3.1
+S3.5,S,"Parlare di disabilità, origine, malattia",1,2,6,S1.8
+S3.6,S,Quanto cambia il pensiero cambiando le parole?,2,3,9,S3.2
+S4.1,S,Contatto linguistico,1,2,6,J4.3
+S4.2,S,Diglossia: una lingua alta e una bassa,2,2,7,S4.1
+S4.3,S,"Commutazione di codice: scelta, non confusione",2,2,7,S4.1 R4.2
+S4.4,S,"Interferenza, convergenza, leghe linguistiche",3,3,7,S4.1
+S4.5,S,Lingue delle migrazioni,1,2,7,S4.1
+S4.6,S,L'inglese lingua globale: varietà e discussioni,1,2,7,O1.7
+S4.7,S,Paesaggio linguistico: leggere le scritte di una città,1,1,7,S4.1
+S5.1,S,Lingue ufficiali e politiche linguistiche,2,2,3,S2.5
+S5.2,S,Lingue in pericolo,1,2,6,O1.3
+S5.3,S,Quante lingue spariranno?,2,2,7,S5.2
+S5.4,S,"Rivitalizzare una lingua: māori, hawaiano, gallese",2,2,7,S5.2
+S5.5,S,Diritti linguistici,2,2,4,S5.1
+S5.6,S,Lingue nell'Unione europea,1,2,7,O1.7
+S5.7,S,Colonialismo e lingue,2,2,4,S5.1
+S5.8,S,Lingue poco rappresentate nella tecnologia,2,2,7,S5.2
+T1.1,T,L'ipotesi di Sapir-Whorf: versione forte e versione debole,2,2,14,B3.5
+T1.2,T,Colori: i russi e i due azzurri,2,3,15,T1.1 P2.10
+T1.3,T,Il tempo in verticale: parlanti cinesi e inglesi,3,3,15,T1.1
+T1.4,T,"Destra e sinistra, nord e sud: orientarsi con la lingua",2,2,15,T1.1
+T1.5,T,Il genere dei nomi cambia l'idea delle cose?,2,3,15,T1.1 H2.2
+T1.6,T,Lingue senza futuro e popoli risparmiatori,3,3,15,T1.1 H2.5
+T1.7,T,Contare senza parole per i numeri,2,3,15,T1.1
+T1.8,T,Pensare per parlare (Slobin),3,3,15,T1.1
+T1.9,T,Come le etichette ritagliano l'esperienza,2,2,15,T1.1
+T2.1,T,Antropologia linguistica,2,2,4,A1.8
+T2.2,T,Eventi comunicativi: il modello SPEAKING di Hymes,2,3,5,T2.1
+T2.3,T,Competenza comunicativa,2,2,6,T2.2
+T2.4,T,Socializzazione linguistica: imparare a parlare diventando membri,2,3,5,T2.1
+T2.5,T,"Parole per i parenti, il rispetto, l'evitamento",2,2,9,T2.1 P2.9
+T2.6,T,"Saperi nelle parole: piante, animali, luoghi",2,2,5,T2.1
+T2.7,T,Comunicazione tra culture,1,2,8,A4.7
+T3.1,T,Tradizione orale e memoria,2,2,5,F2.11
+T3.2,T,"Formule e improvvisazione: Parry, Lord",2,3,6,T3.1
+T3.3,T,"Epica, fiaba, mito",1,2,3,A1.4
+T3.4,T,"Canto e parola: lamenti, joik, canti di lavoro",2,2,6,T3.1
+T3.5,T,Dibattere e ragionare a voce,2,2,6,T3.1
+T3.6,T,Storie personali e memoria collettiva,1,2,10,M1.6
+T4.1,T,"Lingue sacre: sanscrito, ebraico, arabo, latino, avestico",2,2,8,O1.5
+T4.2,T,Lingua del rito e lingua di tutti i giorni,2,2,9,T4.1
+T4.3,T,"Formule, mantra, preghiere ripetute",2,2,10,T4.2
+T4.4,T,Salmodia e recitazione,2,2,11,T4.3
+T4.5,T,Suoni sacri e sillabe,2,3,11,T4.3
+T4.6,T,Combinare lettere: cabbala e altre pratiche,3,3,11,T4.3
+T4.7,T,Parlare in lingue: la glossolalia vista dal linguista,2,3,10,T4.2
+T4.8,T,"Leggere testi sacri: lettera, allegoria, commento",2,2,9,T4.1
+T4.9,T,"Scrivere in volgare di cose divine: Eckhart, Kabīr, Jacopone",2,2,10,T4.2
+T4.10,T,"Parola che agisce: benedizioni, voti, maledizioni",2,2,11,T4.3 L1.5
+T4.11,T,Etica della parola,1,2,8,A4.7
+T5.1,T,Descrivere ciò che si prova: parole e limiti,2,2,6,J4.9
+T5.2,T,"Vocabolari di sapori, odori, dolore",2,2,7,T5.1
+T5.3,T,Analizzare resoconti di esperienza,3,3,8,T5.2 C2.7
+T5.4,T,"Istruzioni che guidano: parole, ritmo, pause",2,2,7,T5.1
+T5.5,T,Praticare e pensare nella propria lingua,1,2,4,R4.1
+U1.1,U,Lingue naturali e linguaggi formali,2,2,2,A1.2
+U1.2,U,Grammatiche come regole di riscrittura,2,3,3,U1.1
+U1.3,U,La gerarchia di Chomsky vista dal linguista,3,3,4,U1.2
+U1.4,U,Espressioni regolari per cercare forme,2,2,3,U1.1
+U1.5,U,Automi e trasduttori per la morfologia,3,3,9,U1.3 H2.12
+U1.6,U,Linguaggi controllati e traduzione in formule,2,2,3,U1.1
+U1.7,U,Reti di concetti e ontologie,3,3,7,U1.1 J2.7
+U2.1,U,Linguistica quantitativa,2,3,5,C3.2
+U2.2,U,Entropia e informazione nella lingua,3,3,6,U2.1
+U2.3,U,"Leggi statistiche: Zipf, Heaps, Menzerath",3,3,7,U2.1 J1.12
+U2.4,U,Quanto è prevedibile una lingua: n-grammi,2,3,6,U2.1
+U2.5,U,Misurare la distanza tra dialetti,3,3,6,U2.1 C3.7
+U2.6,U,Evoluzione culturale delle lingue: modelli,4,4,11,U2.1 N2.7
+U3.1,U,Linguistica computazionale: storia e scopi,1,2,3,A1.7
+U3.2,U,Dividere un testo in parole e frasi,2,2,4,U3.1 H1.1
+U3.3,U,Etichettare e analizzare,2,3,5,U3.2
+U3.4,U,"Strumenti per linguisti: spaCy, UDPipe, NLTK",2,3,6,U3.3
+U3.5,U,Codificare edizioni e testi: TEI,2,3,4,U3.1
+U3.6,U,Umanistica digitale e lingue antiche,2,2,4,U3.1
+U3.7,U,Analizzare opinioni ed emozioni nei testi,2,3,6,U3.3
+U3.8,U,Classificare testi,2,3,5,U3.2
+U4.1,U,"Che cosa fa un modello linguistico, spiegato a un linguista",2,2,7,U2.4
+U4.2,U,I modelli conoscono la grammatica?,3,3,8,U4.1 C1.2
+U4.3,U,Forma senza significato? Il dibattito sul riferimento,3,3,8,U4.1 K1.10
+U4.4,U,Lingue impossibili: i modelli le imparano?,4,4,9,U4.2
+U4.5,U,Imparare con poche parole: la sfida BabyLM,3,4,9,U4.2 R1.6
+U4.6,U,"""Attenzione"" nei modelli e attenzione umana",3,3,8,U4.1
+U4.7,U,Riconoscere un testo scritto da una macchina,2,2,8,U4.1
+U4.8,U,I modelli stanno cambiando il nostro modo di scrivere?,2,3,8,U4.1
+U4.9,U,Modelli e italiano,2,2,8,U4.1
+U4.10,U,Modelli e problemi delle olimpiadi di linguistica,3,3,8,U4.1 C4.6
+U4.11,U,Dal linguaggio alle formule: tradurre in automatico,3,4,8,U4.1 U1.6
+U4.12,U,"Sequenza in, sequenza out",3,3,8,U4.1
+V1.1,V,Imparare una seconda lingua,1,2,4,R4.1
+V1.2,V,Input comprensibile e uso: le ipotesi di Krashen e le critiche,2,3,5,V1.1
+V1.3,V,Spiegare la grammatica serve?,2,3,6,V1.2
+V1.4,V,Correggere gli errori: quando e come,2,2,7,V1.3
+V1.5,V,Imparare vocaboli: quanti e come,1,2,5,V1.1
+V1.6,V,Leggere molto per imparare una lingua,1,2,6,V1.5
+V1.7,V,"Metodi: traduzione, audio-orale, comunicativo, per compiti",2,2,6,V1.2
+V1.8,V,Quadro comune europeo: da A1 a C2,1,2,5,V1.1
+V1.9,V,Certificazioni e prove di lingua,2,2,6,V1.8
+V1.10,V,CLIL: insegnare una materia in lingua straniera,2,2,7,V1.7
+V1.11,V,Intercomprensione tra lingue parenti,2,2,5,V1.1 N3.3
+V1.12,V,Attitudine per le lingue: esiste?,2,3,5,V1.1
+V1.13,V,Italiano come seconda lingua,2,2,7,V1.7 Q3.7
+V1.14,V,Ascoltare una lingua prima di tradurla,1,2,5,V1.1
+V1.15,V,App e tutor artificiali per le lingue,2,2,7,V1.7
+V2.1,V,Che cosa vuol dire tradurre,1,2,5,K1.3
+V2.2,V,"Equivalenza, fedeltà, adattamento",2,2,6,V2.1
+V2.3,V,"Che cosa si perde: suono, doppi sensi, cultura",2,2,7,V2.2
+V2.4,V,Tradurre testi antichi e sacri,2,3,9,V2.2 T4.1
+V2.5,V,Tradurre concetti senza equivalente,2,3,8,V2.3
+V2.6,V,"Interpretare: simultanea, consecutiva, in ambito sociale",2,2,6,V2.1
+V2.7,V,"Sottotitoli, doppiaggio, audiodescrizione",1,2,6,V2.1
+V2.8,V,Traduzione automatica: che cosa sa fare,2,2,6,V2.1 U3.1
+V2.9,V,Usarla con giudizio: rivedere e correggere,2,2,7,V2.8
+V2.10,V,Valutare una traduzione,2,3,7,V2.2
+V2.11,V,"Localizzare siti, programmi, giochi",2,2,7,V2.2
+V2.12,V,Tradurre e adattare questionari e test,3,3,7,V2.2
+V3.1,V,Scrivere per farsi capire,1,2,10,M1.8
+V3.2,V,Linguaggio giuridico e leggi leggibili,2,2,11,V3.1
+V3.3,V,Lingua della medicina e consenso informato,2,2,11,V3.1
+V3.4,V,Lingua facile da leggere per tutti,1,2,11,V3.1
+V3.5,V,Terminologia e norme tecniche,2,3,7,J3.7
+V3.6,V,Controllo e revisione dei testi,2,2,11,V3.1
+V3.7,V,Lingua delle interfacce e dei messaggi d'errore,2,2,11,V3.1
+V4.1,V,Linguistica forense,2,2,11,M1.7
+V4.2,V,Attribuire un testo anonimo,2,3,14,V4.1 M4.5
+V4.3,V,Riconoscere un parlante: limiti delle prove,3,3,12,V4.1 D3.7
+V4.4,V,"Interrogatori, testimonianze, traduzione in tribunale",2,3,12,V4.1
+V4.5,V,Plagio e somiglianza tra testi,2,2,12,V4.1
+V4.6,V,Voci clonate e truffe,1,2,4,D1.2
+V5.1,V,Voce e dizione: usare bene la propria voce,1,2,4,D1.2
+V5.2,V,Leggere ad alta voce,1,1,5,V5.1
+V5.3,V,Accento straniero: ridurlo o accettarlo?,2,2,6,V5.1 S2.1
+V5.4,V,"Nomi, marchi, slogan",2,2,7,J5.5
+V5.5,V,"Accessibilità: sottotitoli, lettori di schermo, LIS",1,2,4,G1.1
+V5.6,V,Lingue ed emergenze: messaggi che salvano,2,2,11,V3.1
+W1.1,W,Riflettere sulla lingua: dall'uso alla regola,1,1,2,A1.6
+W1.2,W,Grammatica valenziale in classe,1,2,7,W1.1 I1.4
+W1.3,W,Educazione linguistica democratica: le Dieci tesi,2,2,14,W1.1 B4.10
+W1.4,W,Leggere e capire in tutte le materie,1,1,8,F4.8
+W1.5,W,Insegnare a scrivere,1,2,10,M1.8
+W1.6,W,Parlare e ascoltare in classe,1,1,11,M2.12
+W1.7,W,Plurilinguismo in classe: le lingue degli alunni come risorsa,1,2,8,S4.5
+W1.8,W,Valutare testi con criteri condivisi,2,2,11,W1.5
+W2.1,W,Problemi delle olimpiadi di linguistica,1,2,5,C4.6
+W2.2,W,Piccola inchiesta dialettale in famiglia,1,1,8,Q4.12
+W2.3,W,Mappa delle scritte del quartiere,1,1,8,S4.7
+W2.4,W,Costruire un corpus di classe,1,2,5,C2.3
+W2.5,W,Guardare la propria voce,1,2,4,D1.2
+W2.6,W,Decifrare un alfabeto inventato,1,1,3,C4.1
+W2.7,W,Smontare titoli e pubblicità,1,1,12,M3.4
+W2.8,W,Confrontare una traduzione umana e una automatica,2,2,8,V2.9
+W2.9,W,"Giochi di parole, cruciverba, metagrammi",1,1,9,H3.10
+W2.10,W,Definire una parola: gara di dizionari,1,1,5,J3.1
+W2.11,W,Mettere alla prova un modello linguistico,2,2,8,U4.1
+W3.1,W,Lingua e logica,2,2,7,K3.2
+W3.2,W,Lingua e informatica,1,2,4,U3.1
+W3.3,W,Lingua e psicologia,1,2,7,R1.1
+W3.4,W,Lingua e pratiche contemplative,2,2,7,T5.1
+W3.5,W,Lingua e storia,1,2,5,N3.3
+W3.6,W,Lingua e musica,1,2,8,E4.1
+W3.7,W,"Lingua e matematica: contare, misurare, ordinare",1,2,6,P2.8
+W3.8,W,"Lingua e biologia: evoluzione, geni, cervello",2,3,7,A5.8
+W4.1,W,Studiare linguistica in Italia,2,2,3,A1.7
+W4.2,W,"Mestieri: traduttore, lessicografo, logopedista, insegnante, analista di dati linguistici",1,2,3,A1.7
+W4.3,W,Trovare e valutare fonti su una lingua,2,2,5,C3.10
+W4.4,W,"Risorse aperte: atlanti, corpora, archivi sonori",1,2,3,A1.7
+W4.5,W,Divulgare: smontare un mito linguistico,1,2,4,A2.4
+W4.6,W,Domande ancora aperte sul linguaggio,3,3,7,A5.8

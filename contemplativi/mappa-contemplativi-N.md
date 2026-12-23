@@ -9,26 +9,26 @@
 ## N1 Basi
 - **N1.1** Preghiera ebraica: Shemà e Amidà · [1–2] · ⟵ B5.7 · ▸ tradizione
 - **N1.2** Shabbat: smettere come pratica · [1] · ⟵ A1.5 · ▸ tradizione
-- **N1.3** Studio della Torah come contemplazione · [2] · ⟵ N1.1, B5.3 · ⇄ log:V6.1 · ◇ lin, fil · ▸ tradizione
+- **N1.3** Studio della Torah come contemplazione · [2] · ⟵ N1.1, B5.3 · ⇄ log:V6.1 · ◇ fil · ▸ tradizione
 - **N1.4** Kavanà: l'intenzione · [2] · ⟵ N1.1 · ▸ tradizione
-- **N1.5** Salmi e canto · [1–2] · ⟵ B5.2 · ◇ lin · ▸ tradizione
+- **N1.5** Salmi e canto · [1–2] · ⟵ B5.2 · ▸ tradizione
 - **N1.6** Profezia e visione nella Bibbia ebraica · [2–3] · ⟵ N1.1 · ▸ tradizione
 - **N1.7** Terapeuti ed Esseni · [3] · ⟵ N1.6 · ▸ tradizione
 - **N1.8** Benedizioni quotidiane · [1] · ⟵ N1.1 · ▸ tradizione
-- **N1.9** Discussione talmudica a coppie (chavrutà) · [2–3] · ⟵ N1.3 · ⇄ log:B5.1 · ◇ lin · ▸ tradizione
+- **N1.9** Discussione talmudica a coppie (chavrutà) · [2–3] · ⟵ N1.3 · ⇄ log:B5.1 · ▸ tradizione
 
 ## N2 Mistica antica e medievale
 - **N2.1** Merkavà e Hekhalot: ascese al trono · [3–4] · ⟵ N1.6 · ▸ tradizione
-- **N2.2** Sefer Yetzirà: lettere e numeri · [3–4] · ⟵ N2.1 · ◇ lin · ▸ tradizione
+- **N2.2** Sefer Yetzirà: lettere e numeri · [3–4] · ⟵ N2.1 · ▸ tradizione
 - **N2.3** Ḥasidei Ashkenaz · [4] · ⟵ N1.4 · ▸ tradizione
 - **N2.4** Baḥya ibn Paquda e i doveri del cuore · [3] · ⟵ N1.4, Q2.2 · ◇ fil · ▸ tradizione
 - **N2.5** Maimonide: contemplazione intellettuale e attributi negativi · [3] · ⟵ N1.3 · ⇄ log:V6.5 · ◇ fil · ▸ tradizione
 - **N2.6** Abraham Maimonide e il pietismo ebraico-sufi in Egitto · [4] · ⟵ N2.5, Q2.2 · ▸ tradizione
 - **N2.7** Qabbalà: origini in Provenza e Catalogna · [3] · ⟵ N2.2 · ▸ tradizione
-- **N2.8** Zohar · [3–4] · ⟵ N2.7 · ◇ lin · ▸ tradizione
+- **N2.8** Zohar · [3–4] · ⟵ N2.7 · ▸ tradizione
 - **N2.9** Le dieci sefirot · [3] · ⟵ N2.7 · ▸ tradizione
 - **N2.10** Ein Sof e il nulla divino · [4] · ⟵ N2.9 · ⇄ log:S6.4 · ◇ fil · ▸ tradizione
-- **N2.11** Abraham Abulafia: combinare le lettere · [4] · ⟵ N2.2 · ◇ lin · ▸ tradizione
+- **N2.11** Abraham Abulafia: combinare le lettere · [4] · ⟵ N2.2 · ▸ tradizione
 
 ## N3 Safed e dopo
 - **N3.1** Mosè Cordovero · [4] · ⟵ N2.8 · ▸ tradizione

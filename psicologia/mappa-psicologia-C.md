@@ -33,7 +33,7 @@
 - **C2.7** Analisi fattoriale · [3–4] · ⟵ C2.3 · ⇄ con:B1.4 · ▸ metodo
 - **C2.8** Teoria della risposta all'item · [4] · ⟵ C2.3 · ▸ metodo
 - **C2.9** Test adattivi al computer · [4] · ⟵ C2.8 · ≈ inf:S13.4 · ▸ metodo
-- **C2.10** Tradurre e adattare un test a un'altra cultura · [3–4] · ⟵ C2.3 · ◇ lin · ▸ metodo
+- **C2.10** Tradurre e adattare un test a un'altra cultura · [3–4] · ⟵ C2.3 · ▸ metodo
 - **C2.11** Test equo: differenze di gruppo e discriminazione · [3] · ⟵ C2.3 · ⇄ inf:U3.2 · ◇ fil · ▸ metodo
 - **C2.12** Critiche alla misura in psicologia · [3–4] · ⟵ C2.3 · ◇ fil · ▸ metodo
 
@@ -47,6 +47,6 @@
 - **C3.7** Misure implicite: che cosa misurano · [3] · ⟵ C3.4 · ▸ metodo · ⚖ discussa
 - **C3.8** Diari e autovalutazioni · [1–2] · ⟵ B2.8 · ⇄ con:W3.4 · ▸ metodo
 - **C3.9** Dati digitali e comportamento in rete · [3] · ⟵ B2.13 · ⇄ inf:Q15.5 · ▸ metodo
-- **C3.10** Analisi automatica del linguaggio in psicologia · [3–4] · ⟵ C3.9 · ⇄ con:U8.4, inf:P8.1 · ◇ lin · ▸ metodo
+- **C3.10** Analisi automatica del linguaggio in psicologia · [3–4] · ⟵ C3.9 · ⇄ con:U8.4, inf:P8.1 · ▸ metodo
 - **C3.11** Scale di sviluppo e prove sensoriali e motorie · [3] · ⟵ C2.4 · ▸ metodo
 - **C3.12** Sondaggi d'opinione e misura degli atteggiamenti · [2] · ⟵ B2.8 · ⇄ log:B7.3 · ▸ metodo

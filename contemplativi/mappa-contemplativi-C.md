@@ -7,14 +7,14 @@
 ---
 
 ## C1 Radici vediche
-- **C1.1** Veda: inni, rito, veggenti (ṛṣi) · [2] · ⟵ A1.6 · ◇ lin · ▸ storia
+- **C1.1** Veda: inni, rito, veggenti (ṛṣi) · [2] · ⟵ A1.6 · ▸ storia
 - **C1.2** Calore ascetico (tapas) e silenzio (mauna) · [2–3] · ⟵ C1.1 · ▸ storia
 - **C1.3** Upaniṣad: interiorizzare il rito · [2–3] · ⟵ C1.1 · ◇ fil · ▸ storia
 - **C1.4** Ātman e brahman · [3] · ⟵ C1.3 · ◇ fil · ▸ storia
-- **C1.5** La sillaba Oṃ · [2] · ⟵ C1.1 · ◇ lin · ▸ storia
+- **C1.5** La sillaba Oṃ · [2] · ⟵ C1.1 · ▸ storia
 - **C1.6** Movimento degli śramaṇa: rinuncianti e cercatori · [2–3] · ⟵ C1.1 · ▸ storia
 - **C1.7** Rinuncia e quattro stadi della vita · [2] · ⟵ C1.1 · ▸ storia
-- **C1.8** Pāṇini e lo studio rituale della lingua · [3] · ⟵ C1.1 · ≈ log:T4.6 · ◇ lin · ▸ storia
+- **C1.8** Pāṇini e lo studio rituale della lingua · [3] · ⟵ C1.1 · ≈ log:T4.6 · ▸ storia
 
 ## C2 Yoga classico
 - **C2.1** Yoga prima di Patañjali: Kaṭha Upaniṣad e Mahābhārata · [2–3] · ⟵ C1.3 · ▸ tradizione
@@ -43,7 +43,7 @@
 - **C4.1** I testi fondativi e i Brahmasūtra · [3] · ⟵ C1.4 · ◇ fil · ▸ tradizione
 - **C4.2** Advaita Vedānta: Gauḍapāda e Śaṅkara · [3] · ⟵ C4.1 · ⇄ log:S6.7 · ◇ fil · ▸ tradizione
 - **C4.3** Ascolto, riflessione, contemplazione profonda · [3] · ⟵ C4.2 · ▸ tradizione
-- **C4.4** "Non questo, non questo" (neti neti) · [2–3] · ⟵ C1.3 · ⇄ log:V6.5 · ◇ fil, lin · ▸ tradizione
+- **C4.4** "Non questo, non questo" (neti neti) · [2–3] · ⟵ C1.3 · ⇄ log:V6.5 · ◇ fil · ▸ tradizione
 - **C4.5** Viśiṣṭādvaita di Rāmānuja · [3–4] · ⟵ C4.1 · ◇ fil · ▸ tradizione
 - **C4.6** Dvaita di Madhva · [3–4] · ⟵ C4.1 · ◇ fil · ▸ tradizione
 - **C4.7** Bhedābheda e altre scuole · [4] · ⟵ C4.1 · ◇ fil · ▸ tradizione

@@ -46,7 +46,7 @@
 - **R3.5** Autismo a scuola · [2] · ⟵ R3.1 · ▸ pratica
 - **R3.6** Disabilità intellettiva a scuola · [2] · ⟵ N2.10 · ▸ pratica
 - **R3.7** Studenti con alto potenziale · [2] · ⟵ N2.9 · ▸ pratica
-- **R3.8** Studenti con background migratorio · [2] · ⟵ Q1.5 · ◇ lin · ▸ pratica
+- **R3.8** Studenti con background migratorio · [2] · ⟵ Q1.5 · ▸ pratica
 - **R3.9** Progettazione universale per l'apprendimento · [2–3] · ⟵ R3.1 · ⇄ inf:Q8.7 · ▸ pratica
 - **R3.10** Psicologo a scuola: compiti e limiti · [2] · ⟵ A1.3 · ⇄ con:W2.10 · ▸ pratica
 - **R3.11** Piano educativo e lavoro di rete · [2–3] · ⟵ R3.1 · ▸ pratica

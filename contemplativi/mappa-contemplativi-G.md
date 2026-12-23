@@ -14,7 +14,7 @@
 - **G1.5** Scambiare sé con gli altri · [3] · ⟵ G1.4 · ▸ dottrina
 - **G1.6** Bodhisattva celesti: Avalokiteśvara, Mañjuśrī, Tārā · [2] · ⟵ G1.1 · ▸ dottrina
 - **G1.7** Natura di Buddha · [3] · ⟵ G1.1 · ◇ fil · ▸ dottrina
-- **G1.8** Mezzi abili (upāya) · [2–3] · ⟵ G1.1 · ◇ lin, fil · ▸ dottrina
+- **G1.8** Mezzi abili (upāya) · [2–3] · ⟵ G1.1 · ◇ fil · ▸ dottrina
 
 ## G2 Vacuità
 - **G2.1** Prajñāpāramitā: Sūtra del Cuore e del Diamante · [2–3] · ⟵ G1.1 · ◇ fil · ▸ dottrina
@@ -35,16 +35,16 @@
 - **G3.5** Trasformazione della base · [4] · ⟵ G3.3 · ▸ dottrina
 - **G3.6** Pramāṇa: conoscere in modo valido · [4] · ⟵ G3.1 · ≈ log:V2.2, log:V2.4, log:V1.2 · ⇄ log:V1.3 · ◇ fil · ▸ dottrina
 - **G3.7** Autoconsapevolezza riflessiva (svasaṃvedana) · [4] · ⟵ G3.6 · ⇄ log:M1.3 · ◇ fil · ▸ dottrina
-- **G3.8** Percezione nuda e concetto · [4] · ⟵ G3.6 · ≈ log:V2.5, log:V2.6 · ⇄ log:A5.9 · ◇ fil, lin · ▸ dottrina
+- **G3.8** Percezione nuda e concetto · [4] · ⟵ G3.6 · ≈ log:V2.5, log:V2.6 · ⇄ log:A5.9 · ◇ fil · ▸ dottrina
 - **G3.9** La ruota delle ragioni come addestramento · [4] · ⟵ G3.6 · ≈ log:V2.3 · ▸ dottrina
 
 ## G4 Sūtra e scuole
 - **G4.1** Sūtra del Loto · [2–3] · ⟵ G1.8 · ▸ storia
 - **G4.2** Avataṃsaka e la rete di Indra · [3] · ⟵ G2.2 · ⇄ log:S6.6 · ◇ fil · ▸ storia
-- **G4.3** Vimalakīrti: il silenzio e il laico · [3] · ⟵ G2.1 · ◇ fil, lin · ▸ storia
+- **G4.3** Vimalakīrti: il silenzio e il laico · [3] · ⟵ G2.1 · ◇ fil · ▸ storia
 - **G4.4** Laṅkāvatāra · [4] · ⟵ G3.2 · ▸ storia
 - **G4.5** Diffusione lungo la Via della seta · [2] · ⟵ G1.1 · ▸ storia
-- **G4.6** Traduzione in cinese e tibetano · [3] · ⟵ G4.5 · ◇ lin · ▸ storia
+- **G4.6** Traduzione in cinese e tibetano · [3] · ⟵ G4.5 · ▸ storia
 - **G4.7** Nālandā e le università buddhiste · [2–3] · ⟵ G1.1 · ▸ storia
 - **G4.8** Dibattito di Samye: improvviso o graduale · [3–4] · ⟵ G4.7, F4.5 · ▸ storia
 - **G4.9** Bhāvanākrama di Kamalaśīla · [4] · ⟵ G4.8 · ▸ storia

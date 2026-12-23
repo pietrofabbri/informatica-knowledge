@@ -76,7 +76,7 @@
 - **U7.2** Inferenza attiva e meditazione · [4] · ⟵ U2.7 · ⇄ inf:S13.5 · ▸ ricerca
 - **U7.3** Peso della precisione: un meccanismo proposto · [4] · ⟵ U7.2 · ▸ ricerca
 - **U7.4** Fenomenologia computazionale · [4] · ⟵ U7.2, T1.2 · ⇄ inf:S13.3 · ◇ fil · ▸ ricerca
-- **U7.5** Attenzione nei modelli linguistici e attenzione umana: stesso nome, cose diverse · [3] · ⟵ A7.1 · ⇄ inf:O5.4.2 · ◇ lin · ▸ ricerca
+- **U7.5** Attenzione nei modelli linguistici e attenzione umana: stesso nome, cose diverse · [3] · ⟵ A7.1 · ⇄ inf:O5.4.2 · ▸ ricerca
 - **U7.6** Sistemi dinamici: stati, transizioni, attrattori · [4] · ⟵ U7.1 · ⇄ inf:S14.1 · ▸ ricerca
 - **U7.7** Simulare agenti che si distraggono · [3] · ⟵ U7.1 · ⇄ inf:O12.4 · ▸ ricerca
 - **U7.8** Reti di sintomi e di pratiche · [4] · ⟵ U7.6 · ⇄ inf:S14.3 · ▸ ricerca
@@ -85,8 +85,8 @@
 ## U8 Dati, strumenti, ricerca aperta
 - **U8.1** Registrare uno studio prima di farlo · [3] · ⟵ U1.6 · ⇄ inf:L9.8 · ▸ metodo
 - **U8.2** Dati aperti e dati delicati · [3] · ⟵ U8.1 · ⇄ inf:L10.1 · ▸ metodo
-- **U8.3** Annotare testi e resoconti · [3] · ⟵ T1.1 · ⇄ inf:P10.2 · ◇ lin · ▸ metodo
-- **U8.4** Analisi automatica di resoconti di esperienza · [3–4] · ⟵ U8.3 · ⇄ inf:P10.4 · ◇ lin · ▸ metodo
+- **U8.3** Annotare testi e resoconti · [3] · ⟵ T1.1 · ⇄ inf:P10.2 · ▸ metodo
+- **U8.4** Analisi automatica di resoconti di esperienza · [3–4] · ⟵ U8.3 · ⇄ inf:P10.4 · ▸ metodo
 - **U8.5** Metodi qualitativi: temi, narrazioni, teoria fondata · [3] · ⟵ T1.1 · ⇄ inf:Q15.4 · ▸ metodo
 - **U8.6** Metodi misti: unire racconto e misura · [3–4] · ⟵ U8.5, U1.1 · ▸ metodo
 - **U8.7** Studi su un singolo caso e autosperimentazione · [2–3] · ⟵ U1.1 · ⇄ log:B2.6 · ▸ metodo
