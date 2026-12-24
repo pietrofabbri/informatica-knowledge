@@ -73,7 +73,7 @@
 - **N5.2** Fattori di autenticazione; password robuste e gestori di password · [1] · ⟵ N5.1
 - **N5.3** Autenticazione a più fattori; codici monouso · [1–2] · ⟵ N5.2
 - **N5.4** Passkey e FIDO2 · [2–3] · ⟵ N5.3, N3.3.1
-- **N5.5** Identità digitale: SPID, CIE · [1–2] · ⟵ N5.3
+- **N5.5** Identità e domicilio digitale: SPID, CIE, PEC · [1–2] · ⟵ N5.3
 - **N5.6** Modelli di controllo degli accessi: DAC, MAC, RBAC, ABAC · [3] · ⟵ N5.1, I5.4
 - **N5.7** Single sign-on e federazione delle identità · [3] · ⟵ N5.6
 - **N5.8** Biometria · [2–3] · ⟵ N5.2

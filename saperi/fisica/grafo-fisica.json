@@ -1,0 +1,1564 @@
+{
+ "mappa": "fisica",
+ "nome": "Fisica e astronomia",
+ "codice": "fis",
+ "versione": "0.1.0",
+ "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
+ "gruppi": [
+  {
+   "nome": "Moto ed energia",
+   "aree": {
+    "A": "Moto ed energia"
+   }
+  },
+  {
+   "nome": "Onde e luce",
+   "aree": {
+    "B": "Onde e luce"
+   }
+  },
+  {
+   "nome": "Materia e quanti",
+   "aree": {
+    "C": "Materia e quanti"
+   }
+  },
+  {
+   "nome": "Cielo e cosmo",
+   "aree": {
+    "D": "Cielo e cosmo"
+   }
+  }
+ ],
+ "rami": {
+  "A1": "Descrivere il moto",
+  "A2": "Forze",
+  "A3": "Energia e calore",
+  "B1": "Oscillare",
+  "B2": "Luce",
+  "C1": "Dentro la materia",
+  "C2": "Oltre l'intuizione",
+  "D1": "Guardare il cielo",
+  "D2": "Dalla Terra al cosmo",
+  "D3": "Spazio e tempo"
+ },
+ "nodi": [
+  {
+   "id": "A1.1",
+   "area": "A",
+   "titolo": "Posizione, velocità, tempo",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [
+    "inf:C1.1",
+    "mat:A2.1"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.2",
+   "area": "A",
+   "titolo": "Accelerazione e caduta dei corpi",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.3",
+   "area": "A",
+   "titolo": "Il moto dipende da chi guarda",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.4",
+   "area": "A",
+   "titolo": "Forze come frecce: sommarle e scomporle",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [
+    "inf:A5.1.1"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.1",
+   "area": "A",
+   "titolo": "Inerzia: perché un corpo continua a muoversi",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.2",
+   "area": "A",
+   "titolo": "Forze e moto",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [
+    "inf:C1.1"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "inf:Q3.3",
+    "inf:R6.2.1",
+    "inf:S5.1"
+   ]
+  },
+  {
+   "id": "A2.3",
+   "area": "A",
+   "titolo": "Massa e peso: non sono la stessa cosa",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A2.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.4",
+   "area": "A",
+   "titolo": "Attrito",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A2.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "inf:R6.1.2",
+    "inf:S1.10"
+   ]
+  },
+  {
+   "id": "A2.5",
+   "area": "A",
+   "titolo": "Azione e reazione",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A2.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.6",
+   "area": "A",
+   "titolo": "Urti e quantità di moto",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A2.5"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "inf:Q3.3"
+   ]
+  },
+  {
+   "id": "A2.7",
+   "area": "A",
+   "titolo": "Moto circolare",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A2.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [
+    "mat:A1.9"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.8",
+   "area": "A",
+   "titolo": "Leve, equilibrio, baricentro",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.4",
+    "A2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A1.4",
+    "A2.5"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:V4.2",
+    "con:L6.1",
+    "con:L6.7"
+   ]
+  },
+  {
+   "id": "A2.9",
+   "area": "A",
+   "titolo": "Densità",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A2.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [
+    "mat:A1.11"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.10",
+   "area": "A",
+   "titolo": "Pressione, liquidi, galleggiamento",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A2.9"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:V4.2"
+   ]
+  },
+  {
+   "id": "A3.1",
+   "area": "A",
+   "titolo": "Lavoro ed energia",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A2.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "inf:C1.5",
+    "inf:C13.1",
+    "inf:M8.1"
+   ]
+  },
+  {
+   "id": "A3.2",
+   "area": "A",
+   "titolo": "L'energia si trasforma e si conserva",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A3.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.3",
+   "area": "A",
+   "titolo": "Calore e temperatura",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A3.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "inf:C13.2",
+    "inf:S6.6"
+   ]
+  },
+  {
+   "id": "A3.4",
+   "area": "A",
+   "titolo": "Come si sposta il calore",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A3.3"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.5",
+   "area": "A",
+   "titolo": "Solidi, liquidi, gas e passaggi di stato",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A3.3"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.6",
+   "area": "A",
+   "titolo": "Gas: pressione, volume, temperatura",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.5",
+    "A2.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A2.10",
+    "A3.5"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.7",
+   "area": "A",
+   "titolo": "Macchine termiche: perché non tutto il calore diventa lavoro",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A3.6"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.8",
+   "area": "A",
+   "titolo": "Entropia: perché il disordine cresce",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A3.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A3.7"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [
+    "inf:A7.2.2"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "fil:P3.3",
+    "inf:A8.1.2"
+   ]
+  },
+  {
+   "id": "B1.1",
+   "area": "B",
+   "titolo": "Oscillazioni: molla e pendolo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-B.md",
+   "prereq_espansi": [
+    "A2.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.2",
+   "area": "B",
+   "titolo": "Onde: frequenza, ampiezza, interferenza",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-B.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "inf:B7.1",
+    "inf:C14.1",
+    "lin:D3.1",
+    "psi:E3.1"
+   ]
+  },
+  {
+   "id": "B1.3",
+   "area": "B",
+   "titolo": "Suono: velocità, intensità, decibel",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-B.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.4",
+   "area": "B",
+   "titolo": "Risonanza e suoni armonici",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-B.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:B5.9",
+    "inf:S5.6",
+    "lin:D3.2"
+   ]
+  },
+  {
+   "id": "B1.5",
+   "area": "B",
+   "titolo": "Effetto Doppler",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-B.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.1",
+   "area": "B",
+   "titolo": "Luce che va dritta: ombre, eclissi, camera oscura",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-fisica-B.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.2",
+   "area": "B",
+   "titolo": "Luce: riflessione, rifrazione, colori",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2",
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-B.md",
+   "prereq_espansi": [
+    "B1.2",
+    "B2.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "inf:B5.1.1",
+    "inf:C14.3",
+    "inf:Q2.8",
+    "psi:E2.2"
+   ]
+  },
+  {
+   "id": "B2.3",
+   "area": "B",
+   "titolo": "Lenti e specchi: come si forma un'immagine",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-B.md",
+   "prereq_espansi": [
+    "B2.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [
+    "mat:A1.7"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.4",
+   "area": "B",
+   "titolo": "Righe di luce: riconoscere gli elementi da lontano",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.2",
+    "C1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-B.md",
+   "prereq_espansi": [
+    "B2.2",
+    "C1.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.5",
+   "area": "B",
+   "titolo": "Campi elettrici e magnetici",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-B.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [
+    "inf:C1.2"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.6",
+   "area": "B",
+   "titolo": "La luce è un'onda elettromagnetica",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.5",
+    "B2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-B.md",
+   "prereq_espansi": [
+    "B2.2",
+    "B2.5"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.1",
+   "area": "C",
+   "titolo": "Atomi: dall'idea antica alla prova",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-C.md",
+   "prereq_espansi": [
+    "A3.3"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:P2.2",
+    "fil:B1.8"
+   ]
+  },
+  {
+   "id": "C1.2",
+   "area": "C",
+   "titolo": "Elettrone, nucleo, isotopi: la struttura dell'atomo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-C.md",
+   "prereq_espansi": [
+    "C1.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [
+    "inf:C1.2"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.3",
+   "area": "C",
+   "titolo": "Radioattività e decadimento",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-C.md",
+   "prereq_espansi": [
+    "C1.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [
+    "inf:A6.4.1",
+    "mat:C3.3"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "inf:C17.3"
+   ]
+  },
+  {
+   "id": "C1.4",
+   "area": "C",
+   "titolo": "Fissione e fusione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-C.md",
+   "prereq_espansi": [
+    "C1.3"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "inf:C17.3"
+   ]
+  },
+  {
+   "id": "C1.5",
+   "area": "C",
+   "titolo": "Radiazioni e corpo: dosi e protezione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-C.md",
+   "prereq_espansi": [
+    "C1.3"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "inf:C17.3"
+   ]
+  },
+  {
+   "id": "C2.1",
+   "area": "C",
+   "titolo": "Due esperimenti che cambiano tutto: effetto fotoelettrico e doppia fenditura",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.6",
+    "C1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-C.md",
+   "prereq_espansi": [
+    "B2.6",
+    "C1.2"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.2",
+   "area": "C",
+   "titolo": "Che cosa cambia con la fisica quantistica",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-C.md",
+   "prereq_espansi": [
+    "C2.1"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "fil:P3.1",
+    "inf:C15.1",
+    "inf:T1.1",
+    "log:O5.1"
+   ]
+  },
+  {
+   "id": "C2.3",
+   "area": "C",
+   "titolo": "Il problema della misura e le interpretazioni",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "C2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-C.md",
+   "prereq_espansi": [
+    "C2.2"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "fil:P3.1"
+   ]
+  },
+  {
+   "id": "C2.4",
+   "area": "C",
+   "titolo": "Particelle e forze fondamentali",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "C2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-C.md",
+   "prereq_espansi": [
+    "C2.2"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "inf:S5.4"
+   ]
+  },
+  {
+   "id": "D1.1",
+   "area": "D",
+   "titolo": "Giorno, notte, orizzonte",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.2",
+   "area": "D",
+   "titolo": "Costellazioni e punti di riferimento",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:V4.4"
+   ]
+  },
+  {
+   "id": "D1.3",
+   "area": "D",
+   "titolo": "Il moto apparente del cielo; stagioni",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [
+    "mat:A1.10"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:A2.2",
+    "cla:V4.4",
+    "con:S7.4",
+    "san:I2.9"
+   ]
+  },
+  {
+   "id": "D1.4",
+   "area": "D",
+   "titolo": "Fasi lunari, maree, eclissi",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D1.3",
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "B2.1",
+    "D1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.5",
+   "area": "D",
+   "titolo": "Precessione: il cielo antico non era il nostro",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "san:I2.9"
+   ]
+  },
+  {
+   "id": "D1.6",
+   "area": "D",
+   "titolo": "Il moto irregolare dei pianeti",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.1",
+   "area": "D",
+   "titolo": "Dal sistema geocentrico a Copernico, Galileo, Newton",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.2",
+    "D1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "A2.2",
+    "D1.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:W5.2",
+    "fil:D1.1",
+    "fil:P1.11"
+   ]
+  },
+  {
+   "id": "D2.2",
+   "area": "D",
+   "titolo": "Leggi di Keplero",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D2.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [
+    "mat:A1.12"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.3",
+   "area": "D",
+   "titolo": "Gravità e orbite",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.7",
+    "D2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "A2.7",
+    "D2.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "inf:S5.1"
+   ]
+  },
+  {
+   "id": "D2.4",
+   "area": "D",
+   "titolo": "Il sistema solare",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D2.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.5",
+   "area": "D",
+   "titolo": "Come si misurano le distanze nel cielo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D2.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [
+    "mat:A1.7"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.6",
+   "area": "D",
+   "titolo": "Stelle, galassie, espansione dell'universo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.3",
+    "B1.5",
+    "B2.4",
+    "D2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "B1.5",
+    "B2.4",
+    "D2.3",
+    "D2.5"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:B11.8",
+    "fil:P3.2",
+    "inf:S5.3"
+   ]
+  },
+  {
+   "id": "D2.7",
+   "area": "D",
+   "titolo": "Che cosa sappiamo dell'universo primitivo",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "D2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D2.6"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "fil:P3.2"
+   ]
+  },
+  {
+   "id": "D2.8",
+   "area": "D",
+   "titolo": "Mondi abitabili: che cosa si cerca",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.4",
+    "B2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "B2.4",
+    "D2.4"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "fil:P3.4"
+   ]
+  },
+  {
+   "id": "D3.1",
+   "area": "D",
+   "titolo": "Contemporaneo per chi? La simultaneità",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.3",
+    "B2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "A1.3",
+    "B2.6"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.2",
+   "area": "D",
+   "titolo": "Relatività: tempo e spazio dipendono da chi misura",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "D2.3",
+    "D3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D2.3",
+    "D3.1"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [
+    "mat:A3.2"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "fil:K3.10",
+    "fil:K3.6",
+    "fil:K3.7",
+    "fil:K3.9"
+   ]
+  },
+  {
+   "id": "D3.3",
+   "area": "D",
+   "titolo": "La gravità come geometria",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "D3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D3.2"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [
+    "mat:A3.6"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "fil:K3.10"
+   ]
+  },
+  {
+   "id": "D3.4",
+   "area": "D",
+   "titolo": "Il tempo ha una direzione?",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A3.8",
+    "D3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "A3.8",
+    "D3.2"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "fil:P3.3"
+   ]
+  }
+ ]
+}

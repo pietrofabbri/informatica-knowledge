@@ -1,0 +1,37 @@
+id,area,titolo,liv_min,liv_max,profondita,prerequisiti_diretti
+A1.1,A,"Bisogni, beni, risorse",1,1,0,
+A1.2,A,"Scarsità, scelta, costo opportunità",1,1,1,A1.1
+A1.3,A,Ragionare al margine: un'unità in più,2,2,2,A1.2
+A1.4,A,Lavoro che nessuno paga,1,2,2,A1.2
+A1.5,A,"Domanda, offerta, prezzo",1,2,2,A1.2
+A1.6,A,Quanto cambia la domanda se cambia il prezzo,2,2,3,A1.5
+A1.7,A,"Concorrenza, monopolio, piattaforme",2,2,3,A1.5
+A1.8,A,Perché conviene scambiare: vantaggi comparati,2,2,3,A1.5
+A2.1,A,Incentivi,1,2,2,A1.2
+A2.2,A,Informazione asimmetrica: chi sa di più,2,3,3,A2.1
+A2.3,A,Spinte gentili: aiutare o manipolare?,2,2,4,A2.2
+A2.4,A,"Beni comuni, beni pubblici, esternalità",1,2,3,A2.1
+A2.5,A,Ostrom: governare insieme un bene comune,2,2,4,A2.4
+A2.6,A,A che cosa servono le tasse,1,1,4,A2.4
+A2.7,A,Costi ed effetti di un servizio pubblico,2,3,5,A2.6
+A2.8,A,Capitale umano e rendimento della scuola,2,3,3,A2.1
+A3.1,A,Dal baratto alla moneta: una storia discussa,2,2,3,A1.5
+A3.2,A,"Moneta, credito, inflazione",1,2,3,A1.5
+A3.3,A,Interesse semplice e composto,2,2,0,
+A3.4,A,Che cosa fa una banca,2,2,4,A3.2 A3.3
+A3.5,A,"Bilancio personale: entrate, uscite, imprevisti",1,1,0,
+A3.6,A,Rischio e assicurazione,1,2,2,A1.2 A3.5
+A3.7,A,Schemi piramidali e altre truffe,2,2,1,A3.3
+B1.1,B,PIL: che cosa conta e che cosa lascia fuori,1,2,3,A1.5
+B1.2,B,Misurare ricchezza e disuguaglianza,1,2,4,B1.1
+B1.3,B,Povertà assoluta e relativa,2,2,5,B1.2
+B1.4,B,Reddito e felicità: che cosa dicono i dati,2,2,5,B1.2
+B1.5,B,"Crisi economiche: 1929, 2008",2,2,5,A3.4
+B1.6,B,"Capitalismo, socialismo, economie miste",2,2,4,A3.2
+B1.7,B,Stato sociale: nascita e modelli,2,2,5,B1.6
+B1.8,B,Globalizzazione: catene di produzione,2,2,4,A1.8
+B2.1,B,"Economie antiche: tributi, schiavi, scambi",1,2,3,A1.5
+B2.2,B,Quanto pesava il lavoro degli schiavi,2,2,4,B2.1
+B2.3,B,Templi e monasteri come centri economici,2,3,4,B2.1
+B2.4,B,Cooperative ed economia solidale,2,2,4,A2.4
+B2.5,B,Il mercato della meditazione: numeri e domande,2,3,3,A1.5

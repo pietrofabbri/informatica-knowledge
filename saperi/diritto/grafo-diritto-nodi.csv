@@ -1,0 +1,47 @@
+id,area,titolo,liv_min,liv_max,profondita,prerequisiti_diretti
+A1.1,A,Che cosa rende giuridica una regola,1,1,0,
+A1.2,A,Costituzione italiana: principi e diritti,1,1,1,A1.1
+A1.3,A,Come nacque la Costituzione,1,1,0,
+A1.4,A,Uguaglianza formale e sostanziale (articolo 3),1,2,2,A1.2
+A1.5,A,Libertà di pensiero e i suoi limiti,1,2,2,A1.2
+A1.6,A,Che cos'è uno Stato; forme di governo,1,1,2,A1.2
+A1.7,A,Divisione dei poteri e controlli,1,2,3,A1.6
+A1.8,A,Corte costituzionale,2,2,4,A1.7
+A1.9,A,"Comuni, regioni, Stato: chi fa che cosa",1,1,3,A1.6
+A1.10,A,Laicità: modelli a confronto,2,2,3,A1.4
+A2.1,A,"Elezioni, partiti, rappresentanza",1,1,3,A1.6
+A2.2,A,"Sistemi elettorali: stessi voti, eletti diversi",2,2,4,A2.1
+A2.3,A,Gruppi di interesse e trasparenza,2,2,4,A2.1
+A2.4,A,Propaganda e consenso,1,2,4,A2.1
+A2.5,A,Notizie false in politica: tecniche ricorrenti,1,2,5,A2.4
+A2.6,A,Totalitarismi: come funzionavano,1,2,3,A1.6
+A2.7,A,Populismo: un concetto discusso,2,3,4,A2.1
+A3.1,A,Organizzazioni internazionali e diritti umani,1,2,3,A1.6
+A3.2,A,Unione europea: istituzioni e leggi,1,2,3,A1.6
+A3.3,A,Nazioni Unite: che cosa possono e che cosa no,1,2,4,A3.1
+A3.4,A,Diritto nei conflitti armati,2,2,5,A3.3
+A3.5,A,Asilo e protezione internazionale,2,2,4,A3.1
+A3.6,A,"Pena di morte, tortura: divieti e realtà",1,2,4,A3.1
+B1.1,B,Fonti del diritto: dalla legge al contratto,1,2,4,A1.7 A3.2
+B1.2,B,Interpretare una legge,2,2,5,B1.1 A1.8
+B1.3,B,Contratto: quando ci si obbliga,1,2,5,B1.1
+B1.4,B,"Civile, penale, amministrativo",1,2,5,B1.1
+B1.5,B,Come si svolge un processo; prove e testimoni,2,2,7,B1.6 B1.7
+B1.6,B,Presunzione di innocenza,1,1,6,B1.4
+B1.7,B,Che cosa conta come prova,2,2,6,B1.4
+B1.8,B,Imputabilità,2,3,8,B1.5
+B1.9,B,A che cosa serve la pena,2,2,6,B1.4
+B1.10,B,Mediazione e giustizia riparativa,2,2,8,B1.5
+B2.1,B,Capacità di agire e maggiore età,1,1,5,B1.1
+B2.2,B,"Minori: tutela, consenso, segnalazione",1,2,6,B2.1
+B2.3,B,Segreto professionale,2,2,6,B2.7
+B2.4,B,Dati personali: diritti di ciascuno,1,1,5,B1.1
+B2.5,B,Responsabilità civile e assicurazione di chi insegna,2,2,6,B1.4 B1.3 B2.6
+B2.6,B,Sicurezza sul lavoro e a scuola,1,2,5,B1.1
+B2.7,B,Professioni regolamentate e titoli,1,2,5,B1.1
+B2.8,B,"Associazioni, volontariato, terzo settore",1,2,5,B1.1
+B2.9,B,Lavorare in regola: contratti e tutele,1,2,6,B1.3
+B3.1,B,"Proprietà intellettuale: autore, marchio, brevetto",1,2,5,B1.1 A1.5
+B3.2,B,Licenze aperte e pubblico dominio,1,2,6,B3.1
+B3.3,B,"Diritti dei popoli, patrimonio culturale, restituzioni",2,2,4,A3.1
+B3.4,B,Appropriazione culturale: i termini del dibattito,2,3,5,B3.3

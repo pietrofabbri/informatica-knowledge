@@ -1,0 +1,16 @@
+{
+ "_nota": "Lezioni pronte, con gli argomenti delle mappe che toccano (tocca) e quelli a cui aprono la strada (porta). Il sito le mostra negli argomenti; valida-mappa.py --ponti controlla che codici e file esistano.",
+ "kit": [
+  {
+   "titolo": "Il cervello è una rete",
+   "scuola": "secondaria di primo grado, 11-14 anni",
+   "durata": "60 minuti (versione da 50), senza computer",
+   "stato": "mai provato in classe",
+   "cartella": "kit-medie/il-cervello-e-una-rete",
+   "guida": "README.md",
+   "stampa": "stampa.pdf",
+   "tocca": ["inf:J1.1", "inf:J2.1", "inf:J2.3", "inf:A4.3.1", "psi:D1.1"],
+   "porta": ["inf:A4.3.2", "inf:J2.6", "inf:A4.3.8", "inf:S14.3", "inf:S3.6", "inf:E7.3.1", "psi:D1.8", "psi:D2.7"]
+  }
+ ]
+}

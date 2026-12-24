@@ -1,0 +1,91 @@
+id,area,titolo,liv_min,liv_max,profondita,prerequisiti_diretti
+A1.1,A,"Fonti: scritte, materiali, orali",1,1,0,
+A1.2,A,"Chi lo dice, quando, perché: criticare una fonte",1,1,1,A1.1
+A1.3,A,Contare gli anni: ere e secoli,1,1,0,
+A1.4,A,Periodizzare: chi ha deciso il Medioevo,1,2,1,A1.3
+A1.5,A,"Eventi, congiunture, lunga durata",2,3,2,A1.4
+A1.6,A,"Storia e memoria: giornate, monumenti, silenzi",1,2,2,A1.2
+A1.7,A,Falsi storici e revisionismi,2,2,2,A1.2
+A1.8,A,Storia globale: guardare da più centri,2,2,2,A1.4
+B1.1,B,Cacciatori e raccoglitori; arte delle grotte,1,1,0,
+B1.2,B,"Agricoltura, villaggi, prime città",1,1,1,B1.1
+B1.3,B,Perché passare all'agricoltura? Costi e vantaggi,1,2,2,B1.2
+B1.4,B,"Bronzo, ferro, scambi lontani",1,1,2,B1.2
+B1.5,B,Mesopotamia ed Egitto,1,1,2,B1.2 A1.2 A1.3
+B1.6,B,Dove nasce la scrittura e a che cosa serve,1,1,3,B1.5
+B1.7,B,Israele antico tra imperi,1,2,3,B1.5
+B1.8,B,"Persiani, Parti, Sasanidi",1,2,3,B1.5
+B2.1,B,Civiltà della valle dell'Indo,1,1,2,B1.2
+B2.2,B,"India: valle dell'Indo, regni vedici, Maurya, Gupta",1,2,3,B2.1
+B2.3,B,Ashoka: un re e i suoi editti,1,2,4,B2.2
+B2.4,B,India dal sultanato ai Moghul,2,2,4,B2.2
+B2.5,B,Akbar e gli incontri tra religioni,2,2,5,B2.4
+B2.6,B,"Oceano Indiano: merci, monaci, mercanti",2,2,4,B2.2
+B3.1,B,"Cina: Stati combattenti, Qin, Han, Tang, Song",1,2,2,B1.2
+B3.2,B,Gli esami imperiali cinesi,1,2,3,B3.1
+B3.3,B,Il buddhismo arriva in Cina,2,2,3,B3.1
+B3.4,B,"Giappone: corte, samurai, Tokugawa",1,2,3,B3.1
+B3.5,B,"Corea e Vietnam: scrivere in cinese, parlare altro",2,2,3,B3.1
+B3.6,B,Ming e Qing,1,2,3,B3.1
+B3.7,B,Impero tibetano e Mongoli,2,2,3,B3.1
+B3.8,B,Vie della seta,1,2,4,B1.8 B3.1
+B4.1,B,"Medioevo europeo: monasteri, città, università",1,1,2,A1.4
+B4.2,B,Bisanzio: la Roma che continua,1,2,3,B4.1
+B4.3,B,Nascita ed espansione dell'islam,1,1,4,B1.8
+B4.4,B,Bagdad e le traduzioni dal greco all'arabo,2,2,5,B4.3
+B4.5,B,Al-Andalus: convivenze e conflitti,2,2,5,B4.3
+B4.6,B,Crociate,1,1,5,B4.1 B4.3
+B4.7,B,"Terra, castelli, contadini",1,1,3,B4.1
+B4.8,B,Nascono le università,1,2,3,B4.1
+B4.9,B,La peste del Trecento,1,1,3,B4.1
+B4.10,B,"Ebrei, eretici, streghe: perseguitare in Europa",2,2,3,B4.1
+C1.1,C,Navigare gli oceani: tecniche e motivi,1,1,3,B4.1
+C1.2,C,Conquista delle Americhe,1,2,4,C1.1 C1.3
+C1.3,C,"Aztechi, Maya, Inca prima del 1492",1,1,2,B1.2
+C1.4,C,Regni africani prima della tratta,2,2,3,A1.8
+C1.5,C,Tratta atlantica e schiavitù moderna,1,2,5,C1.2
+C1.6,C,Abolire la schiavitù: chi lottò e come,1,2,6,C1.5
+C1.7,C,"Lo scambio colombiano: piante, animali, malattie",1,2,5,C1.2
+C2.1,C,Stampa e circolazione delle idee,1,1,3,B4.1
+C2.2,C,Riforma e Controriforma,1,2,4,C2.1
+C2.3,C,Guerre di religione e tolleranza,2,2,5,C2.2
+C2.4,C,Lo Stato moderno e le monarchie,1,1,3,B4.1
+C2.5,C,Rivoluzione scientifica,1,2,4,C2.1
+C2.6,C,Il processo a Galileo,1,2,5,C2.5 C2.2
+C2.7,C,Illuminismo e rivoluzioni,1,2,5,C2.5
+C2.8,C,Rivoluzione americana,1,1,6,C2.7
+C2.9,C,Rivoluzione francese e Napoleone,1,1,6,C2.7
+C2.10,C,Haiti: la rivoluzione degli schiavi,2,2,7,C2.9 C1.5
+C3.1,C,Rivoluzione industriale,1,1,6,C2.7
+C3.2,C,"Operai, sindacati, diritti del lavoro",1,1,7,C3.1
+C3.3,C,Nazioni e nazionalismi; l'Unità d'Italia,1,2,6,C2.7
+C3.4,C,L'emigrazione italiana,1,1,7,C3.3
+C3.5,C,Colonialismo e imperialismo,1,2,7,C3.1
+C3.6,C,"Violenze coloniali: Congo, Libia, Etiopia",2,2,8,C3.5
+C3.7,C,La Compagnia delle Indie e il dominio britannico,2,2,8,C3.5
+C3.8,C,Gli europei studiano il sanscrito e l'Oriente,2,2,9,C3.7
+C3.9,C,Cina tra guerre dell'oppio e repubblica,2,2,8,C3.5 B3.6
+C3.10,C,Il Giappone Meiji,2,2,8,B3.4 C3.5
+C3.11,C,Esoterismo e Teosofia di fine Ottocento,2,3,9,C3.7
+D1.1,D,Prima guerra mondiale e dopoguerra,1,1,7,C3.3
+D1.2,D,Rivoluzione russa,1,1,8,D1.1
+D1.3,D,Crisi del 1929 e dopoguerra,1,1,8,D1.1
+D1.4,D,"Fascismo, nazismo, stalinismo",1,1,9,D1.2 D1.3
+D1.5,D,Resistenza e nascita della Repubblica,1,1,11,D1.8
+D1.6,D,Shoah,1,1,10,D1.4 A1.6
+D1.7,D,"Giusti, complici, spettatori",1,2,11,D1.6
+D1.8,D,Seconda guerra mondiale e bomba atomica,1,1,10,D1.4
+D1.9,D,"Genocidi del Novecento: Armeni, Ruanda, Srebrenica",2,2,11,D1.6
+D2.1,D,Guerra fredda e società dei consumi,1,2,11,D1.8
+D2.2,D,"Decolonizzazione: Gandhi, Africa, diritti",1,2,11,C3.5 D1.8
+D2.3,D,La spartizione di India e Pakistan,2,2,12,D2.2
+D2.4,D,Israele e Palestina: le tappe principali,2,2,12,D2.2 D1.6
+D2.5,D,Guerra del Vietnam e movimenti per la pace,1,2,12,D2.1
+D2.6,D,Cina di Mao e dopo; Rivoluzione culturale,2,2,9,C3.9
+D2.7,D,"Tibet, 1950-1959, e l'esilio",2,2,10,D2.6
+D2.8,D,Diritti civili e femminismi,1,2,12,D2.2 C1.6
+D2.9,D,Chiudere i manicomi: Basaglia e la legge 180,2,2,13,D2.11
+D2.10,D,Dal Sessantotto alla cultura del benessere,2,2,12,D2.1
+D2.11,D,"Italia repubblicana: scuola, lavoro, riforme",1,2,12,D1.5
+D2.12,D,1989: la fine di un mondo,1,1,12,D2.1
+D2.13,D,"Dopo il 2001: terrorismo, guerre, reti",1,2,13,D2.12

@@ -1,0 +1,16 @@
+# Mappa: Storia — Area A: Fare storia
+
+**Versione:** 0.1.0 · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Documento madre:** `mappa-storia.md` · **Convenzioni comuni ai saperi di supporto:** `../README.md`.
+
+---
+
+## A1 Il mestiere dello storico
+- **A1.1** Fonti: scritte, materiali, orali · [1] · ⟵ — · ▸ metodo
+- **A1.2** Chi lo dice, quando, perché: criticare una fonte · [1] · ⟵ A1.1 · ▸ metodo
+- **A1.3** Contare gli anni: ere e secoli · [1] · ⟵ — · ▸ metodo
+- **A1.4** Periodizzare: chi ha deciso il Medioevo · [1–2] · ⟵ A1.3 · ▸ metodo
+- **A1.5** Eventi, congiunture, lunga durata · [2–3] · ⟵ A1.4 · ⟶ cla:N3.6 · ▸ metodo
+- **A1.6** Storia e memoria: giornate, monumenti, silenzi · [1–2] · ⟵ A1.2 · ▸ metodo
+- **A1.7** Falsi storici e revisionismi · [2] · ⟵ A1.2 · ⟶ log:B7.5 · ▸ metodo
+- **A1.8** Storia globale: guardare da più centri · [2] · ⟵ A1.4 · ⟶ fil:J1.1 · ▸ metodo

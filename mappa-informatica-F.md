@@ -77,10 +77,9 @@
 - **F7.8** Tipi lineari e affini (base teorica dell'ownership) · [4] · ⟵ F7.2 · ⟶ G4
 
 ## F8 Semantica dei linguaggi
-- **F8.1** Sintassi e semantica dei linguaggi di programmazione · [3] · ⟵ F2.3
-- **F8.2** Semantica operazionale (a piccoli e a grandi passi) · [3–4] · ⟵ F8.1, F6.2
-- **F8.3** Semantica denotazionale · [4] · ⟵ F8.1, A3.2.4
-- **F8.4** Semantica assiomatica: logica di Hoare · [3–4] · ⟵ F8.1, A2.3.6, E9.1
+- **F8.2** Semantica operazionale (a piccoli e a grandi passi) · [3–4] · ⟵ G1.1, F2.3, F6.2
+- **F8.3** Semantica denotazionale · [4] · ⟵ G1.1, F2.3, A3.2.4
+- **F8.4** Semantica assiomatica: logica di Hoare · [3–4] · ⟵ G1.1, F2.3, A2.3.6, E9.1
 - **F8.5** Precondizione più debole (Dijkstra) · [4] · ⟵ F8.4
 
 ## F9 Metodi formali e verifica

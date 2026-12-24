@@ -1,0 +1,28 @@
+id,area,titolo,liv_min,liv_max,profondita,prerequisiti_diretti
+A1.1,A,Macchine semplici e ingranaggi,1,1,0,
+A1.2,A,"Mulini, vapore, motori",1,2,1,A1.1
+A1.3,A,Automi: macchine che sembrano vive,1,2,1,A1.1
+A1.4,A,Orologi e misura del tempo,1,1,1,A1.1
+A1.5,A,Unità di misura: dal braccio al metro,1,1,0,
+A1.6,A,Disegno tecnico: viste e scale,1,1,0,
+A2.1,A,Pesi e spinte in un edificio,1,1,0,
+A2.2,A,"Pietra, mattone, legno, cemento armato",1,1,0,
+A2.3,A,"Arco, volta, cupola: perché stanno in piedi",1,2,1,A1.5 A1.6 A2.1 A2.2
+A2.4,A,"Acquedotti, tubi, pompe",1,2,0,
+A2.5,A,"Fogne, acqua potabile, salute delle città",1,1,1,A2.4
+A3.1,A,"Prima della carta: argilla, papiro, pergamena, foglie di palma",1,1,0,
+A3.2,A,"Carta, inchiostro, libro",1,1,1,A3.1
+A3.3,A,"Rotolo, codice, libro a stampa",1,1,2,A3.2
+A3.4,A,"Conservare carte, pellicole, dati",1,2,2,A3.2
+A3.5,A,"Lenti, microscopi, raggi X e tomografia",2,2,0,
+A3.6,A,Filare e tessere,1,1,0,
+B1.1,B,"Suolo, acqua, compost",2,2,0,
+B1.2,B,Orto e stagioni,1,1,0,
+B1.3,B,Cucinare: trasformare e conservare il cibo,1,1,1,B1.4
+B1.4,B,Conservare e cucinare in sicurezza,1,1,0,
+B1.5,B,Mangiare senza carne: equilibrio e varietà,1,2,2,B1.3
+B2.1,B,"Lavorare con le mani: attrezzi, sicurezza, cura",1,1,0,
+B2.2,B,Riparare invece di buttare,1,1,1,B2.1
+B2.3,B,Postura e ripetizione nel lavoro manuale,1,1,1,B2.1
+B2.4,B,"Preparare un'escursione: meteo, percorso, soccorso",1,1,0,
+B2.5,B,Muoversi a piedi e in bicicletta,1,1,1,B2.4

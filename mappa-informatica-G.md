@@ -113,7 +113,7 @@
 - **G3.7.3** Sincronizzazione nei linguaggi: lock, operazioni atomiche · [3] · ⟵ G3.7.2, I3.3
 - **G3.7.4** async/await e coroutine · [2–3] · ⟵ G3.7.1, G3.6.1
 - **G3.7.5** Modello ad attori e scambio di messaggi · [3] · ⟵ G3.7.1
-- **G3.7.6** Canali e CSP (goroutine in Go) · [3] · ⟵ G3.7.1
+- **G3.7.6** Canali e CSP; goroutine e canali in Go · [3] · ⟵ G3.7.1, G5.6.1
 - **G3.7.7** Memoria transazionale · [4] · ⟵ G3.7.3
 
 ### G3.8 Array e dataflow
@@ -180,7 +180,6 @@
 
 ### G5.6 Go
 - **G5.6.1** Sintassi, tipi, struct e interfacce · [3] · ⟵ G3.2.6
-- **G5.6.2** Goroutine e canali · [3] · ⟵ G5.6.1, G3.7.6
 
 ### G5.7 Shell e scripting
 - **G5.7.1** Comandi, argomenti, variabili d'ambiente · [1–2] · ⟵ I7.1

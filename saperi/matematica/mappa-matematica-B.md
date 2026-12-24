@@ -1,0 +1,28 @@
+# Mappa: Matematica — Area B: Numeri e strutture
+
+**Versione:** 0.1.0 · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Documento madre:** `mappa-matematica.md` · **Convenzioni comuni ai saperi di supporto:** `../README.md`.
+
+---
+
+## B1 I numeri e la loro storia
+- **B1.1** Contare: tacche, dita, basi diverse da dieci · [1] · ⟵ — · ▸ teoria
+- **B1.2** Zero come numero e come cifra · [1] · ⟵ inf:B2.1.1, B1.1 · ⟶ inf:B2.1.7, lin:P2.8, san:I2.8 · ▸ teoria
+- **B1.3** Frazioni e proporzioni nella vita di ogni giorno · [1] · ⟵ inf:A1.1.3 · ▸ teoria
+- **B1.4** Percentuali: aumenti, sconti, trappole · [1] · ⟵ B1.3 · ▸ teoria
+- **B1.5** La scoperta degli irrazionali · [1–2] · ⟵ A1.6, inf:A1.1.4 · ▸ teoria
+- **B1.6** Induzione e numeri naturali: l'idea · [1–2] · ⟵ inf:A1.1.1 · ⟶ log:F3.1, log:J4.1, psi:M2.15 · ▸ teoria
+- **B1.7** Infinito potenziale e infinito in atto · [2–3] · ⟵ B1.6, inf:A3.4.1 · ▸ teoria
+- **B1.8** Infinitesimi: dall'idea antica all'analisi · [2–3] · ⟵ inf:A6.1.3, B1.7 · ⟶ cla:V4.2, fil:B1.6, log:H2.5 · ▸ teoria
+
+## B2 Strutture algebriche
+- **B2.1** Radici di un polinomio e fattorizzazione · [2] · ⟵ inf:A1.5.4 · ▸ teoria
+- **B2.2** Gruppi: esempi da permutazioni e figure · [2–3] · ⟵ A2.6, inf:A4.1.2 · ▸ teoria
+- **B2.3** Presentare un gruppo con generatori e relazioni · [3] · ⟵ inf:A4.4.2, B2.2 · ⟶ log:I3.4 · ▸ teoria
+- **B2.4** Anelli, ideali, polinomi · [3] · ⟵ inf:A4.4.3, B2.1 · ⟶ log:H3.4, log:H6.3, log:K1.4 · ▸ teoria
+- **B2.5** Estensioni di campi: aggiungere una radice · [3] · ⟵ B2.4 · ▸ teoria
+- **B2.6** Numeri algebrici e trascendenti; equazioni diofantee · [3] · ⟵ A1.15, B1.5, B2.5 · ⟶ log:H6.2, log:I3.5 · ▸ teoria
+- **B2.7** Numeri p-adici · [4] · ⟵ B2.6, B2.9 · ⟶ log:H6.3 · ▸ teoria
+- **B2.8** Lunghezza e angolo in uno spazio vettoriale · [3] · ⟵ inf:A5.2.1, A3.4 · ▸ teoria
+- **B2.9** Successioni di Cauchy e spazi completi · [3] · ⟵ inf:A6.1.5, A3.4 · ▸ teoria
+- **B2.10** Spazi vettoriali con prodotto scalare di dimensione infinita · [3–4] · ⟵ inf:A5.2.1, B2.8, B2.9 · ⟶ inf:C15.5, log:K2.5, log:O5.1 · ▸ teoria

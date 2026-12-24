@@ -15,7 +15,7 @@ const FERMO = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const SFONDO = '#13161c';
 
 // ---------- colori ----------
-const TINTE = ['#338ced', '#e76624', '#00a888', '#d28e05', '#e24d8b', '#0aac23', '#9887ef', '#eb6263', '#b08f63', '#c3cad6']; // palette categoriale scura, in ordine fisso; dal settimo in poi solo per le discipline, che hanno sempre il nome accanto
+const TINTE = ['#338ced', '#e76624', '#00a888', '#d28e05', '#e24d8b', '#0aac23', '#9887ef', '#eb6263', '#b08f63', '#c3cad6', '#86aecb', '#b9c258', '#cf9fd6']; // palette categoriale scura, in ordine fisso; dal settimo in poi solo per le discipline, che hanno sempre il nome accanto
 const PON = ['#2b313c', '#1757ac', '#338ced', '#84b9f3', '#ffffff'];              // quante discipline tocca: spento = nessuna, bianco = cinque o più
 const LIV = ['#cce3fd', '#84b9f3', '#338ced', '#1757ac'];                          // chiaro = accessibile, scuro = specialistico
 const PASSI = ['#cce3fd', '#9dc8f7', '#6aabf1', '#338ced', '#2370cd', '#1757ac'];
@@ -42,12 +42,12 @@ const livT = n => n.liv_min === n.liv_max ? n.liv_min : `${n.liv_min}–${n.liv_
 
 function prepara(d) {
   if (INS) {                                               // ogni disciplina ha sempre lo stesso colore, come nella ruota
-    const posto = { inf: 0, log: 1, con: 2, lin: 3, psi: 4, fil: 5, cla: 6, san: 7, sin: 8, sup: 9 }, t = [...TINTE], o = [...TONO]; d.gruppi.forEach((g, i) => { TINTE[i] = t[posto[g.codice]]; TONO[i] = o[posto[g.codice]]; });
+    const posto = { inf: 0, log: 1, con: 2, lin: 3, psi: 4, fil: 5, cla: 6, san: 7, sin: 8, scienze: 10, societa: 11, arti: 12 }, t = [...TINTE], o = [...TONO]; d.gruppi.forEach((g, i) => { const k = posto[g.supporto ? g.famiglia : g.codice]; TINTE[i] = t[k]; TONO[i] = o[k]; });
   }
   N = d.nodi.slice().sort((a, b) => natsort(a.id, b.id));
   N.forEach((n, i) => { n.i = i; I[n.id] = n; n.dopo = []; n.ramo = ramoDi(n.id); n.liv = Math.max(1, Math.ceil((n.liv_min + n.liv_max) / 2 - .5)); });
   N.forEach(n => n.prima = n.prereq_espansi.map(p => { I[p].dopo.push(n); archi.push([I[p], n]); return I[p]; }));
-  d.gruppi.forEach((g, gi) => { GR.push({ nome: g.nome, aree: Object.keys(g.aree), gi }); Object.entries(g.aree).forEach(([a, nome]) => { AR[a] = { id: a, nome, gi, nodi: [], rami: [] }; ordA.push(a); }); });
+  d.gruppi.forEach((g, gi) => { GR.push({ nome: g.nome, aree: Object.keys(g.aree), gi, supporto: !!g.supporto }); Object.entries(g.aree).forEach(([a, nome]) => { AR[a] = { id: a, nome, gi, nodi: [], rami: [] }; ordA.push(a); }); });
   N.forEach(n => {
     AR[n.area].nodi.push(n);
     if (!RAMI[n.ramo]) { RAMI[n.ramo] = { id: n.ramo, nome: d.rami[n.ramo], area: n.area, nodi: [] }; AR[n.area].rami.push(RAMI[n.ramo]); }
@@ -102,7 +102,7 @@ function galassia(soli, prove = 24) {                      // soli = aree da dis
   const k = ordA.length, ix = Object.fromEntries(ordA.map((a, i) => [a, i])), L = ordA.map(() => new Float64Array(k));
   archi.forEach(([s, t]) => { if (s.area !== t.area && s.area in ix && t.area in ix) { L[ix[s.area]][ix[t.area]]++; L[ix[t.area]][ix[s.area]]++; } });
   const r = ordA.map(a => 1.05 * Math.sqrt(AR[a].nodi.length)), aff = L.map((q, i) => [...q].map((v, j) => v / Math.sqrt(AR[ordA[i]].nodi.length * AR[ordA[j]].nodi.length)));
-  const am = Math.max(...aff.flat()), d = V(); let P, meglio = Infinity;
+  const am = Math.max(...aff.flat()) || 1, d = V(); let P, meglio = Infinity;
   const D = aff.map((q, i) => q.map((v, j) => r[i] + r[j] + 5 + 95 * (1 - Math.sqrt(v / am))));
   const prova = seme => {                                  // più partenze: si tiene quella con meno errore sulle distanze
   const P = ordA.map((_, i) => fib((i * 7 + seme * 5) % k, k).applyAxisAngle(V(0, 0, 1), seme).multiplyScalar(70));
@@ -144,7 +144,10 @@ function galassiaAPezzi() {
   const pezzi = GR.map(g => ({ g, ...galassia(g.aree, 4) })), pos = {}, rag = {};
   pezzi.forEach(z => { z.R = Math.max(...z.P.map((p, i) => Math.hypot(p.x, p.z) + z.r[i])) + 6; });
   const giroR = z => pezzi.reduce((s, q) => s + 2 * Math.asin(Math.min(1, q.R / z)), 0); let D = Math.max(...pezzi.map(z => z.R)) * 1.02; while (giroR(D) > Math.PI * 2 * .995 && pezzi.length > 1) D *= 1.01;
-  let an = Math.PI * .75; pezzi.forEach(z => { const w = Math.asin(Math.min(1, z.R / D)); an += w; z.c = pezzi.length > 1 ? V(Math.cos(an) * D, 0, Math.sin(an) * D) : V(); an += w; });
+  // i saperi di supporto stanno in un giro esterno
+  const grandi = pezzi.filter(z => !z.g.supporto), piccoli = pezzi.filter(z => z.g.supporto);
+  if (piccoli.length) { const g1 = (L, z) => L.reduce((s, q) => s + 2 * Math.asin(Math.min(1, q.R / z)), 0), stretto = (L, d) => { while (g1(L, d) > Math.PI * 2 * .995) d *= 1.01; return d; }, m = Math.max(...grandi.map(z => z.R)); D = stretto(grandi, m * 1.02); const D2 = stretto(piccoli, D + m * .9 + Math.max(...piccoli.map(z => z.R))); [[grandi, D], [piccoli, D2]].forEach(([L, d]) => { let an = Math.PI * .75; L.forEach(z => { const w = Math.asin(Math.min(1, z.R / d)), sp = (Math.PI * 2 - g1(L, d)) / L.length; an += w; z.c = V(Math.cos(an) * d, 0, Math.sin(an) * d); an += w + sp; }); }); }
+  else { let an = Math.PI * .75; pezzi.forEach(z => { const w = Math.asin(Math.min(1, z.R / D)); an += w; z.c = pezzi.length > 1 ? V(Math.cos(an) * D, 0, Math.sin(an) * D) : V(); an += w; }); }
   const posa = z => z.g.aree.forEach((a, i) => { pos[a] = z.P[i].clone().applyAxisAngle(V(0, 1, 0), z.th || 0).add(z.c); rag[a] = z.r[i]; }); pezzi.forEach(posa);
   const pesi = new Map(); legami.forEach(([s, t]) => { const k = [s.area, t.area].sort().join('>'); pesi.set(k, (pesi.get(k) || 0) + 1); });
   const lun = z => { let e = 0; pesi.forEach((v, k) => { const [a, b] = k.split('>'); if (AR[a].gi === z.g.gi || AR[b].gi === z.g.gi) e += v * pos[a].distanceTo(pos[b]); }); return e; };
@@ -192,7 +195,7 @@ function riquadri(voci, x, y, w, h) {
 const lastre = [];
 function citta() {
   const p = [], s = [], c = {}, stringi = (r, m) => ({ ...r, x: r.x + m, y: r.y + m, w: Math.max(r.w - 2 * m, .4), h: Math.max(r.h - 2 * m, .4) });
-  const lastra = (r, y, sp, col, k) => { lastre.push({ g: /^g\d$/.test(k), a: k.match(/^(?:[a-z]{3}:)?[A-W]/)?.[0], x: r.x + r.w / 2, z: r.y + r.h / 2, w: r.w, d: r.h, y, sp, col, k }); c[k] = { p: V(r.x + r.w / 2, y + sp, r.y + r.h / 2), r: Math.max(r.w, r.h) / 2 }; };
+  const lastra = (r, y, sp, col, k) => { lastre.push({ g: /^g\d+$/.test(k), a: k.match(/^(?:[a-z]{3}:)?[A-W]/)?.[0], x: r.x + r.w / 2, z: r.y + r.h / 2, w: r.w, d: r.h, y, sp, col, k }); c[k] = { p: V(r.x + r.w / 2, y + sp, r.y + r.h / 2), r: Math.max(r.w, r.h) / 2 }; };
   riquadri(GR.map(g => ({ g, peso: g.aree.reduce((t, a) => t + AR[a].nodi.length, 0) })), -105, -75, 210, 150).forEach(rg => {
     const g = rg.v.g, q = stringi(rg, 1.3); lastra(q, -2.4, .8, mix(TINTE[g.gi], SFONDO, .84), 'g' + g.gi);
     const qi = stringi(q, .8);
@@ -238,7 +241,7 @@ const nomeK = k => { const f = daChiave(k); return f.t === 'gruppo' ? GR[f.id].n
 const nodiK = k => { const f = daChiave(k); return f.t === 'gruppo' ? GR[f.id].aree.flatMap(a => AR[a].nodi) : f.t === 'area' ? AR[k].nodi : f.t === 'ramo' ? RAMI[k].nodi : [f.n]; };
 const raggioK = k => { const t = daChiave(k).t, n = nodiK(k).length; return t === 'gruppo' ? 4 + .16 * Math.sqrt(n) : t === 'area' ? 2 + .3 * Math.sqrt(n) : t === 'ramo' ? 1.7 + .36 * Math.sqrt(n) : 1.2 + raggioN(daChiave(k).n) * .6; };
 // i pari grado: stesso livello, stesso genitore
-function pari(f = fuoco) { return f.t === 'tutto' || f.t === 'gruppo' ? GR.map(g => 'g' + g.gi) : f.t === 'area' ? GR[AR[f.id].gi].aree : f.t === 'ramo' ? AR[RAMI[f.id].area].rami.map(b => b.id) : RAMI[f.n.ramo].nodi.map(n => n.id); }
+function pari(f = fuoco) { return f.t === 'tutto' || f.t === 'gruppo' ? GR.map(g => 'g' + g.gi) : f.t === 'area' ? (mono() ? ordA : GR[AR[f.id].gi].aree) : f.t === 'ramo' ? AR[RAMI[f.id].area].rami.map(b => b.id) : RAMI[f.n.ramo].nodi.map(n => n.id); }
 const figli = f => f.t === 'gruppo' ? GR[f.id].aree : f.t === 'area' ? AR[f.id].rami.map(b => b.id) : f.t === 'ramo' ? RAMI[f.id].nodi.map(n => n.id) : f.t === 'tutto' ? GR.map(g => 'g' + g.gi) : [];
 // legami tra f e tutto ciò che è al suo livello: entra = serve a f, esce = f serve a lui, altri = collegamenti tra discipline
 function vicini(f = fuoco) {
@@ -253,11 +256,14 @@ function orbita() {
   const metti = (n, q, r) => { p[n.i] = q; s[n.i] = V(1, 1, 1).multiplyScalar(r); }, polo = (R, a, y = 0) => V(Math.cos(a) * R, y, -Math.sin(a) * R);
   const nodiIn = (k, c, r) => { const q = nodiK(k); q.forEach((n, i) => metti(n, q.length === 1 ? c.clone() : c.clone().addScaledVector(fib(i, q.length), r * .68), Math.min(r * .3, raggioN(n) * .42 + .1))); };
   if (f.t === 'tutto') {                                   // tutte le discipline (o i gruppi) in cerchio, archi tra ogni coppia
-    const L = figli(f), r = L.map(raggioK), giro = r.reduce((x, y) => x + 2 * y + 9, 0), R = orb.R = Math.max(30, giro / (2 * Math.PI)); let a = Math.PI * .5;
-    L.forEach((k, i) => { const w = (2 * r[i] + 9) / giro * Math.PI * 2; if (i) a -= w / 2; voci.push({ k, p: polo(R, a), r: r[i], ruolo: 'figlio' }); a -= w / 2; });
+    const piccolo = k => !!GR[+k.slice(1)].supporto, cerchio = (L, sp, min) => {
+      const r = L.map(k => raggioK(k) * (piccolo(k) ? .62 : 1)), giro = r.reduce((x, y) => x + 2 * y + sp, 0), R = Math.max(min, giro / (2 * Math.PI)); let a = Math.PI * .5;
+      L.forEach((k, i) => { const w = (2 * r[i] + sp) / giro * Math.PI * 2; if (i) a -= w / 2; voci.push({ k, p: polo(R, a), r: r[i], ruolo: 'figlio', piccolo: piccolo(k) }); a -= w / 2; }); return R; };
+    // le discipline principali in cerchio, i saperi di supporto in un giro esterno, famiglia accanto a famiglia
+    const R1 = cerchio(figli(f).filter(k => !piccolo(k)), 9, 30), S = figli(f).filter(piccolo); orb.R = S.length ? cerchio(S, 4, R1 + 19) : R1; orb.R1 = R1;
     const m = new Map(), agg = (x, y, v) => { if (x === y) return; const inv = x > y, k = inv ? y + '>' + x : x + '>' + y; m.set(k, m.get(k) || [0, 0]); m.get(k)[inv ? 1 : 0] += v; };
     archi.forEach(([x, y]) => visibile(x) && visibile(y) && agg('g' + AR[x.area].gi, 'g' + AR[y.area].gi, 1)); legami.forEach(([x, y]) => visibile(x) && visibile(y) && agg('g' + AR[x.area].gi, 'g' + AR[y.area].gi, 1));
-    const P = Object.fromEntries(voci.map(v => [v.k, v])); m.forEach(([x, y], k) => { const [a, b] = k.split('>'); fili.push({ a, b, A: P[a].p, B: P[b].p, n: x + y, tipo: 'coppia' }); });
+    const P = Object.fromEntries(voci.map(v => [v.k, v])); m.forEach(([x, y], k) => { const [a, b] = k.split('>'); fili.push({ a, b, A: P[a].p, B: P[b].p, n: x + y, tipo: 'coppia', lieve: P[a].piccolo || P[b].piccolo }); });
   } else {
     const L = figli(f), r0 = L.map(k => f.t === 'ramo' ? raggioK(k) : raggioK(k) * (f.t === 'gruppo' ? .8 : 1)), spazio = f.t === 'ramo' ? 3.4 : 1.6, giro0 = r0.reduce((x, y) => x + 2 * y + spazio, 0), rc0 = L.length < 2 ? 0 : Math.max(f.t === 'ramo' ? 9 : 6, giro0 / (2 * Math.PI)), dentro0 = f.t === 'nodo' ? 3.2 : rc0 + Math.max(...r0) + 2.5;
     if (f.t === 'nodo') metti(f.n, V(), 2.6);
@@ -344,7 +350,7 @@ function disegnaFlussi() {
   svuota(flussi); flussi.visible = true; curve = []; const P = F[forma].p;
   if (forma === 'orbita') {
     orb.fili.forEach(q => { const tutto = q.tipo === 'coppia', su = tutto ? q.A.distanceTo(q.B) * .22 : q.tipo === 'interno' ? 0 : 1.5, ta = TINTE[giDi(q.a)], tb = TINTE[giDi(q.b)], [c0, c1] = q.tipo === 'entra' ? [PRIMA[1], PRIMA[1]] : q.tipo === 'esce' ? [DOPO[2], DOPO[2]] : q.tipo === 'interno' ? ['#5b6475', '#c9d0db'] : [ta, tb], r = q.r || (.12 + .055 * Math.sqrt(q.n));
-      const m = registra(tubo(q.A, q.B, r, c0, c1, su, tutto ? .5 : q.tipo === 'interno' ? .3 : .85), q.a, q.b, q.n, q.tipo, puntiArco(q.A, q.B, su)); flussi.add(m);
+      const m = registra(tubo(q.A, q.B, r, c0, c1, su, tutto ? (q.lieve ? .1 : .5) : q.tipo === 'interno' ? .3 : .85), q.a, q.b, q.n, q.tipo, puntiArco(q.A, q.B, su)); flussi.add(m);
       if (q.tipo === 'entra' || q.tipo === 'esce') { const pt = curve[curve.length - 1].punti, f = freccia(pt[q.tipo === 'entra' ? 4 : 10], q.tipo === 'entra' ? pt[3].clone().sub(pt[5]) : pt[11].clone().sub(pt[9]), r + .5, c0); curve[curve.length - 1].f = f; flussi.add(f); } });
     applicaLuce(); return;
   }
@@ -455,7 +461,7 @@ function etichette() {
   if (tM >= 1 && forma === 'orbita') {
     const figliV = orb.voci.filter(v => v.ruolo === 'figlio'), tutto = fuoco.t === 'tutto', sc = H / 2 / Math.tan(cam.fov * Math.PI / 360);
     figliV.forEach(v => { const f = daChiave(v.k); if (f.t === 'nodo' && !visibile(f.n)) return; const px = v.r * sc / v.p.distanceTo(cam.position), on = !legati || legati.has(v.k) || [...legati].some(k => dentroK(k, v.k)), solo = legati && on ? 1e6 : 0;
-      if (tutto) agg(v.p, nomeK(v.k), 'gruppo' + (on ? '' : ' spenta'), 2e5 + nodiK(v.k).length + solo, () => vai(f), px * .55, TINTE[giDi(v.k)]);
+      if (tutto) agg(v.p, v.piccolo ? nomeK(v.k).split(/, | e /)[0].replace('Scuola', 'Pedagogia') : nomeK(v.k), (v.piccolo ? 'pic' : 'gruppo') + (on ? '' : ' spenta'), 2e5 + nodiK(v.k).length + solo, () => vai(f), px * .55, TINTE[giDi(v.k)]);
       else agg(v.p, acceso === v.k ? nomeK(v.k).slice(0, 44) : v.k.replace(/^[a-z]{3}:/, ''), 'cod' + (on ? '' : ' spenta'), acceso === v.k ? 4e6 : 3e5, () => vai(f), f.t === 'ramo' ? -px + 4 : 0); });
     if (!tutto) agg(V(), fuoco.t === 'nodo' ? fuoco.n.id : nomeF(fuoco).slice(0, 40), 'scelto', 3e6, null);
     curve.forEach(c => { if (c.tipo === 'coppia' && legati && c.m.material.opacity > .5) agg(c.punti[7], String(c.n), 'num', 1.1e6 + c.n, () => scegliCurva(c)); });
@@ -548,7 +554,9 @@ function eventi(el) {
   el.addEventListener('click', e => { if (!giu || Math.hypot(e.clientX - giu[0], e.clientY - giu[1]) > 5) return; const n = sotto(...loc(e)); if (!n) { const zc = forma === 'orbita' ? trovaZona(...loc(e)) : null, c = zc ? null : trovaCurva(...loc(e), e.pointerType === 'touch'), z = zc || (c ? null : trovaZona(...loc(e))); if (z) vai(daChiave(z)); else if (c) scegliCurva(c); else if (legSel) scegliCurva(null); return; } clearTimeout(tim); if (n.grano) return vai(e.detail > 1 || n.area === areaAperta() ? { t: 'ramo', id: n.ramo } : { t: 'area', id: n.area }); if (e.detail > 1 || fuoco.t === 'nodo') vai({ t: 'nodo', n: e.detail > 1 && el._n ? el._n : n }); else { el._n = n; tim = setTimeout(() => vai(gradino(n)), 230); } });
   addEventListener('keydown', e => { if (e.key === 'Escape') { if (legSel) scegliCurva(null); else if ($('#cerca').value) { $('#cerca').value = ''; pannello(); } else su(); } else if (!e.target.matches?.('input, select') && !e.metaKey && !e.ctrlKey && !e.altKey) { if (e.key === 'ArrowRight') accanto(1); else if (e.key === 'ArrowLeft') accanto(-1); else if (e.key === 'ArrowDown') { const g = figli(fuoco); if (g.length) vai(daChiave(g.includes(daDove) ? daDove : g[0])); } else if (e.key === 'ArrowUp') su(); else return; e.preventDefault(); } });
 }
-const genitori = f => { const o = [{ t: 'tutto' }]; if (f.t === 'tutto') return o; const a = f.t === 'nodo' ? f.n.area : f.t === 'ramo' ? RAMI[f.id].area : f.t === 'area' ? f.id : null; o.push({ t: 'gruppo', id: a ? AR[a].gi : f.id }); if (a) o.push({ t: 'area', id: a }); if (f.t === 'ramo' || f.t === 'nodo') o.push({ t: 'ramo', id: f.t === 'ramo' ? f.id : f.n.ramo }); if (f.t === 'nodo') o.push(f); return o; };
+// mappe piccole (saperi di supporto): ogni gruppo è un'area sola, quindi il gradino "gruppo" si salta
+const mono = () => !INS && GR.every(g => g.aree.length === 1);
+const genitori = f => { const o = [{ t: 'tutto' }]; if (f.t === 'tutto') return o; const a = f.t === 'nodo' ? f.n.area : f.t === 'ramo' ? RAMI[f.id].area : f.t === 'area' ? f.id : null; if (!mono()) o.push({ t: 'gruppo', id: a ? AR[a].gi : f.id }); if (a) o.push({ t: 'area', id: a }); if (f.t === 'ramo' || f.t === 'nodo') o.push({ t: 'ramo', id: f.t === 'ramo' ? f.id : f.n.ramo }); if (f.t === 'nodo') o.push(f); return o; };
 let daDove = null;   // da dove si è risaliti: ↓ ci riporta lì
 const su = () => { const g = genitori(fuoco); if (g.length > 1) { daDove = chiaveF(fuoco); vai(g[g.length - 2]); } };
 
@@ -616,7 +624,7 @@ function pannelloCurva(c) {
 }
 // striscia dei pari grado: dove sei e dove puoi andare restando allo stesso livello
 function striscia() {
-  const L = pari(), io = fuoco.t === 'tutto' ? null : chiaveF(fuoco), g = genitori(fuoco), su1 = g.length > 1 ? g[g.length - 2] : null, che = fuoco.t === 'tutto' || fuoco.t === 'gruppo' ? (INS ? 'Discipline' : 'Gruppi') : fuoco.t === 'area' ? 'Aree' : fuoco.t === 'ramo' ? 'Rami' : 'Argomenti';
+  const L = pari(), io = fuoco.t === 'tutto' ? null : chiaveF(fuoco), g = genitori(fuoco), su1 = g.length > 1 ? g[g.length - 2] : null, che = fuoco.t === 'tutto' || fuoco.t === 'gruppo' ? (INS ? 'Discipline' : mono() ? 'Aree' : 'Gruppi') : fuoco.t === 'area' ? 'Aree' : fuoco.t === 'ramo' ? 'Rami' : 'Argomenti';
   $('#pari').innerHTML = `${su1 ? `<button class="su" title="Risali a: ${esc(nomeF(su1))} (Esc)" aria-label="Risali a ${esc(nomeF(su1))}">↑ ${esc(su1.t === 'tutto' ? 'Tutto' : nomeF(su1).slice(0, 26))}</button>` : ''}<span class="che">${che}</span><button class="fr" data-d="-1" title="Precedente (←)" aria-label="Precedente">‹</button><div class="lista">${L.map(k => { const f = daChiave(k), t = f.t === 'gruppo' ? GR[f.id].nome : f.t === 'nodo' ? f.n.titolo : f.t === 'area' ? AR[k].nome : RAMI[k].nome; return `<button data-k="${k}" ${k === io ? 'aria-current="true"' : ''} title="${esc(nomeK(k))}"><i class="pt" style="background:${TINTE[giDi(k)]}"></i>${f.t === 'gruppo' ? '' : `<b>${k.replace(/^[a-z]{3}:/, '')}</b> `}${esc(t.length > 24 ? t.slice(0, 23) + '…' : t)}</button>`; }).join('')}</div><button class="fr" data-d="1" title="Successivo (→)" aria-label="Successivo">›</button>`;
   const c = $('#pari [aria-current]'), l = $('#pari .lista'); if (c) l.scrollLeft = c.offsetLeft - l.offsetLeft - l.clientWidth / 2 + c.offsetWidth / 2;
 }
@@ -625,6 +633,7 @@ const accanto = d => { const L = pari(), i = fuoco.t === 'tutto' ? (d > 0 ? -1 :
 // ---------- navigazione ----------
 const FAI = Object.fromEntries(Object.entries({ galassia, torre, citta }).map(([k, f]) => [k, () => { if (!F[k]) f(); }]));   // una forma si calcola solo quando serve
 function vai(f, nuova) {
+  if (f.t === 'gruppo' && mono()) f = { t: 'area', id: GR[f.id].aree[0] };
   const prec = forma; if (nuova) forma = nuova;
   if (forma === 'clessidra' && f.t !== 'nodo') { if (nuova === 'clessidra') f = { t: 'nodo', n: esempio(f) }; else forma = vai.ultima || 'orbita'; }
   if (forma !== 'clessidra') vai.ultima = forma;
@@ -640,7 +649,7 @@ function aggiorna() { if (forma === 'orbita') { orbita(); disegnaGuida(); prepar
 function testoPasso() { const k = N.filter(n => visibile(n) && inFuoco(n) && (!ponte || fuoco.t === 'nodo' || Mappe.tocca(n, ponte))).length; $('#passoT').textContent = `${passo === maxP ? 'Tutti i passi' : `Fino a ${passo} passi dalla base`}: ${k.toLocaleString('it')} argomenti`; }
 
 const FORME = {
-  orbita: ['Orbita', 'Che cosa è legato a che cosa', [['Tutto insieme', 'Le sfere sono ' + (INS ? 'le discipline' : 'i gruppi di aree') + ', grandi in base a quanti argomenti contengono. Clic su una per entrare.'], ['Al centro', 'Ciò che stai guardando, con dentro le sue parti.'], ['Intorno', 'Ciò a cui è legato, allo stesso livello. A sinistra quello che serve prima, a destra quello che si apre dopo' + (INS ? ', dietro le altre discipline' : '') + '.'], ['Per spostarti', 'Clic su una sfera al centro per entrare, su una intorno per passare lì. Frecce ← → per i pari grado, ↑ per risalire, ↓ per entrare.']]],
+  orbita: ['Orbita', 'Che cosa è legato a che cosa', [['Tutto insieme', 'Le sfere sono ' + (INS ? 'le discipline: al centro le principali, nel giro esterno i saperi di supporto, colorati per famiglia' : mono() ? 'le aree' : 'i gruppi di aree') + '. Più sono grandi, più argomenti contengono. Clic su una per entrare.'], ['Al centro', 'Ciò che stai guardando, con dentro le sue parti.'], ['Intorno', 'Ciò a cui è legato, allo stesso livello. A sinistra quello che serve prima, a destra quello che si apre dopo' + (INS ? ', dietro le altre discipline' : '') + '.'], ['Per spostarti', 'Clic su una sfera al centro per entrare, su una intorno per passare lì. Frecce ← → per i pari grado, ↑ per risalire, ↓ per entrare.']]],
   galassia: ['Galassia', 'Quali aree sono vicine tra loro', [['Distanza', 'Le aree che dipendono molto l\'una dall\'altra tendono a stare vicine. È un\'indicazione di massima: per il confronto guarda lo spessore degli archi. Dentro ogni sfera, un grappolo è un ramo.' + (INS ? ' Tra una disciplina e l\'altra la distanza non ha significato: contano gli archi gialli.' : '')], ['Grandezza', 'Quanti argomenti sblocca, anche indirettamente.']]],
   torre: ['Torre', 'Da dove si parte e quanto si sale', [['Altezza', 'Passi di prerequisiti dalla base. In basso si può cominciare subito.'], ['Distanza dal centro', 'Livello: 1 al centro, 4 all\'esterno.'], ['Spicchio', 'L\'area.'], ['Grandezza', 'Quanti argomenti sblocca.']]],
   citta: ['Città', 'Che cosa regge tutto il resto', [['Altezza', 'Quanti argomenti sblocca, anche indirettamente (scala a radice quadrata: un palazzo alto il doppio ne sblocca il quadruplo).'], ['Quartieri', 'Gruppo, area, ramo: una lastra dentro l\'altra. Più è estesa, più argomenti contiene.']]],
@@ -686,8 +695,8 @@ function pannello() {
   } else if (legSel) { h = pannelloCurva(legSel);
   } else if (fuoco.t === 'tutto' || fuoco.t === 'gruppo') {
     const m = Math.max(...ordA.map(a => AR[a].nodi.length));
-    if (fuoco.t === 'tutto') h = `<p class="nota">Scegli ${INS ? 'una disciplina' : 'un gruppo'} o un\'area, qui o nella scena. A ogni clic scendi di un gradino: ${INS ? 'disciplina' : 'gruppo'}, area, ramo, argomento. Con Esc risali.</p>`; else h = `<h2>${esc(GR[fuoco.id].nome)}</h2>`;
-    GR.filter(x => fuoco.t === 'tutto' || x.gi === fuoco.id).forEach(x => h += (fuoco.t === 'tutto' ? `<h3><i class="pt" style="background:${TINTE[x.gi]}"></i><button data-z="${az({ t: 'gruppo', id: x.gi })}">${esc(x.nome)}</button></h3>` : '') + x.aree.map(a => riga({ t: 'area', id: a }, a, AR[a].nome, AR[a].nodi.length, AR[a].nodi.length / m, TINTE[x.gi])).join('')); if (fuoco.t === 'gruppo') h += righeLegami();
+    if (fuoco.t === 'tutto') h = `<p class="nota">Scegli ${INS ? 'una disciplina o ' : mono() ? '' : 'un gruppo o '}un\'area, qui o nella scena. A ogni clic scendi di un gradino: ${INS ? 'disciplina, ' : mono() ? '' : 'gruppo, '}area, ramo, argomento. Con Esc risali.</p>`; else h = `<h2>${esc(GR[fuoco.id].nome)}</h2>`;
+    GR.filter(x => fuoco.t === 'tutto' || x.gi === fuoco.id).forEach(x => h += (fuoco.t === 'tutto' && !mono() ? `<h3><i class="pt" style="background:${TINTE[x.gi]}"></i><button data-z="${az({ t: 'gruppo', id: x.gi })}">${esc(x.nome)}</button></h3>` : '') + x.aree.map(a => riga({ t: 'area', id: a }, a, AR[a].nome, AR[a].nodi.length, AR[a].nodi.length / m, TINTE[x.gi])).join('')); if (fuoco.t === 'gruppo') h += righeLegami();
   } else if (fuoco.t === 'area') {
     const A = AR[fuoco.id], m = Math.max(...A.rami.map(b => b.nodi.length));
     h = `<h2>${A.id} ${esc(A.nome)}</h2><p class="nota">${A.nodi.length} argomenti in ${A.rami.length} rami.</p><h3>Rami</h3>` + A.rami.map(b => riga({ t: 'ramo', id: b.id }, b.id, b.nome, b.nodi.length, b.nodi.length / m, TINTE[A.gi])).join('') + righeLegami();
@@ -725,13 +734,13 @@ $('#livelli').onchange = e => { const l = +e.target.value; e.target.checked ? li
 
 function daHash() {
   const [f, k] = decodeURIComponent(location.hash.slice(1)).split('/'), chi = k || (FORME[f] ? '' : f);
-  const x = I[chi] ? { t: 'nodo', n: I[chi] } : RAMI[chi] ? { t: 'ramo', id: chi } : AR[chi] ? { t: 'area', id: chi } : /^g\d$/.test(chi || '') && GR[+chi[1]] ? { t: 'gruppo', id: +chi[1] } : { t: 'tutto' };
+  const x = I[chi] ? { t: 'nodo', n: I[chi] } : RAMI[chi] ? { t: 'ramo', id: chi } : AR[chi] ? { t: 'area', id: chi } : /^g\d+$/.test(chi || '') && GR[+chi.slice(1)] ? { t: 'gruppo', id: +chi.slice(1) } : { t: 'tutto' };
   vai.muto = true; vai(x, FORME[f] ? f : x.t === 'nodo' ? 'clessidra' : 'orbita'); vai.muto = false;
 }
 const blocco = m => { const a = $('#avviso'); a.style.display = 'grid'; a.innerHTML = `<p>${m}<br><a href="../">Apri la mappa in due dimensioni</a></p>`; $('#info').textContent = ''; };
 try {
   const d = await Mappe.carica('../'); prepara(d); Mappe.scelta($('#scelta'), '?mappa=insieme'); const piatta = INS ? '../insieme/' : '../' + Mappe.url(Mappe.nome); $('#passo').max = passo = maxP; $('#passo').value = maxP;
-  $('#info').innerHTML = `${N.length.toLocaleString('it')} argomenti, ${INS ? d.gruppi.length + ' discipline, un pezzo per volta' : 'versione ' + d.versione}. <a href="${piatta}">Mappa 2D</a>`;
+  $('#info').innerHTML = `${N.length.toLocaleString('it')} argomenti, ${INS ? d.gruppi.filter(g => !g.supporto).length + ' discipline e ' + d.gruppi.filter(g => g.supporto).length + ' saperi di supporto' : 'versione ' + d.versione}. <a href="${piatta}">Mappa 2D</a>`;
   try { avviaScena(); } catch { throw new Error('webgl'); }
   daHash(); addEventListener('hashchange', daHash);
   window.__atlante = { ren: () => ren, disegna: () => ren.render(scena, cam), disegnati: () => posto.length, curve: () => curve, orb: () => orb, schermo: p => sch(p), trovaCurva, trovaZona, vai, daChiave, luce: () => [acceso, legati && [...legati]], galassia, N, archi, stato: () => ({ forma, fuoco, tM }) };

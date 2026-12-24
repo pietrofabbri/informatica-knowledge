@@ -1,0 +1,1105 @@
+{
+ "mappa": "sociologia",
+ "nome": "Sociologia",
+ "codice": "soc",
+ "versione": "0.1.0",
+ "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
+ "gruppi": [
+  {
+   "nome": "Vivere in società",
+   "aree": {
+    "A": "Vivere in società"
+   }
+  },
+  {
+   "nome": "Moderno e contemporaneo",
+   "aree": {
+    "B": "Moderno e contemporaneo"
+   }
+  }
+ ],
+ "rami": {
+  "A1": "Le basi",
+  "A2": "I classici",
+  "A3": "Differenze e potere",
+  "B1": "Cambiamento",
+  "B2": "Comunicare",
+  "B3": "Muoversi e abitare"
+ },
+ "nodi": [
+  {
+   "id": "A1.1",
+   "area": "A",
+   "titolo": "Gruppi, reti, comunità",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-sociologia-A.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.2",
+   "area": "A",
+   "titolo": "Norme, ruoli, istituzioni",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "fil:K1.11",
+    "psi:P1.4",
+    "psi:P3.1"
+   ]
+  },
+  {
+   "id": "A1.3",
+   "area": "A",
+   "titolo": "Socializzazione",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "lin:T2.4",
+    "psi:N3.9",
+    "psi:Q1.1"
+   ]
+  },
+  {
+   "id": "A1.4",
+   "area": "A",
+   "titolo": "Immaginazione sociologica: dal caso personale al problema pubblico",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.5",
+   "area": "A",
+   "titolo": "Come si fa un'inchiesta: questionari e interviste",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-sociologia-A.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [
+    "mat:C2.5"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "fil:W2.8",
+    "psi:B2.8"
+   ]
+  },
+  {
+   "id": "A1.6",
+   "area": "A",
+   "titolo": "Leggere una statistica sociale",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-sociologia-A.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [
+    "mat:C2.3",
+    "mat:B1.4"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.1",
+   "area": "A",
+   "titolo": "Come nasce la sociologia",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-sociologia-A.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [
+    "sto:C3.1"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.2",
+   "area": "A",
+   "titolo": "Fatto sociale ed effervescenza: Durkheim",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2",
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-A.md",
+   "prereq_espansi": [
+    "A1.2",
+    "A2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:T9.4",
+    "fil:P3.8",
+    "psi:P3.11"
+   ]
+  },
+  {
+   "id": "A2.3",
+   "area": "A",
+   "titolo": "Integrazione e anomia",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-A.md",
+   "prereq_espansi": [
+    "A2.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "psi:P3.11"
+   ]
+  },
+  {
+   "id": "A2.4",
+   "area": "A",
+   "titolo": "Marx: lavoro, classi, conflitto",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-A.md",
+   "prereq_espansi": [
+    "A3.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [
+    "sto:C3.1"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "fil:E1.7"
+   ]
+  },
+  {
+   "id": "A2.5",
+   "area": "A",
+   "titolo": "Weber: comprendere l'azione; carisma, tradizione, legge",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:V3.1",
+    "fil:E2.6",
+    "psi:P3.10"
+   ]
+  },
+  {
+   "id": "A2.6",
+   "area": "A",
+   "titolo": "Razionalizzazione e burocrazia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-A.md",
+   "prereq_espansi": [
+    "A2.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.7",
+   "area": "A",
+   "titolo": "Simmel: la vita nelle città",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-A.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "psi:Q3.9"
+   ]
+  },
+  {
+   "id": "A3.1",
+   "area": "A",
+   "titolo": "Classi, disuguaglianza, mobilità",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.4",
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-A.md",
+   "prereq_espansi": [
+    "A1.4",
+    "A1.6"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:V7.5",
+    "fil:T3.5",
+    "lin:S1.4",
+    "psi:N2.7"
+   ]
+  },
+  {
+   "id": "A3.2",
+   "area": "A",
+   "titolo": "Capitale culturale, habitus: Bourdieu",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-A.md",
+   "prereq_espansi": [
+    "A3.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:W3.8",
+    "lin:S1.5",
+    "psi:R2.8"
+   ]
+  },
+  {
+   "id": "A3.3",
+   "area": "A",
+   "titolo": "Quanto conta la famiglia di partenza",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-A.md",
+   "prereq_espansi": [
+    "A3.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [
+    "eco:B1.7"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "psi:R2.8"
+   ]
+  },
+  {
+   "id": "A3.4",
+   "area": "A",
+   "titolo": "Genere e lavoro di cura",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [
+    "eco:A1.4"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.5",
+   "area": "A",
+   "titolo": "Disuguaglianze che si incrociano",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A3.1",
+    "A3.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-A.md",
+   "prereq_espansi": [
+    "A3.1",
+    "A3.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "fil:T3.2"
+   ]
+  },
+  {
+   "id": "A3.6",
+   "area": "A",
+   "titolo": "Devianza, etichette, stigma: Goffman",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "psi:O1.7",
+    "psi:O2.8",
+    "psi:U1.4",
+    "psi:W2.14"
+   ]
+  },
+  {
+   "id": "A3.7",
+   "area": "A",
+   "titolo": "La vita quotidiana come scena",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.8",
+   "area": "A",
+   "titolo": "Sorveglianza e controllo sociale: Foucault, Goffman",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A3.6",
+    "A3.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-A.md",
+   "prereq_espansi": [
+    "A3.6",
+    "A3.9"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "fil:F3.5",
+    "inf:U3.5",
+    "psi:U1.2"
+   ]
+  },
+  {
+   "id": "A3.9",
+   "area": "A",
+   "titolo": "Istituzioni totali: carceri, manicomi, collegi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-A.md",
+   "prereq_espansi": [
+    "A3.7"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.1",
+   "area": "B",
+   "titolo": "Modernità, città, individuo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:V8.2",
+    "fil:S1.4",
+    "lin:S4.7",
+    "psi:Q3.9"
+   ]
+  },
+  {
+   "id": "B1.2",
+   "area": "B",
+   "titolo": "Secolarizzazione e nuovi modi di credere",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "A2.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:A1.7",
+    "con:V3.7",
+    "fil:U2.10",
+    "psi:Q2.5"
+   ]
+  },
+  {
+   "id": "B1.3",
+   "area": "B",
+   "titolo": "Chiese, sette, movimenti: parole da usare con precisione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "A2.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:V3.1"
+   ]
+  },
+  {
+   "id": "B1.4",
+   "area": "B",
+   "titolo": "Credere senza appartenere",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "psi:Q2.5"
+   ]
+  },
+  {
+   "id": "B1.5",
+   "area": "B",
+   "titolo": "Movimenti sociali",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2",
+    "B1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "A1.2",
+    "B1.6"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [
+    "sto:C3.2"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:S5.4",
+    "fil:T1.7",
+    "fil:T3.2"
+   ]
+  },
+  {
+   "id": "B1.6",
+   "area": "B",
+   "titolo": "Perché è difficile agire insieme",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [
+    "eco:A2.1"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.7",
+   "area": "B",
+   "titolo": "Lavoro che cambia: fabbrica, uffici, piattaforme",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "A3.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [
+    "sto:C3.1",
+    "dir:B2.9"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "fil:S1.3",
+    "inf:U5.5",
+    "psi:M4.4",
+    "psi:S1.1"
+   ]
+  },
+  {
+   "id": "B1.8",
+   "area": "B",
+   "titolo": "Beni di consumo e benessere come merce",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [
+    "sto:D2.1"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:S1.9",
+    "con:V4.1",
+    "fil:F3.1",
+    "psi:S2.1"
+   ]
+  },
+  {
+   "id": "B1.9",
+   "area": "B",
+   "titolo": "Cultura terapeutica: parlare di sé come dovere",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B1.8",
+    "A2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "A2.6",
+    "B1.8"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "psi:K4.11"
+   ]
+  },
+  {
+   "id": "B2.1",
+   "area": "B",
+   "titolo": "Mezzi di comunicazione e opinione pubblica",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:V8.6",
+    "inf:U7.3",
+    "lin:M3.4",
+    "psi:W3.4"
+   ]
+  },
+  {
+   "id": "B2.2",
+   "area": "B",
+   "titolo": "Chi decide di che cosa si parla",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "psi:W3.4"
+   ]
+  },
+  {
+   "id": "B2.3",
+   "area": "B",
+   "titolo": "Bolle e camere d'eco: quanto esistono davvero",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B2.1",
+    "B2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "B2.1",
+    "B2.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "inf:S9.3"
+   ]
+  },
+  {
+   "id": "B2.4",
+   "area": "B",
+   "titolo": "Legami forti e legami deboli",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.5",
+   "area": "B",
+   "titolo": "Come si diffondono idee e mode",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2",
+    "B2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "A1.2",
+    "B2.4"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:V8.5",
+    "inf:S9.3",
+    "lin:N1.9"
+   ]
+  },
+  {
+   "id": "B2.6",
+   "area": "B",
+   "titolo": "Panico morale",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1",
+    "A3.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "A3.6",
+    "B2.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "inf:S9.3"
+   ]
+  },
+  {
+   "id": "B3.1",
+   "area": "B",
+   "titolo": "Migrazioni: perché si parte, come ci si inserisce",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "A3.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [
+    "geo:B3.1",
+    "geo:B3.8",
+    "sto:C3.4"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "fil:T1.10",
+    "lin:S4.5",
+    "psi:Q1.6",
+    "psi:R3.8"
+   ]
+  },
+  {
+   "id": "B3.2",
+   "area": "B",
+   "titolo": "Assimilazione, integrazione, multiculturalismo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "B3.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [
+    "dir:A3.5"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "fil:T1.10"
+   ]
+  },
+  {
+   "id": "B3.3",
+   "area": "B",
+   "titolo": "Figli di migranti a scuola",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "B3.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "psi:R3.8"
+   ]
+  },
+  {
+   "id": "B3.4",
+   "area": "B",
+   "titolo": "Quartieri: chi arriva, chi deve andarsene",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "A3.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [
+    "geo:B3.4"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "psi:Q4.10"
+   ]
+  }
+ ]
+}

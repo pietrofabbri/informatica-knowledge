@@ -1,0 +1,702 @@
+{
+ "mappa": "tecnica",
+ "nome": "Tecnica e vita pratica",
+ "codice": "tec",
+ "versione": "0.1.0",
+ "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
+ "gruppi": [
+  {
+   "nome": "Costruire e misurare",
+   "aree": {
+    "A": "Costruire e misurare"
+   }
+  },
+  {
+   "nome": "Vita pratica",
+   "aree": {
+    "B": "Vita pratica"
+   }
+  }
+ ],
+ "rami": {
+  "A1": "Macchine",
+  "A2": "Edifici e acqua",
+  "A3": "Libri e strumenti",
+  "B1": "Terra e cucina",
+  "B2": "Mani e strada"
+ },
+ "nodi": [
+  {
+   "id": "A1.1",
+   "area": "A",
+   "titolo": "Macchine semplici e ingranaggi",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [
+    "fis:A2.8"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "cla:V4.2",
+    "cla:V4.5",
+    "inf:R1.7",
+    "inf:U1.3"
+   ]
+  },
+  {
+   "id": "A1.2",
+   "area": "A",
+   "titolo": "Mulini, vapore, motori",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [
+    "fis:A3.2"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.3",
+   "area": "A",
+   "titolo": "Automi: macchine che sembrano vive",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "cla:V4.5"
+   ]
+  },
+  {
+   "id": "A1.4",
+   "area": "A",
+   "titolo": "Orologi e misura del tempo",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [
+    "fis:D1.3"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "cla:A2.2",
+    "inf:C6.4",
+    "psi:E4.5"
+   ]
+  },
+  {
+   "id": "A1.5",
+   "area": "A",
+   "titolo": "Unità di misura: dal braccio al metro",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [
+    "inf:C1.1"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.6",
+   "area": "A",
+   "titolo": "Disegno tecnico: viste e scale",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [
+    "mat:A1.7"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.1",
+   "area": "A",
+   "titolo": "Pesi e spinte in un edificio",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [
+    "fis:A2.8"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.2",
+   "area": "A",
+   "titolo": "Pietra, mattone, legno, cemento armato",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [
+    "chi:C1.2"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.3",
+   "area": "A",
+   "titolo": "Arco, volta, cupola: perché stanno in piedi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.5",
+    "A1.6",
+    "A2.1",
+    "A2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.5",
+    "A1.6",
+    "A2.1",
+    "A2.2"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "cla:V3.5",
+    "cla:V3.6",
+    "con:S8.2"
+   ]
+  },
+  {
+   "id": "A2.4",
+   "area": "A",
+   "titolo": "Acquedotti, tubi, pompe",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [
+    "fis:A2.10"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "cla:T4.2",
+    "cla:V4.7"
+   ]
+  },
+  {
+   "id": "A2.5",
+   "area": "A",
+   "titolo": "Fogne, acqua potabile, salute delle città",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A2.4"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "cla:T4.2"
+   ]
+  },
+  {
+   "id": "A3.1",
+   "area": "A",
+   "titolo": "Prima della carta: argilla, papiro, pergamena, foglie di palma",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.2",
+   "area": "A",
+   "titolo": "Carta, inchiostro, libro",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A3.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [
+    "chi:A1.4"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "cla:W1.1",
+    "san:P2.1",
+    "sin:E1.8",
+    "sin:T1.2"
+   ]
+  },
+  {
+   "id": "A3.3",
+   "area": "A",
+   "titolo": "Rotolo, codice, libro a stampa",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A3.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "cla:W1.1"
+   ]
+  },
+  {
+   "id": "A3.4",
+   "area": "A",
+   "titolo": "Conservare carte, pellicole, dati",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A3.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "inf:C10.7",
+    "san:P2.3",
+    "sin:T1.6"
+   ]
+  },
+  {
+   "id": "A3.5",
+   "area": "A",
+   "titolo": "Lenti, microscopi, raggi X e tomografia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [
+    "fis:B2.3"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "cla:W1.3",
+    "fil:P2.1",
+    "inf:S7.2",
+    "psi:D2.3"
+   ]
+  },
+  {
+   "id": "A3.6",
+   "area": "A",
+   "titolo": "Filare e tessere",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "cla:V1.9"
+   ]
+  },
+  {
+   "id": "B1.1",
+   "area": "B",
+   "titolo": "Suolo, acqua, compost",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-tecnica-B.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [
+    "bio:C1.1"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "con:S7.9"
+   ]
+  },
+  {
+   "id": "B1.2",
+   "area": "B",
+   "titolo": "Orto e stagioni",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-tecnica-B.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [
+    "geo:B1.6",
+    "bio:C1.2",
+    "bio:A3.6"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "con:L7.5",
+    "con:S7.7"
+   ]
+  },
+  {
+   "id": "B1.3",
+   "area": "B",
+   "titolo": "Cucinare: trasformare e conservare il cibo",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-B.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [
+    "chi:B1.2",
+    "chi:B2.3"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "con:I4.8",
+    "con:L7.6"
+   ]
+  },
+  {
+   "id": "B1.4",
+   "area": "B",
+   "titolo": "Conservare e cucinare in sicurezza",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-tecnica-B.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [
+    "bio:A3.3"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.5",
+   "area": "B",
+   "titolo": "Mangiare senza carne: equilibrio e varietà",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-B.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [
+    "med:A1.13"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "con:B6.5"
+   ]
+  },
+  {
+   "id": "B2.1",
+   "area": "B",
+   "titolo": "Lavorare con le mani: attrezzi, sicurezza, cura",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-tecnica-B.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "con:B6.7",
+    "con:L7.5",
+    "con:W5.10",
+    "fil:S1.2"
+   ]
+  },
+  {
+   "id": "B2.2",
+   "area": "B",
+   "titolo": "Riparare invece di buttare",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-B.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "inf:U6.3"
+   ]
+  },
+  {
+   "id": "B2.3",
+   "area": "B",
+   "titolo": "Postura e ripetizione nel lavoro manuale",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-B.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [
+    "med:A1.3"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "psi:S1.20"
+   ]
+  },
+  {
+   "id": "B2.4",
+   "area": "B",
+   "titolo": "Preparare un'escursione: meteo, percorso, soccorso",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-tecnica-B.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [
+    "geo:A3.3",
+    "geo:B1.2"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "con:B6.9",
+    "con:L7.2",
+    "con:S7.5"
+   ]
+  },
+  {
+   "id": "B2.5",
+   "area": "B",
+   "titolo": "Muoversi a piedi e in bicicletta",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-B.md",
+   "prereq_espansi": [
+    "B2.4"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "con:L7.2"
+   ]
+  }
+ ]
+}

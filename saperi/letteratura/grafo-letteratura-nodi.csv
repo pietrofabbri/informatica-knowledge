@@ -1,0 +1,41 @@
+id,area,titolo,liv_min,liv_max,profondita,prerequisiti_diretti
+A1.1,A,Che cosa fa di un testo una storia,1,1,0,
+A1.2,A,"Narratore, trama, punto di vista",1,1,1,A1.1
+A1.3,A,Tempo del racconto e tempo dei fatti,1,2,2,A1.2
+A1.4,A,Narratori di cui non fidarsi,2,2,2,A1.2
+A1.5,A,Personaggi: come nascono sulla pagina,1,1,2,A1.2
+A1.6,A,Fiaba e racconto popolare,1,1,2,A1.2
+A1.7,A,Propp: funzioni che ritornano nelle fiabe,2,2,3,A1.6
+A1.8,A,Testi che rispondono ad altri testi,2,2,4,A2.1
+A2.1,A,"Generi: epica, lirica, romanzo, teatro",1,1,3,A1.5
+A2.2,A,"Epica: eroi, viaggi, guerre",1,1,4,A2.1
+A2.3,A,Tragico e comico,1,1,4,A2.1
+A2.4,A,"Poesia: verso, immagine, suono",1,1,4,A2.1 A2.5
+A2.5,A,"Metafora, similitudine, metonimia",1,1,2,A1.2
+A2.6,A,"Sillabe, accenti, rima: la metrica italiana",1,2,5,A2.4
+A2.7,A,Haiku e poesia breve,1,1,5,A2.4
+A2.8,A,"Poesia a voce: aedi, trovatori, rapper",1,2,5,A2.4
+A3.1,A,Che cosa voleva dire l'autore? E conta?,2,2,2,A1.2
+A3.2,A,Chi decide che cosa si legge a scuola,2,2,4,A2.1
+A3.3,A,Tradurre è scegliere,1,2,5,A2.4
+A3.4,A,Tradurre letteratura: esempi italiani,2,2,6,A3.3
+B1.1,B,Dal latino al volgare: le prime voci,1,2,5,A2.4
+B1.2,B,Dante: il viaggio della Commedia,1,2,6,B1.1
+B1.3,B,"Petrarca, Boccaccio, umanisti",1,2,7,B1.2
+B1.4,B,"Ariosto, Tasso, Machiavelli",1,2,8,B1.3
+B1.5,B,Goldoni e la riforma del teatro,1,2,8,B1.3
+B1.6,B,"Manzoni, Leopardi",1,2,4,A2.1
+B1.7,B,Verga e il verismo,1,2,5,B1.6
+B1.8,B,"Pirandello, Svevo, Ungaretti, Montale",1,2,6,B1.7
+B1.9,B,"Levi, Calvino, Morante, Pasolini",1,2,7,B1.8
+B1.10,B,Scrivere in dialetto,2,2,5,B1.6
+B2.1,B,Shakespeare,1,2,0,
+B2.2,B,Cervantes e la nascita del romanzo,1,2,4,A2.1
+B2.3,B,Romanticismo,2,2,5,B2.2
+B2.4,B,Il grande romanzo dell'Ottocento,2,2,6,B2.3
+B2.5,B,"Novecento: coscienza, frammento, silenzio",2,2,7,B1.8 B2.4
+B2.6,B,Mille e una notte,1,1,3,A1.6
+B2.7,B,Tagore,2,2,0,
+B2.8,B,Letterature postcoloniali,2,2,4,A2.1
+B2.9,B,Classici cinesi e giapponesi in traduzione,2,2,4,A2.1
+B2.10,B,Simbolisti e avanguardie,2,2,6,B2.3

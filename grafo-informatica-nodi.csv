@@ -676,7 +676,6 @@ E7.3.5,E,Bellman-Ford e Floyd-Warshall,3,3,14,E7.3.4 E8.5
 E7.3.6,E,Alberi ricoprenti minimi: Kruskal e Prim,3,3,13,E6.4.9 E8.3
 E7.3.7,E,Flusso massimo (Ford-Fulkerson),3,4,13,E7.3.1
 E7.3.8,E,Componenti fortemente connesse,3,3,13,E7.3.2
-E7.3.9,E,Ricerca informata A* ed euristiche ammissibili,3,3,14,E7.3.4
 E7.4.1,E,Ricerca ingenua di una sottostringa,1,2,11,E6.1.5 E3.6
 E7.4.2,E,Knuth-Morris-Pratt e Boyer-Moore,3,3,12,E7.4.1 E9.2
 E7.4.3,E,Rabin-Karp e hash di stringhe,3,3,12,E7.4.1 E6.5.1
@@ -781,10 +780,9 @@ F7.5,F,Sottotipi,4,4,12,F7.2
 F7.6,F,Tipi dipendenti,4,4,12,F7.2
 F7.7,F,Corrispondenza di Curry-Howard: proposizioni come tipi,4,4,13,F7.6 A2.6.5
 F7.8,F,Tipi lineari e affini (base teorica dell'ownership),4,4,12,F7.2
-F8.1,F,Sintassi e semantica dei linguaggi di programmazione,3,3,9,F2.3
-F8.2,F,Semantica operazionale (a piccoli e a grandi passi),3,4,10,F8.1 F6.2
-F8.3,F,Semantica denotazionale,4,4,10,F8.1 A3.2.4
-F8.4,F,Semantica assiomatica: logica di Hoare,3,4,10,F8.1 A2.3.6 E9.1
+F8.2,F,Semantica operazionale (a piccoli e a grandi passi),3,4,10,G1.1 F2.3 F6.2
+F8.3,F,Semantica denotazionale,4,4,9,G1.1 F2.3 A3.2.4
+F8.4,F,Semantica assiomatica: logica di Hoare,3,4,10,G1.1 F2.3 A2.3.6 E9.1
 F8.5,F,Precondizione più debole (Dijkstra),4,4,11,F8.4
 F9.1,F,"Specifica formale (Z, TLA+, Alloy)",3,4,18,A2.2.2 H11
 F9.2,F,"Model checking: sistemi a stati, proprietà temporali, esplosione degli stati",4,4,9,A2.6.4 F1.1
@@ -903,7 +901,7 @@ G3.7.2,G,Thread e dati condivisi,2,3,13,G3.7.1 I2.4
 G3.7.3,G,"Sincronizzazione nei linguaggi: lock, operazioni atomiche",3,3,14,G3.7.2 I3.3
 G3.7.4,G,async/await e coroutine,2,3,13,G3.7.1 G3.6.1
 G3.7.5,G,Modello ad attori e scambio di messaggi,3,3,13,G3.7.1
-G3.7.6,G,Canali e CSP (goroutine in Go),3,3,13,G3.7.1
+G3.7.6,G,Canali e CSP; goroutine e canali in Go,3,3,19,G3.7.1 G5.6.1
 G3.7.7,G,Memoria transazionale,4,4,15,G3.7.3
 G3.8.1,G,Operazioni su interi array; vettorizzazione con NumPy,2,3,15,G2.2.13
 G3.8.2,G,"Linguaggi ad array (APL, J)",3,4,16,G3.8.1
@@ -952,7 +950,6 @@ G5.5.4,G,"Asincronia: callback, promise, async/await",2,3,16,G5.5.2 G3.7.4
 G5.5.5,G,Node.js e npm,2,3,13,G5.5.1 G1.15
 G5.5.6,G,TypeScript: tipi statici sopra JavaScript,3,3,12,G5.5.1 G6.1
 G5.6.1,G,"Sintassi, tipi, struct e interfacce",3,3,18,G3.2.6
-G5.6.2,G,Goroutine e canali,3,3,19,G5.6.1 G3.7.6
 G5.7.1,G,"Comandi, argomenti, variabili d'ambiente",1,2,2,I7.1
 G5.7.2,G,Pipe e ridirezioni,2,2,3,G5.7.1
 G5.7.3,G,"Script Bash: variabili, condizioni, cicli",2,2,11,G5.7.2 G1.7
@@ -1500,7 +1497,7 @@ L13.5,L,Archivi del web,2,2,5,L13.1
 L13.6,L,Conservazione digitale a norma dei documenti amministrativi,3,3,14,L13.4 B13.8
 L14.1,L,Replicazione dei dati,3,3,8,L6.2
 L14.2,L,Partizionamento (sharding),3,3,9,L14.1
-L14.3,L,Transazioni distribuite; commit a due fasi,4,4,12,L14.1 L6.3
+L14.3,L,"Transazioni distribuite: commit a due fasi, saghe",3,4,12,L14.1 L6.3 M3.4
 L14.4,L,Pipeline di dati e loro orchestrazione,3,3,11,L8.4
 L14.5,L,Archiviazione e interrogazione di dati semi-strutturati e non strutturati,3,3,10,L7.3
 L14.6,L,Basi di dati nel cloud (servizi gestiti),3,3,10,L14.2
@@ -1536,7 +1533,6 @@ M3.8,M,Mutua esclusione ed elezione distribuite,4,4,14,M3.3 E11.4 I3.2
 M3.9,M,Tabelle hash distribuite e reti sovrapposte,4,4,14,M3.1 E6.5.1 J10.6
 M3.10,M,Code di messaggi e sistemi publish-subscribe,3,3,14,M3.1 G3.6.4
 M3.11,M,Elaborazione di flussi di dati (stream processing),3,4,15,M3.10
-M3.12,M,"Transazioni distribuite: commit a due fasi, saghe",3,4,10,M3.4
 M4.1,M,"Il cloud: caratteristiche e modelli di servizio (IaaS, PaaS, SaaS)",2,2,7,J2.5 I9.1
 M4.2,M,"Modelli di distribuzione: pubblico, privato, ibrido",2,2,8,M4.1
 M4.3,M,"Servizi di base: calcolo, archiviazione a oggetti, rete",3,3,8,M4.1
@@ -1621,7 +1617,7 @@ N5.1,N,"Identificazione, autenticazione, autorizzazione",1,2,1,N1.1
 N5.2,N,Fattori di autenticazione; password robuste e gestori di password,1,1,2,N5.1
 N5.3,N,Autenticazione a più fattori; codici monouso,1,2,3,N5.2
 N5.4,N,Passkey e FIDO2,2,3,8,N5.3 N3.3.1
-N5.5,N,"Identità digitale: SPID, CIE",1,2,4,N5.3
+N5.5,N,"Identità e domicilio digitale: SPID, CIE, PEC",1,2,4,N5.3
 N5.6,N,"Modelli di controllo degli accessi: DAC, MAC, RBAC, ABAC",3,3,3,N5.1 I5.4
 N5.7,N,Single sign-on e federazione delle identità,3,3,4,N5.6
 N5.8,N,Biometria,2,3,3,N5.2
@@ -1692,7 +1688,7 @@ O1.5,O,"Agenti intelligenti: percezione, azione, ambiente",2,2,1,O1.1
 O1.6,O,L'IA nella vita quotidiana: riconoscerla e usarla con consapevolezza,1,1,1,O1.1
 O2.1.1,O,Problemi come spazi di stati,2,2,6,O1.5 A4.3.1
 O2.1.2,O,"Ricerca non informata: in ampiezza, in profondità, a costo uniforme",2,3,13,O2.1.1 E7.3.1 E7.3.2
-O2.1.3,O,Ricerca informata: euristiche e A*,3,3,15,O2.1.2 E7.3.9
+O2.1.3,O,Ricerca informata: euristiche ammissibili e algoritmo A*,3,3,14,O2.1.2 E7.3.4
 O2.1.4,O,Ricerca locale,3,3,7,O2.1.1 A9.3.1
 O2.2.1,O,Giochi a due giocatori e albero di gioco,2,2,8,O2.1.1 A4.3.3
 O2.2.2,O,Algoritmo minimax,2,3,15,O2.2.1 A9.4.3
@@ -1703,7 +1699,7 @@ O2.3.2,O,Inferenza in avanti e all'indietro,3,3,7,O2.3.1 A2.1.7
 O2.3.3,O,Ontologie e grafi di conoscenza,3,4,7,O2.3.1
 O2.3.4,O,Ragionamento di senso comune e suoi limiti,3,3,7,O2.3.1
 O2.4.1,O,Sistemi esperti: base di conoscenza e motore inferenziale,2,3,7,O2.3.1
-O2.4.2,O,"Pianificazione automatica (STRIPS, PDDL)",3,4,16,O2.1.3 O2.3.1
+O2.4.2,O,"Pianificazione automatica (STRIPS, PDDL)",3,4,15,O2.1.3 O2.3.1
 O2.5,O,Soddisfacimento di vincoli e ragionamento automatico nell'IA,3,3,12,F14.4 O2.1.1
 O3.1,O,Rappresentare l'incertezza con la probabilità,3,3,11,A7.2.4
 O3.2,O,Reti bayesiane,3,4,12,O3.1 A4.3.4
@@ -1796,7 +1792,6 @@ O9.3,O,Costi di addestramento e di inferenza; leggi di scala,3,4,17,O6.2
 O9.4,O,"Compressione dei modelli: quantizzazione, distillazione, potatura",4,4,18,O5.1.6 B2.5.6
 O9.5,O,Energia e impronta ambientale dell'IA,2,3,12,U6.2
 O10.1,O,Rischi e benefici dell'IA per la società,1,2,2,O1.6
-O10.2,O,"Equità, bias e discriminazione algoritmica",2,3,10,O4.3.6
 O10.3,O,Trasparenza e responsabilità dei sistemi di IA,2,3,10,O10.1 U3.3
 O10.4,O,L'AI Act in pratica: classificare un sistema,3,3,12,U4.8
 O10.5,O,"IA, lavoro, creatività, diritto d'autore",2,3,3,O10.1 U4.3
@@ -1909,7 +1904,7 @@ Q3.2,Q,Il ciclo di gioco (game loop),2,2,13,G3.6.1
 Q3.3,Q,Collisioni e fisica semplice,2,3,14,Q3.2 E7.5.5
 Q3.4,Q,Simulazione fisica numerica,3,3,15,Q3.3 A6.4.4
 Q3.5,Q,"Motori di gioco (Godot, Unity)",2,3,14,Q3.2 G3.2.1
-Q3.6,Q,"IA nei videogiochi: ricerca di percorsi, macchine a stati",3,3,15,Q3.2 E7.3.9 F1.1
+Q3.6,Q,"IA nei videogiochi: ricerca di percorsi, macchine a stati",3,3,15,Q3.2 O2.1.3 F1.1
 Q3.7,Q,Progettazione di videogiochi (game design),1,2,0,
 Q3.8,Q,Generazione procedurale di contenuti,3,3,14,Q3.2 E7.5.2
 Q4.1,Q,L'immagine come matrice; l'istogramma,2,2,9,B6.1 A7.1.2
@@ -2272,7 +2267,7 @@ U2.7,U,Filosofia della tecnologia; l'infosfera (Floridi),2,3,2,U2.1
 U2.8,U,Cibernetica e pensiero sistemico,3,3,4,R13.2
 U2.9,U,"Scienze nate con il calcolatore: bioinformatica, climatologia computazionale, scienze sociali computazionali",3,3,17,U2.6
 U3.1,U,Tecnologia e valori: la tecnologia non è neutrale,1,1,0,
-U3.2,U,Bias algoritmico e discriminazione,2,2,8,U3.1 A7.1.6
+U3.2,U,"Bias, discriminazione ed equità algoritmica",2,3,8,U3.1 A7.1.6
 U3.3,U,"Trasparenza, spiegabilità, diritto alla spiegazione",2,3,9,U3.2
 U3.4,U,Responsabilità: chi risponde degli errori di un sistema automatico,2,2,1,U3.1
 U3.5,U,"Sorveglianza e ""capitalismo della sorveglianza""",2,2,14,U3.1 U5.1
@@ -2378,12 +2373,11 @@ V5.4,V,"Sicurezza dei pagamenti (PSD2, autenticazione forte)",3,3,16,V5.3 N5.3
 V5.5,V,Logistica e marketing digitale,2,2,15,V5.1
 V5.6,V,"Bonifici istantanei, euro digitale e nuovi strumenti di pagamento",2,3,16,V5.3
 V6.1,V,Servizi pubblici digitali; il piano triennale per l'informatica nella PA,2,2,14,U4.10
-V6.2,V,"Identità e domicilio digitale (SPID, CIE, PEC)",1,2,5,N5.5
-V6.3,V,PagoPA e app IO,1,2,6,V6.2
+V6.3,V,PagoPA e app IO,1,2,5,N5.5
 V6.4,V,"Interoperabilità fra amministrazioni (API, piattaforma PDND)",3,3,15,V6.1 K7.3
 V6.5,V,Il registro elettronico e il digitale nella scuola,1,1,0,
 V6.6,V,Open government e trasparenza,2,2,15,V6.1 L10.1
-V6.7,V,Portafogli digitali: IT-Wallet e portafoglio europeo di identità digitale (EUDI),2,2,6,V6.2
+V6.7,V,Portafogli digitali: IT-Wallet e portafoglio europeo di identità digitale (EUDI),2,2,5,N5.5
 V6.8,V,"Sanità digitale: fascicolo sanitario elettronico, telemedicina, spazio europeo dei dati sanitari",2,3,15,V6.1
 V7.1,V,Allineare strategia aziendale e informatica,3,3,6,V1.3
 V7.2,V,Architettura d'impresa (TOGAF),3,4,16,V7.1 H12.1

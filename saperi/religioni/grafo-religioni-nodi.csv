@@ -1,0 +1,45 @@
+id,area,titolo,liv_min,liv_max,profondita,prerequisiti_diretti
+A1.1,A,Studiare le religioni senza doverci credere,1,1,0,
+A1.2,A,"Che cosa chiamiamo ""religione""",2,2,1,A1.1
+A1.3,A,Confrontare senza livellare,2,2,1,A1.1
+A1.4,A,"Fede, credenza, pratica, appartenenza",1,1,1,A1.1
+A1.5,A,"Testi sacri, canoni, interpreti",1,2,1,A1.1
+A1.6,A,Tradizioni orali e tradizioni scritte,1,2,2,A1.5
+A1.7,A,"Calendari lunari, solari, liturgici",1,1,1,A1.1
+A1.8,A,Statistiche: chi crede in che cosa,1,2,3,A1.10
+A1.9,A,"Libertà religiosa: credere, non credere, cambiare",1,1,0,
+A1.10,A,"Ateismo, agnosticismo, indifferenza",1,2,2,A1.4
+B1.1,B,"Ebraismo: patto, Torah, sinagoga",1,1,1,A1.1
+B1.2,B,Shabbat e feste ebraiche,1,1,2,B1.1 A1.7
+B1.3,B,"Diaspore: ashkenaziti, sefarditi e altri",1,2,2,B1.1
+B1.4,B,Mishnah e Talmud: discutere come forma di studio,2,2,2,B1.1
+B1.5,B,Bibbia: come è composta,1,2,2,B1.1
+B1.6,B,"Cristianesimo: Gesù, chiese, sacramenti",1,1,4,B1.7
+B1.7,B,I Vangeli: quattro racconti,1,1,3,B1.5
+B1.8,B,Concili ed eresie; Oriente e Occidente,2,2,5,B1.6
+B1.9,B,"Cattolici, ortodossi, protestanti",1,1,5,B1.6
+B1.10,B,"Ordini religiosi: benedettini, francescani, gesuiti",1,2,5,B1.6
+B1.11,B,Il Concilio Vaticano II,2,2,6,B1.9
+B1.12,B,"Islam: cinque pilastri, Corano, sunniti e sciiti",1,1,1,A1.1
+B1.13,B,Vita di Muhammad e prima comunità,1,1,2,B1.12
+B1.14,B,Che cosa vuol dire sharia,2,2,2,B1.12
+B1.15,B,Islam nel mondo: dall'Indonesia al Senegal,1,2,2,B1.12
+B2.1,B,"Hinduismi: molte vie, pochi dogmi",1,1,1,A1.1
+B2.2,B,Divinità hindu: una o molte?,1,2,2,B2.1
+B2.3,B,"Karma, dharma, rinascita: parole condivise, idee diverse",1,2,2,B2.1 B2.6
+B2.4,B,Jaina: nonviolenza e rinuncia,1,2,2,B2.1
+B2.5,B,"Sikh: un Dio, i guru, la mensa comune",1,2,2,B2.1 B1.12
+B2.6,B,"Buddhismi: Buddha, insegnamento, comunità",1,1,1,A1.1
+B2.7,B,"Buddha, dharma, sangha",1,1,2,B2.6
+B2.8,B,"Theravāda, Mahāyāna, Vajrayāna: una mappa",1,2,2,B2.6
+B2.9,B,Il buddhismo arriva in Occidente,2,2,3,B2.8
+B3.1,B,"Confucianesimo, daoismo, religione popolare",1,1,1,A1.1
+B3.2,B,Culto degli antenati,1,2,2,B3.1
+B3.3,B,Shintō,1,2,2,B3.1
+B3.4,B,Politeismi antichi,1,1,1,A1.1
+B3.5,B,Zoroastrismo,1,2,2,B3.4
+B3.6,B,Religioni indigene: perché il plurale conta,2,2,1,A1.1
+B3.7,B,"Dall'Africa alle Americhe: candomblé, vodou, santería",2,2,5,B1.6
+B3.8,B,Religioni nate in età moderna,2,2,1,A1.1
+B3.9,B,"""Spirituale ma non religioso""",2,2,2,B3.8
+B3.10,B,Abusi nei gruppi religiosi: riconoscerli,2,2,2,B3.8

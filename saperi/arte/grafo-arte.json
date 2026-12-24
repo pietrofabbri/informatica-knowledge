@@ -1,0 +1,1197 @@
+{
+ "mappa": "arte",
+ "nome": "Arte e immagine",
+ "codice": "art",
+ "versione": "0.1.0",
+ "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
+ "gruppi": [
+  {
+   "nome": "Guardare",
+   "aree": {
+    "A": "Guardare"
+   }
+  },
+  {
+   "nome": "Storie dell'arte",
+   "aree": {
+    "B": "Storie dell'arte"
+   }
+  }
+ ],
+ "rami": {
+  "A1": "L'opera",
+  "A2": "Tecniche e tutela",
+  "B1": "Tradizioni",
+  "B2": "Moderno e contemporaneo",
+  "B3": "Fotografia, cinema, architettura, grafica"
+ },
+ "nodi": [
+  {
+   "id": "A1.1",
+   "area": "A",
+   "titolo": "Descrivere prima di giudicare",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-arte-A.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.2",
+   "area": "A",
+   "titolo": "Leggere un'opera: soggetto, forma, contesto",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "cla:V3.4",
+    "con:S4.4",
+    "con:S6.1",
+    "fil:U1.3",
+    "psi:S4.5"
+   ]
+  },
+  {
+   "id": "A1.3",
+   "area": "A",
+   "titolo": "Punto, linea, superficie",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.4",
+   "area": "A",
+   "titolo": "Colore, luce, contrasto",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [
+    "med:A3.2"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "con:S4.6",
+    "inf:Q8.6",
+    "psi:E2.2"
+   ]
+  },
+  {
+   "id": "A1.5",
+   "area": "A",
+   "titolo": "Colori complementari e contrasti: Itten",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-A.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "psi:E2.2"
+   ]
+  },
+  {
+   "id": "A1.6",
+   "area": "A",
+   "titolo": "Composizione e prospettiva",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-A.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [
+    "mat:A2.7"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "con:S8.1",
+    "psi:E2.4"
+   ]
+  },
+  {
+   "id": "A1.7",
+   "area": "A",
+   "titolo": "Una prospettiva non è l'unica: altri modi di rendere lo spazio",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-A.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "psi:E2.4"
+   ]
+  },
+  {
+   "id": "A1.8",
+   "area": "A",
+   "titolo": "Icona, simbolo, allegoria",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "cla:U1.8",
+    "con:B5.6",
+    "con:O2.10",
+    "lin:A3.2"
+   ]
+  },
+  {
+   "id": "A1.9",
+   "area": "A",
+   "titolo": "Iconografia: riconoscere una storia dagli attributi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-A.md",
+   "prereq_espansi": [
+    "A1.8"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "cla:V3.4"
+   ]
+  },
+  {
+   "id": "A1.10",
+   "area": "A",
+   "titolo": "Iconologia: Warburg e Panofsky",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-A.md",
+   "prereq_espansi": [
+    "A1.9"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "fil:U1.11"
+   ]
+  },
+  {
+   "id": "A2.1",
+   "area": "A",
+   "titolo": "Materiali e tecniche; restauro",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [
+    "chi:C1.5"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "cla:V3.3",
+    "con:S6.6",
+    "fil:U1.8"
+   ]
+  },
+  {
+   "id": "A2.2",
+   "area": "A",
+   "titolo": "Affresco, tempera, olio",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-A.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "cla:V3.3"
+   ]
+  },
+  {
+   "id": "A2.3",
+   "area": "A",
+   "titolo": "Scolpire, modellare, fondere",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-A.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "cla:V3.2"
+   ]
+  },
+  {
+   "id": "A2.4",
+   "area": "A",
+   "titolo": "Xilografia, incisione, manifesto",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-A.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "cla:W1.1"
+   ]
+  },
+  {
+   "id": "A2.5",
+   "area": "A",
+   "titolo": "Falsi d'arte: come si scoprono",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-A.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [
+    "fis:B2.3"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "cla:V3.11"
+   ]
+  },
+  {
+   "id": "A2.6",
+   "area": "A",
+   "titolo": "Musei: scegliere, mostrare, raccontare",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "cla:V3.11",
+    "con:S6.10",
+    "fil:U1.11"
+   ]
+  },
+  {
+   "id": "B1.1",
+   "area": "B",
+   "titolo": "Immagini nelle grotte",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [
+    "sto:B1.1"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.2",
+   "area": "B",
+   "titolo": "Arte antica: egizi, greci, romani",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.2",
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "A1.2",
+    "B1.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [
+    "sto:B1.5"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.3",
+   "area": "B",
+   "titolo": "Arte sacra: a che cosa servivano le immagini",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "A1.8"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "cla:V3.2",
+    "con:D1.3",
+    "con:O2.10",
+    "fil:U1.11"
+   ]
+  },
+  {
+   "id": "B1.4",
+   "area": "B",
+   "titolo": "Religioni senza immagini",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "con:N1.5",
+    "con:Q1.2"
+   ]
+  },
+  {
+   "id": "B1.5",
+   "area": "B",
+   "titolo": "Romanico, gotico, mosaici",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.6",
+   "area": "B",
+   "titolo": "Rinascimento e idea di artista",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.6",
+    "B1.2",
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "A1.6",
+    "B1.2",
+    "B1.5"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "cla:W2.2",
+    "fil:C3.1"
+   ]
+  },
+  {
+   "id": "B1.7",
+   "area": "B",
+   "titolo": "Barocco e Seicento",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "B1.6"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "con:P3.3"
+   ]
+  },
+  {
+   "id": "B1.8",
+   "area": "B",
+   "titolo": "Calligrafia: scrivere come arte",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "con:I4.2",
+    "sin:E1.8"
+   ]
+  },
+  {
+   "id": "B1.9",
+   "area": "B",
+   "titolo": "Pittura e giardini in Asia orientale",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "con:I4.2",
+    "con:I4.4",
+    "sin:E1.6"
+   ]
+  },
+  {
+   "id": "B1.10",
+   "area": "B",
+   "titolo": "Arte indiana e buddhista",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [
+    "sto:B2.2"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "con:D1.3",
+    "con:G4.5"
+   ]
+  },
+  {
+   "id": "B1.11",
+   "area": "B",
+   "titolo": "Maschere e sculture africane: contesto d'uso",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [
+    "ant:C2.3"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "fil:U1.11"
+   ]
+  },
+  {
+   "id": "B1.12",
+   "area": "B",
+   "titolo": "Mandala e yantra: immagini da usare",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "B1.10"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "con:B5.6"
+   ]
+  },
+  {
+   "id": "B2.1",
+   "area": "B",
+   "titolo": "Impressionisti e postimpressionisti",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.2",
+   "area": "B",
+   "titolo": "Dal realismo all'astrazione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "con:S4.6",
+    "con:S6.4",
+    "fil:U1.5"
+   ]
+  },
+  {
+   "id": "B2.3",
+   "area": "B",
+   "titolo": "Cubismo, futurismo, dada, surrealismo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "B2.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "fil:U1.5"
+   ]
+  },
+  {
+   "id": "B2.4",
+   "area": "B",
+   "titolo": "Un orinatoio al museo: Duchamp",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "B2.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "fil:U1.5"
+   ]
+  },
+  {
+   "id": "B2.5",
+   "area": "B",
+   "titolo": "Arte che è gesto, luogo, tempo",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "B2.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "con:S6.4",
+    "con:S6.5",
+    "inf:Q14.5"
+   ]
+  },
+  {
+   "id": "B2.6",
+   "area": "B",
+   "titolo": "Artiste dimenticate",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "B1.6"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "fil:T3.2"
+   ]
+  },
+  {
+   "id": "B2.7",
+   "area": "B",
+   "titolo": "Arte astratta e spiritualità: Kandinskij, af Klint",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "B2.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "con:S6.4"
+   ]
+  },
+  {
+   "id": "B2.8",
+   "area": "B",
+   "titolo": "Arte nel paesaggio e arte pubblica",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "B2.5"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "con:S6.5"
+   ]
+  },
+  {
+   "id": "B3.1",
+   "area": "B",
+   "titolo": "Fotografia: scegliere, inquadrare, credere",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "con:S4.8",
+    "con:W5.6",
+    "inf:U7.5"
+   ]
+  },
+  {
+   "id": "B3.2",
+   "area": "B",
+   "titolo": "Fotografie famose e la loro verità",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "B3.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "inf:U7.5"
+   ]
+  },
+  {
+   "id": "B3.3",
+   "area": "B",
+   "titolo": "Cinema: inquadratura, montaggio, durata",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "B3.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [
+    "let:A1.3"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "cla:W2.7",
+    "con:S4.10",
+    "psi:S4.10"
+   ]
+  },
+  {
+   "id": "B3.4",
+   "area": "B",
+   "titolo": "Muto, neorealismo, animazione",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "B3.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "cla:W2.7"
+   ]
+  },
+  {
+   "id": "B3.5",
+   "area": "B",
+   "titolo": "Fumetto: tempo dentro le vignette",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [
+    "let:A1.2"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "psi:E2.10"
+   ]
+  },
+  {
+   "id": "B3.6",
+   "area": "B",
+   "titolo": "Architettura: spazio, luce, percorso",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "cla:V3.5",
+    "con:B7.6",
+    "con:S8.1",
+    "psi:Q4.8"
+   ]
+  },
+  {
+   "id": "B3.7",
+   "area": "B",
+   "titolo": "Spazi sacri: tempio, chiesa, moschea, pagoda",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B3.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "B3.6"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [
+    "rel:A1.1"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "con:S8.1"
+   ]
+  },
+  {
+   "id": "B3.8",
+   "area": "B",
+   "titolo": "Architettura moderna: Bauhaus e Le Corbusier",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B3.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "B3.6"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "con:B7.6"
+   ]
+  },
+  {
+   "id": "B3.9",
+   "area": "B",
+   "titolo": "Design: forma, funzione, uso",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "inf:Q8.6"
+   ]
+  }
+ ]
+}

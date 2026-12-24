@@ -46,12 +46,11 @@
 
 ## V6 Pubblica amministrazione digitale
 - **V6.1** Servizi pubblici digitali; il piano triennale per l'informatica nella PA · [2] · ⟵ U4.10
-- **V6.2** Identità e domicilio digitale (SPID, CIE, PEC) · [1–2] · ⟵ N5.5
-- **V6.3** PagoPA e app IO · [1–2] · ⟵ V6.2
+- **V6.3** PagoPA e app IO · [1–2] · ⟵ N5.5
 - **V6.4** Interoperabilità fra amministrazioni (API, piattaforma PDND) · [3] · ⟵ V6.1, K7.3
 - **V6.5** Il registro elettronico e il digitale nella scuola · [1] · ⟵ —
 - **V6.6** Open government e trasparenza · [2] · ⟵ V6.1, L10.1
-- **V6.7** Portafogli digitali: IT-Wallet e portafoglio europeo di identità digitale (EUDI) · [2] · ⟵ V6.2 · (v1.2, aggiornamento 2026)
+- **V6.7** Portafogli digitali: IT-Wallet e portafoglio europeo di identità digitale (EUDI) · [2] · ⟵ N5.5 · (v1.2, aggiornamento 2026)
 - **V6.8** Sanità digitale: fascicolo sanitario elettronico, telemedicina, spazio europeo dei dati sanitari · [2–3] · ⟵ V6.1 · (v1.2, aggiornamento 2026)
 
 ## V7 Architettura d'impresa e governance IT

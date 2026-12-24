@@ -1,0 +1,1632 @@
+{
+ "mappa": "matematica",
+ "nome": "Matematica",
+ "codice": "mat",
+ "versione": "0.1.0",
+ "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
+ "gruppi": [
+  {
+   "nome": "Geometria e spazio",
+   "aree": {
+    "A": "Geometria e spazio"
+   }
+  },
+  {
+   "nome": "Numeri e strutture",
+   "aree": {
+    "B": "Numeri e strutture"
+   }
+  },
+  {
+   "nome": "Misura, caso, modelli",
+   "aree": {
+    "C": "Misura, caso, modelli"
+   }
+  }
+ ],
+ "rami": {
+  "A1": "Figure e misure",
+  "A2": "Coordinate e trasformazioni",
+  "A3": "Spazi più astratti",
+  "B1": "I numeri e la loro storia",
+  "B2": "Strutture algebriche",
+  "C1": "Contare e misurare",
+  "C2": "Il caso",
+  "C3": "Modelli"
+ },
+ "nodi": [
+  {
+   "id": "A1.1",
+   "area": "A",
+   "titolo": "Punti, rette, piani: da che cosa si parte",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.2",
+   "area": "A",
+   "titolo": "Geometria euclidea: punti, rette, angoli, triangoli",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:V3.1",
+    "cla:V4.1",
+    "cla:V4.3",
+    "inf:Q1.8",
+    "inf:S12.3",
+    "log:F1.8"
+   ]
+  },
+  {
+   "id": "A1.3",
+   "area": "A",
+   "titolo": "Rette parallele e angoli",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.4",
+   "area": "A",
+   "titolo": "Figure uguali: i criteri per i triangoli",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.5",
+   "area": "A",
+   "titolo": "Perimetri e aree",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.6",
+   "area": "A",
+   "titolo": "Teorema di Pitagora",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A1.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.7",
+   "area": "A",
+   "titolo": "Triangoli simili: misurare ciò che non si raggiunge",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [
+    "inf:A1.1.3"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.8",
+   "area": "A",
+   "titolo": "Similitudine, proporzioni, rapporto aureo",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A1.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:V3.1",
+    "con:S8.1",
+    "inf:A4.2.5",
+    "inf:Q2.3"
+   ]
+  },
+  {
+   "id": "A1.9",
+   "area": "A",
+   "titolo": "Circonferenza, cerchio e pi greco",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A1.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.10",
+   "area": "A",
+   "titolo": "Cerchio, sfera, longitudine e latitudine",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A1.9"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:V4.3",
+    "cla:V4.4",
+    "con:R6.6",
+    "inf:S6.1"
+   ]
+  },
+  {
+   "id": "A1.11",
+   "area": "A",
+   "titolo": "Volumi: prismi, coni, sfera",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A1.9"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:V4.2"
+   ]
+  },
+  {
+   "id": "A1.12",
+   "area": "A",
+   "titolo": "Coniche: ellisse, parabola, iperbole",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.9",
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A1.9",
+    "A2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.13",
+   "area": "A",
+   "titolo": "Seno, coseno, tangente: dai triangoli alle onde",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.7",
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A1.6",
+    "A1.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "inf:S5.5"
+   ]
+  },
+  {
+   "id": "A1.14",
+   "area": "A",
+   "titolo": "Costruzioni con riga e compasso",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A1.9"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:V4.1"
+   ]
+  },
+  {
+   "id": "A1.15",
+   "area": "A",
+   "titolo": "Tre problemi impossibili: quadrare il cerchio e gli altri",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A1.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A1.14"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.1",
+   "area": "A",
+   "titolo": "Piano cartesiano: punti come numeri",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [
+    "inf:A1.1.2"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.2",
+   "area": "A",
+   "titolo": "Rette e parabole come equazioni",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [
+    "inf:A1.5.2"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "inf:S1.10"
+   ]
+  },
+  {
+   "id": "A2.3",
+   "area": "A",
+   "titolo": "Traslazioni, rotazioni, riflessioni",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.4",
+   "area": "A",
+   "titolo": "Simmetrie e trasformazioni",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A2.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:B11.6",
+    "inf:Q1.4",
+    "log:H1.7"
+   ]
+  },
+  {
+   "id": "A2.5",
+   "area": "A",
+   "titolo": "Tassellazioni e motivi ripetuti",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A2.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.6",
+   "area": "A",
+   "titolo": "Gruppi di simmetria: contare le simmetrie",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A2.5"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [
+    "inf:A4.4.1"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.7",
+   "area": "A",
+   "titolo": "Prospettiva: proiettare lo spazio su un piano",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A1.8"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "inf:Q2.3",
+    "psi:E2.4"
+   ]
+  },
+  {
+   "id": "A3.1",
+   "area": "A",
+   "titolo": "Assiomi e modelli in geometria: da Euclide a Hilbert",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [
+    "inf:A2.3.1"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.2",
+   "area": "A",
+   "titolo": "Postulato delle parallele e geometrie curve",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A3.1",
+    "A3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A3.1",
+    "A3.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "fil:K3.10",
+    "log:F1.9"
+   ]
+  },
+  {
+   "id": "A3.3",
+   "area": "A",
+   "titolo": "Geometria sulla sfera: triangoli con più di 180 gradi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.10",
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A1.10",
+    "A1.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.4",
+   "area": "A",
+   "titolo": "Distanza e spazi metrici",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "log:H6.4",
+    "log:J8.1"
+   ]
+  },
+  {
+   "id": "A3.5",
+   "area": "A",
+   "titolo": "Intorni e insiemi aperti sulla retta e nel piano",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A3.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A3.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [
+    "inf:A6.1.4"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.6",
+   "area": "A",
+   "titolo": "Superfici e curvatura: l'idea di varietà",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "A3.2",
+    "A3.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A3.2",
+    "A3.7"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.7",
+   "area": "A",
+   "titolo": "Topologia: aperti, continuità, compattezza",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A3.5",
+    "A3.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A3.5",
+    "A3.8"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "log:H4.1",
+    "log:J8.1",
+    "log:K1.5",
+    "log:K3.5",
+    "log:L6.5",
+    "log:N1.7"
+   ]
+  },
+  {
+   "id": "A3.8",
+   "area": "A",
+   "titolo": "Forme che si deformano: buchi, nodi, nastro di Möbius",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A2.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.1",
+   "area": "B",
+   "titolo": "Contare: tacche, dita, basi diverse da dieci",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-matematica-B.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.2",
+   "area": "B",
+   "titolo": "Zero come numero e come cifra",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-B.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [
+    "inf:B2.1.1"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "inf:B2.1.7",
+    "lin:P2.8",
+    "san:I2.8"
+   ]
+  },
+  {
+   "id": "B1.3",
+   "area": "B",
+   "titolo": "Frazioni e proporzioni nella vita di ogni giorno",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-matematica-B.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [
+    "inf:A1.1.3"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.4",
+   "area": "B",
+   "titolo": "Percentuali: aumenti, sconti, trappole",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-B.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.5",
+   "area": "B",
+   "titolo": "La scoperta degli irrazionali",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-B.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [
+    "inf:A1.1.4"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.6",
+   "area": "B",
+   "titolo": "Induzione e numeri naturali: l'idea",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-matematica-B.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [
+    "inf:A1.1.1"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "log:F3.1",
+    "log:J4.1",
+    "psi:M2.15"
+   ]
+  },
+  {
+   "id": "B1.7",
+   "area": "B",
+   "titolo": "Infinito potenziale e infinito in atto",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-B.md",
+   "prereq_espansi": [
+    "B1.6"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [
+    "inf:A3.4.1"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.8",
+   "area": "B",
+   "titolo": "Infinitesimi: dall'idea antica all'analisi",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-B.md",
+   "prereq_espansi": [
+    "B1.7"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [
+    "inf:A6.1.3"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:V4.2",
+    "fil:B1.6",
+    "log:H2.5"
+   ]
+  },
+  {
+   "id": "B2.1",
+   "area": "B",
+   "titolo": "Radici di un polinomio e fattorizzazione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-matematica-B.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [
+    "inf:A1.5.4"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.2",
+   "area": "B",
+   "titolo": "Gruppi: esempi da permutazioni e figure",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-B.md",
+   "prereq_espansi": [
+    "A2.6"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [
+    "inf:A4.1.2"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.3",
+   "area": "B",
+   "titolo": "Presentare un gruppo con generatori e relazioni",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "B2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-B.md",
+   "prereq_espansi": [
+    "B2.2"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [
+    "inf:A4.4.2"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "log:I3.4"
+   ]
+  },
+  {
+   "id": "B2.4",
+   "area": "B",
+   "titolo": "Anelli, ideali, polinomi",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-B.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [
+    "inf:A4.4.3"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "log:H3.4",
+    "log:H6.3",
+    "log:K1.4"
+   ]
+  },
+  {
+   "id": "B2.5",
+   "area": "B",
+   "titolo": "Estensioni di campi: aggiungere una radice",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "B2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-B.md",
+   "prereq_espansi": [
+    "B2.4"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.6",
+   "area": "B",
+   "titolo": "Numeri algebrici e trascendenti; equazioni diofantee",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A1.15",
+    "B1.5",
+    "B2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-B.md",
+   "prereq_espansi": [
+    "A1.15",
+    "B1.5",
+    "B2.5"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "log:H6.2",
+    "log:I3.5"
+   ]
+  },
+  {
+   "id": "B2.7",
+   "area": "B",
+   "titolo": "Numeri p-adici",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "B2.6",
+    "B2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-B.md",
+   "prereq_espansi": [
+    "B2.6",
+    "B2.9"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "log:H6.3"
+   ]
+  },
+  {
+   "id": "B2.8",
+   "area": "B",
+   "titolo": "Lunghezza e angolo in uno spazio vettoriale",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A3.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-B.md",
+   "prereq_espansi": [
+    "A3.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [
+    "inf:A5.2.1"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.9",
+   "area": "B",
+   "titolo": "Successioni di Cauchy e spazi completi",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A3.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-B.md",
+   "prereq_espansi": [
+    "A3.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [
+    "inf:A6.1.5"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.10",
+   "area": "B",
+   "titolo": "Spazi vettoriali con prodotto scalare di dimensione infinita",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "B2.8",
+    "B2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-B.md",
+   "prereq_espansi": [
+    "B2.8",
+    "B2.9"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [
+    "inf:A5.2.1"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "inf:C15.5",
+    "log:K2.5",
+    "log:O5.1"
+   ]
+  },
+  {
+   "id": "C1.1",
+   "area": "C",
+   "titolo": "Combinatoria e giochi con le parole",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [
+    "inf:A4.1.1"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:N2.11",
+    "lin:T4.6",
+    "san:K1.6"
+   ]
+  },
+  {
+   "id": "C1.2",
+   "area": "C",
+   "titolo": "Stimare un ordine di grandezza",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [
+    "inf:A1.1.5"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.3",
+   "area": "C",
+   "titolo": "Misurare: errori e cifre significative",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [
+    "inf:A1.1.4"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.4",
+   "area": "C",
+   "titolo": "Dall'area alla misura: insiemi di misura nulla",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A3.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "A3.5"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [
+    "inf:A6.3.1"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.5",
+   "area": "C",
+   "titolo": "Misura e probabilità: perché non tutto si può misurare",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "C1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "C1.4"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [
+    "inf:A7.2.2"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "log:I4.6",
+    "log:J5.7",
+    "log:J8.3"
+   ]
+  },
+  {
+   "id": "C2.1",
+   "area": "C",
+   "titolo": "Caso e previsione: perché il passato non aiuta il dado",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [
+    "inf:A7.2.1"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.2",
+   "area": "C",
+   "titolo": "Rischio e frequenze naturali",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.4",
+    "C2.1",
+    "C2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "B1.4",
+    "C2.1",
+    "C2.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [
+    "inf:A7.1.2"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "psi:I3.15",
+    "psi:I3.5",
+    "psi:T1.10"
+   ]
+  },
+  {
+   "id": "C2.3",
+   "area": "C",
+   "titolo": "Grafici che ingannano",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [
+    "inf:A7.1.2"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.4",
+   "area": "C",
+   "titolo": "Ritorno verso la media",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "C2.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [
+    "inf:A7.1.4"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.5",
+   "area": "C",
+   "titolo": "Campione e margine d'errore, senza formule",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [
+    "inf:A7.1.1"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.1",
+   "area": "C",
+   "titolo": "Grandezze che crescono insieme: lineare e non lineare",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.1",
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "A2.1",
+    "B1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.2",
+   "area": "C",
+   "titolo": "Modelli matematici: che cosa si trascura",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.2",
+    "C1.3",
+    "C3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "C1.2",
+    "C1.3",
+    "C3.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [
+    "inf:A6.4.1"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "fil:P1.7",
+    "inf:S1.1",
+    "psi:W3.6"
+   ]
+  },
+  {
+   "id": "C3.3",
+   "area": "C",
+   "titolo": "Raddoppi e dimezzamenti",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [
+    "inf:A1.2.4"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.4",
+   "area": "C",
+   "titolo": "Equilibrio stabile e instabile",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "C3.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "inf:R4.7"
+   ]
+  },
+  {
+   "id": "C3.5",
+   "area": "C",
+   "titolo": "Cercare il massimo: scelte con un vincolo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "A2.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "inf:A9.2.4"
+   ]
+  }
+ ]
+}

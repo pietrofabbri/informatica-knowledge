@@ -1,0 +1,39 @@
+id,area,titolo,liv_min,liv_max,profondita,prerequisiti_diretti
+A1.1,A,"Educare, istruire, formare",1,1,0,
+A1.2,A,A che cosa serve la scuola,1,2,1,A1.1
+A1.3,A,"Prima dell'attivismo: Comenio, Rousseau, Pestalozzi",2,2,2,A1.2
+A1.4,A,"Attivismo: Dewey, Montessori, Freinet",2,2,3,A1.3
+A1.5,A,Dewey: esperienza e democrazia,2,2,4,A1.4
+A1.6,A,Montessori: ambiente e autonomia,2,2,4,A1.4
+A1.7,A,"Don Milani, Freire: parola e uguaglianza",2,2,2,A1.2
+A1.8,A,Freinet e la cooperazione educativa,2,2,4,A1.4
+A1.9,A,Descolarizzare? Illich e le critiche alla scuola,2,3,3,A1.7
+A2.1,A,Dalla legge Casati alla scuola media unica,2,2,0,
+A2.2,A,Come è organizzata la scuola italiana,1,2,0,
+A2.3,A,"Chi decide a scuola: collegio, consiglio, famiglie",2,2,1,A2.2 A2.1
+A2.4,A,"Curricolo, competenze, Indicazioni nazionali",2,3,2,A1.2
+A2.5,A,Competenza: una parola discussa,2,3,3,A2.4
+A2.6,A,Inclusione: dalle classi speciali alla scuola di tutti,2,2,2,A1.2
+A2.7,A,Piani personalizzati: a che cosa servono,2,2,3,A2.6
+A2.8,A,Progettare per tutti fin dall'inizio,2,3,6,A2.6 B1.2
+A2.9,A,Chi lascia la scuola,2,2,1,A2.2
+B1.1,B,Scrivere un obiettivo che si possa verificare,2,2,3,A2.4
+B1.2,B,"Obiettivi, attività, verifica: tenerli insieme",2,2,5,B1.3
+B1.3,B,Prerequisiti: che cosa bisogna già sapere,2,2,4,B1.1
+B1.4,B,Sostegno che si toglie a poco a poco,2,2,5,B1.3
+B1.5,B,Unire materie diverse senza forzature,2,2,6,B1.2
+B1.6,B,Partire da un problema,2,2,6,B1.2
+B2.1,B,"Lezione, laboratorio, discussione",2,2,7,A1.8 B1.4 B1.6 B2.2
+B2.2,B,"Spiegare bene: esempi, controesempi, passi",2,2,6,B1.2
+B2.3,B,Domande in classe: aspettare la risposta,2,2,8,B2.1
+B2.4,B,Lavoro di gruppo che funziona,2,2,8,B2.1
+B2.5,B,Clima di classe e gestione dei conflitti,2,2,8,B2.1
+B2.6,B,"Corpo, pause, movimento a scuola",1,1,0,
+B3.1,B,Valutare: a che serve un voto,2,2,6,B1.2
+B3.2,B,Feedback: dire che cosa fare dopo,2,2,7,B3.1
+B3.3,B,Griglie di valutazione,2,2,7,B3.1
+B3.4,B,Prove INVALSI e PISA: che cosa misurano,2,3,7,B3.1
+B3.5,B,Far valutare a chi impara il proprio lavoro,2,2,8,B3.2
+B4.1,B,Educazione civica: temi e metodo,1,2,0,
+B4.2,B,Discutere temi divisivi senza indottrinare,2,2,9,B4.1 B2.3
+B4.3,B,Agenda 2030: usarla senza slogan,1,2,1,B4.1

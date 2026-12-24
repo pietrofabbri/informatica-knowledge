@@ -1,0 +1,700 @@
+{
+ "mappa": "chimica",
+ "nome": "Chimica",
+ "codice": "chi",
+ "versione": "0.1.0",
+ "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
+ "gruppi": [
+  {
+   "nome": "Le sostanze",
+   "aree": {
+    "A": "Le sostanze"
+   }
+  },
+  {
+   "nome": "Le trasformazioni",
+   "aree": {
+    "B": "Le trasformazioni"
+   }
+  },
+  {
+   "nome": "Materiali e pericoli",
+   "aree": {
+    "C": "Materiali e pericoli"
+   }
+  }
+ ],
+ "rami": {
+  "A1": "Dal miscuglio all'atomo",
+  "A2": "Legami e proprietà",
+  "B1": "Reazioni",
+  "B2": "Chimica della vita",
+  "C1": "Materiali",
+  "C2": "Pericoli"
+ },
+ "nodi": [
+  {
+   "id": "A1.1",
+   "area": "A",
+   "titolo": "Miscugli e sostanze pure: separare",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-chimica-A.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.2",
+   "area": "A",
+   "titolo": "Elementi e composti",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.3",
+   "area": "A",
+   "titolo": "Tavola periodica: leggere le famiglie",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [
+    "fis:C1.2"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.4",
+   "area": "A",
+   "titolo": "Atomi, legami, molecole",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-A.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "inf:S4.1"
+   ]
+  },
+  {
+   "id": "A1.5",
+   "area": "A",
+   "titolo": "Isotopi: atomi uguali, pesi diversi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-A.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:V1.7"
+   ]
+  },
+  {
+   "id": "A2.1",
+   "area": "A",
+   "titolo": "Legame ionico, covalente, metallico",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-A.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.2",
+   "area": "A",
+   "titolo": "L'acqua: una molecola fuori dal comune",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-A.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.3",
+   "area": "A",
+   "titolo": "Soluzioni e concentrazione",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-A.md",
+   "prereq_espansi": [
+    "A2.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [
+    "mat:B1.4"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.4",
+   "area": "A",
+   "titolo": "Simile scioglie simile: grassi, acqua, sapone",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.2",
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-A.md",
+   "prereq_espansi": [
+    "A2.1",
+    "A2.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.1",
+   "area": "B",
+   "titolo": "Nulla si crea: bilanciare una reazione",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-B.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.2",
+   "area": "B",
+   "titolo": "Reazioni; acidi e basi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.1",
+    "A2.3",
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-B.md",
+   "prereq_espansi": [
+    "A2.1",
+    "A2.3",
+    "B1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.3",
+   "area": "B",
+   "titolo": "Ossidazione: ruggine, combustione, pile",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-B.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.4",
+   "area": "B",
+   "titolo": "Reazioni che danno o chiedono energia; catalizzatori",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-B.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.5",
+   "area": "B",
+   "titolo": "Gas che si respirano: ossigeno, anidride carbonica, idrocarburi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-B.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:U2.4",
+    "con:L6.5"
+   ]
+  },
+  {
+   "id": "B2.1",
+   "area": "B",
+   "titolo": "Il carbonio e le molecole organiche",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-B.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.2",
+   "area": "B",
+   "titolo": "Zuccheri, grassi, proteine",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-B.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.3",
+   "area": "B",
+   "titolo": "Fermentazioni: pane, vino, formaggio",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-B.md",
+   "prereq_espansi": [
+    "B2.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [
+    "bio:A3.2"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.4",
+   "area": "B",
+   "titolo": "Molecole che si odorano",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-B.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "psi:E3.4"
+   ]
+  },
+  {
+   "id": "C1.1",
+   "area": "C",
+   "titolo": "Metalli, leghe, estrazione",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-C.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:V1.9",
+    "inf:U6.3"
+   ]
+  },
+  {
+   "id": "C1.2",
+   "area": "C",
+   "titolo": "Calce, cemento, malte",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-C.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:V3.6"
+   ]
+  },
+  {
+   "id": "C1.3",
+   "area": "C",
+   "titolo": "Vetro e ceramica",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-C.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:V3.4",
+    "inf:C14.3"
+   ]
+  },
+  {
+   "id": "C1.4",
+   "area": "C",
+   "titolo": "Plastica e altri polimeri",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-C.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "inf:C18.4"
+   ]
+  },
+  {
+   "id": "C1.5",
+   "area": "C",
+   "titolo": "Pigmenti e coloranti",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-C.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [
+    "fis:B2.2"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:V3.3"
+   ]
+  },
+  {
+   "id": "C1.6",
+   "area": "C",
+   "titolo": "Come si degradano carta, colori, pietra",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.3",
+    "C1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-C.md",
+   "prereq_espansi": [
+    "B1.3",
+    "C1.5"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:W1.8",
+    "inf:L13.4",
+    "san:M2.3"
+   ]
+  },
+  {
+   "id": "C2.1",
+   "area": "C",
+   "titolo": "Leggere le etichette di pericolo",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-chimica-C.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.2",
+   "area": "C",
+   "titolo": "Piombo e altre sostanze tossiche",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.1",
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-C.md",
+   "prereq_espansi": [
+    "C1.1",
+    "C2.1"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:T4.2",
+    "psi:D1.13"
+   ]
+  },
+  {
+   "id": "C2.3",
+   "area": "C",
+   "titolo": "Inquinanti dell'aria, dell'acqua, del suolo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.5",
+    "C2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-C.md",
+   "prereq_espansi": [
+    "B1.5",
+    "C2.2"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "psi:D1.13"
+   ]
+  }
+ ]
+}

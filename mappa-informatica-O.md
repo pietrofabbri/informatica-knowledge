@@ -19,7 +19,7 @@
 ### O2.1 Ricerca nello spazio degli stati
 - **O2.1.1** Problemi come spazi di stati · [2] · ⟵ O1.5, A4.3.1
 - **O2.1.2** Ricerca non informata: in ampiezza, in profondità, a costo uniforme · [2–3] · ⟵ O2.1.1, E7.3.1, E7.3.2
-- **O2.1.3** Ricerca informata: euristiche e A* · [3] · ⟵ O2.1.2, E7.3.9
+- **O2.1.3** Ricerca informata: euristiche ammissibili e algoritmo A* · [3] · ⟵ O2.1.2, E7.3.4
 - **O2.1.4** Ricerca locale · [3] · ⟵ O2.1.1, A9.3.1
 
 ### O2.2 Giochi
@@ -165,7 +165,6 @@
 
 ## O10 Etica e diritto dell'IA
 - **O10.1** Rischi e benefici dell'IA per la società · [1–2] · ⟵ O1.6
-- **O10.2** Equità, bias e discriminazione algoritmica · [2–3] · ⟵ O4.3.6
 - **O10.3** Trasparenza e responsabilità dei sistemi di IA · [2–3] · ⟵ O10.1, U3.3
 - **O10.4** L'AI Act in pratica: classificare un sistema · [3] · ⟵ U4.8
 - **O10.5** IA, lavoro, creatività, diritto d'autore · [2–3] · ⟵ O10.1, U4.3

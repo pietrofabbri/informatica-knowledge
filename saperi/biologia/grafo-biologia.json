@@ -1,0 +1,1276 @@
+{
+ "mappa": "biologia",
+ "nome": "Biologia",
+ "codice": "bio",
+ "versione": "0.1.0",
+ "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
+ "gruppi": [
+  {
+   "nome": "Com'è fatto un vivente",
+   "aree": {
+    "A": "Com'è fatto un vivente"
+   }
+  },
+  {
+   "nome": "Evoluzione",
+   "aree": {
+    "B": "Evoluzione"
+   }
+  },
+  {
+   "nome": "Vivere insieme",
+   "aree": {
+    "C": "Vivere insieme"
+   }
+  }
+ ],
+ "rami": {
+  "A1": "La cellula",
+  "A2": "Ereditare",
+  "A3": "Regni e relazioni",
+  "B1": "Come cambia la vita",
+  "B2": "La nostra specie",
+  "C1": "Ecologia",
+  "C2": "Animali che si comportano"
+ },
+ "nodi": [
+  {
+   "id": "A1.1",
+   "area": "A",
+   "titolo": "Che cosa distingue un vivente",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.2",
+   "area": "A",
+   "titolo": "Vedere il piccolo: la scoperta delle cellule",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [
+    "fis:B2.3"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.3",
+   "area": "A",
+   "titolo": "Cellula e organismi",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1",
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A1.1",
+    "A1.2"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [
+    "chi:A1.4"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "fil:P3.4",
+    "inf:S2.1.1"
+   ]
+  },
+  {
+   "id": "A1.4",
+   "area": "A",
+   "titolo": "Membrana: ciò che entra e ciò che esce",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [
+    "chi:A2.4"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.5",
+   "area": "A",
+   "titolo": "Enzimi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [
+    "chi:B2.2",
+    "chi:B1.4"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.6",
+   "area": "A",
+   "titolo": "Respirazione cellulare e fotosintesi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A1.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [
+    "chi:B1.5"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.7",
+   "area": "A",
+   "titolo": "Una cellula si divide",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.8",
+   "area": "A",
+   "titolo": "Che cosa mantiene in vita: ricambio e omeostasi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "fil:P3.4",
+    "inf:R13.3",
+    "psi:L1.2"
+   ]
+  },
+  {
+   "id": "A1.9",
+   "area": "A",
+   "titolo": "Dalle cellule ai tessuti",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.1",
+   "area": "A",
+   "titolo": "I piselli di Mendel: probabilità e caratteri",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [
+    "mat:C2.1"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.2",
+   "area": "A",
+   "titolo": "Sessi, gameti, meiosi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A1.7"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.3",
+   "area": "A",
+   "titolo": "Ereditarietà: da Mendel ai geni",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.1",
+    "A2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A2.1",
+    "A2.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "inf:S2.1.3",
+    "psi:D1.10"
+   ]
+  },
+  {
+   "id": "A2.4",
+   "area": "A",
+   "titolo": "Mutazioni: errori, neutre o utili",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A2.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [
+    "inf:S2.1.3"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "inf:O8.1"
+   ]
+  },
+  {
+   "id": "A2.5",
+   "area": "A",
+   "titolo": "Un carattere, molti geni e un ambiente",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A2.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.6",
+   "area": "A",
+   "titolo": "Dall'uovo fecondato all'embrione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A2.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "psi:M2.1"
+   ]
+  },
+  {
+   "id": "A3.1",
+   "area": "A",
+   "titolo": "Dare un nome ai viventi: specie e classificazione",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.2",
+   "area": "A",
+   "titolo": "Funghi, lieviti e microbi utili",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.3",
+   "area": "A",
+   "titolo": "Batteri, virus, parassiti",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A3.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:S2.10",
+    "psi:D5.8"
+   ]
+  },
+  {
+   "id": "A3.4",
+   "area": "A",
+   "titolo": "Microbiota: i batteri che abitano in noi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A3.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "psi:D5.8"
+   ]
+  },
+  {
+   "id": "A3.5",
+   "area": "A",
+   "titolo": "Piante: crescere, seminare, curare",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:S7.7",
+    "lin:T2.6"
+   ]
+  },
+  {
+   "id": "A3.6",
+   "area": "A",
+   "titolo": "Fiori, semi, impollinatori",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A3.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A3.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.1",
+   "area": "B",
+   "titolo": "Prove dell'evoluzione",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-B.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [
+    "geo:A1.5",
+    "geo:A1.8"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "fil:E2.4",
+    "psi:A2.8"
+   ]
+  },
+  {
+   "id": "B1.2",
+   "area": "B",
+   "titolo": "Darwin e Wallace: come nacque l'idea",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-B.md",
+   "prereq_espansi": [
+    "A3.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.3",
+   "area": "B",
+   "titolo": "\"Il più forte\" e altri fraintendimenti",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-B.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "fil:Q1.6"
+   ]
+  },
+  {
+   "id": "B1.4",
+   "area": "B",
+   "titolo": "Selezione naturale, deriva, adattamento",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-B.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "fil:P3.5",
+    "fil:Q1.6",
+    "inf:O8.1",
+    "psi:A4.7"
+   ]
+  },
+  {
+   "id": "B1.5",
+   "area": "B",
+   "titolo": "Come nasce una specie",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-B.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.6",
+   "area": "B",
+   "titolo": "Selezione sessuale",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-B.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "psi:A4.7"
+   ]
+  },
+  {
+   "id": "B1.7",
+   "area": "B",
+   "titolo": "Genetica di popolazione",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B1.4",
+    "A2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-B.md",
+   "prereq_espansi": [
+    "A2.5",
+    "B1.4"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "psi:D1.11"
+   ]
+  },
+  {
+   "id": "B1.8",
+   "area": "B",
+   "titolo": "Alberi della vita: parentela e antenati comuni",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-B.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "inf:S2.5.1",
+    "lin:C3.8",
+    "lin:N2.7"
+   ]
+  },
+  {
+   "id": "B1.9",
+   "area": "B",
+   "titolo": "Cooperare tra parenti e tra estranei",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B1.10",
+    "C2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-B.md",
+   "prereq_espansi": [
+    "B1.10",
+    "C2.4"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "fil:Q3.1",
+    "psi:P3.14",
+    "psi:P5.2"
+   ]
+  },
+  {
+   "id": "B1.10",
+   "area": "B",
+   "titolo": "Evolvere insieme: ospiti, parassiti, geni e cultura",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-B.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.1",
+   "area": "B",
+   "titolo": "Primati: parenti stretti",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-B.md",
+   "prereq_espansi": [
+    "B1.8"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "lin:A5.6"
+   ]
+  },
+  {
+   "id": "B2.2",
+   "area": "B",
+   "titolo": "Da dove veniamo: ominini, Homo sapiens, migrazioni",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-B.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "lin:A5.8",
+    "lin:E1.8",
+    "lin:N3.12",
+    "psi:D1.12"
+   ]
+  },
+  {
+   "id": "B2.3",
+   "area": "B",
+   "titolo": "Neandertal, Denisova e noi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.2",
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-B.md",
+   "prereq_espansi": [
+    "B2.1",
+    "B2.2"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.4",
+   "area": "B",
+   "titolo": "DNA antico: che cosa può dire e che cosa no",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B1.7",
+    "B2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-B.md",
+   "prereq_espansi": [
+    "B1.7",
+    "B2.3"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:S1.6",
+    "cla:T1.3",
+    "cla:T3.5",
+    "lin:N2.12",
+    "san:G1.4"
+   ]
+  },
+  {
+   "id": "B2.5",
+   "area": "B",
+   "titolo": "Perché le razze umane non esistono in biologia",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-B.md",
+   "prereq_espansi": [
+    "A2.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:W2.6",
+    "fil:T3.3",
+    "psi:N2.8",
+    "san:Q2.4"
+   ]
+  },
+  {
+   "id": "C1.1",
+   "area": "C",
+   "titolo": "Produttori, consumatori, decompositori",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-C.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.2",
+   "area": "C",
+   "titolo": "Ecosistemi e reti alimentari",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-C.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:S7.9",
+    "fil:R2.3",
+    "lin:O1.4"
+   ]
+  },
+  {
+   "id": "C1.3",
+   "area": "C",
+   "titolo": "Cicli dell'acqua e del carbonio",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.2",
+    "C1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-C.md",
+   "prereq_espansi": [
+    "C1.1",
+    "C1.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.4",
+   "area": "C",
+   "titolo": "Popolazioni: crescita e limiti",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-C.md",
+   "prereq_espansi": [
+    "C1.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [
+    "mat:C3.3"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "inf:S14.4"
+   ]
+  },
+  {
+   "id": "C1.5",
+   "area": "C",
+   "titolo": "Biodiversità ed estinzioni",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-C.md",
+   "prereq_espansi": [
+    "C1.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [
+    "geo:A1.7"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:S7.8",
+    "fil:R2.4",
+    "lin:O1.4"
+   ]
+  },
+  {
+   "id": "C1.6",
+   "area": "C",
+   "titolo": "Proteggere specie e luoghi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-C.md",
+   "prereq_espansi": [
+    "C1.5"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:S7.8"
+   ]
+  },
+  {
+   "id": "C2.1",
+   "area": "C",
+   "titolo": "Istinto e apprendimento",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-C.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.2",
+   "area": "C",
+   "titolo": "Etologia: osservare senza umanizzare",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-C.md",
+   "prereq_espansi": [
+    "C2.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "psi:B2.7",
+    "psi:K1.12",
+    "psi:S3.10",
+    "psi:W3.8"
+   ]
+  },
+  {
+   "id": "C2.3",
+   "area": "C",
+   "titolo": "Come comunicano gli animali",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-C.md",
+   "prereq_espansi": [
+    "C2.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "lin:A5.5"
+   ]
+  },
+  {
+   "id": "C2.4",
+   "area": "C",
+   "titolo": "Vivere in gruppo: gerarchie, cure, alleanze",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-C.md",
+   "prereq_espansi": [
+    "C2.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.5",
+   "area": "C",
+   "titolo": "Addomesticamento",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-C.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "psi:O3.11"
+   ]
+  },
+  {
+   "id": "C2.6",
+   "area": "C",
+   "titolo": "Dolore negli altri animali: quali indizi",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "C2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-C.md",
+   "prereq_espansi": [
+    "C2.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "fil:M4.1",
+    "fil:R2.1",
+    "psi:F4.11"
+   ]
+  },
+  {
+   "id": "C2.7",
+   "area": "C",
+   "titolo": "Tradizioni e strumenti negli animali",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-C.md",
+   "prereq_espansi": [
+    "C2.4"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  }
+ ]
+}

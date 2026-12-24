@@ -14,9 +14,10 @@ Codice di uscita: 0 se non ci sono problemi, 1 se ci sono duplicati, riferimenti
 Con --esporta scrive (nella cartella corrente) grafo-<mappa>.json e grafo-<mappa>-archi.csv / -nodi.csv.
 Formato riga: - **ID** Titolo · [livello] · ⟵ prerequisiti · ⟶ sblocca · ≈ nodi corrispondenti in altre mappe · ⇄ temi vicini in altre mappe · ◇ discipline da collegare · ▸ tipo di contenuto · ⚖ stato delle prove
 Prerequisiti in altre mappe si scrivono con il codice: ⟵ A1.2, inf:F4.2
-Nella mappa di supporto (in mappe.json ha "supporto": true) ⟶ psi:D1.3 vuol dire "aiuta a capire quel nodo". Lì ogni nodo deve
-servire, direttamente o tramite un nodo che dipende da lui, ad almeno un nodo di un'altra mappa.
---ponti controlla anche il grafo intero: nessun ciclo tra mappe, nessun sapere di supporto più difficile del nodo che sostiene.
+Nelle mappe dei saperi di supporto (in mappe.json hanno "supporto": true) ⟶ psi:D1.3 vuol dire "aiuta a capire quel nodo". Lì ogni nodo deve
+servire, direttamente o tramite un nodo che dipende da lui (anche in un'altra mappa di supporto), ad almeno un nodo di una mappa principale.
+--ponti controlla il grafo intero: nessun ciclo tra mappe; nessun sapere di supporto inutile, più difficile di ciò che sostiene o più facile
+di un suo prerequisito in un'altra mappa; codici ritirati (id-ritirati.json) non riusati e con una destinazione esistente; argomenti citati dai kit (kit.json) esistenti.
 Un riferimento a un nodo intermedio (es. A5.3) vale come "tutti i suoi figli"."""
 import re, sys, json, csv, os, glob
 QUI = os.path.dirname(os.path.abspath(__file__))
@@ -24,6 +25,8 @@ MAPPE = {k: v for k, v in json.load(open(os.path.join(QUI, 'mappe.json'), encodi
 TIPI = ('metodo', 'storia', 'dottrina', 'pratica', 'tradizione', 'ricerca', 'teoria', 'clinica', 'descrizione')   # che genere di contenuto è un nodo (mappe che ne hanno bisogno)
 PROVE = ('replicata', 'discussa', 'ridimensionata', 'smentita in parte', 'non confermata', 'smentita', 'sondaggio')   # stato delle prove; 'sondaggio' = opinioni dei filosofi, non prove
 CODICI = {v['codice']: k for k, v in MAPPE.items()}
+RITIRATI = os.path.join(QUI, 'id-ritirati.json')
+KIT = json.load(open(os.path.join(QUI, 'kit.json'), encoding='utf-8'))['kit'] if os.path.exists(os.path.join(QUI, 'kit.json')) else []   # lezioni pronte, con gli argomenti che toccano
 EST = r'\b([a-z]{3}):([A-W]\d+(?:\.\d+)*)'
 def leggi_ponti(nome):
     """id -> (titolo, [corrispondenze 'inf:A2.1'], [prerequisiti esterni], [agganci], [temi vicini], tipo, prove, [nodi di altre mappe che aiuta a capire]) per una mappa attiva"""
@@ -69,6 +72,20 @@ def controlla_insieme(tutte):
         for y in dopo.get(x, []):
             grado[y] -= 1
             if not grado[y]: coda.append(y)
+    sup = {v['codice'] for v in MAPPE.values() if v.get('supporto')}
+    for k, nodi in tutte.items():
+        c = MAPPE[k]['codice']
+        for i, v in nodi.items():
+            if c in sup: guai += [f'livello: {c}:{i} {liv[c + ":" + i]} richiede {x} {liv[x]}' for x in v[2] if liv[c + ':' + i][0] < liv[x][0]]
+    utili = [x for x in pre if x[:3] not in sup]; visti = set(utili)   # si risale dalle mappe principali: ciò che non si raggiunge non serve a nessuno
+    for x in utili:
+        for p in pre[x]:
+            if p not in visti: visti.add(p); utili.append(p)
+    guai += [f'sapere di supporto che non serve a nessuna mappa principale: {x}' for x in pre if x not in visti]
+    if os.path.exists(RITIRATI):
+        rit = {a: b for a, b in json.load(open(RITIRATI, encoding='utf-8')).items() if a[0] != '_'}
+        guai += [f'codice ritirato riusato: {a}' for a in rit if a in pre] + [f'codice ritirato {a}: la destinazione {b} non esiste' for a, b in rit.items() if b not in pre]
+    guai += [f"kit {q['titolo']}: {x} non esiste" for q in KIT for x in q['tocca'] + q['porta'] if x not in pre] + [f"kit {q['titolo']}: manca {q['cartella']}/{q[c]}" for q in KIT for c in ('guida', 'stampa') if not os.path.exists(os.path.join(QUI, q['cartella'], q[c]))]
     if len(coda) < len(pre): guai.append('ciclo tra mappe che coinvolge: ' + ', '.join(sorted(set(pre) - set(coda))[:12]))
     return guai
 if '--elenco' in sys.argv:
@@ -80,7 +97,8 @@ if '--ponti' in sys.argv:
             for tipo, l in (('corrisponde', pari), ('richiede', pre), ('vicino', vicini), ('sostiene', serve)):
                 for x in l:
                     c, j = x.split(':'); ponti.append({'da': f"{MAPPE[k]['codice']}:{i}", 'titolo_da': t, 'a': x, 'titolo_a': tutte[CODICI[c]][j][0], 'tipo': tipo})
-    json.dump({'mappe': MAPPE, 'ponti': ponti}, open('ponti.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    rit = {a: b for a, b in json.load(open(RITIRATI, encoding='utf-8')).items() if a[0] != '_'} if os.path.exists(RITIRATI) else {}
+    json.dump({'mappe': MAPPE, 'ponti': ponti, 'ritirati': rit, 'kit': KIT}, open('ponti.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     guai = controlla_insieme(tutte); [print('PROBLEMA', g) for g in guai]
     print(f'ponti.json: {len(ponti)} collegamenti tra mappe; cicli e livelli tra mappe: ' + ('da correggere' if guai else 'nessun problema')); sys.exit(1 if guai else 0)
 if '--insieme' in sys.argv:
@@ -89,7 +107,7 @@ if '--insieme' in sys.argv:
     for k, v in MAPPE.items():
         if v['stato'] != 'attiva': continue
         d = json.load(open(f'grafo-{k}.json', encoding='utf-8')); c = d['codice'] + ':'
-        gruppi.append({'nome': v['nome'], 'codice': v['codice'], 'mappa': k, 'aree': {c + a: t for g in v['gruppi'] for a, t in g['aree'].items()},
+        gruppi.append({'nome': v['nome'], 'codice': v['codice'], 'mappa': k, **({'supporto': True, 'famiglia': v['famiglia']} if v.get('supporto') else {}), 'aree': {c + a: t for g in v['gruppi'] for a, t in g['aree'].items()},
                        'gruppi': [{'nome': g['nome'], 'aree': [c + a for a in g['aree']]} for g in v['gruppi']]})
         rami.update({c + r: t for r, t in d['rami'].items()})
         for n in d['nodi']:
@@ -149,14 +167,6 @@ def dfs(u, path):
     depth[u] = best; state[u] = 2
 for n in g:
     if not state.get(n): dfs(n, [])
-inutili = []
-if CFG.get('supporto') and not cycles:              # mappa di supporto: ogni nodo deve servire a qualcosa, direttamente o tramite chi dipende da lui
-    utili = [n for n in nodes if estern[n][7]]; visti = set(utili)
-    for n in utili:
-        for q in g[n]:
-            if q not in visti: visti.add(q); utili.append(q)
-    inutili = sorted(set(nodes) - visti)
-    print(f"Nodi di supporto che non servono a nessun'altra mappa: {inutili or 'nessuno'}")
 inv = [(n, q) for n in g for q in g[n] if nodes[n]['liv_min'] and nodes[q]['liv_min'] and nodes[n]['liv_min'] < nodes[q]['liv_min']]
 print(f"File: {len(files)}  Nodi: {len(nodes)}  Archi di prerequisito (espansi): {sum(len(v) for v in g.values())}")
 senza_titolo = sorted({re.match(r'[A-W]\d+', n).group() for n in nodes} - set(rami))
@@ -190,6 +200,6 @@ if export:
 if inv and '--dettagli' in sys.argv:
     for n, q in inv: print(f"  {n} [{nodes[n]['liv_min']}] ⟵ {q} [{nodes[q]['liv_min']}]")
 # Esito: codice di uscita 1 se c'è qualcosa da correggere (lo usa la GitHub Action per fermare la pubblicazione)
-if dup or missing or bad_out or cycles or inv or ponti_rotti or tipi_errati or senza_titolo or inutili:
+if dup or missing or bad_out or cycles or inv or ponti_rotti or tipi_errati or senza_titolo:
     print("ESITO: ci sono problemi da correggere"); sys.exit(1)
 print("ESITO: nessun problema")

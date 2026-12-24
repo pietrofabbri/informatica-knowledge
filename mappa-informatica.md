@@ -1,6 +1,6 @@
 # Mappa dell'informatica — alberatura propedeutica
 
-**Versione:** 0.7.6 (contenuti controllati) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.7.7 (quasi doppioni uniti) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Stato:** alberatura di primo livello, confrontata con ACM CCS 2012, ACM/IEEE/AAAI CS2023, SWEBOK v4, categorie arXiv cs e proposta CINI (vedi §Verifica di copertura). In questo documento madre i prerequisiti sono indicati solo per i collegamenti principali; il grafo completo delle propedeuticità (un nodo per riga, con tutti i prerequisiti diretti) è nei 23 file di area ed è convalidato da `valida-mappa.py` (vedi §Stato del dettaglio e del grafo). Dal 22/12/2026 questa è una delle mappe di un progetto più ampio (`PROGETTO.md`), collegata alla mappa della logica (`logica/`). Repository: <https://github.com/pietrofabbri/informatica-knowledge>.
 
 ---
@@ -205,7 +205,7 @@
 
 ## E. Algoritmi e strutture dati
 
-> **Dettaglio completo:** `mappa-informatica-E.md` (v1.1, 160 nodi con prerequisiti diretti).
+> **Dettaglio completo:** `mappa-informatica-E.md` (v1.1, 159 nodi con prerequisiti diretti).
 
 - **E1 Pensiero computazionale** `[1]`: scomposizione, riconoscimento di schemi, astrazione, algoritmo; attività unplugged
 - **E2 Rappresentazione degli algoritmi**: linguaggio naturale, diagrammi di flusso, pseudocodice, blocchi
@@ -257,7 +257,7 @@
 
 ## G. Linguaggi e paradigmi di programmazione
 
-> **Dettaglio completo:** `mappa-informatica-G.md` (v1.1, 196 nodi con prerequisiti diretti).
+> **Dettaglio completo:** `mappa-informatica-G.md` (v1.1, 195 nodi con prerequisiti diretti).
 
 - **G1 Concetti base** ⟵ E3, E4: variabili, tipi, input/output, operatori, funzioni, parametri, visibilità (scope)
 - **G2 Primo linguaggio**
@@ -763,7 +763,7 @@ AI→O · AR→D · CC→F5 · CE→S1, S8, S15 · CG→E12 · CL→P · CR→N 
 Tutte le 23 aree hanno un file di dettaglio. Qui sopra resta l'alberatura sintetica; la versione di riferimento di ogni nodo è quella del file di area.
 
 **Numeri del grafo** (calcolati da `valida-mappa.py`):
-- **2447 nodi** e 3883 archi di prerequisito (con i riferimenti a nodi intermedi espansi nei loro figli). Storico: 2375 nodi nella v0.5 (che aveva aggiunto 99 nodi di approfondimento), 2443 nella v0.6 (+68), 2447 nella v0.7.1 (+4).
+- **2441 nodi** e 3881 archi di prerequisito (con i riferimenti a nodi intermedi espansi nei loro figli). Storico: 2375 nodi nella v0.5 (che aveva aggiunto 99 nodi di approfondimento), 2443 nella v0.6 (+68), 2447 nella v0.7.1 (+4), 2441 nella v0.7.7 (sei argomenti uniti ad altri).
 - **40 nodi radice**: sono i punti d'ingresso, cioè i nodi senza prerequisiti.
 - **Catena di prerequisiti più lunga: 23 passi.**
 - **Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello** (nessun nodo ha un livello più basso di un suo prerequisito). All'inizio il controllo ne aveva trovate 136: sono state corrette tutte, restringendo i riferimenti troppo generici oppure alzando il livello del nodo.
@@ -798,7 +798,7 @@ Tutte le 23 aree hanno un file di dettaglio. Qui sopra resta l'alberatura sintet
 | N | N6.9, N9.6, N10.5, N13.6, N13.7, N14.7 | codice generato e vulnerabilità, truffe con voci sintetiche, crittoagilità (HQC, FN-DSA), sicurezza degli agenti, filiera dei modelli, Cyber Resilience Act |
 | T | T5.4, T6.7, T7.5, T8.4, T9.4 | calcolo ibrido con l'HPC, nuove piattaforme di qubit, codici qLDPC e correzione sotto soglia, compilazione dei circuiti, comunicazione quantistica via satellite |
 | U | U3.10, U4.13–U4.16, U5.9, U6.8, U7.11 | chatbot di compagnia, AI Act dopo il Digital Omnibus, legge italiana 132/2025, European Accessibility Act, contenuti sintetici, sovranità tecnologica, impatto dei data center, DigComp 3.0 |
-| M | M2.8–M2.9, M3.11–M3.12, M4.9–M4.12, M5.6, M6.5, M7.7, M8.6 | addestramento distribuito, acceleratori da Python, flussi di dati, transazioni distribuite, cloud-native e IaC, cloud sovrano, fabbriche di IA, flotte di dispositivi, euro digitale, impronta del codice |
+| M | M2.8–M2.9, M3.11 (M3.12 unito a L14.3), M4.9–M4.12, M5.6, M6.5, M7.7, M8.6 | addestramento distribuito, acceleratori da Python, flussi di dati, transazioni distribuite, cloud-native e IaC, cloud sovrano, fabbriche di IA, flotte di dispositivi, euro digitale, impronta del codice |
 | V | V2.6, V3.6, V4.5, V5.6, V6.7–V6.8, V7.6, V8.6–V8.7 | agenti nei processi, gestionali in cloud, governance dei dati, pagamenti istantanei, IT-Wallet ed EUDI, sanità digitale, DORA, rendicontazione di sostenibilità, valutare progetti di IA |
 | W | W4.7, W5.7–W5.10, W8.3–W8.8 | misconcezioni sull'IA; Indicazioni 2025 per il primo ciclo, Indicazioni per i licei (in approvazione), riforma degli istituti tecnici; DigComp 3.0; AI4K12, quadri UNESCO, linee guida MIM, attività e valutazione con l'IA, formazione dei colleghi |
 
@@ -826,6 +826,7 @@ Controllo dei punti lasciati aperti dalla v0.6. Nodi nuovi, marcati `(v1.3, aggi
 **Da ricontrollare:** calendario rivisto del NIST; bozza di FIPS 206; pubblicazione delle Indicazioni per i licei; Linee guida per i tecnici.
 
 ## Registro modifiche
+- **v0.7.7 (24/12/2026)**: uniti sei quasi doppioni, su richiesta dell'autore: M3.12 → L14.3 (transazioni distribuite), G5.6.2 → G3.7.6 (canali e goroutine), E7.3.9 → O2.1.3 (A*), O10.2 → U3.2 (bias ed equità), F8.1 → G1.1 (sintassi e semantica), V6.2 → N5.5 (identità e domicilio digitale). Prerequisiti e sviluppi passano all'argomento rimasto, con due eccezioni: G1.1 non eredita F2.3, che è universitario (lo hanno direttamente F8.2, F8.3, F8.4); U3.2 non eredita O4.3.6, che dipende da lui. I codici ritirati sono in `id-ritirati.json` e non si riusano.
 - **v0.7.6 (24/12/2026)**: controllo dei contenuti: 13 archi di prerequisito in più (erano impliciti); titoli I4.4 e Q4.6 distinti; W5.9 corretto (la riforma dei tecnici è nel DM 29/2026, non nel DM 71); U4.17 completato. Nessun nodo aggiunto, tolto o rinumerato.
 - **v0.7.5 (24/12/2026)**: 17 collegamenti con la nuova mappa della filosofia; tolti gli agganci `◇ fil` ora sostituiti. Nodi, livelli e prerequisiti invariati.
 - **v0.7.4 (23/12/2026)**: 111 collegamenti con la nuova mappa della linguistica; tolti gli agganci `◇ lin` ora sostituiti. Nodi, livelli e prerequisiti invariati.

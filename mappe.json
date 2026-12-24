@@ -4,7 +4,7 @@
   "codice": "inf",
   "nome": "Informatica",
   "stato": "attiva",
-  "versione": "0.7.6",
+  "versione": "0.7.7",
   "cartella": ".",
   "gruppi": [
    {
@@ -552,60 +552,459 @@
    }
   ]
  },
- "supporto": {
-  "codice": "sup",
-  "nome": "Saperi di supporto",
+ "matematica": {
+  "codice": "mat",
+  "nome": "Matematica",
   "stato": "attiva",
-  "versione": "0.1.0",
-  "cartella": "supporto",
   "supporto": true,
+  "famiglia": "scienze",
+  "versione": "0.1.0",
+  "cartella": "saperi/matematica",
   "gruppi": [
    {
-    "nome": "Numeri, materia, Terra",
+    "nome": "Geometria e spazio",
     "aree": {
-     "A": "Matematica",
-     "B": "Fisica e cielo",
-     "C": "Chimica, Terra, clima"
+     "A": "Geometria e spazio"
     }
    },
    {
-    "nome": "Vita e corpo",
+    "nome": "Numeri e strutture",
     "aree": {
-     "D": "Biologia",
-     "E": "Corpo umano",
-     "F": "Medicina"
+     "B": "Numeri e strutture"
     }
    },
    {
-    "nome": "Società",
+    "nome": "Misura, caso, modelli",
     "aree": {
-     "G": "Antropologia",
-     "H": "Sociologia",
-     "I": "Economia",
-     "J": "Diritto e politica"
+     "C": "Misura, caso, modelli"
+    }
+   }
+  ]
+ },
+ "fisica": {
+  "codice": "fis",
+  "nome": "Fisica e astronomia",
+  "stato": "attiva",
+  "supporto": true,
+  "famiglia": "scienze",
+  "versione": "0.1.0",
+  "cartella": "saperi/fisica",
+  "gruppi": [
+   {
+    "nome": "Moto ed energia",
+    "aree": {
+     "A": "Moto ed energia"
     }
    },
    {
-    "nome": "Tempo e luoghi",
+    "nome": "Onde e luce",
     "aree": {
-     "K": "Storia",
-     "L": "Geografia"
+     "B": "Onde e luce"
     }
    },
    {
-    "nome": "Arti, lettere, religioni",
+    "nome": "Materia e quanti",
     "aree": {
-     "M": "Arte e immagine",
-     "N": "Musica, danza, teatro",
-     "O": "Letteratura",
-     "P": "Religioni"
+     "C": "Materia e quanti"
     }
    },
    {
-    "nome": "Scuola e vita pratica",
+    "nome": "Cielo e cosmo",
     "aree": {
-     "Q": "Scuola e pedagogia",
-     "R": "Tecnica e vita pratica"
+     "D": "Cielo e cosmo"
+    }
+   }
+  ]
+ },
+ "chimica": {
+  "codice": "chi",
+  "nome": "Chimica",
+  "stato": "attiva",
+  "supporto": true,
+  "famiglia": "scienze",
+  "versione": "0.1.0",
+  "cartella": "saperi/chimica",
+  "gruppi": [
+   {
+    "nome": "Le sostanze",
+    "aree": {
+     "A": "Le sostanze"
+    }
+   },
+   {
+    "nome": "Le trasformazioni",
+    "aree": {
+     "B": "Le trasformazioni"
+    }
+   },
+   {
+    "nome": "Materiali e pericoli",
+    "aree": {
+     "C": "Materiali e pericoli"
+    }
+   }
+  ]
+ },
+ "biologia": {
+  "codice": "bio",
+  "nome": "Biologia",
+  "stato": "attiva",
+  "supporto": true,
+  "famiglia": "scienze",
+  "versione": "0.1.0",
+  "cartella": "saperi/biologia",
+  "gruppi": [
+   {
+    "nome": "Com'è fatto un vivente",
+    "aree": {
+     "A": "Com'è fatto un vivente"
+    }
+   },
+   {
+    "nome": "Evoluzione",
+    "aree": {
+     "B": "Evoluzione"
+    }
+   },
+   {
+    "nome": "Vivere insieme",
+    "aree": {
+     "C": "Vivere insieme"
+    }
+   }
+  ]
+ },
+ "medicina": {
+  "codice": "med",
+  "nome": "Medicina",
+  "stato": "attiva",
+  "supporto": true,
+  "famiglia": "scienze",
+  "versione": "0.1.0",
+  "cartella": "saperi/medicina",
+  "gruppi": [
+   {
+    "nome": "Il corpo",
+    "aree": {
+     "A": "Il corpo"
+    }
+   },
+   {
+    "nome": "Ragionare in medicina",
+    "aree": {
+     "B": "Ragionare in medicina"
+    }
+   },
+   {
+    "nome": "Malattie, cure, prevenzione",
+    "aree": {
+     "C": "Malattie, cure, prevenzione"
+    }
+   },
+   {
+    "nome": "Curare insieme",
+    "aree": {
+     "D": "Curare insieme"
+    }
+   }
+  ]
+ },
+ "geografia": {
+  "codice": "geo",
+  "nome": "Geografia, Terra, clima",
+  "stato": "attiva",
+  "supporto": true,
+  "famiglia": "scienze",
+  "versione": "0.1.0",
+  "cartella": "saperi/geografia",
+  "gruppi": [
+   {
+    "nome": "La Terra che cambia",
+    "aree": {
+     "A": "La Terra che cambia"
+    }
+   },
+   {
+    "nome": "Luoghi e persone",
+    "aree": {
+     "B": "Luoghi e persone"
+    }
+   }
+  ]
+ },
+ "tecnica": {
+  "codice": "tec",
+  "nome": "Tecnica e vita pratica",
+  "stato": "attiva",
+  "supporto": true,
+  "famiglia": "scienze",
+  "versione": "0.1.0",
+  "cartella": "saperi/tecnica",
+  "gruppi": [
+   {
+    "nome": "Costruire e misurare",
+    "aree": {
+     "A": "Costruire e misurare"
+    }
+   },
+   {
+    "nome": "Vita pratica",
+    "aree": {
+     "B": "Vita pratica"
+    }
+   }
+  ]
+ },
+ "antropologia": {
+  "codice": "ant",
+  "nome": "Antropologia",
+  "stato": "attiva",
+  "supporto": true,
+  "famiglia": "societa",
+  "versione": "0.1.0",
+  "cartella": "saperi/antropologia",
+  "gruppi": [
+   {
+    "nome": "Guardare gli altri e sé stessi",
+    "aree": {
+     "A": "Guardare gli altri e sé stessi"
+    }
+   },
+   {
+    "nome": "Riti, simboli, credenze",
+    "aree": {
+     "B": "Riti, simboli, credenze"
+    }
+   },
+   {
+    "nome": "Società e corpi",
+    "aree": {
+     "C": "Società e corpi"
+    }
+   }
+  ]
+ },
+ "sociologia": {
+  "codice": "soc",
+  "nome": "Sociologia",
+  "stato": "attiva",
+  "supporto": true,
+  "famiglia": "societa",
+  "versione": "0.1.0",
+  "cartella": "saperi/sociologia",
+  "gruppi": [
+   {
+    "nome": "Vivere in società",
+    "aree": {
+     "A": "Vivere in società"
+    }
+   },
+   {
+    "nome": "Moderno e contemporaneo",
+    "aree": {
+     "B": "Moderno e contemporaneo"
+    }
+   }
+  ]
+ },
+ "economia": {
+  "codice": "eco",
+  "nome": "Economia",
+  "stato": "attiva",
+  "supporto": true,
+  "famiglia": "societa",
+  "versione": "0.1.0",
+  "cartella": "saperi/economia",
+  "gruppi": [
+   {
+    "nome": "Scegliere e scambiare",
+    "aree": {
+     "A": "Scegliere e scambiare"
+    }
+   },
+   {
+    "nome": "Economia e società",
+    "aree": {
+     "B": "Economia e società"
+    }
+   }
+  ]
+ },
+ "diritto": {
+  "codice": "dir",
+  "nome": "Diritto e politica",
+  "stato": "attiva",
+  "supporto": true,
+  "famiglia": "societa",
+  "versione": "0.1.0",
+  "cartella": "saperi/diritto",
+  "gruppi": [
+   {
+    "nome": "Stato e potere",
+    "aree": {
+     "A": "Stato e potere"
+    }
+   },
+   {
+    "nome": "Regole in pratica",
+    "aree": {
+     "B": "Regole in pratica"
+    }
+   }
+  ]
+ },
+ "pedagogia": {
+  "codice": "ped",
+  "nome": "Scuola e pedagogia",
+  "stato": "attiva",
+  "supporto": true,
+  "famiglia": "societa",
+  "versione": "0.1.0",
+  "cartella": "saperi/pedagogia",
+  "gruppi": [
+   {
+    "nome": "Pensare la scuola",
+    "aree": {
+     "A": "Pensare la scuola"
+    }
+   },
+   {
+    "nome": "Fare lezione",
+    "aree": {
+     "B": "Fare lezione"
+    }
+   }
+  ]
+ },
+ "storia": {
+  "codice": "sto",
+  "nome": "Storia",
+  "stato": "attiva",
+  "supporto": true,
+  "famiglia": "arti",
+  "versione": "0.1.0",
+  "cartella": "saperi/storia",
+  "gruppi": [
+   {
+    "nome": "Fare storia",
+    "aree": {
+     "A": "Fare storia"
+    }
+   },
+   {
+    "nome": "Antico e medievale fuori da Grecia e Roma",
+    "aree": {
+     "B": "Antico e medievale fuori da Grecia e Roma"
+    }
+   },
+   {
+    "nome": "Età moderna",
+    "aree": {
+     "C": "Età moderna"
+    }
+   },
+   {
+    "nome": "Novecento e oggi",
+    "aree": {
+     "D": "Novecento e oggi"
+    }
+   }
+  ]
+ },
+ "religioni": {
+  "codice": "rel",
+  "nome": "Religioni",
+  "stato": "attiva",
+  "supporto": true,
+  "famiglia": "arti",
+  "versione": "0.1.0",
+  "cartella": "saperi/religioni",
+  "gruppi": [
+   {
+    "nome": "Orientarsi",
+    "aree": {
+     "A": "Orientarsi"
+    }
+   },
+   {
+    "nome": "Le grandi tradizioni in breve",
+    "aree": {
+     "B": "Le grandi tradizioni in breve"
+    }
+   }
+  ]
+ },
+ "letteratura": {
+  "codice": "let",
+  "nome": "Letteratura",
+  "stato": "attiva",
+  "supporto": true,
+  "famiglia": "arti",
+  "versione": "0.1.0",
+  "cartella": "saperi/letteratura",
+  "gruppi": [
+   {
+    "nome": "Leggere",
+    "aree": {
+     "A": "Leggere"
+    }
+   },
+   {
+    "nome": "Autori e correnti",
+    "aree": {
+     "B": "Autori e correnti"
+    }
+   }
+  ]
+ },
+ "arte": {
+  "codice": "art",
+  "nome": "Arte e immagine",
+  "stato": "attiva",
+  "supporto": true,
+  "famiglia": "arti",
+  "versione": "0.1.0",
+  "cartella": "saperi/arte",
+  "gruppi": [
+   {
+    "nome": "Guardare",
+    "aree": {
+     "A": "Guardare"
+    }
+   },
+   {
+    "nome": "Storie dell'arte",
+    "aree": {
+     "B": "Storie dell'arte"
+    }
+   }
+  ]
+ },
+ "musica": {
+  "codice": "mus",
+  "nome": "Musica, danza, teatro",
+  "stato": "attiva",
+  "supporto": true,
+  "famiglia": "arti",
+  "versione": "0.1.0",
+  "cartella": "saperi/musica",
+  "gruppi": [
+   {
+    "nome": "Suoni",
+    "aree": {
+     "A": "Suoni"
+    }
+   },
+   {
+    "nome": "Musiche",
+    "aree": {
+     "B": "Musiche"
+    }
+   },
+   {
+    "nome": "Corpo in scena",
+    "aree": {
+     "C": "Corpo in scena"
     }
    }
   ]

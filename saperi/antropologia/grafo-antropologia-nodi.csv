@@ -1,0 +1,55 @@
+id,area,titolo,liv_min,liv_max,profondita,prerequisiti_diretti
+A1.1,A,"Che cosa vuol dire ""cultura""",1,1,0,
+A1.2,A,Ciò che sembra naturale e invece si impara,1,1,1,A1.1
+A1.3,A,Etnocentrismo e relativismo culturale,1,2,1,A1.1
+A1.4,A,Esotismo: ammirare senza capire,1,2,2,A1.3
+A1.5,A,Relativismo culturale e relativismo morale non sono la stessa cosa,2,2,2,A1.3
+A1.6,A,Natura e cultura: un confine che si sposta,2,2,2,A1.2
+A1.7,A,"Contatto, prestito, mescolanza",1,2,1,A1.1
+A2.1,A,Fare domande buone: l'intervista,1,1,1,A1.1
+A2.2,A,"Fare etnografia: stare, osservare, scrivere",2,2,2,A2.1
+A2.3,A,"Malinowski, Boas e la nascita del lavoro sul campo",2,2,3,A2.2
+A2.4,A,Dentro e fuori: emico ed etico,2,3,4,A2.6
+A2.5,A,Descrizione densa: interpretare un gesto (Geertz),2,3,4,A2.3
+A2.6,A,Chi osserva cambia ciò che osserva,2,2,3,A2.2
+A2.7,A,"Etica della ricerca sul campo: permesso, restituzione, nomi",2,2,3,A2.2
+A3.1,A,"""Primitivi e civilizzati"": un'idea dell'Ottocento",1,2,2,A1.3
+A3.2,A,Quando l'antropologia serviva alle colonie,1,2,3,A3.1
+A3.3,A,Margaret Mead e le discussioni sulle sue ricerche,2,3,3,A2.2
+A3.4,A,Chi parla per chi: la critica postcoloniale,2,3,4,A3.2 A2.6
+B1.1,B,"Abitudine, cerimonia, rito: tre cose diverse",1,1,1,A1.1
+B1.2,B,Rito: che cosa fa un'azione ripetuta e condivisa,1,2,2,B1.1
+B1.3,B,"Riti di passaggio: separarsi, stare sulla soglia, rientrare",1,2,3,B1.2
+B1.4,B,Soglia e comunità: Turner,2,3,4,B1.3
+B1.5,B,Morte e lutto: riti a confronto,1,2,4,B1.3
+B1.6,B,"Festa, carnevale, mondo alla rovescia",1,2,4,B1.8
+B1.7,B,Sacrificio: teorie a confronto,2,3,3,B1.2 B2.1
+B1.8,B,"Cibo, digiuno, tavola",1,1,3,B1.2
+B2.1,B,Dono e reciprocità (Mauss),2,2,1,A1.1
+B2.2,B,Kula e potlatch: scambi che creano legami,2,2,2,B2.1
+B2.3,B,Simbolo: una cosa che sta per molte,1,2,1,A1.1
+B2.4,B,Puro e impuro; tabù (Douglas),2,3,3,B1.2 B2.3
+B2.5,B,Mito in antropologia: Lévi-Strauss e dopo,2,3,4,B1.2 B2.3 C1.3
+B2.6,B,Animismo: una parola da maneggiare con cura,2,2,3,A3.1
+B3.1,B,Malattia e cura nelle diverse culture,2,2,1,A1.1
+B3.2,B,"Magia, stregoneria, spiegazione della sfortuna",2,2,3,B1.2
+B3.3,B,Gli Azande di Evans-Pritchard: coerenza di un altro sapere,2,3,4,B3.2 A2.2
+B3.4,B,Possessione e trance: guardarle nel loro contesto,2,3,3,B1.2
+B3.5,B,Tarantismo in Puglia,2,2,4,B3.4
+B3.6,B,"Ernesto De Martino: Sud e magia, crisi della presenza",2,3,5,B3.1 B3.5
+B3.7,B,Sciamano: storia di una categoria,2,3,4,B3.4
+B3.8,B,Efficacia simbolica: può curare una parola?,3,3,2,B3.1
+C1.1,C,Le parole per i parenti,1,1,1,A1.1
+C1.2,C,"Parentela: chi è ""famiglia""",1,2,2,C1.1
+C1.3,C,"Matrimonio, alleanze, divieti",2,2,3,C1.2
+C1.4,C,"Bande, tribù, stati: come ci si organizza",1,2,3,C1.2
+C1.5,C,"Autorità senza Stato: anziani, capi, prestigio",2,2,4,C1.4
+C1.6,C,Genere nelle società umane,1,2,3,C1.2
+C1.7,C,Casta in India: norme e vite reali,2,3,3,C1.2
+C1.8,C,"Popoli indigeni oggi: diritti, terra, voce",1,2,4,A3.2
+C1.9,C,"Terra: proprietà, uso, appartenenza",2,2,5,C1.8
+C2.1,C,"Tecniche del corpo: camminare, sedersi, respirare si impara",1,2,2,A1.2
+C2.2,C,"Vestire, tatuare, ornare",1,1,1,A1.1
+C2.3,C,Cultura materiale: leggere un oggetto,1,2,2,C2.2
+C2.4,C,Oggetti nei musei: da dove vengono,2,2,4,C2.3 A3.2
+C2.5,C,Antropologia di Internet e delle piattaforme,2,3,3,A2.2

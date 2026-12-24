@@ -33,7 +33,7 @@
 - **Q3.3** Collisioni e fisica semplice · [2–3] · ⟵ Q3.2, E7.5.5
 - **Q3.4** Simulazione fisica numerica · [3] · ⟵ Q3.3, A6.4.4
 - **Q3.5** Motori di gioco (Godot, Unity) · [2–3] · ⟵ Q3.2, G3.2.1
-- **Q3.6** IA nei videogiochi: ricerca di percorsi, macchine a stati · [3] · ⟵ Q3.2, E7.3.9, F1.1
+- **Q3.6** IA nei videogiochi: ricerca di percorsi, macchine a stati · [3] · ⟵ Q3.2, O2.1.3, F1.1
 - **Q3.7** Progettazione di videogiochi (game design) · [1–2] · ⟵ —
 - **Q3.8** Generazione procedurale di contenuti · [3] · ⟵ Q3.2, E7.5.2
 

@@ -149,7 +149,7 @@
 ## L14 Basi di dati distribuite e ingegneria dei dati
 - **L14.1** Replicazione dei dati · [3] · ⟵ L6.2
 - **L14.2** Partizionamento (sharding) · [3] · ⟵ L14.1
-- **L14.3** Transazioni distribuite; commit a due fasi · [4] · ⟵ L14.1, L6.3
+- **L14.3** Transazioni distribuite: commit a due fasi, saghe · [3–4] · ⟵ L14.1, L6.3, M3.4
 - **L14.4** Pipeline di dati e loro orchestrazione · [3] · ⟵ L8.4
 - **L14.5** Archiviazione e interrogazione di dati semi-strutturati e non strutturati · [3] · ⟵ L7.3
 - **L14.6** Basi di dati nel cloud (servizi gestiti) · [3] · ⟵ L14.2 · ⟶ M4

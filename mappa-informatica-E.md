@@ -152,7 +152,6 @@
 - **E7.3.6** Alberi ricoprenti minimi: Kruskal e Prim · [3] · ⟵ E6.4.9, E8.3
 - **E7.3.7** Flusso massimo (Ford-Fulkerson) · [3–4] · ⟵ E7.3.1
 - **E7.3.8** Componenti fortemente connesse · [3] · ⟵ E7.3.2
-- **E7.3.9** Ricerca informata A* ed euristiche ammissibili · [3] · ⟵ E7.3.4
 
 ### E7.4 Algoritmi su stringhe
 - **E7.4.1** Ricerca ingenua di una sottostringa · [1–2] · ⟵ E6.1.5, E3.6

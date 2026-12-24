@@ -40,7 +40,7 @@
 
 ## U3 Etica
 - **U3.1** Tecnologia e valori: la tecnologia non è neutrale · [1] · ⟵ —
-- **U3.2** Bias algoritmico e discriminazione · [2] · ⟵ U3.1, A7.1.6
+- **U3.2** Bias, discriminazione ed equità algoritmica · [2–3] · ⟵ U3.1, A7.1.6
 - **U3.3** Trasparenza, spiegabilità, diritto alla spiegazione · [2–3] · ⟵ U3.2
 - **U3.4** Responsabilità: chi risponde degli errori di un sistema automatico · [2] · ⟵ U3.1
 - **U3.5** Sorveglianza e "capitalismo della sorveglianza" · [2] · ⟵ U3.1, U5.1

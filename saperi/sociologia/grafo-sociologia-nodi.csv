@@ -1,0 +1,42 @@
+id,area,titolo,liv_min,liv_max,profondita,prerequisiti_diretti
+A1.1,A,"Gruppi, reti, comunità",1,1,0,
+A1.2,A,"Norme, ruoli, istituzioni",1,2,1,A1.1
+A1.3,A,Socializzazione,1,2,2,A1.2
+A1.4,A,Immaginazione sociologica: dal caso personale al problema pubblico,1,2,2,A1.2
+A1.5,A,Come si fa un'inchiesta: questionari e interviste,2,2,0,
+A1.6,A,Leggere una statistica sociale,1,2,0,
+A2.1,A,Come nasce la sociologia,1,2,0,
+A2.2,A,Fatto sociale ed effervescenza: Durkheim,2,2,2,A1.2 A2.1
+A2.3,A,Integrazione e anomia,2,3,3,A2.2
+A2.4,A,"Marx: lavoro, classi, conflitto",2,2,4,A3.1
+A2.5,A,"Weber: comprendere l'azione; carisma, tradizione, legge",2,2,2,A1.2
+A2.6,A,Razionalizzazione e burocrazia,2,2,3,A2.5
+A2.7,A,Simmel: la vita nelle città,2,3,3,B1.1
+A3.1,A,"Classi, disuguaglianza, mobilità",1,2,3,A1.4 A1.6
+A3.2,A,"Capitale culturale, habitus: Bourdieu",2,3,4,A3.1
+A3.3,A,Quanto conta la famiglia di partenza,2,2,4,A3.1
+A3.4,A,Genere e lavoro di cura,1,2,2,A1.2
+A3.5,A,Disuguaglianze che si incrociano,2,3,4,A3.1 A3.4
+A3.6,A,"Devianza, etichette, stigma: Goffman",1,2,2,A1.2
+A3.7,A,La vita quotidiana come scena,2,2,2,A1.2
+A3.8,A,"Sorveglianza e controllo sociale: Foucault, Goffman",2,3,4,A3.6 A3.9
+A3.9,A,"Istituzioni totali: carceri, manicomi, collegi",2,2,3,A3.7
+B1.1,B,"Modernità, città, individuo",1,2,2,A1.2
+B1.2,B,Secolarizzazione e nuovi modi di credere,2,2,3,A2.5
+B1.3,B,"Chiese, sette, movimenti: parole da usare con precisione",2,2,3,A2.5
+B1.4,B,Credere senza appartenere,2,2,4,B1.2
+B1.5,B,Movimenti sociali,2,2,2,A1.2 B1.6
+B1.6,B,Perché è difficile agire insieme,2,2,0,
+B1.7,B,"Lavoro che cambia: fabbrica, uffici, piattaforme",1,2,4,A3.1
+B1.8,B,Beni di consumo e benessere come merce,2,2,3,B1.1
+B1.9,B,Cultura terapeutica: parlare di sé come dovere,2,3,4,B1.8 A2.6
+B2.1,B,Mezzi di comunicazione e opinione pubblica,1,2,2,A1.2
+B2.2,B,Chi decide di che cosa si parla,2,2,3,B2.1
+B2.3,B,Bolle e camere d'eco: quanto esistono davvero,2,3,3,B2.1 B2.4
+B2.4,B,Legami forti e legami deboli,2,2,1,A1.1
+B2.5,B,Come si diffondono idee e mode,2,2,2,A1.2 B2.4
+B2.6,B,Panico morale,2,2,3,B2.1 A3.6
+B3.1,B,"Migrazioni: perché si parte, come ci si inserisce",1,2,4,A3.1
+B3.2,B,"Assimilazione, integrazione, multiculturalismo",2,2,5,B3.1
+B3.3,B,Figli di migranti a scuola,1,2,5,B3.1
+B3.4,B,"Quartieri: chi arriva, chi deve andarsene",2,2,4,A3.1

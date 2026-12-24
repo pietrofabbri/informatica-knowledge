@@ -1,0 +1,1038 @@
+{
+ "mappa": "letteratura",
+ "nome": "Letteratura",
+ "codice": "let",
+ "versione": "0.1.0",
+ "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
+ "gruppi": [
+  {
+   "nome": "Leggere",
+   "aree": {
+    "A": "Leggere"
+   }
+  },
+  {
+   "nome": "Autori e correnti",
+   "aree": {
+    "B": "Autori e correnti"
+   }
+  }
+ ],
+ "rami": {
+  "A1": "Raccontare",
+  "A2": "Generi e versi",
+  "A3": "Interpretare",
+  "B1": "Italia",
+  "B2": "Mondo"
+ },
+ "nodi": [
+  {
+   "id": "A1.1",
+   "area": "A",
+   "titolo": "Che cosa fa di un testo una storia",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-letteratura-A.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.2",
+   "area": "A",
+   "titolo": "Narratore, trama, punto di vista",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "cla:M1.2",
+    "lin:M1.12",
+    "lin:M4.10",
+    "psi:S4.10"
+   ]
+  },
+  {
+   "id": "A1.3",
+   "area": "A",
+   "titolo": "Tempo del racconto e tempo dei fatti",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.4",
+   "area": "A",
+   "titolo": "Narratori di cui non fidarsi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "psi:S4.10"
+   ]
+  },
+  {
+   "id": "A1.5",
+   "area": "A",
+   "titolo": "Personaggi: come nascono sulla pagina",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.6",
+   "area": "A",
+   "titolo": "Fiaba e racconto popolare",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "cla:M4.1",
+    "lin:T3.3",
+    "san:J2.4"
+   ]
+  },
+  {
+   "id": "A1.7",
+   "area": "A",
+   "titolo": "Propp: funzioni che ritornano nelle fiabe",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-A.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "lin:M1.12"
+   ]
+  },
+  {
+   "id": "A1.8",
+   "area": "A",
+   "titolo": "Testi che rispondono ad altri testi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-A.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "cla:W2.1"
+   ]
+  },
+  {
+   "id": "A2.1",
+   "area": "A",
+   "titolo": "Generi: epica, lirica, romanzo, teatro",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-A.md",
+   "prereq_espansi": [
+    "A1.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "cla:M3.1",
+    "cla:N1.1",
+    "lin:M1.7",
+    "san:J1.1",
+    "sin:M2.2"
+   ]
+  },
+  {
+   "id": "A2.2",
+   "area": "A",
+   "titolo": "Epica: eroi, viaggi, guerre",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-A.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "cla:M1.2"
+   ]
+  },
+  {
+   "id": "A2.3",
+   "area": "A",
+   "titolo": "Tragico e comico",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-A.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "cla:N1.1"
+   ]
+  },
+  {
+   "id": "A2.4",
+   "area": "A",
+   "titolo": "Poesia: verso, immagine, suono",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A2.1",
+    "A2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-A.md",
+   "prereq_espansi": [
+    "A2.1",
+    "A2.5"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "cla:L1.9",
+    "con:S4.7",
+    "lin:M4.7",
+    "sin:M1.4"
+   ]
+  },
+  {
+   "id": "A2.5",
+   "area": "A",
+   "titolo": "Metafora, similitudine, metonimia",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "lin:M4.7"
+   ]
+  },
+  {
+   "id": "A2.6",
+   "area": "A",
+   "titolo": "Sillabe, accenti, rima: la metrica italiana",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-A.md",
+   "prereq_espansi": [
+    "A2.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "cla:L1.9"
+   ]
+  },
+  {
+   "id": "A2.7",
+   "area": "A",
+   "titolo": "Haiku e poesia breve",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-A.md",
+   "prereq_espansi": [
+    "A2.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "con:S4.7"
+   ]
+  },
+  {
+   "id": "A2.8",
+   "area": "A",
+   "titolo": "Poesia a voce: aedi, trovatori, rapper",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-A.md",
+   "prereq_espansi": [
+    "A2.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "lin:T4.4"
+   ]
+  },
+  {
+   "id": "A3.1",
+   "area": "A",
+   "titolo": "Che cosa voleva dire l'autore? E conta?",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "fil:U1.3"
+   ]
+  },
+  {
+   "id": "A3.2",
+   "area": "A",
+   "titolo": "Chi decide che cosa si legge a scuola",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-A.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "cla:W3.1"
+   ]
+  },
+  {
+   "id": "A3.3",
+   "area": "A",
+   "titolo": "Tradurre è scegliere",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-A.md",
+   "prereq_espansi": [
+    "A2.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.4",
+   "area": "A",
+   "titolo": "Tradurre letteratura: esempi italiani",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-A.md",
+   "prereq_espansi": [
+    "A3.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "cla:J2.6",
+    "lin:V2.3",
+    "sin:S1.2"
+   ]
+  },
+  {
+   "id": "B1.1",
+   "area": "B",
+   "titolo": "Dal latino al volgare: le prime voci",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "A2.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.2",
+   "area": "B",
+   "titolo": "Dante: il viaggio della Commedia",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "cla:Q1.8",
+    "cla:W2.1",
+    "lin:Q1.2"
+   ]
+  },
+  {
+   "id": "B1.3",
+   "area": "B",
+   "titolo": "Petrarca, Boccaccio, umanisti",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "cla:W1.10",
+    "fil:C3.1",
+    "lin:Q1.2"
+   ]
+  },
+  {
+   "id": "B1.4",
+   "area": "B",
+   "titolo": "Ariosto, Tasso, Machiavelli",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "cla:W2.1"
+   ]
+  },
+  {
+   "id": "B1.5",
+   "area": "B",
+   "titolo": "Goldoni e la riforma del teatro",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [
+    "mus:C2.1"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "lin:Q4.13"
+   ]
+  },
+  {
+   "id": "B1.6",
+   "area": "B",
+   "titolo": "Manzoni, Leopardi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "cla:J2.6",
+    "cla:W2.3",
+    "lin:Q1.6"
+   ]
+  },
+  {
+   "id": "B1.7",
+   "area": "B",
+   "titolo": "Verga e il verismo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B1.6"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.8",
+   "area": "B",
+   "titolo": "Pirandello, Svevo, Ungaretti, Montale",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B1.7"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.9",
+   "area": "B",
+   "titolo": "Levi, Calvino, Morante, Pasolini",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B1.8"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [
+    "sto:D1.6"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "lin:Q1.9"
+   ]
+  },
+  {
+   "id": "B1.10",
+   "area": "B",
+   "titolo": "Scrivere in dialetto",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B1.6"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "lin:Q1.7"
+   ]
+  },
+  {
+   "id": "B2.1",
+   "area": "B",
+   "titolo": "Shakespeare",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [
+    "mus:C2.1"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "cla:W2.2"
+   ]
+  },
+  {
+   "id": "B2.2",
+   "area": "B",
+   "titolo": "Cervantes e la nascita del romanzo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.3",
+   "area": "B",
+   "titolo": "Romanticismo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B2.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "con:S4.2",
+    "fil:U1.4",
+    "lin:B2.9"
+   ]
+  },
+  {
+   "id": "B2.4",
+   "area": "B",
+   "titolo": "Il grande romanzo dell'Ottocento",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B2.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.5",
+   "area": "B",
+   "titolo": "Novecento: coscienza, frammento, silenzio",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.8",
+    "B2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B1.8",
+    "B2.4"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "con:S6.7",
+    "fil:V1.5",
+    "lin:M4.12"
+   ]
+  },
+  {
+   "id": "B2.6",
+   "area": "B",
+   "titolo": "Mille e una notte",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "san:J2.4"
+   ]
+  },
+  {
+   "id": "B2.7",
+   "area": "B",
+   "titolo": "Tagore",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [
+    "sto:C3.7"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "fil:G2.8"
+   ]
+  },
+  {
+   "id": "B2.8",
+   "area": "B",
+   "titolo": "Letterature postcoloniali",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [
+    "sto:D2.2"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "fil:J1.7"
+   ]
+  },
+  {
+   "id": "B2.9",
+   "area": "B",
+   "titolo": "Classici cinesi e giapponesi in traduzione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "sin:M2.2"
+   ]
+  },
+  {
+   "id": "B2.10",
+   "area": "B",
+   "titolo": "Simbolisti e avanguardie",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B2.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "con:S6.7"
+   ]
+  }
+ ]
+}

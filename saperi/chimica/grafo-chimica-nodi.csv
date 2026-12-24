@@ -1,0 +1,28 @@
+id,area,titolo,liv_min,liv_max,profondita,prerequisiti_diretti
+A1.1,A,Miscugli e sostanze pure: separare,1,1,0,
+A1.2,A,Elementi e composti,1,1,1,A1.1
+A1.3,A,Tavola periodica: leggere le famiglie,1,1,2,A1.2
+A1.4,A,"Atomi, legami, molecole",1,1,3,A1.3
+A1.5,A,"Isotopi: atomi uguali, pesi diversi",2,2,4,A1.4
+A2.1,A,"Legame ionico, covalente, metallico",1,2,4,A1.4
+A2.2,A,L'acqua: una molecola fuori dal comune,1,1,4,A1.4
+A2.3,A,Soluzioni e concentrazione,1,1,5,A2.2
+A2.4,A,"Simile scioglie simile: grassi, acqua, sapone",1,2,5,A2.2 A2.1
+B1.1,B,Nulla si crea: bilanciare una reazione,1,1,2,A1.2
+B1.2,B,Reazioni; acidi e basi,1,2,6,A2.1 A2.3 B1.1
+B1.3,B,"Ossidazione: ruggine, combustione, pile",1,2,7,B1.2
+B1.4,B,Reazioni che danno o chiedono energia; catalizzatori,2,2,7,B1.2
+B1.5,B,"Gas che si respirano: ossigeno, anidride carbonica, idrocarburi",1,2,4,A1.4
+B2.1,B,Il carbonio e le molecole organiche,1,2,5,A2.1
+B2.2,B,"Zuccheri, grassi, proteine",1,1,6,B2.1
+B2.3,B,"Fermentazioni: pane, vino, formaggio",1,2,7,B2.2
+B2.4,B,Molecole che si odorano,2,2,6,B2.1
+C1.1,C,"Metalli, leghe, estrazione",1,2,8,B1.3
+C1.2,C,"Calce, cemento, malte",1,2,7,B1.2
+C1.3,C,Vetro e ceramica,1,2,5,A2.1
+C1.4,C,Plastica e altri polimeri,2,2,6,B2.1
+C1.5,C,Pigmenti e coloranti,1,2,4,A1.4
+C1.6,C,"Come si degradano carta, colori, pietra",2,2,8,B1.3 C1.5
+C2.1,C,Leggere le etichette di pericolo,1,1,0,
+C2.2,C,Piombo e altre sostanze tossiche,1,2,9,C1.1 C2.1
+C2.3,C,"Inquinanti dell'aria, dell'acqua, del suolo",1,2,10,B1.5 C2.2

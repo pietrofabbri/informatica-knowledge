@@ -1,0 +1,46 @@
+id,area,titolo,liv_min,liv_max,profondita,prerequisiti_diretti
+A1.1,A,Descrivere prima di giudicare,1,1,0,
+A1.2,A,"Leggere un'opera: soggetto, forma, contesto",1,1,1,A1.1
+A1.3,A,"Punto, linea, superficie",1,1,2,A1.2
+A1.4,A,"Colore, luce, contrasto",1,1,2,A1.2
+A1.5,A,Colori complementari e contrasti: Itten,1,2,3,A1.4
+A1.6,A,Composizione e prospettiva,1,2,3,A1.3
+A1.7,A,Una prospettiva non è l'unica: altri modi di rendere lo spazio,2,2,4,A1.6
+A1.8,A,"Icona, simbolo, allegoria",1,2,2,A1.2
+A1.9,A,Iconografia: riconoscere una storia dagli attributi,1,2,3,A1.8
+A1.10,A,Iconologia: Warburg e Panofsky,2,3,4,A1.9
+A2.1,A,Materiali e tecniche; restauro,1,2,2,A1.2
+A2.2,A,"Affresco, tempera, olio",1,2,3,A2.1
+A2.3,A,"Scolpire, modellare, fondere",1,2,3,A2.1
+A2.4,A,"Xilografia, incisione, manifesto",1,2,3,A2.1
+A2.5,A,Falsi d'arte: come si scoprono,2,2,3,A2.1
+A2.6,A,"Musei: scegliere, mostrare, raccontare",1,2,2,A1.2
+B1.1,B,Immagini nelle grotte,1,1,0,
+B1.2,B,"Arte antica: egizi, greci, romani",1,1,2,A1.2 B1.1
+B1.3,B,Arte sacra: a che cosa servivano le immagini,1,2,3,A1.8
+B1.4,B,Religioni senza immagini,2,2,4,B1.3
+B1.5,B,"Romanico, gotico, mosaici",1,1,4,B1.3
+B1.6,B,Rinascimento e idea di artista,1,2,5,A1.6 B1.2 B1.5
+B1.7,B,Barocco e Seicento,1,2,6,B1.6
+B1.8,B,Calligrafia: scrivere come arte,1,2,2,A1.2
+B1.9,B,Pittura e giardini in Asia orientale,1,2,2,A1.2
+B1.10,B,Arte indiana e buddhista,1,2,4,B1.3
+B1.11,B,Maschere e sculture africane: contesto d'uso,2,2,4,B1.3
+B1.12,B,Mandala e yantra: immagini da usare,2,2,5,B1.10
+B2.1,B,Impressionisti e postimpressionisti,1,1,3,A1.4
+B2.2,B,Dal realismo all'astrazione,2,2,4,B2.1
+B2.3,B,"Cubismo, futurismo, dada, surrealismo",2,2,5,B2.2
+B2.4,B,Un orinatoio al museo: Duchamp,2,2,6,B2.3
+B2.5,B,"Arte che è gesto, luogo, tempo",2,3,5,B2.2
+B2.6,B,Artiste dimenticate,1,2,6,B1.6
+B2.7,B,"Arte astratta e spiritualità: Kandinskij, af Klint",2,2,5,B2.2
+B2.8,B,Arte nel paesaggio e arte pubblica,2,2,6,B2.5
+B3.1,B,"Fotografia: scegliere, inquadrare, credere",1,2,2,A1.2
+B3.2,B,Fotografie famose e la loro verità,1,2,3,B3.1
+B3.3,B,"Cinema: inquadratura, montaggio, durata",1,2,3,B3.1
+B3.4,B,"Muto, neorealismo, animazione",1,2,4,B3.3
+B3.5,B,Fumetto: tempo dentro le vignette,1,1,4,A1.6
+B3.6,B,"Architettura: spazio, luce, percorso",1,2,2,A1.2
+B3.7,B,"Spazi sacri: tempio, chiesa, moschea, pagoda",1,2,3,B3.6
+B3.8,B,Architettura moderna: Bauhaus e Le Corbusier,1,2,3,B3.6
+B3.9,B,"Design: forma, funzione, uso",1,2,4,A1.6

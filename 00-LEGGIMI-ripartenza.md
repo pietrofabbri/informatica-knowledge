@@ -1,6 +1,6 @@
 # Knowledge tree dell'informatica: pacchetto di ripartenza
 
-**Data del pacchetto:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude) · **Versione della mappa:** 0.7.6
+**Data del pacchetto:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude) · **Versione della mappa:** 0.7.7
 **Il repository contiene più mappe.** Questo file riguarda soprattutto l'informatica; il progetto generale è in `PROGETTO.md`, la mappa della logica in `logica/mappa-logica.md`, quella degli studi contemplativi in `contemplativi/mappa-contemplativi.md`, quella della psicologia in `psicologia/mappa-psicologia.md`, quella della linguistica in `linguistica/mappa-linguistica.md`, quella della filosofia in `filosofia/mappa-filosofia.md`, quella di saperi di supporto in `supporto/mappa-supporto.md`, quella di lingue sinotibetane in `sinotibetane/mappa-sinotibetane.md`, quella di sanscrito e pali in `sanscrito/mappa-sanscrito.md`, quella di greco e latino in `classica/mappa-classica.md`.
 **Mappa interattiva:** <https://pietrofabbri.github.io/informatica-knowledge/> (rigenerata a ogni push) · **Licenze:** contenuti CC BY-SA 4.0, codice MIT
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge> (copia di riferimento; ogni versione è un commit)
@@ -32,7 +32,9 @@ Usi previsti:
 | `classica/` | mappa Greco e latino: documento madre, 23 file di area, fonti dei giudizi sulle prove, grafo esportato |
 | `sanscrito/` | mappa Sanscrito e pali: documento madre, 18 file di area, fonti dei giudizi sulle prove, grafo esportato |
 | `sinotibetane/` | mappa Lingue sinotibetane: documento madre, 22 file di area, fonti dei giudizi sulle prove, grafo esportato |
-| `supporto/` | mappa Saperi di supporto: argomenti di discipline senza mappa propria, solo quelli che servono alle altre; documento madre, 18 file di area, grafo esportato |
+| `saperi/` | saperi di supporto: 17 piccole mappe, una cartella per disciplina (documento madre, file di area, grafo esportato); regole e indice in `saperi/README.md` |
+| `kit-medie/`, `kit.json` | lezioni pronte e gli argomenti che toccano |
+| `id-ritirati.json` | codici non più in uso e quelli che ne prendono il posto |
 | `sito/insieme/` | **mappa complessiva** (<https://pietrofabbri.github.io/informatica-knowledge/insieme/>): ruota delle discipline e temi comuni (`insieme.js`, `temi.js`). Vedi §6-ter |
 | `ponti.json` | collegamenti tra le mappe (generato con `--ponti`) |
 | `sito/mappe.js` | parte comune alle tre pagine: scelta della mappa (`?mappa=logica`), ponti, tipi di contenuto |
@@ -58,26 +60,26 @@ Usi previsti:
 | B | Informazione e rappresentazione | 151 |
 | C | Fisica, elettronica e tecnologia dell'hardware (legge di Moore inclusa) | 100 |
 | D | Architettura degli elaboratori | 89 |
-| E | Algoritmi e strutture dati | 160 |
-| F | Informatica teorica | 94 |
-| G | Linguaggi e paradigmi di programmazione | 196 |
+| E | Algoritmi e strutture dati | 159 |
+| F | Informatica teorica | 93 |
+| G | Linguaggi e paradigmi di programmazione | 195 |
 | H | Ingegneria del software | 112 |
 | I | Sistemi operativi e software di sistema | 81 |
 | J | Reti e telecomunicazioni | 88 |
 | K | Web e sviluppo di applicazioni | 88 |
 | L | Dati e basi di dati | 126 |
-| M | Calcolo parallelo, distribuito, HPC, cloud | 63 |
+| M | Calcolo parallelo, distribuito, HPC, cloud | 62 |
 | N | Sicurezza informatica e crittografia | 111 |
-| O | Intelligenza artificiale | 137 |
+| O | Intelligenza artificiale | 136 |
 | P | Linguistica computazionale ed elaborazione del linguaggio naturale | 66 |
 | Q | Grafica, multimedia, visione, interazione | 96 |
 | R | Robotica, automazione, embedded, IoT | 88 |
 | S | Informatica applicata alle scienze (bioinformatica e informatica genetica incluse) | 113 |
 | T | Calcolo quantistico e paradigmi non convenzionali | 59 |
 | U | Storia, società, etica, diritto, economia | 106 |
-| V | Sistemi informativi e informatica gestionale | 49 |
+| V | Sistemi informativi e informatica gestionale | 48 |
 | W | Didattica dell'informatica | 48 |
-| | **Totale** | **2447** |
+| | **Totale** | **2441** |
 
 ## 4. Formato di un nodo (sintesi; il dettaglio è in `mappa-informatica-A.md`)
 
@@ -94,7 +96,7 @@ Usi previsti:
 ## 5. Stato attuale (verificato il 24/12/2026)
 
 Esito di `python3 valida-mappa.py mappa-informatica-?.md`:
-- 2447 nodi, 3883 archi di prerequisito (espansi);
+- 2441 nodi, 3881 archi di prerequisito (espansi);
 - nessun duplicato, nessun prerequisito inesistente, nessun riferimento "sblocca" rotto;
 - **nessun ciclo**;
 - nessuna inversione di livello (nessun nodo ha un livello più basso di un suo prerequisito);
@@ -149,10 +151,12 @@ Due viste dello stesso grafo unito, che la Action genera con `valida-mappa.py --
 - **Temi comuni** (`insieme/#temi`, file `temi.js`): mette in evidenza ciò che unisce le discipline.
   - *Tema* = argomenti di mappe diverse legati, anche a catena, da `≈`; oppure un argomento solo che ha collegamenti con altre mappe.
   - *Codifica:* spicchi = discipline toccate; distanza dal centro = quante sono (fasce con il numero scritto); direzione = verso le discipline con più collegamenti. La posizione esatta dentro la fascia è aggiustata per non sovrapporre i cerchi, quindi è indicativa.
-  - *Conteggio:* contano le discipline con una mappa propria. I saperi di supporto si vedono (spicchio grigio scuro) ma non fanno numero.
+  - *Conteggio:* contano le discipline con una mappa propria. I saperi di supporto si vedono, uno spicchio per famiglia, ma non fanno numero.
   - *Uso:* si parte da almeno 4 discipline; i pulsanti cambiano la soglia; un clic su una disciplina accende solo i suoi temi; un clic su un tema elenca gli argomenti, disciplina per disciplina.
 - **Nelle altre pagine:** nella mappa 2D "Evidenzia i ponti verso › Tutte le discipline" disegna attorno a ogni argomento un anello con un arco per disciplina collegata; nell'Atlante il colore "Discipline collegate" va dal grigio (nessuna) al bianco (cinque o più; per le bolle conta la media dei loro argomenti).
-- **Colori delle discipline:** fissi, scritti in tre punti da tenere uguali: `sito/mappe.js` (`COLORE`), `sito/insieme/index.html` (`--c-xxx`, chiaro e scuro), `sito/atlante/atlante.js` (`TINTE` e `posto`). Dieci tinte non si distinguono tutte solo a occhio: accanto c'è sempre il nome.
+- **Colori delle discipline:** fissi, scritti in tre punti da tenere uguali: `sito/mappe.js` (`COLORE`), `sito/insieme/index.html` (`--c-xxx`, chiaro e scuro), `sito/atlante/atlante.js` (`TINTE` e `posto`). I saperi di supporto non hanno un colore ciascuno: prendono quello, smorzato, della loro famiglia (`FAMIGLIE` in `mappe.js`, `--c-xsc`, `--c-xso`, `--c-xar`, ultime tre `TINTE`). Tante tinte non si distinguono solo a occhio: accanto c'è sempre il nome.
+- **Saperi di supporto nella ruota:** un settore ciascuno, che si apre nelle sue aree con un clic (`chiusa()`). Nell'Orbita stanno in un giro esterno, con fili tenui che si accendono al passaggio; nella Galassia in un anello più largo. Nelle mappe di una disciplina di supporto il gradino "gruppo" si salta (`mono()`).
+- **Vecchi link:** `vecchiLink()` in `mappe.js` legge i codici ritirati da `ponti.json` e porta all'argomento che ne ha preso il posto. **Lezioni pronte:** stesso file, campo `kit`.
 - **Atlante 3D** (`atlante/?mappa=insieme`): i gruppi diventano le discipline; i collegamenti tra discipline hanno i colori delle due discipline (gialli attorno a un argomento scelto, fuori dall'Orbita). La distanza *tra* discipline è imposta per tenerle riconoscibili; ha significato solo quella tra aree della stessa disciplina, con i limiti già detti.
 - **Divide et impera (solo Atlante con tutte le discipline).** Il numero di oggetti disegnati non dipende da quanti argomenti contiene il progetto, ma da quanto si sta guardando:
   - *disegno:* ogni ramo è un "grano" (una bolla o un palazzo) che riassume i suoi argomenti; i singoli argomenti compaiono solo nell'area aperta, più quelli legati alla selezione. Regola nella funzione `mostra()`; alla scheda grafica arrivano solo gli oggetti visibili (`scrivi()`, `posto`);
@@ -184,6 +188,7 @@ Due viste dello stesso grafo unito, che la Action genera con `valida-mappa.py --
 | 0.7.5 | 24/12/2026 | Nasce la mappa delle lingue sinotibetane: cinese antico e classico, caratteri tradizionali e semplificati, mandarino, tibetano (330 nodi, 5 giudizi sulle prove con fonte). Informatica invariata. |
 | 0.7.5 | 24/12/2026 | Nascono i saperi di supporto (297 nodi di 18 discipline, 936 legami di sostegno, nuovo segno `⟶ codice:ID`); il validatore controlla cicli e livelli anche tra mappe; vista "Temi comuni", anelli per disciplina nella mappa 2D e colore "Discipline collegate" nell'Atlante. Le altre mappe sono invariate. |
 | 0.7.6 | 24/12/2026 | Controllo dei contenuti di tutte le mappe: 172 collegamenti passati da `≈` a `⇄`, 9 aggiunti o corretti, 54 prerequisiti aggiunti, titoli e riferimenti di legge corretti, 303 fonti riviste (302 confermate da Crossref, nessuna ritirata; `10.1609/aimag.v6i1.466` non controllabile lì). Atlante 3D: nuova forma Orbita, legami riconoscibili e cliccabili, striscia dei pari grado, tastiera; corretta la Torre con tutte le discipline, che non si disegnava. Nessun nodo aggiunto, tolto o rinumerato. |
+| 0.7.7 | 24/12/2026 | Uniti sei quasi doppioni dell'informatica (2441 nodi); la mappa unica dei saperi di supporto (297 nodi) diventa 17 piccole mappe con le loro propedeuticità (839 nodi, di cui 542 nuovi); integrato il branch `cantiere/kit-medie` con la prima lezione pronta; codici ritirati e vecchi link gestiti da `id-ritirati.json`; il validatore controlla livelli, utilità, kit e codici ritirati tra tutte le mappe. |
 
 Il videogioco "I 5 duchi" è un progetto separato che usa questa mappa. **Non fa parte di questo pacchetto.**
 
@@ -193,8 +198,7 @@ Il videogioco "I 5 duchi" è un progetto separato che usa questa mappa. **Non fa
 2. **Mappatura sugli indirizzi**: tag indirizzo e anno su ogni nodo (liceo scienze applicate, istituto tecnico Informatica e telecomunicazioni nel nuovo ordinamento, IPSIA), da confrontare con le nuove Indicazioni per i licei quando saranno adottate in via definitiva e con le Linee guida per i tecnici.
 3. **Visualizzazione interattiva**: fatta nella v0.6.1. Miglioramenti possibili: filtro per indirizzo e anno (quando ci saranno i tag), esportazione del percorso in PDF, vista per singola area.
 4. **Profondità più uniforme**: alcune aree (M, T, V, W) sono meno dettagliate delle altre.
-5. **Quasi doppioni in informatica** (trovati il 24/12/2026, da unire solo su decisione dell'autore): L14.3/M3.12, G3.7.6/G5.6.2, E7.3.9/O2.1.3, U3.2/O10.2, F8.1/G1.1, N5.5/V6.2.
-6. **Verifica periodica**: aree O, P, N, T, U ogni 3–4 mesi; copertura con le tassonomie e i documenti ministeriali ogni estate.
+5. **Verifica periodica**: aree O, P, N, T, U ogni 3–4 mesi; copertura con le tassonomie e i documenti ministeriali ogni estate.
 
 ## 9. Istruzioni per l'AI che riprende il lavoro
 

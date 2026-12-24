@@ -1,0 +1,1079 @@
+{
+ "mappa": "geografia",
+ "nome": "Geografia, Terra, clima",
+ "codice": "geo",
+ "versione": "0.1.0",
+ "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
+ "gruppi": [
+  {
+   "nome": "La Terra che cambia",
+   "aree": {
+    "A": "La Terra che cambia"
+   }
+  },
+  {
+   "nome": "Luoghi e persone",
+   "aree": {
+    "B": "Luoghi e persone"
+   }
+  }
+ ],
+ "rami": {
+  "A1": "Rocce e tempo",
+  "A2": "Datare",
+  "A3": "Aria, acqua, clima",
+  "B1": "Leggere lo spazio",
+  "B2": "Regioni richiamate dalle altre mappe",
+  "B3": "Popolazioni"
+ },
+ "nodi": [
+  {
+   "id": "A1.1",
+   "area": "A",
+   "titolo": "Com'è fatta la Terra dentro",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [
+    "fis:A3.3"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.2",
+   "area": "A",
+   "titolo": "La deriva dei continenti e le placche",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.3",
+   "area": "A",
+   "titolo": "Rocce: come nascono e si trasformano",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [
+    "chi:A1.4"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.4",
+   "area": "A",
+   "titolo": "Strati, rocce, fossili",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:V3.10"
+   ]
+  },
+  {
+   "id": "A1.5",
+   "area": "A",
+   "titolo": "Tempo profondo: miliardi di anni",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:B11.8"
+   ]
+  },
+  {
+   "id": "A1.6",
+   "area": "A",
+   "titolo": "Vulcani e terremoti",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.4",
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A1.2",
+    "A1.4"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:R1.10",
+    "cla:S1.3",
+    "cla:U2.4",
+    "cla:V3.8"
+   ]
+  },
+  {
+   "id": "A1.7",
+   "area": "A",
+   "titolo": "Grandi estinzioni",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [
+    "bio:B1.1"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.8",
+   "area": "A",
+   "titolo": "Come si forma un fossile",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.1",
+   "area": "A",
+   "titolo": "Più vecchio, più giovane: datare confrontando",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.2",
+   "area": "A",
+   "titolo": "Tempo di dimezzamento",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [
+    "fis:C1.3"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.3",
+   "area": "A",
+   "titolo": "Radiocarbonio e altri metodi per datare",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.1",
+    "A2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A2.1",
+    "A2.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [
+    "chi:A1.5"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:S1.3",
+    "cla:V3.10",
+    "lin:N2.12",
+    "san:I2.8"
+   ]
+  },
+  {
+   "id": "A2.4",
+   "area": "A",
+   "titolo": "Correggere le date: la calibrazione",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A2.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:S1.3"
+   ]
+  },
+  {
+   "id": "A2.5",
+   "area": "A",
+   "titolo": "Archivi naturali: ghiacci, anelli degli alberi, pollini",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A2.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:S1.4",
+    "cla:T4.3",
+    "cla:T4.5"
+   ]
+  },
+  {
+   "id": "A3.1",
+   "area": "A",
+   "titolo": "Fiumi, laghi, falde",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.2",
+   "area": "A",
+   "titolo": "Oceani e correnti",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [
+    "fis:A3.4"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.3",
+   "area": "A",
+   "titolo": "Atmosfera, tempo, clima",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A3.2"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "inf:S6.6"
+   ]
+  },
+  {
+   "id": "A3.4",
+   "area": "A",
+   "titolo": "Monsoni",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A3.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.5",
+   "area": "A",
+   "titolo": "Effetto serra",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A3.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [
+    "chi:B1.5"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.6",
+   "area": "A",
+   "titolo": "Cambiamento climatico: cause ed effetti",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.5",
+    "B3.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A3.5",
+    "B3.6"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:S7.8",
+    "fil:R2.5",
+    "inf:U6.1",
+    "psi:Q4.6",
+    "psi:Q4.7"
+   ]
+  },
+  {
+   "id": "A3.7",
+   "area": "A",
+   "titolo": "Climi del passato: glaciazioni e oscillazioni",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.5",
+    "A3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A2.5",
+    "A3.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [
+    "bio:C1.3"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:T4.5"
+   ]
+  },
+  {
+   "id": "A3.8",
+   "area": "A",
+   "titolo": "Ridurre le emissioni, adattarsi agli effetti",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A3.6"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "psi:Q4.7"
+   ]
+  },
+  {
+   "id": "B1.1",
+   "area": "B",
+   "titolo": "Orientarsi: punti cardinali, bussola, sole",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.2",
+   "area": "B",
+   "titolo": "Leggere una carta: scala, simboli, orientamento",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [
+    "mat:A1.10"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:A2.7",
+    "inf:S6.1",
+    "lin:P1.4",
+    "psi:E4.4"
+   ]
+  },
+  {
+   "id": "B1.3",
+   "area": "B",
+   "titolo": "Ogni carta deforma: le proiezioni",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "inf:S6.1"
+   ]
+  },
+  {
+   "id": "B1.4",
+   "area": "B",
+   "titolo": "Carte che raccontano un punto di vista",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "fil:K1.11"
+   ]
+  },
+  {
+   "id": "B1.5",
+   "area": "B",
+   "titolo": "Continenti e grandi regioni",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:A2.4",
+    "lin:O1.6",
+    "san:A2.2",
+    "sin:A2.2"
+   ]
+  },
+  {
+   "id": "B1.6",
+   "area": "B",
+   "titolo": "Climi e ambienti",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.5",
+    "A3.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "A3.4",
+    "B1.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:B7.5",
+    "lin:E1.9",
+    "san:A2.2"
+   ]
+  },
+  {
+   "id": "B1.7",
+   "area": "B",
+   "titolo": "Fusi orari e linea del cambio di data",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "inf:J7.9"
+   ]
+  },
+  {
+   "id": "B2.1",
+   "area": "B",
+   "titolo": "Mediterraneo: incroci di popoli",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:A2.4",
+    "cla:K1.6",
+    "con:L4.10"
+   ]
+  },
+  {
+   "id": "B2.2",
+   "area": "B",
+   "titolo": "Himalaya e altopiano tibetano",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:H2.12",
+    "sin:A2.2",
+    "sin:Q2.1"
+   ]
+  },
+  {
+   "id": "B2.3",
+   "area": "B",
+   "titolo": "Subcontinente indiano: fiumi, monti, monsoni",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.5",
+    "A3.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "A3.4",
+    "B1.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.4",
+   "area": "B",
+   "titolo": "Cina: fiumi, pianure, frontiere",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.5",
+   "area": "B",
+   "titolo": "Vicino Oriente e Mezzaluna fertile",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.6",
+   "area": "B",
+   "titolo": "Africa: molte regioni, molte lingue",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "lin:O1.6"
+   ]
+  },
+  {
+   "id": "B3.1",
+   "area": "B",
+   "titolo": "Popolazione: nascere, invecchiare, spostarsi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "lin:S5.3",
+    "psi:M4.1"
+   ]
+  },
+  {
+   "id": "B3.2",
+   "area": "B",
+   "titolo": "Transizione demografica",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B3.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "psi:M4.1"
+   ]
+  },
+  {
+   "id": "B3.3",
+   "area": "B",
+   "titolo": "Perché si va a vivere in città",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B3.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.4",
+   "area": "B",
+   "titolo": "Città e periferie",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B3.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:S7.10",
+    "psi:Q3.9",
+    "psi:Q4.10"
+   ]
+  },
+  {
+   "id": "B3.5",
+   "area": "B",
+   "titolo": "Risorse, energia, materie prime",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.5",
+    "A3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "A3.1",
+    "B1.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "inf:U5.6",
+    "inf:U6.3"
+   ]
+  },
+  {
+   "id": "B3.6",
+   "area": "B",
+   "titolo": "Fonti di energia a confronto",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B3.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B3.5"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [
+    "fis:A3.2"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.7",
+   "area": "B",
+   "titolo": "Acqua: chi ne ha e chi no",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B3.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B3.5"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "inf:U6.8"
+   ]
+  },
+  {
+   "id": "B3.8",
+   "area": "B",
+   "titolo": "Confini: chi li traccia e con quali effetti",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  }
+ ]
+}

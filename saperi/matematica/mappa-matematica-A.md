@@ -1,0 +1,42 @@
+# Mappa: Matematica — Area A: Geometria e spazio
+
+**Versione:** 0.1.0 · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Documento madre:** `mappa-matematica.md` · **Convenzioni comuni ai saperi di supporto:** `../README.md`.
+
+---
+
+## A1 Figure e misure
+- **A1.1** Punti, rette, piani: da che cosa si parte · [1] · ⟵ — · ▸ teoria
+- **A1.2** Geometria euclidea: punti, rette, angoli, triangoli · [1] · ⟵ A1.1 · ⟶ cla:V3.1, cla:V4.1, cla:V4.3, inf:Q1.8, inf:S12.3, log:F1.8 · ▸ teoria
+- **A1.3** Rette parallele e angoli · [1] · ⟵ A1.2 · ▸ teoria
+- **A1.4** Figure uguali: i criteri per i triangoli · [1] · ⟵ A1.2 · ▸ teoria
+- **A1.5** Perimetri e aree · [1] · ⟵ A1.2 · ▸ teoria
+- **A1.6** Teorema di Pitagora · [1] · ⟵ A1.5 · ▸ teoria
+- **A1.7** Triangoli simili: misurare ciò che non si raggiunge · [1] · ⟵ A1.3, inf:A1.1.3 · ▸ teoria
+- **A1.8** Similitudine, proporzioni, rapporto aureo · [1] · ⟵ A1.7 · ⟶ cla:V3.1, con:S8.1, inf:A4.2.5, inf:Q2.3 · ▸ teoria
+- **A1.9** Circonferenza, cerchio e pi greco · [1] · ⟵ A1.5 · ▸ teoria
+- **A1.10** Cerchio, sfera, longitudine e latitudine · [1] · ⟵ A1.9 · ⟶ cla:V4.3, cla:V4.4, con:R6.6, inf:S6.1 · ▸ teoria
+- **A1.11** Volumi: prismi, coni, sfera · [1] · ⟵ A1.9 · ⟶ cla:V4.2 · ▸ teoria
+- **A1.12** Coniche: ellisse, parabola, iperbole · [2] · ⟵ A1.9, A2.1 · ▸ teoria
+- **A1.13** Seno, coseno, tangente: dai triangoli alle onde · [2] · ⟵ A1.7, A1.6 · ⟶ inf:S5.5 · ▸ teoria
+- **A1.14** Costruzioni con riga e compasso · [1] · ⟵ A1.9 · ⟶ cla:V4.1 · ▸ teoria
+- **A1.15** Tre problemi impossibili: quadrare il cerchio e gli altri · [2–3] · ⟵ A1.14 · ▸ teoria
+
+## A2 Coordinate e trasformazioni
+- **A2.1** Piano cartesiano: punti come numeri · [1] · ⟵ inf:A1.1.2, A1.1 · ▸ teoria
+- **A2.2** Rette e parabole come equazioni · [1–2] · ⟵ A2.1, inf:A1.5.2 · ⟶ inf:S1.10 · ▸ teoria
+- **A2.3** Traslazioni, rotazioni, riflessioni · [1] · ⟵ A1.4 · ▸ teoria
+- **A2.4** Simmetrie e trasformazioni · [1–2] · ⟵ A2.3 · ⟶ con:B11.6, inf:Q1.4, log:H1.7 · ▸ teoria
+- **A2.5** Tassellazioni e motivi ripetuti · [1–2] · ⟵ A2.4 · ▸ teoria
+- **A2.6** Gruppi di simmetria: contare le simmetrie · [2–3] · ⟵ inf:A4.4.1, A2.5 · ▸ teoria
+- **A2.7** Prospettiva: proiettare lo spazio su un piano · [1–2] · ⟵ A1.8 · ⟶ inf:Q2.3, psi:E2.4 · ▸ teoria
+
+## A3 Spazi più astratti
+- **A3.1** Assiomi e modelli in geometria: da Euclide a Hilbert · [2–3] · ⟵ A1.2, inf:A2.3.1 · ▸ teoria
+- **A3.2** Postulato delle parallele e geometrie curve · [2–3] · ⟵ A3.1, A3.3 · ⟶ fil:K3.10, log:F1.9 · ▸ teoria
+- **A3.3** Geometria sulla sfera: triangoli con più di 180 gradi · [2] · ⟵ A1.10, A1.3 · ▸ teoria
+- **A3.4** Distanza e spazi metrici · [3] · ⟵ A1.6 · ⟶ log:H6.4, log:J8.1 · ▸ teoria
+- **A3.5** Intorni e insiemi aperti sulla retta e nel piano · [3] · ⟵ A3.4, inf:A6.1.4 · ▸ teoria
+- **A3.6** Superfici e curvatura: l'idea di varietà · [3–4] · ⟵ A3.2, A3.7 · ▸ teoria
+- **A3.7** Topologia: aperti, continuità, compattezza · [3] · ⟵ A3.5, A3.8 · ⟶ log:H4.1, log:J8.1, log:K1.5, log:K3.5, log:L6.5, log:N1.7 · ▸ teoria
+- **A3.8** Forme che si deformano: buchi, nodi, nastro di Möbius · [2] · ⟵ A2.3 · ▸ teoria

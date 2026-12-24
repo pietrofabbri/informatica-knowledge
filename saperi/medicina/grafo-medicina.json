@@ -1,0 +1,2433 @@
+{
+ "mappa": "medicina",
+ "nome": "Medicina",
+ "codice": "med",
+ "versione": "0.1.0",
+ "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
+ "gruppi": [
+  {
+   "nome": "Il corpo",
+   "aree": {
+    "A": "Il corpo"
+   }
+  },
+  {
+   "nome": "Ragionare in medicina",
+   "aree": {
+    "B": "Ragionare in medicina"
+   }
+  },
+  {
+   "nome": "Malattie, cure, prevenzione",
+   "aree": {
+    "C": "Malattie, cure, prevenzione"
+   }
+  },
+  {
+   "nome": "Curare insieme",
+   "aree": {
+    "D": "Curare insieme"
+   }
+  }
+ ],
+ "rami": {
+  "A1": "Organi e apparati",
+  "A2": "Regolare e difendere",
+  "A3": "Sensi, voce, movimento",
+  "B1": "Dalla domanda alla diagnosi",
+  "B2": "Le prove",
+  "B3": "Una storia",
+  "C1": "Infezioni",
+  "C2": "Malattie non contagiose",
+  "C3": "Curare",
+  "D1": "Persone e servizi"
+ },
+ "nodi": [
+  {
+   "id": "A1.1",
+   "area": "A",
+   "titolo": "Parole del corpo: davanti, dietro, vicino, lontano",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.2",
+   "area": "A",
+   "titolo": "Organi e apparati: uno sguardo d'insieme",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [
+    "bio:A1.8",
+    "bio:A1.9"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:V4.6",
+    "psi:T1.1"
+   ]
+  },
+  {
+   "id": "A1.3",
+   "area": "A",
+   "titolo": "Ossa, muscoli, articolazioni",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:B6.1",
+    "con:L1.5",
+    "con:L6.1",
+    "con:L6.6",
+    "psi:E5.1"
+   ]
+  },
+  {
+   "id": "A1.4",
+   "area": "A",
+   "titolo": "Come si contrae un muscolo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [
+    "bio:A1.6"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:L6.6"
+   ]
+  },
+  {
+   "id": "A1.5",
+   "area": "A",
+   "titolo": "Tendini, legamenti, tessuto connettivo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.6",
+   "area": "A",
+   "titolo": "Colonna, bacino, anche: perché sedersi a terra può far male",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:C2.6",
+    "con:C5.5",
+    "con:L6.2",
+    "con:L6.8"
+   ]
+  },
+  {
+   "id": "A1.7",
+   "area": "A",
+   "titolo": "Piccola e grande circolazione",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.8",
+   "area": "A",
+   "titolo": "Cuore, sangue, pressione",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A1.7"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:L6.4",
+    "con:U6.4",
+    "psi:C3.6",
+    "psi:T3.13"
+   ]
+  },
+  {
+   "id": "A1.9",
+   "area": "A",
+   "titolo": "Misurare la pressione: che cosa dicono i due numeri",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A1.8"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [
+    "fis:A2.10"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.10",
+   "area": "A",
+   "titolo": "Respirazione: polmoni, diaframma, scambio di gas",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [
+    "fis:A2.10",
+    "chi:B1.5"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:B6.4",
+    "con:L6.3",
+    "con:L6.5",
+    "lin:D1.2",
+    "psi:T2.7"
+   ]
+  },
+  {
+   "id": "A1.11",
+   "area": "A",
+   "titolo": "Respirare di più non dà sempre più ossigeno",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A1.10"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [
+    "bio:A1.6"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:L6.5"
+   ]
+  },
+  {
+   "id": "A1.12",
+   "area": "A",
+   "titolo": "Che cosa c'è nel sangue",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A1.8"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.13",
+   "area": "A",
+   "titolo": "Digestione e nutrizione",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [
+    "chi:B1.2",
+    "chi:B2.2"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:B6.5",
+    "psi:D5.8",
+    "psi:L3.1",
+    "psi:T1.6"
+   ]
+  },
+  {
+   "id": "A1.14",
+   "area": "A",
+   "titolo": "Reni, liquidi, sali",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A1.8"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:V1.4"
+   ]
+  },
+  {
+   "id": "A1.15",
+   "area": "A",
+   "titolo": "Fegato: smontare e ripulire",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A1.13"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "psi:D5.6"
+   ]
+  },
+  {
+   "id": "A2.1",
+   "area": "A",
+   "titolo": "Regolazione a retroazione: febbre, glicemia, sete",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [
+    "bio:A1.8"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "inf:R13.3"
+   ]
+  },
+  {
+   "id": "A2.2",
+   "area": "A",
+   "titolo": "Ormoni",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:U6.1",
+    "psi:D1.5",
+    "psi:D5.2",
+    "psi:M3.1"
+   ]
+  },
+  {
+   "id": "A2.3",
+   "area": "A",
+   "titolo": "Difese immunitarie e infiammazione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A1.12"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:U6.2",
+    "psi:T3.14"
+   ]
+  },
+  {
+   "id": "A2.4",
+   "area": "A",
+   "titolo": "Anticorpi e memoria immunitaria",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A2.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.5",
+   "area": "A",
+   "titolo": "Quando le difese sbagliano: allergie e malattie autoimmuni",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A2.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:U6.2"
+   ]
+  },
+  {
+   "id": "A2.6",
+   "area": "A",
+   "titolo": "Pelle, tatto, temperatura",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:B2.5",
+    "psi:E3.3"
+   ]
+  },
+  {
+   "id": "A2.7",
+   "area": "A",
+   "titolo": "Gravidanza e nascita",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:U10.6",
+    "psi:M2.1",
+    "psi:T3.6"
+   ]
+  },
+  {
+   "id": "A2.8",
+   "area": "A",
+   "titolo": "Pubertà e cambiamenti del corpo",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A2.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "psi:M3.1"
+   ]
+  },
+  {
+   "id": "A2.9",
+   "area": "A",
+   "titolo": "Invecchiare: che cosa cambia nel corpo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.10",
+   "area": "A",
+   "titolo": "Sonno: che cosa accade nel corpo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:T8.1",
+    "con:U4.5",
+    "psi:D3.2"
+   ]
+  },
+  {
+   "id": "A3.1",
+   "area": "A",
+   "titolo": "Recettori: come il corpo traduce il mondo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [
+    "psi:D1.1"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.2",
+   "area": "A",
+   "titolo": "Occhio: dalla luce al segnale",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.2",
+    "A3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A1.2",
+    "A3.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "inf:B5.1.1",
+    "psi:E2.1"
+   ]
+  },
+  {
+   "id": "A3.3",
+   "area": "A",
+   "titolo": "Difetti della vista e correzioni",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A3.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "psi:E3.11"
+   ]
+  },
+  {
+   "id": "A3.4",
+   "area": "A",
+   "titolo": "Orecchio e vestibolo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2",
+    "A3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A1.2",
+    "A3.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [
+    "fis:B1.3"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:L6.7",
+    "lin:D4.7",
+    "psi:E3.1",
+    "psi:E3.6"
+   ]
+  },
+  {
+   "id": "A3.5",
+   "area": "A",
+   "titolo": "Laringe, bocca, lingua: come si fa una voce",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A1.10"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "lin:A5.9",
+    "lin:D1.1",
+    "lin:V5.1",
+    "san:B1.3",
+    "sin:C1.3"
+   ]
+  },
+  {
+   "id": "A3.6",
+   "area": "A",
+   "titolo": "Prendersi cura della voce",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A3.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A3.5"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.7",
+   "area": "A",
+   "titolo": "Dolore: dal tessuto al cervello",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2",
+    "A3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A1.2",
+    "A3.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [
+    "psi:D1.3"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:T5.3",
+    "con:U4.2",
+    "con:U6.5",
+    "psi:E3.5",
+    "psi:T3.2"
+   ]
+  },
+  {
+   "id": "A3.8",
+   "area": "A",
+   "titolo": "Allenarsi: carico, recupero, gradualità",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A3.12"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:B7.1",
+    "con:L7.1",
+    "psi:S4.1",
+    "psi:T1.7"
+   ]
+  },
+  {
+   "id": "A3.9",
+   "area": "A",
+   "titolo": "Infortuni: prevenire, fermarsi, chiedere aiuto",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.8",
+    "A1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A1.5",
+    "A3.8"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:L6.8",
+    "con:V1.6",
+    "con:W5.9"
+   ]
+  },
+  {
+   "id": "A3.10",
+   "area": "A",
+   "titolo": "Equilibrio, cadute, invecchiamento",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.4",
+    "A2.9",
+    "A3.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A2.9",
+    "A3.11",
+    "A3.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:L1.5",
+    "con:U4.7"
+   ]
+  },
+  {
+   "id": "A3.11",
+   "area": "A",
+   "titolo": "Sentire dove si è: propriocezione",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.1",
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A1.3",
+    "A3.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.12",
+   "area": "A",
+   "titolo": "Forza, resistenza, mobilità",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.1",
+   "area": "B",
+   "titolo": "Raccontare e ascoltare un disturbo: l'anamnesi",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-B.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.2",
+   "area": "B",
+   "titolo": "Segni, sintomi, diagnosi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-B.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "cla:V4.6",
+    "con:T4.8",
+    "psi:U1.1"
+   ]
+  },
+  {
+   "id": "B1.3",
+   "area": "B",
+   "titolo": "Ragionare per ipotesi e aspettare",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-B.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.4",
+   "area": "B",
+   "titolo": "Che cosa misura un esame del sangue",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-B.md",
+   "prereq_espansi": [
+    "A1.12"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.5",
+   "area": "B",
+   "titolo": "\"Nella norma\": che cosa vuol dire",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-B.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [
+    "inf:A7.1.4"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.6",
+   "area": "B",
+   "titolo": "Esami: sensibilità, specificità, falsi positivi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.3",
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-B.md",
+   "prereq_espansi": [
+    "B1.3",
+    "B1.5"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [
+    "mat:C2.2"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "inf:S7.3",
+    "psi:C2.3",
+    "psi:I3.5"
+   ]
+  },
+  {
+   "id": "B1.7",
+   "area": "B",
+   "titolo": "Malattia, disturbo, disagio: tre parole diverse",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-B.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "fil:P3.9",
+    "lin:S3.5",
+    "psi:U1.15"
+   ]
+  },
+  {
+   "id": "B1.8",
+   "area": "B",
+   "titolo": "Diagnosticare troppo",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B1.6",
+    "B1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-B.md",
+   "prereq_espansi": [
+    "B1.6",
+    "B1.7"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.1",
+   "area": "B",
+   "titolo": "\"Con me ha funzionato\": perché non basta",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-medicina-B.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [
+    "mat:C2.4"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.2",
+   "area": "B",
+   "titolo": "Gruppo di controllo, sorteggio, cieco",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-B.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.3",
+   "area": "B",
+   "titolo": "Come si prova che una cura funziona: le fasi degli studi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2",
+    "B2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-B.md",
+   "prereq_espansi": [
+    "B1.2",
+    "B2.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [
+    "psi:B2.2"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "con:U1.1",
+    "con:U4.8",
+    "psi:V1.5",
+    "psi:V1.6"
+   ]
+  },
+  {
+   "id": "B2.4",
+   "area": "B",
+   "titolo": "Studi che osservano: coorti e casi-controllo",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-B.md",
+   "prereq_espansi": [
+    "B2.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [
+    "inf:A7.1.6"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.5",
+   "area": "B",
+   "titolo": "Rischio relativo e assoluto; numero da trattare",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B2.3",
+    "C2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-B.md",
+   "prereq_espansi": [
+    "B2.3",
+    "C2.5"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "con:U4.1",
+    "psi:B4.11",
+    "psi:I3.15"
+   ]
+  },
+  {
+   "id": "B2.6",
+   "area": "B",
+   "titolo": "Mettere insieme gli studi: revisioni e metanalisi",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "B2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-B.md",
+   "prereq_espansi": [
+    "B2.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [
+    "inf:A7.4.1"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "con:U4.6",
+    "psi:B4.6"
+   ]
+  },
+  {
+   "id": "B2.7",
+   "area": "B",
+   "titolo": "Linee guida e medicina basata su prove",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.3",
+    "B1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-B.md",
+   "prereq_espansi": [
+    "B1.8",
+    "B2.3"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "con:U10.1",
+    "psi:R1.14",
+    "psi:V1.6"
+   ]
+  },
+  {
+   "id": "B2.8",
+   "area": "B",
+   "titolo": "Leggere una notizia sulla salute",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-B.md",
+   "prereq_espansi": [
+    "B2.5"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "con:V8.6"
+   ]
+  },
+  {
+   "id": "B3.1",
+   "area": "B",
+   "titolo": "Storia della medicina in breve: umori, germi, ospedali",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-B.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "cla:N5.4",
+    "psi:U1.2",
+    "san:I2.6"
+   ]
+  },
+  {
+   "id": "B3.2",
+   "area": "B",
+   "titolo": "Germi, igiene, anestesia: l'Ottocento cambia la chirurgia",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-B.md",
+   "prereq_espansi": [
+    "B3.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [
+    "bio:A3.3"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.3",
+   "area": "B",
+   "titolo": "Esperimenti senza consenso: da Norimberga a Tuskegee",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-B.md",
+   "prereq_espansi": [
+    "B3.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [
+    "sto:D1.6"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "psi:B5.1",
+    "psi:B5.3"
+   ]
+  },
+  {
+   "id": "C1.1",
+   "area": "C",
+   "titolo": "Infezioni e contagio",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "B3.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "clinica",
+   "prove": "",
+   "sostiene": [
+    "cla:S2.10",
+    "cla:T4.3",
+    "inf:S14.4"
+   ]
+  },
+  {
+   "id": "C1.2",
+   "area": "C",
+   "titolo": "Mani, acqua, aria: prevenire il contagio",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "C1.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "clinica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.3",
+   "area": "C",
+   "titolo": "Antibiotici e batteri resistenti",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "C1.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [
+    "bio:B1.4"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "clinica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.4",
+   "area": "C",
+   "titolo": "Vaccini",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.1",
+    "A2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "A2.4",
+    "C1.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "clinica",
+   "prove": "",
+   "sostiene": [
+    "psi:T1.10"
+   ]
+  },
+  {
+   "id": "C1.5",
+   "area": "C",
+   "titolo": "Proteggere anche chi non può vaccinarsi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.4",
+    "C1.6",
+    "C1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "C1.2",
+    "C1.4",
+    "C1.6"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "clinica",
+   "prove": "",
+   "sostiene": [
+    "psi:T1.10"
+   ]
+  },
+  {
+   "id": "C1.6",
+   "area": "C",
+   "titolo": "Epidemiologia: contare la malattia in una popolazione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.1",
+    "B2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "B2.4",
+    "C1.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [
+    "inf:A7.1.2",
+    "mat:C2.5",
+    "mat:C3.3"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "clinica",
+   "prove": "",
+   "sostiene": [
+    "con:V1.3",
+    "inf:S7.6",
+    "psi:U1.11"
+   ]
+  },
+  {
+   "id": "C1.7",
+   "area": "C",
+   "titolo": "Epidemie nella storia: peste, colera, influenza, Covid-19",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "C1.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [
+    "sto:B4.9"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "clinica",
+   "prove": "",
+   "sostiene": [
+    "cla:T4.3"
+   ]
+  },
+  {
+   "id": "C2.1",
+   "area": "C",
+   "titolo": "Malattie croniche",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "A1.9"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "clinica",
+   "prove": "",
+   "sostiene": [
+    "con:U10.2",
+    "con:V7.7",
+    "psi:T3.1"
+   ]
+  },
+  {
+   "id": "C2.2",
+   "area": "C",
+   "titolo": "Infarto, ipertensione, prevenzione del cuore",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "C2.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "clinica",
+   "prove": "",
+   "sostiene": [
+    "psi:T3.13"
+   ]
+  },
+  {
+   "id": "C2.3",
+   "area": "C",
+   "titolo": "Diabete: tipi e cura quotidiana",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C2.1",
+    "A2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "A2.2",
+    "C2.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "clinica",
+   "prove": "",
+   "sostiene": [
+    "psi:T3.1"
+   ]
+  },
+  {
+   "id": "C2.4",
+   "area": "C",
+   "titolo": "Tumori: che cosa sono, come si curano",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [
+    "bio:A1.7"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "clinica",
+   "prove": "",
+   "sostiene": [
+    "con:U10.2",
+    "psi:T3.3"
+   ]
+  },
+  {
+   "id": "C2.5",
+   "area": "C",
+   "titolo": "Screening: chi, quando, con quali rischi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C2.4",
+    "B1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "B1.6",
+    "C2.4"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "clinica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.6",
+   "area": "C",
+   "titolo": "Ictus e lesioni cerebrali",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2",
+    "C2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "B1.2",
+    "C2.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "clinica",
+   "prove": "",
+   "sostiene": [
+    "lin:R3.3",
+    "psi:D2.1",
+    "psi:D4.9"
+   ]
+  },
+  {
+   "id": "C2.7",
+   "area": "C",
+   "titolo": "Demenze: cause e cure disponibili",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2",
+    "A2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "A2.9",
+    "B1.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "clinica",
+   "prove": "",
+   "sostiene": [
+    "con:U10.5",
+    "lin:R4.4",
+    "psi:D4.8"
+   ]
+  },
+  {
+   "id": "C2.8",
+   "area": "C",
+   "titolo": "Mal di schiena e mal di testa: quando preoccuparsi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.7",
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "A3.7",
+    "B1.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "clinica",
+   "prove": "",
+   "sostiene": [
+    "con:L6.8"
+   ]
+  },
+  {
+   "id": "C2.9",
+   "area": "C",
+   "titolo": "Sordità: tipi, ausili, impianto cocleare",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "A3.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "clinica",
+   "prove": "",
+   "sostiene": [
+    "lin:D4.7",
+    "lin:G2.6",
+    "psi:E3.11"
+   ]
+  },
+  {
+   "id": "C3.1",
+   "area": "C",
+   "titolo": "Farmaci: dose, effetti, interazioni",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "C1.3"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "clinica",
+   "prove": "",
+   "sostiene": [
+    "con:V1.2",
+    "psi:D5.6",
+    "psi:T1.4",
+    "psi:V1.10"
+   ]
+  },
+  {
+   "id": "C3.2",
+   "area": "C",
+   "titolo": "Integratori ed erbe: \"naturale\" non vuol dire sicuro",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "C3.1"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "clinica",
+   "prove": "",
+   "sostiene": [
+    "con:V1.2"
+   ]
+  },
+  {
+   "id": "C3.3",
+   "area": "C",
+   "titolo": "Dose e veleno: tossicologia di base",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "C3.1"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [
+    "chi:C2.2"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "clinica",
+   "prove": "",
+   "sostiene": [
+    "cla:T4.2",
+    "fil:R1.9",
+    "psi:D5.7"
+   ]
+  },
+  {
+   "id": "C3.4",
+   "area": "C",
+   "titolo": "Dipendenza, tolleranza, astinenza: tre parole diverse",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "C3.1"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [
+    "psi:D5.1"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "clinica",
+   "prove": "",
+   "sostiene": [
+    "psi:D5.7"
+   ]
+  },
+  {
+   "id": "C3.5",
+   "area": "C",
+   "titolo": "Anestesia e livelli di vigilanza",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "C3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "C3.1"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "clinica",
+   "prove": "",
+   "sostiene": [
+    "fil:M4.10",
+    "psi:F4.1",
+    "psi:F4.10"
+   ]
+  },
+  {
+   "id": "C3.6",
+   "area": "C",
+   "titolo": "Cure palliative e terapia del dolore",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "A3.7"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "clinica",
+   "prove": "",
+   "sostiene": [
+    "con:U4.9",
+    "con:W7.6",
+    "fil:R1.4",
+    "psi:T3.5"
+   ]
+  },
+  {
+   "id": "C3.7",
+   "area": "C",
+   "titolo": "Chirurgia, trapianti, protesi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C3.5",
+    "A2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "A2.3",
+    "C3.5"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "clinica",
+   "prove": "",
+   "sostiene": [
+    "psi:T3.11"
+   ]
+  },
+  {
+   "id": "C3.8",
+   "area": "C",
+   "titolo": "Riabilitazione: recuperare funzioni",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.8",
+    "C2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "A3.8",
+    "C2.6"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "clinica",
+   "prove": "",
+   "sostiene": [
+    "psi:D4.10"
+   ]
+  },
+  {
+   "id": "D1.1",
+   "area": "D",
+   "titolo": "Chi fa che cosa: medico, infermiere, psicologo, fisioterapista",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-D.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "con:V5.4",
+    "psi:A1.3",
+    "psi:W1.8"
+   ]
+  },
+  {
+   "id": "D1.2",
+   "area": "D",
+   "titolo": "Servizio sanitario nazionale: come funziona",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-D.md",
+   "prereq_espansi": [
+    "D1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [
+    "dir:A1.9"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "con:U10.8",
+    "psi:U1.16",
+    "psi:U1.3",
+    "psi:W1.9"
+   ]
+  },
+  {
+   "id": "D1.3",
+   "area": "D",
+   "titolo": "Pronto soccorso, medico di base, guardia medica: dove andare",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-D.md",
+   "prereq_espansi": [
+    "D1.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "psi:U1.16"
+   ]
+  },
+  {
+   "id": "D1.4",
+   "area": "D",
+   "titolo": "Primo soccorso: allertare, proteggere, non improvvisare",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-D.md",
+   "prereq_espansi": [
+    "D1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "con:S7.5",
+    "con:V1.6",
+    "psi:Q3.7"
+   ]
+  },
+  {
+   "id": "D1.5",
+   "area": "D",
+   "titolo": "Consenso informato: capire prima di firmare",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-D.md",
+   "prereq_espansi": [
+    "D1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.6",
+   "area": "D",
+   "titolo": "Relazione di cura e decisioni condivise",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-D.md",
+   "prereq_espansi": [
+    "D1.5"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "con:T9.7",
+    "fil:R1.2",
+    "lin:V3.3",
+    "psi:T1.8"
+   ]
+  },
+  {
+   "id": "D1.7",
+   "area": "D",
+   "titolo": "Parlare chiaro con chi sta male",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-D.md",
+   "prereq_espansi": [
+    "D1.5"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "lin:V3.3"
+   ]
+  },
+  {
+   "id": "D1.8",
+   "area": "D",
+   "titolo": "Determinanti sociali della salute",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-D.md",
+   "prereq_espansi": [
+    "C1.6"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [
+    "soc:A3.1"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "con:V8.7",
+    "fil:T3.5",
+    "psi:Q3.6"
+   ]
+  },
+  {
+   "id": "D1.9",
+   "area": "D",
+   "titolo": "Salute nel mondo: chi vive a lungo e chi no",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-D.md",
+   "prereq_espansi": [
+    "D1.8"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [
+    "geo:B3.1"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "psi:Q3.6"
+   ]
+  },
+  {
+   "id": "D1.10",
+   "area": "D",
+   "titolo": "Disabilità: dal corpo all'ambiente che ostacola",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-D.md",
+   "prereq_espansi": [
+    "B1.7"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [
+    "soc:A1.2"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "psi:R3.1"
+   ]
+  }
+ ]
+}

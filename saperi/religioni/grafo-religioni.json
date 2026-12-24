@@ -1,0 +1,1186 @@
+{
+ "mappa": "religioni",
+ "nome": "Religioni",
+ "codice": "rel",
+ "versione": "0.1.0",
+ "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
+ "gruppi": [
+  {
+   "nome": "Orientarsi",
+   "aree": {
+    "A": "Orientarsi"
+   }
+  },
+  {
+   "nome": "Le grandi tradizioni in breve",
+   "aree": {
+    "B": "Le grandi tradizioni in breve"
+   }
+  }
+ ],
+ "rami": {
+  "A1": "Studiare le religioni",
+  "B1": "Tradizioni abramitiche",
+  "B2": "Tradizioni nate in India",
+  "B3": "Asia orientale, antico, moderno"
+ },
+ "nodi": [
+  {
+   "id": "A1.1",
+   "area": "A",
+   "titolo": "Studiare le religioni senza doverci credere",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-religioni-A.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "con:A2.4",
+    "con:A3.6",
+    "con:W2.4",
+    "fil:U2.1"
+   ]
+  },
+  {
+   "id": "A1.2",
+   "area": "A",
+   "titolo": "Che cosa chiamiamo \"religione\"",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "con:A3.6"
+   ]
+  },
+  {
+   "id": "A1.3",
+   "area": "A",
+   "titolo": "Confrontare senza livellare",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "con:A3.5"
+   ]
+  },
+  {
+   "id": "A1.4",
+   "area": "A",
+   "titolo": "Fede, credenza, pratica, appartenenza",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.5",
+   "area": "A",
+   "titolo": "Testi sacri, canoni, interpreti",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "con:A3.9",
+    "lin:T4.8",
+    "san:L1.5",
+    "sin:P1.3"
+   ]
+  },
+  {
+   "id": "A1.6",
+   "area": "A",
+   "titolo": "Tradizioni orali e tradizioni scritte",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-A.md",
+   "prereq_espansi": [
+    "A1.5"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "lin:F2.11",
+    "san:P1.1"
+   ]
+  },
+  {
+   "id": "A1.7",
+   "area": "A",
+   "titolo": "Calendari lunari, solari, liturgici",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [
+    "fis:D1.4"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "cla:A2.3",
+    "cla:Q3.4",
+    "con:B7.7"
+   ]
+  },
+  {
+   "id": "A1.8",
+   "area": "A",
+   "titolo": "Statistiche: chi crede in che cosa",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-A.md",
+   "prereq_espansi": [
+    "A1.10"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "con:V4.11",
+    "psi:Q2.5"
+   ]
+  },
+  {
+   "id": "A1.9",
+   "area": "A",
+   "titolo": "Libertà religiosa: credere, non credere, cambiare",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-religioni-A.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [
+    "dir:A1.2"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.10",
+   "area": "A",
+   "titolo": "Ateismo, agnosticismo, indifferenza",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-A.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "fil:U2.10"
+   ]
+  },
+  {
+   "id": "B1.1",
+   "area": "B",
+   "titolo": "Ebraismo: patto, Torah, sinagoga",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": [
+    "cla:T3.6",
+    "con:N1.1",
+    "con:N1.2",
+    "fil:I2.1"
+   ]
+  },
+  {
+   "id": "B1.2",
+   "area": "B",
+   "titolo": "Shabbat e feste ebraiche",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.1",
+    "A1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "A1.7",
+    "B1.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": [
+    "con:N1.2"
+   ]
+  },
+  {
+   "id": "B1.3",
+   "area": "B",
+   "titolo": "Diaspore: ashkenaziti, sefarditi e altri",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": [
+    "cla:T3.6"
+   ]
+  },
+  {
+   "id": "B1.4",
+   "area": "B",
+   "titolo": "Mishnah e Talmud: discutere come forma di studio",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": [
+    "con:N1.9",
+    "log:V6.1"
+   ]
+  },
+  {
+   "id": "B1.5",
+   "area": "B",
+   "titolo": "Bibbia: come è composta",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [
+    "sto:B1.7"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": [
+    "cla:O3.1",
+    "con:N1.6",
+    "con:P1.5",
+    "fil:I2.2"
+   ]
+  },
+  {
+   "id": "B1.6",
+   "area": "B",
+   "titolo": "Cristianesimo: Gesù, chiese, sacramenti",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "B1.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": [
+    "cla:O3.3",
+    "cla:T3.7",
+    "con:O1.1",
+    "con:P1.4",
+    "fil:C1.1"
+   ]
+  },
+  {
+   "id": "B1.7",
+   "area": "B",
+   "titolo": "I Vangeli: quattro racconti",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.8",
+   "area": "B",
+   "titolo": "Concili ed eresie; Oriente e Occidente",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "B1.6"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [
+    "sto:B4.2",
+    "sto:B4.6"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": [
+    "con:O2.16",
+    "con:O2.2",
+    "con:O3.3",
+    "fil:C1.5"
+   ]
+  },
+  {
+   "id": "B1.9",
+   "area": "B",
+   "titolo": "Cattolici, ortodossi, protestanti",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "B1.6"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [
+    "sto:C2.2"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": [
+    "con:P4.1"
+   ]
+  },
+  {
+   "id": "B1.10",
+   "area": "B",
+   "titolo": "Ordini religiosi: benedettini, francescani, gesuiti",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "B1.6"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": [
+    "con:P1.4"
+   ]
+  },
+  {
+   "id": "B1.11",
+   "area": "B",
+   "titolo": "Il Concilio Vaticano II",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "B1.9"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": [
+    "cla:K2.7"
+   ]
+  },
+  {
+   "id": "B1.12",
+   "area": "B",
+   "titolo": "Islam: cinque pilastri, Corano, sunniti e sciiti",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": [
+    "con:Q1.1",
+    "con:Q1.2",
+    "con:Q6.1",
+    "fil:I1.2"
+   ]
+  },
+  {
+   "id": "B1.13",
+   "area": "B",
+   "titolo": "Vita di Muhammad e prima comunità",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "B1.12"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": [
+    "con:Q1.2"
+   ]
+  },
+  {
+   "id": "B1.14",
+   "area": "B",
+   "titolo": "Che cosa vuol dire sharia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "B1.12"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": [
+    "fil:I1.2"
+   ]
+  },
+  {
+   "id": "B1.15",
+   "area": "B",
+   "titolo": "Islam nel mondo: dall'Indonesia al Senegal",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "B1.12"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [
+    "geo:B1.5"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": [
+    "con:Q5.3"
+   ]
+  },
+  {
+   "id": "B2.1",
+   "area": "B",
+   "titolo": "Hinduismi: molte vie, pochi dogmi",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": [
+    "con:C1.1",
+    "con:C3.4",
+    "con:D3.1",
+    "san:I1.1"
+   ]
+  },
+  {
+   "id": "B2.2",
+   "area": "B",
+   "titolo": "Divinità hindu: una o molte?",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": [
+    "con:D3.1"
+   ]
+  },
+  {
+   "id": "B2.3",
+   "area": "B",
+   "titolo": "Karma, dharma, rinascita: parole condivise, idee diverse",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1",
+    "B2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "B2.1",
+    "B2.6"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": [
+    "fil:G2.8",
+    "san:I1.1"
+   ]
+  },
+  {
+   "id": "B2.4",
+   "area": "B",
+   "titolo": "Jaina: nonviolenza e rinuncia",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": [
+    "con:E1.2",
+    "fil:G1.9"
+   ]
+  },
+  {
+   "id": "B2.5",
+   "area": "B",
+   "titolo": "Sikh: un Dio, i guru, la mensa comune",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1",
+    "B1.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "B1.12",
+    "B2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": [
+    "con:E2.1"
+   ]
+  },
+  {
+   "id": "B2.6",
+   "area": "B",
+   "titolo": "Buddhismi: Buddha, insegnamento, comunità",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": [
+    "con:F1.1",
+    "fil:G3.1",
+    "san:L1.1",
+    "sin:L2.3"
+   ]
+  },
+  {
+   "id": "B2.7",
+   "area": "B",
+   "titolo": "Buddha, dharma, sangha",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "B2.6"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": [
+    "con:F1.1"
+   ]
+  },
+  {
+   "id": "B2.8",
+   "area": "B",
+   "titolo": "Theravāda, Mahāyāna, Vajrayāna: una mappa",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "B2.6"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": [
+    "con:G4.5"
+   ]
+  },
+  {
+   "id": "B2.9",
+   "area": "B",
+   "titolo": "Il buddhismo arriva in Occidente",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "B2.8"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": [
+    "con:I5.8"
+   ]
+  },
+  {
+   "id": "B3.1",
+   "area": "B",
+   "titolo": "Confucianesimo, daoismo, religione popolare",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": [
+    "con:J1.2",
+    "con:K1.1",
+    "con:K3.7",
+    "fil:H1.1"
+   ]
+  },
+  {
+   "id": "B3.2",
+   "area": "B",
+   "titolo": "Culto degli antenati",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "B3.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": [
+    "sin:E1.2"
+   ]
+  },
+  {
+   "id": "B3.3",
+   "area": "B",
+   "titolo": "Shintō",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "B3.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": [
+    "con:K2.2"
+   ]
+  },
+  {
+   "id": "B3.4",
+   "area": "B",
+   "titolo": "Politeismi antichi",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": [
+    "cla:U1.2",
+    "cla:U2.11",
+    "con:M4.2",
+    "con:R7.4"
+   ]
+  },
+  {
+   "id": "B3.5",
+   "area": "B",
+   "titolo": "Zoroastrismo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B3.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "B3.4"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [
+    "sto:B1.8"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": [
+    "con:R7.1"
+   ]
+  },
+  {
+   "id": "B3.6",
+   "area": "B",
+   "titolo": "Religioni indigene: perché il plurale conta",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [
+    "ant:C1.8"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": [
+    "con:R1.1"
+   ]
+  },
+  {
+   "id": "B3.7",
+   "area": "B",
+   "titolo": "Dall'Africa alle Americhe: candomblé, vodou, santería",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "B1.6"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [
+    "sto:C1.5"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": [
+    "con:R4.3"
+   ]
+  },
+  {
+   "id": "B3.8",
+   "area": "B",
+   "titolo": "Religioni nate in età moderna",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [
+    "sto:C3.11"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": [
+    "con:K2.4",
+    "con:P4.11",
+    "con:Q6.6",
+    "con:V3.7"
+   ]
+  },
+  {
+   "id": "B3.9",
+   "area": "B",
+   "titolo": "\"Spirituale ma non religioso\"",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B3.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "B3.8"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": [
+    "con:A1.7"
+   ]
+  },
+  {
+   "id": "B3.10",
+   "area": "B",
+   "titolo": "Abusi nei gruppi religiosi: riconoscerli",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B3.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "B3.8"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": [
+    "con:V3.7"
+   ]
+  }
+ ]
+}

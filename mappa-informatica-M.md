@@ -37,7 +37,6 @@
 - **M3.9** Tabelle hash distribuite e reti sovrapposte · [4] · ⟵ M3.1, E6.5.1, J10.6
 - **M3.10** Code di messaggi e sistemi publish-subscribe · [3] · ⟵ M3.1, G3.6.4
 - **M3.11** Elaborazione di flussi di dati (stream processing) · [3–4] · ⟵ M3.10 · (v1.2, aggiornamento 2026)
-- **M3.12** Transazioni distribuite: commit a due fasi, saghe · [3–4] · ⟵ M3.4 · (v1.2, aggiornamento 2026)
 
 ## M4 Cloud computing
 - **M4.1** Il cloud: caratteristiche e modelli di servizio (IaaS, PaaS, SaaS) · [2] · ⟵ J2.5, I9.1

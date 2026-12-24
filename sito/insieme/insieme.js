@@ -8,13 +8,14 @@ let f = { t: 'tutto' }, sopra = null, via = null;      // f: tutto | disc | area
 const col = c => `var(--c-${c})`, cod = k => k.slice(0, 3), corto = k => k.slice(4);
 const areaDi = id => id.match(/^[a-z]{3}:[A-W]/)[0], ramoDi = id => id.match(/^[a-z]{3}:[A-W]\d+/)?.[0];
 const link = id => { const m = DISC.find(d => d.c === cod(id)); return `../${Mappe.url(m.mappa)}#${corto(id)}`; };
-const breve = t => t.replace('Studi c', 'C').replace('Lingue s', 'S').replace('Saperi di s', 'S');
+const isSup = c => !!DISC.find(d => d.c === c)?.fam;
+const breve = t => t.replace('Studi c', 'C').replace('Lingue s', 'S').replace('Fisica e astronomia', 'Fisica').replace('Geografia, Terra, clima', 'Geografia').replace('Tecnica e vita pratica', 'Tecnica').replace('Diritto e politica', 'Diritto').replace('Scuola e pedagogia', 'Pedagogia').replace('Arte e immagine', 'Arte').replace('Musica, danza, teatro', 'Musica');
 const it = n => n.toLocaleString('it'), plur = (n, a, b) => `${it(n)} ${n === 1 ? a : b}`;
 
 function prepara(d) {
   N = d.nodi; N.forEach(n => { I[n.id] = n; n.ramo = ramoDi(n.id); n.vic = []; });
   N.forEach(n => n.prereq_espansi.forEach(p => { n.vic.push([p, 'prima']); I[p].vic.push([n.id, 'dopo']); }));
-  d.gruppi.forEach(g => { DISC.push({ c: g.codice, nome: g.nome, mappa: g.mappa, aree: Object.keys(g.aree) }); Object.entries(g.aree).forEach(([a, t]) => AR[a] = { id: a, nome: t, n: 0, rami: [] }); });
+  d.gruppi.forEach(g => { if (g.supporto) document.documentElement.style.setProperty(`--c-${g.codice}`, `var(--c-x${g.famiglia.slice(0, 2)})`); DISC.push({ c: g.codice, nome: g.nome, mappa: g.mappa, fam: g.famiglia, aree: Object.keys(g.aree) }); Object.entries(g.aree).forEach(([a, t]) => AR[a] = { id: a, nome: t, n: 0, rami: [] }); });
   N.forEach(n => { AR[n.area].n++; if (!RAMI[n.ramo]) { RAMI[n.ramo] = { id: n.ramo, nome: d.rami[n.ramo], n: 0 }; AR[n.area].rami.push(n.ramo); } RAMI[n.ramo].n++; });
   coppie = Mappe.ponti.map(x => ({ a: x.da, b: x.a, tipo: x.tipo })); coppie.forEach(p => { I[p.a].vic.push([p.b, p.tipo]); I[p.b].vic.push([p.a, p.tipo === 'richiede' ? 'dopo' : p.tipo === 'sostiene' ? 'sorretto' : p.tipo]); });
   Object.values(Mappe.info).filter(m => m.stato === 'prevista').forEach(m => DISC.push({ c: m.codice, nome: m.nome, prevista: true, aree: [] }));
@@ -23,20 +24,22 @@ function prepara(d) {
 
 // ---------- geometria ----------
 let settori = {}, W, H, R, cx, cy;
-const chiave = id => { if (corto(id) === '') return id; const a = areaDi(id); return (f.t === 'area' && f.id === a) || (f.t === 'ramo' && areaDi(f.id) === a) ? ramoDi(id) : a; };
+// i saperi di supporto sono un settore solo ciascuno (chiave "med:"), finché non li si apre
+const chiusa = c => isSup(c) && !(f.id && cod(f.id) === c);
+const chiave = id => { if (corto(id) === '') return id; if (chiusa(cod(id))) return cod(id) + ':'; const a = areaDi(id); return (f.t === 'area' && f.id === a) || (f.t === 'ramo' && areaDi(f.id) === a) ? ramoDi(id) : a; };
 function disponi() {
   const voci = [], aperta = f.t === 'area' ? f.id : f.t === 'ramo' ? areaDi(f.id) : null;
-  DISC.forEach(d => { if (d.prevista) voci.push({ k: d.c + ':', d, p: 13 }); else d.aree.forEach(a => a === aperta ? AR[a].rami.forEach(r => voci.push({ k: r, d, p: 7 + Math.sqrt(RAMI[r].n) })) : voci.push({ k: a, d, p: Math.sqrt(AR[a].n) * (aperta ? .8 : 1) })); });
-  const gapD = .045, gap = .004, tot = voci.reduce((s, v) => s + v.p, 0), util = TAU - gapD * DISC.length - gap * voci.length; let t = -Math.PI / 2, ult = null; settori = {};
+  DISC.forEach(d => { if (d.prevista) voci.push({ k: d.c + ':', d, p: 13 }); else if (chiusa(d.c)) voci.push({ k: d.c + ':', d, p: 6 + .9 * Math.sqrt(d.aree.reduce((s, a) => s + AR[a].n, 0)) }); else d.aree.forEach(a => a === aperta ? AR[a].rami.forEach(r => voci.push({ k: r, d, p: 7 + Math.sqrt(RAMI[r].n) })) : voci.push({ k: a, d, p: Math.sqrt(AR[a].n) * (aperta ? .8 : 1) })); });
+  const gapD = .045, gapS = .014, gap = .004, nS = DISC.filter(d => d.fam).length, tot = voci.reduce((s, v) => s + v.p, 0), util = TAU - gapD * (DISC.length - nS + (nS ? 1 : 0)) - gapS * Math.max(0, nS - 1) - gap * voci.length; let t = -Math.PI / 2, ult = null; settori = {};
   DISC.forEach(d => delete d.s);
-  voci.forEach(v => { if (ult && ult !== v.d) t += gapD; const w = v.p / tot * util; settori[v.k] = { k: v.k, d: v.d, t0: t, t1: t + w, m: t + w / 2 }; (v.d.s ??= [t, 0])[1] = t + w; t += w + gap; ult = v.d; });
+  voci.forEach(v => { if (ult && ult !== v.d) t += ult.fam && v.d.fam ? gapS : gapD; const w = v.p / tot * util; settori[v.k] = { k: v.k, d: v.d, t0: t, t1: t + w, m: t + w / 2 }; (v.d.s ??= [t, 0])[1] = t + w; t += w + gap; ult = v.d; });
 }
 const P = (t, r) => [cx + Math.cos(t) * r, cy + Math.sin(t) * r], F = p => p.map(x => x.toFixed(1)).join(' ');
 const fetta = (t0, t1, r0, r1) => { const g = t1 - t0 > Math.PI ? 1 : 0; return `M${F(P(t0, r1))}A${r1} ${r1} 0 ${g} 1 ${F(P(t1, r1))}L${F(P(t1, r0))}A${r0} ${r0} 0 ${g} 0 ${F(P(t0, r0))}Z`; };
 const nomeK = k => corto(k) === '' ? DISC.find(d => d.c === cod(k)).nome : AR[k] ? AR[k].nome : RAMI[k].nome;
 const dentro = (id, x = f) => x.t === 'tutto' || (x.t === 'disc' ? cod(id) === x.id : x.t === 'area' ? (corto(id) !== '' && areaDi(id) === x.id) : x.t === 'ramo' ? (corto(id) !== '' && ramoDi(id) === x.id) : false);
 const tocca = (p, x = f) => x.t === 'coppia' ? [[x.a, x.b], [x.b, x.a]].some(([u, v]) => sta(p.a, u) && sta(p.b, v)) : dentro(p.a, x) || dentro(p.b, x);
-const sta = (id, k) => k.length === 3 ? cod(id) === k : corto(k) === '' ? id === k : id === k || (AR[k] ? corto(id) !== '' && areaDi(id) === k : corto(id) !== '' && ramoDi(id) === k);
+const sta = (id, k) => k.length === 3 ? cod(id) === k : corto(k) === '' ? id === k || isSup(cod(k)) && cod(id) === cod(k) : id === k || (AR[k] ? corto(id) !== '' && areaDi(id) === k : corto(id) !== '' && ramoDi(id) === k);
 
 function disegna() {
   document.querySelectorAll('#viste button').forEach(b => b.setAttribute('aria-pressed', (b.dataset.vista === 'temi') === (f.t === 'temi'))); $('#comeR').hidden = f.t === 'temi'; $('#comeT').hidden = f.t !== 'temi';
@@ -49,7 +52,7 @@ function disegna() {
   [...m.values()].sort((a, b) => a.acceso - b.acceso || b.g - a.g || a.n - b.n).forEach(c => {
     const s = Math.min(13, c.g ? .6 + .42 * Math.sqrt(c.n) : 1.1 + 1.15 * Math.sqrt(c.n)), d = corda(c.u, c.v, ri - 3), su = sopra && (sopra === c.u || sopra === c.v || settori[c.u].d.c === sopra || settori[c.v].d.c === sopra), on = sopra ? su : c.acceso;
     // colore: la disciplina da cui si guarda; altrimenti quella che arriva "dopo" nel progetto (i saperi di supporto prendono il colore di chi sostengono)
-    const alt = f.t !== 'tutto' && f.t !== 'coppia' ? (dentro(c.u) ? c.v : c.u) : [c.u, c.v].sort((x, y) => (cod(x) === 'sup') - (cod(y) === 'sup') || DISC.indexOf(settori[y].d) - DISC.indexOf(settori[x].d))[0];
+    const alt = f.t !== 'tutto' && f.t !== 'coppia' ? (dentro(c.u) ? c.v : c.u) : [c.u, c.v].sort((x, y) => isSup(cod(x)) - isSup(cod(y)) || DISC.indexOf(settori[y].d) - DISC.indexOf(settori[x].d))[0];
     h += `<path class="corda" d="${d}" stroke="${on && !via ? col(cod(alt)) : 'var(--corda)'}" stroke-width="${s.toFixed(1)}" stroke-opacity="${via ? .07 : on ? (c.g ? .45 : f.t === 'tutto' && !sopra ? Math.min(.85, .16 + .17 * Math.sqrt(c.n)) : .72) : .08}" ${c.g ? 'stroke-dasharray="2 4"' : ''}/>`;
     if (!via && on) h += `<path class="presa" d="${d}" stroke-width="${Math.max(s, 9).toFixed(1)}" data-u="${c.u}" data-v="${c.v}" data-n="${c.n}" data-g="${+c.g}"/>`;
   });
@@ -57,19 +60,19 @@ function disegna() {
   const attivi = new Set(); [...m.values()].forEach(c => { if (c.acceso) { attivi.add(c.u); attivi.add(c.v); } });
   const occ = []; let testo = '';
   Object.values(settori).forEach(s => {
-    const vuoto = s.d.prevista, on = via ? via.some(x => chiave(x.id) === s.k) : f.t === 'tutto' || attivi.has(s.k) || (corto(s.k) && dentro(s.k + (AR[s.k] ? '0.0' : '.0')));
+    const vuoto = s.d.prevista, on = via ? via.some(x => chiave(x.id) === s.k) : f.t === 'tutto' || attivi.has(s.k) || (corto(s.k) ? dentro(s.k + (AR[s.k] ? '0.0' : '.0')) : dentro(s.k));
     h += `<path class="arco ${on ? '' : 'spento'}" d="${fetta(s.t0, s.t1, R - 14, R)}" fill="${vuoto ? 'var(--bg)' : col(s.d.c)}" ${vuoto ? `stroke="${col(s.d.c)}" stroke-width="2"` : ''} data-k="${s.k}"/>`;
     if (!mob && !vuoto && on) {   // etichette radiali: saltate se troppo fitte
       const passo = 12.5 / R, prec = occ[occ.length - 1]; if (prec !== undefined && s.m - prec < passo) return; occ.push(s.m);
-      const sin = Math.cos(s.m) < 0, [x, y] = P(s.m, R + 7), g = s.m * 180 / Math.PI + (sin ? 180 : 0), tx = nomeK(s.k); testo += `<text data-k="${s.k}" transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${g.toFixed(1)})" text-anchor="${sin ? 'end' : 'start'}" dy=".35em">${esc(tx.length > 25 ? tx.slice(0, 24) + '…' : tx)}</text>`;
+      const sin = Math.cos(s.m) < 0, [x, y] = P(s.m, R + 7), g = s.m * 180 / Math.PI + (sin ? 180 : 0), tx = corto(s.k) ? nomeK(s.k) : breve(s.d.nome); testo += `<text data-k="${s.k}" transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${g.toFixed(1)})" text-anchor="${sin ? 'end' : 'start'}" dy=".35em">${esc(tx.length > 25 ? tx.slice(0, 24) + '…' : tx)}</text>`;
     }
   });
   // nomi delle discipline: dentro la ruota, lungo l'arco
-  const nomi = [], nomeB = d => mob ? breve(d.nome) : d.nome;
+  const nomi = [], nomeB = d => mob || d.fam ? breve(d.nome) : d.nome;
   DISC.forEach(d => { const a = (d.s[0] + d.s[1]) / 2; if (d.prevista && !mob) { const sin = Math.cos(a) < 0, [x, y] = P(a, R + 9); testo += `<text class="d" data-d="${d.c}" transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${(a * 180 / Math.PI + (sin ? 180 : 0)).toFixed(1)})" text-anchor="${sin ? 'end' : 'start'}" dy=".35em">${esc(d.nome)}</text>`; return; }
-    const lar = nomeB(d).length * (mob ? 6.9 : 8.4), alt = mob ? 15 : 19; let x, y, q;   // se il nome tocca un altro nome, scende verso il centro
+    if (d.fam && (mob || chiusa(d.c))) return; const lar = nomeB(d).length * (mob ? 6.9 : d.fam ? 6.6 : 8.4), alt = mob ? 15 : 19; let x, y, q;   // se il nome tocca un altro nome, scende verso il centro
     for (let g = 0; g < 7; g++) { [x, y] = P(a, d.prevista ? R + 12 : R - 40 - g * 15); const x0 = Math.cos(a) < -.15 ? x : Math.cos(a) > .15 ? x - lar : x - lar / 2; q = [x0, y - alt / 2, x0 + lar, y + alt / 2]; if (!nomi.some(o => q[0] < o[2] && q[2] > o[0] && q[1] < o[3] && q[3] > o[1])) break; } nomi.push(q);
-    const sin = Math.cos(a) < -.15, des = Math.cos(a) > .15; testo += `<text class="d" data-d="${d.c}" x="${x.toFixed(1)}" y="${y.toFixed(1)}" text-anchor="${d.prevista ? (sin ? 'end' : des ? 'start' : 'middle') : sin ? 'start' : des ? 'end' : 'middle'}" dy=".35em" style="paint-order:stroke;stroke:var(--bg);stroke-width:5px;stroke-linejoin:round">${esc(nomeB(d))}</text>`; });
+    const sin = Math.cos(a) < -.15, des = Math.cos(a) > .15; testo += `<text class="d ${d.fam ? 'pic' : ''}" data-d="${d.c}" x="${x.toFixed(1)}" y="${y.toFixed(1)}" text-anchor="${d.prevista ? (sin ? 'end' : des ? 'start' : 'middle') : sin ? 'start' : des ? 'end' : 'middle'}" dy=".35em" style="paint-order:stroke;stroke:var(--bg);stroke-width:5px;stroke-linejoin:round">${esc(nomeB(d))}</text>`; });
   el.setAttribute('viewBox', `0 0 ${W} ${H}`); el.innerHTML = h + testo;
 }
 
@@ -99,7 +102,7 @@ $('#via0').onclick = () => { togliVia(); vai({ t: 'tutto' }); };
 
 // ---------- pannello ----------
 const dest = []; const az = x => dest.push(x) - 1;
-const punto = c => { const v = DISC.find(d => d.c === c).prevista; return `<i class="pt ${v ? 'vuoto' : ''}" style="background:${col(c)};border-color:${col(c)}"></i>`; };
+const punto = c => { const v = DISC.find(d => d.c === c)?.prevista; return `<i class="pt ${v ? 'vuoto' : ''}" style="background:${col(c)};border-color:${col(c)}"></i>`; };
 const voce = id => `<a href="${link(id)}">${punto(cod(id))}<span class="id">${corto(id)}</span>${esc(I[id].titolo)}</a>`;
 const elenco = L => L.map(p => p.tipo === 'gancio' ? `<div class="cp">${voce(p.a)}</div>` : `<div class="cp">${voce(p.a)}${voce(p.b)}<small>${REL[p.tipo]}</small></div>`).join('');
 const conta = (L, k) => { const o = {}; L.forEach(p => { const x = k(p); if (x) o[x] = (o[x] || 0) + 1; }); return Object.entries(o).sort((a, b) => b[1] - a[1]); };
@@ -111,8 +114,8 @@ function pannello() {
   if (f.t === 'temi') { $('#corpo').innerHTML = pannelloTemi(); return; }
   let h = ''; const L = coppie.filter(p => tocca(p)), G = ganci.filter(p => tocca(p));
   if (f.t === 'tutto') {
-    const n = (a, b) => [...coppie, ...ganci].filter(p => (cod(p.a) === a && cod(p.b) === b) || (cod(p.a) === b && cod(p.b) === a)).length, att = DISC.filter(d => !d.prevista).slice(0, ganci.length ? undefined : -1);
-    h = `<h3>Quanti collegamenti</h3><div style="overflow-x:auto"><table><thead><tr><th></th>${att.map(d => `<th><abbr title="${esc(d.nome)}" style="text-decoration:none">${d.c}</abbr></th>`).join('')}</tr></thead><tbody>${DISC.slice(1).map(d => `<tr><th>${punto(d.c)} <button data-z="${az({ t: 'disc', id: d.c })}">${esc(breve(d.nome))}</button></th>${att.map(e => { const k = DISC.indexOf(e) < DISC.indexOf(d) ? n(d.c, e.c) : 0; return `<td>${k ? `<button data-z="${az({ t: 'coppia', a: d.c, b: e.c })}">${k}</button>` : ''}</td>`; }).join('')}</tr>`).join('')}</tbody></table></div>
+    const n = (a, b) => [...coppie, ...ganci].filter(p => (cod(p.a) === a && cod(p.b) === b) || (cod(p.a) === b && cod(p.b) === a)).length, att = DISC.filter(d => !d.prevista && !d.fam);
+    h = `<h3>Quanti collegamenti</h3><div style="overflow-x:auto"><table><thead><tr><th></th>${att.map(d => `<th><abbr title="${esc(d.nome)}" style="text-decoration:none">${d.c}</abbr></th>`).join('')}</tr></thead><tbody>${DISC.slice(1).map(d => `<tr><th>${punto(d.c)} <button data-z="${az({ t: 'disc', id: d.c })}">${esc(breve(d.nome))}</button></th>${att.map(e => { const k = DISC.indexOf(e) < DISC.indexOf(d) || d.fam ? n(d.c, e.c) : 0; return `<td>${k ? `<button data-z="${az({ t: 'coppia', a: d.c, b: e.c })}">${k}</button>` : ''}</td>`; }).join('')}</tr>`).join('')}</tbody></table></div>
       ${ganci.length ? `<p class="nota" style="margin-top:8px">Punto pieno: collegamenti fra argomenti precisi. Punto vuoto: disciplina ancora senza mappa, argomenti da collegare.</p>` : ''}
       <h3>Temi che uniscono più discipline</h3><p class="nota">Buoni punti di partenza per una lezione interdisciplinare.</p>${calcolaTemi().slice(0, 12).map(rigaTema).join('')}<p><button class="bt" data-z="${az({ t: 'temi' })}">Vedili tutti nel grafico</button></p>`;
   } else {
@@ -139,7 +142,7 @@ rq.addEventListener('click', e => { if (f.t === 'temi') return; const s = e.targ
 rq.addEventListener('pointermove', e => {
   if (f.t === 'temi') return;
   const s = e.target.dataset, t = $('#tip'), n = e.pointerType === 'touch' ? null : s.k || s.d || null; let h = '';
-  if (s.k) h = `<b>${esc(nomeK(s.k))}</b><small>${esc(DISC.find(d => d.c === cod(s.k)).nome)}${AR[s.k] ? ` · ${it(AR[s.k].n)} argomenti · ${[...coppie, ...ganci].filter(p => sta(p.a, s.k) || sta(p.b, s.k)).length} collegamenti` : ''}</small>`;
+  if (s.k) h = `<b>${esc(nomeK(s.k))}</b><small>${esc(DISC.find(d => d.c === cod(s.k)).nome)}${AR[s.k] || isSup(cod(s.k)) ? ` · ${it(AR[s.k] ? AR[s.k].n : N.filter(n => cod(n.id) === cod(s.k)).length)} argomenti · ${[...coppie, ...ganci].filter(p => sta(p.a, s.k) || sta(p.b, s.k)).length} collegamenti` : ''}</small>`;
   else if (s.u) h = `<b>${esc(nomeK(s.u))}</b> e <b>${esc(nomeK(s.v))}</b><small>${+s.g ? plur(+s.n, 'argomento da collegare', 'argomenti da collegare') : plur(+s.n, 'collegamento', 'collegamenti')}. Clic per l'elenco</small>`;
   if (!via && f.t === 'tutto' && n !== sopra) { sopra = n; disegna(); }
   t.style.display = h && e.pointerType !== 'touch' ? 'block' : 'none'; if (h) { t.innerHTML = h; t.style.left = Math.min(e.clientX + 14, innerWidth - t.offsetWidth - 8) + 'px'; t.style.top = Math.min(e.clientY + 14, innerHeight - t.offsetHeight - 8) + 'px'; }
@@ -154,7 +157,7 @@ function daHash() {
   vai(b && ok(a) && ok(b) ? { t: 'coppia', a, b } : AR[a] ? { t: 'area', id: a } : RAMI[a] ? { t: 'ramo', id: a } : DISC.some(d => d.c === a) ? { t: 'disc', id: a } : { t: 'tutto' });
 }
 Mappe.carica('../').then(d => {
-  prepara(d); Mappe.scelta($('#scelta'), './', '../'); const k = DISC.filter(x => !x.prevista && x.c !== 'sup').length;
-  $('#info').innerHTML = `${it(N.length)} argomenti in ${k} discipline e nei saperi di supporto, ${it(coppie.length)} collegamenti tra una e l'altra. <a href="../atlante/?mappa=insieme">Vedi in 3D</a>`;
+  prepara(d); Mappe.scelta($('#scelta'), './', '../'); const k = DISC.filter(x => !x.prevista && !x.fam).length, ks = DISC.filter(x => x.fam).length;
+  $('#info').innerHTML = `${it(N.length)} argomenti in ${k} discipline principali e ${ks} di supporto, ${it(coppie.length)} collegamenti tra una e l'altra. <a href="../atlante/?mappa=insieme">Vedi in 3D</a>`;
   daHash(); addEventListener('hashchange', daHash); new ResizeObserver(disegna).observe(rq);
 }).catch(e => { console.error(e); $('#info').textContent = 'Non riesco a caricare i dati della mappa. Ricarica la pagina.'; });

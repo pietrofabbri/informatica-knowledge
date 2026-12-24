@@ -1,0 +1,34 @@
+# Mappa: Antropologia — Area B: Riti, simboli, credenze
+
+**Versione:** 0.1.0 · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Documento madre:** `mappa-antropologia.md` · **Convenzioni comuni ai saperi di supporto:** `../README.md`.
+
+---
+
+## B1 Riti
+- **B1.1** Abitudine, cerimonia, rito: tre cose diverse · [1] · ⟵ A1.1 · ▸ teoria
+- **B1.2** Rito: che cosa fa un'azione ripetuta e condivisa · [1–2] · ⟵ B1.1 · ⟶ cla:U2.1, con:T9.3, lin:T4.2, psi:Q2.4 · ▸ teoria
+- **B1.3** Riti di passaggio: separarsi, stare sulla soglia, rientrare · [1–2] · ⟵ B1.2 · ⟶ con:B9.8, con:W3.10, fil:V2.6, psi:M3.1 · ▸ teoria
+- **B1.4** Soglia e comunità: Turner · [2–3] · ⟵ B1.3 · ⟶ con:W3.10 · ▸ teoria
+- **B1.5** Morte e lutto: riti a confronto · [1–2] · ⟵ B1.3 · ⟶ cla:U2.10, con:H3.12, fil:V2.2, psi:M4.11 · ▸ teoria
+- **B1.6** Festa, carnevale, mondo alla rovescia · [1–2] · ⟵ B1.8 · ⟶ cla:U2.1 · ▸ teoria
+- **B1.7** Sacrificio: teorie a confronto · [2–3] · ⟵ B1.2, B2.1 · ⟶ cla:U2.1 · ▸ teoria
+- **B1.8** Cibo, digiuno, tavola · [1] · ⟵ B1.2, tec:B1.3, sto:C1.7 · ⟶ cla:V1.1, con:B6.5, con:Q1.4, psi:T1.6 · ▸ teoria
+
+## B2 Scambi e simboli
+- **B2.1** Dono e reciprocità (Mauss) · [2] · ⟵ A1.1 · ⟶ cla:I2.4, cla:M1.7, con:R3.10, fil:J2.2 · ▸ teoria
+- **B2.2** Kula e potlatch: scambi che creano legami · [2] · ⟵ B2.1 · ⟶ fil:J2.2 · ▸ teoria
+- **B2.3** Simbolo: una cosa che sta per molte · [1–2] · ⟵ A1.1 · ▸ teoria
+- **B2.4** Puro e impuro; tabù (Douglas) · [2–3] · ⟵ B1.2, B2.3 · ⟶ con:K2.1, lin:T2.5, psi:K2.5, san:Q1.1 · ▸ teoria
+- **B2.5** Mito in antropologia: Lévi-Strauss e dopo · [2–3] · ⟵ B1.2, B2.3, C1.3 · ⟶ cla:U1.8, con:R6.2, fil:F3.4 · ▸ teoria
+- **B2.6** Animismo: una parola da maneggiare con cura · [2] · ⟵ A3.1 · ⟶ con:R1.2 · ▸ teoria
+
+## B3 Cura, magia, trance
+- **B3.1** Malattia e cura nelle diverse culture · [2] · ⟵ A1.1, med:B1.7 · ⟶ con:R4.2, con:R5.2, psi:Q1.7, psi:V1.13 · ▸ teoria
+- **B3.2** Magia, stregoneria, spiegazione della sfortuna · [2] · ⟵ B1.2 · ⟶ cla:U2.9, con:R4.5, con:R4.8, psi:I6.8 · ▸ teoria
+- **B3.3** Gli Azande di Evans-Pritchard: coerenza di un altro sapere · [2–3] · ⟵ B3.2, A2.2 · ⟶ fil:J3.3 · ▸ teoria
+- **B3.4** Possessione e trance: guardarle nel loro contesto · [2–3] · ⟵ B1.2 · ⟶ con:L4.10, con:R4.9, con:T4.1, psi:F5.3 · ▸ teoria
+- **B3.5** Tarantismo in Puglia · [2] · ⟵ B3.4 · ▸ teoria
+- **B3.6** Ernesto De Martino: Sud e magia, crisi della presenza · [2–3] · ⟵ B3.1, B3.5 · ⟶ con:L4.10, con:R5.2, con:R5.6 · ▸ teoria
+- **B3.7** Sciamano: storia di una categoria · [2–3] · ⟵ B3.4 · ⟶ con:K3.1, con:R1.2, con:R2.1 · ▸ teoria
+- **B3.8** Efficacia simbolica: può curare una parola? · [3] · ⟵ B3.1, med:B2.2 · ⟶ con:R4.2 · ▸ teoria

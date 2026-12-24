@@ -1,0 +1,1457 @@
+{
+ "mappa": "antropologia",
+ "nome": "Antropologia",
+ "codice": "ant",
+ "versione": "0.1.0",
+ "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
+ "gruppi": [
+  {
+   "nome": "Guardare gli altri e sé stessi",
+   "aree": {
+    "A": "Guardare gli altri e sé stessi"
+   }
+  },
+  {
+   "nome": "Riti, simboli, credenze",
+   "aree": {
+    "B": "Riti, simboli, credenze"
+   }
+  },
+  {
+   "nome": "Società e corpi",
+   "aree": {
+    "C": "Società e corpi"
+   }
+  }
+ ],
+ "rami": {
+  "A1": "Cultura",
+  "A2": "Il mestiere",
+  "A3": "Una storia scomoda",
+  "B1": "Riti",
+  "B2": "Scambi e simboli",
+  "B3": "Cura, magia, trance",
+  "C1": "Famiglie e ordini",
+  "C2": "Corpi e cose"
+ },
+ "nodi": [
+  {
+   "id": "A1.1",
+   "area": "A",
+   "titolo": "Che cosa vuol dire \"cultura\"",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-antropologia-A.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "fil:J3.3",
+    "lin:T2.1",
+    "lin:T2.7",
+    "psi:Q1.1"
+   ]
+  },
+  {
+   "id": "A1.2",
+   "area": "A",
+   "titolo": "Ciò che sembra naturale e invece si impara",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.3",
+   "area": "A",
+   "titolo": "Etnocentrismo e relativismo culturale",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "cla:N3.2",
+    "con:R1.1",
+    "fil:J3.3",
+    "fil:Q1.4"
+   ]
+  },
+  {
+   "id": "A1.4",
+   "area": "A",
+   "titolo": "Esotismo: ammirare senza capire",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-A.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.5",
+   "area": "A",
+   "titolo": "Relativismo culturale e relativismo morale non sono la stessa cosa",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-A.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "fil:Q1.4"
+   ]
+  },
+  {
+   "id": "A1.6",
+   "area": "A",
+   "titolo": "Natura e cultura: un confine che si sposta",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [
+    "bio:C2.7"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "fil:F3.4",
+    "fil:T3.1",
+    "psi:A5.1"
+   ]
+  },
+  {
+   "id": "A1.7",
+   "area": "A",
+   "titolo": "Contatto, prestito, mescolanza",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "lin:S4.1"
+   ]
+  },
+  {
+   "id": "A2.1",
+   "area": "A",
+   "titolo": "Fare domande buone: l'intervista",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.2",
+   "area": "A",
+   "titolo": "Fare etnografia: stare, osservare, scrivere",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-A.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "con:A2.5",
+    "con:A2.9",
+    "lin:C1.4",
+    "psi:B3.6"
+   ]
+  },
+  {
+   "id": "A2.3",
+   "area": "A",
+   "titolo": "Malinowski, Boas e la nascita del lavoro sul campo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-A.md",
+   "prereq_espansi": [
+    "A2.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.4",
+   "area": "A",
+   "titolo": "Dentro e fuori: emico ed etico",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-A.md",
+   "prereq_espansi": [
+    "A2.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "con:A3.5",
+    "lin:P1.3",
+    "psi:Q1.8"
+   ]
+  },
+  {
+   "id": "A2.5",
+   "area": "A",
+   "titolo": "Descrizione densa: interpretare un gesto (Geertz)",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-A.md",
+   "prereq_espansi": [
+    "A2.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "con:A2.5",
+    "fil:P3.7"
+   ]
+  },
+  {
+   "id": "A2.6",
+   "area": "A",
+   "titolo": "Chi osserva cambia ciò che osserva",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-A.md",
+   "prereq_espansi": [
+    "A2.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.7",
+   "area": "A",
+   "titolo": "Etica della ricerca sul campo: permesso, restituzione, nomi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-A.md",
+   "prereq_espansi": [
+    "A2.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.1",
+   "area": "A",
+   "titolo": "\"Primitivi e civilizzati\": un'idea dell'Ottocento",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-A.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [
+    "bio:B1.4"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.2",
+   "area": "A",
+   "titolo": "Quando l'antropologia serviva alle colonie",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-A.md",
+   "prereq_espansi": [
+    "A3.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [
+    "sto:C3.5"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "cla:W2.6",
+    "con:R1.5",
+    "fil:J3.2",
+    "lin:C1.11"
+   ]
+  },
+  {
+   "id": "A3.3",
+   "area": "A",
+   "titolo": "Margaret Mead e le discussioni sulle sue ricerche",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-A.md",
+   "prereq_espansi": [
+    "A2.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "psi:M3.9"
+   ]
+  },
+  {
+   "id": "A3.4",
+   "area": "A",
+   "titolo": "Chi parla per chi: la critica postcoloniale",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A3.2",
+    "A2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-A.md",
+   "prereq_espansi": [
+    "A2.6",
+    "A3.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "fil:J1.1",
+    "fil:J1.6"
+   ]
+  },
+  {
+   "id": "B1.1",
+   "area": "B",
+   "titolo": "Abitudine, cerimonia, rito: tre cose diverse",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-B.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.2",
+   "area": "B",
+   "titolo": "Rito: che cosa fa un'azione ripetuta e condivisa",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-B.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:U2.1",
+    "con:T9.3",
+    "lin:T4.2",
+    "psi:Q2.4"
+   ]
+  },
+  {
+   "id": "B1.3",
+   "area": "B",
+   "titolo": "Riti di passaggio: separarsi, stare sulla soglia, rientrare",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-B.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:B9.8",
+    "con:W3.10",
+    "fil:V2.6",
+    "psi:M3.1"
+   ]
+  },
+  {
+   "id": "B1.4",
+   "area": "B",
+   "titolo": "Soglia e comunità: Turner",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-B.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:W3.10"
+   ]
+  },
+  {
+   "id": "B1.5",
+   "area": "B",
+   "titolo": "Morte e lutto: riti a confronto",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-B.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:U2.10",
+    "con:H3.12",
+    "fil:V2.2",
+    "psi:M4.11"
+   ]
+  },
+  {
+   "id": "B1.6",
+   "area": "B",
+   "titolo": "Festa, carnevale, mondo alla rovescia",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-B.md",
+   "prereq_espansi": [
+    "B1.8"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:U2.1"
+   ]
+  },
+  {
+   "id": "B1.7",
+   "area": "B",
+   "titolo": "Sacrificio: teorie a confronto",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B1.2",
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-B.md",
+   "prereq_espansi": [
+    "B1.2",
+    "B2.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:U2.1"
+   ]
+  },
+  {
+   "id": "B1.8",
+   "area": "B",
+   "titolo": "Cibo, digiuno, tavola",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-B.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [
+    "tec:B1.3",
+    "sto:C1.7"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:V1.1",
+    "con:B6.5",
+    "con:Q1.4",
+    "psi:T1.6"
+   ]
+  },
+  {
+   "id": "B2.1",
+   "area": "B",
+   "titolo": "Dono e reciprocità (Mauss)",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-B.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:I2.4",
+    "cla:M1.7",
+    "con:R3.10",
+    "fil:J2.2"
+   ]
+  },
+  {
+   "id": "B2.2",
+   "area": "B",
+   "titolo": "Kula e potlatch: scambi che creano legami",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-B.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "fil:J2.2"
+   ]
+  },
+  {
+   "id": "B2.3",
+   "area": "B",
+   "titolo": "Simbolo: una cosa che sta per molte",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-B.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.4",
+   "area": "B",
+   "titolo": "Puro e impuro; tabù (Douglas)",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B1.2",
+    "B2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-B.md",
+   "prereq_espansi": [
+    "B1.2",
+    "B2.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:K2.1",
+    "lin:T2.5",
+    "psi:K2.5",
+    "san:Q1.1"
+   ]
+  },
+  {
+   "id": "B2.5",
+   "area": "B",
+   "titolo": "Mito in antropologia: Lévi-Strauss e dopo",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B1.2",
+    "B2.3",
+    "C1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-B.md",
+   "prereq_espansi": [
+    "B1.2",
+    "B2.3",
+    "C1.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:U1.8",
+    "con:R6.2",
+    "fil:F3.4"
+   ]
+  },
+  {
+   "id": "B2.6",
+   "area": "B",
+   "titolo": "Animismo: una parola da maneggiare con cura",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-B.md",
+   "prereq_espansi": [
+    "A3.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:R1.2"
+   ]
+  },
+  {
+   "id": "B3.1",
+   "area": "B",
+   "titolo": "Malattia e cura nelle diverse culture",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-B.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [
+    "med:B1.7"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:R4.2",
+    "con:R5.2",
+    "psi:Q1.7",
+    "psi:V1.13"
+   ]
+  },
+  {
+   "id": "B3.2",
+   "area": "B",
+   "titolo": "Magia, stregoneria, spiegazione della sfortuna",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-B.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:U2.9",
+    "con:R4.5",
+    "con:R4.8",
+    "psi:I6.8"
+   ]
+  },
+  {
+   "id": "B3.3",
+   "area": "B",
+   "titolo": "Gli Azande di Evans-Pritchard: coerenza di un altro sapere",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B3.2",
+    "A2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-B.md",
+   "prereq_espansi": [
+    "A2.2",
+    "B3.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "fil:J3.3"
+   ]
+  },
+  {
+   "id": "B3.4",
+   "area": "B",
+   "titolo": "Possessione e trance: guardarle nel loro contesto",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-B.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:L4.10",
+    "con:R4.9",
+    "con:T4.1",
+    "psi:F5.3"
+   ]
+  },
+  {
+   "id": "B3.5",
+   "area": "B",
+   "titolo": "Tarantismo in Puglia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B3.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-B.md",
+   "prereq_espansi": [
+    "B3.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.6",
+   "area": "B",
+   "titolo": "Ernesto De Martino: Sud e magia, crisi della presenza",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B3.1",
+    "B3.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-B.md",
+   "prereq_espansi": [
+    "B3.1",
+    "B3.5"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:L4.10",
+    "con:R5.2",
+    "con:R5.6"
+   ]
+  },
+  {
+   "id": "B3.7",
+   "area": "B",
+   "titolo": "Sciamano: storia di una categoria",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B3.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-B.md",
+   "prereq_espansi": [
+    "B3.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:K3.1",
+    "con:R1.2",
+    "con:R2.1"
+   ]
+  },
+  {
+   "id": "B3.8",
+   "area": "B",
+   "titolo": "Efficacia simbolica: può curare una parola?",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "B3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-B.md",
+   "prereq_espansi": [
+    "B3.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [
+    "med:B2.2"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:R4.2"
+   ]
+  },
+  {
+   "id": "C1.1",
+   "area": "C",
+   "titolo": "Le parole per i parenti",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-C.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.2",
+   "area": "C",
+   "titolo": "Parentela: chi è \"famiglia\"",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-C.md",
+   "prereq_espansi": [
+    "C1.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "lin:P2.9",
+    "lin:T2.5",
+    "psi:M5.6"
+   ]
+  },
+  {
+   "id": "C1.3",
+   "area": "C",
+   "titolo": "Matrimonio, alleanze, divieti",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-C.md",
+   "prereq_espansi": [
+    "C1.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.4",
+   "area": "C",
+   "titolo": "Bande, tribù, stati: come ci si organizza",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-C.md",
+   "prereq_espansi": [
+    "C1.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [
+    "sto:B1.3"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:S2.1",
+    "con:R3.3"
+   ]
+  },
+  {
+   "id": "C1.5",
+   "area": "C",
+   "titolo": "Autorità senza Stato: anziani, capi, prestigio",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-C.md",
+   "prereq_espansi": [
+    "C1.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:R3.3"
+   ]
+  },
+  {
+   "id": "C1.6",
+   "area": "C",
+   "titolo": "Genere nelle società umane",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-C.md",
+   "prereq_espansi": [
+    "C1.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [
+    "soc:A3.4"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "fil:T3.1",
+    "psi:N3.9",
+    "psi:O2.2"
+   ]
+  },
+  {
+   "id": "C1.7",
+   "area": "C",
+   "titolo": "Casta in India: norme e vite reali",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "C1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-C.md",
+   "prereq_espansi": [
+    "C1.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:E3.6",
+    "fil:G2.8",
+    "san:I2.3",
+    "san:Q1.1"
+   ]
+  },
+  {
+   "id": "C1.8",
+   "area": "C",
+   "titolo": "Popoli indigeni oggi: diritti, terra, voce",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-C.md",
+   "prereq_espansi": [
+    "A3.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:R1.4",
+    "fil:J2.2",
+    "lin:S5.4"
+   ]
+  },
+  {
+   "id": "C1.9",
+   "area": "C",
+   "titolo": "Terra: proprietà, uso, appartenenza",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-C.md",
+   "prereq_espansi": [
+    "C1.8"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "fil:J2.2"
+   ]
+  },
+  {
+   "id": "C2.1",
+   "area": "C",
+   "titolo": "Tecniche del corpo: camminare, sedersi, respirare si impara",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-C.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:B6.1",
+    "con:L7.9",
+    "con:W5.9",
+    "psi:A4.6"
+   ]
+  },
+  {
+   "id": "C2.2",
+   "area": "C",
+   "titolo": "Vestire, tatuare, ornare",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-C.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.3",
+   "area": "C",
+   "titolo": "Cultura materiale: leggere un oggetto",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-C.md",
+   "prereq_espansi": [
+    "C2.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:V3.10"
+   ]
+  },
+  {
+   "id": "C2.4",
+   "area": "C",
+   "titolo": "Oggetti nei musei: da dove vengono",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C2.3",
+    "A3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-C.md",
+   "prereq_espansi": [
+    "A3.2",
+    "C2.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:S6.10",
+    "fil:U1.11"
+   ]
+  },
+  {
+   "id": "C2.5",
+   "area": "C",
+   "titolo": "Antropologia di Internet e delle piattaforme",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-C.md",
+   "prereq_espansi": [
+    "A2.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "inf:S9.2"
+   ]
+  }
+ ]
+}

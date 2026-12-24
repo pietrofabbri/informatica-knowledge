@@ -1,10 +1,11 @@
 // Vista "Temi comuni" della mappa complessiva: mette in evidenza i collegamenti tra discipline.
 // Un tema = argomenti legati da "stesso tema" (≈) in mappe diverse, o un argomento solo che ha collegamenti con altre mappe.
-// Conta quante discipline con una mappa propria tocca: i saperi di supporto si vedono (spicchio grigio) ma non entrano nel conto.
+// Conta quante discipline con una mappa propria tocca: i saperi di supporto si vedono, uno spicchio per famiglia, ma non entrano nel conto.
 // Distanza dal centro = numero di discipline; direzione = verso le discipline che tocca di più; spicchi = quali discipline.
 let temi = null, minD = 4, postoT = [];
-const ORD = ['inf', 'log', 'fil', 'psi', 'con', 'sin', 'san', 'cla', 'lin', 'sup'];   // vicine quelle che hanno più in comune
-const nomeD = c => DISC.find(d => d.c === c).nome;
+const ORD = ['inf', 'log', 'fil', 'psi', 'con', 'sin', 'san', 'cla', 'lin', 'xar', 'xso', 'xsc'];   // vicine quelle che hanno più in comune
+const FAMC = { scienze: 'xsc', societa: 'xso', arti: 'xar' }, codT = x => { const d = DISC.find(d => d.c === cod(x)); return d.fam ? FAMC[d.fam] : d.c; };   // codice del settore: la disciplina, o la famiglia per i saperi di supporto
+const nomeD = c => c[0] === 'x' && c.length === 3 && Object.values(FAMC).includes(c) ? Mappe.FAMIGLIE[Object.keys(FAMC).find(k => FAMC[k] === c)][0] : DISC.find(d => d.c === c).nome;
 
 function calcolaTemi() {
   if (temi) return temi;
@@ -14,9 +15,9 @@ function calcolaTemi() {
   coppie.forEach(p => { const a = r(p.a), b = r(p.b); T[a].leg.push(p); if (b !== a) T[b].leg.push(p); });
   const n = {}; coppie.forEach(p => { n[p.a] = (n[p.a] || 0) + 1; n[p.b] = (n[p.b] || 0) + 1; });
   temi = Object.values(T).map(t => {
-    const mio = new Set(t.nodi), peso = {}; t.nodi.sort((a, b) => n[b] - n[a] || a.localeCompare(b, 'it', { numeric: true })); t.nodi.forEach(x => peso[cod(x)] = (peso[cod(x)] || 0) + 2);
-    t.vicini = [...new Set(t.leg.flatMap(p => [p.a, p.b]).filter(x => !mio.has(x)))]; t.vicini.forEach(x => peso[cod(x)] = (peso[cod(x)] || 0) + 1);
-    t.id = t.nodi[0]; t.peso = peso; t.disc = ORD.filter(c => peso[c]); t.nd = t.disc.filter(c => c !== 'sup').length; return t;
+    const mio = new Set(t.nodi), peso = {}; t.nodi.sort((a, b) => n[b] - n[a] || a.localeCompare(b, 'it', { numeric: true })); t.nodi.forEach(x => peso[codT(x)] = (peso[codT(x)] || 0) + 2);
+    t.vicini = [...new Set(t.leg.flatMap(p => [p.a, p.b]).filter(x => !mio.has(x)))]; t.vicini.forEach(x => peso[codT(x)] = (peso[codT(x)] || 0) + 1);
+    t.id = t.nodi[0]; t.peso = peso; t.disc = ORD.filter(c => peso[c]); t.nd = t.disc.filter(c => c[0] !== 'x').length; return t;
   }).filter(t => t.nd > 1).sort((a, b) => b.nd - a.nd || b.leg.length - a.leg.length || a.id.localeCompare(b.id));
   return temi;
 }
@@ -69,8 +70,8 @@ const rigaTema = t => `<div class="cp"><button class="tm" data-z="${az({ t: 'tem
 function pannelloTemi() {
   const T = calcolaTemi(), t = f.id && temaDi(f.id);
   if (t) {
-    const gruppo = (L, tit) => L.length ? `<h3>${tit}</h3>${ORD.filter(c => L.some(x => cod(x) === c)).map(c => `<div class="cp"><small>${esc(nomeD(c))}</small>${L.filter(x => cod(x) === c).map(voce).join('')}</div>`).join('')}` : '';
-    return `<h2>${esc(I[t.id].titolo)}</h2><p class="nota">Unisce ${t.nd} discipline.</p><p style="font-size:13px;margin:0">${pallini(t)}</p>${gruppo(t.nodi, t.nodi.length > 1 ? 'Lo stesso tema, visto da' : 'L\'argomento')}${gruppo(t.vicini.filter(x => cod(x) !== 'sup'), 'Temi collegati')}${gruppo(t.vicini.filter(x => cod(x) === 'sup'), 'Aiuta sapere')}`;
+    const gruppo = (L, tit) => L.length ? `<h3>${tit}</h3>${[...new Set(L.map(cod))].sort((a, b) => DISC.findIndex(d => d.c === a) - DISC.findIndex(d => d.c === b)).map(c => `<div class="cp"><small>${esc(nomeD(c))}</small>${L.filter(x => cod(x) === c).map(voce).join('')}</div>`).join('')}` : '';
+    return `<h2>${esc(I[t.id].titolo)}</h2><p class="nota">Unisce ${t.nd} discipline.</p><p style="font-size:13px;margin:0">${pallini(t)}</p>${gruppo(t.nodi, t.nodi.length > 1 ? 'Lo stesso tema, visto da' : 'L\'argomento')}${gruppo(t.vicini.filter(x => !isSup(cod(x))), 'Temi collegati')}${gruppo(t.vicini.filter(x => isSup(cod(x))), 'Aiuta sapere')}`;
   }
   const L = T.filter(x => x.nd >= minD && (!f.d || x.peso[f.d]));
   return `${f.d ? `<h2>Temi che toccano: ${esc(nomeD(f.d))}</h2>` : ''}<p class="nota">Ogni cerchio è un tema. Gli spicchi colorati dicono quali discipline unisce; <b>più è vicino al centro, più ne unisce</b>.</p>
