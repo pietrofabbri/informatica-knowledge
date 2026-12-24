@@ -186,6 +186,125 @@
    }
   ]
  },
+ "classica": {
+  "codice": "cla",
+  "nome": "Greco e latino",
+  "stato": "attiva",
+  "versione": "0.1.0",
+  "cartella": "classica",
+  "gruppi": [
+   {
+    "nome": "Orientarsi e leggere",
+    "aree": {
+     "A": "Orientarsi",
+     "B": "Alfabeti e pronuncia",
+     "J": "Leggere e tradurre"
+    }
+   },
+   {
+    "nome": "Latino",
+    "aree": {
+     "C": "Latino: nomi",
+     "D": "Latino: verbo",
+     "E": "Latino: frase"
+    }
+   },
+   {
+    "nome": "Greco",
+    "aree": {
+     "F": "Greco: nomi",
+     "G": "Greco: verbo",
+     "H": "Greco: frase"
+    }
+   },
+   {
+    "nome": "Parole, storia, stile",
+    "aree": {
+     "I": "Parole",
+     "K": "Storia delle lingue",
+     "L": "Verso e retorica"
+    }
+   },
+   {
+    "nome": "Letterature",
+    "aree": {
+     "M": "Grecia arcaica",
+     "N": "Grecia classica",
+     "O": "Grecia dopo Alessandro",
+     "P": "Roma repubblicana",
+     "Q": "Età di Augusto",
+     "R": "Impero, tardoantico"
+    }
+   },
+   {
+    "nome": "Civiltà, eredità, scuola",
+    "aree": {
+     "S": "Storia greca",
+     "T": "Storia romana",
+     "U": "Religione e mito",
+     "V": "Vita, saperi, arti",
+     "W": "Trasmissione, scuola"
+    }
+   }
+  ]
+ },
+ "sanscrito": {
+  "codice": "san",
+  "nome": "Sanscrito e pali",
+  "stato": "attiva",
+  "versione": "0.1.0",
+  "cartella": "sanscrito",
+  "gruppi": [
+   {
+    "nome": "Orientarsi, suoni, scrittura",
+    "aree": {
+     "A": "Orientarsi",
+     "B": "Suoni e scritture"
+    }
+   },
+   {
+    "nome": "Sanscrito",
+    "aree": {
+     "C": "Sanscrito: nomi",
+     "D": "Sanscrito: verbo",
+     "E": "Composti e frase"
+    }
+   },
+   {
+    "nome": "Pali, storia, grammatici",
+    "aree": {
+     "F": "Pali",
+     "G": "Storia delle lingue",
+     "H": "Grammatica indiana"
+    }
+   },
+   {
+    "nome": "Letteratura sanscrita",
+    "aree": {
+     "I": "Veda e scienze",
+     "J": "Epica e racconti",
+     "K": "Poesia e teatro"
+    }
+   },
+   {
+    "nome": "Testi buddhisti e jaina",
+    "aree": {
+     "L": "Canone pali",
+     "M": "Testi in sanscrito"
+    }
+   },
+   {
+    "nome": "Parole, lettura, trasmissione",
+    "aree": {
+     "N": "Parole chiave",
+     "O": "Leggere e tradurre",
+     "P": "Voce e manoscritti",
+     "Q": "Testi e società",
+     "R": "Confronti, didattica"
+    }
+   }
+  ]
+ },
  "psicologia": {
   "codice": "psi",
   "nome": "Psicologia",

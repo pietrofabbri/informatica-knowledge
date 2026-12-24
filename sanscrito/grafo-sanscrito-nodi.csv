@@ -1,0 +1,329 @@
+id,area,titolo,liv_min,liv_max,profondita,prerequisiti_diretti
+A1.1,A,"Due lingue antiche dell'India, ancora recitate e studiate",1,1,0,
+A1.2,A,"""Sanscrito"": lingua messa a punto; ""pali"": riga, testo",1,2,1,A1.1
+A1.3,A,"Sanscrito e pali: che cosa hanno in comune, che cosa li separa",1,1,1,A1.1
+A1.4,A,"A chi servivano: rito, corte, scienza, monasteri",1,2,2,A1.3
+A1.5,A,"Lingue morte? Usi di oggi: riti, scuole, radio, censimenti",1,2,1,A1.1
+A1.6,A,Perché studiarle oggi: argomenti buoni e cattivi,1,2,1,A1.1
+A1.7,A,Pronunciare e scrivere i nomi: Śiva o Shiva?,1,1,1,A1.1
+A2.1,A,Linea del tempo: dai Veda ai sultanati,1,2,1,A1.1
+A2.2,A,"Regioni: Panjab, valle del Gange, Dekkan, Sri Lanka",1,1,2,A2.1
+A2.3,A,Il mondo che parlava sanscrito: dall'Afghanistan a Giava,2,2,3,A2.2
+A2.4,A,"Il mondo del pali: Sri Lanka, Birmania, Thailandia, Cambogia, Laos",1,2,3,A2.2
+A2.5,A,Perché datare i testi indiani è difficile,2,3,2,A2.1
+A3.1,A,"Vocabolari: Monier-Williams, Apte, Pali Text Society",1,2,2,A1.3
+A3.2,A,Trovare una voce: ordine alfabetico indiano e radici,1,2,3,A3.1
+A3.3,A,Grammatiche e corsi: da dove cominciare,1,2,2,A1.3
+A3.4,A,"Testi in rete: GRETIL, Digital Corpus of Sanskrit, SuttaCentral",2,2,3,A3.1
+A3.5,A,"Numerazione e sigle: MN 10, Ṛgveda 10.129",2,2,4,A3.4
+A3.6,A,"Edizioni: Pali Text Society, Sesto Concilio, Poona",3,3,5,A3.5
+B1.1,B,Un alfabeto ordinato come una tavola della bocca,1,1,2,A1.3
+B1.2,B,Vocali brevi e lunghe; ṛ vocale,1,1,3,B1.1
+B1.3,B,Cinque luoghi di articolazione,1,1,3,B1.1
+B1.4,B,"Sorde, sonore, aspirate",1,1,4,B1.3
+B1.5,B,"Retroflesse: ṭ, ḍ, ṇ",1,1,5,B1.4
+B1.6,B,"Nasali, anusvāra, visarga",1,2,6,B1.5
+B1.7,B,"Tre sibilanti: ś, ṣ, s",1,1,4,B1.3
+B1.8,B,Sillabe pesanti e leggere,1,2,4,B1.2
+B1.9,B,L'accento vedico,2,3,5,B1.8
+B2.1,B,Traslitterazione IAST: leggere i segni diacritici,1,1,4,B1.3
+B2.2,B,Devanāgarī: consonanti con la a dentro,1,1,5,B2.1
+B2.3,B,Segni vocalici e legature,1,2,6,B2.2
+B2.4,B,Brāhmī e kharoṣṭhī,1,2,2,A2.1
+B2.5,B,"Un testo, molti alfabeti: pali in singalese, birmano, khmer, thai",2,2,6,B2.2 A2.4
+B2.6,B,"Tastiere, Unicode, conversione tra alfabeti",1,2,5,B2.1
+B3.1,B,Che cos'è il sandhi e dove lo facciamo anche noi,1,1,5,B1.4
+B3.2,B,Sandhi di vocali,1,2,6,B3.1
+B3.3,B,Sandhi di consonanti e di visarga,2,2,7,B3.2
+B3.4,B,Sandhi interno,2,2,8,B3.3
+B3.5,B,Sciogliere il sandhi: più soluzioni possibili,2,2,8,B3.3
+B3.6,B,Sandhi in pali: più libero,2,2,7,B3.2
+B4.1,B,Pronunce regionali del sanscrito,2,2,5,B1.7
+B4.2,B,Pronunce del pali nei paesi theravāda,2,2,7,B2.5
+B4.3,B,"Recitare un verso: pause, lunghezze, respiro",1,2,5,B1.8
+B4.4,B,"Oṃ: suono, segno, usi",1,2,7,B1.6
+C1.1,C,"Radice, tema, desinenza",1,1,5,B1.4
+C1.2,C,Tre generi e tre numeri: il duale,1,1,6,C1.1
+C1.3,C,Otto casi e che cosa dicono,1,1,7,C1.2
+C1.4,C,"Strumentale, ablativo, locativo: tre casi che il latino ha fuso",1,2,8,C1.3
+C1.5,C,Alternanza vocalica: guṇa e vṛddhi,2,2,6,C1.1
+C2.1,C,"Temi in -a: deva, phala",1,1,8,C1.3
+C2.2,C,"Temi in -ā e -ī: senā, nadī",1,2,9,C2.1
+C2.3,C,Temi in -i e -u,1,2,10,C2.2
+C2.4,C,"Temi in -ṛ: pitṛ, mātṛ, kartṛ",2,2,11,C2.3
+C2.5,C,"Temi in consonante: rājan, manas, bhagavat",2,2,12,C2.4
+C2.6,C,Temi con più gradi,2,3,13,C2.5
+C3.1,C,Aggettivo e accordo,1,1,9,C2.1
+C3.2,C,"Comparativi: -tara, -īyas",2,2,10,C3.1
+C3.3,C,"Pronomi personali: aham, tvam",1,2,8,C1.3
+C3.4,C,"Tad, etad, idam",1,2,9,C3.3
+C3.5,C,Relativo e correlativo: chi... quello,2,2,10,C3.4
+C3.6,C,Numerali,1,1,10,C3.1
+C3.7,C,"Indeclinabili: ca, eva, iva, api, tu",1,2,9,C2.1
+D1.1,D,"Le radici verbali: √gam, √kṛ, √bhū",1,1,6,C1.1
+D1.2,D,Dieci classi di presente,1,2,7,D1.1
+D1.3,D,"Voce attiva e voce media: ""per un altro"", ""per sé""",1,2,8,D1.2
+D1.4,D,"Persona, numero, desinenze",1,1,7,D1.1
+D1.5,D,"Prefissi verbali: anu, prati, sam, vi",1,2,7,D1.1
+D2.1,D,Presente,1,1,8,D1.4
+D2.2,D,Imperfetto e aumento,1,2,9,D2.1
+D2.3,D,Ottativo e imperativo,1,2,9,D2.1
+D2.4,D,Futuro,2,2,9,D2.1
+D2.5,D,Perfetto con raddoppiamento,2,2,10,D2.2
+D2.6,D,Aoristo,3,3,11,D2.5
+D2.7,D,Passivo,1,2,9,D2.1
+D2.8,D,Congiuntivo e ingiuntivo vedici,3,4,12,D2.6
+D3.1,D,Causativo,2,2,9,D2.1
+D3.2,D,Desiderativo: voler fare,2,3,10,D3.1
+D3.3,D,Intensivo e denominativo,3,3,11,D3.2
+D4.1,D,Participio passato in -ta,1,2,7,D1.1
+D4.2,D,Participio presente,2,2,8,D4.1
+D4.3,D,"Assolutivo in -tvā e -ya: ""dopo aver fatto""",1,2,8,D4.1
+D4.4,D,Infinito,1,2,9,D4.3
+D4.5,D,"Gerundivo: -tavya, -anīya, -ya",2,2,8,D4.1
+D4.6,D,Nomi d'azione e d'agente,2,2,8,D4.1
+E1.1,E,Che cos'è un composto,1,1,9,C2.1
+E1.2,E,Tatpuruṣa: il primo dipende dal secondo,1,2,10,E1.1
+E1.3,E,Karmadhāraya e dvigu,2,2,11,E1.2
+E1.4,E,Dvandva: coppie e serie,1,2,10,E1.1
+E1.5,E,Bahuvrīhi: chi ha una cosa,2,2,11,E1.2
+E1.6,E,Avyayībhāva,2,2,12,E1.5
+E1.7,E,Composti lunghissimi: scioglierli da destra,2,3,12,E1.5
+E1.8,E,Ambiguità di un composto e scelte di dottrina,3,3,13,E1.7
+E2.1,E,Frase nominale: tat tvam asi,1,2,10,C3.4
+E2.2,E,"Costruzione passiva: ""da me è stato detto""",1,2,8,D4.1
+E2.3,E,Locativo assoluto e genitivo assoluto,2,2,9,D4.2
+E2.4,E,Iti: chiudere una citazione,1,2,11,E2.1
+E2.5,E,Ordine delle parole,2,2,9,E2.2
+E2.6,E,Relative con correlativo,2,2,11,C3.5
+E2.7,E,"Yathā, yadi, yadā: come, se, quando",2,2,12,E2.6
+E2.8,E,"Negare: na, mā, a-",1,2,11,E2.1
+E3.1,E,Stile verbale e stile nominale,2,3,13,E2.3 E1.7
+E3.2,E,Lo stile dei sūtra: dire il massimo con il minimo,2,2,14,E3.1
+E3.3,E,Lo stile dei commenti: parola per parola,3,3,15,E3.2
+E3.4,E,Lo stile delle dispute: obiezione e risposta,3,3,16,E3.3
+E3.5,E,Sanscrito epico: licenze e irregolarità,2,3,14,E3.1
+F1.1,F,"Pali e sanscrito come sorelle, non madre e figlia",1,2,5,B1.7
+F1.2,F,"Suoni semplificati: dhamma, kamma, nibbāna",1,2,6,F1.1
+F1.3,F,Una sola sibilante; niente ṛ,1,2,7,F1.2
+F1.4,F,Legge delle due more,3,3,8,F1.3
+F1.5,F,Parole diverse nelle due lingue,2,2,7,F1.2
+F1.6,F,Riconoscere un termine nelle due lingue: esercizio,1,1,7,F1.2
+F2.1,F,"Temi in -a: dhammo, dhammaṃ",1,1,8,F1.2 C1.3
+F2.2,F,Altri temi; niente duale,1,2,9,F2.1
+F2.3,F,Casi che si confondono,2,2,10,F2.2
+F2.4,F,"Pronomi: ahaṃ, so, ayaṃ",1,2,9,F2.1
+F2.5,F,Presente,1,1,9,F2.1 D1.1
+F2.6,F,Aoristo: il passato dei racconti,1,2,10,F2.5
+F2.7,F,Ottativo e imperativo: istruzioni ed esortazioni,1,2,10,F2.5
+F2.8,F,Participi e assolutivo,1,2,10,F2.5
+F2.9,F,Gerundivo e infinito,2,2,11,F2.8
+F3.1,F,Leggere una formula: evaṃ me sutaṃ,1,1,11,F2.6
+F3.2,F,Ripetizioni e serie di sinonimi: a che cosa servono,2,2,12,F3.1
+F3.3,F,Il doppio registro: prosa e versi,2,2,13,F3.2
+F3.4,F,"Iti, ti, kho, pana: le particelle",1,2,12,F3.1
+F3.5,F,"Pali canonico, dei commenti, tardo",3,3,14,F3.3
+F3.6,F,Una frase analizzata: sabbe saṅkhārā aniccā,1,2,9,F2.1
+G1.1,G,"Parenti lontani: sanscrito, greco, latino",2,2,2,A1.3
+G1.2,G,William Jones e la scoperta della parentela,2,2,3,G1.1
+G1.3,G,Iranico e indiano: Avesta e Veda,2,3,4,G1.2
+G1.4,G,Arrivo delle lingue indoarie: lingua e DNA,3,3,5,G1.3
+G1.5,G,Scrittura e lingua dell'Indo: che cosa non sappiamo,2,2,3,A2.2
+G1.6,G,Vedico e sanscrito classico: che cosa cambia,2,3,3,G1.1
+G1.7,G,Parole dravidiche e munda nei Veda,3,3,4,G1.6
+G2.1,G,"Pracriti: ardhamāgadhī, māhārāṣṭrī, śaurasenī",2,2,6,F1.1
+G2.2,G,Gli editti di Aśoka: la prima lingua scritta che possiamo datare,2,2,7,G2.1
+G2.3,G,Il Buddha parlava pali?,2,3,8,G2.2
+G2.4,G,Gāndhārī e i manoscritti più antichi,3,3,7,G2.1
+G2.5,G,Sanscrito buddhista ibrido,3,3,8,G2.4
+G2.6,G,Apabhraṃśa e verso le lingue moderne,3,3,7,G2.1
+G3.1,G,Sanscrito come lingua internazionale,2,3,4,A2.3
+G3.2,G,Parole indiane nelle lingue d'Asia,2,2,5,G3.1
+G3.3,G,"Parole indiane in italiano: zucchero, zero, guru, avatar",1,1,1,A1.1
+G3.4,G,"Sanscrito, persiano e traduzioni alla corte moghul",3,3,5,G3.1
+G3.5,G,"Lingua, identità, politica nell'India di oggi",2,3,5,G3.1
+H1.1,H,Quasi quattromila regole,2,2,7,D1.1 G1.6
+H1.2,H,"Etichette, abbreviazioni, eredità delle regole",3,3,8,H1.1
+H1.3,H,Regole generali ed eccezioni,3,3,9,H1.2
+H1.4,H,Che cosa fare quando due regole si scontrano?,4,4,10,H1.3
+H1.5,H,Kāraka: i ruoli nell'azione,3,3,8,H1.1 C1.3
+H1.6,H,Kātyāyana e Patañjali: discutere le regole,3,3,10,H1.3
+H1.7,H,Pāṇini e l'informatica: somiglianze vere e miti,3,3,9,H1.2
+H1.8,H,"""Il sanscrito è la lingua migliore per l'IA""",1,2,2,A1.6
+H2.1,H,Fonetica dei testi vedici: prātiśākhya e śikṣā,3,3,4,B1.3
+H2.2,H,Nirukta: spiegare parole oscure,3,3,5,H2.1
+H2.3,H,"Grammatici del pali: Kaccāyana, Moggallāna",3,3,10,H1.1 F2.2
+H2.4,H,Lessici in versi: Amarakośa,2,3,8,H1.1
+H2.5,H,Bhartṛhari: parola e mondo,3,4,11,H1.6
+H2.6,H,Mīmāṃsā: regole per interpretare un testo,3,3,10,H1.3
+H2.7,H,Parola e realtà: è naturale o convenzionale?,3,3,11,H2.6
+I1.1,I,I quattro Veda,1,2,2,A2.1
+I1.2,I,Leggere un inno del Ṛgveda,2,3,3,I1.1
+I1.3,I,L'inno delle origini (10.129),2,2,4,I1.2
+I1.4,I,Brāhmaṇa: spiegare il rito,3,3,3,I1.1
+I1.5,I,Upaniṣad: dialoghi e grandi frasi,2,2,3,I1.1
+I1.6,I,"Voci femminili: Gārgī, Maitreyī, le veggenti",2,2,4,I1.5
+I2.1,I,Che cos'è uno śāstra,2,2,15,E3.2
+I2.2,I,Yogasūtra: leggere un sūtra parola per parola,2,2,16,I2.1
+I2.3,I,"Dharmaśāstra: norme, non fotografie della società",2,3,16,I2.1
+I2.4,I,Arthaśāstra: governare,2,3,17,I2.3
+I2.5,I,Kāmasūtra: un trattato sulla vita cittadina,2,3,18,I2.4
+I2.6,I,Āyurveda: Caraka e Suśruta come testi,2,3,16,I2.1
+I2.7,I,"Matematica in versi: Āryabhaṭa, Brahmagupta",2,2,16,I2.1
+I2.8,I,Lo zero e il manoscritto di Bakhshali,2,3,17,I2.7
+I2.9,I,Astronomia e calendario,2,3,17,I2.7
+I2.10,I,Testi della logica: Nyāyasūtra,3,3,16,I2.1
+J1.1,J,Mahābhārata: trama e cornici,1,2,2,A2.1
+J1.2,J,Bhagavadgītā: un dialogo prima della battaglia,1,2,3,J1.1
+J1.3,J,"Savitrī, Nala, Śakuntalā: racconti nel racconto",1,2,3,J1.1
+J1.4,J,Rāmāyaṇa,1,2,3,J1.1
+J1.5,J,"Molti Rāmāyaṇa: versioni buddhiste, jaina, tamil, del Sud-est asiatico",2,2,4,J1.4
+J1.6,J,"Come nascono i poemi: bardi, strati, edizione critica",3,3,3,J1.1
+J1.7,J,"Guerra e dubbio morale: Yudhiṣṭhira, Karṇa, Gāndhārī",2,2,3,J1.1
+J2.1,J,"Purāṇa: miti, genealogie, luoghi sacri",2,2,3,J1.1
+J2.2,J,Bhāgavatapurāṇa e Kṛṣṇa,2,2,4,J2.1
+J2.3,J,La Dea: Devīmāhātmya,2,3,5,J2.2
+J2.4,J,Pañcatantra: favole per principi,1,1,2,A2.1
+J2.5,J,Il viaggio di una favola: dall'India a La Fontaine,1,2,3,J2.4
+J2.6,J,Oceano dei fiumi di storie; Vetāla,2,2,3,J2.4
+K1.1,K,Lo śloka: otto sillabe che si ricordano,1,2,5,B1.8
+K1.2,K,"Metri vedici: gāyatrī, triṣṭubh",2,3,6,K1.1
+K1.3,K,"Metri classici a schema fisso: vasantatilakā, mandākrāntā",2,3,6,K1.1
+K1.4,K,Āryā e versi a more,3,3,7,K1.3
+K1.5,K,Metri pali: siloka e altri,3,3,6,K1.1
+K1.6,K,Contare gli schemi: Piṅgala e la combinatoria,2,3,6,K1.1
+K1.7,K,Riconoscere un metro: laboratorio,2,2,6,K1.1
+K2.1,K,Che cos'è il kāvya,2,2,12,J1.4 E1.5
+K2.2,K,Aśvaghoṣa: la vita del Buddha in versi,2,3,13,K2.1
+K2.3,K,Kālidāsa: La nuvola messaggera,2,2,13,K2.1
+K2.4,K,"Grandi poemi: Bhāravi, Māgha",3,3,14,K2.3
+K2.5,K,"Lirica d'amore e di distacco: Bhartṛhari, Amaru",2,2,14,K2.3
+K2.6,K,Poetesse: Vijjikā e le altre,3,3,15,K2.5
+K2.7,K,"Prosa d'arte: Bāṇa, Daṇḍin",3,3,13,K2.1
+K2.8,K,Doppi sensi: lo śleṣa,3,3,14,K2.7
+K2.9,K,Gītagovinda,2,3,15,K2.5
+K3.1,K,Il Nāṭyaśāstra,2,3,13,K2.1
+K3.2,K,Śakuntalā,2,2,14,K3.1
+K3.3,K,"Lingue in scena: chi parla sanscrito, chi pracrito",2,3,15,K3.2 G2.1
+K3.4,K,"Il carretto d'argilla: città, amore, giustizia",2,3,15,K3.2
+K3.5,K,Teatro sanscrito vivo: il kūṭiyāṭṭam,2,2,14,K3.1
+K4.1,K,"Figure: upamā, rūpaka",2,3,13,K2.1
+K4.2,K,Rasa,2,3,14,K3.1
+K4.3,K,Dhvani: ciò che il verso fa risuonare,3,3,15,K4.2
+K4.4,K,Il lettore dal cuore simile (sahṛdaya),3,3,16,K4.3
+L1.1,L,Tre canestri: Tipiṭaka,1,1,4,A2.4
+L1.2,L,Vinaya: regole con la loro storia,2,2,5,L1.1
+L1.3,L,Cinque raccolte di discorsi,1,2,5,L1.1
+L1.4,L,Abhidhamma: elenchi e matrici,3,3,6,L1.3
+L1.5,L,"Che cosa vuol dire ""canone"" qui",2,3,5,L1.1
+L2.1,L,Dhammapada,1,1,6,L1.3
+L2.2,L,Suttanipāta,2,2,7,L2.1
+L2.3,L,Theragāthā e Therīgāthā: poesie di monaci e monache,2,2,8,L2.2
+L2.4,L,Jātaka: storie delle vite passate,1,1,6,L1.3
+L2.5,L,Discorso sui fondamenti della presenza mentale,2,2,7,L2.1
+L2.6,L,Discorso sul respiro,2,2,8,L2.5
+L2.7,L,Discorso ai Kālāma: che cosa dice davvero,1,2,7,L2.1
+L2.8,L,Mettasutta: leggere e tradurre dieci strofe,1,2,7,L2.1
+L2.9,L,Domande di Milinda,2,2,7,L2.1
+L3.1,L,Buddhaghosa e i commentatori,2,3,6,L1.3
+L3.2,L,Come un commento spiega una parola,3,3,7,L3.1
+L3.3,L,Mahāvaṃsa: cronaca e potere,3,3,8,L3.2
+L3.4,L,Raccolte per la recitazione: paritta,2,2,8,L2.8
+L4.1,L,"Un discorso, più versioni: pali, sanscrito, cinese",3,3,8,L2.5
+L4.2,L,"Dhammapada, Udānavarga, Dharmapada in gāndhārī",3,3,9,L4.1
+L4.3,L,Che cosa risale al Buddha? Criteri e limiti,3,3,9,L4.1
+M1.1,M,Perché i buddhisti passano al sanscrito,3,3,9,G2.5
+M1.2,M,Sūtra della Perfezione della saggezza,3,3,10,M1.1
+M1.3,M,Sūtra del Cuore: leggere le parole,1,2,2,A1.3
+M1.4,M,Nāgārjuna in versi,3,3,10,M1.1
+M1.5,M,Śāntideva: Bodhicaryāvatāra,3,3,10,M1.1
+M1.6,M,Trattati di logica buddhista,4,4,11,M1.4
+M2.1,M,Dal sanscrito al cinese: squadre di traduttori,3,3,11,M1.2
+M2.2,M,Dal sanscrito al tibetano: un vocabolario ufficiale,3,3,12,M2.1
+M2.3,M,"Testi perduti in sanscrito, conservati altrove",3,3,13,M2.2
+M3.1,M,Il canone in ardhamāgadhī,3,3,7,G2.1
+M3.2,M,Tattvārthasūtra,3,3,8,M3.1
+M3.3,M,"Hemacandra: grammatica, poesia, yoga",3,3,9,M3.2
+N1.1,N,Dharma / dhamma,1,2,7,F1.2
+N1.2,N,Karman / kamma,1,2,8,N1.1
+N1.3,N,"Saṃsāra, mokṣa, nirvāṇa / nibbāna",2,2,9,N1.2
+N1.4,N,"Ātman, anātman / anattā",2,2,10,N1.3
+N1.5,N,Yoga: dal giogo alla disciplina,1,2,1,A1.1
+N1.6,N,"Tapas, tyāga, saṃnyāsa",2,2,2,N1.5
+N1.7,N,"Guru, śiṣya, paramparā",1,2,8,N1.1
+N1.8,N,Avatāra: dalla discesa allo schermo,1,1,1,A1.1
+N2.1,N,"Citta, manas, vijñāna",2,3,11,N1.4
+N2.2,N,"Smṛti / sati: ricordare, essere presenti",2,2,12,N2.1
+N2.3,N,"Dhyāna / jhāna: e poi chan, sŏn, zen",1,2,2,A1.3
+N2.4,N,Samādhi,2,2,3,N2.3
+N2.5,N,Bhāvanā: coltivare,2,2,4,N2.4
+N2.6,N,"Duḥkha / dukkha: perché ""sofferenza"" non basta",1,2,7,F1.2
+N2.7,N,"Mettā, karuṇā, muditā, upekkhā",1,2,8,N2.6
+N2.8,N,Vedanā e saṃskāra: due parole difficili,2,3,12,N2.1
+N2.9,N,"Prajñā / paññā, vidyā, jñāna",2,2,12,N2.1
+N2.10,N,Śūnyatā: vuoto di che cosa?,2,2,12,N2.1
+N2.11,N,"Prāṇa, cakra, nāḍī",2,2,2,N1.5
+N3.1,N,Etimologie tradizionali: spiegare senza essere storici,3,3,6,H2.2
+N3.2,N,Parole yoga nella vita di oggi: che cosa è cambiato,1,2,2,N1.5
+N3.3,N,"""Namaste"", ""mantra"", ""karma"": usi comuni e fraintendimenti",1,1,2,N1.8
+N3.4,N,Nomi delle posizioni yoga: capirli dalle parole,1,1,10,A1.7 E1.1
+O1.1,O,"Sciogliere, analizzare, capire: tre passaggi",2,2,12,B3.5 E1.5
+O1.2,O,"Trovare il verbo, o capire che non c'è",1,2,11,E2.1
+O1.3,O,Leggere con un commento tradizionale,3,3,16,E3.3
+O1.4,O,Prima lettura in sanscrito: una storia di Nala o dell'Hitopadeśa,2,2,13,O1.1
+O1.5,O,Prima lettura in pali: versi del Dhammapada,1,2,10,F3.6 L2.1
+O1.6,O,Memorizzare mentre si impara,1,2,6,B4.3
+O2.1,O,Tradurre un termine o lasciarlo com'è?,1,2,8,N1.1
+O2.2,O,"Un verso, cinque traduzioni",1,2,9,O2.1
+O2.3,O,Traduzioni di traduzioni: riconoscerle,1,2,10,O2.2
+O2.4,O,Citazioni false del Buddha: come controllare,1,1,7,L2.1
+O2.5,O,Quanto pesano le idee di chi traduce,2,3,9,O2.1
+O2.6,O,Traduzione automatica dal sanscrito e dal pali,2,2,10,O2.2
+O2.7,O,Tradurre un testo di pratica: precisione e uso,2,2,9,O2.1
+P1.1,P,Conservare senza scrivere: i Veda recitati,1,2,3,I1.1
+P1.2,P,"Modi di recitare: parola per parola, avanti e indietro",2,2,4,P1.1
+P1.3,P,Anni di recitazione cambiano il cervello?,2,3,5,P1.2
+P1.4,P,"Recitatori buddhisti: gruppi, liste, riassunti",2,2,6,L1.3
+P1.5,P,Mantra: quando il suono conta più del senso,2,2,4,P1.1
+P2.1,P,Foglie di palma e corteccia di betulla,1,2,3,B2.4
+P2.2,P,Quando il canone pali viene scritto,2,2,5,L1.1
+P2.3,P,"Copisti e biblioteche: Nepal, Kashmir, Kerala, Sri Lanka",2,3,4,P2.1
+P2.4,P,"Iscrizioni: Aśoka, Rudradāman, re che scrivono in sanscrito",2,2,8,P2.1 G2.2
+P2.5,P,Manoscritti gandhārici e il deserto del Taklamakan,3,3,8,G2.4
+P2.6,P,Edizione critica del Mahābhārata,3,3,4,J1.6
+P2.7,P,Il canone inciso su marmo a Mandalay; il Sesto Concilio,2,2,6,P2.2
+P3.1,P,Testi analizzati: sandhi sciolto e parole etichettate,3,3,4,A3.4
+P3.2,P,Sciogliere il sandhi in automatico,3,4,5,P3.1
+P3.3,P,Datare testi e autori con la statistica,3,4,5,P3.1
+P3.4,P,Leggere manoscritti indiani con l'IA,3,3,5,P2.3
+Q1.1,Q,"Casta, genere, accesso ai Veda",2,2,3,I1.1
+Q1.2,Q,"Voci critiche: Buddha, bhakti, Ambedkar",2,2,4,Q1.1
+Q1.3,Q,Studiose e maestre di sanscrito tra Otto e Novecento,2,3,4,Q1.1
+Q1.4,Q,Scuole tradizionali e università,2,2,4,Q1.1
+Q2.1,Q,"Missionari, mercanti, funzionari",2,2,4,G1.2
+Q2.2,Q,"Schlegel, Bopp, Max Müller: nasce l'indologia",2,3,5,Q2.1
+Q2.3,Q,Pali Text Society: i Rhys Davids,2,2,6,Q2.2
+Q2.4,Q,Il mito ariano: come un termine linguistico diventa razzismo,2,2,6,Q2.2
+Q2.5,Q,Orientalismo e conoscenza: il dibattito,3,3,6,Q2.2
+Q2.6,Q,"Indologia in Italia: Gorresio, de Gubernatis, Tucci, Gnoli",2,3,6,Q2.2
+Q2.7,Q,Sanscrito nel nazionalismo di oggi,2,3,7,Q2.4 G3.5
+R1.1,R,Un verbo in tre lingue: portare,1,1,8,D1.4
+R1.2,R,"Casi a confronto: latino, greco, sanscrito",1,2,9,C1.4
+R1.3,R,Aspetto e tempo a confronto,3,3,12,D2.6
+R1.4,R,Epica a confronto: Omero e Mahābhārata,2,2,3,J1.1
+R1.5,R,"Dio del cielo, padre, alba: parole e miti ricostruiti",2,3,3,G1.1
+R1.6,R,"Grammatica indiana, greca, araba",3,3,8,H1.1
+R2.1,R,Scrivere il proprio nome in devanāgarī,1,1,6,B2.2
+R2.2,R,Caccia alle radici: parole di yoga e meditazione,1,1,2,N1.5
+R2.3,R,Sciogliere dieci sandhi,1,2,7,B3.2
+R2.4,R,Un verso del Dhammapada parola per parola,1,2,11,O1.5
+R2.5,R,Scrivere regole alla maniera di Pāṇini: plurali italiani,3,3,9,H1.2
+R2.6,R,Contare i ritmi: Piṅgala in Python,2,2,7,K1.6
+R2.7,R,Controllare una citazione attribuita al Buddha,1,1,8,O2.4
+R2.8,R,Convertire tra alfabeti con un programma,1,2,6,B2.6
+R3.1,R,Sanscrito per chi pratica o insegna yoga,2,2,17,N2.11 I2.2
+R3.2,R,Pali per chi medita,1,2,11,O1.5 N2.6
+R3.3,R,Da sanscrito e pali alla filosofia,2,2,13,N2.10
+R3.4,R,Sanscrito per chi conosce greco e latino,2,2,10,R1.2
+R3.5,R,Studiare sanscrito e pali in Italia e in rete,2,2,3,A3.3
+R3.6,R,Quanto tempo serve? Obiettivi realistici,1,2,3,A3.3

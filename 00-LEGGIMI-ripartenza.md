@@ -1,7 +1,7 @@
 # Knowledge tree dell'informatica: pacchetto di ripartenza
 
 **Data del pacchetto:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude) · **Versione della mappa:** 0.7.5
-**Il repository contiene più mappe.** Questo file riguarda soprattutto l'informatica; il progetto generale è in `PROGETTO.md`, la mappa della logica in `logica/mappa-logica.md`, quella degli studi contemplativi in `contemplativi/mappa-contemplativi.md`, quella della psicologia in `psicologia/mappa-psicologia.md`, quella della linguistica in `linguistica/mappa-linguistica.md`, quella della filosofia in `filosofia/mappa-filosofia.md`.
+**Il repository contiene più mappe.** Questo file riguarda soprattutto l'informatica; il progetto generale è in `PROGETTO.md`, la mappa della logica in `logica/mappa-logica.md`, quella degli studi contemplativi in `contemplativi/mappa-contemplativi.md`, quella della psicologia in `psicologia/mappa-psicologia.md`, quella della linguistica in `linguistica/mappa-linguistica.md`, quella della filosofia in `filosofia/mappa-filosofia.md`, quella di sanscrito e pali in `sanscrito/mappa-sanscrito.md`, quella di greco e latino in `classica/mappa-classica.md`.
 **Mappa interattiva:** <https://pietrofabbri.github.io/informatica-knowledge/> (rigenerata a ogni push) · **Licenze:** contenuti CC BY-SA 4.0, codice MIT
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge> (copia di riferimento; ogni versione è un commit)
 
@@ -29,6 +29,8 @@ Usi previsti:
 | `linguistica/` | mappa della linguistica: documento madre, 23 file di area, fonti dei giudizi sulle prove (`fonti-prove.md` e `.json`), grafo esportato |
 | `psicologia/` | mappa della psicologia: documento madre, 23 file di area, fonti dei giudizi sulle prove, grafo esportato |
 | `filosofia/` | mappa della filosofia: documento madre, 23 file di area, fonti (`fonti-prove.md` e `.json`; qui `⚖ sondaggio` indica opinioni di filosofi, non prove), grafo esportato |
+| `classica/` | mappa Greco e latino: documento madre, 23 file di area, fonti dei giudizi sulle prove, grafo esportato |
+| `sanscrito/` | mappa Sanscrito e pali: documento madre, 18 file di area, fonti dei giudizi sulle prove, grafo esportato |
 | `sito/insieme/` | **mappa complessiva** (<https://pietrofabbri.github.io/informatica-knowledge/insieme/>): ruota delle discipline. Vedi §6-ter |
 | `ponti.json` | collegamenti tra le mappe (generato con `--ponti`) |
 | `sito/mappe.js` | parte comune alle tre pagine: scelta della mappa (`?mappa=logica`), ponti, tipi di contenuto |
@@ -164,6 +166,7 @@ Due viste dello stesso grafo unito, che la Action genera con `valida-mappa.py --
 | 0.7.3 | 23/12/2026 | Psicologia v0.2.0: confronto con le categorie APA (28 nodi nuovi, 1075 in tutto), una fonte con DOI per ognuno dei 131 giudizi `⚖`, 14 giudizi corretti; il validatore controlla le fonti e il sito le mostra. Informatica invariata. |
 | 0.7.4 | 23/12/2026 | Nasce la mappa della linguistica (923 nodi, 64 giudizi sulle prove con fonte); 590 collegamenti nuovi, 388 dei 394 agganci in attesa risolti; nuovo tipo di contenuto `descrizione`. Per l'informatica: tolti i 66 agganci `◇ lin`. |
 | 0.7.5 | 24/12/2026 | Nasce la mappa della filosofia (712 nodi), ultima disciplina prevista; 823 collegamenti nuovi, 788 dei 797 agganci in attesa risolti; nuovo segno `⚖ sondaggio` (opinioni dei filosofi, non prove) |
+| 0.7.5 | 24/12/2026 | Nascono due mappe di lingue e culture: Greco e latino (586 nodi) e Sanscrito e pali (328 nodi), con 485 collegamenti nuovi e 25 giudizi sulle prove con fonte. Informatica invariata. |
 
 Il videogioco "I 5 duchi" è un progetto separato che usa questa mappa. **Non fa parte di questo pacchetto.**
 

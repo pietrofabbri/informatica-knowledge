@@ -186,6 +186,125 @@
     }
    ]
   },
+  "classica": {
+   "codice": "cla",
+   "nome": "Greco e latino",
+   "stato": "attiva",
+   "versione": "0.1.0",
+   "cartella": "classica",
+   "gruppi": [
+    {
+     "nome": "Orientarsi e leggere",
+     "aree": {
+      "A": "Orientarsi",
+      "B": "Alfabeti e pronuncia",
+      "J": "Leggere e tradurre"
+     }
+    },
+    {
+     "nome": "Latino",
+     "aree": {
+      "C": "Latino: nomi",
+      "D": "Latino: verbo",
+      "E": "Latino: frase"
+     }
+    },
+    {
+     "nome": "Greco",
+     "aree": {
+      "F": "Greco: nomi",
+      "G": "Greco: verbo",
+      "H": "Greco: frase"
+     }
+    },
+    {
+     "nome": "Parole, storia, stile",
+     "aree": {
+      "I": "Parole",
+      "K": "Storia delle lingue",
+      "L": "Verso e retorica"
+     }
+    },
+    {
+     "nome": "Letterature",
+     "aree": {
+      "M": "Grecia arcaica",
+      "N": "Grecia classica",
+      "O": "Grecia dopo Alessandro",
+      "P": "Roma repubblicana",
+      "Q": "Età di Augusto",
+      "R": "Impero, tardoantico"
+     }
+    },
+    {
+     "nome": "Civiltà, eredità, scuola",
+     "aree": {
+      "S": "Storia greca",
+      "T": "Storia romana",
+      "U": "Religione e mito",
+      "V": "Vita, saperi, arti",
+      "W": "Trasmissione, scuola"
+     }
+    }
+   ]
+  },
+  "sanscrito": {
+   "codice": "san",
+   "nome": "Sanscrito e pali",
+   "stato": "attiva",
+   "versione": "0.1.0",
+   "cartella": "sanscrito",
+   "gruppi": [
+    {
+     "nome": "Orientarsi, suoni, scrittura",
+     "aree": {
+      "A": "Orientarsi",
+      "B": "Suoni e scritture"
+     }
+    },
+    {
+     "nome": "Sanscrito",
+     "aree": {
+      "C": "Sanscrito: nomi",
+      "D": "Sanscrito: verbo",
+      "E": "Composti e frase"
+     }
+    },
+    {
+     "nome": "Pali, storia, grammatici",
+     "aree": {
+      "F": "Pali",
+      "G": "Storia delle lingue",
+      "H": "Grammatica indiana"
+     }
+    },
+    {
+     "nome": "Letteratura sanscrita",
+     "aree": {
+      "I": "Veda e scienze",
+      "J": "Epica e racconti",
+      "K": "Poesia e teatro"
+     }
+    },
+    {
+     "nome": "Testi buddhisti e jaina",
+     "aree": {
+      "L": "Canone pali",
+      "M": "Testi in sanscrito"
+     }
+    },
+    {
+     "nome": "Parole, lettura, trasmissione",
+     "aree": {
+      "N": "Parole chiave",
+      "O": "Leggere e tradurre",
+      "P": "Voce e manoscritti",
+      "Q": "Testi e società",
+      "R": "Confronti, didattica"
+     }
+    }
+   ]
+  },
   "psicologia": {
    "codice": "psi",
    "nome": "Psicologia",
@@ -6035,6 +6154,3401 @@
    "titolo_da": "Trovare e valutare fonti su una lingua",
    "a": "inf:W1.1",
    "titolo_a": "Definizioni del pensiero computazionale (Wing, 2006) e dibattito",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:A1.1",
+   "titolo_da": "Che cosa vuol dire \"classico\"",
+   "a": "fil:A1.8",
+   "titolo_a": "Una filosofia o molte? Il canone e chi ne resta fuori",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:A1.4",
+   "titolo_da": "Filologia, storia, archeologia: chi studia che cosa",
+   "a": "lin:A1.8",
+   "titolo_a": "Discipline vicine: filologia, filosofia, psicologia, informatica, antropologia",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:A1.6",
+   "titolo_da": "Classici di chi? Canone, esclusioni, usi politici",
+   "a": "fil:A1.8",
+   "titolo_a": "Una filosofia o molte? Il canone e chi ne resta fuori",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:A1.6",
+   "titolo_da": "Classici di chi? Canone, esclusioni, usi politici",
+   "a": "fil:J3.2",
+   "titolo_a": "Orientalismo: l'altro come specchio",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:A1.7",
+   "titolo_da": "Altri mondi classici: India, Cina, mondo arabo",
+   "a": "fil:J3.1",
+   "titolo_a": "Filosofia comparata: rischi e guadagni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:A1.7",
+   "titolo_da": "Altri mondi classici: India, Cina, mondo arabo",
+   "a": "lin:O2.1",
+   "titolo_a": "Lingue indoeuropee",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:A2.7",
+   "titolo_da": "Leggere una carta storica; atlanti in rete (Pleiades)",
+   "a": "inf:S10.1",
+   "titolo_a": "Patrimonio culturale digitale: digitalizzazione, musei, archivi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:A2.8",
+   "titolo_da": "Periodizzare: arcaico, classico, ellenistico, tardoantico",
+   "a": "fil:A3.6",
+   "titolo_a": "Ricostruire o contestualizzare: due modi di leggere il passato",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:A3.4",
+   "titolo_da": "Edizioni con testo a fronte, commenti, traduzioni",
+   "a": "fil:A3.7",
+   "titolo_a": "Trovare fonti affidabili: enciclopedie, archivi, edizioni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:A3.5",
+   "titolo_da": "Vocabolario, grammatica, enciclopedia: a che cosa servono",
+   "a": "lin:J3.2",
+   "titolo_a": "Tipi di dizionario: d'uso, etimologico, storico, dei sinonimi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:A3.6",
+   "titolo_da": "Biblioteche digitali: Perseus, PHI, TLG, Musisque Deoque",
+   "a": "inf:P10.1",
+   "titolo_a": "L'informatica umanistica: panoramica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:A3.6",
+   "titolo_da": "Biblioteche digitali: Perseus, PHI, TLG, Musisque Deoque",
+   "a": "lin:U3.6",
+   "titolo_a": "Umanistica digitale e lingue antiche",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:A3.8",
+   "titolo_da": "Riconoscere citazioni false attribuite agli antichi",
+   "a": "lin:W4.5",
+   "titolo_a": "Divulgare: smontare un mito linguistico",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:B1.1",
+   "titolo_da": "Lettere maiuscole e minuscole",
+   "a": "lin:F1.3",
+   "titolo_a": "Logografie, sillabari, alfabeti, abjad, abugida",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:B1.2",
+   "titolo_da": "Dal fenicio al greco: l'invenzione delle vocali",
+   "a": "lin:F2.3",
+   "titolo_a": "L'alfabeto fenicio e i suoi discendenti",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cla:B1.5",
+   "titolo_da": "Translitterare: regole e incoerenze",
+   "a": "lin:D2.6",
+   "titolo_a": "Trascrizione traslitterata e pronuncia adattata",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:B1.7",
+   "titolo_da": "Scrivere il greco al computer: tastiere e Unicode",
+   "a": "inf:B4.10",
+   "titolo_a": "Scritture da destra a sinistra e non latine",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:B1.7",
+   "titolo_da": "Scrivere il greco al computer: tastiere e Unicode",
+   "a": "inf:P3.2",
+   "titolo_a": "Normalizzazione: maiuscole, punteggiatura, segni diacritici",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:B2.1",
+   "titolo_da": "Dal greco all'etrusco al latino",
+   "a": "lin:F2.4",
+   "titolo_a": "Greco, etrusco, latino",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cla:B2.6",
+   "titolo_da": "Numeri romani e abbreviazioni",
+   "a": "inf:B2.1.1",
+   "titolo_a": "Sistemi additivi (numeri romani) e posizionali; la base",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:B3.2",
+   "titolo_da": "Come sappiamo come parlavano? Errori, rime, prestiti, grammatici",
+   "a": "lin:N2.4",
+   "titolo_a": "Ricostruzione interna",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:B3.4",
+   "titolo_da": "L'accento greco era musicale",
+   "a": "lin:E3.4",
+   "titolo_a": "Piede e metrica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:C1.1",
+   "titolo_da": "Che cosa cambia rispetto all'italiano: le desinenze parlano",
+   "a": "lin:H2.4",
+   "titolo_a": "Caso: chi fa che cosa detto con le desinenze",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cla:C1.2",
+   "titolo_da": "Radice, tema, desinenza",
+   "a": "lin:H1.3",
+   "titolo_a": "Radice, tema, affissi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cla:C1.3",
+   "titolo_da": "Genere, numero, caso",
+   "a": "lin:H2.2",
+   "titolo_a": "Genere e numero",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:C2.5",
+   "titolo_da": "Irregolari e difettivi: vis, domus, Iuppiter",
+   "a": "lin:H2.10",
+   "titolo_a": "Paradigmi e forme irregolari",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:C3.2",
+   "titolo_da": "Accordo e aggettivo sostantivato",
+   "a": "lin:H2.9",
+   "titolo_a": "Accordo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cla:D1.1",
+   "titolo_da": "Persona, numero, tempo, modo, diatesi",
+   "a": "lin:H2.5",
+   "titolo_a": "Persona, tempo, modo del verbo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cla:D1.3",
+   "titolo_da": "Infectum e perfectum: il tempo come aspetto",
+   "a": "lin:H2.6",
+   "titolo_a": "Aspetto: azione compiuta, in corso, abituale",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cla:D2.3",
+   "titolo_da": "Come si forma il perfetto: -v-, -s-, raddoppiamento",
+   "a": "lin:H3.6",
+   "titolo_a": "Riduplicazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:D2.4",
+   "titolo_da": "Il passivo e il complemento d'agente",
+   "a": "lin:H2.7",
+   "titolo_a": "Voce attiva, media, passiva",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cla:D2.7",
+   "titolo_da": "Verbi deponenti e semideponenti",
+   "a": "lin:H2.7",
+   "titolo_a": "Voce attiva, media, passiva",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:E1.1",
+   "titolo_da": "Partire dal verbo: la valenza",
+   "a": "lin:I1.5",
+   "titolo_a": "Valenza: quanti partecipanti chiede un verbo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cla:E1.2",
+   "titolo_da": "Ordine delle parole: libero ma non casuale",
+   "a": "lin:I4.1",
+   "titolo_a": "Ordine delle parole: soggetto, verbo, oggetto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:E3.1",
+   "titolo_da": "Coordinare e subordinare",
+   "a": "lin:I3.3",
+   "titolo_a": "Coordinazione e subordinazione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cla:E3.9",
+   "titolo_da": "Periodo ipotetico: tre tipi",
+   "a": "log:P1.1",
+   "titolo_a": "Se nel linguaggio: indicativi e congiuntivi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:E4.4",
+   "titolo_da": "Sintassi del latino parlato e tardo",
+   "a": "lin:N3.4",
+   "titolo_a": "Latino parlato e latino scritto; l'Appendix Probi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:E4.5",
+   "titolo_da": "Latino e linguistica moderna: grammatica generativa, funzionale, dipendenze",
+   "a": "lin:I5.3",
+   "titolo_a": "Universali innati: la grammatica universale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:E4.5",
+   "titolo_da": "Latino e linguistica moderna: grammatica generativa, funzionale, dipendenze",
+   "a": "inf:P2.4",
+   "titolo_a": "Grammatiche a dipendenze e grammatiche categoriali",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:F1.1",
+   "titolo_da": "Cinque casi: il genitivo che indica anche provenienza",
+   "a": "lin:H2.4",
+   "titolo_a": "Caso: chi fa che cosa detto con le desinenze",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:F1.3",
+   "titolo_da": "Il duale",
+   "a": "lin:P2.5",
+   "titolo_a": "Possesso, inclusivo ed esclusivo, duale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:F1.5",
+   "titolo_da": "Incontri di vocali e consonanti: contrazione, assimilazione",
+   "a": "lin:E2.1",
+   "titolo_a": "Assimilazione e dissimilazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:F4.3",
+   "titolo_da": "Gar, oun, ara, ge: le particelle come segnali del discorso",
+   "a": "lin:M1.4",
+   "titolo_a": "Connettivi e segnali di struttura",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:G1.2",
+   "titolo_da": "L'aspetto: durata, evento, risultato",
+   "a": "lin:H2.6",
+   "titolo_a": "Aspetto: azione compiuta, in corso, abituale",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cla:G1.3",
+   "titolo_da": "Aspetto e tempo: una differenza da non perdere",
+   "a": "lin:K3.6",
+   "titolo_a": "Tempo e aspetto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:G1.3",
+   "titolo_da": "Aspetto e tempo: una differenza da non perdere",
+   "a": "log:T2.2",
+   "titolo_a": "Tempo verbale e aspetto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:G1.4",
+   "titolo_da": "Diatesi attiva, media, passiva",
+   "a": "lin:H2.7",
+   "titolo_a": "Voce attiva, media, passiva",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cla:G1.6",
+   "titolo_da": "Aumento e raddoppiamento",
+   "a": "lin:H3.6",
+   "titolo_a": "Riduplicazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:G2.10",
+   "titolo_da": "Verbi politematici: vedere, dire, portare",
+   "a": "lin:H2.11",
+   "titolo_a": "Suppletivismo: vado, andiamo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cla:H3.5",
+   "titolo_da": "Periodo ipotetico greco",
+   "a": "log:P1.1",
+   "titolo_a": "Se nel linguaggio: indicativi e congiuntivi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:H3.10",
+   "titolo_da": "Costruire lo stesso pensiero in greco, latino, italiano",
+   "a": "lin:P1.1",
+   "titolo_a": "Tipologia: classificare per struttura, non per parentela",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:H4.3",
+   "titolo_da": "Greco e linguistica moderna: aspetto, ordine, topic",
+   "a": "lin:I4.4",
+   "titolo_a": "Tema e rema; dato e nuovo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:I1.1",
+   "titolo_da": "Le parole più frequenti: perché cominciare da lì",
+   "a": "inf:P4.3",
+   "titolo_a": "Legge di Zipf",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:I1.2",
+   "titolo_da": "Famiglie di parole e radici comuni",
+   "a": "lin:H1.3",
+   "titolo_a": "Radice, tema, affissi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:I1.3",
+   "titolo_da": "Prefissi e suffissi latini e greci",
+   "a": "lin:H3.1",
+   "titolo_a": "Prefissi e suffissi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:I1.6",
+   "titolo_da": "Campi semantici: vedere, sapere, amare in greco",
+   "a": "lin:J2.6",
+   "titolo_a": "Campi semantici",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:I1.7",
+   "titolo_da": "Leggere una voce del vocabolario: struttura e trappole",
+   "a": "lin:J3.1",
+   "titolo_a": "Leggere una voce di dizionario",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:I2.3",
+   "titolo_da": "Polis e civitas, demos e populus",
+   "a": "fil:B3.7",
+   "titolo_a": "L'uomo animale politico",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:I2.7",
+   "titolo_da": "Otium e negotium",
+   "a": "con:S4.16",
+   "titolo_a": "Ozio, noia, lentezza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:I2.7",
+   "titolo_da": "Otium e negotium",
+   "a": "fil:V1.7",
+   "titolo_a": "Ozio, noia, lentezza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:I2.8",
+   "titolo_da": "Psyche, thymos, animus, anima",
+   "a": "psi:A2.1",
+   "titolo_a": "L'anima da Aristotele al Medioevo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:I2.8",
+   "titolo_da": "Psyche, thymos, animus, anima",
+   "a": "fil:B3.3",
+   "titolo_a": "L'anima come forma del corpo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:I2.9",
+   "titolo_da": "Theoria e contemplatio",
+   "a": "con:A6.1",
+   "titolo_a": "Dal tempio alla teoria: come nasce la parola",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cla:I2.10",
+   "titolo_da": "Philia, eros, agape: attenzione agli schemi facili",
+   "a": "fil:V1.8",
+   "titolo_a": "Amicizia e amore",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:I2.11",
+   "titolo_da": "Persona, religio, natura: parole latine che hanno viaggiato",
+   "a": "fil:J3.6",
+   "titolo_a": "Le parole dell'altro: tradurre \"religione\", \"sé\", \"natura\"",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:I2.12",
+   "titolo_da": "I colori in Omero: che cosa dicono le parole e che cosa no",
+   "a": "lin:P3.7",
+   "titolo_a": "Universali semantici: colori, parentela, numeri",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:I2.12",
+   "titolo_da": "I colori in Omero: che cosa dicono le parole e che cosa no",
+   "a": "lin:T1.1",
+   "titolo_a": "L'ipotesi di Sapir-Whorf: versione forte e versione debole",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:I3.1",
+   "titolo_da": "Etimologia: scoprire la storia di una parola",
+   "a": "lin:J4.1",
+   "titolo_a": "Etimologia: ricostruire la storia di una parola",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cla:I3.2",
+   "titolo_da": "Parole popolari e parole dotte: vizio e vezzo",
+   "a": "lin:J4.3",
+   "titolo_a": "Prestiti, calchi, adattamenti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:I3.3",
+   "titolo_da": "Il greco nelle parole della scienza",
+   "a": "lin:J4.5",
+   "titolo_a": "Parole arabe, germaniche, greche in italiano",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:I3.4",
+   "titolo_da": "Comporre termini nuovi: le regole del gioco",
+   "a": "lin:H3.3",
+   "titolo_a": "Composti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:I3.6",
+   "titolo_da": "Latino del diritto, della medicina, della Chiesa",
+   "a": "lin:T4.1",
+   "titolo_a": "Lingue sacre: sanscrito, ebraico, arabo, latino, avestico",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:I3.8",
+   "titolo_da": "Paretimologie antiche e moderne",
+   "a": "lin:J4.2",
+   "titolo_a": "Paretimologie: storie belle e false",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cla:I3.9",
+   "titolo_da": "Le parole dell'informatica che vengono da greco e latino",
+   "a": "inf:U1.2",
+   "titolo_a": "Algoritmi antichi: Euclide, al-Khwārizmī (origine della parola \"algoritmo\")",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:J1.4",
+   "titolo_da": "Disegnare la struttura di un periodo",
+   "a": "inf:P6.4",
+   "titolo_a": "Analisi sintattica a dipendenze",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:J1.4",
+   "titolo_da": "Disegnare la struttura di un periodo",
+   "a": "lin:I2.4",
+   "titolo_a": "Alberi a dipendenze",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:J1.5",
+   "titolo_da": "Comprendere senza tradurre: domande e parafrasi",
+   "a": "lin:M1.9",
+   "titolo_a": "Riassumere e parafrasare",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:J2.1",
+   "titolo_da": "Tradurre è scegliere",
+   "a": "lin:V2.1",
+   "titolo_a": "Che cosa vuol dire tradurre",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cla:J2.2",
+   "titolo_da": "Vicino al testo o vicino al lettore: Cicerone, Girolamo",
+   "a": "lin:V2.2",
+   "titolo_a": "Equivalenza, fedeltà, adattamento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:J2.5",
+   "titolo_da": "Confrontare traduzioni della stessa pagina",
+   "a": "lin:V2.10",
+   "titolo_a": "Valutare una traduzione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:J2.7",
+   "titolo_da": "Tradurre termini di pensiero: psyche, daimon, res publica",
+   "a": "fil:A3.5",
+   "titolo_a": "Tradurre concetti: che cosa resta e che cosa si perde",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cla:J2.7",
+   "titolo_da": "Tradurre termini di pensiero: psyche, daimon, res publica",
+   "a": "lin:V2.5",
+   "titolo_a": "Tradurre concetti senza equivalente",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:J2.8",
+   "titolo_da": "Traduzione automatica dal latino e dal greco: che cosa sbaglia",
+   "a": "lin:V2.8",
+   "titolo_a": "Traduzione automatica: che cosa sa fare",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:J2.8",
+   "titolo_da": "Traduzione automatica dal latino e dal greco: che cosa sbaglia",
+   "a": "inf:P8.8",
+   "titolo_a": "Uso critico di traduttori automatici e strumenti di scrittura",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:J3.3",
+   "titolo_da": "Riconoscere una citazione nascosta: allusione e arte allusiva",
+   "a": "lin:M1.11",
+   "titolo_a": "Intertestualità",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:J3.4",
+   "titolo_da": "Genere, occasione, pubblico",
+   "a": "lin:M1.7",
+   "titolo_a": "Generi testuali",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:J3.5",
+   "titolo_da": "Scrivere un saggio su un testo antico",
+   "a": "fil:A3.3",
+   "titolo_a": "Scrivere un saggio argomentativo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:J4.1",
+   "titolo_da": "Metodo grammatica e traduzione",
+   "a": "lin:V1.7",
+   "titolo_a": "Metodi: traduzione, audio-orale, comunicativo, per compiti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:J4.2",
+   "titolo_da": "Metodo natura: leggere molto, capire dal contesto (Ørberg)",
+   "a": "lin:V1.7",
+   "titolo_a": "Metodi: traduzione, audio-orale, comunicativo, per compiti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:K1.1",
+   "titolo_da": "Dall'indoeuropeo al greco",
+   "a": "lin:O2.4",
+   "titolo_a": "Greco, albanese, armeno",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:K1.2",
+   "titolo_da": "Lineare B: il greco dei Micenei",
+   "a": "lin:F2.8",
+   "titolo_a": "Champollion, Ventris: grandi decifrazioni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:K1.6",
+   "titolo_da": "Greco e lingue vicine: ebraico, egiziano, latino",
+   "a": "lin:S4.4",
+   "titolo_a": "Interferenza, convergenza, leghe linguistiche",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:K1.8",
+   "titolo_da": "Griko e grecanico in Italia",
+   "a": "lin:Q4.10",
+   "titolo_a": "Arbëresh, griko, grecanico, walser, cimbro",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cla:K2.1",
+   "titolo_da": "Il latino tra le lingue dell'Italia antica: osco, umbro, etrusco",
+   "a": "lin:O2.1",
+   "titolo_a": "Lingue indoeuropee",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:K2.4",
+   "titolo_da": "Latino parlato: Pompei, Vindolanda, Appendix Probi",
+   "a": "lin:N3.4",
+   "titolo_a": "Latino parlato e latino scritto; l'Appendix Probi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cla:K2.5",
+   "titolo_da": "Dal latino alle lingue romanze",
+   "a": "lin:N3.3",
+   "titolo_a": "Dal latino alle lingue romanze",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cla:K3.1",
+   "titolo_da": "Confrontare greco, latino, sanscrito",
+   "a": "lin:N3.1",
+   "titolo_a": "L'indoeuropeo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cla:K3.2",
+   "titolo_da": "Leggi fonetiche: rotacismo, Grassmann, laringali",
+   "a": "lin:N1.3",
+   "titolo_a": "Mutamento fonetico regolare",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cla:K3.4",
+   "titolo_da": "I grammatici antichi: Dionisio Trace, Varrone, Prisciano",
+   "a": "lin:B1.7",
+   "titolo_a": "Varrone, Donato, Prisciano: la grammatica latina",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cla:K3.5",
+   "titolo_da": "Come i dati linguistici datano i testi",
+   "a": "lin:N2.6",
+   "titolo_a": "Datare le lingue: la glottocronologia a ritmo fisso",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:L1.1",
+   "titolo_da": "Una metrica fatta di durate",
+   "a": "lin:E3.4",
+   "titolo_a": "Piede e metrica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:L1.8",
+   "titolo_da": "Leggere ad alta voce: ritmo e accento",
+   "a": "lin:E3.7",
+   "titolo_a": "Ritmo della poesia e ritmo della lingua",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:L1.9",
+   "titolo_da": "Metrica barbara: gli antichi in italiano",
+   "a": "lin:M4.7",
+   "titolo_a": "Versi, rime, metrica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:L2.2",
+   "titolo_da": "Figure di ordine: chiasmo, iperbato, anafora",
+   "a": "lin:M4.2",
+   "titolo_a": "Figure retoriche",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:L2.3",
+   "titolo_da": "Figure di senso: metafora, metonimia, ossimoro",
+   "a": "lin:K4.2",
+   "titolo_a": "Metafore concettuali (Lakoff e Johnson)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:L2.5",
+   "titolo_da": "Tre stili: umile, medio, sublime",
+   "a": "fil:U1.4",
+   "titolo_a": "Sublime, brutto, comico, inquietante",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:L2.6",
+   "titolo_da": "Riconoscere un autore dallo stile",
+   "a": "lin:M4.5",
+   "titolo_a": "Misurare lo stile: stilometria",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:L2.6",
+   "titolo_da": "Riconoscere un autore dallo stile",
+   "a": "inf:P10.3",
+   "titolo_a": "Stilometria e attribuzione d'autore",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:L3.1",
+   "titolo_da": "Persuadere nelle assemblee e nei tribunali",
+   "a": "lin:M4.1",
+   "titolo_a": "Retorica: arte e studio della persuasione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cla:L3.2",
+   "titolo_da": "Gorgia e la forza della parola",
+   "a": "fil:B1.9",
+   "titolo_a": "Sofisti: linguaggio, potere, convenzione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:L3.3",
+   "titolo_da": "Aristotele: ethos, pathos, logos",
+   "a": "log:B5.4",
+   "titolo_a": "Dialettica aristotelica: opinioni accreditate e luoghi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:L3.5",
+   "titolo_da": "Memoria: il metodo dei luoghi",
+   "a": "psi:H4.1",
+   "titolo_a": "Tecniche di memoria: immagini, luoghi, acronimi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cla:L3.8",
+   "titolo_da": "Retorica e verità: la critica di Platone",
+   "a": "fil:B1.9",
+   "titolo_a": "Sofisti: linguaggio, potere, convenzione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:L3.9",
+   "titolo_da": "Smontare un discorso antico: laboratorio",
+   "a": "log:B1.3",
+   "titolo_a": "Diagrammi degli argomenti: premesse congiunte, convergenti, in serie",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:L3.9",
+   "titolo_da": "Smontare un discorso antico: laboratorio",
+   "a": "lin:M3.3",
+   "titolo_a": "Lingua della politica e della propaganda",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:M1.3",
+   "titolo_da": "Formule ed epiteti",
+   "a": "lin:T3.2",
+   "titolo_a": "Formule e improvvisazione: Parry, Lord",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:M1.4",
+   "titolo_da": "Poesia orale: Parry, Lord e gli aedi",
+   "a": "lin:T3.2",
+   "titolo_a": "Formule e improvvisazione: Parry, Lord",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cla:M1.6",
+   "titolo_da": "Datare Omero con la statistica",
+   "a": "lin:N2.6",
+   "titolo_a": "Datare le lingue: la glottocronologia a ritmo fisso",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:M1.10",
+   "titolo_da": "Priamo e Achille: una lettura della compassione",
+   "a": "fil:Q3.1",
+   "titolo_a": "Egoismo, altruismo, empatia",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:M3.8",
+   "titolo_da": "Il simposio: vino, canto, politica",
+   "a": "fil:B2.7",
+   "titolo_a": "Eros, bellezza, ascesa: il Simposio",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:M4.3",
+   "titolo_da": "Sapienti e frammenti dei primi filosofi",
+   "a": "fil:B1.2",
+   "titolo_a": "Talete, Anassimandro, Anassimene: di che cosa è fatto il mondo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:N1.4",
+   "titolo_da": "Sofocle: Antigone, Edipo re",
+   "a": "fil:Q2.11",
+   "titolo_a": "Dilemmi morali: tragedie senza via d'uscita",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:N1.6",
+   "titolo_da": "Catarsi: che cosa voleva dire Aristotele",
+   "a": "fil:B3.8",
+   "titolo_a": "Poetica: imitare, commuovere, purificare",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cla:N1.8",
+   "titolo_da": "Leggere la tragedia oggi: Hegel, Nietzsche, Vernant",
+   "a": "fil:E1.8",
+   "titolo_a": "Nietzsche: morte di Dio, volontà di potenza, lentezza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:N1.8",
+   "titolo_da": "Leggere la tragedia oggi: Hegel, Nietzsche, Vernant",
+   "a": "fil:E1.2",
+   "titolo_a": "Hegel: dialettica, spirito, storia",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:N1.9",
+   "titolo_da": "Mettere in scena un classico",
+   "a": "con:S6.5",
+   "titolo_a": "Teatro, performance, durata",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:N2.2",
+   "titolo_da": "Nuvole: Socrate in scena",
+   "a": "fil:B2.3",
+   "titolo_a": "Processo e morte di Socrate",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:N2.4",
+   "titolo_da": "Che cosa faceva ridere un Ateniese",
+   "a": "lin:M4.15",
+   "titolo_a": "Umorismo e giochi linguistici",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:N3.2",
+   "titolo_da": "Lo sguardo di Erodoto sugli altri",
+   "a": "fil:J3.2",
+   "titolo_a": "Orientalismo: l'altro come specchio",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:N3.3",
+   "titolo_da": "Tucidide: cause, potere, natura umana",
+   "a": "fil:P3.11",
+   "titolo_a": "Fare storia: fatti, racconti, memoria",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:N3.4",
+   "titolo_da": "I discorsi in Tucidide; il dialogo dei Melii",
+   "a": "fil:R3.2",
+   "titolo_a": "Guerra e pace: guerra giusta, pacifismo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:N3.6",
+   "titolo_da": "Come lavora uno storico antico: fonti, verità, stile",
+   "a": "fil:P3.11",
+   "titolo_a": "Fare storia: fatti, racconti, memoria",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:N5.1",
+   "titolo_da": "Il dialogo come genere letterario",
+   "a": "fil:B2.2",
+   "titolo_a": "Il dialogo socratico: domanda, confutazione, cura dell'anima",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:N5.2",
+   "titolo_da": "Platone scrittore: miti e immagini",
+   "a": "fil:B2.5",
+   "titolo_a": "La caverna",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:N5.4",
+   "titolo_da": "Il corpus ippocratico",
+   "a": "fil:P3.9",
+   "titolo_a": "La salute e la malattia: concetti e valori",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:O1.7",
+   "titolo_da": "I filologi alessandrini: Zenodoto, Aristofane, Aristarco",
+   "a": "lin:B1.6",
+   "titolo_a": "I grammatici alessandrini e Dionisio Trace",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:O2.5",
+   "titolo_da": "Epitteto e Marco Aurelio",
+   "a": "fil:B4.5",
+   "titolo_a": "Ciò che dipende da noi: Epitteto e Marco Aurelio",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cla:O2.5",
+   "titolo_da": "Epitteto e Marco Aurelio",
+   "a": "con:M2.3",
+   "titolo_a": "Marco Aurelio: scrivere a se stessi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cla:O2.7",
+   "titolo_da": "Sul Sublime",
+   "a": "fil:U1.4",
+   "titolo_a": "Sublime, brutto, comico, inquietante",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:O3.1",
+   "titolo_da": "La Settanta: la Bibbia in greco",
+   "a": "lin:V2.4",
+   "titolo_a": "Tradurre testi antichi e sacri",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:O3.2",
+   "titolo_da": "Filone e Flavio Giuseppe",
+   "a": "fil:I2.2",
+   "titolo_a": "Filone di Alessandria: Mosè e Platone",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cla:O3.4",
+   "titolo_da": "Clemente, Origene, i Cappadoci",
+   "a": "fil:C1.2",
+   "titolo_a": "Origene e Gregorio di Nissa: leggere, salire, non vedere",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:O3.4",
+   "titolo_da": "Clemente, Origene, i Cappadoci",
+   "a": "con:O1.5",
+   "titolo_a": "Origene e la lettura spirituale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:O3.5",
+   "titolo_da": "Classici e cristiani: che cosa tenere, che cosa lasciare",
+   "a": "fil:C1.1",
+   "titolo_a": "Fede e ragione: il problema",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:P2.2",
+   "titolo_da": "Lucrezio: la fisica in versi",
+   "a": "fil:B4.3",
+   "titolo_a": "Epicuro: piacere, paura, morte",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:P2.5",
+   "titolo_da": "Varrone e l'erudizione",
+   "a": "lin:B1.7",
+   "titolo_a": "Varrone, Donato, Prisciano: la grammatica latina",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:P3.2",
+   "titolo_da": "Orazioni: Verrine, Catilinarie, Pro Archia",
+   "a": "lin:M3.3",
+   "titolo_a": "Lingua della politica e della propaganda",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:P3.4",
+   "titolo_da": "Opere filosofiche: portare i Greci a Roma",
+   "a": "fil:B4.1",
+   "titolo_a": "Filosofia come cura e modo di vivere",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:P3.5",
+   "titolo_da": "De re publica e Somnium Scipionis",
+   "a": "con:M2.5",
+   "titolo_a": "Sguardo dall'alto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:P3.7",
+   "titolo_da": "Creare un lessico filosofico latino",
+   "a": "lin:J4.3",
+   "titolo_a": "Prestiti, calchi, adattamenti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:Q2.2",
+   "titolo_da": "Odi: carpe diem, amicizia, misura",
+   "a": "fil:B4.3",
+   "titolo_a": "Epicuro: piacere, paura, morte",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:Q3.6",
+   "titolo_da": "Leggere le Metamorfosi con attenzione alla violenza",
+   "a": "fil:U1.7",
+   "titolo_a": "Arte e morale: separare l'opera dall'autore?",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:R1.2",
+   "titolo_da": "Seneca filosofo: tempo, ira, lettere",
+   "a": "fil:B4.4",
+   "titolo_a": "Stoici: ragione del mondo e assenso",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:R1.2",
+   "titolo_da": "Seneca filosofo: tempo, ira, lettere",
+   "a": "con:M2.2",
+   "titolo_a": "Esame di coscienza in Seneca",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:R1.14",
+   "titolo_da": "Apuleio: Metamorfosi e magia",
+   "a": "con:M4.2",
+   "titolo_a": "Culti di Dioniso, Iside, Mitra",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:R2.4",
+   "titolo_da": "Girolamo e la Vulgata",
+   "a": "lin:V2.4",
+   "titolo_a": "Tradurre testi antichi e sacri",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:R2.5",
+   "titolo_da": "Agostino: Confessioni e Città di Dio",
+   "a": "con:P1.1",
+   "titolo_a": "Agostino: interiorità e memoria",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:R2.5",
+   "titolo_da": "Agostino: Confessioni e Città di Dio",
+   "a": "fil:C1.3",
+   "titolo_a": "Agostino: interiorità, tempo, volontà",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:R3.2",
+   "titolo_da": "Simmaco, Ambrogio e l'altare della Vittoria",
+   "a": "fil:T1.8",
+   "titolo_a": "Tolleranza e paradosso della tolleranza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:R3.5",
+   "titolo_da": "Boezio e Cassiodoro",
+   "a": "fil:C1.6",
+   "titolo_a": "Boezio: consolazione, eternità, logica",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cla:R3.5",
+   "titolo_da": "Boezio e Cassiodoro",
+   "a": "log:W1.4",
+   "titolo_a": "Boezio e la logica nelle scuole",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:R3.6",
+   "titolo_da": "Isidoro: spiegare il mondo con le etimologie",
+   "a": "lin:J4.2",
+   "titolo_a": "Paretimologie: storie belle e false",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:S2.1",
+   "titolo_da": "Nascita della polis",
+   "a": "fil:B3.7",
+   "titolo_a": "L'uomo animale politico",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:S2.6",
+   "titolo_da": "Democrazia ateniese: come funzionava",
+   "a": "fil:T1.6",
+   "titolo_a": "Democrazia: perché vale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:S2.7",
+   "titolo_da": "Chi restava fuori: donne, meteci, schiavi",
+   "a": "fil:T3.6",
+   "titolo_a": "Intrecci di disuguaglianze",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:S2.12",
+   "titolo_da": "Il processo a Socrate nella sua città",
+   "a": "fil:B2.3",
+   "titolo_a": "Processo e morte di Socrate",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cla:S3.3",
+   "titolo_da": "Greci e altri: incontri in Egitto, Siria, India",
+   "a": "con:M1.9",
+   "titolo_a": "Pirrone in India: ipotesi e prove",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:T2.6",
+   "titolo_da": "Perché cadde la repubblica: spiegazioni a confronto",
+   "a": "fil:P3.11",
+   "titolo_a": "Fare storia: fatti, racconti, memoria",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:T3.4",
+   "titolo_da": "Romanizzazione: parola utile o da cambiare?",
+   "a": "fil:J3.2",
+   "titolo_a": "Orientalismo: l'altro come specchio",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:T3.5",
+   "titolo_da": "Una città di migranti: che cosa dice il DNA",
+   "a": "fil:T1.10",
+   "titolo_a": "Popolo, nazione, cittadinanza, migrazioni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:T3.7",
+   "titolo_da": "Cristiani: tolleranza, persecuzioni, potere",
+   "a": "fil:T2.5",
+   "titolo_a": "Laicità e libertà religiosa",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:T4.6",
+   "titolo_da": "Quando finisce l'antichità?",
+   "a": "fil:A3.6",
+   "titolo_a": "Ricostruire o contestualizzare: due modi di leggere il passato",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:U1.1",
+   "titolo_da": "Che cos'è un mito",
+   "a": "lin:T3.3",
+   "titolo_a": "Epica, fiaba, mito",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:U1.7",
+   "titolo_da": "I Greci credevano ai loro miti?",
+   "a": "fil:B1.1",
+   "titolo_a": "Dal mito al ragionamento? Una storia da maneggiare con cura",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:U1.8",
+   "titolo_da": "Interpretare i miti: allegoria, rito, struttura, psicoanalisi",
+   "a": "fil:F3.4",
+   "titolo_a": "Strutturalismo: Lévi-Strauss, Lacan, Barthes",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:U1.8",
+   "titolo_da": "Interpretare i miti: allegoria, rito, struttura, psicoanalisi",
+   "a": "psi:A3.4",
+   "titolo_a": "Psicoanalisi: l'inconscio di Freud",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:U2.3",
+   "titolo_da": "Oracoli e divinazione",
+   "a": "con:M4.8",
+   "titolo_a": "Oracoli e incubazione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cla:U2.5",
+   "titolo_da": "Misteri: Eleusi, Dioniso, Orfismo",
+   "a": "con:M4.1",
+   "titolo_a": "Misteri eleusini",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cla:U2.5",
+   "titolo_da": "Misteri: Eleusi, Dioniso, Orfismo",
+   "a": "con:M1.2",
+   "titolo_a": "Orfici e pitagorici: silenzio, memoria, esame serale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:U2.8",
+   "titolo_da": "Culti di Iside, Mitra, Cibele",
+   "a": "con:M4.2",
+   "titolo_a": "Culti di Dioniso, Iside, Mitra",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cla:U2.9",
+   "titolo_da": "Magia, tavolette di maledizione, amuleti",
+   "a": "lin:T4.10",
+   "titolo_a": "Parola che agisce: benedizioni, voti, maledizioni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:U2.10",
+   "titolo_da": "Morte e aldilà",
+   "a": "fil:V2.1",
+   "titolo_a": "Morire: è un male per chi muore?",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:U2.10",
+   "titolo_da": "Morte e aldilà",
+   "a": "con:M1.5",
+   "titolo_a": "Platone: contemplazione delle Idee e preparazione alla morte",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:U2.11",
+   "titolo_da": "\"Religione\" e \"paganesimo\": categorie da maneggiare con cura",
+   "a": "fil:J3.6",
+   "titolo_a": "Le parole dell'altro: tradurre \"religione\", \"sé\", \"natura\"",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:U2.11",
+   "titolo_da": "\"Religione\" e \"paganesimo\": categorie da maneggiare con cura",
+   "a": "lin:M3.7",
+   "titolo_a": "Etichette per gruppi e religioni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:U2.12",
+   "titolo_da": "Neopaganesimi e recupero degli dèi antichi",
+   "a": "con:R5.4",
+   "titolo_a": "Druidismo antico e moderno",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:V1.3",
+   "titolo_da": "Donne: norme e vite reali",
+   "a": "fil:A1.10",
+   "titolo_a": "Donne nella storia della filosofia",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:V1.4",
+   "titolo_da": "Schiavitù",
+   "a": "fil:T1.2",
+   "titolo_a": "Libertà negativa, positiva, non dominio",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:V1.8",
+   "titolo_da": "Relazioni tra persone dello stesso sesso: categorie antiche e moderne",
+   "a": "fil:T3.1",
+   "titolo_a": "Genere: natura, società, esperienza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:V2.2",
+   "titolo_da": "Diritto romano: persone, cose, azioni",
+   "a": "fil:T2.1",
+   "titolo_a": "Che cos'è una legge? Diritto e morale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:V2.3",
+   "titolo_da": "Il Corpus di Giustiniano e l'eredità europea",
+   "a": "fil:T2.3",
+   "titolo_a": "Interpretare e argomentare nel diritto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:V2.4",
+   "titolo_da": "Ragionare per casi: i giuristi romani",
+   "a": "log:B7.7",
+   "titolo_a": "Argomentazione nel diritto: precedenti, interpretazione, prova",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:V3.3",
+   "titolo_da": "Statue bianche? Il colore perduto",
+   "a": "fil:U1.8",
+   "titolo_a": "Copie, riproduzioni, falsi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:V3.10",
+   "titolo_da": "Come si scava: strati, contesto, datazione",
+   "a": "inf:S10.3",
+   "titolo_a": "Ricostruzioni 3D e archeologia digitale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:V3.11",
+   "titolo_da": "Musei, restituzioni, traffico illecito",
+   "a": "fil:U1.11",
+   "titolo_a": "Mostrare il sacro: musei, contesti, sguardi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:V4.1",
+   "titolo_da": "Euclide e la dimostrazione",
+   "a": "log:F1.8",
+   "titolo_a": "Il metodo assiomatico, da Euclide a Hilbert",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:V4.1",
+   "titolo_da": "Euclide e la dimostrazione",
+   "a": "inf:U1.2",
+   "titolo_a": "Algoritmi antichi: Euclide, al-Khwārizmī (origine della parola \"algoritmo\")",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:V4.5",
+   "titolo_da": "Il meccanismo di Antikythera",
+   "a": "inf:U1.3",
+   "titolo_a": "Calcolatrici meccaniche: Schickard, Pascal, Leibniz",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:V4.9",
+   "titolo_da": "Musica antica: teoria e frammenti",
+   "a": "fil:B1.3",
+   "titolo_a": "Pitagorici: numero, armonia, forma di vita",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:V4.10",
+   "titolo_da": "Contare e calcolare: abaco e sistemi di numeri",
+   "a": "inf:U1.1",
+   "titolo_a": "Contare e calcolare prima delle macchine: dita, tacche, abaco, sistemi di numerazione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cla:V5.1",
+   "titolo_da": "Accademia, Liceo, Giardino, Portico",
+   "a": "fil:B4.1",
+   "titolo_a": "Filosofia come cura e modo di vivere",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:V5.2",
+   "titolo_da": "Filosofia a Roma",
+   "a": "fil:B4.4",
+   "titolo_a": "Stoici: ragione del mondo e assenso",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:V5.3",
+   "titolo_da": "Esercizi e vita quotidiana dei filosofi",
+   "a": "con:M1.1",
+   "titolo_a": "Esercizi spirituali: la lettura di Pierre Hadot",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cla:V5.3",
+   "titolo_da": "Esercizi e vita quotidiana dei filosofi",
+   "a": "fil:V3.1",
+   "titolo_a": "Esercizi spirituali: la tesi di Hadot",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cla:V5.4",
+   "titolo_da": "Donne filosofe: Aspasia, Ipparchia, Ipazia",
+   "a": "fil:B4.9",
+   "titolo_a": "Ipazia e la scuola di Alessandria",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:V5.4",
+   "titolo_da": "Donne filosofe: Aspasia, Ipparchia, Ipazia",
+   "a": "con:M3.5",
+   "titolo_a": "Ipazia e la scuola di Alessandria",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:W1.3",
+   "titolo_da": "Leggere un rotolo chiuso",
+   "a": "inf:S10.1",
+   "titolo_a": "Patrimonio culturale digitale: digitalizzazione, musei, archivi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:W1.5",
+   "titolo_da": "Stemma e critica del testo",
+   "a": "lin:N2.11",
+   "titolo_a": "Critica del testo: varianti, copisti, edizioni",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cla:W1.8",
+   "titolo_da": "Restaurare iscrizioni con l'intelligenza artificiale",
+   "a": "lin:U3.6",
+   "titolo_a": "Umanistica digitale e lingue antiche",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:W1.9",
+   "titolo_da": "Traduzioni in siriaco e arabo",
+   "a": "fil:I1.1",
+   "titolo_a": "La traduzione dei Greci: Baghdad",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cla:W1.9",
+   "titolo_da": "Traduzioni in siriaco e arabo",
+   "a": "log:V5.1",
+   "titolo_a": "La trasmissione di Aristotele in arabo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:W1.10",
+   "titolo_da": "Monasteri, Carolingi, umanisti",
+   "a": "fil:C3.1",
+   "titolo_a": "Umanesimo: dignità e possibilità dell'uomo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:W1.11",
+   "titolo_da": "Edizioni digitali e testi annotati",
+   "a": "inf:P10.5",
+   "titolo_a": "Edizioni digitali; riconoscimento ottico di testi storici",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cla:W1.11",
+   "titolo_da": "Edizioni digitali e testi annotati",
+   "a": "lin:U3.5",
+   "titolo_a": "Codificare edizioni e testi: TEI",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cla:W1.12",
+   "titolo_da": "Treebank di latino e greco",
+   "a": "inf:P4.5",
+   "titolo_a": "Corpora annotati e treebank",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:W1.12",
+   "titolo_da": "Treebank di latino e greco",
+   "a": "lin:C2.7",
+   "titolo_a": "Annotare: parti del discorso, sintassi, senso",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:W2.2",
+   "titolo_da": "Rinascimento e riscoperta del greco",
+   "a": "fil:C3.3",
+   "titolo_a": "Ficino, Pico, Bruno: anima, magia, infiniti mondi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:W2.3",
+   "titolo_da": "Winckelmann e il neoclassicismo",
+   "a": "fil:U1.2",
+   "titolo_a": "Che cos'è l'arte?",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:W2.5",
+   "titolo_da": "Fascismo e romanità",
+   "a": "fil:T1.11",
+   "titolo_a": "Potere, violenza, totalitarismo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:W2.6",
+   "titolo_da": "Classici, colonialismo, razza",
+   "a": "fil:T3.3",
+   "titolo_a": "Razza: un concetto senza basi biologiche, con effetti reali",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:W2.6",
+   "titolo_da": "Classici, colonialismo, razza",
+   "a": "fil:J3.2",
+   "titolo_a": "Orientalismo: l'altro come specchio",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:W2.8",
+   "titolo_da": "Psicoanalisi e mito",
+   "a": "psi:A3.4",
+   "titolo_a": "Psicoanalisi: l'inconscio di Freud",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:W2.9",
+   "titolo_da": "Classici nel mondo arabo, africano, latinoamericano",
+   "a": "fil:J3.3",
+   "titolo_a": "Relativismo culturale: versione descrittiva e normativa",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:W2.10",
+   "titolo_da": "Stoicismo popolare in rete: che cosa resta degli antichi",
+   "a": "con:M2.8",
+   "titolo_a": "Stoicismo contemporaneo e terapia cognitiva",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cla:W3.3",
+   "titolo_da": "Il latino insegna a ragionare?",
+   "a": "psi:G3.10",
+   "titolo_a": "Trasferimento: usare altrove ciò che si è imparato",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:W3.3",
+   "titolo_da": "Il latino insegna a ragionare?",
+   "a": "log:U4.9",
+   "titolo_a": "Si può insegnare a ragionare meglio? Trasferimento e debiasing",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:W3.4",
+   "titolo_da": "Il latino aiuta con la lingua madre e le altre lingue?",
+   "a": "lin:V1.7",
+   "titolo_a": "Metodi: traduzione, audio-orale, comunicativo, per compiti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:W3.5",
+   "titolo_da": "Valutare: versione, comprensione, analisi",
+   "a": "lin:V1.9",
+   "titolo_a": "Certificazioni e prove di lingua",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:W3.7",
+   "titolo_da": "Greco e latino per chi ha disturbi dell'apprendimento",
+   "a": "psi:R3.1",
+   "titolo_a": "Inclusione: principi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:W3.8",
+   "titolo_da": "Insegnare il latino a pochi o a tutti? Il dibattito sociale",
+   "a": "fil:T1.3",
+   "titolo_a": "Uguaglianza: di che cosa?",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:W3.9",
+   "titolo_da": "Usare un chatbot per studiare latino: controlli necessari",
+   "a": "inf:P8.8",
+   "titolo_a": "Uso critico di traduttori automatici e strumenti di scrittura",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:W4.3",
+   "titolo_da": "Processo a Cesare: argomenti pro e contro",
+   "a": "log:W4.9",
+   "titolo_a": "Debate e comunità di ricerca (philosophy for children)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:W4.6",
+   "titolo_da": "Quattro traduzioni di una riga: umane e automatiche",
+   "a": "lin:W2.8",
+   "titolo_a": "Confrontare una traduzione umana e una automatica",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cla:W4.7",
+   "titolo_da": "Un cifrario per Cesare: storia e codice",
+   "a": "inf:N2.2",
+   "titolo_a": "Cifrari a sostituzione: il cifrario di Cesare",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:W4.8",
+   "titolo_da": "Diario alla maniera di Marco Aurelio",
+   "a": "fil:W2.7",
+   "titolo_a": "Diario degli esercizi stoici: provarli e criticarli",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:W4.9",
+   "titolo_da": "Ricostruire uno stemma da copie sbagliate",
+   "a": "inf:E6.4.2",
+   "titolo_a": "Alberi binari; visite in preordine, simmetrica, in postordine e per livelli",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:W4.10",
+   "titolo_da": "Analizzare le frequenze di un testo latino con Python",
+   "a": "inf:P4.2",
+   "titolo_a": "Frequenze delle parole e concordanze",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:W5.1",
+   "titolo_da": "Greco, latino e filosofia",
+   "a": "fil:W3.5",
+   "titolo_a": "Filosofia e lingue",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:W5.3",
+   "titolo_da": "Classici, diritto, cittadinanza",
+   "a": "fil:W3.8",
+   "titolo_a": "Filosofia, diritto, cittadinanza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:W5.4",
+   "titolo_da": "Classici e informatica",
+   "a": "inf:P10.1",
+   "titolo_a": "L'informatica umanistica: panoramica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cla:W5.5",
+   "titolo_da": "Classici e contemplazione: silenzio, attenzione, vita buona",
+   "a": "con:W5.7",
+   "titolo_a": "Filosofia: esercizi, non solo teorie",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:A1.3",
+   "titolo_da": "Sanscrito e pali: che cosa hanno in comune, che cosa li separa",
+   "a": "lin:N3.8",
+   "titolo_a": "Dal sanscrito alle lingue indiane moderne",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:A1.4",
+   "titolo_da": "A chi servivano: rito, corte, scienza, monasteri",
+   "a": "lin:T4.1",
+   "titolo_a": "Lingue sacre: sanscrito, ebraico, arabo, latino, avestico",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:A1.6",
+   "titolo_da": "Perché studiarle oggi: argomenti buoni e cattivi",
+   "a": "cla:A1.5",
+   "titolo_a": "Perché studiare greco e latino? Argomenti buoni e cattivi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:A1.7",
+   "titolo_da": "Pronunciare e scrivere i nomi: Śiva o Shiva?",
+   "a": "lin:D2.6",
+   "titolo_a": "Trascrizione traslitterata e pronuncia adattata",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:A2.4",
+   "titolo_da": "Il mondo del pali: Sri Lanka, Birmania, Thailandia, Cambogia, Laos",
+   "a": "con:F5.13",
+   "titolo_a": "Sri Lanka: riforma e tradizione della foresta",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:A2.5",
+   "titolo_da": "Perché datare i testi indiani è difficile",
+   "a": "cla:M1.6",
+   "titolo_a": "Datare Omero con la statistica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:A3.1",
+   "titolo_da": "Vocabolari: Monier-Williams, Apte, Pali Text Society",
+   "a": "lin:J3.2",
+   "titolo_a": "Tipi di dizionario: d'uso, etimologico, storico, dei sinonimi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:A3.2",
+   "titolo_da": "Trovare una voce: ordine alfabetico indiano e radici",
+   "a": "lin:J3.1",
+   "titolo_a": "Leggere una voce di dizionario",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:A3.4",
+   "titolo_da": "Testi in rete: GRETIL, Digital Corpus of Sanskrit, SuttaCentral",
+   "a": "cla:A3.6",
+   "titolo_a": "Biblioteche digitali: Perseus, PHI, TLG, Musisque Deoque",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:A3.4",
+   "titolo_da": "Testi in rete: GRETIL, Digital Corpus of Sanskrit, SuttaCentral",
+   "a": "inf:P10.1",
+   "titolo_a": "L'informatica umanistica: panoramica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:A3.4",
+   "titolo_da": "Testi in rete: GRETIL, Digital Corpus of Sanskrit, SuttaCentral",
+   "a": "lin:U3.6",
+   "titolo_a": "Umanistica digitale e lingue antiche",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:A3.5",
+   "titolo_da": "Numerazione e sigle: MN 10, Ṛgveda 10.129",
+   "a": "cla:A3.3",
+   "titolo_a": "Citare un autore antico: libro, capitolo, verso",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:B1.1",
+   "titolo_da": "Un alfabeto ordinato come una tavola della bocca",
+   "a": "lin:B1.3",
+   "titolo_a": "La lingua del rito: Veda, recitazione e fonetica indiana",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:B1.3",
+   "titolo_da": "Cinque luoghi di articolazione",
+   "a": "lin:D1.3",
+   "titolo_a": "Consonanti: luogo e modo di articolazione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:B1.4",
+   "titolo_da": "Sorde, sonore, aspirate",
+   "a": "lin:D1.4",
+   "titolo_a": "Sorde e sonore",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:B1.5",
+   "titolo_da": "Retroflesse: ṭ, ḍ, ṇ",
+   "a": "lin:O2.12",
+   "titolo_a": "Lingue dravidiche",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:B1.6",
+   "titolo_da": "Nasali, anusvāra, visarga",
+   "a": "lin:D1.6",
+   "titolo_a": "Suoni nasali, vibranti, laterali, approssimanti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:B1.8",
+   "titolo_da": "Sillabe pesanti e leggere",
+   "a": "cla:L1.2",
+   "titolo_a": "Sillabe aperte e chiuse, elisione, iato",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:B1.9",
+   "titolo_da": "L'accento vedico",
+   "a": "cla:B3.4",
+   "titolo_a": "L'accento greco era musicale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:B2.1",
+   "titolo_da": "Traslitterazione IAST: leggere i segni diacritici",
+   "a": "lin:D2.6",
+   "titolo_a": "Trascrizione traslitterata e pronuncia adattata",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:B2.2",
+   "titolo_da": "Devanāgarī: consonanti con la a dentro",
+   "a": "lin:F1.8",
+   "titolo_a": "Devanāgarī e le scritture dell'India",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:B2.4",
+   "titolo_da": "Brāhmī e kharoṣṭhī",
+   "a": "lin:F2.3",
+   "titolo_a": "L'alfabeto fenicio e i suoi discendenti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:B2.6",
+   "titolo_da": "Tastiere, Unicode, conversione tra alfabeti",
+   "a": "inf:B4.10",
+   "titolo_a": "Scritture da destra a sinistra e non latine",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:B2.6",
+   "titolo_da": "Tastiere, Unicode, conversione tra alfabeti",
+   "a": "cla:B1.7",
+   "titolo_a": "Scrivere il greco al computer: tastiere e Unicode",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:B3.1",
+   "titolo_da": "Che cos'è il sandhi e dove lo facciamo anche noi",
+   "a": "lin:E2.1",
+   "titolo_a": "Assimilazione e dissimilazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:B3.5",
+   "titolo_da": "Sciogliere il sandhi: più soluzioni possibili",
+   "a": "inf:P3.3",
+   "titolo_a": "Suddivisione in parole e in frasi (tokenizzazione)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:B4.3",
+   "titolo_da": "Recitare un verso: pause, lunghezze, respiro",
+   "a": "lin:E3.7",
+   "titolo_a": "Ritmo della poesia e ritmo della lingua",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:B4.4",
+   "titolo_da": "Oṃ: suono, segno, usi",
+   "a": "con:C1.5",
+   "titolo_a": "La sillaba Oṃ",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:C1.1",
+   "titolo_da": "Radice, tema, desinenza",
+   "a": "lin:H1.3",
+   "titolo_a": "Radice, tema, affissi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:C1.1",
+   "titolo_da": "Radice, tema, desinenza",
+   "a": "cla:C1.2",
+   "titolo_a": "Radice, tema, desinenza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:C1.2",
+   "titolo_da": "Tre generi e tre numeri: il duale",
+   "a": "lin:H2.2",
+   "titolo_a": "Genere e numero",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:C1.2",
+   "titolo_da": "Tre generi e tre numeri: il duale",
+   "a": "cla:F1.3",
+   "titolo_a": "Il duale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:C1.3",
+   "titolo_da": "Otto casi e che cosa dicono",
+   "a": "lin:H2.4",
+   "titolo_a": "Caso: chi fa che cosa detto con le desinenze",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:C1.3",
+   "titolo_da": "Otto casi e che cosa dicono",
+   "a": "cla:C1.4",
+   "titolo_a": "I sei casi e le loro funzioni di base",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:C1.4",
+   "titolo_da": "Strumentale, ablativo, locativo: tre casi che il latino ha fuso",
+   "a": "cla:C1.7",
+   "titolo_a": "Ablativo: tre casi fusi in uno",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:C1.5",
+   "titolo_da": "Alternanza vocalica: guṇa e vṛddhi",
+   "a": "cla:F1.6",
+   "titolo_a": "Apofonia: lego, logos",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:C2.4",
+   "titolo_da": "Temi in -ṛ: pitṛ, mātṛ, kartṛ",
+   "a": "cla:C2.3",
+   "titolo_a": "Terza declinazione: consonanti e temi in -i-",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:C3.1",
+   "titolo_da": "Aggettivo e accordo",
+   "a": "lin:H2.9",
+   "titolo_a": "Accordo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:C3.5",
+   "titolo_da": "Relativo e correlativo: chi... quello",
+   "a": "lin:I3.3",
+   "titolo_a": "Coordinazione e subordinazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:D1.1",
+   "titolo_da": "Le radici verbali: √gam, √kṛ, √bhū",
+   "a": "lin:H1.3",
+   "titolo_a": "Radice, tema, affissi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:D1.3",
+   "titolo_da": "Voce attiva e voce media: \"per un altro\", \"per sé\"",
+   "a": "lin:H2.7",
+   "titolo_a": "Voce attiva, media, passiva",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:D1.3",
+   "titolo_da": "Voce attiva e voce media: \"per un altro\", \"per sé\"",
+   "a": "cla:G1.4",
+   "titolo_a": "Diatesi attiva, media, passiva",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:D1.5",
+   "titolo_da": "Prefissi verbali: anu, prati, sam, vi",
+   "a": "lin:H3.1",
+   "titolo_a": "Prefissi e suffissi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:D2.2",
+   "titolo_da": "Imperfetto e aumento",
+   "a": "cla:G1.6",
+   "titolo_a": "Aumento e raddoppiamento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:D2.3",
+   "titolo_da": "Ottativo e imperativo",
+   "a": "cla:G1.5",
+   "titolo_a": "Quattro modi: l'ottativo in più",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:D2.5",
+   "titolo_da": "Perfetto con raddoppiamento",
+   "a": "lin:H3.6",
+   "titolo_a": "Riduplicazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:D2.5",
+   "titolo_da": "Perfetto con raddoppiamento",
+   "a": "cla:G1.6",
+   "titolo_a": "Aumento e raddoppiamento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:D3.2",
+   "titolo_da": "Desiderativo: voler fare",
+   "a": "lin:H3.6",
+   "titolo_a": "Riduplicazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:D4.5",
+   "titolo_da": "Gerundivo: -tavya, -anīya, -ya",
+   "a": "cla:D3.3",
+   "titolo_a": "Gerundio e gerundivo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:D4.6",
+   "titolo_da": "Nomi d'azione e d'agente",
+   "a": "lin:H3.1",
+   "titolo_a": "Prefissi e suffissi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:E1.1",
+   "titolo_da": "Che cos'è un composto",
+   "a": "lin:H3.3",
+   "titolo_a": "Composti",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:E1.8",
+   "titolo_da": "Ambiguità di un composto e scelte di dottrina",
+   "a": "fil:N2.2",
+   "titolo_a": "Significato come uso; seguire una regola",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:E2.1",
+   "titolo_da": "Frase nominale: tat tvam asi",
+   "a": "cla:H1.2",
+   "titolo_a": "Frase nominale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:E2.1",
+   "titolo_da": "Frase nominale: tat tvam asi",
+   "a": "fil:G1.2",
+   "titolo_a": "Upaniṣad: ātman e brahman",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:E2.3",
+   "titolo_da": "Locativo assoluto e genitivo assoluto",
+   "a": "cla:E2.3",
+   "titolo_a": "Ablativo assoluto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:E2.3",
+   "titolo_da": "Locativo assoluto e genitivo assoluto",
+   "a": "cla:H2.2",
+   "titolo_a": "Genitivo assoluto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:E2.5",
+   "titolo_da": "Ordine delle parole",
+   "a": "cla:E1.2",
+   "titolo_a": "Ordine delle parole: libero ma non casuale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:E2.5",
+   "titolo_da": "Ordine delle parole",
+   "a": "lin:P2.1",
+   "titolo_a": "Ordine di soggetto, verbo e oggetto nel mondo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:E2.7",
+   "titolo_da": "Yathā, yadi, yadā: come, se, quando",
+   "a": "cla:E3.9",
+   "titolo_a": "Periodo ipotetico: tre tipi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:E2.8",
+   "titolo_da": "Negare: na, mā, a-",
+   "a": "log:V2.8",
+   "titolo_a": "Nāgārjuna: negazione implicativa e non implicativa",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:E3.4",
+   "titolo_da": "Lo stile delle dispute: obiezione e risposta",
+   "a": "log:V1.1",
+   "titolo_a": "Dibattito pubblico e regole della discussione nell'India antica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:F1.1",
+   "titolo_da": "Pali e sanscrito come sorelle, non madre e figlia",
+   "a": "lin:N2.1",
+   "titolo_a": "Somiglianze tra lingue: caso, prestito, parentela",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:F1.3",
+   "titolo_da": "Una sola sibilante; niente ṛ",
+   "a": "lin:N1.3",
+   "titolo_a": "Mutamento fonetico regolare",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:F2.6",
+   "titolo_da": "Aoristo: il passato dei racconti",
+   "a": "cla:G2.4",
+   "titolo_a": "Aoristo debole",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:F3.2",
+   "titolo_da": "Ripetizioni e serie di sinonimi: a che cosa servono",
+   "a": "cla:M1.3",
+   "titolo_a": "Formule ed epiteti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:F3.2",
+   "titolo_da": "Ripetizioni e serie di sinonimi: a che cosa servono",
+   "a": "lin:T3.2",
+   "titolo_a": "Formule e improvvisazione: Parry, Lord",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:F3.6",
+   "titolo_da": "Una frase analizzata: sabbe saṅkhārā aniccā",
+   "a": "fil:G3.2",
+   "titolo_a": "Impermanenza e non sé",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:G1.1",
+   "titolo_da": "Parenti lontani: sanscrito, greco, latino",
+   "a": "lin:N3.1",
+   "titolo_a": "L'indoeuropeo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:G1.1",
+   "titolo_da": "Parenti lontani: sanscrito, greco, latino",
+   "a": "cla:K3.1",
+   "titolo_a": "Confrontare greco, latino, sanscrito",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:G1.2",
+   "titolo_da": "William Jones e la scoperta della parentela",
+   "a": "lin:B2.8",
+   "titolo_a": "William Jones e la scoperta della parentela indoeuropea",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:G1.3",
+   "titolo_da": "Iranico e indiano: Avesta e Veda",
+   "a": "con:R7.1",
+   "titolo_a": "Zoroastrismo: pensieri, parole, azioni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:G1.4",
+   "titolo_da": "Arrivo delle lingue indoarie: lingua e DNA",
+   "a": "lin:N3.2",
+   "titolo_a": "La patria degli indoeuropei: steppe o Anatolia?",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:G1.5",
+   "titolo_da": "Scrittura e lingua dell'Indo: che cosa non sappiamo",
+   "a": "lin:F2.9",
+   "titolo_a": "Scritture non decifrate: Lineare A, valle dell'Indo, rongorongo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:G1.7",
+   "titolo_da": "Parole dravidiche e munda nei Veda",
+   "a": "lin:S4.4",
+   "titolo_a": "Interferenza, convergenza, leghe linguistiche",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:G2.6",
+   "titolo_da": "Apabhraṃśa e verso le lingue moderne",
+   "a": "lin:N3.8",
+   "titolo_a": "Dal sanscrito alle lingue indiane moderne",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:G3.3",
+   "titolo_da": "Parole indiane in italiano: zucchero, zero, guru, avatar",
+   "a": "lin:J4.3",
+   "titolo_a": "Prestiti, calchi, adattamenti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:G3.5",
+   "titolo_da": "Lingua, identità, politica nell'India di oggi",
+   "a": "lin:S5.5",
+   "titolo_a": "Diritti linguistici",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:H1.1",
+   "titolo_da": "Quasi quattromila regole",
+   "a": "lin:B1.2",
+   "titolo_a": "Pāṇini: una grammatica fatta di regole",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:H1.1",
+   "titolo_da": "Quasi quattromila regole",
+   "a": "con:C1.8",
+   "titolo_a": "Pāṇini e lo studio rituale della lingua",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:H1.2",
+   "titolo_da": "Etichette, abbreviazioni, eredità delle regole",
+   "a": "log:T4.6",
+   "titolo_a": "La grammatica di Pāṇini come sistema di regole",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:H1.3",
+   "titolo_da": "Regole generali ed eccezioni",
+   "a": "inf:F2.1",
+   "titolo_a": "Grammatiche formali: terminali, non terminali, produzioni, derivazioni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:H1.4",
+   "titolo_da": "Che cosa fare quando due regole si scontrano?",
+   "a": "lin:E2.5",
+   "titolo_a": "Regole ordinate e rappresentazioni soggiacenti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:H1.5",
+   "titolo_da": "Kāraka: i ruoli nell'azione",
+   "a": "lin:I1.6",
+   "titolo_a": "Ruoli tematici: agente, paziente, strumento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:H1.7",
+   "titolo_da": "Pāṇini e l'informatica: somiglianze vere e miti",
+   "a": "inf:F2.2",
+   "titolo_a": "Notazioni BNF ed EBNF; diagrammi sintattici",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:H2.1",
+   "titolo_da": "Fonetica dei testi vedici: prātiśākhya e śikṣā",
+   "a": "lin:B1.3",
+   "titolo_a": "La lingua del rito: Veda, recitazione e fonetica indiana",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:H2.2",
+   "titolo_da": "Nirukta: spiegare parole oscure",
+   "a": "lin:J4.2",
+   "titolo_a": "Paretimologie: storie belle e false",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:H2.4",
+   "titolo_da": "Lessici in versi: Amarakośa",
+   "a": "lin:J3.3",
+   "titolo_a": "Come si fa un dizionario",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:H2.5",
+   "titolo_da": "Bhartṛhari: parola e mondo",
+   "a": "fil:G2.5",
+   "titolo_a": "Bhartṛhari: linguaggio e realtà",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:H2.5",
+   "titolo_da": "Bhartṛhari: parola e mondo",
+   "a": "lin:B1.12",
+   "titolo_a": "Bhartṛhari: la frase prima delle parole",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:H2.6",
+   "titolo_da": "Mīmāṃsā: regole per interpretare un testo",
+   "a": "log:B7.7",
+   "titolo_a": "Argomentazione nel diritto: precedenti, interpretazione, prova",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:H2.6",
+   "titolo_da": "Mīmāṃsā: regole per interpretare un testo",
+   "a": "cla:V2.4",
+   "titolo_a": "Ragionare per casi: i giuristi romani",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:H2.7",
+   "titolo_da": "Parola e realtà: è naturale o convenzionale?",
+   "a": "lin:B1.4",
+   "titolo_a": "Cratilo: i nomi sono per natura o per convenzione?",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:H2.7",
+   "titolo_da": "Parola e realtà: è naturale o convenzionale?",
+   "a": "fil:N1.2",
+   "titolo_a": "Segno, convenzione, arbitrarietà",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:I1.1",
+   "titolo_da": "I quattro Veda",
+   "a": "con:C1.1",
+   "titolo_a": "Veda: inni, rito, veggenti (ṛṣi)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:I1.5",
+   "titolo_da": "Upaniṣad: dialoghi e grandi frasi",
+   "a": "con:C1.3",
+   "titolo_a": "Upaniṣad: interiorizzare il rito",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:I1.5",
+   "titolo_da": "Upaniṣad: dialoghi e grandi frasi",
+   "a": "fil:G1.2",
+   "titolo_a": "Upaniṣad: ātman e brahman",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:I1.6",
+   "titolo_da": "Voci femminili: Gārgī, Maitreyī, le veggenti",
+   "a": "fil:A1.10",
+   "titolo_a": "Donne nella storia della filosofia",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:I2.2",
+   "titolo_da": "Yogasūtra: leggere un sūtra parola per parola",
+   "a": "con:C2.3",
+   "titolo_a": "Yogasūtra di Patañjali: arresto delle fluttuazioni della mente",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:I2.3",
+   "titolo_da": "Dharmaśāstra: norme, non fotografie della società",
+   "a": "fil:T2.1",
+   "titolo_a": "Che cos'è una legge? Diritto e morale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:I2.6",
+   "titolo_da": "Āyurveda: Caraka e Suśruta come testi",
+   "a": "cla:V4.6",
+   "titolo_a": "Medicina: Ippocrate e Galeno",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:I2.7",
+   "titolo_da": "Matematica in versi: Āryabhaṭa, Brahmagupta",
+   "a": "inf:U1.1",
+   "titolo_a": "Contare e calcolare prima delle macchine: dita, tacche, abaco, sistemi di numerazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:I2.8",
+   "titolo_da": "Lo zero e il manoscritto di Bakhshali",
+   "a": "inf:B2.1.1",
+   "titolo_a": "Sistemi additivi (numeri romani) e posizionali; la base",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:I2.9",
+   "titolo_da": "Astronomia e calendario",
+   "a": "cla:V4.4",
+   "titolo_a": "Astronomia: sfere, epicicli, Aristarco",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:I2.10",
+   "titolo_da": "Testi della logica: Nyāyasūtra",
+   "a": "fil:G1.5",
+   "titolo_a": "Nyāya: ragionare bene, conoscere il mondo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:I2.10",
+   "titolo_da": "Testi della logica: Nyāyasūtra",
+   "a": "log:V1.3",
+   "titolo_a": "L'inferenza a cinque membri del Nyāya",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:J1.1",
+   "titolo_da": "Mahābhārata: trama e cornici",
+   "a": "cla:M1.1",
+   "titolo_a": "Iliade: l'ira, la guerra, la pietà",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:J1.2",
+   "titolo_da": "Bhagavadgītā: un dialogo prima della battaglia",
+   "a": "con:C3.1",
+   "titolo_a": "La Gītā e il suo contesto",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:J1.2",
+   "titolo_da": "Bhagavadgītā: un dialogo prima della battaglia",
+   "a": "fil:G1.7",
+   "titolo_a": "Bhagavadgītā: agire senza attaccarsi al frutto",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:J1.4",
+   "titolo_da": "Rāmāyaṇa",
+   "a": "cla:M1.2",
+   "titolo_a": "Odissea: ritorno, racconti, riconoscimenti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:J1.5",
+   "titolo_da": "Molti Rāmāyaṇa: versioni buddhiste, jaina, tamil, del Sud-est asiatico",
+   "a": "fil:J3.4",
+   "titolo_a": "Universali: ci sono pensieri che tutti hanno?",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:J1.6",
+   "titolo_da": "Come nascono i poemi: bardi, strati, edizione critica",
+   "a": "cla:M1.5",
+   "titolo_a": "La questione omerica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:J1.6",
+   "titolo_da": "Come nascono i poemi: bardi, strati, edizione critica",
+   "a": "lin:T3.3",
+   "titolo_a": "Epica, fiaba, mito",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:J1.7",
+   "titolo_da": "Guerra e dubbio morale: Yudhiṣṭhira, Karṇa, Gāndhārī",
+   "a": "fil:Q2.11",
+   "titolo_a": "Dilemmi morali: tragedie senza via d'uscita",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:J2.1",
+   "titolo_da": "Purāṇa: miti, genealogie, luoghi sacri",
+   "a": "cla:U1.1",
+   "titolo_a": "Che cos'è un mito",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:J2.2",
+   "titolo_da": "Bhāgavatapurāṇa e Kṛṣṇa",
+   "a": "con:D4.3",
+   "titolo_a": "Bhāgavatapurāṇa e nove forme di bhakti",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:J2.3",
+   "titolo_da": "La Dea: Devīmāhātmya",
+   "a": "con:D3.1",
+   "titolo_a": "La Dea: potere e conoscenza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:J2.4",
+   "titolo_da": "Pañcatantra: favole per principi",
+   "a": "cla:M4.1",
+   "titolo_a": "Esopo e la favola",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:K1.1",
+   "titolo_da": "Lo śloka: otto sillabe che si ricordano",
+   "a": "cla:L1.1",
+   "titolo_a": "Una metrica fatta di durate",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:K1.1",
+   "titolo_da": "Lo śloka: otto sillabe che si ricordano",
+   "a": "lin:M4.7",
+   "titolo_a": "Versi, rime, metrica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:K1.6",
+   "titolo_da": "Contare gli schemi: Piṅgala e la combinatoria",
+   "a": "inf:U1.2",
+   "titolo_a": "Algoritmi antichi: Euclide, al-Khwārizmī (origine della parola \"algoritmo\")",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:K1.7",
+   "titolo_da": "Riconoscere un metro: laboratorio",
+   "a": "cla:L1.3",
+   "titolo_a": "Esametro",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:K2.2",
+   "titolo_da": "Aśvaghoṣa: la vita del Buddha in versi",
+   "a": "con:F1.1",
+   "titolo_a": "Vita di Siddhattha Gotama: storia e leggenda",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:K2.8",
+   "titolo_da": "Doppi sensi: lo śleṣa",
+   "a": "lin:M4.15",
+   "titolo_a": "Umorismo e giochi linguistici",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:K2.9",
+   "titolo_da": "Gītagovinda",
+   "a": "con:D4.6",
+   "titolo_a": "Rasa e amore divino",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:K3.1",
+   "titolo_da": "Il Nāṭyaśāstra",
+   "a": "cla:N1.6",
+   "titolo_a": "Catarsi: che cosa voleva dire Aristotele",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:K3.3",
+   "titolo_da": "Lingue in scena: chi parla sanscrito, chi pracrito",
+   "a": "lin:S4.2",
+   "titolo_a": "Diglossia: una lingua alta e una bassa",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:K3.5",
+   "titolo_da": "Teatro sanscrito vivo: il kūṭiyāṭṭam",
+   "a": "cla:N1.9",
+   "titolo_a": "Mettere in scena un classico",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:K4.1",
+   "titolo_da": "Figure: upamā, rūpaka",
+   "a": "lin:M4.2",
+   "titolo_a": "Figure retoriche",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:K4.2",
+   "titolo_da": "Rasa",
+   "a": "fil:G2.6",
+   "titolo_a": "Rasa: teoria dell'esperienza estetica",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:K4.2",
+   "titolo_da": "Rasa",
+   "a": "lin:M4.14",
+   "titolo_a": "Estetica del suono e del gusto: il rasa",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:K4.2",
+   "titolo_da": "Rasa",
+   "a": "con:D2.8",
+   "titolo_a": "Estetica e assorbimento: il rasa in Abhinavagupta",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:K4.3",
+   "titolo_da": "Dhvani: ciò che il verso fa risuonare",
+   "a": "lin:L2.1",
+   "titolo_a": "Principio di cooperazione e massime (Grice)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:K4.4",
+   "titolo_da": "Il lettore dal cuore simile (sahṛdaya)",
+   "a": "fil:U1.3",
+   "titolo_a": "Che cosa succede davanti a un'opera",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:L1.1",
+   "titolo_da": "Tre canestri: Tipiṭaka",
+   "a": "con:F2.1",
+   "titolo_a": "Il canone pāli",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:L1.2",
+   "titolo_da": "Vinaya: regole con la loro storia",
+   "a": "con:F2.7",
+   "titolo_a": "Vinaya e vita monastica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:L1.4",
+   "titolo_da": "Abhidhamma: elenchi e matrici",
+   "a": "con:F2.4",
+   "titolo_a": "Abhidhamma: analisi degli eventi mentali",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:L2.3",
+   "titolo_da": "Theragāthā e Therīgāthā: poesie di monaci e monache",
+   "a": "con:F2.6",
+   "titolo_a": "Le monache antiche: Therīgāthā",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:L2.4",
+   "titolo_da": "Jātaka: storie delle vite passate",
+   "a": "cla:M4.1",
+   "titolo_a": "Esopo e la favola",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:L2.5",
+   "titolo_da": "Discorso sui fondamenti della presenza mentale",
+   "a": "con:F3.1",
+   "titolo_a": "Satipaṭṭhāna: quattro fondamenti della presenza mentale",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:L2.6",
+   "titolo_da": "Discorso sul respiro",
+   "a": "con:F3.2",
+   "titolo_a": "Ānāpānasati: sedici passi sul respiro",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:L2.7",
+   "titolo_da": "Discorso ai Kālāma: che cosa dice davvero",
+   "a": "con:F1.13",
+   "titolo_a": "Kālāma Sutta: mettere alla prova gli insegnamenti",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:L2.8",
+   "titolo_da": "Mettasutta: leggere e tradurre dieci strofe",
+   "a": "con:F3.5",
+   "titolo_a": "Le quattro dimore sublimi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:L2.9",
+   "titolo_da": "Domande di Milinda",
+   "a": "con:G2.9",
+   "titolo_a": "Le cose e i loro confini: il carro di Milinda",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:L3.1",
+   "titolo_da": "Buddhaghosa e i commentatori",
+   "a": "con:F4.1",
+   "titolo_a": "Buddhaghosa e il Visuddhimagga",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:L3.3",
+   "titolo_da": "Mahāvaṃsa: cronaca e potere",
+   "a": "cla:N3.6",
+   "titolo_a": "Come lavora uno storico antico: fonti, verità, stile",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:L3.4",
+   "titolo_da": "Raccolte per la recitazione: paritta",
+   "a": "con:B5.1",
+   "titolo_a": "Ripetizione di una parola o formula",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:L4.1",
+   "titolo_da": "Un discorso, più versioni: pali, sanscrito, cinese",
+   "a": "fil:A3.6",
+   "titolo_a": "Ricostruire o contestualizzare: due modi di leggere il passato",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:L4.3",
+   "titolo_da": "Che cosa risale al Buddha? Criteri e limiti",
+   "a": "con:A2.6",
+   "titolo_a": "Filologia: leggere testi di pratica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:L4.3",
+   "titolo_da": "Che cosa risale al Buddha? Criteri e limiti",
+   "a": "cla:M1.5",
+   "titolo_a": "La questione omerica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:M1.2",
+   "titolo_da": "Sūtra della Perfezione della saggezza",
+   "a": "con:G2.1",
+   "titolo_a": "Prajñāpāramitā: Sūtra del Cuore e del Diamante",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:M1.4",
+   "titolo_da": "Nāgārjuna in versi",
+   "a": "con:G2.3",
+   "titolo_a": "Nāgārjuna e il Madhyamaka",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:M1.4",
+   "titolo_da": "Nāgārjuna in versi",
+   "a": "fil:G3.6",
+   "titolo_a": "Nāgārjuna: vacuità",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:M1.5",
+   "titolo_da": "Śāntideva: Bodhicaryāvatāra",
+   "a": "con:G1.4",
+   "titolo_a": "Śāntideva",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:M1.5",
+   "titolo_da": "Śāntideva: Bodhicaryāvatāra",
+   "a": "fil:G3.15",
+   "titolo_a": "Śāntideva: mi importa del dolore di chiunque",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:M1.6",
+   "titolo_da": "Trattati di logica buddhista",
+   "a": "fil:G3.11",
+   "titolo_a": "Dignāga e Dharmakīrti: percezione e inferenza",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:M1.6",
+   "titolo_da": "Trattati di logica buddhista",
+   "a": "log:V2.2",
+   "titolo_a": "Le tre caratteristiche della ragione (Dignāga)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:M2.1",
+   "titolo_da": "Dal sanscrito al cinese: squadre di traduttori",
+   "a": "con:G4.6",
+   "titolo_a": "Traduzione in cinese e tibetano",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:M2.3",
+   "titolo_da": "Testi perduti in sanscrito, conservati altrove",
+   "a": "cla:W1.9",
+   "titolo_a": "Traduzioni in siriaco e arabo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:M3.2",
+   "titolo_da": "Tattvārthasūtra",
+   "a": "con:E1.1",
+   "titolo_a": "Mahāvīra e i tīrthaṅkara",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:M3.3",
+   "titolo_da": "Hemacandra: grammatica, poesia, yoga",
+   "a": "con:E1.12",
+   "titolo_a": "Hemacandra e lo Yogaśāstra",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:N1.1",
+   "titolo_da": "Dharma / dhamma",
+   "a": "fil:J3.6",
+   "titolo_a": "Le parole dell'altro: tradurre \"religione\", \"sé\", \"natura\"",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:N1.2",
+   "titolo_da": "Karman / kamma",
+   "a": "con:F1.9",
+   "titolo_a": "Karma e rinascita: interpretazioni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:N1.2",
+   "titolo_da": "Karman / kamma",
+   "a": "fil:G1.3",
+   "titolo_a": "Karma, rinascita, liberazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:N1.3",
+   "titolo_da": "Saṃsāra, mokṣa, nirvāṇa / nibbāna",
+   "a": "con:F1.10",
+   "titolo_a": "Nibbāna",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:N1.4",
+   "titolo_da": "Ātman, anātman / anattā",
+   "a": "con:F1.6",
+   "titolo_a": "Non sé (anattā)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:N1.4",
+   "titolo_da": "Ātman, anātman / anattā",
+   "a": "fil:G3.2",
+   "titolo_a": "Impermanenza e non sé",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:N1.6",
+   "titolo_da": "Tapas, tyāga, saṃnyāsa",
+   "a": "con:C1.2",
+   "titolo_a": "Calore ascetico (tapas) e silenzio (mauna)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:N1.7",
+   "titolo_da": "Guru, śiṣya, paramparā",
+   "a": "con:V3.1",
+   "titolo_a": "Autorità del maestro: funzioni e pericoli",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:N2.2",
+   "titolo_da": "Smṛti / sati: ricordare, essere presenti",
+   "a": "con:F3.1",
+   "titolo_a": "Satipaṭṭhāna: quattro fondamenti della presenza mentale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:N2.2",
+   "titolo_da": "Smṛti / sati: ricordare, essere presenti",
+   "a": "lin:J4.10",
+   "titolo_a": "Parole senza traduzione?",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:N2.3",
+   "titolo_da": "Dhyāna / jhāna: e poi chan, sŏn, zen",
+   "a": "con:A1.3",
+   "titolo_a": "Contemplatio, theōria, dhyāna, bhāvanā, muraqaba: che cosa si perde traducendo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:N2.3",
+   "titolo_da": "Dhyāna / jhāna: e poi chan, sŏn, zen",
+   "a": "con:F3.3",
+   "titolo_a": "Jhāna: gli assorbimenti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:N2.4",
+   "titolo_da": "Samādhi",
+   "a": "con:C2.9",
+   "titolo_a": "Dhāraṇā, dhyāna, samādhi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:N2.5",
+   "titolo_da": "Bhāvanā: coltivare",
+   "a": "con:A1.3",
+   "titolo_a": "Contemplatio, theōria, dhyāna, bhāvanā, muraqaba: che cosa si perde traducendo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:N2.6",
+   "titolo_da": "Duḥkha / dukkha: perché \"sofferenza\" non basta",
+   "a": "con:F1.5",
+   "titolo_a": "Tre caratteristiche: impermanenza, insoddisfazione, non sé",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:N2.7",
+   "titolo_da": "Mettā, karuṇā, muditā, upekkhā",
+   "a": "con:F3.5",
+   "titolo_a": "Le quattro dimore sublimi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:N2.8",
+   "titolo_da": "Vedanā e saṃskāra: due parole difficili",
+   "a": "con:F1.8",
+   "titolo_a": "I cinque aggregati",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:N2.9",
+   "titolo_da": "Prajñā / paññā, vidyā, jñāna",
+   "a": "lin:J2.6",
+   "titolo_a": "Campi semantici",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:N2.10",
+   "titolo_da": "Śūnyatā: vuoto di che cosa?",
+   "a": "con:G2.2",
+   "titolo_a": "Vacuità: assenza di esistenza autonoma",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:N2.11",
+   "titolo_da": "Prāṇa, cakra, nāḍī",
+   "a": "con:C5.8",
+   "titolo_a": "Corpo sottile: nāḍī, cakra, bindu",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:N3.1",
+   "titolo_da": "Etimologie tradizionali: spiegare senza essere storici",
+   "a": "lin:J4.2",
+   "titolo_a": "Paretimologie: storie belle e false",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:N3.4",
+   "titolo_da": "Nomi delle posizioni yoga: capirli dalle parole",
+   "a": "con:C5.5",
+   "titolo_a": "Āsana non sedute: quando e perché nascono",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:O1.2",
+   "titolo_da": "Trovare il verbo, o capire che non c'è",
+   "a": "cla:J1.3",
+   "titolo_a": "Trovare il verbo e i suoi argomenti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:O2.1",
+   "titolo_da": "Tradurre un termine o lasciarlo com'è?",
+   "a": "lin:V2.5",
+   "titolo_a": "Tradurre concetti senza equivalente",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:O2.1",
+   "titolo_da": "Tradurre un termine o lasciarlo com'è?",
+   "a": "cla:J2.7",
+   "titolo_a": "Tradurre termini di pensiero: psyche, daimon, res publica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:O2.1",
+   "titolo_da": "Tradurre un termine o lasciarlo com'è?",
+   "a": "fil:A3.5",
+   "titolo_a": "Tradurre concetti: che cosa resta e che cosa si perde",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:O2.2",
+   "titolo_da": "Un verso, cinque traduzioni",
+   "a": "cla:J2.5",
+   "titolo_a": "Confrontare traduzioni della stessa pagina",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:O2.3",
+   "titolo_da": "Traduzioni di traduzioni: riconoscerle",
+   "a": "con:W4.1",
+   "titolo_a": "Leggere un testo classico in traduzione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:O2.4",
+   "titolo_da": "Citazioni false del Buddha: come controllare",
+   "a": "cla:A3.8",
+   "titolo_a": "Riconoscere citazioni false attribuite agli antichi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:O2.4",
+   "titolo_da": "Citazioni false del Buddha: come controllare",
+   "a": "lin:W4.5",
+   "titolo_a": "Divulgare: smontare un mito linguistico",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:O2.5",
+   "titolo_da": "Quanto pesano le idee di chi traduce",
+   "a": "con:A3.7",
+   "titolo_a": "Orientalismo e immagini dell'Oriente mistico",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:O2.5",
+   "titolo_da": "Quanto pesano le idee di chi traduce",
+   "a": "fil:J3.2",
+   "titolo_a": "Orientalismo: l'altro come specchio",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:O2.6",
+   "titolo_da": "Traduzione automatica dal sanscrito e dal pali",
+   "a": "lin:V2.8",
+   "titolo_a": "Traduzione automatica: che cosa sa fare",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:O2.6",
+   "titolo_da": "Traduzione automatica dal sanscrito e dal pali",
+   "a": "cla:J2.8",
+   "titolo_a": "Traduzione automatica dal latino e dal greco: che cosa sbaglia",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:O2.6",
+   "titolo_da": "Traduzione automatica dal sanscrito e dal pali",
+   "a": "con:W4.6",
+   "titolo_a": "Traduzione automatica dei testi contemplativi: aiuti ed errori",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:O2.7",
+   "titolo_da": "Tradurre un testo di pratica: precisione e uso",
+   "a": "lin:T5.4",
+   "titolo_a": "Istruzioni che guidano: parole, ritmo, pause",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:O2.7",
+   "titolo_da": "Tradurre un testo di pratica: precisione e uso",
+   "a": "con:A2.6",
+   "titolo_a": "Filologia: leggere testi di pratica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:P1.1",
+   "titolo_da": "Conservare senza scrivere: i Veda recitati",
+   "a": "lin:F2.11",
+   "titolo_a": "Culture orali e culture scritte (Ong, Goody)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:P1.2",
+   "titolo_da": "Modi di recitare: parola per parola, avanti e indietro",
+   "a": "inf:B10.1.5",
+   "titolo_a": "Rilevare o correggere: la ritrasmissione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:P1.3",
+   "titolo_da": "Anni di recitazione cambiano il cervello?",
+   "a": "psi:D1.9",
+   "titolo_a": "Plasticità cerebrale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:P1.5",
+   "titolo_da": "Mantra: quando il suono conta più del senso",
+   "a": "lin:T4.3",
+   "titolo_a": "Formule, mantra, preghiere ripetute",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:P1.5",
+   "titolo_da": "Mantra: quando il suono conta più del senso",
+   "a": "con:D1.2",
+   "titolo_a": "Iniziazione, maestro, mantra",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:P2.1",
+   "titolo_da": "Foglie di palma e corteccia di betulla",
+   "a": "cla:W1.1",
+   "titolo_a": "Rotolo, codice, stampa",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:P2.3",
+   "titolo_da": "Copisti e biblioteche: Nepal, Kashmir, Kerala, Sri Lanka",
+   "a": "cla:W1.4",
+   "titolo_a": "Copisti, errori, scuole di scrittura",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:P2.4",
+   "titolo_da": "Iscrizioni: Aśoka, Rudradāman, re che scrivono in sanscrito",
+   "a": "cla:W1.7",
+   "titolo_a": "Epigrafia: leggere le pietre",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:P2.5",
+   "titolo_da": "Manoscritti gandhārici e il deserto del Taklamakan",
+   "a": "con:G4.5",
+   "titolo_a": "Diffusione lungo la Via della seta",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:P2.6",
+   "titolo_da": "Edizione critica del Mahābhārata",
+   "a": "lin:N2.11",
+   "titolo_a": "Critica del testo: varianti, copisti, edizioni",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:P2.6",
+   "titolo_da": "Edizione critica del Mahābhārata",
+   "a": "cla:W1.5",
+   "titolo_a": "Stemma e critica del testo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:P2.7",
+   "titolo_da": "Il canone inciso su marmo a Mandalay; il Sesto Concilio",
+   "a": "con:F2.2",
+   "titolo_a": "Concili e scismi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:P3.1",
+   "titolo_da": "Testi analizzati: sandhi sciolto e parole etichettate",
+   "a": "inf:P4.5",
+   "titolo_a": "Corpora annotati e treebank",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:P3.1",
+   "titolo_da": "Testi analizzati: sandhi sciolto e parole etichettate",
+   "a": "cla:W1.12",
+   "titolo_a": "Treebank di latino e greco",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:P3.2",
+   "titolo_da": "Sciogliere il sandhi in automatico",
+   "a": "inf:P3.7",
+   "titolo_a": "Tokenizzazione in sottoparole (BPE)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:P3.3",
+   "titolo_da": "Datare testi e autori con la statistica",
+   "a": "lin:M4.5",
+   "titolo_a": "Misurare lo stile: stilometria",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:P3.3",
+   "titolo_da": "Datare testi e autori con la statistica",
+   "a": "inf:P10.3",
+   "titolo_a": "Stilometria e attribuzione d'autore",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:P3.4",
+   "titolo_da": "Leggere manoscritti indiani con l'IA",
+   "a": "inf:P10.5",
+   "titolo_a": "Edizioni digitali; riconoscimento ottico di testi storici",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:P3.4",
+   "titolo_da": "Leggere manoscritti indiani con l'IA",
+   "a": "cla:W1.8",
+   "titolo_a": "Restaurare iscrizioni con l'intelligenza artificiale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:Q1.1",
+   "titolo_da": "Casta, genere, accesso ai Veda",
+   "a": "fil:T3.5",
+   "titolo_a": "Classe, privilegio, tempo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:Q1.2",
+   "titolo_da": "Voci critiche: Buddha, bhakti, Ambedkar",
+   "a": "fil:G2.8",
+   "titolo_a": "Gandhi e Ambedkar: due idee di giustizia",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:Q1.2",
+   "titolo_da": "Voci critiche: Buddha, bhakti, Ambedkar",
+   "a": "con:E3.6",
+   "titolo_a": "Ambedkar e il Navayāna",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:Q1.3",
+   "titolo_da": "Studiose e maestre di sanscrito tra Otto e Novecento",
+   "a": "fil:A1.10",
+   "titolo_a": "Donne nella storia della filosofia",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:Q1.4",
+   "titolo_da": "Scuole tradizionali e università",
+   "a": "con:G4.7",
+   "titolo_a": "Nālandā e le università buddhiste",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:Q2.2",
+   "titolo_da": "Schlegel, Bopp, Max Müller: nasce l'indologia",
+   "a": "lin:B2.8",
+   "titolo_a": "William Jones e la scoperta della parentela indoeuropea",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:Q2.4",
+   "titolo_da": "Il mito ariano: come un termine linguistico diventa razzismo",
+   "a": "cla:W2.6",
+   "titolo_a": "Classici, colonialismo, razza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:Q2.4",
+   "titolo_da": "Il mito ariano: come un termine linguistico diventa razzismo",
+   "a": "fil:T3.3",
+   "titolo_a": "Razza: un concetto senza basi biologiche, con effetti reali",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:Q2.5",
+   "titolo_da": "Orientalismo e conoscenza: il dibattito",
+   "a": "fil:J3.2",
+   "titolo_a": "Orientalismo: l'altro come specchio",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:Q2.5",
+   "titolo_da": "Orientalismo e conoscenza: il dibattito",
+   "a": "con:A3.7",
+   "titolo_a": "Orientalismo e immagini dell'Oriente mistico",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:Q2.7",
+   "titolo_da": "Sanscrito nel nazionalismo di oggi",
+   "a": "con:C6.16",
+   "titolo_a": "Yoga, nazionalismo e Giornata internazionale dello yoga",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:R1.1",
+   "titolo_da": "Un verbo in tre lingue: portare",
+   "a": "cla:K3.1",
+   "titolo_a": "Confrontare greco, latino, sanscrito",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "san:R1.2",
+   "titolo_da": "Casi a confronto: latino, greco, sanscrito",
+   "a": "cla:F1.1",
+   "titolo_a": "Cinque casi: il genitivo che indica anche provenienza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:R1.2",
+   "titolo_da": "Casi a confronto: latino, greco, sanscrito",
+   "a": "lin:H2.4",
+   "titolo_a": "Caso: chi fa che cosa detto con le desinenze",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:R1.3",
+   "titolo_da": "Aspetto e tempo a confronto",
+   "a": "cla:G1.3",
+   "titolo_a": "Aspetto e tempo: una differenza da non perdere",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:R1.4",
+   "titolo_da": "Epica a confronto: Omero e Mahābhārata",
+   "a": "cla:M1.4",
+   "titolo_a": "Poesia orale: Parry, Lord e gli aedi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:R1.4",
+   "titolo_da": "Epica a confronto: Omero e Mahābhārata",
+   "a": "fil:J3.1",
+   "titolo_a": "Filosofia comparata: rischi e guadagni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:R1.5",
+   "titolo_da": "Dio del cielo, padre, alba: parole e miti ricostruiti",
+   "a": "lin:N2.3",
+   "titolo_a": "Ricostruire una protolingua: che cosa vuol dire l'asterisco",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:R1.5",
+   "titolo_da": "Dio del cielo, padre, alba: parole e miti ricostruiti",
+   "a": "cla:U1.8",
+   "titolo_a": "Interpretare i miti: allegoria, rito, struttura, psicoanalisi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:R1.6",
+   "titolo_da": "Grammatica indiana, greca, araba",
+   "a": "cla:K3.4",
+   "titolo_a": "I grammatici antichi: Dionisio Trace, Varrone, Prisciano",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:R1.6",
+   "titolo_da": "Grammatica indiana, greca, araba",
+   "a": "lin:B1.8",
+   "titolo_a": "Sībawayhi e la tradizione grammaticale araba",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:R2.1",
+   "titolo_da": "Scrivere il proprio nome in devanāgarī",
+   "a": "lin:W2.6",
+   "titolo_a": "Decifrare un alfabeto inventato",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:R2.5",
+   "titolo_da": "Scrivere regole alla maniera di Pāṇini: plurali italiani",
+   "a": "inf:F2.10",
+   "titolo_a": "Grammatiche per generare frasi casuali",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:R2.8",
+   "titolo_da": "Convertire tra alfabeti con un programma",
+   "a": "inf:G2.2.6",
+   "titolo_a": "Dizionari e insiemi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:R3.1",
+   "titolo_da": "Sanscrito per chi pratica o insegna yoga",
+   "a": "con:W5.5",
+   "titolo_a": "Lingue: ascoltare prima di tradurre",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:R3.2",
+   "titolo_da": "Pali per chi medita",
+   "a": "con:F3.12",
+   "titolo_a": "Retta parola",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:R3.3",
+   "titolo_da": "Da sanscrito e pali alla filosofia",
+   "a": "fil:W3.6",
+   "titolo_a": "Filosofia e pratiche contemplative",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:R3.4",
+   "titolo_da": "Sanscrito per chi conosce greco e latino",
+   "a": "cla:W5.1",
+   "titolo_a": "Greco, latino e filosofia",
    "tipo": "vicino"
   },
   {

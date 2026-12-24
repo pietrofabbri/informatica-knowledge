@@ -1,0 +1,7882 @@
+{
+ "mappa": "sanscrito",
+ "nome": "Sanscrito e pali",
+ "codice": "san",
+ "versione": "0.1.0",
+ "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
+ "gruppi": [
+  {
+   "nome": "Orientarsi, suoni, scrittura",
+   "aree": {
+    "A": "Orientarsi",
+    "B": "Suoni e scritture"
+   }
+  },
+  {
+   "nome": "Sanscrito",
+   "aree": {
+    "C": "Sanscrito: nomi",
+    "D": "Sanscrito: verbo",
+    "E": "Composti e frase"
+   }
+  },
+  {
+   "nome": "Pali, storia, grammatici",
+   "aree": {
+    "F": "Pali",
+    "G": "Storia delle lingue",
+    "H": "Grammatica indiana"
+   }
+  },
+  {
+   "nome": "Letteratura sanscrita",
+   "aree": {
+    "I": "Veda e scienze",
+    "J": "Epica e racconti",
+    "K": "Poesia e teatro"
+   }
+  },
+  {
+   "nome": "Testi buddhisti e jaina",
+   "aree": {
+    "L": "Canone pali",
+    "M": "Testi in sanscrito"
+   }
+  },
+  {
+   "nome": "Parole, lettura, trasmissione",
+   "aree": {
+    "N": "Parole chiave",
+    "O": "Leggere e tradurre",
+    "P": "Voce e manoscritti",
+    "Q": "Testi e società",
+    "R": "Confronti, didattica"
+   }
+  }
+ ],
+ "rami": {
+  "A1": "Che cosa sono sanscrito e pali",
+  "A2": "Tempo e spazio",
+  "A3": "Strumenti",
+  "B1": "I suoni",
+  "B2": "Scrivere",
+  "B3": "Sandhi: quando i suoni si incontrano",
+  "B4": "Pronuncia e recitazione",
+  "C1": "Sistema del nome",
+  "C2": "Declinazioni",
+  "C3": "Aggettivi, pronomi, numeri",
+  "D1": "Dalla radice alla forma",
+  "D2": "Tempi e modi",
+  "D3": "Formazioni derivate",
+  "D4": "Forme nominali",
+  "E1": "Composti",
+  "E2": "Frase",
+  "E3": "Stili",
+  "F1": "Dal sanscrito al pali, senza dire \"derivazione\"",
+  "F2": "Forme",
+  "F3": "Frase e testo",
+  "G1": "Prima del sanscrito classico",
+  "G2": "Lingue medie",
+  "G3": "Incontri",
+  "H1": "Pāṇini",
+  "H2": "Altre scienze della parola",
+  "I1": "Veda",
+  "I2": "Sapere in sūtra e trattati",
+  "J1": "I due poemi",
+  "J2": "Purāṇa e raccolte",
+  "K1": "Metrica",
+  "K2": "Kāvya",
+  "K3": "Teatro",
+  "K4": "Teoria della poesia",
+  "L1": "Com'è fatto",
+  "L2": "Libri da conoscere",
+  "L3": "Commenti e cronache",
+  "L4": "Confronti",
+  "M1": "Testi buddhisti in sanscrito",
+  "M2": "Tradurre un'intera tradizione",
+  "M3": "Testi jaina",
+  "N1": "Parole condivise",
+  "N2": "Parole della mente",
+  "N3": "Etimologie e usi",
+  "O1": "Metodo",
+  "O2": "Tradurre",
+  "P1": "A voce",
+  "P2": "Scritti",
+  "P3": "In digitale",
+  "Q1": "Chi poteva studiare",
+  "Q2": "L'incontro con l'Europa",
+  "R1": "Confronti",
+  "R2": "Laboratori",
+  "R3": "Percorsi"
+ },
+ "nodi": [
+  {
+   "id": "A1.1",
+   "area": "A",
+   "titolo": "Due lingue antiche dell'India, ancora recitate e studiate",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-sanscrito-A.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "A1.2",
+   "area": "A",
+   "titolo": "\"Sanscrito\": lingua messa a punto; \"pali\": riga, testo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "A1.3",
+   "area": "A",
+   "titolo": "Sanscrito e pali: che cosa hanno in comune, che cosa li separa",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:N3.8"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "A1.4",
+   "area": "A",
+   "titolo": "A chi servivano: rito, corte, scienza, monasteri",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-A.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:T4.1"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "A1.5",
+   "area": "A",
+   "titolo": "Lingue morte? Usi di oggi: riti, scuole, radio, censimenti",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "A1.6",
+   "area": "A",
+   "titolo": "Perché studiarle oggi: argomenti buoni e cattivi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:A1.5"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "A1.7",
+   "area": "A",
+   "titolo": "Pronunciare e scrivere i nomi: Śiva o Shiva?",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:D2.6"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "A2.1",
+   "area": "A",
+   "titolo": "Linea del tempo: dai Veda ai sultanati",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "A2.2",
+   "area": "A",
+   "titolo": "Regioni: Panjab, valle del Gange, Dekkan, Sri Lanka",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-A.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "A2.3",
+   "area": "A",
+   "titolo": "Il mondo che parlava sanscrito: dall'Afghanistan a Giava",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-A.md",
+   "prereq_espansi": [
+    "A2.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "A2.4",
+   "area": "A",
+   "titolo": "Il mondo del pali: Sri Lanka, Birmania, Thailandia, Cambogia, Laos",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-A.md",
+   "prereq_espansi": [
+    "A2.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:F5.13"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "A2.5",
+   "area": "A",
+   "titolo": "Perché datare i testi indiani è difficile",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-A.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:M1.6"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "A3.1",
+   "area": "A",
+   "titolo": "Vocabolari: Monier-Williams, Apte, Pali Text Society",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-A.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:J3.2"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "A3.2",
+   "area": "A",
+   "titolo": "Trovare una voce: ordine alfabetico indiano e radici",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-A.md",
+   "prereq_espansi": [
+    "A3.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:J3.1"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "A3.3",
+   "area": "A",
+   "titolo": "Grammatiche e corsi: da dove cominciare",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-A.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "A3.4",
+   "area": "A",
+   "titolo": "Testi in rete: GRETIL, Digital Corpus of Sanskrit, SuttaCentral",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-A.md",
+   "prereq_espansi": [
+    "A3.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:A3.6",
+    "inf:P10.1",
+    "lin:U3.6"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "A3.5",
+   "area": "A",
+   "titolo": "Numerazione e sigle: MN 10, Ṛgveda 10.129",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-A.md",
+   "prereq_espansi": [
+    "A3.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:A3.3"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "A3.6",
+   "area": "A",
+   "titolo": "Edizioni: Pali Text Society, Sesto Concilio, Poona",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A3.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-A.md",
+   "prereq_espansi": [
+    "A3.5"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "B1.1",
+   "area": "B",
+   "titolo": "Un alfabeto ordinato come una tavola della bocca",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-B.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [
+    "lin:B1.3"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "B1.2",
+   "area": "B",
+   "titolo": "Vocali brevi e lunghe; ṛ vocale",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-B.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "B1.3",
+   "area": "B",
+   "titolo": "Cinque luoghi di articolazione",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-B.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [
+    "lin:D1.3"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "B1.4",
+   "area": "B",
+   "titolo": "Sorde, sonore, aspirate",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-B.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:D1.4"
+   ],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "B1.5",
+   "area": "B",
+   "titolo": "Retroflesse: ṭ, ḍ, ṇ",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-B.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:O2.12"
+   ],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "B1.6",
+   "area": "B",
+   "titolo": "Nasali, anusvāra, visarga",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-B.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:D1.6"
+   ],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "B1.7",
+   "area": "B",
+   "titolo": "Tre sibilanti: ś, ṣ, s",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-B.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "B1.8",
+   "area": "B",
+   "titolo": "Sillabe pesanti e leggere",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-B.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:L1.2"
+   ],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "B1.9",
+   "area": "B",
+   "titolo": "L'accento vedico",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-B.md",
+   "prereq_espansi": [
+    "B1.8"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:B3.4"
+   ],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "B2.1",
+   "area": "B",
+   "titolo": "Traslitterazione IAST: leggere i segni diacritici",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-B.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:D2.6"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "B2.2",
+   "area": "B",
+   "titolo": "Devanāgarī: consonanti con la a dentro",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-B.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [
+    "lin:F1.8"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "B2.3",
+   "area": "B",
+   "titolo": "Segni vocalici e legature",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-B.md",
+   "prereq_espansi": [
+    "B2.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "B2.4",
+   "area": "B",
+   "titolo": "Brāhmī e kharoṣṭhī",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-B.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:F2.3"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "B2.5",
+   "area": "B",
+   "titolo": "Un testo, molti alfabeti: pali in singalese, birmano, khmer, thai",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.2",
+    "A2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-B.md",
+   "prereq_espansi": [
+    "A2.4",
+    "B2.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "B2.6",
+   "area": "B",
+   "titolo": "Tastiere, Unicode, conversione tra alfabeti",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-B.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:B4.10",
+    "cla:B1.7"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "B3.1",
+   "area": "B",
+   "titolo": "Che cos'è il sandhi e dove lo facciamo anche noi",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-B.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:E2.1"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "B3.2",
+   "area": "B",
+   "titolo": "Sandhi di vocali",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-B.md",
+   "prereq_espansi": [
+    "B3.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "B3.3",
+   "area": "B",
+   "titolo": "Sandhi di consonanti e di visarga",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-B.md",
+   "prereq_espansi": [
+    "B3.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "B3.4",
+   "area": "B",
+   "titolo": "Sandhi interno",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-B.md",
+   "prereq_espansi": [
+    "B3.3"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "B3.5",
+   "area": "B",
+   "titolo": "Sciogliere il sandhi: più soluzioni possibili",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-B.md",
+   "prereq_espansi": [
+    "B3.3"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:P3.3"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "B3.6",
+   "area": "B",
+   "titolo": "Sandhi in pali: più libero",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-B.md",
+   "prereq_espansi": [
+    "B3.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "B4.1",
+   "area": "B",
+   "titolo": "Pronunce regionali del sanscrito",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-B.md",
+   "prereq_espansi": [
+    "B1.7"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": ""
+  },
+  {
+   "id": "B4.2",
+   "area": "B",
+   "titolo": "Pronunce del pali nei paesi theravāda",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-B.md",
+   "prereq_espansi": [
+    "B2.5"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": ""
+  },
+  {
+   "id": "B4.3",
+   "area": "B",
+   "titolo": "Recitare un verso: pause, lunghezze, respiro",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-B.md",
+   "prereq_espansi": [
+    "B1.8"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:E3.7"
+   ],
+   "tipo": "pratica",
+   "prove": ""
+  },
+  {
+   "id": "B4.4",
+   "area": "B",
+   "titolo": "Oṃ: suono, segno, usi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-B.md",
+   "prereq_espansi": [
+    "B1.6"
+   ],
+   "profondita": 7,
+   "corrisponde": [
+    "con:C1.5"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": ""
+  },
+  {
+   "id": "C1.1",
+   "area": "C",
+   "titolo": "Radice, tema, desinenza",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-C.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [
+    "lin:H1.3"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:C1.2"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "C1.2",
+   "area": "C",
+   "titolo": "Tre generi e tre numeri: il duale",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-C.md",
+   "prereq_espansi": [
+    "C1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:H2.2",
+    "cla:F1.3"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "C1.3",
+   "area": "C",
+   "titolo": "Otto casi e che cosa dicono",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-C.md",
+   "prereq_espansi": [
+    "C1.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [
+    "lin:H2.4"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:C1.4"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "C1.4",
+   "area": "C",
+   "titolo": "Strumentale, ablativo, locativo: tre casi che il latino ha fuso",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-C.md",
+   "prereq_espansi": [
+    "C1.3"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:C1.7"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "C1.5",
+   "area": "C",
+   "titolo": "Alternanza vocalica: guṇa e vṛddhi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-C.md",
+   "prereq_espansi": [
+    "C1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:F1.6"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "C2.1",
+   "area": "C",
+   "titolo": "Temi in -a: deva, phala",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-C.md",
+   "prereq_espansi": [
+    "C1.3"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "C2.2",
+   "area": "C",
+   "titolo": "Temi in -ā e -ī: senā, nadī",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-C.md",
+   "prereq_espansi": [
+    "C2.1"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "C2.3",
+   "area": "C",
+   "titolo": "Temi in -i e -u",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-C.md",
+   "prereq_espansi": [
+    "C2.2"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "C2.4",
+   "area": "C",
+   "titolo": "Temi in -ṛ: pitṛ, mātṛ, kartṛ",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-C.md",
+   "prereq_espansi": [
+    "C2.3"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:C2.3"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "C2.5",
+   "area": "C",
+   "titolo": "Temi in consonante: rājan, manas, bhagavat",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-C.md",
+   "prereq_espansi": [
+    "C2.4"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "C2.6",
+   "area": "C",
+   "titolo": "Temi con più gradi",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "C2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-C.md",
+   "prereq_espansi": [
+    "C2.5"
+   ],
+   "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "C3.1",
+   "area": "C",
+   "titolo": "Aggettivo e accordo",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-C.md",
+   "prereq_espansi": [
+    "C2.1"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:H2.9"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "C3.2",
+   "area": "C",
+   "titolo": "Comparativi: -tara, -īyas",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-C.md",
+   "prereq_espansi": [
+    "C3.1"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "C3.3",
+   "area": "C",
+   "titolo": "Pronomi personali: aham, tvam",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-C.md",
+   "prereq_espansi": [
+    "C1.3"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "C3.4",
+   "area": "C",
+   "titolo": "Tad, etad, idam",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-C.md",
+   "prereq_espansi": [
+    "C3.3"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "C3.5",
+   "area": "C",
+   "titolo": "Relativo e correlativo: chi... quello",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C3.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-C.md",
+   "prereq_espansi": [
+    "C3.4"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:I3.3"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "C3.6",
+   "area": "C",
+   "titolo": "Numerali",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-C.md",
+   "prereq_espansi": [
+    "C3.1"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "C3.7",
+   "area": "C",
+   "titolo": "Indeclinabili: ca, eva, iva, api, tu",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-C.md",
+   "prereq_espansi": [
+    "C2.1"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "D1.1",
+   "area": "D",
+   "titolo": "Le radici verbali: √gam, √kṛ, √bhū",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-D.md",
+   "prereq_espansi": [
+    "C1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:H1.3"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "D1.2",
+   "area": "D",
+   "titolo": "Dieci classi di presente",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-D.md",
+   "prereq_espansi": [
+    "D1.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "D1.3",
+   "area": "D",
+   "titolo": "Voce attiva e voce media: \"per un altro\", \"per sé\"",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-D.md",
+   "prereq_espansi": [
+    "D1.2"
+   ],
+   "profondita": 8,
+   "corrisponde": [
+    "lin:H2.7"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:G1.4"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "D1.4",
+   "area": "D",
+   "titolo": "Persona, numero, desinenze",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-D.md",
+   "prereq_espansi": [
+    "D1.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "D1.5",
+   "area": "D",
+   "titolo": "Prefissi verbali: anu, prati, sam, vi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-D.md",
+   "prereq_espansi": [
+    "D1.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:H3.1"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "D2.1",
+   "area": "D",
+   "titolo": "Presente",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-D.md",
+   "prereq_espansi": [
+    "D1.4"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "D2.2",
+   "area": "D",
+   "titolo": "Imperfetto e aumento",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-D.md",
+   "prereq_espansi": [
+    "D2.1"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:G1.6"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "D2.3",
+   "area": "D",
+   "titolo": "Ottativo e imperativo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-D.md",
+   "prereq_espansi": [
+    "D2.1"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:G1.5"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "D2.4",
+   "area": "D",
+   "titolo": "Futuro",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-D.md",
+   "prereq_espansi": [
+    "D2.1"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "D2.5",
+   "area": "D",
+   "titolo": "Perfetto con raddoppiamento",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-D.md",
+   "prereq_espansi": [
+    "D2.2"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:H3.6",
+    "cla:G1.6"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "D2.6",
+   "area": "D",
+   "titolo": "Aoristo",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "D2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-D.md",
+   "prereq_espansi": [
+    "D2.5"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "D2.7",
+   "area": "D",
+   "titolo": "Passivo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-D.md",
+   "prereq_espansi": [
+    "D2.1"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "D2.8",
+   "area": "D",
+   "titolo": "Congiuntivo e ingiuntivo vedici",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "D2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-D.md",
+   "prereq_espansi": [
+    "D2.6"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "D3.1",
+   "area": "D",
+   "titolo": "Causativo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-D.md",
+   "prereq_espansi": [
+    "D2.1"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "D3.2",
+   "area": "D",
+   "titolo": "Desiderativo: voler fare",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "D3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-D.md",
+   "prereq_espansi": [
+    "D3.1"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:H3.6"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "D3.3",
+   "area": "D",
+   "titolo": "Intensivo e denominativo",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "D3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-D.md",
+   "prereq_espansi": [
+    "D3.2"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "D4.1",
+   "area": "D",
+   "titolo": "Participio passato in -ta",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-D.md",
+   "prereq_espansi": [
+    "D1.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "D4.2",
+   "area": "D",
+   "titolo": "Participio presente",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-D.md",
+   "prereq_espansi": [
+    "D4.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "D4.3",
+   "area": "D",
+   "titolo": "Assolutivo in -tvā e -ya: \"dopo aver fatto\"",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-D.md",
+   "prereq_espansi": [
+    "D4.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "D4.4",
+   "area": "D",
+   "titolo": "Infinito",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D4.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-D.md",
+   "prereq_espansi": [
+    "D4.3"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "D4.5",
+   "area": "D",
+   "titolo": "Gerundivo: -tavya, -anīya, -ya",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-D.md",
+   "prereq_espansi": [
+    "D4.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:D3.3"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "D4.6",
+   "area": "D",
+   "titolo": "Nomi d'azione e d'agente",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-D.md",
+   "prereq_espansi": [
+    "D4.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:H3.1"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "E1.1",
+   "area": "E",
+   "titolo": "Che cos'è un composto",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-E.md",
+   "prereq_espansi": [
+    "C2.1"
+   ],
+   "profondita": 9,
+   "corrisponde": [
+    "lin:H3.3"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "E1.2",
+   "area": "E",
+   "titolo": "Tatpuruṣa: il primo dipende dal secondo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "E1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-E.md",
+   "prereq_espansi": [
+    "E1.1"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "E1.3",
+   "area": "E",
+   "titolo": "Karmadhāraya e dvigu",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-E.md",
+   "prereq_espansi": [
+    "E1.2"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "E1.4",
+   "area": "E",
+   "titolo": "Dvandva: coppie e serie",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "E1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-E.md",
+   "prereq_espansi": [
+    "E1.1"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "E1.5",
+   "area": "E",
+   "titolo": "Bahuvrīhi: chi ha una cosa",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-E.md",
+   "prereq_espansi": [
+    "E1.2"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "E1.6",
+   "area": "E",
+   "titolo": "Avyayībhāva",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-E.md",
+   "prereq_espansi": [
+    "E1.5"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "E1.7",
+   "area": "E",
+   "titolo": "Composti lunghissimi: scioglierli da destra",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "E1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-E.md",
+   "prereq_espansi": [
+    "E1.5"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "E1.8",
+   "area": "E",
+   "titolo": "Ambiguità di un composto e scelte di dottrina",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "E1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-E.md",
+   "prereq_espansi": [
+    "E1.7"
+   ],
+   "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:N2.2"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "E2.1",
+   "area": "E",
+   "titolo": "Frase nominale: tat tvam asi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C3.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-E.md",
+   "prereq_espansi": [
+    "C3.4"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:H1.2",
+    "fil:G1.2"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "E2.2",
+   "area": "E",
+   "titolo": "Costruzione passiva: \"da me è stato detto\"",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-E.md",
+   "prereq_espansi": [
+    "D4.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "E2.3",
+   "area": "E",
+   "titolo": "Locativo assoluto e genitivo assoluto",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D4.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-E.md",
+   "prereq_espansi": [
+    "D4.2"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:E2.3",
+    "cla:H2.2"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "E2.4",
+   "area": "E",
+   "titolo": "Iti: chiudere una citazione",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "E2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-E.md",
+   "prereq_espansi": [
+    "E2.1"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "E2.5",
+   "area": "E",
+   "titolo": "Ordine delle parole",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-E.md",
+   "prereq_espansi": [
+    "E2.2"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:E1.2",
+    "lin:P2.1"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "E2.6",
+   "area": "E",
+   "titolo": "Relative con correlativo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C3.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-E.md",
+   "prereq_espansi": [
+    "C3.5"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "E2.7",
+   "area": "E",
+   "titolo": "Yathā, yadi, yadā: come, se, quando",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-E.md",
+   "prereq_espansi": [
+    "E2.6"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:E3.9"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "E2.8",
+   "area": "E",
+   "titolo": "Negare: na, mā, a-",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "E2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-E.md",
+   "prereq_espansi": [
+    "E2.1"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "log:V2.8"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "E3.1",
+   "area": "E",
+   "titolo": "Stile verbale e stile nominale",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "E2.3",
+    "E1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-E.md",
+   "prereq_espansi": [
+    "E1.7",
+    "E2.3"
+   ],
+   "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "E3.2",
+   "area": "E",
+   "titolo": "Lo stile dei sūtra: dire il massimo con il minimo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-E.md",
+   "prereq_espansi": [
+    "E3.1"
+   ],
+   "profondita": 14,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "E3.3",
+   "area": "E",
+   "titolo": "Lo stile dei commenti: parola per parola",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "E3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-E.md",
+   "prereq_espansi": [
+    "E3.2"
+   ],
+   "profondita": 15,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "E3.4",
+   "area": "E",
+   "titolo": "Lo stile delle dispute: obiezione e risposta",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "E3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-E.md",
+   "prereq_espansi": [
+    "E3.3"
+   ],
+   "profondita": 16,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "log:V1.1"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "E3.5",
+   "area": "E",
+   "titolo": "Sanscrito epico: licenze e irregolarità",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "E3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-E.md",
+   "prereq_espansi": [
+    "E3.1"
+   ],
+   "profondita": 14,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "F1.1",
+   "area": "F",
+   "titolo": "Pali e sanscrito come sorelle, non madre e figlia",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-F.md",
+   "prereq_espansi": [
+    "B1.7"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:N2.1"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "F1.2",
+   "area": "F",
+   "titolo": "Suoni semplificati: dhamma, kamma, nibbāna",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "F1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-F.md",
+   "prereq_espansi": [
+    "F1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "F1.3",
+   "area": "F",
+   "titolo": "Una sola sibilante; niente ṛ",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "F1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-F.md",
+   "prereq_espansi": [
+    "F1.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:N1.3"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "F1.4",
+   "area": "F",
+   "titolo": "Legge delle due more",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "F1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-F.md",
+   "prereq_espansi": [
+    "F1.3"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "F1.5",
+   "area": "F",
+   "titolo": "Parole diverse nelle due lingue",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-F.md",
+   "prereq_espansi": [
+    "F1.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "F1.6",
+   "area": "F",
+   "titolo": "Riconoscere un termine nelle due lingue: esercizio",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "F1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-F.md",
+   "prereq_espansi": [
+    "F1.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "F2.1",
+   "area": "F",
+   "titolo": "Temi in -a: dhammo, dhammaṃ",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "F1.2",
+    "C1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-F.md",
+   "prereq_espansi": [
+    "C1.3",
+    "F1.2"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "F2.2",
+   "area": "F",
+   "titolo": "Altri temi; niente duale",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "F2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-F.md",
+   "prereq_espansi": [
+    "F2.1"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "F2.3",
+   "area": "F",
+   "titolo": "Casi che si confondono",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-F.md",
+   "prereq_espansi": [
+    "F2.2"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "F2.4",
+   "area": "F",
+   "titolo": "Pronomi: ahaṃ, so, ayaṃ",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "F2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-F.md",
+   "prereq_espansi": [
+    "F2.1"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "F2.5",
+   "area": "F",
+   "titolo": "Presente",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "F2.1",
+    "D1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-F.md",
+   "prereq_espansi": [
+    "D1.1",
+    "F2.1"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "F2.6",
+   "area": "F",
+   "titolo": "Aoristo: il passato dei racconti",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "F2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-F.md",
+   "prereq_espansi": [
+    "F2.5"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:G2.4"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "F2.7",
+   "area": "F",
+   "titolo": "Ottativo e imperativo: istruzioni ed esortazioni",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "F2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-F.md",
+   "prereq_espansi": [
+    "F2.5"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "F2.8",
+   "area": "F",
+   "titolo": "Participi e assolutivo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "F2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-F.md",
+   "prereq_espansi": [
+    "F2.5"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "F2.9",
+   "area": "F",
+   "titolo": "Gerundivo e infinito",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F2.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-F.md",
+   "prereq_espansi": [
+    "F2.8"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "F3.1",
+   "area": "F",
+   "titolo": "Leggere una formula: evaṃ me sutaṃ",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "F2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-F.md",
+   "prereq_espansi": [
+    "F2.6"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "F3.2",
+   "area": "F",
+   "titolo": "Ripetizioni e serie di sinonimi: a che cosa servono",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-F.md",
+   "prereq_espansi": [
+    "F3.1"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:M1.3",
+    "lin:T3.2"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "F3.3",
+   "area": "F",
+   "titolo": "Il doppio registro: prosa e versi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-F.md",
+   "prereq_espansi": [
+    "F3.2"
+   ],
+   "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "F3.4",
+   "area": "F",
+   "titolo": "Iti, ti, kho, pana: le particelle",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "F3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-F.md",
+   "prereq_espansi": [
+    "F3.1"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "F3.5",
+   "area": "F",
+   "titolo": "Pali canonico, dei commenti, tardo",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "F3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-F.md",
+   "prereq_espansi": [
+    "F3.3"
+   ],
+   "profondita": 14,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "F3.6",
+   "area": "F",
+   "titolo": "Una frase analizzata: sabbe saṅkhārā aniccā",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "F2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-F.md",
+   "prereq_espansi": [
+    "F2.1"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:G3.2"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "G1.1",
+   "area": "G",
+   "titolo": "Parenti lontani: sanscrito, greco, latino",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-G.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [
+    "lin:N3.1",
+    "cla:K3.1"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "G1.2",
+   "area": "G",
+   "titolo": "William Jones e la scoperta della parentela",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "G1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-G.md",
+   "prereq_espansi": [
+    "G1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [
+    "lin:B2.8"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "G1.3",
+   "area": "G",
+   "titolo": "Iranico e indiano: Avesta e Veda",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "G1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-G.md",
+   "prereq_espansi": [
+    "G1.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:R7.1"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "G1.4",
+   "area": "G",
+   "titolo": "Arrivo delle lingue indoarie: lingua e DNA",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "G1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-G.md",
+   "prereq_espansi": [
+    "G1.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:N3.2"
+   ],
+   "tipo": "storia",
+   "prove": "replicata",
+   "fonti": [
+    {
+     "autore": "Narasimhan",
+     "anno": 2019,
+     "titolo": "The formation of human populations in South and Central Asia",
+     "doi": "10.1126/science.aat7487",
+     "lettura": "riassunto",
+     "esito": "a partire da circa 4000 anni fa antenati dalle steppe entrano in Asia meridionale; per gli autori è probabile che con loro siano arrivate lingue indoeuropee",
+     "pmid": "31488661"
+    },
+    {
+     "autore": "Shinde",
+     "anno": 2019,
+     "titolo": "An Ancient Harappan Genome Lacks Ancestry from Steppe Pastoralists or Iranian Farmers",
+     "doi": "10.1016/j.cell.2019.08.048",
+     "lettura": "riassunto",
+     "esito": "un genoma della civiltà dell'Indo è quasi privo di antenati delle steppe: l'arrivo è successivo. Il DNA non dice però che lingua si parlava",
+     "pmid": "31495572"
+    }
+   ],
+   "giudizio": "parziale"
+  },
+  {
+   "id": "G1.5",
+   "area": "G",
+   "titolo": "Scrittura e lingua dell'Indo: che cosa non sappiamo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-G.md",
+   "prereq_espansi": [
+    "A2.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:F2.9"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "G1.6",
+   "area": "G",
+   "titolo": "Vedico e sanscrito classico: che cosa cambia",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "G1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-G.md",
+   "prereq_espansi": [
+    "G1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "G1.7",
+   "area": "G",
+   "titolo": "Parole dravidiche e munda nei Veda",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "G1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-G.md",
+   "prereq_espansi": [
+    "G1.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:S4.4"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "G2.1",
+   "area": "G",
+   "titolo": "Pracriti: ardhamāgadhī, māhārāṣṭrī, śaurasenī",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-G.md",
+   "prereq_espansi": [
+    "F1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "G2.2",
+   "area": "G",
+   "titolo": "Gli editti di Aśoka: la prima lingua scritta che possiamo datare",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "G2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-G.md",
+   "prereq_espansi": [
+    "G2.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "G2.3",
+   "area": "G",
+   "titolo": "Il Buddha parlava pali?",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "G2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-G.md",
+   "prereq_espansi": [
+    "G2.2"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "discussa",
+   "fonti": [
+    {
+     "autore": "Levman",
+     "anno": 2016,
+     "titolo": "The language of early Buddhism",
+     "doi": "10.1515/jsall-2016-0001",
+     "lettura": "estratto",
+     "esito": "dietro il pali ci sarebbe una lingua comune più antica, medio-indiana: non le parole esatte del Buddha. Altri studiosi sostengono invece che parlasse pali"
+    }
+   ],
+   "giudizio": "parziale"
+  },
+  {
+   "id": "G2.4",
+   "area": "G",
+   "titolo": "Gāndhārī e i manoscritti più antichi",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "G2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-G.md",
+   "prereq_espansi": [
+    "G2.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "G2.5",
+   "area": "G",
+   "titolo": "Sanscrito buddhista ibrido",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "G2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-G.md",
+   "prereq_espansi": [
+    "G2.4"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "G2.6",
+   "area": "G",
+   "titolo": "Apabhraṃśa e verso le lingue moderne",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "G2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-G.md",
+   "prereq_espansi": [
+    "G2.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [
+    "lin:N3.8"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "G3.1",
+   "area": "G",
+   "titolo": "Sanscrito come lingua internazionale",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-G.md",
+   "prereq_espansi": [
+    "A2.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "G3.2",
+   "area": "G",
+   "titolo": "Parole indiane nelle lingue d'Asia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "G3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-G.md",
+   "prereq_espansi": [
+    "G3.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "G3.3",
+   "area": "G",
+   "titolo": "Parole indiane in italiano: zucchero, zero, guru, avatar",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-G.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:J4.3"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "G3.4",
+   "area": "G",
+   "titolo": "Sanscrito, persiano e traduzioni alla corte moghul",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "G3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-G.md",
+   "prereq_espansi": [
+    "G3.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "G3.5",
+   "area": "G",
+   "titolo": "Lingua, identità, politica nell'India di oggi",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "G3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-G.md",
+   "prereq_espansi": [
+    "G3.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:S5.5"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "H1.1",
+   "area": "H",
+   "titolo": "Quasi quattromila regole",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D1.1",
+    "G1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-H.md",
+   "prereq_espansi": [
+    "D1.1",
+    "G1.6"
+   ],
+   "profondita": 7,
+   "corrisponde": [
+    "lin:B1.2"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:C1.8"
+   ],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "H1.2",
+   "area": "H",
+   "titolo": "Etichette, abbreviazioni, eredità delle regole",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "H1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-H.md",
+   "prereq_espansi": [
+    "H1.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [
+    "log:T4.6"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "H1.3",
+   "area": "H",
+   "titolo": "Regole generali ed eccezioni",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "H1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-H.md",
+   "prereq_espansi": [
+    "H1.2"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:F2.1"
+   ],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "H1.4",
+   "area": "H",
+   "titolo": "Che cosa fare quando due regole si scontrano?",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "H1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-H.md",
+   "prereq_espansi": [
+    "H1.3"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:E2.5"
+   ],
+   "tipo": "teoria",
+   "prove": "discussa",
+   "fonti": [
+    {
+     "autore": "Rajpopat",
+     "anno": 2023,
+     "titolo": "The Evolution of Conflict-Resolution Tools in the Early Pāṇinian Tradition",
+     "doi": "10.30687/bhasha/2785-5953/2023/01/002",
+     "lettura": "estratto",
+     "esito": "la regola 1.4.2 riguarderebbe la parte destra della parola, non l'ordine delle regole. Proposta presentata alla stampa come soluzione di un enigma, contestata da altri specialisti"
+    }
+   ],
+   "giudizio": "parziale"
+  },
+  {
+   "id": "H1.5",
+   "area": "H",
+   "titolo": "Kāraka: i ruoli nell'azione",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "H1.1",
+    "C1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-H.md",
+   "prereq_espansi": [
+    "C1.3",
+    "H1.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:I1.6"
+   ],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "H1.6",
+   "area": "H",
+   "titolo": "Kātyāyana e Patañjali: discutere le regole",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "H1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-H.md",
+   "prereq_espansi": [
+    "H1.3"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "H1.7",
+   "area": "H",
+   "titolo": "Pāṇini e l'informatica: somiglianze vere e miti",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "H1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-H.md",
+   "prereq_espansi": [
+    "H1.2"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:F2.2"
+   ],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "H1.8",
+   "area": "H",
+   "titolo": "\"Il sanscrito è la lingua migliore per l'IA\"",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-H.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "smentita in parte",
+   "fonti": [
+    {
+     "autore": "Briggs",
+     "anno": 1985,
+     "titolo": "Knowledge Representation in Sanskrit and Artificial Intelligence",
+     "doi": "10.1609/aimag.v6i1.466",
+     "lettura": "estratto",
+     "esito": "l'articolo da cui nasce la leggenda: confronta le parafrasi dei grammatici indiani con le reti semantiche degli anni Ottanta. Non dice che il sanscrito sia la lingua migliore per i computer"
+    }
+   ],
+   "giudizio": "parziale"
+  },
+  {
+   "id": "H2.1",
+   "area": "H",
+   "titolo": "Fonetica dei testi vedici: prātiśākhya e śikṣā",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-H.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [
+    "lin:B1.3"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "H2.2",
+   "area": "H",
+   "titolo": "Nirukta: spiegare parole oscure",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "H2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-H.md",
+   "prereq_espansi": [
+    "H2.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:J4.2"
+   ],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "H2.3",
+   "area": "H",
+   "titolo": "Grammatici del pali: Kaccāyana, Moggallāna",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "H1.1",
+    "F2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-H.md",
+   "prereq_espansi": [
+    "F2.2",
+    "H1.1"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "H2.4",
+   "area": "H",
+   "titolo": "Lessici in versi: Amarakośa",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "H1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-H.md",
+   "prereq_espansi": [
+    "H1.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:J3.3"
+   ],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "H2.5",
+   "area": "H",
+   "titolo": "Bhartṛhari: parola e mondo",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "H1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-H.md",
+   "prereq_espansi": [
+    "H1.6"
+   ],
+   "profondita": 11,
+   "corrisponde": [
+    "fil:G2.5",
+    "lin:B1.12"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "H2.6",
+   "area": "H",
+   "titolo": "Mīmāṃsā: regole per interpretare un testo",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "H1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-H.md",
+   "prereq_espansi": [
+    "H1.3"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "log:B7.7",
+    "cla:V2.4"
+   ],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "H2.7",
+   "area": "H",
+   "titolo": "Parola e realtà: è naturale o convenzionale?",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "H2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-H.md",
+   "prereq_espansi": [
+    "H2.6"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:B1.4",
+    "fil:N1.2"
+   ],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "I1.1",
+   "area": "I",
+   "titolo": "I quattro Veda",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-I.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [
+    "con:C1.1"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "I1.2",
+   "area": "I",
+   "titolo": "Leggere un inno del Ṛgveda",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "I1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-I.md",
+   "prereq_espansi": [
+    "I1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "I1.3",
+   "area": "I",
+   "titolo": "L'inno delle origini (10.129)",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "I1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-I.md",
+   "prereq_espansi": [
+    "I1.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "I1.4",
+   "area": "I",
+   "titolo": "Brāhmaṇa: spiegare il rito",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "I1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-I.md",
+   "prereq_espansi": [
+    "I1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "I1.5",
+   "area": "I",
+   "titolo": "Upaniṣad: dialoghi e grandi frasi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "I1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-I.md",
+   "prereq_espansi": [
+    "I1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [
+    "con:C1.3",
+    "fil:G1.2"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "I1.6",
+   "area": "I",
+   "titolo": "Voci femminili: Gārgī, Maitreyī, le veggenti",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "I1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-I.md",
+   "prereq_espansi": [
+    "I1.5"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:A1.10"
+   ],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "I2.1",
+   "area": "I",
+   "titolo": "Che cos'è uno śāstra",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-I.md",
+   "prereq_espansi": [
+    "E3.2"
+   ],
+   "profondita": 15,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "I2.2",
+   "area": "I",
+   "titolo": "Yogasūtra: leggere un sūtra parola per parola",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "I2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-I.md",
+   "prereq_espansi": [
+    "I2.1"
+   ],
+   "profondita": 16,
+   "corrisponde": [
+    "con:C2.3"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "I2.3",
+   "area": "I",
+   "titolo": "Dharmaśāstra: norme, non fotografie della società",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "I2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-I.md",
+   "prereq_espansi": [
+    "I2.1"
+   ],
+   "profondita": 16,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:T2.1"
+   ],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "I2.4",
+   "area": "I",
+   "titolo": "Arthaśāstra: governare",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "I2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-I.md",
+   "prereq_espansi": [
+    "I2.3"
+   ],
+   "profondita": 17,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "I2.5",
+   "area": "I",
+   "titolo": "Kāmasūtra: un trattato sulla vita cittadina",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "I2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-I.md",
+   "prereq_espansi": [
+    "I2.4"
+   ],
+   "profondita": 18,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "I2.6",
+   "area": "I",
+   "titolo": "Āyurveda: Caraka e Suśruta come testi",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "I2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-I.md",
+   "prereq_espansi": [
+    "I2.1"
+   ],
+   "profondita": 16,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:V4.6"
+   ],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "I2.7",
+   "area": "I",
+   "titolo": "Matematica in versi: Āryabhaṭa, Brahmagupta",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "I2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-I.md",
+   "prereq_espansi": [
+    "I2.1"
+   ],
+   "profondita": 16,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:U1.1"
+   ],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "I2.8",
+   "area": "I",
+   "titolo": "Lo zero e il manoscritto di Bakhshali",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "I2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-I.md",
+   "prereq_espansi": [
+    "I2.7"
+   ],
+   "profondita": 17,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:B2.1.1"
+   ],
+   "tipo": "tradizione",
+   "prove": "discussa",
+   "fonti": [
+    {
+     "autore": "Plofker",
+     "anno": 2017,
+     "titolo": "The Bakhshālī Manuscript: A Response to the Bodleian Library's Radiocarbon Dating",
+     "doi": "10.18732/h2xt07",
+     "lettura": "scheda",
+     "esito": "risposta critica alla datazione al radiocarbonio che faceva del manoscritto il più antico documento dello zero"
+    }
+   ],
+   "giudizio": "parziale"
+  },
+  {
+   "id": "I2.9",
+   "area": "I",
+   "titolo": "Astronomia e calendario",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "I2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-I.md",
+   "prereq_espansi": [
+    "I2.7"
+   ],
+   "profondita": 17,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:V4.4"
+   ],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "I2.10",
+   "area": "I",
+   "titolo": "Testi della logica: Nyāyasūtra",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "I2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-I.md",
+   "prereq_espansi": [
+    "I2.1"
+   ],
+   "profondita": 16,
+   "corrisponde": [
+    "fil:G1.5"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "log:V1.3"
+   ],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "J1.1",
+   "area": "J",
+   "titolo": "Mahābhārata: trama e cornici",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-J.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:M1.1"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "J1.2",
+   "area": "J",
+   "titolo": "Bhagavadgītā: un dialogo prima della battaglia",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "J1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-J.md",
+   "prereq_espansi": [
+    "J1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [
+    "con:C3.1",
+    "fil:G1.7"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "J1.3",
+   "area": "J",
+   "titolo": "Savitrī, Nala, Śakuntalā: racconti nel racconto",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "J1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-J.md",
+   "prereq_espansi": [
+    "J1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "J1.4",
+   "area": "J",
+   "titolo": "Rāmāyaṇa",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "J1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-J.md",
+   "prereq_espansi": [
+    "J1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:M1.2"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "J1.5",
+   "area": "J",
+   "titolo": "Molti Rāmāyaṇa: versioni buddhiste, jaina, tamil, del Sud-est asiatico",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "J1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-J.md",
+   "prereq_espansi": [
+    "J1.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:J3.4"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "J1.6",
+   "area": "J",
+   "titolo": "Come nascono i poemi: bardi, strati, edizione critica",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "J1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-J.md",
+   "prereq_espansi": [
+    "J1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:M1.5",
+    "lin:T3.3"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "J1.7",
+   "area": "J",
+   "titolo": "Guerra e dubbio morale: Yudhiṣṭhira, Karṇa, Gāndhārī",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "J1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-J.md",
+   "prereq_espansi": [
+    "J1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:Q2.11"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "J2.1",
+   "area": "J",
+   "titolo": "Purāṇa: miti, genealogie, luoghi sacri",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "J1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-J.md",
+   "prereq_espansi": [
+    "J1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:U1.1"
+   ],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "J2.2",
+   "area": "J",
+   "titolo": "Bhāgavatapurāṇa e Kṛṣṇa",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "J2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-J.md",
+   "prereq_espansi": [
+    "J2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [
+    "con:D4.3"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "J2.3",
+   "area": "J",
+   "titolo": "La Dea: Devīmāhātmya",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "J2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-J.md",
+   "prereq_espansi": [
+    "J2.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:D3.1"
+   ],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "J2.4",
+   "area": "J",
+   "titolo": "Pañcatantra: favole per principi",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-J.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:M4.1"
+   ],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "J2.5",
+   "area": "J",
+   "titolo": "Il viaggio di una favola: dall'India a La Fontaine",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "J2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-J.md",
+   "prereq_espansi": [
+    "J2.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "J2.6",
+   "area": "J",
+   "titolo": "Oceano dei fiumi di storie; Vetāla",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "J2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-J.md",
+   "prereq_espansi": [
+    "J2.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "K1.1",
+   "area": "K",
+   "titolo": "Lo śloka: otto sillabe che si ricordano",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-K.md",
+   "prereq_espansi": [
+    "B1.8"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:L1.1",
+    "lin:M4.7"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "K1.2",
+   "area": "K",
+   "titolo": "Metri vedici: gāyatrī, triṣṭubh",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "K1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-K.md",
+   "prereq_espansi": [
+    "K1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "K1.3",
+   "area": "K",
+   "titolo": "Metri classici a schema fisso: vasantatilakā, mandākrāntā",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "K1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-K.md",
+   "prereq_espansi": [
+    "K1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "K1.4",
+   "area": "K",
+   "titolo": "Āryā e versi a more",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "K1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-K.md",
+   "prereq_espansi": [
+    "K1.3"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "K1.5",
+   "area": "K",
+   "titolo": "Metri pali: siloka e altri",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "K1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-K.md",
+   "prereq_espansi": [
+    "K1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "K1.6",
+   "area": "K",
+   "titolo": "Contare gli schemi: Piṅgala e la combinatoria",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "K1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-K.md",
+   "prereq_espansi": [
+    "K1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:U1.2"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "K1.7",
+   "area": "K",
+   "titolo": "Riconoscere un metro: laboratorio",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "K1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-K.md",
+   "prereq_espansi": [
+    "K1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:L1.3"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "K2.1",
+   "area": "K",
+   "titolo": "Che cos'è il kāvya",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "J1.4",
+    "E1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-K.md",
+   "prereq_espansi": [
+    "E1.5",
+    "J1.4"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "K2.2",
+   "area": "K",
+   "titolo": "Aśvaghoṣa: la vita del Buddha in versi",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "K2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-K.md",
+   "prereq_espansi": [
+    "K2.1"
+   ],
+   "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:F1.1"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "K2.3",
+   "area": "K",
+   "titolo": "Kālidāsa: La nuvola messaggera",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "K2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-K.md",
+   "prereq_espansi": [
+    "K2.1"
+   ],
+   "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "K2.4",
+   "area": "K",
+   "titolo": "Grandi poemi: Bhāravi, Māgha",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "K2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-K.md",
+   "prereq_espansi": [
+    "K2.3"
+   ],
+   "profondita": 14,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "K2.5",
+   "area": "K",
+   "titolo": "Lirica d'amore e di distacco: Bhartṛhari, Amaru",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "K2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-K.md",
+   "prereq_espansi": [
+    "K2.3"
+   ],
+   "profondita": 14,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "K2.6",
+   "area": "K",
+   "titolo": "Poetesse: Vijjikā e le altre",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "K2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-K.md",
+   "prereq_espansi": [
+    "K2.5"
+   ],
+   "profondita": 15,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "K2.7",
+   "area": "K",
+   "titolo": "Prosa d'arte: Bāṇa, Daṇḍin",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "K2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-K.md",
+   "prereq_espansi": [
+    "K2.1"
+   ],
+   "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "K2.8",
+   "area": "K",
+   "titolo": "Doppi sensi: lo śleṣa",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "K2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-K.md",
+   "prereq_espansi": [
+    "K2.7"
+   ],
+   "profondita": 14,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:M4.15"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "K2.9",
+   "area": "K",
+   "titolo": "Gītagovinda",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "K2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-K.md",
+   "prereq_espansi": [
+    "K2.5"
+   ],
+   "profondita": 15,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:D4.6"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "K3.1",
+   "area": "K",
+   "titolo": "Il Nāṭyaśāstra",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "K2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-K.md",
+   "prereq_espansi": [
+    "K2.1"
+   ],
+   "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:N1.6"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "K3.2",
+   "area": "K",
+   "titolo": "Śakuntalā",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "K3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-K.md",
+   "prereq_espansi": [
+    "K3.1"
+   ],
+   "profondita": 14,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "K3.3",
+   "area": "K",
+   "titolo": "Lingue in scena: chi parla sanscrito, chi pracrito",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "K3.2",
+    "G2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-K.md",
+   "prereq_espansi": [
+    "G2.1",
+    "K3.2"
+   ],
+   "profondita": 15,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:S4.2"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "K3.4",
+   "area": "K",
+   "titolo": "Il carretto d'argilla: città, amore, giustizia",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "K3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-K.md",
+   "prereq_espansi": [
+    "K3.2"
+   ],
+   "profondita": 15,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "K3.5",
+   "area": "K",
+   "titolo": "Teatro sanscrito vivo: il kūṭiyāṭṭam",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "K3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-K.md",
+   "prereq_espansi": [
+    "K3.1"
+   ],
+   "profondita": 14,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:N1.9"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "K4.1",
+   "area": "K",
+   "titolo": "Figure: upamā, rūpaka",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "K2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-K.md",
+   "prereq_espansi": [
+    "K2.1"
+   ],
+   "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:M4.2"
+   ],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "K4.2",
+   "area": "K",
+   "titolo": "Rasa",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "K3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-K.md",
+   "prereq_espansi": [
+    "K3.1"
+   ],
+   "profondita": 14,
+   "corrisponde": [
+    "fil:G2.6",
+    "lin:M4.14"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:D2.8"
+   ],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "K4.3",
+   "area": "K",
+   "titolo": "Dhvani: ciò che il verso fa risuonare",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "K4.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-K.md",
+   "prereq_espansi": [
+    "K4.2"
+   ],
+   "profondita": 15,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:L2.1"
+   ],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "K4.4",
+   "area": "K",
+   "titolo": "Il lettore dal cuore simile (sahṛdaya)",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "K4.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-K.md",
+   "prereq_espansi": [
+    "K4.3"
+   ],
+   "profondita": 16,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:U1.3"
+   ],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "L1.1",
+   "area": "L",
+   "titolo": "Tre canestri: Tipiṭaka",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-L.md",
+   "prereq_espansi": [
+    "A2.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [
+    "con:F2.1"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "L1.2",
+   "area": "L",
+   "titolo": "Vinaya: regole con la loro storia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "L1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-L.md",
+   "prereq_espansi": [
+    "L1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:F2.7"
+   ],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "L1.3",
+   "area": "L",
+   "titolo": "Cinque raccolte di discorsi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "L1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-L.md",
+   "prereq_espansi": [
+    "L1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "L1.4",
+   "area": "L",
+   "titolo": "Abhidhamma: elenchi e matrici",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "L1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-L.md",
+   "prereq_espansi": [
+    "L1.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:F2.4"
+   ],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "L1.5",
+   "area": "L",
+   "titolo": "Che cosa vuol dire \"canone\" qui",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "L1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-L.md",
+   "prereq_espansi": [
+    "L1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "L2.1",
+   "area": "L",
+   "titolo": "Dhammapada",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "L1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-L.md",
+   "prereq_espansi": [
+    "L1.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "L2.2",
+   "area": "L",
+   "titolo": "Suttanipāta",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "L2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-L.md",
+   "prereq_espansi": [
+    "L2.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "L2.3",
+   "area": "L",
+   "titolo": "Theragāthā e Therīgāthā: poesie di monaci e monache",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "L2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-L.md",
+   "prereq_espansi": [
+    "L2.2"
+   ],
+   "profondita": 8,
+   "corrisponde": [
+    "con:F2.6"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "L2.4",
+   "area": "L",
+   "titolo": "Jātaka: storie delle vite passate",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "L1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-L.md",
+   "prereq_espansi": [
+    "L1.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:M4.1"
+   ],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "L2.5",
+   "area": "L",
+   "titolo": "Discorso sui fondamenti della presenza mentale",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "L2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-L.md",
+   "prereq_espansi": [
+    "L2.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [
+    "con:F3.1"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "L2.6",
+   "area": "L",
+   "titolo": "Discorso sul respiro",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "L2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-L.md",
+   "prereq_espansi": [
+    "L2.5"
+   ],
+   "profondita": 8,
+   "corrisponde": [
+    "con:F3.2"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "L2.7",
+   "area": "L",
+   "titolo": "Discorso ai Kālāma: che cosa dice davvero",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "L2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-L.md",
+   "prereq_espansi": [
+    "L2.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [
+    "con:F1.13"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "L2.8",
+   "area": "L",
+   "titolo": "Mettasutta: leggere e tradurre dieci strofe",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "L2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-L.md",
+   "prereq_espansi": [
+    "L2.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:F3.5"
+   ],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "L2.9",
+   "area": "L",
+   "titolo": "Domande di Milinda",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "L2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-L.md",
+   "prereq_espansi": [
+    "L2.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:G2.9"
+   ],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "L3.1",
+   "area": "L",
+   "titolo": "Buddhaghosa e i commentatori",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "L1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-L.md",
+   "prereq_espansi": [
+    "L1.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [
+    "con:F4.1"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "L3.2",
+   "area": "L",
+   "titolo": "Come un commento spiega una parola",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "L3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-L.md",
+   "prereq_espansi": [
+    "L3.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "L3.3",
+   "area": "L",
+   "titolo": "Mahāvaṃsa: cronaca e potere",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "L3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-L.md",
+   "prereq_espansi": [
+    "L3.2"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:N3.6"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "L3.4",
+   "area": "L",
+   "titolo": "Raccolte per la recitazione: paritta",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "L2.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-L.md",
+   "prereq_espansi": [
+    "L2.8"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:B5.1"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "L4.1",
+   "area": "L",
+   "titolo": "Un discorso, più versioni: pali, sanscrito, cinese",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "L2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-L.md",
+   "prereq_espansi": [
+    "L2.5"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:A3.6"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "L4.2",
+   "area": "L",
+   "titolo": "Dhammapada, Udānavarga, Dharmapada in gāndhārī",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "L4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-L.md",
+   "prereq_espansi": [
+    "L4.1"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "L4.3",
+   "area": "L",
+   "titolo": "Che cosa risale al Buddha? Criteri e limiti",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "L4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-L.md",
+   "prereq_espansi": [
+    "L4.1"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:A2.6",
+    "cla:M1.5"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "M1.1",
+   "area": "M",
+   "titolo": "Perché i buddhisti passano al sanscrito",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "G2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-M.md",
+   "prereq_espansi": [
+    "G2.5"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "M1.2",
+   "area": "M",
+   "titolo": "Sūtra della Perfezione della saggezza",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "M1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-M.md",
+   "prereq_espansi": [
+    "M1.1"
+   ],
+   "profondita": 10,
+   "corrisponde": [
+    "con:G2.1"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "M1.3",
+   "area": "M",
+   "titolo": "Sūtra del Cuore: leggere le parole",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-M.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "M1.4",
+   "area": "M",
+   "titolo": "Nāgārjuna in versi",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "M1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-M.md",
+   "prereq_espansi": [
+    "M1.1"
+   ],
+   "profondita": 10,
+   "corrisponde": [
+    "con:G2.3",
+    "fil:G3.6"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "M1.5",
+   "area": "M",
+   "titolo": "Śāntideva: Bodhicaryāvatāra",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "M1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-M.md",
+   "prereq_espansi": [
+    "M1.1"
+   ],
+   "profondita": 10,
+   "corrisponde": [
+    "con:G1.4",
+    "fil:G3.15"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "M1.6",
+   "area": "M",
+   "titolo": "Trattati di logica buddhista",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "M1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-M.md",
+   "prereq_espansi": [
+    "M1.4"
+   ],
+   "profondita": 11,
+   "corrisponde": [
+    "fil:G3.11"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "log:V2.2"
+   ],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "M2.1",
+   "area": "M",
+   "titolo": "Dal sanscrito al cinese: squadre di traduttori",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "M1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-M.md",
+   "prereq_espansi": [
+    "M1.2"
+   ],
+   "profondita": 11,
+   "corrisponde": [
+    "con:G4.6"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "M2.2",
+   "area": "M",
+   "titolo": "Dal sanscrito al tibetano: un vocabolario ufficiale",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "M2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-M.md",
+   "prereq_espansi": [
+    "M2.1"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "M2.3",
+   "area": "M",
+   "titolo": "Testi perduti in sanscrito, conservati altrove",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "M2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-M.md",
+   "prereq_espansi": [
+    "M2.2"
+   ],
+   "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:W1.9"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "M3.1",
+   "area": "M",
+   "titolo": "Il canone in ardhamāgadhī",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "G2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-M.md",
+   "prereq_espansi": [
+    "G2.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "M3.2",
+   "area": "M",
+   "titolo": "Tattvārthasūtra",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "M3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-M.md",
+   "prereq_espansi": [
+    "M3.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:E1.1"
+   ],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "M3.3",
+   "area": "M",
+   "titolo": "Hemacandra: grammatica, poesia, yoga",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "M3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-M.md",
+   "prereq_espansi": [
+    "M3.2"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:E1.12"
+   ],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "N1.1",
+   "area": "N",
+   "titolo": "Dharma / dhamma",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "F1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-N.md",
+   "prereq_espansi": [
+    "F1.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:J3.6"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "N1.2",
+   "area": "N",
+   "titolo": "Karman / kamma",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "N1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-N.md",
+   "prereq_espansi": [
+    "N1.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:F1.9",
+    "fil:G1.3"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "N1.3",
+   "area": "N",
+   "titolo": "Saṃsāra, mokṣa, nirvāṇa / nibbāna",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "N1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-N.md",
+   "prereq_espansi": [
+    "N1.2"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:F1.10"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "N1.4",
+   "area": "N",
+   "titolo": "Ātman, anātman / anattā",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "N1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-N.md",
+   "prereq_espansi": [
+    "N1.3"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:F1.6",
+    "fil:G3.2"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "N1.5",
+   "area": "N",
+   "titolo": "Yoga: dal giogo alla disciplina",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-N.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "N1.6",
+   "area": "N",
+   "titolo": "Tapas, tyāga, saṃnyāsa",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "N1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-N.md",
+   "prereq_espansi": [
+    "N1.5"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:C1.2"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "N1.7",
+   "area": "N",
+   "titolo": "Guru, śiṣya, paramparā",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "N1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-N.md",
+   "prereq_espansi": [
+    "N1.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:V3.1"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "N1.8",
+   "area": "N",
+   "titolo": "Avatāra: dalla discesa allo schermo",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-N.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "N2.1",
+   "area": "N",
+   "titolo": "Citta, manas, vijñāna",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "N1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-N.md",
+   "prereq_espansi": [
+    "N1.4"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "N2.2",
+   "area": "N",
+   "titolo": "Smṛti / sati: ricordare, essere presenti",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "N2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-N.md",
+   "prereq_espansi": [
+    "N2.1"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:F3.1",
+    "lin:J4.10"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "N2.3",
+   "area": "N",
+   "titolo": "Dhyāna / jhāna: e poi chan, sŏn, zen",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-N.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:A1.3",
+    "con:F3.3"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "N2.4",
+   "area": "N",
+   "titolo": "Samādhi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "N2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-N.md",
+   "prereq_espansi": [
+    "N2.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:C2.9"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "N2.5",
+   "area": "N",
+   "titolo": "Bhāvanā: coltivare",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "N2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-N.md",
+   "prereq_espansi": [
+    "N2.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:A1.3"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "N2.6",
+   "area": "N",
+   "titolo": "Duḥkha / dukkha: perché \"sofferenza\" non basta",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "F1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-N.md",
+   "prereq_espansi": [
+    "F1.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:F1.5"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "N2.7",
+   "area": "N",
+   "titolo": "Mettā, karuṇā, muditā, upekkhā",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "N2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-N.md",
+   "prereq_espansi": [
+    "N2.6"
+   ],
+   "profondita": 8,
+   "corrisponde": [
+    "con:F3.5"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "N2.8",
+   "area": "N",
+   "titolo": "Vedanā e saṃskāra: due parole difficili",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "N2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-N.md",
+   "prereq_espansi": [
+    "N2.1"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:F1.8"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "N2.9",
+   "area": "N",
+   "titolo": "Prajñā / paññā, vidyā, jñāna",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "N2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-N.md",
+   "prereq_espansi": [
+    "N2.1"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:J2.6"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "N2.10",
+   "area": "N",
+   "titolo": "Śūnyatā: vuoto di che cosa?",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "N2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-N.md",
+   "prereq_espansi": [
+    "N2.1"
+   ],
+   "profondita": 12,
+   "corrisponde": [
+    "con:G2.2"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "N2.11",
+   "area": "N",
+   "titolo": "Prāṇa, cakra, nāḍī",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "N1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-N.md",
+   "prereq_espansi": [
+    "N1.5"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:C5.8"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "N3.1",
+   "area": "N",
+   "titolo": "Etimologie tradizionali: spiegare senza essere storici",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "H2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-N.md",
+   "prereq_espansi": [
+    "H2.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [
+    "lin:J4.2"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "N3.2",
+   "area": "N",
+   "titolo": "Parole yoga nella vita di oggi: che cosa è cambiato",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "N1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-N.md",
+   "prereq_espansi": [
+    "N1.5"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "N3.3",
+   "area": "N",
+   "titolo": "\"Namaste\", \"mantra\", \"karma\": usi comuni e fraintendimenti",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "N1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-N.md",
+   "prereq_espansi": [
+    "N1.8"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "N3.4",
+   "area": "N",
+   "titolo": "Nomi delle posizioni yoga: capirli dalle parole",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.7",
+    "E1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-N.md",
+   "prereq_espansi": [
+    "A1.7",
+    "E1.1"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:C5.5"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "O1.1",
+   "area": "O",
+   "titolo": "Sciogliere, analizzare, capire: tre passaggi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B3.5",
+    "E1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-O.md",
+   "prereq_espansi": [
+    "B3.5",
+    "E1.5"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "O1.2",
+   "area": "O",
+   "titolo": "Trovare il verbo, o capire che non c'è",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "E2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-O.md",
+   "prereq_espansi": [
+    "E2.1"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:J1.3"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "O1.3",
+   "area": "O",
+   "titolo": "Leggere con un commento tradizionale",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "E3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-O.md",
+   "prereq_espansi": [
+    "E3.3"
+   ],
+   "profondita": 16,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "O1.4",
+   "area": "O",
+   "titolo": "Prima lettura in sanscrito: una storia di Nala o dell'Hitopadeśa",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "O1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-O.md",
+   "prereq_espansi": [
+    "O1.1"
+   ],
+   "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "O1.5",
+   "area": "O",
+   "titolo": "Prima lettura in pali: versi del Dhammapada",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "F3.6",
+    "L2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-O.md",
+   "prereq_espansi": [
+    "F3.6",
+    "L2.1"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "O1.6",
+   "area": "O",
+   "titolo": "Memorizzare mentre si impara",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B4.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-O.md",
+   "prereq_espansi": [
+    "B4.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "O2.1",
+   "area": "O",
+   "titolo": "Tradurre un termine o lasciarlo com'è?",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "N1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-O.md",
+   "prereq_espansi": [
+    "N1.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [
+    "lin:V2.5"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:J2.7",
+    "fil:A3.5"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "O2.2",
+   "area": "O",
+   "titolo": "Un verso, cinque traduzioni",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "O2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-O.md",
+   "prereq_espansi": [
+    "O2.1"
+   ],
+   "profondita": 9,
+   "corrisponde": [
+    "cla:J2.5"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "O2.3",
+   "area": "O",
+   "titolo": "Traduzioni di traduzioni: riconoscerle",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "O2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-O.md",
+   "prereq_espansi": [
+    "O2.2"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:W4.1"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "O2.4",
+   "area": "O",
+   "titolo": "Citazioni false del Buddha: come controllare",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "L2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-O.md",
+   "prereq_espansi": [
+    "L2.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:A3.8",
+    "lin:W4.5"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "O2.5",
+   "area": "O",
+   "titolo": "Quanto pesano le idee di chi traduce",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "O2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-O.md",
+   "prereq_espansi": [
+    "O2.1"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:A3.7",
+    "fil:J3.2"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "O2.6",
+   "area": "O",
+   "titolo": "Traduzione automatica dal sanscrito e dal pali",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "O2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-O.md",
+   "prereq_espansi": [
+    "O2.2"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:V2.8",
+    "cla:J2.8",
+    "con:W4.6"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "O2.7",
+   "area": "O",
+   "titolo": "Tradurre un testo di pratica: precisione e uso",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "O2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-O.md",
+   "prereq_espansi": [
+    "O2.1"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:T5.4",
+    "con:A2.6"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "P1.1",
+   "area": "P",
+   "titolo": "Conservare senza scrivere: i Veda recitati",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "I1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-P.md",
+   "prereq_espansi": [
+    "I1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:F2.11"
+   ],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "P1.2",
+   "area": "P",
+   "titolo": "Modi di recitare: parola per parola, avanti e indietro",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "P1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-P.md",
+   "prereq_espansi": [
+    "P1.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:B10.1.5"
+   ],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "P1.3",
+   "area": "P",
+   "titolo": "Anni di recitazione cambiano il cervello?",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "P1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-P.md",
+   "prereq_espansi": [
+    "P1.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "psi:D1.9"
+   ],
+   "tipo": "tradizione",
+   "prove": "discussa",
+   "fonti": [
+    {
+     "autore": "Hartzell",
+     "anno": 2016,
+     "titolo": "Brains of verbal memory specialists show anatomical differences in language, memory and visual systems",
+     "doi": "10.1016/j.neuroimage.2015.07.027",
+     "lettura": "riassunto",
+     "esito": "chi ha memorizzato a lungo testi sanscriti ha più materia grigia in aree di linguaggio e memoria. Confronto tra gruppi: non prova che sia stata la recitazione",
+     "pmid": "26188261"
+    }
+   ],
+   "giudizio": "parziale"
+  },
+  {
+   "id": "P1.4",
+   "area": "P",
+   "titolo": "Recitatori buddhisti: gruppi, liste, riassunti",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "L1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-P.md",
+   "prereq_espansi": [
+    "L1.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "P1.5",
+   "area": "P",
+   "titolo": "Mantra: quando il suono conta più del senso",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "P1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-P.md",
+   "prereq_espansi": [
+    "P1.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [
+    "lin:T4.3"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:D1.2"
+   ],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "P2.1",
+   "area": "P",
+   "titolo": "Foglie di palma e corteccia di betulla",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-P.md",
+   "prereq_espansi": [
+    "B2.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:W1.1"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "P2.2",
+   "area": "P",
+   "titolo": "Quando il canone pali viene scritto",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "L1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-P.md",
+   "prereq_espansi": [
+    "L1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "P2.3",
+   "area": "P",
+   "titolo": "Copisti e biblioteche: Nepal, Kashmir, Kerala, Sri Lanka",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "P2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-P.md",
+   "prereq_espansi": [
+    "P2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:W1.4"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "P2.4",
+   "area": "P",
+   "titolo": "Iscrizioni: Aśoka, Rudradāman, re che scrivono in sanscrito",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "P2.1",
+    "G2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-P.md",
+   "prereq_espansi": [
+    "G2.2",
+    "P2.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:W1.7"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "P2.5",
+   "area": "P",
+   "titolo": "Manoscritti gandhārici e il deserto del Taklamakan",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "G2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-P.md",
+   "prereq_espansi": [
+    "G2.4"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:G4.5"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "P2.6",
+   "area": "P",
+   "titolo": "Edizione critica del Mahābhārata",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "J1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-P.md",
+   "prereq_espansi": [
+    "J1.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [
+    "lin:N2.11"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:W1.5"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "P2.7",
+   "area": "P",
+   "titolo": "Il canone inciso su marmo a Mandalay; il Sesto Concilio",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "P2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-P.md",
+   "prereq_espansi": [
+    "P2.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:F2.2"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "P3.1",
+   "area": "P",
+   "titolo": "Testi analizzati: sandhi sciolto e parole etichettate",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A3.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-P.md",
+   "prereq_espansi": [
+    "A3.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:P4.5",
+    "cla:W1.12"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "P3.2",
+   "area": "P",
+   "titolo": "Sciogliere il sandhi in automatico",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "P3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-P.md",
+   "prereq_espansi": [
+    "P3.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:P3.7"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "P3.3",
+   "area": "P",
+   "titolo": "Datare testi e autori con la statistica",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "P3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-P.md",
+   "prereq_espansi": [
+    "P3.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:M4.5",
+    "inf:P10.3"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "P3.4",
+   "area": "P",
+   "titolo": "Leggere manoscritti indiani con l'IA",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "P2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-P.md",
+   "prereq_espansi": [
+    "P2.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:P10.5",
+    "cla:W1.8"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "Q1.1",
+   "area": "Q",
+   "titolo": "Casta, genere, accesso ai Veda",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "I1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-Q.md",
+   "prereq_espansi": [
+    "I1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:T3.5"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "Q1.2",
+   "area": "Q",
+   "titolo": "Voci critiche: Buddha, bhakti, Ambedkar",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "Q1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-Q.md",
+   "prereq_espansi": [
+    "Q1.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:G2.8",
+    "con:E3.6"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "Q1.3",
+   "area": "Q",
+   "titolo": "Studiose e maestre di sanscrito tra Otto e Novecento",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "Q1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-Q.md",
+   "prereq_espansi": [
+    "Q1.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:A1.10"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "Q1.4",
+   "area": "Q",
+   "titolo": "Scuole tradizionali e università",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "Q1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-Q.md",
+   "prereq_espansi": [
+    "Q1.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:G4.7"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "Q2.1",
+   "area": "Q",
+   "titolo": "Missionari, mercanti, funzionari",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "G1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-Q.md",
+   "prereq_espansi": [
+    "G1.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "Q2.2",
+   "area": "Q",
+   "titolo": "Schlegel, Bopp, Max Müller: nasce l'indologia",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "Q2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-Q.md",
+   "prereq_espansi": [
+    "Q2.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:B2.8"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "Q2.3",
+   "area": "Q",
+   "titolo": "Pali Text Society: i Rhys Davids",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "Q2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-Q.md",
+   "prereq_espansi": [
+    "Q2.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "Q2.4",
+   "area": "Q",
+   "titolo": "Il mito ariano: come un termine linguistico diventa razzismo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "Q2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-Q.md",
+   "prereq_espansi": [
+    "Q2.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:W2.6",
+    "fil:T3.3"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "Q2.5",
+   "area": "Q",
+   "titolo": "Orientalismo e conoscenza: il dibattito",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "Q2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-Q.md",
+   "prereq_espansi": [
+    "Q2.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [
+    "fil:J3.2",
+    "con:A3.7"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "Q2.6",
+   "area": "Q",
+   "titolo": "Indologia in Italia: Gorresio, de Gubernatis, Tucci, Gnoli",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "Q2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-Q.md",
+   "prereq_espansi": [
+    "Q2.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "Q2.7",
+   "area": "Q",
+   "titolo": "Sanscrito nel nazionalismo di oggi",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "Q2.4",
+    "G3.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-Q.md",
+   "prereq_espansi": [
+    "G3.5",
+    "Q2.4"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:C6.16"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "R1.1",
+   "area": "R",
+   "titolo": "Un verbo in tre lingue: portare",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-R.md",
+   "prereq_espansi": [
+    "D1.4"
+   ],
+   "profondita": 8,
+   "corrisponde": [
+    "cla:K3.1"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "R1.2",
+   "area": "R",
+   "titolo": "Casi a confronto: latino, greco, sanscrito",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-R.md",
+   "prereq_espansi": [
+    "C1.4"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:F1.1",
+    "lin:H2.4"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "R1.3",
+   "area": "R",
+   "titolo": "Aspetto e tempo a confronto",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "D2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-R.md",
+   "prereq_espansi": [
+    "D2.6"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:G1.3"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "R1.4",
+   "area": "R",
+   "titolo": "Epica a confronto: Omero e Mahābhārata",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "J1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-R.md",
+   "prereq_espansi": [
+    "J1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:M1.4",
+    "fil:J3.1"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "R1.5",
+   "area": "R",
+   "titolo": "Dio del cielo, padre, alba: parole e miti ricostruiti",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "G1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-R.md",
+   "prereq_espansi": [
+    "G1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:N2.3",
+    "cla:U1.8"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "R1.6",
+   "area": "R",
+   "titolo": "Grammatica indiana, greca, araba",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "H1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-R.md",
+   "prereq_espansi": [
+    "H1.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:K3.4",
+    "lin:B1.8"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "R2.1",
+   "area": "R",
+   "titolo": "Scrivere il proprio nome in devanāgarī",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-R.md",
+   "prereq_espansi": [
+    "B2.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:W2.6"
+   ],
+   "tipo": "pratica",
+   "prove": ""
+  },
+  {
+   "id": "R2.2",
+   "area": "R",
+   "titolo": "Caccia alle radici: parole di yoga e meditazione",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "N1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-R.md",
+   "prereq_espansi": [
+    "N1.5"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": ""
+  },
+  {
+   "id": "R2.3",
+   "area": "R",
+   "titolo": "Sciogliere dieci sandhi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-R.md",
+   "prereq_espansi": [
+    "B3.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": ""
+  },
+  {
+   "id": "R2.4",
+   "area": "R",
+   "titolo": "Un verso del Dhammapada parola per parola",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "O1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-R.md",
+   "prereq_espansi": [
+    "O1.5"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": ""
+  },
+  {
+   "id": "R2.5",
+   "area": "R",
+   "titolo": "Scrivere regole alla maniera di Pāṇini: plurali italiani",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "H1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-R.md",
+   "prereq_espansi": [
+    "H1.2"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:F2.10"
+   ],
+   "tipo": "pratica",
+   "prove": ""
+  },
+  {
+   "id": "R2.6",
+   "area": "R",
+   "titolo": "Contare i ritmi: Piṅgala in Python",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "K1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-R.md",
+   "prereq_espansi": [
+    "K1.6"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": ""
+  },
+  {
+   "id": "R2.7",
+   "area": "R",
+   "titolo": "Controllare una citazione attribuita al Buddha",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "O2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-R.md",
+   "prereq_espansi": [
+    "O2.4"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": ""
+  },
+  {
+   "id": "R2.8",
+   "area": "R",
+   "titolo": "Convertire tra alfabeti con un programma",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-R.md",
+   "prereq_espansi": [
+    "B2.6"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:G2.2.6"
+   ],
+   "tipo": "pratica",
+   "prove": ""
+  },
+  {
+   "id": "R3.1",
+   "area": "R",
+   "titolo": "Sanscrito per chi pratica o insegna yoga",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "N2.11",
+    "I2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-R.md",
+   "prereq_espansi": [
+    "I2.2",
+    "N2.11"
+   ],
+   "profondita": 17,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:W5.5"
+   ],
+   "tipo": "pratica",
+   "prove": ""
+  },
+  {
+   "id": "R3.2",
+   "area": "R",
+   "titolo": "Pali per chi medita",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "O1.5",
+    "N2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-R.md",
+   "prereq_espansi": [
+    "N2.6",
+    "O1.5"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:F3.12"
+   ],
+   "tipo": "pratica",
+   "prove": ""
+  },
+  {
+   "id": "R3.3",
+   "area": "R",
+   "titolo": "Da sanscrito e pali alla filosofia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "N2.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-R.md",
+   "prereq_espansi": [
+    "N2.10"
+   ],
+   "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:W3.6"
+   ],
+   "tipo": "pratica",
+   "prove": ""
+  },
+  {
+   "id": "R3.4",
+   "area": "R",
+   "titolo": "Sanscrito per chi conosce greco e latino",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "R1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-R.md",
+   "prereq_espansi": [
+    "R1.2"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:W5.1"
+   ],
+   "tipo": "pratica",
+   "prove": ""
+  },
+  {
+   "id": "R3.5",
+   "area": "R",
+   "titolo": "Studiare sanscrito e pali in Italia e in rete",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-R.md",
+   "prereq_espansi": [
+    "A3.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": ""
+  },
+  {
+   "id": "R3.6",
+   "area": "R",
+   "titolo": "Quanto tempo serve? Obiettivi realistici",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-R.md",
+   "prereq_espansi": [
+    "A3.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": ""
+  }
+ ]
+}

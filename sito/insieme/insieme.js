@@ -63,7 +63,7 @@ function disegna() {
   });
   // nomi delle discipline: dentro la ruota, lungo l'arco
   DISC.forEach(d => { const a = (d.s[0] + d.s[1]) / 2; if (d.prevista && !mob) { const sin = Math.cos(a) < 0, [x, y] = P(a, R + 9); testo += `<text class="d" data-d="${d.c}" transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${(a * 180 / Math.PI + (sin ? 180 : 0)).toFixed(1)})" text-anchor="${sin ? 'end' : 'start'}" dy=".35em">${esc(d.nome)}</text>`; return; }
-    const [x, y] = P(a, d.prevista ? R + 12 : R - 46), sin = Math.cos(a) < -.15, des = Math.cos(a) > .15; testo += `<text class="d" data-d="${d.c}" x="${x.toFixed(1)}" y="${y.toFixed(1)}" text-anchor="${d.prevista ? (sin ? 'end' : des ? 'start' : 'middle') : sin ? 'start' : des ? 'end' : 'middle'}" dy=".35em" style="paint-order:stroke;stroke:var(--bg);stroke-width:5px;stroke-linejoin:round">${esc(mob && d.c === 'con' ? 'Contemplativi' : d.nome)}</text>`; });
+    const [x, y] = P(a, d.prevista ? R + 12 : R - 46 - (mob ? (DISC.indexOf(d) % 3) * 17 : 0)), sin = Math.cos(a) < -.15, des = Math.cos(a) > .15; testo += `<text class="d" data-d="${d.c}" x="${x.toFixed(1)}" y="${y.toFixed(1)}" text-anchor="${d.prevista ? (sin ? 'end' : des ? 'start' : 'middle') : sin ? 'start' : des ? 'end' : 'middle'}" dy=".35em" style="paint-order:stroke;stroke:var(--bg);stroke-width:5px;stroke-linejoin:round">${esc(mob && d.c === 'con' ? 'Contemplativi' : d.nome)}</text>`; });
   el.setAttribute('viewBox', `0 0 ${W} ${H}`); el.innerHTML = h + testo;
 }
 

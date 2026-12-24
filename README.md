@@ -1,15 +1,17 @@
-# Mappe della conoscenza: informatica, logica, linguistica, psicologia, studi contemplativi, filosofia
+# Mappe della conoscenza: informatica, logica, linguistica, greco e latino, sanscrito e pali, psicologia, studi contemplativi, filosofia
 
-Un progetto per collegare logica, informatica, linguistica, psicologia, studi contemplativi e filosofia. Il disegno generale è in [`PROGETTO.md`](PROGETTO.md).
+Un progetto per collegare informatica, logica, linguistica, greco e latino, sanscrito e pali, psicologia, studi contemplativi, filosofia. Il disegno generale è in [`PROGETTO.md`](PROGETTO.md).
 
-**[Mappa complessiva](https://pietrofabbri.github.io/informatica-knowledge/insieme/)**: tutte le discipline e i collegamenti tra loro (7524 argomenti, 2562 collegamenti). La stessa cosa **[in 3D](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=insieme)**.
+**[Mappa complessiva](https://pietrofabbri.github.io/informatica-knowledge/insieme/)**: tutte le discipline e i collegamenti tra loro (8438 argomenti, 3047 collegamenti). La stessa cosa **[in 3D](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=insieme)**.
 
 | Mappa | Argomenti | Mappa 2D | Atlante 3D | Documento madre |
 |---|---|---|---|---|
 | **Informatica** v0.7.5 | 2447 | [apri](https://pietrofabbri.github.io/informatica-knowledge/) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/) | [`mappa-informatica.md`](mappa-informatica.md) |
 | **Logica** v0.1.4 (prima stesura) | 1034 | [apri](https://pietrofabbri.github.io/informatica-knowledge/?mappa=logica) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=logica) | [`logica/mappa-logica.md`](logica/mappa-logica.md) |
-| **Linguistica** v0.1.1 (prima stesura, [fonti delle prove](linguistica/fonti-prove.md)) | 923 | [apri](https://pietrofabbri.github.io/informatica-knowledge/?mappa=linguistica) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=linguistica) | [`linguistica/mappa-linguistica.md`](linguistica/mappa-linguistica.md) |
-| **Psicologia** v0.2.2 ([fonti delle prove](psicologia/fonti-prove.md)) | 1075 | [apri](https://pietrofabbri.github.io/informatica-knowledge/?mappa=psicologia) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=psicologia) | [`psicologia/mappa-psicologia.md`](psicologia/mappa-psicologia.md) |
+| **Linguistica** v0.1.1 (prima stesura, [fonti](linguistica/fonti-prove.md)) | 923 | [apri](https://pietrofabbri.github.io/informatica-knowledge/?mappa=linguistica) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=linguistica) | [`linguistica/mappa-linguistica.md`](linguistica/mappa-linguistica.md) |
+| **Greco e latino** v0.1.0 (prima stesura, [fonti](classica/fonti-prove.md)) | 586 | [apri](https://pietrofabbri.github.io/informatica-knowledge/?mappa=classica) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=classica) | [`classica/mappa-classica.md`](classica/mappa-classica.md) |
+| **Sanscrito e pali** v0.1.0 (prima stesura, [fonti](sanscrito/fonti-prove.md)) | 328 | [apri](https://pietrofabbri.github.io/informatica-knowledge/?mappa=sanscrito) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=sanscrito) | [`sanscrito/mappa-sanscrito.md`](sanscrito/mappa-sanscrito.md) |
+| **Psicologia** v0.2.2 (prima stesura, [fonti](psicologia/fonti-prove.md)) | 1075 | [apri](https://pietrofabbri.github.io/informatica-knowledge/?mappa=psicologia) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=psicologia) | [`psicologia/mappa-psicologia.md`](psicologia/mappa-psicologia.md) |
 | **Studi contemplativi** v0.2.3 (prima stesura) | 1333 | [apri](https://pietrofabbri.github.io/informatica-knowledge/?mappa=contemplativi) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=contemplativi) | [`contemplativi/mappa-contemplativi.md`](contemplativi/mappa-contemplativi.md) |
 | **Filosofia** v0.1.0 (prima stesura, [fonti](filosofia/fonti-prove.md)) | 712 | [apri](https://pietrofabbri.github.io/informatica-knowledge/?mappa=filosofia) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=filosofia) | [`filosofia/mappa-filosofia.md`](filosofia/mappa-filosofia.md) |
 
@@ -67,6 +69,8 @@ python3 valida-mappa.py contemplativi/mappa-contemplativi-?.md
 python3 valida-mappa.py linguistica/mappa-linguistica-?.md
 python3 valida-mappa.py psicologia/mappa-psicologia-?.md
 python3 valida-mappa.py filosofia/mappa-filosofia-?.md
+python3 valida-mappa.py classica/mappa-classica-?.md
+python3 valida-mappa.py sanscrito/mappa-sanscrito-?.md
 python3 valida-mappa.py --ponti                             # collegamenti tra le mappe
 python3 valida-mappa.py --insieme                           # un grafo solo, dai grafi esportati nella cartella corrente
 ```
