@@ -1,13 +1,13 @@
 # Mappa degli studi contemplativi: documento madre
 
-**Versione:** 0.2.4 (contenuti controllati) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.3.0 (solo conoscenza) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge>, cartella `contemplativi/`. **Progetto generale:** `../PROGETTO.md`.
 
 ## Che cos'è
 
 Una mappa delle tradizioni e delle pratiche contemplative, e di ciò che si studia su di esse, come **grafo orientato aciclico delle propedeuticità**: ogni nodo è un argomento, ogni arco dice "per capire questo serve prima quello".
 
-**Stato:** 1333 nodi, 1530 archi di prerequisito, 141 rami, 23 aree in 6 gruppi. 578 nodi descrivono tradizioni, scuole, maestri e movimenti. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**.
+**Stato:** 1296 nodi, 1489 archi di prerequisito, 138 rami, 23 aree in 6 gruppi. 578 nodi descrivono tradizioni, scuole, maestri e movimenti. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**.
 
 **Due metà.** I nodi di tipo `tradizione` e le aree C–R descrivono le tradizioni. Le aree A, B, T, U, V, W e i rami S4–S9, L4–L7 raccolgono ciò che non dipende da una tradizione: concetti, tipi di pratica, stati, ricerca, etica, arti, natura, tecnologia, scuola, lavoro. Chi non è interessato alle religioni può usare solo questa parte.
 
@@ -26,7 +26,7 @@ Una mappa delle tradizioni e delle pratiche contemplative, e di ciò che si stud
 - **ID** Titolo · [livello] · ⟵ prerequisiti diretti · ≈ stesso tema · ⇄ tema vicino · ◇ discipline da collegare · ▸ tipo di contenuto
 ```
 
-- **Livelli:** `[1]` primo biennio, `[2]` triennio, `[3]` università, `[4]` specialistico.
+- **Livelli:** `[1]` di base, `[2]` intermedio, `[3]` avanzato, `[4]` specialistico: indicano la **difficoltà**, non una classe scolastica.
 - **≈** lo stesso tema in un'altra mappa (`log:V2.7`). **⇄** un tema vicino: utile da confrontare, ma non la stessa cosa.
 - **◇** disciplina con cui il nodo va collegato quando avrà una mappa: `lin`, `psi`, `fil`.
 - **ID stabili:** non si rinumerano; i nodi nuovi vanno in coda al ramo.
@@ -34,23 +34,23 @@ Una mappa delle tradizioni e delle pratiche contemplative, e di ciò che si stud
 
 | Tipo | Significato | Nodi |
 |---|---|---|
-| `metodo` | come si studia, si confronta, si insegna; sicurezza | 177 |
-| `storia` | fatti e testi documentati | 72 |
+| `metodo` | come si studia, si confronta, si insegna; sicurezza | 142 |
+| `storia` | fatti e testi documentati | 71 |
 | `dottrina` | che cosa afferma una tradizione: la mappa lo descrive, non lo sostiene | 103 |
 | `pratica` | che cosa si fa | 225 |
 | `tradizione` | scuole, maestri, movimenti | 578 |
-| `ricerca` | risultati e dibattiti scientifici, sempre provvisori | 178 |
+| `ricerca` | risultati e dibattiti scientifici, sempre provvisori | 177 |
 
 ## Aree
 
 | Gruppo | Aree (numero di nodi) |
 |---|---|
-| **Basi, ricerca, vita quotidiana** | [A](mappa-contemplativi-A.md) Orientarsi: che cos'è la contemplazione (65)<br>[B](mappa-contemplativi-B.md) Famiglie di pratiche (92)<br>[T](mappa-contemplativi-T.md) Stati, esperienza, sé (79)<br>[U](mappa-contemplativi-U.md) Scienza contemplativa (87)<br>[V](mappa-contemplativi-V.md) Rischi, etica, società (72)<br>[W](mappa-contemplativi-W.md) Didattica e vita quotidiana (77) |
+| **Basi, ricerca, vita quotidiana** | [A](mappa-contemplativi-A.md) Orientarsi: che cos'è la contemplazione (65)<br>[B](mappa-contemplativi-B.md) Famiglie di pratiche (92)<br>[T](mappa-contemplativi-T.md) Stati, esperienza, sé (79)<br>[U](mappa-contemplativi-U.md) Scienza contemplativa (86)<br>[V](mappa-contemplativi-V.md) Rischi, etica, società (72)<br>[W](mappa-contemplativi-W.md) Pratica e vita (42) |
 | **Vie dell'India** | [C](mappa-contemplativi-C.md) Veda, Upaniṣad, Yoga (66)<br>[D](mappa-contemplativi-D.md) Śaiva, Śākta, Vaiṣṇava, bhakti (55)<br>[E](mappa-contemplativi-E.md) Jainismo, Sikh e altre vie dell'Asia meridionale (26) |
 | **Buddhismi** | [F](mappa-contemplativi-F.md) Buddhismo antico e Theravāda (55)<br>[G](mappa-contemplativi-G.md) Mahāyāna: idee e scuole (35)<br>[H](mappa-contemplativi-H.md) Vajrayāna e mondo himalayano (46)<br>[I](mappa-contemplativi-I.md) Buddhismo dell'Asia orientale (63) |
 | **Cina, Giappone, corpo** | [J](mappa-contemplativi-J.md) Daoismo (31)<br>[K](mappa-contemplativi-K.md) Confucianesimo, Shintō e altre vie dell'Asia (27)<br>[L](mappa-contemplativi-L.md) Arti del corpo (64) |
 | **Mediterraneo e monoteismi** | [M](mappa-contemplativi-M.md) Antichità greco-romana e tarda antichità (31)<br>[N](mappa-contemplativi-N.md) Ebraismo (44)<br>[O](mappa-contemplativi-O.md) Cristianesimo orientale (36)<br>[P](mappa-contemplativi-P.md) Cristianesimo occidentale (70)<br>[Q](mappa-contemplativi-Q.md) Islam e sufismo (64) |
-| **Popoli e presente** | [R](mappa-contemplativi-R.md) Popoli indigeni, Africa, Americhe, Oceania (53)<br>[S](mappa-contemplativi-S.md) Contemplazione moderna e secolare (95) |
+| **Popoli e presente** | [R](mappa-contemplativi-R.md) Popoli indigeni, Africa, Americhe, Oceania (53)<br>[S](mappa-contemplativi-S.md) Contemplazione moderna e secolare (94) |
 
 ## Alberatura
 
@@ -90,25 +90,47 @@ Una mappa delle tradizioni e delle pratiche contemplative, e di ciò che si stud
 
 **R Popoli indigeni, Africa, Americhe, Oceania** (53 nodi): R1 Come avvicinarsi; R2 Asia settentrionale, Artico, Europa del Nord; R3 Americhe; R4 Africa e diaspora; R5 Europa popolare; R6 Oceania; R7 Iran e Vicino Oriente antico.
 
-**S Contemplazione moderna e secolare** (95 nodi): S1 Mindfulness; S2 Psicologia e contemplazione; S3 Esoterismi e nuovi movimenti; S4 Natura, arte, tecnologia; S5 Contemplazione e azione; S6 Arti contemplative oltre le tradizioni; S7 Natura ed ecologia contemplativa; S8 Architettura, luoghi, città; S9 Tecnologia contemplativa.
+**S Contemplazione moderna e secolare** (94 nodi): S1 Mindfulness; S2 Psicologia e contemplazione; S3 Esoterismi e nuovi movimenti; S4 Natura, arte, tecnologia; S5 Contemplazione e azione; S6 Arti contemplative oltre le tradizioni; S7 Natura ed ecologia contemplativa; S8 Architettura, luoghi, città; S9 Tecnologia contemplativa.
 
 **T Stati, esperienza, sé** (79 nodi): T1 Descrivere l'esperienza; T2 Attenzione, tempo, corpo; T3 Sé e non sé; T4 Stati non ordinari; T5 Emozioni e trasformazione; T6 Coscienza: teorie e problemi; T7 Lo sviluppo nel tempo; T8 Sonno, sogno, soglie; T9 Tra persone; T10 Emozioni contemplative.
 
-**U Scienza contemplativa** (87 nodi): U1 Fare ricerca; U2 Neuroscienze; U3 Mente e comportamento; U4 Salute; U5 Età evolutiva e scuola; U6 Biologia della contemplazione; U7 Modelli formali e computazionali; U8 Dati, strumenti, ricerca aperta; U9 Ricerca su silenzio, solitudine, natura; U10 Contesti clinici: uso e limiti.
+**U Scienza contemplativa** (86 nodi): U1 Fare ricerca; U2 Neuroscienze; U3 Mente e comportamento; U4 Salute; U5 Età evolutiva e scuola; U6 Biologia della contemplazione; U7 Modelli formali e computazionali; U8 Dati, strumenti, ricerca aperta; U9 Ricerca su silenzio, solitudine, natura; U10 Contesti clinici: uso e limiti.
 
 **V Rischi, etica, società** (72 nodi): V1 Sicurezza; V2 Etica della pratica; V3 Potere e comunità; V4 Economia, politica, cultura; V5 Professioni, norme, istituzioni; V6 Etica della ricerca e della tecnologia; V7 Corpi, differenze, accessibilità; V8 Sociologia e politica dell'attenzione; V9 Grandi domande.
 
-**W Didattica e vita quotidiana** (77 nodi): W1 Pedagogia contemplativa; W2 A scuola; W3 Costruire una pratica; W4 Risorse; W5 Nelle discipline scolastiche; W6 Progettare e valutare un percorso; W7 Età della vita; W8 Lavoro e professioni; W9 Questioni aperte.
+**W Pratica e vita** (42 nodi): W1 Pedagogia contemplativa; W3 Costruire una pratica; W4 Risorse; W7 Età della vita; W8 Lavoro e professioni; W9 Questioni aperte.
 
 ## Collegamenti con le altre discipline
 
-| Verso | Stesso tema (≈) | Tema vicino (⇄) | Da collegare (◇) |
-|---|---|---|---|
-| Logica | 34 | 101 | |
-| Informatica | 1 | 64 | |
-| Psicologia (scritti nella mappa della psicologia) | 80 | 388 | 32 |
-| Filosofia (scritti nella mappa della filosofia) | 166 | 175 | 7 |
-| Linguistica (scritti nella mappa della linguistica) | 46 | 140 | 1 |
+1606 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
+
+| Mappa | Serve o aiuta prima (⟵) | Si apre dopo (⟶) | Stesso tema (≈) | Tema vicino (⇄) |
+|---|---|---|---|---|
+| Psicologia | 61 |  | 77 | 311 |
+| Filosofia | 43 |  | 163 | 124 |
+| Linguistica | 10 |  | 42 | 128 |
+| Logica |  |  | 32 | 95 |
+| Informatica |  |  | 1 | 61 |
+| Medicina | 58 |  |  |  |
+| Sanscrito e pali | 14 |  | 19 | 25 |
+| Religioni | 53 |  |  |  |
+| Storia | 40 |  |  |  |
+| Lingue sinotibetane | 11 |  | 9 | 20 |
+| Antropologia | 39 |  |  |  |
+| Musica, danza, teatro | 35 |  |  |  |
+| Arte e immagine | 33 |  |  |  |
+| Greco e latino | 2 |  | 7 | 10 |
+| Diritto e politica | 15 |  |  |  |
+| Sociologia | 13 |  |  |  |
+| Tecnica e vita pratica | 13 |  |  |  |
+| Pedagogia |  |  |  | 7 |
+| Economia | 7 |  |  |  |
+| Letteratura | 7 |  |  |  |
+| Geografia, Terra, clima | 6 |  |  |  |
+| Fisica e astronomia | 5 |  |  |  |
+| Matematica | 4 |  |  |  |
+| Biologia | 4 |  |  |  |
+| Chimica | 2 |  |  |  |
 
 La mappa della logica aveva 79 nodi in attesa di questa mappa: 69 ora puntano a un nodo preciso, 10 restano da collegare (`log:A6.2`, `log:A6.3`, `log:B2.9`, `log:E2.5`, `log:I5.13`, `log:N1.2`, `log:N5.3`, `log:S2.2`, `log:S2.11`, `log:V1.1`).
 
@@ -166,6 +188,7 @@ Confronto con tre fonti. Un controllo del genere dice che i grandi temi ci sono,
 
 ## Registro modifiche
 
+- **v0.3.0 (24/12/2026)**: tolti i rami W2, W5, W6 e i nodi W1.5–W1.8, W9.7, S8.6, U8.8 (37 nodi): proposte da portare in classe. Restano la pedagogia contemplativa e le reti come fenomeni da studiare (W1.1–W1.4, W1.9). L'area W si chiama ora "Pratica e vita". Collegamenti che ora hanno un verso (`⟶`, aiuta a capire) verso altre mappe principali; livelli intesi come difficoltà. Codici tolti in `../id-ritirati.json`.
 - **v0.2.4 (24/12/2026)**: controllo dei contenuti: 4 archi di prerequisito in più (erano impliciti); 7 collegamenti passati da `≈` (stesso tema) a `⇄` (tema vicino). Nessun nodo aggiunto, tolto o rinumerato.
 - **v0.2.3 (24/12/2026)**: 341 collegamenti con la nuova mappa della filosofia; tolti gli agganci `◇ fil` ora sostituiti. Nodi, livelli e prerequisiti invariati.
 - **v0.2.2 (23/12/2026)**: 186 collegamenti con la nuova mappa della linguistica; tolti gli agganci `◇ lin` ora sostituiti. Nodi, livelli e prerequisiti invariati.

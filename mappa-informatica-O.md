@@ -7,7 +7,7 @@
 ---
 
 ## O1 Definizioni, storia, agenti
-- **O1.1** Che cos'è l'intelligenza artificiale: definizioni e approcci · [1] · ⟵ —
+- **O1.1** Che cos'è l'intelligenza artificiale: definizioni e approcci · [1] · ⟵ — · ⟶ ped:K1.9
 - **O1.2** Storia dell'IA e principali svolte · [1–2] · ⟵ O1.1, U1.17
 - **O1.3** Il test di Turing · [1–2] · ⟵ O1.1
 - **O1.4** IA ristretta e generale; IA debole e forte · [2] · ⟵ O1.1
@@ -38,7 +38,6 @@
 - **O2.4.1** Sistemi esperti: base di conoscenza e motore inferenziale · [2–3] · ⟵ O2.3.1
 - **O2.4.2** Pianificazione automatica (STRIPS, PDDL) · [3–4] · ⟵ O2.1.3, O2.3.1
 
-### O2.5 Vincoli e ragionamento automatico
 - **O2.5** Soddisfacimento di vincoli e ragionamento automatico nell'IA · [3] · ⟵ F14.4, O2.1.1
 
 ## O3 Ragionamento in condizioni di incertezza
@@ -115,7 +114,6 @@
 - **O5.4.3** L'architettura Transformer · [4] · ⟵ O5.4.2
 - **O5.4.4** Transformer per immagini, audio e dati multimodali · [4] · ⟵ O5.4.3, O5.2.1
 
-### O5.5 Reti neurali su grafi *(nuovo in v1.0)*
 - **O5.5** Reti neurali su grafi · [4] · ⟵ O5.1.5, A4.3.1
 - **O5.6** Sperimentare con una rete neurale nel browser (TensorFlow Playground) · [3] · ⟵ O5.1.3 · (v1.1, approfondimento)
 
@@ -124,7 +122,7 @@
 - **O6.2** Grandi modelli linguistici: pre-addestramento, scala, capacità emergenti · [3–4] · ⟵ O6.1, O5.4.2
 - **O6.3** Messa a punto e allineamento (istruzioni, RLHF) · [4] · ⟵ O6.2, O4.4.1
 - **O6.4** Usare i modelli: prompt, contesto, esempi · [1–2] · ⟵ O1.6
-- **O6.5** Allucinazioni, limiti, verifica delle risposte · [1–2] · ⟵ O6.4, U7.3
+- **O6.5** Allucinazioni, limiti, verifica delle risposte · [1–2] · ⟵ O6.4, U7.3 · ⟶ log:B7.9, ped:T3.9
 - **O6.6** Generazione aumentata dal recupero (RAG) · [3] · ⟵ O6.2, L11.3
 - **O6.7** Agenti e uso di strumenti · [3] · ⟵ O6.2, O1.5
 - **O6.8** Modelli di diffusione per immagini, audio, video · [4] · ⟵ O5.2.1, A7.3.3
@@ -138,7 +136,7 @@
 - **O6.16** Agenti che usano il computer e il browser · [3–4] · ⟵ O6.7 · (v1.2, aggiornamento 2026)
 - **O6.17** Modelli linguistici piccoli ed esecuzione sul dispositivo · [3–4] · ⟵ O6.10, M6.3 · (v1.2, aggiornamento 2026)
 - **O6.18** Dati sintetici e addestramento su dati generati da altri modelli · [4] · ⟵ O6.2, O4.3.6 · (v1.2, aggiornamento 2026)
-- **O6.19** Programmare conversando con l'IA ("vibe coding"): possibilità e limiti · [2] · ⟵ O6.4, H10.1 · ⟶ W8 · (v1.2, aggiornamento 2026)
+- **O6.19** Programmare conversando con l'IA ("vibe coding"): possibilità e limiti · [2] · ⟵ O6.4, H10.1 · (v1.2, aggiornamento 2026)
 
 ## O7 Sicurezza e affidabilità dell'IA
 - **O7.1** Robustezza e generalizzazione fuori distribuzione · [3–4] · ⟵ O4.3.2
@@ -169,13 +167,11 @@
 - **O10.4** L'AI Act in pratica: classificare un sistema · [3] · ⟵ U4.8
 - **O10.5** IA, lavoro, creatività, diritto d'autore · [2–3] · ⟵ O10.1, U4.3
 
-## O11 IA nell'educazione
-- **O11.1** Usare l'IA per studiare: tutor, spiegazioni, esercizi · [1–2] · ⟵ O6.4
-- **O11.2** Integrità accademica e uso trasparente · [1–2] · ⟵ O11.1
-- **O11.3** Sistemi di tutoraggio intelligenti e apprendimento adattivo · [3] · ⟵ O11.1, O4.1.2
+## O11 IA, apprendimento, conoscenza
+- **O11.2** Integrità accademica e uso trasparente · [1–2] · ⟵ O6.4 · ⟶ ped:J2.13
+- **O11.3** Sistemi di tutoraggio intelligenti e apprendimento adattivo · [3] · ⟵ O6.4, O4.1.2
 - **O11.4** Analisi dei dati di apprendimento (learning analytics) · [3] · ⟵ L9.4
-- **O11.5** Politiche scolastiche sull'uso dell'IA · [2–3] · ⟵ O11.2, O10.1, U4.8
-- **O11.6** Alfabetizzazione all'IA come obbligo (attenuato dal Digital Omnibus) e come diritto (AI Act art. 4, legge 132/2025) · [2–3] · ⟵ O11.5, U4.8 · ⟶ W8 · (v1.2, aggiornamento 2026)
+- **O11.6** Alfabetizzazione all'IA come obbligo (attenuato dal Digital Omnibus) e come diritto (AI Act art. 4, legge 132/2025) · [2–3] · ⟵ O11.2, O10.1, U4.8 · (v1.2, aggiornamento 2026)
 - **O11.7** Rischi educativi dell'IA: delega cognitiva, dipendenza, dati dei minori · [2–3] · ⟵ O11.2, U4.2 · (v1.2, aggiornamento 2026)
 
 ## O12 Sistemi multi-agente

@@ -7,7 +7,7 @@
 ---
 
 ## E1 Dai sensi alla percezione
-- **E1.1** Sensazione e percezione: la differenza · [1] · ⟵ A1.1 · ⇄ log:V2.5, con:G3.8 · ▸ ricerca
+- **E1.1** Sensazione e percezione: la differenza · [1] · ⟵ A1.1 · ⟶ con:G3.8, log:V2.5 · ▸ ricerca
 - **E1.2** Soglie e psicofisica · [2] · ⟵ A2.3 · ▸ ricerca
 - **E1.3** Teoria della detezione del segnale · [3] · ⟵ E1.2 · ▸ ricerca
 - **E1.4** Dal basso e dall'alto: dati e aspettative · [1–2] · ⟵ E1.1 · ▸ ricerca
@@ -29,11 +29,11 @@
 - **E2.10** Percezione delle immagini e dei grafici · [2] · ⟵ E2.3 · ⇄ log:T4.4, inf:Q9.2 · ▸ ricerca
 
 ## E3 Altri sensi
-- **E3.1** Udito e localizzazione dei suoni · [2] · ⟵ E1.1 · ⇄ inf:B7.1, con:B8.6 · ▸ ricerca
+- **E3.1** Udito e localizzazione dei suoni · [2] · ⟵ E1.1 · ⇄ con:B8.6 · ▸ ricerca
 - **E3.2** Percezione della musica · [2–3] · ⟵ E3.1 · ⇄ con:S6.3, con:S6.11 · ▸ ricerca
 - **E3.3** Tatto e contatto · [1–2] · ⟵ E1.1 · ⇄ con:L1.6 · ▸ ricerca
 - **E3.4** Olfatto e gusto · [1–2] · ⟵ E1.1 · ▸ ricerca
-- **E3.5** Dolore: sensazione, significato, contesto · [2] · ⟵ E1.4 · ≈ con:T5.3 · ⇄ con:U6.5 · ▸ ricerca
+- **E3.5** Dolore: sensazione, significato, contesto · [2] · ⟵ E1.4 · ⟶ con:U6.5 · ≈ con:T5.3 · ▸ ricerca
 - **E3.6** Equilibrio e propriocezione · [2] · ⟵ E1.1 · ⇄ con:L6.7 · ▸ ricerca
 - **E3.7** Integrazione tra i sensi · [3] · ⟵ E3.1 · ▸ ricerca
 - **E3.8** Sinestesia · [3] · ⟵ E3.7 · ⇄ con:T2.7 · ▸ ricerca

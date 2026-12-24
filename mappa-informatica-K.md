@@ -51,7 +51,7 @@
 - **K4.9** WebAssembly · [3–4] · ⟵ K4.1, G7.3.2
 
 ## K5 Accessibilità web
-- **K5.1** Perché l'accessibilità; disabilità e tecnologie assistive · [1–2] · ⟵ U8.3
+- **K5.1** Perché l'accessibilità; disabilità e tecnologie assistive · [1–2] · ⟵ U8.3 · ⟶ ped:N1.16
 - **K5.2** Linee guida WCAG: principi e livelli di conformità · [2] · ⟵ K5.1
 - **K5.3** Testi alternativi, struttura dei titoli, etichette dei moduli · [1–2] · ⟵ K5.1, K2.7
 - **K5.4** Contrasto dei colori e navigazione da tastiera · [2] · ⟵ K5.2, B5.4.3

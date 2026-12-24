@@ -14,6 +14,11 @@
 - **A1.6** Quanto cambia la domanda se cambia il prezzo · [2] · ⟵ A1.5 · ⟶ psi:S2.3 · ▸ teoria
 - **A1.7** Concorrenza, monopolio, piattaforme · [2] · ⟵ A1.5 · ⟶ inf:V5.1 · ▸ teoria
 - **A1.8** Perché conviene scambiare: vantaggi comparati · [2] · ⟵ A1.5 · ▸ teoria
+- **A1.9** Equilibrio di mercato e interventi sui prezzi · [2] · ⟵ A1.5 · ▸ teoria
+- **A1.10** Costi, ricavi, profitto · [1–2] · ⟵ A1.2 · ▸ teoria
+- **A1.11** Disoccupazione: tipi e misure · [1–2] · ⟵ A1.4 · ▸ teoria
+- **A1.12** Salari e potere contrattuale · [2] · ⟵ A1.11 · ⟶ soc:B1.7 · ▸ teoria
+- **A1.13** Pubblicità, marchi, concorrenza non di prezzo · [2] · ⟵ A1.7 · ▸ teoria
 
 ## A2 Incentivi e regole
 - **A2.1** Incentivi · [1–2] · ⟵ A1.2 · ⟶ psi:I4.10, psi:L1.6 · ▸ teoria
@@ -22,14 +27,26 @@
 - **A2.4** Beni comuni, beni pubblici, esternalità · [1–2] · ⟵ A2.1 · ⟶ con:V8.3, fil:R2.5, inf:U6.1, psi:P3.14 · ▸ teoria
 - **A2.5** Ostrom: governare insieme un bene comune · [2] · ⟵ A2.4 · ⟶ con:V8.3 · ▸ teoria
 - **A2.6** A che cosa servono le tasse · [1] · ⟵ A2.4 · ▸ teoria
-- **A2.7** Costi ed effetti di un servizio pubblico · [2–3] · ⟵ A2.6 · ⟶ con:U10.8, psi:S2.6 · ▸ teoria
-- **A2.8** Capitale umano e rendimento della scuola · [2–3] · ⟵ A2.1 · ⟶ psi:R2.8 · ▸ teoria
+- **A2.7** Costi ed effetti di un servizio pubblico · [2–3] · ⟵ A2.6 · ⟶ con:U10.8, ped:Q2.5, psi:S2.6 · ▸ teoria
+- **A2.8** Capitale umano e rendimento della scuola · [2–3] · ⟵ A2.1 · ⟶ ped:Q2.10, psi:R2.8 · ▸ teoria
+- **A2.9** Teoria dei giochi in economia · [2–3] · ⟵ A2.1, inf:A9.4.2 · ▸ teoria
+- **A2.10** Economia comportamentale: Kahneman, Thaler e i dubbi · [2–3] · ⟵ A2.3 · ⟶ psi:I3.1 · ▸ teoria
+- **A2.11** Tassare chi inquina: imposte e permessi · [2] · ⟵ A2.4 · ▸ teoria
+- **A2.12** Tasse progressive, IVA, evasione · [1–2] · ⟵ A2.6 · ▸ teoria
+- **A2.13** Debito pubblico · [2] · ⟵ A2.6, A3.3 · ▸ teoria
+- **A2.14** Esperimenti in economia: Duflo e Banerjee · [2–3] · ⟵ A2.7 · ▸ teoria
 
 ## A3 Denaro
 - **A3.1** Dal baratto alla moneta: una storia discussa · [2] · ⟵ A1.5, ant:B2.1 · ⟶ fil:K1.11 · ▸ teoria
 - **A3.2** Moneta, credito, inflazione · [1–2] · ⟵ A1.5 · ⟶ cla:V1.9, fil:K1.11, inf:U5.7 · ▸ teoria
 - **A3.3** Interesse semplice e composto · [2] · ⟵ mat:C3.3 · ▸ teoria
 - **A3.4** Che cosa fa una banca · [2] · ⟵ A3.2, A3.3 · ⟶ inf:S8.4 · ▸ teoria
-- **A3.5** Bilancio personale: entrate, uscite, imprevisti · [1] · ⟵ mat:B1.4 · ▸ teoria
+- **A3.5** Bilancio personale: entrate, uscite, imprevisti · [1] · ⟵ mat:B1.4 · ⟶ ped:Q2.13, ped:V1.9 · ▸ teoria
 - **A3.6** Rischio e assicurazione · [1–2] · ⟵ A1.2, mat:C2.2, A3.5 · ⟶ con:V5.5, inf:S8.2, psi:I4.2 · ▸ teoria
 - **A3.7** Schemi piramidali e altre truffe · [2] · ⟵ A3.3 · ⟶ con:V4.1 · ▸ teoria
+- **A3.8** Banche centrali e tassi: la BCE · [2] · ⟵ A3.2 · ▸ teoria
+- **A3.9** Azioni, obbligazioni, fondi: che cosa sono · [2] · ⟵ A3.3 · ▸ teoria
+- **A3.10** Bolle finanziarie · [2] · ⟵ A3.9 · ▸ teoria
+- **A3.11** Pensioni: ripartizione e capitalizzazione · [2] · ⟵ A3.6 · ▸ teoria
+- **A3.12** Mutui e prestiti: leggere un piano di ammortamento · [2] · ⟵ A3.3 · ▸ teoria
+- **A3.13** Microcredito: promesse e verifiche · [2] · ⟵ A3.4 · ▸ teoria

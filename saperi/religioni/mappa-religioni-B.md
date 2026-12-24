@@ -21,6 +21,18 @@
 - **B1.13** Vita di Muhammad e prima comunità · [1] · ⟵ B1.12 · ⟶ con:Q1.2 · ▸ tradizione
 - **B1.14** Che cosa vuol dire sharia · [2] · ⟵ B1.12 · ⟶ fil:I1.2 · ▸ tradizione
 - **B1.15** Islam nel mondo: dall'Indonesia al Senegal · [1–2] · ⟵ B1.12, geo:B1.5 · ⟶ con:Q5.3 · ▸ tradizione
+- **B1.16** Bibbia ebraica: Torah, Profeti, Scritti · [1–2] · ⟵ B1.5 · ▸ tradizione
+- **B1.17** Gesù storico: fonti e metodi · [2] · ⟵ B1.7 · ▸ tradizione
+- **B1.18** Paolo e le prime comunità · [1–2] · ⟵ B1.7 · ▸ tradizione
+- **B1.19** Santi, reliquie, devozione popolare · [1–2] · ⟵ B1.6 · ▸ tradizione
+- **B1.20** Evangelici e pentecostali · [2] · ⟵ B1.9 · ▸ tradizione
+- **B1.21** Chiese orientali: copti, siriaci, etiopi, armeni · [2] · ⟵ B1.8 · ⟶ con:O1.1 · ▸ tradizione
+- **B1.22** Ebraismo ortodosso, riformato, conservativo · [2] · ⟵ B1.3 · ▸ tradizione
+- **B1.23** Corano: struttura, recitazione, interpretazione · [1–2] · ⟵ B1.12 · ⟶ con:Q1.2 · ▸ tradizione
+- **B1.24** Hadith e biografia del Profeta · [2] · ⟵ B1.13 · ▸ tradizione
+- **B1.25** Ramadan, pellegrinaggio, feste islamiche · [1] · ⟵ B1.12 · ▸ tradizione
+- **B1.26** Musulmani in Italia · [1–2] · ⟵ B1.15 · ▸ tradizione
+- **B1.27** Bahá'í · [2] · ⟵ B1.12 · ▸ tradizione
 
 ## B2 Tradizioni nate in India
 - **B2.1** Hinduismi: molte vie, pochi dogmi · [1] · ⟵ A1.1 · ⟶ con:C1.1, con:C3.4, con:D3.1, san:I1.1 · ▸ tradizione
@@ -32,6 +44,10 @@
 - **B2.7** Buddha, dharma, sangha · [1] · ⟵ B2.6 · ⟶ con:F1.1 · ▸ tradizione
 - **B2.8** Theravāda, Mahāyāna, Vajrayāna: una mappa · [1–2] · ⟵ B2.6 · ⟶ con:G4.5 · ▸ tradizione
 - **B2.9** Il buddhismo arriva in Occidente · [2] · ⟵ B2.8 · ⟶ con:I5.8 · ▸ tradizione
+- **B2.10** Veda, epica, Purāṇa: i testi hindu · [1–2] · ⟵ B2.1 · ⟶ san:I1.1 · ▸ tradizione
+- **B2.11** Feste hindu: Diwali, Holi · [1] · ⟵ B2.1 · ▸ tradizione
+- **B2.12** Buddhismo in Italia: storia e riconoscimento · [2] · ⟵ B2.9 · ▸ tradizione
+- **B2.13** Ambedkar e i buddhisti dalit · [2] · ⟵ B2.6 · ▸ tradizione
 
 ## B3 Asia orientale, antico, moderno
 - **B3.1** Confucianesimo, daoismo, religione popolare · [1] · ⟵ A1.1 · ⟶ con:J1.2, con:K1.1, con:K3.7, fil:H1.1 · ▸ tradizione
@@ -44,3 +60,7 @@
 - **B3.8** Religioni nate in età moderna · [2] · ⟵ A1.1, sto:C3.11 · ⟶ con:K2.4, con:P4.11, con:Q6.6, con:V3.7 · ▸ tradizione
 - **B3.9** "Spirituale ma non religioso" · [2] · ⟵ B3.8 · ⟶ con:A1.7 · ▸ tradizione
 - **B3.10** Abusi nei gruppi religiosi: riconoscerli · [2] · ⟵ B3.8 · ⟶ con:V3.7 · ▸ tradizione
+- **B3.11** Religioni di Mesopotamia ed Egitto · [1–2] · ⟵ B3.4 · ▸ tradizione
+- **B3.12** Religioni precolombiane · [1–2] · ⟵ B3.4 · ▸ tradizione
+- **B3.13** Mitologia nordica e celtica · [1] · ⟵ B3.4 · ▸ tradizione
+- **B3.16** Testimoni di Geova, mormoni, avventisti · [2] · ⟵ B3.8 · ▸ tradizione

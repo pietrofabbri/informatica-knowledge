@@ -2,7 +2,7 @@
  "mappa": "fisica",
  "nome": "Fisica e astronomia",
  "codice": "fis",
- "versione": "0.1.0",
+ "versione": "0.2.0",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -126,6 +126,56 @@
    "richiede": [
     "inf:A5.1.1"
    ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.5",
+   "area": "A",
+   "titolo": "Moto di un proiettile",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2",
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A1.2",
+    "A1.4"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.6",
+   "area": "A",
+   "titolo": "Forze apparenti: centrifuga e Coriolis",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A1.3",
+    "A2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A1.3",
+    "A2.7"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
@@ -386,6 +436,77 @@
    ]
   },
   {
+   "id": "A2.11",
+   "area": "A",
+   "titolo": "Rotazioni e momento angolare: il pattinatore",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.7",
+    "A2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A2.6",
+    "A2.7"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.12",
+   "area": "A",
+   "titolo": "Fluidi in moto: portanza e vortici",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A2.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A2.10"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.13",
+   "area": "A",
+   "titolo": "Elasticità e rottura dei materiali",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A2.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "A3.1",
    "area": "A",
    "titolo": "Lavoro ed energia",
@@ -584,6 +705,100 @@
    ]
   },
   {
+   "id": "A3.9",
+   "area": "A",
+   "titolo": "Potenza e rendimento",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A3.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.10",
+   "area": "A",
+   "titolo": "Zero assoluto e basse temperature",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A3.6"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.11",
+   "area": "A",
+   "titolo": "Transizioni di fase: perché tutto cambia di colpo",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A3.5",
+    "A3.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A3.5",
+    "A3.8"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.12",
+   "area": "A",
+   "titolo": "Boltzmann: dal caso alle leggi del calore",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A3.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A3.8"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "B1.1",
    "area": "B",
    "titolo": "Oscillazioni: molla e pendolo",
@@ -701,6 +916,77 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.6",
+   "area": "B",
+   "titolo": "Onde stazionarie: corde e canne",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-B.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.7",
+   "area": "B",
+   "titolo": "Ultrasuoni e infrasuoni",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-B.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.8",
+   "area": "B",
+   "titolo": "Terremoti come onde",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-B.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [
+    "geo:A1.6"
+   ],
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
@@ -857,6 +1143,100 @@
    "sostiene": []
   },
   {
+   "id": "B2.7",
+   "area": "B",
+   "titolo": "Polarizzazione, diffusione: perché il cielo è blu",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-B.md",
+   "prereq_espansi": [
+    "B2.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.8",
+   "area": "B",
+   "titolo": "Laser",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B2.6",
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-B.md",
+   "prereq_espansi": [
+    "B2.6",
+    "C2.1"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.9",
+   "area": "B",
+   "titolo": "Spettro elettromagnetico: dalle radio ai raggi gamma",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-B.md",
+   "prereq_espansi": [
+    "B2.6"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.10",
+   "area": "B",
+   "titolo": "Maxwell: quattro equazioni",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "B2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-B.md",
+   "prereq_espansi": [
+    "B2.6"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "C1.1",
    "area": "C",
    "titolo": "Atomi: dall'idea antica alla prova",
@@ -986,6 +1366,79 @@
    ]
   },
   {
+   "id": "C1.6",
+   "area": "C",
+   "titolo": "Raggi X e Marie Curie",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-C.md",
+   "prereq_espansi": [
+    "C1.3"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.7",
+   "area": "C",
+   "titolo": "Centrali nucleari, scorie, incidenti",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-C.md",
+   "prereq_espansi": [
+    "C1.4"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.9",
+   "area": "C",
+   "titolo": "Superconduttori",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A3.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-C.md",
+   "prereq_espansi": [
+    "A3.10"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [
+    "inf:C3.1"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "inf:T6.2"
+   ]
+  },
+  {
    "id": "C2.1",
    "area": "C",
    "titolo": "Due esperimenti che cambiano tutto: effetto fotoelettrico e doppia fenditura",
@@ -1087,6 +1540,150 @@
    "sostiene": [
     "inf:S5.4"
    ]
+  },
+  {
+   "id": "C2.5",
+   "area": "C",
+   "titolo": "Indeterminazione",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "C2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-C.md",
+   "prereq_espansi": [
+    "C2.2"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.6",
+   "area": "C",
+   "titolo": "Entanglement e disuguaglianze di Bell",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "C2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-C.md",
+   "prereq_espansi": [
+    "C2.3"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "inf:T2.6"
+   ]
+  },
+  {
+   "id": "C2.7",
+   "area": "C",
+   "titolo": "Gatto di Schrödinger: che cosa voleva dire",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "C2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-C.md",
+   "prereq_espansi": [
+    "C2.3"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.8",
+   "area": "C",
+   "titolo": "Bosone di Higgs e acceleratori",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "C2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-C.md",
+   "prereq_espansi": [
+    "C2.4"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.9",
+   "area": "C",
+   "titolo": "\"Quantistico\" fuori dalla fisica: usi impropri",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-C.md",
+   "prereq_espansi": [
+    "C2.2"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "inf:T5.3"
+   ]
+  },
+  {
+   "id": "C2.10",
+   "area": "C",
+   "titolo": "Che cosa manca: gravità quantistica",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "C2.4",
+    "D3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-C.md",
+   "prereq_espansi": [
+    "C2.4",
+    "D3.3"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "D1.1",
@@ -1236,6 +1833,75 @@
    "sostiene": []
   },
   {
+   "id": "D1.7",
+   "area": "D",
+   "titolo": "Osservare a occhio nudo e col binocolo",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.8",
+   "area": "D",
+   "titolo": "Astronomia e astrologia: due strade",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.9",
+   "area": "D",
+   "titolo": "Comete, meteore, asteroidi",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "D2.1",
    "area": "D",
    "titolo": "Dal sistema geocentrico a Copernico, Galileo, Newton",
@@ -1259,7 +1925,6 @@
    "tipo": "teoria",
    "prove": "",
    "sostiene": [
-    "cla:W5.2",
     "fil:D1.1",
     "fil:P1.11"
    ]
@@ -1450,6 +2115,198 @@
    ]
   },
   {
+   "id": "D2.9",
+   "area": "D",
+   "titolo": "Vita e morte di una stella",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.6",
+    "C1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "C1.4",
+    "D2.6"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.10",
+   "area": "D",
+   "titolo": "Buchi neri",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "D2.9",
+    "D3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D2.9",
+    "D3.3"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.11",
+   "area": "D",
+   "titolo": "Materia oscura ed energia oscura",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "D2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D2.6"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.12",
+   "area": "D",
+   "titolo": "Onde gravitazionali",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "D3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D3.3"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.13",
+   "area": "D",
+   "titolo": "Pianeti attorno ad altre stelle",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D2.5"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.14",
+   "area": "D",
+   "titolo": "Telescopi: Hubble, Webb, reti radio",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.3",
+    "D2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "B2.3",
+    "D2.6"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.15",
+   "area": "D",
+   "titolo": "Storia dell'esplorazione spaziale",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D2.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.16",
+   "area": "D",
+   "titolo": "Origine degli elementi",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "D2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D2.9"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [
+    "chi:A1.3"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "D3.1",
    "area": "D",
    "titolo": "Contemporaneo per chi? La simultaneità",
@@ -1559,6 +2416,52 @@
    "sostiene": [
     "fil:P3.3"
    ]
+  },
+  {
+   "id": "D3.5",
+   "area": "D",
+   "titolo": "E = mc²: massa ed energia",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "D3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D3.2"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.6",
+   "area": "D",
+   "titolo": "Orologi atomici e GPS",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "D3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D3.2"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
   }
  ]
 }

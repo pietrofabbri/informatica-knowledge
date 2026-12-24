@@ -7,8 +7,8 @@
 ---
 
 ## A1 Ragionamenti e argomenti
-- **A1.1** Che cos'è un ragionamento: ricavare qualcosa da ciò che si sa o si suppone · [1] · ⟵ —
-- **A1.2** Enunciato: una frase che può essere vera o falsa · [1] · ⟵ — · ≈ inf:A2.1.1
+- **A1.1** Che cos'è un ragionamento: ricavare qualcosa da ciò che si sa o si suppone · [1] · ⟵ — · ⟶ psi:I2.1
+- **A1.2** Enunciato: una frase che può essere vera o falsa · [1] · ⟵ — · ⟶ lin:L1.8 · ≈ inf:A2.1.1
 - **A1.3** Frasi che non sono enunciati: domande, ordini, desideri, promesse · [1] · ⟵ A1.2
 - **A1.4** Premesse e conclusione · [1] · ⟵ A1.1, A1.2
 - **A1.5** Parole che segnalano premesse e conclusioni (perché, poiché, quindi, dunque) · [1] · ⟵ A1.4
@@ -16,14 +16,14 @@
 - **A1.7** Inferenza (atto mentale) e argomento (oggetto linguistico) · [2] · ⟵ A1.4
 - **A1.8** Premesse implicite ed entimemi · [2] · ⟵ A1.4
 - **A1.9** Argomenti a catena: la conclusione di uno è premessa di un altro · [1–2] · ⟵ A1.4
-- **A1.10** Ragionare a partire da un'ipotesi: supporre senza affermare · [1] · ⟵ A1.4
+- **A1.10** Ragionare a partire da un'ipotesi: supporre senza affermare · [1] · ⟵ A1.4 · ⟶ psi:I2.11
 
 ## A2 Validità e verità
-- **A2.1** Verità delle premesse e tenuta del ragionamento sono due questioni distinte · [1] · ⟵ A1.4
+- **A2.1** Verità delle premesse e tenuta del ragionamento sono due questioni distinte · [1] · ⟵ A1.4 · ⟶ psi:B1.4
 - **A2.2** Validità: se le premesse sono vere, la conclusione non può essere falsa · [1–2] · ⟵ A2.1
 - **A2.3** Controesempio: un caso con premesse vere e conclusione falsa · [1–2] · ⟵ A2.2
 - **A2.4** Argomento fondato: valido e con premesse vere · [2] · ⟵ A2.2
-- **A2.5** Forma logica: stesso schema, contenuti diversi · [1–2] · ⟵ A2.2
+- **A2.5** Forma logica: stesso schema, contenuti diversi · [1–2] · ⟵ A2.2 · ⟶ lin:U1.6
 - **A2.6** Conseguenza logica: necessità e formalità · [2–3] · ⟵ A2.5 · ≈ inf:A2.1.7
 - **A2.7** Coerenza: enunciati che possono essere veri insieme · [1–2] · ⟵ A1.2
 - **A2.8** Contraddittori, contrari, subcontrari · [2] · ⟵ A2.7
@@ -34,7 +34,7 @@
 ## A3 Tipi di inferenza
 - **A3.1** Deduzione: la conclusione segue con necessità · [1–2] · ⟵ A2.2
 - **A3.2** Induzione: dai casi osservati alla generalizzazione · [1–2] · ⟵ A1.4
-- **A3.3** Abduzione: l'ipotesi che spiega meglio i fatti · [2] · ⟵ A1.4
+- **A3.3** Abduzione: l'ipotesi che spiega meglio i fatti · [2] · ⟵ A1.4 · ⟶ fil:L2.4
 - **A3.4** Analogia: da somiglianze note ad altre somiglianze · [1–2] · ⟵ A1.4
 - **A3.5** Deduzione, induzione e abduzione a confronto (Peirce) · [2–3] · ⟵ A3.1, A3.2, A3.3
 - **A3.6** Forza di un argomento non deduttivo: gradi, non sì o no · [2] · ⟵ A3.2
@@ -47,7 +47,7 @@
 - **A4.4** Sintassi, semantica e pragmatica · [2] · ⟵ A1.2
 - **A4.5** Linguaggi naturali e linguaggi formali · [2] · ⟵ A4.4 · ⇄ inf:F2.1
 - **A4.6** Variabili schematiche: parlare di tutti gli enunciati di una certa forma · [3] · ⟵ A4.3, A2.5
-- **A4.7** Perché formalizzare: che cosa si guadagna e che cosa si perde · [2] · ⟵ A4.5
+- **A4.7** Perché formalizzare: che cosa si guadagna e che cosa si perde · [2] · ⟵ A4.5 · ⟶ fil:A2.9
 - **A4.8** Ambiguità lessicale, sintattica e di portata · [1–2] · ⟵ A1.2
 
 ## A5 Concetti e definizioni
@@ -57,7 +57,7 @@
 - **A5.4** Difetti delle definizioni: circolari, troppo ampie, troppo strette, oscure · [2] · ⟵ A5.2
 - **A5.5** Definizioni esplicite, implicite e contestuali · [3] · ⟵ A5.3
 - **A5.6** Definizioni ricorsive: caso base e passo · [2–3] · ⟵ A5.2 · ≈ inf:A3.5
-- **A5.7** Classificare: divisione, partizione, criteri · [1–2] · ⟵ A1.2
+- **A5.7** Classificare: divisione, partizione, criteri · [1–2] · ⟵ A1.2 · ⟶ psi:U1.6
 - **A5.8** Concetti senza confini netti: prototipi e somiglianze di famiglia · [3] · ⟵ A5.1
 - **A5.9** Concetto e designazione: come le etichette ritagliano l'esperienza · [3] · ⟵ A5.1
 

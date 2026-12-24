@@ -1,6 +1,6 @@
 # Mappa della logica: documento madre
 
-**Versione:** 0.1.5 (contenuti controllati) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.2.0 (solo conoscenza) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge>, cartella `logica/`. **Progetto generale:** `../PROGETTO.md`.
 
 ## Che cos'è
@@ -9,7 +9,7 @@ Una mappa della logica come **grafo orientato aciclico delle propedeuticità**: 
 
 È la seconda mappa di un progetto che vuole collegare logica, informatica, linguistica, psicologia, studi contemplativi e alcuni temi di filosofia. La logica fa da cerniera: per questo ogni nodo può indicare con quali altre discipline va collegato.
 
-**Stato:** 1034 nodi, 1452 archi di prerequisito, 133 rami, 23 aree in 6 gruppi; 160 corrispondenze (`≈`) e 60 temi vicini (`⇄`) con la mappa dell'informatica e 135 collegamenti con quella degli studi contemplativi. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**: livelli e prerequisiti vanno controllati area per area.
+**Stato:** 1022 nodi, 1434 archi di prerequisito, 132 rami, 23 aree in 6 gruppi; 1018 collegamenti con le altre mappe. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**: livelli e prerequisiti vanno controllati area per area.
 
 ## Formato di un nodo
 
@@ -17,7 +17,7 @@ Una mappa della logica come **grafo orientato aciclico delle propedeuticità**: 
 - **ID** Titolo · [livello] · ⟵ prerequisiti diretti · ≈ nodi corrispondenti · ◇ discipline da collegare
 ```
 
-- **Livelli:** `[1]` primo biennio, `[2]` triennio, `[3]` università, `[4]` specialistico. Un intervallo indica un nodo trattabile a due profondità.
+- **Livelli:** `[1]` di base, `[2]` intermedio, `[3]` avanzato, `[4]` specialistico: indicano la **difficoltà**, non una classe scolastica. Un intervallo indica un nodo trattabile a due profondità.
 - **⟵** solo i prerequisiti diretti; `⟵ —` è un punto di partenza. Un prerequisito in un'altra mappa si scrive con il codice: `inf:F4.2`.
 - **≈** lo stesso argomento, o uno molto vicino, in un'altra mappa. Non è un prerequisito.
 - **◇** la disciplina con cui il nodo va collegato quando la sua mappa esisterà: `lin` linguistica, `psi` psicologia, `con` studi contemplativi, `fil` filosofia.
@@ -32,7 +32,7 @@ Una mappa della logica come **grafo orientato aciclico delle propedeuticità**: 
 | **Metalogica e fondamenti** | [G](mappa-logica-G.md) Teoria della dimostrazione (42)<br>[H](mappa-logica-H.md) Teoria dei modelli (51)<br>[I](mappa-logica-I.md) Calcolabilità e incompletezza (50)<br>[J](mappa-logica-J.md) Teoria degli insiemi (62)<br>[K](mappa-logica-K.md) Algebra e categorie della logica (30) |
 | **Logiche non classiche** | [L](mappa-logica-L.md) Logica modale (38)<br>[M](mappa-logica-M.md) Tempo, conoscenza, norme, azione (46)<br>[N](mappa-logica-N.md) Logiche costruttive e sottostrutturali (32)<br>[O](mappa-logica-O.md) Logiche a più valori e della contraddizione (33)<br>[P](mappa-logica-P.md) Condizionali, incertezza, ragionamento rivedibile (42) |
 | **Logica e calcolo** | [Q](mappa-logica-Q.md) Logica computazionale (50)<br>[R](mappa-logica-R.md) Lambda calcolo e tipi (23) |
-| **Mente, lingua, culture** | [S](mappa-logica-S.md) Filosofia della logica (50)<br>[T](mappa-logica-T.md) Logica e linguaggio naturale (31)<br>[U](mappa-logica-U.md) Psicologia del ragionamento (40)<br>[V](mappa-logica-V.md) Tradizioni logiche nel mondo (40)<br>[W](mappa-logica-W.md) Storia e didattica della logica (41) |
+| **Mente, lingua, culture** | [S](mappa-logica-S.md) Filosofia della logica (50)<br>[T](mappa-logica-T.md) Logica e linguaggio naturale (31)<br>[U](mappa-logica-U.md) Psicologia del ragionamento (40)<br>[V](mappa-logica-V.md) Tradizioni logiche nel mondo (40)<br>[W](mappa-logica-W.md) Storia (29) |
 
 ## Alberatura
 
@@ -80,16 +80,28 @@ Una mappa della logica come **grafo orientato aciclico delle propedeuticità**: 
 
 **V Tradizioni logiche nel mondo** (40 nodi): V1 India classica; V2 Logica buddhista; V3 Logica jainista; V4 Cina e Asia orientale; V5 Mondo islamico; V6 Altre prospettive.
 
-**W Storia e didattica della logica** (41 nodi): W1 Dall'antichità al Medioevo; W2 Dall'età moderna a Frege; W3 Il Novecento; W4 Insegnare la logica.
+**W Storia** (29 nodi): W1 Dall'antichità al Medioevo; W2 Dall'età moderna a Frege; W3 Il Novecento.
 
 ## Agganci alle altre discipline
 
-| Disciplina | Nodi che la richiamano |
-|---|---|
-| Linguistica (`lin`) | 5 ancora da collegare; 147 hanno già un ponte preciso |
-| Psicologia (`psi`) | 2 ancora da collegare; 127 hanno già un ponte preciso |
-| Studi contemplativi (`con`) | 10 ancora da collegare; 69 hanno già un ponte preciso |
-| Filosofia (`fil`) | 2 ancora da collegare; 267 hanno già un ponte preciso |
+1018 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
+
+| Mappa | Serve o aiuta prima (⟵) | Si apre dopo (⟶) | Stesso tema (≈) | Tema vicino (⇄) |
+|---|---|---|---|---|
+| Filosofia |  | 4 | 122 | 148 |
+| Informatica | 7 | 1 | 160 | 51 |
+| Linguistica |  | 9 | 65 | 104 |
+| Psicologia | 16 | 13 | 45 | 92 |
+| Studi contemplativi |  |  | 32 | 95 |
+| Matematica | 26 |  |  |  |
+| Greco e latino |  |  |  | 9 |
+| Sanscrito e pali |  |  | 1 | 5 |
+| Lingue sinotibetane |  |  | 1 | 5 |
+| Pedagogia |  |  |  | 3 |
+| Diritto e politica | 1 |  |  |  |
+| Fisica e astronomia | 1 |  |  |  |
+| Storia | 1 |  |  |  |
+| Religioni | 1 |  |  |  |
 
 ### Nodi agganciati agli studi contemplativi
 
@@ -172,8 +184,6 @@ Erano la base di partenza della mappa `../contemplativi/`, nata il 22/12/2026. E
 - **V6.3** Fare storia comparata senza forzature: anacronismo e carità
 - **V6.4** Contemplazione e ragione nella tradizione cristiana
 - **V6.5** Teologia negativa: parlare per negazioni
-- **W4.9** Debate e comunità di ricerca (philosophy for children)
-- **W4.12** Percorsi interdisciplinari: logica, lingua, mente, pratiche contemplative
 
 ## Punti su cui essere cauti
 
@@ -359,7 +369,7 @@ Secondo lo schema pubblicato da Richard Zach nel 2008; la tassonomia attuale del
 
 ### Aree senza una tassonomia di riferimento
 
-Argomentazione (B), psicologia del ragionamento (U), tradizioni nel mondo (V) e didattica (W) sono state costruite dalle fonti sotto elencate e dalla letteratura nota, senza un confronto sistematico con una classificazione. Sono le prime da far rivedere.
+Argomentazione (B), psicologia del ragionamento (U), tradizioni nel mondo (V) e storia (W) sono state costruite dalle fonti sotto elencate e dalla letteratura nota, senza un confronto sistematico con una classificazione. Sono le prime da far rivedere.
 
 ## Fonti consultate (22/12/2026)
 
@@ -379,6 +389,7 @@ Argomentazione (B), psicologia del ragionamento (U), tradizioni nel mondo (V) e 
 
 ## Registro modifiche
 
+- **v0.2.0 (24/12/2026)**: tolto il ramo W4 "Insegnare la logica" (12 nodi): il progetto raccoglie conoscenze, non modi di insegnarle; la didattica della logica come campo di studio è in `ped:U2.4`, `ped:T1.8`. F6.3 ha un titolo nuovo. Collegamenti che ora hanno un verso (`⟶`, aiuta a capire) verso altre mappe principali; livelli intesi come difficoltà. Codici tolti in `../id-ritirati.json`.
 - **v0.1.5 (24/12/2026)**: controllo dei contenuti: 4 archi di prerequisito in più (erano impliciti); 59 collegamenti passati da `≈` (stesso tema) a `⇄` (tema vicino); 3 collegamenti nuovi o con destinazione corretta. Nessun nodo aggiunto, tolto o rinumerato.
 - **v0.1.4 (24/12/2026)**: 278 collegamenti con la nuova mappa della filosofia; tolti gli agganci `◇ fil` ora sostituiti. Nodi, livelli e prerequisiti invariati.
 - **v0.1.3 (23/12/2026)**: 184 collegamenti con la nuova mappa della linguistica; tolti gli agganci `◇ lin` ora sostituiti. Nodi, livelli e prerequisiti invariati.

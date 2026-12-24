@@ -22,23 +22,23 @@
 - **K1.13** Marcatori somatici · [3] · ⟵ K1.10 · ⇄ log:U4.1 · ▸ teoria · ⚖ discussa
 
 ## K2 Singole emozioni
-- **K2.1** Paura e ansia · [1] · ⟵ K1.9 · ⇄ con:T10.6 · ▸ ricerca
+- **K2.1** Paura e ansia · [1] · ⟵ K1.9 · ⟶ con:T10.6 · ▸ ricerca
 - **K2.2** Rabbia · [1] · ⟵ K1.9 · ⇄ con:V2.4 · ▸ ricerca
 - **K2.3** Tristezza · [1] · ⟵ K1.9 · ▸ ricerca
 - **K2.4** Gioia · [1] · ⟵ K1.9 · ⇄ con:T10.2 · ▸ ricerca
 - **K2.5** Disgusto · [1–2] · ⟵ K1.9 · ▸ ricerca
-- **K2.6** Vergogna, colpa, orgoglio · [2] · ⟵ K1.9 · ⇄ con:T5.5 · ▸ ricerca
+- **K2.6** Vergogna, colpa, orgoglio · [2] · ⟵ K1.9 · ⟶ con:T5.5 · ▸ ricerca
 - **K2.7** Invidia e gelosia · [1–2] · ⟵ K1.9 · ▸ ricerca
 - **K2.8** Stupore · [2] · ⟵ K1.9 · ≈ con:T10.1, con:B9.2 · ▸ ricerca
 - **K2.9** Gratitudine · [2] · ⟵ K1.9 · ≈ con:T10.3, con:B4.3 · ▸ ricerca
-- **K2.10** Compassione · [2] · ⟵ K2.3 · ≈ con:T5.4, con:B4.2 · ⇄ con:B4.1, con:F3.5, con:H3.3, con:G1.2 · ▸ ricerca
+- **K2.10** Compassione · [2] · ⟵ K2.3 · ⟶ con:H3.3 · ≈ con:T5.4, con:B4.2 · ⇄ con:B4.1, con:F3.5, con:G1.2 · ▸ ricerca
 - **K2.11** Nostalgia · [2] · ⟵ K2.3 · ≈ con:T10.8 · ▸ ricerca
 - **K2.12** Elevazione morale · [3] · ⟵ K2.8 · ≈ con:T10.4 · ▸ ricerca
 - **K2.13** Lutto · [2] · ⟵ K2.3 · ⇄ con:W3.10 · ▸ ricerca
 - **K2.14** Serenità ed equanimità · [2–3] · ⟵ K2.4 · ≈ con:A7.5 · ⇄ con:B4.5 · ▸ ricerca
 
 ## K3 Regolare le emozioni
-- **K3.1** Riconoscere e nominare ciò che si prova · [1] · ⟵ K1.1 · ⇄ con:B3.1, con:B3.2 · ▸ ricerca
+- **K3.1** Riconoscere e nominare ciò che si prova · [1] · ⟵ K1.1 · ⟶ con:B3.2 · ⇄ con:B3.1 · ▸ ricerca
 - **K3.2** Strategie: evitare, distrarsi, rivalutare, reprimere · [2] · ⟵ K3.1 · ⇄ con:M2.1, con:T5.1 · ▸ ricerca
 - **K3.3** Rivalutazione cognitiva · [2] · ⟵ K3.2 · ⇄ con:M2.8 · ▸ ricerca
 - **K3.4** Accettazione · [2] · ⟵ K3.2 · ≈ con:A7.6 · ▸ ricerca

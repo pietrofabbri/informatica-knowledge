@@ -96,7 +96,7 @@
 - **H10.1** Completamento del codice e assistenti conversazionali · [2] · ⟵ G1.3
 - **H10.2** Agenti di programmazione · [3] · ⟵ H10.1, O6.7
 - **H10.3** Verificare il codice generato: test, revisione, sicurezza · [2–3] · ⟵ H10.1, H6.2
-- **H10.4** Effetti su apprendimento, produttività e professione · [2–3] · ⟵ H10.1 · ⟶ W
+- **H10.4** Effetti su apprendimento, produttività e professione · [2–3] · ⟵ H10.1
 
 ## H11 Ingegneria dei requisiti
 - **H11.1** Requisiti funzionali e non funzionali · [2] · ⟵ H1.2

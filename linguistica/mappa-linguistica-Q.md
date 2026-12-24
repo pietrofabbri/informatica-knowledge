@@ -38,7 +38,7 @@
 - **Q3.4** Italiano popolare e semicolti · [2] · ⟵ Q3.2 · ▸ ricerca
 - **Q3.5** Italiano dei giovani · [1] · ⟵ Q3.1 · ▸ ricerca
 - **Q3.6** Italiano burocratico · [1–2] · ⟵ Q3.1 · ▸ ricerca
-- **Q3.7** Italiano dei nuovi italiani e dei migranti · [1–2] · ⟵ Q3.1 · ⇄ psi:R3.8 · ▸ ricerca
+- **Q3.7** Italiano dei nuovi italiani e dei migranti · [1–2] · ⟵ Q3.1 · ⟶ psi:R3.8 · ▸ ricerca
 - **Q3.8** Italiano fuori d'Italia: Svizzera, comunità emigrate · [2] · ⟵ Q3.1 · ▸ ricerca
 
 ## Q4 Dialetti e minoranze
@@ -53,6 +53,6 @@
 - **Q4.9** Le dodici minoranze della legge 482 del 1999 · [1–2] · ⟵ Q4.1 · ▸ descrizione
 - **Q4.10** Arbëresh, griko, grecanico, walser, cimbro · [2] · ⟵ Q4.9 · ▸ descrizione
 - **Q4.11** Romaní e altre lingue escluse dalla legge · [2] · ⟵ Q4.9 · ▸ descrizione
-- **Q4.12** Quanti parlano dialetto oggi · [1–2] · ⟵ Q4.1 · ▸ descrizione
+- **Q4.12** Quanti parlano dialetto oggi · [1–2] · ⟵ Q4.1 · ⟶ sin:U1.2 · ▸ descrizione
 - **Q4.13** Poesia, teatro e canzone in dialetto · [1] · ⟵ Q4.1 · ▸ descrizione
 - **Q4.14** Atlanti linguistici italiani: AIS, ALI, VIVALDI · [2–3] · ⟵ Q4.2, C1.12 · ▸ descrizione

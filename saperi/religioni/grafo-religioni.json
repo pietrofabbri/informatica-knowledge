@@ -2,7 +2,7 @@
  "mappa": "religioni",
  "nome": "Religioni",
  "codice": "rel",
- "versione": "0.1.0",
+ "versione": "0.2.0",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -45,8 +45,8 @@
    "sostiene": [
     "con:A2.4",
     "con:A3.6",
-    "con:W2.4",
-    "fil:U2.1"
+    "fil:U2.1",
+    "ped:U2.5"
    ]
   },
   {
@@ -275,6 +275,223 @@
    "prove": "",
    "sostiene": [
     "fil:U2.10"
+   ]
+  },
+  {
+   "id": "A1.11",
+   "area": "A",
+   "titolo": "Storia delle religioni: Müller, Otto, Eliade, Pettazzoni",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.12",
+   "area": "A",
+   "titolo": "Sacro e profano",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "fil:U1.11"
+   ]
+  },
+  {
+   "id": "A1.13",
+   "area": "A",
+   "titolo": "Teorie sull'origine della religione",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.14",
+   "area": "A",
+   "titolo": "Scienze cognitive della religione",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A1.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-A.md",
+   "prereq_espansi": [
+    "A1.13"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "psi:Q2.1"
+   ]
+  },
+  {
+   "id": "A1.15",
+   "area": "A",
+   "titolo": "Fondamentalismi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-A.md",
+   "prereq_espansi": [
+    "A1.5"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.16",
+   "area": "A",
+   "titolo": "Dialogo tra religioni",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-A.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "fil:J3.5"
+   ]
+  },
+  {
+   "id": "A1.17",
+   "area": "A",
+   "titolo": "Cibo e religioni",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-A.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "ant:B1.8"
+   ]
+  },
+  {
+   "id": "A1.18",
+   "area": "A",
+   "titolo": "Donne nelle religioni",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-A.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.19",
+   "area": "A",
+   "titolo": "Preghiera, sacrificio, rito: parole comuni",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-A.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": [
+    "con:W9.3"
    ]
   },
   {
@@ -679,6 +896,286 @@
    ]
   },
   {
+   "id": "B1.16",
+   "area": "B",
+   "titolo": "Bibbia ebraica: Torah, Profeti, Scritti",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.17",
+   "area": "B",
+   "titolo": "Gesù storico: fonti e metodi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "B1.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.18",
+   "area": "B",
+   "titolo": "Paolo e le prime comunità",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "B1.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.19",
+   "area": "B",
+   "titolo": "Santi, reliquie, devozione popolare",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "B1.6"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.20",
+   "area": "B",
+   "titolo": "Evangelici e pentecostali",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "B1.9"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.21",
+   "area": "B",
+   "titolo": "Chiese orientali: copti, siriaci, etiopi, armeni",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "B1.8"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": [
+    "con:O1.1"
+   ]
+  },
+  {
+   "id": "B1.22",
+   "area": "B",
+   "titolo": "Ebraismo ortodosso, riformato, conservativo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.23",
+   "area": "B",
+   "titolo": "Corano: struttura, recitazione, interpretazione",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "B1.12"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": [
+    "con:Q1.2"
+   ]
+  },
+  {
+   "id": "B1.24",
+   "area": "B",
+   "titolo": "Hadith e biografia del Profeta",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "B1.13"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.25",
+   "area": "B",
+   "titolo": "Ramadan, pellegrinaggio, feste islamiche",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "B1.12"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.26",
+   "area": "B",
+   "titolo": "Musulmani in Italia",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.15"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "B1.15"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.27",
+   "area": "B",
+   "titolo": "Bahá'í",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "B1.12"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "B2.1",
    "area": "B",
    "titolo": "Hinduismi: molte vie, pochi dogmi",
@@ -914,6 +1411,100 @@
    "sostiene": [
     "con:I5.8"
    ]
+  },
+  {
+   "id": "B2.10",
+   "area": "B",
+   "titolo": "Veda, epica, Purāṇa: i testi hindu",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": [
+    "san:I1.1"
+   ]
+  },
+  {
+   "id": "B2.11",
+   "area": "B",
+   "titolo": "Feste hindu: Diwali, Holi",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.12",
+   "area": "B",
+   "titolo": "Buddhismo in Italia: storia e riconoscimento",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "B2.9"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.13",
+   "area": "B",
+   "titolo": "Ambedkar e i buddhisti dalit",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "B2.6"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B3.1",
@@ -1181,6 +1772,98 @@
    "sostiene": [
     "con:V3.7"
    ]
+  },
+  {
+   "id": "B3.11",
+   "area": "B",
+   "titolo": "Religioni di Mesopotamia ed Egitto",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B3.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "B3.4"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.12",
+   "area": "B",
+   "titolo": "Religioni precolombiane",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B3.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "B3.4"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.13",
+   "area": "B",
+   "titolo": "Mitologia nordica e celtica",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B3.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "B3.4"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.16",
+   "area": "B",
+   "titolo": "Testimoni di Geova, mormoni, avventisti",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B3.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-religioni-B.md",
+   "prereq_espansi": [
+    "B3.8"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
   }
  ]
 }

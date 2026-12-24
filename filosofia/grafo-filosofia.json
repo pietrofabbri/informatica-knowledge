@@ -2,7 +2,7 @@
  "mappa": "filosofia",
  "nome": "Filosofia",
  "codice": "fil",
- "versione": "0.1.1",
+ "versione": "0.2.0",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -51,11 +51,10 @@
    }
   },
   {
-   "nome": "Arte, esistenza, scuola",
+   "nome": "Arte ed esistenza",
    "aree": {
     "U": "Arte e religione",
-    "V": "Vivere",
-    "W": "Didattica"
+    "V": "Vivere"
    }
   }
  ],
@@ -130,10 +129,7 @@
   "U2": "Religione",
   "V1": "Vita buona",
   "V2": "Finitezza",
-  "V3": "La filosofia come pratica",
-  "W1": "A scuola",
-  "W2": "Laboratori",
-  "W3": "Percorsi tra discipline"
+  "V3": "La filosofia come pratica"
  },
  "nodi": [
   {
@@ -198,12 +194,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:A4.3"
-   ],
+   "vicini": [],
    "tipo": "metodo",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:A4.3"
+   ]
   },
   {
    "id": "A1.4",
@@ -467,12 +463,13 @@
    "agganci": [],
    "vicini": [
     "log:A5.5",
-    "lin:J3.4",
-    "con:A1.4"
+    "lin:J3.4"
    ],
    "tipo": "metodo",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:A1.4"
+   ]
   },
   {
    "id": "A2.4",
@@ -632,7 +629,6 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "log:A4.7",
     "psi:A5.6"
    ],
    "tipo": "metodo",
@@ -837,12 +833,13 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "con:V8.8",
     "log:M2.5"
    ],
    "tipo": "metodo",
    "prove": "sondaggio",
-   "sostiene": [],
+   "sostiene": [
+    "con:V8.8"
+   ],
    "fonti": [
     {
      "autore": "Bourget",
@@ -945,12 +942,14 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "con:H3.5",
     "log:B6.2"
    ],
    "tipo": "pratica",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:H3.5",
+    "ped:U2.2"
+   ]
   },
   {
    "id": "A3.5",
@@ -1256,7 +1255,9 @@
    ],
    "tipo": "storia",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "ped:C1.5"
+   ]
   },
   {
    "id": "B2.1",
@@ -1278,12 +1279,12 @@
    ],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:V9.8"
-   ],
+   "vicini": [],
    "tipo": "storia",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:V9.8"
+   ]
   },
   {
    "id": "B2.2",
@@ -1479,9 +1480,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "lin:B1.4"
-   ],
+   "vicini": [],
    "tipo": "storia",
    "prove": "",
    "sostiene": []
@@ -1806,12 +1805,13 @@
    "agganci": [],
    "vicini": [
     "log:W1.3",
-    "lin:B1.5",
-    "con:M2.4"
+    "lin:B1.5"
    ],
    "tipo": "storia",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:M2.4"
+   ]
   },
   {
    "id": "B4.5",
@@ -1860,12 +1860,13 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "con:M1.9",
     "con:A3.6"
    ],
    "tipo": "storia",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:M1.9"
+   ]
   },
   {
    "id": "B4.7",
@@ -2243,12 +2244,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:P2.6"
-   ],
+   "vicini": [],
    "tipo": "storia",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:P2.6"
+   ]
   },
   {
    "id": "C2.7",
@@ -2512,12 +2513,13 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:A6.3"
-   ],
+   "vicini": [],
    "tipo": "storia",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:A6.3",
+    "ped:C3.7"
+   ]
   },
   {
    "id": "C3.7",
@@ -2685,12 +2687,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:A6.4"
-   ],
+   "vicini": [],
    "tipo": "storia",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:A6.4"
+   ]
   },
   {
    "id": "D1.7",
@@ -3197,12 +3199,13 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "con:S4.2",
-    "con:A6.6"
+    "con:S4.2"
    ],
    "tipo": "storia",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:A6.6"
+   ]
   },
   {
    "id": "D3.6",
@@ -3433,12 +3436,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:A6.7"
-   ],
+   "vicini": [],
    "tipo": "storia",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:A6.7"
+   ]
   },
   {
    "id": "E2.1",
@@ -3627,8 +3630,7 @@
    "agganci": [],
    "vicini": [
     "log:A3.5",
-    "log:W2.5",
-    "lin:A3.2"
+    "log:W2.5"
    ],
    "tipo": "storia",
    "prove": "",
@@ -4072,9 +4074,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "psi:A3.4"
-   ],
+   "vicini": [],
    "tipo": "storia",
    "prove": "",
    "sostiene": []
@@ -4440,7 +4440,6 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "lin:B3.1",
     "lin:B3.4",
     "psi:V3.8"
    ],
@@ -4864,12 +4863,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:E3.1"
-   ],
+   "vicini": [],
    "tipo": "tradizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:E3.1"
+   ]
   },
   {
    "id": "G1.9",
@@ -5105,12 +5104,13 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "con:S5.1",
-    "con:E3.6"
+    "con:S5.1"
    ],
    "tipo": "tradizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:E3.6"
+   ]
   },
   {
    "id": "G2.9",
@@ -5639,12 +5639,13 @@
    ],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:K1.1"
-   ],
+   "vicini": [],
    "tipo": "tradizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:K1.1",
+    "ped:C1.13"
+   ]
   },
   {
    "id": "H1.3",
@@ -7567,12 +7568,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:G2.9"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:G2.9"
+   ]
   },
   {
    "id": "K2.2",
@@ -7680,9 +7681,7 @@
    ],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "lin:J2.4"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "sondaggio",
    "sostiene": [],
@@ -7718,9 +7717,7 @@
    ],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "log:O4.1"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
    "sostiene": []
@@ -8531,12 +8528,12 @@
    ],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:T6.9"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:T6.9"
+   ]
   },
   {
    "id": "K5.7",
@@ -8788,12 +8785,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:L7.9"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:L7.9"
+   ]
   },
   {
    "id": "L1.7",
@@ -9079,9 +9076,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "log:A3.3"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "sondaggio",
    "sostiene": [],
@@ -11307,9 +11302,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "lin:K1.1"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
    "sostiene": []
@@ -11390,7 +11383,6 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "lin:J1.11",
     "log:D2.7"
    ],
    "tipo": "teoria",
@@ -12110,9 +12102,7 @@
    ],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "lin:A1.2"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
    "sostiene": []
@@ -12427,7 +12417,6 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "log:O1.1",
     "log:O5.2",
     "log:O1.6"
    ],
@@ -13535,12 +13524,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:U1.10"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:U1.10"
+   ]
   },
   {
    "id": "P2.8",
@@ -13561,14 +13550,17 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "con:V1.8",
-    "con:V6.2",
-    "psi:B5.3",
-    "con:V6.1"
+    "psi:B5.3"
    ],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:V1.8",
+    "con:V6.1",
+    "con:V6.2",
+    "ped:P1.14",
+    "ped:R1.11"
+   ]
   },
   {
    "id": "P2.9",
@@ -14904,9 +14896,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "psi:W4.6"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
    "sostiene": []
@@ -14960,13 +14950,14 @@
    "agganci": [],
    "vicini": [
     "con:C2.5",
-    "con:F1.12",
-    "con:W9.5",
-    "con:S1.10"
+    "con:F1.12"
    ],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:S1.10",
+    "con:W9.5"
+   ]
   },
   {
    "id": "Q3.12",
@@ -15036,12 +15027,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:V5.7"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:V5.7"
+   ]
   },
   {
    "id": "R1.3",
@@ -15097,12 +15088,13 @@
    "agganci": [],
    "vicini": [
     "psi:M4.10",
-    "con:E1.11",
-    "con:W7.6"
+    "con:E1.11"
    ],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:W7.6"
+   ]
   },
   {
    "id": "R1.5",
@@ -15429,12 +15421,13 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "con:S7.9",
     "con:S4.3"
    ],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:S7.9"
+   ]
   },
   {
    "id": "R2.5",
@@ -15504,12 +15497,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:V4.10"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "sondaggio",
-   "sostiene": [],
+   "sostiene": [
+    "con:V4.10"
+   ],
    "fonti": [
     {
      "autore": "Bourget",
@@ -15541,13 +15534,14 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "con:V2.6",
     "psi:W3.2",
     "con:V9.7"
    ],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:V2.6"
+   ]
   },
   {
    "id": "R3.3",
@@ -15567,13 +15561,13 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:S5.3",
-    "con:S5.2"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:S5.2",
+    "con:S5.3"
+   ]
   },
   {
    "id": "R3.4",
@@ -15642,8 +15636,8 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "con:W1.8",
-    "con:W2.1"
+    "ped:J1.1",
+    "ped:V2.7"
    ],
    "tipo": "teoria",
    "prove": "",
@@ -15938,12 +15932,12 @@
    ],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:V8.3"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:V8.3"
+   ]
   },
   {
    "id": "S2.5",
@@ -15964,12 +15958,13 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "con:V4.9",
     "con:V6.4"
    ],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:V4.9"
+   ]
   },
   {
    "id": "S2.6",
@@ -16457,12 +16452,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:V8.8"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:V8.8"
+   ]
   },
   {
    "id": "T1.7",
@@ -16750,15 +16745,14 @@
    ],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:V3.7",
-    "con:W2.4",
-    "con:W5.12",
-    "con:V4.5"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:V3.7",
+    "con:V4.5",
+    "ped:U2.5"
+   ]
   },
   {
    "id": "T2.6",
@@ -16778,12 +16772,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:W8.5"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:W8.5"
+   ]
   },
   {
    "id": "T2.7",
@@ -17063,12 +17057,13 @@
     "con:S1.8",
     "psi:K4.4",
     "con:V8.7",
-    "con:S1.9",
     "con:V6.5"
    ],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:S1.9"
+   ]
   },
   {
    "id": "T3.10",
@@ -17441,12 +17436,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:A2.4"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:A2.4"
+   ]
   },
   {
    "id": "U2.2",
@@ -17538,12 +17533,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:V9.3"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:V9.3"
+   ]
   },
   {
    "id": "U2.5",
@@ -17663,12 +17658,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:A2.7"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:A2.7"
+   ]
   },
   {
    "id": "U2.10",
@@ -17970,7 +17965,9 @@
    ],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "ped:F1.4"
+   ]
   },
   {
    "id": "V1.7",
@@ -18038,9 +18035,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "psi:A3.10"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
    "sostiene": []
@@ -18064,12 +18059,13 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "con:V9.1",
     "con:B3.7"
    ],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:V9.1"
+   ]
   },
   {
    "id": "V2.2",
@@ -18282,17 +18278,15 @@
     "B4.1"
    ],
    "profondita": 6,
-   "corrisponde": [
-    "con:W5.7"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:A5.1"
-   ],
+   "vicini": [],
    "tipo": "pratica",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:A5.1"
+   ]
   },
   {
    "id": "V3.2",
@@ -18498,693 +18492,6 @@
    "richiede": [],
    "agganci": [],
    "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W1.1",
-   "area": "W",
-   "titolo": "Storia della filosofia o problemi? Due modi di insegnarla",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "A1.5"
-   ],
-   "sblocca": [],
-   "file": "mappa-filosofia-W.md",
-   "prereq_espansi": [
-    "A1.5"
-   ],
-   "profondita": 2,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W1.2",
-   "area": "W",
-   "titolo": "Filosofia con i bambini e comunità di ricerca",
-   "liv_min": 1,
-   "liv_max": 1,
-   "prereq": [
-    "A3.4"
-   ],
-   "sblocca": [],
-   "file": "mappa-filosofia-W.md",
-   "prereq_espansi": [
-    "A3.4"
-   ],
-   "profondita": 4,
-   "corrisponde": [
-    "log:W4.9",
-    "con:W2.6"
-   ],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W1.3",
-   "area": "W",
-   "titolo": "Discutere di filosofia migliora i risultati scolastici?",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "W1.2"
-   ],
-   "sblocca": [],
-   "file": "mappa-filosofia-W.md",
-   "prereq_espansi": [
-    "W1.2"
-   ],
-   "profondita": 5,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "non confermata",
-   "sostiene": [],
-   "fonti": [
-    {
-     "autore": "Gorard",
-     "anno": 2017,
-     "titolo": "Can 'Philosophy for Children' Improve Primary School Attainment?",
-     "doi": "10.1111/1467-9752.12227",
-     "lettura": "estratto",
-     "esito": "primo studio inglese: piccoli vantaggi in lettura e matematica"
-    },
-    {
-     "autore": "Worth",
-     "anno": 2017,
-     "titolo": "Evaluation of the effectiveness of philosophy for children at improving the literacy skills of disadvantaged pupils",
-     "doi": "10.1186/isrctn11118203",
-     "lettura": "estratto",
-     "esito": "registrazione dello studio più grande (198 scuole); il rapporto finale del 2021, letto in sintesi, non trova effetti su lettura e matematica"
-    }
-   ],
-   "giudizio": "sostenuto"
-  },
-  {
-   "id": "W1.4",
-   "area": "W",
-   "titolo": "Filosofia negli istituti tecnici e professionali",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "W1.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-filosofia-W.md",
-   "prereq_espansi": [
-    "W1.1"
-   ],
-   "profondita": 3,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W1.5",
-   "area": "W",
-   "titolo": "Dibattito regolamentato",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "A3.4"
-   ],
-   "sblocca": [],
-   "file": "mappa-filosofia-W.md",
-   "prereq_espansi": [
-    "A3.4"
-   ],
-   "profondita": 4,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "log:W4.9"
-   ],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W1.6",
-   "area": "W",
-   "titolo": "Scrivere e valutare un argomento",
-   "liv_min": 2,
-   "liv_max": 2,
-   "prereq": [
-    "A3.3"
-   ],
-   "sblocca": [],
-   "file": "mappa-filosofia-W.md",
-   "prereq_espansi": [
-    "A3.3"
-   ],
-   "profondita": 5,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W1.7",
-   "area": "W",
-   "titolo": "Temi delicati in classe: neutralità, imparzialità, passione",
-   "liv_min": 2,
-   "liv_max": 2,
-   "prereq": [
-    "R3.6"
-   ],
-   "sblocca": [],
-   "file": "mappa-filosofia-W.md",
-   "prereq_espansi": [
-    "R3.6"
-   ],
-   "profondita": 4,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "con:W9.7"
-   ],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W1.8",
-   "area": "W",
-   "titolo": "Indicazioni nazionali per la filosofia nei licei",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "W1.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-filosofia-W.md",
-   "prereq_espansi": [
-    "W1.1"
-   ],
-   "profondita": 3,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W1.9",
-   "area": "W",
-   "titolo": "Insegnare chi si è: la persona che insegna",
-   "liv_min": 2,
-   "liv_max": 2,
-   "prereq": [
-    "R3.6"
-   ],
-   "sblocca": [],
-   "file": "mappa-filosofia-W.md",
-   "prereq_espansi": [
-    "R3.6"
-   ],
-   "profondita": 4,
-   "corrisponde": [
-    "con:W1.4"
-   ],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "con:W1.3"
-   ],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W1.10",
-   "area": "W",
-   "titolo": "Pedagogia contemplativa: domande filosofiche",
-   "liv_min": 2,
-   "liv_max": 2,
-   "prereq": [
-    "W1.7"
-   ],
-   "sblocca": [],
-   "file": "mappa-filosofia-W.md",
-   "prereq_espansi": [
-    "W1.7"
-   ],
-   "profondita": 5,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "con:W1.1"
-   ],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W1.11",
-   "area": "W",
-   "titolo": "Filosofia dell'educazione: Dewey, Montessori, Freire, don Milani",
-   "liv_min": 2,
-   "liv_max": 2,
-   "prereq": [
-    "W1.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-filosofia-W.md",
-   "prereq_espansi": [
-    "W1.1"
-   ],
-   "profondita": 3,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W2.1",
-   "area": "W",
-   "titolo": "Un esperimento mentale al mese",
-   "liv_min": 1,
-   "liv_max": 1,
-   "prereq": [
-    "A2.7"
-   ],
-   "sblocca": [],
-   "file": "mappa-filosofia-W.md",
-   "prereq_espansi": [
-    "A2.7"
-   ],
-   "profondita": 4,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W2.2",
-   "area": "W",
-   "titolo": "Il carrello e l'auto autonoma",
-   "liv_min": 1,
-   "liv_max": 1,
-   "prereq": [
-    "S3.4"
-   ],
-   "sblocca": [],
-   "file": "mappa-filosofia-W.md",
-   "prereq_espansi": [
-    "S3.4"
-   ],
-   "profondita": 11,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W2.3",
-   "area": "W",
-   "titolo": "Smontare una dimostrazione dell'esistenza di Dio",
-   "liv_min": 2,
-   "liv_max": 2,
-   "prereq": [
-    "U2.3"
-   ],
-   "sblocca": [],
-   "file": "mappa-filosofia-W.md",
-   "prereq_espansi": [
-    "U2.3"
-   ],
-   "profondita": 12,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W2.4",
-   "area": "W",
-   "titolo": "Costituzione e velo di ignoranza",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "T1.4"
-   ],
-   "sblocca": [],
-   "file": "mappa-filosofia-W.md",
-   "prereq_espansi": [
-    "T1.4"
-   ],
-   "profondita": 5,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W2.5",
-   "area": "W",
-   "titolo": "Intervistare una macchina: capisce?",
-   "liv_min": 1,
-   "liv_max": 1,
-   "prereq": [
-    "M4.2"
-   ],
-   "sblocca": [],
-   "file": "mappa-filosofia-W.md",
-   "prereq_espansi": [
-    "M4.2"
-   ],
-   "profondita": 8,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W2.6",
-   "area": "W",
-   "titolo": "Mappa di un dibattito",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "A2.4"
-   ],
-   "sblocca": [],
-   "file": "mappa-filosofia-W.md",
-   "prereq_espansi": [
-    "A2.4"
-   ],
-   "profondita": 3,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W2.7",
-   "area": "W",
-   "titolo": "Diario degli esercizi stoici: provarli e criticarli",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "V3.2"
-   ],
-   "sblocca": [],
-   "file": "mappa-filosofia-W.md",
-   "prereq_espansi": [
-    "V3.2"
-   ],
-   "profondita": 8,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W2.8",
-   "area": "W",
-   "titolo": "Sondaggio in classe e sondaggio dei filosofi",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "A2.4"
-   ],
-   "sblocca": [],
-   "file": "mappa-filosofia-W.md",
-   "prereq_espansi": [
-    "A2.4"
-   ],
-   "profondita": 3,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W3.1",
-   "area": "W",
-   "titolo": "Filosofia e logica",
-   "liv_min": 2,
-   "liv_max": 2,
-   "prereq": [
-    "O1.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-filosofia-W.md",
-   "prereq_espansi": [
-    "O1.1"
-   ],
-   "profondita": 4,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "log:W4.12"
-   ],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W3.2",
-   "area": "W",
-   "titolo": "Filosofia e informatica",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "M4.2",
-    "S1.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-filosofia-W.md",
-   "prereq_espansi": [
-    "M4.2",
-    "S1.1"
-   ],
-   "profondita": 8,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W3.3",
-   "area": "W",
-   "titolo": "Filosofia e matematica",
-   "liv_min": 2,
-   "liv_max": 2,
-   "prereq": [
-    "O2.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-filosofia-W.md",
-   "prereq_espansi": [
-    "O2.1"
-   ],
-   "profondita": 5,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W3.4",
-   "area": "W",
-   "titolo": "Filosofia, mente e psicologia",
-   "liv_min": 2,
-   "liv_max": 2,
-   "prereq": [
-    "M1.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-filosofia-W.md",
-   "prereq_espansi": [
-    "M1.1"
-   ],
-   "profondita": 5,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W3.5",
-   "area": "W",
-   "titolo": "Filosofia e lingue",
-   "liv_min": 2,
-   "liv_max": 2,
-   "prereq": [
-    "N1.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-filosofia-W.md",
-   "prereq_espansi": [
-    "N1.1"
-   ],
-   "profondita": 3,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "lin:A1.8"
-   ],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W3.6",
-   "area": "W",
-   "titolo": "Filosofia e pratiche contemplative",
-   "liv_min": 2,
-   "liv_max": 2,
-   "prereq": [
-    "V3.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-filosofia-W.md",
-   "prereq_espansi": [
-    "V3.1"
-   ],
-   "profondita": 7,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "con:W2.8",
-    "psi:W3.9"
-   ],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W3.7",
-   "area": "W",
-   "titolo": "Filosofia e scienze naturali",
-   "liv_min": 2,
-   "liv_max": 2,
-   "prereq": [
-    "P1.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-filosofia-W.md",
-   "prereq_espansi": [
-    "P1.1"
-   ],
-   "profondita": 20,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W3.8",
-   "area": "W",
-   "titolo": "Filosofia, diritto, cittadinanza",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "T2.4"
-   ],
-   "sblocca": [],
-   "file": "mappa-filosofia-W.md",
-   "prereq_espansi": [
-    "T2.4"
-   ],
-   "profondita": 5,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W3.9",
-   "area": "W",
-   "titolo": "Studiare filosofia in Italia e dopo",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "W1.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-filosofia-W.md",
-   "prereq_espansi": [
-    "W1.1"
-   ],
-   "profondita": 3,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "log:W3.13"
-   ],
    "tipo": "pratica",
    "prove": "",
    "sostiene": []

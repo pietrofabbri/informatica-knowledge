@@ -17,7 +17,7 @@
 ## B2 Altre lingue della famiglia
 - **B2.1** Birmano: scrittura rotonda e toni · [2] · ⟵ A1.1 · ▸ descrizione
 - **B2.2** Newar: una letteratura antica in Nepal · [3] · ⟵ B2.1 · ⇄ con:E3.4 · ▸ descrizione
-- **B2.3** Tangut: una scrittura decifrata · [3] · ⟵ B2.2 · ⇄ lin:C4.7 · ▸ descrizione
+- **B2.3** Tangut: una scrittura decifrata · [3] · ⟵ B2.2 · ▸ descrizione
 - **B2.4** Yi, naxi, bai: lingue della Cina sud-occidentale · [3] · ⟵ B2.1 · ▸ descrizione
 - **B2.5** Lingue dei Naga, kuki-chin, karen · [3] · ⟵ B2.4 · ▸ descrizione
 - **B2.6** Verbi che concordano: rgyalrong e kiranti · [4] · ⟵ B2.5 · ⇄ lin:H4.3 · ▸ descrizione

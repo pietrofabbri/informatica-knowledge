@@ -7,8 +7,8 @@
 ---
 
 ## L1 Com'è fatto
-- **L1.1** Tre canestri: Tipiṭaka · [1] · ⟵ A2.4 · ≈ con:F2.1 · ▸ tradizione
-- **L1.2** Vinaya: regole con la loro storia · [2] · ⟵ L1.1 · ⇄ con:F2.7 · ▸ tradizione
+- **L1.1** Tre canestri: Tipiṭaka · [1] · ⟵ A2.4 · ⟶ sin:P1.3 · ≈ con:F2.1 · ▸ tradizione
+- **L1.2** Vinaya: regole con la loro storia · [2] · ⟵ L1.1 · ⟶ con:F2.7 · ▸ tradizione
 - **L1.3** Cinque raccolte di discorsi · [1–2] · ⟵ L1.1 · ▸ tradizione
 - **L1.4** Abhidhamma: elenchi e matrici · [3] · ⟵ L1.3 · ⇄ con:F2.4 · ▸ tradizione
 - **L1.5** Che cosa vuol dire "canone" qui · [2–3] · ⟵ L1.1 · ▸ tradizione
@@ -21,7 +21,7 @@
 - **L2.5** Discorso sui fondamenti della presenza mentale · [2] · ⟵ L2.1 · ≈ con:F3.1 · ▸ tradizione
 - **L2.6** Discorso sul respiro · [2] · ⟵ L2.5 · ≈ con:F3.2 · ▸ tradizione
 - **L2.7** Discorso ai Kālāma: che cosa dice davvero · [1–2] · ⟵ L2.1 · ≈ con:F1.13 · ▸ tradizione
-- **L2.8** Mettasutta: leggere e tradurre dieci strofe · [1–2] · ⟵ L2.1 · ⇄ con:F3.5 · ▸ tradizione
+- **L2.8** Mettasutta: leggere e tradurre dieci strofe · [1–2] · ⟵ L2.1 · ⟶ con:F3.5 · ▸ tradizione
 - **L2.9** Domande di Milinda · [2] · ⟵ L2.1 · ⇄ con:G2.9 · ▸ tradizione
 
 ## L3 Commenti e cronache

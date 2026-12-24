@@ -1,25 +1,26 @@
 # Mappa: Economia. Documento madre
 
-**Versione:** 0.1.0 (prima stesura) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.2.0 (prima stesura, ampliata) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Gruppo:** Società · **Codice:** `eco` · **Regole comuni:** [`../README.md`](../README.md) · **Progetto:** `../../PROGETTO.md`
 
-**Ambito:** scelta, prezzi, incentivi, beni comuni, disuguaglianza, economie antiche.
+**Ambito:** scelta, mercati, istituzioni, moneta, paesi, scuole di pensiero.
 
-**Stato:** 36 nodi in 2 aree; 11 vengono dalla vecchia mappa unica dei saperi di supporto, 25 sono nuovi. È una **prima stesura non ancora rivista da una persona**.
+**Stato:** 67 nodi in 2 aree, 70 archi di prerequisito; 31 nodi aggiunti nella versione 0.2.0. È una **prima stesura non ancora rivista da una persona**.
 
-Non è un corso completo della disciplina: contiene ciò che serve a capire le altre mappe, con i prerequisiti per arrivarci da zero.
+Copre i temi principali della disciplina, non tutti: è meno fitta delle mappe principali.
 
 ## Alberatura
 
-- **[A](mappa-economia-A.md) Scegliere e scambiare** (23 nodi): A1 Le basi; A2 Incentivi e regole; A3 Denaro.
-- **[B](mappa-economia-B.md) Economia e società** (13 nodi): B1 Misurare e distribuire; B2 Economie di altri tempi.
+- **[A](mappa-economia-A.md) Scegliere e scambiare** (40 nodi): A1 Le basi; A2 Incentivi e regole; A3 Denaro.
+- **[B](mappa-economia-B.md) Economia e società** (27 nodi): B1 Misurare e distribuire; B2 Economie di altri tempi.
 
 ## Legami
 
-- **Prende prerequisiti da:** Matematica 3, Sociologia 2, Antropologia 1, Geografia, Terra, clima 1.
-- **È prerequisito di argomenti in:** Sociologia 3.
-- **Aiuta a capire argomenti in:** Psicologia 17, Informatica 9, Filosofia 9, Studi contemplativi 7, Greco e latino 6.
+- **Riceve da:** Matematica 3, Geografia, Terra, clima 2, Antropologia 2, Sociologia 2, Informatica 1.
+- **È prerequisito di argomenti in:** Sociologia 4, Diritto e politica 3.
+- **Aiuta a capire argomenti in:** Psicologia 18, Informatica 10, Filosofia 10, Studi contemplativi 7, Pedagogia 7, Greco e latino 6, Sociologia 1.
 
 ## Registro modifiche
 
+- **v0.2.0 (24/12/2026)**: 31 nodi nuovi, in coda ai rami o in rami nuovi; tolti dalla lista dei candidati quelli che un'altra mappa aveva già. Codici esistenti invariati.
 - **v0.1.0 (24/12/2026)**: la disciplina ha una mappa propria; prima era un'area della mappa unica "Saperi di supporto" (corrispondenza dei codici in `../../id-ritirati.json`).

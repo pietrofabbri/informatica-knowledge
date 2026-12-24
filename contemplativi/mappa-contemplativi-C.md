@@ -80,6 +80,6 @@
 - **C6.12** Yin, restorative, hot e altri stili recenti · [2] · ⟵ C6.2 · ▸ tradizione
 - **C6.13** Vanda Scaravelli e lo yoga in Italia · [2] · ⟵ C6.5 · ▸ tradizione
 - **C6.14** Yoga terapia · [2–3] · ⟵ C6.2, V1.2 · ▸ tradizione
-- **C6.15** Lo yoga a scuola · [2] · ⟵ C6.2, W2.1 · ◇ psi · ▸ tradizione
+- **C6.15** Lo yoga a scuola · [2] · ⟵ C6.2, V4.5, V1.9 · ◇ psi · ▸ tradizione
 - **C6.16** Yoga, nazionalismo e Giornata internazionale dello yoga · [3] · ⟵ C6.1 · ▸ tradizione
 - **C6.17** Yoga in America Latina, Africa e Sud-est asiatico · [3] · ⟵ C6.2 · ▸ tradizione

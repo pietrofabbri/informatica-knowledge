@@ -11,9 +11,13 @@
 - **B1.3** Perché passare all'agricoltura? Costi e vantaggi · [1–2] · ⟵ B1.2 · ▸ storia
 - **B1.4** Bronzo, ferro, scambi lontani · [1] · ⟵ B1.2, chi:C1.1 · ⟶ cla:A2.1, cla:S1.2, sin:E1.2 · ▸ storia
 - **B1.5** Mesopotamia ed Egitto · [1] · ⟵ B1.2, A1.2, A1.3 · ⟶ con:M4.7, con:R7.3, lin:F2.8, lin:O3.8 · ▸ storia
-- **B1.6** Dove nasce la scrittura e a che cosa serve · [1] · ⟵ B1.5 · ⟶ lin:F2.8 · ▸ storia
+- **B1.6** Dove nasce la scrittura e a che cosa serve · [1] · ⟵ B1.5 · ⟶ lin:F2.8, ped:C1.2 · ▸ storia
 - **B1.7** Israele antico tra imperi · [1–2] · ⟵ B1.5 · ▸ storia
 - **B1.8** Persiani, Parti, Sasanidi · [1–2] · ⟵ B1.5 · ⟶ cla:N3.1, cla:S2.5, con:R7.1, san:G1.3 · ▸ storia
+- **B1.9** Assiri e Babilonesi · [1] · ⟵ B1.5 · ▸ storia
+- **B1.10** Egitto: faraoni, scribi, contadini · [1] · ⟵ B1.5 · ▸ storia
+- **B1.11** Ittiti e Fenici · [1] · ⟵ B1.4 · ▸ storia
+- **B1.12** Popoli delle steppe · [1–2] · ⟵ B1.4 · ▸ storia
 
 ## B2 India e Asia centrale
 - **B2.1** Civiltà della valle dell'Indo · [1] · ⟵ B1.2 · ▸ storia
@@ -32,15 +36,26 @@
 - **B3.6** Ming e Qing · [1–2] · ⟵ B3.1 · ▸ storia
 - **B3.7** Impero tibetano e Mongoli · [2] · ⟵ B3.1 · ⟶ con:H2.13, sin:A2.4, sin:P2.1 · ▸ storia
 - **B3.8** Vie della seta · [1–2] · ⟵ B1.8, B3.1 · ⟶ cla:S3.3, con:G4.5, san:P2.5, sin:T1.3 · ▸ storia
+- **B3.9** Sud-est asiatico: Angkor, Srivijaya · [2] · ⟵ B2.6 · ▸ storia
+- **B3.10** Zheng He e i viaggi cinesi · [1–2] · ⟵ B3.6 · ▸ storia
 
 ## B4 Medioevo tra Europa e Mediterraneo
 - **B4.1** Medioevo europeo: monasteri, città, università · [1] · ⟵ A1.4 · ⟶ cla:W1.10, con:P1.3, con:P1.7, fil:C2.1 · ▸ storia
 - **B4.2** Bisanzio: la Roma che continua · [1–2] · ⟵ B4.1 · ▸ storia
 - **B4.3** Nascita ed espansione dell'islam · [1] · ⟵ B1.8 · ⟶ cla:T4.4, con:Q1.2, con:Q1.7, fil:I1.1 · ▸ storia
-- **B4.4** Bagdad e le traduzioni dal greco all'arabo · [2] · ⟵ B4.3 · ⟶ cla:W1.10, fil:I1.1 · ▸ storia
+- **B4.4** Bagdad e le traduzioni dal greco all'arabo · [2] · ⟵ B4.3 · ⟶ cla:W1.10, fil:I1.1, ped:C2.5 · ▸ storia
 - **B4.5** Al-Andalus: convivenze e conflitti · [2] · ⟵ B4.3 · ⟶ fil:I2.1 · ▸ storia
 - **B4.6** Crociate · [1] · ⟵ B4.1, B4.3 · ▸ storia
 - **B4.7** Terra, castelli, contadini · [1] · ⟵ B4.1 · ⟶ cla:K2.6 · ▸ storia
-- **B4.8** Nascono le università · [1–2] · ⟵ B4.1 · ⟶ fil:C2.1 · ▸ storia
+- **B4.8** Nascono le università · [1–2] · ⟵ B4.1 · ⟶ fil:C2.1, ped:C2.6 · ▸ storia
 - **B4.9** La peste del Trecento · [1] · ⟵ B4.1 · ▸ storia
 - **B4.10** Ebrei, eretici, streghe: perseguitare in Europa · [2] · ⟵ B4.1 · ⟶ fil:T2.5 · ▸ storia
+- **B4.11** Longobardi, Franchi, Carlo Magno · [1] · ⟵ B4.1 · ▸ storia
+- **B4.12** Vichinghi e Normanni · [1] · ⟵ B4.1 · ▸ storia
+- **B4.13** Impero e papato · [1–2] · ⟵ B4.1 · ▸ storia
+- **B4.14** Comuni italiani · [1] · ⟵ B4.1 · ▸ storia
+- **B4.15** Repubbliche marinare e commercio · [1] · ⟵ B4.14 · ▸ storia
+- **B4.16** Mamelucchi, Selgiuchidi, Ottomani · [1–2] · ⟵ B4.3 · ▸ storia
+- **B4.17** Regni di Mali e Songhai · [1–2] · ⟵ B4.3 · ▸ storia
+- **B4.18** Estensi e Ferrara: una corte · [1–2] · ⟵ B4.14 · ⟶ let:B1.4 · ▸ storia
+- **B4.19** Vita quotidiana nel Medioevo · [1] · ⟵ B4.7 · ▸ storia

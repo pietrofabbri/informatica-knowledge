@@ -7,7 +7,7 @@
 ---
 
 ## E1 Suoni che distinguono
-- **E1.1** Fono e fonema · [1–2] · ⟵ D1.5, C4.2 · ⇄ inf:P1.2 · ▸ teoria
+- **E1.1** Fono e fonema · [1–2] · ⟵ D1.5, C4.2 · ⟶ inf:P1.2 · ▸ teoria
 - **E1.2** Allofoni: varianti dello stesso fonema · [2] · ⟵ E1.1 · ▸ teoria
 - **E1.3** L'inventario dei fonemi dell'italiano · [1–2] · ⟵ E1.1 · ▸ teoria
 - **E1.4** Tratti distintivi · [2–3] · ⟵ E1.1 · ▸ teoria

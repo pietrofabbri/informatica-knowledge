@@ -2,7 +2,7 @@
  "mappa": "arte",
  "nome": "Arte e immagine",
  "codice": "art",
- "versione": "0.1.0",
+ "versione": "0.2.0",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -43,7 +43,11 @@
    "vicini": [],
    "tipo": "metodo",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "ped:H3.2",
+    "ped:K2.3",
+    "ped:U3.1"
+   ]
   },
   {
    "id": "A1.2",
@@ -283,6 +287,75 @@
    ]
   },
   {
+   "id": "A1.11",
+   "area": "A",
+   "titolo": "Percezione e illusione: Gombrich, Arnheim",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-A.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.12",
+   "area": "A",
+   "titolo": "Stile: un concetto e la sua storia",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.13",
+   "area": "A",
+   "titolo": "Committenti e mercato",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "A2.1",
    "area": "A",
    "titolo": "Materiali e tecniche; restauro",
@@ -438,6 +511,125 @@
     "cla:V3.11",
     "con:S6.10",
     "fil:U1.11"
+   ]
+  },
+  {
+   "id": "A2.7",
+   "area": "A",
+   "titolo": "Acquerello e pastello",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-A.md",
+   "prereq_espansi": [
+    "A2.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.8",
+   "area": "A",
+   "titolo": "Mosaico e vetrata",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-A.md",
+   "prereq_espansi": [
+    "A2.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.9",
+   "area": "A",
+   "titolo": "Disegnare dal vero",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-A.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.10",
+   "area": "A",
+   "titolo": "Arte e legge: tutela, furti, restituzioni",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-A.md",
+   "prereq_espansi": [
+    "A2.6"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "dir:B3.3"
+   ]
+  },
+  {
+   "id": "A2.11",
+   "area": "A",
+   "titolo": "Arte digitale e generata dall'IA",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-A.md",
+   "prereq_espansi": [
+    "A2.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "inf:O6.8"
    ]
   },
   {
@@ -754,6 +946,288 @@
    ]
   },
   {
+   "id": "B1.13",
+   "area": "B",
+   "titolo": "Giotto e il Trecento",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.14",
+   "area": "B",
+   "titolo": "Masaccio, Piero, Botticelli",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "B1.6"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.15",
+   "area": "B",
+   "titolo": "Leonardo, Michelangelo, Raffaello",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "B1.6"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.16",
+   "area": "B",
+   "titolo": "Officina ferrarese: Tura, Cossa, Schifanoia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "B1.14"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.17",
+   "area": "B",
+   "titolo": "Venezia: Giorgione, Tiziano, Tintoretto",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.15"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "B1.15"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.18",
+   "area": "B",
+   "titolo": "Caravaggio e Bernini",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "B1.7"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.19",
+   "area": "B",
+   "titolo": "Fiamminghi: van Eyck, Bruegel, Rembrandt, Vermeer",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "B1.6"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.20",
+   "area": "B",
+   "titolo": "Arte bizantina e icone",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "con:O2.10"
+   ]
+  },
+  {
+   "id": "B1.21",
+   "area": "B",
+   "titolo": "Arte islamica: geometria e arabesco",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "mat:A2.5"
+   ]
+  },
+  {
+   "id": "B1.22",
+   "area": "B",
+   "titolo": "Stampa giapponese: Hokusai, Hiroshige",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.9",
+    "A2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "A2.4",
+    "B1.9"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.23",
+   "area": "B",
+   "titolo": "Arte precolombiana",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.24",
+   "area": "B",
+   "titolo": "Arte aborigena australiana",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "B2.1",
    "area": "B",
    "titolo": "Impressionisti e postimpressionisti",
@@ -956,6 +1430,238 @@
    ]
   },
   {
+   "id": "B2.9",
+   "area": "B",
+   "titolo": "Neoclassicismo e romanticismo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "B1.7"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.10",
+   "area": "B",
+   "titolo": "Van Gogh, Gauguin, Cézanne",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.11",
+   "area": "B",
+   "titolo": "Espressionismo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "B2.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.12",
+   "area": "B",
+   "titolo": "Metafisica: de Chirico a Ferrara",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "B2.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.13",
+   "area": "B",
+   "titolo": "Espressionismo astratto: Pollock, Rothko",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "B2.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.14",
+   "area": "B",
+   "titolo": "Pop art",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "B2.4"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.15",
+   "area": "B",
+   "titolo": "Arte povera, concettuale",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "B2.4"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.16",
+   "area": "B",
+   "titolo": "Performance: Abramović, Beuys",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "B2.5"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "con:S6.5"
+   ]
+  },
+  {
+   "id": "B2.17",
+   "area": "B",
+   "titolo": "Arte contemporanea globale",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "B2.5"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.18",
+   "area": "B",
+   "titolo": "Street art",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "B2.8"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "B3.1",
    "area": "B",
    "titolo": "Fotografia: scegliere, inquadrare, credere",
@@ -978,7 +1684,7 @@
    "prove": "",
    "sostiene": [
     "con:S4.8",
-    "con:W5.6",
+    "ped:U1.3",
     "inf:U7.5"
    ]
   },
@@ -1192,6 +1898,171 @@
    "sostiene": [
     "inf:Q8.6"
    ]
+  },
+  {
+   "id": "B3.10",
+   "area": "B",
+   "titolo": "Hitchcock, Kubrick, Fellini, Kurosawa",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B3.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "B3.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.11",
+   "area": "B",
+   "titolo": "Documentario",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "B3.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.12",
+   "area": "B",
+   "titolo": "Architettura: Wright, Kahn, Aalto, Scarpa",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B3.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "B3.8"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.13",
+   "area": "B",
+   "titolo": "Urbanistica: piani, utopie, partecipazione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B3.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "B3.6"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.14",
+   "area": "B",
+   "titolo": "Moda come linguaggio",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B3.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "B3.9"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "ant:C2.2"
+   ]
+  },
+  {
+   "id": "B3.15",
+   "area": "B",
+   "titolo": "Moda sostenibile e fabbrica dei vestiti",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B3.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "B3.14"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.16",
+   "area": "B",
+   "titolo": "Architettura sostenibile",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B3.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-arte-B.md",
+   "prereq_espansi": [
+    "B3.6"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [
+    "tec:A2.8"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
   }
  ]
 }

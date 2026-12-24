@@ -2,7 +2,7 @@
  "mappa": "economia",
  "nome": "Economia",
  "codice": "eco",
- "versione": "0.1.0",
+ "versione": "0.2.0",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -221,6 +221,123 @@
    "sostiene": []
   },
   {
+   "id": "A1.9",
+   "area": "A",
+   "titolo": "Equilibrio di mercato e interventi sui prezzi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-A.md",
+   "prereq_espansi": [
+    "A1.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.10",
+   "area": "A",
+   "titolo": "Costi, ricavi, profitto",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.11",
+   "area": "A",
+   "titolo": "Disoccupazione: tipi e misure",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-A.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.12",
+   "area": "A",
+   "titolo": "Salari e potere contrattuale",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-A.md",
+   "prereq_espansi": [
+    "A1.11"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "soc:B1.7"
+   ]
+  },
+  {
+   "id": "A1.13",
+   "area": "A",
+   "titolo": "Pubblicità, marchi, concorrenza non di prezzo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-A.md",
+   "prereq_espansi": [
+    "A1.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "A2.1",
    "area": "A",
    "titolo": "Incentivi",
@@ -393,6 +510,7 @@
    "prove": "",
    "sostiene": [
     "con:U10.8",
+    "ped:Q2.5",
     "psi:S2.6"
    ]
   },
@@ -418,8 +536,153 @@
    "tipo": "teoria",
    "prove": "",
    "sostiene": [
+    "ped:Q2.10",
     "psi:R2.8"
    ]
+  },
+  {
+   "id": "A2.9",
+   "area": "A",
+   "titolo": "Teoria dei giochi in economia",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-A.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [
+    "inf:A9.4.2"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.10",
+   "area": "A",
+   "titolo": "Economia comportamentale: Kahneman, Thaler e i dubbi",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-A.md",
+   "prereq_espansi": [
+    "A2.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "psi:I3.1"
+   ]
+  },
+  {
+   "id": "A2.11",
+   "area": "A",
+   "titolo": "Tassare chi inquina: imposte e permessi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-A.md",
+   "prereq_espansi": [
+    "A2.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.12",
+   "area": "A",
+   "titolo": "Tasse progressive, IVA, evasione",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-A.md",
+   "prereq_espansi": [
+    "A2.6"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.13",
+   "area": "A",
+   "titolo": "Debito pubblico",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.6",
+    "A3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-A.md",
+   "prereq_espansi": [
+    "A2.6",
+    "A3.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.14",
+   "area": "A",
+   "titolo": "Esperimenti in economia: Duflo e Banerjee",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-A.md",
+   "prereq_espansi": [
+    "A2.7"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A3.1",
@@ -542,7 +805,10 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "ped:Q2.13",
+    "ped:V1.9"
+   ]
   },
   {
    "id": "A3.6",
@@ -601,6 +867,144 @@
    ]
   },
   {
+   "id": "A3.8",
+   "area": "A",
+   "titolo": "Banche centrali e tassi: la BCE",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-A.md",
+   "prereq_espansi": [
+    "A3.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.9",
+   "area": "A",
+   "titolo": "Azioni, obbligazioni, fondi: che cosa sono",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-A.md",
+   "prereq_espansi": [
+    "A3.3"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.10",
+   "area": "A",
+   "titolo": "Bolle finanziarie",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-A.md",
+   "prereq_espansi": [
+    "A3.9"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.11",
+   "area": "A",
+   "titolo": "Pensioni: ripartizione e capitalizzazione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-A.md",
+   "prereq_espansi": [
+    "A3.6"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.12",
+   "area": "A",
+   "titolo": "Mutui e prestiti: leggere un piano di ammortamento",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-A.md",
+   "prereq_espansi": [
+    "A3.3"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.13",
+   "area": "A",
+   "titolo": "Microcredito: promesse e verifiche",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-A.md",
+   "prereq_espansi": [
+    "A3.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "B1.1",
    "area": "B",
    "titolo": "PIL: che cosa conta e che cosa lascia fuori",
@@ -648,6 +1052,7 @@
    "prove": "",
    "sostiene": [
     "fil:T1.3",
+    "ped:F2.13",
     "psi:K4.2",
     "psi:Q3.6"
    ]
@@ -674,7 +1079,8 @@
    "tipo": "teoria",
    "prove": "",
    "sostiene": [
-    "fil:T1.3"
+    "fil:T1.3",
+    "ped:O1.9"
    ]
   },
   {
@@ -808,6 +1214,196 @@
    ]
   },
   {
+   "id": "B1.9",
+   "area": "B",
+   "titolo": "Crescita: perché alcuni paesi sono ricchi",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-B.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.10",
+   "area": "B",
+   "titolo": "Commercio internazionale, dazi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.8",
+    "A1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-B.md",
+   "prereq_espansi": [
+    "A1.8",
+    "B1.8"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.11",
+   "area": "B",
+   "titolo": "Politiche fiscali e monetarie",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B1.5",
+    "A3.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-B.md",
+   "prereq_espansi": [
+    "A3.8",
+    "B1.5"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.12",
+   "area": "B",
+   "titolo": "Euro e unione monetaria",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-B.md",
+   "prereq_espansi": [
+    "A3.8"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.13",
+   "area": "B",
+   "titolo": "Decrescita, crescita verde, economia della ciambella",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-B.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.14",
+   "area": "B",
+   "titolo": "Automazione e lavoro",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-B.md",
+   "prereq_espansi": [
+    "A1.11"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "inf:U5.5"
+   ]
+  },
+  {
+   "id": "B1.15",
+   "area": "B",
+   "titolo": "Reddito di base",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-B.md",
+   "prereq_espansi": [
+    "B1.7"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.16",
+   "area": "B",
+   "titolo": "Economia italiana: imprese, territori, lavoro",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-B.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "B2.1",
    "area": "B",
    "titolo": "Economie antiche: tributi, schiavi, scambi",
@@ -934,6 +1530,150 @@
    "prove": "",
    "sostiene": [
     "con:V4.1"
+   ]
+  },
+  {
+   "id": "B2.6",
+   "area": "B",
+   "titolo": "Storia del pensiero economico: Smith, Ricardo, Marx",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-B.md",
+   "prereq_espansi": [
+    "B1.6"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.7",
+   "area": "B",
+   "titolo": "Keynes",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.6",
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-B.md",
+   "prereq_espansi": [
+    "B1.5",
+    "B2.6"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.8",
+   "area": "B",
+   "titolo": "Hayek, Friedman e il neoliberismo",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-B.md",
+   "prereq_espansi": [
+    "B2.7"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.9",
+   "area": "B",
+   "titolo": "Economia femminista",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-B.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "fil:T3.2"
+   ]
+  },
+  {
+   "id": "B2.10",
+   "area": "B",
+   "titolo": "Economia della cultura e dell'arte",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-B.md",
+   "prereq_espansi": [
+    "A1.10"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.11",
+   "area": "B",
+   "titolo": "Sviluppo umano: Sen",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-B.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "ped:F2.13"
    ]
   }
  ]

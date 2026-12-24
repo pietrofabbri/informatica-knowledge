@@ -1,6 +1,6 @@
 # Mappa: Greco e latino. Documento madre
 
-**Versione:** 0.1.1 (contenuti controllati) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.2.0 (solo conoscenza) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge>, cartella `classica/`. **Progetto generale:** `../PROGETTO.md`.
 
 ## Che cos'è
@@ -9,11 +9,11 @@ Una mappa di lingua e cultura greca e latina: le due lingue, come leggerle e tra
 
 È un **grafo orientato aciclico delle propedeuticità**: ogni nodo è un argomento, ogni arco dice "per capire questo serve prima quello".
 
-**Stato:** 586 nodi, 612 archi di prerequisito, 82 rami, 23 aree in 6 gruppi. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**.
+**Stato:** 560 nodi, 584 archi di prerequisito, 80 rami, 23 aree in 6 gruppi. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**.
 
 ## Che cosa la mappa non è
 
-- **Non è una difesa del liceo classico.** Che cosa il latino insegni davvero, e a chi, è una domanda aperta: vedi W3.3, W3.4, W3.8.
+- **Non è una difesa del liceo classico.** Che cosa il latino insegni davvero, e a chi, è una domanda aperta: vedi W3.3, W3.4 e, nella mappa della pedagogia, `ped:S3.6`.
 - **Non riduce gli antichi a un modello.** Schiavitù, esclusione delle donne, violenza nei testi e usi politici del passato hanno i loro nodi (V1.4, S2.7, Q3.6, W2.5, W2.6).
 - **Non ripete la filosofia antica**, che sta nell'area B della mappa di filosofia: qui i filosofi sono letti come scrittori e come persone di una città.
 - **Non è un elenco completo di autori.** Ci sono quelli che si incontrano a scuola e quelli che servono a capire gli altri.
@@ -24,7 +24,7 @@ Una mappa di lingua e cultura greca e latina: le due lingue, come leggerle e tra
 - **ID** Titolo · [livello] · ⟵ prerequisiti diretti · ≈ stesso tema · ⇄ tema vicino · ▸ tipo di contenuto · ⚖ stato delle prove
 ```
 
-- **Livelli:** `[1]` primo biennio, `[2]` triennio, `[3]` università, `[4]` specialistico. Per la grammatica il livello 1 corrisponde al biennio del liceo classico o a un primo corso.
+- **Livelli:** `[1]` di base, `[2]` intermedio, `[3]` avanzato, `[4]` specialistico: indicano la **difficoltà**, non una classe scolastica. Per la grammatica il livello 1 corrisponde al biennio del liceo classico o a un primo corso.
 - **≈** stesso tema in un'altra mappa. **⇄** tema vicino: utile da confrontare, ma non la stessa cosa.
 - **ID stabili:** non si rinumerano; i nodi nuovi vanno in coda al ramo.
 
@@ -34,10 +34,10 @@ Una mappa di lingua e cultura greca e latina: le due lingue, come leggerle e tra
 |---|---|---|
 | `storia` | autori, opere, periodi, vicende | 272 |
 | `descrizione` | come è fatta una lingua | 153 |
-| `metodo` | come si studia, si legge, si lavora | 100 |
-| `pratica` | scuola, laboratori, percorsi | 26 |
+| `metodo` | come si studia, si legge, si lavora | 99 |
+| `pratica` | usi, tecniche, situazioni concrete | 2 |
 | `tradizione` | testi, riti e racconti di una tradizione | 21 |
-| `teoria` | concetti, tecniche e saperi, con le loro critiche | 14 |
+| `teoria` | concetti, tecniche e saperi, con le loro critiche | 13 |
 
 **⚖ Stato delle prove**, solo sui 19 nodi che riguardano un'affermazione controllabile con dati. Dove manca non significa "certo": significa che il nodo è un tema.
 
@@ -56,18 +56,18 @@ Una mappa di lingua e cultura greca e latina: le due lingue, come leggerle e tra
 
 | Gruppo | Aree (numero di nodi) |
 |---|---|
-| **Orientarsi e leggere** | [A](mappa-classica-A.md) Orientarsi nel mondo classico (23)<br>[B](mappa-classica-B.md) Scrivere e pronunciare (19)<br>[J](mappa-classica-J.md) Leggere e tradurre (26) |
+| **Orientarsi e leggere** | [A](mappa-classica-A.md) Orientarsi nel mondo classico (23)<br>[B](mappa-classica-B.md) Scrivere e pronunciare (18)<br>[J](mappa-classica-J.md) Leggere e tradurre (26) |
 | **Latino** | [C](mappa-classica-C.md) Latino: nomi e parole che si declinano (27)<br>[D](mappa-classica-D.md) Latino: il verbo (18)<br>[E](mappa-classica-E.md) Latino: la frase (31) |
 | **Greco** | [F](mappa-classica-F.md) Greco: nomi e parole che si declinano (22)<br>[G](mappa-classica-G.md) Greco: il verbo (20)<br>[H](mappa-classica-H.md) Greco: la frase (23) |
-| **Parole, storia, stile** | [I](mappa-classica-I.md) Parole (28)<br>[K](mappa-classica-K.md) Storia delle due lingue (20)<br>[L](mappa-classica-L.md) Verso, stile, persuasione (25) |
+| **Parole, storia, stile** | [I](mappa-classica-I.md) Parole (28)<br>[K](mappa-classica-K.md) Storia delle due lingue (20)<br>[L](mappa-classica-L.md) Verso, stile, persuasione (24) |
 | **Letterature** | [M](mappa-classica-M.md) Letteratura greca: l'arcaismo (26)<br>[N](mappa-classica-N.md) Letteratura greca: l'età classica (28)<br>[O](mappa-classica-O.md) Letteratura greca: ellenismo ed età imperiale (20)<br>[P](mappa-classica-P.md) Letteratura latina: dalle origini a Cesare (20)<br>[Q](mappa-classica-Q.md) Letteratura latina: l'età di Augusto (22)<br>[R](mappa-classica-R.md) Letteratura latina: dall'impero alla tarda antichità (27) |
-| **Civiltà, eredità, scuola** | [S](mappa-classica-S.md) Storia greca (23)<br>[T](mappa-classica-T.md) Storia romana (29)<br>[U](mappa-classica-U.md) Religione e mito (21)<br>[V](mappa-classica-V.md) Vita, saperi, arti (40)<br>[W](mappa-classica-W.md) Trasmissione, eredità, scuola (48) |
+| **Civiltà ed eredità** | [S](mappa-classica-S.md) Storia greca (23)<br>[T](mappa-classica-T.md) Storia romana (29)<br>[U](mappa-classica-U.md) Religione e mito (21)<br>[V](mappa-classica-V.md) Vita, saperi, arti (40)<br>[W](mappa-classica-W.md) Trasmissione e fortuna (24) |
 
 ## Alberatura
 
 **A Orientarsi nel mondo classico** (23 nodi): A1 Che cosa sono gli studi classici; A2 Tempo e spazio; A3 Fonti e strumenti.
 
-**B Scrivere e pronunciare** (19 nodi): B1 Alfabeto greco; B2 Alfabeto latino; B3 Pronunce antiche e moderne.
+**B Scrivere e pronunciare** (18 nodi): B1 Alfabeto greco; B2 Alfabeto latino; B3 Pronunce antiche e moderne.
 
 **C Latino: nomi e parole che si declinano** (27 nodi): C1 Il sistema dei casi; C2 Declinazioni; C3 Aggettivi; C4 Pronomi.
 
@@ -87,7 +87,7 @@ Una mappa di lingua e cultura greca e latina: le due lingue, come leggerle e tra
 
 **K Storia delle due lingue** (20 nodi): K1 Greco; K2 Latino; K3 Studiare la storia delle lingue.
 
-**L Verso, stile, persuasione** (25 nodi): L1 Metrica; L2 Figure e stile; L3 Retorica.
+**L Verso, stile, persuasione** (24 nodi): L1 Metrica; L2 Figure e stile; L3 Retorica.
 
 **M Letteratura greca: l'arcaismo** (26 nodi): M1 Omero; M2 Esiodo e la poesia didascalica; M3 Lirica; M4 Prime prose e favole.
 
@@ -109,20 +109,38 @@ Una mappa di lingua e cultura greca e latina: le due lingue, come leggerle e tra
 
 **V Vita, saperi, arti** (40 nodi): V1 Vita quotidiana; V2 Diritto e istituzioni; V3 Arte e archeologia; V4 Scienza e tecnica; V5 Filosofie come scelte di vita.
 
-**W Trasmissione, eredità, scuola** (48 nodi): W1 Come i testi sono arrivati a noi; W2 Fortuna; W3 Greco e latino a scuola; W4 Laboratori; W5 Percorsi tra discipline.
+**W Trasmissione e fortuna** (24 nodi): W1 Come i testi sono arrivati a noi; W2 Fortuna; W3 Che cosa resta di chi studia latino.
 
 ## Collegamenti con le altre mappe
 
-I 241 collegamenti con le mappe nate prima:
+470 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
 
-| Verso | Stesso tema (≈) | Tema vicino (⇄) |
-|---|---|---|
-| Linguistica | 24 | 76 |
-| Filosofia | 8 | 73 |
-| Informatica | 2 | 21 |
-| Studi contemplativi | 7 | 13 |
-| Logica | 0 | 11 |
-| Psicologia | 1 | 5 |
+| Mappa | Serve o aiuta prima (⟵) | Si apre dopo (⟶) | Stesso tema (≈) | Tema vicino (⇄) |
+|---|---|---|---|---|
+| Linguistica | 12 | 6 | 23 | 55 |
+| Filosofia |  |  | 8 | 69 |
+| Sanscrito e pali |  | 1 | 2 | 57 |
+| Studi contemplativi |  | 2 | 7 | 10 |
+| Informatica |  |  | 2 | 16 |
+| Lingue sinotibetane |  |  | 1 | 17 |
+| Letteratura | 18 |  |  |  |
+| Geografia, Terra, clima | 16 |  |  |  |
+| Storia | 16 |  |  |  |
+| Arte e immagine | 14 |  |  |  |
+| Antropologia | 14 |  |  |  |
+| Tecnica e vita pratica | 13 |  |  |  |
+| Religioni | 10 |  |  |  |
+| Diritto e politica | 10 |  |  |  |
+| Matematica | 9 |  |  |  |
+| Logica |  |  |  | 9 |
+| Medicina | 8 |  |  |  |
+| Musica, danza, teatro | 8 |  |  |  |
+| Chimica | 8 |  |  |  |
+| Pedagogia |  |  | 1 | 6 |
+| Fisica e astronomia | 6 |  |  |  |
+| Economia | 6 |  |  |  |
+| Psicologia |  |  | 1 | 4 |
+| Biologia | 5 |  |  |  |
 
 **Attenzione ai falsi amici.** "Aspetto" non è tempo (G1.3). "Tiranno", "classe", "virtù", "ozio", "persona" non vogliono dire ciò che dicono in italiano (I1.5, I2). "Religione" e "paganesimo" sono categorie nate dopo (U2.11). "Lirica" per un Greco era poesia cantata (M3.1).
 
@@ -135,7 +153,7 @@ Confronto a occhio, fatto il 24/12/2026:
 | Ambiti dell'Année philologique | autori e testi, letteratura, lingua, storia politica, economica e sociale, vita quotidiana, religione, diritto, filosofia, scienza e tecnica, storia degli studi, archeologia, epigrafia, numismatica, papirologia, paleografia | ogni ambito ha almeno un nodo; molto leggere numismatica (solo V1.9), paleografia (W1.4), economia (V1.9) |
 | Indicazioni nazionali dei licei (2010), lingua e cultura latina e greca | morfosintassi, lessico, traduzione, autori fino alla tarda antichità | temi principali presenti |
 
-**Programmi scolastici al 24/12/2026.** Dal 2026/27 il latino può entrare nelle classi seconde e terze della scuola media come percorso opzionale (LEL, decreto 221 del 2025), se la scuola lo attiva. Per i licei le nuove Indicazioni risultano ancora uno schema di decreto. Da ricontrollare.
+**Programmi scolastici al 24/12/2026** (riguardano i nodi `ped:S3.4`–`S3.6` della mappa della pedagogia). Dal 2026/27 il latino può entrare nelle classi seconde e terze della scuola media come percorso opzionale (LEL, decreto 221 del 2025), se la scuola lo attiva. Per i licei le nuove Indicazioni risultano ancora uno schema di decreto. Da ricontrollare.
 
 ## Fonti
 
@@ -158,5 +176,6 @@ Titoli, livelli e prerequisiti vengono in gran parte da conoscenza generale di C
 
 ## Registro modifiche
 
+- **v0.2.0 (24/12/2026)**: tolti i rami W4, W5, sette nodi di W3, B3.5 e L3.9 (26 nodi): programmi, laboratori, percorsi. Restano W3.3 e W3.4, che sono domande di ricerca. L'area W si chiama ora "Trasmissione e fortuna". Collegamenti che ora hanno un verso (`⟶`, aiuta a capire) verso altre mappe principali; livelli intesi come difficoltà. Codici tolti in `../id-ritirati.json`.
 - **v0.1.1 (24/12/2026)**: controllo dei contenuti: 3 archi di prerequisito in più (erano impliciti); 3 collegamenti passati da `≈` (stesso tema) a `⇄` (tema vicino). Nessun nodo aggiunto, tolto o rinumerato.
 - **v0.1.0 (24/12/2026)**: prima stesura: 23 aree, 586 nodi, 241 collegamenti con le altre mappe, una o più fonti per ciascuno dei 19 giudizi sulle prove.

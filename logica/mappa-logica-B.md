@@ -30,8 +30,8 @@
 
 ## B3 Fallacie formali
 - **B3.1** Che cos'è una fallacia · [1–2] · ⟵ A2.2
-- **B3.2** Affermare il conseguente · [1–2] · ⟵ B3.1, A2.11
-- **B3.3** Negare l'antecedente · [1–2] · ⟵ B3.1, A2.11
+- **B3.2** Affermare il conseguente · [1–2] · ⟵ B3.1, A2.11 · ⟶ psi:D2.4, psi:I2.2, psi:N2.8
+- **B3.3** Negare l'antecedente · [1–2] · ⟵ B3.1, A2.11 · ⟶ psi:I2.4
 - **B3.4** Conversione illecita: da "tutti gli A sono B" a "tutti i B sono A" · [1–2] · ⟵ B3.1
 - **B3.5** Scambio dei quantificatori · [3] · ⟵ B3.4, D2.5
 - **B3.6** Fallacie sillogistiche: medio non distribuito, trattamento illecito · [2–3] · ⟵ E3.3
@@ -44,11 +44,11 @@
 - **B4.5** Petizione di principio e circolarità · [2] · ⟵ B3.1
 - **B4.6** Appello alla maggioranza, alla tradizione, all'ignoranza · [1–2] · ⟵ B3.1
 - **B4.7** Appello alle emozioni: quando è fallace e quando no · [2] · ⟵ B3.1
-- **B4.8** Generalizzazione indebita e casi scelti apposta · [1–2] · ⟵ B3.1, A3.2
-- **B4.9** Post hoc ergo propter hoc · [1–2] · ⟵ B3.1
+- **B4.8** Generalizzazione indebita e casi scelti apposta · [1–2] · ⟵ B3.1, A3.2 · ⟶ psi:I3.2
+- **B4.9** Post hoc ergo propter hoc · [1–2] · ⟵ B3.1 · ⟶ psi:I6.8
 - **B4.10** Equivocazione e anfibolia · [2] · ⟵ B3.1, A4.8
 - **B4.11** Composizione e divisione · [2–3] · ⟵ B3.1
-- **B4.12** Domanda complessa · [2] · ⟵ B3.1
+- **B4.12** Domanda complessa · [2] · ⟵ B3.1 · ⟶ lin:K3.10
 - **B4.13** Diversione e cambio di argomento · [1–2] · ⟵ B3.1
 - **B4.14** Vero scozzese: ridefinire per non essere smentiti · [2] · ⟵ B3.1, A5.4
 - **B4.15** Limiti delle liste di fallacie; la fallacia della fallacia · [2–3] · ⟵ B4.1, B4.6
@@ -81,7 +81,7 @@
 - **B7.6** Argomenti morali: dal fatto al valore (il problema è-deve) · [2–3] · ⟵ B7.1
 - **B7.7** Argomentazione nel diritto: precedenti, interpretazione, prova · [3] · ⟵ B2.3, B1.7 · ⇄ inf:S16.4
 - **B7.8** Argomentazione nella scienza: ipotesi, prove, revisione · [2] · ⟵ A3.3, B1.8
-- **B7.9** Riconoscere ragionamenti plausibili ma errati prodotti da un'IA · [2] · ⟵ B3.1, B7.2 · ⇄ inf:O6.5
+- **B7.9** Riconoscere ragionamenti plausibili ma errati prodotti da un'IA · [2] · ⟵ B3.1, B7.2
 
 ## B8 Argomentazione formale e computazionale
 - **B8.1** Reti di argomenti astratti: chi attacca chi (Dung) · [4] · ⟵ B1.8, J2.1

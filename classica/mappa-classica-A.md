@@ -33,4 +33,4 @@
 - **A3.5** Vocabolario, grammatica, enciclopedia: a che cosa servono · [1] · ⟵ A3.1 · ⇄ lin:J3.2 · ▸ metodo
 - **A3.6** Biblioteche digitali: Perseus, PHI, TLG, Musisque Deoque · [2] · ⟵ A3.4 · ⇄ inf:P10.1, lin:U3.6 · ▸ metodo
 - **A3.7** Bibliografia: L'Année philologique e come cercare · [3] · ⟵ A3.6 · ▸ metodo
-- **A3.8** Riconoscere citazioni false attribuite agli antichi · [1–2] · ⟵ A3.3 · ⇄ lin:W4.5 · ▸ metodo
+- **A3.8** Riconoscere citazioni false attribuite agli antichi · [1–2] · ⟵ A3.3 · ▸ metodo

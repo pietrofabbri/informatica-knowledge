@@ -5,6 +5,11 @@ A1.3,A,Socializzazione,1,2,2,A1.2
 A1.4,A,Immaginazione sociologica: dal caso personale al problema pubblico,1,2,2,A1.2
 A1.5,A,Come si fa un'inchiesta: questionari e interviste,2,2,0,
 A1.6,A,Leggere una statistica sociale,1,2,0,
+A1.7,A,Status e ruolo; aspettative in conflitto,1,2,2,A1.2
+A1.8,A,Interazione: rituali quotidiani,2,2,2,A1.2
+A1.9,A,"Capitale sociale: Putnam, Coleman",2,3,1,A1.1
+A1.10,A,Metodi qualitativi e quantitativi: che cosa vedono,2,2,1,A1.5
+A1.11,A,Analisi delle reti sociali,2,3,2,A1.1 B2.4
 A2.1,A,Come nasce la sociologia,1,2,0,
 A2.2,A,Fatto sociale ed effervescenza: Durkheim,2,2,2,A1.2 A2.1
 A2.3,A,Integrazione e anomia,2,3,3,A2.2
@@ -12,6 +17,12 @@ A2.4,A,"Marx: lavoro, classi, conflitto",2,2,4,A3.1
 A2.5,A,"Weber: comprendere l'azione; carisma, tradizione, legge",2,2,2,A1.2
 A2.6,A,Razionalizzazione e burocrazia,2,2,3,A2.5
 A2.7,A,Simmel: la vita nelle città,2,3,3,B1.1
+A2.8,A,Parsons e il funzionalismo,2,3,3,A2.2
+A2.9,A,Scuola di Chicago: studiare la città,2,2,4,A2.7
+A2.10,A,Elias: il processo di civilizzazione,2,3,4,A2.7
+A2.11,A,Teoria della scelta razionale e critiche,3,3,3,A2.5
+A2.12,A,Latour: attori e reti,3,3,4,A2.6
+A2.13,A,"Sociologhe dimenticate: Martineau, Addams, Du Bois e gli esclusi",2,2,1,A2.1
 A3.1,A,"Classi, disuguaglianza, mobilità",1,2,3,A1.4 A1.6
 A3.2,A,"Capitale culturale, habitus: Bourdieu",2,3,4,A3.1
 A3.3,A,Quanto conta la famiglia di partenza,2,2,4,A3.1
@@ -21,6 +32,12 @@ A3.6,A,"Devianza, etichette, stigma: Goffman",1,2,2,A1.2
 A3.7,A,La vita quotidiana come scena,2,2,2,A1.2
 A3.8,A,"Sorveglianza e controllo sociale: Foucault, Goffman",2,3,4,A3.6 A3.9
 A3.9,A,"Istituzioni totali: carceri, manicomi, collegi",2,2,3,A3.7
+A3.10,A,Povertà ed esclusione,1,2,4,A3.1
+A3.11,A,Mobilità sociale in Italia,2,2,4,A3.1
+A3.12,A,Razzismo: istituzioni e vita quotidiana,2,2,5,A3.5
+A3.13,A,Criminalità: teorie sociologiche,2,3,3,A3.6
+A3.14,A,Uomini e mascolinità,2,2,3,A3.4
+A3.15,A,Élite: chi sta in alto,2,3,4,A3.1
 B1.1,B,"Modernità, città, individuo",1,2,2,A1.2
 B1.2,B,Secolarizzazione e nuovi modi di credere,2,2,3,A2.5
 B1.3,B,"Chiese, sette, movimenti: parole da usare con precisione",2,2,3,A2.5
@@ -30,13 +47,29 @@ B1.6,B,Perché è difficile agire insieme,2,2,0,
 B1.7,B,"Lavoro che cambia: fabbrica, uffici, piattaforme",1,2,4,A3.1
 B1.8,B,Beni di consumo e benessere come merce,2,2,3,B1.1
 B1.9,B,Cultura terapeutica: parlare di sé come dovere,2,3,4,B1.8 A2.6
+B1.10,B,Società del rischio: Beck,2,3,3,B1.1
+B1.11,B,Modernità liquida: Bauman,2,2,3,B1.1
+B1.12,B,Accelerazione: Rosa,2,3,3,B1.1
+B1.13,B,Famiglia che cambia,1,2,3,B1.1
+B1.14,B,Sociologia della salute,2,2,3,B1.1
+B1.15,B,Sociologia della scienza: Merton,2,3,3,B1.1
+B1.16,B,Sport e tifo,2,2,4,B1.8
+B1.17,B,Tempo libero e turismo,2,2,4,B1.8
 B2.1,B,Mezzi di comunicazione e opinione pubblica,1,2,2,A1.2
 B2.2,B,Chi decide di che cosa si parla,2,2,3,B2.1
 B2.3,B,Bolle e camere d'eco: quanto esistono davvero,2,3,3,B2.1 B2.4
 B2.4,B,Legami forti e legami deboli,2,2,1,A1.1
 B2.5,B,Come si diffondono idee e mode,2,2,2,A1.2 B2.4
 B2.6,B,Panico morale,2,2,3,B2.1 A3.6
+B2.7,B,McLuhan: il mezzo è il messaggio,2,2,3,B2.1
+B2.8,B,Effetti dei media: dalla pallottola alla coltivazione,2,3,3,B2.1
+B2.9,B,Celebrità e influencer,1,2,3,B2.1
+B2.10,B,"Sondaggi: come si fanno, come sbagliano",2,2,3,B2.1
+B2.11,B,"Giornalismo: verifica, fonti, crisi",1,2,3,B2.1
 B3.1,B,"Migrazioni: perché si parte, come ci si inserisce",1,2,4,A3.1
 B3.2,B,"Assimilazione, integrazione, multiculturalismo",2,2,5,B3.1
 B3.3,B,Figli di migranti a scuola,1,2,5,B3.1
 B3.4,B,"Quartieri: chi arriva, chi deve andarsene",2,2,4,A3.1
+B3.5,B,"Case, sfratti, quartieri popolari",2,2,5,B3.4
+B3.6,B,Generazioni: categorie utili o etichette?,2,2,3,A1.3
+B3.7,B,Invecchiamento della popolazione,2,2,0,

@@ -1,0 +1,533 @@
+id,area,titolo,liv_min,liv_max,profondita,prerequisiti_diretti
+A1.1,A,"Educare, istruire, formare",1,1,0,
+A1.2,A,A che cosa serve la scuola,1,2,1,A1.1
+A1.3,A,"Prima dell'attivismo: Comenio, Rousseau, Pestalozzi",2,2,2,A1.2
+A1.4,A,"Attivismo: Dewey, Montessori, Freinet",2,2,3,A1.3
+A1.5,A,Dewey: esperienza e democrazia,2,2,4,A1.4
+A1.6,A,Montessori: ambiente e autonomia,2,2,4,A1.4
+A1.7,A,"Don Milani, Freire: parola e uguaglianza",2,2,2,A1.2
+A1.8,A,Freinet e la cooperazione educativa,2,2,4,A1.4
+A1.9,A,Descolarizzare? Illich e le critiche alla scuola,2,3,3,A1.7
+A1.10,A,"Educazione, pedagogia, scienze dell'educazione: tre nomi, tre oggetti",2,2,1,A1.1
+A1.11,A,"Educazione formale, non formale, informale",1,1,1,A1.1
+A1.12,A,Curricolo nascosto: ciò che la scuola insegna senza dirlo,2,2,2,A1.2
+A2.1,A,Dalla legge Casati alla scuola media unica,2,2,0,
+A2.2,A,Come è organizzata la scuola italiana,1,2,0,
+A2.3,A,"Chi decide a scuola: collegio, consiglio, famiglie",2,2,1,A2.2 A2.1
+A2.4,A,"Curricolo, competenze, Indicazioni nazionali",2,3,2,A1.2
+A2.5,A,Competenza: una parola discussa,2,3,3,A2.4
+A2.6,A,Inclusione: dalle classi speciali alla scuola di tutti,2,2,2,A1.2
+A2.7,A,Piani personalizzati: a che cosa servono,2,2,3,A2.6
+A2.8,A,Progettare per tutti fin dall'inizio,2,3,6,A2.6 H2.5
+A2.9,A,Chi lascia la scuola,2,2,1,A2.2
+A2.10,A,Formazione professionale e filiera tecnica 4+2,2,2,1,A2.2
+C1.1,C,"Educare senza scuola: imitazione, racconto, iniziazione",1,1,1,A1.1
+C1.2,C,Scribi: le prime scuole in Mesopotamia ed Egitto,1,2,2,C1.1
+C1.3,C,Paideia: formare il cittadino greco,1,2,2,C1.1
+C1.4,C,Sparta e Atene: due modelli di educazione,1,1,3,C1.3
+C1.5,C,Sofisti: si può insegnare la virtù?,2,2,3,C1.3
+C1.6,C,Socrate: maieutica e domanda,1,2,3,C1.3
+C1.7,C,Platone: educazione e città giusta,2,2,4,C1.6
+C1.8,C,Isocrate: la parola come formazione,2,2,4,C1.5
+C1.9,C,"Aristotele: abitudine, virtù, educazione pubblica",2,2,5,C1.7
+C1.10,C,"Ellenismo: ginnasio, grammatico, cultura generale",2,2,4,C1.4
+C1.11,C,"Scuola a Roma: maestro, grammatico, retore",2,2,5,C1.10
+C1.12,C,Quintiliano: osservare l'allievo,2,2,6,C1.11
+C1.13,C,"Gurukula, monasteri, scuole confuciane: educare in Asia",2,2,2,C1.1
+C1.15,C,Studio nella tradizione ebraica: leggere discutendo,2,2,2,C1.1
+C2.1,C,Agostino: il maestro interiore,2,3,5,C1.7
+C2.2,C,Scuole monastiche e cattedrali,2,2,6,C1.11
+C2.3,C,Trivio e quadrivio,2,2,7,C2.2
+C2.4,C,Carlo Magno e Alcuino: scuole e scrittura,2,2,7,C2.2
+C2.5,C,Madrasa e trasmissione del sapere nell'islam,2,2,2,C1.1
+C2.6,C,"Nascita delle università: Bologna, Parigi, Oxford",2,2,8,C2.3
+C2.7,C,Lezione e disputa: il metodo scolastico,2,2,9,C2.6
+C2.8,C,Botteghe e corporazioni: imparare un mestiere,1,2,2,C1.1
+C2.9,C,Cavalleria e corte: educare i nobili,2,2,7,C2.2
+C2.10,C,Scuole d'abaco: matematica per i mercanti,2,2,3,C2.8
+C3.1,C,Umanesimo: Vittorino da Feltre e Guarino,2,2,9,C2.6
+C3.2,C,"Erasmo, Vives: educare senza violenza",2,2,10,C3.1
+C3.3,C,"Riforma protestante e scuola per tutti: Lutero, Melantone",2,2,10,C3.1
+C3.4,C,Gesuiti e Ratio studiorum,2,2,10,C3.1
+C3.5,C,"Scolopi, orsoline, scuole popolari gratuite",2,2,11,C3.4
+C3.6,C,Comenio: insegnare tutto a tutti,2,2,11,A1.3 C3.3
+C3.7,C,Montaigne: una testa ben fatta,2,2,11,C3.2
+C3.8,C,"Locke: esperienza, abitudine, gentiluomo",2,2,12,C3.7
+C3.9,C,Rousseau: Emilio e l'educazione negativa,2,2,13,A1.3 C3.8
+C3.10,C,Sofia: l'educazione delle donne secondo Rousseau e le repliche di Wollstonecraft,2,2,14,C3.9
+C3.11,C,"Illuminismo: istruzione pubblica, Condorcet",2,2,13,C3.8
+C3.12,C,Kant: diventare capaci di pensare da sé,2,3,14,C3.9
+C3.13,C,Infanzia: Ariès e la storia di un'idea,2,3,12,C3.6
+C3.14,C,Missioni e colonie: scuola come conquista,2,2,11,C3.4
+D1.1,D,"Pestalozzi: testa, cuore, mano",2,2,14,A1.3 C3.9
+D1.2,D,Fröbel e il giardino d'infanzia,2,2,15,D1.1
+D1.3,D,Herbart: la pedagogia vuole essere scienza,2,3,15,C3.12
+D1.4,D,Humboldt: Bildung e università di ricerca,2,3,15,C3.12
+D1.5,D,Mutuo insegnamento: Bell e Lancaster,2,2,14,C3.11
+D1.6,D,Itard e il ragazzo dell'Aveyron,2,2,13,C3.8
+D1.7,D,Séguin e l'educazione dei bambini con disabilità,2,2,14,D1.6
+D1.8,D,"Positivismo: Spencer, Durkheim, educazione come fatto sociale",2,3,16,D1.3
+D1.9,D,"Marx e l'istruzione: lavoro, scuola, emancipazione",2,3,17,D1.8
+D1.10,D,Tolstoj: la scuola di Jasnaja Poljana,2,2,14,C3.9
+D1.11,D,Don Bosco e gli oratori,2,2,12,C3.5
+D1.12,D,Obbligo scolastico e alfabetizzazione di massa,2,2,14,C3.11
+D1.13,D,Istruzione delle donne: conquista lenta,2,2,15,C3.10
+D2.1,D,"Scuole nuove: Abbotsholme, Bedales, collegi in campagna",2,2,4,A1.4
+D2.2,D,Decroly: centri di interesse,2,2,5,D2.1
+D2.3,D,Claparède: educazione su misura,2,2,5,D2.1
+D2.4,D,Kerschensteiner: scuola del lavoro,2,2,5,D2.1
+D2.5,D,Kilpatrick e il metodo dei progetti,2,2,5,A1.5
+D2.6,D,Parkhurst e Washburne: piani individuali,2,2,6,D2.5
+D2.7,D,Cousinet: lavoro libero per gruppi,2,2,5,D2.1
+D2.8,D,Ferrière e la Lega internazionale,2,2,5,D2.1
+D2.9,D,Montessori: dalla Casa dei bambini al mondo,2,2,15,A1.6 D1.7
+D2.10,D,Sorelle Agazzi: cose semplici e vita di casa,2,2,16,D1.2
+D2.11,D,Steiner e la scuola Waldorf: storia e controversie,2,2,5,D2.1
+D2.12,D,Makarenko: il collettivo,2,2,18,D1.9
+D2.13,D,Korczak: il diritto del bambino al rispetto,2,2,5,D2.1
+D2.14,D,Neill e Summerhill: scuola in libertà,2,2,5,D2.1
+D2.15,D,Tagore: scuola all'aperto e università del mondo,2,2,5,D2.1
+D2.16,D,"Critiche all'attivismo: Hessen, Maritain, Gramsci",2,3,6,D2.5
+D3.1,D,Freire: educazione depositaria e coscienza critica,2,2,3,A1.7
+D3.2,D,Don Milani: Lettera a una professoressa,2,2,3,A1.7
+D3.3,D,"Mario Lodi, Bruno Ciari, Movimento di cooperazione educativa",2,2,5,A1.8
+D3.4,D,Gianni Rodari: fantasia come diritto,2,2,6,D3.3
+D3.5,D,Loris Malaguzzi e Reggio Emilia: cento linguaggi,2,2,6,D3.3
+D3.6,D,Danilo Dolci: maieutica reciproca,2,2,4,C1.6
+D3.7,D,Aldo Capitini: educazione e nonviolenza,2,2,5,D3.6
+D3.8,D,Alberto Manzi: scuola in televisione,2,2,15,D1.12
+D3.9,D,Capovolgere l'istituzione: Fernand Oury e la pedagogia istituzionale,2,3,5,A1.8
+D3.10,D,1968 e scuola: autorità in discussione,2,2,4,D3.2
+D3.11,D,Bruner e Woods Hole: insegnare la struttura delle discipline,2,3,7,D2.16
+D3.12,D,"Descolarizzazione: Illich, Goodman, Holt",2,3,4,A1.9
+D3.13,D,Bell hooks: insegnare a trasgredire,2,2,4,D3.1
+E1.1,E,"Prima dell'Unità: scuole di Stato, Chiesa, Comuni",2,2,14,C3.11
+E1.2,E,Legge Casati (1859) e legge Coppino (1877),2,2,15,A2.1 E1.1
+E1.3,E,Analfabetismo: contare chi non sa leggere,2,2,16,E1.2
+E1.4,E,Maestre e maestri dell'Ottocento,2,2,16,E1.2
+E1.5,E,Cuore e Pinocchio: libri per fare gli italiani,2,2,16,E1.2
+E1.6,E,Legge Daneo-Credaro: la scuola elementare passa allo Stato (1911),2,2,16,E1.2
+E1.7,E,Gentile: la riforma del 1923 e l'idea di scuola,2,2,17,E1.6
+E1.8,E,"Scuola fascista: libro unico, Balilla, Carta della scuola",2,2,18,E1.7
+E1.9,E,Leggi razziali a scuola (1938),2,2,19,E1.8
+E1.10,E,Lombardo Radice: la scuola serena,2,2,18,E1.7
+E2.1,E,"Scuola nella Costituzione: articoli 9, 33, 34",1,1,2,A1.2
+E2.2,E,Avviamento professionale e scuola divisa,2,2,18,E1.7
+E2.3,E,Scuola media unica (1962),2,2,19,A2.1 E2.2
+E2.4,E,Scuola materna statale (1968) e asili nido (1971),2,2,20,E2.3
+E2.5,E,Tempo pieno (1971),2,2,20,E2.3
+E2.6,E,Decreti delegati (1974): la scuola partecipata,2,2,20,E2.3
+E2.7,E,150 ore: lavoratori sui banchi,2,2,21,E2.6
+E2.8,E,Legge 517 (1977): fine delle classi differenziali,2,2,20,E2.3 A2.6
+E2.9,E,Programmi del 1979 e del 1985,2,2,21,E2.8
+E2.10,E,Autonomia scolastica (1997-1999),2,2,22,E2.9
+E2.11,E,"Berlinguer, Moratti, Gelmini, la ""Buona scuola"": vent'anni di riforme",2,2,23,E2.10
+E2.12,E,Scuola e pandemia: didattica a distanza,2,2,24,E2.11
+E2.13,E,"Dal 2023: tutor, istituti tecnici riformati, voto di condotta, nuova maturità",2,2,24,E2.11
+F1.1,F,Educabilità: chiunque può imparare?,2,2,1,A1.1
+F1.2,F,"Bildung: formarsi, non solo essere formati",2,3,16,D1.4
+F1.3,F,Autorità e libertà,2,2,1,A1.1
+F1.4,F,Fini dell'educazione: chi li decide?,2,2,2,A1.2
+F1.5,F,Relazione educativa: asimmetria e reciprocità,2,2,2,F1.3
+F1.6,F,Cura educativa,2,2,3,F1.5
+F1.7,F,Esperienza: quando educa e quando no,2,2,5,A1.5
+F1.8,F,Autonomia: un fine che non si può imporre,2,3,2,F1.3
+F1.9,F,"Indottrinamento, condizionamento, educazione: tre confini",2,3,3,F1.8
+F1.10,F,Tatto pedagogico,3,3,16,F1.5 D1.3
+F1.11,F,"Regole, premi, punizioni: argomenti pro e contro",2,2,2,F1.3
+F1.12,F,Errore: da colpa a informazione,1,2,1,A1.1
+F1.13,F,Creatività come fine educativo,2,2,3,F1.4
+F1.14,F,"Talento, merito, uguaglianza di opportunità",2,2,3,F1.4
+F1.15,F,Diritto all'educazione e diritti dell'infanzia,1,2,2,A1.2
+F2.1,F,Pragmatismo pedagogico,2,3,5,A1.5
+F2.2,F,Attualismo e idealismo in pedagogia,3,3,18,E1.7
+F2.3,F,"Personalismo: Mounier, Maritain",2,3,7,D2.16
+F2.4,F,Marxismo pedagogico: Gramsci e la scuola unitaria,2,3,18,D1.9
+F2.5,F,"Problematicismo: Banfi, Bertin",3,3,6,F2.1
+F2.6,F,Fenomenologia dell'educazione,3,3,3,F1.5
+F2.7,F,Ermeneutica: educare come interpretare,3,3,4,F2.6
+F2.8,F,"Pedagogia critica: Freire, Giroux, McLaren",3,3,4,D3.1
+F2.9,F,"Psicoanalisi ed educazione: Anna Freud, Bettelheim, Winnicott",2,3,3,F1.5
+F2.10,F,Riproduzione sociale: Bourdieu e Passeron,2,3,3,A1.12
+F2.11,F,Foucault a scuola: disciplina e sguardo,3,3,3,A1.12
+F2.12,F,Massa e la clinica della formazione,3,3,4,F2.6 F2.11
+F2.13,F,"Pedagogia delle capacità: Sen, Nussbaum",2,3,4,F1.14
+F2.14,F,"Biesta: qualificare, socializzare, soggettivare",3,3,3,F1.4
+F2.15,F,Rancière: il maestro ignorante,3,3,4,F1.14
+F2.16,F,Pedagogia postumana e nuovi materialismi,3,4,4,F2.11
+F2.17,F,"Complessità: Morin, una testa ben fatta",2,3,12,C3.7
+F2.18,F,Neuroscienze ed educazione: promesse e ponti lunghi,3,3,2,A1.10
+G1.1,G,Apprendere: definizioni e modelli,2,2,1,A1.1
+G1.2,G,Comportamentismo e istruzione programmata,2,2,2,G1.1
+G1.3,G,Cognitivismo: la mente che elabora,2,2,2,G1.1
+G1.4,G,Costruttivismo: conoscere è costruire,2,2,2,G1.1
+G1.5,G,Vygotskij: zona di sviluppo prossimale,2,2,3,G1.4
+G1.6,G,Bruner: scaffolding e spirale,2,2,8,G1.5 D3.11
+G1.7,G,Ausubel: apprendimento significativo e mappe concettuali,2,2,3,G1.3
+G1.8,G,Costruzionismo: Papert e il pensare con le cose,2,2,3,G1.4
+G1.9,G,Apprendimento situato e comunità di pratica,2,3,4,G1.5
+G1.10,G,Apprendistato cognitivo,2,3,5,G1.9
+G1.11,G,"Teoria dell'attività: Leont'ev, Engeström",3,3,4,G1.5
+G1.12,G,Apprendimento esperienziale: Kolb e le critiche,2,2,6,F1.7
+G1.13,G,Apprendimento trasformativo: Mezirow,2,3,6,F1.7
+G1.14,G,Corpo e conoscenza: imparare con i gesti,2,3,2,G1.1
+G1.15,G,Connettivismo: imparare in rete,2,3,5,G1.9
+G1.16,G,Epistemologie ingenue: che cosa pensa chi impara del sapere,3,3,3,G1.4
+G2.1,G,Carico cognitivo: principi per presentare informazioni,2,3,0,
+G2.2,G,Apprendimento multimediale: principi di Mayer,2,3,1,G2.1
+G2.3,G,Condizioni dell'apprendimento: Gagné,2,3,3,G1.3
+G2.4,G,Mastery learning: Bloom e Carroll,2,3,3,G1.3
+G2.5,G,Istruzione esplicita: Rosenshine,2,3,0,
+G2.6,G,"Scoperta, indagine e quantità di guida",2,3,1,G2.5
+G2.7,G,Quanto pesano le conoscenze sul capire: Hirsch e Willingham,2,3,0,
+G2.8,G,Teoria dell'interesse: Hidi e Renninger,2,3,2,G1.1
+G2.9,G,Differenziare: Tomlinson e la discussione sugli effetti,2,3,2,G1.1
+G2.10,G,Profili e stili: perché non bastano,2,2,0,
+H1.1,H,"Che cos'è la didattica: arte, tecnica, scienza",2,2,1,A1.1
+H1.2,H,"Triangolo didattico: chi insegna, chi impara, sapere",2,2,2,H1.1
+H1.3,H,Trasposizione didattica: dal sapere degli esperti al sapere di scuola,2,3,3,H1.2
+H1.4,H,Contratto didattico: attese non dette,2,3,3,H1.2
+H1.5,H,"Mediatori didattici: attivi, iconici, analogici, simbolici",2,2,3,H1.2
+H1.6,H,Didattica generale e didattiche disciplinari,2,2,2,H1.1
+H1.7,H,Tradizione tedesca della Didaktik: Klafki,3,3,17,H1.6 F1.2
+H1.8,H,Azione congiunta e tradizione francese,3,3,4,H1.4
+H2.1,H,"Curricolo, programma, piano di studi: differenze",2,2,3,A2.4
+H2.2,H,Tyler: quattro domande per un curricolo,2,2,4,H2.1
+H2.3,H,Tassonomia di Bloom e revisione di Anderson e Krathwohl,2,2,4,H2.1
+H2.4,H,"Altre tassonomie: SOLO, Marzano, Fink",2,3,5,H2.3
+H2.5,H,Progettare a ritroso (Wiggins e McTighe),2,3,5,H2.2
+H2.6,H,"Curricolo a spirale, verticale, per nuclei fondanti",2,2,4,H2.1
+H2.7,H,Competenze chiave europee,2,2,4,A2.5
+H2.8,H,"Unità didattiche, unità di apprendimento, moduli",2,2,4,H2.1
+H2.9,H,"Interdisciplinarità, multidisciplinarità, transdisciplinarità",2,3,4,H2.1
+H2.10,H,Sapere potente: Michael Young,3,3,4,H2.1
+H2.11,H,"Chi scrive i curricoli: politica, saperi, identità",2,3,4,H2.1
+H2.12,H,Propedeuticità e mappe di conoscenza: ordinare ciò che si impara,2,2,4,H2.1
+H3.1,H,Ambiente di apprendimento,2,2,2,H1.1
+H3.2,H,"Architettura scolastica: aula, corridoio, scuola aperta",2,2,3,H3.1
+H3.3,H,"Arredi, luce, rumore, aria",2,2,3,H3.1
+H3.4,H,"Tempo scuola: orari, pause, calendario",2,2,3,H3.1
+H3.5,H,Scuola all'aperto e educazione in natura,2,2,3,H3.1
+H3.6,H,Numero di alunni per classe,2,3,3,H3.1
+H3.7,H,Classi miste per età e pluriclassi,2,2,3,H3.1
+H3.8,H,Biblioteche scolastiche,2,2,3,H3.1
+I1.1,I,"Metodo, strategia, tecnica, formato: mettere ordine",2,2,2,H1.1
+I1.2,I,"Lezione frontale: storia, difetti, pregi",2,2,10,I1.1 C2.7
+I1.3,I,Domanda e dialogo in classe,2,2,4,I1.1 C1.6
+I1.4,I,Dimostrazione ed esempio svolto,2,2,3,I1.1
+I1.5,I,Apprendimento cooperativo: modelli e condizioni,2,3,3,I1.1
+I1.6,I,Tutorato: a uno a uno e tra pari,2,2,4,I1.5
+I1.7,I,Apprendimento basato su problemi,2,3,3,I1.1 G1.4
+I1.8,I,Apprendimento basato su progetti,2,2,6,D2.5
+I1.9,I,Apprendimento per indagine,2,2,4,I1.7
+I1.10,I,Studio di caso,2,2,3,I1.1
+I1.11,I,Simulazione e gioco di ruolo,2,2,3,I1.1
+I1.12,I,Gioco serio e ludicizzazione,2,2,3,I1.1
+I1.13,I,Classe capovolta,2,3,11,I1.2
+I1.14,I,Dibattito come metodo,2,2,5,I1.3
+I1.15,I,Didattica laboratoriale,2,2,6,I1.1 D2.4
+I1.16,I,Insegnamento reciproco: Palincsar e Brown,2,3,5,I1.3
+I1.17,I,Scrivere per imparare,2,2,3,I1.1
+I1.18,I,Sapere di esperti e sapere di studenti: spiegare senza saltare passi,2,3,3,I1.1
+I2.1,I,Gestione della classe come campo di ricerca,2,2,2,F1.3
+I2.2,I,Dividere per livello dentro la classe,2,3,4,I1.5
+I2.3,I,Compiti a casa: che cosa se ne sa,2,2,3,I1.1
+I2.4,I,"Lentezza, attesa, ripetizione",2,2,5,I1.3
+I2.5,I,Routine e rituali scolastici,2,2,3,I2.1
+I2.6,I,Convivenza e disciplina: dai castighi alle pratiche riparative,2,2,3,F1.11
+I2.7,I,"Silenzio in classe: imposto, condiviso, cercato",2,2,4,I2.5
+I2.8,I,Bocciare: effetti sul percorso di chi ripete,2,3,3,J1.1
+J1.1,J,"Valutare, misurare, giudicare",2,2,2,H1.1
+J1.2,J,"Valutazione diagnostica, formativa, sommativa",2,2,3,J1.1
+J1.3,J,Valutazione per l'apprendimento: Black e Wiliam,2,3,4,J1.2
+J1.4,J,Validità e attendibilità di una prova,2,3,3,J1.1
+J1.5,J,Docimologia: nascita di una disciplina,2,2,3,J1.1
+J1.6,J,"Effetto alone, contrasto, severità: errori di chi valuta",2,2,4,J1.5
+J1.7,J,"Norma, criterio, progresso: rispetto a che cosa si valuta",2,2,3,J1.1
+J1.8,J,Valutazione autentica e prove di prestazione,2,3,4,J1.2
+J1.9,J,Autovalutazione e valutazione tra pari,2,2,4,J1.2
+J1.10,J,"Voto numerico, lettera, giudizio, nessun voto: confronto",2,2,4,J1.7
+J1.11,J,Feedback: quali tipi contano di più,2,3,4,J1.2
+J2.1,J,Prove oggettive: costruire un quesito,2,2,4,J1.4
+J2.2,J,Interrogazione orale: storia di un'abitudine italiana,2,2,3,J1.1
+J2.3,J,Rubriche: criteri e livelli,2,2,4,J1.7
+J2.4,J,Portfolio,2,2,5,J1.8
+J2.5,J,Prove nazionali INVALSI: che cosa misurano,2,2,4,J1.4
+J2.6,J,"Indagini internazionali: PISA, TIMSS, PIRLS",2,3,4,J1.4
+J2.7,J,Teoria della risposta all'item: come nasce un punteggio PISA,4,4,5,J2.6
+J2.8,J,Insegnare per il test: effetti indesiderati,2,3,5,J2.5
+J2.9,J,Valore aggiunto di una scuola,3,3,5,J2.5
+J2.10,J,Esami finali: che cosa certificano,2,2,4,J1.2
+J2.11,J,"Certificare competenze, badge, crediti",2,2,5,J2.10
+J2.12,J,Copiare e plagio,2,2,3,J1.1
+J2.13,J,Valutare quando esiste l'IA generativa,2,3,4,J2.12
+K1.1,K,"Lavagna, libro, quaderno: tecnologie che non sembrano tali",2,2,4,H1.5
+K1.2,K,Macchine per insegnare: Pressey e Skinner,2,2,3,G1.2
+K1.3,K,"Radio, televisione, università a distanza",2,2,16,D3.8
+K1.4,K,Dibattito Clark-Kozma: conta il mezzo o il metodo?,3,3,17,K1.3
+K1.5,K,"TPACK: sapere tecnologico, didattico, disciplinare",2,3,3,H1.2
+K1.6,K,Modelli di integrazione: SAMR e critiche,2,2,4,K1.5
+K1.7,K,"Piattaforme, registri, corsi aperti (MOOC)",2,2,17,K1.3
+K1.8,K,Risorse educative aperte,2,2,18,K1.7
+K1.9,K,Sistemi tutoriali intelligenti,3,3,4,K1.2
+K1.10,K,Dati e learning analytics: promesse e rischi,3,3,18,K1.7
+K1.11,K,Realtà virtuale e aumentata per imparare,2,2,4,K1.5
+K1.12,K,Vietare i telefoni a scuola: effetti misurati,2,2,5,K1.6
+K1.13,K,IA generativa ed educazione: posizioni in campo,3,3,5,K1.9
+K1.14,K,Quadri UNESCO e linee guida sull'IA a scuola,3,3,6,K1.13
+K1.15,K,"Divari digitali: accesso, uso, benefici",2,2,18,K1.7
+K2.1,K,Media education: dalla difesa alla competenza,2,2,5,K1.1
+K2.2,K,"Buckingham: produzione, linguaggi, rappresentazione, pubblico",2,3,6,K2.1
+K2.3,K,Leggere le immagini,2,2,6,K2.1
+K2.4,K,Verificare fonti: lettura laterale,2,2,6,K2.1
+K2.5,K,Cittadinanza digitale: un concetto e i suoi usi,2,2,6,K2.1
+K2.6,K,Cinema a scuola,2,2,6,K2.1
+L1.1,L,"Immagini di bambino: vaso, seme, competente",2,2,13,C3.13
+L1.2,L,Nido e sistema integrato 0-6,2,2,21,E2.4
+L1.3,L,Scuola dell'infanzia: campi di esperienza,2,2,21,E2.4
+L1.4,L,Ambientamento e distacco,2,2,22,L1.2
+L1.5,L,Gioco: teorie pedagogiche,2,2,16,D1.2
+L1.6,L,Atelier e linguaggi espressivi,2,2,7,D3.5
+L1.7,L,Documentare: osservare per capire,2,2,7,D3.5
+L1.8,L,Movimento libero: Emmi Pikler,2,2,23,L1.4
+L1.9,L,Asilo nel bosco e gioco rischioso,2,2,17,L1.5 H3.5
+L1.10,L,Educazione prescolastica: effetti a lungo termine,2,3,22,L1.2
+L1.11,L,Leggere ad alta voce ai più piccoli,2,2,14,L1.1
+L1.12,L,Montessori: che cosa dicono le verifiche,2,3,16,D2.9
+L2.1,L,Primo giorno e passaggi tra ordini di scuola,1,2,1,A2.2
+L2.2,L,Preadolescenza e scuola media,2,2,20,E2.3
+L2.3,L,Anticipare o rimandare: età di ingresso,2,2,2,L2.1
+L2.4,L,Letteratura per l'infanzia: storia e critica,2,2,17,E1.5
+L2.5,L,Albo illustrato,2,2,18,L2.4
+L2.6,L,Educare alla lettura: piacere e dovere,2,2,18,L2.4
+M1.1,M,Pedagogia dell'adolescenza,2,2,21,L2.2
+M1.2,M,"Orientamento: informare, formare, accompagnare",2,2,22,M1.1
+M1.3,M,"Scegliere la scuola superiore: famiglia, voti, territorio",2,2,23,M1.2
+M1.4,M,"Scuola e lavoro: alternanza, PCTO, formazione scuola-lavoro",2,2,23,M1.2
+M1.5,M,Sistema duale: il modello tedesco,2,2,24,M1.4
+M1.6,M,"Occupazioni, assemblee, rappresentanza degli studenti",2,2,21,E2.6
+M1.7,M,Affettività e corpo: educare senza imbarazzo,2,2,22,M1.1
+M1.8,M,Ritiro scolastico e ansia da scuola,2,2,22,M1.1
+M2.1,M,Educazione permanente,2,2,2,A1.11
+M2.2,M,Andragogia: Knowles e le critiche,2,2,3,M2.1
+M2.3,M,Alfabetizzare adulti,2,2,4,M2.1 D3.1
+M2.4,M,Università popolari e biblioteche circolanti,2,2,3,M2.1
+M2.5,M,CPIA: scuola per adulti in Italia,2,2,5,M2.3
+M2.6,M,Imparare sul lavoro: Schön e il professionista riflessivo,2,3,5,G1.9
+M2.7,M,Educazione degli anziani: università della terza età,2,2,3,M2.1
+M2.8,M,Autobiografia come cura di sé: Demetrio,2,2,3,M2.1
+M2.9,M,Didattica universitaria,2,3,9,C2.6
+M2.10,M,Dottorato: imparare a fare ricerca,3,3,10,M2.9
+M2.11,M,Homeschooling e unschooling,2,2,5,D3.12
+N1.1,N,Pedagogia speciale: nascita e oggetto,2,2,15,D1.7
+N1.2,N,Integrazione e inclusione: non sono sinonimi,2,2,3,A2.6
+N1.3,N,ICF: funzionamento e contesto,2,2,4,N1.2
+N1.4,N,"Studi sulla disabilità: modello medico, sociale, dei diritti",2,3,5,N1.3
+N1.5,N,"Italia, un caso unico: classi comuni per tutti",2,2,21,E2.8
+N1.6,N,Inclusione: effetti su chi ha bisogni speciali e sui compagni,3,3,22,N1.5
+N1.7,N,Insegnante di sostegno: storia e formazione,2,2,22,N1.5
+N1.8,N,Piano educativo e progetto di vita (d.lgs. 62/2024),2,2,5,A2.7 N1.3
+N1.9,N,Bisogni educativi speciali: categoria utile o etichetta?,2,2,4,N1.2
+N1.10,N,Disturbi specifici dell'apprendimento: legge 170/2010,2,2,5,N1.9
+N1.11,N,"Sordità: oralismo, lingua dei segni, bilinguismo",2,2,16,N1.1
+N1.12,N,Cecità: Braille e strumenti,2,2,16,N1.1
+N1.13,N,Autismo: approcci educativi a confronto,2,3,16,N1.1
+N1.14,N,"Plusdotazione: accelerare, arricchire, raggruppare",2,2,5,N1.9
+N1.15,N,Accomodamento ragionevole e progettazione universale,2,2,7,N1.4 A2.8
+N1.16,N,Tecnologie assistive,2,2,8,N1.15
+N2.1,N,Pedagogia interculturale,2,2,1,A1.1
+N2.2,N,Seconde generazioni a scuola,2,2,2,N2.1
+N2.3,N,Italiano come seconda lingua: accoglienza e tempi,2,2,3,N2.2
+N2.4,N,Rom e sinti: una storia di esclusione scolastica,2,2,2,N2.1
+N2.5,N,Educazione antirazzista,2,2,2,N2.1
+N2.6,N,Decolonizzare i saperi scolastici,3,3,12,N2.1 C3.14
+N2.7,N,Differenze di genere negli apprendimenti,2,2,16,D1.13
+N2.8,N,Classi separate per sesso o miste: effetti,2,3,17,N2.7
+N2.9,N,Libri di testo e stereotipi,2,2,17,N2.7
+N2.10,N,Femminismi e pedagogia della differenza,2,3,5,D3.13
+O1.1,O,Pedagogia della famiglia,2,2,2,A1.11
+O1.2,O,"Autorevolezza, permissività, controllo: usi e abusi degli stili",2,2,3,O1.1
+O1.3,O,"Punizioni corporali: diffusione, leggi, effetti",2,2,3,F1.11
+O1.4,O,Scuola e famiglia: alleanza e conflitto,2,2,3,O1.1
+O1.5,O,Pedagogia sociale: Natorp e dopo,2,3,2,A1.11
+O1.6,O,Educatore socio-pedagogico e pedagogista: due professioni,2,2,3,O1.5
+O1.7,O,Educativa di strada e centri giovanili,2,2,3,O1.5
+O1.8,O,Comunità per minori e affido,2,2,3,O1.5
+O1.9,O,Povertà educativa,2,2,3,O1.5
+O1.10,O,Patti educativi di comunità,2,2,4,O1.9
+O1.11,O,Scoutismo: Baden-Powell e la vita di pattuglia,1,2,2,A1.11
+O1.12,O,Sport come educazione,1,2,2,A1.11
+O1.13,O,"Musei, teatro, biblioteche come luoghi educativi",1,2,2,A1.11
+O1.14,O,Educare in carcere,2,2,3,O1.5
+O1.15,O,Scuola in ospedale,2,2,3,O1.5
+O1.16,O,Educazione popolare in America Latina,2,2,4,D3.1
+P1.1,P,"Insegnare: vocazione, mestiere, professione",1,2,1,A1.1
+P1.2,P,Conoscenza pedagogica del contenuto: Shulman,2,3,4,H1.3
+P1.3,P,Che cosa pensano gli insegnanti: credenze e pratiche,3,3,5,P1.2
+P1.4,P,Schön in classe: riflettere durante l'azione,2,3,6,M2.6
+P1.5,P,Quanto conta l'insegnante per gli apprendimenti,2,3,2,P1.1
+P1.6,P,Formazione iniziale: modelli in Europa,2,2,2,P1.1
+P1.7,P,"Diventare insegnanti in Italia: concorsi, abilitazioni, percorsi",2,2,3,P1.6
+P1.8,P,Formazione in servizio: quando cambia la pratica,2,3,3,P1.6
+P1.9,P,Lesson study: osservare insieme una lezione,2,2,7,P1.4
+P1.10,P,Collaborazione tra colleghi e comunità professionali,2,2,8,P1.9
+P1.11,P,Carriera e retribuzione legata al merito,2,3,3,P1.5
+P1.12,P,Femminilizzazione dell'insegnamento,2,2,17,E1.4
+P1.13,P,Autorità dell'insegnante oggi,2,2,2,F1.3
+P1.14,P,Etica professionale di chi insegna,2,2,2,P1.1
+P1.15,P,"Neutralità, imparzialità, impegno: posizioni a confronto",2,3,4,F1.9 P1.14
+P1.16,P,"Chi si è, quando si insegna: Parker Palmer",2,2,2,P1.1
+P1.17,P,Fatica e burnout di chi insegna,2,2,2,P1.1
+P1.18,P,Dirigere una scuola: leadership educativa,2,3,9,P1.10
+Q1.1,Q,Educazione comparata: nascita e metodi,2,3,2,A1.2
+Q1.2,Q,Classificare i sistemi: ISCED,2,2,3,Q1.1
+Q1.3,Q,Finlandia: mito e realtà,2,2,5,Q1.1 J2.6
+Q1.4,Q,Asia orientale: risultati e pressione,2,2,5,Q1.1 J2.6
+Q1.5,Q,Stati Uniti: scuole charter e voucher,2,2,3,Q1.1
+Q1.6,Q,"Francia, Germania, Regno Unito: tre architetture",2,2,3,Q1.1
+Q1.7,Q,Scuola nei paesi a basso reddito,2,2,3,Q1.1
+Q1.8,Q,Prestito di politiche: copiare un sistema funziona?,3,3,6,Q1.3
+Q1.9,Q,"OCSE, UNESCO, Banca mondiale: chi orienta le politiche",2,3,3,Q1.1
+Q1.10,Q,Spazio europeo dell'istruzione ed Erasmus,2,2,3,Q1.1
+Q2.1,Q,"Uguaglianza di accesso, di trattamento, di risultati",2,2,4,F1.14
+Q2.2,Q,Rapporto Coleman e la domanda che ha aperto,2,3,5,Q2.1
+Q2.3,Q,Origine sociale e risultati scolastici,2,2,5,Q2.1
+Q2.4,Q,Separare presto in indirizzi diversi: effetti,3,3,6,Q2.3
+Q2.5,Q,Spendere di più per la scuola serve?,3,3,6,Q2.2
+Q2.6,Q,Segregazione tra scuole e tra classi,2,3,6,Q2.3
+Q2.7,Q,Divari territoriali in Italia,2,2,6,Q2.3 J2.5
+Q2.8,Q,Abbandono e dispersione implicita,2,2,2,A2.9
+Q2.9,Q,"Scuola pubblica, paritaria, privata",2,2,3,E2.1
+Q2.10,Q,Istruzione e crescita economica,2,3,5,Q2.1
+Q2.11,Q,Pandemia e perdita di apprendimento,2,3,25,E2.12
+Q2.12,Q,Ripetizioni e scuola ombra,2,2,6,Q2.3
+Q2.13,Q,"Mense, trasporti, libri: costi invisibili",2,2,5,Q2.1
+Q3.1,Q,Primo ciclo e Indicazioni nazionali 2025,2,2,3,A2.4
+Q3.2,Q,"Licei, tecnici, professionali, IeFP: mappa degli indirizzi",1,2,1,A2.2
+Q3.3,Q,"Piano triennale, autovalutazione, piano di miglioramento",2,3,2,A2.3
+Q3.4,Q,"Contratto, orario, ruoli del personale",2,2,2,A2.3
+Q3.5,Q,"Educazione civica: legge 92/2019, temi, linee guida",2,2,3,A2.4
+Q3.6,Q,Religione cattolica e attività alternativa,2,2,1,A2.2
+Q3.7,Q,Maturità: dal 1923 alla riforma del 2025,2,2,18,E1.7 J2.10
+Q3.8,Q,Statuto degli studenti e sanzioni,2,2,2,A2.3
+Q3.9,Q,Organi collegiali: storia e crisi della partecipazione,2,2,21,E2.6
+R1.1,R,"Nascita della pedagogia sperimentale: Binet, Lay, Meumann",2,3,17,D1.8
+R1.2,R,"Domanda, ipotesi, disegno di ricerca in educazione",2,2,18,R1.1
+R1.3,R,"Esperimenti in classe: classi intere, non singoli alunni",3,3,19,R1.2
+R1.4,R,Quasi esperimenti: confrontare senza sorteggio,3,3,19,R1.2
+R1.5,R,Osservazione sistematica in classe,2,3,19,R1.2
+R1.6,R,Etnografia della scuola,2,3,19,R1.2
+R1.7,R,Intervista e ricerca narrativa,2,3,19,R1.2
+R1.8,R,"Ricerca-azione: Lewin, Stenhouse, Elliott",2,3,19,R1.2
+R1.9,R,Ricerca basata sulla progettazione,3,3,20,R1.8
+R1.10,R,Studi longitudinali,3,3,20,R1.4
+R1.11,R,Etica della ricerca con minori,2,2,19,R1.2
+R2.1,R,"Dimensione dell'effetto: che cosa vuol dire 0,40",3,3,20,R1.3
+R2.2,R,Hattie e Visible Learning: usi e critiche,3,3,21,R2.1
+R2.3,R,Istruzione basata su prove: argomenti pro e contro,3,3,21,R2.1
+R2.4,R,"Cartwright: ha funzionato là, funzionerà qui?",3,3,22,R2.3
+R2.5,R,"Centri che riassumono le prove: EEF, What Works Clearinghouse, Campbell",3,3,22,R2.3
+R2.6,R,Replicare in educazione: quante volte si fa,3,3,22,R2.3
+R2.7,R,Come nasce una moda pedagogica,3,3,22,R2.3
+R2.8,R,Piramide dell'apprendimento: numeri inventati,2,2,1,G2.10
+R2.9,R,Dalla ricerca alla classe: perché è un passaggio difficile,3,3,22,R2.3
+S1.1,S,"Leggere: metodi sintetici, analitici, globale",2,2,3,H1.6
+S1.2,S,Fonica sistematica: che cosa dicono gli studi,2,3,4,S1.1
+S1.3,S,Comprensione del testo: strategie e conoscenze,2,2,4,S1.1 G2.7
+S1.4,S,"Scrittura: processo, revisione, generi",2,2,4,S1.1
+S1.5,S,Insegnare grammatica: serve a scrivere meglio?,2,3,5,S1.4
+S1.6,S,Grammatica valenziale a scuola: storia di una proposta,2,3,6,S1.5
+S1.7,S,Dieci tesi per l'educazione linguistica democratica,2,2,6,D3.3
+S1.8,S,Parlare e ascoltare come abilità da insegnare,2,2,4,S1.1
+S1.9,S,Leggere e scrivere in ogni materia,2,2,5,S1.3
+S1.10,S,Scrivere a mano e alla tastiera,2,2,5,S1.4
+S2.1,S,Metodo grammatica e traduzione,2,2,3,H1.6
+S2.2,S,Metodo diretto e audio-orale,2,2,4,S2.1
+S2.3,S,Approccio comunicativo,2,2,5,S2.2
+S2.4,S,"Compiti, progetti, CLIL",2,2,6,S2.3
+S2.6,S,Traduzione e lingua madre: ritorno discusso,2,3,6,S2.3
+S2.7,S,Certificazioni linguistiche,2,2,6,S2.3
+S2.8,S,Lingue lontane: insegnare scritture non alfabetiche,2,3,6,S2.3
+S3.1,S,Perché leggere letteratura a scuola,2,2,3,H1.6
+S3.2,S,"Storia letteraria, generi, temi: tre impianti",2,2,4,S3.1
+S3.3,S,Canone scolastico,2,2,5,S3.2
+S3.4,S,Latino: metodo tradizionale e metodo natura,2,2,4,S2.1
+S3.5,S,A che cosa serve la versione?,2,2,5,S3.4
+S3.6,S,Latino per tutti o per pochi: il dibattito sociale,2,2,20,S3.4 E2.3
+T1.1,T,Didattica della matematica: Brousseau e le situazioni,3,3,4,H1.4
+T1.2,T,Matematica realistica: Freudenthal,2,3,3,H1.6
+T1.3,T,Van Hiele: livelli del pensiero geometrico,2,3,3,H1.6
+T1.4,T,Emma Castelnuovo: geometria con le mani,2,2,3,H1.6
+T1.5,T,Matematica moderna: insiemi a scuola e retromarcia,2,2,4,T1.2
+T1.6,T,Problem solving: Pólya e dopo,2,2,4,T1.2
+T1.7,T,Errori tipici e misconcezioni in matematica,2,2,4,T1.2
+T1.8,T,Argomentare e dimostrare: continuità o rottura,3,3,5,T1.6
+T1.9,T,Registri semiotici: Duval,3,3,5,T1.1
+T1.10,T,"Calcolatrici, fogli, geometria dinamica",2,2,4,T1.2
+T2.1,T,Idee ingenue in fisica e biologia,2,2,3,H1.6
+T2.2,T,Cambiamento concettuale,3,3,4,T2.1
+T2.3,T,Laboratorio: ricetta o indagine,2,2,5,I1.9
+T2.4,T,Natura della scienza: insegnare come si sa,2,3,4,T2.1
+T2.5,T,Educazione scientifica e cittadinanza: temi controversi,2,2,5,T2.4
+T2.6,T,STEM e STEAM: sigle e sostanza,2,2,5,H2.9
+T3.1,T,"Informatica a scuola: disciplina, strumento, competenza",2,2,3,H1.6
+T3.2,T,"Pensiero computazionale: concetti, pratiche, prospettive",2,2,4,T3.1
+T3.3,T,Informatica senza computer,2,2,4,T3.1
+T3.4,T,Blocchi e testo: passare da un linguaggio all'altro,2,2,4,T3.1
+T3.5,T,"Misconcezioni su variabili, cicli, ricorsione",2,3,4,T3.1
+T3.6,T,Macchina nozionale e tracciamento,3,3,5,T3.5
+T3.7,T,Leggere il codice prima di scriverlo; problemi di Parsons,2,3,5,T3.5
+T3.8,T,Curricoli di informatica nel mondo,2,3,4,T3.1 Q1.1
+T3.9,T,Idee ingenue sull'intelligenza artificiale,2,2,4,T3.1
+T3.10,T,Programmare con l'IA: che cosa resta da imparare,3,3,6,T3.7 K1.13
+U1.1,U,A che cosa serve insegnare storia,2,2,3,H1.6
+U1.2,U,Pensare storicamente: Wineburg,2,3,4,U1.1
+U1.3,U,Laboratorio di storia: lavorare sui documenti,2,2,5,U1.2
+U1.4,U,Memoria della Shoah a scuola,2,2,4,U1.1
+U1.5,U,"Storia nazionale, europea, mondiale",2,2,4,U1.1
+U1.6,U,Didattica della geografia,2,2,3,H1.6
+U1.7,U,Insegnare diritto ed economia,2,2,3,H1.6
+U2.1,U,Insegnare filosofia: per storia o per problemi,2,2,3,H1.6
+U2.2,U,Filosofia con i bambini: Lipman,2,2,4,U2.1
+U2.3,U,Discutere di filosofia: effetti misurati,3,3,5,U2.2
+U2.4,U,Insegnare l'argomentazione e la logica,2,2,4,U2.1
+U2.5,U,Studiare le religioni a scuola: modelli europei,2,2,3,H1.6
+U3.1,U,"Educazione artistica: tecnica, espressione, cittadinanza",2,2,3,H1.6
+U3.2,U,Lowenfeld e il disegno infantile,2,2,4,U3.1
+U3.3,U,"Kodály, Orff, Dalcroze, Suzuki: quattro strade per la musica",2,2,3,H1.6
+U3.4,U,La musica rende più intelligenti?,2,3,4,U3.3
+U3.5,U,Teatro a scuola,2,2,4,U3.1
+U3.6,U,Educazione motoria: dalla ginnastica al benessere,2,2,3,H1.6
+U3.7,U,Didattica delle materie tecniche e pratiche,2,2,7,I1.15
+V1.1,V,Educazione alla cittadinanza: tre modelli,2,2,3,F1.4
+V1.2,V,"Democrazia vissuta: consigli, assemblee, regole decise insieme",2,2,5,A1.5
+V1.3,V,Educazione ai diritti umani,2,2,4,V1.1
+V1.4,V,Educazione alla pace e gestione dei conflitti,2,2,6,D3.7
+V1.5,V,Educazione ambientale,2,2,4,H3.5
+V1.6,V,Agenda 2030 ed educazione alla sostenibilità: sostegno e critiche,2,2,5,V1.5
+V1.7,V,Eco-ansia e speranza: educare al futuro,2,2,6,V1.6
+V1.8,V,Discutere temi controversi,2,2,4,F1.9
+V1.9,V,Educazione economica e finanziaria,2,2,4,V1.1
+V1.10,V,Service learning,2,2,4,V1.1
+V2.1,V,"Educazione morale: valori insegnati, chiariti, discussi",2,2,4,F1.9
+V2.2,V,Educazione del carattere,2,3,5,V2.1
+V2.3,V,Competenze socio-emotive: un campo e i suoi critici,2,3,5,V2.1
+V2.4,V,Educazione alla salute,1,2,2,A1.11
+V2.5,V,Educazione affettiva e sessuale: modelli europei,2,2,3,V2.4
+V2.6,V,Prevenzione delle dipendenze: programmi che funzionano e no,2,3,3,V2.4
+V2.7,V,Pedagogia contemplativa: attenzione e interiorità,2,3,17,F1.2
+V2.8,V,Spiritualità ed educazione,2,3,18,V2.7
+V2.9,V,Educare alla morte e al lutto,2,2,3,V2.4
+V2.10,V,Educazione al rischio,2,2,18,L1.9
+W1.1,W,Sapere o saper fare: conoscenze e competenze,3,3,5,A2.5 H2.10
+W1.2,W,Tradizionali e progressisti: una contrapposizione da smontare,2,2,7,D2.16 G2.6
+W1.3,W,"Personalizzare: promessa, mercato, diritto",3,3,19,G2.9 K1.10
+W1.4,W,"Scuola e mercato: privatizzazione, piattaforme, filantropia",3,3,18,Q1.5 K1.7
+W1.5,W,Merito a scuola,2,2,4,F1.14
+W1.6,W,Scuola senza voti: esperienze e dati,2,2,5,J1.10
+W1.7,W,Benessere e risultati: alleati o rivali?,2,2,6,Q1.4
+W1.8,W,Che cosa resta della scuola quando le risposte sono a portata di mano,3,3,6,K1.13
+W1.9,W,Insegnare in classi piene di lingue,2,2,4,N2.3
+W1.10,W,Declino demografico e scuole che chiudono,2,2,1,A2.2
+W1.11,W,Futuri dell'educazione: scenari UNESCO e OCSE,2,3,4,Q1.9
+W1.12,W,Domande senza risposta nella ricerca educativa,3,3,22,R2.3

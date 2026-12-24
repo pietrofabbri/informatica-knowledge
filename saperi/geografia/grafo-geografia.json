@@ -2,7 +2,7 @@
  "mappa": "geografia",
  "nome": "Geografia, Terra, clima",
  "codice": "geo",
- "versione": "0.1.0",
+ "versione": "0.2.0",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -208,6 +208,121 @@
     "A1.4"
    ],
    "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.9",
+   "area": "A",
+   "titolo": "Minerali e cristalli",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.10",
+   "area": "A",
+   "titolo": "Come si forma una montagna",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.11",
+   "area": "A",
+   "titolo": "Erosione, valli, coste",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.12",
+   "area": "A",
+   "titolo": "Rischio sismico e vulcanico in Italia",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.13",
+   "area": "A",
+   "titolo": "Ere geologiche; Antropocene: un nome discusso",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A1.5"
+   ],
+   "profondita": 3,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -484,6 +599,7 @@
     "con:S7.8",
     "fil:R2.5",
     "inf:U6.1",
+    "ped:V1.5",
     "psi:Q4.6",
     "psi:Q4.7"
    ]
@@ -543,6 +659,169 @@
    ]
   },
   {
+   "id": "A3.9",
+   "area": "A",
+   "titolo": "Prevedere il tempo: modelli e limiti",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A3.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.10",
+   "area": "A",
+   "titolo": "Nubi, fronti, temporali, uragani",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A3.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.11",
+   "area": "A",
+   "titolo": "El Niño",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.2",
+    "A3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A3.2",
+    "A3.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.12",
+   "area": "A",
+   "titolo": "Ghiacciai che si ritirano",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A3.6"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.13",
+   "area": "A",
+   "titolo": "Come si sa che la causa siamo noi: attribuzione e IPCC",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A3.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A3.6"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.14",
+   "area": "A",
+   "titolo": "Punti di non ritorno climatici",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A3.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A3.13"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.15",
+   "area": "A",
+   "titolo": "Rischio idrogeologico: frane e alluvioni",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A3.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "B1.1",
    "area": "B",
    "titolo": "Orientarsi: punti cardinali, bussola, sole",
@@ -588,6 +867,7 @@
     "cla:A2.7",
     "inf:S6.1",
     "lin:P1.4",
+    "ped:U1.6",
     "psi:E4.4"
    ]
   },
@@ -721,6 +1001,103 @@
    "prove": "",
    "sostiene": [
     "inf:J7.9"
+   ]
+  },
+  {
+   "id": "B1.8",
+   "area": "B",
+   "titolo": "GPS e sistemi informativi geografici",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "inf:J9.5",
+    "inf:S6.1"
+   ]
+  },
+  {
+   "id": "B1.9",
+   "area": "B",
+   "titolo": "Toponimi: che cosa raccontano i nomi dei luoghi",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.10",
+   "area": "B",
+   "titolo": "Paesaggio: natura, lavoro, memoria",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.11",
+   "area": "B",
+   "titolo": "Esplorazioni e cartografia: una storia",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "sto:C1.1"
    ]
   },
   {
@@ -874,6 +1251,144 @@
    ]
   },
   {
+   "id": "B2.7",
+   "area": "B",
+   "titolo": "Europa: ambienti e regioni",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.8",
+   "area": "B",
+   "titolo": "Italia: coste, montagne, pianura padana",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.9",
+   "area": "B",
+   "titolo": "Americhe: dall'Artico alla Patagonia",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.10",
+   "area": "B",
+   "titolo": "Oceania e Pacifico",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.11",
+   "area": "B",
+   "titolo": "Regioni polari",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B1.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.12",
+   "area": "B",
+   "titolo": "Delta del Po e bonifiche",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B2.8"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "B3.1",
    "area": "B",
    "titolo": "Popolazione: nascere, invecchiare, spostarsi",
@@ -896,6 +1411,8 @@
    "prove": "",
    "sostiene": [
     "lin:S5.3",
+    "ped:Q1.7",
+    "ped:W1.10",
     "psi:M4.1"
    ]
   },
@@ -1067,6 +1584,150 @@
     "B1.5"
    ],
    "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.9",
+   "area": "B",
+   "titolo": "Agricoltura nel mondo: grano, riso, mais",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B1.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.10",
+   "area": "B",
+   "titolo": "Globalizzazione vista dalla geografia: porti, rotte, dati",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B3.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B3.5"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.11",
+   "area": "B",
+   "titolo": "Geopolitica: spazio e potere",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B3.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B3.8"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "dir:E3.4"
+   ]
+  },
+  {
+   "id": "B3.12",
+   "area": "B",
+   "titolo": "Turismo: luoghi che cambiano",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B3.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B3.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.13",
+   "area": "B",
+   "titolo": "Sviluppo e disuguaglianza tra paesi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B3.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "eco:B1.2"
+   ]
+  },
+  {
+   "id": "B3.14",
+   "area": "B",
+   "titolo": "Aree interne e spopolamento",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B3.3",
+    "B2.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B2.8",
+    "B3.3"
+   ],
+   "profondita": 5,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],

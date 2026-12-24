@@ -46,7 +46,6 @@
 - **M4.5** Serverless e funzioni come servizio · [3] · ⟵ M4.3
 - **M4.6** Costi del cloud (FinOps) · [3] · ⟵ M4.3
 - **M4.7** Sovranità dei dati; il cloud per la pubblica amministrazione · [2–3] · ⟵ M4.2, U4.1
-- **M4.8** Il cloud nella vita scolastica: suite collaborative, archiviazione condivisa · [1] · ⟵ —
 - **M4.9** Infrastruttura come codice nel cloud · [3–4] · ⟵ M4.3, H7.6 · (v1.2, aggiornamento 2026)
 - **M4.10** Kubernetes gestito e architetture cloud-native · [3–4] · ⟵ M4.3, I9.5 · (v1.2, aggiornamento 2026)
 - **M4.11** Affidabilità dei servizi cloud: zone di disponibilità, backup, interruzioni su larga scala · [3] · ⟵ M4.4, H14.1 · (v1.2, aggiornamento 2026)

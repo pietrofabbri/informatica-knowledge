@@ -53,7 +53,7 @@
 
 ## P5 Causalità e spiegazione
 - **P5.1** Causa: regolarità, controfattuale, intervento · [3] · ⟵ P1.3
-- **P5.2** Diagrammi causali · [3–4] · ⟵ P5.1 · ⇄ inf:A7.1.6
+- **P5.2** Diagrammi causali · [3–4] · ⟵ P5.1
 - **P5.3** Spiegazione nomologico-deduttiva e suoi limiti · [3] · ⟵ A1.6, A3.1
 - **P5.4** Logica dell'abduzione · [4] · ⟵ A3.3, D3.4 · ⇄ inf:O2.3.2
 - **P5.5** Originazione dipendente: un'analisi non lineare delle cause · [3] · ⟵ P5.1

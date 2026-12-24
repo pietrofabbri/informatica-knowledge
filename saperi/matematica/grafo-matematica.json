@@ -2,7 +2,7 @@
  "mappa": "matematica",
  "nome": "Matematica",
  "codice": "mat",
- "versione": "0.1.0",
+ "versione": "0.2.0",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -22,6 +22,12 @@
    "aree": {
     "C": "Misura, caso, modelli"
    }
+  },
+  {
+   "nome": "Storia e idee",
+   "aree": {
+    "D": "Storia e idee della matematica"
+   }
   }
  ],
  "rami": {
@@ -32,7 +38,8 @@
   "B2": "Strutture algebriche",
   "C1": "Contare e misurare",
   "C2": "Il caso",
-  "C3": "Modelli"
+  "C3": "Modelli",
+  "D1": "Persone e svolte"
  },
  "nodi": [
   {
@@ -81,7 +88,8 @@
     "cla:V4.3",
     "inf:Q1.8",
     "inf:S12.3",
-    "log:F1.8"
+    "log:F1.8",
+    "ped:T1.3"
    ]
   },
   {
@@ -406,6 +414,102 @@
    "sostiene": []
   },
   {
+   "id": "A1.16",
+   "area": "A",
+   "titolo": "Poliedri regolari: perché sono solo cinque",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A1.11"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.17",
+   "area": "A",
+   "titolo": "Formula di Eulero: facce, vertici, spigoli",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.16"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A1.16"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.18",
+   "area": "A",
+   "titolo": "Sezione aurea: matematica vera e leggende",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A1.8"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "art:A1.6"
+   ]
+  },
+  {
+   "id": "A1.19",
+   "area": "A",
+   "titolo": "Inversione e geometria del cerchio",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A1.9",
+    "A2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A1.9",
+    "A2.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "A2.1",
    "area": "A",
    "titolo": "Piano cartesiano: punti come numeri",
@@ -580,6 +684,100 @@
     "inf:Q2.3",
     "psi:E2.4"
    ]
+  },
+  {
+   "id": "A2.8",
+   "area": "A",
+   "titolo": "Curve celebri: cicloide, catenaria, spirali",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.2",
+    "A1.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A1.13",
+    "A2.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.9",
+   "area": "A",
+   "titolo": "Geometria proiettiva: rette che si incontrano all'infinito",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A2.7"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.10",
+   "area": "A",
+   "titolo": "Quattro dimensioni: immaginare un ipercubo",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.11",
+   "area": "A",
+   "titolo": "Frattali: forme che si ripetono a ogni scala",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A2.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A3.1",
@@ -791,6 +989,102 @@
    "sostiene": []
   },
   {
+   "id": "A3.9",
+   "area": "A",
+   "titolo": "Gruppo fondamentale: contare i giri",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "A3.7",
+    "B2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A3.7",
+    "B2.2"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.10",
+   "area": "A",
+   "titolo": "Classificare le superfici",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A3.8",
+    "A3.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A3.7",
+    "A3.8"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.11",
+   "area": "A",
+   "titolo": "Congettura di Poincaré e Perel'man",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "A3.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A3.9"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.12",
+   "area": "A",
+   "titolo": "Geometria differenziale: curve e superfici",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A3.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A3.6"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "B1.1",
    "area": "B",
    "titolo": "Contare: tacche, dita, basi diverse da dieci",
@@ -857,7 +1151,9 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "ped:C2.10"
+   ]
   },
   {
    "id": "B1.4",
@@ -985,6 +1281,175 @@
     "fil:B1.6",
     "log:H2.5"
    ]
+  },
+  {
+   "id": "B1.9",
+   "area": "B",
+   "titolo": "Numeri primi: quanti sono, come sono distribuiti",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-B.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.10",
+   "area": "B",
+   "titolo": "Congetture facili da dire: Goldbach, primi gemelli, Collatz",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-B.md",
+   "prereq_espansi": [
+    "B1.9"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.11",
+   "area": "B",
+   "titolo": "Numeri complessi come punti e rotazioni",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.1",
+    "A2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-B.md",
+   "prereq_espansi": [
+    "A2.1",
+    "A2.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.12",
+   "area": "B",
+   "titolo": "e, π, i in una sola formula",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B1.11",
+    "A1.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-B.md",
+   "prereq_espansi": [
+    "A1.13",
+    "B1.11"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.13",
+   "area": "B",
+   "titolo": "Frazioni continue: approssimare un irrazionale",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-B.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.14",
+   "area": "B",
+   "titolo": "Numerazioni nel mondo: babilonese, maya, indiana, cinese",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-B.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "san:I2.8"
+   ]
+  },
+  {
+   "id": "B1.15",
+   "area": "B",
+   "titolo": "Ipotesi di Riemann: che cosa dice",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "B1.9",
+    "B1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-B.md",
+   "prereq_espansi": [
+    "B1.11",
+    "B1.9"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B2.1",
@@ -1250,6 +1715,102 @@
    ]
   },
   {
+   "id": "B2.11",
+   "area": "B",
+   "titolo": "Equazioni di terzo grado: Tartaglia, Cardano, una lite",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-B.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.12",
+   "area": "B",
+   "titolo": "Galois: perché la quinta non ha formula",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "B2.2",
+    "B2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-B.md",
+   "prereq_espansi": [
+    "B2.2",
+    "B2.5"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.13",
+   "area": "B",
+   "titolo": "Teorema di Fermat: tre secoli per una dimostrazione",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "B2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-B.md",
+   "prereq_espansi": [
+    "B2.6"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.14",
+   "area": "B",
+   "titolo": "Teoria delle categorie: l'idea di freccia",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "B2.4",
+    "A3.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-B.md",
+   "prereq_espansi": [
+    "A3.7",
+    "B2.4"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "C1.1",
    "area": "C",
    "titolo": "Combinatoria e giochi con le parole",
@@ -1371,6 +1932,54 @@
    ]
   },
   {
+   "id": "C1.6",
+   "area": "C",
+   "titolo": "Come si vota: paradossi di Condorcet e Arrow",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "C1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "C1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "dir:A2.2"
+   ]
+  },
+  {
+   "id": "C1.7",
+   "area": "C",
+   "titolo": "Dividere equamente una torta",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "C1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "C2.1",
    "area": "C",
    "titolo": "Caso e previsione: perché il passato non aiuta il dado",
@@ -1489,6 +2098,100 @@
    "richiede": [
     "inf:A7.1.1"
    ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "ped:J2.5"
+   ]
+  },
+  {
+   "id": "C2.6",
+   "area": "C",
+   "titolo": "Compleanni, Monty Hall: probabilità che sorprendono",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "C2.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.7",
+   "area": "C",
+   "titolo": "Benford: la prima cifra non è a caso",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "C2.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.8",
+   "area": "C",
+   "titolo": "Passeggiate casuali",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "C2.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.9",
+   "area": "C",
+   "titolo": "Storia della probabilità: Pascal, Fermat, Bernoulli",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "C2.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
@@ -1627,6 +2330,359 @@
    "sostiene": [
     "inf:A9.2.4"
    ]
+  },
+  {
+   "id": "C3.6",
+   "area": "C",
+   "titolo": "Caos: prevedibile e imprevedibile insieme",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "C3.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "C3.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.7",
+   "area": "C",
+   "titolo": "Equazioni differenziali: descrivere ciò che cambia",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "C3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "C3.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.8",
+   "area": "C",
+   "titolo": "Prede e predatori",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "C3.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "C3.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [
+    "bio:C1.4"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.9",
+   "area": "C",
+   "titolo": "Analisi di Fourier: scomporre un segnale",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A1.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "A1.13"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "inf:Q6.6"
+   ]
+  },
+  {
+   "id": "D1.1",
+   "area": "D",
+   "titolo": "Matematica in Mesopotamia ed Egitto",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-D.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.2",
+   "area": "D",
+   "titolo": "Matematica indiana: seno, zero, serie infinite",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2",
+    "A1.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-D.md",
+   "prereq_espansi": [
+    "A1.13",
+    "B1.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "san:I2.8"
+   ]
+  },
+  {
+   "id": "D1.3",
+   "area": "D",
+   "titolo": "Matematica cinese: I nove capitoli",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-D.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.4",
+   "area": "D",
+   "titolo": "Algebra araba: al-Khwārizmī e dopo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-D.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.5",
+   "area": "D",
+   "titolo": "Fibonacci e le cifre indiane in Europa",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-D.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.6",
+   "area": "D",
+   "titolo": "Newton, Leibniz: chi ha inventato il calcolo?",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-D.md",
+   "prereq_espansi": [
+    "B1.8"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.7",
+   "area": "D",
+   "titolo": "Euler, Gauss: due vite di matematica",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-D.md",
+   "prereq_espansi": [
+    "B1.9"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.8",
+   "area": "D",
+   "titolo": "Emmy Noether, Sof'ja Kovalevskaja, Maryam Mirzakhani",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-D.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.9",
+   "area": "D",
+   "titolo": "Ramanujan e Hardy",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-D.md",
+   "prereq_espansi": [
+    "D1.7"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.10",
+   "area": "D",
+   "titolo": "I problemi di Hilbert e i problemi del millennio",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "D1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-D.md",
+   "prereq_espansi": [
+    "D1.7"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.11",
+   "area": "D",
+   "titolo": "Scoperta o invenzione? Che cosa sono gli oggetti matematici",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-D.md",
+   "prereq_espansi": [
+    "A3.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
   }
  ]
 }

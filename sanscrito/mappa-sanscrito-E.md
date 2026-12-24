@@ -17,7 +17,7 @@
 - **E1.8** Ambiguità di un composto e scelte di dottrina · [3] · ⟵ E1.7 · ⇄ fil:N2.2 · ▸ descrizione
 
 ## E2 Frase
-- **E2.1** Frase nominale: tat tvam asi · [1–2] · ⟵ C3.4 · ⇄ cla:H1.2, fil:G1.2 · ▸ descrizione
+- **E2.1** Frase nominale: tat tvam asi · [1–2] · ⟵ C3.4 · ⟶ fil:G1.2 · ⇄ cla:H1.2 · ▸ descrizione
 - **E2.2** Costruzione passiva: "da me è stato detto" · [1–2] · ⟵ D4.1 · ▸ descrizione
 - **E2.3** Locativo assoluto e genitivo assoluto · [2] · ⟵ D4.2 · ⇄ cla:E2.3, cla:H2.2 · ▸ descrizione
 - **E2.4** Iti: chiudere una citazione · [1–2] · ⟵ E2.1 · ▸ descrizione

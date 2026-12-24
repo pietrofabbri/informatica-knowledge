@@ -90,7 +90,6 @@
 - **U8.5** Metodi qualitativi: temi, narrazioni, teoria fondata · [3] · ⟵ T1.1 · ⇄ inf:Q15.4 · ▸ metodo
 - **U8.6** Metodi misti: unire racconto e misura · [3–4] · ⟵ U8.5, U1.1 · ▸ metodo
 - **U8.7** Studi su un singolo caso e autosperimentazione · [2–3] · ⟵ U1.1 · ⇄ log:B2.6 · ▸ metodo
-- **U8.8** Fare un piccolo esperimento in classe · [2] · ⟵ U1.2 · ⇄ log:B7.3 · ▸ metodo
 - **U8.9** Ricerca partecipata con le comunità · [3–4] · ⟵ U8.2, R1.1 · ▸ metodo
 
 ## U9 Ricerca su silenzio, solitudine, natura

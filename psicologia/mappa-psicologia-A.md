@@ -21,7 +21,7 @@
 - **A2.2** Razionalismo ed empirismo: idee innate ed esperienza · [2] · ⟵ A1.7 · ▸ storia
 - **A2.3** Fisiologia dell'Ottocento e psicofisica: Weber, Fechner · [2–3] · ⟵ A2.2 · ▸ storia
 - **A2.4** Wundt e il laboratorio di Lipsia (1879) · [1–2] · ⟵ A1.1 · ▸ storia
-- **A2.5** Introspezione: metodo e crisi · [2] · ⟵ A2.4 · ⇄ con:T1.4, log:M1.3 · ▸ storia
+- **A2.5** Introspezione: metodo e crisi · [2] · ⟵ A2.4 · ⟶ con:T1.4 · ⇄ log:M1.3 · ▸ storia
 - **A2.6** Strutturalismo di Titchener · [2–3] · ⟵ A2.5 · ▸ storia
 - **A2.7** William James e il funzionalismo · [2] · ⟵ A2.4 · ⇄ con:S2.1, con:W1.3 · ▸ storia
 - **A2.8** Darwin e la psicologia comparata · [2] · ⟵ A2.4 · ▸ storia
@@ -33,13 +33,13 @@
 - **A3.1** Psicologia della Gestalt · [1–2] · ⟵ A2.4 · ▸ teoria
 - **A3.2** Comportamentismo di Watson · [1–2] · ⟵ A2.4 · ▸ teoria
 - **A3.3** Comportamentismo radicale di Skinner · [2] · ⟵ A3.2 · ▸ teoria
-- **A3.4** Psicoanalisi: l'inconscio di Freud · [1–2] · ⟵ A1.1 · ⇄ con:S2.2 · ▸ teoria
-- **A3.5** Psicologia analitica di Jung · [2] · ⟵ A3.4 · ⇄ con:S2.3 · ▸ teoria
+- **A3.4** Psicoanalisi: l'inconscio di Freud · [1–2] · ⟵ A1.1 · ⟶ con:S2.2, fil:F1.16 · ▸ teoria
+- **A3.5** Psicologia analitica di Jung · [2] · ⟵ A3.4 · ⟶ con:S2.3 · ▸ teoria
 - **A3.6** Psicologia individuale di Adler · [2] · ⟵ A3.4 · ▸ teoria
 - **A3.7** Scuola storico-culturale: Vygotskij, Lurija, Leont'ev · [2] · ⟵ A2.4 · ▸ teoria
-- **A3.8** Piaget e l'epistemologia genetica · [2] · ⟵ A2.4 · ⇄ log:U3.2 · ▸ teoria
+- **A3.8** Piaget e l'epistemologia genetica · [2] · ⟵ A2.4 · ⟶ log:U3.2 · ▸ teoria
 - **A3.9** Kurt Lewin e la teoria del campo · [2] · ⟵ A3.1 · ▸ teoria
-- **A3.10** Psicologia umanistica: Maslow, Rogers · [1–2] · ⟵ A1.1 · ⇄ con:S2.5 · ▸ teoria
+- **A3.10** Psicologia umanistica: Maslow, Rogers · [1–2] · ⟵ A1.1 · ⟶ con:S2.5, fil:V1.9 · ▸ teoria
 - **A3.11** Psicologia fenomenologica ed esistenziale · [3] · ⟵ A3.10 · ⇄ con:S2.10 · ▸ teoria
 - **A3.12** Psicologia transpersonale: proposte e critiche · [3] · ⟵ A3.10 · ≈ con:S2.6 · ▸ teoria
 
@@ -66,4 +66,4 @@
 - **A5.6** Costrutti psicologici: esistono o sono etichette? · [3] · ⟵ A1.2 · ⇄ log:A5.9, log:S4.3 · ▸ teoria
 - **A5.7** La psicologia è una scienza? Statuto e dibattiti · [2–3] · ⟵ A1.2 · ⇄ log:P3.5 · ▸ teoria
 - **A5.8** Pluralismo teorico: perché non c'è una teoria sola · [3] · ⟵ A5.7 · ▸ teoria
-- **A5.9** Il soggetto della ricerca: campioni WEIRD · [2] · ⟵ A1.4 · ⇄ log:U3.8, con:U3.9 · ▸ teoria
+- **A5.9** Il soggetto della ricerca: campioni WEIRD · [2] · ⟵ A1.4 · ⟶ con:U3.9, log:U3.8 · ▸ teoria

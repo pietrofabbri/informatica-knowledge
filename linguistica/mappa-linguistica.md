@@ -1,17 +1,17 @@
 # Mappa della linguistica: documento madre
 
-**Versione:** 0.1.2 (contenuti controllati) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.2.0 (solo conoscenza) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge>, cartella `linguistica/`. **Progetto generale:** `../PROGETTO.md`.
 
 ## Che cos'è
 
-Una mappa della linguistica come **grafo orientato aciclico delle propedeuticità**: ogni nodo è un argomento, ogni arco dice "per capire questo serve prima quello". Va dai suoni ai testi, dalle lingue del mondo all'italiano, dalla mente alla società, fino alla scuola e alle macchine.
+Una mappa della linguistica come **grafo orientato aciclico delle propedeuticità**: ogni nodo è un argomento, ogni arco dice "per capire questo serve prima quello". Va dai suoni ai testi, dalle lingue del mondo all'italiano, dalla mente alla società, fino alle macchine.
 
-**Stato:** 923 nodi, 1018 archi di prerequisito, 98 rami, 23 aree in 6 gruppi. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**.
+**Stato:** 894 nodi, 987 archi di prerequisito, 96 rami, 23 aree in 6 gruppi. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**.
 
 ## Che cosa la mappa non è
 
-- **Non insegna a parlare "giusto".** La linguistica descrive gli usi; norma, errore e scuola hanno i loro nodi (S2.4, S2.5, W1).
+- **Non insegna a parlare "giusto".** La linguistica descrive gli usi; norma, errore e scuola hanno i loro nodi (S2.4, S2.5 e, nella mappa della pedagogia, l'area S).
 - **Non sceglie una scuola.** Le teorie della sintassi e del significato stanno una accanto all'altra (I5, K). Dove una tesi è contestata lo dicono il titolo o il segno `⚖`.
 - **Non sostituisce l'area P dell'informatica.** Quella spiega come una macchina tratta la lingua; questa, com'è fatta la lingua. I nodi comuni sono collegati con `≈`.
 
@@ -21,7 +21,7 @@ Una mappa della linguistica come **grafo orientato aciclico delle propedeuticit�
 - **ID** Titolo · [livello] · ⟵ prerequisiti diretti · ≈ stesso tema · ⇄ tema vicino · ◇ discipline da collegare · ▸ tipo di contenuto · ⚖ stato delle prove
 ```
 
-- **Livelli:** `[1]` primo biennio, `[2]` triennio, `[3]` università, `[4]` specialistico.
+- **Livelli:** `[1]` di base, `[2]` intermedio, `[3]` avanzato, `[4]` specialistico: indicano la **difficoltà**, non una classe scolastica.
 - **≈** stesso tema in un'altra mappa. **⇄** tema vicino: utile da confrontare, ma non la stessa cosa.
 - **ID stabili:** non si rinumerano; i nodi nuovi vanno in coda al ramo.
 
@@ -35,7 +35,7 @@ Una mappa della linguistica come **grafo orientato aciclico delle propedeuticit�
 | `ricerca` | risultati e dibattiti | 210 |
 | `descrizione` | come è fatta una lingua o un gruppo di lingue | 85 |
 | `tradizione` | oralità e lingua del sacro | 17 |
-| `pratica` | interventi e tecniche | 104 |
+| `pratica` | interventi e tecniche | 75 |
 
 **⚖ Stato delle prove.** Presente solo su 64 nodi, quelli che riguardano un effetto o una convinzione precisa. Dove manca non significa "certo": significa che il nodo è un tema, non un'affermazione.
 
@@ -59,7 +59,7 @@ Una mappa della linguistica come **grafo orientato aciclico delle propedeuticit�
 | **Grammatica, senso, testo** | [H](mappa-linguistica-H.md) Morfologia (37)<br>[I](mappa-linguistica-I.md) Sintassi (49)<br>[J](mappa-linguistica-J.md) Lessico (49)<br>[K](mappa-linguistica-K.md) Semantica (43)<br>[L](mappa-linguistica-L.md) Pragmatica (34)<br>[M](mappa-linguistica-M.md) Testo, discorso, stile (49) |
 | **Lingue e tempo** | [N](mappa-linguistica-N.md) Linguistica storica (35)<br>[O](mappa-linguistica-O.md) Le lingue del mondo (50)<br>[P](mappa-linguistica-P.md) Tipologia e universali (24)<br>[Q](mappa-linguistica-Q.md) Italiano e lingue d'Italia (43) |
 | **Mente e società** | [R](mappa-linguistica-R.md) Mente, cervello, acquisizione (45)<br>[S](mappa-linguistica-S.md) Lingua e società (39)<br>[T](mappa-linguistica-T.md) Lingua, cultura, pensiero (38) |
-| **Applicazioni e scuola** | [U](mappa-linguistica-U.md) Matematica, informatica e lingua (33)<br>[V](mappa-linguistica-V.md) Linguistica applicata (46)<br>[W](mappa-linguistica-W.md) Didattica e percorsi (33) |
+| **Applicazioni e incroci** | [U](mappa-linguistica-U.md) Matematica, informatica e lingua (33)<br>[V](mappa-linguistica-V.md) Linguistica applicata (44)<br>[W](mappa-linguistica-W.md) Incroci e questioni aperte (6) |
 
 ## Alberatura
 
@@ -105,19 +105,38 @@ Una mappa della linguistica come **grafo orientato aciclico delle propedeuticit�
 
 **U Matematica, informatica e lingua** (33 nodi): U1 Linguaggi formali; U2 Quantità; U3 Trattare la lingua con il computer; U4 Modelli linguistici.
 
-**V Linguistica applicata** (46 nodi): V1 Imparare e insegnare lingue; V2 Tradurre; V3 Lingua chiara e professioni; V4 Lingua e legge; V5 Altre applicazioni.
+**V Linguistica applicata** (44 nodi): V1 Imparare una lingua: che cosa si sa; V2 Tradurre; V3 Lingua chiara e professioni; V4 Lingua e legge; V5 Altre applicazioni.
 
-**W Didattica e percorsi** (33 nodi): W1 Insegnare la lingua a scuola; W2 Laboratori; W3 Percorsi tra discipline; W4 Studio e lavoro.
+**W Incroci e questioni aperte** (6 nodi): W3 Incroci con altri saperi; W4 Fonti e domande aperte.
 
 ## Collegamenti con le altre discipline
 
-| Verso | Stesso tema (≈) | Tema vicino (⇄) | Da collegare (◇) |
-|---|---|---|---|
-| Psicologia | 45 | 64 | |
-| Studi contemplativi | 46 | 140 | |
-| Logica | 66 | 118 | |
-| Informatica | 57 | 54 | |
-| Filosofia (scritti nella mappa della filosofia) | 22 | 43 | |
+1020 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
+
+| Mappa | Serve o aiuta prima (⟵) | Si apre dopo (⟶) | Stesso tema (≈) | Tema vicino (⇄) |
+|---|---|---|---|---|
+| Studi contemplativi |  | 10 | 42 | 128 |
+| Logica | 9 |  | 65 | 104 |
+| Informatica |  | 21 | 57 | 31 |
+| Psicologia |  | 10 | 43 | 52 |
+| Lingue sinotibetane |  | 13 | 16 | 68 |
+| Greco e latino | 6 | 12 | 23 | 55 |
+| Sanscrito e pali |  | 6 | 14 | 49 |
+| Filosofia |  | 7 | 22 | 35 |
+| Letteratura | 20 |  |  |  |
+| Pedagogia |  | 3 | 3 | 7 |
+| Musica, danza, teatro | 13 |  |  |  |
+| Storia | 13 |  |  |  |
+| Medicina | 12 |  |  |  |
+| Biologia | 11 |  |  |  |
+| Antropologia | 11 |  |  |  |
+| Diritto e politica | 9 |  |  |  |
+| Sociologia | 7 |  |  |  |
+| Geografia, Terra, clima | 6 |  |  |  |
+| Fisica e astronomia | 2 |  |  |  |
+| Matematica | 2 |  |  |  |
+| Religioni | 2 |  |  |  |
+| Arte e immagine | 1 |  |  |  |
 
 Le altre mappe avevano 394 nodi in attesa della linguistica: 388 ora puntano a un nodo preciso. Ne restano 6, in cui il legame con la lingua è troppo indiretto per un collegamento onesto: `log` H7.1, H7.2, I5.7, T4.4, W2.6 e `con` S4.2.
 
@@ -156,6 +175,7 @@ Titoli, livelli e prerequisiti vengono in gran parte da conoscenza generale di C
 
 ## Registro modifiche
 
+- **v0.2.0 (24/12/2026)**: tolti i rami W1, W2, i percorsi W3.1–W3.5, W4.1, W4.2, W4.5 e i nodi V1.9, V1.10 (31 nodi): quelli su come si insegna una lingua hanno un erede nella mappa della pedagogia (area S). L'area W si chiama ora "Incroci e questioni aperte". Collegamenti che ora hanno un verso (`⟶`, aiuta a capire) verso altre mappe principali; livelli intesi come difficoltà. Codici tolti in `../id-ritirati.json`.
 - **v0.1.2 (24/12/2026)**: controllo dei contenuti: 7 archi di prerequisito in più (erano impliciti); 64 collegamenti passati da `≈` (stesso tema) a `⇄` (tema vicino); 1 collegamento nuovo o con destinazione corretta; nota aggiornata su Shcherbakova 2023 (rettifica pubblicata, avviso di preoccupazione tolto). Nessun nodo aggiunto, tolto o rinumerato.
 - **v0.1.1 (24/12/2026)**: 64 collegamenti con la nuova mappa della filosofia; tolti gli agganci `◇ fil` ora sostituiti. Nodi, livelli e prerequisiti invariati.
 - **v0.1.0 (23/12/2026)**: prima stesura: 23 aree, 923 nodi, tipo di contenuto (con il nuovo tipo `descrizione`), stato delle prove con una o più fonti per ciascuno dei 64 giudizi, ponti con le altre quattro mappe.

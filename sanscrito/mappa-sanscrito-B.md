@@ -21,9 +21,9 @@
 - **B2.1** Traslitterazione IAST: leggere i segni diacritici · [1] · ⟵ B1.3 · ⇄ lin:D2.6 · ▸ metodo
 - **B2.2** Devanāgarī: consonanti con la a dentro · [1] · ⟵ B2.1 · ⇄ lin:F1.8 · ▸ metodo
 - **B2.3** Segni vocalici e legature · [1–2] · ⟵ B2.2 · ▸ metodo
-- **B2.4** Brāhmī e kharoṣṭhī · [1–2] · ⟵ A2.1 · ⇄ lin:F2.3 · ▸ metodo
+- **B2.4** Brāhmī e kharoṣṭhī · [1–2] · ⟵ A2.1 · ⟶ sin:N1.2 · ⇄ lin:F2.3 · ▸ metodo
 - **B2.5** Un testo, molti alfabeti: pali in singalese, birmano, khmer, thai · [2] · ⟵ B2.2, A2.4 · ▸ metodo
-- **B2.6** Tastiere, Unicode, conversione tra alfabeti · [1–2] · ⟵ B2.1 · ⇄ inf:B4.10, cla:B1.7 · ▸ metodo
+- **B2.6** Tastiere, Unicode, conversione tra alfabeti · [1–2] · ⟵ B2.1 · ⟶ sin:T2.4 · ⇄ inf:B4.10, cla:B1.7 · ▸ metodo
 
 ## B3 Sandhi: quando i suoni si incontrano
 - **B3.1** Che cos'è il sandhi e dove lo facciamo anche noi · [1] · ⟵ B1.4 · ⇄ lin:E2.1 · ▸ descrizione

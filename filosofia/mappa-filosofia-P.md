@@ -27,8 +27,8 @@
 - **P2.4** Generi naturali e classificazioni · [3] · ⟵ P2.3 · ⇄ psi:U1.1 · ▸ teoria
 - **P2.5** Scienza e valori: neutralità, interessi, responsabilità · [2] · ⟵ P1.1 · ⇄ con:U1.7, psi:B4.10 · ▸ teoria · ⚖ sondaggio
 - **P2.6** Replicazione: la filosofia che c'è dietro · [2] · ⟵ P1.2 · ▸ teoria
-- **P2.7** Scienza e pseudoscienza · [1–2] · ⟵ A1.3 · ⇄ con:U1.10 · ▸ teoria
-- **P2.8** Etica della ricerca · [1–2] · ⟵ Q1.1 · ⇄ con:V1.8, con:V6.2, psi:B5.3, con:V6.1 · ▸ teoria
+- **P2.7** Scienza e pseudoscienza · [1–2] · ⟵ A1.3 · ⟶ con:U1.10 · ▸ teoria
+- **P2.8** Etica della ricerca · [1–2] · ⟵ Q1.1 · ⟶ con:V1.8, con:V6.1, con:V6.2, ped:P1.14, ped:R1.11 · ⇄ psi:B5.3 · ▸ teoria
 - **P2.9** Femminismo e scienza: da quale punto di vista? · [3] · ⟵ P2.5 · ⇄ psi:A4.10 · ▸ teoria
 
 ## P3 Fisica, vita, scienze umane

@@ -8,7 +8,7 @@
 
 ## R1 Prima età imperiale
 - **R1.1** Scrivere sotto un principe · [2] · ⟵ Q1.7, T3.2 · ▸ storia
-- **R1.2** Seneca filosofo: tempo, ira, lettere · [1–2] · ⟵ T3.2 · ⇄ fil:B4.4, con:M2.2 · ▸ storia
+- **R1.2** Seneca filosofo: tempo, ira, lettere · [1–2] · ⟵ T3.2 · ⟶ con:M2.2 · ⇄ fil:B4.4 · ▸ storia
 - **R1.3** Seneca tragico · [2] · ⟵ R1.2 · ▸ storia
 - **R1.4** Lucano: un'epica senza dèi · [2] · ⟵ R1.1 · ▸ storia
 - **R1.5** Petronio: Satyricon · [2] · ⟵ R1.1 · ▸ storia
@@ -37,4 +37,4 @@
 - **R3.3** Claudiano, Ausonio, Rutilio Namaziano · [3] · ⟵ R3.1 · ▸ storia
 - **R3.4** Macrobio, Marziano Capella: enciclopedie del passaggio · [3] · ⟵ R3.3 · ▸ storia
 - **R3.5** Boezio e Cassiodoro · [2] · ⟵ R2.5 · ≈ fil:C1.6 · ⇄ log:W1.4 · ▸ storia
-- **R3.6** Isidoro: spiegare il mondo con le etimologie · [2] · ⟵ R2.5 · ⇄ lin:J4.2 · ▸ storia
+- **R3.6** Isidoro: spiegare il mondo con le etimologie · [2] · ⟵ R2.5 · ▸ storia

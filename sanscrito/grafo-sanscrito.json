@@ -2,7 +2,7 @@
  "mappa": "sanscrito",
  "nome": "Sanscrito e pali",
  "codice": "san",
- "versione": "0.1.1",
+ "versione": "0.2.0",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -50,7 +50,7 @@
     "O": "Leggere e tradurre",
     "P": "Voce e manoscritti",
     "Q": "Testi e società",
-    "R": "Confronti, didattica"
+    "R": "Confronti"
    }
   }
  ],
@@ -105,9 +105,7 @@
   "P3": "In digitale",
   "Q1": "Chi poteva studiare",
   "Q2": "L'incontro con l'Europa",
-  "R1": "Confronti",
-  "R2": "Laboratori",
-  "R3": "Percorsi"
+  "R1": "Confronti"
  },
  "nodi": [
   {
@@ -859,7 +857,9 @@
    ],
    "tipo": "metodo",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "sin:N1.2"
+   ]
   },
   {
    "id": "B2.5",
@@ -910,7 +910,9 @@
    ],
    "tipo": "metodo",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "sin:T2.4"
+   ]
   },
   {
    "id": "B3.1",
@@ -2321,12 +2323,13 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "cla:H1.2",
-    "fil:G1.2"
+    "cla:H1.2"
    ],
    "tipo": "descrizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "fil:G1.2"
+   ]
   },
   {
    "id": "E2.2",
@@ -2720,29 +2723,6 @@
    "titolo": "Parole diverse nelle due lingue",
    "liv_min": 2,
    "liv_max": 2,
-   "prereq": [
-    "F1.2"
-   ],
-   "sblocca": [],
-   "file": "mappa-sanscrito-F.md",
-   "prereq_espansi": [
-    "F1.2"
-   ],
-   "profondita": 7,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "descrizione",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "F1.6",
-   "area": "F",
-   "titolo": "Riconoscere un termine nelle due lingue: esercizio",
-   "liv_min": 1,
-   "liv_max": 1,
    "prereq": [
     "F1.2"
    ],
@@ -3604,12 +3584,12 @@
    ],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:C1.8"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:C1.8"
+   ]
   },
   {
    "id": "H1.2",
@@ -3717,9 +3697,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "lin:I1.6"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
    "sostiene": []
@@ -3849,9 +3827,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "lin:J4.2"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
    "sostiene": []
@@ -3977,7 +3953,6 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "lin:B1.4",
     "fil:N1.2"
    ],
    "tipo": "teoria",
@@ -4851,31 +4826,6 @@
    "sostiene": []
   },
   {
-   "id": "K1.7",
-   "area": "K",
-   "titolo": "Riconoscere un metro: laboratorio",
-   "liv_min": 2,
-   "liv_max": 2,
-   "prereq": [
-    "K1.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-sanscrito-K.md",
-   "prereq_espansi": [
-    "K1.1"
-   ],
-   "profondita": 6,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "cla:L1.3"
-   ],
-   "tipo": "metodo",
-   "prove": "",
-   "sostiene": []
-  },
-  {
    "id": "K2.1",
    "area": "K",
    "titolo": "Che cos'è il kāvya",
@@ -5058,9 +5008,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "lin:M4.15"
-   ],
+   "vicini": [],
    "tipo": "storia",
    "prove": "",
    "sostiene": []
@@ -5231,9 +5179,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "lin:M4.2"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
    "sostiene": []
@@ -5339,7 +5285,9 @@
    "vicini": [],
    "tipo": "tradizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "sin:P1.3"
+   ]
   },
   {
    "id": "L1.2",
@@ -5359,12 +5307,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:F2.7"
-   ],
+   "vicini": [],
    "tipo": "tradizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:F2.7"
+   ]
   },
   {
    "id": "L1.3",
@@ -5626,12 +5574,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:F3.5"
-   ],
+   "vicini": [],
    "tipo": "tradizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:F3.5"
+   ]
   },
   {
    "id": "L2.9",
@@ -5899,7 +5847,9 @@
    "vicini": [],
    "tipo": "tradizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "sin:L2.5"
+   ]
   },
   {
    "id": "M1.4",
@@ -6168,13 +6118,13 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:F1.9",
-    "fil:G1.3"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:F1.9",
+    "fil:G1.3"
+   ]
   },
   {
    "id": "N1.3",
@@ -6194,12 +6144,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:F1.10"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:F1.10"
+   ]
   },
   {
    "id": "N1.4",
@@ -6293,12 +6243,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:V3.1"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:V3.1"
+   ]
   },
   {
    "id": "N1.8",
@@ -6390,13 +6340,13 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:A1.3",
-    "con:F3.3"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:A1.3",
+    "con:F3.3"
+   ]
   },
   {
    "id": "N2.4",
@@ -6416,12 +6366,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:C2.9"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:C2.9"
+   ]
   },
   {
    "id": "N2.5",
@@ -6466,12 +6416,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:F1.5"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:F1.5"
+   ]
   },
   {
    "id": "N2.7",
@@ -6591,12 +6541,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:C5.8"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:C5.8"
+   ]
   },
   {
    "id": "N3.1",
@@ -6616,9 +6566,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "lin:J4.2"
-   ],
+   "vicini": [],
    "tipo": "metodo",
    "prove": "",
    "sostiene": []
@@ -6689,12 +6637,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:C5.5"
-   ],
+   "vicini": [],
    "tipo": "metodo",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:C5.5"
+   ]
   },
   {
    "id": "O1.1",
@@ -6937,8 +6885,7 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "cla:A3.8",
-    "lin:W4.5"
+    "cla:A3.8"
    ],
    "tipo": "metodo",
    "prove": "",
@@ -7021,7 +6968,9 @@
    ],
    "tipo": "metodo",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "sin:S2.2"
+   ]
   },
   {
    "id": "P1.1",
@@ -7153,12 +7102,12 @@
    ],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:D1.2"
-   ],
+   "vicini": [],
    "tipo": "tradizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:D1.2"
+   ]
   },
   {
    "id": "P2.1",
@@ -7486,12 +7435,13 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "fil:G2.8",
-    "con:E3.6"
+    "fil:G2.8"
    ],
    "tipo": "storia",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:E3.6"
+   ]
   },
   {
    "id": "Q1.3",
@@ -7785,9 +7735,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "cla:G1.3"
-   ],
+   "vicini": [],
    "tipo": "metodo",
    "prove": "",
    "sostiene": []
@@ -7867,346 +7815,6 @@
     "lin:B1.8"
    ],
    "tipo": "metodo",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "R2.1",
-   "area": "R",
-   "titolo": "Scrivere il proprio nome in devanāgarī",
-   "liv_min": 1,
-   "liv_max": 1,
-   "prereq": [
-    "B2.2"
-   ],
-   "sblocca": [],
-   "file": "mappa-sanscrito-R.md",
-   "prereq_espansi": [
-    "B2.2"
-   ],
-   "profondita": 6,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "lin:W2.6"
-   ],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "R2.2",
-   "area": "R",
-   "titolo": "Caccia alle radici: parole di yoga e meditazione",
-   "liv_min": 1,
-   "liv_max": 1,
-   "prereq": [
-    "N1.5"
-   ],
-   "sblocca": [],
-   "file": "mappa-sanscrito-R.md",
-   "prereq_espansi": [
-    "N1.5"
-   ],
-   "profondita": 2,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "R2.3",
-   "area": "R",
-   "titolo": "Sciogliere dieci sandhi",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "B3.2"
-   ],
-   "sblocca": [],
-   "file": "mappa-sanscrito-R.md",
-   "prereq_espansi": [
-    "B3.2"
-   ],
-   "profondita": 7,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "R2.4",
-   "area": "R",
-   "titolo": "Un verso del Dhammapada parola per parola",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "O1.5"
-   ],
-   "sblocca": [],
-   "file": "mappa-sanscrito-R.md",
-   "prereq_espansi": [
-    "O1.5"
-   ],
-   "profondita": 11,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "R2.5",
-   "area": "R",
-   "titolo": "Scrivere regole alla maniera di Pāṇini: plurali italiani",
-   "liv_min": 3,
-   "liv_max": 3,
-   "prereq": [
-    "H1.2"
-   ],
-   "sblocca": [],
-   "file": "mappa-sanscrito-R.md",
-   "prereq_espansi": [
-    "H1.2"
-   ],
-   "profondita": 9,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "inf:F2.10"
-   ],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "R2.6",
-   "area": "R",
-   "titolo": "Contare i ritmi: Piṅgala in Python",
-   "liv_min": 2,
-   "liv_max": 2,
-   "prereq": [
-    "K1.6"
-   ],
-   "sblocca": [],
-   "file": "mappa-sanscrito-R.md",
-   "prereq_espansi": [
-    "K1.6"
-   ],
-   "profondita": 7,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "R2.7",
-   "area": "R",
-   "titolo": "Controllare una citazione attribuita al Buddha",
-   "liv_min": 1,
-   "liv_max": 1,
-   "prereq": [
-    "O2.4"
-   ],
-   "sblocca": [],
-   "file": "mappa-sanscrito-R.md",
-   "prereq_espansi": [
-    "O2.4"
-   ],
-   "profondita": 8,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "R2.8",
-   "area": "R",
-   "titolo": "Convertire tra alfabeti con un programma",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "B2.6"
-   ],
-   "sblocca": [],
-   "file": "mappa-sanscrito-R.md",
-   "prereq_espansi": [
-    "B2.6"
-   ],
-   "profondita": 6,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "inf:G2.2.6"
-   ],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "R3.1",
-   "area": "R",
-   "titolo": "Sanscrito per chi pratica o insegna yoga",
-   "liv_min": 2,
-   "liv_max": 2,
-   "prereq": [
-    "N2.11",
-    "I2.2"
-   ],
-   "sblocca": [],
-   "file": "mappa-sanscrito-R.md",
-   "prereq_espansi": [
-    "I2.2",
-    "N2.11"
-   ],
-   "profondita": 17,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "con:W5.5"
-   ],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "R3.2",
-   "area": "R",
-   "titolo": "Pali per chi medita",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "O1.5",
-    "N2.6"
-   ],
-   "sblocca": [],
-   "file": "mappa-sanscrito-R.md",
-   "prereq_espansi": [
-    "N2.6",
-    "O1.5"
-   ],
-   "profondita": 11,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "con:F3.12"
-   ],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "R3.3",
-   "area": "R",
-   "titolo": "Da sanscrito e pali alla filosofia",
-   "liv_min": 2,
-   "liv_max": 2,
-   "prereq": [
-    "N2.10"
-   ],
-   "sblocca": [],
-   "file": "mappa-sanscrito-R.md",
-   "prereq_espansi": [
-    "N2.10"
-   ],
-   "profondita": 13,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "fil:W3.6"
-   ],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "R3.4",
-   "area": "R",
-   "titolo": "Sanscrito per chi conosce greco e latino",
-   "liv_min": 2,
-   "liv_max": 2,
-   "prereq": [
-    "R1.2"
-   ],
-   "sblocca": [],
-   "file": "mappa-sanscrito-R.md",
-   "prereq_espansi": [
-    "R1.2"
-   ],
-   "profondita": 10,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "cla:W5.1"
-   ],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "R3.5",
-   "area": "R",
-   "titolo": "Studiare sanscrito e pali in Italia e in rete",
-   "liv_min": 2,
-   "liv_max": 2,
-   "prereq": [
-    "A3.3"
-   ],
-   "sblocca": [],
-   "file": "mappa-sanscrito-R.md",
-   "prereq_espansi": [
-    "A3.3"
-   ],
-   "profondita": 3,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "R3.6",
-   "area": "R",
-   "titolo": "Quanto tempo serve? Obiettivi realistici",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "A3.3"
-   ],
-   "sblocca": [],
-   "file": "mappa-sanscrito-R.md",
-   "prereq_espansi": [
-    "A3.3"
-   ],
-   "profondita": 3,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
    "prove": "",
    "sostiene": []
   }

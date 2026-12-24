@@ -16,6 +16,13 @@
 - **B1.8** Alberi della vita: parentela e antenati comuni · [2] · ⟵ B1.5 · ⟶ inf:S2.5.1, lin:C3.8, lin:N2.7 · ▸ teoria
 - **B1.9** Cooperare tra parenti e tra estranei · [2–3] · ⟵ B1.10, C2.4 · ⟶ fil:Q3.1, psi:P3.14, psi:P5.2 · ▸ teoria
 - **B1.10** Evolvere insieme: ospiti, parassiti, geni e cultura · [2–3] · ⟵ B1.4 · ▸ teoria
+- **B1.11** Origine della vita: ipotesi · [2–3] · ⟵ B1.8, chi:B2.7 · ▸ teoria
+- **B1.12** Grandi transizioni: dalla cellula alla società · [3] · ⟵ B1.8 · ▸ teoria
+- **B1.13** Esplosione cambriana · [2] · ⟵ B1.1, geo:A1.5 · ▸ teoria
+- **B1.14** Dinosauri e uccelli · [1] · ⟵ B1.1 · ▸ teoria
+- **B1.15** Convergenza: soluzioni simili, storie diverse · [2] · ⟵ B1.4 · ▸ teoria
+- **B1.16** Evoluzione e sviluppo: i geni della forma · [3] · ⟵ A2.6, B1.4 · ▸ teoria
+- **B1.17** Darwinismo sociale: un uso sbagliato · [2] · ⟵ B1.3 · ⟶ sto:C3.5 · ▸ teoria
 
 ## B2 La nostra specie
 - **B2.1** Primati: parenti stretti · [2] · ⟵ B1.8 · ⟶ lin:A5.6 · ▸ teoria
@@ -23,3 +30,7 @@
 - **B2.3** Neandertal, Denisova e noi · [2] · ⟵ B2.2, B2.1 · ▸ teoria
 - **B2.4** DNA antico: che cosa può dire e che cosa no · [2–3] · ⟵ B1.7, B2.3 · ⟶ cla:S1.6, cla:T1.3, cla:T3.5, lin:N2.12, san:G1.4 · ▸ teoria
 - **B2.5** Perché le razze umane non esistono in biologia · [1–2] · ⟵ A2.3 · ⟶ cla:W2.6, fil:T3.3, psi:N2.8, san:Q2.4 · ▸ teoria
+- **B2.6** Camminare su due piedi · [1–2] · ⟵ B2.2 · ▸ teoria
+- **B2.7** Cervello grande: perché e a che prezzo · [2] · ⟵ B2.2 · ⟶ psi:D1.1 · ▸ teoria
+- **B2.8** Fuoco e cottura nell'evoluzione umana · [2] · ⟵ B2.2 · ▸ teoria
+- **B2.9** Siamo ancora in evoluzione? Latte, altitudine, malattie · [2] · ⟵ B1.4, B2.2 · ▸ teoria

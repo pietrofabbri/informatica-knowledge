@@ -11,6 +11,9 @@
 - **B1.3** Suono: velocità, intensità, decibel · [1] · ⟵ B1.2 · ▸ teoria
 - **B1.4** Risonanza e suoni armonici · [1–2] · ⟵ B1.2 · ⟶ con:B5.9, inf:S5.6, lin:D3.2 · ▸ teoria
 - **B1.5** Effetto Doppler · [2] · ⟵ B1.2 · ▸ teoria
+- **B1.6** Onde stazionarie: corde e canne · [2] · ⟵ B1.4 · ▸ teoria
+- **B1.7** Ultrasuoni e infrasuoni · [1–2] · ⟵ B1.3 · ▸ teoria
+- **B1.8** Terremoti come onde · [2] · ⟵ B1.2, geo:A1.6 · ▸ teoria
 
 ## B2 Luce
 - **B2.1** Luce che va dritta: ombre, eclissi, camera oscura · [1] · ⟵ — · ▸ teoria
@@ -19,3 +22,7 @@
 - **B2.4** Righe di luce: riconoscere gli elementi da lontano · [2] · ⟵ B2.2, C1.1 · ▸ teoria
 - **B2.5** Campi elettrici e magnetici · [2] · ⟵ inf:C1.2, A1.4 · ▸ teoria
 - **B2.6** La luce è un'onda elettromagnetica · [2] · ⟵ B2.5, B2.2 · ▸ teoria
+- **B2.7** Polarizzazione, diffusione: perché il cielo è blu · [2] · ⟵ B2.2 · ▸ teoria
+- **B2.8** Laser · [2–3] · ⟵ B2.6, C2.1 · ▸ teoria
+- **B2.9** Spettro elettromagnetico: dalle radio ai raggi gamma · [2] · ⟵ B2.6 · ▸ teoria
+- **B2.10** Maxwell: quattro equazioni · [3] · ⟵ B2.6 · ▸ teoria

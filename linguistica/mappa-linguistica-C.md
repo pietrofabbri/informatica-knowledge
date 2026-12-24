@@ -41,17 +41,17 @@
 - **C3.4** Esperimenti di accettabilità · [3] · ⟵ C1.2, C3.2 · ▸ metodo
 - **C3.5** Tempi di lettura e movimenti oculari · [3] · ⟵ C3.2 · ⇄ psi:J1.5 · ▸ metodo
 - **C3.6** Potenziali cerebrali: N400 e P600 · [3] · ⟵ C3.5 · ⇄ psi:J1.10 · ▸ metodo
-- **C3.7** Distanza tra parole: contare le modifiche · [2] · ⟵ C3.1 · ⇄ inf:P5.5 · ▸ metodo
+- **C3.7** Distanza tra parole: contare le modifiche · [2] · ⟵ C3.1 · ⟶ inf:P5.5 · ▸ metodo
 - **C3.8** Alberi filogenetici applicati alle lingue · [3–4] · ⟵ C3.2 · ▸ metodo
 - **C3.9** Replicabilità in linguistica · [3] · ⟵ C3.2 · ⇄ psi:B4.5 · ▸ metodo
 - **C3.10** Dati aperti: Glottolog, WALS, Grambank, PHOIBLE · [2–3] · ⟵ C3.1 · ▸ metodo
 
 ## C4 Risolvere problemi linguistici
-- **C4.1** Trovare regolarità in una lingua sconosciuta · [1–2] · ⟵ A1.3 · ⇄ log:W4.2 · ▸ metodo
+- **C4.1** Trovare regolarità in una lingua sconosciuta · [1–2] · ⟵ A1.3 · ⇄ ped:U2.4 · ▸ metodo
 - **C4.2** Coppie minime: una sola differenza cambia tutto · [1–2] · ⟵ C4.1 · ▸ metodo
 - **C4.3** Segmentare e confrontare forme · [1–2] · ⟵ C4.1 · ▸ metodo
 - **C4.4** Distribuzione complementare e contrasto · [2] · ⟵ C4.2 · ▸ metodo
 - **C4.5** Prove di costituenza: sostituire, spostare, coordinare · [1–2] · ⟵ C4.1 · ▸ metodo
 - **C4.6** Problemi alla "stele di Rosetta" · [1–2] · ⟵ C4.3 · ▸ metodo
-- **C4.7** Decifrare una scrittura · [2] · ⟵ C4.6 · ▸ metodo
+- **C4.7** Decifrare una scrittura · [2] · ⟵ C4.6 · ⟶ sin:B2.3 · ▸ metodo
 - **C4.8** Costruire e falsificare una regola · [2] · ⟵ C4.1 · ▸ metodo

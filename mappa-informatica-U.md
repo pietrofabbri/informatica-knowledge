@@ -9,14 +9,14 @@
 ## U1 Storia dell'informatica
 - **U1.1** Contare e calcolare prima delle macchine: dita, tacche, abaco, sistemi di numerazione · [1] · ⟵ —
 - **U1.2** Algoritmi antichi: Euclide, al-Khwārizmī (origine della parola "algoritmo") · [1] · ⟵ U1.1
-- **U1.3** Calcolatrici meccaniche: Schickard, Pascal, Leibniz · [1] · ⟵ U1.1
+- **U1.3** Calcolatrici meccaniche: Schickard, Pascal, Leibniz · [1] · ⟵ U1.1 · ⟶ log:W2.1
 - **U1.4** Il telaio Jacquard e le schede perforate · [1] · ⟵ U1.3
 - **U1.5** Babbage (macchina differenziale e analitica) e Ada Lovelace · [1] · ⟵ U1.4
 - **U1.6** Boole e la logica algebrica · [1–2] · ⟵ U1.1, A2.1.2
 - **U1.7** Hollerith e il censimento statunitense; nascita di IBM · [1] · ⟵ U1.4
 - **U1.8** Fondamenti teorici degli anni '30: Hilbert, Gödel, Church, Turing · [2] · ⟵ U1.6
 - **U1.9** La seconda guerra mondiale: Enigma, Bletchley Park, Colossus, Zuse · [1–2] · ⟵ U1.7
-- **U1.10** ENIAC, EDVAC e l'architettura di von Neumann · [1–2] · ⟵ U1.9
+- **U1.10** ENIAC, EDVAC e l'architettura di von Neumann · [1–2] · ⟵ U1.9 · ⟶ log:W3.12
 - **U1.11** Transistor, circuito integrato, microprocessore (Intel 4004, 1971; Federico Faggin) · [1–2] · ⟵ U1.10, C4.5
 - **U1.12** Mainframe, minicomputer, time-sharing; Unix · [2] · ⟵ U1.11
 - **U1.13** Personal computer e interfacce grafiche (Xerox PARC, Apple, IBM PC) · [1] · ⟵ U1.11
@@ -26,6 +26,7 @@
 - **U1.17** Storia dell'intelligenza artificiale: Dartmouth 1956, "inverni", deep learning, IA generativa · [1–2] · ⟵ U1.10
 - **U1.18** Storia dell'informatica in Italia: CEP di Pisa, Olivetti Elea e Programma 101 · [1] · ⟵ U1.10
 - **U1.19** Le donne nella storia dell'informatica: Lovelace, Hopper, le programmatrici dell'ENIAC, Hamilton · [1] · ⟵ U1.5 · ⟶ U8
+- **U1.20** Logo, Smalltalk, Scratch: linguaggi nati per imparare · [1–2] · ⟵ U1.13 · ⟶ ped:G1.8, ped:T3.4
 
 ## U2 Filosofia dell'informatica e della mente
 - **U2.1** Che cos'è l'informazione: prospettive filosofiche · [2] · ⟵ B1.1
@@ -51,8 +52,8 @@
 - **U3.10** Chatbot di compagnia: relazioni, dipendenza, tutela dei minori · [1–2] · ⟵ U7.6, O6.4 · (v1.2, aggiornamento 2026)
 
 ## U4 Diritto
-- **U4.1** Protezione dei dati personali: GDPR, principi, basi giuridiche, diritti dell'interessato · [1–2] · ⟵ U3.1
-- **U4.2** Privacy a scuola e tutela dei minori online · [1] · ⟵ U4.1
+- **U4.1** Protezione dei dati personali: GDPR, principi, basi giuridiche, diritti dell'interessato · [1–2] · ⟵ U3.1 · ⟶ psi:B5.7
+- **U4.2** Dati personali e tutela dei minori in rete · [1] · ⟵ U4.1
 - **U4.3** Diritto d'autore e opere digitali · [1–2] · ⟵ —
 - **U4.4** Licenze software: proprietarie, copyleft (GPL), permissive (MIT, Apache) · [2] · ⟵ U4.3, U1.15
 - **U4.5** Creative Commons e contenuti aperti · [1] · ⟵ U4.3
@@ -91,17 +92,16 @@
 - **U6.8** Data center per l'IA: energia, acqua, territorio · [2] · ⟵ U6.2 · (v1.2, aggiornamento 2026)
 
 ## U7 Cittadinanza digitale
-- **U7.1** Identità digitale e reputazione online · [1] · ⟵ —
+- **U7.1** Identità digitale e reputazione online · [1] · ⟵ — · ⟶ ped:K2.5
 - **U7.2** Impronta digitale e tracciamento · [1] · ⟵ U7.1
-- **U7.3** Valutare le fonti; disinformazione e misinformazione · [1] · ⟵ —
-- **U7.4** Bolle di filtro e algoritmi di raccomandazione (livello divulgativo) · [1–2] · ⟵ U7.3
+- **U7.3** Valutare le fonti; disinformazione e misinformazione · [1] · ⟵ — · ⟶ psi:P2.7
+- **U7.4** Bolle di filtro e algoritmi di raccomandazione (livello divulgativo) · [1–2] · ⟵ U7.3 · ⟶ psi:P6.2
 - **U7.5** Deepfake e contenuti generati dall'IA · [1–2] · ⟵ U7.3
-- **U7.6** Benessere digitale, uso problematico, design persuasivo · [1] · ⟵ U7.1
+- **U7.6** Benessere digitale, uso problematico, design persuasivo · [1] · ⟵ U7.1 · ⟶ psi:M3.8, psi:U5.3
 - **U7.7** Cyberbullismo, comportamento online, netiquette · [1] · ⟵ U7.1
 - **U7.8** Divario digitale (di accesso e di competenze) · [1–2] · ⟵ —
 - **U7.9** Partecipazione civica digitale · [2] · ⟵ U7.3
-- **U7.10** Quadro europeo DigComp 2.2 · [1–2] · ⟵ U7.1
-- **U7.11** Quadro europeo DigComp 3.0 (2025): l'IA in tutte le 21 competenze · [1–2] · ⟵ U7.10 · (v1.2, aggiornamento 2026)
+- **U7.11** Quadro europeo DigComp 3.0 (2025): l'IA in tutte le 21 competenze · [1–2] · ⟵ — · (v1.2, aggiornamento 2026) · ⟶ psi:R1.9
 
 ## U8 Inclusione e questione di genere
 - **U8.1** Il divario di genere nelle STEM e nell'informatica · [1] · ⟵ U1.19

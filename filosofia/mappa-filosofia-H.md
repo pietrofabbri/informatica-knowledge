@@ -8,7 +8,7 @@
 
 ## H1 Cina: confuciani e moisti
 - **H1.1** Cento scuole: come vivere e governare · [1–2] · ⟵ A1.8 · ▸ tradizione
-- **H1.2** Confucio: umanità, rito, reciprocità · [1–2] · ⟵ H1.1 · ≈ con:K1.2 · ⇄ con:K1.1 · ▸ tradizione
+- **H1.2** Confucio: umanità, rito, reciprocità · [1–2] · ⟵ H1.1 · ⟶ con:K1.1, ped:C1.13 · ≈ con:K1.2 · ▸ tradizione
 - **H1.3** Mencio e Xunzi: la natura umana è buona? · [2] · ⟵ H1.2 · ≈ con:K1.3, con:K1.4 · ▸ tradizione
 - **H1.4** Mozi: cura imparziale e criteri per giudicare · [2–3] · ⟵ H1.1 · ⇄ log:V4.1 · ▸ tradizione
 - **H1.5** Rettificare i nomi; il cavallo bianco · [3] · ⟵ H1.1 · ≈ log:V4.2 · ⇄ lin:B1.10 · ▸ tradizione

@@ -12,7 +12,7 @@
 - **T1.3** Uguaglianza: di che cosa? · [1–2] · ⟵ T1.1 · ▸ teoria · ⚖ sondaggio
 - **T1.4** Il velo di ignoranza · [1–2] · ⟵ T1.3 · ⇄ psi:P5.9 · ▸ teoria
 - **T1.5** Proprietà, mercato, socialismo · [2] · ⟵ T1.3 · ▸ teoria · ⚖ sondaggio
-- **T1.6** Democrazia: perché vale · [1–2] · ⟵ T1.1 · ⇄ con:V8.8 · ▸ teoria
+- **T1.6** Democrazia: perché vale · [1–2] · ⟵ T1.1 · ⟶ con:V8.8 · ▸ teoria
 - **T1.7** Disobbedienza civile · [1–2] · ⟵ T1.1 · ▸ teoria
 - **T1.8** Tolleranza e paradosso della tolleranza · [1–2] · ⟵ T1.2 · ▸ teoria
 - **T1.9** Teoria ideale o ingiustizie reali? · [3] · ⟵ T1.4 · ▸ teoria · ⚖ sondaggio
@@ -25,8 +25,8 @@
 - **T2.2** Norma, diritto, dovere, potere · [3] · ⟵ T2.1 · ≈ log:M4.8 · ▸ teoria
 - **T2.3** Interpretare e argomentare nel diritto · [3] · ⟵ T2.2 · ≈ log:B7.7 · ▸ teoria
 - **T2.4** Diritti umani: fondamento e critiche · [1–2] · ⟵ T2.1 · ⇄ lin:S5.5, psi:W2.12 · ▸ teoria
-- **T2.5** Laicità e libertà religiosa · [1–2] · ⟵ T2.1 · ≈ con:V4.6 · ⇄ con:V3.7, con:W2.4, con:W5.12, con:V4.5 · ▸ teoria
-- **T2.6** Giustizia riparativa e mediazione · [2] · ⟵ T2.1 · ⇄ con:W8.5 · ▸ teoria
+- **T2.5** Laicità e libertà religiosa · [1–2] · ⟵ T2.1 · ⟶ con:V3.7, con:V4.5, ped:U2.5 · ≈ con:V4.6 · ▸ teoria
+- **T2.6** Giustizia riparativa e mediazione · [2] · ⟵ T2.1 · ⟶ con:W8.5 · ▸ teoria
 - **T2.7** Responsabilità penale e malattia mentale · [2] · ⟵ T2.1 · ⇄ psi:W2.4 · ▸ teoria
 
 ## T3 Identità, riconoscimento, critica sociale
@@ -38,6 +38,6 @@
 - **T3.6** Intrecci di disuguaglianze · [2] · ⟵ T3.5 · ⇄ con:S5.5 · ▸ teoria
 - **T3.7** Riconoscimento e rispetto · [2] · ⟵ E1.3 · ⇄ psi:O2.6 · ▸ teoria
 - **T3.8** Ideologia e critica · [2–3] · ⟵ F3.1 · ▸ teoria
-- **T3.9** Medicalizzare, adattare, produrre: critica del benessere · [2] · ⟵ T3.8 · ⇄ con:S1.8, psi:K4.4, con:V8.7, con:S1.9, con:V6.5 · ▸ teoria
+- **T3.9** Medicalizzare, adattare, produrre: critica del benessere · [2] · ⟵ T3.8 · ⟶ con:S1.9 · ⇄ con:S1.8, psi:K4.4, con:V8.7, con:V6.5 · ▸ teoria
 - **T3.10** Memoria, colpa collettiva, riparazione · [2] · ⟵ T3.7 · ▸ teoria
 - **T3.11** Valori che cambiano tra persone e società · [2] · ⟵ Q1.4 · ⇄ psi:N3.2 · ▸ teoria

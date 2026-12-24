@@ -31,6 +31,6 @@
 ## S3 Ellenismo
 - **S3.1** Filippo e Alessandro · [1] · ⟵ S2.9 · ▸ storia
 - **S3.2** Regni ellenistici · [1–2] · ⟵ S3.1 · ▸ storia
-- **S3.3** Greci e altri: incontri in Egitto, Siria, India · [2] · ⟵ S3.2 · ⇄ con:M1.9 · ▸ storia
+- **S3.3** Greci e altri: incontri in Egitto, Siria, India · [2] · ⟵ S3.2 · ⟶ con:M1.9 · ▸ storia
 - **S3.4** La Grecia sotto Roma · [2] · ⟵ S3.2 · ▸ storia
 - **S3.5** Donne nel mondo ellenistico · [2] · ⟵ S3.2 · ▸ storia

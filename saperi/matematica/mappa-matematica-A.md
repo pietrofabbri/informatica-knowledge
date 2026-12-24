@@ -7,7 +7,7 @@
 
 ## A1 Figure e misure
 - **A1.1** Punti, rette, piani: da che cosa si parte · [1] · ⟵ — · ▸ teoria
-- **A1.2** Geometria euclidea: punti, rette, angoli, triangoli · [1] · ⟵ A1.1 · ⟶ cla:V3.1, cla:V4.1, cla:V4.3, inf:Q1.8, inf:S12.3, log:F1.8 · ▸ teoria
+- **A1.2** Geometria euclidea: punti, rette, angoli, triangoli · [1] · ⟵ A1.1 · ⟶ cla:V3.1, cla:V4.1, cla:V4.3, inf:Q1.8, inf:S12.3, log:F1.8, ped:T1.3 · ▸ teoria
 - **A1.3** Rette parallele e angoli · [1] · ⟵ A1.2 · ▸ teoria
 - **A1.4** Figure uguali: i criteri per i triangoli · [1] · ⟵ A1.2 · ▸ teoria
 - **A1.5** Perimetri e aree · [1] · ⟵ A1.2 · ▸ teoria
@@ -21,6 +21,10 @@
 - **A1.13** Seno, coseno, tangente: dai triangoli alle onde · [2] · ⟵ A1.7, A1.6 · ⟶ inf:S5.5 · ▸ teoria
 - **A1.14** Costruzioni con riga e compasso · [1] · ⟵ A1.9 · ⟶ cla:V4.1 · ▸ teoria
 - **A1.15** Tre problemi impossibili: quadrare il cerchio e gli altri · [2–3] · ⟵ A1.14 · ▸ teoria
+- **A1.16** Poliedri regolari: perché sono solo cinque · [1–2] · ⟵ A1.11 · ▸ teoria
+- **A1.17** Formula di Eulero: facce, vertici, spigoli · [2] · ⟵ A1.16 · ▸ teoria
+- **A1.18** Sezione aurea: matematica vera e leggende · [1–2] · ⟵ A1.8 · ⟶ art:A1.6 · ▸ teoria
+- **A1.19** Inversione e geometria del cerchio · [3] · ⟵ A1.9, A2.3 · ▸ teoria
 
 ## A2 Coordinate e trasformazioni
 - **A2.1** Piano cartesiano: punti come numeri · [1] · ⟵ inf:A1.1.2, A1.1 · ▸ teoria
@@ -30,6 +34,10 @@
 - **A2.5** Tassellazioni e motivi ripetuti · [1–2] · ⟵ A2.4 · ▸ teoria
 - **A2.6** Gruppi di simmetria: contare le simmetrie · [2–3] · ⟵ inf:A4.4.1, A2.5 · ▸ teoria
 - **A2.7** Prospettiva: proiettare lo spazio su un piano · [1–2] · ⟵ A1.8 · ⟶ inf:Q2.3, psi:E2.4 · ▸ teoria
+- **A2.8** Curve celebri: cicloide, catenaria, spirali · [2] · ⟵ A2.2, A1.13 · ▸ teoria
+- **A2.9** Geometria proiettiva: rette che si incontrano all'infinito · [3] · ⟵ A2.7 · ▸ teoria
+- **A2.10** Quattro dimensioni: immaginare un ipercubo · [2–3] · ⟵ A2.1 · ▸ teoria
+- **A2.11** Frattali: forme che si ripetono a ogni scala · [2] · ⟵ A2.4 · ▸ teoria
 
 ## A3 Spazi più astratti
 - **A3.1** Assiomi e modelli in geometria: da Euclide a Hilbert · [2–3] · ⟵ A1.2, inf:A2.3.1 · ▸ teoria
@@ -40,3 +48,7 @@
 - **A3.6** Superfici e curvatura: l'idea di varietà · [3–4] · ⟵ A3.2, A3.7 · ▸ teoria
 - **A3.7** Topologia: aperti, continuità, compattezza · [3] · ⟵ A3.5, A3.8 · ⟶ log:H4.1, log:J8.1, log:K1.5, log:K3.5, log:L6.5, log:N1.7 · ▸ teoria
 - **A3.8** Forme che si deformano: buchi, nodi, nastro di Möbius · [2] · ⟵ A2.3 · ▸ teoria
+- **A3.9** Gruppo fondamentale: contare i giri · [3–4] · ⟵ A3.7, B2.2 · ▸ teoria
+- **A3.10** Classificare le superfici · [3] · ⟵ A3.8, A3.7 · ▸ teoria
+- **A3.11** Congettura di Poincaré e Perel'man · [3–4] · ⟵ A3.9 · ▸ teoria
+- **A3.12** Geometria differenziale: curve e superfici · [3] · ⟵ A3.6 · ▸ teoria

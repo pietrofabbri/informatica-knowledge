@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mappa: informatica, grafo delle propedeuticità</title>
+<style>
+  :root {
+    color-scheme: light;
+    --surface:#ffffff; --bg:#f7f6f2; --text:#191919; --text-2:#666666; --line:#e4e1d9; --accent:#1b64be;
+  }
+  * { box-sizing:border-box; }
+  html, body { margin:0; height:100%; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--text); background:var(--bg); }
+  #app { display:grid; grid-template-columns:300px 1fr 380px; height:100vh; }
+  aside { overflow-y:auto; padding:16px; background:var(--surface); }
+  #comandi { border-right:1px solid var(--line); }
+  #dettaglio { border-left:1px solid var(--line); }
+  h1 { font-size:18px; margin:0 0 4px; }
+  h2 { font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:var(--text-2); margin:20px 0 8px; font-weight:600; }
+  .sub { color:var(--text-2); font-size:13px; margin:0 0 10px; line-height:1.45; }
+  input[type=search] { width:100%; padding:8px 10px; border:1px solid var(--line); border-radius:6px; font-size:14px; }
+  #risultati { list-style:none; margin:6px 0 0; padding:0; max-height:240px; overflow-y:auto; }
+  .elenco { list-style:none; padding:0; margin:0; }
+  #risultati li, .elenco li { padding:4px 6px; border-radius:4px; cursor:pointer; font-size:13px; line-height:1.35; display:flex; gap:6px; align-items:baseline; }
+  #risultati li:hover, .elenco li:hover { background:#eef3f8; }
+  .id { font-family:ui-monospace,Menlo,Consolas,monospace; font-size:12px; color:var(--text-2); white-space:nowrap; }
+  .pallino { width:10px; height:10px; border-radius:50%; flex:none; display:inline-block; position:relative; top:1px; }
+  .liv { font-size:11px; border:1px solid var(--line); border-radius:4px; padding:0 4px; color:var(--text-2); white-space:nowrap; margin-left:auto; }
+  .gruppo { margin:10px 0 2px; font-size:12px; font-weight:600; display:flex; align-items:center; gap:6px; }
+  .aree label { display:flex; align-items:center; gap:6px; font-size:13px; padding:1px 0 1px 16px; cursor:pointer; }
+  .riga-btn { display:flex; gap:6px; flex-wrap:wrap; margin-top:6px; }
+  button { font:inherit; font-size:13px; padding:5px 10px; border:1px solid var(--line); border-radius:6px; background:#fff; cursor:pointer; color:var(--text); }
+  button:hover { border-color:var(--accent); }
+  button.attivo { background:var(--accent); color:#fff; border-color:var(--accent); }
+  button:disabled { opacity:.45; cursor:default; }
+  .livelli label { font-size:13px; margin-right:10px; cursor:pointer; }
+  main { position:relative; overflow:hidden; background:var(--surface); }
+  #grafo, #matrice { position:absolute; inset:0; }
+  #matrice { display:none; overflow:auto; padding:56px 16px 16px; }
+  #barra { position:absolute; top:10px; left:10px; right:10px; display:flex; gap:6px; align-items:center; flex-wrap:wrap; pointer-events:none; z-index:2; }
+  #barra > * { pointer-events:auto; }
+  #stato { background:rgba(255,255,255,.94); border:1px solid var(--line); border-radius:6px; padding:5px 10px; font-size:13px; color:var(--text-2); }
+  #tip { position:fixed; pointer-events:none; background:#fff; border:1px solid var(--line); border-radius:6px; padding:7px 9px; font-size:13px; max-width:300px; box-shadow:0 2px 8px rgba(0,0,0,.08); display:none; z-index:10; line-height:1.4; }
+  .titolo-nodo { font-size:17px; font-weight:600; margin:4px 0 8px; line-height:1.3; }
+  .meta { font-size:13px; color:var(--text-2); margin-bottom:4px; line-height:1.45; }
+  .cifre { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin:12px 0; }
+  .cifra { border:1px solid var(--line); border-radius:6px; padding:6px 8px; }
+  .cifra b { display:block; font-size:20px; font-weight:600; }
+  .cifra span { font-size:11px; color:var(--text-2); line-height:1.3; display:block; }
+  .barre .riga { display:grid; grid-template-columns:26px 1fr 40px; gap:6px; align-items:center; font-size:12px; margin:3px 0; cursor:pointer; }
+  .barre .riga:hover .bar { filter:brightness(.92); }
+  .barre .bar { height:10px; border-radius:0 4px 4px 0; }
+  .barre .n { text-align:right; color:var(--text-2); font-variant-numeric:tabular-nums; }
+  .legenda { font-size:12px; color:var(--text-2); line-height:1.5; }
+  .legenda svg { vertical-align:middle; }
+  .scelta { margin:4px 0 8px; font-size:14px; } .scelta a { color:var(--accent); } .scelta > * { margin-right:12px; }
+  #ponte { width:100%; font:inherit; font-size:14px; padding:6px 8px; border:1px solid var(--line); border-radius:6px; background:#fff; color:var(--text); }
+  #dettaglio h3 { font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:var(--text-2); margin:20px 0 8px; font-weight:600; }
+  .ponte { font-size:13px; margin:4px 0; line-height:1.4; } .ponte a { color:var(--accent); } .ponte span { color:var(--text-2); }
+  footer { font-size:12px; color:var(--text-2); margin-top:24px; line-height:1.5; }
+  footer a { color:var(--accent); }
+  table.mx { border-collapse:separate; border-spacing:2px; font-size:11px; margin:0 auto; }
+  table.mx th { color:var(--text-2); font-weight:600; padding:0 2px; text-align:center; }
+  table.mx th.r { text-align:right; padding-right:6px; white-space:nowrap; }
+  table.mx td { width:28px; height:24px; text-align:center; border-radius:3px; cursor:pointer; font-variant-numeric:tabular-nums; }
+  table.mx td:hover { outline:2px solid var(--text); }
+  .mx-legenda { display:flex; gap:2px; align-items:center; justify-content:center; font-size:12px; color:var(--text-2); margin:12px 0 4px; }
+  .mx-legenda span.c { width:28px; height:12px; display:inline-block; }
+  @media (max-width: 1100px) {
+    #app { grid-template-columns:1fr; grid-template-rows:auto 70vh auto; height:auto; }
+    #comandi, #dettaglio { border:none; border-bottom:1px solid var(--line); }
+    main { height:70vh; }
+  }
+</style>
+</head>
+<body>
+<div id="app">
+  <aside id="comandi">
+    <h1>Mappa delle propedeuticità</h1>
+    <p class="scelta" id="scelta"></p>
+    <p class="sub" id="info">Caricamento…</p>
+    <p class="sub"><a id="l3d" href="../atlante/" style="color:var(--accent)">Apri l'Atlante 3D</a></p>
+
+    <h2>Cerca un argomento</h2>
+    <input type="search" id="cerca" placeholder="Parola o codice, es. E3.1" autocomplete="off">
+    <ul id="risultati"></ul>
+
+    <div id="boxPonte" hidden><h2>Evidenzia i ponti verso</h2><select id="ponte" aria-label="Disciplina da evidenziare"></select><div id="legPonti" class="sub" style="margin-top:6px" hidden></div></div>
+
+    <h2>Evidenzia per livello</h2>
+    <div class="livelli" id="livelli"></div>
+    <p class="sub" style="margin-top:6px">1 di base · 2 intermedio · 3 avanzato · 4 specialistico</p>
+
+    <h2>Evidenzia per area</h2>
+    <div class="riga-btn"><button id="tutte">Tutte</button><button id="nessuna">Nessuna</button></div>
+    <div class="aree" id="aree"></div>
+
+    <footer>
+      Fonte: file <code>.md</code> del
+      <a href="https://github.com/pietrofabbri/informatica-knowledge">repository</a>,
+      rigenerati a ogni modifica. Contenuti con licenza
+      <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.it">CC BY-SA 4.0</a>.
+    </footer>
+  </aside>
+
+  <main>
+    <div id="grafo"></div>
+    <div id="matrice"></div>
+    <div id="barra">
+      <button data-vista="strati" class="attivo" title="Colonne = passi di prerequisiti; righe = aree">Strati</button>
+      <button data-vista="matrice" title="Quanti prerequisiti passano da un'area all'altra">Matrice tra aree</button>
+      <button data-vista="rete" title="Rete a forze di tutti gli argomenti">Rete</button>
+      <button data-vista="percorso" id="b-vista-percorso" disabled title="Tutto ciò che serve per arrivare al nodo scelto">Percorso del nodo</button>
+      <span id="stato"></span>
+    </div>
+  </main>
+
+  <aside id="dettaglio"></aside>
+</div>
+<div id="tip"></div>
+
+<script src="../mappe.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/force-graph@1.52.1/dist/force-graph.min.js"></script>
+<script>
+// ---------- costanti ----------
+let AREE = {};      // lettera -> nome breve, dal JSON
+// 6 gruppi = 6 colori (slot categoriali 1-6 della palette validata, in ordine fisso).
+// L'area è codificata dalla riga (posizione); il colore è un aiuto, mai l'unico segnale.
+const COLORI = ['#257de0', '#f47230', '#00b894', '#f2a600', '#ee7fac', '#008a17'];
+let GRUPPI = [], ORDINE = [];
+const GRUPPO = {};
+// tono = livello: dal più chiaro (1) al più scuro (4), stessa tinta del gruppo
+const MIX = { 1:[255,0.45], 2:[255,0.18], 3:[0,0], 4:[0,0.32] };
+const hex2rgb = h => [1,3,5].map(i => parseInt(h.slice(i, i + 2), 16));
+const TONO = {};
+function preparaGruppi(dati) {
+  GRUPPI = dati.gruppi.map((g, i) => ({ nome: g.nome, aree: Object.keys(g.aree).join(''), col: COLORI[i] }));
+  dati.gruppi.forEach(g => Object.assign(AREE, g.aree));
+  ORDINE = GRUPPI.map(g => g.aree).join('').split(''); areeOn = new Set(ORDINE);
+  GRUPPI.forEach((g, i) => [...g.aree].forEach(a => GRUPPO[a] = i));
+  GRUPPI.forEach((g, gi) => { const b = hex2rgb(g.col); TONO[gi] = {}; for (const l of [1,2,3,4]) { const [v, t] = MIX[l]; TONO[gi][l] = `rgb(${b.map(c => Math.round(c * (1 - t) + v * t)).join(',')})`; } });
+}
+const coloreArea = a => GRUPPI[GRUPPO[a]].col;
+const livMedio = n => Math.max(1, Math.min(4, Math.round(((n.liv_min || 1) + (n.liv_max || n.liv_min || 1)) / 2 - 0.01)));
+const tono = n => TONO[GRUPPO[n.area]][livMedio(n)];
+const GRIGIO = 'rgba(160,160,160,0.18)';
+const RAMPA = ['#cce3fd','#9dc8f7','#6aabf1','#338ced','#2370cd','#1757ac','#0e3d7e']; // sequenziale blu
+
+// ---------- stato ----------
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let N = {}, dip = {}, archi = [], nDisc = {}, maxDisc = 1, pos = {}, layout = null;
+let ponte = '', areeOn = new Set(), livOn = new Set([1,2,3,4]);
+let scelto = null, vista = 'strati', evid = null; // evid: {nodi: Map id->ruolo, archi: Set "s>t"}
+let coppia = null; // selezione dalla matrice: {da, a}
+let G, dopo = null, tipX = 0, tipY = 0;
+
+Mappe.carica('../').then(dati => {
+  preparaGruppi(dati); Mappe.scelta($('#scelta'), '../insieme/'); $('#l3d').href = '../atlante/' + Mappe.url(Mappe.nome);
+  const op = Mappe.opzioni(dati.nodi); if (op) { $('#boxPonte').hidden = false; $('#ponte').innerHTML = op; $('#ponte').onchange = e => { ponte = e.target.value; legendaPonti(); ridisegna(); }; dati.nodi.forEach(n => anelli[n.id] = [...Mappe.discipline(n)].filter(c => Mappe.COLORE[c]).sort()); }
+  dati.nodi.forEach(n => { N[n.id] = n; dip[n.id] = []; });
+  dati.nodi.forEach(n => n.prereq_espansi.forEach(p => { dip[p].push(n.id); archi.push({ source: p, target: n.id }); }));
+  const memo = {};
+  const disc = k => memo[k] || (memo[k] = dip[k].reduce((s, d) => { s.add(d); disc(d).forEach(x => s.add(x)); return s; }, new Set()));
+  Object.keys(N).forEach(k => { nDisc[k] = disc(k).size; maxDisc = Math.max(maxDisc, nDisc[k]); });
+  $('#info').textContent = `Versione ${dati.versione} · ${dati.nodi.length} argomenti · ${archi.length} legami di propedeuticità`;
+  calcolaStrati();
+  costruisciFiltri();
+  avvia();
+  pannelloIniziale();
+  const h = decodeURIComponent(location.hash.slice(1));
+  mostra('strati');
+  if (N[h]) scegli(h, true);
+  addEventListener('hashchange', () => { const k = decodeURIComponent(location.hash.slice(1)); if (N[k] && k !== scelto) scegli(k, true); });
+}).catch(e => { $('#info').textContent = 'Errore nel caricamento del grafo: ' + e; });
+
+const raggio = k => 1.8 + 4.6 * Math.sqrt(nDisc[k] / maxDisc);
+
+// ---------- layout a strati: x = profondità, y = area ----------
+function calcolaStrati() {
+  const CW = 64, PASSO = 12, COLS = 4, GAP = 14;
+  const celle = {};
+  Object.values(N).sort((a, b) => a.id.localeCompare(b.id, 'it', { numeric: true }))
+    .forEach(n => ((celle[n.area] ??= {})[n.profondita] ??= []).push(n.id));
+  let y = 0; const bande = [];
+  ORDINE.forEach((a, i) => {
+    if (i && GRUPPO[a] !== GRUPPO[ORDINE[i - 1]]) y += GAP;
+    const maxc = Math.max(...Object.values(celle[a]).map(v => v.length));
+    const h = Math.ceil(maxc / COLS) * PASSO + 8;
+    Object.entries(celle[a]).forEach(([d, ids]) => ids.forEach((k, j) => {
+      pos[k] = { x: d * CW + (j % COLS - (COLS - 1) / 2) * PASSO, y: y + 4 + PASSO / 2 + Math.floor(j / COLS) * PASSO };
+    }));
+    bande.push({ area: a, y0: y, y1: y + h }); y += h + 4;
+  });
+  layout = { CW, bande, altezza: y, maxD: Math.max(...Object.values(N).map(n => n.profondita)) };
+}
+
+// ---------- filtri ----------
+function costruisciFiltri() {
+  $('#aree').innerHTML = GRUPPI.map(g =>
+    `<div class="gruppo"><span class="pallino" style="background:${g.col}"></span>${esc(g.nome)}</div>` +
+    [...g.aree].map(a => `<label><input type="checkbox" data-a="${a}" checked><b>${a}</b> ${esc(AREE[a])}</label>`).join('')).join('');
+  $('#aree').addEventListener('change', e => { const a = e.target.dataset.a; e.target.checked ? areeOn.add(a) : areeOn.delete(a); ridisegna(); });
+  $('#tutte').onclick = () => { ORDINE.forEach(a => areeOn.add(a)); document.querySelectorAll('#aree input').forEach(i => i.checked = true); ridisegna(); };
+  $('#nessuna').onclick = () => { areeOn.clear(); document.querySelectorAll('#aree input').forEach(i => i.checked = false); ridisegna(); };
+  $('#livelli').innerHTML = [1,2,3,4].map(l => `<label><input type="checkbox" data-l="${l}" checked> ${l}</label>`).join('');
+  $('#livelli').addEventListener('change', e => { const l = +e.target.dataset.l; e.target.checked ? livOn.add(l) : livOn.delete(l); ridisegna(); });
+}
+// anelli: un arco colorato per ogni disciplina a cui l'argomento è collegato
+const anelli = {};
+function legendaPonti() {
+  const c = ponte === '*' ? [...new Set(Object.values(anelli).flat())] : ponte ? [ponte] : [];
+  $('#legPonti').hidden = !c.length;
+  $('#legPonti').innerHTML = (ponte === '*' ? 'Un arco per ogni disciplina collegata. Più archi, più discipline.' : 'Un anello sugli argomenti collegati.') + ' Il punto al centro è grigio: qui i colori indicano solo le discipline.<br>' + c.map(x => `<span style="white-space:nowrap;margin-right:9px"><span class="pallino" style="background:${Mappe.COLORE[x]}"></span> ${esc(Mappe.diCodice(x))}</span>`).join(' ');
+}
+function anello(n, ctx, r) {
+  const c = ponte === '*' ? anelli[n.id] : [ponte], w = 2 * Math.PI / c.length, g = c.length > 1 ? .22 : 0;
+  ctx.lineWidth = 1.7;
+  c.forEach((x, i) => { ctx.strokeStyle = Mappe.COLORE[x]; ctx.beginPath(); ctx.arc(n.x, n.y, r + 1.7, i * w - Math.PI / 2 + g / 2, (i + 1) * w - Math.PI / 2 - g / 2); ctx.stroke(); });
+}
+function passaFiltri(n) {
+  if (!areeOn.has(n.area) || (ponte && !(anelli[n.id].length && (ponte === '*' || anelli[n.id].includes(ponte))))) return false;
+  for (let l = n.liv_min || 1; l <= (n.liv_max || n.liv_min || 4); l++) if (livOn.has(l)) return true;
+  return false;
+}
+function ridisegna() {
+  if (!G) return;
+  G.nodeColor(G.nodeColor()); // forza il ridisegno
+  if ((vista === 'strati' || vista === 'rete') && !evid) {
+    const k = Object.values(N).filter(passaFiltri).length;
+    $('#stato').textContent = k === Object.keys(N).length ? 'Passa sopra un punto per il titolo, cliccalo per vederne i legami' : `${k} argomenti evidenziati dai filtri`;
+  }
+}
+
+// ---------- evidenziazione ----------
+function antenati(x) {
+  const visti = new Set([x]), coda = [x];
+  while (coda.length) for (const p of N[coda.shift()].prereq_espansi) if (!visti.has(p)) { visti.add(p); coda.push(p); }
+  visti.delete(x); return visti;
+}
+function discendenti(x) {
+  const visti = new Set([x]), coda = [x];
+  while (coda.length) for (const p of dip[coda.shift()]) if (!visti.has(p)) { visti.add(p); coda.push(p); }
+  visti.delete(x); return visti;
+}
+function evidenziaNodo(k) {
+  const anc = antenati(k), disc = discendenti(k), nodi = new Map(), set = new Set();
+  anc.forEach(a => nodi.set(a, 'antenato'));
+  disc.forEach(d => nodi.set(d, 'discendente'));
+  dip[k].forEach(d => nodi.set(d, 'diretto'));
+  nodi.set(k, 'nodo');
+  const dentro = new Set([...anc, k]);
+  archi.forEach(l => { if (dentro.has(l.target) && dentro.has(l.source)) set.add(l.source + '>' + l.target); });
+  dip[k].forEach(d => set.add(k + '>' + d));
+  evid = { nodi, archi: set };
+  $('#stato').textContent = `${k}: ${anc.size} prerequisiti (anche indiretti) · sblocca ${disc.size} argomenti (tenui)`;
+}
+function evidenziaCoppia(da, a) {
+  const nodi = new Map(), set = new Set();
+  archi.forEach(l => { if (N[l.source].area === da && N[l.target].area === a) { set.add(l.source + '>' + l.target); nodi.set(l.source, 'antenato'); nodi.set(l.target, 'diretto'); } });
+  evid = { nodi, archi: set };
+  $('#stato').textContent = `${set.size} legami: prerequisiti in ${da} → argomenti di ${a}`;
+}
+const idx = x => typeof x === 'object' ? x.id : x;
+const arcoOn = l => evid ? evid.archi.has(idx(l.source) + '>' + idx(l.target)) : false;
+
+// ---------- grafo (force-graph, tre viste) ----------
+function avvia() {
+  const el = $('#grafo');
+  G = ForceGraph()(el)
+    .width(el.clientWidth).height(el.clientHeight)
+    .backgroundColor('#ffffff')
+    .nodeId('id')
+    .nodeCanvasObjectMode(() => 'replace')
+    .nodeCanvasObject(disegnaNodo)
+    .nodePointerAreaPaint((n, col, ctx) => { ctx.fillStyle = col; ctx.beginPath(); ctx.arc(n.x, n.y, Math.max(raggio(n.id), 4) + 1, 0, 2 * Math.PI); ctx.fill(); })
+    .linkVisibility(l => vista === 'percorso' || (vista === 'rete' && !evid) || arcoOn(l))
+    .linkColor(l => {
+      if (vista === 'percorso') return 'rgba(60,70,90,0.30)';
+      if (!evid) return 'rgba(120,120,120,0.10)';
+      return evid.nodi.get(idx(l.source)) === 'nodo' ? 'rgba(27,100,190,0.85)' : 'rgba(40,40,40,0.30)';
+    })
+    .linkWidth(l => (evid && evid.nodi.get(idx(l.source)) === 'nodo') ? 1.4 : 0.7)
+    .linkDirectionalArrowLength(() => vista === 'rete' && !evid ? 0 : 3)
+    .linkDirectionalArrowRelPos(1)
+    .linkCurvature(() => vista === 'strati' ? 0.15 : 0)
+    .onNodeHover(n => { el.style.cursor = n ? 'pointer' : ''; mostraTip(n); })
+    .onNodeClick(n => scegli(n.id))
+    .onBackgroundClick(() => { if (vista !== 'percorso') deseleziona(); })
+    .onRenderFramePre(sfondo)
+    .onEngineStop(() => { if (dopo) { const f = dopo; dopo = null; f(); } });
+  document.addEventListener('mousemove', e => { tipX = e.clientX; tipY = e.clientY; if ($('#tip').style.display === 'block') posizionaTip(); });
+}
+
+function disegnaNodo(n, ctx, scala) {
+  const ruolo = evid ? evid.nodi.get(n.id) : null;
+  const filtrato = passaFiltri(n);
+  let r = vista === 'percorso' ? Math.max(3, raggio(n.id) * 1.2) : raggio(n.id);
+  let col = tono(n), alfa = 1;
+  if (vista !== 'percorso') {
+    if (evid && !ruolo) col = GRIGIO;
+    else if (!evid && !filtrato) col = GRIGIO;
+    else if (ruolo === 'discendente') alfa = 0.4;
+    if (ponte && col !== GRIGIO) col = '#a3a8b1';   // con gli anelli accesi il punto è grigio: i colori indicano solo le discipline
+  }
+  if (n.id === scelto) r = Math.max(r, 5) + 1.5;
+  ctx.globalAlpha = alfa;
+  ctx.beginPath(); ctx.arc(n.x, n.y, r, 0, 2 * Math.PI); ctx.fillStyle = col; ctx.fill();
+  if (col !== GRIGIO) { ctx.lineWidth = 0.6; ctx.strokeStyle = '#ffffff'; ctx.stroke(); } // anello di superficie tra marchi vicini
+  ctx.globalAlpha = 1;
+  if (n.id === scelto) { ctx.lineWidth = 1.6; ctx.strokeStyle = '#191919'; ctx.beginPath(); ctx.arc(n.x, n.y, r + 1.8, 0, 2 * Math.PI); ctx.stroke(); }
+  if (ponte && filtrato && (vista === 'percorso' || !evid || ruolo) && anelli[n.id].length) anello(n, ctx, r);
+  if (vista === 'percorso') {
+    const fs = 10; ctx.font = `${n.id === scelto ? 'bold ' : ''}${fs}px system-ui, sans-serif`;
+    ctx.textAlign = 'center'; ctx.textBaseline = 'top'; ctx.fillStyle = '#191919';
+    ctx.fillText(n.id, n.x, n.y + r + 3);
+    ctx.fillStyle = '#444';
+    aCapo(n.titolo, 26, 2).forEach((t, k) => ctx.fillText(t, n.x, n.y + r + 3 + (k + 1) * (fs + 2)));
+    return;
+  }
+  const mostra = n.id === scelto || (scala > 4.5 && (evid ? ruolo && ruolo !== 'discendente' : filtrato));
+  if (!mostra) return;
+  const fs = n.id === scelto ? Math.max(12 / scala, 2.2) : Math.max(9 / scala, 1);
+  ctx.font = `${n.id === scelto ? 'bold ' : ''}${fs}px system-ui, sans-serif`;
+  ctx.textAlign = 'center'; ctx.textBaseline = 'bottom';
+  const t = n.id === scelto ? `${n.id} ${n.titolo.length > 40 ? n.titolo.slice(0, 38) + '…' : n.titolo}` : n.id;
+  ctx.lineWidth = fs / 2.5; ctx.strokeStyle = 'rgba(255,255,255,0.95)';
+  ctx.strokeText(t, n.x, n.y - r - 1.5); ctx.fillStyle = '#191919'; ctx.fillText(t, n.x, n.y - r - 1.5);
+}
+
+function sfondo(ctx, scala) {
+  if (vista !== 'strati') return;
+  const { CW, bande, altezza, maxD } = layout, x0 = -CW * 0.6, x1 = (maxD + 0.6) * CW;
+  const fsA = Math.min(Math.max(11 / scala, 5), 22);
+  bande.forEach((b, i) => {
+    if (i % 2 === 0) { ctx.fillStyle = 'rgba(0,0,0,0.025)'; ctx.fillRect(x0, b.y0, x1 - x0, b.y1 - b.y0); }
+    ctx.fillStyle = coloreArea(b.area); ctx.fillRect(x0 - 5, b.y0 + 1, 3, b.y1 - b.y0 - 2);
+    const ym = (b.y0 + b.y1) / 2;
+    ctx.font = `600 ${fsA}px system-ui, sans-serif`; ctx.textAlign = 'right'; ctx.textBaseline = 'middle'; ctx.fillStyle = '#191919';
+    ctx.fillText(b.area, x0 - 10, ym);
+    ctx.font = `${fsA * 0.85}px system-ui, sans-serif`; ctx.fillStyle = '#666666';
+    ctx.fillText(AREE[b.area], x0 - 10 - fsA * 1.2, ym);
+  });
+  ctx.strokeStyle = 'rgba(0,0,0,0.06)'; ctx.lineWidth = 0.5;
+  const fsD = Math.min(Math.max(10 / scala, 5), 20);
+  for (let d = 0; d <= maxD; d++) {
+    const x = d * CW;
+    ctx.beginPath(); ctx.moveTo(x + CW / 2, -6); ctx.lineTo(x + CW / 2, altezza); ctx.stroke();
+    ctx.font = `${fsD}px system-ui, sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'bottom'; ctx.fillStyle = '#666666';
+    ctx.fillText(d, x, -8);
+  }
+  const fsT = Math.min(Math.max(12 / scala, 6), 24);
+  ctx.font = `600 ${fsT}px system-ui, sans-serif`; ctx.textAlign = 'left'; ctx.fillStyle = '#191919';
+  ctx.fillText('Passi di prerequisiti dalla base →', x0, -8 - fsT * 1.6);
+}
+
+function aCapo(t, w, max) {
+  const righe = []; let r = '';
+  for (const p of t.split(' ')) { if ((r + ' ' + p).trim().length > w && r) { righe.push(r); r = p; } else r = (r + ' ' + p).trim(); }
+  if (r) righe.push(r);
+  if (righe.length > max) { righe.length = max; righe[max - 1] = righe[max - 1].replace(/.{0,2}$/, '…'); }
+  return righe;
+}
+
+// ---------- tooltip ----------
+function livTesto(n) { return n.liv_min + (n.liv_max !== n.liv_min ? '–' + n.liv_max : ''); }
+function mostraTip(n) {
+  const t = $('#tip');
+  if (!n) { t.style.display = 'none'; return; }
+  const m = N[n.id];
+  t.innerHTML = `<b>${m.id}</b> ${esc(m.titolo)}<br><span style="color:#666">${m.area} · ${esc(AREE[m.area])} · livello ${livTesto(m)}<br>${m.prereq_espansi.length} prerequisiti diretti · sblocca ${nDisc[m.id]} argomenti</span>`;
+  t.style.display = 'block'; posizionaTip();
+}
+function posizionaTip() {
+  const t = $('#tip'), w = t.offsetWidth, h = t.offsetHeight;
+  t.style.left = Math.min(tipX + 14, innerWidth - w - 8) + 'px';
+  t.style.top = Math.min(tipY + 14, innerHeight - h - 8) + 'px';
+}
+
+// ---------- viste ----------
+document.querySelectorAll('#barra button[data-vista]').forEach(b => b.onclick = () => mostra(b.dataset.vista));
+function segnaVista() { document.querySelectorAll('#barra button[data-vista]').forEach(b => b.classList.toggle('attivo', b.dataset.vista === vista)); }
+
+function mostra(v) {
+  vista = v; segnaVista();
+  $('#matrice').style.display = v === 'matrice' ? 'block' : 'none';
+  $('#grafo').style.visibility = v === 'matrice' ? 'hidden' : 'visible';
+  if (v === 'matrice') { disegnaMatrice(); return; }
+  if (v === 'percorso') { percorso(); return; }
+  if (scelto) evidenziaNodo(scelto); else if (coppia) evidenziaCoppia(coppia.da, coppia.a); else evid = null;
+  if (v === 'strati') {
+    const nodi = Object.values(N).map(n => ({ ...n, fx: pos[n.id].x, fy: pos[n.id].y }));
+    dopo = inquadra;
+    G.cooldownTicks(1).graphData({ nodes: nodi, links: archi.map(l => ({ ...l })) });
+  } else {
+    G.d3Force('charge').strength(-18); G.d3Force('link').distance(18);
+    dopo = () => scelto ? centra(scelto, 2.5) : G.zoomToFit(600, 30);
+    G.cooldownTicks(300).graphData({ nodes: Object.values(N).map(n => ({ ...n })), links: archi.map(l => ({ ...l })) });
+  }
+  ridisegna();
+}
+function inquadra() {
+  if (evid && (scelto || coppia)) {
+    const ks = new Set([...evid.nodi.keys()].filter(k => evid.nodi.get(k) !== 'discendente'));
+    G.zoomToFit(600, 70, n => ks.has(n.id));
+    setTimeout(() => { if (G.zoom() > 3) G.zoom(3, 300); }, 650);
+  } else {
+    // tutta la mappa, con spazio a sinistra per i nomi delle aree
+    const el = $('#grafo'), W = el.clientWidth, H = el.clientHeight - 50;
+    const xMin = -layout.CW * 0.6, xMax = (layout.maxD + 0.6) * layout.CW, yMin = -60, yMax = layout.altezza + 10;
+    const z = Math.min((W - 215) / (xMax - xMin), H / (yMax - yMin));  // spazio a sinistra per i nomi delle aree
+    G.zoom(z); G.centerAt((xMin + xMax) / 2 - 90 / z, (yMin + yMax) / 2 - 25 / z);
+  }
+}
+function centra(k, z) {
+  const n = G.graphData().nodes.find(x => x.id === k);
+  if (n && n.x !== undefined) { G.centerAt(n.x, n.y, 700); G.zoom(z, 700); }
+}
+
+function percorso() {
+  if (!scelto) return;
+  const ins = new Set([...antenati(scelto), scelto, ...dip[scelto]]);
+  const link = archi.filter(l => ins.has(l.source) && ins.has(l.target)).map(l => ({ ...l }));
+  const strato = {};
+  const calcola = k => strato[k] ?? (strato[k] = Math.max(-1, ...N[k].prereq_espansi.filter(p => ins.has(p)).map(calcola)) + 1);
+  ins.forEach(calcola);
+  const PERRIGA = 5, DX = 170, DY = 74, per = {};
+  [...ins].sort((a, b) => a.localeCompare(b, 'it', { numeric: true })).forEach(k => (per[strato[k]] ??= []).push(k));
+  const nodi = []; let y = 0;
+  Object.keys(per).map(Number).sort((a, b) => a - b).forEach(st => {
+    for (let i = 0; i < per[st].length; i += PERRIGA) {
+      const riga = per[st].slice(i, i + PERRIGA);
+      riga.forEach((k, c) => nodi.push({ ...N[k], fx: (c - (riga.length - 1) / 2) * DX, fy: y }));
+      y += DY;
+    }
+    y += 18;
+  });
+  evid = null;
+  dopo = () => { G.zoomToFit(0, 60); if (G.zoom() < 0.75) { const s = nodi.find(n => n.id === scelto); G.zoom(0.75); G.centerAt(0, s.fy - 150); } };
+  G.cooldownTicks(1).graphData({ nodes: nodi, links: link });
+  $('#stato').textContent = `${ins.size - 1 - dip[scelto].length} prerequisiti in alto · ${scelto} · ${dip[scelto].length} sviluppi diretti in basso`;
+}
+
+// ---------- matrice tra aree ----------
+function disegnaMatrice() {
+  const M = {}; ORDINE.forEach(a => { M[a] = {}; ORDINE.forEach(b => M[a][b] = 0); });
+  archi.forEach(l => M[N[l.source].area][N[l.target].area]++);
+  const maxv = Math.max(...ORDINE.flatMap(a => ORDINE.map(b => M[a][b])));
+  const passo = v => v === 0 ? -1 : Math.min(RAMPA.length - 1, Math.floor(Math.log(v) / Math.log(maxv + 1) * RAMPA.length));
+  const soglie = RAMPA.map((_, i) => Math.max(1, Math.ceil(Math.exp(i / RAMPA.length * Math.log(maxv + 1)))));
+  let h = `<p class="sub" style="text-align:center;max-width:660px;margin:0 auto 10px">Ogni casella conta i legami di propedeuticità che vanno da un argomento dell'area <b>di riga</b> (il prerequisito) a un argomento dell'area <b>di colonna</b>. Più scuro = più legami. Clicca una casella per vederli sugli strati.</p>`;
+  h += '<table class="mx"><tr><th class="r" style="font-weight:400">prerequisito ↓ · argomento →</th>' + ORDINE.map(b => `<th title="${esc(AREE[b])}"><span class="pallino" style="background:${coloreArea(b)};width:7px;height:7px"></span><br>${b}</th>`).join('') + '</tr>';
+  ORDINE.forEach(a => {
+    h += `<tr><th class="r" title="${esc(AREE[a])}">${esc(AREE[a])} <b>${a}</b> <span class="pallino" style="background:${coloreArea(a)};width:7px;height:7px"></span></th>`;
+    ORDINE.forEach(b => {
+      const v = M[a][b], p = passo(v);
+      h += `<td data-da="${a}" data-a="${b}" data-v="${v}" style="background:${p < 0 ? '#f4f3ef' : RAMPA[p]};color:${p >= 4 ? '#ffffff' : '#191919'}">${v || ''}</td>`;
+    });
+    h += '</tr>';
+  });
+  h += '</table><div class="mx-legenda">meno legami&nbsp;' + RAMPA.map((c, i) => `<span class="c" style="background:${c}" title="da ${soglie[i]}"></span>`).join('') + '&nbsp;più legami (scala logaritmica)</div>';
+  const fuori = ORDINE.map(a => ({ a, v: ORDINE.reduce((s, b) => s + (b !== a ? M[a][b] : 0), 0) })).sort((x, y) => y.v - x.v);
+  h += `<p class="sub" style="text-align:center">Aree che fanno più da base alle altre: ${fuori.slice(0, 5).map(x => `<b>${x.a}</b> ${esc(AREE[x.a])} (${x.v})`).join(' · ')}</p>`;
+  $('#matrice').innerHTML = h;
+  $('#matrice').querySelectorAll('td').forEach(td => {
+    td.onmouseenter = () => { $('#tip').innerHTML = `<b>${td.dataset.v}</b> legami<br>prerequisito in <b>${td.dataset.da}</b> ${esc(AREE[td.dataset.da])}<br>argomento in <b>${td.dataset.a}</b> ${esc(AREE[td.dataset.a])}`; $('#tip').style.display = 'block'; posizionaTip(); };
+    td.onmouseleave = () => $('#tip').style.display = 'none';
+    td.onclick = () => {
+      if (+td.dataset.v === 0) return;
+      $('#tip').style.display = 'none'; scelto = null; $('#b-vista-percorso').disabled = true;
+      coppia = { da: td.dataset.da, a: td.dataset.a }; pannelloCoppia(coppia.da, coppia.a); mostra('strati');
+    };
+  });
+  $('#stato').textContent = `${archi.length} legami tra ${ORDINE.length} aree`;
+}
+
+// ---------- selezione e pannello ----------
+function scegli(k, daHash) {
+  scelto = k; coppia = null;
+  if (!daHash) history.replaceState(null, '', '#' + encodeURIComponent(k));
+  $('#b-vista-percorso').disabled = false;
+  dettaglio(k);
+  if (vista === 'matrice') { mostra('strati'); return; }
+  if (vista === 'percorso') { percorso(); return; }
+  evidenziaNodo(k); ridisegna();
+  if (vista === 'strati') inquadra(); else centra(k, 2.5);
+}
+function deseleziona() {
+  scelto = null; coppia = null; evid = null; $('#b-vista-percorso').disabled = true;
+  history.replaceState(null, '', location.pathname + location.search);
+  pannelloIniziale(); ridisegna();
+}
+
+function voce(k) {
+  const n = N[k];
+  return `<li data-id="${k}"><span class="pallino" style="background:${tono(n)}"></span><span class="id">${k}</span><span>${esc(n.titolo)}</span><span class="liv">${livTesto(n)}</span></li>`;
+}
+function barre(conteggi, attr) {
+  const max = Math.max(1, ...conteggi.map(c => c.v));
+  return '<div class="barre">' + conteggi.map(c => `<div class="riga" ${attr ? attr(c) : ''} title="${esc(c.titolo || '')}"><b>${c.k}</b><div class="bar" style="width:${Math.max(2, c.v / max * 100)}%;background:${c.col}"></div><span class="n">${c.v}</span></div>`).join('') + '</div>';
+}
+const rigaNodo = c => `data-id="${c.k}" style="grid-template-columns:62px 1fr 40px"`;
+function collega(root) { root.querySelectorAll('[data-id]').forEach(li => li.onclick = () => scegli(li.dataset.id)); }
+
+function legenda() {
+  const g = GRUPPI[0];
+  return `<div class="legenda">
+    <p><b>Come leggere la mappa.</b> Ogni punto è un argomento.</p>
+    <p><b>Posizione:</b> la riga è l'area; la colonna dice quanti passi di prerequisiti lo separano dalla base (0 = si può cominciare da lì).</p>
+    <p><b>Colore:</b> la tinta indica il gruppo di aree, il tono il livello:
+      <svg width="108" height="14" role="img" aria-label="livelli da 1 chiaro a 4 scuro">${[1,2,3,4].map((l, i) => `<circle cx="${8 + i * 26}" cy="7" r="6" fill="${TONO[0][l]}"/><text x="${17 + i * 26}" y="11" font-size="10" fill="#666">${l}</text>`).join('')}</svg>
+      (1 di base … 4 specialistico).</p>
+    <p><b>Grandezza:</b> quanti argomenti sblocca, anche indirettamente:
+      <svg width="120" height="16" role="img" aria-label="piccolo pochi, grande molti"><circle cx="8" cy="8" r="2" fill="${g.col}"/><text x="14" y="12" font-size="10" fill="#666">pochi</text><circle cx="70" cy="8" r="7" fill="${g.col}"/><text x="80" y="12" font-size="10" fill="#666">molti</text></svg></p>
+    <p><b>Clic su un punto:</b> si colorano i suoi prerequisiti con i loro legami; ciò che sblocca resta più tenue. Rotellina per lo zoom, trascina per spostarti.</p>
+  </div>`;
+}
+
+function pannelloIniziale() {
+  const tutti = Object.values(N);
+  const top = Object.keys(N).sort((a, b) => nDisc[b] - nDisc[a]).slice(0, 12);
+  const perArea = ORDINE.map(a => ({ k: a, v: tutti.filter(n => n.area === a).length, col: coloreArea(a), titolo: AREE[a] }));
+  const perLiv = [1,2,3,4].map(l => ({ k: l, v: tutti.filter(n => n.liv_min === l).length, col: TONO[0][l], titolo: 'livello minimo ' + l }));
+  $('#dettaglio').innerHTML = legenda() +
+    `<h2>Argomenti più fondanti</h2><p class="sub">Quanti argomenti sblocca ciascuno, anche indirettamente. Cliccane uno.</p>` +
+    barre(top.map(k => ({ k, v: nDisc[k], col: tono(N[k]), titolo: N[k].titolo })), rigaNodo) +
+    `<h2>Argomenti per area</h2>` + barre(perArea) +
+    `<h2>Argomenti per livello di partenza</h2>` + barre(perLiv);
+  collega($('#dettaglio'));
+}
+
+function pannelloCoppia(da, a) {
+  const coppie = archi.filter(l => N[l.source].area === da && N[l.target].area === a);
+  const freq = {}; coppie.forEach(l => freq[l.source] = (freq[l.source] || 0) + 1);
+  const fonti = Object.keys(freq).sort((x, y) => freq[y] - freq[x]).slice(0, 15);
+  $('#dettaglio').innerHTML = `<div class="titolo-nodo">${da} → ${a}</div>
+    <div class="meta">${coppie.length} legami: argomenti di <b>${esc(AREE[da])}</b> che servono per argomenti di <b>${esc(AREE[a])}</b>.</div>
+    <div class="riga-btn"><button id="b-chiudi">Chiudi</button></div>
+    <h2>Prerequisiti di ${da} più usati da ${a}</h2>` +
+    barre(fonti.map(k => ({ k, v: freq[k], col: tono(N[k]), titolo: N[k].titolo })), rigaNodo) +
+    `<h2>Tutti i legami</h2><ul class="elenco">${coppie.slice(0, 300).map(l => `<li data-id="${l.target}"><span class="id">${l.source} → ${l.target}</span><span>${esc(N[l.target].titolo)}</span></li>`).join('')}</ul>`;
+  collega($('#dettaglio'));
+  $('#b-chiudi').onclick = deseleziona;
+}
+
+function dettaglio(k) {
+  const n = N[k], anc = [...antenati(k)].sort((a, b) => N[a].profondita - N[b].profondita || a.localeCompare(b, 'it', { numeric: true }));
+  const perArea = {}; anc.forEach(x => perArea[N[x].area] = (perArea[N[x].area] || 0) + 1);
+  const aree = ORDINE.filter(a => perArea[a]).map(a => ({ k: a, v: perArea[a], col: coloreArea(a), titolo: AREE[a] }));
+  $('#dettaglio').innerHTML = `
+    <div class="meta"><span class="pallino" style="background:${tono(n)}"></span> ${n.area} · ${esc(AREE[n.area])} · livello ${livTesto(n)}</div>
+    <div class="titolo-nodo"><span class="id">${k}</span> ${esc(n.titolo)}</div>
+    <div class="cifre">
+      <div class="cifra"><b>${anc.length}</b><span>prerequisiti in tutto</span></div>
+      <div class="cifra"><b>${n.profondita}</b><span>passi dalla base</span></div>
+      <div class="cifra"><b>${nDisc[k]}</b><span>argomenti che sblocca</span></div>
+    </div>
+    <div class="riga-btn"><button class="attivo" id="b-percorso">Vedi il percorso</button><button id="b-copia">Copia l'elenco</button><button id="b-chiudi">Chiudi</button></div>
+    <h2>Prerequisiti diretti (${n.prereq_espansi.length})</h2>
+    <ul class="elenco">${n.prereq_espansi.map(voce).join('') || '<li style="cursor:default">Nessuno: è un punto di partenza.</li>'}</ul>
+    <h2>Sblocca direttamente (${dip[k].length})</h2>
+    <ul class="elenco">${dip[k].map(voce).join('') || '<li style="cursor:default">Nessun argomento lo richiede direttamente.</li>'}</ul>
+    ${Mappe.blocco(n, i => i)}
+    ${aree.length ? `<h2>Da quali aree vengono i prerequisiti</h2>${barre(aree)}` : ''}
+    <h2>Percorso completo in ordine di studio (${anc.length})</h2>
+    <ol class="elenco">${anc.map(voce).join('')}</ol>`;
+  collega($('#dettaglio'));
+  $('#b-percorso').onclick = () => mostra('percorso');
+  $('#b-chiudi').onclick = deseleziona;
+  $('#b-copia').onclick = () => {
+    const t = [...anc, k].map(x => `${x}\t${N[x].titolo}\t[${livTesto(N[x])}]`).join('\n');
+    navigator.clipboard.writeText(t).then(() => { $('#b-copia').textContent = 'Copiato'; setTimeout(() => $('#b-copia').textContent = "Copia l'elenco", 1500); });
+  };
+}
+
+// ---------- ricerca ----------
+const norm = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+$('#cerca').addEventListener('input', e => {
+  const q = norm(e.target.value.trim());
+  if (q.length < 2) { $('#risultati').innerHTML = ''; return; }
+  const ris = Object.values(N).filter(n => norm(n.id).startsWith(q) || norm(n.titolo).includes(q))
+    .sort((a, b) => (norm(a.id).startsWith(q) ? 0 : 1) - (norm(b.id).startsWith(q) ? 0 : 1) || a.profondita - b.profondita).slice(0, 40);
+  $('#risultati').innerHTML = ris.map(n => voce(n.id)).join('') || '<li style="cursor:default">Nessun risultato</li>';
+  collega($('#risultati'));
+});
+window.addEventListener('resize', () => G && G.width($('#grafo').clientWidth).height($('#grafo').clientHeight));
+</script>
+</body>
+</html>

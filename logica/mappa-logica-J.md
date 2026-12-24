@@ -24,7 +24,7 @@
 - **J2.6** Funzioni iniettive, suriettive, biiettive · [2] · ⟵ J2.5 · ≈ inf:A3.3.2
 
 ## J3 Infinito e cardinalità
-- **J3.1** Contare è mettere in corrispondenza · [1] · ⟵ J1.1 · ≈ inf:A3.4.1
+- **J3.1** Contare è mettere in corrispondenza · [1] · ⟵ J1.1 · ⟶ psi:M2.15 · ≈ inf:A3.4.1
 - **J3.2** L'albergo di Hilbert · [1–2] · ⟵ J3.1
 - **J3.3** Infinito potenziale e infinito attuale · [2] · ⟵ J3.2
 - **J3.4** Insiemi numerabili · [2–3] · ⟵ J3.2, J2.6 · ≈ inf:A3.4.2

@@ -7,7 +7,7 @@
 ---
 
 ## K1 Significato
-- **K1.1** Che cosa vuol dire "significare" · [1–2] · ⟵ A3.1 · ▸ teoria
+- **K1.1** Che cosa vuol dire "significare" · [1–2] · ⟵ A3.1 · ⟶ fil:N1.1 · ▸ teoria
 - **K1.2** Senso e riferimento · [2] · ⟵ K1.1 · ≈ log:S4.1 · ▸ teoria
 - **K1.3** Significato letterale e inteso · [1–2] · ⟵ K1.1 · ▸ teoria
 - **K1.4** Significato come condizione di verità · [2] · ⟵ K1.2 · ≈ log:T1.1 · ⇄ log:S2.4, log:D3.2 · ▸ teoria
@@ -22,7 +22,7 @@
 - **K2.1** Semantica lessicale · [1–2] · ⟵ K1.1, J2.5 · ≈ inf:P1.5 · ▸ teoria
 - **K2.2** Tratti semantici · [2–3] · ⟵ K2.1 · ▸ teoria
 - **K2.3** Prototipi: il passero è più uccello del pinguino · [1–2] · ⟵ K2.1 · ≈ log:A5.8, psi:I1.2 · ▸ teoria
-- **K2.4** Categorie e confini sfumati · [2] · ⟵ K2.3 · ≈ psi:I1.1 · ⇄ log:O2.1, log:A5.9, log:O4.1 · ▸ teoria
+- **K2.4** Categorie e confini sfumati · [2] · ⟵ K2.3 · ≈ psi:I1.1 · ⇄ log:O2.1, log:A5.9 · ▸ teoria
 - **K2.5** Aggettivi graduabili: alto rispetto a chi? · [2–3] · ⟵ K2.4 · ⇄ log:O4.6, log:O4.2 · ▸ teoria
 - **K2.6** Predicati di gusto: "è buono" · [3] · ⟵ K2.5 · ≈ log:T2.12 · ▸ teoria
 - **K2.7** Semantica dei verbi e degli eventi · [3] · ⟵ K2.1 · ≈ log:T2.8 · ▸ teoria
@@ -41,7 +41,7 @@
 - **K3.7** Modalità: potere, dovere, forse · [2–3] · ⟵ K1.4 · ≈ log:L1.4 · ⇄ log:L1.1, log:L1.5, log:M5.8 · ▸ teoria
 - **K3.8** Mondi possibili e intensioni · [3–4] · ⟵ K3.7 · ≈ log:T1.4 · ⇄ log:L2.1, log:L4.3 · ▸ teoria
 - **K3.9** Tipi semantici · [4] · ⟵ K3.1 · ≈ log:T1.5 · ▸ teoria
-- **K3.10** Significato delle domande · [3] · ⟵ K3.1, I3.2 · ⇄ log:B4.12, log:M6.2 · ▸ teoria
+- **K3.10** Significato delle domande · [3] · ⟵ K3.1, I3.2 · ⇄ log:M6.2 · ▸ teoria
 - **K3.11** Universali dei quantificatori · [4] · ⟵ K3.2 · ≈ log:T3.4 · ⇄ log:E4.6 · ▸ teoria
 - **K3.12** Dominio sottinteso: "tutti sono arrivati" (chi?) · [2–3] · ⟵ K3.2 · ≈ log:D2.3 · ⇄ log:D1.10 · ▸ teoria
 

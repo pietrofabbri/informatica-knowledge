@@ -8,7 +8,7 @@
 
 ## N1 Scrittura
 - **N1.1** Trenta consonanti e quattro vocali · [1] · ⟵ A1.7 · ⇄ lin:F1.8 · ▸ descrizione
-- **N1.2** Da dove viene l'alfabeto: storia e leggenda · [2] · ⟵ N1.1 · ⇄ san:B2.4 · ▸ descrizione
+- **N1.2** Da dove viene l'alfabeto: storia e leggenda · [2] · ⟵ N1.1 · ▸ descrizione
 - **N1.3** Lettere impilate, prefisse, suffisse · [1–2] · ⟵ N1.1 · ▸ descrizione
 - **N1.4** Il punto tra le sillabe e la fine della frase · [1] · ⟵ N1.1 · ▸ descrizione
 - **N1.5** Traslitterazione Wylie · [1–2] · ⟵ N1.3 · ⇄ san:B2.1 · ▸ descrizione

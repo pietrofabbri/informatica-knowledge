@@ -2,7 +2,7 @@
 
 **Versione:** 1.1 · **Data:** 27/09/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre:** `mappa-informatica.md`. **Convenzioni e formato delle righe:** vedi `mappa-informatica-A.md`, §Convenzioni.
-**Ambito:** dal pensiero computazionale del primo biennio fino agli algoritmi avanzati. I concetti di programmazione sono trattati qui in forma indipendente dal linguaggio; la loro realizzazione in un linguaggio specifico è nell'area G.
+**Ambito:** dal pensiero computazionale fino agli algoritmi avanzati. I concetti di programmazione sono trattati qui in forma indipendente dal linguaggio; la loro realizzazione in un linguaggio specifico è nell'area G.
 
 ---
 
@@ -13,9 +13,9 @@
 - **E1.4** Astrazione: che cosa tenere e che cosa trascurare; il modello · [1] · ⟵ E1.1
 - **E1.5** Algoritmo: definizione e proprietà (finitezza, non ambiguità, eseguibilità) · [1] · ⟵ E1.2
 - **E1.6** Esecutore e istruzioni elementari; esecutore umano e macchina · [1] · ⟵ E1.5
-- **E1.7** Attività unplugged (percorsi su griglia, ordinare carte) · [1] · ⟵ E1.5 · ⟶ W2
 - **E1.8** Algoritmi nella vita quotidiana e loro limiti · [1] · ⟵ E1.5
 - **E1.9** Rompicapi e giochi di logica come problemi computazionali (labirinti, travasi) · [1] · ⟵ E1.2 · (v1.1, approfondimento)
+- **E1.10** Pensiero computazionale: definizioni e dibattito (Papert, Wing) · [2] · ⟵ E1.4, E1.5
 
 ## E2 Rappresentazione degli algoritmi
 - **E2.1** Descrizione in linguaggio naturale; il problema dell'ambiguità · [1] · ⟵ E1.5
@@ -47,14 +47,14 @@
 - **E4.3** Espressioni aritmetiche, relazionali e logiche; precedenza degli operatori · [1] · ⟵ E4.2, A2.1.4
 - **E4.4** Input e output · [1] · ⟵ E4.1
 - **E4.5** Costanti; contatori e accumulatori · [1] · ⟵ E4.1, E3.4
-- **E4.6** Scambio di due variabili; misconcezioni sull'assegnazione · [1] · ⟵ E4.1 · ⟶ W4
+- **E4.6** Scambio di due variabili; misconcezioni sull'assegnazione · [1] · ⟵ E4.1 · ⟶ ped:T3.5
 - **E4.7** Tipi composti: array e record · [1–2] · ⟵ E4.2
 - **E4.8** Nomi delle variabili e convenzioni di scrittura (camelCase, snake_case) · [1] · ⟵ E4.1 · (v1.1, approfondimento)
 - **E4.9** La congettura di Collatz (3n+1) esplorata con un programma · [1–2] · ⟵ E3.4 · (v1.1, approfondimento)
 - **E4.10** Variabili nei fogli di calcolo e nei programmi: somiglianze e differenze · [1] · ⟵ E4.1, L2.2 · (v1.1, approfondimento)
 
 ## E5 Ricorsione
-- **E5.1** Definizioni ricorsive: caso base e passo ricorsivo · [2] · ⟵ E3.9, A3.5
+- **E5.1** Definizioni ricorsive: caso base e passo ricorsivo · [2] · ⟵ E3.9, A3.5 · ≈ log:A5.6
 - **E5.2** Ricorsione sui numeri: fattoriale, Fibonacci, potenza · [2] · ⟵ E5.1, A4.2.1
 - **E5.3** La pila delle chiamate e la traccia di esecuzione · [2] · ⟵ E5.2
 - **E5.4** Ricorsione e iterazione: equivalenza, ricorsione di coda · [2–3] · ⟵ E5.3, E3.4
@@ -114,7 +114,6 @@
 - **E6.7.2** Skip list · [3] · ⟵ E6.2.2, A7.2.2
 - **E6.7.3** Sketch per flussi di dati (Count-Min, HyperLogLog) · [4] · ⟵ E6.7.1
 
-### E6.8 Strutture persistenti e immutabili *(nuovo in v1.0)*
 - **E6.8** Strutture dati persistenti (condivisione strutturale) · [3–4] · ⟵ E6.4.2 · ⟶ G3.3
 
 ## E7 Algoritmi fondamentali

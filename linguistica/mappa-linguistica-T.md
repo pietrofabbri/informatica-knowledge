@@ -7,7 +7,7 @@
 ---
 
 ## T1 Relatività linguistica
-- **T1.1** L'ipotesi di Sapir-Whorf: versione forte e versione debole · [2] · ⟵ B3.5 · ≈ psi:J1.11 · ⇄ con:A3.2 · ▸ ricerca · ⚖ discussa
+- **T1.1** L'ipotesi di Sapir-Whorf: versione forte e versione debole · [2] · ⟵ B3.5 · ⟶ con:A3.2 · ≈ psi:J1.11 · ▸ ricerca · ⚖ discussa
 - **T1.2** Colori: i russi e i due azzurri · [2–3] · ⟵ T1.1, P2.10 · ▸ ricerca · ⚖ discussa
 - **T1.3** Il tempo in verticale: parlanti cinesi e inglesi · [3] · ⟵ T1.1 · ▸ ricerca · ⚖ non confermata
 - **T1.4** Destra e sinistra, nord e sud: orientarsi con la lingua · [2] · ⟵ T1.1 · ▸ ricerca · ⚖ discussa
@@ -15,7 +15,7 @@
 - **T1.6** Lingue senza futuro e popoli risparmiatori · [3] · ⟵ T1.1, H2.5 · ▸ ricerca · ⚖ discussa
 - **T1.7** Contare senza parole per i numeri · [2–3] · ⟵ T1.1 · ▸ ricerca
 - **T1.8** Pensare per parlare (Slobin) · [3] · ⟵ T1.1 · ▸ ricerca
-- **T1.9** Come le etichette ritagliano l'esperienza · [2] · ⟵ T1.1 · ≈ log:A5.9 · ⇄ con:G3.8 · ▸ ricerca
+- **T1.9** Come le etichette ritagliano l'esperienza · [2] · ⟵ T1.1 · ⟶ con:G3.8 · ≈ log:A5.9 · ▸ ricerca
 
 ## T2 Etnografia del parlare
 - **T2.1** Antropologia linguistica · [2] · ⟵ A1.8 · ▸ ricerca
@@ -42,7 +42,7 @@
 - **T4.5** Suoni sacri e sillabe · [2–3] · ⟵ T4.3 · ≈ con:C1.5 · ⇄ con:I2.3, con:I2.4 · ▸ tradizione
 - **T4.6** Combinare lettere: cabbala e altre pratiche · [3] · ⟵ T4.3 · ≈ con:N2.2 · ⇄ con:N2.11 · ▸ tradizione
 - **T4.7** Parlare in lingue: la glossolalia vista dal linguista · [2–3] · ⟵ T4.2 · ≈ con:P4.11 · ▸ tradizione
-- **T4.8** Leggere testi sacri: lettera, allegoria, commento · [2] · ⟵ T4.1 · ⇄ con:O1.5, con:N2.8, con:P1.5, con:N1.3 · ▸ tradizione
+- **T4.8** Leggere testi sacri: lettera, allegoria, commento · [2] · ⟵ T4.1 · ⟶ con:N2.8, con:O1.5 · ⇄ con:P1.5, con:N1.3 · ▸ tradizione
 - **T4.9** Scrivere in volgare di cose divine: Eckhart, Kabīr, Jacopone · [2] · ⟵ T4.2 · ⇄ con:P2.8, con:D5.1, con:P2.16 · ▸ tradizione
 - **T4.10** Parola che agisce: benedizioni, voti, maledizioni · [2] · ⟵ T4.3, L1.5 · ⇄ con:Q2.4 · ▸ tradizione
 - **T4.11** Etica della parola · [1–2] · ⟵ A4.7 · ≈ con:F3.12 · ▸ tradizione

@@ -1,16 +1,13 @@
 # Mappa dell'informatica — alberatura propedeutica
 
-**Versione:** 0.7.7 (quasi doppioni uniti) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
-**Stato:** alberatura di primo livello, confrontata con ACM CCS 2012, ACM/IEEE/AAAI CS2023, SWEBOK v4, categorie arXiv cs e proposta CINI (vedi §Verifica di copertura). In questo documento madre i prerequisiti sono indicati solo per i collegamenti principali; il grafo completo delle propedeuticità (un nodo per riga, con tutti i prerequisiti diretti) è nei 23 file di area ed è convalidato da `valida-mappa.py` (vedi §Stato del dettaglio e del grafo). Dal 22/12/2026 questa è una delle mappe di un progetto più ampio (`PROGETTO.md`), collegata alla mappa della logica (`logica/`). Repository: <https://github.com/pietrofabbri/informatica-knowledge>.
+**Versione:** 0.8.0 (solo conoscenza) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Stato:** alberatura di primo livello, confrontata con ACM CCS 2012, ACM/IEEE/AAAI CS2023, SWEBOK v4, categorie arXiv cs e proposta CINI (vedi §Verifica di copertura). In questo documento madre i prerequisiti sono indicati solo per i collegamenti principali; il grafo completo delle propedeuticità (un nodo per riga, con tutti i prerequisiti diretti) è nei 22 file di area ed è convalidato da `valida-mappa.py` (vedi §Stato del dettaglio e del grafo). Dal 22/12/2026 questa è una delle mappe di un progetto più ampio (`PROGETTO.md`), collegata alla mappa della logica (`logica/`). Repository: <https://github.com/pietrofabbri/informatica-knowledge>.
 
 ---
 
 ## 0. Scopo e convenzioni
 
-**Scopo.** Mappare l'intero dominio dell'informatica (con le discipline confinanti: matematica, fisica/elettronica, linguistica, biologia, società) in una struttura che mostri **che cosa serve sapere prima di che cosa**. L'obiettivo finale è un grafo orientato aciclico (DAG) delle propedeuticità, da usare per:
-- progettazione didattica (curricoli per indirizzo e anno);
-- *skill tree* di una piattaforma gamificata;
-- orientamento (mostrare dove porta ogni argomento).
+**Scopo.** Mappare l'intero dominio dell'informatica (con le discipline confinanti: matematica, fisica/elettronica, linguistica, biologia, società) in una struttura che mostri **che cosa serve sapere prima di che cosa**. L'obiettivo è un grafo orientato aciclico (DAG) delle propedeuticità. **Il progetto costruisce solo conoscenza:** come insegnarla, a chi e con quali attività resta fuori.
 
 **Perché un grafo e non un albero.** Molti nodi hanno più prerequisiti che provengono da rami diversi. Per esempio, la linguistica computazionale dipende da informatica teorica, probabilità e IA. L'albero qui sotto è quindi solo uno **scheletro tassonomico**: organizza i nodi per area. Le frecce `⟵` sono i "fili" che poi diventeranno gli archi del grafo.
 
@@ -22,10 +19,11 @@
 - `⟵ X` = "richiede X" (prerequisito, di solito da un altro ramo).
 - `⟶ Y` = "sblocca / prepara Y" (è indicato solo quando il collegamento non è evidente).
 - **Livello indicativo** (tra parentesi quadre):
-  - `[1]` primo biennio / alfabetizzazione;
-  - `[2]` triennio superiore;
-  - `[3]` università (triennale);
+  - `[1]` di base;
+  - `[2]` intermedio;
+  - `[3]` avanzato;
   - `[4]` specialistico / ricerca.
+  I livelli indicano la **difficoltà**, non una classe scolastica.
 
 ---
 
@@ -55,7 +53,6 @@
 | T | Calcolo quantistico e paradigmi non convenzionali | A5, A7, C15, D, F5 |
 | U | Storia, società, etica, diritto, economia | trasversale |
 | V | Sistemi informativi e informatica gestionale | H, L, J |
-| W | Didattica dell'informatica (meta-ramo) | trasversale |
 
 ---
 
@@ -207,7 +204,7 @@
 
 > **Dettaglio completo:** `mappa-informatica-E.md` (v1.1, 159 nodi con prerequisiti diretti).
 
-- **E1 Pensiero computazionale** `[1]`: scomposizione, riconoscimento di schemi, astrazione, algoritmo; attività unplugged
+- **E1 Pensiero computazionale** `[1]`: scomposizione, riconoscimento di schemi, astrazione, algoritmo
 - **E2 Rappresentazione degli algoritmi**: linguaggio naturale, diagrammi di flusso, pseudocodice, blocchi
 - **E3 Costrutti di controllo**: sequenza, selezione, iterazione; teorema di Böhm-Jacopini
 - **E4 Variabili, tipi, espressioni** ⟵ B2, B4
@@ -470,7 +467,7 @@
 - **O8 Calcolo evolutivo e intelligenza di sciame** ⟵ A9.3
 - **O9 Hardware, costi ed energia dell'IA** ⟵ D12 ⟶ U6
 - **O10 IA, etica e diritto** (AI Act) ⟶ U3, U4
-- **O11 IA nell'educazione** ⟶ W
+- **O11 IA, apprendimento, conoscenza**
 - **O12 Sistemi multi-agente**: agenti autonomi, coordinamento, negoziazione ⟵ O2, F11
 - **O13 Affective computing**: riconoscimento e modellazione delle emozioni ⟵ O4, Q8 ⟶ S13
 - **O14 Valutazione dell'IA**: benchmark, metriche, valutazione umana ⟵ O4.3
@@ -536,7 +533,6 @@
 - **R9 Veicoli autonomi e droni**
 - **R10 Internet of Things**: protocolli (MQTT), reti di sensori (⟵ J), sicurezza IoT (⟵ N)
 - **R11 Sistemi cyber-fisici e digital twin**
-- **R12 Robotica educativa** `[1]` ⟶ W
 - **R13 Cibernetica e teoria dei sistemi**: retroazione come concetto generale (Wiener), sistemi auto-organizzati ⟵ R4 ⟶ U2, S14
 
 ---
@@ -626,21 +622,6 @@
 
 ---
 
-## W. Didattica dell'informatica (meta-ramo)
-
-> **Dettaglio completo:** `mappa-informatica-W.md` (v1.3, 48 nodi con prerequisiti diretti).
-
-- **W1 Pensiero computazionale come competenza** ⟵ E1
-- **W2 Informatica unplugged**
-- **W3 Linguaggi visuali e micromondi** (Logo, Scratch)
-- **W4 Misconcezioni tipiche** (variabile, assegnazione, ricorsione, riferimenti)
-- **W5 Curricoli e quadri di riferimento** (Indicazioni nazionali, DigComp, CSTA K-12)
-- **W6 Valutazione nella programmazione**
-- **W7 Gamification e piattaforme di apprendimento**
-- **W8 Insegnare l'informatica al tempo dell'IA** (linee guida, quadri di competenze sull'IA, valutazione) ⟵ O6, O11
-
----
-
 ## Nodi-ponte principali (da cui passano molti archi)
 
 | Nodo | Perché è un ponte |
@@ -683,7 +664,7 @@ La mappa è stata confrontata con cinque tassonomie di riferimento. Nessuna tass
 | Security and privacy | N, L15 |
 | Human-centered computing | Q8, Q12–Q15, K5 |
 | Computing methodologies | O, P, Q, S1, M |
-| Applied computing | S, V, S15, S16, W |
+| Applied computing | S, V, S15, S16 |
 | Social and professional topics | U |
 
 ### CS2023 → mappa
@@ -758,12 +739,12 @@ AI→O · AR→D · CC→F5 · CE→S1, S8, S15 · CG→E12 · CL→P · CR→N 
 
 ---
 
-## Stato del dettaglio e del grafo (aggiornato alla v0.6, 17/12/2026)
+## Stato del dettaglio e del grafo (aggiornato alla v0.8.0, 24/12/2026)
 
-Tutte le 23 aree hanno un file di dettaglio. Qui sopra resta l'alberatura sintetica; la versione di riferimento di ogni nodo è quella del file di area.
+Tutte le 22 aree hanno un file di dettaglio. Qui sopra resta l'alberatura sintetica; la versione di riferimento di ogni nodo è quella del file di area.
 
 **Numeri del grafo** (calcolati da `valida-mappa.py`):
-- **2441 nodi** e 3881 archi di prerequisito (con i riferimenti a nodi intermedi espansi nei loro figli). Storico: 2375 nodi nella v0.5 (che aveva aggiunto 99 nodi di approfondimento), 2443 nella v0.6 (+68), 2447 nella v0.7.1 (+4), 2441 nella v0.7.7 (sei argomenti uniti ad altri).
+- **2388 nodi** e 3808 archi di prerequisito (con i riferimenti a nodi intermedi espansi nei loro figli). Storico: 2375 nodi nella v0.5 (che aveva aggiunto 99 nodi di approfondimento), 2443 nella v0.6 (+68), 2447 nella v0.7.1 (+4), 2441 nella v0.7.7 (sei argomenti uniti ad altri), 2388 nella v0.8.0 (tolta la didattica).
 - **40 nodi radice**: sono i punti d'ingresso, cioè i nodi senza prerequisiti.
 - **Catena di prerequisiti più lunga: 23 passi.**
 - **Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello** (nessun nodo ha un livello più basso di un suo prerequisito). All'inizio il controllo ne aveva trovate 136: sono state corrette tutte, restringendo i riferimenti troppo generici oppure alzando il livello del nodo.
@@ -772,20 +753,18 @@ Tutte le 23 aree hanno un file di dettaglio. Qui sopra resta l'alberatura sintet
 | File | Contenuto |
 |---|---|
 | `mappa-informatica.md` | documento madre: scopo, convenzioni, alberatura sintetica, verifica di copertura |
-| `mappa-informatica-A.md` … `-W.md` | dettaglio per area: un nodo per riga, con livello, prerequisiti diretti e collegamenti in uscita |
+| `mappa-informatica-A.md` … `-V.md` | dettaglio per area: un nodo per riga, con livello, prerequisiti diretti e collegamenti in uscita |
 | `valida-mappa.py` | validatore ed esportatore: `python3 valida-mappa.py mappa-informatica-?.md --esporta` |
 | `grafo-informatica.json`, `-nodi.csv`, `-archi.csv` | il grafo esportato, pronto per Graphviz, Gephi, D3 o una piattaforma |
-| `sito/index.html` + `.github/workflows/pubblica-mappa.yml` | mappa interattiva, pubblicata su <https://pietrofabbri.github.io/informatica-knowledge/> a ogni push |
+| `sito/` + `.github/workflows/pubblica-mappa.yml` | mappa interattiva, pubblicata su <https://pietrofabbri.github.io/informatica-knowledge/> a ogni push |
 | `LICENSE`, `LICENSE-codice` | CC BY-SA 4.0 per i contenuti, MIT per il codice |
 
 **Nodi aggiunti durante il dettaglio** (non presenti nell'alberatura sintetica): A1.5, A3.5, A9.4, E6.8, G5.11, O5.5, R6.6. (W8 è stato riportato nell'alberatura nella v0.6.)
 
 **Prossimi passi:**
-1. **Revisione umana per area**: controllare nodi, formulazioni e livelli, a partire dalle aree insegnate (B, D, E, G, I, J, K, L).
-2. **Mappatura sugli indirizzi**: aggiungere a ogni nodo i tag indirizzo/anno (liceo scienze applicate, istituto tecnico Informatica e telecomunicazioni nel nuovo ordinamento dal 2026/27, IPSIA), confrontandoli con le nuove Indicazioni per i licei quando saranno adottate in via definitiva.
-3. **Visualizzazione interattiva del grafo**: realizzata nella v0.6.1 (<https://pietrofabbri.github.io/informatica-knowledge/>); da estendere con il filtro per indirizzo e anno.
-4. **Verifica periodica**: ogni 3–4 mesi le aree a evoluzione rapida (O, P, N, T, U); ogni anno, in estate, la copertura con le tassonomie e i documenti ministeriali.
-5. **Profondità più uniforme**: M, V, W e T restano le aree meno dettagliate anche dopo la v0.6.
+1. **Revisione umana per area**: controllare nodi, formulazioni e livelli, a partire da B, D, E, G, I, J, K, L.
+2. **Verifica periodica**: ogni 3–4 mesi le aree a evoluzione rapida (O, P, N, T, U); ogni anno, in estate, la copertura con le tassonomie.
+3. **Profondità più uniforme**: M, V e T restano le aree meno dettagliate anche dopo la v0.6.
 
 ## Aggiornamento v0.6 (17/12/2026)
 
@@ -826,6 +805,7 @@ Controllo dei punti lasciati aperti dalla v0.6. Nodi nuovi, marcati `(v1.3, aggi
 **Da ricontrollare:** calendario rivisto del NIST; bozza di FIPS 206; pubblicazione delle Indicazioni per i licei; Linee guida per i tecnici.
 
 ## Registro modifiche
+- **v0.8.0 (24/12/2026)**: il progetto raccoglie solo conoscenza, su richiesta dell'autore. Tolti 56 argomenti: l'area W (Didattica dell'informatica), E1.7, M4.8, O11.1, O11.5, R12 e U7.10 (DigComp 2.2, sostituito dalla versione 3.0 in U7.11). Tre temi di conoscenza che stavano in W hanno un nodo nuovo: E1.10 (pensiero computazionale: definizioni e dibattito), U1.20 (Logo, Smalltalk, Scratch), Q3.9 (ludicizzazione). La didattica dell'informatica come campo di studio è nella mappa della pedagogia (`ped:T3`). Titoli nuovi per Q7.5, R2.1, U4.2. I livelli indicano la difficoltà, non la classe. Codici tolti in `id-ritirati.json`; le tabelle storiche qui sopra possono ancora citarli.
 - **v0.7.7 (24/12/2026)**: uniti sei quasi doppioni, su richiesta dell'autore: M3.12 → L14.3 (transazioni distribuite), G5.6.2 → G3.7.6 (canali e goroutine), E7.3.9 → O2.1.3 (A*), O10.2 → U3.2 (bias ed equità), F8.1 → G1.1 (sintassi e semantica), V6.2 → N5.5 (identità e domicilio digitale). Prerequisiti e sviluppi passano all'argomento rimasto, con due eccezioni: G1.1 non eredita F2.3, che è universitario (lo hanno direttamente F8.2, F8.3, F8.4); U3.2 non eredita O4.3.6, che dipende da lui. I codici ritirati sono in `id-ritirati.json` e non si riusano.
 - **v0.7.6 (24/12/2026)**: controllo dei contenuti: 13 archi di prerequisito in più (erano impliciti); titoli I4.4 e Q4.6 distinti; W5.9 corretto (la riforma dei tecnici è nel DM 29/2026, non nel DM 71); U4.17 completato. Nessun nodo aggiunto, tolto o rinumerato.
 - **v0.7.5 (24/12/2026)**: 17 collegamenti con la nuova mappa della filosofia; tolti gli agganci `◇ fil` ora sostituiti. Nodi, livelli e prerequisiti invariati.

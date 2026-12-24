@@ -12,7 +12,7 @@
 - **D1.3** Elisabetta di Boemia: come può l'anima muovere il corpo? · [2] · ⟵ D1.2 · ⇄ psi:A1.8 · ▸ storia
 - **D1.4** Pascal: ragioni del cuore, scommessa · [1–2] · ⟵ A2.4 · ⇄ log:B2.8, con:B11.3 · ▸ storia
 - **D1.5** Port-Royal: logica e grammatica · [3] · ⟵ D1.2 · ≈ log:W2.2, lin:B2.5 · ▸ storia
-- **D1.6** Spinoza: una sola sostanza, conoscere come gioia · [2] · ⟵ D1.2 · ⇄ con:A6.4 · ▸ storia
+- **D1.6** Spinoza: una sola sostanza, conoscere come gioia · [2] · ⟵ D1.2 · ⟶ con:A6.4 · ▸ storia
 - **D1.7** Leibniz: monadi, mondi possibili, calcolo · [2–3] · ⟵ D1.2 · ≈ log:W2.1 · ⇄ lin:B2.6 · ▸ storia
 - **D1.8** Locke: esperienza, persona, tolleranza · [2] · ⟵ D1.2 · ▸ storia
 - **D1.9** Berkeley: essere è essere percepito · [2] · ⟵ D1.8 · ▸ storia
@@ -36,6 +36,6 @@
 - **D3.2** Spazio, tempo, categorie · [2–3] · ⟵ D3.1 · ▸ storia
 - **D3.3** Fenomeno e cosa in sé · [2–3] · ⟵ D3.2 · ▸ storia · ⚖ sondaggio
 - **D3.4** Che cosa devo fare: dovere e autonomia · [2] · ⟵ D3.1 · ▸ storia
-- **D3.5** Bello e sublime · [2] · ⟵ D3.1 · ⇄ con:S4.2, con:A6.6 · ▸ storia
+- **D3.5** Bello e sublime · [2] · ⟵ D3.1 · ⟶ con:A6.6 · ⇄ con:S4.2 · ▸ storia
 - **D3.6** Che cosa posso sperare: storia, religione, pace · [2] · ⟵ D3.4 · ▸ storia
 - **D3.7** Analitico, sintetico, a priori · [2–3] · ⟵ D3.1 · ≈ log:S4.8 · ▸ storia

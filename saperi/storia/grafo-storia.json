@@ -2,7 +2,7 @@
  "mappa": "storia",
  "nome": "Storia",
  "codice": "sto",
- "versione": "0.1.0",
+ "versione": "0.2.0",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -60,7 +60,9 @@
    "vicini": [],
    "tipo": "metodo",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "ped:U1.3"
+   ]
   },
   {
    "id": "A1.2",
@@ -83,7 +85,9 @@
    "vicini": [],
    "tipo": "metodo",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "ped:U1.2"
+   ]
   },
   {
    "id": "A1.3",
@@ -173,7 +177,9 @@
    "vicini": [],
    "tipo": "metodo",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "ped:U1.1"
+   ]
   },
   {
    "id": "A1.7",
@@ -222,8 +228,124 @@
    "tipo": "metodo",
    "prove": "",
    "sostiene": [
-    "fil:J1.1"
+    "fil:J1.1",
+    "ped:U1.5"
    ]
+  },
+  {
+   "id": "A1.9",
+   "area": "A",
+   "titolo": "Storia orale",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.10",
+   "area": "A",
+   "titolo": "Annales, microstoria, storia di genere",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-A.md",
+   "prereq_espansi": [
+    "A1.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.11",
+   "area": "A",
+   "titolo": "Storia digitale: archivi e grandi quantità di testi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.12",
+   "area": "A",
+   "titolo": "Può esistere una storia oggettiva?",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.13",
+   "area": "A",
+   "titolo": "Controfattuali: e se...?",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-A.md",
+   "prereq_espansi": [
+    "A1.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B1.1",
@@ -380,7 +502,8 @@
    "tipo": "storia",
    "prove": "",
    "sostiene": [
-    "lin:F2.8"
+    "lin:F2.8",
+    "ped:C1.2"
    ]
   },
   {
@@ -433,6 +556,98 @@
     "con:R7.1",
     "san:G1.3"
    ]
+  },
+  {
+   "id": "B1.9",
+   "area": "B",
+   "titolo": "Assiri e Babilonesi",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.10",
+   "area": "B",
+   "titolo": "Egitto: faraoni, scribi, contadini",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.11",
+   "area": "B",
+   "titolo": "Ittiti e Fenici",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.12",
+   "area": "B",
+   "titolo": "Popoli delle steppe",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B2.1",
@@ -802,6 +1017,52 @@
    ]
   },
   {
+   "id": "B3.9",
+   "area": "B",
+   "titolo": "Sud-est asiatico: Angkor, Srivijaya",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B2.6"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.10",
+   "area": "B",
+   "titolo": "Zheng He e i viaggi cinesi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B3.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B3.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "B4.1",
    "area": "B",
    "titolo": "Medioevo europeo: monasteri, città, università",
@@ -903,7 +1164,8 @@
    "prove": "",
    "sostiene": [
     "cla:W1.10",
-    "fil:I1.1"
+    "fil:I1.1",
+    "ped:C2.5"
    ]
   },
   {
@@ -1003,7 +1265,8 @@
    "tipo": "storia",
    "prove": "",
    "sostiene": [
-    "fil:C2.1"
+    "fil:C2.1",
+    "ped:C2.6"
    ]
   },
   {
@@ -1053,6 +1316,215 @@
    "sostiene": [
     "fil:T2.5"
    ]
+  },
+  {
+   "id": "B4.11",
+   "area": "B",
+   "titolo": "Longobardi, Franchi, Carlo Magno",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B4.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.12",
+   "area": "B",
+   "titolo": "Vichinghi e Normanni",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B4.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.13",
+   "area": "B",
+   "titolo": "Impero e papato",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B4.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.14",
+   "area": "B",
+   "titolo": "Comuni italiani",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B4.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.15",
+   "area": "B",
+   "titolo": "Repubbliche marinare e commercio",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B4.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B4.14"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.16",
+   "area": "B",
+   "titolo": "Mamelucchi, Selgiuchidi, Ottomani",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B4.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B4.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.17",
+   "area": "B",
+   "titolo": "Regni di Mali e Songhai",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B4.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B4.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.18",
+   "area": "B",
+   "titolo": "Estensi e Ferrara: una corte",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B4.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B4.14"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "let:B1.4"
+   ]
+  },
+  {
+   "id": "B4.19",
+   "area": "B",
+   "titolo": "Vita quotidiana nel Medioevo",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B4.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B4.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "C1.1",
@@ -1231,6 +1703,100 @@
    "sostiene": []
   },
   {
+   "id": "C1.8",
+   "area": "C",
+   "titolo": "Imperi portoghese e spagnolo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C1.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.9",
+   "area": "C",
+   "titolo": "Olanda, Inghilterra: compagnie e mercati",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C1.8"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.10",
+   "area": "C",
+   "titolo": "Popoli del Nord America",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C1.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "con:R3.12"
+   ]
+  },
+  {
+   "id": "C1.11",
+   "area": "C",
+   "titolo": "Resistenze indigene",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C1.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "C2.1",
    "area": "C",
    "titolo": "Stampa e circolazione delle idee",
@@ -1283,7 +1849,8 @@
     "con:P3.1",
     "con:P4.1",
     "con:P4.7",
-    "fil:C3.5"
+    "fil:C3.5",
+    "ped:C3.3"
    ]
   },
   {
@@ -1411,7 +1978,8 @@
     "cla:W2.4",
     "fil:D2.4",
     "fil:D2.7",
-    "fil:T2.4"
+    "fil:T2.4",
+    "ped:C3.11"
    ]
   },
   {
@@ -1488,6 +2056,144 @@
    "sostiene": [
     "con:R4.5"
    ]
+  },
+  {
+   "id": "C2.11",
+   "area": "C",
+   "titolo": "Guerra dei Trent'anni e Vestfalia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C2.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.12",
+   "area": "C",
+   "titolo": "Rivoluzioni inglesi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C2.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.13",
+   "area": "C",
+   "titolo": "Caccia alle streghe",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C2.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.14",
+   "area": "C",
+   "titolo": "Impero russo da Pietro a Caterina",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C2.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.15",
+   "area": "C",
+   "titolo": "Impero ottomano in età moderna",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C2.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.16",
+   "area": "C",
+   "titolo": "Donne in età moderna",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "C3.1",
@@ -1617,6 +2323,7 @@
     "con:R1.5",
     "fil:J3.2",
     "lin:S5.7",
+    "ped:C3.14",
     "san:Q2.1"
    ]
   },
@@ -1778,6 +2485,213 @@
    "sostiene": []
   },
   {
+   "id": "C3.12",
+   "area": "C",
+   "titolo": "Restaurazione e moti",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C2.9"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.13",
+   "area": "C",
+   "titolo": "Risorgimento",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C3.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C3.12"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.14",
+   "area": "C",
+   "titolo": "1848",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C3.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C3.12"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.15",
+   "area": "C",
+   "titolo": "Italia liberale e questione meridionale",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C3.3"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.16",
+   "area": "C",
+   "titolo": "Guerra civile americana",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C1.6"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.17",
+   "area": "C",
+   "titolo": "Unificazione tedesca",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C3.3"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.18",
+   "area": "C",
+   "titolo": "Indipendenze latinoamericane",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C2.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C2.10"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.19",
+   "area": "C",
+   "titolo": "Movimento operaio e Internazionali",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C3.2"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.20",
+   "area": "C",
+   "titolo": "Suffragette",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C3.2"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "D1.1",
    "area": "D",
    "titolo": "Prima guerra mondiale e dopoguerra",
@@ -1876,7 +2790,8 @@
    "sostiene": [
     "cla:W2.5",
     "fil:F1.12",
-    "lin:Q1.8"
+    "lin:Q1.8",
+    "ped:E1.9"
    ]
   },
   {
@@ -1929,6 +2844,7 @@
     "con:N4.6",
     "fil:F3.1",
     "fil:I2.8",
+    "ped:U1.4",
     "psi:P4.10"
    ]
   },
@@ -2007,6 +2923,146 @@
    "prove": "",
    "sostiene": [
     "psi:P4.10"
+   ]
+  },
+  {
+   "id": "D1.10",
+   "area": "D",
+   "titolo": "Impero austro-ungarico e sua fine",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D1.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.11",
+   "area": "D",
+   "titolo": "Repubblica di Weimar",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D1.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.12",
+   "area": "D",
+   "titolo": "Guerra civile spagnola",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D1.4"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.13",
+   "area": "D",
+   "titolo": "Foibe ed esodo giuliano-dalmata",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D1.8"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.14",
+   "area": "D",
+   "titolo": "Internati, deportati, campi in Italia",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D1.6"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.15",
+   "area": "D",
+   "titolo": "Processo di Norimberga",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D1.8"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "dir:E2.9"
    ]
   },
   {
@@ -2277,6 +3333,7 @@
     "con:S2.5",
     "con:S3.5",
     "con:V8.5",
+    "ped:D3.10",
     "psi:A3.10"
    ]
   },
@@ -2303,6 +3360,8 @@
    "prove": "",
    "sostiene": [
     "lin:Q1.9",
+    "ped:A2.1",
+    "ped:A2.2",
     "psi:U1.3"
    ]
   },
@@ -2352,6 +3411,286 @@
    "prove": "",
    "sostiene": [
     "inf:U3.5"
+   ]
+  },
+  {
+   "id": "D2.14",
+   "area": "D",
+   "titolo": "Integrazione europea: da Roma a Maastricht",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D2.1"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.15",
+   "area": "D",
+   "titolo": "Muro di Berlino",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D2.1"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.16",
+   "area": "D",
+   "titolo": "Miracolo economico italiano",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D2.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D2.11"
+   ],
+   "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.17",
+   "area": "D",
+   "titolo": "Anni di piombo e stragi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D2.10"
+   ],
+   "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.18",
+   "area": "D",
+   "titolo": "Mafia e Stato: 1982, 1992",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D2.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D2.11"
+   ],
+   "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "dir:D2.7"
+   ]
+  },
+  {
+   "id": "D2.19",
+   "area": "D",
+   "titolo": "Jugoslavia: la dissoluzione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D2.12"
+   ],
+   "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.20",
+   "area": "D",
+   "titolo": "Apartheid e Mandela",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D2.2"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.21",
+   "area": "D",
+   "titolo": "Dittature latinoamericane e desaparecidos",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D2.1"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.22",
+   "area": "D",
+   "titolo": "Rivoluzione iraniana",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D2.1"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.23",
+   "area": "D",
+   "titolo": "Guerra in Ucraina: antefatti dal 1991",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D2.12"
+   ],
+   "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.24",
+   "area": "D",
+   "titolo": "Femminismi: quattro ondate",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D2.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D2.8"
+   ],
+   "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.25",
+   "area": "D",
+   "titolo": "Storia dell'ambiente",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D2.1"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "geo:A3.6"
    ]
   }
  ]

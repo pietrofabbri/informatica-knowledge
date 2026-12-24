@@ -1,13 +1,13 @@
 # Mappa della psicologia: documento madre
 
-**Versione:** 0.2.3 (contenuti controllati) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.3.0 (solo conoscenza) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge>, cartella `psicologia/`. **Progetto generale:** `../PROGETTO.md`.
 
 ## Che cos'è
 
 Una mappa della psicologia come **grafo orientato aciclico delle propedeuticità**: ogni nodo è un argomento, ogni arco dice "per capire questo serve prima quello". Va dalla storia e dai metodi ai processi di base, alla persona, alla società, alla salute e alla professione.
 
-**Stato:** 1075 nodi, 1168 archi di prerequisito, 99 rami, 23 aree in 6 gruppi. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**.
+**Stato:** 1063 nodi, 1156 archi di prerequisito, 98 rami, 23 aree in 6 gruppi. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**.
 
 ## Che cosa la mappa non è
 
@@ -21,7 +21,7 @@ Una mappa della psicologia come **grafo orientato aciclico delle propedeuticità
 - **ID** Titolo · [livello] · ⟵ prerequisiti diretti · ≈ stesso tema · ⇄ tema vicino · ◇ discipline da collegare · ▸ tipo di contenuto · ⚖ stato delle prove
 ```
 
-- **Livelli:** `[1]` primo biennio, `[2]` triennio, `[3]` università, `[4]` specialistico.
+- **Livelli:** `[1]` di base, `[2]` intermedio, `[3]` avanzato, `[4]` specialistico: indicano la **difficoltà**, non una classe scolastica.
 - **≈** stesso tema in un'altra mappa. **⇄** tema vicino: utile da confrontare, ma non la stessa cosa.
 - **ID stabili:** non si rinumerano; i nodi nuovi vanno in coda al ramo.
 
@@ -29,7 +29,7 @@ Una mappa della psicologia come **grafo orientato aciclico delle propedeuticità
 
 | Tipo | Significato | Nodi |
 |---|---|---|
-| `metodo` | come si studia, si misura, si lavora, si insegna | 122 |
+| `metodo` | come si studia, si misura, si lavora, si insegna | 110 |
 | `storia` | come è nata la disciplina | 11 |
 | `teoria` | modelli e concetti, con le loro critiche | 137 |
 | `ricerca` | risultati e dibattiti | 648 |
@@ -58,7 +58,7 @@ Una mappa della psicologia come **grafo orientato aciclico delle propedeuticità
 | **Pensiero ed emozioni** | [I](mappa-psicologia-I.md) Pensiero e decisione (70)<br>[J](mappa-psicologia-J.md) Linguaggio e comunicazione (37)<br>[K](mappa-psicologia-K.md) Emozioni (49)<br>[L](mappa-psicologia-L.md) Motivazione (28) |
 | **Persona e sviluppo** | [M](mappa-psicologia-M.md) Sviluppo (58)<br>[N](mappa-psicologia-N.md) Personalità e differenze individuali (36)<br>[O](mappa-psicologia-O.md) Sé, identità, relazioni strette (35) |
 | **Società, scuola, lavoro** | [P](mappa-psicologia-P.md) Psicologia sociale (64)<br>[Q](mappa-psicologia-Q.md) Cultura, comunità, ambiente (36)<br>[R](mappa-psicologia-R.md) Educazione e scuola (40)<br>[S](mappa-psicologia-S.md) Lavoro, economia, sport, tecnologia (50) |
-| **Salute e professione** | [T](mappa-psicologia-T.md) Psicologia della salute (38)<br>[U](mappa-psicologia-U.md) Psicopatologia (66)<br>[V](mappa-psicologia-V.md) Psicoterapia e interventi (68)<br>[W](mappa-psicologia-W.md) Professione, applicazioni, didattica (52) |
+| **Salute e professione** | [T](mappa-psicologia-T.md) Psicologia della salute (38)<br>[U](mappa-psicologia-U.md) Psicopatologia (66)<br>[V](mappa-psicologia-V.md) Psicoterapia e interventi (68)<br>[W](mappa-psicologia-W.md) Professione e altri campi (40) |
 
 ## Alberatura
 
@@ -106,17 +106,39 @@ Una mappa della psicologia come **grafo orientato aciclico delle propedeuticità
 
 **V Psicoterapia e interventi** (68 nodi): V1 Curare con le parole; V2 Approcci cognitivo-comportamentali; V3 Approcci psicodinamici; V4 Altri approcci; V5 Interventi oltre la terapia.
 
-**W Professione, applicazioni, didattica** (52 nodi): W1 Diventare psicologo in Italia; W2 Psicologia giuridica; W3 Altri campi; W4 Insegnare la psicologia.
+**W Professione e altri campi** (40 nodi): W1 Diventare psicologo in Italia; W2 Psicologia giuridica; W3 Altri campi.
 
 ## Collegamenti con le altre discipline
 
-| Verso | Stesso tema (≈) | Tema vicino (⇄) | Da collegare (◇) |
-|---|---|---|---|
-| Studi contemplativi | 80 | 388 | |
-| Logica | 45 | 125 | |
-| Informatica | 15 | 77 | |
-| Filosofia (scritti nella mappa della filosofia) | 45 | 80 | |
-| Linguistica (scritti nella mappa della linguistica) | 45 | 64 | |
+1281 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
+
+| Mappa | Serve o aiuta prima (⟵) | Si apre dopo (⟶) | Stesso tema (≈) | Tema vicino (⇄) |
+|---|---|---|---|---|
+| Studi contemplativi |  | 61 | 77 | 311 |
+| Logica | 13 | 16 | 45 | 92 |
+| Filosofia |  | 2 | 45 | 76 |
+| Linguistica | 10 |  | 43 | 52 |
+| Pedagogia |  | 26 | 4 | 62 |
+| Medicina | 85 | 5 |  |  |
+| Informatica | 8 |  | 15 | 66 |
+| Sociologia | 30 |  |  |  |
+| Biologia | 21 |  |  |  |
+| Diritto e politica | 19 |  |  |  |
+| Economia | 18 |  |  |  |
+| Antropologia | 18 |  |  |  |
+| Musica, danza, teatro | 10 |  |  |  |
+| Geografia, Terra, clima | 8 |  |  |  |
+| Arte e immagine | 8 |  |  |  |
+| Storia | 8 |  |  |  |
+| Matematica | 6 |  |  |  |
+| Greco e latino |  |  | 1 | 4 |
+| Chimica | 3 |  |  |  |
+| Tecnica e vita pratica | 3 |  |  |  |
+| Letteratura | 3 |  |  |  |
+| Fisica e astronomia | 2 |  |  |  |
+| Lingue sinotibetane |  |  |  | 2 |
+| Religioni | 2 |  |  |  |
+| Sanscrito e pali |  |  |  | 1 |
 
 Le altre mappe avevano 583 nodi in attesa della psicologia: 549 ora puntano a un nodo preciso. Ne restano 34 (2 della logica, 32 degli studi contemplativi), quasi tutti dottrine o pratiche per cui un parallelo psicologico sarebbe forzato: si potranno collegare solo dopo una lettura più attenta.
 
@@ -149,6 +171,7 @@ Le fonti dei giudizi `⚖` sono in [`fonti-prove.md`](fonti-prove.md). Qui sotto
 
 ## Registro modifiche
 
+- **v0.3.0 (24/12/2026)**: tolto il ramo W4 "Insegnare la psicologia" (12 nodi). L'area R resta: è psicologia dell'educazione, cioè conoscenza su come si impara a scuola. Collegamenti che ora hanno un verso (`⟶`, aiuta a capire) verso altre mappe principali; livelli intesi come difficoltà. Codici tolti in `../id-ritirati.json`.
 - **v0.2.3 (24/12/2026)**: controllo dei contenuti: 13 archi di prerequisito in più (erano impliciti); 17 collegamenti passati da `≈` (stesso tema) a `⇄` (tema vicino). Nessun nodo aggiunto, tolto o rinumerato.
 - **v0.2.2 (24/12/2026)**: 123 collegamenti con la nuova mappa della filosofia; tolti gli agganci `◇ fil` ora sostituiti. Nodi, livelli e prerequisiti invariati.
 - **v0.2.1 (23/12/2026)**: 109 collegamenti con la nuova mappa della linguistica; tolti gli agganci `◇ lin` ora sostituiti. Nodi, livelli e prerequisiti invariati.

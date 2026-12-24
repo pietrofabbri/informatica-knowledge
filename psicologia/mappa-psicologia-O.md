@@ -20,7 +20,7 @@
 - **O1.11** L'io è un'illusione? Psicologia e filosofia · [3] · ⟵ O1.9 · ⇄ con:F1.6, con:F1.8, con:A5.3, con:B3.4 · ▸ teoria
 - **O1.12** Meccanismi di difesa · [2] · ⟵ A3.4 · ⇄ con:V2.3 · ▸ teoria
 - **O1.13** Inganno di sé · [2–3] · ⟵ O1.8 · ⇄ log:U4.2 · ▸ teoria
-- **O1.14** Intimità con sé: stare da soli · [2] · ⟵ O1.3 · ⇄ con:U9.2, con:B8.3 · ▸ teoria
+- **O1.14** Intimità con sé: stare da soli · [2] · ⟵ O1.3 · ⟶ con:U9.2 · ⇄ con:B8.3 · ▸ teoria
 
 ## O2 Identità
 - **O2.1** Identità personale e sociale · [1–2] · ⟵ O1.3 · ▸ ricerca
@@ -42,7 +42,7 @@
 - **O3.7** Violenza nelle relazioni: riconoscerla e chiedere aiuto · [1–2] · ⟵ O3.3 · ▸ ricerca
 - **O3.8** Fine di una relazione · [1–2] · ⟵ O3.3 · ▸ ricerca
 - **O3.9** Perdono · [2] · ⟵ K2.2 · ≈ con:B4.4 · ▸ ricerca
-- **O3.10** Solitudine e isolamento · [1–2] · ⟵ O3.1 · ⇄ con:B8.3, con:T9.6 · ▸ ricerca
+- **O3.10** Solitudine e isolamento · [1–2] · ⟵ O3.1 · ⟶ con:B8.3 · ⇄ con:T9.6 · ▸ ricerca
 - **O3.11** Relazioni con animali · [1–2] · ⟵ O3.1 · ⇄ con:B9.6, con:S7.6 · ▸ ricerca
 - **O3.12** Relazioni con chatbot · [2] · ⟵ O3.10 · ≈ inf:U3.10 · ⇄ con:S4.13 · ▸ ricerca · ⚖ discussa
 - **O3.13** Incontro io-tu: la relazione che cura · [3] · ⟵ O3.1 · ⇄ con:N4.8 · ▸ ricerca

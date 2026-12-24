@@ -7,10 +7,10 @@
 ---
 
 ## N1 Parole e cose
-- **N1.1** Come fanno le parole a riferirsi alle cose? · [2] · ⟵ A1.5 · ⇄ lin:K1.1 · ▸ teoria
+- **N1.1** Come fanno le parole a riferirsi alle cose? · [2] · ⟵ A1.5 · ▸ teoria
 - **N1.2** Segno, convenzione, arbitrarietà · [2] · ⟵ N1.1 · ≈ lin:A3.6, lin:A3.3, lin:A3.1 · ⇄ lin:A3.8 · ▸ teoria
 - **N1.3** Senso e riferimento (Frege) · [2–3] · ⟵ N1.2 · ≈ log:S4.1, lin:K1.2 · ▸ teoria
-- **N1.4** Nomi propri: descrizioni o etichette? · [3] · ⟵ N1.3 · ≈ log:S4.2 · ⇄ lin:J1.11, log:D2.7 · ▸ teoria · ⚖ sondaggio
+- **N1.4** Nomi propri: descrizioni o etichette? · [3] · ⟵ N1.3 · ≈ log:S4.2 · ⇄ log:D2.7 · ▸ teoria · ⚖ sondaggio
 - **N1.5** Come si fissa il riferimento · [3] · ⟵ N1.4 · ▸ teoria · ⚖ sondaggio
 - **N1.6** Io, qui, ora · [2–3] · ⟵ N1.1 · ≈ log:T2.6, con:T1.7 · ▸ teoria
 - **N1.7** Credere che Espero sia il mattino: contesti opachi · [3] · ⟵ N1.3 · ≈ log:S4.4 · ▸ teoria
@@ -41,6 +41,6 @@
 - **N4.4** Capire senza corpo? Il caso dei modelli linguistici · [2–3] · ⟵ N4.1, M4.3 · ≈ lin:U4.3 · ⇄ lin:B4.12 · ▸ teoria
 - **N4.5** Vaghezza: dove finisce un mucchio · [1–2] · ⟵ A2.2 · ⇄ log:O4.1, log:A5.8 · ▸ teoria
 - **N4.6** Teorie della vaghezza · [3] · ⟵ N4.5 · ⇄ log:O4.4, log:O4.5, log:O4.2, log:O4.3 · ▸ teoria · ⚖ sondaggio
-- **N4.7** Domande ancora aperte sul linguaggio · [2–3] · ⟵ N4.1 · ≈ lin:W4.6 · ⇄ lin:A1.2 · ▸ teoria
+- **N4.7** Domande ancora aperte sul linguaggio · [2–3] · ⟵ N4.1 · ≈ lin:W4.6 · ▸ teoria
 - **N4.8** Semiotica filosofica: Peirce, Eco · [3] · ⟵ N1.2, E2.8 · ≈ lin:A3.11 · ▸ teoria
 - **N4.9** Linguistica cognitiva e filosofia: categorie del corpo · [3] · ⟵ N4.1 · ≈ lin:B4.8 · ▸ teoria

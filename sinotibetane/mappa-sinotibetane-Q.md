@@ -15,5 +15,5 @@
 
 ## Q2 Varietà
 - **Q2.1** Amdo, Kham, Centro · [2] · ⟵ Q1.1 · ▸ descrizione
-- **Q2.2** Dzongkha, ladakhi, sherpa, balti · [2] · ⟵ Q2.1 · ⇄ con:H2.12 · ▸ descrizione
+- **Q2.2** Dzongkha, ladakhi, sherpa, balti · [2] · ⟵ Q2.1 · ⟶ con:H2.12 · ▸ descrizione
 - **Q2.3** Lingue piccole del Tibet e politiche · [2–3] · ⟵ Q2.2 · ⇄ lin:S5.5 · ▸ descrizione

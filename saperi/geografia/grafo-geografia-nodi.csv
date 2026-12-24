@@ -7,6 +7,11 @@ A1.5,A,Tempo profondo: miliardi di anni,1,1,2,A1.4
 A1.6,A,Vulcani e terremoti,1,1,2,A1.4 A1.2
 A1.7,A,Grandi estinzioni,1,2,0,
 A1.8,A,Come si forma un fossile,1,1,2,A1.4
+A1.9,A,Minerali e cristalli,1,1,1,A1.3
+A1.10,A,Come si forma una montagna,1,2,2,A1.2
+A1.11,A,"Erosione, valli, coste",1,1,1,A1.3
+A1.12,A,Rischio sismico e vulcanico in Italia,1,2,3,A1.6
+A1.13,A,Ere geologiche; Antropocene: un nome discusso,2,2,3,A1.5
 A2.1,A,"Più vecchio, più giovane: datare confrontando",1,1,2,A1.4
 A2.2,A,Tempo di dimezzamento,2,2,0,
 A2.3,A,Radiocarbonio e altri metodi per datare,2,2,3,A2.1 A2.2
@@ -20,6 +25,13 @@ A3.5,A,Effetto serra,1,1,2,A3.3
 A3.6,A,Cambiamento climatico: cause ed effetti,1,2,5,A3.5 B3.6
 A3.7,A,Climi del passato: glaciazioni e oscillazioni,2,2,5,A2.5 A3.3
 A3.8,A,"Ridurre le emissioni, adattarsi agli effetti",1,2,6,A3.6
+A3.9,A,Prevedere il tempo: modelli e limiti,2,2,2,A3.3
+A3.10,A,"Nubi, fronti, temporali, uragani",1,2,2,A3.3
+A3.11,A,El Niño,2,2,2,A3.2 A3.3
+A3.12,A,Ghiacciai che si ritirano,1,2,6,A3.6
+A3.13,A,Come si sa che la causa siamo noi: attribuzione e IPCC,2,3,6,A3.6
+A3.14,A,Punti di non ritorno climatici,2,3,7,A3.13
+A3.15,A,Rischio idrogeologico: frane e alluvioni,1,2,1,A3.1
 B1.1,B,"Orientarsi: punti cardinali, bussola, sole",1,1,0,
 B1.2,B,"Leggere una carta: scala, simboli, orientamento",1,1,1,B1.1
 B1.3,B,Ogni carta deforma: le proiezioni,1,2,2,B1.2
@@ -27,12 +39,22 @@ B1.4,B,Carte che raccontano un punto di vista,2,2,3,B1.3
 B1.5,B,Continenti e grandi regioni,1,1,2,B1.2
 B1.6,B,Climi e ambienti,1,1,3,B1.5 A3.4
 B1.7,B,Fusi orari e linea del cambio di data,1,1,2,B1.2
+B1.8,B,GPS e sistemi informativi geografici,2,2,2,B1.2
+B1.9,B,Toponimi: che cosa raccontano i nomi dei luoghi,1,1,2,B1.2
+B1.10,B,"Paesaggio: natura, lavoro, memoria",2,2,4,B1.4
+B1.11,B,Esplorazioni e cartografia: una storia,1,2,2,B1.2
 B2.1,B,Mediterraneo: incroci di popoli,1,1,3,B1.5
 B2.2,B,Himalaya e altopiano tibetano,1,1,3,B1.5
 B2.3,B,"Subcontinente indiano: fiumi, monti, monsoni",1,1,3,B1.5 A3.4
 B2.4,B,"Cina: fiumi, pianure, frontiere",1,1,3,B1.5
 B2.5,B,Vicino Oriente e Mezzaluna fertile,1,1,3,B1.5
 B2.6,B,"Africa: molte regioni, molte lingue",1,1,3,B1.5
+B2.7,B,Europa: ambienti e regioni,1,1,3,B1.5
+B2.8,B,"Italia: coste, montagne, pianura padana",1,1,3,B1.5
+B2.9,B,Americhe: dall'Artico alla Patagonia,1,1,3,B1.5
+B2.10,B,Oceania e Pacifico,1,1,3,B1.5
+B2.11,B,Regioni polari,1,1,4,B1.6
+B2.12,B,Delta del Po e bonifiche,1,2,4,B2.8
 B3.1,B,"Popolazione: nascere, invecchiare, spostarsi",1,2,3,B1.5
 B3.2,B,Transizione demografica,2,2,4,B3.1
 B3.3,B,Perché si va a vivere in città,1,1,4,B3.1
@@ -41,3 +63,9 @@ B3.5,B,"Risorse, energia, materie prime",1,2,3,B1.5 A3.1
 B3.6,B,Fonti di energia a confronto,1,2,4,B3.5
 B3.7,B,Acqua: chi ne ha e chi no,1,2,4,B3.5
 B3.8,B,Confini: chi li traccia e con quali effetti,1,2,3,B1.5
+B3.9,B,"Agricoltura nel mondo: grano, riso, mais",1,2,4,B1.6
+B3.10,B,"Globalizzazione vista dalla geografia: porti, rotte, dati",2,2,4,B3.5
+B3.11,B,Geopolitica: spazio e potere,2,3,4,B3.8
+B3.12,B,Turismo: luoghi che cambiano,1,2,6,B3.4
+B3.13,B,Sviluppo e disuguaglianza tra paesi,2,2,4,B3.1
+B3.14,B,Aree interne e spopolamento,1,2,5,B3.3 B2.8

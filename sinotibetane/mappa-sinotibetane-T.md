@@ -19,7 +19,7 @@
 - **T2.1** Mettere decine di migliaia di caratteri in un codice · [1–2] · ⟵ D1.3 · ≈ inf:B4.4 · ▸ teoria
 - **T2.2** Lo stesso carattere in Cina e Giappone: l'unificazione Han · [2–3] · ⟵ T2.1, E2.6 · ⇄ inf:B4.4 · ▸ teoria
 - **T2.3** Scrivere con la tastiera: pinyin, forma, voce · [1] · ⟵ C1.2 · ⇄ inf:P5.5 · ▸ teoria
-- **T2.4** Tibetano a schermo: lettere impilate · [2] · ⟵ N1.3 · ⇄ inf:B4.10, san:B2.6 · ▸ teoria
+- **T2.4** Tibetano a schermo: lettere impilate · [2] · ⟵ N1.3 · ⇄ inf:B4.10 · ▸ teoria
 - **T2.5** Dividere in parole un testo senza spazi · [2] · ⟵ H1.2 · ≈ inf:P3.3 · ▸ teoria
 - **T2.6** Riconoscere caratteri scritti a mano · [2–3] · ⟵ T2.1 · ⇄ inf:P10.5 · ▸ teoria
 - **T2.7** Leggere libri tibetani con l'IA · [3] · ⟵ T1.4, T1.5 · ⇄ inf:P10.5, san:P3.4, cla:W1.8 · ▸ teoria

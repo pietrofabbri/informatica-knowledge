@@ -14,7 +14,7 @@
 - **N1.5** Personalità secondo la psicoanalisi · [2–3] · ⟵ N1.1, A3.4 · ▸ teoria
 - **N1.6** Personalità secondo Rogers · [2] · ⟵ N1.1, A3.10 · ▸ teoria
 - **N1.7** Teoria socio-cognitiva · [2–3] · ⟵ N1.1, G2.3 · ▸ teoria
-- **N1.8** Quanto è stabile la personalità · [2] · ⟵ N1.3 · ⇄ con:T3.7 · ▸ teoria
+- **N1.8** Quanto è stabile la personalità · [2] · ⟵ N1.3 · ⟶ con:T3.7 · ▸ teoria
 - **N1.9** Si può cambiare carattere? · [2] · ⟵ N1.8 · ⇄ con:N4.7 · ▸ teoria
 - **N1.10** Il dibattito persona-situazione (Mischel) · [2–3] · ⟵ N1.2, A5.3 · ▸ teoria
 - **N1.11** Biologia della personalità · [3] · ⟵ N1.3, D1.11 · ▸ teoria
@@ -31,7 +31,7 @@
 - **N2.5** Intelligenze multiple: fascino e prove · [1–2] · ⟵ N2.1 · ▸ ricerca · ⚖ smentita in parte
 - **N2.6** Effetto Flynn · [2] · ⟵ N2.2 · ▸ ricerca · ⚖ replicata
 - **N2.7** Geni, ambiente, povertà · [3] · ⟵ N2.2, D1.11 · ▸ ricerca
-- **N2.8** Differenze tra gruppi: errori e abusi · [3] · ⟵ N2.7, C2.11 · ⇄ log:B3.2 · ▸ ricerca
+- **N2.8** Differenze tra gruppi: errori e abusi · [3] · ⟵ N2.7, C2.11 · ▸ ricerca
 - **N2.9** Alto potenziale · [2] · ⟵ N2.2 · ▸ ricerca
 - **N2.10** Disabilità intellettiva · [2] · ⟵ N2.2 · ▸ ricerca
 - **N2.11** Intelligenza artificiale e intelligenza umana · [2] · ⟵ N2.1 · ⇄ inf:O1.4 · ▸ ricerca

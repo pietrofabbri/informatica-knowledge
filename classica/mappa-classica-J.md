@@ -29,7 +29,7 @@
 - **J3.1** Dal testo al contesto: domande per un commento · [2] · ⟵ J1.5 · ▸ metodo
 - **J3.2** Commento linguistico, stilistico, storico · [2] · ⟵ J3.1 · ▸ metodo
 - **J3.3** Riconoscere una citazione nascosta: allusione e arte allusiva · [2–3] · ⟵ J3.2 · ⇄ lin:M1.11 · ▸ metodo
-- **J3.4** Genere, occasione, pubblico · [2] · ⟵ J3.1 · ⇄ lin:M1.7 · ▸ metodo
+- **J3.4** Genere, occasione, pubblico · [2] · ⟵ J3.1 · ▸ metodo
 - **J3.5** Scrivere un saggio su un testo antico · [2–3] · ⟵ J3.2 · ⇄ fil:A3.3 · ▸ metodo
 
 ## J4 Metodi per imparare

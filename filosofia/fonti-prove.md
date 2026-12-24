@@ -1,8 +1,10 @@
 # Fonti dello stato delle prove
 
-**Data:** 24/12/2026 · **Versione:** 0.1.0 · **Nodi:** 105 · **Lavori:** 18
+**Data:** 24/12/2026 · **Versione:** 0.1.0 · **Nodi:** 104 · **Lavori:** 16
 
 File generato insieme a `fonti-prove.json`, che è la versione usata dal validatore e dal sito. Per ogni nodo con il segno `⚖` dice quale lavoro è stato consultato e che cosa ne risulta, in parole nostre.
+
+Il nodo W1.3 (filosofia con i bambini) è passato alla mappa della pedagogia (`ped:U2.3`) con le sue fonti: i conteggi per livello di lettura qui sotto sono quelli di prima dello spostamento.
 
 ## Due usi diversi del segno ⚖
 
@@ -135,5 +137,4 @@ Autori, anno, titolo e DOI sono stati confrontati con il registro Crossref il 24
 | **U2.3** Argomenti per l'esistenza di Dio | sondaggio | sì | [Bourget 2023](https://doi.org/10.3998/phimp.2109) | dati | domanda 44: argomento più forte per l'esistenza di Dio: cosmologico 20,9%, disegno 17,7%, pragmatico 14,2%, morale 9,4%, ontologico 8,9% |
 | **V1.1** Che cosa vuol dire stare bene | sondaggio | sì | [Bourget 2023](https://doi.org/10.3998/phimp.2109) | dati | domanda 99: benessere: lista oggettiva 53,2%, desideri 18,6%, piacere 12,7% |
 | **V1.3** La vita ha un senso? | sondaggio | sì | [Bourget 2023](https://doi.org/10.3998/phimp.2109) | dati | domanda 18: senso della vita: soggettivo 33,0%, oggettivo 32,1%, inesistente 16,1% |
-| **W1.3** Discutere di filosofia migliora i risultati scolastici? | non confermata | sì | [Gorard 2017](https://doi.org/10.1111/1467-9752.12227) | estratto | primo studio inglese: piccoli vantaggi in lettura e matematica |
 |  | |  | [Worth 2017](https://doi.org/10.1186/isrctn11118203) | estratto | registrazione dello studio più grande (198 scuole); il rapporto finale del 2021, letto in sintesi, non trova effetti su lettura e matematica |

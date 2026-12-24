@@ -219,7 +219,7 @@ C6.11,C,Yoga integrale di Aurobindo e Mirra Alfassa,3,3,9,C6.1
 C6.12,C,"Yin, restorative, hot e altri stili recenti",2,2,11,C6.2
 C6.13,C,Vanda Scaravelli e lo yoga in Italia,2,2,13,C6.5
 C6.14,C,Yoga terapia,2,3,11,C6.2 V1.2
-C6.15,C,Lo yoga a scuola,2,2,11,C6.2 W2.1
+C6.15,C,Lo yoga a scuola,2,2,11,C6.2 V4.5 V1.9
 C6.16,C,"Yoga, nazionalismo e Giornata internazionale dello yoga",3,3,9,C6.1
 C6.17,C,"Yoga in America Latina, Africa e Sud-est asiatico",3,3,11,C6.2
 D1.1,D,Che cos'è un tantra: oltre gli stereotipi,3,3,5,A3.7 C1.1
@@ -1005,7 +1005,6 @@ S8.2,S,Architetture contemplative del Novecento,2,3,4,S8.1
 S8.3,S,"Stanze del silenzio in ospedali, aeroporti, scuole",2,2,4,S8.1
 S8.4,S,"Biblioteche, musei, cimiteri",2,2,4,S8.1
 S8.5,S,Inquinamento acustico e diritto al silenzio,2,2,5,B8.6
-S8.6,S,Progettare un angolo di quiete a scuola,2,2,5,S8.3
 S8.7,S,Architettura e cervello: che cosa si può misurare,3,3,4,S8.1
 S9.1,S,Tecnologia calma: progettare per non interrompere,2,3,3,S4.14
 S9.2,S,Progettare un'app che si lascia chiudere,2,3,11,S9.1 S1.7
@@ -1165,7 +1164,6 @@ U8.4,U,Analisi automatica di resoconti di esperienza,3,4,5,U8.3
 U8.5,U,"Metodi qualitativi: temi, narrazioni, teoria fondata",3,3,4,T1.1
 U8.6,U,Metodi misti: unire racconto e misura,3,4,5,U8.5 U1.1
 U8.7,U,Studi su un singolo caso e autosperimentazione,2,3,5,U1.1
-U8.8,U,Fare un piccolo esperimento in classe,2,2,6,U1.2
 U8.9,U,Ricerca partecipata con le comunità,3,4,10,U8.2 R1.1
 U9.1,U,Effetti del silenzio: che cosa si misura,3,3,5,B8.1
 U9.2,U,Solitudine scelta e benessere,3,3,3,B8.3
@@ -1259,21 +1257,7 @@ W1.1,W,Che cos'è la pedagogia contemplativa,2,3,5,A2.3
 W1.2,W,Contemplative Education Network e altre reti,2,3,6,W1.1
 W1.3,W,"Attenzione come tema educativo: Weil, James, Montessori",2,3,6,W1.1
 W1.4,W,Parker Palmer: chi è la persona che insegna,3,3,6,W1.1
-W1.5,W,Tacere in classe: usi del silenzio,2,2,6,W1.1 B2.9
-W1.6,W,Leggere e scrivere lentamente,1,2,2,B5.3
-W1.7,W,"Osservare a lungo: arte, natura, dati",1,2,5,S4.4
-W1.8,W,Valutare senza giudicare l'interiorità,3,3,6,W1.1
-W1.9,W,Contemplazione e discipline scientifiche,2,3,6,W1.7
-W2.1,W,Presentare una pratica in modo laico e volontario,2,2,6,V4.5 V1.9
-W2.2,W,Un minuto di quiete,1,1,3,B2.1
-W2.3,W,Movimento e respiro naturale in classe,1,1,6,B6.3
-W2.4,W,Studiare le tradizioni senza proselitismo,2,2,7,A3.6
-W2.5,W,Dialogo e ascolto a coppie,1,2,5,B4.6
-W2.6,W,Comunità di ricerca filosofica,2,3,7,B3.8
-W2.7,W,Benessere dei docenti,2,2,4,V1.2
-W2.8,W,"Percorso tra logica, mente e tradizioni",2,3,8,W2.4 A4.5
-W2.9,W,Percorso tra tecnologia e attenzione,2,2,3,S4.14
-W2.10,W,"Che cosa non fare: diagnosi, terapia, promesse",2,2,7,W2.1
+W1.9,W,Contemplazione e discipline scientifiche,2,3,5,S4.4
 W3.1,W,Scegliere una pratica adatta,1,2,4,B1.5 V1.2
 W3.2,W,Iniziare con poco,1,1,4,B2.2
 W3.3,W,Abitudini e contesto,1,2,5,W3.2 B7.1
@@ -1290,26 +1274,6 @@ W4.3,W,Citare e rispettare le tradizioni,2,2,7,R1.1
 W4.4,W,"Musei, archivi, luoghi visitabili in Italia",1,1,3,B7.6
 W4.5,W,"Archivi digitali: SuttaCentral, 84000, BDRC, Sefaria",2,2,3,A2.6
 W4.6,W,Traduzione automatica dei testi contemplativi: aiuti ed errori,3,3,3,W4.1
-W5.1,W,Matematica: stare con un problema,2,2,8,B11.1
-W5.2,W,Informatica: progettare prima di scrivere codice,2,2,8,B11.1
-W5.3,W,Scienze: osservare e descrivere,1,1,7,B11.4
-W5.4,W,Lettere: lettura lenta di un testo,1,2,2,B5.3
-W5.5,W,Lingue: ascoltare prima di tradurre,1,2,4,B2.7
-W5.6,W,"Storia: contemplare un documento, una fotografia",1,2,6,S6.2
-W5.7,W,"Filosofia: esercizi, non solo teorie",2,2,3,M1.1
-W5.8,W,Arte e musica: durata dell'attenzione,1,1,6,S6.2
-W5.9,W,Scienze motorie: respiro e movimento,1,1,6,B6.3
-W5.10,W,"Laboratori tecnici: attenzione, sicurezza, cura del gesto",1,2,3,B6.7
-W5.11,W,"Educazione civica: attenzione, dissenso, ascolto",1,2,5,B4.6
-W5.12,W,Religione o attività alternativa: confronto informato,2,2,8,W2.4
-W6.1,W,Obiettivi realistici e non terapeutici,2,2,8,W2.10
-W6.2,W,Unità di quattro settimane: struttura possibile,2,2,9,W6.1
-W6.3,W,Informare famiglie e consiglio di classe,2,2,7,W2.1
-W6.4,W,Alternativa per chi non partecipa,2,2,7,W2.1
-W6.5,W,Rilevare difficoltà e a chi segnalarle,2,2,6,V1.9
-W6.6,W,"Valutare il percorso, non le persone",3,3,9,W6.1 W1.8
-W6.7,W,Documentare e condividere materiali,2,2,10,W6.2
-W6.8,W,Errori frequenti di chi inizia a proporlo,2,2,9,W6.1
 W7.1,W,"Infanzia: gioco, natura, storie",1,2,4,B9.5
 W7.2,W,"Adolescenza: autonomia, corpo, gruppo",2,2,6,V1.9
 W7.3,W,Età adulta: tempo scarso e pratiche brevi,1,2,5,W3.2
@@ -1331,4 +1295,3 @@ W9.3,W,"Pratiche poco studiate: preghiera, canto, pellegrinaggio, silenzio",3,3,
 W9.4,W,Esiste un nucleo comune?,3,3,5,A3.1
 W9.5,W,Può esistere una contemplazione senza valori?,3,3,12,V2.1 S1.10
 W9.6,W,Come unire prima e terza persona,4,4,11,U7.4
-W9.7,W,Che cosa va insegnato a tutti e che cosa no,3,3,9,U5.2 W6.1

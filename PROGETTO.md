@@ -5,24 +5,25 @@ Questo file spiega il disegno generale. Per riprendere il lavoro in pratica: `00
 
 ## Obiettivo
 
-Collegare informatica, logica, linguistica, greco e latino, sanscrito e pali, lingue sinotibetane, psicologia, studi contemplativi, filosofia con mappe dello stesso formato: grafi delle propedeuticità, un argomento per nodo. Ogni disciplina ha la propria mappa; i collegamenti tra discipline sono espliciti e controllati da uno script.
+Collegare informatica, logica, linguistica, greco e latino, sanscrito e pali, lingue sinotibetane, psicologia, studi contemplativi, filosofia, pedagogia con mappe dello stesso formato: grafi delle propedeuticità, un argomento per nodo. Ogni disciplina ha la propria mappa; i collegamenti tra discipline sono espliciti e controllati da uno script.
 
 ## Stato
 
 | Disciplina | Codice | Stato | Dove |
 |---|---|---|---|
-| Informatica | `inf` | attiva, v0.7.7, 2441 nodi | cartella principale, `mappa-informatica.md` |
-| Logica | `log` | attiva, v0.1.5, 1034 nodi, da rivedere | `logica/`, `logica/mappa-logica.md` |
-| Linguistica | `lin` | attiva, v0.1.2, 923 nodi, da rivedere | `linguistica/`, `linguistica/mappa-linguistica.md` |
-| Greco e latino | `cla` | attiva, v0.1.1, 586 nodi, da rivedere | `classica/`, `classica/mappa-classica.md` |
-| Sanscrito e pali | `san` | attiva, v0.1.1, 328 nodi, da rivedere | `sanscrito/`, `sanscrito/mappa-sanscrito.md` |
-| Lingue sinotibetane | `sin` | attiva, v0.1.1, 330 nodi, da rivedere | `sinotibetane/`, `sinotibetane/mappa-sinotibetane.md` |
-| Psicologia | `psi` | attiva, v0.2.3, 1075 nodi, da rivedere | `psicologia/`, `psicologia/mappa-psicologia.md` |
-| Studi contemplativi | `con` | attiva, v0.2.4, 1333 nodi, da rivedere | `contemplativi/`, `contemplativi/mappa-contemplativi.md` |
-| Filosofia | `fil` | attiva, v0.1.1, 712 nodi, da rivedere | `filosofia/`, `filosofia/mappa-filosofia.md` |
-| 17 saperi di supporto | `mat`, `fis`, `chi`, `bio`, `med`, `geo`, `tec`, `ant`, `soc`, `eco`, `dir`, `ped`, `sto`, `rel`, `let`, `art`, `mus` | attivi, 839 nodi, da rivedere | `saperi/`, indice e regole in `saperi/README.md` |
+| Informatica | `inf` | attiva, v0.8.0, 2388 nodi | cartella principale, `mappa-informatica.md` |
+| Logica | `log` | attiva, v0.2.0, 1022 nodi, da rivedere | `logica/`, `logica/mappa-logica.md` |
+| Linguistica | `lin` | attiva, v0.2.0, 894 nodi, da rivedere | `linguistica/`, `linguistica/mappa-linguistica.md` |
+| Greco e latino | `cla` | attiva, v0.2.0, 560 nodi, da rivedere | `classica/`, `classica/mappa-classica.md` |
+| Sanscrito e pali | `san` | attiva, v0.2.0, 312 nodi, da rivedere | `sanscrito/`, `sanscrito/mappa-sanscrito.md` |
+| Lingue sinotibetane | `sin` | attiva, v0.2.0, 309 nodi, da rivedere | `sinotibetane/`, `sinotibetane/mappa-sinotibetane.md` |
+| Psicologia | `psi` | attiva, v0.3.0, 1063 nodi, da rivedere | `psicologia/`, `psicologia/mappa-psicologia.md` |
+| Studi contemplativi | `con` | attiva, v0.3.0, 1296 nodi, da rivedere | `contemplativi/`, `contemplativi/mappa-contemplativi.md` |
+| Filosofia | `fil` | attiva, v0.2.0, 684 nodi, da rivedere | `filosofia/`, `filosofia/mappa-filosofia.md` |
+| Pedagogia | `ped` | attiva, v0.2.0, 532 nodi, da rivedere | `pedagogia/`, `pedagogia/mappa-pedagogia.md` |
+| 16 saperi di supporto | `mat`, `fis`, `chi`, `bio`, `med`, `geo`, `tec`, `ant`, `soc`, `eco`, `dir`, `sto`, `rel`, `let`, `art`, `mus` | attivi, 1550 nodi, da rivedere | `saperi/`, indice e regole in `saperi/README.md` |
 
-**Collegamenti già fatti:** 4766 (studi contemplativi – psicologia 468; studi contemplativi – filosofia 341; filosofia – logica 278; informatica – logica 220; studi contemplativi – linguistica 186; linguistica – logica 184; logica – psicologia 170; studi contemplativi – logica 135; filosofia – psicologia 125; informatica – linguistica 111; linguistica – psicologia 109; linguistica – lingue sinotibetane 101; greco e latino – linguistica 100; informatica – psicologia 92; greco e latino – filosofia 81; linguistica – sanscrito e pali 71; studi contemplativi – informatica 65; filosofia – linguistica 65; greco e latino – sanscrito e pali 62; studi contemplativi – sanscrito e pali 60; studi contemplativi – lingue sinotibetane 43; sanscrito e pali – lingue sinotibetane 34; filosofia – sanscrito e pali 30; greco e latino – informatica 23; greco e latino – studi contemplativi 20; greco e latino – lingue sinotibetane 20; informatica – lingue sinotibetane 19; filosofia – informatica 17; informatica – sanscrito e pali 15; filosofia – lingue sinotibetane 15; greco e latino – logica 11; greco e latino – psicologia 6; logica – sanscrito e pali 6; logica – lingue sinotibetane 6; psicologia – lingue sinotibetane 2; psicologia – sanscrito e pali 1; tra saperi di supporto e mappe principali 1296; tra un sapere di supporto e l'altro 178). Si vedono nella mappa complessiva: <https://pietrofabbri.github.io/informatica-knowledge/insieme/>.
+**Collegamenti già fatti:** 4978 (studi contemplativi – psicologia 449; studi contemplativi – filosofia 330; filosofia – logica 274; informatica – logica 219; studi contemplativi – linguistica 180; linguistica – logica 178; logica – psicologia 166; studi contemplativi – logica 127; filosofia – psicologia 123; informatica – linguistica 109; linguistica – psicologia 105; linguistica – lingue sinotibetane 97; greco e latino – linguistica 96; pedagogia – psicologia 92; informatica – psicologia 89; greco e latino – filosofia 77; linguistica – sanscrito e pali 69; filosofia – linguistica 64; studi contemplativi – informatica 62; greco e latino – sanscrito e pali 60; studi contemplativi – sanscrito e pali 58; studi contemplativi – lingue sinotibetane 40; sanscrito e pali – lingue sinotibetane 31; filosofia – sanscrito e pali 29; filosofia – pedagogia 24; greco e latino – studi contemplativi 19; greco e latino – informatica 18; greco e latino – lingue sinotibetane 18; informatica – pedagogia 17; filosofia – informatica 17; informatica – lingue sinotibetane 16; filosofia – lingue sinotibetane 14; linguistica – pedagogia 13; informatica – sanscrito e pali 13; greco e latino – logica 9; studi contemplativi – pedagogia 7; greco e latino – pedagogia 7; logica – sanscrito e pali 6; logica – lingue sinotibetane 6; greco e latino – psicologia 5; logica – pedagogia 3; psicologia – lingue sinotibetane 2; psicologia – sanscrito e pali 1; pedagogia – lingue sinotibetane 1; tra saperi di supporto e mappe principali 1401; tra un sapere di supporto e l'altro 237). Si vedono nella mappa complessiva: <https://pietrofabbri.github.io/informatica-knowledge/insieme/>.
 
 ## Perché si parte dalla logica
 
@@ -40,24 +41,23 @@ Collegare informatica, logica, linguistica, greco e latino, sanscrito e pali, li
 
 Un collegamento si scrive una volta sola, nella mappa nata dopo; le pagine lo mostrano da entrambe le parti. Il 24/12/2026 tutte le corrispondenze `≈` sono state rilette, comprese quelle tra logica e informatica, nate prima del segno `⇄`: 172 sono diventate `⇄`. Il criterio è la regola 4 qui sotto. La rilettura è stata fatta da Claude, non da una persona.
 
+Dal 24/12/2026 anche tra mappe principali si usa `⟶` ("aiuta a capire"): 327 collegamenti che erano `⇄`, senza verso, ora dicono quale dei due argomenti conviene conoscere prima. Il verso è stato scelto leggendo i due titoli uno accanto all'altro, solo dove il primo è più facile e serve davvero al secondo; gli altri sono rimasti `⇄`.
+
 Quando nasce una mappa nuova, i suoi agganci `◇` si sostituiscono uno alla volta con `≈` o `⟵` verso nodi precisi.
 
 ## Saperi di supporto
 
-Le discipline che servono alle altre ma non sono tra le nove principali hanno **una piccola mappa ciascuna**, in `saperi/<nome>/`: matematica, fisica, chimica, biologia, medicina, geografia, tecnica; antropologia, sociologia, economia, diritto, pedagogia; storia, religioni, letteratura, arte, musica. Regole, indice e numeri sono in [`saperi/README.md`](saperi/README.md).
+Le discipline che servono alle altre ma non sono tra le principali hanno **una mappa ciascuna**, in `saperi/<nome>/`: matematica, fisica, chimica, biologia, medicina, geografia, tecnica; antropologia, sociologia, economia, diritto; storia, religioni, letteratura, arte, musica. Regole, indice e numeri sono in [`saperi/README.md`](saperi/README.md).
 
-Un nodo entra solo se aiuta a capire un nodo di una mappa principale, o se è prerequisito, anche lontano e anche passando da un'altra disciplina, di uno che lo fa. In `mappe.json` queste mappe hanno `"supporto": true` e una `"famiglia"`, che decide il colore. Se una cresce fino a valere per sé, basta toglierle quel segno e darle un colore proprio.
-
-## Lezioni pronte (kit)
-
-`kit.json` elenca le lezioni già scritte e gli argomenti che toccano (`tocca`) o a cui preparano (`porta`). Il sito le mostra nella scheda di quegli argomenti; `valida-mappa.py --ponti` controlla che codici e file esistano. Per aggiungerne una: una cartella con guida e schede da stampare, poi una voce in `kit.json`. La prima è `kit-medie/il-cervello-e-una-rete/`.
+Un nodo entra se aiuta a capire qualcosa in un'altra mappa o se è un tema che chi conosce la disciplina si aspetta di trovare. In `mappe.json` queste mappe hanno `"supporto": true` e una `"famiglia"`, che decide il colore. Se una cresce fino a valere per sé, basta toglierle quel segno e darle un colore proprio: è successo alla pedagogia il 24/12/2026.
 
 ## Codici ritirati
 
-Quando due argomenti si uniscono o una mappa si divide, il vecchio codice va in `id-ritirati.json` con quello che ne prende il posto. Non si riusa: il validatore lo controlla, e il sito porta i vecchi link all'argomento giusto.
+Quando due argomenti si uniscono o una mappa si divide, il vecchio codice va in `id-ritirati.json` con quello che ne prende il posto. Se un argomento è stato tolto senza erede, il valore è `null`. Un codice ritirato non si riusa: il validatore lo controlla, e il sito porta i vecchi link all'argomento giusto, o alla sua disciplina.
 
 ## Regole
 
+0. **Solo conoscenza.** Le mappe dicono che cosa c'è da sapere e in quale ordine. Lezioni, attività, laboratori, percorsi, strumenti per insegnare non ne fanno parte. La pedagogia è una disciplina come le altre: si descrive che cosa sostiene e che cosa se ne sa.
 1. **Una mappa, una cartella, un codice.** Tutto è dichiarato in `mappe.json` (versione, gruppi, nomi brevi delle aree). Le pagine web e il validatore leggono da lì.
 2. **Ogni mappa deve reggersi da sola:** i prerequisiti in altre mappe si usano solo se necessari.
 3. **Gli ID non si rinumerano.** Tra mappe diverse si cita sempre il codice.
@@ -83,6 +83,6 @@ Quando due argomenti si uniscono o una mappa si divide, il vecchio codice va in 
 7. Rivedere sanscrito e pali (B–F) con chi conosce le lingue.
 8. Rivedere le lingue sinotibetane (C–G, N–O, poi J–K) con chi le conosce.
 9. Rivedere i saperi di supporto: prima medicina e diritto.
-10. Provare in classe il kit "Il cervello è una rete" e scriverne altri.
+10. Rivedere la pedagogia (C–G, poi H–J).
 
 Tutte le discipline previste all'inizio hanno una mappa. Il lavoro che resta è soprattutto di revisione umana.

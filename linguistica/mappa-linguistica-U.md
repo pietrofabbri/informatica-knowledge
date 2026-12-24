@@ -12,7 +12,7 @@
 - **U1.3** La gerarchia di Chomsky vista dal linguista · [3] · ⟵ U1.2 · ⇄ inf:P2.3 · ▸ teoria
 - **U1.4** Espressioni regolari per cercare forme · [2] · ⟵ U1.1 · ≈ inf:P3.4 · ▸ teoria
 - **U1.5** Automi e trasduttori per la morfologia · [3] · ⟵ U1.3, H2.12 · ▸ teoria
-- **U1.6** Linguaggi controllati e traduzione in formule · [2] · ⟵ U1.1 · ≈ log:C2.1 · ⇄ log:A4.7, log:W4.2, log:B8.4, log:E3.8, log:A2.5 · ▸ teoria
+- **U1.6** Linguaggi controllati e traduzione in formule · [2] · ⟵ U1.1 · ≈ log:C2.1 · ⇄ log:A4.7, ped:U2.4, log:B8.4, log:E3.8 · ▸ teoria
 - **U1.7** Reti di concetti e ontologie · [3] · ⟵ U1.1, J2.7 · ≈ log:Q6.2 · ⇄ log:L6.1 · ▸ teoria
 
 ## U2 Quantità

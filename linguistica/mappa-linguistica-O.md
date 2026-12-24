@@ -17,7 +17,7 @@
 - **O1.8** Codici per le lingue: ISO 639, Glottocode · [2] · ⟵ O1.1 · ▸ descrizione
 
 ## O2 Europa e Asia
-- **O2.1** Lingue indoeuropee · [1–2] · ⟵ O1.5 · ▸ descrizione
+- **O2.1** Lingue indoeuropee · [1–2] · ⟵ O1.5 · ⟶ cla:K2.1 · ▸ descrizione
 - **O2.2** Lingue romanze · [1] · ⟵ O2.1 · ▸ descrizione
 - **O2.3** Lingue germaniche, slave, celtiche, baltiche · [1–2] · ⟵ O2.1 · ▸ descrizione
 - **O2.4** Greco, albanese, armeno · [2] · ⟵ O2.1 · ⇄ con:O3.6 · ▸ descrizione
@@ -26,7 +26,7 @@
 - **O2.7** Basco · [1–2] · ⟵ O1.5 · ▸ descrizione
 - **O2.8** Lingue turche · [2] · ⟵ O1.5 · ▸ descrizione
 - **O2.9** Turco, mongolo, tunguso, coreano, giapponese: una famiglia? · [3] · ⟵ O2.8 · ▸ descrizione · ⚖ discussa
-- **O2.10** Lingue sinotibetane · [2] · ⟵ O1.5 · ⇄ con:G4.6 · ▸ descrizione
+- **O2.10** Lingue sinotibetane · [2] · ⟵ O1.5 · ⟶ con:G4.6 · ▸ descrizione
 - **O2.11** Giapponese e coreano · [1–2] · ⟵ O1.5 · ⇄ con:I4.3 · ▸ descrizione
 - **O2.12** Lingue dravidiche · [2] · ⟵ O1.5 · ⇄ con:D4.1 · ▸ descrizione
 - **O2.13** Lingue austroasiatiche, tai-kadai, hmong-mien · [2–3] · ⟵ O1.5 · ▸ descrizione

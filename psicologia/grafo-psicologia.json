@@ -2,7 +2,7 @@
  "mappa": "psicologia",
  "nome": "Psicologia",
  "codice": "psi",
- "versione": "0.2.3",
+ "versione": "0.3.0",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -55,7 +55,7 @@
     "T": "Salute e stress",
     "U": "Psicopatologia",
     "V": "Psicoterapia",
-    "W": "Professione, didattica"
+    "W": "Professione e altri campi"
    }
   }
  ],
@@ -157,8 +157,7 @@
   "V5": "Interventi oltre la terapia",
   "W1": "Diventare psicologo in Italia",
   "W2": "Psicologia giuridica",
-  "W3": "Altri campi",
-  "W4": "Insegnare la psicologia"
+  "W3": "Altri campi"
  },
  "nodi": [
   {
@@ -462,12 +461,13 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "con:T1.4",
     "log:M1.3"
    ],
    "tipo": "storia",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:T1.4"
+   ]
   },
   {
    "id": "A2.6",
@@ -697,12 +697,13 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:S2.2"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:S2.2",
+    "fil:F1.16"
+   ]
   },
   {
    "id": "A3.5",
@@ -722,12 +723,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:S2.3"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:S2.3"
+   ]
   },
   {
    "id": "A3.6",
@@ -793,12 +794,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "log:U3.2"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "log:U3.2"
+   ]
   },
   {
    "id": "A3.9",
@@ -841,12 +842,13 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:S2.5"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:S2.5",
+    "fil:V1.9"
+   ]
   },
   {
    "id": "A3.11",
@@ -1405,13 +1407,13 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "log:U3.8",
-    "con:U3.9"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:U3.9",
+    "log:U3.8"
+   ]
   },
   {
    "id": "B1.1",
@@ -1437,7 +1439,9 @@
    ],
    "tipo": "metodo",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "ped:R1.2"
+   ]
   },
   {
    "id": "B1.2",
@@ -1484,12 +1488,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:S1.4"
-   ],
+   "vicini": [],
    "tipo": "metodo",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:S1.4"
+   ]
   },
   {
    "id": "B1.4",
@@ -1509,9 +1513,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "log:A2.1"
-   ],
+   "vicini": [],
    "tipo": "metodo",
    "prove": "",
    "sostiene": []
@@ -1829,14 +1831,15 @@
    "agganci": [],
    "vicini": [
     "inf:Q15.4",
-    "con:T1.2",
     "con:T1.1",
     "con:A2.3",
     "con:W9.6"
    ],
    "tipo": "metodo",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:T1.2"
+   ]
   },
   {
    "id": "B2.10",
@@ -2633,7 +2636,6 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "inf:U4.1",
     "con:V6.4"
    ],
    "tipo": "metodo",
@@ -3693,13 +3695,14 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "con:U2.8",
-    "con:H3.10",
-    "con:L6.4"
+    "con:H3.10"
    ],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:L6.4",
+    "con:U2.8"
+   ]
   },
   {
    "id": "D1.5",
@@ -3836,12 +3839,13 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "inf:S3.3",
-    "con:U2.4"
+    "inf:S3.3"
    ],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:U2.4"
+   ]
   },
   {
    "id": "D1.10",
@@ -4031,9 +4035,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "log:B3.2"
-   ],
+   "vicini": [],
    "tipo": "metodo",
    "prove": "",
    "sostiene": []
@@ -4242,12 +4244,13 @@
    "agganci": [],
    "vicini": [
     "con:T8.1",
-    "con:T2.8",
     "con:T8.3"
    ],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:T2.8"
+   ]
   },
   {
    "id": "D3.3",
@@ -4267,12 +4270,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:T8.7"
-   ],
+   "vicini": [],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:T8.7"
+   ]
   },
   {
    "id": "D3.4",
@@ -4317,12 +4320,13 @@
    "agganci": [],
    "vicini": [
     "con:T8.4",
-    "con:H3.11",
     "con:B6.6"
    ],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:H3.11"
+   ]
   },
   {
    "id": "D3.6",
@@ -4390,12 +4394,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:T8.2"
-   ],
+   "vicini": [],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:T8.2"
+   ]
   },
   {
    "id": "D3.9",
@@ -4879,12 +4883,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:V1.4"
-   ],
+   "vicini": [],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:V1.4"
+   ]
   },
   {
    "id": "D5.8",
@@ -4990,13 +4994,13 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "log:V2.5",
-    "con:G3.8"
-   ],
+   "vicini": [],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:G3.8",
+    "log:V2.5"
+   ]
   },
   {
    "id": "E1.2",
@@ -5428,7 +5432,6 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "inf:B7.1",
     "con:B8.6"
    ],
    "tipo": "ricerca",
@@ -5529,12 +5532,12 @@
    ],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:U6.5"
-   ],
+   "vicini": [],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:U6.5"
+   ]
   },
   {
    "id": "E3.6",
@@ -6850,12 +6853,13 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "log:U2.3",
-    "con:G3.3"
+    "log:U2.3"
    ],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:G3.3"
+   ]
   },
   {
    "id": "F4.3",
@@ -7164,10 +7168,7 @@
     "con:B1.1",
     "con:U3.1",
     "con:B2.2",
-    "con:B1.2",
     "con:B2.5",
-    "con:B2.8",
-    "con:B3.3",
     "con:B10.2",
     "con:D6.4",
     "con:F3.1",
@@ -7177,7 +7178,11 @@
    ],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:B1.2",
+    "con:B2.8",
+    "con:B3.3"
+   ]
   },
   {
    "id": "F5.3",
@@ -7441,7 +7446,9 @@
    "vicini": [],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "ped:G1.2"
+   ]
   },
   {
    "id": "G1.5",
@@ -7464,7 +7471,10 @@
    "vicini": [],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "ped:F1.11",
+    "ped:O1.3"
+   ]
   },
   {
    "id": "G1.6",
@@ -7630,13 +7640,14 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "con:A7.4",
     "con:I3.6",
     "con:W1.9"
    ],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:A7.4"
+   ]
   },
   {
    "id": "G2.3",
@@ -7750,12 +7761,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "log:U3.7"
-   ],
+   "vicini": [],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "log:U3.7"
+   ]
   },
   {
    "id": "G3.1",
@@ -7958,7 +7969,9 @@
    ],
    "tipo": "pratica",
    "prove": "discussa",
-   "sostiene": [],
+   "sostiene": [
+    "ped:S1.10"
+   ],
    "fonti": [
     {
      "autore": "Urry",
@@ -7993,7 +8006,10 @@
    "vicini": [],
    "tipo": "pratica",
    "prove": "non confermata",
-   "sostiene": [],
+   "sostiene": [
+    "ped:G2.9",
+    "ped:R2.8"
+   ],
    "fonti": [
     {
      "autore": "Pashler",
@@ -8901,12 +8917,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:B5.8"
-   ],
+   "vicini": [],
    "tipo": "pratica",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:B5.8"
+   ]
   },
   {
    "id": "H4.2",
@@ -8997,12 +9013,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:W7.5"
-   ],
+   "vicini": [],
    "tipo": "pratica",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:W7.5"
+   ]
   },
   {
    "id": "I1.1",
@@ -9261,15 +9277,15 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "log:S1.2",
     "log:S1.3",
-    "log:A1.1",
     "log:A1.7",
     "log:S1.1"
    ],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "log:S1.2"
+   ]
   },
   {
    "id": "I2.2",
@@ -9291,9 +9307,7 @@
    ],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "log:B3.2"
-   ],
+   "vicini": [],
    "tipo": "ricerca",
    "prove": "replicata",
    "sostiene": [],
@@ -9361,9 +9375,6 @@
     "log:P1.2",
     "log:P1.5",
     "log:P1.8",
-    "log:B3.3",
-    "log:C5.2",
-    "log:C4.3",
     "log:C2.4"
    ],
    "tipo": "ricerca",
@@ -9553,8 +9564,7 @@
    "agganci": [],
    "vicini": [
     "con:T5.5",
-    "log:P1.3",
-    "log:A1.10"
+    "log:P1.3"
    ],
    "tipo": "ricerca",
    "prove": "",
@@ -9655,12 +9665,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "log:U2.8"
-   ],
+   "vicini": [],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "log:U2.8"
+   ]
   },
   {
    "id": "I3.2",
@@ -9680,9 +9690,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "log:B4.8"
-   ],
+   "vicini": [],
    "tipo": "ricerca",
    "prove": "",
    "sostiene": []
@@ -9793,12 +9801,13 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "con:V2.5",
     "con:M1.8"
    ],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:V2.5"
+   ]
   },
   {
    "id": "I3.7",
@@ -9879,13 +9888,13 @@
    ],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:U3.8",
-    "log:U2.4"
-   ],
+   "vicini": [],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:U3.8",
+    "log:U2.4"
+   ]
   },
   {
    "id": "I3.10",
@@ -10410,13 +10419,14 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "log:F5.1",
-    "log:M5.5",
     "log:C5.11"
    ],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "log:F5.1",
+    "log:M5.5"
+   ]
   },
   {
    "id": "I5.2",
@@ -10485,12 +10495,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:U3.4"
-   ],
+   "vicini": [],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:U3.4"
+   ]
   },
   {
    "id": "I5.5",
@@ -10571,13 +10581,13 @@
    ],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "log:U4.6",
-    "con:U3.3"
-   ],
+   "vicini": [],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:U3.3",
+    "log:U4.6"
+   ]
   },
   {
    "id": "I5.8",
@@ -10677,12 +10687,13 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "log:M1.11",
     "log:S4.4"
    ],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "log:M1.11"
+   ]
   },
   {
    "id": "I6.3",
@@ -10707,12 +10718,13 @@
    "vicini": [
     "con:F3.6",
     "con:O1.4",
-    "con:O1.3",
-    "log:U4.8"
+    "con:O1.3"
    ],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "log:U4.8"
+   ]
   },
   {
    "id": "I6.4",
@@ -10763,12 +10775,13 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "con:T5.6",
-    "log:M2.1"
+    "con:T5.6"
    ],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "log:M2.1"
+   ]
   },
   {
    "id": "I6.6",
@@ -10838,9 +10851,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "log:B4.9"
-   ],
+   "vicini": [],
    "tipo": "ricerca",
    "prove": "",
    "sostiene": []
@@ -11115,12 +11126,13 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "log:T3.6",
     "log:T2.3"
    ],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "log:T3.6"
+   ]
   },
   {
    "id": "J1.9",
@@ -11192,12 +11204,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:A3.2"
-   ],
+   "vicini": [],
    "tipo": "ricerca",
    "prove": "discussa",
-   "sostiene": [],
+   "sostiene": [
+    "con:A3.2"
+   ],
    "fonti": [
     {
      "autore": "Regier",
@@ -11453,9 +11465,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:W5.5"
-   ],
+   "vicini": [],
    "tipo": "ricerca",
    "prove": "",
    "sostiene": []
@@ -11525,7 +11535,7 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "con:W5.4"
+    "ped:S1.3"
    ],
    "tipo": "ricerca",
    "prove": "",
@@ -11863,7 +11873,7 @@
    "agganci": [],
    "vicini": [
     "con:B8.4",
-    "con:W1.5",
+    "ped:I2.7",
     "con:B8.1",
     "con:U9.1"
    ],
@@ -12274,12 +12284,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:T10.6"
-   ],
+   "vicini": [],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:T10.6"
+   ]
   },
   {
    "id": "K2.2",
@@ -12395,12 +12405,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:T5.5"
-   ],
+   "vicini": [],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:T5.5"
+   ]
   },
   {
    "id": "K2.7",
@@ -12501,12 +12511,13 @@
    "vicini": [
     "con:B4.1",
     "con:F3.5",
-    "con:H3.3",
     "con:G1.2"
    ],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:H3.3"
+   ]
   },
   {
    "id": "K2.11",
@@ -12629,12 +12640,13 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "con:B3.1",
-    "con:B3.2"
+    "con:B3.1"
    ],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:B3.2"
+   ]
   },
   {
    "id": "K3.2",
@@ -13295,12 +13307,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:A5.8"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:A5.8"
+   ]
   },
   {
    "id": "L1.5",
@@ -13451,7 +13463,9 @@
    ],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "ped:G2.8"
+   ]
   },
   {
    "id": "L1.10",
@@ -13857,7 +13871,9 @@
    ],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "ped:L1.5"
+   ]
   },
   {
    "id": "L3.6",
@@ -14000,13 +14016,14 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "con:T7.3",
     "con:Q2.6",
     "con:F4.2"
    ],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:T7.3"
+   ]
   },
   {
    "id": "M1.3",
@@ -14261,7 +14278,9 @@
    "vicini": [],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "ped:L1.8"
+   ]
   },
   {
    "id": "M2.4",
@@ -14563,9 +14582,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "log:J3.1"
-   ],
+   "vicini": [],
    "tipo": "ricerca",
    "prove": "",
    "sostiene": []
@@ -14651,7 +14668,9 @@
    "vicini": [],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "ped:L2.2"
+   ]
   },
   {
    "id": "M3.2",
@@ -14699,7 +14718,9 @@
    "vicini": [],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "ped:M1.1"
+   ]
   },
   {
    "id": "M3.4",
@@ -14719,12 +14740,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:W7.2"
-   ],
+   "vicini": [],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:W7.2"
+   ]
   },
   {
    "id": "M3.5",
@@ -14813,9 +14834,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:U7.6"
-   ],
+   "vicini": [],
    "tipo": "ricerca",
    "prove": "discussa",
    "sostiene": [],
@@ -14888,7 +14907,9 @@
    "vicini": [],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "ped:M1.2"
+   ]
   },
   {
    "id": "M3.11",
@@ -15040,12 +15061,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:U5.5"
-   ],
+   "vicini": [],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:U5.5"
+   ]
   },
   {
    "id": "M4.6",
@@ -15260,7 +15281,10 @@
    "vicini": [],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "ped:O1.1",
+    "ped:O1.2"
+   ]
   },
   {
    "id": "M5.3",
@@ -15611,12 +15635,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:T3.7"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:T3.7"
+   ]
   },
   {
    "id": "N1.9",
@@ -16020,9 +16044,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "log:B3.2"
-   ],
+   "vicini": [],
    "tipo": "ricerca",
    "prove": "",
    "sostiene": []
@@ -16720,12 +16742,13 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "con:U9.2",
     "con:B8.3"
    ],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:U9.2"
+   ]
   },
   {
    "id": "O2.1",
@@ -17163,12 +17186,13 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "con:B8.3",
     "con:T9.6"
    ],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:B8.3"
+   ]
   },
   {
    "id": "O3.11",
@@ -17374,7 +17398,9 @@
    ],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "ped:N2.9"
+   ]
   },
   {
    "id": "P1.5",
@@ -17397,7 +17423,9 @@
    "vicini": [],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "ped:N2.5"
+   ]
   },
   {
    "id": "P1.6",
@@ -17621,12 +17649,13 @@
    "agganci": [],
    "vicini": [
     "con:B11.7",
-    "con:G1.5",
     "log:B5.6"
    ],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:G1.5"
+   ]
   },
   {
    "id": "P1.13",
@@ -17694,12 +17723,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "log:M2.4"
-   ],
+   "vicini": [],
    "tipo": "ricerca",
    "prove": "discussa",
-   "sostiene": [],
+   "sostiene": [
+    "log:M2.4"
+   ],
    "fonti": [
     {
      "autore": "Vaidis",
@@ -17832,9 +17861,7 @@
    ],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:U7.3"
-   ],
+   "vicini": [],
    "tipo": "ricerca",
    "prove": "",
    "sostiene": []
@@ -18675,12 +18702,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:U3.5"
-   ],
+   "vicini": [],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:U3.5"
+   ]
   },
   {
    "id": "P5.2",
@@ -18961,9 +18988,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:U7.4"
-   ],
+   "vicini": [],
    "tipo": "ricerca",
    "prove": "ridimensionata",
    "sostiene": [],
@@ -20065,7 +20090,7 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "log:W4.3",
+    "ped:T1.7",
     "log:F2.9"
    ],
    "tipo": "ricerca",
@@ -20139,7 +20164,10 @@
    "vicini": [],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "ped:J1.11",
+    "ped:J1.3"
+   ]
   },
   {
    "id": "R1.6",
@@ -20160,7 +20188,7 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "con:W1.8"
+    "ped:J1.1"
    ],
    "tipo": "ricerca",
    "prove": "",
@@ -20185,7 +20213,6 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "con:W5.2",
     "con:W3.1"
    ],
    "tipo": "ricerca",
@@ -20213,7 +20240,9 @@
    "vicini": [],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "ped:I1.5"
+   ]
   },
   {
    "id": "R1.9",
@@ -20233,9 +20262,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:W5.4"
-   ],
+   "vicini": [],
    "tipo": "ricerca",
    "prove": "",
    "sostiene": []
@@ -20260,11 +20287,13 @@
    "agganci": [],
    "vicini": [
     "inf:S13.6",
-    "inf:W8.2"
+    "ped:K1.14"
    ],
    "tipo": "ricerca",
    "prove": "discussa",
-   "sostiene": [],
+   "sostiene": [
+    "ped:K1.13"
+   ],
    "fonti": [
     {
      "autore": "Bastani",
@@ -20332,8 +20361,7 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "log:F6.4",
-    "con:W5.1"
+    "log:F6.4"
    ],
    "tipo": "ricerca",
    "prove": "",
@@ -20362,7 +20390,9 @@
    "vicini": [],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "ped:F2.18"
+   ]
   },
   {
    "id": "R1.14",
@@ -20385,7 +20415,7 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "con:W9.7"
+    "ped:F1.4"
    ],
    "tipo": "ricerca",
    "prove": "",
@@ -20409,13 +20439,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:W1.3",
-    "con:W5.10"
-   ],
+   "vicini": [],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:W1.3"
+   ]
   },
   {
    "id": "R2.1",
@@ -20550,7 +20579,7 @@
    ],
    "profondita": 2,
    "corrisponde": [
-    "con:W2.7"
+    "ped:P1.17"
    ],
    "richiede": [],
    "agganci": [],
@@ -20728,7 +20757,7 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "log:W4.4"
+    "ped:T1.8"
    ],
    "tipo": "ricerca",
    "prove": "",
@@ -20844,12 +20873,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:U10.3"
-   ],
+   "vicini": [],
    "tipo": "pratica",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:U10.3"
+   ]
   },
   {
    "id": "R3.5",
@@ -20988,9 +21017,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:W2.10"
-   ],
+   "vicini": [],
    "tipo": "pratica",
    "prove": "",
    "sostiene": []
@@ -21036,9 +21063,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:W6.5"
-   ],
+   "vicini": [],
    "tipo": "pratica",
    "prove": "",
    "sostiene": []
@@ -21229,12 +21254,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:U10.7"
-   ],
+   "vicini": [],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:U10.7"
+   ]
   },
   {
    "id": "S1.9",
@@ -21847,9 +21872,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:N9.1"
-   ],
+   "vicini": [],
    "tipo": "ricerca",
    "prove": "",
    "sostiene": []
@@ -21985,12 +22008,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:L7.4"
-   ],
+   "vicini": [],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:L7.4"
+   ]
   },
   {
    "id": "S4.2",
@@ -22123,12 +22146,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:U9.4"
-   ],
+   "vicini": [],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:U9.4"
+   ]
   },
   {
    "id": "S4.7",
@@ -22478,13 +22501,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:W5.9",
-    "con:C6.14"
-   ],
+   "vicini": [],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:C6.14"
+   ]
   },
   {
    "id": "T1.8",
@@ -22701,12 +22723,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:U4.3"
-   ],
+   "vicini": [],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:U4.3"
+   ]
   },
   {
    "id": "T2.4",
@@ -22774,13 +22796,14 @@
    "agganci": [],
    "vicini": [
     "con:L5.8",
-    "con:L5.7",
-    "con:L6.6",
-    "con:U3.10"
+    "con:L6.6"
    ],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:L5.7",
+    "con:U3.10"
+   ]
   },
   {
    "id": "T2.7",
@@ -22800,13 +22823,13 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:B6.4",
-    "con:L6.5"
-   ],
+   "vicini": [],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:B6.4",
+    "con:L6.5"
+   ]
   },
   {
    "id": "T2.8",
@@ -23438,9 +23461,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "log:A5.7"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
    "sostiene": []
@@ -23849,12 +23870,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:V1.5"
-   ],
+   "vicini": [],
    "tipo": "clinica",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:V1.5"
+   ]
   },
   {
    "id": "U2.8",
@@ -23955,12 +23976,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:P3.5"
-   ],
+   "vicini": [],
    "tipo": "clinica",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:P3.5"
+   ]
   },
   {
    "id": "U3.2",
@@ -23980,12 +24001,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "log:U4.5"
-   ],
+   "vicini": [],
    "tipo": "clinica",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "log:U4.5"
+   ]
   },
   {
    "id": "U3.3",
@@ -24189,12 +24210,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:U10.4"
-   ],
+   "vicini": [],
    "tipo": "clinica",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:U10.4"
+   ]
   },
   {
    "id": "U4.2",
@@ -24356,12 +24377,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:U4.5"
-   ],
+   "vicini": [],
    "tipo": "clinica",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:U4.5"
+   ]
   },
   {
    "id": "U4.9",
@@ -24429,12 +24450,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:U4.4"
-   ],
+   "vicini": [],
    "tipo": "clinica",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:U4.4"
+   ]
   },
   {
    "id": "U5.2",
@@ -24477,9 +24498,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:U7.6"
-   ],
+   "vicini": [],
    "tipo": "clinica",
    "prove": "discussa",
    "sostiene": [],
@@ -24698,12 +24717,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:U10.3"
-   ],
+   "vicini": [],
    "tipo": "clinica",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:U10.3"
+   ]
   },
   {
    "id": "U6.4",
@@ -24943,12 +24962,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:U10.1"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:U10.1"
+   ]
   },
   {
    "id": "V1.2",
@@ -25167,12 +25186,13 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "con:V1.6",
-    "con:U4.8"
+    "con:V1.6"
    ],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:U4.8"
+   ]
   },
   {
    "id": "V1.10",
@@ -26457,9 +26477,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:W6.8"
-   ],
+   "vicini": [],
    "tipo": "pratica",
    "prove": "",
    "sostiene": []
@@ -27734,302 +27752,6 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W4.1",
-   "area": "W",
-   "titolo": "Psicologia nel liceo delle scienze umane",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "A1.4"
-   ],
-   "sblocca": [],
-   "file": "mappa-psicologia-W.md",
-   "prereq_espansi": [
-    "A1.4"
-   ],
-   "profondita": 2,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "metodo",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W4.2",
-   "area": "W",
-   "titolo": "Insegnare con esperimenti semplici",
-   "liv_min": 1,
-   "liv_max": 1,
-   "prereq": [
-    "B1.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-psicologia-W.md",
-   "prereq_espansi": [
-    "B1.1"
-   ],
-   "profondita": 3,
-   "corrisponde": [
-    "con:U8.8"
-   ],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "con:B10.10"
-   ],
-   "tipo": "metodo",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W4.3",
-   "area": "W",
-   "titolo": "Smontare un mito in classe",
-   "liv_min": 1,
-   "liv_max": 1,
-   "prereq": [
-    "A1.6"
-   ],
-   "sblocca": [],
-   "file": "mappa-psicologia-W.md",
-   "prereq_espansi": [
-    "A1.6"
-   ],
-   "profondita": 3,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "log:B7.4"
-   ],
-   "tipo": "metodo",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W4.4",
-   "area": "W",
-   "titolo": "Parlare di salute mentale a scuola senza far danni",
-   "liv_min": 2,
-   "liv_max": 2,
-   "prereq": [
-    "U1.4"
-   ],
-   "sblocca": [],
-   "file": "mappa-psicologia-W.md",
-   "prereq_espansi": [
-    "U1.4"
-   ],
-   "profondita": 3,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "con:W6.1"
-   ],
-   "tipo": "metodo",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W4.5",
-   "area": "W",
-   "titolo": "Cinema e letteratura per la psicologia",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "A1.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-psicologia-W.md",
-   "prereq_espansi": [
-    "A1.1"
-   ],
-   "profondita": 1,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "metodo",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W4.6",
-   "area": "W",
-   "titolo": "Discutere un esperimento controverso",
-   "liv_min": 2,
-   "liv_max": 2,
-   "prereq": [
-    "B5.3"
-   ],
-   "sblocca": [],
-   "file": "mappa-psicologia-W.md",
-   "prereq_espansi": [
-    "B5.3"
-   ],
-   "profondita": 9,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "metodo",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W4.7",
-   "area": "W",
-   "titolo": "Psicologia per l'educazione civica digitale",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "P2.6"
-   ],
-   "sblocca": [],
-   "file": "mappa-psicologia-W.md",
-   "prereq_espansi": [
-    "P2.6"
-   ],
-   "profondita": 3,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "inf:U7.9"
-   ],
-   "tipo": "metodo",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W4.8",
-   "area": "W",
-   "titolo": "Usare i dati della classe: attenzioni",
-   "liv_min": 2,
-   "liv_max": 2,
-   "prereq": [
-    "B5.7"
-   ],
-   "sblocca": [],
-   "file": "mappa-psicologia-W.md",
-   "prereq_espansi": [
-    "B5.7"
-   ],
-   "profondita": 8,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "con:W6.6"
-   ],
-   "tipo": "metodo",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W4.9",
-   "area": "W",
-   "titolo": "Percorso: ragionamento, tra logica e psicologia",
-   "liv_min": 2,
-   "liv_max": 2,
-   "prereq": [
-    "I2.2"
-   ],
-   "sblocca": [],
-   "file": "mappa-psicologia-W.md",
-   "prereq_espansi": [
-    "I2.2"
-   ],
-   "profondita": 4,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "log:W4.12"
-   ],
-   "tipo": "metodo",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W4.10",
-   "area": "W",
-   "titolo": "Percorso: attenzione, tra psicologia, tecnologia e contemplazione",
-   "liv_min": 2,
-   "liv_max": 2,
-   "prereq": [
-    "F1.8"
-   ],
-   "sblocca": [],
-   "file": "mappa-psicologia-W.md",
-   "prereq_espansi": [
-    "F1.8"
-   ],
-   "profondita": 4,
-   "corrisponde": [
-    "con:W2.9"
-   ],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "metodo",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W4.11",
-   "area": "W",
-   "titolo": "Percorso: emozioni e macchine",
-   "liv_min": 2,
-   "liv_max": 2,
-   "prereq": [
-    "K1.5"
-   ],
-   "sblocca": [],
-   "file": "mappa-psicologia-W.md",
-   "prereq_espansi": [
-    "K1.5"
-   ],
-   "profondita": 3,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "inf:O13.4"
-   ],
-   "tipo": "metodo",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W4.12",
-   "area": "W",
-   "titolo": "Percorso: mente e tradizioni",
-   "liv_min": 2,
-   "liv_max": 3,
-   "prereq": [
-    "F5.2"
-   ],
-   "sblocca": [],
-   "file": "mappa-psicologia-W.md",
-   "prereq_espansi": [
-    "F5.2"
-   ],
-   "profondita": 4,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "con:W2.8"
-   ],
-   "tipo": "metodo",
    "prove": "",
    "sostiene": []
   }

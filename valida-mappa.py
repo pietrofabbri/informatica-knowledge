@@ -15,9 +15,9 @@ Con --esporta scrive (nella cartella corrente) grafo-<mappa>.json e grafo-<mappa
 Formato riga: - **ID** Titolo · [livello] · ⟵ prerequisiti · ⟶ sblocca · ≈ nodi corrispondenti in altre mappe · ⇄ temi vicini in altre mappe · ◇ discipline da collegare · ▸ tipo di contenuto · ⚖ stato delle prove
 Prerequisiti in altre mappe si scrivono con il codice: ⟵ A1.2, inf:F4.2
 Nelle mappe dei saperi di supporto (in mappe.json hanno "supporto": true) ⟶ psi:D1.3 vuol dire "aiuta a capire quel nodo". Lì ogni nodo deve
-servire, direttamente o tramite un nodo che dipende da lui (anche in un'altra mappa di supporto), ad almeno un nodo di una mappa principale.
---ponti controlla il grafo intero: nessun ciclo tra mappe; nessun sapere di supporto inutile, più difficile di ciò che sostiene o più facile
-di un suo prerequisito in un'altra mappa; codici ritirati (id-ritirati.json) non riusati e con una destinazione esistente; argomenti citati dai kit (kit.json) esistenti.
+avere un prerequisito o un nodo che ne dipenda, anche in un'altra mappa. Quanti sostengono una mappa principale è un'informazione, non un vincolo.
+--ponti controlla il grafo intero: nessun ciclo tra mappe; nessun sapere di supporto isolato, più difficile di ciò che sostiene o più facile
+di un suo prerequisito in un'altra mappa; codici ritirati (id-ritirati.json) non riusati e con una destinazione esistente (null = tolto senza erede).
 Un riferimento a un nodo intermedio (es. A5.3) vale come "tutti i suoi figli"."""
 import re, sys, json, csv, os, glob
 QUI = os.path.dirname(os.path.abspath(__file__))
@@ -26,7 +26,6 @@ TIPI = ('metodo', 'storia', 'dottrina', 'pratica', 'tradizione', 'ricerca', 'teo
 PROVE = ('replicata', 'discussa', 'ridimensionata', 'smentita in parte', 'non confermata', 'smentita', 'sondaggio')   # stato delle prove; 'sondaggio' = opinioni dei filosofi, non prove
 CODICI = {v['codice']: k for k, v in MAPPE.items()}
 RITIRATI = os.path.join(QUI, 'id-ritirati.json')
-KIT = json.load(open(os.path.join(QUI, 'kit.json'), encoding='utf-8'))['kit'] if os.path.exists(os.path.join(QUI, 'kit.json')) else []   # lezioni pronte, con gli argomenti che toccano
 EST = r'\b([a-z]{3}):([A-W]\d+(?:\.\d+)*)'
 def leggi_ponti(nome):
     """id -> (titolo, [corrispondenze 'inf:A2.1'], [prerequisiti esterni], [agganci], [temi vicini], tipo, prove, [nodi di altre mappe che aiuta a capire]) per una mappa attiva"""
@@ -81,11 +80,11 @@ def controlla_insieme(tutte):
     for x in utili:
         for p in pre[x]:
             if p not in visti: visti.add(p); utili.append(p)
-    guai += [f'sapere di supporto che non serve a nessuna mappa principale: {x}' for x in pre if x not in visti]
+    capo = {p for l in pre.values() for p in l}; guai += [f'sapere di supporto isolato (nessun prerequisito, nessun nodo che ne dipenda): {x}' for x in pre if x[:3] in sup and not pre[x] and x not in capo]
+    print(f'saperi di supporto: {sum(x[:3] in sup for x in pre)} nodi, di cui {sum(x[:3] in sup for x in visti)} sostengono una mappa principale, da soli o tramite altri')
     if os.path.exists(RITIRATI):
         rit = {a: b for a, b in json.load(open(RITIRATI, encoding='utf-8')).items() if a[0] != '_'}
-        guai += [f'codice ritirato riusato: {a}' for a in rit if a in pre] + [f'codice ritirato {a}: la destinazione {b} non esiste' for a, b in rit.items() if b not in pre]
-    guai += [f"kit {q['titolo']}: {x} non esiste" for q in KIT for x in q['tocca'] + q['porta'] if x not in pre] + [f"kit {q['titolo']}: manca {q['cartella']}/{q[c]}" for q in KIT for c in ('guida', 'stampa') if not os.path.exists(os.path.join(QUI, q['cartella'], q[c]))]
+        guai += [f'codice ritirato riusato: {a}' for a in rit if a in pre] + [f'codice ritirato {a}: la destinazione {b} non esiste' for a, b in rit.items() if b and b not in pre]
     if len(coda) < len(pre): guai.append('ciclo tra mappe che coinvolge: ' + ', '.join(sorted(set(pre) - set(coda))[:12]))
     return guai
 if '--elenco' in sys.argv:
@@ -98,7 +97,7 @@ if '--ponti' in sys.argv:
                 for x in l:
                     c, j = x.split(':'); ponti.append({'da': f"{MAPPE[k]['codice']}:{i}", 'titolo_da': t, 'a': x, 'titolo_a': tutte[CODICI[c]][j][0], 'tipo': tipo})
     rit = {a: b for a, b in json.load(open(RITIRATI, encoding='utf-8')).items() if a[0] != '_'} if os.path.exists(RITIRATI) else {}
-    json.dump({'mappe': MAPPE, 'ponti': ponti, 'ritirati': rit, 'kit': KIT}, open('ponti.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    json.dump({'mappe': MAPPE, 'ponti': ponti, 'ritirati': rit}, open('ponti.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     guai = controlla_insieme(tutte); [print('PROBLEMA', g) for g in guai]
     print(f'ponti.json: {len(ponti)} collegamenti tra mappe; cicli e livelli tra mappe: ' + ('da correggere' if guai else 'nessun problema')); sys.exit(1 if guai else 0)
 if '--insieme' in sys.argv:

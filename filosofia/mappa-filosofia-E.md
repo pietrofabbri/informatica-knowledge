@@ -14,7 +14,7 @@
 - **E1.5** Kierkegaard: scelta, angoscia, fede · [2] · ⟵ E1.2 · ▸ storia
 - **E1.6** Feuerbach: Dio a immagine dell'uomo · [2] · ⟵ E1.2 · ▸ storia
 - **E1.7** Marx: lavoro, alienazione, storia · [2] · ⟵ E1.2 · ▸ storia
-- **E1.8** Nietzsche: morte di Dio, volontà di potenza, lentezza · [2] · ⟵ E1.4 · ⇄ con:A6.7 · ▸ storia
+- **E1.8** Nietzsche: morte di Dio, volontà di potenza, lentezza · [2] · ⟵ E1.4 · ⟶ con:A6.7 · ▸ storia
 
 ## E2 Scienza, società, spirito
 - **E2.1** Comte e il positivismo · [2] · ⟵ D2.7 · ▸ storia
@@ -24,6 +24,6 @@
 - **E2.5** Humboldt: lingua e visione del mondo · [3] · ⟵ D3.1 · ≈ lin:B2.9 · ▸ storia
 - **E2.6** Dilthey: spiegare e comprendere · [2–3] · ⟵ E2.1 · ≈ psi:A5.4 · ▸ storia
 - **E2.7** Emerson e Thoreau: trascendentalismo · [2] · ⟵ D3.5 · ≈ con:S4.1 · ▸ storia
-- **E2.8** Peirce: segni, abduzione, chiarezza · [3] · ⟵ E2.1 · ⇄ log:A3.5, log:W2.5, lin:A3.2 · ▸ storia
+- **E2.8** Peirce: segni, abduzione, chiarezza · [3] · ⟵ E2.1 · ⇄ log:A3.5, log:W2.5 · ▸ storia
 - **E2.9** William James: verità, esperienza, pluralismo · [2] · ⟵ E2.1 · ⇄ psi:A2.7, con:S2.1 · ▸ storia
 - **E2.10** Boole, De Morgan, Frege: la logica diventa calcolo · [3] · ⟵ E2.1 · ≈ log:W2.4, log:W2.6 · ⇄ log:W2.7 · ▸ storia

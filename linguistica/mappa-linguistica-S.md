@@ -14,7 +14,7 @@
 - **S1.5** Prestigio nascosto e solidarietà · [2] · ⟵ S1.4 · ▸ ricerca
 - **S1.6** Età: generazioni che parlano diverso · [1–2] · ⟵ S1.2 · ▸ ricerca
 - **S1.7** Genere e modi di parlare · [2] · ⟵ S1.2, A2.7 · ▸ ricerca
-- **S1.8** Registro: formale, informale · [1] · ⟵ S1.2 · ▸ ricerca
+- **S1.8** Registro: formale, informale · [1] · ⟵ S1.2 · ⟶ sin:H2.3 · ▸ ricerca
 - **S1.9** Reti sociali e comunità di pratica · [2–3] · ⟵ S1.3 · ▸ ricerca
 - **S1.10** Costruire un'identità parlando · [2] · ⟵ S1.5 · ⇄ psi:J4.10 · ▸ ricerca
 

@@ -21,7 +21,7 @@
 - **N2.1** Commedia antica: Aristofane · [2] · ⟵ N1.1 · ▸ storia
 - **N2.2** Nuvole: Socrate in scena · [2] · ⟵ N2.1 · ⇄ fil:B2.3 · ▸ storia
 - **N2.3** Satira politica e libertà di parola · [2] · ⟵ N2.1 · ▸ storia
-- **N2.4** Che cosa faceva ridere un Ateniese · [2] · ⟵ N2.1 · ⇄ lin:M4.15 · ▸ storia
+- **N2.4** Che cosa faceva ridere un Ateniese · [2] · ⟵ N2.1 · ▸ storia
 - **N2.5** Verso la commedia nuova · [2] · ⟵ N2.1 · ▸ storia
 
 ## N3 Storiografia

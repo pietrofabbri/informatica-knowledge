@@ -42,7 +42,6 @@ jobs:
         run: |
           cp -r sito/. _site/   # mappa 2D in /, Atlante 3D in /atlante/, mappa complessiva in /insieme/
           cp LICENSE LICENSE-codice _site/
-          cp -r kit-medie _site/   # lezioni pronte: le schede da stampare, collegate dagli argomenti (kit.json)
           touch _site/.nojekyll
 
       - uses: actions/upload-pages-artifact@v3

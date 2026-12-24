@@ -571,9 +571,9 @@ E1.3,E,Riconoscere schemi ricorrenti,1,1,1,E1.1
 E1.4,E,Astrazione: che cosa tenere e che cosa trascurare; il modello,1,1,1,E1.1
 E1.5,E,"Algoritmo: definizione e proprietà (finitezza, non ambiguità, eseguibilità)",1,1,2,E1.2
 E1.6,E,Esecutore e istruzioni elementari; esecutore umano e macchina,1,1,3,E1.5
-E1.7,E,"Attività unplugged (percorsi su griglia, ordinare carte)",1,1,3,E1.5
 E1.8,E,Algoritmi nella vita quotidiana e loro limiti,1,1,3,E1.5
 E1.9,E,"Rompicapi e giochi di logica come problemi computazionali (labirinti, travasi)",1,1,2,E1.2
+E1.10,E,"Pensiero computazionale: definizioni e dibattito (Papert, Wing)",2,2,3,E1.4 E1.5
 E2.1,E,Descrizione in linguaggio naturale; il problema dell'ambiguità,1,1,3,E1.5
 E2.2,E,Diagrammi di flusso: simboli standard,1,1,4,E2.1
 E2.3,E,Pseudocodice,1,1,4,E2.1
@@ -1540,7 +1540,6 @@ M4.4,M,Scalabilità elastica e bilanciamento del carico,3,3,13,M4.3 M1.6
 M4.5,M,Serverless e funzioni come servizio,3,3,9,M4.3
 M4.6,M,Costi del cloud (FinOps),3,3,9,M4.3
 M4.7,M,Sovranità dei dati; il cloud per la pubblica amministrazione,2,3,9,M4.2 U4.1
-M4.8,M,"Il cloud nella vita scolastica: suite collaborative, archiviazione condivisa",1,1,0,
 M4.9,M,Infrastruttura come codice nel cloud,3,4,21,M4.3 H7.6
 M4.10,M,Kubernetes gestito e architetture cloud-native,3,4,17,M4.3 I9.5
 M4.11,M,"Affidabilità dei servizi cloud: zone di disponibilità, backup, interruzioni su larga scala",3,3,21,M4.4 H14.1
@@ -1795,13 +1794,11 @@ O10.1,O,Rischi e benefici dell'IA per la società,1,2,2,O1.6
 O10.3,O,Trasparenza e responsabilità dei sistemi di IA,2,3,10,O10.1 U3.3
 O10.4,O,L'AI Act in pratica: classificare un sistema,3,3,12,U4.8
 O10.5,O,"IA, lavoro, creatività, diritto d'autore",2,3,3,O10.1 U4.3
-O11.1,O,"Usare l'IA per studiare: tutor, spiegazioni, esercizi",1,2,3,O6.4
-O11.2,O,Integrità accademica e uso trasparente,1,2,4,O11.1
-O11.3,O,Sistemi di tutoraggio intelligenti e apprendimento adattivo,3,3,4,O11.1 O4.1.2
+O11.2,O,Integrità accademica e uso trasparente,1,2,3,O6.4
+O11.3,O,Sistemi di tutoraggio intelligenti e apprendimento adattivo,3,3,4,O6.4 O4.1.2
 O11.4,O,Analisi dei dati di apprendimento (learning analytics),3,3,7,L9.4
-O11.5,O,Politiche scolastiche sull'uso dell'IA,2,3,12,O11.2 O10.1 U4.8
-O11.6,O,"Alfabetizzazione all'IA come obbligo (attenuato dal Digital Omnibus) e come diritto (AI Act art. 4, legge 132/2025)",2,3,13,O11.5 U4.8
-O11.7,O,"Rischi educativi dell'IA: delega cognitiva, dipendenza, dati dei minori",2,3,5,O11.2 U4.2
+O11.6,O,"Alfabetizzazione all'IA come obbligo (attenuato dal Digital Omnibus) e come diritto (AI Act art. 4, legge 132/2025)",2,3,12,O11.2 O10.1 U4.8
+O11.7,O,"Rischi educativi dell'IA: delega cognitiva, dipendenza, dati dei minori",2,3,4,O11.2 U4.2
 O12.1,O,Agenti autonomi e loro interazione,3,3,2,O1.5
 O12.2,O,Coordinamento e cooperazione,3,4,3,O12.1
 O12.3,O,Negoziazione e aste fra agenti,4,4,15,O12.1 F11.5
@@ -1907,6 +1904,7 @@ Q3.5,Q,"Motori di gioco (Godot, Unity)",2,3,14,Q3.2 G3.2.1
 Q3.6,Q,"IA nei videogiochi: ricerca di percorsi, macchine a stati",3,3,15,Q3.2 O2.1.3 F1.1
 Q3.7,Q,Progettazione di videogiochi (game design),1,2,0,
 Q3.8,Q,Generazione procedurale di contenuti,3,3,14,Q3.2 E7.5.2
+Q3.9,Q,Ludicizzazione (gamification): elementi di gioco e motivazione,2,2,14,Q3.2
 Q4.1,Q,L'immagine come matrice; l'istogramma,2,2,9,B6.1 A7.1.2
 Q4.2,Q,"Operazioni puntuali: luminosità, contrasto, soglia",2,2,10,Q4.1
 Q4.3,Q,"Filtri e convoluzione: sfocatura, nitidezza",3,3,17,Q4.2 A6.5.5
@@ -1935,7 +1933,7 @@ Q7.1,Q,"Realtà virtuale, aumentata, mista: definizioni",1,2,0,
 Q7.2,Q,"Visori, tracciamento, latenza, cinetosi",3,3,16,Q7.1 Q2.3
 Q7.3,Q,Realtà aumentata: ancoraggio e riconoscimento dell'ambiente,3,4,20,Q7.1 Q5.2
 Q7.4,Q,Progettare esperienze immersive,3,3,17,Q7.2 Q8.3
-Q7.5,Q,"Usi didattici, culturali, medici",2,2,1,Q7.1
+Q7.5,Q,"Usi culturali, formativi, medici",2,2,1,Q7.1
 Q8.1,Q,L'interazione uomo-macchina: definizione e storia delle interfacce,2,2,1,I7.2
 Q8.2,Q,"Basi di psicologia cognitiva: percezione, attenzione, memoria, modelli mentali",2,2,0,
 Q8.3,Q,Principi di usabilità ed euristiche di Nielsen,2,2,2,Q8.1 Q8.2
@@ -1963,11 +1961,11 @@ Q12.1,Q,Calcolo ubiquo e pervasivo: la visione di Weiser,2,2,2,Q8.1
 Q12.2,Q,Dispositivi indossabili,2,3,9,Q12.1 R1
 Q12.3,Q,Interfacce tangibili,3,3,11,Q12.1 R2
 Q12.4,Q,Ambienti intelligenti e sensibili al contesto,3,3,17,Q12.1 R10
-Q13.1,Q,"Strumenti di collaborazione: documenti condivisi, videoconferenza",1,1,1,M4.8
-Q13.2,Q,Comunità online e piattaforme sociali,2,2,2,Q13.1
-Q13.3,Q,"Crowdsourcing e scienza partecipata (Wikipedia, Zooniverse)",2,2,3,Q13.2
+Q13.1,Q,"Strumenti di collaborazione: documenti condivisi, videoconferenza",1,1,0,
+Q13.2,Q,Comunità online e piattaforme sociali,2,2,1,Q13.1
+Q13.3,Q,"Crowdsourcing e scienza partecipata (Wikipedia, Zooniverse)",2,2,2,Q13.2
 Q13.4,Q,Tecniche di modifica collaborativa in tempo reale (CRDT),4,4,10,Q13.1 M3.4
-Q13.5,Q,Moderazione dei contenuti,2,3,3,Q13.2 U7.7
+Q13.5,Q,Moderazione dei contenuti,2,3,2,Q13.2 U7.7
 Q14.1,Q,"Creative coding: Processing, p5.js",1,2,11,Q1.2 G1.7
 Q14.2,Q,"Arte generativa: casualità, regole, rumore di Perlin",2,3,12,Q14.1 E7.5.2
 Q14.3,Q,Arte e musica con l'IA,3,3,13,Q14.2 O6.4
@@ -1986,7 +1984,7 @@ R1.5,R,Rumore e calibrazione; filtraggio semplice,2,2,4,R1.3 A7.1.3
 R1.6,R,"Attuatori semplici: LED, cicalini, relè",1,1,1,R1.1
 R1.7,R,"Motori in corrente continua, passo-passo, servomotori",1,2,7,R1.6 C1.3
 R1.8,R,Pilotare i motori: ponte H e driver,2,2,8,R1.7 C4.1
-R2.1,R,"Schede per la didattica: micro:bit, Arduino, Raspberry Pi Pico",1,1,1,R1.1
+R2.1,R,"Schede per cominciare: micro:bit, Arduino, Raspberry Pi Pico",1,1,1,R1.1
 R2.2,R,Ingressi e uscite digitali (GPIO),1,1,6,R2.1 B1.6
 R2.3,R,Ingressi analogici,1,2,7,R2.2 R1.2
 R2.4,R,Uscite PWM,1,2,7,R2.2
@@ -2059,9 +2057,6 @@ R10.7,R,Agricoltura di precisione e monitoraggio ambientale,2,3,16,R10.4
 R11.1,R,Sistemi cyber-fisici: definizione,3,3,5,R10.1 R4.1
 R11.2,R,Gemelli digitali,3,4,15,R11.1 S1.4
 R11.3,R,Sistemi critici per la sicurezza: requisiti e certificazione,4,4,10,R11.1 F9.2
-R12.1,R,"Robot didattici programmabili (Bee-Bot, LEGO, mBot)",1,1,4,E1.6
-R12.2,R,"Competizioni di robotica (First LEGO League, RoboCup Junior)",1,2,5,R12.1
-R12.3,R,Progetti di coding fisico in classe,1,1,5,R12.1 R2.1
 R13.1,R,Wiener e la cibernetica: comunicazione e controllo,2,3,2,R4.1
 R13.2,R,La retroazione nei sistemi naturali e sociali,2,3,3,R13.1
 R13.3,R,Omeostasi e autoregolazione,3,3,4,R13.2
@@ -2257,6 +2252,7 @@ U1.16,U,"Smartphone, cloud e piattaforme",1,1,12,U1.14
 U1.17,U,"Storia dell'intelligenza artificiale: Dartmouth 1956, ""inverni"", deep learning, IA generativa",1,2,6,U1.10
 U1.18,U,"Storia dell'informatica in Italia: CEP di Pisa, Olivetti Elea e Programma 101",1,1,6,U1.10
 U1.19,U,"Le donne nella storia dell'informatica: Lovelace, Hopper, le programmatrici dell'ENIAC, Hamilton",1,1,4,U1.5
+U1.20,U,"Logo, Smalltalk, Scratch: linguaggi nati per imparare",1,2,11,U1.13
 U2.1,U,Che cos'è l'informazione: prospettive filosofiche,2,2,1,B1.1
 U2.2,U,Che cos'è calcolare; la tesi di Church-Turing come tesi filosofica,3,3,12,F3
 U2.3,U,Il test di Turing e l'argomento della stanza cinese,2,2,8,O1
@@ -2277,7 +2273,7 @@ U3.8,U,Etica della ricerca informatica e trattamento di dati sensibili,3,3,2,U3.
 U3.9,U,Hacking etico e divulgazione responsabile delle vulnerabilità,2,3,2,U3.1 N1.3
 U3.10,U,"Chatbot di compagnia: relazioni, dipendenza, tutela dei minori",1,2,3,U7.6 O6.4
 U4.1,U,"Protezione dei dati personali: GDPR, principi, basi giuridiche, diritti dell'interessato",1,2,1,U3.1
-U4.2,U,Privacy a scuola e tutela dei minori online,1,1,2,U4.1
+U4.2,U,Dati personali e tutela dei minori in rete,1,1,2,U4.1
 U4.3,U,Diritto d'autore e opere digitali,1,2,0,
 U4.4,U,"Licenze software: proprietarie, copyleft (GPL), permissive (MIT, Apache)",2,2,12,U4.3 U1.15
 U4.5,U,Creative Commons e contenuti aperti,1,1,1,U4.3
@@ -2319,8 +2315,7 @@ U7.6,U,"Benessere digitale, uso problematico, design persuasivo",1,1,1,U7.1
 U7.7,U,"Cyberbullismo, comportamento online, netiquette",1,1,1,U7.1
 U7.8,U,Divario digitale (di accesso e di competenze),1,2,0,
 U7.9,U,Partecipazione civica digitale,2,2,1,U7.3
-U7.10,U,Quadro europeo DigComp 2.2,1,2,1,U7.1
-U7.11,U,Quadro europeo DigComp 3.0 (2025): l'IA in tutte le 21 competenze,1,2,2,U7.10
+U7.11,U,Quadro europeo DigComp 3.0 (2025): l'IA in tutte le 21 competenze,1,2,0,
 U8.1,U,Il divario di genere nelle STEM e nell'informatica,1,1,5,U1.19
 U8.2,U,Stereotipi e percezione della disciplina,1,1,6,U8.1
 U8.3,U,Accessibilità come diritto; disabilità e tecnologie assistive,1,2,0,
@@ -2392,51 +2387,3 @@ V8.4,V,Startup e sviluppo di prodotti digitali (lean startup),2,3,17,V8.1 H2.3
 V8.5,V,Adozione dell'IA nelle organizzazioni,3,3,13,V8.1 O10.4
 V8.6,V,Rendicontazione di sostenibilità e strumenti digitali,3,3,5,V8.1 U6.1
 V8.7,V,"Valutare un progetto di IA in azienda: casi d'uso, costi, rischi, ritorno",3,3,14,V8.5
-W1.1,W,"Definizioni del pensiero computazionale (Wing, 2006) e dibattito",3,3,3,E1.5
-W1.2,W,"Concetti, pratiche e prospettive (modello di Brennan e Resnick)",3,3,4,W1.1
-W1.3,W,Pensiero computazionale e altre discipline,3,3,4,W1.1
-W1.4,W,"Valutare il pensiero computazionale (Bebras, test standardizzati)",3,3,5,W1.2
-W2.1,W,L'approccio CS Unplugged: principi,2,3,4,E1.7
-W2.2,W,"Attività classiche: numeri binari con le carte, rete di ordinamento, pixel",1,2,5,E1.7 B2.1.2
-W2.3,W,"Coding senza computer (CodyRoby, pixel art)",1,1,4,E1.7
-W2.4,W,Efficacia e limiti dell'approccio unplugged,3,3,6,W2.2
-W3.1,W,Costruzionismo: Papert e Logo,3,3,8,G9.6
-W3.2,W,Scratch e la sua comunità: remix e creatività,2,3,10,G2.1.5
-W3.3,W,"Ambienti per principianti (Snap!, App Inventor, Code.org)",2,3,11,W3.2
-W3.4,W,Strategie per il passaggio dai blocchi al testo,3,3,11,G2.1.6
-W4.1,W,Misconcezioni su variabili e assegnazione,3,3,6,E4.6
-W4.2,W,"Misconcezioni su cicli, condizioni, funzioni",3,3,7,E3.9 W4.1
-W4.3,W,Misconcezioni su ricorsione e riferimenti,3,4,14,E5.3 G1.10
-W4.4,W,"La ""macchina nozionale"" e il tracciamento dell'esecuzione",3,3,7,W4.1 E2.5
-W4.5,W,Leggere il codice prima di scriverlo (metodo PRIMM),3,3,8,W4.4
-W4.6,W,Problemi di Parsons e altri esercizi guidati,3,3,9,W4.5
-W4.7,W,"Misconcezioni sull'IA: antropomorfismo, onniscienza, ""ricerca nel web""",3,3,7,W4.1 O6.5
-W5.1,W,Indicazioni nazionali e linee guida italiane per l'informatica,3,3,0,
-W5.2,W,"Proposta CINI e progetto ""Programma il futuro""",3,3,1,W5.1
-W5.3,W,"Quadri internazionali: CSTA K-12, curricolo inglese di Computing",3,3,1,W5.1
-W5.4,W,DigComp e DigCompEdu,2,3,2,U7.10
-W5.5,W,Curricoli universitari (ACM/IEEE CS2023),3,4,2,W5.3
-W5.6,W,Progettare un curricolo verticale con una mappa delle propedeuticità,3,3,8,W5.1 A4.3.4
-W5.7,W,Indicazioni nazionali 2025 per il primo ciclo: l'informatica dalla primaria (dal 2026/27),3,3,1,W5.1
-W5.8,W,"Nuove Indicazioni nazionali per i licei (parere favorevole con rilievi del Consiglio di Stato, 20/11/2026; applicazione prevista dalle prime del 2027/28)",3,3,1,W5.1
-W5.9,W,"Istituti tecnici, dal 2026 ""licei tecnologici"": riforma (DM 29/2026, prime del 2026/27), nuovi quadri orari previsti dal 2027/28, indirizzo Informatica e telecomunicazioni",3,3,1,W5.1
-W5.10,W,DigComp 3.0 nei curricoli d'istituto,3,3,3,W5.4 U7.11
-W6.1,W,Valutare progetti di programmazione: rubriche,3,3,1,W5.1
-W6.2,W,Correzione automatica e feedback,3,3,16,W6.1 H6.2
-W6.3,W,Valutazione formativa e autovalutazione,3,3,2,W6.1
-W6.4,W,"Plagio, uso dell'IA e integrità nella programmazione",3,3,5,W6.1 O11.2
-W6.5,W,"Tassonomie per l'informatica (Bloom, SOLO)",3,3,2,W6.1
-W7.1,W,Gamification e apprendimento basato sul gioco: la differenza,3,3,1,Q3.7
-W7.2,W,"Elementi di gioco (punti, livelli, badge, classifiche) e motivazione",3,3,2,W7.1
-W7.3,W,Alberi delle abilità costruiti su un grafo di propedeuticità,3,3,8,W7.2 A4.3.4
-W7.4,W,"Piattaforme esistenti (CodeCombat, Code.org, Bebras)",2,3,1,Q3.7
-W7.5,W,Progettare una piattaforma gamificata: architettura e contenuti,3,4,13,W7.3 K7.1
-W7.6,W,"Rischi della gamification: motivazione estrinseca, competizione",3,3,3,W7.2
-W8.1,W,Che cosa cambia nell'insegnamento della programmazione con l'IA generativa,3,3,3,O6.4 W5.1
-W8.2,W,Linee guida d'istituto sull'uso dell'IA nella didattica,3,3,13,W8.1 O11.5
-W8.3,W,Grandi idee dell'IA per la scuola (AI4K12),3,3,4,O1.1 W1.1
-W8.4,W,Quadri UNESCO di competenze sull'IA per studenti e docenti (2024),3,3,14,W8.3 O11.6
-W8.5,W,Linee guida MIM per l'introduzione dell'IA nelle scuole (agosto 2025) e normativa collegata,3,3,14,W8.2 U4.14
-W8.6,W,Attività in cui l'IA sostiene il ragionamento invece di sostituirlo,3,3,6,W8.1 O11.7
-W8.7,W,"Valutare in presenza dell'IA generativa: processo, colloquio, consegne verificabili",3,3,7,W6.4 W8.6
-W8.8,W,"Formare i colleghi sull'IA: contenuti, formati, materiali",3,3,15,W8.4 W8.5

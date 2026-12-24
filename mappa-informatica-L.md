@@ -10,7 +10,7 @@
 - **L1.1** Dati strutturati, semi-strutturati, non strutturati · [1] · ⟵ B11.1
 - **L1.2** Ciclo di vita del dato: raccolta, archiviazione, elaborazione, conservazione, cancellazione · [1–2] · ⟵ L1.1
 - **L1.3** Qualità dei dati: accuratezza, completezza, coerenza, attualità · [2] · ⟵ L1.1
-- **L1.4** Archivi tradizionali e basi di dati; i problemi di ridondanza e incoerenza · [2] · ⟵ L1.1, I5.2
+- **L1.4** Archivi tradizionali e basi di dati; i problemi di ridondanza e incoerenza · [2] · ⟵ L1.1, I5.2 · ⟶ log:O3.7
 - **L1.5** La piramide dati-informazione-conoscenza-saggezza (DIKW) · [1–2] · ⟵ B1.1
 
 ## L2 Fogli di calcolo

@@ -6,10 +6,10 @@ window.Mappe = (() => {
   const nome = (new URLSearchParams(location.search).get('mappa') || 'informatica').replace(/[^a-z]/g, '');
   const INVERSO = { richiede: 'serve a', sostiene: 'sorretto da' };
   // un colore fisso per disciplina (fondo chiaro); gli stessi, con la versione scura, sono in insieme/index.html (--c-xxx) e in atlante.js (TINTE)
-  const COLORE = { inf: '#257de0', log: '#f47230', con: '#00b894', lin: '#f2a600', psi: '#ee7fac', fil: '#008a17', cla: '#6a4ce2', san: '#d0333a', sin: '#8a6a45' };
+  const COLORE = { inf: '#257de0', log: '#f47230', con: '#00b894', lin: '#f2a600', psi: '#ee7fac', fil: '#008a17', cla: '#6a4ce2', san: '#d0333a', sin: '#8a6a45', ped: '#b5179e' };
   // i saperi di supporto (17 discipline piccole) hanno il colore della loro famiglia, volutamente smorzato, e sempre il nome accanto
   const FAMIGLIE = { scienze: ['Scienze e tecnica', '#4f7391'], societa: ['Società', '#7f8a2f'], arti: ['Storia, arti, religioni', '#a06aa8'] };
-  let info = {}, ponti = {}, elenco = [], kit = {}, base = '';
+  let info = {}, ponti = {}, elenco = [], base = '';
   const url = (m, resto = '') => (m === 'informatica' ? '?' : `?mappa=${m}`) + resto;
   // codici ritirati (id-ritirati.json): i vecchi link portano all'argomento che ne ha preso il posto
   async function vecchiLink(radice) {
@@ -27,7 +27,6 @@ window.Mappe = (() => {
       const j = await p.json(); info = j.mappe; const mio = dati.codice, chi = Object.fromEntries(Object.entries(info).map(([k, v]) => [v.codice, k]));
       const agg = (id, altro, titolo, tipo) => { const [c, i] = altro.split(':'); (ponti[id] ??= []).push({ codice: c, mappa: chi[c], id: i, titolo, tipo }); };
       elenco = j.ponti; Object.values(info).forEach(v => { if (v.supporto) COLORE[v.codice] = FAMIGLIE[v.famiglia][1]; });
-      (j.kit || []).forEach(q => ['tocca', 'porta'].forEach(c => q[c].forEach(x => { if (nome === 'insieme' || x.startsWith(mio + ':')) (kit[nome === 'insieme' ? x : x.slice(4)] ??= []).push([q, c]); })));
       if (nome === 'insieme') j.ponti.forEach(x => {
         const agg = (da, a, t, tipo) => { const c = a.slice(0, 3); (ponti[da] ??= []).push({ codice: c, mappa: 'insieme', id: a, titolo: t, tipo }); };
         agg(x.da, x.a, x.titolo_a, x.tipo); agg(x.a, x.da, x.titolo_da, INVERSO[x.tipo] || x.tipo);
@@ -56,9 +55,9 @@ window.Mappe = (() => {
   }
   // blocco per il pannello di un nodo; hash = come la pagina scrive un nodo nell'indirizzo
   function blocco(n, hash) {
-    const p = ponti[n.id] || [], a = (n.agganci || []).map(diCodice); const lez = (kit[n.id] || []).map(([q, c]) => `<p class="ponte"><a href="https://github.com/pietrofabbri/informatica-knowledge/blob/main/${q.cartella}/${q.guida}" target="_blank" rel="noopener">${esc(q.titolo)}</a> <span>${c === 'tocca' ? 'lavora su questo argomento' : 'prepara a questo argomento'}. ${esc(q.scuola)}; ${esc(q.durata)}; ${esc(q.stato)}.</span> <a href="${base}${q.cartella}/${q.stampa}">Schede da stampare</a></p>`).join(''), inClasse = lez && `<h3>Lezioni pronte</h3>${lez}`; if (!p.length && !a.length && !n.tipo && !n.prove) return inClasse; const fr = { corrisponde: 'stesso tema', vicino: 'tema vicino', richiede: 'prerequisito', 'serve a': 'serve a', sostiene: 'aiuta a capire', 'sorretto da': 'sapere di supporto' };
+    const p = ponti[n.id] || [], a = (n.agganci || []).map(diCodice); if (!p.length && !a.length && !n.tipo && !n.prove) return ''; const fr = { corrisponde: 'stesso tema', vicino: 'tema vicino', richiede: 'prerequisito', 'serve a': 'serve a', sostiene: 'aiuta a capire', 'sorretto da': 'sapere di supporto' };
     const tipo = n.tipo ? `<p class="ponte"><span>Tipo di contenuto:</span> ${TIPI[n.tipo] || esc(n.tipo)}</p>` : '', prove = n.prove ? `<p class="ponte"><span>${n.prove === 'sondaggio' ? 'Che cosa ne pensano i filosofi' : 'Stato delle prove'}:</span> <b>${esc(n.prove)}</b>: ${PROVE[n.prove] || ''}</p>${fonti(n)}` : '';
-    return tipo + prove + inClasse + (p.length || a.length ? '<h3>Ponti con altre discipline</h3>' : '') + p.map(x => `<p class="ponte"><i style="display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;background:${COLORE[x.codice]};box-shadow:0 0 0 1px rgba(255,255,255,.35)"></i><a href="${url(x.mappa, '#' + hash(x.id))}">${esc(diCodice(x.codice))} ${x.id.replace(/^[a-z]{3}:/, '')}</a> ${esc(x.titolo)} <span>${fr[x.tipo]}</span></p>`).join('') + (a.length ? `<p class="ponte"><span>Ancora da collegare:</span> ${esc(a.join(', ').toLowerCase())}</p>` : '');
+    return tipo + prove + (p.length || a.length ? '<h3>Ponti con altre discipline</h3>' : '') + p.map(x => `<p class="ponte"><i style="display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;background:${COLORE[x.codice]};box-shadow:0 0 0 1px rgba(255,255,255,.35)"></i><a href="${url(x.mappa, '#' + hash(x.id))}">${esc(diCodice(x.codice))} ${x.id.replace(/^[a-z]{3}:/, '')}</a> ${esc(x.titolo)} <span>${fr[x.tipo]}</span></p>`).join('') + (a.length ? `<p class="ponte"><span>Ancora da collegare:</span> ${esc(a.join(', ').toLowerCase())}</p>` : '');
   }
-  return { FAMIGLIE, get ponti() { return elenco; }, get info() { return info; }, esc, nome, carica, scelta, opzioni, blocco, discipline, tocca, COLORE, url, diCodice };
+  return { TIPI, PROVE, fonti, FAMIGLIE, get ponti() { return elenco; }, get info() { return info; }, esc, nome, carica, scelta, opzioni, blocco, discipline, tocca, COLORE, url, diCodice };
 })();

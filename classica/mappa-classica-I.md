@@ -12,7 +12,7 @@
 - **I1.3** Prefissi e suffissi latini e greci · [1] · ⟵ I1.2 · ⇄ lin:H3.1 · ▸ metodo
 - **I1.4** Come cambia il suono nei composti: facio, efficio · [1–2] · ⟵ I1.3 · ▸ metodo
 - **I1.5** Falsi amici: parole uguali, sensi diversi · [1] · ⟵ I1.1 · ▸ metodo
-- **I1.6** Campi semantici: vedere, sapere, amare in greco · [2] · ⟵ I1.2 · ⇄ lin:J2.6 · ▸ metodo
+- **I1.6** Campi semantici: vedere, sapere, amare in greco · [2] · ⟵ I1.2 · ▸ metodo
 - **I1.7** Leggere una voce del vocabolario: struttura e trappole · [1] · ⟵ A3.5 · ⇄ lin:J3.1 · ▸ metodo
 
 ## I2 Parole che spiegano un mondo

@@ -13,7 +13,6 @@
 - **K1.4** Āryā e versi a more · [3] · ⟵ K1.3 · ▸ metodo
 - **K1.5** Metri pali: siloka e altri · [3] · ⟵ K1.1 · ▸ metodo
 - **K1.6** Contare gli schemi: Piṅgala e la combinatoria · [2–3] · ⟵ K1.1 · ⇄ inf:U1.2 · ▸ metodo
-- **K1.7** Riconoscere un metro: laboratorio · [2] · ⟵ K1.1 · ⇄ cla:L1.3 · ▸ metodo
 
 ## K2 Kāvya
 - **K2.1** Che cos'è il kāvya · [2] · ⟵ J1.4, E1.5 · ▸ storia
@@ -23,7 +22,7 @@
 - **K2.5** Lirica d'amore e di distacco: Bhartṛhari, Amaru · [2] · ⟵ K2.3 · ▸ storia
 - **K2.6** Poetesse: Vijjikā e le altre · [3] · ⟵ K2.5 · ▸ storia
 - **K2.7** Prosa d'arte: Bāṇa, Daṇḍin · [3] · ⟵ K2.1 · ▸ storia
-- **K2.8** Doppi sensi: lo śleṣa · [3] · ⟵ K2.7 · ⇄ lin:M4.15 · ▸ storia
+- **K2.8** Doppi sensi: lo śleṣa · [3] · ⟵ K2.7 · ▸ storia
 - **K2.9** Gītagovinda · [2–3] · ⟵ K2.5 · ⇄ con:D4.6 · ▸ storia
 
 ## K3 Teatro
@@ -34,7 +33,7 @@
 - **K3.5** Teatro sanscrito vivo: il kūṭiyāṭṭam · [2] · ⟵ K3.1 · ⇄ cla:N1.9 · ▸ storia
 
 ## K4 Teoria della poesia
-- **K4.1** Figure: upamā, rūpaka · [2–3] · ⟵ K2.1 · ⇄ lin:M4.2 · ▸ teoria
+- **K4.1** Figure: upamā, rūpaka · [2–3] · ⟵ K2.1 · ▸ teoria
 - **K4.2** Rasa · [2–3] · ⟵ K3.1 · ≈ fil:G2.6, lin:M4.14 · ⇄ con:D2.8 · ▸ teoria
 - **K4.3** Dhvani: ciò che il verso fa risuonare · [3] · ⟵ K4.2 · ⇄ lin:L2.1 · ▸ teoria
 - **K4.4** Il lettore dal cuore simile (sahṛdaya) · [3] · ⟵ K4.3 · ⇄ fil:U1.3 · ▸ teoria

@@ -42,5 +42,5 @@
 - **E4.1** Congiuntivi indipendenti: esortare, desiderare, dubitare · [1–2] · ⟵ D2.5 · ▸ descrizione
 - **E4.2** Il periodo ciceroniano · [2] · ⟵ E3.12 · ▸ descrizione
 - **E4.3** Brevità e asimmetria: Sallustio, Tacito · [2] · ⟵ E4.2 · ▸ descrizione
-- **E4.4** Sintassi del latino parlato e tardo · [3] · ⟵ E4.2, K2.4 · ⇄ lin:N3.4 · ▸ descrizione
+- **E4.4** Sintassi del latino parlato e tardo · [3] · ⟵ E4.2, K2.4 · ▸ descrizione
 - **E4.5** Latino e linguistica moderna: grammatica generativa, funzionale, dipendenze · [3–4] · ⟵ E3.1 · ⇄ lin:I5.3, inf:P2.4 · ▸ descrizione

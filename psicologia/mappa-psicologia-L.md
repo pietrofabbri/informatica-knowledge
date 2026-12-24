@@ -10,12 +10,12 @@
 - **L1.1** Che cosa ci muove: bisogni, scopi, incentivi · [1] · ⟵ A1.1 · ▸ teoria
 - **L1.2** Pulsioni e omeostasi · [2] · ⟵ L1.1 · ▸ teoria
 - **L1.3** La piramide di Maslow e le critiche · [2] · ⟵ L1.2 · ▸ teoria · ⚖ ridimensionata
-- **L1.4** Motivazione intrinseca ed estrinseca · [1–2] · ⟵ L1.1 · ⇄ con:A5.8 · ▸ teoria
+- **L1.4** Motivazione intrinseca ed estrinseca · [1–2] · ⟵ L1.1 · ⟶ con:A5.8 · ▸ teoria
 - **L1.5** Autodeterminazione: autonomia, competenza, relazione · [2] · ⟵ L1.4 · ▸ teoria · ⚖ replicata
 - **L1.6** Quando il premio toglie la voglia · [2] · ⟵ L1.4 · ⇄ con:S9.3 · ▸ teoria · ⚖ discussa
 - **L1.7** Aspettativa e valore · [2–3] · ⟵ L1.1 · ▸ teoria
 - **L1.8** Bisogno di riuscita e paura di fallire · [2] · ⟵ L1.1 · ▸ teoria
-- **L1.9** Curiosità e interesse · [1–2] · ⟵ L1.1 · ⇄ con:B10.3 · ▸ teoria
+- **L1.9** Curiosità e interesse · [1–2] · ⟵ L1.1 · ⟶ ped:G2.8 · ⇄ con:B10.3 · ▸ teoria
 - **L1.10** Attivazione ottimale · [2] · ⟵ L1.1 · ▸ teoria
 
 ## L2 Obiettivi e azione
@@ -34,7 +34,7 @@
 - **L3.2** Sessualità · [2] · ⟵ L1.2 · ▸ ricerca
 - **L3.3** Attaccamento e bisogno di appartenere · [2] · ⟵ L1.1 · ▸ ricerca · ⚖ replicata
 - **L3.4** Potere e affiliazione · [2–3] · ⟵ L1.8 · ▸ ricerca
-- **L3.5** Gioco · [1–2] · ⟵ L1.4 · ⇄ con:B9.5, con:W7.1 · ▸ ricerca
+- **L3.5** Gioco · [1–2] · ⟵ L1.4 · ⟶ ped:L1.5 · ⇄ con:B9.5, con:W7.1 · ▸ ricerca
 - **L3.6** Desiderio e dipendenza · [2–3] · ⟵ D5.1 · ⇄ con:T5.2, con:U4.4, con:F1.3, con:C2.14 · ▸ ricerca
 - **L3.7** Motivazione allo studio · [1–2] · ⟵ L1.4 · ▸ ricerca
 - **L3.8** Motivazione al lavoro · [2] · ⟵ L1.4 · ▸ ricerca

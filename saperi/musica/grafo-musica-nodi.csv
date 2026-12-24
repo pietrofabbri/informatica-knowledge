@@ -9,12 +9,22 @@ A1.7,A,Registri della voce cantata,1,2,2,A1.6
 A1.8,A,Leggere e scrivere la musica,1,1,2,A1.2 A1.4
 A1.9,A,"Melodia: frasi, respiri, ripetizioni",1,1,1,A1.4
 A1.10,A,"Canone, rondò, variazioni: la forma",1,2,2,A1.9
+A1.11,A,"Consonanza e dissonanza: orecchio, fisica, cultura",2,2,1,A1.4
+A1.12,A,"Dinamica, fraseggio, interpretazione",1,2,2,A1.9
+A1.13,A,Orecchio assoluto e relativo,2,2,1,A1.4
+A1.14,A,"Famiglie di strumenti: archi, fiati, percussioni, elettronici",1,1,2,A1.6
 A2.1,A,"Polifonia, armonia, tensione",2,2,3,A1.10 A2.2
 A2.2,A,Accordi e tonalità,1,2,1,A1.4
 A2.3,A,Bordone: un suono che resta,1,2,1,A1.4
 A2.4,A,Improvvisare dentro una regola,1,2,2,A1.2
 A2.5,A,"Studiare uno strumento: lentezza, ripetizione, ascolto",1,1,2,A1.6
 A2.6,A,Suonare insieme,1,1,2,A1.2
+A2.7,A,Contrappunto,2,3,4,A2.1
+A2.8,A,Progressioni di accordi,1,2,2,A2.2
+A2.9,A,Orchestrazione,2,3,4,A2.1 A1.14
+A2.10,A,Forma sonata,2,2,3,A1.10
+A2.11,A,Comporre: vincoli e invenzione,2,2,3,A2.4
+A2.12,A,"Direttore, orchestra, coro",1,1,3,A2.6
 B1.1,B,"Modi e canto monodico: gregoriano, salmodia",1,2,2,A1.9
 B1.2,B,"Bach, Mozart, Beethoven",2,2,4,A2.1
 B1.3,B,Opera: teatro cantato,2,2,4,A2.1 C2.1
@@ -22,6 +32,15 @@ B1.4,B,Dal cromatismo alla dodecafonia,2,2,4,A2.1
 B1.5,B,"Rumore, silenzio, musica sperimentale",1,2,2,A1.6
 B1.6,B,Cage: il silenzio come musica,2,2,5,B1.5 B1.4
 B1.7,B,Minimalismo e ripetizione,2,2,3,B1.5
+B1.8,B,"Ars nova, madrigale, Monteverdi",2,2,3,B1.1
+B1.9,B,Frescobaldi e la musica alla corte estense,2,2,4,B1.8
+B1.10,B,Vivaldi e il concerto,2,2,4,B1.8
+B1.11,B,"Romantici: Schubert, Chopin, Liszt, Brahms",2,2,5,B1.2
+B1.12,B,"Verdi, Puccini, Wagner",2,2,5,B1.3
+B1.13,B,"Debussy, Ravel, Stravinskij",2,2,5,B1.4
+B1.14,B,Musica elettronica: da Stockhausen ai sintetizzatori,2,2,3,B1.5
+B1.15,B,"Compositrici: Hildegard, Strozzi, Clara Schumann, Saariaho",2,2,5,B1.2
+B1.16,B,"Pärt, Górecki: musica e silenzio",2,2,4,B1.7
 B2.1,B,Musiche del mondo: ascoltare senza esotismo,1,2,1,A1.4
 B2.2,B,Rāga e tāla: musica dell'India,2,2,3,B2.1 A2.4
 B2.3,B,Maqām e musica dei sufi,2,2,2,B2.1
@@ -31,6 +50,16 @@ B2.6,B,Ballate e musica da ballo irlandese,1,1,2,B2.1
 B2.7,B,Canti di lavoro e tradizione orale italiana,1,2,2,B2.1
 B2.8,B,"Canzone, rock, hip hop",1,1,2,A1.6
 B2.9,B,Registrare e produrre musica,1,2,2,A1.6
+B2.10,B,"Folk revival: Irlanda, Bretagna, Italia",1,2,3,B2.6
+B2.11,B,"Pizzica, tammurriata, saltarello",1,2,3,B2.7
+B2.12,B,Musiche dell'Africa occidentale,1,2,2,B2.1
+B2.13,B,"Musica cinese e giapponese: qin, koto, shakuhachi",2,2,2,B2.1
+B2.14,B,"Flamenco, fado, rebetiko",1,2,2,B2.1
+B2.15,B,"Samba, son, reggae",1,2,2,B2.1
+B2.16,B,Cantautori italiani,1,1,3,B2.8
+B2.17,B,Colonne sonore,1,1,3,B2.8
+B2.18,B,Etnomusicologia: studiare le musiche sul campo,2,2,2,B2.1
+B2.19,B,Industria musicale e streaming,1,2,3,B2.9
 C1.1,C,"Danza: peso, spazio, tempo",1,1,2,A1.2
 C1.2,C,Laban: descrivere un movimento,2,2,3,C1.1
 C1.3,C,"Balletto e danza moderna: Duncan, Graham",1,2,3,C1.1
@@ -38,6 +67,10 @@ C1.4,C,Danze sacre e danze popolari,1,2,3,C1.1
 C1.5,C,"Ballare in coppia: guidare, seguire",1,2,3,C1.1
 C1.6,C,"Tango: abbraccio, ascolto, improvvisazione",1,2,4,C1.5
 C1.7,C,Contact improvisation,2,2,4,C1.5
+C1.8,C,Danza classica indiana,2,2,4,C1.4
+C1.9,C,Hip hop e danze urbane,1,1,3,C1.1
+C1.10,C,Teatrodanza: Pina Bausch,2,2,4,C1.3
+C1.11,C,Butoh,2,3,4,C1.3
 C2.1,C,"Teatro: testo, attore, spazio, pubblico",1,1,0,
 C2.2,C,Spazio scenico: dal cerchio alla scatola,1,1,1,C2.1
 C2.3,C,"Diventare un altro: Stanislavskij, Brecht, Grotowski",2,2,1,C2.1
@@ -46,3 +79,10 @@ C2.5,C,"Maschera, clown, commedia dell'arte",1,2,1,C2.1
 C2.6,C,"Nō, kathakali, opera di Pechino",2,2,1,C2.1
 C2.7,C,Improvvisazione teatrale: dire sì,1,1,1,C2.1
 C2.8,C,Teatro dell'oppresso,2,2,1,C2.1
+C2.9,C,"Tragedia, commedia, dramma: una storia",1,2,1,C2.1
+C2.10,C,"Artaud, Brook, Living Theatre",2,2,2,C2.3
+C2.11,C,Drammaturgia: costruire una scena,1,2,1,C2.1
+C2.12,C,"Luci, scene, costumi",1,1,2,C2.2
+C2.13,C,Doppiaggio e lettura ad alta voce,1,2,2,C2.4
+C2.14,C,Marionette e burattini,1,1,1,C2.1
+C2.15,C,"Teatro di narrazione: Fo, Paolini, Curino",1,2,1,C2.1

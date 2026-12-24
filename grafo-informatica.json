@@ -2,7 +2,7 @@
  "mappa": "informatica",
  "nome": "Informatica",
  "codice": "inf",
- "versione": "0.7.7",
+ "versione": "0.8.0",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -52,10 +52,9 @@
    }
   },
   {
-   "nome": "Società e didattica",
+   "nome": "Società, etica, diritto",
    "aree": {
-    "U": "Società, etica, diritto",
-    "W": "Didattica"
+    "U": "Società, etica, diritto"
    }
   }
  ],
@@ -78,7 +77,6 @@
   "A3.2": "Relazioni",
   "A3.3": "Funzioni",
   "A3.4": "Cardinalità",
-  "A3.5": "Definizioni ricorsive di insiemi e funzioni",
   "A4": "Matematica discreta",
   "A4.1": "Combinatoria",
   "A4.2": "Successioni e ricorrenze",
@@ -188,7 +186,6 @@
   "E6.5": "Tabelle hash",
   "E6.6": "Rappresentazione dei grafi",
   "E6.7": "Strutture probabilistiche",
-  "E6.8": "Strutture persistenti e immutabili",
   "E7": "Algoritmi fondamentali",
   "E7.1": "Ricerca",
   "E7.2": "Ordinamento",
@@ -239,7 +236,6 @@
   "G5.8": "Linguaggi per il calcolo scientifico",
   "G5.9": "Linguaggi di descrizione dell'hardware (aspetti linguistici)",
   "G5.10": "Linguaggi e framework quantistici",
-  "G5.11": "Altri linguaggi diffusi",
   "G6": "Sistemi di tipi",
   "G7": "Implementazione dei linguaggi",
   "G7.1": "Analisi lessicale e sintattica",
@@ -353,7 +349,6 @@
   "O2.2": "Giochi",
   "O2.3": "Rappresentazione della conoscenza",
   "O2.4": "Sistemi esperti e pianificazione",
-  "O2.5": "Vincoli e ragionamento automatico",
   "O3": "Ragionamento in condizioni di incertezza",
   "O4": "Apprendimento automatico",
   "O4.1": "Apprendimento supervisionato",
@@ -365,13 +360,12 @@
   "O5.2": "Reti convoluzionali",
   "O5.3": "Reti ricorrenti",
   "O5.4": "Attenzione e Transformer",
-  "O5.5": "Reti neurali su grafi",
   "O6": "IA generativa",
   "O7": "Sicurezza e affidabilità dell'IA",
   "O8": "Calcolo evolutivo e intelligenza di sciame",
   "O9": "Hardware, costi ed energia dell'IA",
   "O10": "Etica e diritto dell'IA",
-  "O11": "IA nell'educazione",
+  "O11": "IA, apprendimento, conoscenza",
   "O12": "Sistemi multi-agente",
   "O13": "Affective computing",
   "O14": "Valutazione dell'IA",
@@ -411,13 +405,11 @@
   "R6.3": "Pianificazione del moto",
   "R6.4": "Localizzazione e mappatura",
   "R6.5": "Percezione",
-  "R6.6": "Software per robot",
   "R7": "Robotica autonoma e apprendimento",
   "R8": "Robot collaborativi, sociali, umanoidi",
   "R9": "Veicoli autonomi e droni",
   "R10": "Internet delle cose",
   "R11": "Sistemi cyber-fisici e gemelli digitali",
-  "R12": "Robotica educativa",
   "R13": "Cibernetica e teoria dei sistemi",
   "S1": "Calcolo scientifico e simulazione",
   "S2": "Bioinformatica e informatica genetica",
@@ -475,15 +467,7 @@
   "V5": "Commercio elettronico e pagamenti digitali",
   "V6": "Pubblica amministrazione digitale",
   "V7": "Architettura d'impresa e governance IT",
-  "V8": "Trasformazione digitale e innovazione",
-  "W1": "Il pensiero computazionale come competenza",
-  "W2": "Informatica unplugged",
-  "W3": "Linguaggi visuali e micromondi",
-  "W4": "Misconcezioni tipiche e strategie",
-  "W5": "Curricoli e quadri di riferimento",
-  "W6": "Valutazione nella programmazione",
-  "W7": "Gamification e piattaforme di apprendimento",
-  "W8": "Insegnare l'informatica al tempo dell'IA"
+  "V8": "Trasformazione digitale e innovazione"
  },
  "nodi": [
   {
@@ -1023,8 +1007,7 @@
     "A1.1.2"
    ],
    "sblocca": [
-    "E4",
-    "W4"
+    "E4"
    ],
    "file": "mappa-informatica-A.md",
    "prereq_espansi": [
@@ -4368,7 +4351,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "log:P5.2"
+   ]
   },
   {
    "id": "A7.2.1",
@@ -8298,7 +8283,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "psi:E3.1"
+   ]
   },
   {
    "id": "B7.2",
@@ -12425,7 +12412,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "log:K1.1"
+   ]
   },
   {
    "id": "D1.4",
@@ -14632,31 +14621,6 @@
    "sostiene": []
   },
   {
-   "id": "E1.7",
-   "area": "E",
-   "titolo": "Attività unplugged (percorsi su griglia, ordinare carte)",
-   "liv_min": 1,
-   "liv_max": 1,
-   "prereq": [
-    "E1.5"
-   ],
-   "sblocca": [
-    "W2"
-   ],
-   "file": "mappa-informatica-E.md",
-   "prereq_espansi": [
-    "E1.5"
-   ],
-   "profondita": 3,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
    "id": "E1.8",
    "area": "E",
    "titolo": "Algoritmi nella vita quotidiana e loro limiti",
@@ -14694,6 +14658,31 @@
     "E1.2"
    ],
    "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.10",
+   "area": "E",
+   "titolo": "Pensiero computazionale: definizioni e dibattito (Papert, Wing)",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E1.4",
+    "E1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-E.md",
+   "prereq_espansi": [
+    "E1.4",
+    "E1.5"
+   ],
+   "profondita": 3,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -15310,9 +15299,7 @@
    "prereq": [
     "E4.1"
    ],
-   "sblocca": [
-    "W4"
-   ],
+   "sblocca": [],
    "file": "mappa-informatica-E.md",
    "prereq_espansi": [
     "E4.1"
@@ -15324,7 +15311,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "ped:T3.5"
+   ]
   },
   {
    "id": "E4.7",
@@ -15437,7 +15426,9 @@
     "E3.9"
    ],
    "profondita": 7,
-   "corrisponde": [],
+   "corrisponde": [
+    "log:A5.6"
+   ],
    "richiede": [],
    "agganci": [],
    "vicini": [],
@@ -25182,9 +25173,7 @@
    "prereq": [
     "G9.1"
    ],
-   "sblocca": [
-    "W3"
-   ],
+   "sblocca": [],
    "file": "mappa-informatica-G.md",
    "prereq_espansi": [
     "G9.1"
@@ -25327,9 +25316,7 @@
    "prereq": [
     "G2.1.3"
    ],
-   "sblocca": [
-    "R12"
-   ],
+   "sblocca": [],
    "file": "mappa-informatica-G.md",
    "prereq_espansi": [
     "G2.1.3"
@@ -32959,7 +32946,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "ped:N1.16"
+   ]
   },
   {
    "id": "K5.2",
@@ -34312,7 +34301,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "log:O3.7"
+   ]
   },
   {
    "id": "L1.5",
@@ -38051,25 +38042,6 @@
    "sostiene": []
   },
   {
-   "id": "M4.8",
-   "area": "M",
-   "titolo": "Il cloud nella vita scolastica: suite collaborative, archiviazione condivisa",
-   "liv_min": 1,
-   "liv_max": 1,
-   "prereq": [],
-   "sblocca": [],
-   "file": "mappa-informatica-M.md",
-   "prereq_espansi": [],
-   "profondita": 0,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
    "id": "M4.9",
    "area": "M",
    "titolo": "Infrastruttura come codice nel cloud",
@@ -40544,7 +40516,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "psi:S3.8"
+   ]
   },
   {
    "id": "N9.2",
@@ -41469,7 +41443,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "ped:K1.9"
+   ]
   },
   {
    "id": "O1.2",
@@ -43398,7 +43374,10 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "log:B7.9",
+    "ped:T3.9"
+   ]
   },
   {
    "id": "O6.6",
@@ -43727,9 +43706,7 @@
     "O6.4",
     "H10.1"
    ],
-   "sblocca": [
-    "W8"
-   ],
+   "sblocca": [],
    "file": "mappa-informatica-O.md",
    "prereq_espansi": [
     "H10.1",
@@ -44248,9 +44225,9 @@
    "sostiene": []
   },
   {
-   "id": "O11.1",
+   "id": "O11.2",
    "area": "O",
-   "titolo": "Usare l'IA per studiare: tutor, spiegazioni, esercizi",
+   "titolo": "Integrità accademica e uso trasparente",
    "liv_min": 1,
    "liv_max": 2,
    "prereq": [
@@ -44268,30 +44245,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "O11.2",
-   "area": "O",
-   "titolo": "Integrità accademica e uso trasparente",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "O11.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-O.md",
-   "prereq_espansi": [
-    "O11.1"
-   ],
-   "profondita": 4,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "ped:J2.13"
+   ]
   },
   {
    "id": "O11.3",
@@ -44300,14 +44256,14 @@
    "liv_min": 3,
    "liv_max": 3,
    "prereq": [
-    "O11.1",
+    "O6.4",
     "O4.1.2"
    ],
    "sblocca": [],
    "file": "mappa-informatica-O.md",
    "prereq_espansi": [
-    "O11.1",
-    "O4.1.2"
+    "O4.1.2",
+    "O6.4"
    ],
    "profondita": 4,
    "corrisponde": [],
@@ -44342,9 +44298,9 @@
    "sostiene": []
   },
   {
-   "id": "O11.5",
+   "id": "O11.6",
    "area": "O",
-   "titolo": "Politiche scolastiche sull'uso dell'IA",
+   "titolo": "Alfabetizzazione all'IA come obbligo (attenuato dal Digital Omnibus) e come diritto (AI Act art. 4, legge 132/2025)",
    "liv_min": 2,
    "liv_max": 3,
    "prereq": [
@@ -44369,33 +44325,6 @@
    "sostiene": []
   },
   {
-   "id": "O11.6",
-   "area": "O",
-   "titolo": "Alfabetizzazione all'IA come obbligo (attenuato dal Digital Omnibus) e come diritto (AI Act art. 4, legge 132/2025)",
-   "liv_min": 2,
-   "liv_max": 3,
-   "prereq": [
-    "O11.5",
-    "U4.8"
-   ],
-   "sblocca": [
-    "W8"
-   ],
-   "file": "mappa-informatica-O.md",
-   "prereq_espansi": [
-    "O11.5",
-    "U4.8"
-   ],
-   "profondita": 13,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
    "id": "O11.7",
    "area": "O",
    "titolo": "Rischi educativi dell'IA: delega cognitiva, dipendenza, dati dei minori",
@@ -44411,7 +44340,7 @@
     "O11.2",
     "U4.2"
    ],
-   "profondita": 5,
+   "profondita": 4,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -46958,6 +46887,29 @@
    "sostiene": []
   },
   {
+   "id": "Q3.9",
+   "area": "Q",
+   "titolo": "Ludicizzazione (gamification): elementi di gioco e motivazione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "Q3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-Q.md",
+   "prereq_espansi": [
+    "Q3.2"
+   ],
+   "profondita": 14,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "Q4.1",
    "area": "Q",
    "titolo": "L'immagine come matrice; l'istogramma",
@@ -47634,7 +47586,7 @@
   {
    "id": "Q7.5",
    "area": "Q",
-   "titolo": "Usi didattici, culturali, medici",
+   "titolo": "Usi culturali, formativi, medici",
    "liv_min": 2,
    "liv_max": 2,
    "prereq": [
@@ -48327,15 +48279,11 @@
    "titolo": "Strumenti di collaborazione: documenti condivisi, videoconferenza",
    "liv_min": 1,
    "liv_max": 1,
-   "prereq": [
-    "M4.8"
-   ],
+   "prereq": [],
    "sblocca": [],
    "file": "mappa-informatica-Q.md",
-   "prereq_espansi": [
-    "M4.8"
-   ],
-   "profondita": 1,
+   "prereq_espansi": [],
+   "profondita": 0,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -48358,7 +48306,7 @@
    "prereq_espansi": [
     "Q13.1"
    ],
-   "profondita": 2,
+   "profondita": 1,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -48381,7 +48329,7 @@
    "prereq_espansi": [
     "Q13.2"
    ],
-   "profondita": 3,
+   "profondita": 2,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -48431,7 +48379,7 @@
     "Q13.2",
     "U7.7"
    ],
-   "profondita": 3,
+   "profondita": 2,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -48880,7 +48828,7 @@
   {
    "id": "R2.1",
    "area": "R",
-   "titolo": "Schede per la didattica: micro:bit, Arduino, Raspberry Pi Pico",
+   "titolo": "Schede per cominciare: micro:bit, Arduino, Raspberry Pi Pico",
    "liv_min": 1,
    "liv_max": 1,
    "prereq": [
@@ -50666,77 +50614,6 @@
     "R11.1"
    ],
    "profondita": 10,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "R12.1",
-   "area": "R",
-   "titolo": "Robot didattici programmabili (Bee-Bot, LEGO, mBot)",
-   "liv_min": 1,
-   "liv_max": 1,
-   "prereq": [
-    "E1.6"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-R.md",
-   "prereq_espansi": [
-    "E1.6"
-   ],
-   "profondita": 4,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "R12.2",
-   "area": "R",
-   "titolo": "Competizioni di robotica (First LEGO League, RoboCup Junior)",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "R12.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-R.md",
-   "prereq_espansi": [
-    "R12.1"
-   ],
-   "profondita": 5,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "R12.3",
-   "area": "R",
-   "titolo": "Progetti di coding fisico in classe",
-   "liv_min": 1,
-   "liv_max": 1,
-   "prereq": [
-    "R12.1",
-    "R2.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-R.md",
-   "prereq_espansi": [
-    "R12.1",
-    "R2.1"
-   ],
-   "profondita": 5,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -53687,7 +53564,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "log:O5.1"
+   ]
   },
   {
    "id": "T2.2",
@@ -55058,7 +54937,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "log:W2.1"
+   ]
   },
   {
    "id": "U1.4",
@@ -55221,7 +55102,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "log:W3.12"
+   ]
   },
   {
    "id": "U1.11",
@@ -55433,6 +55316,32 @@
    "tipo": "",
    "prove": "",
    "sostiene": []
+  },
+  {
+   "id": "U1.20",
+   "area": "U",
+   "titolo": "Logo, Smalltalk, Scratch: linguaggi nati per imparare",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "U1.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-U.md",
+   "prereq_espansi": [
+    "U1.13"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": [
+    "ped:G1.8",
+    "ped:T3.4"
+   ]
   },
   {
    "id": "U2.1",
@@ -55914,12 +55823,14 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "psi:B5.7"
+   ]
   },
   {
    "id": "U4.2",
    "area": "U",
-   "titolo": "Privacy a scuola e tutela dei minori online",
+   "titolo": "Dati personali e tutela dei minori in rete",
    "liv_min": 1,
    "liv_max": 1,
    "prereq": [
@@ -56706,7 +56617,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "ped:K2.5"
+   ]
   },
   {
    "id": "U7.2",
@@ -56748,7 +56661,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "psi:P2.7"
+   ]
   },
   {
    "id": "U7.4",
@@ -56771,7 +56686,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "psi:P6.2"
+   ]
   },
   {
    "id": "U7.5",
@@ -56817,7 +56734,10 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "psi:M3.8",
+    "psi:U5.3"
+   ]
   },
   {
    "id": "U7.7",
@@ -56885,50 +56805,25 @@
    "sostiene": []
   },
   {
-   "id": "U7.10",
-   "area": "U",
-   "titolo": "Quadro europeo DigComp 2.2",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "U7.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-U.md",
-   "prereq_espansi": [
-    "U7.1"
-   ],
-   "profondita": 1,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
    "id": "U7.11",
    "area": "U",
    "titolo": "Quadro europeo DigComp 3.0 (2025): l'IA in tutte le 21 competenze",
    "liv_min": 1,
    "liv_max": 2,
-   "prereq": [
-    "U7.10"
-   ],
+   "prereq": [],
    "sblocca": [],
    "file": "mappa-informatica-U.md",
-   "prereq_espansi": [
-    "U7.10"
-   ],
-   "profondita": 2,
+   "prereq_espansi": [],
+   "profondita": 0,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "psi:R1.9"
+   ]
   },
   {
    "id": "U8.1",
@@ -58602,1144 +58497,6 @@
     "V8.5"
    ],
    "profondita": 14,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W1.1",
-   "area": "W",
-   "titolo": "Definizioni del pensiero computazionale (Wing, 2006) e dibattito",
-   "liv_min": 3,
-   "liv_max": 3,
-   "prereq": [
-    "E1.5"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "E1.5"
-   ],
-   "profondita": 3,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W1.2",
-   "area": "W",
-   "titolo": "Concetti, pratiche e prospettive (modello di Brennan e Resnick)",
-   "liv_min": 3,
-   "liv_max": 3,
-   "prereq": [
-    "W1.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "W1.1"
-   ],
-   "profondita": 4,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W1.3",
-   "area": "W",
-   "titolo": "Pensiero computazionale e altre discipline",
-   "liv_min": 3,
-   "liv_max": 3,
-   "prereq": [
-    "W1.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "W1.1"
-   ],
-   "profondita": 4,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W1.4",
-   "area": "W",
-   "titolo": "Valutare il pensiero computazionale (Bebras, test standardizzati)",
-   "liv_min": 3,
-   "liv_max": 3,
-   "prereq": [
-    "W1.2"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "W1.2"
-   ],
-   "profondita": 5,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W2.1",
-   "area": "W",
-   "titolo": "L'approccio CS Unplugged: principi",
-   "liv_min": 2,
-   "liv_max": 3,
-   "prereq": [
-    "E1.7"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "E1.7"
-   ],
-   "profondita": 4,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W2.2",
-   "area": "W",
-   "titolo": "Attività classiche: numeri binari con le carte, rete di ordinamento, pixel",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "E1.7",
-    "B2.1.2"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "B2.1.2",
-    "E1.7"
-   ],
-   "profondita": 5,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W2.3",
-   "area": "W",
-   "titolo": "Coding senza computer (CodyRoby, pixel art)",
-   "liv_min": 1,
-   "liv_max": 1,
-   "prereq": [
-    "E1.7"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "E1.7"
-   ],
-   "profondita": 4,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W2.4",
-   "area": "W",
-   "titolo": "Efficacia e limiti dell'approccio unplugged",
-   "liv_min": 3,
-   "liv_max": 3,
-   "prereq": [
-    "W2.2"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "W2.2"
-   ],
-   "profondita": 6,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W3.1",
-   "area": "W",
-   "titolo": "Costruzionismo: Papert e Logo",
-   "liv_min": 3,
-   "liv_max": 3,
-   "prereq": [
-    "G9.6"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "G9.6"
-   ],
-   "profondita": 8,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W3.2",
-   "area": "W",
-   "titolo": "Scratch e la sua comunità: remix e creatività",
-   "liv_min": 2,
-   "liv_max": 3,
-   "prereq": [
-    "G2.1.5"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "G2.1.5"
-   ],
-   "profondita": 10,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W3.3",
-   "area": "W",
-   "titolo": "Ambienti per principianti (Snap!, App Inventor, Code.org)",
-   "liv_min": 2,
-   "liv_max": 3,
-   "prereq": [
-    "W3.2"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "W3.2"
-   ],
-   "profondita": 11,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W3.4",
-   "area": "W",
-   "titolo": "Strategie per il passaggio dai blocchi al testo",
-   "liv_min": 3,
-   "liv_max": 3,
-   "prereq": [
-    "G2.1.6"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "G2.1.6"
-   ],
-   "profondita": 11,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W4.1",
-   "area": "W",
-   "titolo": "Misconcezioni su variabili e assegnazione",
-   "liv_min": 3,
-   "liv_max": 3,
-   "prereq": [
-    "E4.6"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "E4.6"
-   ],
-   "profondita": 6,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W4.2",
-   "area": "W",
-   "titolo": "Misconcezioni su cicli, condizioni, funzioni",
-   "liv_min": 3,
-   "liv_max": 3,
-   "prereq": [
-    "E3.9",
-    "W4.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "E3.9",
-    "W4.1"
-   ],
-   "profondita": 7,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W4.3",
-   "area": "W",
-   "titolo": "Misconcezioni su ricorsione e riferimenti",
-   "liv_min": 3,
-   "liv_max": 4,
-   "prereq": [
-    "E5.3",
-    "G1.10"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "E5.3",
-    "G1.10"
-   ],
-   "profondita": 14,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W4.4",
-   "area": "W",
-   "titolo": "La \"macchina nozionale\" e il tracciamento dell'esecuzione",
-   "liv_min": 3,
-   "liv_max": 3,
-   "prereq": [
-    "W4.1",
-    "E2.5"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "E2.5",
-    "W4.1"
-   ],
-   "profondita": 7,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W4.5",
-   "area": "W",
-   "titolo": "Leggere il codice prima di scriverlo (metodo PRIMM)",
-   "liv_min": 3,
-   "liv_max": 3,
-   "prereq": [
-    "W4.4"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "W4.4"
-   ],
-   "profondita": 8,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W4.6",
-   "area": "W",
-   "titolo": "Problemi di Parsons e altri esercizi guidati",
-   "liv_min": 3,
-   "liv_max": 3,
-   "prereq": [
-    "W4.5"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "W4.5"
-   ],
-   "profondita": 9,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W4.7",
-   "area": "W",
-   "titolo": "Misconcezioni sull'IA: antropomorfismo, onniscienza, \"ricerca nel web\"",
-   "liv_min": 3,
-   "liv_max": 3,
-   "prereq": [
-    "W4.1",
-    "O6.5"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "O6.5",
-    "W4.1"
-   ],
-   "profondita": 7,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W5.1",
-   "area": "W",
-   "titolo": "Indicazioni nazionali e linee guida italiane per l'informatica",
-   "liv_min": 3,
-   "liv_max": 3,
-   "prereq": [],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [],
-   "profondita": 0,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W5.2",
-   "area": "W",
-   "titolo": "Proposta CINI e progetto \"Programma il futuro\"",
-   "liv_min": 3,
-   "liv_max": 3,
-   "prereq": [
-    "W5.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "W5.1"
-   ],
-   "profondita": 1,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W5.3",
-   "area": "W",
-   "titolo": "Quadri internazionali: CSTA K-12, curricolo inglese di Computing",
-   "liv_min": 3,
-   "liv_max": 3,
-   "prereq": [
-    "W5.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "W5.1"
-   ],
-   "profondita": 1,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W5.4",
-   "area": "W",
-   "titolo": "DigComp e DigCompEdu",
-   "liv_min": 2,
-   "liv_max": 3,
-   "prereq": [
-    "U7.10"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "U7.10"
-   ],
-   "profondita": 2,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W5.5",
-   "area": "W",
-   "titolo": "Curricoli universitari (ACM/IEEE CS2023)",
-   "liv_min": 3,
-   "liv_max": 4,
-   "prereq": [
-    "W5.3"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "W5.3"
-   ],
-   "profondita": 2,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W5.6",
-   "area": "W",
-   "titolo": "Progettare un curricolo verticale con una mappa delle propedeuticità",
-   "liv_min": 3,
-   "liv_max": 3,
-   "prereq": [
-    "W5.1",
-    "A4.3.4"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "A4.3.4",
-    "W5.1"
-   ],
-   "profondita": 8,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W5.7",
-   "area": "W",
-   "titolo": "Indicazioni nazionali 2025 per il primo ciclo: l'informatica dalla primaria (dal 2026/27)",
-   "liv_min": 3,
-   "liv_max": 3,
-   "prereq": [
-    "W5.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "W5.1"
-   ],
-   "profondita": 1,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W5.8",
-   "area": "W",
-   "titolo": "Nuove Indicazioni nazionali per i licei (parere favorevole con rilievi del Consiglio di Stato, 20/11/2026; applicazione prevista dalle prime del 2027/28)",
-   "liv_min": 3,
-   "liv_max": 3,
-   "prereq": [
-    "W5.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "W5.1"
-   ],
-   "profondita": 1,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W5.9",
-   "area": "W",
-   "titolo": "Istituti tecnici, dal 2026 \"licei tecnologici\": riforma (DM 29/2026, prime del 2026/27), nuovi quadri orari previsti dal 2027/28, indirizzo Informatica e telecomunicazioni",
-   "liv_min": 3,
-   "liv_max": 3,
-   "prereq": [
-    "W5.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "W5.1"
-   ],
-   "profondita": 1,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W5.10",
-   "area": "W",
-   "titolo": "DigComp 3.0 nei curricoli d'istituto",
-   "liv_min": 3,
-   "liv_max": 3,
-   "prereq": [
-    "W5.4",
-    "U7.11"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "U7.11",
-    "W5.4"
-   ],
-   "profondita": 3,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W6.1",
-   "area": "W",
-   "titolo": "Valutare progetti di programmazione: rubriche",
-   "liv_min": 3,
-   "liv_max": 3,
-   "prereq": [
-    "W5.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "W5.1"
-   ],
-   "profondita": 1,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W6.2",
-   "area": "W",
-   "titolo": "Correzione automatica e feedback",
-   "liv_min": 3,
-   "liv_max": 3,
-   "prereq": [
-    "W6.1",
-    "H6.2"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "H6.2",
-    "W6.1"
-   ],
-   "profondita": 16,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W6.3",
-   "area": "W",
-   "titolo": "Valutazione formativa e autovalutazione",
-   "liv_min": 3,
-   "liv_max": 3,
-   "prereq": [
-    "W6.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "W6.1"
-   ],
-   "profondita": 2,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W6.4",
-   "area": "W",
-   "titolo": "Plagio, uso dell'IA e integrità nella programmazione",
-   "liv_min": 3,
-   "liv_max": 3,
-   "prereq": [
-    "W6.1",
-    "O11.2"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "O11.2",
-    "W6.1"
-   ],
-   "profondita": 5,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W6.5",
-   "area": "W",
-   "titolo": "Tassonomie per l'informatica (Bloom, SOLO)",
-   "liv_min": 3,
-   "liv_max": 3,
-   "prereq": [
-    "W6.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "W6.1"
-   ],
-   "profondita": 2,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W7.1",
-   "area": "W",
-   "titolo": "Gamification e apprendimento basato sul gioco: la differenza",
-   "liv_min": 3,
-   "liv_max": 3,
-   "prereq": [
-    "Q3.7"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "Q3.7"
-   ],
-   "profondita": 1,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W7.2",
-   "area": "W",
-   "titolo": "Elementi di gioco (punti, livelli, badge, classifiche) e motivazione",
-   "liv_min": 3,
-   "liv_max": 3,
-   "prereq": [
-    "W7.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "W7.1"
-   ],
-   "profondita": 2,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W7.3",
-   "area": "W",
-   "titolo": "Alberi delle abilità costruiti su un grafo di propedeuticità",
-   "liv_min": 3,
-   "liv_max": 3,
-   "prereq": [
-    "W7.2",
-    "A4.3.4"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "A4.3.4",
-    "W7.2"
-   ],
-   "profondita": 8,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W7.4",
-   "area": "W",
-   "titolo": "Piattaforme esistenti (CodeCombat, Code.org, Bebras)",
-   "liv_min": 2,
-   "liv_max": 3,
-   "prereq": [
-    "Q3.7"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "Q3.7"
-   ],
-   "profondita": 1,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W7.5",
-   "area": "W",
-   "titolo": "Progettare una piattaforma gamificata: architettura e contenuti",
-   "liv_min": 3,
-   "liv_max": 4,
-   "prereq": [
-    "W7.3",
-    "K7.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "K7.1",
-    "W7.3"
-   ],
-   "profondita": 13,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W7.6",
-   "area": "W",
-   "titolo": "Rischi della gamification: motivazione estrinseca, competizione",
-   "liv_min": 3,
-   "liv_max": 3,
-   "prereq": [
-    "W7.2"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "W7.2"
-   ],
-   "profondita": 3,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W8.1",
-   "area": "W",
-   "titolo": "Che cosa cambia nell'insegnamento della programmazione con l'IA generativa",
-   "liv_min": 3,
-   "liv_max": 3,
-   "prereq": [
-    "O6.4",
-    "W5.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "O6.4",
-    "W5.1"
-   ],
-   "profondita": 3,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W8.2",
-   "area": "W",
-   "titolo": "Linee guida d'istituto sull'uso dell'IA nella didattica",
-   "liv_min": 3,
-   "liv_max": 3,
-   "prereq": [
-    "W8.1",
-    "O11.5"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "O11.5",
-    "W8.1"
-   ],
-   "profondita": 13,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W8.3",
-   "area": "W",
-   "titolo": "Grandi idee dell'IA per la scuola (AI4K12)",
-   "liv_min": 3,
-   "liv_max": 3,
-   "prereq": [
-    "O1.1",
-    "W1.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "O1.1",
-    "W1.1"
-   ],
-   "profondita": 4,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W8.4",
-   "area": "W",
-   "titolo": "Quadri UNESCO di competenze sull'IA per studenti e docenti (2024)",
-   "liv_min": 3,
-   "liv_max": 3,
-   "prereq": [
-    "W8.3",
-    "O11.6"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "O11.6",
-    "W8.3"
-   ],
-   "profondita": 14,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W8.5",
-   "area": "W",
-   "titolo": "Linee guida MIM per l'introduzione dell'IA nelle scuole (agosto 2025) e normativa collegata",
-   "liv_min": 3,
-   "liv_max": 3,
-   "prereq": [
-    "W8.2",
-    "U4.14"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "U4.14",
-    "W8.2"
-   ],
-   "profondita": 14,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W8.6",
-   "area": "W",
-   "titolo": "Attività in cui l'IA sostiene il ragionamento invece di sostituirlo",
-   "liv_min": 3,
-   "liv_max": 3,
-   "prereq": [
-    "W8.1",
-    "O11.7"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "O11.7",
-    "W8.1"
-   ],
-   "profondita": 6,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W8.7",
-   "area": "W",
-   "titolo": "Valutare in presenza dell'IA generativa: processo, colloquio, consegne verificabili",
-   "liv_min": 3,
-   "liv_max": 3,
-   "prereq": [
-    "W6.4",
-    "W8.6"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "W6.4",
-    "W8.6"
-   ],
-   "profondita": 7,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W8.8",
-   "area": "W",
-   "titolo": "Formare i colleghi sull'IA: contenuti, formati, materiali",
-   "liv_min": 3,
-   "liv_max": 3,
-   "prereq": [
-    "W8.4",
-    "W8.5"
-   ],
-   "sblocca": [],
-   "file": "mappa-informatica-W.md",
-   "prereq_espansi": [
-    "W8.4",
-    "W8.5"
-   ],
-   "profondita": 15,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],

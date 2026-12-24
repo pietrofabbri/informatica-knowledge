@@ -7,10 +7,10 @@
 ---
 
 ## B1 Pensare come un ricercatore
-- **B1.1** Dalla domanda all'ipotesi · [1] · ⟵ A1.2 · ⇄ log:M6.3, con:W9.1 · ▸ metodo
+- **B1.1** Dalla domanda all'ipotesi · [1] · ⟵ A1.2 · ⟶ ped:R1.2 · ⇄ log:M6.3, con:W9.1 · ▸ metodo
 - **B1.2** Osservare senza interpretare · [1] · ⟵ B1.1 · ⇄ log:U4.7, con:B11.4, con:A4.1 · ▸ metodo
-- **B1.3** Variabili e definizioni operative · [1–2] · ⟵ B1.1 · ⇄ con:S1.4 · ▸ metodo
-- **B1.4** Validità interna ed esterna · [2] · ⟵ B1.3 · ⇄ log:A2.1 · ▸ metodo
+- **B1.3** Variabili e definizioni operative · [1–2] · ⟵ B1.1 · ⟶ con:S1.4 · ▸ metodo
+- **B1.4** Validità interna ed esterna · [2] · ⟵ B1.3 · ▸ metodo
 - **B1.5** Correlazione non è causa · [1–2] · ⟵ B1.3 · ≈ log:B2.5, inf:A7.1.6 · ▸ metodo
 - **B1.6** Senno di poi, conferme, aneddoti: errori di chi osserva · [1–2] · ⟵ B1.2 · ⇄ log:U1.8, log:B4.8 · ▸ metodo
 - **B1.7** Cercare e leggere un articolo scientifico · [2] · ⟵ B1.1 · ⇄ inf:U7.3 · ▸ metodo
@@ -25,7 +25,7 @@
 - **B2.6** Studi longitudinali, trasversali, sequenziali · [2–3] · ⟵ B2.5 · ⇄ con:U1.4 · ▸ metodo
 - **B2.7** Osservazione naturalistica e sistematica · [1–2] · ⟵ B1.2 · ▸ metodo
 - **B2.8** Inchieste e questionari · [1–2] · ⟵ B1.3 · ▸ metodo
-- **B2.9** Interviste e colloqui di ricerca · [2] · ⟵ B1.2 · ⇄ inf:Q15.4, con:T1.2, con:T1.1, con:A2.3, con:W9.6 · ▸ metodo
+- **B2.9** Interviste e colloqui di ricerca · [2] · ⟵ B1.2 · ⟶ con:T1.2 · ⇄ inf:Q15.4, con:T1.1, con:A2.3, con:W9.6 · ▸ metodo
 - **B2.10** Studio di caso e disegni a caso singolo · [2–3] · ⟵ B1.4 · ⇄ con:U8.7 · ▸ metodo
 - **B2.11** Studi sui gemelli e sulle adozioni · [2–3] · ⟵ B2.5 · ▸ metodo
 - **B2.12** Campionamento dell'esperienza nella vita quotidiana · [3] · ⟵ B2.8 · ≈ con:T1.3 · ▸ metodo
@@ -64,4 +64,4 @@
 - **B5.4** Comitati etici · [2–3] · ⟵ B5.1 · ⇄ con:V6.1 · ▸ metodo
 - **B5.5** Ricerca con minori e persone vulnerabili · [3] · ⟵ B5.4 · ⇄ con:V1.9 · ▸ metodo
 - **B5.6** Ricerca con animali: argomenti e limiti · [2–3] · ⟵ B5.4 · ▸ metodo
-- **B5.7** Dati psicologici e riservatezza · [2] · ⟵ B5.1 · ⇄ inf:U4.1, con:V6.4 · ▸ metodo
+- **B5.7** Dati psicologici e riservatezza · [2] · ⟵ B5.1 · ⇄ con:V6.4 · ▸ metodo

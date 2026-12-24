@@ -22,7 +22,7 @@
 - **F1.13** María Zambrano: ragione poetica · [3] · ⟵ F1.4 · ≈ con:A6.11 · ▸ storia
 - **F1.14** Buber: io e tu · [2] · ⟵ F1.5 · ≈ con:N4.8, psi:O3.13 · ▸ storia
 - **F1.15** Levinas: il volto dell'altro · [3] · ⟵ F1.2 · ▸ storia
-- **F1.16** Marx, Nietzsche, Freud: i maestri del sospetto · [2] · ⟵ E1.8, E1.7 · ⇄ psi:A3.4 · ▸ storia
+- **F1.16** Marx, Nietzsche, Freud: i maestri del sospetto · [2] · ⟵ E1.8, E1.7 · ▸ storia
 
 ## F2 Linguaggio, logica, scienza
 - **F2.1** Frege e Russell: nasce la filosofia analitica · [3] · ⟵ E2.10 · ⇄ log:W3.2 · ▸ storia
@@ -41,7 +41,7 @@
 - **F3.1** Scuola di Francoforte: ragione strumentale, industria culturale · [2–3] · ⟵ E1.7 · ▸ storia
 - **F3.2** Gramsci: egemonia e intellettuali · [2] · ⟵ E1.7 · ▸ storia
 - **F3.3** Croce e Gentile: l'idealismo italiano · [2] · ⟵ E1.2 · ▸ storia
-- **F3.4** Strutturalismo: Lévi-Strauss, Lacan, Barthes · [3] · ⟵ E2.5 · ≈ lin:B3.10 · ⇄ lin:B3.1, lin:B3.4, psi:V3.8 · ▸ storia
+- **F3.4** Strutturalismo: Lévi-Strauss, Lacan, Barthes · [3] · ⟵ E2.5 · ≈ lin:B3.10 · ⇄ lin:B3.4, psi:V3.8 · ▸ storia
 - **F3.5** Foucault: sapere, potere, cura di sé · [3] · ⟵ F3.4 · ⇄ psi:U1.2, lin:M3.2 · ▸ storia
 - **F3.6** Derrida e Deleuze: differenza · [4] · ⟵ F3.5 · ▸ storia
 - **F3.7** Habermas: discutere per decidere · [3] · ⟵ F3.1 · ▸ storia

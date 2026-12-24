@@ -16,9 +16,9 @@ Ogni nodo è una riga con questo formato, pensato per essere estratto automatica
 
 - **ID**: estende quello del documento madre (A5.3 → A5.3.1, A5.3.2…). Gli ID esistenti non cambiano mai; i nuovi nodi si aggiungono in coda al proprio ramo.
 - **Livello**:
-  - `[1]` primo biennio;
-  - `[2]` triennio;
-  - `[3]` università;
+  - `[1]` di base;
+  - `[2]` intermedio;
+  - `[3]` avanzato;
   - `[4]` specialistico.
   Un intervallo come `[1–2]` indica un nodo che si può affrontare a due livelli di profondità.
 - **⟵ prerequisiti diretti**: solo quelli *immediati*, sia interni sia esterni all'area. Quelli ereditati per transitività si omettono: se X richiede Y e Y richiede Z, in X si scrive solo Y. `⟵ —` indica un nodo radice, senza prerequisiti.
@@ -62,7 +62,7 @@ Ogni nodo è una riga con questo formato, pensato per essere estratto automatica
 - **A1.4.5** Teorema cinese del resto · [3] · ⟵ A1.4.2
 
 ### A1.5 Algebra elementare *(nuovo in v1.0)*
-- **A1.5.1** Espressioni letterali; la lettera come incognita, parametro, variabile · [1] · ⟵ A1.1.2 · ⟶ E4 (la "variabile" informatica è un concetto diverso: vedi W4)
+- **A1.5.1** Espressioni letterali; la lettera come incognita, parametro, variabile · [1] · ⟵ A1.1.2 · ⟶ E4
 - **A1.5.2** Equazioni e disequazioni lineari · [1] · ⟵ A1.5.1
 - **A1.5.3** Sistemi lineari · [1–2] · ⟵ A1.5.2 · ⟶ A5.1.8
 - **A1.5.4** Polinomi; equazioni di secondo grado · [1–2] · ⟵ A1.5.2 · ⟶ A4.4.4
@@ -144,7 +144,6 @@ Ogni nodo è una riga con questo formato, pensato per essere estratto automatica
 - **A3.4.2** Insiemi infiniti numerabili · [3] · ⟵ A3.4.1, A3.3.2
 - **A3.4.3** Diagonalizzazione di Cantor; insiemi non numerabili · [3] · ⟵ A3.4.2, A2.3.3 · ⟶ F4
 
-### A3.5 Definizioni ricorsive di insiemi e funzioni *(nuovo in v1.0)* · [2–3]
 - **A3.5** Definire per casi base e casi induttivi (numeri naturali, liste, alberi, espressioni) · [2–3] · ⟵ A3.3.1 · ⟶ E5, F2
 
 ---
@@ -267,7 +266,7 @@ Ogni nodo è una riga con questo formato, pensato per essere estratto automatica
 - **A7.1.3** Media, mediana, moda · [1] · ⟵ A7.1.2
 - **A7.1.4** Varianza, deviazione standard, quartili · [1–2] · ⟵ A7.1.3, A1.2.3
 - **A7.1.5** Correlazione e regressione lineare semplice · [2] · ⟵ A7.1.4 · ⟶ O4.1
-- **A7.1.6** Correlazione e causalità; paradosso di Simpson · [2] · ⟵ A7.1.5 · ⟶ U3, L9
+- **A7.1.6** Correlazione e causalità; paradosso di Simpson · [2] · ⟵ A7.1.5 · ⟶ U3, L9, log:P5.2
 
 ### A7.2 Probabilità
 - **A7.2.1** Esperimento aleatorio, spazio campionario, eventi · [1–2] · ⟵ A3.1.3
@@ -405,7 +404,7 @@ Ogni nodo è una riga con questo formato, pensato per essere estratto automatica
 
 Nota: con F4.2 non si forma un ciclo, perché F4 dipende da A3.4 e non da A2.4 o A2.5.
 
-**Percorso minimo verso la programmazione** (per il primo biennio):
+**Percorso minimo verso la programmazione** (argomenti di livello 1):
 A1.1.1 → A1.2.1 → A1.2.2 → A4.1.1 (2ⁿ configurazioni) · A2.1.1 → A2.1.4 → A2.1.5 · A3.1.1 → A3.1.3 · A1.3.1 (quoziente e resto). Bastano questi nodi per affrontare B2 (binario) ed E3 (strutture di controllo).
 
 **Statistiche v1.0:** 11 rami, 45 sotto-rami, 218 nodi foglia. Il controllo automatico ha dato questi esiti: tutti i prerequisiti interni esistono, il grafo interno è aciclico, 4 radici, 6 archi entranti da altre aree.

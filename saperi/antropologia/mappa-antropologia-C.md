@@ -15,10 +15,20 @@
 - **C1.7** Casta in India: norme e vite reali · [2–3] · ⟵ C1.2 · ⟶ con:E3.6, fil:G2.8, san:I2.3, san:Q1.1 · ▸ teoria
 - **C1.8** Popoli indigeni oggi: diritti, terra, voce · [1–2] · ⟵ A3.2 · ⟶ con:R1.4, fil:J2.2, lin:S5.4 · ▸ teoria
 - **C1.9** Terra: proprietà, uso, appartenenza · [2] · ⟵ C1.8 · ⟶ fil:J2.2 · ▸ teoria
+- **C1.10** Nomadi, pastori, contadini · [1–2] · ⟵ C1.4 · ▸ teoria
+- **C1.11** Etnia: un concetto da usare con cautela · [2] · ⟵ C1.4 · ▸ teoria
+- **C1.12** Antropologia politica: potere e resistenza · [2–3] · ⟵ C1.5 · ▸ teoria
+- **C1.13** Migranti e confini visti da vicino · [2] · ⟵ C1.8 · ⟶ soc:B3.1 · ▸ teoria
+- **C1.14** Famiglie nel mondo contemporaneo · [2] · ⟵ C1.2 · ▸ teoria
+- **C1.15** Vecchiaia e infanzia nelle culture · [2] · ⟵ C1.2 · ▸ teoria
 
 ## C2 Corpi e cose
-- **C2.1** Tecniche del corpo: camminare, sedersi, respirare si impara · [1–2] · ⟵ A1.2 · ⟶ con:B6.1, con:L7.9, con:W5.9, psi:A4.6 · ▸ teoria
+- **C2.1** Tecniche del corpo: camminare, sedersi, respirare si impara · [1–2] · ⟵ A1.2 · ⟶ con:B6.1, con:L7.9, psi:A4.6 · ▸ teoria
 - **C2.2** Vestire, tatuare, ornare · [1] · ⟵ A1.1 · ▸ teoria
 - **C2.3** Cultura materiale: leggere un oggetto · [1–2] · ⟵ C2.2 · ⟶ cla:V3.10 · ▸ teoria
 - **C2.4** Oggetti nei musei: da dove vengono · [2] · ⟵ C2.3, A3.2 · ⟶ con:S6.10, fil:U1.11 · ▸ teoria
 - **C2.5** Antropologia di Internet e delle piattaforme · [2–3] · ⟵ A2.2 · ⟶ inf:S9.2 · ▸ teoria
+- **C2.6** Cucina e identità · [1–2] · ⟵ B1.8 · ▸ teoria
+- **C2.7** Antropologia della casa · [1–2] · ⟵ C2.3 · ▸ teoria
+- **C2.8** Antropologia dell'ambiente e saperi locali · [2–3] · ⟵ C1.9 · ▸ teoria
+- **C2.9** Antropologia della scienza e del laboratorio · [3] · ⟵ A2.9 · ▸ teoria

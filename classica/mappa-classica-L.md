@@ -7,7 +7,7 @@
 ---
 
 ## L1 Metrica
-- **L1.1** Una metrica fatta di durate · [1–2] · ⟵ B2.3 · ⇄ lin:E3.4 · ▸ metodo
+- **L1.1** Una metrica fatta di durate · [1–2] · ⟵ B2.3 · ⟶ lin:E3.4 · ▸ metodo
 - **L1.2** Sillabe aperte e chiuse, elisione, iato · [1–2] · ⟵ L1.1 · ▸ metodo
 - **L1.3** Esametro · [1–2] · ⟵ L1.2 · ▸ metodo
 - **L1.4** Distico elegiaco · [1–2] · ⟵ L1.3 · ▸ metodo
@@ -15,7 +15,7 @@
 - **L1.6** Strofe saffica e alcaica · [2] · ⟵ L1.5 · ▸ metodo
 - **L1.7** Metri corali: strofe, antistrofe, epodo · [3] · ⟵ L1.6 · ▸ metodo
 - **L1.8** Leggere ad alta voce: ritmo e accento · [1–2] · ⟵ L1.3 · ⇄ lin:E3.7 · ▸ metodo
-- **L1.9** Metrica barbara: gli antichi in italiano · [2] · ⟵ L1.6 · ⇄ lin:M4.7 · ▸ metodo
+- **L1.9** Metrica barbara: gli antichi in italiano · [2] · ⟵ L1.6 · ▸ metodo
 - **L1.10** Clausole e prosa ritmica · [3] · ⟵ L1.2 · ▸ metodo
 
 ## L2 Figure e stile
@@ -35,4 +35,3 @@
 - **L3.6** Cicerone: l'oratore e il sapere · [2] · ⟵ L3.4 · ▸ teoria
 - **L3.7** Quintiliano: educare chi parla · [2] · ⟵ L3.6 · ▸ teoria
 - **L3.8** Retorica e verità: la critica di Platone · [2] · ⟵ L3.3 · ⇄ fil:B1.9 · ▸ teoria
-- **L3.9** Smontare un discorso antico: laboratorio · [2] · ⟵ L3.4 · ⇄ log:B1.3, lin:M3.3 · ▸ teoria

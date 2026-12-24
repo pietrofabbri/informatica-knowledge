@@ -10,7 +10,7 @@
 - **B1.1** Riflettere sulla lingua prima della linguistica · [1–2] · ⟵ A1.1 · ▸ storia
 - **B1.2** Pāṇini: una grammatica fatta di regole · [2–3] · ⟵ B1.1 · ≈ log:T4.6, con:C1.8 · ▸ storia
 - **B1.3** La lingua del rito: Veda, recitazione e fonetica indiana · [3] · ⟵ B1.2 · ⇄ con:C1.1, con:C1.5 · ▸ storia
-- **B1.4** Cratilo: i nomi sono per natura o per convenzione? · [2] · ⟵ B1.1, A3.3 · ▸ storia
+- **B1.4** Cratilo: i nomi sono per natura o per convenzione? · [2] · ⟵ B1.1, A3.3 · ⟶ fil:B2.9, san:H2.7 · ▸ storia
 - **B1.5** Aristotele e gli Stoici: parti del discorso, significato · [2–3] · ⟵ B1.4, I1.1 · ⇄ log:E1.1 · ▸ storia
 - **B1.6** I grammatici alessandrini e Dionisio Trace · [2] · ⟵ B1.4 · ▸ storia
 - **B1.7** Varrone, Donato, Prisciano: la grammatica latina · [2] · ⟵ B1.6 · ▸ storia
@@ -35,7 +35,7 @@
 - **B2.12** Ascoli e la linguistica italiana dell'Ottocento · [2–3] · ⟵ B2.10 · ▸ storia
 
 ## B3 Strutturalismi
-- **B3.1** Saussure e il Corso di linguistica generale · [2] · ⟵ B2.11 · ▸ storia
+- **B3.1** Saussure e il Corso di linguistica generale · [2] · ⟵ B2.11 · ⟶ fil:F3.4 · ▸ storia
 - **B3.2** Relazioni sintagmatiche e associative · [2] · ⟵ B3.1 · ▸ storia
 - **B3.3** Circolo di Praga: Trubeckoj, Jakobson · [2–3] · ⟵ B3.1 · ▸ storia
 - **B3.4** Hjelmslev e la glossematica · [4] · ⟵ B3.1 · ▸ storia

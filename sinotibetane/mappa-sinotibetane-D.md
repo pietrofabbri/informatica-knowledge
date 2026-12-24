@@ -14,7 +14,7 @@
 - **D1.5** Caratteri con una parte che suggerisce il suono: la maggioranza · [1–2] · ⟵ D1.4 · ▸ teoria
 - **D1.6** Quanto aiuta davvero la parte fonetica? · [2] · ⟵ D1.5 · ▸ teoria
 - **D1.7** Prestiti di suono: caratteri riusati per altre parole · [2] · ⟵ D1.5 · ▸ teoria
-- **D1.8** Il mito del "disegno di idee" · [1–2] · ⟵ D1.5 · ⇄ lin:W4.5 · ▸ teoria
+- **D1.8** Il mito del "disegno di idee" · [1–2] · ⟵ D1.5 · ▸ teoria
 - **D1.9** Le sei categorie di Xu Shen · [2–3] · ⟵ D1.7 · ▸ teoria
 
 ## D2 Imparare i caratteri
@@ -23,5 +23,5 @@
 - **D2.3** Scrivere a mano aiuta a leggere? · [1–2] · ⟵ D1.1 · ▸ metodo · ⚖ discussa
 - **D2.4** Digitare in pinyin fa dimenticare i caratteri? · [2] · ⟵ D2.3 · ▸ metodo · ⚖ discussa
 - **D2.5** Storielle per ricordare: utili, ma non sono etimologie · [1] · ⟵ D2.2 · ⇄ lin:J4.2 · ▸ metodo
-- **D2.6** Leggere cinese e leggere alfabeti: cervelli diversi? · [2–3] · ⟵ D2.1 · ⇄ lin:F4.1 · ▸ metodo · ⚖ discussa
+- **D2.6** Leggere cinese e leggere alfabeti: cervelli diversi? · [2–3] · ⟵ D2.1 · ▸ metodo · ⚖ discussa
 - **D2.7** Dislessia in cinese · [2–3] · ⟵ D2.6 · ⇄ lin:R5.2, psi:R3.2 · ▸ metodo

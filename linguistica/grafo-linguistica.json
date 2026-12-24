@@ -2,7 +2,7 @@
  "mappa": "linguistica",
  "nome": "Linguistica",
  "codice": "lin",
- "versione": "0.1.2",
+ "versione": "0.2.0",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -51,11 +51,11 @@
    }
   },
   {
-   "nome": "Applicazioni e scuola",
+   "nome": "Applicazioni e incroci",
    "aree": {
     "U": "Lingua e computer",
     "V": "Applicata",
-    "W": "Didattica"
+    "W": "Incroci e questioni aperte"
    }
   }
  ],
@@ -149,15 +149,13 @@
   "U2": "Quantità",
   "U3": "Trattare la lingua con il computer",
   "U4": "Modelli linguistici",
-  "V1": "Imparare e insegnare lingue",
+  "V1": "Imparare una lingua: che cosa si sa",
   "V2": "Tradurre",
   "V3": "Lingua chiara e professioni",
   "V4": "Lingua e legge",
   "V5": "Altre applicazioni",
-  "W1": "Insegnare la lingua a scuola",
-  "W2": "Laboratori",
-  "W3": "Percorsi tra discipline",
-  "W4": "Studio e lavoro"
+  "W3": "Incroci con altri saperi",
+  "W4": "Fonti e domande aperte"
  },
  "nodi": [
   {
@@ -204,7 +202,9 @@
    "vicini": [],
    "tipo": "metodo",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "fil:N4.7"
+   ]
   },
   {
    "id": "A1.3",
@@ -251,12 +251,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "psi:J2.5"
-   ],
+   "vicini": [],
    "tipo": "metodo",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "psi:J2.5"
+   ]
   },
   {
    "id": "A1.5",
@@ -346,7 +346,7 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "log:W4.12",
+    "ped:H2.9",
     "psi:A1.7"
    ],
    "tipo": "metodo",
@@ -760,7 +760,9 @@
    ],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "fil:E2.8"
+   ]
   },
   {
    "id": "A3.3",
@@ -964,8 +966,7 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "log:S2.1",
-    "log:S2.2"
+    "log:S2.1"
    ],
    "tipo": "teoria",
    "prove": "",
@@ -1694,7 +1695,10 @@
    "vicini": [],
    "tipo": "storia",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "fil:B2.9",
+    "san:H2.7"
+   ]
   },
   {
    "id": "B1.5",
@@ -2206,7 +2210,9 @@
    "vicini": [],
    "tipo": "storia",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "fil:F3.4"
+   ]
   },
   {
    "id": "B3.2",
@@ -3480,12 +3486,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:P5.5"
-   ],
+   "vicini": [],
    "tipo": "metodo",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "inf:P5.5"
+   ]
   },
   {
    "id": "C3.8",
@@ -3577,7 +3583,7 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "log:W4.2"
+    "ped:U2.4"
    ],
    "tipo": "metodo",
    "prove": "",
@@ -3719,7 +3725,9 @@
    "vicini": [],
    "tipo": "metodo",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "sin:B2.3"
+   ]
   },
   {
    "id": "C4.8",
@@ -3810,12 +3818,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:P1.2"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "inf:P1.2"
+   ]
   },
   {
    "id": "D1.4",
@@ -3858,12 +3866,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:P1.2"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "inf:P1.2"
+   ]
   },
   {
    "id": "D1.6",
@@ -4142,12 +4150,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:P9.1"
-   ],
+   "vicini": [],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "inf:P9.1"
+   ]
   },
   {
    "id": "D3.2",
@@ -4570,12 +4578,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:P1.2"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "inf:P1.2"
+   ]
   },
   {
    "id": "E1.2",
@@ -5511,12 +5519,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:P3.1"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "inf:P3.1"
+   ]
   },
   {
    "id": "F1.3",
@@ -5559,12 +5567,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:G4.6"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:G4.6"
+   ]
   },
   {
    "id": "F1.5",
@@ -5659,12 +5667,13 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "con:C1.5",
-    "con:I2.4"
+    "con:C1.5"
    ],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:I2.4"
+   ]
   },
   {
    "id": "F1.9",
@@ -5684,12 +5693,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:P3.2"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "inf:P3.2"
+   ]
   },
   {
    "id": "F1.10",
@@ -6002,12 +6011,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "psi:J3.1"
-   ],
+   "vicini": [],
    "tipo": "pratica",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "psi:J3.1"
+   ]
   },
   {
    "id": "F3.2",
@@ -6119,12 +6128,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:P3.2"
-   ],
+   "vicini": [],
    "tipo": "pratica",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "inf:P3.2"
+   ]
   },
   {
    "id": "F3.7",
@@ -6222,7 +6231,10 @@
    "vicini": [],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "ped:S1.1",
+    "sin:D2.6"
+   ]
   },
   {
    "id": "F4.2",
@@ -6471,18 +6483,19 @@
    ],
    "profondita": 8,
    "corrisponde": [
-    "con:W1.6",
-    "con:W5.4"
+    "ped:V2.7",
+    "ped:S1.3"
    ],
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "con:B5.3",
-    "con:P1.5"
+    "con:B5.3"
    ],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:P1.5"
+   ]
   },
   {
    "id": "F4.11",
@@ -7169,7 +7182,9 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "sin:H1.2"
+   ]
   },
   {
    "id": "H1.2",
@@ -7261,12 +7276,13 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "inf:P3.6",
     "log:S1.4"
    ],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "inf:P3.6"
+   ]
   },
   {
    "id": "H1.6",
@@ -8038,12 +8054,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:P6.1"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "inf:P6.1"
+   ]
   },
   {
    "id": "I1.2",
@@ -8163,7 +8179,9 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "san:H1.5"
+   ]
   },
   {
    "id": "I1.7",
@@ -8209,7 +8227,10 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "sin:G3.4",
+    "sin:K2.3"
+   ]
   },
   {
    "id": "I1.9",
@@ -8306,12 +8327,12 @@
    ],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:P6.3"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "inf:P6.3"
+   ]
   },
   {
    "id": "I2.4",
@@ -8331,13 +8352,13 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:P2.4",
-    "inf:P6.4"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "inf:P2.4",
+    "inf:P6.4"
+   ]
   },
   {
    "id": "I2.5",
@@ -8619,12 +8640,13 @@
    "agganci": [],
    "vicini": [
     "log:P1.3",
-    "log:P1.4",
-    "psi:I2.4"
+    "log:P1.4"
    ],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "psi:I2.4"
+   ]
   },
   {
    "id": "I3.7",
@@ -8671,9 +8693,7 @@
    ],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "log:C1.2"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
    "sostiene": []
@@ -8820,7 +8840,9 @@
    ],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "cla:H4.3"
+   ]
   },
   {
    "id": "I4.5",
@@ -9316,12 +9338,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "psi:J1.4"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "psi:J1.4"
+   ]
   },
   {
    "id": "J1.3",
@@ -9341,12 +9363,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:P8.7"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "inf:P8.7"
+   ]
   },
   {
    "id": "J1.4",
@@ -9536,7 +9558,9 @@
    ],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "fil:N1.4"
+   ]
   },
   {
    "id": "J1.12",
@@ -9717,7 +9741,9 @@
    ],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "fil:K2.5"
+   ]
   },
   {
    "id": "J2.5",
@@ -9738,12 +9764,13 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "log:B4.10",
-    "inf:P6.6"
+    "log:B4.10"
    ],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "inf:P6.6"
+   ]
   },
   {
    "id": "J2.6",
@@ -9766,7 +9793,9 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "cla:I1.6"
+   ]
   },
   {
    "id": "J2.7",
@@ -9883,7 +9912,9 @@
    "vicini": [],
    "tipo": "pratica",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "sin:A3.2"
+   ]
   },
   {
    "id": "J3.3",
@@ -9905,12 +9936,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:P6.7"
-   ],
+   "vicini": [],
    "tipo": "pratica",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "inf:P6.7"
+   ]
   },
   {
    "id": "J3.4",
@@ -10077,7 +10108,11 @@
    "vicini": [],
    "tipo": "storia",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "cla:R3.6",
+    "san:H2.2",
+    "san:N3.1"
+   ]
   },
   {
    "id": "J4.3",
@@ -10100,7 +10135,10 @@
    "vicini": [],
    "tipo": "storia",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "cla:P3.7",
+    "sin:P1.4"
+   ]
   },
   {
    "id": "J4.4",
@@ -10218,12 +10256,13 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "con:A1.3",
-    "con:S1.4"
+    "con:A1.3"
    ],
    "tipo": "storia",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:S1.4"
+   ]
   },
   {
    "id": "J4.9",
@@ -10530,7 +10569,9 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "fil:N1.1"
+   ]
   },
   {
    "id": "K1.2",
@@ -10860,8 +10901,7 @@
    "agganci": [],
    "vicini": [
     "log:O2.1",
-    "log:A5.9",
-    "log:O4.1"
+    "log:A5.9"
    ],
    "tipo": "teoria",
    "prove": "",
@@ -11320,7 +11360,6 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "log:B4.12",
     "log:M6.2"
    ],
    "tipo": "teoria",
@@ -11840,9 +11879,7 @@
    ],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "log:A1.2"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
    "sostiene": []
@@ -11943,9 +11980,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "log:C2.2"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
    "sostiene": []
@@ -12346,12 +12381,13 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "log:D1.5",
-    "inf:P6.8"
+    "log:D1.5"
    ],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "inf:P6.8"
+   ]
   },
   {
    "id": "L4.2",
@@ -12470,9 +12506,7 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "log:C1.5",
-    "log:C2.4",
-    "log:C2.1"
+    "log:C2.4"
    ],
    "tipo": "teoria",
    "prove": "",
@@ -12522,12 +12556,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:P1.6"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "inf:P1.6"
+   ]
   },
   {
    "id": "M1.2",
@@ -12570,12 +12604,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "psi:J1.6"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "psi:J1.6"
+   ]
   },
   {
    "id": "M1.4",
@@ -12671,7 +12705,9 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "cla:J3.4"
+   ]
   },
   {
    "id": "M1.8",
@@ -12715,12 +12751,13 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "inf:P8.4",
-    "inf:P8.5"
+    "inf:P8.4"
    ],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "inf:P8.5"
+   ]
   },
   {
    "id": "M1.10",
@@ -13118,12 +13155,13 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "inf:P8.6",
     "inf:P9.4"
    ],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "inf:P8.6"
+   ]
   },
   {
    "id": "M2.12",
@@ -13143,7 +13181,7 @@
    "corrisponde": [
     "log:B5.5",
     "con:B4.6",
-    "con:W2.5"
+    "ped:S1.8"
    ],
    "richiede": [],
    "agganci": [],
@@ -13176,12 +13214,12 @@
    ],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "psi:A4.9"
-   ],
+   "vicini": [],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "psi:A4.9"
+   ]
   },
   {
    "id": "M3.2",
@@ -13229,7 +13267,10 @@
    ],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "cla:P3.2",
+    "sin:U1.6"
+   ]
   },
   {
    "id": "M3.4",
@@ -13428,7 +13469,9 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "san:K4.1"
+   ]
   },
   {
    "id": "M4.3",
@@ -13549,7 +13592,10 @@
    ],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "cla:L1.9",
+    "sin:M1.4"
+   ]
   },
   {
    "id": "M4.8",
@@ -13602,7 +13648,6 @@
    "vicini": [
     "con:D5.1",
     "con:Q3.1",
-    "con:P3.4",
     "con:D2.9",
     "con:D3.6",
     "con:D4.9",
@@ -13614,7 +13659,9 @@
    ],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:P3.4"
+   ]
   },
   {
    "id": "M4.10",
@@ -13689,8 +13736,7 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "psi:S4.10",
-    "psi:W4.5"
+    "psi:S4.10"
    ],
    "tipo": "teoria",
    "prove": "",
@@ -13771,7 +13817,10 @@
    ],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "cla:N2.4",
+    "san:K2.8"
+   ]
   },
   {
    "id": "N1.1",
@@ -13842,7 +13891,10 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "cla:K3.2",
+    "sin:J2.5"
+   ]
   },
   {
    "id": "N1.4",
@@ -14383,7 +14435,9 @@
    "vicini": [],
    "tipo": "storia",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "cla:K3.1"
+   ]
   },
   {
    "id": "N3.2",
@@ -14485,7 +14539,9 @@
    "vicini": [],
    "tipo": "storia",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "cla:E4.4"
+   ]
   },
   {
    "id": "N3.5",
@@ -14903,7 +14959,9 @@
    "vicini": [],
    "tipo": "descrizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "cla:K2.1"
+   ]
   },
   {
    "id": "O2.2",
@@ -15134,12 +15192,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:G4.6"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:G4.6"
+   ]
   },
   {
    "id": "O2.11",
@@ -16291,12 +16349,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "psi:J1.11"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "discussa",
-   "sostiene": [],
+   "sostiene": [
+    "psi:J1.11"
+   ],
    "fonti": [
     {
      "autore": "Kay",
@@ -17231,12 +17289,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "psi:R3.8"
-   ],
+   "vicini": [],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "psi:R3.8"
+   ]
   },
   {
    "id": "Q3.8",
@@ -17539,7 +17597,9 @@
    "vicini": [],
    "tipo": "descrizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "sin:U1.2"
+   ]
   },
   {
    "id": "Q4.13",
@@ -17930,12 +17990,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "psi:J1.13"
-   ],
+   "vicini": [],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "psi:J1.13"
+   ]
   },
   {
    "id": "R1.13",
@@ -18540,12 +18600,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "psi:J1.13"
-   ],
+   "vicini": [],
    "tipo": "ricerca",
    "prove": "smentita in parte",
-   "sostiene": [],
+   "sostiene": [
+    "psi:J1.13"
+   ],
    "fonti": [
     {
      "autore": "Byers-Heinlein",
@@ -19064,7 +19124,9 @@
    "vicini": [],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "sin:H2.3"
+   ]
   },
   {
    "id": "S1.9",
@@ -19858,12 +19920,12 @@
    ],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:A3.2"
-   ],
+   "vicini": [],
    "tipo": "ricerca",
    "prove": "discussa",
-   "sostiene": [],
+   "sostiene": [
+    "con:A3.2"
+   ],
    "fonti": [
     {
      "autore": "Regier",
@@ -20153,12 +20215,12 @@
    ],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:G3.8"
-   ],
+   "vicini": [],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:G3.8"
+   ]
   },
   {
    "id": "T2.1",
@@ -20678,14 +20740,15 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "con:O1.5",
-    "con:N2.8",
     "con:P1.5",
     "con:N1.3"
    ],
    "tipo": "tradizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:N2.8",
+    "con:O1.5"
+   ]
   },
   {
    "id": "T4.9",
@@ -21041,10 +21104,9 @@
    "agganci": [],
    "vicini": [
     "log:A4.7",
-    "log:W4.2",
+    "ped:U2.4",
     "log:B8.4",
-    "log:E3.8",
-    "log:A2.5"
+    "log:E3.8"
    ],
    "tipo": "teoria",
    "prove": "",
@@ -21812,7 +21874,9 @@
    "vicini": [],
    "tipo": "pratica",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "ped:N2.3"
+   ]
   },
   {
    "id": "V1.2",
@@ -22020,52 +22084,6 @@
    "sostiene": []
   },
   {
-   "id": "V1.9",
-   "area": "V",
-   "titolo": "Certificazioni e prove di lingua",
-   "liv_min": 2,
-   "liv_max": 2,
-   "prereq": [
-    "V1.8"
-   ],
-   "sblocca": [],
-   "file": "mappa-linguistica-V.md",
-   "prereq_espansi": [
-    "V1.8"
-   ],
-   "profondita": 6,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "V1.10",
-   "area": "V",
-   "titolo": "CLIL: insegnare una materia in lingua straniera",
-   "liv_min": 2,
-   "liv_max": 2,
-   "prereq": [
-    "V1.7"
-   ],
-   "sblocca": [],
-   "file": "mappa-linguistica-V.md",
-   "prereq_espansi": [
-    "V1.7"
-   ],
-   "profondita": 7,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
    "id": "V1.11",
    "area": "V",
    "titolo": "Intercomprensione tra lingue parenti",
@@ -22155,9 +22173,7 @@
     "V1.1"
    ],
    "profondita": 5,
-   "corrisponde": [
-    "con:W5.5"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
    "vicini": [],
@@ -22234,7 +22250,9 @@
    "vicini": [],
    "tipo": "pratica",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "sin:L2.4"
+   ]
   },
   {
    "id": "V2.3",
@@ -22510,12 +22528,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:P8.7"
-   ],
+   "vicini": [],
    "tipo": "pratica",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "inf:P8.7"
+   ]
   },
   {
    "id": "V3.2",
@@ -22851,7 +22869,9 @@
    "vicini": [],
    "tipo": "pratica",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "ped:L1.11"
+   ]
   },
   {
    "id": "V5.3",
@@ -22950,581 +22970,6 @@
    "sostiene": []
   },
   {
-   "id": "W1.1",
-   "area": "W",
-   "titolo": "Riflettere sulla lingua: dall'uso alla regola",
-   "liv_min": 1,
-   "liv_max": 1,
-   "prereq": [
-    "A1.6"
-   ],
-   "sblocca": [],
-   "file": "mappa-linguistica-W.md",
-   "prereq_espansi": [
-    "A1.6"
-   ],
-   "profondita": 2,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W1.2",
-   "area": "W",
-   "titolo": "Grammatica valenziale in classe",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "W1.1",
-    "I1.4"
-   ],
-   "sblocca": [],
-   "file": "mappa-linguistica-W.md",
-   "prereq_espansi": [
-    "I1.4",
-    "W1.1"
-   ],
-   "profondita": 7,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W1.3",
-   "area": "W",
-   "titolo": "Educazione linguistica democratica: le Dieci tesi",
-   "liv_min": 2,
-   "liv_max": 2,
-   "prereq": [
-    "W1.1",
-    "B4.10"
-   ],
-   "sblocca": [],
-   "file": "mappa-linguistica-W.md",
-   "prereq_espansi": [
-    "B4.10",
-    "W1.1"
-   ],
-   "profondita": 14,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W1.4",
-   "area": "W",
-   "titolo": "Leggere e capire in tutte le materie",
-   "liv_min": 1,
-   "liv_max": 1,
-   "prereq": [
-    "F4.8"
-   ],
-   "sblocca": [],
-   "file": "mappa-linguistica-W.md",
-   "prereq_espansi": [
-    "F4.8"
-   ],
-   "profondita": 8,
-   "corrisponde": [
-    "psi:J3.3"
-   ],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W1.5",
-   "area": "W",
-   "titolo": "Insegnare a scrivere",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "M1.8"
-   ],
-   "sblocca": [],
-   "file": "mappa-linguistica-W.md",
-   "prereq_espansi": [
-    "M1.8"
-   ],
-   "profondita": 10,
-   "corrisponde": [
-    "psi:J3.5"
-   ],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W1.6",
-   "area": "W",
-   "titolo": "Parlare e ascoltare in classe",
-   "liv_min": 1,
-   "liv_max": 1,
-   "prereq": [
-    "M2.12"
-   ],
-   "sblocca": [],
-   "file": "mappa-linguistica-W.md",
-   "prereq_espansi": [
-    "M2.12"
-   ],
-   "profondita": 11,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W1.7",
-   "area": "W",
-   "titolo": "Plurilinguismo in classe: le lingue degli alunni come risorsa",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "S4.5"
-   ],
-   "sblocca": [],
-   "file": "mappa-linguistica-W.md",
-   "prereq_espansi": [
-    "S4.5"
-   ],
-   "profondita": 8,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W1.8",
-   "area": "W",
-   "titolo": "Valutare testi con criteri condivisi",
-   "liv_min": 2,
-   "liv_max": 2,
-   "prereq": [
-    "W1.5"
-   ],
-   "sblocca": [],
-   "file": "mappa-linguistica-W.md",
-   "prereq_espansi": [
-    "W1.5"
-   ],
-   "profondita": 11,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W2.1",
-   "area": "W",
-   "titolo": "Problemi delle olimpiadi di linguistica",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "C4.6"
-   ],
-   "sblocca": [],
-   "file": "mappa-linguistica-W.md",
-   "prereq_espansi": [
-    "C4.6"
-   ],
-   "profondita": 5,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W2.2",
-   "area": "W",
-   "titolo": "Piccola inchiesta dialettale in famiglia",
-   "liv_min": 1,
-   "liv_max": 1,
-   "prereq": [
-    "Q4.12"
-   ],
-   "sblocca": [],
-   "file": "mappa-linguistica-W.md",
-   "prereq_espansi": [
-    "Q4.12"
-   ],
-   "profondita": 8,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W2.3",
-   "area": "W",
-   "titolo": "Mappa delle scritte del quartiere",
-   "liv_min": 1,
-   "liv_max": 1,
-   "prereq": [
-    "S4.7"
-   ],
-   "sblocca": [],
-   "file": "mappa-linguistica-W.md",
-   "prereq_espansi": [
-    "S4.7"
-   ],
-   "profondita": 8,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W2.4",
-   "area": "W",
-   "titolo": "Costruire un corpus di classe",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "C2.3"
-   ],
-   "sblocca": [],
-   "file": "mappa-linguistica-W.md",
-   "prereq_espansi": [
-    "C2.3"
-   ],
-   "profondita": 5,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "inf:P4.2"
-   ],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W2.5",
-   "area": "W",
-   "titolo": "Guardare la propria voce",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "D1.2"
-   ],
-   "sblocca": [],
-   "file": "mappa-linguistica-W.md",
-   "prereq_espansi": [
-    "D1.2"
-   ],
-   "profondita": 4,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W2.6",
-   "area": "W",
-   "titolo": "Decifrare un alfabeto inventato",
-   "liv_min": 1,
-   "liv_max": 1,
-   "prereq": [
-    "C4.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-linguistica-W.md",
-   "prereq_espansi": [
-    "C4.1"
-   ],
-   "profondita": 3,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W2.7",
-   "area": "W",
-   "titolo": "Smontare titoli e pubblicità",
-   "liv_min": 1,
-   "liv_max": 1,
-   "prereq": [
-    "M3.4"
-   ],
-   "sblocca": [],
-   "file": "mappa-linguistica-W.md",
-   "prereq_espansi": [
-    "M3.4"
-   ],
-   "profondita": 12,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "log:B1.1"
-   ],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W2.8",
-   "area": "W",
-   "titolo": "Confrontare una traduzione umana e una automatica",
-   "liv_min": 2,
-   "liv_max": 2,
-   "prereq": [
-    "V2.9"
-   ],
-   "sblocca": [],
-   "file": "mappa-linguistica-W.md",
-   "prereq_espansi": [
-    "V2.9"
-   ],
-   "profondita": 8,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W2.9",
-   "area": "W",
-   "titolo": "Giochi di parole, cruciverba, metagrammi",
-   "liv_min": 1,
-   "liv_max": 1,
-   "prereq": [
-    "H3.10"
-   ],
-   "sblocca": [],
-   "file": "mappa-linguistica-W.md",
-   "prereq_espansi": [
-    "H3.10"
-   ],
-   "profondita": 9,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W2.10",
-   "area": "W",
-   "titolo": "Definire una parola: gara di dizionari",
-   "liv_min": 1,
-   "liv_max": 1,
-   "prereq": [
-    "J3.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-linguistica-W.md",
-   "prereq_espansi": [
-    "J3.1"
-   ],
-   "profondita": 5,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W2.11",
-   "area": "W",
-   "titolo": "Mettere alla prova un modello linguistico",
-   "liv_min": 2,
-   "liv_max": 2,
-   "prereq": [
-    "U4.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-linguistica-W.md",
-   "prereq_espansi": [
-    "U4.1"
-   ],
-   "profondita": 8,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W3.1",
-   "area": "W",
-   "titolo": "Lingua e logica",
-   "liv_min": 2,
-   "liv_max": 2,
-   "prereq": [
-    "K3.2"
-   ],
-   "sblocca": [],
-   "file": "mappa-linguistica-W.md",
-   "prereq_espansi": [
-    "K3.2"
-   ],
-   "profondita": 7,
-   "corrisponde": [
-    "log:W4.12"
-   ],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "log:W4.2"
-   ],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W3.2",
-   "area": "W",
-   "titolo": "Lingua e informatica",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "U3.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-linguistica-W.md",
-   "prereq_espansi": [
-    "U3.1"
-   ],
-   "profondita": 4,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "inf:P1.8"
-   ],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W3.3",
-   "area": "W",
-   "titolo": "Lingua e psicologia",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "R1.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-linguistica-W.md",
-   "prereq_espansi": [
-    "R1.1"
-   ],
-   "profondita": 7,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "psi:J1.1"
-   ],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W3.4",
-   "area": "W",
-   "titolo": "Lingua e pratiche contemplative",
-   "liv_min": 2,
-   "liv_max": 2,
-   "prereq": [
-    "T5.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-linguistica-W.md",
-   "prereq_espansi": [
-    "T5.1"
-   ],
-   "profondita": 7,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "con:A7.8",
-    "con:W2.8"
-   ],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W3.5",
-   "area": "W",
-   "titolo": "Lingua e storia",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "N3.3"
-   ],
-   "sblocca": [],
-   "file": "mappa-linguistica-W.md",
-   "prereq_espansi": [
-    "N3.3"
-   ],
-   "profondita": 5,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
    "id": "W3.6",
    "area": "W",
    "titolo": "Lingua e musica",
@@ -23596,52 +23041,6 @@
    "sostiene": []
   },
   {
-   "id": "W4.1",
-   "area": "W",
-   "titolo": "Studiare linguistica in Italia",
-   "liv_min": 2,
-   "liv_max": 2,
-   "prereq": [
-    "A1.7"
-   ],
-   "sblocca": [],
-   "file": "mappa-linguistica-W.md",
-   "prereq_espansi": [
-    "A1.7"
-   ],
-   "profondita": 3,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W4.2",
-   "area": "W",
-   "titolo": "Mestieri: traduttore, lessicografo, logopedista, insegnante, analista di dati linguistici",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "A1.7"
-   ],
-   "sblocca": [],
-   "file": "mappa-linguistica-W.md",
-   "prereq_espansi": [
-    "A1.7"
-   ],
-   "profondita": 3,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
    "id": "W4.3",
    "area": "W",
    "titolo": "Trovare e valutare fonti su una lingua",
@@ -23660,7 +23059,7 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "inf:W1.1"
+    "inf:E1.10"
    ],
    "tipo": "pratica",
    "prove": "",
@@ -23681,29 +23080,6 @@
     "A1.7"
    ],
    "profondita": 3,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W4.5",
-   "area": "W",
-   "titolo": "Divulgare: smontare un mito linguistico",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "A2.4"
-   ],
-   "sblocca": [],
-   "file": "mappa-linguistica-W.md",
-   "prereq_espansi": [
-    "A2.4"
-   ],
-   "profondita": 4,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],

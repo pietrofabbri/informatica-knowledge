@@ -15,10 +15,10 @@
 - **B1.6** Zenone: moto e molteplicità messi alla prova · [2] · ⟵ B1.5 · ≈ log:S2.11 · ▸ storia
 - **B1.7** Empedocle e Anassagora: molti elementi, una mente · [2] · ⟵ B1.5 · ▸ storia
 - **B1.8** Democrito: atomi e vuoto · [2] · ⟵ B1.7 · ▸ storia
-- **B1.9** Sofisti: linguaggio, potere, convenzione · [1–2] · ⟵ B1.1 · ⇄ lin:B1.4 · ▸ storia
+- **B1.9** Sofisti: linguaggio, potere, convenzione · [1–2] · ⟵ B1.1 · ⟶ ped:C1.5 · ⇄ lin:B1.4 · ▸ storia
 
 ## B2 Socrate e Platone
-- **B2.1** Socrate: sapere di non sapere · [1–2] · ⟵ B1.1 · ≈ con:M1.4 · ⇄ con:V9.8 · ▸ storia
+- **B2.1** Socrate: sapere di non sapere · [1–2] · ⟵ B1.1 · ⟶ con:V9.8 · ≈ con:M1.4 · ▸ storia
 - **B2.2** Il dialogo socratico: domanda, confutazione, cura dell'anima · [1–2] · ⟵ B2.1 · ≈ log:B5.3 · ▸ storia
 - **B2.3** Processo e morte di Socrate · [1–2] · ⟵ B2.1 · ▸ storia
 - **B2.4** Platone: le Idee · [1–2] · ⟵ B2.2 · ▸ storia · ⚖ sondaggio
@@ -26,7 +26,7 @@
 - **B2.6** Conoscere è ricordare? Menone e l'anima · [2] · ⟵ B2.4 · ▸ storia
 - **B2.7** Eros, bellezza, ascesa: il Simposio · [2] · ⟵ B2.4 · ⇄ con:M1.5 · ▸ storia
 - **B2.8** La città giusta: Repubblica · [2] · ⟵ B2.4 · ▸ storia
-- **B2.9** Cratilo e Sofista: nomi, essere, falso · [3] · ⟵ B2.4 · ⇄ lin:B1.4 · ▸ storia
+- **B2.9** Cratilo e Sofista: nomi, essere, falso · [3] · ⟵ B2.4 · ▸ storia
 
 ## B3 Aristotele
 - **B3.1** Sostanza, materia, forma · [2] · ⟵ B2.4 · ▸ storia
@@ -43,9 +43,9 @@
 - **B4.1** Filosofia come cura e modo di vivere · [1–2] · ⟵ B2.2 · ≈ con:M1.1 · ▸ storia
 - **B4.2** Cinici: vivere secondo natura, dire tutto · [2] · ⟵ B4.1 · ≈ con:M1.7 · ▸ storia
 - **B4.3** Epicuro: piacere, paura, morte · [1–2] · ⟵ B4.1 · ≈ con:M1.10 · ▸ storia
-- **B4.4** Stoici: ragione del mondo e assenso · [1–2] · ⟵ B4.1 · ⇄ log:W1.3, lin:B1.5, con:M2.4 · ▸ storia
+- **B4.4** Stoici: ragione del mondo e assenso · [1–2] · ⟵ B4.1 · ⟶ con:M2.4 · ⇄ log:W1.3, lin:B1.5 · ▸ storia
 - **B4.5** Ciò che dipende da noi: Epitteto e Marco Aurelio · [1–2] · ⟵ B4.4 · ≈ con:M2.1, con:M2.3 · ▸ storia
-- **B4.6** Scettici: sospendere il giudizio · [2] · ⟵ B4.1 · ≈ con:M1.8 · ⇄ con:M1.9, con:A3.6 · ▸ storia
+- **B4.6** Scettici: sospendere il giudizio · [2] · ⟵ B4.1 · ⟶ con:M1.9 · ≈ con:M1.8 · ⇄ con:A3.6 · ▸ storia
 - **B4.7** Plotino: l'Uno e il ritorno · [2–3] · ⟵ B2.7 · ≈ con:M3.1 · ⇄ con:M3.2 · ▸ storia
 - **B4.8** Porfirio, Giamblico, Proclo · [3] · ⟵ B4.7 · ≈ con:M3.3, con:M3.4 · ▸ storia
 - **B4.9** Ipazia e la scuola di Alessandria · [1–2] · ⟵ B4.1 · ≈ con:M3.5 · ▸ storia

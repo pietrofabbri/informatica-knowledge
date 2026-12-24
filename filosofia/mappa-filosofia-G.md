@@ -14,7 +14,7 @@
 - **G1.5** Nyāya: ragionare bene, conoscere il mondo · [3] · ⟵ G1.4 · ≈ log:V1.3 · ⇄ log:V1.5, log:V1.4, log:V1.6 · ▸ tradizione
 - **G1.6** Sāṃkhya e Yoga: coscienza e natura · [2–3] · ⟵ G1.2 · ⇄ con:C2.3, con:C2.12, con:C2.2 · ▸ tradizione
 - **G1.7** Bhagavadgītā: agire senza attaccarsi al frutto · [2] · ⟵ G1.3 · ≈ con:C3.1, con:C3.2 · ⇄ con:C3.3 · ▸ tradizione
-- **G1.8** Cārvāka: materialismo e critica · [2] · ⟵ G1.1 · ⇄ con:E3.1 · ▸ tradizione
+- **G1.8** Cārvāka: materialismo e critica · [2] · ⟵ G1.1 · ⟶ con:E3.1 · ▸ tradizione
 - **G1.9** Jaina: molti punti di vista, non violenza · [2] · ⟵ G1.1 · ≈ con:E1.3, log:V3.1 · ⇄ log:V3.2, log:V3.3, con:E1.2 · ▸ tradizione
 
 ## G2 Vedānta e scuole teiste
@@ -25,7 +25,7 @@
 - **G2.5** Bhartṛhari: linguaggio e realtà · [4] · ⟵ G1.1 · ≈ lin:B1.12 · ▸ tradizione
 - **G2.6** Rasa: teoria dell'esperienza estetica · [3] · ⟵ G2.4 · ≈ con:D2.8, lin:M4.14 · ▸ tradizione
 - **G2.7** Aurobindo, Tagore, Radhakrishnan: India moderna · [2–3] · ⟵ G1.2 · ⇄ con:C6.11 · ▸ tradizione
-- **G2.8** Gandhi e Ambedkar: due idee di giustizia · [2] · ⟵ G1.7 · ⇄ con:S5.1, con:E3.6 · ▸ tradizione
+- **G2.8** Gandhi e Ambedkar: due idee di giustizia · [2] · ⟵ G1.7 · ⟶ con:E3.6 · ⇄ con:S5.1 · ▸ tradizione
 - **G2.9** Ramana Maharshi e Krishnamurti: domanda e libertà · [2–3] · ⟵ G1.2 · ≈ con:D6.1, con:D6.13 · ▸ tradizione
 
 ## G3 Filosofia buddhista

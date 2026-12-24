@@ -2,7 +2,7 @@
  "mappa": "tecnica",
  "nome": "Tecnica e vita pratica",
  "codice": "tec",
- "versione": "0.1.0",
+ "versione": "0.2.0",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -49,7 +49,8 @@
     "cla:V4.2",
     "cla:V4.5",
     "inf:R1.7",
-    "inf:U1.3"
+    "inf:U1.3",
+    "ped:U3.7"
    ]
   },
   {
@@ -167,6 +168,144 @@
    "richiede": [
     "mat:A1.7"
    ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.7",
+   "area": "A",
+   "titolo": "Materiali e utensili: tornio, fresa, stampa 3D",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.8",
+   "area": "A",
+   "titolo": "Aerei, treni, navi: come si muovono",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [
+    "fis:A2.12"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.9",
+   "area": "A",
+   "titolo": "Frigorifero e pompa di calore",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [
+    "fis:A3.7"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.10",
+   "area": "A",
+   "titolo": "Motore elettrico e auto elettrica",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.11",
+   "area": "A",
+   "titolo": "Storia delle tecniche: invenzioni anonime",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.12",
+   "area": "A",
+   "titolo": "Tecnologia e società: chi guida chi?",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.11"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
@@ -298,6 +437,98 @@
    ]
   },
   {
+   "id": "A2.6",
+   "area": "A",
+   "titolo": "Ponti",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.7",
+   "area": "A",
+   "titolo": "Costruire contro i terremoti",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [
+    "geo:A1.6"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.8",
+   "area": "A",
+   "titolo": "Casa che consuma poco: isolamento, sole, aria",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [
+    "fis:A3.4"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.9",
+   "area": "A",
+   "titolo": "Domotica e impianti di casa",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A2.4"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "A3.1",
    "area": "A",
    "titolo": "Prima della carta: argilla, papiro, pergamena, foglie di palma",
@@ -368,7 +599,8 @@
    "tipo": "pratica",
    "prove": "",
    "sostiene": [
-    "cla:W1.1"
+    "cla:W1.1",
+    "ped:K1.1"
    ]
   },
   {
@@ -444,6 +676,102 @@
    "sostiene": [
     "cla:V1.9"
    ]
+  },
+  {
+   "id": "A3.7",
+   "area": "A",
+   "titolo": "Tipografia: caratteri, pagina, leggibilità",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A3.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "art:B3.9"
+   ]
+  },
+  {
+   "id": "A3.8",
+   "area": "A",
+   "titolo": "Biblioteche, archivi, cataloghi",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A3.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.9",
+   "area": "A",
+   "titolo": "Tintura naturale e tessuti",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A3.6"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [
+    "chi:C1.5"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.10",
+   "area": "A",
+   "titolo": "Legare un libro",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A3.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B1.1",
@@ -572,6 +900,192 @@
    ]
   },
   {
+   "id": "B1.6",
+   "area": "B",
+   "titolo": "Seminare, trapiantare, potare",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-B.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.7",
+   "area": "B",
+   "titolo": "Parassiti dell'orto e difesa biologica",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-B.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [
+    "bio:C1.7"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.8",
+   "area": "B",
+   "titolo": "Agricoltura biologica, rigenerativa, idroponica",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-B.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.9",
+   "area": "B",
+   "titolo": "Pane e lievito madre",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-B.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [
+    "chi:B2.3"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.10",
+   "area": "B",
+   "titolo": "Legumi, cereali, stagioni: cucinare vegetale",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-B.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.11",
+   "area": "B",
+   "titolo": "Sprecare meno: comprare, conservare, riusare",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-B.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.12",
+   "area": "B",
+   "titolo": "Balcone e piante in vaso",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-B.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.13",
+   "area": "B",
+   "titolo": "Piante spontanee: riconoscere prima di raccogliere",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-tecnica-B.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [
+    "bio:A3.13"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "B2.1",
    "area": "B",
    "titolo": "Lavorare con le mani: attrezzi, sicurezza, cura",
@@ -591,7 +1105,6 @@
    "sostiene": [
     "con:B6.7",
     "con:L7.5",
-    "con:W5.10",
     "fil:S1.2"
    ]
   },
@@ -697,6 +1210,102 @@
    "sostiene": [
     "con:L7.2"
    ]
+  },
+  {
+   "id": "B2.6",
+   "area": "B",
+   "titolo": "Falegnameria di base",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-B.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.7",
+   "area": "B",
+   "titolo": "Cucire, rammendare",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-B.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.8",
+   "area": "B",
+   "titolo": "Rifiuti: ridurre, riusare, riciclare",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-B.md",
+   "prereq_espansi": [
+    "B2.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "inf:U6.4"
+   ]
+  },
+  {
+   "id": "B2.9",
+   "area": "B",
+   "titolo": "Orientarsi e bivaccare",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-B.md",
+   "prereq_espansi": [
+    "B2.4"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [
+    "geo:B1.2"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
   }
  ]
 }

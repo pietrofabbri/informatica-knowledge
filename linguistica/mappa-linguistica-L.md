@@ -14,13 +14,13 @@
 - **L1.5** Enunciati performativi: "vi dichiaro..." · [2] · ⟵ L1.4 · ⇄ con:B5.1 · ▸ teoria
 - **L1.6** Atti indiretti: "hai da accendere?" · [2] · ⟵ L1.4 · ▸ teoria
 - **L1.7** Promettere, minacciare, scusarsi · [2] · ⟵ L1.4 · ▸ teoria
-- **L1.8** Enunciati, proposizioni, enunciazioni · [2–3] · ⟵ L1.1 · ≈ log:S4.7 · ⇄ log:A1.2 · ▸ teoria
+- **L1.8** Enunciati, proposizioni, enunciazioni · [2–3] · ⟵ L1.1 · ≈ log:S4.7 · ▸ teoria
 
 ## L2 Capire il non detto
 - **L2.1** Principio di cooperazione e massime (Grice) · [2] · ⟵ L1.1 · ≈ log:T2.3 · ▸ teoria
 - **L2.2** Implicature conversazionali · [2] · ⟵ L2.1 · ≈ log:T2.3 · ⇄ psi:J1.8 · ▸ teoria
 - **L2.3** "Alcuni" vuol dire "non tutti"? · [2] · ⟵ L2.2 · ⇄ log:K4.6, log:C2.6 · ▸ teoria
-- **L2.4** Implicature convenzionali: "ma", "perfino" · [3] · ⟵ L2.2 · ⇄ log:C2.2 · ▸ teoria
+- **L2.4** Implicature convenzionali: "ma", "perfino" · [3] · ⟵ L2.2 · ▸ teoria
 - **L2.5** Presupposizioni · [2] · ⟵ L2.1 · ≈ log:T2.4, log:M6.3 · ▸ teoria
 - **L2.6** Teoria della pertinenza · [3] · ⟵ L2.2 · ≈ log:T3.6 · ▸ teoria
 - **L2.7** Ironia, sarcasmo, sottintesi · [1–2] · ⟵ K1.3 · ≈ psi:J1.9 · ▸ teoria
@@ -40,10 +40,10 @@
 - **L3.7** Complimenti, ringraziamenti, rifiuti nelle culture · [1–2] · ⟵ L3.6 · ▸ teoria
 
 ## L4 Pragmatica e contesto condiviso
-- **L4.1** Anafora: a che cosa si riferisce "lo"? · [1–2] · ⟵ L1.3 · ≈ log:T2.7 · ⇄ log:D1.5, inf:P6.8 · ▸ teoria
+- **L4.1** Anafora: a che cosa si riferisce "lo"? · [1–2] · ⟵ L1.3 · ⟶ inf:P6.8 · ≈ log:T2.7 · ⇄ log:D1.5 · ▸ teoria
 - **L4.2** Segnali discorsivi: "allora", "cioè", "insomma" · [1–2] · ⟵ L1.1 · ▸ teoria
 - **L4.3** Conoscenze condivise · [2] · ⟵ L2.5 · ▸ teoria
 - **L4.4** Semantica dinamica: il significato che aggiorna · [4] · ⟵ L4.3 · ≈ log:T3.1 · ▸ teoria
 - **L4.5** Rappresentare un discorso (DRT) · [4] · ⟵ L4.4 · ≈ log:T3.2 · ▸ teoria
-- **L4.6** Connettivi nella lingua e nella logica · [2] · ⟵ L4.2 · ≈ log:T4.1 · ⇄ log:C1.5, log:C2.4, log:C2.1 · ▸ teoria
+- **L4.6** Connettivi nella lingua e nella logica · [2] · ⟵ L4.2 · ≈ log:T4.1 · ⇄ log:C2.4 · ▸ teoria
 - **L4.7** Asserire, dubitare, discutere · [2–3] · ⟵ L4.3 · ⇄ log:O3.5, log:B5.1 · ▸ teoria

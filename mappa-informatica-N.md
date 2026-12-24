@@ -107,7 +107,7 @@
 - **N8.5** Sicurezza della filiera dell'hardware · [4] · ⟵ C8.6, N8.1
 
 ## N9 Fattore umano
-- **N9.1** Ingegneria sociale · [1] · ⟵ N1.1
+- **N9.1** Ingegneria sociale · [1] · ⟵ N1.1 · ⟶ psi:S3.8
 - **N9.2** Phishing: riconoscerlo e difendersi · [1] · ⟵ N9.1
 - **N9.3** Igiene digitale: aggiornamenti, backup, password · [1] · ⟵ N9.1
 - **N9.4** Sicurezza dei dispositivi mobili e delle reti pubbliche · [1–2] · ⟵ N9.3

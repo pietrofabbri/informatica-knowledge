@@ -61,5 +61,5 @@
 ## F6 Dimostrazioni e calcolatore
 - **F6.1** Dimostrazioni con molti casi: il teorema dei quattro colori · [2–3] · ⟵ F2.4
 - **F6.2** Verificare una dimostrazione con un assistente · [3] · ⟵ F1.5 · ≈ inf:F9.3
-- **F6.3** Dimostrare giocando: ambienti didattici per Lean · [2–3] · ⟵ F3.1 · ≈ inf:S12.5
+- **F6.3** Dimostrare giocando: Natural Number Game e altri ambienti per Lean · [2–3] · ⟵ F3.1 · ≈ inf:S12.5
 - **F6.4** Che cosa vuol dire capire una dimostrazione · [3] · ⟵ F1.6

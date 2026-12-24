@@ -2,7 +2,7 @@
  "mappa": "chimica",
  "nome": "Chimica",
  "codice": "chi",
- "versione": "0.1.0",
+ "versione": "0.2.0",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -151,6 +151,102 @@
    ]
   },
   {
+   "id": "A1.6",
+   "area": "A",
+   "titolo": "Mendeleev: la tavola con i buchi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-A.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.7",
+   "area": "A",
+   "titolo": "Mole: contare atomi pesando",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-A.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.8",
+   "area": "A",
+   "titolo": "Dall'alchimia a Lavoisier",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:S3.7"
+   ]
+  },
+  {
+   "id": "A1.9",
+   "area": "A",
+   "titolo": "Orbitali: dove stanno gli elettroni",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-A.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [
+    "fis:C2.2"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "A2.1",
    "area": "A",
    "titolo": "Legame ionico, covalente, metallico",
@@ -238,6 +334,98 @@
     "A2.2"
    ],
    "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.5",
+   "area": "A",
+   "titolo": "Forma delle molecole",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-A.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.6",
+   "area": "A",
+   "titolo": "Forze tra molecole: perché bolle, perché attacca",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-A.md",
+   "prereq_espansi": [
+    "A2.5"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.7",
+   "area": "A",
+   "titolo": "Cristalli e solidi amorfi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-A.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.8",
+   "area": "A",
+   "titolo": "Colloidi, gel, schiume",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-A.md",
+   "prereq_espansi": [
+    "A2.4"
+   ],
+   "profondita": 6,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -369,6 +557,121 @@
    ]
   },
   {
+   "id": "B1.6",
+   "area": "B",
+   "titolo": "pH: misurare l'acidità",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-B.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.7",
+   "area": "B",
+   "titolo": "Equilibrio chimico",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-B.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.8",
+   "area": "B",
+   "titolo": "Velocità di una reazione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-B.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.9",
+   "area": "B",
+   "titolo": "Elettrochimica: batterie, elettrolisi, idrogeno",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-B.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.10",
+   "area": "B",
+   "titolo": "Ammoniaca e fertilizzanti: Haber",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-B.md",
+   "prereq_espansi": [
+    "B1.7"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "B2.1",
    "area": "B",
    "titolo": "Il carbonio e le molecole organiche",
@@ -462,6 +765,129 @@
    "prove": "",
    "sostiene": [
     "psi:E3.4"
+   ]
+  },
+  {
+   "id": "B2.5",
+   "area": "B",
+   "titolo": "Gruppi funzionali: famiglie di molecole organiche",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-B.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.6",
+   "area": "B",
+   "titolo": "Molecole destre e sinistre: la chiralità",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B2.5",
+    "A2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-B.md",
+   "prereq_espansi": [
+    "A2.5",
+    "B2.5"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.7",
+   "area": "B",
+   "titolo": "DNA e proteine viste dalla chimica",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-B.md",
+   "prereq_espansi": [
+    "B2.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [
+    "bio:A2.3"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.8",
+   "area": "B",
+   "titolo": "Cottura: reazione di Maillard e caramello",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-B.md",
+   "prereq_espansi": [
+    "B2.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "tec:B1.3"
+   ]
+  },
+  {
+   "id": "B2.9",
+   "area": "B",
+   "titolo": "Vitamine",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-B.md",
+   "prereq_espansi": [
+    "B2.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "med:A1.13"
    ]
   },
   {
@@ -623,6 +1049,100 @@
    ]
   },
   {
+   "id": "C1.7",
+   "area": "C",
+   "titolo": "Petrolio: dal greggio alla plastica",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-C.md",
+   "prereq_espansi": [
+    "C1.4"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.8",
+   "area": "C",
+   "titolo": "Carta, inchiostri, colle",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-C.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "tec:A3.2"
+   ]
+  },
+  {
+   "id": "C1.9",
+   "area": "C",
+   "titolo": "Grafene, nanotubi, nanomateriali",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-C.md",
+   "prereq_espansi": [
+    "A2.7"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.10",
+   "area": "C",
+   "titolo": "Chimica verde e plastiche biodegradabili",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-C.md",
+   "prereq_espansi": [
+    "C1.7"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "C2.1",
    "area": "C",
    "titolo": "Leggere le etichette di pericolo",
@@ -695,6 +1215,98 @@
    "sostiene": [
     "psi:D1.13"
    ]
+  },
+  {
+   "id": "C2.4",
+   "area": "C",
+   "titolo": "Esplosioni e incendi: perché avvengono",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-C.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.5",
+   "area": "C",
+   "titolo": "PFAS e sostanze che non si degradano",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-C.md",
+   "prereq_espansi": [
+    "C2.3"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.6",
+   "area": "C",
+   "titolo": "Seveso, Bhopal: incidenti che hanno cambiato le leggi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-C.md",
+   "prereq_espansi": [
+    "C2.3"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.7",
+   "area": "C",
+   "titolo": "Spettrometria e cromatografia: scoprire che cosa c'è",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-chimica-C.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
   }
  ]
 }

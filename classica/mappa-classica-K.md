@@ -17,7 +17,7 @@
 - **K1.8** Griko e grecanico in Italia · [2] · ⟵ K1.7 · ≈ lin:Q4.10 · ▸ storia
 
 ## K2 Latino
-- **K2.1** Il latino tra le lingue dell'Italia antica: osco, umbro, etrusco · [2] · ⟵ A2.6 · ⇄ lin:O2.1 · ▸ storia
+- **K2.1** Il latino tra le lingue dell'Italia antica: osco, umbro, etrusco · [2] · ⟵ A2.6 · ▸ storia
 - **K2.2** Latino arcaico: iscrizioni e Dodici Tavole · [2–3] · ⟵ K2.1 · ▸ storia
 - **K2.3** Il latino letterario · [2] · ⟵ K2.2 · ▸ storia
 - **K2.4** Latino parlato: Pompei, Vindolanda, Appendix Probi · [2] · ⟵ K2.3 · ≈ lin:N3.4 · ▸ storia
@@ -26,8 +26,8 @@
 - **K2.7** Latino oggi: Vaticano, tassonomia, comunità di parlanti · [1–2] · ⟵ B3.1 · ▸ storia
 
 ## K3 Studiare la storia delle lingue
-- **K3.1** Confrontare greco, latino, sanscrito · [3] · ⟵ K1.1, K2.1 · ⇄ lin:N3.1 · ▸ metodo
-- **K3.2** Leggi fonetiche: rotacismo, Grassmann, laringali · [3] · ⟵ K3.1 · ⇄ lin:N1.3 · ▸ metodo
+- **K3.1** Confrontare greco, latino, sanscrito · [3] · ⟵ K1.1, K2.1 · ▸ metodo
+- **K3.2** Leggi fonetiche: rotacismo, Grassmann, laringali · [3] · ⟵ K3.1 · ▸ metodo
 - **K3.3** Aspetto e casi nelle lingue indoeuropee · [3–4] · ⟵ K3.2 · ▸ metodo
 - **K3.4** I grammatici antichi: Dionisio Trace, Varrone, Prisciano · [2–3] · ⟵ C1.4 · ≈ lin:B1.7 · ▸ metodo
 - **K3.5** Come i dati linguistici datano i testi · [3] · ⟵ K3.2 · ⇄ lin:N2.6 · ▸ metodo

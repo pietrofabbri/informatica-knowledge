@@ -12,7 +12,7 @@
 - **L1.3** I casi di Gettier convincono in tutte le culture? · [2–3] · ⟵ L1.2 · ▸ teoria · ⚖ replicata
 - **L1.4** Giustificazione: fondamenta, reti, catene infinite · [2–3] · ⟵ L1.2, A2.5 · ⇄ log:L5.4 · ▸ teoria · ⚖ sondaggio
 - **L1.5** Internalismo ed esternalismo · [3] · ⟵ L1.4 · ▸ teoria · ⚖ sondaggio
-- **L1.6** Sapere che, sapere come, conoscere direttamente · [2] · ⟵ L1.1 · ⇄ con:L7.9 · ▸ teoria
+- **L1.6** Sapere che, sapere come, conoscere direttamente · [2] · ⟵ L1.1 · ⟶ con:L7.9 · ▸ teoria
 - **L1.7** Sapere di sapere · [3] · ⟵ L1.2 · ≈ log:M1.3 · ⇄ log:M1.4 · ▸ teoria
 - **L1.8** Ciò che non si può conoscere: Fitch e altri limiti · [3–4] · ⟵ L1.7 · ≈ log:M1.8 · ▸ teoria
 - **L1.9** "So che": il significato cambia con il contesto? · [3] · ⟵ L1.2 · ▸ teoria · ⚖ sondaggio
@@ -24,7 +24,7 @@
 - **L2.1** E se tutto fosse un sogno? · [1] · ⟵ A2.7 · ▸ teoria
 - **L2.2** Cervello in una vasca, simulazione · [1–2] · ⟵ L2.1 · ▸ teoria
 - **L2.3** Il mondo esterno: come rispondere allo scettico · [2–3] · ⟵ L2.2 · ▸ teoria · ⚖ sondaggio
-- **L2.4** Risposte: buon senso, spiegazione migliore, contesto · [3] · ⟵ L2.3 · ⇄ log:A3.3 · ▸ teoria · ⚖ sondaggio
+- **L2.4** Risposte: buon senso, spiegazione migliore, contesto · [3] · ⟵ L2.3 · ▸ teoria · ⚖ sondaggio
 - **L2.5** Le altre menti · [1–2] · ⟵ L2.1 · ▸ teoria · ⚖ sondaggio
 - **L2.6** Non sapere come atteggiamento · [1–2] · ⟵ B2.1 · ≈ con:V9.8 · ⇄ con:B3.8 · ▸ teoria
 - **L2.7** Fallibilismo: sapere senza certezza · [2] · ⟵ L2.3 · ▸ teoria

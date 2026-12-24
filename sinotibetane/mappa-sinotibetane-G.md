@@ -30,4 +30,4 @@
 - **G3.1** Perché, quindi, ma: connettivi in coppia · [1–2] · ⟵ F1.2 · ⇄ lin:M1.4 · ▸ descrizione
 - **G3.2** Se: rúguǒ… jiù · [1–2] · ⟵ G3.1 · ⇄ log:P1.1 · ▸ descrizione
 - **G3.3** Particelle finali: ne, ba, a · [1–2] · ⟵ F1.6 · ▸ descrizione
-- **G3.4** Soggetti sottintesi: seguire il filo · [2] · ⟵ G2.9 · ⇄ lin:I1.8 · ▸ descrizione
+- **G3.4** Soggetti sottintesi: seguire il filo · [2] · ⟵ G2.9 · ▸ descrizione

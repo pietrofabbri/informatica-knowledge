@@ -1,4 +1,4 @@
-# Mappa degli studi contemplativi — Area W: Didattica e vita quotidiana
+# Mappa degli studi contemplativi — Area W: Pratica e vita
 
 **Versione:** 1.1 · **Data:** 22/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre e convenzioni:** `mappa-contemplativi.md`. Rispetto alle altre mappe ogni nodo ha in più `▸` il tipo di contenuto.
@@ -11,23 +11,7 @@
 - **W1.2** Contemplative Education Network e altre reti · [2–3] · ⟵ W1.1 · ▸ metodo
 - **W1.3** Attenzione come tema educativo: Weil, James, Montessori · [2–3] · ⟵ W1.1 · ▸ metodo
 - **W1.4** Parker Palmer: chi è la persona che insegna · [3] · ⟵ W1.1 · ▸ metodo
-- **W1.5** Tacere in classe: usi del silenzio · [2] · ⟵ W1.1, B2.9 · ▸ metodo
-- **W1.6** Leggere e scrivere lentamente · [1–2] · ⟵ B5.3 · ▸ metodo
-- **W1.7** Osservare a lungo: arte, natura, dati · [1–2] · ⟵ S4.4 · ▸ metodo
-- **W1.8** Valutare senza giudicare l'interiorità · [3] · ⟵ W1.1 · ▸ metodo
-- **W1.9** Contemplazione e discipline scientifiche · [2–3] · ⟵ W1.7 · ⇄ log:F5.5 · ▸ metodo
-
-## W2 A scuola
-- **W2.1** Presentare una pratica in modo laico e volontario · [2] · ⟵ V4.5, V1.9 · ▸ metodo
-- **W2.2** Un minuto di quiete · [1] · ⟵ B2.1 · ▸ metodo
-- **W2.3** Movimento e respiro naturale in classe · [1] · ⟵ B6.3 · ▸ metodo
-- **W2.4** Studiare le tradizioni senza proselitismo · [2] · ⟵ A3.6 · ▸ metodo
-- **W2.5** Dialogo e ascolto a coppie · [1–2] · ⟵ B4.6 · ⇄ log:B5.7 · ▸ metodo
-- **W2.6** Comunità di ricerca filosofica · [2–3] · ⟵ B3.8 · ≈ log:W4.9 · ▸ metodo
-- **W2.7** Benessere dei docenti · [2] · ⟵ V1.2 · ▸ metodo
-- **W2.8** Percorso tra logica, mente e tradizioni · [2–3] · ⟵ W2.4, A4.5 · ≈ log:W4.12 · ▸ metodo
-- **W2.9** Percorso tra tecnologia e attenzione · [2] · ⟵ S4.14 · ⇄ inf:U7.6 · ▸ metodo
-- **W2.10** Che cosa non fare: diagnosi, terapia, promesse · [2] · ⟵ W2.1 · ▸ metodo
+- **W1.9** Contemplazione e discipline scientifiche · [2–3] · ⟵ S4.4 · ⇄ log:F5.5 · ▸ metodo
 
 ## W3 Costruire una pratica
 - **W3.1** Scegliere una pratica adatta · [1–2] · ⟵ B1.5, V1.2 · ▸ pratica
@@ -48,30 +32,6 @@
 - **W4.4** Musei, archivi, luoghi visitabili in Italia · [1] · ⟵ B7.6 · ▸ metodo
 - **W4.5** Archivi digitali: SuttaCentral, 84000, BDRC, Sefaria · [2] · ⟵ A2.6 · ⇄ inf:P10.5 · ▸ metodo
 - **W4.6** Traduzione automatica dei testi contemplativi: aiuti ed errori · [3] · ⟵ W4.1 · ⇄ inf:P8.8 · ▸ metodo
-
-## W5 Nelle discipline scolastiche
-- **W5.1** Matematica: stare con un problema · [2] · ⟵ B11.1 · ⇄ log:F5.1 · ▸ metodo
-- **W5.2** Informatica: progettare prima di scrivere codice · [2] · ⟵ B11.1 · ⇄ inf:H1.1 · ▸ metodo
-- **W5.3** Scienze: osservare e descrivere · [1] · ⟵ B11.4 · ⇄ log:U4.7 · ▸ metodo
-- **W5.4** Lettere: lettura lenta di un testo · [1–2] · ⟵ B5.3 · ▸ metodo
-- **W5.5** Lingue: ascoltare prima di tradurre · [1–2] · ⟵ B2.7 · ▸ metodo
-- **W5.6** Storia: contemplare un documento, una fotografia · [1–2] · ⟵ S6.2 · ▸ metodo
-- **W5.7** Filosofia: esercizi, non solo teorie · [2] · ⟵ M1.1 · ▸ metodo
-- **W5.8** Arte e musica: durata dell'attenzione · [1] · ⟵ S6.2 · ▸ metodo
-- **W5.9** Scienze motorie: respiro e movimento · [1] · ⟵ B6.3 · ▸ metodo
-- **W5.10** Laboratori tecnici: attenzione, sicurezza, cura del gesto · [1–2] · ⟵ B6.7 · ▸ metodo
-- **W5.11** Educazione civica: attenzione, dissenso, ascolto · [1–2] · ⟵ B4.6 · ⇄ log:B5.7 · ▸ metodo
-- **W5.12** Religione o attività alternativa: confronto informato · [2] · ⟵ W2.4 · ▸ metodo
-
-## W6 Progettare e valutare un percorso
-- **W6.1** Obiettivi realistici e non terapeutici · [2] · ⟵ W2.10 · ▸ metodo
-- **W6.2** Unità di quattro settimane: struttura possibile · [2] · ⟵ W6.1 · ▸ metodo
-- **W6.3** Informare famiglie e consiglio di classe · [2] · ⟵ W2.1 · ▸ metodo
-- **W6.4** Alternativa per chi non partecipa · [2] · ⟵ W2.1 · ▸ metodo
-- **W6.5** Rilevare difficoltà e a chi segnalarle · [2] · ⟵ V1.9 · ▸ metodo
-- **W6.6** Valutare il percorso, non le persone · [3] · ⟵ W6.1, W1.8 · ⇄ log:B7.3 · ▸ metodo
-- **W6.7** Documentare e condividere materiali · [2] · ⟵ W6.2 · ⇄ inf:U4.4 · ▸ metodo
-- **W6.8** Errori frequenti di chi inizia a proporlo · [2] · ⟵ W6.1 · ▸ metodo
 
 ## W7 Età della vita
 - **W7.1** Infanzia: gioco, natura, storie · [1–2] · ⟵ B9.5 · ▸ metodo
@@ -99,4 +59,3 @@
 - **W9.4** Esiste un nucleo comune? · [3] · ⟵ A3.1 · ▸ ricerca
 - **W9.5** Può esistere una contemplazione senza valori? · [3] · ⟵ V2.1, S1.10 · ▸ ricerca
 - **W9.6** Come unire prima e terza persona · [4] · ⟵ U7.4 · ▸ ricerca
-- **W9.7** Che cosa va insegnato a tutti e che cosa no · [3] · ⟵ U5.2, W6.1 · ▸ ricerca

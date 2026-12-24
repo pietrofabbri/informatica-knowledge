@@ -1,4 +1,4 @@
-# Mappa della logica — Area W: Storia e didattica della logica
+# Mappa della logica — Area W: Storia
 
 **Versione:** 1.0 · **Data:** 22/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre e convenzioni:** `mappa-logica.md`. **Formato delle righe:** come nella mappa dell'informatica, più `≈` (nodo corrispondente in un'altra mappa) e `◇` (disciplina da collegare).
@@ -17,7 +17,7 @@
 - **W1.8** Raimondo Lullo e l'arte combinatoria · [3] · ⟵ W1.4
 
 ## W2 Dall'età moderna a Frege
-- **W2.1** Leibniz: lingua universale e calcolo · [2–3] · ⟵ A4.5 · ⇄ inf:U1.3
+- **W2.1** Leibniz: lingua universale e calcolo · [2–3] · ⟵ A4.5
 - **W2.2** La logica di Port-Royal · [3] · ⟵ A5.1
 - **W2.3** Kant: logica generale e trascendentale · [3] · ⟵ A6.2
 - **W2.4** Boole e De Morgan: l'algebra della logica · [2] · ⟵ C4.1 · ≈ inf:U1.6
@@ -38,19 +38,5 @@
 - **W3.9** Kripke e la svolta modale · [3] · ⟵ L2.1
 - **W3.10** Cohen e il forcing: una storia · [3–4] · ⟵ J6.1
 - **W3.11** Donne nella storia della logica: Ladd-Franklin, Langer, Péter, Barcan Marcus, Rasiowa, J. Robinson · [2–3] · ⟵ D1.4
-- **W3.12** Dalla logica al computer · [2] · ⟵ W2.4, I1.3 · ⇄ inf:U1.10
+- **W3.12** Dalla logica al computer · [2] · ⟵ W2.4, I1.3
 - **W3.13** La logica in Italia nel Novecento · [3] · ⟵ W2.7
-
-## W4 Insegnare la logica
-- **W4.1** Logica nei curricoli italiani: matematica, filosofia, informatica · [3] · ⟵ A2.2 · ≈ inf:W5.1
-- **W4.2** Dal linguaggio quotidiano ai simboli: un percorso graduale · [3] · ⟵ C2.1
-- **W4.3** Misconcezioni sul se... allora e sulla negazione · [3] · ⟵ U1.6, C4.1
-- **W4.4** Argomentare e dimostrare: continuità e rottura · [3] · ⟵ F1.1, B1.1
-- **W4.5** Giochi, rompicapi e storie · [1–2] · ⟵ C8.1
-- **W4.6** Logica attraverso la programmazione · [3] · ⟵ C8.4 · ⇄ inf:W1.1
-- **W4.7** Software didattico: Tarski's World, verificatori di prove, Lean · [3] · ⟵ D3.6, F6.3
-- **W4.8** Valutare il ragionamento e non solo il risultato · [3] · ⟵ F2.9
-- **W4.9** Debate e comunità di ricerca (philosophy for children) · [2–3] · ⟵ B5.5
-- **W4.10** Gare e olimpiadi di logica · [1–2] · ⟵ C8.2
-- **W4.11** Logica nei test di ammissione · [2] · ⟵ C5.2, E3.4
-- **W4.12** Percorsi interdisciplinari: logica, lingua, mente, pratiche contemplative · [3] · ⟵ W4.2, U4.4, S6.7

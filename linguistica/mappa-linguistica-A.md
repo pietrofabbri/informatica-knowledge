@@ -8,13 +8,13 @@
 
 ## A1 Che cosa studia la linguistica
 - **A1.1** Che cos'è la linguistica: descrivere, non prescrivere · [1] · ⟵ — · ≈ inf:P1.1 · ⇄ psi:A1.7 · ▸ metodo
-- **A1.2** Linguaggio, lingua, parola: tre cose diverse · [1] · ⟵ A1.1 · ▸ metodo
+- **A1.2** Linguaggio, lingua, parola: tre cose diverse · [1] · ⟵ A1.1 · ⟶ fil:N4.7 · ▸ metodo
 - **A1.3** I livelli di analisi: suoni, parole, frasi, significati, usi · [1] · ⟵ A1.1 · ≈ psi:J1.2 · ⇄ log:A4.4 · ▸ metodo
-- **A1.4** Lingua parlata, scritta, segnata, trasmessa · [1] · ⟵ A1.2 · ⇄ psi:J2.5 · ▸ metodo
+- **A1.4** Lingua parlata, scritta, segnata, trasmessa · [1] · ⟵ A1.2 · ⟶ psi:J2.5 · ▸ metodo
 - **A1.5** Sincronia e diacronia: una lingua oggi e nel tempo · [1–2] · ⟵ A1.2 · ▸ metodo
 - **A1.6** Grammatica: che cosa vuol dire questa parola · [1] · ⟵ A1.1 · ▸ metodo
 - **A1.7** Le branche della linguistica e i loro confini · [1–2] · ⟵ A1.3 · ▸ metodo
-- **A1.8** Discipline vicine: filologia, filosofia, psicologia, informatica, antropologia · [2] · ⟵ A1.7 · ⇄ log:W4.12, psi:A1.7 · ▸ metodo
+- **A1.8** Discipline vicine: filologia, filosofia, psicologia, informatica, antropologia · [2] · ⟵ A1.7 · ⇄ ped:H2.9, psi:A1.7 · ▸ metodo
 - **A1.9** Competenza ed esecuzione; sistema e uso · [2] · ⟵ A1.2 · ⇄ psi:J2.2 · ▸ metodo
 - **A1.10** Variazione: nessuna lingua è uguale per tutti · [1] · ⟵ A1.2 · ⇄ inf:P1.7 · ▸ metodo
 
@@ -32,7 +32,7 @@
 
 ## A3 Il segno e i suoi tipi
 - **A3.1** Segno: significante e significato (Saussure) · [1–2] · ⟵ A1.2 · ⇄ log:A4.2, log:S4.1 · ▸ teoria
-- **A3.2** Icona, indice, simbolo (Peirce) · [2] · ⟵ A3.1 · ⇄ log:B6.6 · ▸ teoria
+- **A3.2** Icona, indice, simbolo (Peirce) · [2] · ⟵ A3.1 · ⟶ fil:E2.8 · ⇄ log:B6.6 · ▸ teoria
 - **A3.3** Arbitrarietà del segno · [1–2] · ⟵ A3.1 · ⇄ log:V4.1 · ▸ teoria
 - **A3.4** Iconicità: quando la forma somiglia al significato · [1–2] · ⟵ A3.3 · ⇄ con:I2.3 · ▸ teoria
 - **A3.5** "Bouba e kiki": suoni, forme e impressioni condivise · [1–2] · ⟵ A3.4 · ▸ teoria · ⚖ replicata
@@ -40,7 +40,7 @@
 - **A3.7** Denotazione e connotazione · [2] · ⟵ A3.1 · ▸ teoria
 - **A3.8** Valore: un segno vale per differenza dagli altri · [2–3] · ⟵ A3.1 · ⇄ log:V2.6 · ▸ teoria
 - **A3.9** Uso e menzione: parlare delle parole · [1–2] · ⟵ A3.1 · ≈ log:A4.1 · ▸ teoria
-- **A3.10** Metalinguaggio: la lingua che parla di sé · [2] · ⟵ A3.9 · ≈ log:A4.3 · ⇄ log:S2.1, log:S2.2 · ▸ teoria
+- **A3.10** Metalinguaggio: la lingua che parla di sé · [2] · ⟵ A3.9 · ≈ log:A4.3 · ⇄ log:S2.1 · ▸ teoria
 - **A3.11** Semiotica: segni oltre le parole (Eco, Barthes) · [2–3] · ⟵ A3.2 · ⇄ log:B6.6 · ▸ teoria
 - **A3.12** Doppia articolazione (Martinet) · [2] · ⟵ A3.1 · ▸ teoria
 

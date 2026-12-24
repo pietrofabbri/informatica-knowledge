@@ -1,0 +1,211 @@
+// Pagina principale. Una sola regola a ogni scala (tutto, disciplina, area, ramo, argomento):
+// a sinistra ciò che serve prima, al centro dove sei, a destra ciò che si apre dopo.
+// Legge grafo-insieme.json (valida-mappa.py --insieme) e ponti.json (--ponti). Indirizzo: #inf:E3.1 (argomento), #inf:E (area), #inf (disciplina), #inf:E3.1/tutto (tutto il percorso).
+// Restano validi i vecchi indirizzi ?mappa=<nome>#E3.1 e i codici ritirati.
+(async () => {
+  const $ = s => document.querySelector(s), esc = Mappe.esc, piano = $('#piano'), it = n => n.toLocaleString('it'), plur = (n, a, b) => `${it(n)} ${n === 1 ? a : b}`;
+  const stretto = () => matchMedia('(max-width:900px)').matches;
+  let d, p;
+  try { [d, p] = await Promise.all(['grafo-insieme.json', 'ponti.json'].map(f => fetch(f).then(r => { if (!r.ok) throw 0; return r.json(); }))); }
+  catch { $('#avviso').innerHTML = 'I dati della mappa non si sono caricati. Ricarica la pagina; se non basta, i testi sono nel <a href="https://github.com/pietrofabbri/informatica-knowledge">repository</a>.'; return; }
+
+  // ---------- dati
+  const N = {}, DISC = {}, AREA = {}, RAMO = d.rami, FIGLI = { '': [] }, COL = c => { const x = DISC[c]; return x.famiglia ? Mappe.FAMIGLIE[x.famiglia][1] : Mappe.COLORE[c]; };
+  d.gruppi.forEach(g => { DISC[g.codice] = g; FIGLI[''].push(g.codice); FIGLI[g.codice] = Object.keys(g.aree); Object.assign(AREA, g.aree); });
+  const pref = (id, f) => { let q = id; while (q.includes('.')) { q = q.slice(0, q.lastIndexOf('.')); if (f(q)) return q; } return null; };
+  const ramiDi = {}; d.nodi.forEach(n => { N[n.id] = n; const r = n.id.match(/^.{4}[A-W]\d+/)[0]; ramiDi[r] = (ramiDi[r] || 0) + 1; });
+  const PADRE = {};                                                     // argomento → ramo (o sotto-ramo, nei rami grandi) → area → disciplina → ''
+  Object.keys(AREA).forEach(a => PADRE[a] = a.slice(0, 3)); Object.keys(DISC).forEach(c => PADRE[c] = '');
+  const agg = (p, x) => { const l = FIGLI[p] ??= []; if (!l.includes(x)) l.push(x); PADRE[x] = p; };
+  d.nodi.forEach(n => {
+    const r = n.id.match(/^.{4}[A-W]\d+/)[0], s = ramiDi[r] > 22 ? pref(n.id, q => q !== r && RAMO[q] && !N[q]) : null, a = n.area;
+    if (s && s.split('.').length > 2) { const s1 = s.split('.').slice(0, 2).join('.'); if (RAMO[s1] && !N[s1]) { agg(a, r); agg(r, s1); agg(s1, n.id); return; } }
+    agg(a, r); if (s) { agg(r, s); agg(s, n.id); } else agg(r, n.id);
+  });
+  const su = x => { const l = []; while (x) { l.unshift(x); x = PADRE[x]; } return l; };   // [disciplina, area, ramo, …, x]
+  const VIA = {}; d.nodi.forEach(n => VIA[n.id] = su(n.id));
+  const nomeSolo = x => N[x]?.titolo || DISC[x]?.nome || AREA[x] || RAMO[x] || x, cod = x => x.slice(0, 3);
+  const quanti = {}; d.nodi.forEach(n => VIA[n.id].forEach(x => quanti[x] = (quanti[x] || 0) + 1));
+
+  // legami con un verso: prerequisiti (servono) e sostegni (aiutano a capire)
+  const PRE = {}, DOPO = {}, VIC = {}; const lega = (a, b, k) => { if (!N[a] || !N[b] || a === b) return; (PRE[b] ??= new Map()).has(a) || PRE[b].set(a, k); (DOPO[a] ??= new Map()).has(b) || DOPO[a].set(b, k); };
+  d.nodi.forEach(n => n.prereq_espansi.forEach(a => lega(a, n.id, 's')));
+  p.ponti.forEach(x => { if (x.tipo === 'richiede') lega(x.a, x.da, 's'); else if (x.tipo === 'sostiene') lega(x.da, x.a, 'a'); else { (VIC[x.da] ??= []).push([x.a, x.tipo]); (VIC[x.a] ??= []).push([x.da, x.tipo]); } });
+  const LEG = []; Object.entries(DOPO).forEach(([a, m]) => m.forEach((k, b) => LEG.push([a, b, k])));
+  const chiusura = (x, M) => { const v = new Set(), q = [x]; for (const y of q) M[y]?.forEach((k, z) => { if (k === 's' && !v.has(z)) { v.add(z); q.push(z); } }); v.delete(x); return v; };
+
+  // ---------- disporre: chi serve sta a sinistra di chi ne ha bisogno
+  // Tra argomenti il verso è esatto. Tra aree o discipline ci sono legami nei due sensi: vince il verso prevalente.
+  function ordina(X, w) {
+    const r = {}; X.forEach((x, i) => r[x] = i * .001);
+    for (let k = 0; k < 250; k++) X.forEach(b => { let s = 0, t = 0; X.forEach(a => { if (a === b) return; const f = w[a + '>' + b] || 0, g = w[b + '>' + a] || 0; s += f * (r[a] + 1) + g * (r[a] - 1); t += f + g; }); if (t) r[b] = r[b] * .3 + .7 * s / (t + .4); });
+    return r;
+  }
+  function strati(X, w, foglie) {
+    const strati = [];
+    if (foglie) {                                                       // argomenti: un passo per ogni prerequisito in fila
+      const s = {}, f = x => s[x] ??= (s[x] = 0, Math.max(0, ...X.filter(a => w[a + '>' + x]).map(a => f(a) + 1))); X.forEach(f);
+      X.forEach(x => (strati[s[x]] ??= []).push(x)); return strati.filter(Boolean);
+    }
+    const r = ordina(X, w), L = [...X].sort((a, b) => r[a] - r[b]), posto = Math.max(3, Math.floor((piano.clientWidth - (F ? 380 : 20)) / 184)), alt = Math.max(3, Math.ceil(X.length / posto)), max = Math.max(...Object.values(w), 1);
+    let c = []; L.forEach(x => { const forte = c.some(a => { const v = (w[a + '>' + x] || 0) - (w[x + '>' + a] || 0); return v > 0 && v >= max * .22; }); if (c.length && strati.length < posto - 1 && (c.length >= alt + 1 || (forte && c.length >= Math.max(2, alt - 1)))) { strati.push(c); c = []; } c.push(x); }); if (c.length) strati.push(c);
+    return strati;
+  }
+
+  // ---------- che cosa si vede
+  let F = '', tutto = false, scelto = null, W = {}, MOTIVI = {}, zonaDi = {}, aperti = new Set();
+  const liv = n => { const f = '●'.repeat(n.liv_max) + '○'.repeat(4 - n.liv_max); return `<span class="liv" title="Difficoltà ${n.liv_min}${n.liv_max > n.liv_min ? '–' + n.liv_max : ''} su 4">${f}</span>`; };
+  const sotto = x => N[x] ? liv(N[x]) + (F && cod(x) !== cod(F) ? ' ' + esc(DISC[cod(x)].nome) : '') : plur(quanti[x] || 0, 'argomento', 'argomenti') + (x.length > 3 && cod(x) !== cod(F) ? ', ' + esc(DISC[cod(x)].nome) : '');
+  const carta = (x, cl = '') => `<button class="c ${N[x] ? 'foglia' : ''} ${cl}" data-x="${x}" style="--k:${COL(cod(x))}"><b>${esc(nomeSolo(x))}</b><small>${sotto(x)}</small></button>`;
+  // unità fuori dal fuoco: stesso gradino se è la stessa disciplina, altrimenti la disciplina intera
+  const unita = (id, g) => cod(id) !== cod(F) ? cod(id) : VIA[id][Math.min(g, VIA[id].length - 1)];
+
+  function raccogli() {
+    W = {}; MOTIVI = {}; const gr = su(F).length, dentro = new Set(FIGLI[F]), prima = {}, dopo = {}; const piu = (a, b, l) => { const k = a + '>' + b; W[k] = (W[k] || 0) + 1; (MOTIVI[k] ??= []).push(l); };
+    const ha = id => !F || VIA[id][gr - 1] === F, figlio = id => VIA[id][gr];
+    LEG.forEach(l => { const [a, b] = l, A = ha(a), B = ha(b); if (!A && !B) return;
+      if (A && B) { const x = figlio(a), y = figlio(b); if (x !== y) piu(x, y, l); }
+      else if (B) { const u = unita(a, gr - 1); piu(u, figlio(b), l); piu(u, '*', l); prima[u] = (prima[u] || 0) + 1; }
+      else { const u = unita(b, gr - 1); piu(figlio(a), u, l); piu('*', u, l); dopo[u] = (dopo[u] || 0) + 1; } });
+    // un'area vicina può dare e ricevere: sta dalla parte che pesa di più, l'altro verso è detto nella scheda
+    Object.keys(prima).forEach(u => { if (dopo[u]) { if (prima[u] >= dopo[u]) delete dopo[u]; else delete prima[u]; } });
+    const o = m => Object.entries(m).sort((a, b) => b[1] - a[1]).map(x => x[0]); return { dentro: [...dentro], prima: o(prima), dopo: o(dopo) };
+  }
+  const elenco = (L, max, chi, cl) => { const v = aperti.has(chi) ? L : L.slice(0, max); return v.map(x => carta(x, cl?.(x))).join('') + (v.length < L.length ? `<button class="altri" data-altri="${chi}">altri ${L.length - v.length}</button>` : ''); };
+  const zona = (cl, t, s, dentro) => `<section class="zona ${cl}"><h2><span>${t}<small>${s}</small></span></h2><div class="col">${dentro}</div></section>`;
+  const strato = (h, passo) => `<div class="strato">${passo ? `<div class="passo">${passo}</div>` : ''}${h}</div>`;
+
+  function disegna() {
+    aperti.F === F + tutto || (aperti = new Set(), aperti.F = F + tutto); scelto = null; let h;
+    if (N[F] && tutto) h = percorso(); else if (N[F]) h = argomento(); else {
+      const r = raccogli(), foglie = r.dentro.every(x => N[x]), S = strati(r.dentro, W, foglie), misti = [];
+      const dice = !F ? ['Le discipline', stretto() ? 'dall\'alto in basso: prima quelle che servono a molte, poi quelle che si appoggiano ad altre' : 'da quelle che servono a molte (a sinistra) a quelle che si appoggiano ad altre (a destra)'] : [esc(nomeSolo(F)), S.length > 1 ? `dentro, ${stretto() ? 'dall\'alto in basso' : 'da sinistra a destra'}: ciò che viene prima e ciò che viene dopo` : 'argomenti senza un ordine obbligato'];
+      h = (r.prima.length ? zona('prima', 'Serve prima', 'viene da fuori', strato(elenco(r.prima, 9, 'p'))) : '') + zona('qui', dice[0], dice[1], S.map(l => strato(l.map(x => carta(x)).join(''))).join('')) + (r.dopo.length ? zona('dopo', 'Si apre dopo', 'porta fuori', strato(elenco(r.dopo, 9, 'd'))) : '');
+    }
+    piano.innerHTML = `<div id="tela">${h}<svg id="fili" aria-hidden="true"></svg></div>`; briciole(); scheda(); frase(); misura(); fili();
+    const q = piano.querySelector('.fuoco') || piano.querySelector('.zona.qui'); if (!stretto() && q) { const t = $('#tela'); if (t.scrollWidth > piano.clientWidth) piano.scrollLeft = N[F] && !tutto ? q.getBoundingClientRect().left - piano.getBoundingClientRect().left + piano.scrollLeft - piano.clientWidth / 2 + q.offsetWidth / 2 : tutto ? t.scrollWidth : 0; }
+    document.title = (F ? nomeSolo(F) + ': prima e dopo' : 'Mappe della conoscenza: che cosa viene prima, che cosa si apre dopo');
+  }
+  // le colonne si stringono finché tutto entra; se non basta, si scorre di lato
+  function misura() {
+    const t = $('#tela'); if (stretto()) return; for (const [w, g, z] of [[186, 56, 26], [172, 44, 22], [156, 34, 17], [146, 28, 14]]) { t.style.setProperty('--w', w + 'px'); t.style.setProperty('--g', g + 'px'); t.style.setProperty('--z', z + 'px'); if (t.scrollWidth <= piano.clientWidth) break; }
+  }
+  const prio = L => L.sort((a, b) => (a[1] === 's' ? 0 : 1) - (b[1] === 's' ? 0 : 1) || (cod(a[0]) === cod(F) ? 0 : 1) - (cod(b[0]) === cod(F) ? 0 : 1) || a[0].localeCompare(b[0], 'it', { numeric: true }));
+  function argomento() {
+    const pr = prio([...(PRE[F] || [])]), dp = prio([...(DOPO[F] || [])]); W = {}; MOTIVI = {}; const v = (a, b) => W[a + '>' + b] = 1, k = Object.fromEntries([...pr, ...dp]);
+    pr.forEach(([a]) => v(a, F)); dp.forEach(([b]) => v(F, b)); const P1 = pr.map(x => x[0]), D1 = dp.map(x => x[0]), visti = new Set([F, ...P1, ...D1]);
+    const P2 = [], D2 = []; P1.filter(a => k[a] === 's').slice(0, aperti.has('p') ? 99 : 9).forEach(a => PRE[a]?.forEach((q, z) => { if (q === 's' && !visti.has(z)) { if (!P2.includes(z)) P2.push(z); v(z, a); } else if (q === 's' && P1.includes(z)) v(z, a); }));
+    D1.filter(a => k[a] === 's').slice(0, aperti.has('d') ? 99 : 9).forEach(a => DOPO[a]?.forEach((q, z) => { if (q === 's' && !visti.has(z)) { if (!D2.includes(z)) D2.push(z); v(a, z); } }));
+    const cl = x => k[x] === 'a' ? 'aiuto' : '', n = chiusura(F, PRE).size, vic = VIC[F] || [];
+    return (P1.length ? zona('prima', 'Serve prima', n > P1.length ? `in tutto ${plur(n, 'argomento', 'argomenti')}, fino alle basi` : 'i passi da cui si arriva qui', (P2.length ? strato(elenco(P2, 7, 'pp'), 'due passi prima') : '') + strato(elenco(P1, 9, 'p', cl), 'un passo prima')) : zona('prima', 'Serve prima', 'niente', strato('<p class="vuoto">Si può cominciare da qui: non ha prerequisiti.</p>')))
+      + zona('qui', 'Sei qui', esc(su(F).slice(0, -1).map(nomeSolo).slice(-2).join(', ')), strato(`<div class="c fuoco" data-x="${F}" style="--k:${COL(cod(F))}"><b>${esc(N[F].titolo)}</b><small>${sotto(F)}</small></div>` + (vic.length ? `<div class="vicini"><span>Vicini in altre discipline, senza un prima e un dopo</span>${elenco(vic.map(x => x[0]), 5, 'v')}</div>` : '')))
+      + (D1.length ? zona('dopo', 'Si apre dopo', 'i passi che diventano possibili', strato(elenco(D1, 9, 'd', cl), 'un passo dopo') + (D2.length ? strato(elenco(D2, 7, 'dd'), 'due passi dopo') : '')) : zona('dopo', 'Si apre dopo', 'niente, per ora', strato('<p class="vuoto">È un punto di arrivo: nessun altro argomento della mappa lo richiede.</p>')));
+  }
+  function percorso() {
+    const X = [...chiusura(F, PRE), F]; W = {}; MOTIVI = {}; X.forEach(b => PRE[b]?.forEach((k, a) => { if (k === 's' && X.includes(a)) W[a + '>' + b] = 1; })); const s = new Set(X), S = [], g = {}, f = x => { if (g[x] !== undefined) return g[x]; let m = 0; PRE[x]?.forEach((k, a) => { if (k === 's' && s.has(a)) m = Math.max(m, f(a) + 1); }); return g[x] = m; };
+    // ogni argomento il più tardi possibile: appena prima di quando serve
+    X.forEach(f); const T = g[F], tardi = {}, h = x => { if (tardi[x] !== undefined) return tardi[x]; let m = x === F ? T : Infinity; DOPO[x]?.forEach((k, b) => { if (k === 's' && s.has(b)) m = Math.min(m, h(b) - 1); }); return tardi[x] = m; };
+    X.forEach(x => (S[h(x)] ??= []).push(x));
+    return zona('prima', `Tutto ciò che serve prima di «${esc(N[F].titolo)}»`, `${plur(X.length - 1, 'argomento', 'argomenti')} in ${plur(T, 'passo', 'passi')}: nello stesso passo l'ordine è libero`, S.map((l, i) => l ? strato(l.map(x => carta(x, x === F ? 'fuoco' : '')).join(''), i === T ? 'arrivo' : 'passo ' + (i + 1)) : '').join(''));
+  }
+
+  // ---------- fili: sempre da sinistra a destra
+  function fili() {
+    const svg = $('#fili'); if (!svg || stretto()) return; const t = $('#tela'), R = t.getBoundingClientRect(), C = {}; svg.setAttribute('width', t.scrollWidth); svg.setAttribute('height', t.scrollHeight);
+    piano.querySelectorAll('.zona .strato > .c').forEach(e => { const r = e.getBoundingClientRect(); C[e.dataset.x] = [r.left - R.left, r.right - R.left, (r.top + r.bottom) / 2 - R.top]; });
+    const foglie = !!N[F] || FIGLI[F].every(x => N[x]), in_ = {}; Object.entries(W).forEach(([k, v]) => { const [a, b] = k.split('>'); if (!C[a] || !C[b] || C[a][1] > C[b][0]) return; const n = v - (W[b + '>' + a] || 0); if (n > 0 || foglie) (in_[b] ??= []).push([a, Math.max(n, 1)]); });
+    const conto = {}; let h = ''; Object.entries(in_).forEach(([b, l]) => l.sort((x, y) => y[1] - x[1]).forEach(([a, n], i) => { const forte = foglie || i < 2 || (conto[a] = (conto[a] || 0)) < 1; if (forte) conto[a] = (conto[a] || 0) + 1;
+      const [, x1, y1] = C[a], [x2, , y2] = C[b], m = Math.max(14, (x2 - x1) * .45), aiuta = N[F] && (PRE[b]?.get(a) === 'a'); h += `<path class="f ${aiuta ? 'aiuto' : ''}" data-a="${a}" data-b="${b}" ${forte ? '' : 'data-debole style="display:none"'} stroke-width="${foglie ? 1.6 : Math.min(6, .8 + Math.sqrt(n) * .55).toFixed(1)}" d="M${x1} ${y1}C${x1 + m} ${y1} ${x2 - m} ${y2} ${x2 - 7} ${y2}"/><path class="f" data-a="${a}" data-b="${b}" ${forte ? '' : 'data-debole style="display:none"'} stroke-width="1.8" d="M${x2 - 9} ${y2 - 4.5}l6 4.5l-6 4.5"/>`; }));
+    svg.innerHTML = h;
+  }
+  function accendi(x) {
+    const t = $('#tela'), svg = $('#fili'); if (!t) return; t.querySelectorAll('.p,.d,.p2,.d2,.su').forEach(e => { if (!e.classList.contains('zona')) e.classList.remove('p', 'd', 'p2', 'd2', 'su'); }); t.classList.toggle('acceso', !!x); svg.classList.toggle('acceso', !!x);
+    svg.querySelectorAll('[data-debole]').forEach(e => e.style.display = 'none'); if (!x) return frase();
+    const vis = {}; t.querySelectorAll('.c').forEach(e => vis[e.dataset.x] = e); vis[x]?.classList.add('su'); const P = [], D = [];
+    Object.keys(W).forEach(k => { const [a, b] = k.split('>'), n = W[k] - (W[b + '>' + a] || 0); if (a === '*' || b === '*' || (n < 0) || (n === 0 && a > b)) return; if (b === x && vis[a]) P.push(a); if (a === x && vis[b]) D.push(b); });
+    const n_ = (a, b) => W[a + '>' + b], mp = Math.max(...P.map(a => n_(a, x)), 1), md = Math.max(...D.map(b => n_(x, b)), 1);   // bordo pieno: legami che contano; tratteggiato: pochi legami
+    P.forEach(a => vis[a].classList.add(n_(a, x) >= mp * .15 ? 'p' : 'p2')); D.forEach(b => vis[b].classList.add(n_(x, b) >= md * .15 ? 'd' : 'd2'));
+    if (N[x]) { const lon = (S, M, c, vietati) => { const q = [...S]; for (const y of q) M[y]?.forEach((k, z) => { if (k === 's' && vis[z] && W[(M === PRE ? z + '>' + y : y + '>' + z)] && !q.includes(z)) { q.push(z); if (z !== x && !vis[z].classList.contains(c[0])) vis[z].classList.add(c); } }); return q; }; lon(P, PRE, 'p2'); lon(D, DOPO, 'd2'); }
+    svg.querySelectorAll('path').forEach(e => { const a = e.dataset.a, b = e.dataset.b, pp = b === x || N[x] && ((vis[b]?.classList.contains('p') || vis[b]?.classList.contains('p2')) && (vis[a]?.classList.contains('p2') || vis[a]?.classList.contains('p'))), dd = a === x || N[x] && ((vis[a]?.classList.contains('d') || vis[a]?.classList.contains('d2')) && (vis[b]?.classList.contains('d2') || vis[b]?.classList.contains('d'))); e.classList.toggle('p', !!pp && a !== x); e.classList.toggle('d', !!dd && b !== x); if ((pp || dd) && (a === x || b === x)) e.style.display = ''; });
+    frase(x, P, D);
+  }
+
+  // ---------- parole
+  const lista = L => { const v = L.slice(0, 4).map(nomeSolo).map(esc); return v.join(', ') + (L.length > 4 ? ` e altri ${L.length - 4}` : ''); }, peso = (L, k) => L.sort((a, b) => k(b) - k(a));
+  function frase(x, P = [], D = []) {
+    const L = `<span class="legenda"><span><svg width="34" height="10"><path d="M1 5H31m-5 -4l5 4l-5 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>serve per</span><span><svg width="34" height="10"><path d="M1 5H31" fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="5 4"/></svg>aiuta a capire</span></span>`;
+    if (!x || x === F) { $('#frase').innerHTML = (stretto() ? '' : `<span>${N[F] ? 'Scegli un passo prima o dopo per spostarti lì.' : 'Passa su un riquadro per vedere che cosa gli serve e che cosa apre; un clic lo apre.'}</span>` + L); return; }
+    const n = nomeSolo(x), pz = []; peso(P, a => W[a + '>' + x]); peso(D, b => W[x + '>' + b]); if (P.length) pz.push(`<span class="p">prima serve</span> ${lista(P)}`); if (D.length) pz.push(`<span class="d">dopo si apre</span> ${lista(D)}`);
+    $('#frase').innerHTML = `<span><b>${esc(n)}</b>: ${pz.join('; ') || 'nessun legame con ciò che si vede qui'}.</span>` + (stretto() ? `<button class="tasto pieno" data-vai="${x}">Apri</button>` : '');
+  }
+  const riga = (x, n, k) => `<button class="riga" data-vai="${x}" style="--k:${COL(cod(x))}"><i></i><span>${esc(nomeSolo(x))}</span>${n ? `<em>${n}</em>` : ''}</button>`;
+  const motivi = (k, x, n) => `<details data-k="${k}"><summary class="riga" style="--k:${COL(cod(x))}"><i></i><span>${esc(nomeSolo(x))}</span><em>${plur(n, 'legame', 'legami')}</em></summary><div class="el"></div></details>`;
+  function scheda() {
+    const s = $('#scheda'); let h = '';
+    if (!F) h = `<h1>Mappe della conoscenza</h1><p>${it(d.nodi.length)} argomenti di ${FIGLI[''].length} discipline. Per ognuno si vede <b style="color:var(--prima)">che cosa serve prima</b> e <b style="color:var(--dopo)">che cosa si apre dopo</b>.</p>
+      <p class="n">La regola è la stessa a ogni scala: si legge ${stretto() ? 'dall\'alto in basso' : 'da sinistra a destra'}. Apri una disciplina, poi un'area, un ramo, un argomento.</p>
+      <h3>Provane uno</h3>${['inf:E5.2', 'con:C6.2', 'fil:M1.1', 'ped:G1.5', 'med:C1.4', 'san:N2.4'].filter(x => N[x]).map(x => riga(x)).join('')}<p><button class="tasto" id="caso">Un argomento a caso</button></p>
+      <h3>Altre viste</h3><p class="n"><a href="atlante/?mappa=insieme">Atlante 3D</a>, per esplorare a volo d'uccello. Le viste precedenti restano disponibili: <a href="strati/">strati di una disciplina</a>, <a href="insieme/">ruota dei collegamenti</a>, <a href="insieme/#temi">temi comuni</a>.</p>
+      <h3>Come leggere</h3><p class="n">Tra due argomenti il verso è esatto: il primo serve per il secondo, o aiuta a capirlo (tratteggio). Tra due discipline o due aree i legami possono andare nei due sensi: la posizione segue il verso prevalente. I pallini indicano la difficoltà, da 1 a 4.</p>
+      <p class="n">Testi, dati e codice: <a href="https://github.com/pietrofabbri/informatica-knowledge">repository</a>. Autore: Pietro Fabbri. Contenuti con licenza <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.it">CC BY-SA 4.0</a>; prima stesura fatta con l'IA, da rivedere.</p>`;
+    else if (N[F]) {
+      const n = N[F], P = chiusura(F, PRE), D = chiusura(F, DOPO), radice = !P.size;
+      h = `<p class="n">${esc(DISC[cod(F)].nome)}, ${F.slice(4)}</p><h1>${esc(n.titolo)}</h1><p>${liv(n)} <span class="n">difficoltà ${n.liv_min}${n.liv_max > n.liv_min ? '–' + n.liv_max : ''} su 4</span></p>
+        <p>${radice ? 'Non richiede altro.' : `Richiede in tutto <b>${plur(P.size, 'argomento', 'argomenti')}</b>.`} ${D.size ? `Ne apre, direttamente o più avanti, <b>${it(D.size)}</b>.` : ''}</p>
+        ${radice ? '' : `<button class="tasto pieno" data-tutto="${tutto ? 0 : 1}">${tutto ? 'Torna ai passi vicini' : 'Tutto il percorso dalle basi'}</button>`}`;
+      if (n.tipo) h += `<p class="ponte"><span>Tipo di contenuto:</span> ${Mappe.TIPI[n.tipo] || esc(n.tipo)}</p>`;
+      if (n.prove) h += `<h3>${n.prove === 'sondaggio' ? 'Che cosa ne pensano i filosofi' : 'Stato delle prove'}</h3><p class="ponte"><b>${esc(n.prove)}</b>: ${Mappe.PROVE[n.prove] || ''}</p>${Mappe.fonti(n)}`;
+      const v = VIC[F] || []; if (v.length) h += `<h3>Vicini in altre discipline</h3>${v.map(([x, t]) => riga(x, t === 'corrisponde' ? 'stesso tema' : DISC[cod(x)].nome)).join('')}`;
+      h += `<p class="n" style="margin-top:18px"><a href="atlante/${DISC[cod(F)].mappa === 'informatica' ? '' : '?mappa=' + DISC[cod(F)].mappa}#/${F.slice(4)}">Vedi nell'Atlante 3D</a></p>`;
+    } else {
+      const E = Object.keys(MOTIVI), pr = E.filter(k => k.endsWith('>*')).map(k => [k, k.slice(0, -2), W[k]]).sort((a, b) => b[2] - a[2]), dp = E.filter(k => k.startsWith('*>')).map(k => [k, k.slice(2), W[k]]).sort((a, b) => b[2] - a[2]);
+      const basi = d.nodi.filter(n => VIA[n.id].includes(F)).sort((a, b) => (DOPO[b.id]?.size || 0) - (DOPO[a.id]?.size || 0)).slice(0, 5);
+      h = `<p class="n">${su(F).slice(0, -1).map(nomeSolo).map(esc).join(', ')}</p><h1>${esc(nomeSolo(F))}</h1><p class="n">${plur(quanti[F] || 0, 'argomento', 'argomenti')}</p>`
+        + (pr.length ? `<h3 class="p">Serve prima</h3>${pr.slice(0, 14).map(([k, x, n]) => motivi(k, x, n)).join('')}` : '<h3 class="p">Serve prima</h3><p class="n">Niente da fuori: si può cominciare da qui.</p>') + (dp.length ? `<h3 class="d">Si apre dopo</h3>${dp.slice(0, 14).map(([k, x, n]) => motivi(k, x, n)).join('')}` : '') + `<h3>Argomenti su cui poggiano più cose</h3>${basi.map(n => riga(n.id, DOPO[n.id]?.size)).join('')}`;
+    }
+    s.innerHTML = h; s.scrollTop = 0;
+    s.querySelectorAll('details[data-k]').forEach(e => e.ontoggle = () => { const q = e.querySelector('.el'); if (q.innerHTML) return; const l = MOTIVI[e.dataset.k], x = e.dataset.k.replace('>*', '').replace('*>', ''); q.innerHTML = l.slice(0, 12).map(([a, b, k]) => `<p><button data-vai="${a}">${esc(N[a].titolo)}</button> <span class="n">${k === 's' ? 'serve per' : 'aiuta a capire'}</span> <button data-vai="${b}">${esc(N[b].titolo)}</button></p>`).join('') + (l.length > 12 ? `<p class="n">e altri ${l.length - 12}</p>` : '') + `<p><button data-vai="${x}">Vai a ${esc(nomeSolo(x))}</button></p>`; });
+  }
+  function briciole() {
+    const L = ['', ...su(F)]; $('#via').innerHTML = L.map((x, i) => (i ? '<span class="sep" aria-hidden="true">›</span>' : '') + `<button data-vai="${x}" ${x === F ? 'class="su" aria-current="page"' : ''}>${x ? esc(nomeSolo(x)) : 'Tutte le discipline'}</button>` + (x && !N[x] || (x && FIGLI[PADRE[x]]?.length > 1) ? `<button class="giu" data-pari="${x}" aria-label="Scegli al posto di ${esc(nomeSolo(x))}">▾</button>` : '')).join(''); $('#via').scrollLeft = 9999;
+  }
+  function pari(b) {
+    chiudi(); const x = b.dataset.pari, m = document.createElement('div'); m.className = 'menu'; m.id = 'pari'; const L = FIGLI[PADRE[x]], v = y => `<button data-vai="${y}" ${y === x ? 'class="su"' : ''}>${esc(nomeSolo(y))}</button>`;
+    m.innerHTML = PADRE[x] === '' ? '<b class="t">Discipline principali</b>' + L.filter(y => !DISC[y].famiglia).map(v).join('') + Object.entries(Mappe.FAMIGLIE).map(([f, [t]]) => `<b class="t">${t}</b>` + L.filter(y => DISC[y].famiglia === f).map(v).join('')).join('') : L.map(v).join('');
+    document.body.append(m); const r = b.getBoundingClientRect(); m.style.position = 'fixed'; m.style.top = r.bottom + 4 + 'px'; m.style.left = Math.max(8, Math.min(r.left - 60, innerWidth - m.offsetWidth - 8)) + 'px'; m.querySelector('.su')?.scrollIntoView({ block: 'center' });
+  }
+  const chiudi = () => { $('#pari')?.remove(); $('#sug').innerHTML = ''; };
+
+  // ---------- muoversi
+  const valido = x => x === '' || N[x] || DISC[x] || AREA[x] || (PADRE[x] !== undefined && FIGLI[x]);
+  function vai(x, t = false, scrivi = true) { if (!valido(x)) return; F = x; tutto = !!(t && N[x]); chiudi(); if (scrivi) history.pushState(null, '', location.pathname + (x ? '#' + x + (tutto ? '/tutto' : '') : '')); disegna(); if (stretto()) scrollTo(0, 0); }
+  function daIndirizzo() {
+    let tolto = false;
+    let h = decodeURIComponent(location.hash.slice(1)), m = new URLSearchParams(location.search).get('mappa'), t = /\/tutto$/.test(h); h = h.replace(/\/tutto$/, '').replace(/^\//, '');
+    const chi = m === 'supporto' ? 'sup' : m && m !== 'insieme' ? d.gruppi.find(g => g.mappa === m)?.codice : null; if (/^[A-W](\d|$)/.test(h)) h = (chi || 'inf') + ':' + h; else if (!h && chi && DISC[chi]) h = chi;
+    if (!valido(h) && p.ritirati && h in p.ritirati) { tolto = !p.ritirati[h]; h = p.ritirati[h] || h.slice(0, 3); } while (h && !valido(h)) h = h.includes('.') ? h.slice(0, h.lastIndexOf('.')) : h.length > 5 ? h.slice(0, 5) : h.length > 3 ? h.slice(0, 3) : '';
+    const giusto = location.pathname + (h ? '#' + h + (t && N[h] ? '/tutto' : '') : ''); if (giusto !== location.pathname + location.search + location.hash) history.replaceState(null, '', giusto); vai(h, t, false);
+    if (tolto) $('#scheda').insertAdjacentHTML('afterbegin', '<p class="n">L\'argomento che cercavi non fa più parte della mappa: riguardava come insegnare, e il progetto raccoglie solo conoscenze.</p>');
+  }
+  document.addEventListener('click', e => {
+    const q = s => e.target.closest(s); let b;
+    if (b = q('[data-pari]')) return pari(b); if (b = q('[data-altri]')) { aperti.add(b.dataset.altri); const k = piano.scrollLeft, y = piano.scrollTop; const s = aperti; disegna(); piano.scrollLeft = k; piano.scrollTop = y; return; }
+    if (b = q('[data-tutto]')) return vai(F, b.dataset.tutto === '1'); if (b = q('[data-vai]')) return vai(b.dataset.vai); if (q('#caso')) return vai(d.nodi[Math.random() * d.nodi.length | 0].id);
+    if (b = q('.c')) { const x = b.dataset.x; if (x === F && N[x]) return; if (tocco && scelto !== x) { scelto = x; accendi(x); return; } return vai(x); }
+    if (!q('.campo')) chiudi(); if (scelto && !q('#frase')) { scelto = null; accendi(null); }
+  });
+  let tocco = false; addEventListener('pointerdown', e => tocco = e.pointerType === 'touch', true);
+  piano.addEventListener('pointerover', e => { if (e.pointerType === 'touch') return; const b = e.target.closest('.c'); accendi(b && b.dataset.x !== F ? b.dataset.x : null); });
+  piano.addEventListener('pointerleave', () => { if (!tocco) accendi(null); }); piano.addEventListener('focusin', e => { const b = e.target.closest('.c'); if (b && !tocco) accendi(b.dataset.x !== F ? b.dataset.x : null); });
+  addEventListener('keydown', e => { if (e.target.matches('input')) return; if (e.key === 'Escape') { if ($('#pari')) chiudi(); else if (F) vai(tutto ? F : PADRE[F]); } });
+  addEventListener('popstate', daIndirizzo); addEventListener('hashchange', daIndirizzo); let att; addEventListener('resize', () => { clearTimeout(att); att = setTimeout(() => { misura(); fili(); }, 120); });
+
+  // ---------- cercare
+  const piatto = s => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase(), indice = [...Object.keys(DISC), ...Object.keys(AREA), ...d.nodi.map(n => n.id)].map(x => [x, piatto(nomeSolo(x))]); const cerca = $('#cerca'), sug = $('#sug');
+  cerca.oninput = () => {
+    const q = piatto(cerca.value.trim()); if (q.length < 2) return sug.innerHTML = ''; const w = q.split(/\s+/), r = []; for (const [x, t] of indice) { if (!w.every(z => t.includes(z)) && x.toLowerCase() !== q && x.slice(4).toLowerCase() !== q) continue; r.push([x, (t === q ? 0 : t.startsWith(q) ? 1 : w.every(z => (' ' + t).includes(' ' + z)) ? 2 : 3) + (N[x] ? .5 : 0) + t.length / 500]); }
+    sug.innerHTML = r.sort((a, b) => a[1] - b[1]).slice(0, 40).map(([x], i) => `<button data-vai="${x}" ${i ? '' : 'class="su"'}>${esc(nomeSolo(x))}<small>${esc(x.length > 3 ? su(x).slice(0, -1).map(nomeSolo).slice(0, 2).join(', ') : 'disciplina')}</small></button>`).join('') || '<small style="padding:8px 10px">Nessun argomento con queste parole.</small>';
+  };
+  cerca.onkeydown = e => { const L = [...sug.querySelectorAll('button')], i = L.findIndex(b => b.classList.contains('su')); if (e.key === 'Enter' && L[i]) { L[i].click(); cerca.blur(); cerca.value = ''; } else if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); const j = Math.max(0, Math.min(L.length - 1, i + (e.key === 'ArrowDown' ? 1 : -1))); L[i]?.classList.remove('su'); L[j]?.classList.add('su'); L[j]?.scrollIntoView({ block: 'nearest' }); } else if (e.key === 'Escape') { sug.innerHTML = ''; } };
+  window.Cammino = { N, PRE, DOPO, W: () => W, vai, FIGLI, PADRE, su }; daIndirizzo();
+})();

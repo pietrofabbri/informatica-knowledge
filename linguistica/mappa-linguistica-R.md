@@ -18,7 +18,7 @@
 - **R1.9** Quante parole sente un bambino: il divario dei 30 milioni · [2] · ⟵ R1.8 · ▸ ricerca · ⚖ discussa
 - **R1.10** Povertà dello stimolo: l'argomento e le repliche · [3] · ⟵ R1.6 · ⇄ psi:A4.4, psi:J2.2 · ▸ ricerca
 - **R1.11** Imparare a conversare · [2] · ⟵ R1.1 · ▸ ricerca
-- **R1.12** Imparare più lingue insieme · [1–2] · ⟵ R1.1 · ⇄ psi:J1.13 · ▸ ricerca
+- **R1.12** Imparare più lingue insieme · [1–2] · ⟵ R1.1 · ⟶ psi:J1.13 · ▸ ricerca
 - **R1.13** Periodo critico · [2] · ⟵ R1.1 · ≈ psi:J2.3 · ▸ ricerca · ⚖ discussa
 
 ## R2 Capire e produrre
@@ -45,7 +45,7 @@
 ## R4 Più lingue
 - **R4.1** Che cosa vuol dire essere bilingui · [1] · ⟵ A1.10 · ▸ ricerca
 - **R4.2** Alternare le lingue nella stessa frase · [1–2] · ⟵ R4.1 · ▸ ricerca
-- **R4.3** Crescere bilingui crea confusione o ritardi? · [1] · ⟵ R4.1 · ⇄ psi:J1.13 · ▸ ricerca · ⚖ smentita in parte
+- **R4.3** Crescere bilingui crea confusione o ritardi? · [1] · ⟵ R4.1 · ⟶ psi:J1.13 · ▸ ricerca · ⚖ smentita in parte
 - **R4.4** Bilinguismo e demenza · [2–3] · ⟵ R4.1 · ⇄ psi:J1.13 · ▸ ricerca · ⚖ discussa
 - **R4.5** Lingua d'eredità e logorio della prima lingua · [2] · ⟵ R4.1 · ▸ ricerca
 - **R4.6** Decidere in una lingua straniera · [3] · ⟵ R4.1 · ⇄ psi:I4.3 · ▸ ricerca · ⚖ discussa

@@ -9,7 +9,7 @@
 ## M1 Omero
 - **M1.1** Iliade: l'ira, la guerra, la pietà · [1] · ⟵ A2.1 · ▸ storia
 - **M1.2** Odissea: ritorno, racconti, riconoscimenti · [1] · ⟵ M1.1 · ▸ storia
-- **M1.3** Formule ed epiteti · [1–2] · ⟵ M1.1 · ⇄ lin:T3.2 · ▸ storia
+- **M1.3** Formule ed epiteti · [1–2] · ⟵ M1.1 · ⟶ lin:T3.2 · ▸ storia
 - **M1.4** Poesia orale: Parry, Lord e gli aedi · [2] · ⟵ M1.3 · ≈ lin:T3.2 · ▸ storia
 - **M1.5** La questione omerica · [2] · ⟵ M1.4 · ▸ storia
 - **M1.6** Datare Omero con la statistica · [3] · ⟵ M1.5 · ⇄ lin:N2.6 · ▸ storia · ⚖ discussa

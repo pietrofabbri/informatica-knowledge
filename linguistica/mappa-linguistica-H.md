@@ -7,11 +7,11 @@
 ---
 
 ## H1 Dentro la parola
-- **H1.1** Che cos'è una parola? Meno ovvio di quanto sembri · [1–2] · ⟵ A1.3 · ≈ inf:P3.3 · ▸ teoria
+- **H1.1** Che cos'è una parola? Meno ovvio di quanto sembri · [1–2] · ⟵ A1.3 · ⟶ sin:H1.2 · ≈ inf:P3.3 · ▸ teoria
 - **H1.2** Morfemi: i mattoni di significato · [1] · ⟵ H1.1 · ≈ inf:P1.3 · ▸ teoria
 - **H1.3** Radice, tema, affissi · [1–2] · ⟵ H1.2 · ▸ teoria
 - **H1.4** Morfemi liberi e legati; allomorfi · [2] · ⟵ H1.2 · ▸ teoria
-- **H1.5** Parole contenuto e parole funzione · [1–2] · ⟵ H1.1 · ⇄ inf:P3.6, log:S1.4 · ▸ teoria
+- **H1.5** Parole contenuto e parole funzione · [1–2] · ⟵ H1.1 · ⟶ inf:P3.6 · ⇄ log:S1.4 · ▸ teoria
 - **H1.6** Morfemi in sottoparole: linguisti e modelli a confronto · [3] · ⟵ H1.2 · ⇄ inf:P3.7 · ▸ teoria
 - **H1.7** Parole intere o parole smontate? Lessico e regole nella mente · [3] · ⟵ H1.3 · ⇄ psi:J1.4 · ▸ teoria
 - **H1.8** Produttività: quali regole creano ancora parole · [2–3] · ⟵ H1.3 · ▸ teoria

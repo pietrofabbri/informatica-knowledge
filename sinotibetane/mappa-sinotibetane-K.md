@@ -19,7 +19,7 @@
 ## K2 Frase
 - **K2.1** Una parola, più funzioni: nome che diventa verbo · [2] · ⟵ K1.2 · ≈ lin:H3.5 · ▸ descrizione
 - **K2.2** Usi causativi e di giudizio · [2–3] · ⟵ K2.1 · ▸ descrizione
-- **K2.3** Dire senza soggetto · [2] · ⟵ K2.1 · ⇄ lin:I1.8 · ▸ descrizione
+- **K2.3** Dire senza soggetto · [2] · ⟵ K2.1 · ▸ descrizione
 - **K2.4** Parallelismo: capire una frase da quella accanto · [2] · ⟵ K1.4 · ▸ descrizione
 - **K2.5** Domande retoriche · [2] · ⟵ K1.8 · ▸ descrizione
 - **K2.6** Se, anche se, piuttosto: frasi complesse · [2–3] · ⟵ K1.4 · ⇄ log:P1.1 · ▸ descrizione

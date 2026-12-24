@@ -15,7 +15,7 @@
 - **O1.6** Una logica o molte? · [3] · ⟵ O1.2 · ≈ log:S3.1 · ⇄ log:S3.2, log:S3.5 · ▸ teoria · ⚖ sondaggio
 - **O1.7** Cambiare logica, cambiare argomento · [4] · ⟵ O1.6 · ≈ log:S3.3 · ⇄ log:S3.4 · ▸ teoria
 - **O1.8** Contraddizioni vere? · [3] · ⟵ O1.6 · ≈ log:O3.6 · ⇄ log:O3.1, log:O1.8 · ▸ teoria · ⚖ sondaggio
-- **O1.9** Bivalenza e terzo escluso · [3] · ⟵ O1.6 · ≈ log:A6.4 · ⇄ log:O1.1, log:O5.2, log:O1.6 · ▸ teoria
+- **O1.9** Bivalenza e terzo escluso · [3] · ⟵ O1.6 · ≈ log:A6.4 · ⇄ log:O5.2, log:O1.6 · ▸ teoria
 - **O1.10** Il condizionale e i suoi paradossi · [3] · ⟵ O1.2 · ≈ log:C2.4 · ⇄ log:N3.1, log:N3.6 · ▸ teoria
 - **O1.11** Negare e rifiutare · [4] · ⟵ O1.9 · ⇄ log:O5.3, log:N5.3 · ▸ teoria
 - **O1.12** Quale logica è la logica: primo o secondo ordine · [4] · ⟵ O1.4 · ≈ log:S1.7 · ⇄ log:D7.1, log:D7.5 · ▸ teoria

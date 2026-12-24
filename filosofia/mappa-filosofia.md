@@ -1,13 +1,13 @@
 # Mappa della filosofia: documento madre
 
-**Versione:** 0.1.1 (contenuti controllati) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.2.0 (solo conoscenza) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge>, cartella `filosofia/`. **Progetto generale:** `../PROGETTO.md`.
 
 ## Che cos'è
 
 Una mappa della filosofia come **grafo orientato aciclico delle propedeuticità**: ogni nodo è un argomento, ogni arco dice "per capire questo serve prima quello". È nata per ultima e con uno scopo preciso: dare un posto ai 797 argomenti delle altre cinque mappe che richiamavano la filosofia. Attorno c'è lo scheletro della disciplina: storia, problemi, vita pratica, scuola.
 
-**Stato:** 712 nodi, 738 archi di prerequisito, 74 rami, 23 aree in 6 gruppi. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**.
+**Stato:** 684 nodi, 709 archi di prerequisito, 71 rami, 22 aree in 6 gruppi. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**.
 
 ## Che cosa la mappa non è
 
@@ -22,7 +22,7 @@ Una mappa della filosofia come **grafo orientato aciclico delle propedeuticità*
 - **ID** Titolo · [livello] · ⟵ prerequisiti diretti · ≈ stesso tema · ⇄ tema vicino · ▸ tipo di contenuto · ⚖ stato delle prove o sondaggio
 ```
 
-- **Livelli:** `[1]` primo biennio, `[2]` triennio, `[3]` università, `[4]` specialistico.
+- **Livelli:** `[1]` di base, `[2]` intermedio, `[3]` avanzato, `[4]` specialistico: indicano la **difficoltà**, non una classe scolastica.
 - **≈** stesso tema in un'altra mappa. **⇄** tema vicino: utile da confrontare, ma non la stessa cosa.
 - **ID stabili:** non si rinumerano; i nodi nuovi vanno in coda al ramo.
 
@@ -35,7 +35,7 @@ Una mappa della filosofia come **grafo orientato aciclico delle propedeuticità*
 | `teoria` | problemi e tesi, con le loro critiche | 396 |
 | `tradizione` | scuole e pensatori fuori dal filone europeo | 75 |
 | `dottrina` | tesi interne a una tradizione, qui il pensiero buddhista | 17 |
-| `pratica` | esercizi, lettura, scrittura, scuola | 44 |
+| `pratica` | esercizi, lettura, scrittura, scuola | 16 |
 
 **⚖ Due usi diversi**, su 105 nodi in tutto:
 
@@ -44,7 +44,7 @@ Una mappa della filosofia come **grafo orientato aciclico delle propedeuticità*
 | `sondaggio` | non riguarda le prove: la fonte dice come si dividono i filosofi su quella domanda | 93 |
 | `replicata` | effetto ritrovato più volte, in studi indipendenti | 3 |
 | `discussa` | risultati contrastanti o interpretazione aperta | 6 |
-| `non confermata` | le verifiche non hanno ritrovato l'effetto (o quasi zero), oppure mancano prove adeguate | 3 |
+| `non confermata` | le verifiche non hanno ritrovato l'effetto (o quasi zero), oppure mancano prove adeguate | 2 |
 
 - **`sondaggio`** (93 nodi): la fonte è il PhilPapers Survey 2020, 1785 filosofi e 100 domande. Serve a mostrare dove il dibattito è aperto e dove c'è un accordo largo. Partecipano quasi solo filosofi che pubblicano in inglese, e le domande riflettono soprattutto la tradizione analitica.
 - **Gli altri** (12 nodi): affermazioni che si possono controllare con dati, per esempio se credere nel libero arbitrio cambia il comportamento.
@@ -60,7 +60,7 @@ Una mappa della filosofia come **grafo orientato aciclico delle propedeuticità*
 | **Essere, sapere, mente** | [K](mappa-filosofia-K.md) Metafisica (45)<br>[L](mappa-filosofia-L.md) Conoscenza (52)<br>[M](mappa-filosofia-M.md) Mente e coscienza (44) |
 | **Linguaggio, logica, scienza** | [N](mappa-filosofia-N.md) Linguaggio e significato (31)<br>[O](mappa-filosofia-O.md) Logica e matematica (31)<br>[P](mappa-filosofia-P.md) Scienza e natura (33) |
 | **Agire e vivere insieme** | [Q](mappa-filosofia-Q.md) Etica (37)<br>[R](mappa-filosofia-R.md) Etica applicata (26)<br>[S](mappa-filosofia-S.md) Tecnica e informazione (23)<br>[T](mappa-filosofia-T.md) Politica, diritto, società (30) |
-| **Arte, esistenza, scuola** | [U](mappa-filosofia-U.md) Arte, bellezza, religione (26)<br>[V](mappa-filosofia-V.md) Vivere: esistenza, saggezza, pratiche (27)<br>[W](mappa-filosofia-W.md) Insegnare filosofia (28) |
+| **Arte ed esistenza** | [U](mappa-filosofia-U.md) Arte, bellezza, religione (26)<br>[V](mappa-filosofia-V.md) Vivere: esistenza, saggezza, pratiche (27) |
 
 ## Alberatura
 
@@ -108,17 +108,36 @@ Una mappa della filosofia come **grafo orientato aciclico delle propedeuticità*
 
 **V Vivere: esistenza, saggezza, pratiche** (27 nodi): V1 Vita buona; V2 Finitezza; V3 La filosofia come pratica.
 
-**W Insegnare filosofia** (28 nodi): W1 A scuola; W2 Laboratori; W3 Percorsi tra discipline.
-
 ## Collegamenti con le altre discipline
 
-| Verso | Stesso tema (≈) | Tema vicino (⇄) |
-|---|---|---|
-| Studi contemplativi | 166 | 175 |
-| Logica | 123 | 155 |
-| Psicologia | 45 | 80 |
-| Linguistica | 22 | 43 |
-| Informatica | 15 | 2 |
+1124 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
+
+| Mappa | Serve o aiuta prima (⟵) | Si apre dopo (⟶) | Stesso tema (≈) | Tema vicino (⇄) |
+|---|---|---|---|---|
+| Studi contemplativi |  | 43 | 163 | 124 |
+| Logica | 4 |  | 122 | 148 |
+| Psicologia | 2 |  | 45 | 76 |
+| Greco e latino |  |  | 8 | 69 |
+| Linguistica | 7 |  | 22 | 35 |
+| Storia | 30 |  |  |  |
+| Sanscrito e pali | 2 |  | 8 | 19 |
+| Pedagogia |  | 8 | 1 | 15 |
+| Antropologia | 21 |  |  |  |
+| Diritto e politica | 17 | 1 |  |  |
+| Informatica |  |  | 15 | 2 |
+| Sociologia | 16 |  |  |  |
+| Fisica e astronomia | 15 |  |  |  |
+| Lingue sinotibetane | 2 |  | 3 | 9 |
+| Religioni | 14 |  |  |  |
+| Biologia | 13 |  |  |  |
+| Arte e immagine | 11 |  |  |  |
+| Medicina | 9 | 1 |  |  |
+| Economia | 10 |  |  |  |
+| Letteratura | 6 |  |  |  |
+| Matematica | 3 |  |  |  |
+| Geografia, Terra, clima | 2 |  |  |  |
+| Tecnica e vita pratica | 2 |  |  |  |
+| Musica, danza, teatro | 1 |  |  |  |
 
 Dei 797 nodi in attesa, 788 ora puntano a un argomento preciso. Ne restano 9, troppo tecnici o troppo interni a una tradizione per un collegamento onesto: `log` H7.1, O5.4 e `con` A1.6, C2.10, C5.8, F4.5, G1.8, H3.6, H3.7.
 
@@ -157,5 +176,6 @@ Titoli, livelli e prerequisiti vengono in gran parte da conoscenza generale di C
 
 ## Registro modifiche
 
+- **v0.2.0 (24/12/2026)**: tolta l'area W "Insegnare filosofia" (28 nodi). La filosofia dell'educazione e la filosofia con i bambini sono nella mappa della pedagogia, con la loro fonte sulle prove. Collegamenti che ora hanno un verso (`⟶`, aiuta a capire) verso altre mappe principali; livelli intesi come difficoltà. Codici tolti in `../id-ritirati.json`.
 - **v0.1.1 (24/12/2026)**: controllo dei contenuti: 5 archi di prerequisito in più (erano impliciti); 16 collegamenti passati da `≈` (stesso tema) a `⇄` (tema vicino); 3 collegamenti nuovi o con destinazione corretta. Nessun nodo aggiunto, tolto o rinumerato.
 - **v0.1.0 (24/12/2026)**: prima stesura: 23 aree, 712 nodi, collegamenti con le altre cinque mappe, nuovo segno `⚖ sondaggio` distinto dallo stato delle prove, una o più fonti per ciascuno dei 105 segni.

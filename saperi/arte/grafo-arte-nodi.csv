@@ -9,12 +9,20 @@ A1.7,A,Una prospettiva non è l'unica: altri modi di rendere lo spazio,2,2,4,A1.
 A1.8,A,"Icona, simbolo, allegoria",1,2,2,A1.2
 A1.9,A,Iconografia: riconoscere una storia dagli attributi,1,2,3,A1.8
 A1.10,A,Iconologia: Warburg e Panofsky,2,3,4,A1.9
+A1.11,A,"Percezione e illusione: Gombrich, Arnheim",2,2,4,A1.6
+A1.12,A,Stile: un concetto e la sua storia,2,3,2,A1.2
+A1.13,A,Committenti e mercato,2,2,2,A1.2
 A2.1,A,Materiali e tecniche; restauro,1,2,2,A1.2
 A2.2,A,"Affresco, tempera, olio",1,2,3,A2.1
 A2.3,A,"Scolpire, modellare, fondere",1,2,3,A2.1
 A2.4,A,"Xilografia, incisione, manifesto",1,2,3,A2.1
 A2.5,A,Falsi d'arte: come si scoprono,2,2,3,A2.1
 A2.6,A,"Musei: scegliere, mostrare, raccontare",1,2,2,A1.2
+A2.7,A,Acquerello e pastello,1,1,4,A2.2
+A2.8,A,Mosaico e vetrata,1,1,4,A2.3
+A2.9,A,Disegnare dal vero,1,1,3,A1.3
+A2.10,A,"Arte e legge: tutela, furti, restituzioni",2,2,3,A2.6
+A2.11,A,Arte digitale e generata dall'IA,2,2,4,A2.4
 B1.1,B,Immagini nelle grotte,1,1,0,
 B1.2,B,"Arte antica: egizi, greci, romani",1,1,2,A1.2 B1.1
 B1.3,B,Arte sacra: a che cosa servivano le immagini,1,2,3,A1.8
@@ -27,6 +35,18 @@ B1.9,B,Pittura e giardini in Asia orientale,1,2,2,A1.2
 B1.10,B,Arte indiana e buddhista,1,2,4,B1.3
 B1.11,B,Maschere e sculture africane: contesto d'uso,2,2,4,B1.3
 B1.12,B,Mandala e yantra: immagini da usare,2,2,5,B1.10
+B1.13,B,Giotto e il Trecento,1,2,5,B1.5
+B1.14,B,"Masaccio, Piero, Botticelli",1,2,6,B1.6
+B1.15,B,"Leonardo, Michelangelo, Raffaello",1,1,6,B1.6
+B1.16,B,"Officina ferrarese: Tura, Cossa, Schifanoia",2,2,7,B1.14
+B1.17,B,"Venezia: Giorgione, Tiziano, Tintoretto",1,2,7,B1.15
+B1.18,B,Caravaggio e Bernini,1,1,7,B1.7
+B1.19,B,"Fiamminghi: van Eyck, Bruegel, Rembrandt, Vermeer",1,2,6,B1.6
+B1.20,B,Arte bizantina e icone,1,2,4,B1.3
+B1.21,B,Arte islamica: geometria e arabesco,2,2,5,B1.4
+B1.22,B,"Stampa giapponese: Hokusai, Hiroshige",1,2,4,B1.9 A2.4
+B1.23,B,Arte precolombiana,1,2,3,B1.2
+B1.24,B,Arte aborigena australiana,2,2,1,B1.1
 B2.1,B,Impressionisti e postimpressionisti,1,1,3,A1.4
 B2.2,B,Dal realismo all'astrazione,2,2,4,B2.1
 B2.3,B,"Cubismo, futurismo, dada, surrealismo",2,2,5,B2.2
@@ -35,6 +55,16 @@ B2.5,B,"Arte che è gesto, luogo, tempo",2,3,5,B2.2
 B2.6,B,Artiste dimenticate,1,2,6,B1.6
 B2.7,B,"Arte astratta e spiritualità: Kandinskij, af Klint",2,2,5,B2.2
 B2.8,B,Arte nel paesaggio e arte pubblica,2,2,6,B2.5
+B2.9,B,Neoclassicismo e romanticismo,1,2,7,B1.7
+B2.10,B,"Van Gogh, Gauguin, Cézanne",1,1,4,B2.1
+B2.11,B,Espressionismo,2,2,5,B2.2
+B2.12,B,Metafisica: de Chirico a Ferrara,2,2,6,B2.3
+B2.13,B,"Espressionismo astratto: Pollock, Rothko",2,2,5,B2.2
+B2.14,B,Pop art,2,2,7,B2.4
+B2.15,B,"Arte povera, concettuale",2,2,7,B2.4
+B2.16,B,"Performance: Abramović, Beuys",2,2,6,B2.5
+B2.17,B,Arte contemporanea globale,2,2,6,B2.5
+B2.18,B,Street art,2,2,7,B2.8
 B3.1,B,"Fotografia: scegliere, inquadrare, credere",1,2,2,A1.2
 B3.2,B,Fotografie famose e la loro verità,1,2,3,B3.1
 B3.3,B,"Cinema: inquadratura, montaggio, durata",1,2,3,B3.1
@@ -44,3 +74,10 @@ B3.6,B,"Architettura: spazio, luce, percorso",1,2,2,A1.2
 B3.7,B,"Spazi sacri: tempio, chiesa, moschea, pagoda",1,2,3,B3.6
 B3.8,B,Architettura moderna: Bauhaus e Le Corbusier,1,2,3,B3.6
 B3.9,B,"Design: forma, funzione, uso",1,2,4,A1.6
+B3.10,B,"Hitchcock, Kubrick, Fellini, Kurosawa",1,2,5,B3.4
+B3.11,B,Documentario,1,2,4,B3.3
+B3.12,B,"Architettura: Wright, Kahn, Aalto, Scarpa",2,2,4,B3.8
+B3.13,B,"Urbanistica: piani, utopie, partecipazione",2,2,3,B3.6
+B3.14,B,Moda come linguaggio,1,2,5,B3.9
+B3.15,B,Moda sostenibile e fabbrica dei vestiti,1,2,6,B3.14
+B3.16,B,Architettura sostenibile,2,2,3,B3.6

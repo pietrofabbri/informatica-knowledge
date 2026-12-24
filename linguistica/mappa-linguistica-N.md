@@ -9,7 +9,7 @@
 ## N1 Come cambiano le lingue
 - **N1.1** Tutte le lingue cambiano · [1] · ⟵ A1.5 · ▸ teoria
 - **N1.2** Perché cambiano: uso, contatto, apprendimento, identità · [1–2] · ⟵ N1.1 · ▸ teoria
-- **N1.3** Mutamento fonetico regolare · [2] · ⟵ N1.1, E2.1 · ▸ teoria
+- **N1.3** Mutamento fonetico regolare · [2] · ⟵ N1.1, E2.1 · ⟶ cla:K3.2, sin:J2.5 · ▸ teoria
 - **N1.4** Analogia: il cambiamento che regolarizza · [2] · ⟵ N1.3 · ▸ teoria
 - **N1.5** Catene di mutamenti: la grande rotazione vocalica inglese · [2–3] · ⟵ N1.3 · ▸ teoria
 - **N1.6** Mutamento morfologico e sintattico · [2–3] · ⟵ N1.2 · ▸ teoria
@@ -34,10 +34,10 @@
 - **N2.12** Lingua, archeologia, genetica: incrociare le prove · [3] · ⟵ N2.9 · ▸ metodo
 
 ## N3 Storie di lingue
-- **N3.1** L'indoeuropeo · [2] · ⟵ N2.3 · ▸ storia
+- **N3.1** L'indoeuropeo · [2] · ⟵ N2.3 · ⟶ cla:K3.1 · ▸ storia
 - **N3.2** La patria degli indoeuropei: steppe o Anatolia? · [3] · ⟵ N3.1, N2.12 · ▸ storia · ⚖ discussa
 - **N3.3** Dal latino alle lingue romanze · [1–2] · ⟵ N1.1 · ▸ storia
-- **N3.4** Latino parlato e latino scritto; l'Appendix Probi · [2] · ⟵ N3.3 · ▸ storia
+- **N3.4** Latino parlato e latino scritto; l'Appendix Probi · [2] · ⟵ N3.3 · ⟶ cla:E4.4 · ▸ storia
 - **N3.5** Primi documenti dei volgari: Placito capuano, Giuramenti di Strasburgo · [1–2] · ⟵ N3.3 · ▸ storia
 - **N3.6** Legge di Grimm e lingue germaniche · [2–3] · ⟵ N3.1 · ▸ storia
 - **N3.7** Storia dell'inglese in breve · [1–2] · ⟵ N1.2 · ▸ storia

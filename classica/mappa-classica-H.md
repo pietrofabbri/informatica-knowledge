@@ -35,4 +35,4 @@
 ## H4 Varietà e prosa
 - **H4.1** La prosa attica: Lisia, Senofonte, Platone · [2] · ⟵ H2.1 · ▸ descrizione
 - **H4.2** Il greco del Nuovo Testamento · [2] · ⟵ H4.1 · ▸ descrizione
-- **H4.3** Greco e linguistica moderna: aspetto, ordine, topic · [3–4] · ⟵ G1.3 · ⇄ lin:I4.4 · ▸ descrizione
+- **H4.3** Greco e linguistica moderna: aspetto, ordine, topic · [3–4] · ⟵ G1.3 · ▸ descrizione

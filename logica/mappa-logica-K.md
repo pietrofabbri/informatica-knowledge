@@ -7,7 +7,7 @@
 ---
 
 ## K1 Algebre di Boole
-- **K1.1** Dalla logica all'algebra: Boole · [2] · ⟵ C4.2 · ⇄ inf:D1.3
+- **K1.1** Dalla logica all'algebra: Boole · [2] · ⟵ C4.2
 - **K1.2** Assiomi delle algebre di Boole · [2–3] · ⟵ K1.1 · ≈ inf:A4.4.5
 - **K1.3** Reticoli distributivi e complementati · [3] · ⟵ K1.2, J2.4
 - **K1.4** Filtri, ideali, ultrafiltri · [3–4] · ⟵ K1.3

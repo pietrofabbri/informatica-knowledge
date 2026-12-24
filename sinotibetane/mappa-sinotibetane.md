@@ -1,6 +1,6 @@
 # Mappa: Lingue sinotibetane. Documento madre
 
-**Versione:** 0.1.1 (contenuti controllati) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.2.0 (solo conoscenza) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge>, cartella `sinotibetane/`. **Progetto generale:** `../PROGETTO.md`.
 
 ## Che cos'è
@@ -11,7 +11,7 @@ Una mappa delle lingue sinotibetane più studiate: cinese antico e classico, man
 
 È un **grafo orientato aciclico delle propedeuticità**: ogni nodo è un argomento, ogni arco dice "per capire questo serve prima quello".
 
-**Stato:** 330 nodi, 343 archi di prerequisito, 49 rami, 22 aree in 6 gruppi. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**.
+**Stato:** 309 nodi, 322 archi di prerequisito, 47 rami, 22 aree in 6 gruppi. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**.
 
 ## Che cosa la mappa non è
 
@@ -26,7 +26,7 @@ Una mappa delle lingue sinotibetane più studiate: cinese antico e classico, man
 - **ID** Titolo · [livello] · ⟵ prerequisiti diretti · ≈ stesso tema · ⇄ tema vicino · ▸ tipo di contenuto · ⚖ stato delle prove
 ```
 
-- **Livelli:** `[1]` primo biennio, `[2]` triennio, `[3]` università, `[4]` specialistico. Per il mandarino il livello 1 corrisponde a un primo corso; per cinese classico e tibetano il livello indica la difficoltà, non un programma scolastico.
+- **Livelli:** `[1]` di base, `[2]` intermedio, `[3]` avanzato, `[4]` specialistico: indicano la **difficoltà**, non una classe scolastica. Per il mandarino il livello 1 corrisponde a un primo corso; per cinese classico e tibetano il livello indica la difficoltà, non un programma scolastico.
 - **≈** stesso tema in un'altra mappa. **⇄** tema vicino: utile da confrontare, ma non la stessa cosa.
 - **ID stabili:** non si rinumerano; i nodi nuovi vanno in coda al ramo.
 
@@ -36,10 +36,10 @@ Una mappa delle lingue sinotibetane più studiate: cinese antico e classico, man
 |---|---|---|
 | `descrizione` | come è fatta una lingua | 158 |
 | `storia` | autori, opere, periodi, vicende | 56 |
-| `metodo` | come si studia, si legge, si lavora | 46 |
+| `metodo` | come si studia, si legge, si lavora | 39 |
 | `teoria` | concetti, tecniche e saperi, con le loro critiche | 37 |
 | `tradizione` | testi, riti e racconti di una tradizione | 17 |
-| `pratica` | scuola, laboratori, percorsi | 16 |
+| `pratica` | usi, tecniche, situazioni concrete | 2 |
 
 **⚖ Stato delle prove**, solo sui 5 nodi che riguardano un'affermazione controllabile con dati. Dove manca non significa "certo": significa che il nodo è un tema.
 
@@ -58,7 +58,7 @@ Una mappa delle lingue sinotibetane più studiate: cinese antico e classico, man
 | **Cinese antico e classico** | [J](mappa-sinotibetane-J.md) Cinese antico: i suoni perduti (13)<br>[K](mappa-sinotibetane-K.md) Cinese classico: la grammatica (16)<br>[L](mappa-sinotibetane-L.md) Leggere i testi classici (15)<br>[M](mappa-sinotibetane-M.md) Letteratura cinese (17) |
 | **Tibetano** | [N](mappa-sinotibetane-N.md) Tibetano: scrittura e suoni (12)<br>[O](mappa-sinotibetane-O.md) Tibetano classico: la grammatica (16)<br>[P](mappa-sinotibetane-P.md) Tibetano: testi (14)<br>[Q](mappa-sinotibetane-Q.md) Tibetano parlato e lingue vicine (8) |
 | **Parole, traduzione, libri** | [R](mappa-sinotibetane-R.md) Parole chiave (18)<br>[S](mappa-sinotibetane-S.md) Tradurre (12)<br>[T](mappa-sinotibetane-T.md) Trasmissione e digitale (16) |
-| **Società e scuola** | [U](mappa-sinotibetane-U.md) Lingua e società (14)<br>[V](mappa-sinotibetane-V.md) Imparare e insegnare (23) |
+| **Società e confronti** | [U](mappa-sinotibetane-U.md) Lingua e società (14)<br>[V](mappa-sinotibetane-V.md) Confronti (2) |
 
 ## Alberatura
 
@@ -104,22 +104,31 @@ Una mappa delle lingue sinotibetane più studiate: cinese antico e classico, man
 
 **U Lingua e società** (14 nodi): U1 Cina e mondo sinofono; U2 Tibetano; U3 Studiare l'Asia dall'Europa.
 
-**V Imparare e insegnare** (23 nodi): V1 Imparare; V2 Laboratori; V3 Percorsi.
+**V Confronti** (2 nodi): V3 Confronti.
 
 ## Collegamenti con le altre mappe
 
-I 240 collegamenti con le mappe nate prima:
+260 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
 
-| Verso | Stesso tema (≈) | Tema vicino (⇄) |
-|---|---|---|
-| Linguistica | 16 | 85 |
-| Studi contemplativi | 9 | 34 |
-| Sanscrito e pali | 5 | 29 |
-| Greco e latino | 1 | 19 |
-| Informatica | 2 | 17 |
-| Filosofia | 3 | 12 |
-| Logica | 1 | 5 |
-| Psicologia | 0 | 2 |
+| Mappa | Serve o aiuta prima (⟵) | Si apre dopo (⟶) | Stesso tema (≈) | Tema vicino (⇄) |
+|---|---|---|---|---|
+| Linguistica | 13 |  | 16 | 68 |
+| Studi contemplativi |  | 11 | 9 | 20 |
+| Sanscrito e pali | 5 |  | 4 | 22 |
+| Greco e latino |  |  | 1 | 17 |
+| Informatica |  |  | 2 | 14 |
+| Storia | 16 |  |  |  |
+| Filosofia |  | 2 | 3 | 9 |
+| Logica |  |  | 1 | 5 |
+| Letteratura | 4 |  |  |  |
+| Geografia, Terra, clima | 3 |  |  |  |
+| Musica, danza, teatro | 3 |  |  |  |
+| Tecnica e vita pratica | 3 |  |  |  |
+| Religioni | 3 |  |  |  |
+| Arte e immagine | 2 |  |  |  |
+| Psicologia |  |  |  | 2 |
+| Medicina | 1 |  |  |  |
+| Pedagogia |  |  |  | 1 |
 
 **Attenzione ai falsi amici.** Un carattere non è una parola (H1.1) e quasi mai un disegno (D1.8). "Radicale" in cinese è la chiave per cercare nel dizionario, non la radice di una parola (D1.2). "Antico" e "classico" non sono sinonimi (A1.5). "Dialetto" traduce male fangyan (A1.6). La particella le non è un passato (G1.1, G1.2).
 
@@ -154,5 +163,6 @@ Titoli, livelli e prerequisiti vengono in gran parte da conoscenza generale di C
 
 ## Registro modifiche
 
+- **v0.2.0 (24/12/2026)**: tolti i rami V1, V2 e quattro percorsi di V3 (21 nodi). L'area V si chiama ora "Confronti". Collegamenti che ora hanno un verso (`⟶`, aiuta a capire) verso altre mappe principali; livelli intesi come difficoltà. Codici tolti in `../id-ritirati.json`.
 - **v0.1.1 (24/12/2026)**: controllo dei contenuti: 4 archi di prerequisito in più (erano impliciti); 1 collegamento nuovo o con destinazione corretta; nota sull'esame HSK 3.0 aggiornata. Nessun nodo aggiunto, tolto o rinumerato.
 - **v0.1.0 (24/12/2026)**: prima stesura: 22 aree, 330 nodi, 239 collegamenti con le altre mappe, una o più fonti per ciascuno dei 5 giudizi sulle prove.

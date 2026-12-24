@@ -15,7 +15,7 @@ const FERMO = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const SFONDO = '#13161c';
 
 // ---------- colori ----------
-const TINTE = ['#338ced', '#e76624', '#00a888', '#d28e05', '#e24d8b', '#0aac23', '#9887ef', '#eb6263', '#b08f63', '#c3cad6', '#86aecb', '#b9c258', '#cf9fd6']; // palette categoriale scura, in ordine fisso; dal settimo in poi solo per le discipline, che hanno sempre il nome accanto
+const TINTE = ['#338ced', '#e76624', '#00a888', '#d28e05', '#e24d8b', '#0aac23', '#9887ef', '#eb6263', '#b08f63', '#d65cc6', '#86aecb', '#b9c258', '#cf9fd6']; // palette categoriale scura, in ordine fisso; dal settimo in poi solo per le discipline, che hanno sempre il nome accanto
 const PON = ['#2b313c', '#1757ac', '#338ced', '#84b9f3', '#ffffff'];              // quante discipline tocca: spento = nessuna, bianco = cinque o più
 const LIV = ['#cce3fd', '#84b9f3', '#338ced', '#1757ac'];                          // chiaro = accessibile, scuro = specialistico
 const PASSI = ['#cce3fd', '#9dc8f7', '#6aabf1', '#338ced', '#2370cd', '#1757ac'];
@@ -42,7 +42,7 @@ const livT = n => n.liv_min === n.liv_max ? n.liv_min : `${n.liv_min}–${n.liv_
 
 function prepara(d) {
   if (INS) {                                               // ogni disciplina ha sempre lo stesso colore, come nella ruota
-    const posto = { inf: 0, log: 1, con: 2, lin: 3, psi: 4, fil: 5, cla: 6, san: 7, sin: 8, scienze: 10, societa: 11, arti: 12 }, t = [...TINTE], o = [...TONO]; d.gruppi.forEach((g, i) => { const k = posto[g.supporto ? g.famiglia : g.codice]; TINTE[i] = t[k]; TONO[i] = o[k]; });
+    const posto = { inf: 0, log: 1, con: 2, lin: 3, psi: 4, fil: 5, cla: 6, san: 7, sin: 8, ped: 9, scienze: 10, societa: 11, arti: 12 }, t = [...TINTE], o = [...TONO]; d.gruppi.forEach((g, i) => { const k = posto[g.supporto ? g.famiglia : g.codice]; TINTE[i] = t[k]; TONO[i] = o[k]; });
   }
   N = d.nodi.slice().sort((a, b) => natsort(a.id, b.id));
   N.forEach((n, i) => { n.i = i; I[n.id] = n; n.dopo = []; n.ramo = ramoDi(n.id); n.liv = Math.max(1, Math.ceil((n.liv_min + n.liv_max) / 2 - .5)); });
@@ -729,7 +729,7 @@ let tasto = null;
 const ferma = () => { clearInterval(tasto); tasto = null; $('#play').textContent = 'Fai crescere'; };
 $('#passo').oninput = e => { ferma(); passo = +e.target.value; aggiorna(); };
 $('#play').onclick = () => { if (tasto) return ferma(); passo = passo >= maxP ? 0 : passo; $('#passo').value = passo; aggiorna(); $('#play').textContent = 'Pausa'; tasto = setInterval(() => { if (passo >= maxP) return ferma(); passo++; $('#passo').value = passo; aggiorna(); }, 520); };
-$('#livelli').innerHTML = 'Livello ' + [['1', 'primo biennio'], ['2', 'triennio'], ['3', 'università'], ['4', 'specialistico']].map(([l, t]) => `<label title="${t}"><input type="checkbox" checked value="${l}">${l}</label>`).join('');
+$('#livelli').innerHTML = 'Livello ' + [['1', 'di base'], ['2', 'intermedio'], ['3', 'avanzato'], ['4', 'specialistico']].map(([l, t]) => `<label title="${t}"><input type="checkbox" checked value="${l}">${l}</label>`).join('');
 $('#livelli').onchange = e => { const l = +e.target.value; e.target.checked ? livOn.add(l) : livOn.delete(l); aggiorna(); };
 
 function daHash() {
@@ -737,10 +737,10 @@ function daHash() {
   const x = I[chi] ? { t: 'nodo', n: I[chi] } : RAMI[chi] ? { t: 'ramo', id: chi } : AR[chi] ? { t: 'area', id: chi } : /^g\d+$/.test(chi || '') && GR[+chi.slice(1)] ? { t: 'gruppo', id: +chi.slice(1) } : { t: 'tutto' };
   vai.muto = true; vai(x, FORME[f] ? f : x.t === 'nodo' ? 'clessidra' : 'orbita'); vai.muto = false;
 }
-const blocco = m => { const a = $('#avviso'); a.style.display = 'grid'; a.innerHTML = `<p>${m}<br><a href="../">Apri la mappa in due dimensioni</a></p>`; $('#info').textContent = ''; };
+const blocco = m => { const a = $('#avviso'); a.style.display = 'grid'; a.innerHTML = `<p>${m}<br><a href="../">Apri la mappa principale</a></p>`; $('#info').textContent = ''; };
 try {
-  const d = await Mappe.carica('../'); prepara(d); Mappe.scelta($('#scelta'), '?mappa=insieme'); const piatta = INS ? '../insieme/' : '../' + Mappe.url(Mappe.nome); $('#passo').max = passo = maxP; $('#passo').value = maxP;
-  $('#info').innerHTML = `${N.length.toLocaleString('it')} argomenti, ${INS ? d.gruppi.filter(g => !g.supporto).length + ' discipline e ' + d.gruppi.filter(g => g.supporto).length + ' saperi di supporto' : 'versione ' + d.versione}. <a href="${piatta}">Mappa 2D</a>`;
+  const d = await Mappe.carica('../'); prepara(d); Mappe.scelta($('#scelta'), '?mappa=insieme'); const piatta = '../#' + (INS ? '' : d.codice); $('#passo').max = passo = maxP; $('#passo').value = maxP;
+  $('#info').innerHTML = `${N.length.toLocaleString('it')} argomenti, ${INS ? d.gruppi.filter(g => !g.supporto).length + ' discipline e ' + d.gruppi.filter(g => g.supporto).length + ' saperi di supporto' : 'versione ' + d.versione}. <a href="${piatta}">Mappa principale</a>`;
   try { avviaScena(); } catch { throw new Error('webgl'); }
   daHash(); addEventListener('hashchange', daHash);
   window.__atlante = { ren: () => ren, disegna: () => ren.render(scena, cam), disegnati: () => posto.length, curve: () => curve, orb: () => orb, schermo: p => sch(p), trovaCurva, trovaZona, vai, daChiave, luce: () => [acceso, legati && [...legati]], galassia, N, archi, stato: () => ({ forma, fuoco, tM }) };

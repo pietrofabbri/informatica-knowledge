@@ -2,7 +2,7 @@
 
 **Versione:** 1.1 · **Data:** 27/09/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre:** `mappa-informatica.md`. **Convenzioni e formato delle righe:** vedi `mappa-informatica-A.md`, §Convenzioni.
-**Ambito:** come si rappresentano con i bit numeri, testo, colori, immagini, suoni, video e dati strutturati; compressione e correzione degli errori. È l'area d'ingresso tipica del primo biennio.
+**Ambito:** come si rappresentano con i bit numeri, testo, colori, immagini, suoni, video e dati strutturati; compressione e correzione degli errori. È una delle aree da cui si può cominciare.
 
 ---
 
@@ -124,7 +124,7 @@
 - **B6.10** Pixel art e sprite per videogiochi · [1–2] · ⟵ B6.6 · (v1.1, approfondimento)
 
 ## B7 Audio
-- **B7.1** Il suono: onda, frequenza, ampiezza, campo udibile · [1] · ⟵ —
+- **B7.1** Il suono: onda, frequenza, ampiezza, campo udibile · [1] · ⟵ — · ⟶ psi:E3.1
 - **B7.2** Campionamento e frequenza di campionamento · [1] · ⟵ B7.1, B1.3
 - **B7.3** Quantizzazione: profondità in bit, rumore di quantizzazione · [1] · ⟵ B7.2, B3.1
 - **B7.4** Teorema di Nyquist-Shannon e aliasing (intuitivo; formale in A6.5.7) · [2] · ⟵ B7.2, A6.1.2

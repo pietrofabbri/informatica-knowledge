@@ -17,7 +17,7 @@
 - **R1.8** Pilotare i motori: ponte H e driver · [2] · ⟵ R1.7, C4.1
 
 ## R2 Microcontrollori
-- **R2.1** Schede per la didattica: micro:bit, Arduino, Raspberry Pi Pico · [1] · ⟵ R1.1
+- **R2.1** Schede per cominciare: micro:bit, Arduino, Raspberry Pi Pico · [1] · ⟵ R1.1
 - **R2.2** Ingressi e uscite digitali (GPIO) · [1] · ⟵ R2.1, B1.6
 - **R2.3** Ingressi analogici · [1–2] · ⟵ R2.2, R1.2
 - **R2.4** Uscite PWM · [1–2] · ⟵ R2.2
@@ -85,7 +85,6 @@
 - **R6.5.2** Visione per i robot · [3–4] · ⟵ Q5.5, R6.5.1
 - **R6.5.3** Nuvole di punti e percezione 3D · [4] · ⟵ R6.5.2, Q5.3
 
-### R6.6 Software per robot *(nuovo in v1.0)*
 - **R6.6** ROS (Robot Operating System) · [3] · ⟵ R6.3.2, M3.10
 
 ## R7 Robotica autonoma e apprendimento
@@ -120,11 +119,6 @@
 - **R11.1** Sistemi cyber-fisici: definizione · [3] · ⟵ R10.1, R4.1
 - **R11.2** Gemelli digitali · [3–4] · ⟵ R11.1, S1.4
 - **R11.3** Sistemi critici per la sicurezza: requisiti e certificazione · [4] · ⟵ R11.1, F9.2
-
-## R12 Robotica educativa
-- **R12.1** Robot didattici programmabili (Bee-Bot, LEGO, mBot) · [1] · ⟵ E1.6
-- **R12.2** Competizioni di robotica (First LEGO League, RoboCup Junior) · [1–2] · ⟵ R12.1
-- **R12.3** Progetti di coding fisico in classe · [1] · ⟵ R12.1, R2.1
 
 ## R13 Cibernetica e teoria dei sistemi
 - **R13.1** Wiener e la cibernetica: comunicazione e controllo · [2–3] · ⟵ R4.1

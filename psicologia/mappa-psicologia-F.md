@@ -40,7 +40,7 @@
 
 ## F4 Coscienza
 - **F4.1** Livelli e contenuti della coscienza · [2] · ⟵ A1.8 · ≈ con:T6.10 · ▸ teoria
-- **F4.2** Processi inconsci: che cosa si fa senza accorgersene · [2] · ⟵ F4.1 · ⇄ log:U2.3, con:G3.3 · ▸ teoria
+- **F4.2** Processi inconsci: che cosa si fa senza accorgersene · [2] · ⟵ F4.1 · ⟶ con:G3.3 · ⇄ log:U2.3 · ▸ teoria
 - **F4.3** Percezione subliminale: effetti reali e leggende · [2] · ⟵ F4.2 · ▸ teoria · ⚖ discussa
 - **F4.4** Visione cieca · [3] · ⟵ F4.2 · ▸ teoria
 - **F4.5** Correlati neurali della coscienza · [3] · ⟵ F4.1, D2.3 · ⇄ con:U2.6, con:T4.7 · ▸ teoria
@@ -54,7 +54,7 @@
 
 ## F5 Stati alterati
 - **F5.1** Ipnosi: che cosa è e che cosa non è · [2–3] · ⟵ F4.2 · ▸ ricerca
-- **F5.2** Meditazione vista dalla psicologia · [2] · ⟵ F1.7 · ⇄ con:B1.1, con:U3.1, con:B2.2, con:B1.2, con:B2.5, con:B2.8, con:B3.3, con:B10.2, con:D6.4, con:F3.1, con:F3.2, con:H3.1, con:B5.1 · ▸ ricerca
+- **F5.2** Meditazione vista dalla psicologia · [2] · ⟵ F1.7 · ⟶ con:B1.2, con:B2.8, con:B3.3 · ⇄ con:B1.1, con:U3.1, con:B2.2, con:B2.5, con:B10.2, con:D6.4, con:F3.1, con:F3.2, con:H3.1, con:B5.1 · ▸ ricerca
 - **F5.3** Trance e possessione · [3] · ⟵ F5.2 · ⇄ con:T4.1, con:R4.9 · ▸ ricerca
 - **F5.4** Sostanze psichedeliche nella ricerca clinica · [4] · ⟵ D5.7, B2.15 · ⇄ con:T4.4 · ▸ ricerca · ⚖ discussa
 - **F5.5** Esperienze di premorte · [3–4] · ⟵ F4.1 · ≈ con:T4.3 · ▸ ricerca

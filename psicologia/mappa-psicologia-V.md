@@ -7,7 +7,7 @@
 ---
 
 ## V1 Curare con le parole
-- **V1.1** Che cos'è una psicoterapia · [1–2] · ⟵ A1.3 · ⇄ con:U10.1 · ▸ teoria
+- **V1.1** Che cos'è una psicoterapia · [1–2] · ⟵ A1.3 · ⟶ con:U10.1 · ▸ teoria
 - **V1.2** Alleanza terapeutica · [2–3] · ⟵ V1.1 · ▸ teoria · ⚖ replicata
 - **V1.3** Le terapie si equivalgono? Il verdetto di Dodo · [3–4] · ⟵ V1.2, B4.6 · ⇄ con:W9.4, con:W9.2 · ▸ teoria · ⚖ discussa
 - **V1.4** Fattori comuni e specifici · [3] · ⟵ V1.2 · ▸ teoria
@@ -15,7 +15,7 @@
 - **V1.6** Trattamenti con prove di efficacia · [3] · ⟵ V1.5 · ▸ teoria
 - **V1.7** Effetti negativi delle terapie · [3] · ⟵ V1.6 · ⇄ con:V1.3, con:V1.1, con:V1.2, con:T7.7, con:F4.4 · ▸ teoria
 - **V1.8** Terapie senza prove: riconoscerle · [2] · ⟵ V1.1 · ⇄ log:B2.2 · ▸ teoria
-- **V1.9** Quando e come chiedere aiuto · [1] · ⟵ A1.3 · ⇄ con:V1.6, con:U4.8 · ▸ teoria
+- **V1.9** Quando e come chiedere aiuto · [1] · ⟵ A1.3 · ⟶ con:U4.8 · ⇄ con:V1.6 · ▸ teoria
 - **V1.10** Farmaci e psicoterapia · [3] · ⟵ V1.6, D5.6 · ▸ teoria
 - **V1.11** Terapia in rete e a distanza · [3] · ⟵ V1.6 · ▸ teoria · ⚖ replicata
 - **V1.12** Chatbot terapeutici: prove e rischi · [3] · ⟵ V1.11 · ⇄ inf:U3.10, con:S9.4 · ▸ teoria · ⚖ discussa
@@ -71,7 +71,7 @@
 - **V5.1** Colloquio psicologico · [3] · ⟵ C3.3 · ▸ pratica
 - **V5.2** Sostegno psicologico · [2] · ⟵ V1.1 · ⇄ con:U10.1 · ▸ pratica
 - **V5.3** Consulenza (counseling) · [2–3] · ⟵ V1.1 · ▸ pratica
-- **V5.4** Psicoeducazione · [2] · ⟵ V1.1 · ⇄ con:W6.8 · ▸ pratica
+- **V5.4** Psicoeducazione · [2] · ⟵ V1.1 · ▸ pratica
 - **V5.5** Interventi per genitori · [2–3] · ⟵ M5.2, V1.1 · ▸ pratica · ⚖ replicata
 - **V5.6** Interventi in emergenza · [3] · ⟵ Q3.7 · ▸ pratica
 - **V5.7** Debriefing dopo un trauma: perché è sconsigliato · [3] · ⟵ V5.6 · ▸ pratica · ⚖ smentita

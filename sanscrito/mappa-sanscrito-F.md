@@ -12,7 +12,6 @@
 - **F1.3** Una sola sibilante; niente ṛ · [1–2] · ⟵ F1.2 · ⇄ lin:N1.3 · ▸ descrizione
 - **F1.4** Legge delle due more · [3] · ⟵ F1.3 · ▸ descrizione
 - **F1.5** Parole diverse nelle due lingue · [2] · ⟵ F1.2 · ▸ descrizione
-- **F1.6** Riconoscere un termine nelle due lingue: esercizio · [1] · ⟵ F1.2 · ▸ descrizione
 
 ## F2 Forme
 - **F2.1** Temi in -a: dhammo, dhammaṃ · [1] · ⟵ F1.2, C1.3 · ▸ descrizione

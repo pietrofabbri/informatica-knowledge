@@ -8,7 +8,7 @@
 
 ## Q1 Chi poteva studiare
 - **Q1.1** Casta, genere, accesso ai Veda · [2] · ⟵ I1.1 · ⇄ fil:T3.5 · ▸ storia
-- **Q1.2** Voci critiche: Buddha, bhakti, Ambedkar · [2] · ⟵ Q1.1 · ⇄ fil:G2.8, con:E3.6 · ▸ storia
+- **Q1.2** Voci critiche: Buddha, bhakti, Ambedkar · [2] · ⟵ Q1.1 · ⟶ con:E3.6 · ⇄ fil:G2.8 · ▸ storia
 - **Q1.3** Studiose e maestre di sanscrito tra Otto e Novecento · [2–3] · ⟵ Q1.1 · ⇄ fil:A1.10 · ▸ storia
 - **Q1.4** Scuole tradizionali e università · [2] · ⟵ Q1.1 · ⇄ con:G4.7 · ▸ storia
 

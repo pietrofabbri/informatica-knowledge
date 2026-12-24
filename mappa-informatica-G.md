@@ -203,7 +203,6 @@
 - **G5.10.1** Framework quantistici in Python (Qiskit, Cirq, PennyLane) · [4] · ⟵ G2.2.10, T3.4
 - **G5.10.2** Linguaggi quantistici dedicati (Q#, OpenQASM) · [4] · ⟵ G5.10.1
 
-### G5.11 Altri linguaggi diffusi *(nuovo in v1.0)*
 - **G5.11** Kotlin, Swift, PHP, Ruby, Lua, Dart, Zig: caratteristiche e ambiti d'uso · [2–3] · ⟵ G1.8
 
 ## G6 Sistemi di tipi
@@ -260,7 +259,7 @@
 - **G9.3** Linguaggi a oggetti: Simula, Smalltalk, C++, Java · [2] · ⟵ G9.2, G3.2.1
 - **G9.4** Linguaggi di scripting e del web: Perl, Python, JavaScript, PHP · [2] · ⟵ G9.3
 - **G9.5** Linguaggi recenti (Rust, Go, Swift, Kotlin) e tendenze · [2–3] · ⟵ G9.4
-- **G9.6** Linguaggi educativi: Logo, BASIC, Pascal, Scratch · [1–2] · ⟵ G9.1 · ⟶ W3
+- **G9.6** Linguaggi educativi: Logo, BASIC, Pascal, Scratch · [1–2] · ⟵ G9.1
 - **G9.7** Linguaggi esoterici e Turing-completezza · [3] · ⟵ F3.6
 
 ## G10 Altri paradigmi e strumenti
@@ -268,5 +267,5 @@
 - **G10.2** Piattaforme low-code e no-code · [1–2] · ⟵ E1.5
 - **G10.3** Le formule dei fogli di calcolo come programmazione funzionale · [1–2] · ⟵ L2.2
 - **G10.4** Programmare in linguaggio naturale con assistenti IA · [2] · ⟵ G1.3 · ⟶ O6, H10
-- **G10.5** Programmazione visuale per IoT e robotica · [1–2] · ⟵ G2.1.3 · ⟶ R12
+- **G10.5** Programmazione visuale per IoT e robotica · [1–2] · ⟵ G2.1.3
 - **G10.6** Programmazione letterata e notebook · [2–3] · ⟵ G5.8.4

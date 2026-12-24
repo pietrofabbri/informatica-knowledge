@@ -44,7 +44,7 @@
 - **Q3.6** Fortuna morale · [2] · ⟵ Q3.1 · ▸ teoria
 - **Q3.7** Parzialità: amici, famiglia, estranei · [2] · ⟵ Q3.1 · ▸ teoria
 - **Q3.8** Integrità e identità morale · [2] · ⟵ Q3.1 · ≈ psi:O2.5 · ▸ teoria
-- **Q3.9** Coraggio civile e obbedienza · [1–2] · ⟵ Q3.1 · ⇄ psi:W4.6 · ▸ teoria
+- **Q3.9** Coraggio civile e obbedienza · [1–2] · ⟵ Q3.1 · ▸ teoria
 - **Q3.10** Elevazione morale e modelli da ammirare · [2] · ⟵ Q3.1 · ≈ con:T10.4 · ⇄ psi:L3.9 · ▸ teoria
-- **Q3.11** Etica prima, durante o dopo una pratica interiore? · [2] · ⟵ Q2.3 · ≈ con:V2.1 · ⇄ con:C2.5, con:F1.12, con:W9.5, con:S1.10 · ▸ teoria
+- **Q3.11** Etica prima, durante o dopo una pratica interiore? · [2] · ⟵ Q2.3 · ⟶ con:S1.10, con:W9.5 · ≈ con:V2.1 · ⇄ con:C2.5, con:F1.12 · ▸ teoria
 - **Q3.12** Male: spiegarlo senza giustificarlo · [2] · ⟵ F1.12 · ⇄ psi:P4.4 · ▸ teoria

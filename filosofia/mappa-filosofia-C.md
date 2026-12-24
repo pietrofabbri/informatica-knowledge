@@ -20,7 +20,7 @@
 - **C2.3** Abelardo: parole, cose, intenzioni · [2–3] · ⟵ C2.1 · ⇄ log:W1.5 · ▸ storia
 - **C2.4** Gli universali: esiste il "cavallo" in generale? · [2] · ⟵ C2.3 · ▸ storia
 - **C2.5** I vittorini e Bonaventura: gradi del conoscere · [3] · ⟵ C2.1 · ≈ con:P2.2, con:P2.5 · ▸ storia
-- **C2.6** Tommaso d'Aquino: essere, ragione, legge · [2] · ⟵ C2.2 · ⇄ con:P2.6 · ▸ storia
+- **C2.6** Tommaso d'Aquino: essere, ragione, legge · [2] · ⟵ C2.2 · ⟶ con:P2.6 · ▸ storia
 - **C2.7** Ildegarda di Bingen e le autrici medievali · [2] · ⟵ C2.1 · ▸ storia
 - **C2.8** Duns Scoto e Ockham: volontà, individuo, rasoio · [2–3] · ⟵ C2.4 · ≈ log:W1.7 · ⇄ log:W1.6 · ▸ storia
 - **C2.9** Meister Eckhart: distacco e fondo dell'anima · [3] · ⟵ C2.6 · ≈ con:P2.8 · ▸ storia
@@ -33,5 +33,5 @@
 - **C3.3** Ficino, Pico, Bruno: anima, magia, infiniti mondi · [2–3] · ⟵ C3.1 · ⇄ con:S3.7 · ▸ storia
 - **C3.4** Machiavelli: il potere com'è · [2] · ⟵ C3.1 · ▸ storia
 - **C3.5** Erasmo, Moro, utopie · [2] · ⟵ C3.1 · ▸ storia
-- **C3.6** Montaigne: saggiare sé stessi · [1–2] · ⟵ A1.2 · ⇄ con:A6.3 · ▸ storia
+- **C3.6** Montaigne: saggiare sé stessi · [1–2] · ⟵ A1.2 · ⟶ con:A6.3, ped:C3.7 · ▸ storia
 - **C3.7** Böhme e la natura vivente · [3–4] · ⟵ C3.3 · ≈ con:P4.4 · ▸ storia

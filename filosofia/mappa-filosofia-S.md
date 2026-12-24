@@ -18,8 +18,8 @@
 - **S2.1** Che cos'è l'informazione? · [1–2] · ⟵ A2.2 · ≈ inf:U2.1 · ▸ teoria
 - **S2.2** Dati, segni, significato · [2] · ⟵ S2.1 · ▸ teoria
 - **S2.3** Vita in rete: identità, presenza, amicizia · [1–2] · ⟵ S1.1 · ▸ teoria
-- **S2.4** Economia dell'attenzione · [1–2] · ⟵ S2.3 · ≈ con:V8.1, psi:S2.5 · ⇄ con:V8.3 · ▸ teoria
-- **S2.5** Privacy: perché conta · [1–2] · ⟵ S2.3 · ⇄ con:V4.9, con:V6.4 · ▸ teoria
+- **S2.4** Economia dell'attenzione · [1–2] · ⟵ S2.3 · ⟶ con:V8.3 · ≈ con:V8.1, psi:S2.5 · ▸ teoria
+- **S2.5** Privacy: perché conta · [1–2] · ⟵ S2.3 · ⟶ con:V4.9 · ⇄ con:V6.4 · ▸ teoria
 - **S2.6** Realtà virtuale: è reale? · [1–2] · ⟵ S2.3 · ▸ teoria
 - **S2.7** La macchina dell'esperienza · [1] · ⟵ A2.7 · ▸ teoria · ⚖ sondaggio
 

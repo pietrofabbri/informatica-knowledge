@@ -104,7 +104,6 @@
 - **S8.3** Stanze del silenzio in ospedali, aeroporti, scuole · [2] · ⟵ S8.1 · ▸ storia
 - **S8.4** Biblioteche, musei, cimiteri · [2] · ⟵ S8.1 · ▸ storia
 - **S8.5** Inquinamento acustico e diritto al silenzio · [2] · ⟵ B8.6 · ⇄ inf:B7.1 · ▸ storia
-- **S8.6** Progettare un angolo di quiete a scuola · [2] · ⟵ S8.3 · ▸ storia
 - **S8.7** Architettura e cervello: che cosa si può misurare · [3] · ⟵ S8.1 · ▸ storia
 
 ## S9 Tecnologia contemplativa

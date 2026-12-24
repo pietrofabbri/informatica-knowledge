@@ -11,7 +11,7 @@
 - **P1.2** Modi di recitare: parola per parola, avanti e indietro · [2] · ⟵ P1.1 · ⇄ inf:B10.1.5 · ▸ tradizione
 - **P1.3** Anni di recitazione cambiano il cervello? · [2–3] · ⟵ P1.2 · ⇄ psi:D1.9 · ▸ tradizione · ⚖ discussa
 - **P1.4** Recitatori buddhisti: gruppi, liste, riassunti · [2] · ⟵ L1.3 · ▸ tradizione
-- **P1.5** Mantra: quando il suono conta più del senso · [2] · ⟵ P1.1 · ≈ lin:T4.3 · ⇄ con:D1.2 · ▸ tradizione
+- **P1.5** Mantra: quando il suono conta più del senso · [2] · ⟵ P1.1 · ⟶ con:D1.2 · ≈ lin:T4.3 · ▸ tradizione
 
 ## P2 Scritti
 - **P2.1** Foglie di palma e corteccia di betulla · [1–2] · ⟵ B2.4 · ⇄ cla:W1.1 · ▸ metodo

@@ -20,12 +20,12 @@
 - **K1.11** Oggetti sociali: denaro, confini, università · [2] · ⟵ K1.1 · ▸ teoria
 
 ## K2 Identità e mutamento
-- **K2.1** La nave di Teseo · [1] · ⟵ A2.7 · ⇄ con:G2.9 · ▸ teoria
+- **K2.1** La nave di Teseo · [1] · ⟵ A2.7 · ⟶ con:G2.9 · ▸ teoria
 - **K2.2** Identità: che cosa vuol dire "lo stesso" · [1–2] · ⟵ K2.1 · ≈ log:D1.9 · ⇄ log:L4.3 · ▸ teoria
 - **K2.3** Persistere nel tempo · [3] · ⟵ K2.2 · ≈ log:S6.2 · ▸ teoria
 - **K2.4** La statua e il blocco di marmo · [2–3] · ⟵ K2.1 · ▸ teoria · ⚖ sondaggio
-- **K2.5** Parti e tutto · [2–3] · ⟵ K2.1 · ≈ log:J5.12 · ⇄ lin:J2.4 · ▸ teoria · ⚖ sondaggio
-- **K2.6** Confini vaghi delle cose · [3] · ⟵ K2.5 · ≈ log:O4.7 · ⇄ log:O4.1 · ▸ teoria
+- **K2.5** Parti e tutto · [2–3] · ⟵ K2.1 · ≈ log:J5.12 · ▸ teoria · ⚖ sondaggio
+- **K2.6** Confini vaghi delle cose · [3] · ⟵ K2.5 · ≈ log:O4.7 · ▸ teoria
 - **K2.7** Processi e sostanze · [3] · ⟵ B3.1 · ⇄ con:B3.6 · ▸ teoria
 - **K2.8** Principio di ragion sufficiente · [2–3] · ⟵ K1.1 · ≈ log:A6.5 · ▸ teoria · ⚖ sondaggio
 
@@ -57,6 +57,6 @@
 - **K5.3** Caricare la mente su un computer: sopravviverei? · [2] · ⟵ K5.2 · ▸ teoria · ⚖ sondaggio
 - **K5.4** Sé narrativo e sé minimo · [2–3] · ⟵ K5.1 · ≈ psi:O1.9, psi:O1.10, con:T3.1 · ⇄ psi:J4.10, psi:O1.1 · ▸ teoria
 - **K5.5** L'io è un'illusione? · [2–3] · ⟵ D1.10, G3.2 · ≈ psi:O1.11 · ⇄ con:T3.2, psi:F5.8 · ▸ teoria
-- **K5.6** Dualismo, materialismo, idealismo · [2] · ⟵ D1.3 · ≈ psi:A1.8 · ⇄ con:T6.9 · ▸ teoria
+- **K5.6** Dualismo, materialismo, idealismo · [2] · ⟵ D1.3 · ⟶ con:T6.9 · ≈ psi:A1.8 · ▸ teoria
 - **K5.7** Persona: concetto metafisico, morale, giuridico · [2–3] · ⟵ K5.1 · ▸ teoria
 - **K5.8** Vorresti essere immortale? · [1–2] · ⟵ K5.1 · ▸ teoria · ⚖ sondaggio

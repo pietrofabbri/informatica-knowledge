@@ -19,6 +19,6 @@
 - **J2.2** Serie fonetiche: caratteri con la stessa parte di suono · [3] · ⟵ J1.1 · ▸ teoria
 - **J2.3** Gruppi di consonanti e prefissi · [4] · ⟵ J2.2 · ▸ teoria
 - **J2.4** Baxter e Sagart, Zhengzhang, Schuessler: proposte diverse · [4] · ⟵ J2.3 · ▸ teoria
-- **J2.5** Come nascono i toni · [3] · ⟵ J1.3 · ⇄ lin:N1.3 · ▸ teoria
+- **J2.5** Come nascono i toni · [3] · ⟵ J1.3 · ▸ teoria
 - **J2.6** Il cinese antico aveva una morfologia? · [4] · ⟵ J2.3 · ▸ teoria
 - **J2.7** Leggere poesia antica con la pronuncia di oggi: che cosa si perde · [3] · ⟵ J1.3 · ▸ teoria

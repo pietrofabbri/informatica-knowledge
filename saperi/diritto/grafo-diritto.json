@@ -2,7 +2,7 @@
  "mappa": "diritto",
  "nome": "Diritto e politica",
  "codice": "dir",
- "versione": "0.1.0",
+ "versione": "0.2.0",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -16,6 +16,19 @@
    "aree": {
     "B": "Regole in pratica"
    }
+  },
+  {
+   "nome": "Rami del diritto",
+   "aree": {
+    "C": "Diritto privato",
+    "D": "Diritto pubblico e penale"
+   }
+  },
+  {
+   "nome": "Teoria e storia",
+   "aree": {
+    "E": "Teoria e storia"
+   }
   }
  ],
  "rami": {
@@ -24,7 +37,14 @@
   "A3": "Oltre lo Stato",
   "B1": "Fonti e processo",
   "B2": "Persone, scuola, professioni",
-  "B3": "Cultura e proprietà"
+  "B3": "Cultura e proprietà",
+  "C1": "Persone, famiglia, eredità",
+  "C2": "Cose, obbligazioni, imprese",
+  "D1": "Pubblica amministrazione, tributi, territorio",
+  "D2": "Diritto penale",
+  "E1": "Pensare il diritto",
+  "E2": "Storia del diritto",
+  "E3": "Scienza politica"
  },
  "nodi": [
   {
@@ -44,7 +64,9 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "ped:U1.7"
+   ]
   },
   {
    "id": "A1.2",
@@ -68,10 +90,10 @@
    "tipo": "teoria",
    "prove": "",
    "sostiene": [
-    "cla:W5.3",
     "con:V4.5",
-    "fil:W2.4",
-    "fil:W3.8"
+    "ped:A1.2",
+    "ped:Q3.5",
+    "ped:E2.1"
    ]
   },
   {
@@ -93,9 +115,7 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": [
-    "fil:W2.4"
-   ]
+   "sostiene": []
   },
   {
    "id": "A1.4",
@@ -118,7 +138,9 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "ped:Q2.1"
+   ]
   },
   {
    "id": "A1.5",
@@ -222,9 +244,7 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": [
-    "fil:W3.8"
-   ]
+   "sostiene": []
   },
   {
    "id": "A1.9",
@@ -276,8 +296,311 @@
    "sostiene": [
     "con:V4.5",
     "con:V4.6",
-    "fil:T2.5"
+    "fil:T2.5",
+    "ped:Q2.9",
+    "ped:Q3.6"
    ]
+  },
+  {
+   "id": "A1.11",
+   "area": "A",
+   "titolo": "Rigidità e revisione: come si cambia la Costituzione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.12",
+   "area": "A",
+   "titolo": "Referendum costituzionali: 2001, 2006, 2016, 2020, 2026",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A1.11"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.13",
+   "area": "A",
+   "titolo": "Parlamento: due camere, commissioni, voto",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A1.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.14",
+   "area": "A",
+   "titolo": "Governo: fiducia, decreti, crisi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A1.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.15",
+   "area": "A",
+   "titolo": "Presidente della Repubblica",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A1.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.16",
+   "area": "A",
+   "titolo": "Magistratura e Consiglio superiore",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A1.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.17",
+   "area": "A",
+   "titolo": "Doveri: tasse, difesa, solidarietà",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.18",
+   "area": "A",
+   "titolo": "Ambiente e animali negli articoli 9 e 41 (2022)",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.19",
+   "area": "A",
+   "titolo": "Libertà personale e habeas corpus",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.20",
+   "area": "A",
+   "titolo": "Riunirsi, associarsi, scioperare",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.21",
+   "area": "A",
+   "titolo": "Costituzioni a confronto: Stati Uniti, Francia, Germania",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.22",
+   "area": "A",
+   "titolo": "Minoranze linguistiche e autonomie speciali",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A1.9"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "lin:Q4.9"
+   ]
+  },
+  {
+   "id": "A1.23",
+   "area": "A",
+   "titolo": "Autonomia differenziata e titolo V",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A1.9"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A2.1",
@@ -303,6 +626,7 @@
    "sostiene": [
     "fil:T1.6",
     "inf:U7.9",
+    "ped:V1.1",
     "psi:P4.9"
    ]
   },
@@ -462,6 +786,192 @@
    ]
   },
   {
+   "id": "A2.8",
+   "area": "A",
+   "titolo": "Democrazia diretta, rappresentativa, deliberativa",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.9",
+   "area": "A",
+   "titolo": "Come nasce una legge",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A1.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.10",
+   "area": "A",
+   "titolo": "Referendum abrogativo e iniziativa popolare",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.11",
+   "area": "A",
+   "titolo": "Leggi elettorali italiane, fino alla riforma del 2026",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A2.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.12",
+   "area": "A",
+   "titolo": "Democrazie che arretrano",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A1.7",
+    "A2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A1.7",
+    "A2.7"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.13",
+   "area": "A",
+   "titolo": "Astensione e partecipazione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.14",
+   "area": "A",
+   "titolo": "Finanziare la politica",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A2.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.15",
+   "area": "A",
+   "titolo": "Voto alle donne: 1946",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "A3.1",
    "area": "A",
    "titolo": "Organizzazioni internazionali e diritti umani",
@@ -483,7 +993,10 @@
    "tipo": "teoria",
    "prove": "",
    "sostiene": [
-    "fil:T2.4"
+    "fil:T2.4",
+    "ped:F1.15",
+    "ped:Q1.9",
+    "ped:V1.3"
    ]
   },
   {
@@ -507,7 +1020,9 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "ped:Q1.10"
+   ]
   },
   {
    "id": "A3.3",
@@ -604,6 +1119,288 @@
    "sostiene": [
     "fil:R3.1"
    ]
+  },
+  {
+   "id": "A3.7",
+   "area": "A",
+   "titolo": "Trattati e consuetudine: come nasce il diritto internazionale",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A3.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.8",
+   "area": "A",
+   "titolo": "Corte internazionale di giustizia e Corte penale internazionale",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A3.7"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.9",
+   "area": "A",
+   "titolo": "Consiglio d'Europa e Corte di Strasburgo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A3.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.10",
+   "area": "A",
+   "titolo": "Regolamenti, direttive, primato del diritto dell'Unione",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A3.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.11",
+   "area": "A",
+   "titolo": "Corte di giustizia dell'Unione europea",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A3.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A3.10"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.12",
+   "area": "A",
+   "titolo": "Cittadinanza europea e libera circolazione",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A3.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.13",
+   "area": "A",
+   "titolo": "Uso della forza e legittima difesa tra Stati",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A3.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A3.7"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.14",
+   "area": "A",
+   "titolo": "Diritto del mare, dello spazio, dell'Antartide",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A3.7"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.15",
+   "area": "A",
+   "titolo": "Accordi sul clima e sull'ambiente",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A3.7"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [
+    "geo:A3.6"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.16",
+   "area": "A",
+   "titolo": "Convenzione sui diritti dell'infanzia",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A3.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A3.17",
+   "area": "A",
+   "titolo": "Convenzione sui diritti delle persone con disabilità",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A3.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "psi:R3.1"
+   ]
+  },
+  {
+   "id": "A3.18",
+   "area": "A",
+   "titolo": "Genocidio, crimini contro l'umanità, crimini di guerra",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.4",
+    "A3.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A3.4",
+    "A3.8"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B1.1",
@@ -836,7 +1633,8 @@
    "tipo": "pratica",
    "prove": "",
    "sostiene": [
-    "fil:R3.1"
+    "fil:R3.1",
+    "ped:O1.14"
    ]
   },
   {
@@ -862,7 +1660,242 @@
    "prove": "",
    "sostiene": [
     "fil:T2.6",
+    "ped:I2.6",
     "psi:W2.9"
+   ]
+  },
+  {
+   "id": "B1.11",
+   "area": "B",
+   "titolo": "Gerarchia e conflitto tra norme",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-B.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.12",
+   "area": "B",
+   "titolo": "Civil law e common law",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-B.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "cla:V2.3"
+   ]
+  },
+  {
+   "id": "B1.13",
+   "area": "B",
+   "titolo": "Precedente e giurisprudenza",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-B.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.14",
+   "area": "B",
+   "titolo": "Gradi di giudizio: tribunale, appello, Cassazione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-B.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.15",
+   "area": "B",
+   "titolo": "Processo accusatorio e riti alternativi",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-B.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.16",
+   "area": "B",
+   "titolo": "Avvocato, difesa d'ufficio, patrocinio gratuito",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-B.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.17",
+   "area": "B",
+   "titolo": "Arbitrato e negoziazione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-B.md",
+   "prereq_espansi": [
+    "B1.10"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.18",
+   "area": "B",
+   "titolo": "Principio di legalità e irretroattività",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-B.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.19",
+   "area": "B",
+   "titolo": "Prescrizione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-B.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.20",
+   "area": "B",
+   "titolo": "Testimoni che sbagliano: diritto e memoria",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-B.md",
+   "prereq_espansi": [
+    "B1.7"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "psi:W2.2"
    ]
   },
   {
@@ -913,6 +1946,7 @@
     "con:V1.9",
     "fil:R1.12",
     "inf:U4.2",
+    "ped:O1.8",
     "psi:U6.9",
     "psi:W1.7"
    ]
@@ -994,8 +2028,7 @@
    "prove": "",
    "sostiene": [
     "con:V5.5",
-    "con:V5.8",
-    "con:W5.10"
+    "con:V5.8"
    ]
   },
   {
@@ -1045,6 +2078,7 @@
    "sostiene": [
     "con:V5.3",
     "con:V5.4",
+    "ped:O1.6",
     "psi:W1.3"
    ]
   },
@@ -1095,7 +2129,154 @@
    "vicini": [],
    "tipo": "pratica",
    "prove": "",
+   "sostiene": [
+    "ped:Q3.4"
+   ]
+  },
+  {
+   "id": "B2.10",
+   "area": "B",
+   "titolo": "Cittadinanza italiana: ius sanguinis, ius soli, riforme",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-B.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
    "sostiene": []
+  },
+  {
+   "id": "B2.11",
+   "area": "B",
+   "titolo": "Amministrazione di sostegno, interdizione, tutela",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-B.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.12",
+   "area": "B",
+   "titolo": "Discriminazione: divieti e tutele",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-B.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.13",
+   "area": "B",
+   "titolo": "Disabilità: accertamento e progetto di vita (d.lgs. 62/2024)",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.17"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-B.md",
+   "prereq_espansi": [
+    "A3.17"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "psi:R3.11",
+    "ped:N1.8"
+   ]
+  },
+  {
+   "id": "B2.14",
+   "area": "B",
+   "titolo": "Privacy: basi giuridiche, dati sensibili, Garante",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-B.md",
+   "prereq_espansi": [
+    "B2.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.15",
+   "area": "B",
+   "titolo": "Testamento biologico e fine vita: legge 219/2017 e Corte costituzionale",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B2.1",
+    "A1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-B.md",
+   "prereq_espansi": [
+    "A1.8",
+    "B2.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "fil:V2.9"
+   ]
   },
   {
    "id": "B3.1",
@@ -1150,7 +2331,8 @@
    "prove": "",
    "sostiene": [
     "inf:U4.3",
-    "inf:U4.5"
+    "inf:U4.5",
+    "ped:K1.8"
    ]
   },
   {
@@ -1210,6 +2392,1552 @@
    "sostiene": [
     "con:V4.3"
    ]
+  },
+  {
+   "id": "C1.1",
+   "area": "C",
+   "titolo": "Persona fisica e persona giuridica",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-C.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.2",
+   "area": "C",
+   "titolo": "Nome, immagine, onore: diritti della personalità",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-C.md",
+   "prereq_espansi": [
+    "C1.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.3",
+   "area": "C",
+   "titolo": "Matrimonio, unione civile, convivenza",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-C.md",
+   "prereq_espansi": [
+    "C1.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.4",
+   "area": "C",
+   "titolo": "Separazione e divorzio: che cosa dice la legge",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-C.md",
+   "prereq_espansi": [
+    "C1.3"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "psi:M5.4"
+   ]
+  },
+  {
+   "id": "C1.5",
+   "area": "C",
+   "titolo": "Filiazione e responsabilità genitoriale",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-C.md",
+   "prereq_espansi": [
+    "C1.3"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.6",
+   "area": "C",
+   "titolo": "Adozione e affido nella legge",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-C.md",
+   "prereq_espansi": [
+    "C1.5"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "psi:M5.5"
+   ]
+  },
+  {
+   "id": "C1.7",
+   "area": "C",
+   "titolo": "Diritto di famiglia: la riforma del 1975",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-C.md",
+   "prereq_espansi": [
+    "C1.3"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.8",
+   "area": "C",
+   "titolo": "Successioni e testamento",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-C.md",
+   "prereq_espansi": [
+    "C1.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.1",
+   "area": "C",
+   "titolo": "Proprietà, possesso, usufrutto",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-C.md",
+   "prereq_espansi": [
+    "C1.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:V2.2"
+   ]
+  },
+  {
+   "id": "C2.2",
+   "area": "C",
+   "titolo": "Condominio e vicini",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-C.md",
+   "prereq_espansi": [
+    "C2.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.3",
+   "area": "C",
+   "titolo": "Obbligazioni: debito e credito",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-C.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.4",
+   "area": "C",
+   "titolo": "Responsabilità extracontrattuale: chi rompe paga",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-C.md",
+   "prereq_espansi": [
+    "C2.3"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.5",
+   "area": "C",
+   "titolo": "Affitto, compravendita, mutuo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.3",
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-C.md",
+   "prereq_espansi": [
+    "B1.3",
+    "C2.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.6",
+   "area": "C",
+   "titolo": "Clausole abusive e diritti dei consumatori",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-C.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.7",
+   "area": "C",
+   "titolo": "Impresa, società, fallimento e crisi d'impresa",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-C.md",
+   "prereq_espansi": [
+    "C1.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.8",
+   "area": "C",
+   "titolo": "Concorrenza sleale e antitrust",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "C2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-C.md",
+   "prereq_espansi": [
+    "C2.7"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [
+    "eco:A1.7"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.9",
+   "area": "C",
+   "titolo": "Diritto del lavoro: Statuto dei lavoratori e dopo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-C.md",
+   "prereq_espansi": [
+    "B2.9"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.10",
+   "area": "C",
+   "titolo": "Contratti collettivi e sindacati",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-C.md",
+   "prereq_espansi": [
+    "C2.9"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.1",
+   "area": "D",
+   "titolo": "Atto amministrativo: che cos'è, come si impugna",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-D.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.2",
+   "area": "D",
+   "titolo": "Accesso agli atti e trasparenza",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-D.md",
+   "prereq_espansi": [
+    "D1.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.3",
+   "area": "D",
+   "titolo": "TAR e Consiglio di Stato",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-D.md",
+   "prereq_espansi": [
+    "D1.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.4",
+   "area": "D",
+   "titolo": "Appalti pubblici",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "D1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-D.md",
+   "prereq_espansi": [
+    "D1.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.5",
+   "area": "D",
+   "titolo": "Imposte, tasse, contributi: progressività",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.17"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-D.md",
+   "prereq_espansi": [
+    "A1.17"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [
+    "eco:A2.6"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.6",
+   "area": "D",
+   "titolo": "Previdenza e assistenza",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-D.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.7",
+   "area": "D",
+   "titolo": "Immigrazione: permessi, espulsione, trattenimento",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-D.md",
+   "prereq_espansi": [
+    "A3.5"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.8",
+   "area": "D",
+   "titolo": "Diritto dell'ambiente: chi inquina paga",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.18"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-D.md",
+   "prereq_espansi": [
+    "A1.18"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.9",
+   "area": "D",
+   "titolo": "Beni culturali e paesaggio",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-D.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.10",
+   "area": "D",
+   "titolo": "Diritto ecclesiastico: Concordato e intese",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-D.md",
+   "prereq_espansi": [
+    "A1.10"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:V4.6"
+   ]
+  },
+  {
+   "id": "D2.1",
+   "area": "D",
+   "titolo": "Reato: fatto, antigiuridicità, colpevolezza",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B1.18"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-D.md",
+   "prereq_espansi": [
+    "B1.18"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.2",
+   "area": "D",
+   "titolo": "Dolo, colpa, preterintenzione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-D.md",
+   "prereq_espansi": [
+    "D2.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.3",
+   "area": "D",
+   "titolo": "Legittima difesa e stato di necessità",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-D.md",
+   "prereq_espansi": [
+    "D2.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.4",
+   "area": "D",
+   "titolo": "Tentativo, concorso, circostanze",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "D2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-D.md",
+   "prereq_espansi": [
+    "D2.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.5",
+   "area": "D",
+   "titolo": "Reati contro la persona",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-D.md",
+   "prereq_espansi": [
+    "D2.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.6",
+   "area": "D",
+   "titolo": "Violenza di genere: codice rosso, femminicidio (legge 181/2025)",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-D.md",
+   "prereq_espansi": [
+    "D2.5"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.7",
+   "area": "D",
+   "titolo": "Mafie e antimafia: 416 bis, confische",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-D.md",
+   "prereq_espansi": [
+    "D2.4"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.8",
+   "area": "D",
+   "titolo": "Corruzione e reati contro la pubblica amministrazione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-D.md",
+   "prereq_espansi": [
+    "D2.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.9",
+   "area": "D",
+   "titolo": "Droghe: uso, spaccio, modelli di legge",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-D.md",
+   "prereq_espansi": [
+    "D2.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.10",
+   "area": "D",
+   "titolo": "Diffamazione e odio in rete",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-D.md",
+   "prereq_espansi": [
+    "A1.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.11",
+   "area": "D",
+   "titolo": "Processo minorile e messa alla prova",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-D.md",
+   "prereq_espansi": [
+    "B1.8"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.12",
+   "area": "D",
+   "titolo": "Carcere: diritti, sovraffollamento, misure alternative",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-D.md",
+   "prereq_espansi": [
+    "B1.9"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.13",
+   "area": "D",
+   "titolo": "Ergastolo, 41 bis, discussioni",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "D2.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-D.md",
+   "prereq_espansi": [
+    "D2.12"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.1",
+   "area": "E",
+   "titolo": "Giusnaturalismo e giuspositivismo",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-diritto-E.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [
+    "fil:T2.1"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.2",
+   "area": "E",
+   "titolo": "Kelsen e Hart: norma fondamentale, regole secondarie",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "E1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-E.md",
+   "prereq_espansi": [
+    "E1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.3",
+   "area": "E",
+   "titolo": "Realismo giuridico: che cosa fanno i giudici",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "E1.1",
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-E.md",
+   "prereq_espansi": [
+    "B1.2",
+    "E1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.4",
+   "area": "E",
+   "titolo": "Dworkin: principi e casi difficili",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "E1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-E.md",
+   "prereq_espansi": [
+    "E1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.5",
+   "area": "E",
+   "titolo": "Ragionamento giuridico: analogia, sussunzione, bilanciamento",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-E.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "log:V5.5"
+   ]
+  },
+  {
+   "id": "E1.6",
+   "area": "E",
+   "titolo": "Diritti umani: universali o occidentali?",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-E.md",
+   "prereq_espansi": [
+    "A3.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.7",
+   "area": "E",
+   "titolo": "Analisi economica del diritto",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-E.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [
+    "eco:A2.1"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.8",
+   "area": "E",
+   "titolo": "Sociologia del diritto: legge scritta e legge vissuta",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-E.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [
+    "soc:A1.2"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.9",
+   "area": "E",
+   "titolo": "Pluralismo giuridico e diritti consuetudinari",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "E1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-E.md",
+   "prereq_espansi": [
+    "E1.8"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [
+    "ant:C1.5"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.10",
+   "area": "E",
+   "titolo": "Femminismo giuridico",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "B2.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-E.md",
+   "prereq_espansi": [
+    "B2.12"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.1",
+   "area": "E",
+   "titolo": "Hammurabi e i primi codici",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-E.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [
+    "sto:B1.5"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.2",
+   "area": "E",
+   "titolo": "Diritto canonico e diritto comune medievale",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "E2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-E.md",
+   "prereq_espansi": [
+    "E2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.3",
+   "area": "E",
+   "titolo": "Diritto islamico: fonti e scuole",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-E.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.4",
+   "area": "E",
+   "titolo": "Magna Carta, Bill of Rights, dichiarazione del 1789",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-E.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.5",
+   "area": "E",
+   "titolo": "Beccaria: contro tortura e pena di morte",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-E.md",
+   "prereq_espansi": [
+    "B1.9"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.6",
+   "area": "E",
+   "titolo": "Codice napoleonico",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-E.md",
+   "prereq_espansi": [
+    "E2.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.7",
+   "area": "E",
+   "titolo": "Statuto albertino",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "E2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-E.md",
+   "prereq_espansi": [
+    "E2.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.8",
+   "area": "E",
+   "titolo": "Codici italiani: 1930 penale, 1942 civile",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-E.md",
+   "prereq_espansi": [
+    "E2.6"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.9",
+   "area": "E",
+   "titolo": "Norimberga: giudicare gli Stati",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.18"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-E.md",
+   "prereq_espansi": [
+    "A3.18"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E3.1",
+   "area": "E",
+   "titolo": "Destra e sinistra: storia di una distinzione",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-E.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E3.2",
+   "area": "E",
+   "titolo": "Liberalismo, socialismo, conservatorismo, ambientalismo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-E.md",
+   "prereq_espansi": [
+    "E3.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E3.3",
+   "area": "E",
+   "titolo": "Sistemi di partito",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A2.1",
+    "A2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-E.md",
+   "prereq_espansi": [
+    "A2.1",
+    "A2.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E3.4",
+   "area": "E",
+   "titolo": "Relazioni internazionali: realismo, liberalismo, costruttivismo",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-E.md",
+   "prereq_espansi": [
+    "A3.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E3.5",
+   "area": "E",
+   "titolo": "Politiche pubbliche: dal problema alla misura",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-E.md",
+   "prereq_espansi": [
+    "A2.9"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E3.6",
+   "area": "E",
+   "titolo": "Lobby, burocrazia, tecnici",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A2.3",
+    "E3.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-E.md",
+   "prereq_espansi": [
+    "A2.3",
+    "E3.5"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
   }
  ]
 }

@@ -1,4 +1,4 @@
-# Mappa della psicologia — Area W: Professione, applicazioni, didattica
+# Mappa della psicologia — Area W: Professione e altri campi
 
 **Versione:** 1.1 · **Data:** 23/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Documento madre e convenzioni:** `mappa-psicologia.md`. Oltre ai segni delle altre mappe: `▸` tipo di contenuto, `⚖` stato delle prove.
@@ -51,17 +51,3 @@
 - **W3.9** Psicologia contemplativa · [3] · ⟵ F5.2 · ⇄ con:A2.1, con:U1.8 · ▸ ricerca
 - **W3.10** Psicologia dello spazio e degli ambienti estremi · [3] · ⟵ O3.10 · ▸ ricerca
 - **W3.11** Motivazione e vita sociale negli animali · [2–3] · ⟵ W3.8 · ▸ ricerca
-
-## W4 Insegnare la psicologia
-- **W4.1** Psicologia nel liceo delle scienze umane · [1–2] · ⟵ A1.4 · ▸ metodo
-- **W4.2** Insegnare con esperimenti semplici · [1] · ⟵ B1.1 · ≈ con:U8.8 · ⇄ con:B10.10 · ▸ metodo
-- **W4.3** Smontare un mito in classe · [1] · ⟵ A1.6 · ⇄ log:B7.4 · ▸ metodo
-- **W4.4** Parlare di salute mentale a scuola senza far danni · [2] · ⟵ U1.4 · ⇄ con:W6.1 · ▸ metodo
-- **W4.5** Cinema e letteratura per la psicologia · [1–2] · ⟵ A1.1 · ▸ metodo
-- **W4.6** Discutere un esperimento controverso · [2] · ⟵ B5.3 · ▸ metodo
-- **W4.7** Psicologia per l'educazione civica digitale · [1–2] · ⟵ P2.6 · ⇄ inf:U7.9 · ▸ metodo
-- **W4.8** Usare i dati della classe: attenzioni · [2] · ⟵ B5.7 · ⇄ con:W6.6 · ▸ metodo
-- **W4.9** Percorso: ragionamento, tra logica e psicologia · [2] · ⟵ I2.2 · ⇄ log:W4.12 · ▸ metodo
-- **W4.10** Percorso: attenzione, tra psicologia, tecnologia e contemplazione · [2] · ⟵ F1.8 · ≈ con:W2.9 · ▸ metodo
-- **W4.11** Percorso: emozioni e macchine · [2] · ⟵ K1.5 · ⇄ inf:O13.4 · ▸ metodo
-- **W4.12** Percorso: mente e tradizioni · [2–3] · ⟵ F5.2 · ⇄ con:W2.8 · ▸ metodo

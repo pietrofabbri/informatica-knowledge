@@ -2,7 +2,7 @@
  "mappa": "sinotibetane",
  "nome": "Lingue sinotibetane",
  "codice": "sin",
- "versione": "0.1.1",
+ "versione": "0.2.0",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -51,10 +51,10 @@
    }
   },
   {
-   "nome": "Società e scuola",
+   "nome": "Società e confronti",
    "aree": {
     "U": "Lingua e società",
-    "V": "Imparare"
+    "V": "Confronti"
    }
   }
  ],
@@ -105,9 +105,7 @@
   "U1": "Cina e mondo sinofono",
   "U2": "Tibetano",
   "U3": "Studiare l'Asia dall'Europa",
-  "V1": "Imparare",
-  "V2": "Laboratori",
-  "V3": "Percorsi"
+  "V3": "Confronti"
  },
  "nodi": [
   {
@@ -362,12 +360,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:H2.11"
-   ],
+   "vicini": [],
    "tipo": "storia",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:H2.11"
+   ]
   },
   {
    "id": "A2.5",
@@ -437,9 +435,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "lin:J3.2"
-   ],
+   "vicini": [],
    "tipo": "metodo",
    "prove": "",
    "sostiene": []
@@ -779,9 +775,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "lin:C4.7"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
    "sostiene": []
@@ -1438,9 +1432,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "lin:W4.5"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
    "sostiene": []
@@ -1631,9 +1623,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "lin:F4.1"
-   ],
+   "vicini": [],
    "tipo": "metodo",
    "prove": "discussa",
    "sostiene": [],
@@ -2926,9 +2916,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "lin:I1.8"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
    "sostiene": []
@@ -2979,7 +2967,6 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "lin:H1.1",
     "inf:P3.3"
    ],
    "tipo": "descrizione",
@@ -3171,9 +3158,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "lin:S1.8"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
    "sostiene": []
@@ -3722,9 +3707,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "lin:N1.3"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
    "sostiene": []
@@ -4031,9 +4014,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "lin:I1.8"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
    "sostiene": []
@@ -4458,9 +4439,7 @@
    ],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "lin:V2.2"
-   ],
+   "vicini": [],
    "tipo": "metodo",
    "prove": "",
    "sostiene": []
@@ -4484,7 +4463,6 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "san:M1.3",
     "con:G2.1"
    ],
    "tipo": "metodo",
@@ -4634,7 +4612,6 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "lin:M4.7",
     "cla:L1.1"
    ],
    "tipo": "storia",
@@ -4987,9 +4964,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "san:B2.4"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
    "sostiene": []
@@ -5685,9 +5660,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "san:L1.1"
-   ],
+   "vicini": [],
    "tipo": "storia",
    "prove": "",
    "sostiene": []
@@ -5710,9 +5683,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "lin:J4.3"
-   ],
+   "vicini": [],
    "tipo": "storia",
    "prove": "",
    "sostiene": []
@@ -5785,12 +5756,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:H2.2"
-   ],
+   "vicini": [],
    "tipo": "tradizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:H2.2"
+   ]
   },
   {
    "id": "P2.3",
@@ -6124,12 +6095,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:H2.12"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:H2.12"
+   ]
   },
   {
    "id": "Q2.3",
@@ -6174,13 +6145,13 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:J1.10",
-    "fil:H2.1"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:J1.10",
+    "fil:H2.1"
+   ]
   },
   {
    "id": "R1.2",
@@ -6201,12 +6172,13 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "fil:H1.2",
-    "con:K1.2"
+    "fil:H1.2"
    ],
    "tipo": "descrizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:K1.2"
+   ]
   },
   {
    "id": "R1.3",
@@ -6227,12 +6199,13 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "con:J1.7",
     "lin:J4.11"
    ],
    "tipo": "descrizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:J1.7"
+   ]
   },
   {
    "id": "R1.4",
@@ -6252,12 +6225,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:J3.4"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:J3.4"
+   ]
   },
   {
    "id": "R1.5",
@@ -6279,12 +6252,12 @@
    ],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "fil:H2.4"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "fil:H2.4"
+   ]
   },
   {
    "id": "R1.6",
@@ -6332,12 +6305,13 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "con:G2.2",
     "san:N2.10"
    ],
    "tipo": "descrizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:G2.2"
+   ]
   },
   {
    "id": "R1.8",
@@ -6359,12 +6333,12 @@
    ],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:I1.7"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:I1.7"
+   ]
   },
   {
    "id": "R1.9",
@@ -6483,12 +6457,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:H1.8"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:H1.8"
+   ]
   },
   {
    "id": "R2.2",
@@ -6766,8 +6740,7 @@
    "agganci": [],
    "vicini": [
     "cla:A3.8",
-    "san:O2.4",
-    "lin:W4.5"
+    "san:O2.4"
    ],
    "tipo": "metodo",
    "prove": "",
@@ -6815,7 +6788,6 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "san:O2.7",
     "con:A2.6"
    ],
    "tipo": "metodo",
@@ -6890,12 +6862,13 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "inf:P7.5",
-    "con:W4.6"
+    "inf:P7.5"
    ],
    "tipo": "metodo",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:W4.6"
+   ]
   },
   {
    "id": "S2.6",
@@ -7188,8 +7161,7 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "inf:B4.10",
-    "san:B2.6"
+    "inf:B4.10"
    ],
    "tipo": "teoria",
    "prove": "",
@@ -7371,9 +7343,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "lin:Q4.12"
-   ],
+   "vicini": [],
    "tipo": "storia",
    "prove": "",
    "sostiene": []
@@ -7469,9 +7439,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "lin:M3.3"
-   ],
+   "vicini": [],
    "tipo": "storia",
    "prove": "",
    "sostiene": []
@@ -7676,513 +7644,6 @@
     "con:A3.7"
    ],
    "tipo": "storia",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "V1.1",
-   "area": "V",
-   "titolo": "Da dove cominciare: suoni, frasi, caratteri",
-   "liv_min": 1,
-   "liv_max": 1,
-   "prereq": [
-    "C2.5"
-   ],
-   "sblocca": [],
-   "file": "mappa-sinotibetane-V.md",
-   "prereq_espansi": [
-    "C2.5"
-   ],
-   "profondita": 6,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "metodo",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "V1.2",
-   "area": "V",
-   "titolo": "Quanto tempo serve? Obiettivi realistici",
-   "liv_min": 1,
-   "liv_max": 1,
-   "prereq": [
-    "V1.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-sinotibetane-V.md",
-   "prereq_espansi": [
-    "V1.1"
-   ],
-   "profondita": 7,
-   "corrisponde": [
-    "san:R3.6"
-   ],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "metodo",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "V1.3",
-   "area": "V",
-   "titolo": "Certificazioni: HSK e TOCFL",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "V1.2"
-   ],
-   "sblocca": [],
-   "file": "mappa-sinotibetane-V.md",
-   "prereq_espansi": [
-    "V1.2"
-   ],
-   "profondita": 8,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "lin:V1.9"
-   ],
-   "tipo": "metodo",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "V1.4",
-   "area": "V",
-   "titolo": "Cinese a scuola in Italia",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "V1.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-sinotibetane-V.md",
-   "prereq_espansi": [
-    "V1.1"
-   ],
-   "profondita": 7,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "metodo",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "V1.5",
-   "area": "V",
-   "titolo": "Usare app e chatbot: controllare toni ed esempi",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "V1.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-sinotibetane-V.md",
-   "prereq_espansi": [
-    "V1.1"
-   ],
-   "profondita": 7,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "inf:P8.8",
-    "cla:W3.9"
-   ],
-   "tipo": "metodo",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "V1.6",
-   "area": "V",
-   "titolo": "Studiare tibetano: classico, parlato o entrambi?",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "Q1.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-sinotibetane-V.md",
-   "prereq_espansi": [
-    "Q1.1"
-   ],
-   "profondita": 6,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "san:R3.2"
-   ],
-   "tipo": "metodo",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "V1.7",
-   "area": "V",
-   "titolo": "Studiare cinese classico partendo dal moderno, o da zero",
-   "liv_min": 2,
-   "liv_max": 2,
-   "prereq": [
-    "K2.8"
-   ],
-   "sblocca": [],
-   "file": "mappa-sinotibetane-V.md",
-   "prereq_espansi": [
-    "K2.8"
-   ],
-   "profondita": 6,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "metodo",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "V2.1",
-   "area": "V",
-   "titolo": "Scoprire la chiave di dieci caratteri",
-   "liv_min": 1,
-   "liv_max": 1,
-   "prereq": [
-    "D1.2"
-   ],
-   "sblocca": [],
-   "file": "mappa-sinotibetane-V.md",
-   "prereq_espansi": [
-    "D1.2"
-   ],
-   "profondita": 4,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "V2.2",
-   "area": "V",
-   "titolo": "Una frase, quattro toni: gioco di ascolto",
-   "liv_min": 1,
-   "liv_max": 1,
-   "prereq": [
-    "C2.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-sinotibetane-V.md",
-   "prereq_espansi": [
-    "C2.1"
-   ],
-   "profondita": 5,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "V2.3",
-   "area": "V",
-   "titolo": "Da tradizionale a semplificato: dieci coppie",
-   "liv_min": 1,
-   "liv_max": 1,
-   "prereq": [
-    "E2.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-sinotibetane-V.md",
-   "prereq_espansi": [
-    "E2.1"
-   ],
-   "profondita": 5,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "V2.4",
-   "area": "V",
-   "titolo": "Dal disegno al carattere: seguire tre storie",
-   "liv_min": 1,
-   "liv_max": 1,
-   "prereq": [
-    "E1.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-sinotibetane-V.md",
-   "prereq_espansi": [
-    "E1.1"
-   ],
-   "profondita": 6,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "V2.5",
-   "area": "V",
-   "titolo": "Scrivere il proprio nome: suono o senso?",
-   "liv_min": 1,
-   "liv_max": 1,
-   "prereq": [
-    "H1.7"
-   ],
-   "sblocca": [],
-   "file": "mappa-sinotibetane-V.md",
-   "prereq_espansi": [
-    "H1.7"
-   ],
-   "profondita": 8,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "V2.6",
-   "area": "V",
-   "titolo": "Tradurre una poesia in tre versioni",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "S1.2"
-   ],
-   "sblocca": [],
-   "file": "mappa-sinotibetane-V.md",
-   "prereq_espansi": [
-    "S1.2"
-   ],
-   "profondita": 10,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "V2.7",
-   "area": "V",
-   "titolo": "Scrivere una sillaba tibetana",
-   "liv_min": 1,
-   "liv_max": 1,
-   "prereq": [
-    "N1.3"
-   ],
-   "sblocca": [],
-   "file": "mappa-sinotibetane-V.md",
-   "prereq_espansi": [
-    "N1.3"
-   ],
-   "profondita": 4,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "lin:W2.6",
-    "san:R2.1"
-   ],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "V2.8",
-   "area": "V",
-   "titolo": "Contare i caratteri più frequenti con Python",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "D2.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-sinotibetane-V.md",
-   "prereq_espansi": [
-    "D2.1"
-   ],
-   "profondita": 4,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "inf:P4.2",
-    "cla:W4.10"
-   ],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "V2.9",
-   "area": "V",
-   "titolo": "Mappa dei nomi del tè",
-   "liv_min": 1,
-   "liv_max": 1,
-   "prereq": [
-    "I2.3"
-   ],
-   "sblocca": [],
-   "file": "mappa-sinotibetane-V.md",
-   "prereq_espansi": [
-    "I2.3"
-   ],
-   "profondita": 4,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "V2.10",
-   "area": "V",
-   "titolo": "Che cosa sbaglia un convertitore di caratteri?",
-   "liv_min": 2,
-   "liv_max": 2,
-   "prereq": [
-    "E2.4"
-   ],
-   "sblocca": [],
-   "file": "mappa-sinotibetane-V.md",
-   "prereq_espansi": [
-    "E2.4"
-   ],
-   "profondita": 7,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "V3.1",
-   "area": "V",
-   "titolo": "Cinese e filosofia",
-   "liv_min": 2,
-   "liv_max": 2,
-   "prereq": [
-    "R1.6"
-   ],
-   "sblocca": [],
-   "file": "mappa-sinotibetane-V.md",
-   "prereq_espansi": [
-    "R1.6"
-   ],
-   "profondita": 6,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "fil:H1.1"
-   ],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "V3.2",
-   "area": "V",
-   "titolo": "Lingue per chi pratica qigong, taijiquan, zen",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "R1.4"
-   ],
-   "sblocca": [],
-   "file": "mappa-sinotibetane-V.md",
-   "prereq_espansi": [
-    "R1.4"
-   ],
-   "profondita": 8,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "con:L2.1",
-    "con:W5.5"
-   ],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "V3.3",
-   "area": "V",
-   "titolo": "Tibetano per chi medita",
-   "liv_min": 2,
-   "liv_max": 2,
-   "prereq": [
-    "R2.3"
-   ],
-   "sblocca": [],
-   "file": "mappa-sinotibetane-V.md",
-   "prereq_espansi": [
-    "R2.3"
-   ],
-   "profondita": 4,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "con:W5.5"
-   ],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "V3.4",
-   "area": "V",
-   "titolo": "Cinese e informatica",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "T2.3"
-   ],
-   "sblocca": [],
-   "file": "mappa-sinotibetane-V.md",
-   "prereq_espansi": [
-    "T2.3"
-   ],
-   "profondita": 6,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "inf:B4.4"
-   ],
-   "tipo": "pratica",
    "prove": "",
    "sostiene": []
   },

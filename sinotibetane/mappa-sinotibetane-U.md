@@ -8,11 +8,11 @@
 
 ## U1 Cina e mondo sinofono
 - **U1.1** Una lingua comune per tutti: promuovere il mandarino · [2] · ⟵ A1.3 · ⇄ lin:S2.5 · ▸ storia
-- **U1.2** Che ne è dei dialetti? · [2] · ⟵ U1.1, I1.1 · ⇄ lin:Q4.12 · ▸ storia
+- **U1.2** Che ne è dei dialetti? · [2] · ⟵ U1.1, I1.1 · ▸ storia
 - **U1.3** Lingue delle minoranze e scuola · [2–3] · ⟵ U1.1 · ⇄ lin:S5.5 · ▸ storia
 - **U1.4** Taiwan: lingue nazionali · [2] · ⟵ U1.1 · ▸ storia
 - **U1.5** Cinese nella diaspora; cinesi d'Italia · [1–2] · ⟵ A2.2 · ⇄ lin:S4.5 · ▸ storia
-- **U1.6** Censura, giochi di parole, lingua politica · [2] · ⟵ H1.6 · ⇄ lin:M3.3 · ▸ storia
+- **U1.6** Censura, giochi di parole, lingua politica · [2] · ⟵ H1.6 · ▸ storia
 
 ## U2 Tibetano
 - **U2.1** La lingua nelle scuole del Tibet e dell'esilio · [2] · ⟵ A2.4 · ⇄ lin:S5.5 · ▸ storia

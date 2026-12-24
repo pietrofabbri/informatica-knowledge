@@ -21,7 +21,7 @@
 - **D2.4** Il passivo e il complemento d'agente · [1] · ⟵ D2.1 · ≈ lin:H2.7 · ▸ descrizione
 - **D2.5** Congiuntivo: quattro tempi · [1] · ⟵ D2.2 · ▸ descrizione
 - **D2.6** Imperativo ed esortazioni · [1] · ⟵ D2.1 · ▸ descrizione
-- **D2.7** Verbi deponenti e semideponenti · [1] · ⟵ D2.4 · ⇄ lin:H2.7 · ▸ descrizione
+- **D2.7** Verbi deponenti e semideponenti · [1] · ⟵ D2.4 · ⟶ lin:H2.7 · ▸ descrizione
 
 ## D3 Forme nominali del verbo
 - **D3.1** Participio presente, perfetto, futuro · [1] · ⟵ D2.4, C3.1 · ▸ descrizione

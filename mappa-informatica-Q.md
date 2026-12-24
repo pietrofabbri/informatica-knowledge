@@ -36,6 +36,7 @@
 - **Q3.6** IA nei videogiochi: ricerca di percorsi, macchine a stati · [3] · ⟵ Q3.2, O2.1.3, F1.1
 - **Q3.7** Progettazione di videogiochi (game design) · [1–2] · ⟵ —
 - **Q3.8** Generazione procedurale di contenuti · [3] · ⟵ Q3.2, E7.5.2
+- **Q3.9** Ludicizzazione (gamification): elementi di gioco e motivazione · [2] · ⟵ Q3.2
 
 ## Q4 Elaborazione delle immagini
 - **Q4.1** L'immagine come matrice; l'istogramma · [2] · ⟵ B6.1, A7.1.2
@@ -72,7 +73,7 @@
 - **Q7.2** Visori, tracciamento, latenza, cinetosi · [3] · ⟵ Q7.1, Q2.3
 - **Q7.3** Realtà aumentata: ancoraggio e riconoscimento dell'ambiente · [3–4] · ⟵ Q7.1, Q5.2
 - **Q7.4** Progettare esperienze immersive · [3] · ⟵ Q7.2, Q8.3
-- **Q7.5** Usi didattici, culturali, medici · [2] · ⟵ Q7.1
+- **Q7.5** Usi culturali, formativi, medici · [2] · ⟵ Q7.1
 
 ## Q8 Interazione uomo-macchina (HCI)
 - **Q8.1** L'interazione uomo-macchina: definizione e storia delle interfacce · [2] · ⟵ I7.2
@@ -112,7 +113,7 @@
 - **Q12.4** Ambienti intelligenti e sensibili al contesto · [3] · ⟵ Q12.1, R10
 
 ## Q13 Lavoro cooperativo e social computing
-- **Q13.1** Strumenti di collaborazione: documenti condivisi, videoconferenza · [1] · ⟵ M4.8
+- **Q13.1** Strumenti di collaborazione: documenti condivisi, videoconferenza · [1] · ⟵ —
 - **Q13.2** Comunità online e piattaforme sociali · [2] · ⟵ Q13.1
 - **Q13.3** Crowdsourcing e scienza partecipata (Wikipedia, Zooniverse) · [2] · ⟵ Q13.2
 - **Q13.4** Tecniche di modifica collaborativa in tempo reale (CRDT) · [4] · ⟵ Q13.1, M3.4

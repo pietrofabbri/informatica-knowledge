@@ -18,7 +18,7 @@
 - **O2.1** Tradurre un termine o lasciarlo com'è? · [1–2] · ⟵ N1.1 · ≈ lin:V2.5 · ⇄ cla:J2.7, fil:A3.5 · ▸ metodo
 - **O2.2** Un verso, cinque traduzioni · [1–2] · ⟵ O2.1 · ≈ cla:J2.5 · ▸ metodo
 - **O2.3** Traduzioni di traduzioni: riconoscerle · [1–2] · ⟵ O2.2 · ⇄ con:W4.1 · ▸ metodo
-- **O2.4** Citazioni false del Buddha: come controllare · [1] · ⟵ L2.1 · ⇄ cla:A3.8, lin:W4.5 · ▸ metodo
+- **O2.4** Citazioni false del Buddha: come controllare · [1] · ⟵ L2.1 · ⇄ cla:A3.8 · ▸ metodo
 - **O2.5** Quanto pesano le idee di chi traduce · [2–3] · ⟵ O2.1 · ⇄ con:A3.7, fil:J3.2 · ▸ metodo
 - **O2.6** Traduzione automatica dal sanscrito e dal pali · [2] · ⟵ O2.2 · ⇄ lin:V2.8, cla:J2.8, con:W4.6 · ▸ metodo
-- **O2.7** Tradurre un testo di pratica: precisione e uso · [2] · ⟵ O2.1 · ⇄ lin:T5.4, con:A2.6 · ▸ metodo
+- **O2.7** Tradurre un testo di pratica: precisione e uso · [2] · ⟵ O2.1 · ⟶ sin:S2.2 · ⇄ lin:T5.4, con:A2.6 · ▸ metodo

@@ -25,9 +25,9 @@
 
 ## P3 Cicerone
 - **P3.1** Una vita tra tribunali e politica · [2] · ⟵ P1.3, T2.2 · ▸ storia
-- **P3.2** Orazioni: Verrine, Catilinarie, Pro Archia · [2] · ⟵ P3.1 · ⇄ lin:M3.3 · ▸ storia
+- **P3.2** Orazioni: Verrine, Catilinarie, Pro Archia · [2] · ⟵ P3.1 · ▸ storia
 - **P3.3** Opere retoriche · [2] · ⟵ P3.2, L3.6 · ▸ storia
 - **P3.4** Opere filosofiche: portare i Greci a Roma · [2] · ⟵ P3.1 · ⇄ fil:B4.1 · ▸ storia
 - **P3.5** De re publica e Somnium Scipionis · [2] · ⟵ P3.4 · ⇄ con:M2.5 · ▸ storia
 - **P3.6** Lettere: un uomo senza trucco? · [2] · ⟵ P3.1 · ▸ storia
-- **P3.7** Creare un lessico filosofico latino · [2–3] · ⟵ P3.4 · ⇄ lin:J4.3 · ▸ storia
+- **P3.7** Creare un lessico filosofico latino · [2–3] · ⟵ P3.4 · ▸ storia

@@ -2,7 +2,7 @@
  "mappa": "classica",
  "nome": "Greco e latino",
  "codice": "cla",
- "versione": "0.1.1",
+ "versione": "0.2.0",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -49,13 +49,13 @@
    }
   },
   {
-   "nome": "Civiltà, eredità, scuola",
+   "nome": "Civiltà ed eredità",
    "aree": {
     "S": "Storia greca",
     "T": "Storia romana",
     "U": "Religione e mito",
     "V": "Vita, saperi, arti",
-    "W": "Trasmissione, scuola"
+    "W": "Trasmissione e fortuna"
    }
   }
  ],
@@ -139,9 +139,7 @@
   "V5": "Filosofie come scelte di vita",
   "W1": "Come i testi sono arrivati a noi",
   "W2": "Fortuna",
-  "W3": "Greco e latino a scuola",
-  "W4": "Laboratori",
-  "W5": "Percorsi tra discipline"
+  "W3": "Che cosa resta di chi studia latino"
  },
  "nodi": [
   {
@@ -685,9 +683,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "lin:W4.5"
-   ],
+   "vicini": [],
    "tipo": "metodo",
    "prove": "",
    "sostiene": []
@@ -806,12 +802,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "lin:D2.6"
-   ],
+   "vicini": [],
    "tipo": "metodo",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "lin:D2.6"
+   ]
   },
   {
    "id": "B1.6",
@@ -1101,29 +1097,6 @@
    "sostiene": []
   },
   {
-   "id": "B3.5",
-   "area": "B",
-   "titolo": "Quale pronuncia scegliere in classe",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "B3.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-classica-B.md",
-   "prereq_espansi": [
-    "B3.1"
-   ],
-   "profondita": 10,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "metodo",
-   "prove": "",
-   "sostiene": []
-  },
-  {
    "id": "B3.6",
    "area": "B",
    "titolo": "Ascoltare e recitare: ricostruzioni e registrazioni",
@@ -1164,12 +1137,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "lin:H2.4"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "lin:H2.4"
+   ]
   },
   {
    "id": "C1.2",
@@ -2079,12 +2052,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "lin:H2.7"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "lin:H2.7"
+   ]
   },
   {
    "id": "D3.1",
@@ -2904,9 +2877,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "lin:N3.4"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
    "sostiene": []
@@ -3522,12 +3493,14 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "lin:K3.6",
     "log:T2.2"
    ],
    "tipo": "descrizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "lin:K3.6",
+    "san:R1.3"
+   ]
   },
   {
    "id": "G1.4",
@@ -4462,9 +4435,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "lin:I4.4"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
    "sostiene": []
@@ -4610,9 +4581,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "lin:J2.6"
-   ],
+   "vicini": [],
    "tipo": "metodo",
    "prove": "",
    "sostiene": []
@@ -5614,9 +5583,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "lin:M1.7"
-   ],
+   "vicini": [],
    "tipo": "metodo",
    "prove": "",
    "sostiene": []
@@ -5998,9 +5965,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "lin:O2.1"
-   ],
+   "vicini": [],
    "tipo": "storia",
    "prove": "",
    "sostiene": []
@@ -6167,9 +6132,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "lin:N3.1"
-   ],
+   "vicini": [],
    "tipo": "metodo",
    "prove": "",
    "sostiene": []
@@ -6192,9 +6155,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "lin:N1.3"
-   ],
+   "vicini": [],
    "tipo": "metodo",
    "prove": "",
    "sostiene": []
@@ -6290,12 +6251,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "lin:E3.4"
-   ],
+   "vicini": [],
    "tipo": "metodo",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "lin:E3.4"
+   ]
   },
   {
    "id": "L1.2",
@@ -6478,9 +6439,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "lin:M4.7"
-   ],
+   "vicini": [],
    "tipo": "metodo",
    "prove": "",
    "sostiene": []
@@ -6862,32 +6821,6 @@
    "sostiene": []
   },
   {
-   "id": "L3.9",
-   "area": "L",
-   "titolo": "Smontare un discorso antico: laboratorio",
-   "liv_min": 2,
-   "liv_max": 2,
-   "prereq": [
-    "L3.4"
-   ],
-   "sblocca": [],
-   "file": "mappa-classica-L.md",
-   "prereq_espansi": [
-    "L3.4"
-   ],
-   "profondita": 4,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "log:B1.3",
-    "lin:M3.3"
-   ],
-   "tipo": "teoria",
-   "prove": "",
-   "sostiene": []
-  },
-  {
    "id": "M1.1",
    "area": "M",
    "titolo": "Iliade: l'ira, la guerra, la pietà",
@@ -6951,12 +6884,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "lin:T3.2"
-   ],
+   "vicini": [],
    "tipo": "storia",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "lin:T3.2"
+   ]
   },
   {
    "id": "M1.4",
@@ -7815,9 +7748,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "lin:M4.15"
-   ],
+   "vicini": [],
    "tipo": "storia",
    "prove": "",
    "sostiene": []
@@ -9007,9 +8938,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "lin:M3.3"
-   ],
+   "vicini": [],
    "tipo": "storia",
    "prove": "",
    "sostiene": []
@@ -9130,9 +9059,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "lin:J4.3"
-   ],
+   "vicini": [],
    "tipo": "storia",
    "prove": "",
    "sostiene": []
@@ -9695,12 +9622,13 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "fil:B4.4",
-    "con:M2.2"
+    "fil:B4.4"
    ],
    "tipo": "storia",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:M2.2"
+   ]
   },
   {
    "id": "R1.3",
@@ -10285,9 +10213,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "lin:J4.2"
-   ],
+   "vicini": [],
    "tipo": "storia",
    "prove": "",
    "sostiene": []
@@ -10853,12 +10779,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:M1.9"
-   ],
+   "vicini": [],
    "tipo": "storia",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:M1.9"
+   ]
   },
   {
    "id": "S3.4",
@@ -13774,52 +13700,6 @@
    "sostiene": []
   },
   {
-   "id": "W3.1",
-   "area": "W",
-   "titolo": "Che cosa chiede la scuola italiana: programmi e novità",
-   "liv_min": 2,
-   "liv_max": 3,
-   "prereq": [
-    "J4.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-classica-W.md",
-   "prereq_espansi": [
-    "J4.1"
-   ],
-   "profondita": 3,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W3.2",
-   "area": "W",
-   "titolo": "Latino alle medie: il percorso opzionale (LEL)",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "A1.5"
-   ],
-   "sblocca": [],
-   "file": "mappa-classica-W.md",
-   "prereq_espansi": [
-    "A1.5"
-   ],
-   "profondita": 2,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
    "id": "W3.3",
    "area": "W",
    "titolo": "Il latino insegna a ragionare?",
@@ -13899,544 +13779,6 @@
     }
    ],
    "giudizio": "parziale"
-  },
-  {
-   "id": "W3.5",
-   "area": "W",
-   "titolo": "Valutare: versione, comprensione, analisi",
-   "liv_min": 2,
-   "liv_max": 3,
-   "prereq": [
-    "W3.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-classica-W.md",
-   "prereq_espansi": [
-    "W3.1"
-   ],
-   "profondita": 4,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "lin:V1.9"
-   ],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W3.6",
-   "area": "W",
-   "titolo": "Classici in un istituto tecnico o professionale",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "A1.5"
-   ],
-   "sblocca": [],
-   "file": "mappa-classica-W.md",
-   "prereq_espansi": [
-    "A1.5"
-   ],
-   "profondita": 2,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W3.7",
-   "area": "W",
-   "titolo": "Greco e latino per chi ha disturbi dell'apprendimento",
-   "liv_min": 2,
-   "liv_max": 3,
-   "prereq": [
-    "W3.5"
-   ],
-   "sblocca": [],
-   "file": "mappa-classica-W.md",
-   "prereq_espansi": [
-    "W3.5"
-   ],
-   "profondita": 5,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "psi:R3.1"
-   ],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W3.8",
-   "area": "W",
-   "titolo": "Insegnare il latino a pochi o a tutti? Il dibattito sociale",
-   "liv_min": 2,
-   "liv_max": 3,
-   "prereq": [
-    "W3.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-classica-W.md",
-   "prereq_espansi": [
-    "W3.1"
-   ],
-   "profondita": 4,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "fil:T1.3"
-   ],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W3.9",
-   "area": "W",
-   "titolo": "Usare un chatbot per studiare latino: controlli necessari",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "J2.8"
-   ],
-   "sblocca": [],
-   "file": "mappa-classica-W.md",
-   "prereq_espansi": [
-    "J2.8"
-   ],
-   "profondita": 20,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "inf:P8.8"
-   ],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W4.1",
-   "area": "W",
-   "titolo": "Decifrare un'iscrizione romana",
-   "liv_min": 1,
-   "liv_max": 1,
-   "prereq": [
-    "B2.6",
-    "A3.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-classica-W.md",
-   "prereq_espansi": [
-    "A3.1",
-    "B2.6"
-   ],
-   "profondita": 6,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W4.2",
-   "area": "W",
-   "titolo": "Smontare venti parole difficili con radici greche",
-   "liv_min": 1,
-   "liv_max": 1,
-   "prereq": [
-    "I3.4"
-   ],
-   "sblocca": [],
-   "file": "mappa-classica-W.md",
-   "prereq_espansi": [
-    "I3.4"
-   ],
-   "profondita": 19,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W4.3",
-   "area": "W",
-   "titolo": "Processo a Cesare: argomenti pro e contro",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "T2.4",
-    "L3.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-classica-W.md",
-   "prereq_espansi": [
-    "L3.1",
-    "T2.4"
-   ],
-   "profondita": 13,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "log:W4.9"
-   ],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W4.4",
-   "area": "W",
-   "titolo": "Dare voce al nemico: riscrivere un episodio",
-   "liv_min": 1,
-   "liv_max": 1,
-   "prereq": [
-    "M1.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-classica-W.md",
-   "prereq_espansi": [
-    "M1.1"
-   ],
-   "profondita": 4,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W4.5",
-   "area": "W",
-   "titolo": "Il palazzo della memoria",
-   "liv_min": 1,
-   "liv_max": 1,
-   "prereq": [
-    "L3.5"
-   ],
-   "sblocca": [],
-   "file": "mappa-classica-W.md",
-   "prereq_espansi": [
-    "L3.5"
-   ],
-   "profondita": 4,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W4.6",
-   "area": "W",
-   "titolo": "Quattro traduzioni di una riga: umane e automatiche",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "J2.5"
-   ],
-   "sblocca": [],
-   "file": "mappa-classica-W.md",
-   "prereq_espansi": [
-    "J2.5"
-   ],
-   "profondita": 19,
-   "corrisponde": [
-    "lin:W2.8"
-   ],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W4.7",
-   "area": "W",
-   "titolo": "Un cifrario per Cesare: storia e codice",
-   "liv_min": 1,
-   "liv_max": 1,
-   "prereq": [
-    "T2.4"
-   ],
-   "sblocca": [],
-   "file": "mappa-classica-W.md",
-   "prereq_espansi": [
-    "T2.4"
-   ],
-   "profondita": 13,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "inf:N2.2"
-   ],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W4.8",
-   "area": "W",
-   "titolo": "Diario alla maniera di Marco Aurelio",
-   "liv_min": 2,
-   "liv_max": 2,
-   "prereq": [
-    "O2.5"
-   ],
-   "sblocca": [],
-   "file": "mappa-classica-W.md",
-   "prereq_espansi": [
-    "O2.5"
-   ],
-   "profondita": 16,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "fil:W2.7"
-   ],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W4.9",
-   "area": "W",
-   "titolo": "Ricostruire uno stemma da copie sbagliate",
-   "liv_min": 2,
-   "liv_max": 2,
-   "prereq": [
-    "W1.5"
-   ],
-   "sblocca": [],
-   "file": "mappa-classica-W.md",
-   "prereq_espansi": [
-    "W1.5"
-   ],
-   "profondita": 8,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "inf:E6.4.2"
-   ],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W4.10",
-   "area": "W",
-   "titolo": "Analizzare le frequenze di un testo latino con Python",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "I1.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-classica-W.md",
-   "prereq_espansi": [
-    "I1.1"
-   ],
-   "profondita": 15,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "inf:P4.2"
-   ],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W4.11",
-   "area": "W",
-   "titolo": "Mettere un testo antico su una mappa",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "A2.7"
-   ],
-   "sblocca": [],
-   "file": "mappa-classica-W.md",
-   "prereq_espansi": [
-    "A2.7"
-   ],
-   "profondita": 5,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W5.1",
-   "area": "W",
-   "titolo": "Greco, latino e filosofia",
-   "liv_min": 2,
-   "liv_max": 2,
-   "prereq": [
-    "V5.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-classica-W.md",
-   "prereq_espansi": [
-    "V5.1"
-   ],
-   "profondita": 14,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "fil:W3.5"
-   ],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W5.2",
-   "area": "W",
-   "titolo": "Classici e scienze: leggere Lucrezio e Galileo",
-   "liv_min": 2,
-   "liv_max": 2,
-   "prereq": [
-    "P2.2"
-   ],
-   "sblocca": [],
-   "file": "mappa-classica-W.md",
-   "prereq_espansi": [
-    "P2.2"
-   ],
-   "profondita": 6,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W5.3",
-   "area": "W",
-   "titolo": "Classici, diritto, cittadinanza",
-   "liv_min": 1,
-   "liv_max": 2,
-   "prereq": [
-    "V2.1"
-   ],
-   "sblocca": [],
-   "file": "mappa-classica-W.md",
-   "prereq_espansi": [
-    "V2.1"
-   ],
-   "profondita": 8,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "fil:W3.8"
-   ],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W5.4",
-   "area": "W",
-   "titolo": "Classici e informatica",
-   "liv_min": 2,
-   "liv_max": 2,
-   "prereq": [
-    "A3.6"
-   ],
-   "sblocca": [],
-   "file": "mappa-classica-W.md",
-   "prereq_espansi": [
-    "A3.6"
-   ],
-   "profondita": 7,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "inf:P10.1"
-   ],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W5.5",
-   "area": "W",
-   "titolo": "Classici e contemplazione: silenzio, attenzione, vita buona",
-   "liv_min": 2,
-   "liv_max": 2,
-   "prereq": [
-    "V5.3"
-   ],
-   "sblocca": [],
-   "file": "mappa-classica-W.md",
-   "prereq_espansi": [
-    "V5.3"
-   ],
-   "profondita": 16,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [
-    "con:W5.7"
-   ],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
-  },
-  {
-   "id": "W5.6",
-   "area": "W",
-   "titolo": "Studiare lettere classiche in Italia; lavori possibili",
-   "liv_min": 2,
-   "liv_max": 2,
-   "prereq": [
-    "A1.4"
-   ],
-   "sblocca": [],
-   "file": "mappa-classica-W.md",
-   "prereq_espansi": [
-    "A1.4"
-   ],
-   "profondita": 4,
-   "corrisponde": [],
-   "richiede": [],
-   "agganci": [],
-   "vicini": [],
-   "tipo": "pratica",
-   "prove": "",
-   "sostiene": []
   }
  ]
 }

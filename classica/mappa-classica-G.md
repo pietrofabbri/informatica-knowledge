@@ -9,7 +9,7 @@
 ## G1 Impianto
 - **G1.1** Verbi in -o e verbi in -mi · [1] · ⟵ F1.1, D1.1 · ▸ descrizione
 - **G1.2** L'aspetto: durata, evento, risultato · [1] · ⟵ G1.1 · ≈ lin:H2.6 · ▸ descrizione
-- **G1.3** Aspetto e tempo: una differenza da non perdere · [1–2] · ⟵ G1.2 · ⇄ lin:K3.6, log:T2.2 · ▸ descrizione
+- **G1.3** Aspetto e tempo: una differenza da non perdere · [1–2] · ⟵ G1.2 · ⟶ lin:K3.6, san:R1.3 · ⇄ log:T2.2 · ▸ descrizione
 - **G1.4** Diatesi attiva, media, passiva · [1] · ⟵ G1.1 · ≈ lin:H2.7 · ▸ descrizione
 - **G1.5** Quattro modi: l'ottativo in più · [1–2] · ⟵ G1.1 · ▸ descrizione
 - **G1.6** Aumento e raddoppiamento · [1] · ⟵ G1.2 · ⇄ lin:H3.6 · ▸ descrizione

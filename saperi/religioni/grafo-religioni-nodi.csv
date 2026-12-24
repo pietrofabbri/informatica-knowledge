@@ -9,6 +9,15 @@ A1.7,A,"Calendari lunari, solari, liturgici",1,1,1,A1.1
 A1.8,A,Statistiche: chi crede in che cosa,1,2,3,A1.10
 A1.9,A,"Libertà religiosa: credere, non credere, cambiare",1,1,0,
 A1.10,A,"Ateismo, agnosticismo, indifferenza",1,2,2,A1.4
+A1.11,A,"Storia delle religioni: Müller, Otto, Eliade, Pettazzoni",2,3,2,A1.2
+A1.12,A,Sacro e profano,2,2,2,A1.2
+A1.13,A,Teorie sull'origine della religione,2,3,2,A1.2
+A1.14,A,Scienze cognitive della religione,3,3,3,A1.13
+A1.15,A,Fondamentalismi,2,2,2,A1.5
+A1.16,A,Dialogo tra religioni,2,2,2,A1.3
+A1.17,A,Cibo e religioni,1,1,2,A1.4
+A1.18,A,Donne nelle religioni,2,2,2,A1.4
+A1.19,A,"Preghiera, sacrificio, rito: parole comuni",1,2,2,A1.4
 B1.1,B,"Ebraismo: patto, Torah, sinagoga",1,1,1,A1.1
 B1.2,B,Shabbat e feste ebraiche,1,1,2,B1.1 A1.7
 B1.3,B,"Diaspore: ashkenaziti, sefarditi e altri",1,2,2,B1.1
@@ -24,6 +33,18 @@ B1.12,B,"Islam: cinque pilastri, Corano, sunniti e sciiti",1,1,1,A1.1
 B1.13,B,Vita di Muhammad e prima comunità,1,1,2,B1.12
 B1.14,B,Che cosa vuol dire sharia,2,2,2,B1.12
 B1.15,B,Islam nel mondo: dall'Indonesia al Senegal,1,2,2,B1.12
+B1.16,B,"Bibbia ebraica: Torah, Profeti, Scritti",1,2,3,B1.5
+B1.17,B,Gesù storico: fonti e metodi,2,2,4,B1.7
+B1.18,B,Paolo e le prime comunità,1,2,4,B1.7
+B1.19,B,"Santi, reliquie, devozione popolare",1,2,5,B1.6
+B1.20,B,Evangelici e pentecostali,2,2,6,B1.9
+B1.21,B,"Chiese orientali: copti, siriaci, etiopi, armeni",2,2,6,B1.8
+B1.22,B,"Ebraismo ortodosso, riformato, conservativo",2,2,3,B1.3
+B1.23,B,"Corano: struttura, recitazione, interpretazione",1,2,2,B1.12
+B1.24,B,Hadith e biografia del Profeta,2,2,3,B1.13
+B1.25,B,"Ramadan, pellegrinaggio, feste islamiche",1,1,2,B1.12
+B1.26,B,Musulmani in Italia,1,2,3,B1.15
+B1.27,B,Bahá'í,2,2,2,B1.12
 B2.1,B,"Hinduismi: molte vie, pochi dogmi",1,1,1,A1.1
 B2.2,B,Divinità hindu: una o molte?,1,2,2,B2.1
 B2.3,B,"Karma, dharma, rinascita: parole condivise, idee diverse",1,2,2,B2.1 B2.6
@@ -33,6 +54,10 @@ B2.6,B,"Buddhismi: Buddha, insegnamento, comunità",1,1,1,A1.1
 B2.7,B,"Buddha, dharma, sangha",1,1,2,B2.6
 B2.8,B,"Theravāda, Mahāyāna, Vajrayāna: una mappa",1,2,2,B2.6
 B2.9,B,Il buddhismo arriva in Occidente,2,2,3,B2.8
+B2.10,B,"Veda, epica, Purāṇa: i testi hindu",1,2,2,B2.1
+B2.11,B,"Feste hindu: Diwali, Holi",1,1,2,B2.1
+B2.12,B,Buddhismo in Italia: storia e riconoscimento,2,2,4,B2.9
+B2.13,B,Ambedkar e i buddhisti dalit,2,2,2,B2.6
 B3.1,B,"Confucianesimo, daoismo, religione popolare",1,1,1,A1.1
 B3.2,B,Culto degli antenati,1,2,2,B3.1
 B3.3,B,Shintō,1,2,2,B3.1
@@ -43,3 +68,7 @@ B3.7,B,"Dall'Africa alle Americhe: candomblé, vodou, santería",2,2,5,B1.6
 B3.8,B,Religioni nate in età moderna,2,2,1,A1.1
 B3.9,B,"""Spirituale ma non religioso""",2,2,2,B3.8
 B3.10,B,Abusi nei gruppi religiosi: riconoscerli,2,2,2,B3.8
+B3.11,B,Religioni di Mesopotamia ed Egitto,1,2,2,B3.4
+B3.12,B,Religioni precolombiane,1,2,2,B3.4
+B3.13,B,Mitologia nordica e celtica,1,1,2,B3.4
+B3.16,B,"Testimoni di Geova, mormoni, avventisti",2,2,2,B3.8
