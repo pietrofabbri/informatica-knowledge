@@ -35,7 +35,7 @@
 - **B2.8** Effetti dei media: dalla pallottola alla coltivazione · [2–3] · ⟵ B2.1 · ▸ teoria
 - **B2.9** Celebrità e influencer · [1–2] · ⟵ B2.1 · ▸ teoria
 - **B2.10** Sondaggi: come si fanno, come sbagliano · [2] · ⟵ B2.1, mat:C2.5 · ▸ teoria
-- **B2.11** Giornalismo: verifica, fonti, crisi · [1–2] · ⟵ B2.1 · ▸ teoria
+- **B2.11** Giornalismo: verifica, fonti, crisi · [1–2] · ⟵ B2.1 · ⟶ cri:B1.17 · ▸ teoria
 
 ## B3 Muoversi e abitare
 - **B3.1** Migrazioni: perché si parte, come ci si inserisce · [1–2] · ⟵ A3.1, geo:B3.1, geo:B3.8, sto:C3.4 · ⟶ fil:T1.10, lin:S4.5, psi:Q1.6, psi:R3.8 · ▸ teoria
@@ -56,7 +56,7 @@
 - **B4.7** Meme · [2] · ⟵ B2.5 · ▸ teoria
 - **B4.8** Podcast e newsletter · [1] · ⟵ B2.1 · ▸ teoria
 - **B4.9** Libertà di stampa · [1–2] · ⟵ B2.11 · ⇄ dir:A1.5 · ▸ teoria
-- **B4.10** Fotogiornalismo · [1–2] · ⟵ B2.11 · ⇄ art:B3.1 · ▸ teoria
+- **B4.10** Fotogiornalismo · [1–2] · ⟵ B2.11 · ⟶ cri:M1.12 · ⇄ art:B3.1 · ▸ teoria
 - **B4.11** Moda e status · [2] · ⟵ B1.8 · ⇄ art:B3.14 · ▸ teoria
 - **B4.12** Gioco: Huizinga e Caillois · [2] · ⟵ B1.17 · ▸ teoria
 - **B4.13** Carte, scacchi, go, giochi da tavolo · [2] · ⟵ B4.12 · ▸ teoria
@@ -86,10 +86,10 @@
 - **B5.4** Terrorismo · [2] · ⟵ B5.1 · ▸ teoria
 - **B5.5** Rivoluzioni: perché avvengono · [2] · ⟵ B1.5 · ▸ teoria
 - **B5.6** Movimento operaio, ambientalista, femminista · [2] · ⟵ B1.5 · ⇄ sto:C3.19 · ▸ teoria
-- **B5.7** Decolonizzare: che cosa si intende · [2] · ⟵ A3.12 · ▸ teoria
+- **B5.7** Decolonizzare: che cosa si intende · [2] · ⟵ A3.12 · ⟶ abi:B1.14 · ▸ teoria
 - **B5.8** Teorie della modernizzazione e della dipendenza · [2–3] · ⟵ B1.1 · ▸ teoria
 - **B5.9** Teoria dei sistemi: Luhmann · [3–4] · ⟵ A2.8 · ▸ teoria
-- **B5.10** Habermas: agire comunicativo · [3] · ⟵ B2.1 · ▸ teoria
+- **B5.10** Habermas: agire comunicativo · [3] · ⟵ B2.1 · ⟶ cri:M2.11 · ▸ teoria
 - **B5.11** Biopolitica: leggere la società con Foucault · [3] · ⟵ A3.8 · ≈ fil:F3.5 · ▸ teoria
 - **B5.12** Butler e la performatività · [3] · ⟵ A4.2 · ▸ teoria
 - **B5.13** Comunità intenzionali ed ecovillaggi · [1–2] · ⟵ A1.1 · ▸ teoria

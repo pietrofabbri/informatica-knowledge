@@ -62,7 +62,7 @@
 - **A4.8** Logistica e magazzino · [1–2] · ⟵ A4.1 · ▸ teoria
 - **A4.9** Risorse umane · [2] · ⟵ A4.3 · ▸ teoria
 - **A4.10** Taylor, Ford, Toyota · [2] · ⟵ A4.3 · ▸ teoria
-- **A4.11** Responsabilità sociale e criteri ESG · [2] · ⟵ A4.1 · ▸ teoria
+- **A4.11** Responsabilità sociale e criteri ESG · [2] · ⟵ A4.1 · ⟶ cri:G1.17 · ▸ teoria
 - **A4.12** Società benefit e imprese sociali · [2] · ⟵ A4.11 · ▸ teoria
 - **A4.13** Piano economico · [2] · ⟵ A4.5 · ▸ teoria
 - **A4.14** Artigianato e commercio · [1] · ⟵ A4.1 · ▸ teoria

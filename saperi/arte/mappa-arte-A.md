@@ -21,12 +21,12 @@
 - **A1.13** Committenti e mercato · [2] · ⟵ A1.2 · ▸ metodo
 
 ## A2 Tecniche e tutela
-- **A2.1** Materiali e tecniche; restauro · [1–2] · ⟵ A1.2, chi:C1.5 · ⟶ cla:V3.3, con:S6.6, fil:U1.8 · ▸ metodo
+- **A2.1** Materiali e tecniche; restauro · [1–2] · ⟵ A1.2, chi:C1.5 · ⟶ abi:G1.3, cla:V3.3, con:S6.6, fil:U1.8 · ▸ metodo
 - **A2.2** Affresco, tempera, olio · [1–2] · ⟵ A2.1 · ⟶ cla:V3.3 · ▸ metodo
 - **A2.3** Scolpire, modellare, fondere · [1–2] · ⟵ A2.1 · ⟶ cla:V3.2 · ▸ metodo
 - **A2.4** Xilografia, incisione, manifesto · [1–2] · ⟵ A2.1 · ⟶ cla:W1.1 · ▸ metodo
 - **A2.5** Falsi d'arte: come si scoprono · [2] · ⟵ A2.1, fis:B2.3 · ⟶ cla:V3.11 · ▸ metodo
-- **A2.6** Musei: scegliere, mostrare, raccontare · [1–2] · ⟵ A1.2 · ⟶ cla:V3.11, con:S6.10, fil:U1.11 · ▸ storia
+- **A2.6** Musei: scegliere, mostrare, raccontare · [1–2] · ⟵ A1.2 · ⟶ abi:A1.4, cla:V3.11, con:S6.10, fil:U1.11 · ▸ storia
 - **A2.7** Acquerello e pastello · [1] · ⟵ A2.2 · ▸ storia
 - **A2.8** Mosaico e vetrata · [1] · ⟵ A2.3 · ▸ storia
 - **A2.9** Disegnare dal vero · [1] · ⟵ A1.3 · ▸ storia

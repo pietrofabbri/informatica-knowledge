@@ -33,8 +33,8 @@
 ## A3 Libri e strumenti
 - **A3.1** Prima della carta: argilla, papiro, pergamena, foglie di palma · [1] · ⟵ — · ▸ pratica
 - **A3.2** Carta, inchiostro, libro · [1] · ⟵ chi:A1.4, A3.1 · ⟶ cla:W1.1, san:P2.1, sin:E1.8, sin:T1.2 · ▸ pratica
-- **A3.3** Rotolo, codice, libro a stampa · [1] · ⟵ A3.2 · ⟶ cla:W1.1, ped:K1.1 · ▸ pratica
-- **A3.4** Conservare carte, pellicole, dati · [1–2] · ⟵ A3.2 · ⟶ inf:C10.7, san:P2.3, sin:T1.6 · ▸ pratica
+- **A3.3** Rotolo, codice, libro a stampa · [1] · ⟵ A3.2 · ⟶ abi:F2.1, cla:W1.1, ped:K1.1 · ▸ pratica
+- **A3.4** Conservare carte, pellicole, dati · [1–2] · ⟵ A3.2 · ⟶ abi:G1.1, abi:G1.6, inf:C10.7, san:P2.3, sin:T1.6 · ▸ pratica
 - **A3.5** Lenti, microscopi, raggi X e tomografia · [2] · ⟵ fis:B2.3 · ⟶ cla:W1.3, fil:P2.1, inf:S7.2, psi:D2.3 · ▸ pratica
 - **A3.6** Filare e tessere · [1] · ⟵ — · ⟶ cla:V1.9 · ▸ pratica
 - **A3.7** Tipografia: caratteri, pagina, leggibilità · [1–2] · ⟵ A3.3 · ⟶ art:B3.9 · ▸ pratica

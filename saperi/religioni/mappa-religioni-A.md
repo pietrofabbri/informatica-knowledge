@@ -10,7 +10,7 @@
 - **A1.2** Che cosa chiamiamo "religione" · [2] · ⟵ A1.1 · ⟶ con:A3.6 · ▸ metodo
 - **A1.3** Confrontare senza livellare · [2] · ⟵ A1.1 · ⟶ con:A3.5 · ▸ metodo
 - **A1.4** Fede, credenza, pratica, appartenenza · [1] · ⟵ A1.1 · ▸ metodo
-- **A1.5** Testi sacri, canoni, interpreti · [1–2] · ⟵ A1.1 · ⟶ con:A3.9, lin:T4.8, san:L1.5, sin:P1.3 · ▸ metodo
+- **A1.5** Testi sacri, canoni, interpreti · [1–2] · ⟵ A1.1 · ⟶ con:A3.9, cri:B1.13, lin:T4.8, san:L1.5, sin:P1.3 · ▸ metodo
 - **A1.6** Tradizioni orali e tradizioni scritte · [1–2] · ⟵ A1.5 · ⟶ lin:F2.11, san:P1.1 · ▸ metodo
 - **A1.7** Calendari lunari, solari, liturgici · [1] · ⟵ A1.1, fis:D1.4 · ⟶ cla:A2.3, cla:Q3.4, con:B7.7 · ▸ metodo
 - **A1.8** Statistiche: chi crede in che cosa · [1–2] · ⟵ A1.10 · ⟶ con:V4.11, psi:Q2.5 · ▸ metodo

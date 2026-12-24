@@ -383,6 +383,7 @@
    "tipo": "metodo",
    "prove": "",
    "sostiene": [
+    "abi:G1.3",
     "cla:V3.3",
     "con:S6.6",
     "fil:U1.8"
@@ -512,6 +513,7 @@
    "tipo": "storia",
    "prove": "",
    "sostiene": [
+    "abi:A1.4",
     "cla:V3.11",
     "con:S6.10",
     "fil:U1.11"
@@ -2376,8 +2378,10 @@
    "prove": "",
    "sostiene": [
     "con:S4.8",
-    "ped:U1.3",
-    "inf:U7.5"
+    "cri:B1.8",
+    "cri:F2.3",
+    "inf:U7.5",
+    "ped:U1.3"
    ]
   },
   {

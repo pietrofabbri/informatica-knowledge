@@ -72,7 +72,7 @@
 - **C4.11** Guerre di successione e dei Sette anni · [2] · ⟵ C2.4 · ▸ storia
 - **C4.12** Italia tra Spagna e Austria · [2] · ⟵ C4.3 · ▸ storia
 - **C4.13** Dispotismo illuminato: Maria Teresa, Giuseppe II, Beccaria · [2] · ⟵ C2.7 · ▸ storia
-- **C4.14** Encyclopédie · [1–2] · ⟵ C2.7 · ▸ storia
+- **C4.14** Encyclopédie · [1–2] · ⟵ C2.7 · ⟶ abi:E2.14 · ▸ storia
 - **C4.15** Safavidi e Persia moderna · [2] · ⟵ B1.8 · ▸ storia
 - **C4.16** Isolamento e apertura del Giappone · [1–2] · ⟵ B3.4 · ▸ storia
 - **C4.17** Pirati, corsari, marinai · [2] · ⟵ C1.9 · ▸ storia

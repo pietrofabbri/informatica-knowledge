@@ -14,7 +14,7 @@
 - **D1.6** Shoah · [1] · ⟵ D1.4, A1.6 · ⟶ con:N4.6, fil:F3.1, fil:I2.8, ped:U1.4, psi:P4.10 · ▸ storia
 - **D1.7** Giusti, complici, spettatori · [1–2] · ⟵ D1.6 · ⟶ psi:P4.10 · ▸ storia
 - **D1.8** Seconda guerra mondiale e bomba atomica · [1] · ⟵ D1.4 · ⟶ con:V9.7, fil:F3.11, inf:U1.9 · ▸ storia
-- **D1.9** Genocidi del Novecento: Armeni, Ruanda, Srebrenica · [2] · ⟵ D1.6 · ⟶ psi:P4.10 · ▸ storia
+- **D1.9** Genocidi del Novecento: Armeni, Ruanda, Srebrenica · [2] · ⟵ D1.6 · ⟶ cri:C2.13, psi:P4.10 · ▸ storia
 - **D1.10** Impero austro-ungarico e sua fine · [1–2] · ⟵ D1.1 · ▸ storia
 - **D1.11** Repubblica di Weimar · [1–2] · ⟵ D1.1 · ▸ storia
 - **D1.12** Guerra civile spagnola · [1] · ⟵ D1.4 · ▸ storia
@@ -92,7 +92,7 @@
 - **D4.18** Stati Uniti: da Kennedy a oggi · [1–2] · ⟵ D2.8 · ▸ storia
 - **D4.19** Allende e il golpe in Cile · [1–2] · ⟵ D2.21 · ▸ storia
 - **D4.20** Čornobyl' e la fine dell'URSS · [1–2] · ⟵ D2.12 · ▸ storia
-- **D4.21** Ruanda 1994 · [2] · ⟵ D1.9 · ▸ storia
+- **D4.21** Ruanda 1994 · [2] · ⟵ D1.9 · ⟶ cri:G1.16 · ▸ storia
 - **D4.22** Brexit e crisi europee · [1–2] · ⟵ D2.14 · ▸ storia
 - **D4.23** Pandemia del 2020: una storia recente · [1–2] · ⟵ D2.13 · ▸ storia
 - **D4.24** Italia: referendum sul divorzio e sull'aborto · [1–2] · ⟵ D2.11 · ▸ storia

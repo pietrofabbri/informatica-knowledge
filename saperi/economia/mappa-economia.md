@@ -18,7 +18,7 @@ Copre i temi principali della disciplina, non tutti: è meno fitta delle mappe p
 
 - **Riceve da:** Matematica 3, Geografia, Terra, clima 2, Antropologia 2, Sociologia 2, Informatica 1.
 - **È prerequisito di argomenti in:** Sociologia 4, Diritto e politica 3.
-- **Aiuta a capire argomenti in:** Psicologia 18, Informatica 10, Filosofia 10, Studi contemplativi 7, Pedagogia 7, Greco e latino 6, Sociologia 1, Teatro e danza 1.
+- **Aiuta a capire argomenti in:** Psicologia 18, Informatica 10, Filosofia 10, Studi contemplativi 7, Pedagogia 7, Greco e latino 6, Sociologia 1, Fonti e spirito critico 1, Archivi e biblioteche 1, Teatro e danza 1.
 
 ## Registro modifiche
 

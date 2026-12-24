@@ -18,7 +18,7 @@ Copre i temi principali della disciplina, non tutti: è meno fitta delle mappe p
 
 - **Riceve da:** Storia 7, Fisica e astronomia 1, Diritto e politica 1, Geografia, Terra, clima 1, Antropologia 1.
 - **È prerequisito di argomenti in:** Diritto e politica 1, Storia 1, Arte e immagine 1.
-- **Aiuta a capire argomenti in:** Studi contemplativi 53, Filosofia 14, Greco e latino 10, Sanscrito e pali 6, Lingue sinotibetane 3, Linguistica 2, Psicologia 2, Pedagogia 1, Antropologia 1, Musica 1, Logica 1.
+- **Aiuta a capire argomenti in:** Studi contemplativi 53, Filosofia 14, Greco e latino 10, Sanscrito e pali 6, Lingue sinotibetane 3, Fonti e spirito critico 2, Linguistica 2, Psicologia 2, Pedagogia 1, Antropologia 1, Musica 1, Logica 1.
 
 ## Registro modifiche
 

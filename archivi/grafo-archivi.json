@@ -1,0 +1,5928 @@
+{
+ "mappa": "archivi",
+ "nome": "Archivi e biblioteche",
+ "codice": "abi",
+ "versione": "0.1.0",
+ "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
+ "gruppi": [
+  {
+   "nome": "Le basi",
+   "aree": {
+    "A": "Documento, informazione, memoria"
+   }
+  },
+  {
+   "nome": "Archivi",
+   "aree": {
+    "B": "Archivistica: i principi",
+    "C": "Lavorare in archivio"
+   }
+  },
+  {
+   "nome": "Biblioteche",
+   "aree": {
+    "D": "La biblioteca",
+    "E": "Catalogare e classificare"
+   }
+  },
+  {
+   "nome": "Libro e bibliografia",
+   "aree": {
+    "F": "Bibliografia e libro"
+   }
+  },
+  {
+   "nome": "Conservare e digitale",
+   "aree": {
+    "G": "Conservare"
+   }
+  },
+  {
+   "nome": "Accesso e società",
+   "aree": {
+    "H": "Accesso, regole, professioni"
+   }
+  }
+ ],
+ "rami": {
+  "A1": "Idee di partenza",
+  "B1": "Che cos'è un archivio",
+  "B2": "Diplomatica e documento",
+  "C1": "Dall'ufficio al deposito",
+  "C2": "Ordinare e descrivere",
+  "C3": "Archivi di ogni tipo",
+  "C4": "Storia degli archivi",
+  "D1": "Che cos'è una biblioteca",
+  "D2": "Raccolte e servizi",
+  "E1": "Il catalogo",
+  "E2": "Organizzare il sapere",
+  "F1": "Bibliografia",
+  "F2": "Il libro come oggetto",
+  "F3": "Storia delle biblioteche e della lettura",
+  "G1": "Conservare la carta e il resto",
+  "G2": "Digitalizzare e conservare il digitale",
+  "H1": "Diritto e accesso",
+  "H2": "Mestieri ed etica"
+ },
+ "nodi": [
+  {
+   "id": "A1.1",
+   "area": "A",
+   "titolo": "Perché conserviamo: prova, memoria, diritti, sapere",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-archivi-A.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.2",
+   "area": "A",
+   "titolo": "Dato, informazione, conoscenza, documento",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-archivi-A.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.3",
+   "area": "A",
+   "titolo": "Documento come prova, documento come opera",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.4",
+   "area": "A",
+   "titolo": "Archivio, biblioteca, museo: tre modi di tenere insieme le cose",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "ped:O1.13"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.5",
+   "area": "A",
+   "titolo": "Che cosa può fare da documento? Otlet, Briet e l'antilope",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-A.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.6",
+   "area": "A",
+   "titolo": "Supporto, contenuto, contesto",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.7",
+   "area": "A",
+   "titolo": "Selezionare vuol dire anche perdere",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.8",
+   "area": "A",
+   "titolo": "Memoria collettiva e istituzioni",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-A.md",
+   "prereq_espansi": [
+    "A1.7"
+   ],
+   "profondita": 2,
+   "corrisponde": [
+    "psi:H4.4"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.9",
+   "area": "A",
+   "titolo": "Silenzi dei documenti: chi non ha lasciato traccia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-A.md",
+   "prereq_espansi": [
+    "A1.7"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.10",
+   "area": "A",
+   "titolo": "Distruggere la memoria: Alessandria, Lovanio, Sarajevo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:O1.1"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.11",
+   "area": "A",
+   "titolo": "Archivi, biblioteche e musei insieme: che cosa significa GLAM",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-A.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.12",
+   "area": "A",
+   "titolo": "Scienza dell'informazione: di che cosa si occupa",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.13",
+   "area": "A",
+   "titolo": "Traccia, ricordo, testimonianza",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cri:B1.6"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.14",
+   "area": "A",
+   "titolo": "Catalogare il mondo: Aldrovandi, Gessner, Leibniz",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-A.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.15",
+   "area": "A",
+   "titolo": "Paul Otlet e il Mundaneum",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-A.md",
+   "prereq_espansi": [
+    "A1.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.16",
+   "area": "A",
+   "titolo": "Vannevar Bush e il Memex",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.15"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-A.md",
+   "prereq_espansi": [
+    "A1.15"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.1",
+   "area": "B",
+   "titolo": "Archivio: documenti prodotti da qualcuno mentre agiva",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-B.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.2",
+   "area": "B",
+   "titolo": "Vincolo archivistico: perché le carte stanno insieme",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-B.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.3",
+   "area": "B",
+   "titolo": "Soggetto produttore e soggetto conservatore",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-B.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.4",
+   "area": "B",
+   "titolo": "Principio di provenienza",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-B.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.5",
+   "area": "B",
+   "titolo": "Metodo storico e ordine originario: Bonaini",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-B.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.6",
+   "area": "B",
+   "titolo": "Ordinare per materia: perché distrugge un archivio",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-B.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.7",
+   "area": "B",
+   "titolo": "Archivio corrente, di deposito, storico",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-B.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.8",
+   "area": "B",
+   "titolo": "Teoria delle età e modello del records continuum",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-B.md",
+   "prereq_espansi": [
+    "B1.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.9",
+   "area": "B",
+   "titolo": "Fondo, serie, fascicolo, unità documentaria",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-B.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.10",
+   "area": "B",
+   "titolo": "Archivio proprio, archivio aggregato, raccolta",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-B.md",
+   "prereq_espansi": [
+    "B1.9"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.11",
+   "area": "B",
+   "titolo": "Jenkinson e Schellenberg: due idee di archivista",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-B.md",
+   "prereq_espansi": [
+    "B1.8"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.12",
+   "area": "B",
+   "titolo": "Archivi e potere: svolta archivistica, Derrida, Foucault",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "B1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-B.md",
+   "prereq_espansi": [
+    "B1.11"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:F3.5"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.13",
+   "area": "B",
+   "titolo": "Archivi di comunità e archivi partecipati",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-B.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.14",
+   "area": "B",
+   "titolo": "Decolonizzare gli archivi",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B1.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-B.md",
+   "prereq_espansi": [
+    "B1.13"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.1",
+   "area": "B",
+   "titolo": "Che cos'è un documento per la diplomatica: autore, destinatario, forma",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-B.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.2",
+   "area": "B",
+   "titolo": "Protocollo, testo, escatocollo: le parti di un atto",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-B.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.3",
+   "area": "B",
+   "titolo": "Originale, copia, registro, minuta",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-B.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.4",
+   "area": "B",
+   "titolo": "Autentico, veridico, genuino: tre cose diverse",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-B.md",
+   "prereq_espansi": [
+    "B2.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cri:C1.1"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.5",
+   "area": "B",
+   "titolo": "Sigilli, firme, bolli",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-B.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.6",
+   "area": "B",
+   "titolo": "Notai e registri: come nasce la fede pubblica",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-B.md",
+   "prereq_espansi": [
+    "B2.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.7",
+   "area": "B",
+   "titolo": "Mabillon: nasce la critica dei documenti",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-B.md",
+   "prereq_espansi": [
+    "B2.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.8",
+   "area": "B",
+   "titolo": "Date difficili: indizioni, stili, calendari",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-B.md",
+   "prereq_espansi": [
+    "B2.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.9",
+   "area": "B",
+   "titolo": "Diplomatica del documento digitale: InterPARES",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "B2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-B.md",
+   "prereq_espansi": [
+    "B2.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.10",
+   "area": "B",
+   "titolo": "Firma, marca temporale, impronta: che cosa provano",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "B2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-B.md",
+   "prereq_espansi": [
+    "B2.9"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:B13.8"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.1",
+   "area": "C",
+   "titolo": "Gestione documentale: registrare, classificare, fascicolare",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "B1.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.2",
+   "area": "C",
+   "titolo": "Protocollo informatico",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "C1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.3",
+   "area": "C",
+   "titolo": "Titolario: classificare secondo le funzioni",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "C1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.4",
+   "area": "C",
+   "titolo": "Fascicolo: mettere insieme ciò che riguarda un affare",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "C1.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.5",
+   "area": "C",
+   "titolo": "Metadati di gestione: chi, quando, perché",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "C1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [
+    "inf:B11.6"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.6",
+   "area": "C",
+   "titolo": "Norma ISO 15489 sulla gestione dei documenti",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "C1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "C1.5"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.7",
+   "area": "C",
+   "titolo": "Scarto: scegliere che cosa eliminare, con regole",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "C1.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.8",
+   "area": "C",
+   "titolo": "Massimario e piano di conservazione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "C1.7"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.9",
+   "area": "C",
+   "titolo": "Versamento all'archivio storico",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "C1.7"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.10",
+   "area": "C",
+   "titolo": "Posta elettronica, chat, banche dati: archiviare ciò che non è un foglio",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "C1.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.11",
+   "area": "C",
+   "titolo": "Archivio digitale di una persona",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "C1.4"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.12",
+   "area": "C",
+   "titolo": "Archivio di una scuola: registri, pagelle, verbali",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "C1.4"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.1",
+   "area": "C",
+   "titolo": "Riordinare un archivio: conoscere la storia di chi l'ha prodotto",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.2",
+   "area": "C",
+   "titolo": "Descrivere dal generale al particolare",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "B1.9"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.3",
+   "area": "C",
+   "titolo": "Guida, inventario, elenco, regesto, indice: strumenti di ricerca",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "C2.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.4",
+   "area": "C",
+   "titolo": "Norma ISAD(G): sette aree per descrivere",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "C2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "C2.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.5",
+   "area": "C",
+   "titolo": "Norma ISAAR(CPF): descrivere persone, famiglie, enti",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "C2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "C2.4"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.6",
+   "area": "C",
+   "titolo": "Records in Contexts: descrivere una rete di relazioni",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "C2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "C2.5"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:K10.4",
+    "inf:K10.3"
+   ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.7",
+   "area": "C",
+   "titolo": "EAD ed EAC: inventari leggibili dalle macchine",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "C2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "C2.4"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:B11.3"
+   ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.8",
+   "area": "C",
+   "titolo": "Soggetti, luoghi, voci d'autorità",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "C2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "C2.4"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.9",
+   "area": "C",
+   "titolo": "Storia archivistica: passaggi di mano, dispersioni, riordini",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "C2.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.10",
+   "area": "C",
+   "titolo": "Consultare: richiesta, sala studio, segnatura",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "C2.3"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.11",
+   "area": "C",
+   "titolo": "Citare un documento d'archivio",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C2.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "C2.10"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cri:E1.4"
+   ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.12",
+   "area": "C",
+   "titolo": "Leggere scritture antiche: da dove cominciare",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C2.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "C2.10"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.13",
+   "area": "C",
+   "titolo": "Riconoscere la scrittura a mano con l'IA: Transkribus",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "C2.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "C2.12"
+   ],
+   "profondita": 9,
+   "corrisponde": [
+    "inf:S10.5"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.1",
+   "area": "C",
+   "titolo": "Archivio centrale dello Stato, archivi di Stato, soprintendenze",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.2",
+   "area": "C",
+   "titolo": "Archivi comunali",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "C3.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.3",
+   "area": "C",
+   "titolo": "Archivi ecclesiastici: parrocchie, diocesi, monasteri",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "C3.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.4",
+   "area": "C",
+   "titolo": "Archivio apostolico vaticano",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "C3.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.5",
+   "area": "C",
+   "titolo": "Archivi di famiglie nobili: gli Estensi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "C3.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.6",
+   "area": "C",
+   "titolo": "Archivi d'impresa",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "C3.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.7",
+   "area": "C",
+   "titolo": "Archivi di persona: scrittori, scienziati, artisti",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "C3.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.8",
+   "area": "C",
+   "titolo": "Diari e scritture popolari: Pieve Santo Stefano",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C3.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "C3.7"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.9",
+   "area": "C",
+   "titolo": "Archivi sonori e fonti orali",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "C3.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:C1.10",
+    "mus:B2.18",
+    "cri:B1.7"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.10",
+   "area": "C",
+   "titolo": "Archivi fotografici",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "C3.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cri:B1.8"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.11",
+   "area": "C",
+   "titolo": "Archivi audiovisivi: Luce, Teche Rai, cineteche",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C3.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "C3.10"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.12",
+   "area": "C",
+   "titolo": "Archivi dei movimenti, dei partiti, dei sindacati",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C3.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "C3.7"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.13",
+   "area": "C",
+   "titolo": "Archivi delle donne",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C3.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "C3.12"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.14",
+   "area": "C",
+   "titolo": "Archivi psichiatrici, carcerari, militari",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "C3.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.15",
+   "area": "C",
+   "titolo": "Archivi dei crimini: Arolsen, Stasi, desaparecidos",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C3.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "C3.14"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.16",
+   "area": "C",
+   "titolo": "Archivi storici dell'Unione europea a Firenze",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "C3.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.17",
+   "area": "C",
+   "titolo": "Mappe e catasti",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "C3.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.18",
+   "area": "C",
+   "titolo": "Cercare i propri antenati: stato civile, leva, parrocchie",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "C3.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.1",
+   "area": "C",
+   "titolo": "Tavolette d'argilla: Ebla, Mari, Ninive",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.2",
+   "area": "C",
+   "titolo": "Archivi in Grecia e a Roma: Metroon, Tabularium",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "C4.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.3",
+   "area": "C",
+   "titolo": "Cancellerie medievali",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C4.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "C4.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.4",
+   "area": "C",
+   "titolo": "Simancas: l'archivio di uno Stato moderno",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C4.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "C4.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.5",
+   "area": "C",
+   "titolo": "Rivoluzione francese: gli archivi diventano dei cittadini",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C4.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "C4.4"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "sto:C2.9"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.6",
+   "area": "C",
+   "titolo": "Manuale degli olandesi, 1898",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.7",
+   "area": "C",
+   "titolo": "Dagli archivi preunitari al sistema italiano",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C4.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "C4.5"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.8",
+   "area": "C",
+   "titolo": "Guerre, alluvioni, terremoti: archivi feriti e salvati",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C4.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "C4.7"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.9",
+   "area": "C",
+   "titolo": "Archivi in Cina, India, mondo ottomano",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "C4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-C.md",
+   "prereq_espansi": [
+    "C4.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "sin:T1.3"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.1",
+   "area": "D",
+   "titolo": "Biblioteca: raccolta, servizio, luogo",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-D.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.2",
+   "area": "D",
+   "titolo": "Cinque leggi di Ranganathan",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-D.md",
+   "prereq_espansi": [
+    "D1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.3",
+   "area": "D",
+   "titolo": "Biblioteca pubblica: per chi, per che cosa",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-D.md",
+   "prereq_espansi": [
+    "D1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.4",
+   "area": "D",
+   "titolo": "Manifesto IFLA-Unesco delle biblioteche pubbliche",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-D.md",
+   "prereq_espansi": [
+    "D1.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.5",
+   "area": "D",
+   "titolo": "Biblioteca nazionale: conservare la produzione di un paese",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-D.md",
+   "prereq_espansi": [
+    "D1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.6",
+   "area": "D",
+   "titolo": "Biblioteca universitaria e di ricerca",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-D.md",
+   "prereq_espansi": [
+    "D1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.7",
+   "area": "D",
+   "titolo": "Biblioteca scolastica e manifesto del 2025",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-D.md",
+   "prereq_espansi": [
+    "D1.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.8",
+   "area": "D",
+   "titolo": "Biblioteche speciali: musicali, giuridiche, mediche, d'arte",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-D.md",
+   "prereq_espansi": [
+    "D1.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.9",
+   "area": "D",
+   "titolo": "Biblioteche in carcere e in ospedale",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-D.md",
+   "prereq_espansi": [
+    "D1.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.10",
+   "area": "D",
+   "titolo": "Bibliobus, biblioteche di condominio, scaffali liberi",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-D.md",
+   "prereq_espansi": [
+    "D1.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.11",
+   "area": "D",
+   "titolo": "Biblioteca come luogo: spazi, silenzio, incontro",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-D.md",
+   "prereq_espansi": [
+    "D1.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.12",
+   "area": "D",
+   "titolo": "Biblioteca Ariostea e biblioteche di Ferrara",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-D.md",
+   "prereq_espansi": [
+    "D1.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.13",
+   "area": "D",
+   "titolo": "Biblioteche italiane: statali, civiche, sistemi, SBN",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-D.md",
+   "prereq_espansi": [
+    "D1.5"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.14",
+   "area": "D",
+   "titolo": "Biblioteche digitali: Internet Culturale, Europeana, HathiTrust, Internet Archive",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-D.md",
+   "prereq_espansi": [
+    "D1.13"
+   ],
+   "profondita": 5,
+   "corrisponde": [
+    "inf:L13.1"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.15",
+   "area": "D",
+   "titolo": "Biblioteconomia: che cosa studia, da Naudé a oggi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-D.md",
+   "prereq_espansi": [
+    "D1.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.16",
+   "area": "D",
+   "titolo": "Biblioteconomia sociale",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "D1.15"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-D.md",
+   "prereq_espansi": [
+    "D1.15"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.1",
+   "area": "D",
+   "titolo": "Costruire una raccolta: politica degli acquisti",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-D.md",
+   "prereq_espansi": [
+    "D1.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.2",
+   "area": "D",
+   "titolo": "Scegliere senza censurare",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-D.md",
+   "prereq_espansi": [
+    "D2.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cri:M2.3"
+   ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.3",
+   "area": "D",
+   "titolo": "Revisione e scarto: il metodo SMUSI",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-D.md",
+   "prereq_espansi": [
+    "D2.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.4",
+   "area": "D",
+   "titolo": "Prestito, prestito interbibliotecario, fornitura di articoli",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-D.md",
+   "prereq_espansi": [
+    "D1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.5",
+   "area": "D",
+   "titolo": "Prestito digitale: MLOL, licenze, limiti",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-D.md",
+   "prereq_espansi": [
+    "D2.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.6",
+   "area": "D",
+   "titolo": "Reference: dalla domanda detta alla domanda vera",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-D.md",
+   "prereq_espansi": [
+    "D1.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cri:D1.1"
+   ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.7",
+   "area": "D",
+   "titolo": "Colloquio di reference",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-D.md",
+   "prereq_espansi": [
+    "D2.6"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.8",
+   "area": "D",
+   "titolo": "Educare all'uso dell'informazione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-D.md",
+   "prereq_espansi": [
+    "D2.6"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.9",
+   "area": "D",
+   "titolo": "Scaffale aperto e magazzino",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-D.md",
+   "prereq_espansi": [
+    "D1.11"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.10",
+   "area": "D",
+   "titolo": "Promuovere la lettura",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-D.md",
+   "prereq_espansi": [
+    "D1.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:F4.10"
+   ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.11",
+   "area": "D",
+   "titolo": "Lettura ad alta voce, gruppi, Nati per Leggere",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D2.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-D.md",
+   "prereq_espansi": [
+    "D2.10"
+   ],
+   "profondita": 5,
+   "corrisponde": [
+    "lin:V5.2"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "tea:A1.13"
+   ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.12",
+   "area": "D",
+   "titolo": "Accessibilità: audiolibri, caratteri grandi, braille, libri in simboli",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-D.md",
+   "prereq_espansi": [
+    "D1.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.13",
+   "area": "D",
+   "titolo": "Biblioteche e lingue: raccolte multiculturali",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-D.md",
+   "prereq_espansi": [
+    "D2.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.14",
+   "area": "D",
+   "titolo": "Misurare una biblioteca: indicatori e impatto",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "D1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-D.md",
+   "prereq_espansi": [
+    "D1.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.15",
+   "area": "D",
+   "titolo": "Chi paga la biblioteca",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-D.md",
+   "prereq_espansi": [
+    "D1.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.1",
+   "area": "E",
+   "titolo": "A che cosa serve un catalogo: trovare, identificare, scegliere, ottenere",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-E.md",
+   "prereq_espansi": [
+    "D1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.2",
+   "area": "E",
+   "titolo": "Cercare in un OPAC",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "E1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-E.md",
+   "prereq_espansi": [
+    "E1.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.3",
+   "area": "E",
+   "titolo": "Notizia bibliografica: dentro una scheda",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "E1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-E.md",
+   "prereq_espansi": [
+    "E1.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.4",
+   "area": "E",
+   "titolo": "Descrivere: ISBD",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "E1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-E.md",
+   "prereq_espansi": [
+    "E1.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.5",
+   "area": "E",
+   "titolo": "Punti d'accesso e voci d'autorità: lo stesso autore, un solo nome",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-E.md",
+   "prereq_espansi": [
+    "E1.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.6",
+   "area": "E",
+   "titolo": "Regole di catalogazione: da Panizzi a REICAT e RDA",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "E1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-E.md",
+   "prereq_espansi": [
+    "E1.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.7",
+   "area": "E",
+   "titolo": "Opera, espressione, manifestazione, esemplare",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "E1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-E.md",
+   "prereq_espansi": [
+    "E1.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.8",
+   "area": "E",
+   "titolo": "Modelli FRBR e IFLA LRM",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "E1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-E.md",
+   "prereq_espansi": [
+    "E1.7"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.9",
+   "area": "E",
+   "titolo": "Formati MARC e UNIMARC",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "E1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-E.md",
+   "prereq_espansi": [
+    "E1.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.10",
+   "area": "E",
+   "titolo": "BIBFRAME e cataloghi come dati collegati",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "E1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-E.md",
+   "prereq_espansi": [
+    "E1.9"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:K10.4"
+   ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.11",
+   "area": "E",
+   "titolo": "ISBN, ISSN, DOI, ORCID: dare un nome alle cose",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "E1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-E.md",
+   "prereq_espansi": [
+    "E1.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [
+    "inf:B12.3"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.12",
+   "area": "E",
+   "titolo": "Catalogare manoscritti, libri antichi, spartiti, mappe",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "E1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-E.md",
+   "prereq_espansi": [
+    "E1.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.13",
+   "area": "E",
+   "titolo": "Catalogazione partecipata: copiare bene",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-E.md",
+   "prereq_espansi": [
+    "E1.6"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.14",
+   "area": "E",
+   "titolo": "Fare il catalogo dei propri libri",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "E1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-E.md",
+   "prereq_espansi": [
+    "E1.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.15",
+   "area": "E",
+   "titolo": "Cutter: gli obiettivi di un catalogo",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "E1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-E.md",
+   "prereq_espansi": [
+    "E1.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.16",
+   "area": "E",
+   "titolo": "Cataloghi e linguaggio offensivo: correggere i soggetti",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "E1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-E.md",
+   "prereq_espansi": [
+    "E1.5"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.1",
+   "area": "E",
+   "titolo": "Classificare: perché ogni ordine è una scelta",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "E1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-E.md",
+   "prereq_espansi": [
+    "E1.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "log:A5.8"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.2",
+   "area": "E",
+   "titolo": "Classificazione decimale Dewey",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "E2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-E.md",
+   "prereq_espansi": [
+    "E2.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.3",
+   "area": "E",
+   "titolo": "Dewey: storia, limiti, revisioni",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-E.md",
+   "prereq_espansi": [
+    "E2.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.4",
+   "area": "E",
+   "titolo": "Classificazione decimale universale",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "E2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-E.md",
+   "prereq_espansi": [
+    "E2.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.5",
+   "area": "E",
+   "titolo": "Colon Classification: Ranganathan e le faccette",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "E2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-E.md",
+   "prereq_espansi": [
+    "E2.4"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.6",
+   "area": "E",
+   "titolo": "Library of Congress",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "E2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-E.md",
+   "prereq_espansi": [
+    "E2.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.7",
+   "area": "E",
+   "titolo": "Soggetto: dire di che cosa parla un libro",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-E.md",
+   "prereq_espansi": [
+    "E1.5"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.8",
+   "area": "E",
+   "titolo": "Nuovo soggettario di Firenze",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "E2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-E.md",
+   "prereq_espansi": [
+    "E2.7"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.9",
+   "area": "E",
+   "titolo": "Thesaurus: termini preferiti, più ampi, più stretti, associati",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-E.md",
+   "prereq_espansi": [
+    "E2.7"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.10",
+   "area": "E",
+   "titolo": "Etichette libere e folksonomie",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-E.md",
+   "prereq_espansi": [
+    "E2.7"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.11",
+   "area": "E",
+   "titolo": "Tassonomie, thesauri, ontologie a confronto",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "E2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-E.md",
+   "prereq_espansi": [
+    "E2.9"
+   ],
+   "profondita": 8,
+   "corrisponde": [
+    "inf:O2.3.3"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.12",
+   "area": "E",
+   "titolo": "SKOS: vocabolari in rete",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "E2.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-E.md",
+   "prereq_espansi": [
+    "E2.11"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.13",
+   "area": "E",
+   "titolo": "Alberi, reti, mappe del sapere: da Lullo a Wikipedia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-E.md",
+   "prereq_espansi": [
+    "E2.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:C2.11"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.14",
+   "area": "E",
+   "titolo": "Enciclopedie: ordinare tutto",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E2.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-E.md",
+   "prereq_espansi": [
+    "E2.13"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.15",
+   "area": "E",
+   "titolo": "Collocazione: dal numero allo scaffale",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "E2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-E.md",
+   "prereq_espansi": [
+    "E2.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.16",
+   "area": "E",
+   "titolo": "Buon vicino di scaffale: Warburg",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E2.15"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-E.md",
+   "prereq_espansi": [
+    "E2.15"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.1",
+   "area": "F",
+   "titolo": "Bibliografia: elenchi di libri che portano ad altri libri",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "E1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-F.md",
+   "prereq_espansi": [
+    "E1.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.2",
+   "area": "F",
+   "titolo": "Compilare una bibliografia: ambito, criteri, ordine",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "F1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-F.md",
+   "prereq_espansi": [
+    "F1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.3",
+   "area": "F",
+   "titolo": "Bibliografia nazionale italiana",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-F.md",
+   "prereq_espansi": [
+    "F1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.4",
+   "area": "F",
+   "titolo": "Gessner e la bibliografia universale",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-F.md",
+   "prereq_espansi": [
+    "F1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.5",
+   "area": "F",
+   "titolo": "Repertori e banche dati per disciplina",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "F1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-F.md",
+   "prereq_espansi": [
+    "F1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:A3.7"
+   ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.6",
+   "area": "F",
+   "titolo": "Bibliometria: contare citazioni",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "F1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-F.md",
+   "prereq_espansi": [
+    "F1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cri:I2.8",
+    "inf:P4.3"
+   ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.7",
+   "area": "F",
+   "titolo": "Leggi di Bradford, Lotka, Zipf",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "F1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-F.md",
+   "prereq_espansi": [
+    "F1.6"
+   ],
+   "profondita": 7,
+   "corrisponde": [
+    "lin:J1.12"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.8",
+   "area": "F",
+   "titolo": "Bibliografia analitica: il libro come prova di sé",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "F1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-F.md",
+   "prereq_espansi": [
+    "F1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.9",
+   "area": "F",
+   "titolo": "Filologia dei testi a stampa",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "F1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-F.md",
+   "prereq_espansi": [
+    "F1.8"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:W1.5",
+    "lin:N2.11"
+   ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.10",
+   "area": "F",
+   "titolo": "Bibliofilia e bibliomania",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "F1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-F.md",
+   "prereq_espansi": [
+    "F1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.1",
+   "area": "F",
+   "titolo": "Anatomia di un libro: dorso, piatti, risguardi, colophon",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-F.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.2",
+   "area": "F",
+   "titolo": "Papiro, pergamena, carta",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "F2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-F.md",
+   "prereq_espansi": [
+    "F2.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.3",
+   "area": "F",
+   "titolo": "Manoscritti: fascicoli, rigatura, legatura",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-F.md",
+   "prereq_espansi": [
+    "F2.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.4",
+   "area": "F",
+   "titolo": "Codicologia",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "F2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-F.md",
+   "prereq_espansi": [
+    "F2.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.5",
+   "area": "F",
+   "titolo": "Paleografia: storia delle scritture",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "F2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-F.md",
+   "prereq_espansi": [
+    "F2.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.6",
+   "area": "F",
+   "titolo": "Incunaboli e cinquecentine",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "F2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-F.md",
+   "prereq_espansi": [
+    "F2.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:B13.11"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.7",
+   "area": "F",
+   "titolo": "Aldo Manuzio",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "F2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-F.md",
+   "prereq_espansi": [
+    "F2.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.8",
+   "area": "F",
+   "titolo": "Formati: in folio, in quarto, in ottavo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-F.md",
+   "prereq_espansi": [
+    "F2.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.9",
+   "area": "F",
+   "titolo": "Impronta, segnatura, filigrana: riconoscere un'edizione",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "F2.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-F.md",
+   "prereq_espansi": [
+    "F2.8"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.10",
+   "area": "F",
+   "titolo": "Editori, tipografi, librai: la filiera",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "F2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-F.md",
+   "prereq_espansi": [
+    "F2.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.11",
+   "area": "F",
+   "titolo": "Edizione, ristampa, tiratura",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "F2.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-F.md",
+   "prereq_espansi": [
+    "F2.10"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.12",
+   "area": "F",
+   "titolo": "Paratesto: titoli, copertine, note",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "F2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-F.md",
+   "prereq_espansi": [
+    "F2.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.13",
+   "area": "F",
+   "titolo": "Libri d'artista, pop-up, libri tattili",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "F2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-F.md",
+   "prereq_espansi": [
+    "F2.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.14",
+   "area": "F",
+   "titolo": "Ex libris, postille, tracce di lettori",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "F2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-F.md",
+   "prereq_espansi": [
+    "F2.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.15",
+   "area": "F",
+   "titolo": "Falsi librari e furti",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-F.md",
+   "prereq_espansi": [
+    "F2.9"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.16",
+   "area": "F",
+   "titolo": "Libro elettronico",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "F2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-F.md",
+   "prereq_espansi": [
+    "F2.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.1",
+   "area": "F",
+   "titolo": "Assurbanipal, Alessandria, Pergamo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-F.md",
+   "prereq_espansi": [
+    "D1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:O1.1"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.2",
+   "area": "F",
+   "titolo": "Biblioteche monastiche e scriptoria",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "F3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-F.md",
+   "prereq_espansi": [
+    "F3.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.3",
+   "area": "F",
+   "titolo": "Casa della sapienza e biblioteche islamiche",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "F3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-F.md",
+   "prereq_espansi": [
+    "F3.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.4",
+   "area": "F",
+   "titolo": "Dunhuang, Nālandā, biblioteche dell'Asia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-F.md",
+   "prereq_espansi": [
+    "F3.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "sin:T1.3",
+    "san:P2.3"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.5",
+   "area": "F",
+   "titolo": "Timbuctù",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "F3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-F.md",
+   "prereq_espansi": [
+    "F3.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.6",
+   "area": "F",
+   "titolo": "Biblioteche di principi e umanisti",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-F.md",
+   "prereq_espansi": [
+    "F3.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.7",
+   "area": "F",
+   "titolo": "Stampa e rivoluzione del leggere",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F3.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-F.md",
+   "prereq_espansi": [
+    "F3.6"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.8",
+   "area": "F",
+   "titolo": "Biblioteche pubbliche: Boston, Carnegie, le popolari italiane",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F3.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-F.md",
+   "prereq_espansi": [
+    "F3.7"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.9",
+   "area": "F",
+   "titolo": "Leggere in silenzio, leggere ad alta voce: storia della lettura",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F3.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-F.md",
+   "prereq_espansi": [
+    "F3.7"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:F2.10"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.10",
+   "area": "F",
+   "titolo": "Letture femminili e popolari",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F3.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-F.md",
+   "prereq_espansi": [
+    "F3.9"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.11",
+   "area": "F",
+   "titolo": "Indice dei libri proibiti",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F3.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-F.md",
+   "prereq_espansi": [
+    "F3.7"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cri:M2.2"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.12",
+   "area": "F",
+   "titolo": "Roghi di libri",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F3.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-F.md",
+   "prereq_espansi": [
+    "F3.11"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.13",
+   "area": "F",
+   "titolo": "Angeli del fango: Firenze 1966",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F3.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-F.md",
+   "prereq_espansi": [
+    "F3.8"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.14",
+   "area": "F",
+   "titolo": "Bibliotecari celebri: Muratori, Borges, Larkin",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F3.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-F.md",
+   "prereq_espansi": [
+    "F3.8"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.15",
+   "area": "F",
+   "titolo": "Biblioteche immaginarie: Babele, Il nome della rosa",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "F3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-F.md",
+   "prereq_espansi": [
+    "F3.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "let:B4.20"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.1",
+   "area": "G",
+   "titolo": "Nemici della carta: acqua, luce, insetti, acidità",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "F2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-G.md",
+   "prereq_espansi": [
+    "F2.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.2",
+   "area": "G",
+   "titolo": "Prevenire: temperatura, umidità, scatole, spolvero",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "G1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-G.md",
+   "prereq_espansi": [
+    "G1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.3",
+   "area": "G",
+   "titolo": "Restaurare: reversibilità, minimo intervento, riconoscibilità",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "G1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-G.md",
+   "prereq_espansi": [
+    "G1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.4",
+   "area": "G",
+   "titolo": "Istituti di restauro: ICPAL e Opificio",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "G1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-G.md",
+   "prereq_espansi": [
+    "G1.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.5",
+   "area": "G",
+   "titolo": "Piani d'emergenza",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "G1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-G.md",
+   "prereq_espansi": [
+    "G1.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.6",
+   "area": "G",
+   "titolo": "Conservare fotografie, pellicole, nastri, dischi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "G1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-G.md",
+   "prereq_espansi": [
+    "G1.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.7",
+   "area": "G",
+   "titolo": "Libri a scaffale: buone abitudini in casa",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "G1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-G.md",
+   "prereq_espansi": [
+    "G1.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.8",
+   "area": "G",
+   "titolo": "Conservare o consultare: un equilibrio",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "G1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-G.md",
+   "prereq_espansi": [
+    "G1.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.9",
+   "area": "G",
+   "titolo": "Riproduzione, facsimile, microfilm",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "G1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-G.md",
+   "prereq_espansi": [
+    "G1.8"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.10",
+   "area": "G",
+   "titolo": "Scudo blu: proteggere la cultura in guerra",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "G1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-G.md",
+   "prereq_espansi": [
+    "G1.5"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:V3.11"
+   ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G2.1",
+   "area": "G",
+   "titolo": "Digitalizzare: perché, che cosa, come",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "G1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-G.md",
+   "prereq_espansi": [
+    "G1.9"
+   ],
+   "profondita": 8,
+   "corrisponde": [
+    "inf:S10.1"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G2.2",
+   "area": "G",
+   "titolo": "Risoluzione, formati, colore: scegliere bene",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "G2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-G.md",
+   "prereq_espansi": [
+    "G2.1"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:B6.2"
+   ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G2.3",
+   "area": "G",
+   "titolo": "Metadati descrittivi, gestionali, strutturali: METS",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "G2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-G.md",
+   "prereq_espansi": [
+    "G2.1"
+   ],
+   "profondita": 9,
+   "corrisponde": [
+    "inf:L13.2"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G2.4",
+   "area": "G",
+   "titolo": "IIIF: immagini che si confrontano tra biblioteche",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "G2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-G.md",
+   "prereq_espansi": [
+    "G2.3"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G2.5",
+   "area": "G",
+   "titolo": "Digitale fragile: supporti, formati, programmi che scompaiono",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "G2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-G.md",
+   "prereq_espansi": [
+    "G2.1"
+   ],
+   "profondita": 9,
+   "corrisponde": [
+    "inf:L13.4"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G2.6",
+   "area": "G",
+   "titolo": "Modello OAIS",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "G2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-G.md",
+   "prereq_espansi": [
+    "G2.5"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G2.7",
+   "area": "G",
+   "titolo": "Migrare o emulare",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "G2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-G.md",
+   "prereq_espansi": [
+    "G2.5"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G2.8",
+   "area": "G",
+   "titolo": "Più copie in più luoghi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "G2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-G.md",
+   "prereq_espansi": [
+    "G2.5"
+   ],
+   "profondita": 10,
+   "corrisponde": [
+    "inf:I11.3"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G2.9",
+   "area": "G",
+   "titolo": "Archivio digitale affidabile: certificare",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "G2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-G.md",
+   "prereq_espansi": [
+    "G2.6"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G2.10",
+   "area": "G",
+   "titolo": "Conservare a norma documenti pubblici e fatture",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "G2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-G.md",
+   "prereq_espansi": [
+    "G2.6"
+   ],
+   "profondita": 11,
+   "corrisponde": [
+    "inf:L13.6"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G2.11",
+   "area": "G",
+   "titolo": "Archiviare il web: Wayback Machine e biblioteche nazionali",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "G2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-G.md",
+   "prereq_espansi": [
+    "G2.5"
+   ],
+   "profondita": 10,
+   "corrisponde": [
+    "inf:L13.5"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G2.12",
+   "area": "G",
+   "titolo": "Conservare videogiochi e software",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "G2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-G.md",
+   "prereq_espansi": [
+    "G2.7"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G2.13",
+   "area": "G",
+   "titolo": "Social e messaggi: chi li conserva?",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "G2.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-G.md",
+   "prereq_espansi": [
+    "G2.11"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G2.14",
+   "area": "G",
+   "titolo": "Link che muoiono",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "G2.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-G.md",
+   "prereq_espansi": [
+    "G2.11"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cri:E1.9"
+   ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G2.15",
+   "area": "G",
+   "titolo": "Eredità digitale: account e foto dopo la morte",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "G2.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-G.md",
+   "prereq_espansi": [
+    "G2.13"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G2.16",
+   "area": "G",
+   "titolo": "Edizioni digitali e umanistica digitale",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "G2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-G.md",
+   "prereq_espansi": [
+    "G2.3"
+   ],
+   "profondita": 10,
+   "corrisponde": [
+    "lin:U3.5"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G2.17",
+   "area": "G",
+   "titolo": "IA negli archivi e nelle biblioteche: descrivere, cercare, rischi",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "G2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-G.md",
+   "prereq_espansi": [
+    "G2.3"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:O6.6"
+   ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.1",
+   "area": "H",
+   "titolo": "Beni culturali: Costituzione e Codice del 2004",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-H.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "dottrina",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.2",
+   "area": "H",
+   "titolo": "Demanio, vincoli, archivi privati di interesse storico",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "H1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-H.md",
+   "prereq_espansi": [
+    "H1.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "dottrina",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.3",
+   "area": "H",
+   "titolo": "Consultabilità: limiti di quaranta e settant'anni",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "H1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-H.md",
+   "prereq_espansi": [
+    "H1.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "dottrina",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.4",
+   "area": "H",
+   "titolo": "Trasparenza e accesso agli atti: tre strade",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "H1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-H.md",
+   "prereq_espansi": [
+    "H1.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:V6.6",
+    "dir:D1.2"
+   ],
+   "tipo": "dottrina",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.5",
+   "area": "H",
+   "titolo": "Segreto di Stato e declassificazione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "H1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-H.md",
+   "prereq_espansi": [
+    "H1.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "dottrina",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.6",
+   "area": "H",
+   "titolo": "Riservatezza e ricerca storica",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "H1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-H.md",
+   "prereq_espansi": [
+    "H1.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [
+    "inf:U4.1"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "dottrina",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.7",
+   "area": "H",
+   "titolo": "Diritto all'oblio e memoria",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "H1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-H.md",
+   "prereq_espansi": [
+    "H1.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:U4.1"
+   ],
+   "tipo": "dottrina",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.8",
+   "area": "H",
+   "titolo": "Deposito legale",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-H.md",
+   "prereq_espansi": [
+    "D1.5"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "dottrina",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.9",
+   "area": "H",
+   "titolo": "Diritto d'autore in biblioteca: fotocopie, prestito, scansioni",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-H.md",
+   "prereq_espansi": [
+    "D2.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "dottrina",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.10",
+   "area": "H",
+   "titolo": "Opere orfane e fuori commercio",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "H1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-H.md",
+   "prereq_espansi": [
+    "H1.9"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "dottrina",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.11",
+   "area": "H",
+   "titolo": "Pubblico dominio",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "H1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-H.md",
+   "prereq_espansi": [
+    "H1.9"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "dottrina",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.12",
+   "area": "H",
+   "titolo": "Licenze Creative Commons per il patrimonio",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "H1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-H.md",
+   "prereq_espansi": [
+    "H1.11"
+   ],
+   "profondita": 6,
+   "corrisponde": [
+    "inf:U4.5"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "dottrina",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.13",
+   "area": "H",
+   "titolo": "Riprodurre immagini di beni culturali: il caso italiano",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "H1.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-H.md",
+   "prereq_espansi": [
+    "H1.12"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "dottrina",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.14",
+   "area": "H",
+   "titolo": "Restituire documenti e manoscritti",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "H1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-H.md",
+   "prereq_espansi": [
+    "H1.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "dottrina",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.15",
+   "area": "H",
+   "titolo": "Traffico illecito di libri e carte",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "H1.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-H.md",
+   "prereq_espansi": [
+    "H1.14"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "dottrina",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.1",
+   "area": "H",
+   "titolo": "Archivista",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-H.md",
+   "prereq_espansi": [
+    "B1.11"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.2",
+   "area": "H",
+   "titolo": "Bibliotecario",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-H.md",
+   "prereq_espansi": [
+    "D1.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.3",
+   "area": "H",
+   "titolo": "Restauratore, documentalista, curatore di dati",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "H2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-H.md",
+   "prereq_espansi": [
+    "H2.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.4",
+   "area": "H",
+   "titolo": "Codice etico ICA degli archivisti",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "H2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-H.md",
+   "prereq_espansi": [
+    "H2.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.5",
+   "area": "H",
+   "titolo": "Codice deontologico AIB",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "H2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-H.md",
+   "prereq_espansi": [
+    "H2.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.6",
+   "area": "H",
+   "titolo": "Neutralità del bibliotecario: si può?",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "H2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-H.md",
+   "prereq_espansi": [
+    "H2.5"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.7",
+   "area": "H",
+   "titolo": "Libertà di leggere senza essere osservati",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "H2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-H.md",
+   "prereq_espansi": [
+    "H2.5"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.8",
+   "area": "H",
+   "titolo": "ICA, IFLA, ANAI, AIB: associazioni",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "H2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-H.md",
+   "prereq_espansi": [
+    "H2.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.9",
+   "area": "H",
+   "titolo": "Ferraris, Barbieri, Serrai, Carucci: voci italiane",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "H2.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-H.md",
+   "prereq_espansi": [
+    "H2.8"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.10",
+   "area": "H",
+   "titolo": "Archivi e biblioteche come infrastruttura della democrazia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "H2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-H.md",
+   "prereq_espansi": [
+    "H2.7"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:T1.6"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.11",
+   "area": "H",
+   "titolo": "Volontari, utenti, trascrizioni collettive",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "H2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-H.md",
+   "prereq_espansi": [
+    "H2.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:Q13.3"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.12",
+   "area": "H",
+   "titolo": "Quanta energia consuma la memoria digitale?",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "G2.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-archivi-H.md",
+   "prereq_espansi": [
+    "G2.8"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:C13.1"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  }
+ ]
+}

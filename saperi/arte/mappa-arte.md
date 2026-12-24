@@ -17,7 +17,7 @@ Copre i temi principali della disciplina, non tutti: è meno fitta delle mappe p
 ## Legami
 
 - **Riceve da:** Storia 3, Matematica 2, Tecnica e vita pratica 2, Letteratura 2, Medicina 1, Chimica 1, Fisica e astronomia 1, Antropologia 1, Religioni 1.
-- **Aiuta a capire argomenti in:** Studi contemplativi 33, Greco e latino 14, Filosofia 11, Psicologia 8, Informatica 6, Pedagogia 4, Lingue sinotibetane 2, Teatro e danza 2, Linguistica 1, Diritto e politica 1, Matematica 1, Antropologia 1.
+- **Aiuta a capire argomenti in:** Studi contemplativi 33, Greco e latino 14, Filosofia 11, Psicologia 8, Informatica 6, Pedagogia 4, Archivi e biblioteche 2, Lingue sinotibetane 2, Teatro e danza 2, Fonti e spirito critico 2, Linguistica 1, Diritto e politica 1, Matematica 1, Antropologia 1.
 
 ## Registro modifiche
 

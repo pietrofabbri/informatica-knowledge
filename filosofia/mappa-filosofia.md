@@ -110,7 +110,7 @@ Una mappa della filosofia come **grafo orientato aciclico delle propedeuticità*
 
 ## Collegamenti con le altre discipline
 
-1148 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
+1177 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
 
 | Mappa | Serve o aiuta prima (⟵) | Si apre dopo (⟶) | Stesso tema (≈) | Tema vicino (⇄) |
 |---|---|---|---|---|
@@ -121,11 +121,12 @@ Una mappa della filosofia come **grafo orientato aciclico delle propedeuticità*
 | Linguistica | 7 |  | 22 | 35 |
 | Storia | 30 |  |  | 1 |
 | Sanscrito e pali | 2 |  | 8 | 19 |
+| Fonti e spirito critico |  |  | 14 | 12 |
 | Pedagogia |  | 8 | 1 | 15 |
 | Antropologia | 21 |  |  |  |
 | Sociologia | 16 |  | 1 | 3 |
-| Religioni | 14 |  | 1 | 4 |
 | Diritto e politica | 17 | 1 |  | 1 |
+| Religioni | 14 |  | 1 | 4 |
 | Informatica |  |  | 16 | 2 |
 | Fisica e astronomia | 15 |  |  | 1 |
 | Biologia | 13 |  |  | 1 |
@@ -136,8 +137,9 @@ Una mappa della filosofia come **grafo orientato aciclico delle propedeuticità*
 | Letteratura | 6 |  |  |  |
 | Musica | 1 |  |  | 4 |
 | Matematica | 3 |  |  | 1 |
-| Geografia, Terra, clima | 2 |  |  |  |
+| Archivi e biblioteche |  |  |  | 3 |
 | Tecnica e vita pratica | 2 |  |  |  |
+| Geografia, Terra, clima | 2 |  |  |  |
 | Teatro e danza |  |  |  | 1 |
 
 Dei 797 nodi in attesa, 788 ora puntano a un argomento preciso. Ne restano 9, troppo tecnici o troppo interni a una tradizione per un collegamento onesto: `log` H7.1, O5.4 e `con` A1.6, C2.10, C5.8, F4.5, G1.8, H3.6, H3.7.

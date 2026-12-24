@@ -111,7 +111,9 @@ if '--itinerario' in sys.argv:
         for i, v in nodi.items(): pre[f"{MAPPE[k]['codice']}:{i}"] += v[2]
     rit = {a: b for a, b in json.load(open(RITIRATI, encoding='utf-8')).items() if a[0] != '_'} if os.path.exists(RITIRATI) else {}
     for f in sys.argv[sys.argv.index('--itinerario') + 1:]:
-        j = json.load(open(f, encoding='utf-8')); err, note = [], []; P = [p if isinstance(p, dict) else {'id': p} for p in (j['passi'] if isinstance(j, dict) else j)]
+        j = json.load(open(f, encoding='utf-8')); err, note = [], []
+        if isinstance(j, dict) and '$schema' in j and 'passi' not in j: print(f'{f}: è uno schema, non un itinerario; saltato'); continue
+        P = [p if isinstance(p, dict) else {'id': p} for p in (j['passi'] if isinstance(j, dict) else j)]
         ids = [p['id'] for p in P]; vivi = [x for x in ids if x in pre]
         err += [f'{x}: codice ritirato, ora è {rit[x]}' if rit.get(x) else f'{x}: non esiste nella mappa' for x in ids if x not in pre] + [f'{x}: ripetuto' for x in sorted({x for x in ids if ids.count(x) > 1})]
         noti, coda = set(), [c['id'] if isinstance(c, dict) else c for c in (j.get('conosciuti', []) if isinstance(j, dict) else [])] + [a for p in P if p.get('ruolo') == 'partenza' for a in pre.get(p['id'], [])]

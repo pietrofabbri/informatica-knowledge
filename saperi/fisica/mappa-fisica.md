@@ -20,7 +20,7 @@ Copre i temi principali della disciplina, non tutti: è meno fitta delle mappe p
 
 - **Riceve da:** Matematica 10, Informatica 8, Geografia, Terra, clima 1, Chimica 1.
 - **È prerequisito di argomenti in:** Tecnica e vita pratica 9, Geografia, Terra, clima 4, Chimica 3, Medicina 3, Biologia 1, Storia 1, Religioni 1, Arte e immagine 1.
-- **Aiuta a capire argomenti in:** Informatica 29, Filosofia 15, Greco e latino 6, Studi contemplativi 5, Musica 3, Linguistica 2, Psicologia 2, Sanscrito e pali 2, Logica 1.
+- **Aiuta a capire argomenti in:** Informatica 29, Filosofia 15, Greco e latino 6, Studi contemplativi 5, Musica 3, Linguistica 2, Psicologia 2, Sanscrito e pali 2, Fonti e spirito critico 1, Logica 1.
 
 ## Registro modifiche
 

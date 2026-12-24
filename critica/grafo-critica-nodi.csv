@@ -1,0 +1,308 @@
+id,area,titolo,liv_min,liv_max,profondita,prerequisiti_diretti
+A1.1,A,Spirito critico: chiedersi «come lo sai?»,1,1,0,
+A1.2,A,"Criticare, giudicare, polemizzare: differenze",1,1,1,A1.1
+A1.3,A,"Fatto, interpretazione, opinione, valore",1,1,1,A1.1
+A1.4,A,"Affermazione, ragioni, prove",1,1,2,A1.3
+A1.5,A,Dubbio che cerca e dubbio che blocca,1,2,1,A1.1
+A1.6,A,"Scetticismo, cinismo, credulità",1,2,2,A1.5
+A1.7,A,Umiltà intellettuale: accettare di aver torto,1,2,2,A1.5
+A1.8,A,Cambiare idea: che cosa ci farebbe cambiare idea?,1,2,3,A1.7
+A1.9,A,Quanto essere sicuri: gradi di fiducia,2,2,3,A1.4
+A1.10,A,A chi tocca provare? Onere della prova,1,2,3,A1.4
+A1.11,A,"Affermazioni straordinarie, prove straordinarie",2,2,4,A1.10
+A1.12,A,Rasoio di Occam e rasoio di Hanlon,1,2,3,A1.4
+A1.13,A,Assenza di prove e prova di assenza,2,2,4,A1.10
+A1.14,A,Principio di carità: capire la versione migliore,2,2,2,A1.2
+A1.15,A,Critica come esame dei limiti: Kant,3,3,2,A1.2
+A1.16,A,Critica sociale: smascherare ciò che pare naturale,3,3,3,A1.15
+A1.17,A,"Pensiero critico: definizioni a confronto, da Dewey a Ennis",2,3,1,A1.1
+A1.18,A,Quando fidarsi è ragionevole,1,2,3,A1.6
+A1.19,A,"Buone domande: chi, che cosa, quando, come, perché, a chi conviene",1,1,1,A1.1
+A1.20,A,"Vero, falso, incerto, mal posto",1,2,2,A1.3
+B1.1,B,Fonte: da dove viene un'informazione,1,1,3,A1.4
+B1.2,B,"Fonti primarie, secondarie, terziarie",1,2,4,B1.1
+B1.3,B,La stessa fonte può essere primaria o secondaria: dipende dalla domanda,2,2,5,B1.2
+B1.4,B,"Fonti scritte, materiali, visive, sonore, orali, digitali",1,1,4,B1.1
+B1.5,B,Fonti volontarie e tracce involontarie: Bloch,2,2,5,B1.4
+B1.6,B,"Testimoni: vedere, ricordare, raccontare",1,2,5,B1.4
+B1.7,B,Fonti orali: che cosa danno che altre non danno,2,2,6,B1.6
+B1.8,B,Fotografia come fonte,1,2,5,B1.4
+B1.9,B,"Film, tv, canzoni, fumetti come fonti",1,2,5,B1.4
+B1.10,B,Oggetti e luoghi come fonti,1,2,5,B1.4
+B1.11,B,Dati e statistiche ufficiali come fonti,2,2,5,B1.2
+B1.12,B,"Leggi, sentenze, verbali",2,2,5,B1.2
+B1.13,B,Testi sacri come fonti storiche,2,3,6,B1.5
+B1.14,B,"Fonti di uno scienziato: strumenti, campioni, dati",2,2,5,B1.2
+B1.15,B,Wikipedia: come funziona e come si usa,1,1,5,B1.2
+B1.16,B,"Letteratura grigia: rapporti, tesi, documenti tecnici",2,2,5,B1.2
+B1.17,B,Fonti anonime e confidenziali,1,2,4,B1.1
+B1.18,B,Quando le fonti mancano,2,2,6,B1.5
+C1.1,C,"Critica esterna: è autentica? di chi, di quando, di dove",1,2,5,B1.2
+C1.2,C,"Critica interna: che cosa dice, che cosa poteva sapere",1,2,6,C1.1
+C1.3,C,Contestualizzare: leggere una fonte nel suo tempo,1,2,7,C1.2
+C1.4,C,"Confrontare: concordanze, contraddizioni, silenzi",1,2,7,C1.2
+C1.5,C,Fonti che si copiano: dieci testimoni possono valerne uno,2,2,8,C1.4
+C1.6,C,"Intenzione, pubblico, genere",2,2,7,C1.2
+C1.7,C,Paradigma indiziario: Ginzburg,2,3,8,C1.4
+C1.8,C,Prova e verosimiglianza nella ricostruzione storica,2,3,8,C1.4
+C1.9,C,Anacronismo,1,2,8,C1.3
+C1.10,C,"Presente nella domanda, passato nella risposta",2,3,8,C1.3
+C1.11,C,Fonti dei vinti e dei senza voce: leggere contropelo,2,3,8,C1.6
+C1.12,C,Dal documento al monumento: Le Goff,3,3,9,C1.11
+C1.13,C,"Le fonti scritte come le usa uno storico, un giudice, un giornalista",2,2,8,C1.4
+C1.14,C,"Lavorare come uno storico: Tucidide, Valla, Ranke, Bloch",2,2,7,C1.2
+C2.1,C,"Perché si falsifica: denaro, potere, fede, gioco",1,1,6,C1.1
+C2.2,C,Donazione di Costantino: Lorenzo Valla la smonta,1,2,7,C2.1
+C2.3,C,Protocolli dei Savi di Sion: un falso che ha ucciso,1,2,7,C2.1
+C2.4,C,Diari di Hitler,1,1,7,C2.1
+C2.5,C,Uomo di Piltdown,1,2,7,C2.1
+C2.6,C,Sidereus Nuncius falso,2,2,7,C2.1
+C2.7,C,Teste di Modigliani,1,1,7,C2.1
+C2.8,C,Falsi nell'arte: van Meegeren,1,2,7,C2.1
+C2.9,C,"Datare: carbonio 14, anelli degli alberi, inchiostri",2,2,7,C2.1
+C2.10,C,Sindone e altre reliquie: che cosa dicono le analisi,2,2,8,C2.9
+C2.11,C,"Citazioni inventate: Einstein, Voltaire, Gandhi",1,1,7,C2.1
+C2.12,C,"Beffe letterarie: Ossian, Luther Blissett",1,2,7,C2.1
+C2.13,C,"Negazionismi: come funzionano, come si smontano",2,2,8,C2.3
+C2.14,C,Falsi genuini: che cosa ci insegna un falso sul suo tempo,2,3,8,C2.3
+D1.1,D,Capire che cosa si vuole sapere,1,1,2,A1.19
+D1.2,D,"Saper cercare, valutare, usare: l'information literacy",1,2,3,D1.1
+D1.3,D,"Parole chiave, sinonimi, lingue diverse",1,1,3,D1.1
+D1.4,D,"Operatori: virgolette, AND, OR, meno",1,2,4,D1.3
+D1.5,D,"Motori di ricerca: che cosa mostrano prima, e perché",1,2,4,D1.3
+D1.6,D,"Pubblicità, contenuti sponsorizzati, siti fatti per il clic",1,1,5,D1.5
+D1.7,D,"Cataloghi, archivi, banche dati: dove cercare che cosa",1,2,3,D1.1
+D1.8,D,"Cercare articoli scientifici: Google Scholar, PubMed, OpenAlex",2,2,4,D1.7
+D1.9,D,"Dati pubblici: Istat, Eurostat, portali aperti",1,2,4,D1.7
+D1.10,D,Seguire le citazioni avanti e indietro,2,2,5,D1.8
+D1.11,D,"Cercare immagini, mappe, suoni",1,2,4,D1.7
+D1.12,D,"Chiedere a una persona: bibliotecari, esperti, testimoni",1,1,3,D1.1
+D1.13,D,Quando smettere di cercare,2,2,6,D1.10
+D1.14,D,Diario di ricerca: tenere traccia di dove si è passati,1,2,4,D1.7
+D1.15,D,Cercare anche ciò che ci smentisce,2,2,6,D1.10
+D1.16,D,"Ricerca sistematica: protocollo, criteri, riproducibilità",3,3,5,D1.8
+D1.17,D,Serendipità: trovare ciò che non si cercava,1,2,4,D1.7
+D1.18,D,Cercare con un assistente di IA,1,2,5,D1.5
+E1.1,E,"Perché si cita: riconoscere, far controllare, dialogare",1,1,4,B1.1
+E1.2,E,"Citare parola per parola, parafrasare, riassumere",1,1,5,E1.1
+E1.3,E,Note e bibliografia: gli elementi che servono sempre,1,1,5,E1.1
+E1.4,E,"Stili di citazione: APA, Chicago, MLA",1,2,6,E1.3
+E1.5,E,Programmi per gestire riferimenti: Zotero,1,2,6,E1.3
+E1.6,E,"Plagio: che cos'è, che cosa non è",1,2,6,E1.2
+E1.7,E,Citazione fuori contesto,1,2,6,E1.2
+E1.8,E,Citare ciò che non si è letto,1,2,5,E1.1
+E1.9,E,"Citare il web: data, copia archiviata",1,2,6,E1.3
+E1.10,E,Citazioni sbagliate negli articoli: quanto spesso,2,3,6,E1.8
+E1.11,E,Telefono senza fili: numeri celebri senza fonte,1,2,6,E1.8
+E1.12,E,Catena delle fonti: risalire all'origine,1,2,5,E1.1
+E1.13,E,Prendere appunti distinguendo le proprie idee,1,1,6,E1.2
+E1.14,E,Mettere insieme fonti che non concordano,2,2,6,E1.12
+E1.15,E,Dire quanto si è sicuri: scrivere l'incertezza,2,2,7,E1.14
+E1.16,E,"Dichiarare interessi, aiuti, uso dell'IA",1,2,5,E1.1
+E1.17,E,Fonti fragili: proteggere chi parla,2,2,5,E1.1
+F1.1,F,Fermarsi prima di condividere,1,1,1,A1.1
+F1.2,F,Leggere di lato: uscire dalla pagina per sapere chi parla,1,2,2,F1.1
+F1.3,F,Lettura laterale: che cosa mostrano gli studi,2,3,3,F1.2
+F1.4,F,"SIFT: fermati, indaga, trova, risali",1,2,3,F1.2
+F1.5,F,Liste di controllo per siti web: perché non bastano,2,2,3,F1.2
+F1.6,F,Ignorare in modo critico: non tutto merita attenzione,1,2,3,F1.2
+F1.7,F,"Chi c'è dietro: proprietà, finanziatori, dominio",1,2,3,F1.2
+F1.8,F,"Testate, blog, satira, propaganda travestita",1,1,4,F1.7
+F1.9,F,Verificare una notizia: due fonti indipendenti,1,2,4,F1.7
+F1.10,F,Leggere oltre il titolo,1,1,2,F1.1
+F1.11,F,"Smentite, rettifiche, aggiornamenti",1,2,5,F1.9
+F1.12,F,Come lavora un fact-checker: metodo e codice IFCN,2,2,5,F1.9
+F1.13,F,"Pagella Politica, Facta, Bellingcat, Snopes",2,2,6,F1.12
+F1.14,F,Verificare una frase di un politico,2,2,6,F1.12
+F1.15,F,Limiti del fact-checking: che cosa si può verificare,2,2,6,F1.12
+F1.16,F,Note della comunità: verifica fatta dagli utenti,2,2,6,F1.12
+F1.17,F,"Riconoscere una truffa: urgenza, paura, premio",1,1,2,F1.1
+F2.1,F,"Un'immagine vera può mentire: didascalia, ritaglio, data",1,1,2,F1.1
+F2.2,F,Ricerca inversa di un'immagine,1,1,3,F2.1
+F2.3,F,"Fotomontaggi, da Stalin a Photoshop",1,2,3,F2.1
+F2.4,F,Metadati di una foto,2,2,3,F2.1
+F2.5,F,"Geolocalizzare: ombre, insegne, montagne",2,2,4,F2.2
+F2.6,F,Datare un video,2,2,5,F2.5
+F2.7,F,Indagini su fonti aperte,2,3,5,F2.5
+F2.8,F,Indagare rispettando le persone,2,2,6,F2.7
+F2.9,F,Immagini e video sintetici: indizi che invecchiano in fretta,1,2,3,F2.1
+F2.10,F,Riconoscere un deepfake a occhio,2,3,4,F2.9
+F2.11,F,Audio e voci clonate,1,2,4,F2.9
+F2.12,F,Provenienza certificata: C2PA,2,3,4,F2.9
+F2.13,F,Dividendo del bugiardo: negare ciò che è vero,2,2,4,F2.9
+F2.14,F,Capire da uno sguardo se qualcuno mente,2,3,2,F1.1
+G1.1,G,"Errore, disinformazione, malinformazione",1,2,5,F1.8
+G1.2,G,Sette tipi di contenuto ingannevole: Wardle,2,2,6,G1.1
+G1.3,G,Propaganda: tecniche di ieri e di oggi,1,2,6,G1.1
+G1.4,G,Dicerie e leggende metropolitane,1,1,6,G1.1
+G1.5,G,Panico morale,2,2,7,G1.4
+G1.6,G,Teorie del complotto: perché attraggono,1,2,6,G1.1
+G1.7,G,"Complotti veri: Watergate, Tuskegee, tabacco",1,2,7,G1.6
+G1.8,G,"Mercanti di dubbi: tabacco, piombo, clima",2,2,8,G1.7
+G1.9,G,Chi ci guadagna: economia dell'attenzione e dei clic,1,2,6,G1.1
+G1.10,G,"Fabbriche di profili, bot, reti coordinate",2,2,7,G1.9
+G1.11,G,Il falso corre più del vero: una ricerca e la sua rilettura,2,3,6,G1.1
+G1.12,G,Bolle e camere d'eco: quanto sono chiuse davvero,2,3,7,G1.9
+G1.13,G,Quanta disinformazione vede una persona comune?,2,3,8,G1.12
+G1.14,G,"Disinformazione su salute, clima, migranti, guerra",1,2,6,G1.1
+G1.15,G,Notizie false prima di Internet: Orson Welles e altri miti,1,2,7,G1.4
+G1.16,G,Incitare all'odio con notizie false: Radio Mille Colline,2,2,7,G1.3
+G1.17,G,Greenwashing e pubblicità ingannevole,1,2,7,G1.9
+G2.1,G,Ripetere una frase la fa sembrare più vera,2,2,6,G1.1
+G2.2,G,Smentire: quanto funziona,2,3,6,F1.11
+G2.3,G,Effetto boomerang delle smentite,2,3,7,G2.2
+G2.4,G,Un'informazione smentita continua a pesare,2,3,7,G2.2
+G2.5,G,"Come scrivere una smentita: fatto, mito, inganno, fatto",2,2,8,G2.4
+G2.6,G,Prevenire: vaccinare contro le tecniche ingannevoli,2,2,7,G2.2
+G2.7,G,Un promemoria sull'accuratezza prima di condividere,2,3,2,F1.1
+G2.8,G,Educazione ai media: che cosa cambia,2,3,8,G2.6
+G2.9,G,Rendere sospettosi di tutto: un effetto indesiderato,2,3,9,G2.8
+G2.10,G,Parlare con chi crede a un complotto,2,2,9,G2.5
+G2.11,G,"Etichette, retrocessioni, rimozioni: che cosa fanno le piattaforme",2,2,7,G2.2
+G2.12,G,Regole europee: DSA e codice sulla disinformazione,2,3,8,G2.11
+H1.1,H,Un numero da solo non dice niente: rispetto a che cosa?,1,1,3,A1.4
+H1.2,H,"Percentuali, punti percentuali, valori assoluti",1,1,4,H1.1
+H1.3,H,Rischio assoluto e rischio relativo,2,2,5,H1.2
+H1.4,H,"Media, mediana e chi resta fuori",1,2,4,H1.1
+H1.5,H,Frequenze di base dimenticate,2,2,6,H1.3
+H1.6,H,Test medici: falsi positivi,2,2,7,H1.5
+H1.7,H,Campioni: chi ha risposto?,1,2,4,H1.1
+H1.8,H,"Sondaggi: margine d'errore, domande, tempi",1,2,5,H1.7
+H1.9,H,Correlazione e causa,1,2,4,H1.1
+H1.10,H,Regressione verso la media,2,2,5,H1.9
+H1.11,H,Sopravvissuti: gli aerei di Wald,1,2,5,H1.7
+H1.12,H,Paradosso di Simpson,2,3,5,H1.9
+H1.13,H,Scegliere l'anno di partenza,1,2,4,H1.1
+H1.14,H,"Grafici che ingannano: assi, aree, colori",1,2,4,H1.1
+H1.15,H,Mappe che ingannano,1,2,5,H1.14
+H1.16,H,Stime a mente: è plausibile?,1,2,4,H1.1
+H1.17,H,Precisione finta,1,2,5,H1.16
+H1.18,H,Classifiche e indici: che cosa c'è dentro,2,2,4,H1.1
+H1.19,H,Quando una misura diventa un obiettivo: Goodhart,2,2,5,H1.18
+H1.20,H,Dati che mancano: il corpo maschile come norma,2,2,5,H1.7
+I1.1,I,Come nasce una conoscenza scientifica: dal dubbio al consenso,2,2,4,A1.9
+I1.2,I,"Leggere un articolo: riassunto, metodi, risultati, limiti",2,2,5,I1.1
+I1.3,I,"Osservare, sperimentare, simulare: tipi di studio",2,2,5,I1.1
+I1.4,I,"Gruppo di controllo, sorteggio, doppio cieco",2,2,6,I1.3
+I1.5,I,"Una gerarchia di prove, e i suoi limiti",2,2,7,I1.4
+I1.6,I,Un solo studio non basta,2,2,5,I1.1
+I1.7,I,Revisioni sistematiche e metanalisi,2,3,6,I1.6
+I1.8,I,"Effetto grande, effetto certo: due cose diverse",2,3,7,I1.4
+I1.9,I,"Studi su topi, cellule, studenti: a chi si applicano",2,2,6,I1.3
+I1.10,I,Consenso scientifico: come si riconosce,2,2,6,I1.6
+I1.11,I,Incertezza scientifica: non è ignoranza,2,2,7,I1.10
+I1.12,I,Scienza che si corregge: errori fertili,2,2,6,I1.6
+I1.13,I,"Scienza, scienza di frontiera, pseudoscienza",2,2,7,I1.10
+I1.14,I,Medicine alternative: come si valutano,2,2,7,I1.4
+I1.15,I,Notizie di scienza: dal laboratorio al titolo,2,2,6,I1.6
+I1.16,I,Chi sa più scienza non è per forza più d'accordo,3,3,7,I1.10
+I2.1,I,Riviste scientifiche: a che cosa servono,2,2,6,I1.2
+I2.2,I,Revisione tra pari: che cosa garantisce e che cosa no,2,2,7,I2.1
+I2.3,I,Migliorare la revisione tra pari: che cosa funziona,3,3,8,I2.2
+I2.4,I,Preprint,2,2,8,I2.2
+I2.5,I,"Accesso aperto: vie verde, oro, diamante",2,2,7,I2.1
+I2.6,I,Accesso aperto e numero di citazioni,3,3,8,I2.5
+I2.7,I,Riviste predatorie,2,2,8,I2.5
+I2.8,I,"Indici: impact factor, h, e loro abusi",2,3,7,I2.1
+I2.9,I,Valutare la ricerca in altro modo: DORA e CoARA,3,3,8,I2.8
+I2.10,I,Ritrattazioni e correzioni,2,2,8,I2.2
+I2.11,I,"Frodi scientifiche: Wakefield, Stapel",2,2,9,I2.10
+I2.12,I,Pratiche discutibili: scegliere i risultati,2,3,9,I2.10
+I2.13,I,Conflitti di interesse e finanziatori,2,2,7,I2.1
+I2.14,I,Crisi della replicabilità,2,3,10,I2.12
+I2.15,I,"Preregistrare, condividere dati e codice",2,3,11,I2.14
+I2.16,I,Dati FAIR,3,3,12,I2.15
+I2.17,I,Scienza aperta e cittadini,2,2,8,I2.5
+I2.18,I,"Scienza in quali lingue, da quali paesi?",2,3,7,I2.1
+I2.19,I,"Pirateria accademica: Sci-Hub, un dibattito",2,3,8,I2.5
+J1.1,J,Trappole della mente: perché ci caschiamo tutti,1,1,1,A1.1
+J1.2,J,Vedere ciò che ci si aspetta: conferma,1,2,2,J1.1
+J1.3,J,Ragionare per difendere la propria parte,2,2,3,J1.2
+J1.4,J,Punto cieco: i pregiudizi sono sempre degli altri,1,2,2,J1.1
+J1.5,J,Correggere le proprie trappole: che cosa aiuta,2,2,3,J1.4
+J1.6,J,Fallacie: errori con un nome,1,2,3,A1.4
+J1.7,J,"Attacco alla persona, uomo di paglia, falso dilemma, china scivolosa",1,2,4,J1.6
+J1.8,J,Limiti del gioco delle fallacie,2,2,5,J1.7
+J1.9,J,"Parole che decidono prima: eufemismi, etichette, cornici",1,2,2,A1.3
+J1.10,J,Domande tendenziose,1,2,3,J1.9
+J1.11,J,"Discutere per capire, discutere per vincere",1,2,2,A1.2
+J1.12,J,Ascoltare la posizione migliore dell'altro,1,2,3,J1.11
+J1.13,J,"Pensare in gruppo: quando aiuta, quando peggiora",2,2,3,J1.11
+J1.14,J,Avvocato del diavolo e squadra rossa,2,2,4,J1.13
+J1.15,J,Disaccordo tra persone ragionevoli,2,3,3,J1.11
+J1.16,J,Falso equilibrio: due opinioni non valgono sempre uguale,1,2,3,J1.11
+J1.17,J,Decidere con prove incomplete,2,2,4,A1.9
+J1.18,J,Tenere un diario delle previsioni,2,2,5,J1.17
+J1.19,J,Emozioni e giudizio: segnali da ascoltare e da verificare,1,2,2,J1.1
+K1.1,K,"Riconoscere un esperto: di che cosa, secondo chi",1,2,4,A1.18
+K1.2,K,Esperti fuori dal loro campo: sindrome del Nobel,1,2,5,K1.1
+K1.3,K,Quando gli esperti sono in disaccordo,2,2,5,K1.1
+K1.4,K,«Ho fatto le mie ricerche»: possibilità e limiti,1,2,5,K1.1
+K1.5,K,"Sapere d'esperienza: pazienti, artigiani, comunità",2,2,5,K1.1
+K1.6,K,"Istituzioni della conoscenza: università, riviste, tribunali, stampa",2,2,5,K1.1
+K1.7,K,Fiducia perduta e fiducia meritata,2,2,6,K1.6
+K1.8,K,"Guru, influencer, venditori di certezze",1,2,5,K1.1
+K1.9,K,Leggere un'autorità spirituale o terapeutica con occhio critico,2,2,6,K1.8
+K2.1,K,Un testo scorrevole non è un testo vero,1,1,3,A1.4
+K2.2,K,Perché un modello linguistico inventa,2,2,4,K2.1
+K2.3,K,Riferimenti bibliografici inventati dalle macchine,2,2,5,K2.2
+K2.4,K,Controllare una risposta dell'IA: risalire alle fonti,1,2,4,K2.1
+K2.5,K,Riassunti automatici: che cosa va perso,1,2,5,K2.4
+K2.6,K,Programmi che riconoscono i testi scritti dall'IA,2,3,4,K2.1
+K2.7,K,"Pregiudizi nei dati, pregiudizi nelle risposte",2,2,4,K2.1
+K2.8,K,Macchine che danno ragione a chi chiede,2,2,4,K2.1
+K2.9,K,"Delegare il pensiero: quando conviene, che cosa si perde",2,2,5,K2.4
+K2.10,K,Algoritmi che scelgono che cosa vediamo,1,2,4,K2.1
+K2.11,K,Chiedere conto a un algoritmo: spiegazioni e ricorsi,2,3,5,K2.10
+K2.12,K,Fonti avvelenate: testi sintetici che imparano da testi sintetici,2,3,5,K2.2
+L1.1,L,"Senofane, Protagora, i medici ippocratici: dubitare in Grecia",2,2,2,A1.5
+L1.2,L,Socrate: esaminare se stessi e gli altri,2,2,3,L1.1
+L1.3,L,"Pirrone, Sesto, Accademia",2,2,4,L1.2
+L1.4,L,Buddha ai Kālāma: non credere solo per tradizione,2,2,4,A1.18
+L1.5,L,Cārvāka: materialisti e critici in India,2,2,5,L1.4
+L1.6,L,"Mozi, Wang Chong: provare le affermazioni in Cina",2,3,3,A1.4
+L1.7,L,Critica dei ḥadīth: catene di trasmettitori,2,2,9,C1.5
+L1.8,L,"Ibn al-Haytham, al-Bīrūnī: controllare di persona",2,2,10,L1.7
+L1.9,L,Abelardo e il sic et non,2,2,5,L1.3
+L1.10,L,Umanisti: tornare alle fonti,2,2,8,C2.2
+L1.11,L,Montaigne: che cosa so?,2,2,9,L1.10
+L1.12,L,Bacone e gli idoli,2,2,9,L1.10
+L1.13,L,Galileo: esperienza e autorità,2,2,10,L1.12
+L1.14,L,Descartes: il dubbio come metodo,2,2,10,L1.11
+L1.15,L,Spinoza e la critica della Bibbia,2,3,11,L1.14
+L1.16,L,Bayle e Voltaire,2,2,11,L1.14
+L1.17,L,Hume sui miracoli,2,3,12,L1.16
+L1.18,L,Kant: il coraggio di sapere,2,2,12,L1.16
+L1.19,L,"Marx, Nietzsche, Freud: maestri del sospetto",3,3,13,L1.18
+L1.20,L,Popper: cercare la smentita,2,2,13,L1.18
+L1.21,L,Orwell e Arendt: verità e potere,3,3,14,L1.19
+L1.22,L,"Scettici moderni: Houdini, Randi, Hack, CICAP",2,2,14,L1.20
+L1.23,L,Critiche alla critica: Latour,3,4,14,L1.19
+L1.24,L,"Donne che hanno messo in dubbio: Ipazia, de Gouges, Franklin, Carson",2,2,9,L1.10
+M1.1,M,Che cosa fa di un fatto una notizia,1,2,4,B1.1
+M1.2,M,"Dentro un giornale: cronaca, commento, inchiesta, pubblicità",1,1,5,M1.1
+M1.3,M,"Oggettività: ideale, metodo, critica",2,2,5,M1.1
+M1.4,M,Agenzie di stampa,1,2,5,M1.1
+M1.5,M,"Inchieste: Pentagon Papers, Panama Papers",1,2,6,M1.2
+M1.6,M,"Segreto professionale, rettifica, deontologia",2,2,6,M1.3
+M1.7,M,Di chi sono i media,1,2,6,M1.2
+M1.8,M,Giornalismo locale che scompare,1,2,7,M1.7
+M1.9,M,Giornalismo dei dati,2,2,7,M1.5
+M1.10,M,Notizie da creatori e podcast,1,2,6,M1.2
+M1.11,M,Rassegna: la stessa notizia su testate diverse,1,1,6,M1.2
+M1.12,M,Fotografare la guerra: scelte e didascalie,2,2,6,M1.3
+M1.13,M,Evitare le notizie: stanchezza da informazione,1,2,5,M1.1
+M2.1,M,Libertà di parola: ragioni e limiti,2,2,1,A1.1
+M2.2,M,"Censura: preventiva, indiretta, privata",2,2,2,M2.1
+M2.3,M,Contestare i libri: chi decide che cosa si legge,2,2,3,M2.2
+M2.4,M,Autocensura,2,2,3,M2.2
+M2.5,M,Diritto di sapere,2,2,2,M2.1
+M2.6,M,"Informatori: Ellsberg, Snowden, le tutele europee",2,2,3,M2.5
+M2.7,M,Querele temerarie,2,2,3,M2.2
+M2.8,M,Giornalisti uccisi,2,2,3,M2.2
+M2.9,M,Parole d'odio: dove finisce la critica,2,2,2,M2.1
+M2.10,M,Democrazia e informazione affidabile,2,2,3,M2.5
+M2.11,M,Spazio pubblico nell'epoca delle piattaforme,2,3,4,M2.10
+M2.12,M,"Revisionismo, memoria, uso pubblico della storia",2,3,4,M2.10
+M2.13,M,"Statue, nomi di strade, anniversari: discutere il passato",2,2,5,M2.12
+M2.14,M,"Vivere bene informati: poche fonti, buone, varie",1,1,6,M1.13

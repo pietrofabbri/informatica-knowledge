@@ -84,7 +84,7 @@ Una mappa della logica come **grafo orientato aciclico delle propedeuticità**: 
 
 ## Agganci alle altre discipline
 
-1030 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
+1043 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
 
 | Mappa | Serve o aiuta prima (⟵) | Si apre dopo (⟶) | Stesso tema (≈) | Tema vicino (⇄) |
 |---|---|---|---|---|
@@ -94,14 +94,16 @@ Una mappa della logica come **grafo orientato aciclico delle propedeuticità**: 
 | Psicologia | 16 | 13 | 45 | 92 |
 | Studi contemplativi |  |  | 32 | 95 |
 | Matematica | 26 |  | 1 | 6 |
+| Fonti e spirito critico |  |  | 12 |  |
 | Greco e latino |  |  |  | 9 |
-| Lingue sinotibetane |  |  | 1 | 5 |
 | Sanscrito e pali |  |  | 1 | 5 |
+| Lingue sinotibetane |  |  | 1 | 5 |
 | Pedagogia |  |  |  | 3 |
-| Fisica e astronomia | 1 |  |  |  |
 | Diritto e politica | 1 |  |  |  |
+| Archivi e biblioteche |  |  |  | 1 |
 | Religioni | 1 |  |  |  |
 | Storia | 1 |  |  |  |
+| Fisica e astronomia | 1 |  |  |  |
 
 ### Nodi agganciati agli studi contemplativi
 

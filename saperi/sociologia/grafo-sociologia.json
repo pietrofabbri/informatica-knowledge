@@ -585,7 +585,9 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "cri:L1.23"
+   ]
   },
   {
    "id": "A2.13",
@@ -1310,7 +1312,9 @@
    ],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "cri:K1.7"
+   ]
   },
   {
    "id": "A4.14",
@@ -2264,7 +2268,9 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "cri:B1.17"
+   ]
   },
   {
    "id": "B3.1",
@@ -2683,7 +2689,9 @@
    ],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "cri:M1.12"
+   ]
   },
   {
    "id": "B4.11",
@@ -3339,7 +3347,9 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "abi:B1.14"
+   ]
   },
   {
    "id": "B5.8",
@@ -3408,7 +3418,9 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "cri:M2.11"
+   ]
   },
   {
    "id": "B5.11",

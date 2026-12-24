@@ -1,0 +1,292 @@
+{
+ "E1.10": {
+  "giudizio": "sostenuto",
+  "fonti": [
+   {
+    "autore": "Jergas",
+    "anno": 2015,
+    "titolo": "Quotation accuracy in medical journal articles—a systematic review and meta-analysis",
+    "doi": "10.7717/peerj.1364",
+    "lettura": "riassunto",
+    "esito": "28 studi su riviste mediche: circa una citazione su quattro ha un errore (25,4%), una su otto grave (11,9%); dice qualcosa solo sulla medicina",
+    "pmid": "26528420"
+   }
+  ]
+ },
+ "F1.3": {
+  "giudizio": "sostenuto",
+  "fonti": [
+   {
+    "autore": "Wineburg",
+    "anno": 2022,
+    "titolo": "Lateral reading on the open Internet: A district-wide field study in high school government classes",
+    "doi": "10.1037/edu0000740",
+    "lettura": "estratto",
+    "esito": "sei lezioni a studenti di un distretto degli Stati Uniti: valutano meglio i siti rispetto a chi non le ha seguite"
+   },
+   {
+    "autore": "Brodsky",
+    "anno": 2021,
+    "titolo": "Improving college students’ fact-checking strategies through lateral reading instruction in a general education civics course",
+    "doi": "10.1186/s41235-021-00291-4",
+    "lettura": "estratto",
+    "esito": "dopo il corso gli studenti universitari usano di più la lettura laterale e valutano meglio; non si sa quanto duri",
+    "pmid": "33788064"
+   }
+  ]
+ },
+ "F2.10": {
+  "giudizio": "sostenuto",
+  "fonti": [
+   {
+    "autore": "Diel",
+    "anno": 2024,
+    "titolo": "Human performance in detecting deepfakes: A systematic review and meta-analysis of 56 papers",
+    "doi": "10.1016/j.chbr.2024.100538",
+    "lettura": "estratto",
+    "esito": "56 lavori: in media il riconoscimento non è chiaramente sopra il caso; con addestramento o aiuti sale a circa il 65%"
+   }
+  ]
+ },
+ "F2.14": {
+  "giudizio": "sostenuto",
+  "fonti": [
+   {
+    "autore": "Bond",
+    "anno": 2006,
+    "titolo": "Accuracy of Deception Judgments",
+    "doi": "10.1207/s15327957pspr1003_2",
+    "lettura": "riassunto",
+    "esito": "206 documenti, 24.483 giudici: 54% di risposte giuste tra bugie e verità, poco più del caso; si coglie di più da ciò che si sente che da ciò che si vede",
+    "pmid": "16859438"
+   }
+  ]
+ },
+ "G1.11": {
+  "giudizio": "sostenuto",
+  "fonti": [
+   {
+    "autore": "Vosoughi",
+    "anno": 2018,
+    "titolo": "The spread of true and false news online",
+    "doi": "10.1126/science.aap9559",
+    "lettura": "riassunto",
+    "esito": "circa 126.000 storie su Twitter, 2006–2017: le false vanno più lontano e più in fretta, soprattutto quelle politiche; solo storie passate da chi verifica",
+    "pmid": "29590045"
+   },
+   {
+    "autore": "Juul",
+    "anno": 2021,
+    "titolo": "Comparing information diffusion mechanisms by matching on cascade size",
+    "doi": "10.1073/pnas.2100786118",
+    "lettura": "estratto",
+    "esito": "a parità di dimensione della diffusione le differenze quasi scompaiono: il falso viene condiviso di più, non percorre strade diverse",
+    "pmid": "34750252"
+   }
+  ]
+ },
+ "G2.1": {
+  "giudizio": "sostenuto",
+  "fonti": [
+   {
+    "autore": "Dechêne",
+    "anno": 2009,
+    "titolo": "The Truth About the Truth: A Meta-Analytic Review of the Truth Effect",
+    "doi": "10.1177/1088868309352251",
+    "lettura": "riassunto",
+    "esito": "51 studi: una frase già sentita viene giudicata più vera; sono quasi tutte frasi di cultura generale",
+    "pmid": "20023210"
+   }
+  ]
+ },
+ "G2.2": {
+  "giudizio": "sostenuto",
+  "fonti": [
+   {
+    "autore": "Walter",
+    "anno": 2019,
+    "titolo": "Fact-Checking: A Meta-Analysis of What Works and for Whom",
+    "doi": "10.1080/10584609.2019.1668894",
+    "lettura": "estratto",
+    "esito": "30 studi sulla politica: effetto positivo (d = 0,29), attenuato dalle convinzioni di partenza"
+   },
+   {
+    "autore": "Porter",
+    "anno": 2021,
+    "titolo": "The global effectiveness of fact-checking: Evidence from simultaneous experiments in Argentina, Nigeria, South Africa, and the United Kingdom",
+    "doi": "10.1073/pnas.2104235118",
+    "lettura": "riassunto",
+    "esito": "quattro paesi, 22 verifiche: le credenze false calano, spesso ancora dopo due settimane",
+    "pmid": "34507996"
+   },
+   {
+    "autore": "Chan",
+    "anno": 2023,
+    "titolo": "A meta-analysis of correction effects in science-relevant misinformation",
+    "doi": "10.1038/s41562-023-01623-8",
+    "lettura": "estratto",
+    "esito": "sulle falsità che riguardano la scienza l'effetto medio delle smentite non è distinguibile da zero",
+    "pmid": "37322236",
+    "avviso": "rettifica della rivista (10.1038/s41562-025-02294-3), non letta; i numeri cambiano tra le versioni, la conclusione riportata no"
+   }
+  ]
+ },
+ "G2.3": {
+  "giudizio": "sostenuto",
+  "fonti": [
+   {
+    "autore": "Wood",
+    "anno": 2018,
+    "titolo": "The Elusive Backfire Effect: Mass Attitudes’ Steadfast Factual Adherence",
+    "doi": "10.1007/s11109-018-9443-y",
+    "lettura": "estratto",
+    "esito": "cinque esperimenti, oltre 10.100 persone, 52 temi: nessuna smentita ha rafforzato la credenza falsa"
+   },
+   {
+    "autore": "Swire-Thompson",
+    "anno": 2020,
+    "titolo": "Searching for the backfire effect: Measurement and design considerations",
+    "doi": "10.1016/j.jarmac.2020.06.006",
+    "lettura": "riassunto",
+    "esito": "rassegna: l'effetto boomerang non è un fenomeno solido; gli studi recenti spesso non lo trovano",
+    "pmid": "32905023"
+   }
+  ]
+ },
+ "G2.4": {
+  "giudizio": "sostenuto",
+  "fonti": [
+   {
+    "autore": "Walter",
+    "anno": 2019,
+    "titolo": "A Meta-Analytic Examination of the Continued Influence of Misinformation in the Face of Correction: How Powerful Is It, Why Does It Happen, and How to Stop It?",
+    "doi": "10.1177/0093650219854600",
+    "lettura": "estratto",
+    "esito": "32 studi, 6.527 persone: la correzione non cancella del tutto l'effetto, ma ciò che resta è in media piccolo (r = -0,05)"
+   }
+  ]
+ },
+ "G2.7": {
+  "giudizio": "sostenuto",
+  "fonti": [
+   {
+    "autore": "Pennycook",
+    "anno": 2022,
+    "titolo": "Accuracy prompts are a replicable and generalizable approach for reducing the spread of misinformation",
+    "doi": "10.1038/s41467-022-30073-5",
+    "lettura": "riassunto",
+    "esito": "20 esperimenti dello stesso gruppo: l'intenzione di condividere titoli falsi cala del 10% rispetto al controllo",
+    "pmid": "35484277"
+   },
+   {
+    "autore": "Roozenbeek",
+    "anno": 2021,
+    "titolo": "How Accurate Are Accuracy-Nudge Interventions? A Preregistered Direct Replication of Pennycook et al. (2020)",
+    "doi": "10.1177/09567976211024535",
+    "lettura": "estratto",
+    "esito": "replica di un altro gruppo: la prima fase (701 persone) non trova l'effetto",
+    "pmid": "34114521"
+   }
+  ]
+ },
+ "G2.8": {
+  "giudizio": "parziale",
+  "fonti": [
+   {
+    "autore": "Jeong",
+    "anno": 2012,
+    "titolo": "Media Literacy Interventions: A Meta-Analytic Review",
+    "doi": "10.1111/j.1460-2466.2012.01643.x",
+    "lettura": "riassunto",
+    "esito": "51 interventi: effetto medio positivo (d = 0,37); molti riguardano pubblicità, salute e violenza, non le notizie",
+    "pmid": "22736807"
+   },
+   {
+    "autore": "Guess",
+    "anno": 2020,
+    "titolo": "A digital media literacy intervention increases discernment between mainstream and false news in the United States and India",
+    "doi": "10.1073/pnas.1920498117",
+    "lettura": "riassunto",
+    "esito": "pochi consigli migliorano la distinzione tra notizie vere e false; nessun effetto in un'area rurale dell'India; cala un po' anche la fiducia nelle notizie vere",
+    "pmid": "32571950",
+    "avviso": "rettifica della rivista (10.1073/pnas.2221752120), non letta"
+   }
+  ]
+ },
+ "I1.16": {
+  "giudizio": "parziale",
+  "fonti": [
+   {
+    "autore": "Kahan",
+    "anno": 2012,
+    "titolo": "The polarizing impact of science literacy and numeracy on perceived climate change risks",
+    "doi": "10.1038/nclimate1547",
+    "lettura": "estratto",
+    "esito": "Stati Uniti: chi ha più conoscenze scientifiche non è più preoccupato del clima, è più diviso secondo i propri valori"
+   },
+   {
+    "autore": "Connor",
+    "anno": 2020,
+    "titolo": "Motivated numeracy and active reasoning in a Western European sample",
+    "doi": "10.1017/bpp.2020.32",
+    "lettura": "estratto",
+    "esito": "Europa occidentale, 746 persone: ragionamento di parte sì, ma non più forte in chi è più bravo con i numeri"
+   }
+  ]
+ },
+ "I2.3": {
+  "giudizio": "sostenuto",
+  "fonti": [
+   {
+    "autore": "Bruce",
+    "anno": 2016,
+    "titolo": "Impact of interventions to improve the quality of peer review of biomedical journals: a systematic review and meta-analysis",
+    "doi": "10.1186/s12916-016-0631-5",
+    "lettura": "riassunto",
+    "esito": "22 prove con sorteggio in medicina: formare i revisori non migliora i pareri; aggiungere un revisore statistico migliora l'articolo; firmare i pareri aiuta poco",
+    "pmid": "27287500"
+   }
+  ]
+ },
+ "I2.6": {
+  "giudizio": "sostenuto",
+  "fonti": [
+   {
+    "autore": "Langham-Putrow",
+    "anno": 2021,
+    "titolo": "Is the open access citation advantage real? A systematic review of the citation of open access and subscription-based articles",
+    "doi": "10.1371/journal.pone.0253129",
+    "lettura": "riassunto",
+    "esito": "134 studi: il 48% trova un vantaggio, il 28% no, il 24% solo in alcuni casi; quasi tutti a rischio di distorsione",
+    "pmid": "34161369"
+   }
+  ]
+ },
+ "K2.3": {
+  "giudizio": "parziale",
+  "fonti": [
+   {
+    "autore": "Walters",
+    "anno": 2023,
+    "titolo": "Fabrication and errors in the bibliographic citations generated by ChatGPT",
+    "doi": "10.1038/s41598-023-41032-5",
+    "lettura": "riassunto",
+    "esito": "636 riferimenti: inventati il 55% con GPT-3.5 e il 18% con GPT-4; riguarda modelli del 2023 senza ricerca in rete",
+    "pmid": "37679503"
+   }
+  ]
+ },
+ "K2.6": {
+  "giudizio": "parziale",
+  "fonti": [
+   {
+    "autore": "Weber-Wulff",
+    "anno": 2023,
+    "titolo": "Testing of detection tools for AI-generated text",
+    "doi": "10.1007/s40979-023-00146-z",
+    "lettura": "estratto",
+    "esito": "14 programmi: né accurati né affidabili, e ancora meno se il testo è rimaneggiato; programmi e modelli del 2023"
+   }
+  ]
+ }
+}

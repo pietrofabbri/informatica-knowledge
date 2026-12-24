@@ -1261,7 +1261,9 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "cri:G1.17"
+   ]
   },
   {
    "id": "A4.12",
@@ -1978,6 +1980,7 @@
    "tipo": "teoria",
    "prove": "",
    "sostiene": [
+    "abi:D2.15",
     "tea:J1.9"
    ]
   },

@@ -165,7 +165,9 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "cri:M2.1"
+   ]
   },
   {
    "id": "A1.6",
@@ -324,7 +326,9 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "cri:B1.12"
+   ]
   },
   {
    "id": "A1.12",
@@ -731,6 +735,7 @@
    "tipo": "teoria",
    "prove": "",
    "sostiene": [
+    "cri:F1.14",
     "lin:M3.3"
    ]
   },
@@ -808,7 +813,9 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "cri:M2.10"
+   ]
   },
   {
    "id": "A2.9",
@@ -1818,7 +1825,9 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "abi:H1.5"
+   ]
   },
   {
    "id": "A4.19",
@@ -1997,7 +2006,10 @@
    "tipo": "pratica",
    "prove": "",
    "sostiene": [
+    "abi:B2.6",
     "cla:N4.1",
+    "cri:C1.13",
+    "cri:M2.7",
     "lin:V4.1",
     "psi:H3.5",
     "psi:W2.2"
@@ -2766,8 +2778,11 @@
    "tipo": "pratica",
    "prove": "",
    "sostiene": [
+    "abi:D2.5",
+    "abi:H1.9",
     "con:V4.2",
     "con:V6.3",
+    "cri:I2.19",
     "inf:U4.3",
     "lin:V4.5",
     "mus:J1.7",
@@ -2826,6 +2841,7 @@
    "tipo": "pratica",
    "prove": "",
    "sostiene": [
+    "abi:H1.14",
     "cla:V3.11",
     "con:V4.3",
     "con:V6.3",
@@ -3491,7 +3507,9 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "abi:H1.1"
+   ]
   },
   {
    "id": "D1.10",
@@ -4024,7 +4042,9 @@
    "vicini": [],
    "tipo": "descrizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "cri:M2.9"
+   ]
   },
   {
    "id": "D3.10",
@@ -4168,7 +4188,9 @@
    ],
    "tipo": "descrizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "cri:G2.12"
+   ]
   },
   {
    "id": "D3.16",

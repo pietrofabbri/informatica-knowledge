@@ -601,6 +601,7 @@
    "prove": "",
    "sostiene": [
     "con:S7.8",
+    "cri:G1.8",
     "fil:R2.5",
     "inf:U6.1",
     "ped:V1.5",
@@ -1891,6 +1892,8 @@
    "tipo": "teoria",
    "prove": "",
    "sostiene": [
+    "abi:C3.17",
+    "cri:H1.15",
     "inf:S6.1"
    ]
   },
@@ -2023,6 +2026,7 @@
    "tipo": "teoria",
    "prove": "",
    "sostiene": [
+    "cri:F2.5",
     "inf:J9.5",
     "inf:S6.1"
    ]

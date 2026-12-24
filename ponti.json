@@ -4,7 +4,7 @@
    "codice": "inf",
    "nome": "Informatica",
    "stato": "attiva",
-   "versione": "0.9.0",
+   "versione": "0.9.1",
    "cartella": ".",
    "gruppi": [
     {
@@ -671,7 +671,7 @@
    "codice": "tea",
    "nome": "Teatro e danza",
    "stato": "attiva",
-   "versione": "0.1.0",
+   "versione": "0.1.1",
    "cartella": "teatro",
    "gruppi": [
     {
@@ -708,15 +708,109 @@
      }
     },
     {
-     "nome": "Teatro e società",
+     "nome": "Altri spettacoli e società",
      "aree": {
+      "I": "Altri spettacoli",
       "J": "Teatro, società, pensiero"
+     }
+    }
+   ]
+  },
+  "archivi": {
+   "codice": "abi",
+   "nome": "Archivi e biblioteche",
+   "stato": "attiva",
+   "versione": "0.1.0",
+   "cartella": "archivi",
+   "gruppi": [
+    {
+     "nome": "Le basi",
+     "aree": {
+      "A": "Documento, informazione, memoria"
      }
     },
     {
-     "nome": "Altri spettacoli",
+     "nome": "Archivi",
      "aree": {
-      "I": "Altri spettacoli"
+      "B": "Archivistica: i principi",
+      "C": "Lavorare in archivio"
+     }
+    },
+    {
+     "nome": "Biblioteche",
+     "aree": {
+      "D": "La biblioteca",
+      "E": "Catalogare e classificare"
+     }
+    },
+    {
+     "nome": "Libro e bibliografia",
+     "aree": {
+      "F": "Bibliografia e libro"
+     }
+    },
+    {
+     "nome": "Conservare e digitale",
+     "aree": {
+      "G": "Conservare"
+     }
+    },
+    {
+     "nome": "Accesso e società",
+     "aree": {
+      "H": "Accesso, regole, professioni"
+     }
+    }
+   ]
+  },
+  "critica": {
+   "codice": "cri",
+   "nome": "Fonti e spirito critico",
+   "stato": "attiva",
+   "versione": "0.1.0",
+   "cartella": "critica",
+   "gruppi": [
+    {
+     "nome": "Pensare in modo critico",
+     "aree": {
+      "A": "Pensare in modo critico"
+     }
+    },
+    {
+     "nome": "Fonti",
+     "aree": {
+      "B": "Che cos'è una fonte",
+      "C": "Critica delle fonti"
+     }
+    },
+    {
+     "nome": "Cercare e usare",
+     "aree": {
+      "D": "Cercare",
+      "E": "Citare e usare"
+     }
+    },
+    {
+     "nome": "Verificare",
+     "aree": {
+      "F": "Verificare",
+      "G": "Disinformazione"
+     }
+    },
+    {
+     "nome": "Numeri e scienza",
+     "aree": {
+      "H": "Numeri e grafici",
+      "I": "Leggere la ricerca"
+     }
+    },
+    {
+     "nome": "Ragionare, storia, società",
+     "aree": {
+      "J": "Ragionare bene, discutere bene",
+      "K": "Fidarsi: esperti, istituzioni, macchine",
+      "L": "Storia dello spirito critico",
+      "M": "Informazione e società"
      }
     }
    ]
@@ -25841,6 +25935,1308 @@
    "tipo": "vicino"
   },
   {
+   "da": "abi:A1.4",
+   "titolo_da": "Archivio, biblioteca, museo: tre modi di tenere insieme le cose",
+   "a": "ped:O1.13",
+   "titolo_a": "Musei, teatro, biblioteche come luoghi educativi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "abi:A1.8",
+   "titolo_da": "Memoria collettiva e istituzioni",
+   "a": "psi:H4.4",
+   "titolo_a": "Memoria collettiva",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "abi:A1.10",
+   "titolo_da": "Distruggere la memoria: Alessandria, Lovanio, Sarajevo",
+   "a": "cla:O1.1",
+   "titolo_a": "La Biblioteca e il Museo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "abi:A1.13",
+   "titolo_da": "Traccia, ricordo, testimonianza",
+   "a": "cri:B1.6",
+   "titolo_a": "Testimoni: vedere, ricordare, raccontare",
+   "tipo": "vicino"
+  },
+  {
+   "da": "abi:B1.12",
+   "titolo_da": "Archivi e potere: svolta archivistica, Derrida, Foucault",
+   "a": "fil:F3.5",
+   "titolo_a": "Foucault: sapere, potere, cura di sé",
+   "tipo": "vicino"
+  },
+  {
+   "da": "abi:B2.4",
+   "titolo_da": "Autentico, veridico, genuino: tre cose diverse",
+   "a": "cri:C1.1",
+   "titolo_a": "Critica esterna: è autentica? di chi, di quando, di dove",
+   "tipo": "vicino"
+  },
+  {
+   "da": "abi:B2.10",
+   "titolo_da": "Firma, marca temporale, impronta: che cosa provano",
+   "a": "inf:B13.8",
+   "titolo_a": "Firma digitale dei documenti; PDF/A per l'archiviazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "abi:C1.5",
+   "titolo_da": "Metadati di gestione: chi, quando, perché",
+   "a": "inf:B11.6",
+   "titolo_a": "Metadati",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "abi:C2.6",
+   "titolo_da": "Records in Contexts: descrivere una rete di relazioni",
+   "a": "inf:K10.4",
+   "titolo_a": "SPARQL e linked open data (Wikidata)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "abi:C2.6",
+   "titolo_da": "Records in Contexts: descrivere una rete di relazioni",
+   "a": "inf:K10.3",
+   "titolo_a": "Ontologie (RDFS, OWL)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "abi:C2.7",
+   "titolo_da": "EAD ed EAC: inventari leggibili dalle macchine",
+   "a": "inf:B11.3",
+   "titolo_a": "Dati gerarchici: XML, tag e attributi; documento ben formato e valido",
+   "tipo": "vicino"
+  },
+  {
+   "da": "abi:C2.11",
+   "titolo_da": "Citare un documento d'archivio",
+   "a": "cri:E1.4",
+   "titolo_a": "Stili di citazione: APA, Chicago, MLA",
+   "tipo": "vicino"
+  },
+  {
+   "da": "abi:C2.13",
+   "titolo_da": "Riconoscere la scrittura a mano con l'IA: Transkribus",
+   "a": "inf:S10.5",
+   "titolo_a": "Leggere manoscritti con il riconoscimento automatico",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "abi:C3.9",
+   "titolo_da": "Archivi sonori e fonti orali",
+   "a": "lin:C1.10",
+   "titolo_a": "Documentare una lingua a rischio: archivi e formati",
+   "tipo": "vicino"
+  },
+  {
+   "da": "abi:C3.9",
+   "titolo_da": "Archivi sonori e fonti orali",
+   "a": "mus:B2.18",
+   "titolo_a": "Etnomusicologia: studiare le musiche sul campo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "abi:C3.9",
+   "titolo_da": "Archivi sonori e fonti orali",
+   "a": "cri:B1.7",
+   "titolo_a": "Fonti orali: che cosa danno che altre non danno",
+   "tipo": "vicino"
+  },
+  {
+   "da": "abi:C3.10",
+   "titolo_da": "Archivi fotografici",
+   "a": "cri:B1.8",
+   "titolo_a": "Fotografia come fonte",
+   "tipo": "vicino"
+  },
+  {
+   "da": "abi:C4.5",
+   "titolo_da": "Rivoluzione francese: gli archivi diventano dei cittadini",
+   "a": "sto:C2.9",
+   "titolo_a": "Rivoluzione francese e Napoleone",
+   "tipo": "vicino"
+  },
+  {
+   "da": "abi:C4.9",
+   "titolo_da": "Archivi in Cina, India, mondo ottomano",
+   "a": "sin:T1.3",
+   "titolo_a": "Dunhuang: una biblioteca murata",
+   "tipo": "vicino"
+  },
+  {
+   "da": "abi:D1.14",
+   "titolo_da": "Biblioteche digitali: Internet Culturale, Europeana, HathiTrust, Internet Archive",
+   "a": "inf:L13.1",
+   "titolo_a": "Biblioteche e archivi digitali",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "abi:D2.2",
+   "titolo_da": "Scegliere senza censurare",
+   "a": "cri:M2.3",
+   "titolo_a": "Contestare i libri: chi decide che cosa si legge",
+   "tipo": "vicino"
+  },
+  {
+   "da": "abi:D2.6",
+   "titolo_da": "Reference: dalla domanda detta alla domanda vera",
+   "a": "cri:D1.1",
+   "titolo_a": "Capire che cosa si vuole sapere",
+   "tipo": "vicino"
+  },
+  {
+   "da": "abi:D2.10",
+   "titolo_da": "Promuovere la lettura",
+   "a": "lin:F4.10",
+   "titolo_a": "Leggere lentamente, rileggere, mandare a memoria",
+   "tipo": "vicino"
+  },
+  {
+   "da": "abi:D2.11",
+   "titolo_da": "Lettura ad alta voce, gruppi, Nati per Leggere",
+   "a": "lin:V5.2",
+   "titolo_a": "Leggere ad alta voce",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "abi:D2.11",
+   "titolo_da": "Lettura ad alta voce, gruppi, Nati per Leggere",
+   "a": "tea:A1.13",
+   "titolo_a": "Doppiaggio e lettura ad alta voce",
+   "tipo": "vicino"
+  },
+  {
+   "da": "abi:E1.10",
+   "titolo_da": "BIBFRAME e cataloghi come dati collegati",
+   "a": "inf:K10.4",
+   "titolo_a": "SPARQL e linked open data (Wikidata)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "abi:E1.11",
+   "titolo_da": "ISBN, ISSN, DOI, ORCID: dare un nome alle cose",
+   "a": "inf:B12.3",
+   "titolo_a": "Codici con controllo: ISBN, IBAN, codice fiscale, carte di pagamento (algoritmo di Luhn)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "abi:E2.1",
+   "titolo_da": "Classificare: perché ogni ordine è una scelta",
+   "a": "log:A5.8",
+   "titolo_a": "Concetti senza confini netti: prototipi e somiglianze di famiglia",
+   "tipo": "vicino"
+  },
+  {
+   "da": "abi:E2.11",
+   "titolo_da": "Tassonomie, thesauri, ontologie a confronto",
+   "a": "inf:O2.3.3",
+   "titolo_a": "Ontologie e grafi di conoscenza",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "abi:E2.13",
+   "titolo_da": "Alberi, reti, mappe del sapere: da Lullo a Wikipedia",
+   "a": "fil:C2.11",
+   "titolo_a": "Raimondo Lullo: combinare i concetti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "abi:F1.5",
+   "titolo_da": "Repertori e banche dati per disciplina",
+   "a": "cla:A3.7",
+   "titolo_a": "Bibliografia: L'Année philologique e come cercare",
+   "tipo": "vicino"
+  },
+  {
+   "da": "abi:F1.6",
+   "titolo_da": "Bibliometria: contare citazioni",
+   "a": "cri:I2.8",
+   "titolo_a": "Indici: impact factor, h, e loro abusi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "abi:F1.6",
+   "titolo_da": "Bibliometria: contare citazioni",
+   "a": "inf:P4.3",
+   "titolo_a": "Legge di Zipf",
+   "tipo": "vicino"
+  },
+  {
+   "da": "abi:F1.7",
+   "titolo_da": "Leggi di Bradford, Lotka, Zipf",
+   "a": "lin:J1.12",
+   "titolo_a": "Legge di Zipf: poche parole frequentissime, molte rare",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "abi:F1.9",
+   "titolo_da": "Filologia dei testi a stampa",
+   "a": "cla:W1.5",
+   "titolo_a": "Stemma e critica del testo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "abi:F1.9",
+   "titolo_da": "Filologia dei testi a stampa",
+   "a": "lin:N2.11",
+   "titolo_a": "Critica del testo: varianti, copisti, edizioni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "abi:F2.6",
+   "titolo_da": "Incunaboli e cinquecentine",
+   "a": "inf:B13.11",
+   "titolo_a": "Storia della tipografia: da Gutenberg ai caratteri digitali",
+   "tipo": "vicino"
+  },
+  {
+   "da": "abi:F3.1",
+   "titolo_da": "Assurbanipal, Alessandria, Pergamo",
+   "a": "cla:O1.1",
+   "titolo_a": "La Biblioteca e il Museo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "abi:F3.4",
+   "titolo_da": "Dunhuang, Nālandā, biblioteche dell'Asia",
+   "a": "sin:T1.3",
+   "titolo_a": "Dunhuang: una biblioteca murata",
+   "tipo": "vicino"
+  },
+  {
+   "da": "abi:F3.4",
+   "titolo_da": "Dunhuang, Nālandā, biblioteche dell'Asia",
+   "a": "san:P2.3",
+   "titolo_a": "Copisti e biblioteche: Nepal, Kashmir, Kerala, Sri Lanka",
+   "tipo": "vicino"
+  },
+  {
+   "da": "abi:F3.9",
+   "titolo_da": "Leggere in silenzio, leggere ad alta voce: storia della lettura",
+   "a": "lin:F2.10",
+   "titolo_a": "Dal rotolo alla stampa allo schermo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "abi:F3.11",
+   "titolo_da": "Indice dei libri proibiti",
+   "a": "cri:M2.2",
+   "titolo_a": "Censura: preventiva, indiretta, privata",
+   "tipo": "vicino"
+  },
+  {
+   "da": "abi:F3.15",
+   "titolo_da": "Biblioteche immaginarie: Babele, Il nome della rosa",
+   "a": "let:B4.20",
+   "titolo_a": "Eco: Il nome della rosa",
+   "tipo": "vicino"
+  },
+  {
+   "da": "abi:G1.10",
+   "titolo_da": "Scudo blu: proteggere la cultura in guerra",
+   "a": "cla:V3.11",
+   "titolo_a": "Musei, restituzioni, traffico illecito",
+   "tipo": "vicino"
+  },
+  {
+   "da": "abi:G2.1",
+   "titolo_da": "Digitalizzare: perché, che cosa, come",
+   "a": "inf:S10.1",
+   "titolo_a": "Patrimonio culturale digitale: digitalizzazione, musei, archivi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "abi:G2.2",
+   "titolo_da": "Risoluzione, formati, colore: scegliere bene",
+   "a": "inf:B6.2",
+   "titolo_a": "Risoluzione, PPI/DPI, dimensioni fisiche",
+   "tipo": "vicino"
+  },
+  {
+   "da": "abi:G2.3",
+   "titolo_da": "Metadati descrittivi, gestionali, strutturali: METS",
+   "a": "inf:L13.2",
+   "titolo_a": "Metadati descrittivi: Dublin Core",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "abi:G2.5",
+   "titolo_da": "Digitale fragile: supporti, formati, programmi che scompaiono",
+   "a": "inf:L13.4",
+   "titolo_a": "Conservazione a lungo termine: obsolescenza dei formati, migrazione, emulazione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "abi:G2.8",
+   "titolo_da": "Più copie in più luoghi",
+   "a": "inf:I11.3",
+   "titolo_a": "Backup: strategia 3-2-1, backup incrementali e differenziali",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "abi:G2.10",
+   "titolo_da": "Conservare a norma documenti pubblici e fatture",
+   "a": "inf:L13.6",
+   "titolo_a": "Conservazione digitale a norma dei documenti amministrativi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "abi:G2.11",
+   "titolo_da": "Archiviare il web: Wayback Machine e biblioteche nazionali",
+   "a": "inf:L13.5",
+   "titolo_a": "Archivi del web",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "abi:G2.14",
+   "titolo_da": "Link che muoiono",
+   "a": "cri:E1.9",
+   "titolo_a": "Citare il web: data, copia archiviata",
+   "tipo": "vicino"
+  },
+  {
+   "da": "abi:G2.16",
+   "titolo_da": "Edizioni digitali e umanistica digitale",
+   "a": "lin:U3.5",
+   "titolo_a": "Codificare edizioni e testi: TEI",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "abi:G2.17",
+   "titolo_da": "IA negli archivi e nelle biblioteche: descrivere, cercare, rischi",
+   "a": "inf:O6.6",
+   "titolo_a": "Generazione aumentata dal recupero (RAG)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "abi:H1.4",
+   "titolo_da": "Trasparenza e accesso agli atti: tre strade",
+   "a": "inf:V6.6",
+   "titolo_a": "Open government e trasparenza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "abi:H1.4",
+   "titolo_da": "Trasparenza e accesso agli atti: tre strade",
+   "a": "dir:D1.2",
+   "titolo_a": "Accesso agli atti e trasparenza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "abi:H1.6",
+   "titolo_da": "Riservatezza e ricerca storica",
+   "a": "inf:U4.1",
+   "titolo_a": "Protezione dei dati personali: GDPR, principi, basi giuridiche, diritti dell'interessato",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "abi:H1.7",
+   "titolo_da": "Diritto all'oblio e memoria",
+   "a": "inf:U4.1",
+   "titolo_a": "Protezione dei dati personali: GDPR, principi, basi giuridiche, diritti dell'interessato",
+   "tipo": "vicino"
+  },
+  {
+   "da": "abi:H1.12",
+   "titolo_da": "Licenze Creative Commons per il patrimonio",
+   "a": "inf:U4.5",
+   "titolo_a": "Creative Commons e contenuti aperti",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "abi:H2.10",
+   "titolo_da": "Archivi e biblioteche come infrastruttura della democrazia",
+   "a": "fil:T1.6",
+   "titolo_a": "Democrazia: perché vale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "abi:H2.11",
+   "titolo_da": "Volontari, utenti, trascrizioni collettive",
+   "a": "inf:Q13.3",
+   "titolo_a": "Crowdsourcing e scienza partecipata (Wikipedia, Zooniverse)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "abi:H2.12",
+   "titolo_da": "Quanta energia consuma la memoria digitale?",
+   "a": "inf:C13.1",
+   "titolo_a": "Consumo di un dispositivo: potenza, energia, capacità delle batterie (mAh, Wh)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cri:A1.1",
+   "titolo_da": "Spirito critico: chiedersi «come lo sai?»",
+   "a": "ped:C3.12",
+   "titolo_a": "Kant: diventare capaci di pensare da sé",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cri:A1.3",
+   "titolo_da": "Fatto, interpretazione, opinione, valore",
+   "a": "log:B7.1",
+   "titolo_a": "Fatti, opinioni, giudizi di valore",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:A1.4",
+   "titolo_da": "Affermazione, ragioni, prove",
+   "a": "log:B1.1",
+   "titolo_a": "Trovare la tesi e le ragioni in un testo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:A1.5",
+   "titolo_da": "Dubbio che cerca e dubbio che blocca",
+   "a": "fil:B4.6",
+   "titolo_a": "Scettici: sospendere il giudizio",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cri:A1.7",
+   "titolo_da": "Umiltà intellettuale: accettare di aver torto",
+   "a": "fil:L1.11",
+   "titolo_a": "Virtù e vizi di chi conosce: umiltà, coraggio, pigrizia",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:A1.7",
+   "titolo_da": "Umiltà intellettuale: accettare di aver torto",
+   "a": "log:B7.4",
+   "titolo_a": "Disposizioni del pensiero critico: curiosità, umiltà, apertura attiva",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:A1.9",
+   "titolo_da": "Quanto essere sicuri: gradi di fiducia",
+   "a": "fil:L1.10",
+   "titolo_a": "Grado di fiducia e credenza piena",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:A1.15",
+   "titolo_da": "Critica come esame dei limiti: Kant",
+   "a": "fil:D2.7",
+   "titolo_a": "Che cos'è l'Illuminismo?",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cri:A1.16",
+   "titolo_da": "Critica sociale: smascherare ciò che pare naturale",
+   "a": "fil:F3.1",
+   "titolo_a": "Scuola di Francoforte: ragione strumentale, industria culturale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cri:A1.17",
+   "titolo_da": "Pensiero critico: definizioni a confronto, da Dewey a Ennis",
+   "a": "psi:I5.7",
+   "titolo_a": "Pensiero critico: si può insegnare?",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:A1.18",
+   "titolo_da": "Quando fidarsi è ragionevole",
+   "a": "fil:L3.5",
+   "titolo_a": "Testimonianza: fidarsi di altri",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:B1.6",
+   "titolo_da": "Testimoni: vedere, ricordare, raccontare",
+   "a": "psi:H3.5",
+   "titolo_a": "Testimoni oculari",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:B1.13",
+   "titolo_da": "Testi sacri come fonti storiche",
+   "a": "lin:V2.4",
+   "titolo_a": "Tradurre testi antichi e sacri",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cri:B1.15",
+   "titolo_da": "Wikipedia: come funziona e come si usa",
+   "a": "inf:Q13.3",
+   "titolo_a": "Crowdsourcing e scienza partecipata (Wikipedia, Zooniverse)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:C1.5",
+   "titolo_da": "Fonti che si copiano: dieci testimoni possono valerne uno",
+   "a": "cla:W1.5",
+   "titolo_a": "Stemma e critica del testo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cri:C1.11",
+   "titolo_da": "Fonti dei vinti e dei senza voce: leggere contropelo",
+   "a": "fil:L4.3",
+   "titolo_a": "Ingiustizia epistemica: non essere creduti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cri:C1.14",
+   "titolo_da": "Lavorare come uno storico: Tucidide, Valla, Ranke, Bloch",
+   "a": "cla:N3.6",
+   "titolo_a": "Come lavora uno storico antico: fonti, verità, stile",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cri:C2.7",
+   "titolo_da": "Teste di Modigliani",
+   "a": "art:B4.22",
+   "titolo_a": "Modigliani, Morandi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cri:C2.11",
+   "titolo_da": "Citazioni inventate: Einstein, Voltaire, Gandhi",
+   "a": "cla:A3.8",
+   "titolo_a": "Riconoscere citazioni false attribuite agli antichi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:D1.5",
+   "titolo_da": "Motori di ricerca: che cosa mostrano prima, e perché",
+   "a": "inf:L11.1",
+   "titolo_a": "Il problema della ricerca in documenti non strutturati",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:D1.5",
+   "titolo_da": "Motori di ricerca: che cosa mostrano prima, e perché",
+   "a": "inf:K11.3",
+   "titolo_a": "Ottimizzazione per i motori di ricerca (SEO)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cri:D1.7",
+   "titolo_da": "Cataloghi, archivi, banche dati: dove cercare che cosa",
+   "a": "abi:E1.2",
+   "titolo_a": "Cercare in un OPAC",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cri:D1.7",
+   "titolo_da": "Cataloghi, archivi, banche dati: dove cercare che cosa",
+   "a": "abi:C2.3",
+   "titolo_a": "Guida, inventario, elenco, regesto, indice: strumenti di ricerca",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cri:D1.9",
+   "titolo_da": "Dati pubblici: Istat, Eurostat, portali aperti",
+   "a": "inf:B11.10",
+   "titolo_a": "Aprire dati pubblici in formato CSV (ISTAT, portali open data)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:D1.12",
+   "titolo_da": "Chiedere a una persona: bibliotecari, esperti, testimoni",
+   "a": "abi:D2.6",
+   "titolo_a": "Reference: dalla domanda detta alla domanda vera",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cri:D1.15",
+   "titolo_da": "Cercare anche ciò che ci smentisce",
+   "a": "psi:I3.7",
+   "titolo_a": "Bias di conferma",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:D1.18",
+   "titolo_da": "Cercare con un assistente di IA",
+   "a": "inf:O6.5",
+   "titolo_a": "Allucinazioni, limiti, verifica delle risposte",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:E1.2",
+   "titolo_da": "Citare parola per parola, parafrasare, riassumere",
+   "a": "lin:M1.9",
+   "titolo_a": "Riassumere e parafrasare",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:E1.6",
+   "titolo_da": "Plagio: che cos'è, che cosa non è",
+   "a": "ped:J2.12",
+   "titolo_a": "Copiare e plagio",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:E1.6",
+   "titolo_da": "Plagio: che cos'è, che cosa non è",
+   "a": "lin:V4.5",
+   "titolo_a": "Plagio e somiglianza tra testi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:E1.13",
+   "titolo_da": "Prendere appunti distinguendo le proprie idee",
+   "a": "psi:G3.7",
+   "titolo_a": "Prendere appunti: carta o tastiera",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cri:F1.2",
+   "titolo_da": "Leggere di lato: uscire dalla pagina per sapere chi parla",
+   "a": "ped:K2.4",
+   "titolo_a": "Verificare fonti: lettura laterale",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:F1.8",
+   "titolo_da": "Testate, blog, satira, propaganda travestita",
+   "a": "soc:B2.11",
+   "titolo_a": "Giornalismo: verifica, fonti, crisi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:F2.4",
+   "titolo_da": "Metadati di una foto",
+   "a": "inf:B6.8",
+   "titolo_a": "Metadati delle immagini (EXIF) e privacy",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:F2.9",
+   "titolo_da": "Immagini e video sintetici: indizi che invecchiano in fretta",
+   "a": "inf:U7.5",
+   "titolo_a": "Deepfake e contenuti generati dall'IA",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:F2.9",
+   "titolo_da": "Immagini e video sintetici: indizi che invecchiano in fretta",
+   "a": "inf:N12.6",
+   "titolo_a": "Riconoscere immagini e audio manipolati",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:F2.11",
+   "titolo_da": "Audio e voci clonate",
+   "a": "inf:P9.5",
+   "titolo_a": "Riconoscimento del parlante; voci clonate e rischi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:F2.12",
+   "titolo_da": "Provenienza certificata: C2PA",
+   "a": "inf:U4.16",
+   "titolo_a": "Contenuti sintetici: obblighi di trasparenza, etichettatura, deepfake illeciti",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:F2.14",
+   "titolo_da": "Capire da uno sguardo se qualcuno mente",
+   "a": "psi:W2.2",
+   "titolo_a": "Interrogare un testimone",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:G1.1",
+   "titolo_da": "Errore, disinformazione, malinformazione",
+   "a": "inf:U7.3",
+   "titolo_a": "Valutare le fonti; disinformazione e misinformazione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:G1.3",
+   "titolo_da": "Propaganda: tecniche di ieri e di oggi",
+   "a": "psi:P2.7",
+   "titolo_a": "Propaganda e disinformazione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:G1.3",
+   "titolo_da": "Propaganda: tecniche di ieri e di oggi",
+   "a": "log:B6.5",
+   "titolo_a": "Riconoscere propaganda e manipolazione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:G1.4",
+   "titolo_da": "Dicerie e leggende metropolitane",
+   "a": "ant:B2.8",
+   "titolo_a": "Racconti, proverbi, leggende metropolitane",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cri:G1.5",
+   "titolo_da": "Panico morale",
+   "a": "soc:B2.6",
+   "titolo_a": "Panico morale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cri:G1.6",
+   "titolo_da": "Teorie del complotto: perché attraggono",
+   "a": "psi:I6.7",
+   "titolo_a": "Teorie del complotto",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:G1.6",
+   "titolo_da": "Teorie del complotto: perché attraggono",
+   "a": "fil:L4.5",
+   "titolo_a": "Teorie del complotto: quando un sospetto è ragionevole",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:G1.6",
+   "titolo_da": "Teorie del complotto: perché attraggono",
+   "a": "log:B7.5",
+   "titolo_a": "Teorie del complotto e argomenti non confutabili",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:G1.9",
+   "titolo_da": "Chi ci guadagna: economia dell'attenzione e dei clic",
+   "a": "inf:U7.6",
+   "titolo_a": "Benessere digitale, uso problematico, design persuasivo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cri:G1.11",
+   "titolo_da": "Il falso corre più del vero: una ricerca e la sua rilettura",
+   "a": "inf:S9.3",
+   "titolo_a": "Diffusione delle informazioni e della disinformazione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:G1.12",
+   "titolo_da": "Bolle e camere d'eco: quanto sono chiuse davvero",
+   "a": "fil:L4.4",
+   "titolo_a": "Bolle, camere d'eco, disinformazione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:G1.12",
+   "titolo_da": "Bolle e camere d'eco: quanto sono chiuse davvero",
+   "a": "inf:U7.4",
+   "titolo_a": "Bolle di filtro e algoritmi di raccomandazione (livello divulgativo)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:G1.12",
+   "titolo_da": "Bolle e camere d'eco: quanto sono chiuse davvero",
+   "a": "psi:P6.2",
+   "titolo_a": "Camere d'eco: quanto sono reali",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:G1.12",
+   "titolo_da": "Bolle e camere d'eco: quanto sono chiuse davvero",
+   "a": "soc:B2.3",
+   "titolo_a": "Bolle e camere d'eco: quanto esistono davvero",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cri:G1.14",
+   "titolo_da": "Disinformazione su salute, clima, migranti, guerra",
+   "a": "med:B2.8",
+   "titolo_a": "Leggere una notizia sulla salute",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:G2.6",
+   "titolo_da": "Prevenire: vaccinare contro le tecniche ingannevoli",
+   "a": "psi:P2.8",
+   "titolo_a": "Vaccinare le menti contro la disinformazione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:G2.11",
+   "titolo_da": "Etichette, retrocessioni, rimozioni: che cosa fanno le piattaforme",
+   "a": "inf:Q13.2",
+   "titolo_a": "Comunità online e piattaforme sociali",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:H1.4",
+   "titolo_da": "Media, mediana e chi resta fuori",
+   "a": "inf:A7.1.3",
+   "titolo_a": "Media, mediana, moda",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:H1.5",
+   "titolo_da": "Frequenze di base dimenticate",
+   "a": "log:P4.2",
+   "titolo_a": "Probabilità condizionata e teorema di Bayes",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:H1.9",
+   "titolo_da": "Correlazione e causa",
+   "a": "psi:B1.5",
+   "titolo_a": "Correlazione non è causa",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:H1.9",
+   "titolo_da": "Correlazione e causa",
+   "a": "log:B2.5",
+   "titolo_a": "Argomento causale; correlazione e causa",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:H1.9",
+   "titolo_da": "Correlazione e causa",
+   "a": "inf:A7.1.6",
+   "titolo_a": "Correlazione e causalità; paradosso di Simpson",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:H1.10",
+   "titolo_da": "Regressione verso la media",
+   "a": "mat:C2.4",
+   "titolo_a": "Ritorno verso la media",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cri:H1.14",
+   "titolo_da": "Grafici che ingannano: assi, aree, colori",
+   "a": "mat:C2.3",
+   "titolo_a": "Grafici che ingannano",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:H1.14",
+   "titolo_da": "Grafici che ingannano: assi, aree, colori",
+   "a": "inf:Q9.3",
+   "titolo_a": "Grafici ingannevoli e come riconoscerli",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:I1.1",
+   "titolo_da": "Come nasce una conoscenza scientifica: dal dubbio al consenso",
+   "a": "fil:P1.1",
+   "titolo_a": "Che cosa distingue la scienza?",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cri:I1.2",
+   "titolo_da": "Leggere un articolo: riassunto, metodi, risultati, limiti",
+   "a": "inf:U11.5",
+   "titolo_a": "Scrittura scientifica: articolo, citazioni, revisione tra pari",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:I1.4",
+   "titolo_da": "Gruppo di controllo, sorteggio, doppio cieco",
+   "a": "med:B2.2",
+   "titolo_a": "Gruppo di controllo, sorteggio, cieco",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:I1.7",
+   "titolo_da": "Revisioni sistematiche e metanalisi",
+   "a": "med:B2.6",
+   "titolo_a": "Mettere insieme gli studi: revisioni e metanalisi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:I1.8",
+   "titolo_da": "Effetto grande, effetto certo: due cose diverse",
+   "a": "psi:C1.6",
+   "titolo_a": "Verifica di ipotesi e valore p: che cosa dice e non dice",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:I1.13",
+   "titolo_da": "Scienza, scienza di frontiera, pseudoscienza",
+   "a": "fil:P2.7",
+   "titolo_a": "Scienza e pseudoscienza",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:I1.15",
+   "titolo_da": "Notizie di scienza: dal laboratorio al titolo",
+   "a": "psi:B4.11",
+   "titolo_a": "Come leggere una notizia di psicologia sui giornali",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:I2.11",
+   "titolo_da": "Frodi scientifiche: Wakefield, Stapel",
+   "a": "psi:B4.1",
+   "titolo_a": "La crisi della replicabilità",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:I2.11",
+   "titolo_da": "Frodi scientifiche: Wakefield, Stapel",
+   "a": "psi:B4.10",
+   "titolo_a": "Frodi scientifiche: casi e controlli",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:I2.12",
+   "titolo_da": "Pratiche discutibili: scegliere i risultati",
+   "a": "psi:B4.7",
+   "titolo_a": "Distorsione di pubblicazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cri:I2.13",
+   "titolo_da": "Conflitti di interesse e finanziatori",
+   "a": "med:B2.11",
+   "titolo_a": "Studi finanziati da chi vende: conflitti di interesse",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cri:I2.14",
+   "titolo_da": "Crisi della replicabilità",
+   "a": "psi:B4.1",
+   "titolo_a": "La crisi della replicabilità",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:I2.14",
+   "titolo_da": "Crisi della replicabilità",
+   "a": "con:U1.6",
+   "titolo_a": "Crisi di replicabilità",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:I2.14",
+   "titolo_da": "Crisi della replicabilità",
+   "a": "lin:C3.9",
+   "titolo_a": "Replicabilità in linguistica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cri:I2.15",
+   "titolo_da": "Preregistrare, condividere dati e codice",
+   "a": "psi:B4.5",
+   "titolo_a": "Repliche in molti laboratori",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cri:I2.16",
+   "titolo_da": "Dati FAIR",
+   "a": "inf:L10.1",
+   "titolo_a": "Open data: definizione, licenze, portali nazionali",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cri:I2.17",
+   "titolo_da": "Scienza aperta e cittadini",
+   "a": "inf:Q13.3",
+   "titolo_a": "Crowdsourcing e scienza partecipata (Wikipedia, Zooniverse)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:J1.1",
+   "titolo_da": "Trappole della mente: perché ci caschiamo tutti",
+   "a": "psi:I3.1",
+   "titolo_a": "Euristiche: scorciatoie della mente",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:J1.2",
+   "titolo_da": "Vedere ciò che ci si aspetta: conferma",
+   "a": "psi:I3.7",
+   "titolo_a": "Bias di conferma",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:J1.3",
+   "titolo_da": "Ragionare per difendere la propria parte",
+   "a": "psi:I3.14",
+   "titolo_a": "Ragionamento motivato",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:J1.3",
+   "titolo_da": "Ragionare per difendere la propria parte",
+   "a": "log:U4.2",
+   "titolo_a": "Ragionamento motivato",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:J1.5",
+   "titolo_da": "Correggere le proprie trappole: che cosa aiuta",
+   "a": "psi:I3.12",
+   "titolo_a": "Ridurre i bias: che cosa funziona",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:J1.6",
+   "titolo_da": "Fallacie: errori con un nome",
+   "a": "log:B3.1",
+   "titolo_a": "Che cos'è una fallacia",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:J1.8",
+   "titolo_da": "Limiti del gioco delle fallacie",
+   "a": "log:B4.15",
+   "titolo_a": "Limiti delle liste di fallacie; la fallacia della fallacia",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:J1.9",
+   "titolo_da": "Parole che decidono prima: eufemismi, etichette, cornici",
+   "a": "lin:M3.3",
+   "titolo_a": "Lingua della politica e della propaganda",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cri:J1.10",
+   "titolo_da": "Domande tendenziose",
+   "a": "log:M6.7",
+   "titolo_a": "Presupposti nascosti nelle domande tendenziose",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:J1.10",
+   "titolo_da": "Domande tendenziose",
+   "a": "lin:L2.10",
+   "titolo_a": "Domande tendenziose",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:J1.11",
+   "titolo_da": "Discutere per capire, discutere per vincere",
+   "a": "log:B5.1",
+   "titolo_a": "Tipi di dialogo: persuasione, negoziazione, indagine, deliberazione, disputa",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:J1.15",
+   "titolo_da": "Disaccordo tra persone ragionevoli",
+   "a": "fil:L4.1",
+   "titolo_a": "Epistemologia sociale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cri:J1.19",
+   "titolo_da": "Emozioni e giudizio: segnali da ascoltare e da verificare",
+   "a": "con:U3.3",
+   "titolo_a": "Meditazione e pensiero critico",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cri:K1.1",
+   "titolo_da": "Riconoscere un esperto: di che cosa, secondo chi",
+   "a": "psi:P2.10",
+   "titolo_a": "Autorevolezza e fonti",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:K1.3",
+   "titolo_da": "Quando gli esperti sono in disaccordo",
+   "a": "fil:L4.1",
+   "titolo_a": "Epistemologia sociale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cri:K1.5",
+   "titolo_da": "Sapere d'esperienza: pazienti, artigiani, comunità",
+   "a": "fil:L4.3",
+   "titolo_a": "Ingiustizia epistemica: non essere creduti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cri:K1.8",
+   "titolo_da": "Guru, influencer, venditori di certezze",
+   "a": "rel:A2.9",
+   "titolo_a": "Profeti e profezie",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cri:K1.9",
+   "titolo_da": "Leggere un'autorità spirituale o terapeutica con occhio critico",
+   "a": "con:A4.2",
+   "titolo_a": "Dottrina, istruzione pratica, testimonianza, risultato di ricerca",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cri:K2.1",
+   "titolo_da": "Un testo scorrevole non è un testo vero",
+   "a": "inf:O6.5",
+   "titolo_a": "Allucinazioni, limiti, verifica delle risposte",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:K2.2",
+   "titolo_da": "Perché un modello linguistico inventa",
+   "a": "inf:O6.5",
+   "titolo_a": "Allucinazioni, limiti, verifica delle risposte",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:K2.5",
+   "titolo_da": "Riassunti automatici: che cosa va perso",
+   "a": "inf:P8.5",
+   "titolo_a": "Riassunto automatico",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:K2.7",
+   "titolo_da": "Pregiudizi nei dati, pregiudizi nelle risposte",
+   "a": "inf:O4.3.6",
+   "titolo_a": "Bias nei dati ed equità dei modelli",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:K2.9",
+   "titolo_da": "Delegare il pensiero: quando conviene, che cosa si perde",
+   "a": "fil:M1.7",
+   "titolo_a": "Mente estesa, incarnata, situata",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cri:K2.10",
+   "titolo_da": "Algoritmi che scelgono che cosa vediamo",
+   "a": "inf:U7.4",
+   "titolo_a": "Bolle di filtro e algoritmi di raccomandazione (livello divulgativo)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:L1.1",
+   "titolo_da": "Senofane, Protagora, i medici ippocratici: dubitare in Grecia",
+   "a": "cla:N5.4",
+   "titolo_a": "Il corpus ippocratico",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cri:L1.2",
+   "titolo_da": "Socrate: esaminare se stessi e gli altri",
+   "a": "fil:B2.1",
+   "titolo_a": "Socrate: sapere di non sapere",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:L1.3",
+   "titolo_da": "Pirrone, Sesto, Accademia",
+   "a": "fil:B4.6",
+   "titolo_a": "Scettici: sospendere il giudizio",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:L1.4",
+   "titolo_da": "Buddha ai Kālāma: non credere solo per tradizione",
+   "a": "con:F1.13",
+   "titolo_a": "Kālāma Sutta: mettere alla prova gli insegnamenti",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:L1.4",
+   "titolo_da": "Buddha ai Kālāma: non credere solo per tradizione",
+   "a": "san:L2.7",
+   "titolo_a": "Discorso ai Kālāma: che cosa dice davvero",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:L1.5",
+   "titolo_da": "Cārvāka: materialisti e critici in India",
+   "a": "fil:G1.8",
+   "titolo_a": "Cārvāka: materialismo e critica",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:L1.6",
+   "titolo_da": "Mozi, Wang Chong: provare le affermazioni in Cina",
+   "a": "fil:H1.4",
+   "titolo_a": "Mozi: cura imparziale e criteri per giudicare",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cri:L1.6",
+   "titolo_da": "Mozi, Wang Chong: provare le affermazioni in Cina",
+   "a": "sin:L1.6",
+   "titolo_a": "I moisti e i ragionamenti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cri:L1.11",
+   "titolo_da": "Montaigne: che cosa so?",
+   "a": "fil:C3.6",
+   "titolo_a": "Montaigne: saggiare sé stessi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:L1.12",
+   "titolo_da": "Bacone e gli idoli",
+   "a": "fil:D1.1",
+   "titolo_a": "Bacone e Galileo: un nuovo modo di sapere",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:L1.13",
+   "titolo_da": "Galileo: esperienza e autorità",
+   "a": "sto:C2.6",
+   "titolo_a": "Il processo a Galileo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cri:L1.17",
+   "titolo_da": "Hume sui miracoli",
+   "a": "rel:A2.10",
+   "titolo_a": "Miracoli",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cri:L1.18",
+   "titolo_da": "Kant: il coraggio di sapere",
+   "a": "fil:D2.7",
+   "titolo_a": "Che cos'è l'Illuminismo?",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:L1.19",
+   "titolo_da": "Marx, Nietzsche, Freud: maestri del sospetto",
+   "a": "fil:F1.16",
+   "titolo_a": "Marx, Nietzsche, Freud: i maestri del sospetto",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:L1.20",
+   "titolo_da": "Popper: cercare la smentita",
+   "a": "fil:F2.5",
+   "titolo_a": "Popper: congetture e confutazioni",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:L1.21",
+   "titolo_da": "Orwell e Arendt: verità e potere",
+   "a": "fil:F1.12",
+   "titolo_a": "Hannah Arendt: pensare, agire, banalità del male",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cri:M1.1",
+   "titolo_da": "Che cosa fa di un fatto una notizia",
+   "a": "soc:B2.11",
+   "titolo_a": "Giornalismo: verifica, fonti, crisi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:M2.5",
+   "titolo_da": "Diritto di sapere",
+   "a": "abi:H1.4",
+   "titolo_a": "Trasparenza e accesso agli atti: tre strade",
+   "tipo": "vicino"
+  },
+  {
+   "da": "cri:M2.10",
+   "titolo_da": "Democrazia e informazione affidabile",
+   "a": "fil:T1.6",
+   "titolo_a": "Democrazia: perché vale",
+   "tipo": "vicino"
+  },
+  {
    "da": "mat:A1.2",
    "titolo_da": "Geometria euclidea: punti, rette, angoli, triangoli",
    "a": "cla:V3.1",
@@ -27159,6 +28555,13 @@
   {
    "da": "fis:C1.3",
    "titolo_da": "Radioattività e decadimento",
+   "a": "cri:C2.9",
+   "titolo_a": "Datare: carbonio 14, anelli degli alberi, inchiostri",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "fis:C1.3",
+   "titolo_da": "Radioattività e decadimento",
    "a": "inf:C17.3",
    "titolo_a": "Errori indotti da radiazione (soft error)",
    "tipo": "sostiene"
@@ -28078,6 +29481,13 @@
    "titolo_da": "Primati: parenti stretti",
    "a": "lin:A5.6",
    "titolo_a": "Insegnare il linguaggio alle grandi scimmie: che cosa hanno imparato",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "bio:B2.2",
+   "titolo_da": "Da dove veniamo: ominini, Homo sapiens, migrazioni",
+   "a": "cri:C2.5",
+   "titolo_a": "Uomo di Piltdown",
    "tipo": "sostiene"
   },
   {
@@ -29203,6 +30613,13 @@
   {
    "da": "med:B2.5",
    "titolo_da": "Rischio relativo e assoluto; numero da trattare",
+   "a": "cri:H1.3",
+   "titolo_a": "Rischio assoluto e rischio relativo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "med:B2.5",
+   "titolo_da": "Rischio relativo e assoluto; numero da trattare",
    "a": "psi:B4.11",
    "titolo_a": "Come leggere una notizia di psicologia sui giornali",
    "tipo": "sostiene"
@@ -29226,6 +30643,13 @@
    "titolo_da": "Mettere insieme gli studi: revisioni e metanalisi",
    "a": "con:U4.6",
    "titolo_a": "Yoga: che cosa mostrano le revisioni",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "med:B2.6",
+   "titolo_da": "Mettere insieme gli studi: revisioni e metanalisi",
+   "a": "cri:D1.16",
+   "titolo_a": "Ricerca sistematica: protocollo, criteri, riproducibilità",
    "tipo": "sostiene"
   },
   {
@@ -30302,6 +31726,13 @@
   {
    "da": "geo:A3.6",
    "titolo_da": "Cambiamento climatico: cause ed effetti",
+   "a": "cri:G1.8",
+   "titolo_a": "Mercanti di dubbi: tabacco, piombo, clima",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "geo:A3.6",
+   "titolo_da": "Cambiamento climatico: cause ed effetti",
    "a": "fil:R2.5",
    "titolo_a": "Clima e giustizia tra generazioni",
    "tipo": "sostiene"
@@ -30421,6 +31852,20 @@
   {
    "da": "geo:B1.3",
    "titolo_da": "Ogni carta deforma: le proiezioni",
+   "a": "abi:C3.17",
+   "titolo_a": "Mappe e catasti",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "geo:B1.3",
+   "titolo_da": "Ogni carta deforma: le proiezioni",
+   "a": "cri:H1.15",
+   "titolo_a": "Mappe che ingannano",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "geo:B1.3",
+   "titolo_da": "Ogni carta deforma: le proiezioni",
    "a": "inf:S6.1",
    "titolo_a": "Dati geografici: coordinate e proiezioni cartografiche",
    "tipo": "sostiene"
@@ -30486,6 +31931,13 @@
    "titolo_da": "Fusi orari e linea del cambio di data",
    "a": "inf:J7.9",
    "titolo_a": "Sincronizzazione dell'orologio (NTP)",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "geo:B1.8",
+   "titolo_da": "GPS e sistemi informativi geografici",
+   "a": "cri:F2.5",
+   "titolo_a": "Geolocalizzare: ombre, insegne, montagne",
    "tipo": "sostiene"
   },
   {
@@ -30974,6 +32426,13 @@
   {
    "da": "tec:A3.3",
    "titolo_da": "Rotolo, codice, libro a stampa",
+   "a": "abi:F2.1",
+   "titolo_a": "Anatomia di un libro: dorso, piatti, risguardi, colophon",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "tec:A3.3",
+   "titolo_da": "Rotolo, codice, libro a stampa",
    "a": "cla:W1.1",
    "titolo_a": "Rotolo, codice, stampa",
    "tipo": "sostiene"
@@ -30983,6 +32442,20 @@
    "titolo_da": "Rotolo, codice, libro a stampa",
    "a": "ped:K1.1",
    "titolo_a": "Lavagna, libro, quaderno: tecnologie che non sembrano tali",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "tec:A3.4",
+   "titolo_da": "Conservare carte, pellicole, dati",
+   "a": "abi:G1.1",
+   "titolo_a": "Nemici della carta: acqua, luce, insetti, acidità",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "tec:A3.4",
+   "titolo_da": "Conservare carte, pellicole, dati",
+   "a": "abi:G1.6",
+   "titolo_a": "Conservare fotografie, pellicole, nastri, dischi",
    "tipo": "sostiene"
   },
   {
@@ -32603,6 +34076,13 @@
    "tipo": "richiede"
   },
   {
+   "da": "soc:A2.12",
+   "titolo_da": "Latour: attori e reti",
+   "a": "cri:L1.23",
+   "titolo_a": "Critiche alla critica: Latour",
+   "tipo": "sostiene"
+  },
+  {
    "da": "soc:A3.1",
    "titolo_da": "Classi, disuguaglianza, mobilità",
    "a": "con:V7.5",
@@ -32853,6 +34333,13 @@
    "a": "psi:I3.6",
    "titolo_a": "Eccesso di fiducia",
    "tipo": "vicino"
+  },
+  {
+   "da": "soc:A4.13",
+   "titolo_da": "Fiducia",
+   "a": "cri:K1.7",
+   "titolo_a": "Fiducia perduta e fiducia meritata",
+   "tipo": "sostiene"
   },
   {
    "da": "soc:A4.15",
@@ -33198,6 +34685,13 @@
    "tipo": "richiede"
   },
   {
+   "da": "soc:B2.11",
+   "titolo_da": "Giornalismo: verifica, fonti, crisi",
+   "a": "cri:B1.17",
+   "titolo_a": "Fonti anonime e confidenziali",
+   "tipo": "sostiene"
+  },
+  {
    "da": "soc:B3.1",
    "titolo_da": "Migrazioni: perché si parte, come ci si inserisce",
    "a": "geo:B3.1",
@@ -33338,6 +34832,13 @@
    "tipo": "vicino"
   },
   {
+   "da": "soc:B4.10",
+   "titolo_da": "Fotogiornalismo",
+   "a": "cri:M1.12",
+   "titolo_a": "Fotografare la guerra: scelte e didascalie",
+   "tipo": "sostiene"
+  },
+  {
    "da": "soc:B4.11",
    "titolo_da": "Moda e status",
    "a": "art:B3.14",
@@ -33378,6 +34879,20 @@
    "a": "sto:C3.19",
    "titolo_a": "Movimento operaio e Internazionali",
    "tipo": "vicino"
+  },
+  {
+   "da": "soc:B5.7",
+   "titolo_da": "Decolonizzare: che cosa si intende",
+   "a": "abi:B1.14",
+   "titolo_a": "Decolonizzare gli archivi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "soc:B5.10",
+   "titolo_da": "Habermas: agire comunicativo",
+   "a": "cri:M2.11",
+   "titolo_a": "Spazio pubblico nell'epoca delle piattaforme",
+   "tipo": "sostiene"
   },
   {
    "da": "soc:B5.11",
@@ -33681,6 +35196,13 @@
    "tipo": "vicino"
   },
   {
+   "da": "eco:A4.11",
+   "titolo_da": "Responsabilità sociale e criteri ESG",
+   "a": "cri:G1.17",
+   "titolo_a": "Greenwashing e pubblicità ingannevole",
+   "tipo": "sostiene"
+  },
+  {
    "da": "eco:B1.2",
    "titolo_da": "Misurare ricchezza e disuguaglianza",
    "a": "soc:A1.6",
@@ -33865,6 +35387,13 @@
   {
    "da": "eco:B2.10",
    "titolo_da": "Economia della cultura e dell'arte",
+   "a": "abi:D2.15",
+   "titolo_a": "Chi paga la biblioteca",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "eco:B2.10",
+   "titolo_da": "Economia della cultura e dell'arte",
    "a": "tea:J1.9",
    "titolo_a": "Chi paga il teatro: impresari, stabili, fondi pubblici",
    "tipo": "sostiene"
@@ -33951,6 +35480,13 @@
    "titolo_da": "Uguaglianza formale e sostanziale (articolo 3)",
    "a": "ped:Q2.1",
    "titolo_a": "Uguaglianza di accesso, di trattamento, di risultati",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "dir:A1.5",
+   "titolo_da": "Libertà di pensiero e i suoi limiti",
+   "a": "cri:M2.1",
+   "titolo_a": "Libertà di parola: ragioni e limiti",
    "tipo": "sostiene"
   },
   {
@@ -34059,6 +35595,13 @@
    "tipo": "sostiene"
   },
   {
+   "da": "dir:A1.11",
+   "titolo_da": "Rigidità e revisione: come si cambia la Costituzione",
+   "a": "cri:B1.12",
+   "titolo_a": "Leggi, sentenze, verbali",
+   "tipo": "sostiene"
+  },
+  {
    "da": "dir:A1.22",
    "titolo_da": "Minoranze linguistiche e autonomie speciali",
    "a": "lin:Q4.9",
@@ -34131,6 +35674,13 @@
   {
    "da": "dir:A2.5",
    "titolo_da": "Notizie false in politica: tecniche ricorrenti",
+   "a": "cri:F1.14",
+   "titolo_a": "Verificare una frase di un politico",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "dir:A2.5",
+   "titolo_da": "Notizie false in politica: tecniche ricorrenti",
    "a": "lin:M3.3",
    "titolo_a": "Lingua della politica e della propaganda",
    "tipo": "sostiene"
@@ -34168,6 +35718,13 @@
    "titolo_da": "Populismo: un concetto discusso",
    "a": "fil:T1.6",
    "titolo_a": "Democrazia: perché vale",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "dir:A2.8",
+   "titolo_da": "Democrazia diretta, rappresentativa, deliberativa",
+   "a": "cri:M2.10",
+   "titolo_a": "Democrazia e informazione affidabile",
    "tipo": "sostiene"
   },
   {
@@ -34241,6 +35798,13 @@
    "tipo": "vicino"
   },
   {
+   "da": "dir:A4.18",
+   "titolo_da": "Servizi segreti e segreto di Stato",
+   "a": "abi:H1.5",
+   "titolo_a": "Segreto di Stato e declassificazione",
+   "tipo": "sostiene"
+  },
+  {
    "da": "dir:B1.1",
    "titolo_da": "Fonti del diritto: dalla legge al contratto",
    "a": "fil:T2.2",
@@ -34299,8 +35863,29 @@
   {
    "da": "dir:B1.5",
    "titolo_da": "Come si svolge un processo; prove e testimoni",
+   "a": "abi:B2.6",
+   "titolo_a": "Notai e registri: come nasce la fede pubblica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "dir:B1.5",
+   "titolo_da": "Come si svolge un processo; prove e testimoni",
    "a": "cla:N4.1",
    "titolo_a": "Tribunali ateniesi e logografi: Lisia",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "dir:B1.5",
+   "titolo_da": "Come si svolge un processo; prove e testimoni",
+   "a": "cri:C1.13",
+   "titolo_a": "Le fonti scritte come le usa uno storico, un giudice, un giornalista",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "dir:B1.5",
+   "titolo_da": "Come si svolge un processo; prove e testimoni",
+   "a": "cri:M2.7",
+   "titolo_a": "Querele temerarie",
    "tipo": "sostiene"
   },
   {
@@ -34530,6 +36115,20 @@
   {
    "da": "dir:B3.1",
    "titolo_da": "Proprietà intellettuale: autore, marchio, brevetto",
+   "a": "abi:D2.5",
+   "titolo_a": "Prestito digitale: MLOL, licenze, limiti",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "dir:B3.1",
+   "titolo_da": "Proprietà intellettuale: autore, marchio, brevetto",
+   "a": "abi:H1.9",
+   "titolo_a": "Diritto d'autore in biblioteca: fotocopie, prestito, scansioni",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "dir:B3.1",
+   "titolo_da": "Proprietà intellettuale: autore, marchio, brevetto",
    "a": "con:V4.2",
    "titolo_a": "Yoga e meditazione come prodotti",
    "tipo": "sostiene"
@@ -34539,6 +36138,13 @@
    "titolo_da": "Proprietà intellettuale: autore, marchio, brevetto",
    "a": "con:V6.3",
    "titolo_a": "Brevettare o registrare pratiche tradizionali",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "dir:B3.1",
+   "titolo_da": "Proprietà intellettuale: autore, marchio, brevetto",
+   "a": "cri:I2.19",
+   "titolo_a": "Pirateria accademica: Sci-Hub, un dibattito",
    "tipo": "sostiene"
   },
   {
@@ -34603,6 +36209,13 @@
    "a": "ant:A2.7",
    "titolo_a": "Etica della ricerca sul campo: permesso, restituzione, nomi",
    "tipo": "richiede"
+  },
+  {
+   "da": "dir:B3.3",
+   "titolo_da": "Diritti dei popoli, patrimonio culturale, restituzioni",
+   "a": "abi:H1.14",
+   "titolo_a": "Restituire documenti e manoscritti",
+   "tipo": "sostiene"
   },
   {
    "da": "dir:B3.3",
@@ -34689,6 +36302,13 @@
    "tipo": "richiede"
   },
   {
+   "da": "dir:D1.9",
+   "titolo_da": "Beni culturali e paesaggio",
+   "a": "abi:H1.1",
+   "titolo_a": "Beni culturali: Costituzione e Codice del 2004",
+   "tipo": "sostiene"
+  },
+  {
    "da": "dir:D1.10",
    "titolo_da": "Diritto ecclesiastico: Concordato e intese",
    "a": "con:V4.6",
@@ -34701,6 +36321,13 @@
    "a": "inf:N1.1",
    "titolo_a": "Sicurezza informatica: riservatezza, integrità, disponibilità",
    "tipo": "vicino"
+  },
+  {
+   "da": "dir:D3.9",
+   "titolo_da": "Crimini d'odio",
+   "a": "cri:M2.9",
+   "titolo_a": "Parole d'odio: dove finisce la critica",
+   "tipo": "sostiene"
   },
   {
    "da": "dir:D3.12",
@@ -34722,6 +36349,13 @@
    "a": "inf:U4.1",
    "titolo_a": "Protezione dei dati personali: GDPR, principi, basi giuridiche, diritti dell'interessato",
    "tipo": "vicino"
+  },
+  {
+   "da": "dir:D3.15",
+   "titolo_da": "Diritto dell'informatica e delle piattaforme",
+   "a": "cri:G2.12",
+   "titolo_a": "Regole europee: DSA e codice sulla disinformazione",
+   "tipo": "sostiene"
   },
   {
    "da": "dir:D3.16",
@@ -34782,8 +36416,22 @@
   {
    "da": "sto:A1.1",
    "titolo_da": "Fonti: scritte, materiali, orali",
+   "a": "cri:B1.4",
+   "titolo_a": "Fonti scritte, materiali, visive, sonore, orali, digitali",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sto:A1.1",
+   "titolo_da": "Fonti: scritte, materiali, orali",
    "a": "ped:U1.3",
    "titolo_a": "Laboratorio di storia: lavorare sui documenti",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sto:A1.2",
+   "titolo_da": "Chi lo dice, quando, perché: criticare una fonte",
+   "a": "cri:C1.1",
+   "titolo_a": "Critica esterna: è autentica? di chi, di quando, di dove",
    "tipo": "sostiene"
   },
   {
@@ -34829,11 +36477,67 @@
    "tipo": "sostiene"
   },
   {
+   "da": "sto:A1.10",
+   "titolo_da": "Annales, microstoria, storia di genere",
+   "a": "abi:A1.9",
+   "titolo_a": "Silenzi dei documenti: chi non ha lasciato traccia",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sto:A1.10",
+   "titolo_da": "Annales, microstoria, storia di genere",
+   "a": "cri:M2.12",
+   "titolo_a": "Revisionismo, memoria, uso pubblico della storia",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sto:A2.1",
+   "titolo_da": "Archeologia: scavo, stratigrafia",
+   "a": "cri:B1.10",
+   "titolo_a": "Oggetti e luoghi come fonti",
+   "tipo": "sostiene"
+  },
+  {
    "da": "sto:A2.2",
    "titolo_da": "Numismatica, epigrafia, paleografia",
    "a": "cla:W1.7",
    "titolo_a": "Epigrafia: leggere le pietre",
    "tipo": "vicino"
+  },
+  {
+   "da": "sto:A2.2",
+   "titolo_da": "Numismatica, epigrafia, paleografia",
+   "a": "abi:C2.12",
+   "titolo_a": "Leggere scritture antiche: da dove cominciare",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sto:A2.2",
+   "titolo_da": "Numismatica, epigrafia, paleografia",
+   "a": "abi:F2.5",
+   "titolo_a": "Paleografia: storia delle scritture",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sto:A2.3",
+   "titolo_da": "Diplomatica: è autentico?",
+   "a": "abi:B2.1",
+   "titolo_a": "Che cos'è un documento per la diplomatica: autore, destinatario, forma",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sto:A2.3",
+   "titolo_da": "Diplomatica: è autentico?",
+   "a": "cri:C1.1",
+   "titolo_a": "Critica esterna: è autentica? di chi, di quando, di dove",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sto:A2.4",
+   "titolo_da": "Archivi italiani: come si cerca",
+   "a": "abi:C3.1",
+   "titolo_a": "Archivio centrale dello Stato, archivi di Stato, soprintendenze",
+   "tipo": "sostiene"
   },
   {
    "da": "sto:A2.7",
@@ -35298,6 +37002,13 @@
    "tipo": "sostiene"
   },
   {
+   "da": "sto:B5.1",
+   "titolo_da": "Sumeri: Ur, Uruk, Lagash",
+   "a": "abi:C4.1",
+   "titolo_a": "Tavolette d'argilla: Ebla, Mari, Ninive",
+   "tipo": "sostiene"
+  },
+  {
    "da": "sto:B5.7",
    "titolo_da": "Micenei e crollo del 1200 a.C.",
    "a": "cla:S1.4",
@@ -35704,6 +37415,13 @@
    "tipo": "sostiene"
   },
   {
+   "da": "sto:C4.14",
+   "titolo_da": "Encyclopédie",
+   "a": "abi:E2.14",
+   "titolo_a": "Enciclopedie: ordinare tutto",
+   "tipo": "sostiene"
+  },
+  {
    "da": "sto:C4.20",
    "titolo_da": "Napoleone: ascesa, codice, caduta",
    "a": "dir:E2.6",
@@ -35827,6 +37545,13 @@
    "titolo_da": "Seconda guerra mondiale e bomba atomica",
    "a": "inf:U1.9",
    "titolo_a": "La seconda guerra mondiale: Enigma, Bletchley Park, Colossus, Zuse",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sto:D1.9",
+   "titolo_da": "Genocidi del Novecento: Armeni, Ruanda, Srebrenica",
+   "a": "cri:C2.13",
+   "titolo_a": "Negazionismi: come funzionano, come si smontano",
    "tipo": "sostiene"
   },
   {
@@ -36103,6 +37828,13 @@
    "tipo": "vicino"
   },
   {
+   "da": "sto:D4.21",
+   "titolo_da": "Ruanda 1994",
+   "a": "cri:G1.16",
+   "titolo_a": "Incitare all'odio con notizie false: Radio Mille Colline",
+   "tipo": "sostiene"
+  },
+  {
    "da": "sto:D4.27",
    "titolo_da": "Migrazioni nel Mediterraneo",
    "a": "soc:B3.1",
@@ -36170,6 +37902,13 @@
    "titolo_da": "Testi sacri, canoni, interpreti",
    "a": "con:A3.9",
    "titolo_a": "Fonti: testi normativi e pratica reale non coincidono",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "rel:A1.5",
+   "titolo_da": "Testi sacri, canoni, interpreti",
+   "a": "cri:B1.13",
+   "titolo_a": "Testi sacri come fonti storiche",
    "tipo": "sostiene"
   },
   {
@@ -36583,6 +38322,13 @@
    "titolo_da": "Islam: cinque pilastri, Corano, sunniti e sciiti",
    "a": "con:Q6.1",
    "titolo_a": "Contemplazione nello sciismo: ʿirfān",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "rel:B1.12",
+   "titolo_da": "Islam: cinque pilastri, Corano, sunniti e sciiti",
+   "a": "cri:L1.7",
+   "titolo_a": "Critica dei ḥadīth: catene di trasmettitori",
    "tipo": "sostiene"
   },
   {
@@ -37750,6 +39496,13 @@
   {
    "da": "art:A2.1",
    "titolo_da": "Materiali e tecniche; restauro",
+   "a": "abi:G1.3",
+   "titolo_a": "Restaurare: reversibilità, minimo intervento, riconoscibilità",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "art:A2.1",
+   "titolo_da": "Materiali e tecniche; restauro",
    "a": "cla:V3.3",
    "titolo_a": "Statue bianche? Il colore perduto",
    "tipo": "sostiene"
@@ -37801,6 +39554,13 @@
    "titolo_da": "Falsi d'arte: come si scoprono",
    "a": "cla:V3.11",
    "titolo_a": "Musei, restituzioni, traffico illecito",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "art:A2.6",
+   "titolo_da": "Musei: scegliere, mostrare, raccontare",
+   "a": "abi:A1.4",
+   "titolo_a": "Archivio, biblioteca, museo: tre modi di tenere insieme le cose",
    "tipo": "sostiene"
   },
   {
@@ -38191,8 +39951,15 @@
   {
    "da": "art:B3.1",
    "titolo_da": "Fotografia: scegliere, inquadrare, credere",
-   "a": "ped:U1.3",
-   "titolo_a": "Laboratorio di storia: lavorare sui documenti",
+   "a": "cri:B1.8",
+   "titolo_a": "Fotografia come fonte",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "art:B3.1",
+   "titolo_da": "Fotografia: scegliere, inquadrare, credere",
+   "a": "cri:F2.3",
+   "titolo_a": "Fotomontaggi, da Stalin a Photoshop",
    "tipo": "sostiene"
   },
   {
@@ -38200,6 +39967,13 @@
    "titolo_da": "Fotografia: scegliere, inquadrare, credere",
    "a": "inf:U7.5",
    "titolo_a": "Deepfake e contenuti generati dall'IA",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "art:B3.1",
+   "titolo_da": "Fotografia: scegliere, inquadrare, credere",
+   "a": "ped:U1.3",
+   "titolo_a": "Laboratorio di storia: lavorare sui documenti",
    "tipo": "sostiene"
   },
   {

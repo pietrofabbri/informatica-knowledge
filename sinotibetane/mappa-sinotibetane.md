@@ -108,7 +108,7 @@ Una mappa delle lingue sinotibetane più studiate: cinese antico e classico, man
 
 ## Collegamenti con le altre mappe
 
-264 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
+267 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
 
 | Mappa | Serve o aiuta prima (⟵) | Si apre dopo (⟶) | Stesso tema (≈) | Tema vicino (⇄) |
 |---|---|---|---|---|
@@ -116,17 +116,19 @@ Una mappa delle lingue sinotibetane più studiate: cinese antico e classico, man
 | Studi contemplativi |  | 11 | 9 | 20 |
 | Sanscrito e pali | 5 |  | 4 | 23 |
 | Greco e latino |  |  | 1 | 17 |
-| Storia | 16 |  |  |  |
 | Informatica |  |  | 2 | 14 |
+| Storia | 16 |  |  |  |
 | Filosofia |  | 2 | 3 | 9 |
 | Logica |  |  | 1 | 5 |
-| Geografia, Terra, clima | 3 |  |  | 1 |
 | Letteratura | 4 |  |  |  |
+| Geografia, Terra, clima | 3 |  |  | 1 |
+| Tecnica e vita pratica | 3 |  |  |  |
 | Teatro e danza | 2 |  |  | 1 |
 | Religioni | 3 |  |  |  |
-| Tecnica e vita pratica | 3 |  |  |  |
-| Arte e immagine | 2 |  |  |  |
+| Archivi e biblioteche |  |  |  | 2 |
 | Psicologia |  |  |  | 2 |
+| Arte e immagine | 2 |  |  |  |
+| Fonti e spirito critico |  |  |  | 1 |
 | Pedagogia |  |  |  | 1 |
 | Musica | 1 |  |  |  |
 | Antropologia |  |  |  | 1 |

@@ -111,7 +111,7 @@ Una mappa della linguistica come **grafo orientato aciclico delle propedeuticit�
 
 ## Collegamenti con le altre discipline
 
-1036 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
+1049 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
 
 | Mappa | Serve o aiuta prima (⟵) | Si apre dopo (⟶) | Stesso tema (≈) | Tema vicino (⇄) |
 |---|---|---|---|---|
@@ -130,13 +130,15 @@ Una mappa della linguistica come **grafo orientato aciclico delle propedeuticit�
 | Medicina | 12 |  |  |  |
 | Biologia | 11 |  |  |  |
 | Musica | 9 |  |  | 1 |
-| Teatro e danza | 4 |  |  | 5 |
 | Diritto e politica | 9 |  |  |  |
+| Teatro e danza | 4 |  |  | 5 |
 | Sociologia | 7 |  |  | 1 |
+| Archivi e biblioteche |  |  | 3 | 4 |
+| Fonti e spirito critico |  |  | 3 | 3 |
 | Geografia, Terra, clima | 6 |  |  |  |
-| Fisica e astronomia | 2 |  |  |  |
-| Religioni | 2 |  |  |  |
 | Matematica | 2 |  |  |  |
+| Religioni | 2 |  |  |  |
+| Fisica e astronomia | 2 |  |  |  |
 | Arte e immagine | 1 |  |  |  |
 
 Le altre mappe avevano 394 nodi in attesa della linguistica: 388 ora puntano a un nodo preciso. Ne restano 6, in cui il legame con la lingua è troppo indiretto per un collegamento onesto: `log` H7.1, H7.2, I5.7, T4.4, W2.6 e `con` S4.2.

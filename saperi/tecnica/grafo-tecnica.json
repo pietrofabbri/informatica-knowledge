@@ -616,6 +616,7 @@
    "tipo": "pratica",
    "prove": "",
    "sostiene": [
+    "abi:F2.1",
     "cla:W1.1",
     "ped:K1.1"
    ]
@@ -642,6 +643,8 @@
    "tipo": "pratica",
    "prove": "",
    "sostiene": [
+    "abi:G1.1",
+    "abi:G1.6",
     "inf:C10.7",
     "san:P2.3",
     "sin:T1.6"

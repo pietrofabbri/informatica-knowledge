@@ -10,7 +10,7 @@
 - **B1.2** Interpretare una legge · [2] · ⟵ B1.1, A1.8 · ⟶ lin:V3.2 · ▸ pratica
 - **B1.3** Contratto: quando ci si obbliga · [1–2] · ⟵ B1.1 · ▸ pratica
 - **B1.4** Civile, penale, amministrativo · [1–2] · ⟵ B1.1 · ⟶ cla:V2.2, fil:R3.1, inf:U4.7, psi:W2.1 · ▸ pratica
-- **B1.5** Come si svolge un processo; prove e testimoni · [2] · ⟵ B1.6, B1.7 · ⟶ cla:N4.1, lin:V4.1, psi:H3.5, psi:W2.2 · ▸ pratica
+- **B1.5** Come si svolge un processo; prove e testimoni · [2] · ⟵ B1.6, B1.7 · ⟶ abi:B2.6, cla:N4.1, cri:C1.13, cri:M2.7, lin:V4.1, psi:H3.5, psi:W2.2 · ▸ pratica
 - **B1.6** Presunzione di innocenza · [1] · ⟵ B1.4 · ▸ pratica
 - **B1.7** Che cosa conta come prova · [2] · ⟵ B1.4 · ▸ pratica
 - **B1.8** Imputabilità · [2–3] · ⟵ B1.5 · ⟶ fil:T2.7, psi:W2.4 · ▸ pratica
@@ -45,7 +45,7 @@
 - **B2.15** Testamento biologico e fine vita: legge 219/2017 e Corte costituzionale · [2–3] · ⟵ B2.1, A1.8 · ⟶ fil:V2.9 · ▸ pratica
 
 ## B3 Cultura e proprietà
-- **B3.1** Proprietà intellettuale: autore, marchio, brevetto · [1–2] · ⟵ B1.1, A1.5 · ⟶ con:V4.2, con:V6.3, inf:U4.3, lin:V4.5, mus:J1.7, mus:M2.9 · ▸ pratica
+- **B3.1** Proprietà intellettuale: autore, marchio, brevetto · [1–2] · ⟵ B1.1, A1.5 · ⟶ abi:D2.5, abi:H1.9, con:V4.2, con:V6.3, cri:I2.19, inf:U4.3, lin:V4.5, mus:J1.7, mus:M2.9 · ▸ pratica
 - **B3.2** Licenze aperte e pubblico dominio · [1–2] · ⟵ B3.1 · ⟶ inf:U4.3, inf:U4.5, ped:K1.8 · ▸ pratica
-- **B3.3** Diritti dei popoli, patrimonio culturale, restituzioni · [2] · ⟵ A3.1, ant:C1.8, ant:A2.7 · ⟶ cla:V3.11, con:V4.3, con:V6.3, lin:S5.5 · ▸ pratica
+- **B3.3** Diritti dei popoli, patrimonio culturale, restituzioni · [2] · ⟵ A3.1, ant:C1.8, ant:A2.7 · ⟶ abi:H1.14, cla:V3.11, con:V4.3, con:V6.3, lin:S5.5 · ▸ pratica
 - **B3.4** Appropriazione culturale: i termini del dibattito · [2–3] · ⟵ B3.3, ant:A1.4 · ⟶ con:V4.3, mus:M2.8 · ▸ pratica

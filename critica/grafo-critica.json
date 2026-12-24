@@ -1,0 +1,7620 @@
+{
+ "mappa": "critica",
+ "nome": "Fonti e spirito critico",
+ "codice": "cri",
+ "versione": "0.1.0",
+ "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
+ "gruppi": [
+  {
+   "nome": "Pensare in modo critico",
+   "aree": {
+    "A": "Pensare in modo critico"
+   }
+  },
+  {
+   "nome": "Fonti",
+   "aree": {
+    "B": "Che cos'è una fonte",
+    "C": "Critica delle fonti"
+   }
+  },
+  {
+   "nome": "Cercare e usare",
+   "aree": {
+    "D": "Cercare",
+    "E": "Citare e usare"
+   }
+  },
+  {
+   "nome": "Verificare",
+   "aree": {
+    "F": "Verificare",
+    "G": "Disinformazione"
+   }
+  },
+  {
+   "nome": "Numeri e scienza",
+   "aree": {
+    "H": "Numeri e grafici",
+    "I": "Leggere la ricerca"
+   }
+  },
+  {
+   "nome": "Ragionare, storia, società",
+   "aree": {
+    "J": "Ragionare bene, discutere bene",
+    "K": "Fidarsi: esperti, istituzioni, macchine",
+    "L": "Storia dello spirito critico",
+    "M": "Informazione e società"
+   }
+  }
+ ],
+ "rami": {
+  "A1": "Che cosa vuol dire",
+  "B1": "Tipi di fonte",
+  "C1": "Metodo storico",
+  "C2": "Falsi",
+  "D1": "Dalla domanda alla ricerca",
+  "E1": "Usare le fonti con onestà",
+  "F1": "Metodo di verifica",
+  "F2": "Immagini, video, luoghi",
+  "G1": "Forme e diffusione",
+  "G2": "Correggere e prevenire",
+  "H1": "Non farsi ingannare dai numeri",
+  "I1": "Capire uno studio",
+  "I2": "Come funziona la pubblicazione",
+  "J1": "Trappole e ragioni",
+  "K1": "Autorità e competenza",
+  "K2": "Macchine che rispondono",
+  "L1": "Figure e svolte",
+  "M1": "Giornali e giornalismo",
+  "M2": "Libertà, censura, diritti"
+ },
+ "nodi": [
+  {
+   "id": "A1.1",
+   "area": "A",
+   "titolo": "Spirito critico: chiedersi «come lo sai?»",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-critica-A.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "ped:C3.12"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.2",
+   "area": "A",
+   "titolo": "Criticare, giudicare, polemizzare: differenze",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.3",
+   "area": "A",
+   "titolo": "Fatto, interpretazione, opinione, valore",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [
+    "log:B7.1"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.4",
+   "area": "A",
+   "titolo": "Affermazione, ragioni, prove",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-A.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [
+    "log:B1.1"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.5",
+   "area": "A",
+   "titolo": "Dubbio che cerca e dubbio che blocca",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:B4.6"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.6",
+   "area": "A",
+   "titolo": "Scetticismo, cinismo, credulità",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-A.md",
+   "prereq_espansi": [
+    "A1.5"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.7",
+   "area": "A",
+   "titolo": "Umiltà intellettuale: accettare di aver torto",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-A.md",
+   "prereq_espansi": [
+    "A1.5"
+   ],
+   "profondita": 2,
+   "corrisponde": [
+    "fil:L1.11",
+    "log:B7.4"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.8",
+   "area": "A",
+   "titolo": "Cambiare idea: che cosa ci farebbe cambiare idea?",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-A.md",
+   "prereq_espansi": [
+    "A1.7"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.9",
+   "area": "A",
+   "titolo": "Quanto essere sicuri: gradi di fiducia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-A.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [
+    "fil:L1.10"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.10",
+   "area": "A",
+   "titolo": "A chi tocca provare? Onere della prova",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-A.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.11",
+   "area": "A",
+   "titolo": "Affermazioni straordinarie, prove straordinarie",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-A.md",
+   "prereq_espansi": [
+    "A1.10"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.12",
+   "area": "A",
+   "titolo": "Rasoio di Occam e rasoio di Hanlon",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-A.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.13",
+   "area": "A",
+   "titolo": "Assenza di prove e prova di assenza",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-A.md",
+   "prereq_espansi": [
+    "A1.10"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.14",
+   "area": "A",
+   "titolo": "Principio di carità: capire la versione migliore",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.15",
+   "area": "A",
+   "titolo": "Critica come esame dei limiti: Kant",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:D2.7"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.16",
+   "area": "A",
+   "titolo": "Critica sociale: smascherare ciò che pare naturale",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A1.15"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-A.md",
+   "prereq_espansi": [
+    "A1.15"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:F3.1"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.17",
+   "area": "A",
+   "titolo": "Pensiero critico: definizioni a confronto, da Dewey a Ennis",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [
+    "psi:I5.7"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.18",
+   "area": "A",
+   "titolo": "Quando fidarsi è ragionevole",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-A.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 3,
+   "corrisponde": [
+    "fil:L3.5"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.19",
+   "area": "A",
+   "titolo": "Buone domande: chi, che cosa, quando, come, perché, a chi conviene",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.20",
+   "area": "A",
+   "titolo": "Vero, falso, incerto, mal posto",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-A.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.1",
+   "area": "B",
+   "titolo": "Fonte: da dove viene un'informazione",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-B.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.2",
+   "area": "B",
+   "titolo": "Fonti primarie, secondarie, terziarie",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-B.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.3",
+   "area": "B",
+   "titolo": "La stessa fonte può essere primaria o secondaria: dipende dalla domanda",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-B.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.4",
+   "area": "B",
+   "titolo": "Fonti scritte, materiali, visive, sonore, orali, digitali",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-B.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.5",
+   "area": "B",
+   "titolo": "Fonti volontarie e tracce involontarie: Bloch",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-B.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.6",
+   "area": "B",
+   "titolo": "Testimoni: vedere, ricordare, raccontare",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-B.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [
+    "psi:H3.5"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.7",
+   "area": "B",
+   "titolo": "Fonti orali: che cosa danno che altre non danno",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-B.md",
+   "prereq_espansi": [
+    "B1.6"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.8",
+   "area": "B",
+   "titolo": "Fotografia come fonte",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-B.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.9",
+   "area": "B",
+   "titolo": "Film, tv, canzoni, fumetti come fonti",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-B.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.10",
+   "area": "B",
+   "titolo": "Oggetti e luoghi come fonti",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-B.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.11",
+   "area": "B",
+   "titolo": "Dati e statistiche ufficiali come fonti",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-B.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.12",
+   "area": "B",
+   "titolo": "Leggi, sentenze, verbali",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-B.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.13",
+   "area": "B",
+   "titolo": "Testi sacri come fonti storiche",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-B.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:V2.4"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.14",
+   "area": "B",
+   "titolo": "Fonti di uno scienziato: strumenti, campioni, dati",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-B.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.15",
+   "area": "B",
+   "titolo": "Wikipedia: come funziona e come si usa",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-B.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [
+    "inf:Q13.3"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.16",
+   "area": "B",
+   "titolo": "Letteratura grigia: rapporti, tesi, documenti tecnici",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-B.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.17",
+   "area": "B",
+   "titolo": "Fonti anonime e confidenziali",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-B.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.18",
+   "area": "B",
+   "titolo": "Quando le fonti mancano",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-B.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.1",
+   "area": "C",
+   "titolo": "Critica esterna: è autentica? di chi, di quando, di dove",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-C.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.2",
+   "area": "C",
+   "titolo": "Critica interna: che cosa dice, che cosa poteva sapere",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-C.md",
+   "prereq_espansi": [
+    "C1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.3",
+   "area": "C",
+   "titolo": "Contestualizzare: leggere una fonte nel suo tempo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-C.md",
+   "prereq_espansi": [
+    "C1.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.4",
+   "area": "C",
+   "titolo": "Confrontare: concordanze, contraddizioni, silenzi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-C.md",
+   "prereq_espansi": [
+    "C1.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.5",
+   "area": "C",
+   "titolo": "Fonti che si copiano: dieci testimoni possono valerne uno",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-C.md",
+   "prereq_espansi": [
+    "C1.4"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:W1.5"
+   ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.6",
+   "area": "C",
+   "titolo": "Intenzione, pubblico, genere",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-C.md",
+   "prereq_espansi": [
+    "C1.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.7",
+   "area": "C",
+   "titolo": "Paradigma indiziario: Ginzburg",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "C1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-C.md",
+   "prereq_espansi": [
+    "C1.4"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.8",
+   "area": "C",
+   "titolo": "Prova e verosimiglianza nella ricostruzione storica",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "C1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-C.md",
+   "prereq_espansi": [
+    "C1.4"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.9",
+   "area": "C",
+   "titolo": "Anacronismo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-C.md",
+   "prereq_espansi": [
+    "C1.3"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.10",
+   "area": "C",
+   "titolo": "Presente nella domanda, passato nella risposta",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "C1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-C.md",
+   "prereq_espansi": [
+    "C1.3"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.11",
+   "area": "C",
+   "titolo": "Fonti dei vinti e dei senza voce: leggere contropelo",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "C1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-C.md",
+   "prereq_espansi": [
+    "C1.6"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:L4.3"
+   ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.12",
+   "area": "C",
+   "titolo": "Dal documento al monumento: Le Goff",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "C1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-C.md",
+   "prereq_espansi": [
+    "C1.11"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.13",
+   "area": "C",
+   "titolo": "Le fonti scritte come le usa uno storico, un giudice, un giornalista",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-C.md",
+   "prereq_espansi": [
+    "C1.4"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.14",
+   "area": "C",
+   "titolo": "Lavorare come uno storico: Tucidide, Valla, Ranke, Bloch",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-C.md",
+   "prereq_espansi": [
+    "C1.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:N3.6"
+   ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.1",
+   "area": "C",
+   "titolo": "Perché si falsifica: denaro, potere, fede, gioco",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-C.md",
+   "prereq_espansi": [
+    "C1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.2",
+   "area": "C",
+   "titolo": "Donazione di Costantino: Lorenzo Valla la smonta",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-C.md",
+   "prereq_espansi": [
+    "C2.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.3",
+   "area": "C",
+   "titolo": "Protocolli dei Savi di Sion: un falso che ha ucciso",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-C.md",
+   "prereq_espansi": [
+    "C2.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.4",
+   "area": "C",
+   "titolo": "Diari di Hitler",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-C.md",
+   "prereq_espansi": [
+    "C2.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.5",
+   "area": "C",
+   "titolo": "Uomo di Piltdown",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-C.md",
+   "prereq_espansi": [
+    "C2.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.6",
+   "area": "C",
+   "titolo": "Sidereus Nuncius falso",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-C.md",
+   "prereq_espansi": [
+    "C2.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.7",
+   "area": "C",
+   "titolo": "Teste di Modigliani",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-C.md",
+   "prereq_espansi": [
+    "C2.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "art:B4.22"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.8",
+   "area": "C",
+   "titolo": "Falsi nell'arte: van Meegeren",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-C.md",
+   "prereq_espansi": [
+    "C2.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.9",
+   "area": "C",
+   "titolo": "Datare: carbonio 14, anelli degli alberi, inchiostri",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-C.md",
+   "prereq_espansi": [
+    "C2.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.10",
+   "area": "C",
+   "titolo": "Sindone e altre reliquie: che cosa dicono le analisi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-C.md",
+   "prereq_espansi": [
+    "C2.9"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.11",
+   "area": "C",
+   "titolo": "Citazioni inventate: Einstein, Voltaire, Gandhi",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-C.md",
+   "prereq_espansi": [
+    "C2.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [
+    "cla:A3.8"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.12",
+   "area": "C",
+   "titolo": "Beffe letterarie: Ossian, Luther Blissett",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-C.md",
+   "prereq_espansi": [
+    "C2.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.13",
+   "area": "C",
+   "titolo": "Negazionismi: come funzionano, come si smontano",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-C.md",
+   "prereq_espansi": [
+    "C2.3"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.14",
+   "area": "C",
+   "titolo": "Falsi genuini: che cosa ci insegna un falso sul suo tempo",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "C2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-C.md",
+   "prereq_espansi": [
+    "C2.3"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.1",
+   "area": "D",
+   "titolo": "Capire che cosa si vuole sapere",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.19"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-D.md",
+   "prereq_espansi": [
+    "A1.19"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.2",
+   "area": "D",
+   "titolo": "Saper cercare, valutare, usare: l'information literacy",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-D.md",
+   "prereq_espansi": [
+    "D1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.3",
+   "area": "D",
+   "titolo": "Parole chiave, sinonimi, lingue diverse",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-D.md",
+   "prereq_espansi": [
+    "D1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.4",
+   "area": "D",
+   "titolo": "Operatori: virgolette, AND, OR, meno",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-D.md",
+   "prereq_espansi": [
+    "D1.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.5",
+   "area": "D",
+   "titolo": "Motori di ricerca: che cosa mostrano prima, e perché",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-D.md",
+   "prereq_espansi": [
+    "D1.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [
+    "inf:L11.1"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:K11.3"
+   ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.6",
+   "area": "D",
+   "titolo": "Pubblicità, contenuti sponsorizzati, siti fatti per il clic",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-D.md",
+   "prereq_espansi": [
+    "D1.5"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.7",
+   "area": "D",
+   "titolo": "Cataloghi, archivi, banche dati: dove cercare che cosa",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-D.md",
+   "prereq_espansi": [
+    "D1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "abi:E1.2",
+    "abi:C2.3"
+   ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.8",
+   "area": "D",
+   "titolo": "Cercare articoli scientifici: Google Scholar, PubMed, OpenAlex",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-D.md",
+   "prereq_espansi": [
+    "D1.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.9",
+   "area": "D",
+   "titolo": "Dati pubblici: Istat, Eurostat, portali aperti",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-D.md",
+   "prereq_espansi": [
+    "D1.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [
+    "inf:B11.10"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.10",
+   "area": "D",
+   "titolo": "Seguire le citazioni avanti e indietro",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-D.md",
+   "prereq_espansi": [
+    "D1.8"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.11",
+   "area": "D",
+   "titolo": "Cercare immagini, mappe, suoni",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-D.md",
+   "prereq_espansi": [
+    "D1.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.12",
+   "area": "D",
+   "titolo": "Chiedere a una persona: bibliotecari, esperti, testimoni",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-D.md",
+   "prereq_espansi": [
+    "D1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "abi:D2.6"
+   ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.13",
+   "area": "D",
+   "titolo": "Quando smettere di cercare",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-D.md",
+   "prereq_espansi": [
+    "D1.10"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.14",
+   "area": "D",
+   "titolo": "Diario di ricerca: tenere traccia di dove si è passati",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-D.md",
+   "prereq_espansi": [
+    "D1.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.15",
+   "area": "D",
+   "titolo": "Cercare anche ciò che ci smentisce",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-D.md",
+   "prereq_espansi": [
+    "D1.10"
+   ],
+   "profondita": 6,
+   "corrisponde": [
+    "psi:I3.7"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.16",
+   "area": "D",
+   "titolo": "Ricerca sistematica: protocollo, criteri, riproducibilità",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "D1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-D.md",
+   "prereq_espansi": [
+    "D1.8"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.17",
+   "area": "D",
+   "titolo": "Serendipità: trovare ciò che non si cercava",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-D.md",
+   "prereq_espansi": [
+    "D1.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.18",
+   "area": "D",
+   "titolo": "Cercare con un assistente di IA",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-D.md",
+   "prereq_espansi": [
+    "D1.5"
+   ],
+   "profondita": 5,
+   "corrisponde": [
+    "inf:O6.5"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.1",
+   "area": "E",
+   "titolo": "Perché si cita: riconoscere, far controllare, dialogare",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-E.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.2",
+   "area": "E",
+   "titolo": "Citare parola per parola, parafrasare, riassumere",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "E1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-E.md",
+   "prereq_espansi": [
+    "E1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [
+    "lin:M1.9"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.3",
+   "area": "E",
+   "titolo": "Note e bibliografia: gli elementi che servono sempre",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "E1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-E.md",
+   "prereq_espansi": [
+    "E1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.4",
+   "area": "E",
+   "titolo": "Stili di citazione: APA, Chicago, MLA",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "E1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-E.md",
+   "prereq_espansi": [
+    "E1.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.5",
+   "area": "E",
+   "titolo": "Programmi per gestire riferimenti: Zotero",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "E1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-E.md",
+   "prereq_espansi": [
+    "E1.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.6",
+   "area": "E",
+   "titolo": "Plagio: che cos'è, che cosa non è",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "E1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-E.md",
+   "prereq_espansi": [
+    "E1.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [
+    "ped:J2.12",
+    "lin:V4.5"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.7",
+   "area": "E",
+   "titolo": "Citazione fuori contesto",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "E1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-E.md",
+   "prereq_espansi": [
+    "E1.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.8",
+   "area": "E",
+   "titolo": "Citare ciò che non si è letto",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "E1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-E.md",
+   "prereq_espansi": [
+    "E1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.9",
+   "area": "E",
+   "titolo": "Citare il web: data, copia archiviata",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "E1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-E.md",
+   "prereq_espansi": [
+    "E1.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.10",
+   "area": "E",
+   "titolo": "Citazioni sbagliate negli articoli: quanto spesso",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "E1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-E.md",
+   "prereq_espansi": [
+    "E1.8"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "ricerca",
+   "prove": "replicata",
+   "sostiene": [],
+   "fonti": [
+    {
+     "autore": "Jergas",
+     "anno": 2015,
+     "titolo": "Quotation accuracy in medical journal articles—a systematic review and meta-analysis",
+     "doi": "10.7717/peerj.1364",
+     "lettura": "riassunto",
+     "esito": "28 studi su riviste mediche: circa una citazione su quattro ha un errore (25,4%), una su otto grave (11,9%); dice qualcosa solo sulla medicina",
+     "pmid": "26528420"
+    }
+   ],
+   "giudizio": "sostenuto"
+  },
+  {
+   "id": "E1.11",
+   "area": "E",
+   "titolo": "Telefono senza fili: numeri celebri senza fonte",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "E1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-E.md",
+   "prereq_espansi": [
+    "E1.8"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.12",
+   "area": "E",
+   "titolo": "Catena delle fonti: risalire all'origine",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "E1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-E.md",
+   "prereq_espansi": [
+    "E1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.13",
+   "area": "E",
+   "titolo": "Prendere appunti distinguendo le proprie idee",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "E1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-E.md",
+   "prereq_espansi": [
+    "E1.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "psi:G3.7"
+   ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.14",
+   "area": "E",
+   "titolo": "Mettere insieme fonti che non concordano",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E1.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-E.md",
+   "prereq_espansi": [
+    "E1.12"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.15",
+   "area": "E",
+   "titolo": "Dire quanto si è sicuri: scrivere l'incertezza",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E1.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-E.md",
+   "prereq_espansi": [
+    "E1.14"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.16",
+   "area": "E",
+   "titolo": "Dichiarare interessi, aiuti, uso dell'IA",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "E1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-E.md",
+   "prereq_espansi": [
+    "E1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.17",
+   "area": "E",
+   "titolo": "Fonti fragili: proteggere chi parla",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-E.md",
+   "prereq_espansi": [
+    "E1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.1",
+   "area": "F",
+   "titolo": "Fermarsi prima di condividere",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-F.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.2",
+   "area": "F",
+   "titolo": "Leggere di lato: uscire dalla pagina per sapere chi parla",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "F1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-F.md",
+   "prereq_espansi": [
+    "F1.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [
+    "ped:K2.4"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.3",
+   "area": "F",
+   "titolo": "Lettura laterale: che cosa mostrano gli studi",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "F1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-F.md",
+   "prereq_espansi": [
+    "F1.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "ricerca",
+   "prove": "replicata",
+   "sostiene": [],
+   "fonti": [
+    {
+     "autore": "Wineburg",
+     "anno": 2022,
+     "titolo": "Lateral reading on the open Internet: A district-wide field study in high school government classes",
+     "doi": "10.1037/edu0000740",
+     "lettura": "estratto",
+     "esito": "sei lezioni a studenti di un distretto degli Stati Uniti: valutano meglio i siti rispetto a chi non le ha seguite"
+    },
+    {
+     "autore": "Brodsky",
+     "anno": 2021,
+     "titolo": "Improving college students’ fact-checking strategies through lateral reading instruction in a general education civics course",
+     "doi": "10.1186/s41235-021-00291-4",
+     "lettura": "estratto",
+     "esito": "dopo il corso gli studenti universitari usano di più la lettura laterale e valutano meglio; non si sa quanto duri",
+     "pmid": "33788064"
+    }
+   ],
+   "giudizio": "sostenuto"
+  },
+  {
+   "id": "F1.4",
+   "area": "F",
+   "titolo": "SIFT: fermati, indaga, trova, risali",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "F1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-F.md",
+   "prereq_espansi": [
+    "F1.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.5",
+   "area": "F",
+   "titolo": "Liste di controllo per siti web: perché non bastano",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-F.md",
+   "prereq_espansi": [
+    "F1.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.6",
+   "area": "F",
+   "titolo": "Ignorare in modo critico: non tutto merita attenzione",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "F1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-F.md",
+   "prereq_espansi": [
+    "F1.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.7",
+   "area": "F",
+   "titolo": "Chi c'è dietro: proprietà, finanziatori, dominio",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "F1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-F.md",
+   "prereq_espansi": [
+    "F1.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.8",
+   "area": "F",
+   "titolo": "Testate, blog, satira, propaganda travestita",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "F1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-F.md",
+   "prereq_espansi": [
+    "F1.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [
+    "soc:B2.11"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.9",
+   "area": "F",
+   "titolo": "Verificare una notizia: due fonti indipendenti",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "F1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-F.md",
+   "prereq_espansi": [
+    "F1.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.10",
+   "area": "F",
+   "titolo": "Leggere oltre il titolo",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "F1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-F.md",
+   "prereq_espansi": [
+    "F1.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.11",
+   "area": "F",
+   "titolo": "Smentite, rettifiche, aggiornamenti",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "F1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-F.md",
+   "prereq_espansi": [
+    "F1.9"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.12",
+   "area": "F",
+   "titolo": "Come lavora un fact-checker: metodo e codice IFCN",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-F.md",
+   "prereq_espansi": [
+    "F1.9"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.13",
+   "area": "F",
+   "titolo": "Pagella Politica, Facta, Bellingcat, Snopes",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F1.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-F.md",
+   "prereq_espansi": [
+    "F1.12"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.14",
+   "area": "F",
+   "titolo": "Verificare una frase di un politico",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F1.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-F.md",
+   "prereq_espansi": [
+    "F1.12"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.15",
+   "area": "F",
+   "titolo": "Limiti del fact-checking: che cosa si può verificare",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F1.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-F.md",
+   "prereq_espansi": [
+    "F1.12"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.16",
+   "area": "F",
+   "titolo": "Note della comunità: verifica fatta dagli utenti",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F1.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-F.md",
+   "prereq_espansi": [
+    "F1.12"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.17",
+   "area": "F",
+   "titolo": "Riconoscere una truffa: urgenza, paura, premio",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "F1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-F.md",
+   "prereq_espansi": [
+    "F1.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.1",
+   "area": "F",
+   "titolo": "Un'immagine vera può mentire: didascalia, ritaglio, data",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "F1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-F.md",
+   "prereq_espansi": [
+    "F1.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.2",
+   "area": "F",
+   "titolo": "Ricerca inversa di un'immagine",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "F2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-F.md",
+   "prereq_espansi": [
+    "F2.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.3",
+   "area": "F",
+   "titolo": "Fotomontaggi, da Stalin a Photoshop",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "F2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-F.md",
+   "prereq_espansi": [
+    "F2.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.4",
+   "area": "F",
+   "titolo": "Metadati di una foto",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-F.md",
+   "prereq_espansi": [
+    "F2.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [
+    "inf:B6.8"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.5",
+   "area": "F",
+   "titolo": "Geolocalizzare: ombre, insegne, montagne",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-F.md",
+   "prereq_espansi": [
+    "F2.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.6",
+   "area": "F",
+   "titolo": "Datare un video",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-F.md",
+   "prereq_espansi": [
+    "F2.5"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.7",
+   "area": "F",
+   "titolo": "Indagini su fonti aperte",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "F2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-F.md",
+   "prereq_espansi": [
+    "F2.5"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.8",
+   "area": "F",
+   "titolo": "Indagare rispettando le persone",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-F.md",
+   "prereq_espansi": [
+    "F2.7"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.9",
+   "area": "F",
+   "titolo": "Immagini e video sintetici: indizi che invecchiano in fretta",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "F2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-F.md",
+   "prereq_espansi": [
+    "F2.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [
+    "inf:U7.5",
+    "inf:N12.6"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.10",
+   "area": "F",
+   "titolo": "Riconoscere un deepfake a occhio",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "F2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-F.md",
+   "prereq_espansi": [
+    "F2.9"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "ricerca",
+   "prove": "smentita in parte",
+   "sostiene": [],
+   "fonti": [
+    {
+     "autore": "Diel",
+     "anno": 2024,
+     "titolo": "Human performance in detecting deepfakes: A systematic review and meta-analysis of 56 papers",
+     "doi": "10.1016/j.chbr.2024.100538",
+     "lettura": "estratto",
+     "esito": "56 lavori: in media il riconoscimento non è chiaramente sopra il caso; con addestramento o aiuti sale a circa il 65%"
+    }
+   ],
+   "giudizio": "sostenuto"
+  },
+  {
+   "id": "F2.11",
+   "area": "F",
+   "titolo": "Audio e voci clonate",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "F2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-F.md",
+   "prereq_espansi": [
+    "F2.9"
+   ],
+   "profondita": 4,
+   "corrisponde": [
+    "inf:P9.5"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.12",
+   "area": "F",
+   "titolo": "Provenienza certificata: C2PA",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "F2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-F.md",
+   "prereq_espansi": [
+    "F2.9"
+   ],
+   "profondita": 4,
+   "corrisponde": [
+    "inf:U4.16"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.13",
+   "area": "F",
+   "titolo": "Dividendo del bugiardo: negare ciò che è vero",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-F.md",
+   "prereq_espansi": [
+    "F2.9"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.14",
+   "area": "F",
+   "titolo": "Capire da uno sguardo se qualcuno mente",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "F1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-F.md",
+   "prereq_espansi": [
+    "F1.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [
+    "psi:W2.2"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "ricerca",
+   "prove": "smentita in parte",
+   "sostiene": [],
+   "fonti": [
+    {
+     "autore": "Bond",
+     "anno": 2006,
+     "titolo": "Accuracy of Deception Judgments",
+     "doi": "10.1207/s15327957pspr1003_2",
+     "lettura": "riassunto",
+     "esito": "206 documenti, 24.483 giudici: 54% di risposte giuste tra bugie e verità, poco più del caso; si coglie di più da ciò che si sente che da ciò che si vede",
+     "pmid": "16859438"
+    }
+   ],
+   "giudizio": "sostenuto"
+  },
+  {
+   "id": "G1.1",
+   "area": "G",
+   "titolo": "Errore, disinformazione, malinformazione",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "F1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-G.md",
+   "prereq_espansi": [
+    "F1.8"
+   ],
+   "profondita": 5,
+   "corrisponde": [
+    "inf:U7.3"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.2",
+   "area": "G",
+   "titolo": "Sette tipi di contenuto ingannevole: Wardle",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "G1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-G.md",
+   "prereq_espansi": [
+    "G1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.3",
+   "area": "G",
+   "titolo": "Propaganda: tecniche di ieri e di oggi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "G1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-G.md",
+   "prereq_espansi": [
+    "G1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [
+    "psi:P2.7",
+    "log:B6.5"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.4",
+   "area": "G",
+   "titolo": "Dicerie e leggende metropolitane",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "G1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-G.md",
+   "prereq_espansi": [
+    "G1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "ant:B2.8"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.5",
+   "area": "G",
+   "titolo": "Panico morale",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "G1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-G.md",
+   "prereq_espansi": [
+    "G1.4"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "soc:B2.6"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.6",
+   "area": "G",
+   "titolo": "Teorie del complotto: perché attraggono",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "G1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-G.md",
+   "prereq_espansi": [
+    "G1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [
+    "psi:I6.7",
+    "fil:L4.5",
+    "log:B7.5"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.7",
+   "area": "G",
+   "titolo": "Complotti veri: Watergate, Tuskegee, tabacco",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "G1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-G.md",
+   "prereq_espansi": [
+    "G1.6"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.8",
+   "area": "G",
+   "titolo": "Mercanti di dubbi: tabacco, piombo, clima",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "G1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-G.md",
+   "prereq_espansi": [
+    "G1.7"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.9",
+   "area": "G",
+   "titolo": "Chi ci guadagna: economia dell'attenzione e dei clic",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "G1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-G.md",
+   "prereq_espansi": [
+    "G1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:U7.6"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.10",
+   "area": "G",
+   "titolo": "Fabbriche di profili, bot, reti coordinate",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "G1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-G.md",
+   "prereq_espansi": [
+    "G1.9"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.11",
+   "area": "G",
+   "titolo": "Il falso corre più del vero: una ricerca e la sua rilettura",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "G1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-G.md",
+   "prereq_espansi": [
+    "G1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [
+    "inf:S9.3"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "ricerca",
+   "prove": "discussa",
+   "sostiene": [],
+   "fonti": [
+    {
+     "autore": "Vosoughi",
+     "anno": 2018,
+     "titolo": "The spread of true and false news online",
+     "doi": "10.1126/science.aap9559",
+     "lettura": "riassunto",
+     "esito": "circa 126.000 storie su Twitter, 2006–2017: le false vanno più lontano e più in fretta, soprattutto quelle politiche; solo storie passate da chi verifica",
+     "pmid": "29590045"
+    },
+    {
+     "autore": "Juul",
+     "anno": 2021,
+     "titolo": "Comparing information diffusion mechanisms by matching on cascade size",
+     "doi": "10.1073/pnas.2100786118",
+     "lettura": "estratto",
+     "esito": "a parità di dimensione della diffusione le differenze quasi scompaiono: il falso viene condiviso di più, non percorre strade diverse",
+     "pmid": "34750252"
+    }
+   ],
+   "giudizio": "sostenuto"
+  },
+  {
+   "id": "G1.12",
+   "area": "G",
+   "titolo": "Bolle e camere d'eco: quanto sono chiuse davvero",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "G1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-G.md",
+   "prereq_espansi": [
+    "G1.9"
+   ],
+   "profondita": 7,
+   "corrisponde": [
+    "fil:L4.4",
+    "inf:U7.4",
+    "psi:P6.2"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "soc:B2.3"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.13",
+   "area": "G",
+   "titolo": "Quanta disinformazione vede una persona comune?",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "G1.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-G.md",
+   "prereq_espansi": [
+    "G1.12"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.14",
+   "area": "G",
+   "titolo": "Disinformazione su salute, clima, migranti, guerra",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "G1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-G.md",
+   "prereq_espansi": [
+    "G1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [
+    "med:B2.8"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.15",
+   "area": "G",
+   "titolo": "Notizie false prima di Internet: Orson Welles e altri miti",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "G1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-G.md",
+   "prereq_espansi": [
+    "G1.4"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.16",
+   "area": "G",
+   "titolo": "Incitare all'odio con notizie false: Radio Mille Colline",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "G1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-G.md",
+   "prereq_espansi": [
+    "G1.3"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.17",
+   "area": "G",
+   "titolo": "Greenwashing e pubblicità ingannevole",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "G1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-G.md",
+   "prereq_espansi": [
+    "G1.9"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G2.1",
+   "area": "G",
+   "titolo": "Ripetere una frase la fa sembrare più vera",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "G1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-G.md",
+   "prereq_espansi": [
+    "G1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "ricerca",
+   "prove": "replicata",
+   "sostiene": [],
+   "fonti": [
+    {
+     "autore": "Dechêne",
+     "anno": 2009,
+     "titolo": "The Truth About the Truth: A Meta-Analytic Review of the Truth Effect",
+     "doi": "10.1177/1088868309352251",
+     "lettura": "riassunto",
+     "esito": "51 studi: una frase già sentita viene giudicata più vera; sono quasi tutte frasi di cultura generale",
+     "pmid": "20023210"
+    }
+   ],
+   "giudizio": "sostenuto"
+  },
+  {
+   "id": "G2.2",
+   "area": "G",
+   "titolo": "Smentire: quanto funziona",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "F1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-G.md",
+   "prereq_espansi": [
+    "F1.11"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "ricerca",
+   "prove": "discussa",
+   "sostiene": [],
+   "fonti": [
+    {
+     "autore": "Walter",
+     "anno": 2019,
+     "titolo": "Fact-Checking: A Meta-Analysis of What Works and for Whom",
+     "doi": "10.1080/10584609.2019.1668894",
+     "lettura": "estratto",
+     "esito": "30 studi sulla politica: effetto positivo (d = 0,29), attenuato dalle convinzioni di partenza"
+    },
+    {
+     "autore": "Porter",
+     "anno": 2021,
+     "titolo": "The global effectiveness of fact-checking: Evidence from simultaneous experiments in Argentina, Nigeria, South Africa, and the United Kingdom",
+     "doi": "10.1073/pnas.2104235118",
+     "lettura": "riassunto",
+     "esito": "quattro paesi, 22 verifiche: le credenze false calano, spesso ancora dopo due settimane",
+     "pmid": "34507996"
+    },
+    {
+     "autore": "Chan",
+     "anno": 2023,
+     "titolo": "A meta-analysis of correction effects in science-relevant misinformation",
+     "doi": "10.1038/s41562-023-01623-8",
+     "lettura": "estratto",
+     "esito": "sulle falsità che riguardano la scienza l'effetto medio delle smentite non è distinguibile da zero",
+     "pmid": "37322236",
+     "avviso": "rettifica della rivista (10.1038/s41562-025-02294-3), non letta; i numeri cambiano tra le versioni, la conclusione riportata no"
+    }
+   ],
+   "giudizio": "sostenuto"
+  },
+  {
+   "id": "G2.3",
+   "area": "G",
+   "titolo": "Effetto boomerang delle smentite",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "G2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-G.md",
+   "prereq_espansi": [
+    "G2.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "ricerca",
+   "prove": "non confermata",
+   "sostiene": [],
+   "fonti": [
+    {
+     "autore": "Wood",
+     "anno": 2018,
+     "titolo": "The Elusive Backfire Effect: Mass Attitudes’ Steadfast Factual Adherence",
+     "doi": "10.1007/s11109-018-9443-y",
+     "lettura": "estratto",
+     "esito": "cinque esperimenti, oltre 10.100 persone, 52 temi: nessuna smentita ha rafforzato la credenza falsa"
+    },
+    {
+     "autore": "Swire-Thompson",
+     "anno": 2020,
+     "titolo": "Searching for the backfire effect: Measurement and design considerations",
+     "doi": "10.1016/j.jarmac.2020.06.006",
+     "lettura": "riassunto",
+     "esito": "rassegna: l'effetto boomerang non è un fenomeno solido; gli studi recenti spesso non lo trovano",
+     "pmid": "32905023"
+    }
+   ],
+   "giudizio": "sostenuto"
+  },
+  {
+   "id": "G2.4",
+   "area": "G",
+   "titolo": "Un'informazione smentita continua a pesare",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "G2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-G.md",
+   "prereq_espansi": [
+    "G2.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "ricerca",
+   "prove": "replicata",
+   "sostiene": [],
+   "fonti": [
+    {
+     "autore": "Walter",
+     "anno": 2019,
+     "titolo": "A Meta-Analytic Examination of the Continued Influence of Misinformation in the Face of Correction: How Powerful Is It, Why Does It Happen, and How to Stop It?",
+     "doi": "10.1177/0093650219854600",
+     "lettura": "estratto",
+     "esito": "32 studi, 6.527 persone: la correzione non cancella del tutto l'effetto, ma ciò che resta è in media piccolo (r = -0,05)"
+    }
+   ],
+   "giudizio": "sostenuto"
+  },
+  {
+   "id": "G2.5",
+   "area": "G",
+   "titolo": "Come scrivere una smentita: fatto, mito, inganno, fatto",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "G2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-G.md",
+   "prereq_espansi": [
+    "G2.4"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G2.6",
+   "area": "G",
+   "titolo": "Prevenire: vaccinare contro le tecniche ingannevoli",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "G2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-G.md",
+   "prereq_espansi": [
+    "G2.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [
+    "psi:P2.8"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "ricerca",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G2.7",
+   "area": "G",
+   "titolo": "Un promemoria sull'accuratezza prima di condividere",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "F1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-G.md",
+   "prereq_espansi": [
+    "F1.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "ricerca",
+   "prove": "ridimensionata",
+   "sostiene": [],
+   "fonti": [
+    {
+     "autore": "Pennycook",
+     "anno": 2022,
+     "titolo": "Accuracy prompts are a replicable and generalizable approach for reducing the spread of misinformation",
+     "doi": "10.1038/s41467-022-30073-5",
+     "lettura": "riassunto",
+     "esito": "20 esperimenti dello stesso gruppo: l'intenzione di condividere titoli falsi cala del 10% rispetto al controllo",
+     "pmid": "35484277"
+    },
+    {
+     "autore": "Roozenbeek",
+     "anno": 2021,
+     "titolo": "How Accurate Are Accuracy-Nudge Interventions? A Preregistered Direct Replication of Pennycook et al. (2020)",
+     "doi": "10.1177/09567976211024535",
+     "lettura": "estratto",
+     "esito": "replica di un altro gruppo: la prima fase (701 persone) non trova l'effetto",
+     "pmid": "34114521"
+    }
+   ],
+   "giudizio": "sostenuto"
+  },
+  {
+   "id": "G2.8",
+   "area": "G",
+   "titolo": "Educazione ai media: che cosa cambia",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "G2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-G.md",
+   "prereq_espansi": [
+    "G2.6"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "ricerca",
+   "prove": "replicata",
+   "sostiene": [],
+   "fonti": [
+    {
+     "autore": "Jeong",
+     "anno": 2012,
+     "titolo": "Media Literacy Interventions: A Meta-Analytic Review",
+     "doi": "10.1111/j.1460-2466.2012.01643.x",
+     "lettura": "riassunto",
+     "esito": "51 interventi: effetto medio positivo (d = 0,37); molti riguardano pubblicità, salute e violenza, non le notizie",
+     "pmid": "22736807"
+    },
+    {
+     "autore": "Guess",
+     "anno": 2020,
+     "titolo": "A digital media literacy intervention increases discernment between mainstream and false news in the United States and India",
+     "doi": "10.1073/pnas.1920498117",
+     "lettura": "riassunto",
+     "esito": "pochi consigli migliorano la distinzione tra notizie vere e false; nessun effetto in un'area rurale dell'India; cala un po' anche la fiducia nelle notizie vere",
+     "pmid": "32571950",
+     "avviso": "rettifica della rivista (10.1073/pnas.2221752120), non letta"
+    }
+   ],
+   "giudizio": "parziale"
+  },
+  {
+   "id": "G2.9",
+   "area": "G",
+   "titolo": "Rendere sospettosi di tutto: un effetto indesiderato",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "G2.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-G.md",
+   "prereq_espansi": [
+    "G2.8"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "ricerca",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G2.10",
+   "area": "G",
+   "titolo": "Parlare con chi crede a un complotto",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "G2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-G.md",
+   "prereq_espansi": [
+    "G2.5"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G2.11",
+   "area": "G",
+   "titolo": "Etichette, retrocessioni, rimozioni: che cosa fanno le piattaforme",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "G2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-G.md",
+   "prereq_espansi": [
+    "G2.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [
+    "inf:Q13.2"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G2.12",
+   "area": "G",
+   "titolo": "Regole europee: DSA e codice sulla disinformazione",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "G2.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-G.md",
+   "prereq_espansi": [
+    "G2.11"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "dottrina",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.1",
+   "area": "H",
+   "titolo": "Un numero da solo non dice niente: rispetto a che cosa?",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-H.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.2",
+   "area": "H",
+   "titolo": "Percentuali, punti percentuali, valori assoluti",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "H1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-H.md",
+   "prereq_espansi": [
+    "H1.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.3",
+   "area": "H",
+   "titolo": "Rischio assoluto e rischio relativo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "H1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-H.md",
+   "prereq_espansi": [
+    "H1.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.4",
+   "area": "H",
+   "titolo": "Media, mediana e chi resta fuori",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "H1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-H.md",
+   "prereq_espansi": [
+    "H1.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [
+    "inf:A7.1.3"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.5",
+   "area": "H",
+   "titolo": "Frequenze di base dimenticate",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "H1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-H.md",
+   "prereq_espansi": [
+    "H1.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [
+    "log:P4.2"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.6",
+   "area": "H",
+   "titolo": "Test medici: falsi positivi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "H1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-H.md",
+   "prereq_espansi": [
+    "H1.5"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.7",
+   "area": "H",
+   "titolo": "Campioni: chi ha risposto?",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "H1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-H.md",
+   "prereq_espansi": [
+    "H1.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.8",
+   "area": "H",
+   "titolo": "Sondaggi: margine d'errore, domande, tempi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "H1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-H.md",
+   "prereq_espansi": [
+    "H1.7"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.9",
+   "area": "H",
+   "titolo": "Correlazione e causa",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "H1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-H.md",
+   "prereq_espansi": [
+    "H1.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [
+    "psi:B1.5",
+    "log:B2.5",
+    "inf:A7.1.6"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.10",
+   "area": "H",
+   "titolo": "Regressione verso la media",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "H1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-H.md",
+   "prereq_espansi": [
+    "H1.9"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "mat:C2.4"
+   ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.11",
+   "area": "H",
+   "titolo": "Sopravvissuti: gli aerei di Wald",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "H1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-H.md",
+   "prereq_espansi": [
+    "H1.7"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.12",
+   "area": "H",
+   "titolo": "Paradosso di Simpson",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "H1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-H.md",
+   "prereq_espansi": [
+    "H1.9"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.13",
+   "area": "H",
+   "titolo": "Scegliere l'anno di partenza",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "H1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-H.md",
+   "prereq_espansi": [
+    "H1.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.14",
+   "area": "H",
+   "titolo": "Grafici che ingannano: assi, aree, colori",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "H1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-H.md",
+   "prereq_espansi": [
+    "H1.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [
+    "mat:C2.3",
+    "inf:Q9.3"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.15",
+   "area": "H",
+   "titolo": "Mappe che ingannano",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "H1.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-H.md",
+   "prereq_espansi": [
+    "H1.14"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.16",
+   "area": "H",
+   "titolo": "Stime a mente: è plausibile?",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "H1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-H.md",
+   "prereq_espansi": [
+    "H1.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.17",
+   "area": "H",
+   "titolo": "Precisione finta",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "H1.16"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-H.md",
+   "prereq_espansi": [
+    "H1.16"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.18",
+   "area": "H",
+   "titolo": "Classifiche e indici: che cosa c'è dentro",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "H1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-H.md",
+   "prereq_espansi": [
+    "H1.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.19",
+   "area": "H",
+   "titolo": "Quando una misura diventa un obiettivo: Goodhart",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "H1.18"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-H.md",
+   "prereq_espansi": [
+    "H1.18"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.20",
+   "area": "H",
+   "titolo": "Dati che mancano: il corpo maschile come norma",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "H1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-H.md",
+   "prereq_espansi": [
+    "H1.7"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I1.1",
+   "area": "I",
+   "titolo": "Come nasce una conoscenza scientifica: dal dubbio al consenso",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-I.md",
+   "prereq_espansi": [
+    "A1.9"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:P1.1"
+   ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I1.2",
+   "area": "I",
+   "titolo": "Leggere un articolo: riassunto, metodi, risultati, limiti",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "I1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-I.md",
+   "prereq_espansi": [
+    "I1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [
+    "inf:U11.5"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I1.3",
+   "area": "I",
+   "titolo": "Osservare, sperimentare, simulare: tipi di studio",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "I1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-I.md",
+   "prereq_espansi": [
+    "I1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I1.4",
+   "area": "I",
+   "titolo": "Gruppo di controllo, sorteggio, doppio cieco",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "I1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-I.md",
+   "prereq_espansi": [
+    "I1.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [
+    "med:B2.2"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I1.5",
+   "area": "I",
+   "titolo": "Una gerarchia di prove, e i suoi limiti",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "I1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-I.md",
+   "prereq_espansi": [
+    "I1.4"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I1.6",
+   "area": "I",
+   "titolo": "Un solo studio non basta",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "I1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-I.md",
+   "prereq_espansi": [
+    "I1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I1.7",
+   "area": "I",
+   "titolo": "Revisioni sistematiche e metanalisi",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "I1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-I.md",
+   "prereq_espansi": [
+    "I1.6"
+   ],
+   "profondita": 6,
+   "corrisponde": [
+    "med:B2.6"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I1.8",
+   "area": "I",
+   "titolo": "Effetto grande, effetto certo: due cose diverse",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "I1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-I.md",
+   "prereq_espansi": [
+    "I1.4"
+   ],
+   "profondita": 7,
+   "corrisponde": [
+    "psi:C1.6"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I1.9",
+   "area": "I",
+   "titolo": "Studi su topi, cellule, studenti: a chi si applicano",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "I1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-I.md",
+   "prereq_espansi": [
+    "I1.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I1.10",
+   "area": "I",
+   "titolo": "Consenso scientifico: come si riconosce",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "I1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-I.md",
+   "prereq_espansi": [
+    "I1.6"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I1.11",
+   "area": "I",
+   "titolo": "Incertezza scientifica: non è ignoranza",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "I1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-I.md",
+   "prereq_espansi": [
+    "I1.10"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I1.12",
+   "area": "I",
+   "titolo": "Scienza che si corregge: errori fertili",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "I1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-I.md",
+   "prereq_espansi": [
+    "I1.6"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I1.13",
+   "area": "I",
+   "titolo": "Scienza, scienza di frontiera, pseudoscienza",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "I1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-I.md",
+   "prereq_espansi": [
+    "I1.10"
+   ],
+   "profondita": 7,
+   "corrisponde": [
+    "fil:P2.7"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I1.14",
+   "area": "I",
+   "titolo": "Medicine alternative: come si valutano",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "I1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-I.md",
+   "prereq_espansi": [
+    "I1.4"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I1.15",
+   "area": "I",
+   "titolo": "Notizie di scienza: dal laboratorio al titolo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "I1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-I.md",
+   "prereq_espansi": [
+    "I1.6"
+   ],
+   "profondita": 6,
+   "corrisponde": [
+    "psi:B4.11"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I1.16",
+   "area": "I",
+   "titolo": "Chi sa più scienza non è per forza più d'accordo",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "I1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-I.md",
+   "prereq_espansi": [
+    "I1.10"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "ricerca",
+   "prove": "discussa",
+   "sostiene": [],
+   "fonti": [
+    {
+     "autore": "Kahan",
+     "anno": 2012,
+     "titolo": "The polarizing impact of science literacy and numeracy on perceived climate change risks",
+     "doi": "10.1038/nclimate1547",
+     "lettura": "estratto",
+     "esito": "Stati Uniti: chi ha più conoscenze scientifiche non è più preoccupato del clima, è più diviso secondo i propri valori"
+    },
+    {
+     "autore": "Connor",
+     "anno": 2020,
+     "titolo": "Motivated numeracy and active reasoning in a Western European sample",
+     "doi": "10.1017/bpp.2020.32",
+     "lettura": "estratto",
+     "esito": "Europa occidentale, 746 persone: ragionamento di parte sì, ma non più forte in chi è più bravo con i numeri"
+    }
+   ],
+   "giudizio": "parziale"
+  },
+  {
+   "id": "I2.1",
+   "area": "I",
+   "titolo": "Riviste scientifiche: a che cosa servono",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "I1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-I.md",
+   "prereq_espansi": [
+    "I1.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I2.2",
+   "area": "I",
+   "titolo": "Revisione tra pari: che cosa garantisce e che cosa no",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "I2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-I.md",
+   "prereq_espansi": [
+    "I2.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I2.3",
+   "area": "I",
+   "titolo": "Migliorare la revisione tra pari: che cosa funziona",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "I2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-I.md",
+   "prereq_espansi": [
+    "I2.2"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "ricerca",
+   "prove": "discussa",
+   "sostiene": [],
+   "fonti": [
+    {
+     "autore": "Bruce",
+     "anno": 2016,
+     "titolo": "Impact of interventions to improve the quality of peer review of biomedical journals: a systematic review and meta-analysis",
+     "doi": "10.1186/s12916-016-0631-5",
+     "lettura": "riassunto",
+     "esito": "22 prove con sorteggio in medicina: formare i revisori non migliora i pareri; aggiungere un revisore statistico migliora l'articolo; firmare i pareri aiuta poco",
+     "pmid": "27287500"
+    }
+   ],
+   "giudizio": "sostenuto"
+  },
+  {
+   "id": "I2.4",
+   "area": "I",
+   "titolo": "Preprint",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "I2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-I.md",
+   "prereq_espansi": [
+    "I2.2"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I2.5",
+   "area": "I",
+   "titolo": "Accesso aperto: vie verde, oro, diamante",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "I2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-I.md",
+   "prereq_espansi": [
+    "I2.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I2.6",
+   "area": "I",
+   "titolo": "Accesso aperto e numero di citazioni",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "I2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-I.md",
+   "prereq_espansi": [
+    "I2.5"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "ricerca",
+   "prove": "discussa",
+   "sostiene": [],
+   "fonti": [
+    {
+     "autore": "Langham-Putrow",
+     "anno": 2021,
+     "titolo": "Is the open access citation advantage real? A systematic review of the citation of open access and subscription-based articles",
+     "doi": "10.1371/journal.pone.0253129",
+     "lettura": "riassunto",
+     "esito": "134 studi: il 48% trova un vantaggio, il 28% no, il 24% solo in alcuni casi; quasi tutti a rischio di distorsione",
+     "pmid": "34161369"
+    }
+   ],
+   "giudizio": "sostenuto"
+  },
+  {
+   "id": "I2.7",
+   "area": "I",
+   "titolo": "Riviste predatorie",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "I2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-I.md",
+   "prereq_espansi": [
+    "I2.5"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I2.8",
+   "area": "I",
+   "titolo": "Indici: impact factor, h, e loro abusi",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "I2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-I.md",
+   "prereq_espansi": [
+    "I2.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I2.9",
+   "area": "I",
+   "titolo": "Valutare la ricerca in altro modo: DORA e CoARA",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "I2.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-I.md",
+   "prereq_espansi": [
+    "I2.8"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I2.10",
+   "area": "I",
+   "titolo": "Ritrattazioni e correzioni",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "I2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-I.md",
+   "prereq_espansi": [
+    "I2.2"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I2.11",
+   "area": "I",
+   "titolo": "Frodi scientifiche: Wakefield, Stapel",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "I2.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-I.md",
+   "prereq_espansi": [
+    "I2.10"
+   ],
+   "profondita": 9,
+   "corrisponde": [
+    "psi:B4.1",
+    "psi:B4.10"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I2.12",
+   "area": "I",
+   "titolo": "Pratiche discutibili: scegliere i risultati",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "I2.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-I.md",
+   "prereq_espansi": [
+    "I2.10"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "psi:B4.7"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I2.13",
+   "area": "I",
+   "titolo": "Conflitti di interesse e finanziatori",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "I2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-I.md",
+   "prereq_espansi": [
+    "I2.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "med:B2.11"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I2.14",
+   "area": "I",
+   "titolo": "Crisi della replicabilità",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "I2.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-I.md",
+   "prereq_espansi": [
+    "I2.12"
+   ],
+   "profondita": 10,
+   "corrisponde": [
+    "psi:B4.1",
+    "con:U1.6"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:C3.9"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I2.15",
+   "area": "I",
+   "titolo": "Preregistrare, condividere dati e codice",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "I2.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-I.md",
+   "prereq_espansi": [
+    "I2.14"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "psi:B4.5"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I2.16",
+   "area": "I",
+   "titolo": "Dati FAIR",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "I2.15"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-I.md",
+   "prereq_espansi": [
+    "I2.15"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:L10.1"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I2.17",
+   "area": "I",
+   "titolo": "Scienza aperta e cittadini",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "I2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-I.md",
+   "prereq_espansi": [
+    "I2.5"
+   ],
+   "profondita": 8,
+   "corrisponde": [
+    "inf:Q13.3"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I2.18",
+   "area": "I",
+   "titolo": "Scienza in quali lingue, da quali paesi?",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "I2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-I.md",
+   "prereq_espansi": [
+    "I2.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I2.19",
+   "area": "I",
+   "titolo": "Pirateria accademica: Sci-Hub, un dibattito",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "I2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-I.md",
+   "prereq_espansi": [
+    "I2.5"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J1.1",
+   "area": "J",
+   "titolo": "Trappole della mente: perché ci caschiamo tutti",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-J.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [
+    "psi:I3.1"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J1.2",
+   "area": "J",
+   "titolo": "Vedere ciò che ci si aspetta: conferma",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "J1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-J.md",
+   "prereq_espansi": [
+    "J1.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [
+    "psi:I3.7"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J1.3",
+   "area": "J",
+   "titolo": "Ragionare per difendere la propria parte",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "J1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-J.md",
+   "prereq_espansi": [
+    "J1.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [
+    "psi:I3.14",
+    "log:U4.2"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J1.4",
+   "area": "J",
+   "titolo": "Punto cieco: i pregiudizi sono sempre degli altri",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "J1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-J.md",
+   "prereq_espansi": [
+    "J1.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J1.5",
+   "area": "J",
+   "titolo": "Correggere le proprie trappole: che cosa aiuta",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "J1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-J.md",
+   "prereq_espansi": [
+    "J1.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [
+    "psi:I3.12"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J1.6",
+   "area": "J",
+   "titolo": "Fallacie: errori con un nome",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-J.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [
+    "log:B3.1"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J1.7",
+   "area": "J",
+   "titolo": "Attacco alla persona, uomo di paglia, falso dilemma, china scivolosa",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "J1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-J.md",
+   "prereq_espansi": [
+    "J1.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J1.8",
+   "area": "J",
+   "titolo": "Limiti del gioco delle fallacie",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "J1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-J.md",
+   "prereq_espansi": [
+    "J1.7"
+   ],
+   "profondita": 5,
+   "corrisponde": [
+    "log:B4.15"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J1.9",
+   "area": "J",
+   "titolo": "Parole che decidono prima: eufemismi, etichette, cornici",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-J.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:M3.3"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J1.10",
+   "area": "J",
+   "titolo": "Domande tendenziose",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "J1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-J.md",
+   "prereq_espansi": [
+    "J1.9"
+   ],
+   "profondita": 3,
+   "corrisponde": [
+    "log:M6.7",
+    "lin:L2.10"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J1.11",
+   "area": "J",
+   "titolo": "Discutere per capire, discutere per vincere",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-J.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [
+    "log:B5.1"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J1.12",
+   "area": "J",
+   "titolo": "Ascoltare la posizione migliore dell'altro",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "J1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-J.md",
+   "prereq_espansi": [
+    "J1.11"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J1.13",
+   "area": "J",
+   "titolo": "Pensare in gruppo: quando aiuta, quando peggiora",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "J1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-J.md",
+   "prereq_espansi": [
+    "J1.11"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J1.14",
+   "area": "J",
+   "titolo": "Avvocato del diavolo e squadra rossa",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "J1.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-J.md",
+   "prereq_espansi": [
+    "J1.13"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J1.15",
+   "area": "J",
+   "titolo": "Disaccordo tra persone ragionevoli",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "J1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-J.md",
+   "prereq_espansi": [
+    "J1.11"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:L4.1"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J1.16",
+   "area": "J",
+   "titolo": "Falso equilibrio: due opinioni non valgono sempre uguale",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "J1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-J.md",
+   "prereq_espansi": [
+    "J1.11"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J1.17",
+   "area": "J",
+   "titolo": "Decidere con prove incomplete",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-J.md",
+   "prereq_espansi": [
+    "A1.9"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J1.18",
+   "area": "J",
+   "titolo": "Tenere un diario delle previsioni",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "J1.17"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-J.md",
+   "prereq_espansi": [
+    "J1.17"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J1.19",
+   "area": "J",
+   "titolo": "Emozioni e giudizio: segnali da ascoltare e da verificare",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "J1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-J.md",
+   "prereq_espansi": [
+    "J1.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:U3.3"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K1.1",
+   "area": "K",
+   "titolo": "Riconoscere un esperto: di che cosa, secondo chi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.18"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-K.md",
+   "prereq_espansi": [
+    "A1.18"
+   ],
+   "profondita": 4,
+   "corrisponde": [
+    "psi:P2.10"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K1.2",
+   "area": "K",
+   "titolo": "Esperti fuori dal loro campo: sindrome del Nobel",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "K1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-K.md",
+   "prereq_espansi": [
+    "K1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K1.3",
+   "area": "K",
+   "titolo": "Quando gli esperti sono in disaccordo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "K1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-K.md",
+   "prereq_espansi": [
+    "K1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:L4.1"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K1.4",
+   "area": "K",
+   "titolo": "«Ho fatto le mie ricerche»: possibilità e limiti",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "K1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-K.md",
+   "prereq_espansi": [
+    "K1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K1.5",
+   "area": "K",
+   "titolo": "Sapere d'esperienza: pazienti, artigiani, comunità",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "K1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-K.md",
+   "prereq_espansi": [
+    "K1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:L4.3"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K1.6",
+   "area": "K",
+   "titolo": "Istituzioni della conoscenza: università, riviste, tribunali, stampa",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "K1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-K.md",
+   "prereq_espansi": [
+    "K1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K1.7",
+   "area": "K",
+   "titolo": "Fiducia perduta e fiducia meritata",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "K1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-K.md",
+   "prereq_espansi": [
+    "K1.6"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K1.8",
+   "area": "K",
+   "titolo": "Guru, influencer, venditori di certezze",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "K1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-K.md",
+   "prereq_espansi": [
+    "K1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "rel:A2.9"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K1.9",
+   "area": "K",
+   "titolo": "Leggere un'autorità spirituale o terapeutica con occhio critico",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "K1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-K.md",
+   "prereq_espansi": [
+    "K1.8"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:A4.2"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K2.1",
+   "area": "K",
+   "titolo": "Un testo scorrevole non è un testo vero",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-K.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [
+    "inf:O6.5"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K2.2",
+   "area": "K",
+   "titolo": "Perché un modello linguistico inventa",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "K2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-K.md",
+   "prereq_espansi": [
+    "K2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [
+    "inf:O6.5"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K2.3",
+   "area": "K",
+   "titolo": "Riferimenti bibliografici inventati dalle macchine",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "K2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-K.md",
+   "prereq_espansi": [
+    "K2.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "ricerca",
+   "prove": "ridimensionata",
+   "sostiene": [],
+   "fonti": [
+    {
+     "autore": "Walters",
+     "anno": 2023,
+     "titolo": "Fabrication and errors in the bibliographic citations generated by ChatGPT",
+     "doi": "10.1038/s41598-023-41032-5",
+     "lettura": "riassunto",
+     "esito": "636 riferimenti: inventati il 55% con GPT-3.5 e il 18% con GPT-4; riguarda modelli del 2023 senza ricerca in rete",
+     "pmid": "37679503"
+    }
+   ],
+   "giudizio": "parziale"
+  },
+  {
+   "id": "K2.4",
+   "area": "K",
+   "titolo": "Controllare una risposta dell'IA: risalire alle fonti",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "K2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-K.md",
+   "prereq_espansi": [
+    "K2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K2.5",
+   "area": "K",
+   "titolo": "Riassunti automatici: che cosa va perso",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "K2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-K.md",
+   "prereq_espansi": [
+    "K2.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [
+    "inf:P8.5"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K2.6",
+   "area": "K",
+   "titolo": "Programmi che riconoscono i testi scritti dall'IA",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "K2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-K.md",
+   "prereq_espansi": [
+    "K2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "ricerca",
+   "prove": "non confermata",
+   "sostiene": [],
+   "fonti": [
+    {
+     "autore": "Weber-Wulff",
+     "anno": 2023,
+     "titolo": "Testing of detection tools for AI-generated text",
+     "doi": "10.1007/s40979-023-00146-z",
+     "lettura": "estratto",
+     "esito": "14 programmi: né accurati né affidabili, e ancora meno se il testo è rimaneggiato; programmi e modelli del 2023"
+    }
+   ],
+   "giudizio": "parziale"
+  },
+  {
+   "id": "K2.7",
+   "area": "K",
+   "titolo": "Pregiudizi nei dati, pregiudizi nelle risposte",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "K2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-K.md",
+   "prereq_espansi": [
+    "K2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [
+    "inf:O4.3.6"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K2.8",
+   "area": "K",
+   "titolo": "Macchine che danno ragione a chi chiede",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "K2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-K.md",
+   "prereq_espansi": [
+    "K2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K2.9",
+   "area": "K",
+   "titolo": "Delegare il pensiero: quando conviene, che cosa si perde",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "K2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-K.md",
+   "prereq_espansi": [
+    "K2.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:M1.7"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K2.10",
+   "area": "K",
+   "titolo": "Algoritmi che scelgono che cosa vediamo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "K2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-K.md",
+   "prereq_espansi": [
+    "K2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [
+    "inf:U7.4"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K2.11",
+   "area": "K",
+   "titolo": "Chiedere conto a un algoritmo: spiegazioni e ricorsi",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "K2.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-K.md",
+   "prereq_espansi": [
+    "K2.10"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K2.12",
+   "area": "K",
+   "titolo": "Fonti avvelenate: testi sintetici che imparano da testi sintetici",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "K2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-K.md",
+   "prereq_espansi": [
+    "K2.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "L1.1",
+   "area": "L",
+   "titolo": "Senofane, Protagora, i medici ippocratici: dubitare in Grecia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-L.md",
+   "prereq_espansi": [
+    "A1.5"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:N5.4"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "L1.2",
+   "area": "L",
+   "titolo": "Socrate: esaminare se stessi e gli altri",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "L1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-L.md",
+   "prereq_espansi": [
+    "L1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [
+    "fil:B2.1"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "L1.3",
+   "area": "L",
+   "titolo": "Pirrone, Sesto, Accademia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "L1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-L.md",
+   "prereq_espansi": [
+    "L1.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [
+    "fil:B4.6"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "L1.4",
+   "area": "L",
+   "titolo": "Buddha ai Kālāma: non credere solo per tradizione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.18"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-L.md",
+   "prereq_espansi": [
+    "A1.18"
+   ],
+   "profondita": 4,
+   "corrisponde": [
+    "con:F1.13",
+    "san:L2.7"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "L1.5",
+   "area": "L",
+   "titolo": "Cārvāka: materialisti e critici in India",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "L1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-L.md",
+   "prereq_espansi": [
+    "L1.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [
+    "fil:G1.8"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "L1.6",
+   "area": "L",
+   "titolo": "Mozi, Wang Chong: provare le affermazioni in Cina",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-L.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:H1.4",
+    "sin:L1.6"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "L1.7",
+   "area": "L",
+   "titolo": "Critica dei ḥadīth: catene di trasmettitori",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-L.md",
+   "prereq_espansi": [
+    "C1.5"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "L1.8",
+   "area": "L",
+   "titolo": "Ibn al-Haytham, al-Bīrūnī: controllare di persona",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "L1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-L.md",
+   "prereq_espansi": [
+    "L1.7"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "L1.9",
+   "area": "L",
+   "titolo": "Abelardo e il sic et non",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "L1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-L.md",
+   "prereq_espansi": [
+    "L1.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "L1.10",
+   "area": "L",
+   "titolo": "Umanisti: tornare alle fonti",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-L.md",
+   "prereq_espansi": [
+    "C2.2"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "L1.11",
+   "area": "L",
+   "titolo": "Montaigne: che cosa so?",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "L1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-L.md",
+   "prereq_espansi": [
+    "L1.10"
+   ],
+   "profondita": 9,
+   "corrisponde": [
+    "fil:C3.6"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "L1.12",
+   "area": "L",
+   "titolo": "Bacone e gli idoli",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "L1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-L.md",
+   "prereq_espansi": [
+    "L1.10"
+   ],
+   "profondita": 9,
+   "corrisponde": [
+    "fil:D1.1"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "L1.13",
+   "area": "L",
+   "titolo": "Galileo: esperienza e autorità",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "L1.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-L.md",
+   "prereq_espansi": [
+    "L1.12"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "sto:C2.6"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "L1.14",
+   "area": "L",
+   "titolo": "Descartes: il dubbio come metodo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "L1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-L.md",
+   "prereq_espansi": [
+    "L1.11"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "L1.15",
+   "area": "L",
+   "titolo": "Spinoza e la critica della Bibbia",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "L1.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-L.md",
+   "prereq_espansi": [
+    "L1.14"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "L1.16",
+   "area": "L",
+   "titolo": "Bayle e Voltaire",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "L1.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-L.md",
+   "prereq_espansi": [
+    "L1.14"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "L1.17",
+   "area": "L",
+   "titolo": "Hume sui miracoli",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "L1.16"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-L.md",
+   "prereq_espansi": [
+    "L1.16"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "rel:A2.10"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "L1.18",
+   "area": "L",
+   "titolo": "Kant: il coraggio di sapere",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "L1.16"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-L.md",
+   "prereq_espansi": [
+    "L1.16"
+   ],
+   "profondita": 12,
+   "corrisponde": [
+    "fil:D2.7"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "L1.19",
+   "area": "L",
+   "titolo": "Marx, Nietzsche, Freud: maestri del sospetto",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "L1.18"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-L.md",
+   "prereq_espansi": [
+    "L1.18"
+   ],
+   "profondita": 13,
+   "corrisponde": [
+    "fil:F1.16"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "L1.20",
+   "area": "L",
+   "titolo": "Popper: cercare la smentita",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "L1.18"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-L.md",
+   "prereq_espansi": [
+    "L1.18"
+   ],
+   "profondita": 13,
+   "corrisponde": [
+    "fil:F2.5"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "L1.21",
+   "area": "L",
+   "titolo": "Orwell e Arendt: verità e potere",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "L1.19"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-L.md",
+   "prereq_espansi": [
+    "L1.19"
+   ],
+   "profondita": 14,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:F1.12"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "L1.22",
+   "area": "L",
+   "titolo": "Scettici moderni: Houdini, Randi, Hack, CICAP",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "L1.20"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-L.md",
+   "prereq_espansi": [
+    "L1.20"
+   ],
+   "profondita": 14,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "L1.23",
+   "area": "L",
+   "titolo": "Critiche alla critica: Latour",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "L1.19"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-L.md",
+   "prereq_espansi": [
+    "L1.19"
+   ],
+   "profondita": 14,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "L1.24",
+   "area": "L",
+   "titolo": "Donne che hanno messo in dubbio: Ipazia, de Gouges, Franklin, Carson",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "L1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-L.md",
+   "prereq_espansi": [
+    "L1.10"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M1.1",
+   "area": "M",
+   "titolo": "Che cosa fa di un fatto una notizia",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-M.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [
+    "soc:B2.11"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M1.2",
+   "area": "M",
+   "titolo": "Dentro un giornale: cronaca, commento, inchiesta, pubblicità",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "M1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-M.md",
+   "prereq_espansi": [
+    "M1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M1.3",
+   "area": "M",
+   "titolo": "Oggettività: ideale, metodo, critica",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "M1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-M.md",
+   "prereq_espansi": [
+    "M1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M1.4",
+   "area": "M",
+   "titolo": "Agenzie di stampa",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "M1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-M.md",
+   "prereq_espansi": [
+    "M1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M1.5",
+   "area": "M",
+   "titolo": "Inchieste: Pentagon Papers, Panama Papers",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "M1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-M.md",
+   "prereq_espansi": [
+    "M1.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M1.6",
+   "area": "M",
+   "titolo": "Segreto professionale, rettifica, deontologia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "M1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-M.md",
+   "prereq_espansi": [
+    "M1.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M1.7",
+   "area": "M",
+   "titolo": "Di chi sono i media",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "M1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-M.md",
+   "prereq_espansi": [
+    "M1.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M1.8",
+   "area": "M",
+   "titolo": "Giornalismo locale che scompare",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "M1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-M.md",
+   "prereq_espansi": [
+    "M1.7"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M1.9",
+   "area": "M",
+   "titolo": "Giornalismo dei dati",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "M1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-M.md",
+   "prereq_espansi": [
+    "M1.5"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M1.10",
+   "area": "M",
+   "titolo": "Notizie da creatori e podcast",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "M1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-M.md",
+   "prereq_espansi": [
+    "M1.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M1.11",
+   "area": "M",
+   "titolo": "Rassegna: la stessa notizia su testate diverse",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "M1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-M.md",
+   "prereq_espansi": [
+    "M1.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M1.12",
+   "area": "M",
+   "titolo": "Fotografare la guerra: scelte e didascalie",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "M1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-M.md",
+   "prereq_espansi": [
+    "M1.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M1.13",
+   "area": "M",
+   "titolo": "Evitare le notizie: stanchezza da informazione",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "M1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-M.md",
+   "prereq_espansi": [
+    "M1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M2.1",
+   "area": "M",
+   "titolo": "Libertà di parola: ragioni e limiti",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-M.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M2.2",
+   "area": "M",
+   "titolo": "Censura: preventiva, indiretta, privata",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "M2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-M.md",
+   "prereq_espansi": [
+    "M2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M2.3",
+   "area": "M",
+   "titolo": "Contestare i libri: chi decide che cosa si legge",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "M2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-M.md",
+   "prereq_espansi": [
+    "M2.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M2.4",
+   "area": "M",
+   "titolo": "Autocensura",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "M2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-M.md",
+   "prereq_espansi": [
+    "M2.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M2.5",
+   "area": "M",
+   "titolo": "Diritto di sapere",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "M2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-M.md",
+   "prereq_espansi": [
+    "M2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "abi:H1.4"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M2.6",
+   "area": "M",
+   "titolo": "Informatori: Ellsberg, Snowden, le tutele europee",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "M2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-M.md",
+   "prereq_espansi": [
+    "M2.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M2.7",
+   "area": "M",
+   "titolo": "Querele temerarie",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "M2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-M.md",
+   "prereq_espansi": [
+    "M2.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M2.8",
+   "area": "M",
+   "titolo": "Giornalisti uccisi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "M2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-M.md",
+   "prereq_espansi": [
+    "M2.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M2.9",
+   "area": "M",
+   "titolo": "Parole d'odio: dove finisce la critica",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "M2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-M.md",
+   "prereq_espansi": [
+    "M2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M2.10",
+   "area": "M",
+   "titolo": "Democrazia e informazione affidabile",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "M2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-M.md",
+   "prereq_espansi": [
+    "M2.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:T1.6"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M2.11",
+   "area": "M",
+   "titolo": "Spazio pubblico nell'epoca delle piattaforme",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "M2.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-M.md",
+   "prereq_espansi": [
+    "M2.10"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M2.12",
+   "area": "M",
+   "titolo": "Revisionismo, memoria, uso pubblico della storia",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "M2.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-M.md",
+   "prereq_espansi": [
+    "M2.10"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M2.13",
+   "area": "M",
+   "titolo": "Statue, nomi di strade, anniversari: discutere il passato",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "M2.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-M.md",
+   "prereq_espansi": [
+    "M2.12"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M2.14",
+   "area": "M",
+   "titolo": "Vivere bene informati: poche fonti, buone, varie",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "M1.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-critica-M.md",
+   "prereq_espansi": [
+    "M1.13"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  }
+ ]
+}

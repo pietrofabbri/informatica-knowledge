@@ -61,7 +61,7 @@
 - **B4.19** Vita quotidiana nel Medioevo · [1] · ⟵ B4.7 · ▸ storia
 
 ## B5 Antico Oriente, Africa, Americhe
-- **B5.1** Sumeri: Ur, Uruk, Lagash · [1–2] · ⟵ B1.5 · ▸ storia
+- **B5.1** Sumeri: Ur, Uruk, Lagash · [1–2] · ⟵ B1.5 · ⟶ abi:C4.1 · ▸ storia
 - **B5.2** Accad e Sargon · [1–2] · ⟵ B5.1 · ▸ storia
 - **B5.3** Hammurabi e Babilonia · [1–2] · ⟵ B1.9 · ▸ storia
 - **B5.4** Egitto: Antico, Medio, Nuovo Regno · [1–2] · ⟵ B1.10 · ▸ storia

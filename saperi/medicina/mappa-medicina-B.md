@@ -29,8 +29,8 @@
 - **B2.2** Gruppo di controllo, sorteggio, cieco · [2] · ⟵ B2.1 · ⟶ ped:R2.4 · ▸ metodo
 - **B2.3** Come si prova che una cura funziona: le fasi degli studi · [2] · ⟵ B1.2, psi:B2.2, B2.2 · ⟶ con:U1.1, con:U4.8, psi:V1.5, psi:V1.6 · ▸ metodo
 - **B2.4** Studi che osservano: coorti e casi-controllo · [2–3] · ⟵ B2.2, inf:A7.1.6 · ▸ metodo
-- **B2.5** Rischio relativo e assoluto; numero da trattare · [2–3] · ⟵ B2.3, C2.5 · ⟶ con:U4.1, psi:B4.11, psi:I3.15 · ▸ metodo
-- **B2.6** Mettere insieme gli studi: revisioni e metanalisi · [3] · ⟵ B2.3, inf:A7.4.1 · ⟶ con:U4.6, psi:B4.6 · ▸ metodo
+- **B2.5** Rischio relativo e assoluto; numero da trattare · [2–3] · ⟵ B2.3, C2.5 · ⟶ con:U4.1, cri:H1.3, psi:B4.11, psi:I3.15 · ▸ metodo
+- **B2.6** Mettere insieme gli studi: revisioni e metanalisi · [3] · ⟵ B2.3, inf:A7.4.1 · ⟶ con:U4.6, cri:D1.16, psi:B4.6 · ▸ metodo
 - **B2.7** Linee guida e medicina basata su prove · [2] · ⟵ B2.3, B1.8 · ⟶ con:U10.1, psi:R1.14, psi:V1.6 · ▸ metodo
 - **B2.8** Leggere una notizia sulla salute · [2] · ⟵ B2.5 · ⟶ con:V8.6 · ▸ metodo
 - **B2.10** Esiti che contano e indicatori surrogati · [2–3] · ⟵ B2.3 · ▸ metodo

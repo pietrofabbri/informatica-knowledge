@@ -1,6 +1,6 @@
 # Mappa: Teatro e danza. Documento madre
 
-**Versione:** 0.1.0 (prima stesura) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.1.1 (prima stesura) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Codice:** `tea` · **Repository:** <https://github.com/pietrofabbri/informatica-knowledge>, cartella `teatro/`. **Progetto generale:** `../PROGETTO.md`.
 
 ## Che cos'è
@@ -9,7 +9,7 @@ Il teatro come arte dell'attore, del testo e della scena, la sua storia, i teatr
 
 Come le altre mappe è un **grafo orientato aciclico delle propedeuticità**: ogni nodo è un argomento, ogni arco dice "per capire questo serve prima quello".
 
-**Stato:** 257 nodi, 255 archi di prerequisito, 20 rami, 10 aree in 7 gruppi. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**.
+**Stato:** 257 nodi, 255 archi di prerequisito, 20 rami, 10 aree in 6 gruppi. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**.
 
 ## Che cosa la mappa non è
 
@@ -44,8 +44,8 @@ Come le altre mappe è un **grafo orientato aciclico delle propedeuticità**: og
 - **[F](mappa-teatro-F.md) Storia del teatro: dal Settecento a oggi** (48 nodi): F1 Sette e Ottocento; F2 Novecento; F3 Oggi.
 - **[G](mappa-teatro-G.md) Teatri del mondo** (19 nodi): G1 Asia; G2 Africa, Americhe, altri mondi.
 - **[H](mappa-teatro-H.md) Danza** (50 nodi): H1 Balletto e danza moderna; H2 Danze popolari e sociali; H3 Danza, corpo, sapere.
-- **[J](mappa-teatro-J.md) Teatro, società, pensiero** (12 nodi): J1 Studiare il teatro.
 - **[I](mappa-teatro-I.md) Altri spettacoli** (16 nodi): I1 Circo, figura, varietà.
+- **[J](mappa-teatro-J.md) Teatro, società, pensiero** (12 nodi): J1 Studiare il teatro.
 
 ## Legami con le altre mappe
 
@@ -65,4 +65,5 @@ Confronto con la sezione arti dello spettacolo delle voci fondamentali di Wikipe
 
 ## Registro modifiche
 
+- **v0.1.1 (24/12/2026)**: i gruppi diventano sei, il massimo previsto: «Altri spettacoli» si unisce a «Teatro e società». Nodi e codici invariati.
 - **v0.1.0 (24/12/2026)**: nasce la mappa, su richiesta dell'autore. Le aree A e B vengono dalla vecchia area C della musica; il resto è nuovo (212 nodi).

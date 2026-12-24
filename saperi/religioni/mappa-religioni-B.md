@@ -17,7 +17,7 @@
 - **B1.9** Cattolici, ortodossi, protestanti · [1] · ⟵ B1.6, sto:C2.2 · ⟶ con:P4.1 · ▸ tradizione
 - **B1.10** Ordini religiosi: benedettini, francescani, gesuiti · [1–2] · ⟵ B1.6 · ⟶ con:P1.4 · ▸ tradizione
 - **B1.11** Il Concilio Vaticano II · [2] · ⟵ B1.9 · ⟶ cla:K2.7 · ▸ tradizione
-- **B1.12** Islam: cinque pilastri, Corano, sunniti e sciiti · [1] · ⟵ A1.1 · ⟶ con:Q1.1, con:Q1.2, con:Q6.1, fil:I1.2 · ▸ tradizione
+- **B1.12** Islam: cinque pilastri, Corano, sunniti e sciiti · [1] · ⟵ A1.1 · ⟶ con:Q1.1, con:Q1.2, con:Q6.1, cri:L1.7, fil:I1.2 · ▸ tradizione
 - **B1.13** Vita di Muhammad e prima comunità · [1] · ⟵ B1.12 · ⟶ con:Q1.2 · ▸ tradizione
 - **B1.14** Che cosa vuol dire sharia · [2] · ⟵ B1.12 · ⟶ fil:I1.2 · ▸ tradizione
 - **B1.15** Islam nel mondo: dall'Indonesia al Senegal · [1–2] · ⟵ B1.12, geo:B1.5 · ⟶ con:Q5.3 · ▸ tradizione

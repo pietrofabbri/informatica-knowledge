@@ -8,7 +8,7 @@
 ## C1 Dentro la materia
 - **C1.1** Atomi: dall'idea antica alla prova · [1–2] · ⟵ A3.3 · ⟶ cla:P2.2, fil:B1.8 · ▸ teoria
 - **C1.2** Elettrone, nucleo, isotopi: la struttura dell'atomo · [1–2] · ⟵ C1.1, inf:C1.2 · ▸ teoria
-- **C1.3** Radioattività e decadimento · [2] · ⟵ C1.1, inf:A6.4.1, mat:C3.3 · ⟶ inf:C17.3 · ▸ teoria
+- **C1.3** Radioattività e decadimento · [2] · ⟵ C1.1, inf:A6.4.1, mat:C3.3 · ⟶ cri:C2.9, inf:C17.3 · ▸ teoria
 - **C1.4** Fissione e fusione · [2] · ⟵ C1.3 · ⟶ inf:C17.3 · ▸ teoria
 - **C1.5** Radiazioni e corpo: dosi e protezione · [2] · ⟵ C1.3 · ⟶ inf:C17.3 · ▸ teoria
 - **C1.6** Raggi X e Marie Curie · [2] · ⟵ C1.3 · ▸ teoria

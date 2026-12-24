@@ -4,7 +4,7 @@
     "codice": "inf",
     "nome": "Informatica",
     "stato": "attiva",
-    "versione": "0.9.0",
+    "versione": "0.9.1",
     "cartella": ".",
     "gruppi": [
       {
@@ -671,7 +671,7 @@
     "codice": "tea",
     "nome": "Teatro e danza",
     "stato": "attiva",
-    "versione": "0.1.0",
+    "versione": "0.1.1",
     "cartella": "teatro",
     "gruppi": [
       {
@@ -708,15 +708,109 @@
         }
       },
       {
-        "nome": "Teatro e società",
+        "nome": "Altri spettacoli e società",
         "aree": {
+          "I": "Altri spettacoli",
           "J": "Teatro, società, pensiero"
+        }
+      }
+    ]
+  },
+  "archivi": {
+    "codice": "abi",
+    "nome": "Archivi e biblioteche",
+    "stato": "attiva",
+    "versione": "0.1.0",
+    "cartella": "archivi",
+    "gruppi": [
+      {
+        "nome": "Le basi",
+        "aree": {
+          "A": "Documento, informazione, memoria"
         }
       },
       {
-        "nome": "Altri spettacoli",
+        "nome": "Archivi",
         "aree": {
-          "I": "Altri spettacoli"
+          "B": "Archivistica: i principi",
+          "C": "Lavorare in archivio"
+        }
+      },
+      {
+        "nome": "Biblioteche",
+        "aree": {
+          "D": "La biblioteca",
+          "E": "Catalogare e classificare"
+        }
+      },
+      {
+        "nome": "Libro e bibliografia",
+        "aree": {
+          "F": "Bibliografia e libro"
+        }
+      },
+      {
+        "nome": "Conservare e digitale",
+        "aree": {
+          "G": "Conservare"
+        }
+      },
+      {
+        "nome": "Accesso e società",
+        "aree": {
+          "H": "Accesso, regole, professioni"
+        }
+      }
+    ]
+  },
+  "critica": {
+    "codice": "cri",
+    "nome": "Fonti e spirito critico",
+    "stato": "attiva",
+    "versione": "0.1.0",
+    "cartella": "critica",
+    "gruppi": [
+      {
+        "nome": "Pensare in modo critico",
+        "aree": {
+          "A": "Pensare in modo critico"
+        }
+      },
+      {
+        "nome": "Fonti",
+        "aree": {
+          "B": "Che cos'è una fonte",
+          "C": "Critica delle fonti"
+        }
+      },
+      {
+        "nome": "Cercare e usare",
+        "aree": {
+          "D": "Cercare",
+          "E": "Citare e usare"
+        }
+      },
+      {
+        "nome": "Verificare",
+        "aree": {
+          "F": "Verificare",
+          "G": "Disinformazione"
+        }
+      },
+      {
+        "nome": "Numeri e scienza",
+        "aree": {
+          "H": "Numeri e grafici",
+          "I": "Leggere la ricerca"
+        }
+      },
+      {
+        "nome": "Ragionare, storia, società",
+        "aree": {
+          "J": "Ragionare bene, discutere bene",
+          "K": "Fidarsi: esperti, istituzioni, macchine",
+          "L": "Storia dello spirito critico",
+          "M": "Informazione e società"
         }
       }
     ]

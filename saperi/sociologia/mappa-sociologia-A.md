@@ -30,7 +30,7 @@
 - **A2.9** Scuola di Chicago: studiare la città · [2] · ⟵ A2.7 · ▸ teoria
 - **A2.10** Elias: il processo di civilizzazione · [2–3] · ⟵ A2.7 · ▸ teoria
 - **A2.11** Teoria della scelta razionale e critiche · [3] · ⟵ A2.5, eco:A2.1 · ▸ teoria
-- **A2.12** Latour: attori e reti · [3] · ⟵ A2.6 · ▸ teoria
+- **A2.12** Latour: attori e reti · [3] · ⟵ A2.6 · ⟶ cri:L1.23 · ▸ teoria
 - **A2.13** Sociologhe dimenticate: Martineau, Addams, Du Bois e gli esclusi · [2] · ⟵ A2.1 · ▸ teoria
 
 ## A3 Differenze e potere
@@ -63,7 +63,7 @@
 - **A4.10** Morte nelle società contemporanee · [2] · ⟵ B1.14 · ⇄ fil:V2.2 · ▸ teoria
 - **A4.11** Amicizia: come cambia nella società · [1–2] · ⟵ A1.1 · ≈ psi:O3.1 · ▸ teoria
 - **A4.12** Solitudine come problema pubblico · [2] · ⟵ A1.9 · ≈ psi:O3.10 · ▸ teoria
-- **A4.13** Fiducia · [2] · ⟵ A1.9 · ⇄ psi:I3.6 · ▸ teoria
+- **A4.13** Fiducia · [2] · ⟵ A1.9 · ⟶ cri:K1.7 · ⇄ psi:I3.6 · ▸ teoria
 - **A4.14** Sociologia economica · [2–3] · ⟵ A2.5 · ▸ teoria
 - **A4.15** Organizzazioni · [2] · ⟵ A2.6 · ⇄ psi:S1.11 · ▸ teoria
 - **A4.16** Volontariato e associazionismo · [2] · ⟵ A1.9 · ⇄ dir:B2.8 · ▸ teoria

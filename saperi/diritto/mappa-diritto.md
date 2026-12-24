@@ -31,7 +31,7 @@ Sono materie che cambiano: da ricontrollare almeno una volta l'anno.
 
 - **Riceve da:** Storia 7, Antropologia 4, Economia 3, Geografia, Terra, clima 2, Matematica 1, Religioni 1, Filosofia 1, Sociologia 1, Arte e immagine 1.
 - **È prerequisito di argomenti in:** Medicina 3, Sociologia 2, Storia 1, Religioni 1.
-- **Aiuta a capire argomenti in:** Pedagogia 19, Psicologia 19, Filosofia 17, Studi contemplativi 15, Greco e latino 10, Linguistica 9, Informatica 9, Musica 3, Logica 1.
+- **Aiuta a capire argomenti in:** Pedagogia 19, Psicologia 19, Filosofia 17, Studi contemplativi 15, Greco e latino 10, Fonti e spirito critico 9, Linguistica 9, Informatica 9, Archivi e biblioteche 6, Musica 3, Logica 1.
 
 ## Registro modifiche
 

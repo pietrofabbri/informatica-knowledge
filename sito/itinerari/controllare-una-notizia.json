@@ -1,0 +1,470 @@
+{
+  "formato": "itinerario-mappe-della-conoscenza",
+  "versione_formato": "1.0",
+  "nome": "Controllare una notizia",
+  "descrizione": "Da che cosa vuol dire pensare in modo critico a come si risale all'origine di una notizia o di un'immagine, fino a che cosa mostrano gli studi sulle smentite.",
+  "creato": "2026-12-24T18:00:00Z",
+  "modificato": "2026-12-24T18:00:00Z",
+  "origine": {
+    "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/",
+    "argomenti": 13176,
+    "licenza": "CC BY-SA 4.0"
+  },
+  "conosciuti": [],
+  "passi": [
+    {
+      "numero": 1,
+      "id": "cri:A1.1",
+      "titolo": "Spirito critico: chiedersi «come lo sai?»",
+      "disciplina": "Fonti e spirito critico",
+      "area": "Pensare in modo critico",
+      "difficolta": [
+        1,
+        1
+      ],
+      "ruolo": "partenza",
+      "gradino": 1,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#cri:A1.1"
+    },
+    {
+      "numero": 2,
+      "id": "cri:A1.3",
+      "titolo": "Fatto, interpretazione, opinione, valore",
+      "disciplina": "Fonti e spirito critico",
+      "area": "Pensare in modo critico",
+      "difficolta": [
+        1,
+        1
+      ],
+      "ruolo": "prerequisito",
+      "per": "cri:C1.1",
+      "gradino": 2,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#cri:A1.3"
+    },
+    {
+      "numero": 3,
+      "id": "cri:A1.4",
+      "titolo": "Affermazione, ragioni, prove",
+      "disciplina": "Fonti e spirito critico",
+      "area": "Pensare in modo critico",
+      "difficolta": [
+        1,
+        1
+      ],
+      "ruolo": "prerequisito",
+      "per": "cri:C1.1",
+      "gradino": 3,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#cri:A1.4"
+    },
+    {
+      "numero": 4,
+      "id": "cri:B1.1",
+      "titolo": "Fonte: da dove viene un'informazione",
+      "disciplina": "Fonti e spirito critico",
+      "area": "Che cos'è una fonte",
+      "difficolta": [
+        1,
+        1
+      ],
+      "ruolo": "prerequisito",
+      "per": "cri:C1.1",
+      "gradino": 4,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#cri:B1.1"
+    },
+    {
+      "numero": 5,
+      "id": "cri:B1.2",
+      "titolo": "Fonti primarie, secondarie, terziarie",
+      "disciplina": "Fonti e spirito critico",
+      "area": "Che cos'è una fonte",
+      "difficolta": [
+        1,
+        2
+      ],
+      "ruolo": "prerequisito",
+      "per": "cri:C1.1",
+      "gradino": 5,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#cri:B1.2"
+    },
+    {
+      "numero": 6,
+      "id": "cri:C1.1",
+      "titolo": "Critica esterna: è autentica? di chi, di quando, di dove",
+      "disciplina": "Fonti e spirito critico",
+      "area": "Critica delle fonti",
+      "difficolta": [
+        1,
+        2
+      ],
+      "ruolo": "meta",
+      "gradino": 6,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#cri:C1.1"
+    },
+    {
+      "numero": 7,
+      "id": "cri:F1.1",
+      "titolo": "Fermarsi prima di condividere",
+      "disciplina": "Fonti e spirito critico",
+      "area": "Verificare",
+      "difficolta": [
+        1,
+        1
+      ],
+      "ruolo": "prerequisito",
+      "per": "cri:F1.3",
+      "gradino": 2,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#cri:F1.1"
+    },
+    {
+      "numero": 8,
+      "id": "cri:F1.2",
+      "titolo": "Leggere di lato: uscire dalla pagina per sapere chi parla",
+      "disciplina": "Fonti e spirito critico",
+      "area": "Verificare",
+      "difficolta": [
+        1,
+        2
+      ],
+      "ruolo": "prerequisito",
+      "per": "cri:F1.3",
+      "gradino": 3,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#cri:F1.2"
+    },
+    {
+      "numero": 9,
+      "id": "cri:F1.3",
+      "titolo": "Lettura laterale: che cosa mostrano gli studi",
+      "disciplina": "Fonti e spirito critico",
+      "area": "Verificare",
+      "difficolta": [
+        2,
+        3
+      ],
+      "ruolo": "meta",
+      "gradino": 4,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#cri:F1.3"
+    },
+    {
+      "numero": 10,
+      "id": "cri:F2.1",
+      "titolo": "Un'immagine vera può mentire: didascalia, ritaglio, data",
+      "disciplina": "Fonti e spirito critico",
+      "area": "Verificare",
+      "difficolta": [
+        1,
+        1
+      ],
+      "ruolo": "prerequisito",
+      "per": "cri:F2.10",
+      "gradino": 3,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#cri:F2.1"
+    },
+    {
+      "numero": 11,
+      "id": "cri:F2.9",
+      "titolo": "Immagini e video sintetici: indizi che invecchiano in fretta",
+      "disciplina": "Fonti e spirito critico",
+      "area": "Verificare",
+      "difficolta": [
+        1,
+        2
+      ],
+      "ruolo": "prerequisito",
+      "per": "cri:F2.10",
+      "gradino": 4,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#cri:F2.9"
+    },
+    {
+      "numero": 12,
+      "id": "cri:F2.10",
+      "titolo": "Riconoscere un deepfake a occhio",
+      "disciplina": "Fonti e spirito critico",
+      "area": "Verificare",
+      "difficolta": [
+        2,
+        3
+      ],
+      "ruolo": "meta",
+      "gradino": 5,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#cri:F2.10"
+    },
+    {
+      "numero": 13,
+      "id": "cri:F1.7",
+      "titolo": "Chi c'è dietro: proprietà, finanziatori, dominio",
+      "disciplina": "Fonti e spirito critico",
+      "area": "Verificare",
+      "difficolta": [
+        1,
+        2
+      ],
+      "ruolo": "prerequisito",
+      "per": "cri:G2.2",
+      "gradino": 4,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#cri:F1.7"
+    },
+    {
+      "numero": 14,
+      "id": "cri:F1.9",
+      "titolo": "Verificare una notizia: due fonti indipendenti",
+      "disciplina": "Fonti e spirito critico",
+      "area": "Verificare",
+      "difficolta": [
+        1,
+        2
+      ],
+      "ruolo": "prerequisito",
+      "per": "cri:G2.2",
+      "gradino": 5,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#cri:F1.9"
+    },
+    {
+      "numero": 15,
+      "id": "cri:F1.11",
+      "titolo": "Smentite, rettifiche, aggiornamenti",
+      "disciplina": "Fonti e spirito critico",
+      "area": "Verificare",
+      "difficolta": [
+        1,
+        2
+      ],
+      "ruolo": "prerequisito",
+      "per": "cri:G2.2",
+      "gradino": 6,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#cri:F1.11"
+    },
+    {
+      "numero": 16,
+      "id": "cri:G2.2",
+      "titolo": "Smentire: quanto funziona",
+      "disciplina": "Fonti e spirito critico",
+      "area": "Disinformazione",
+      "difficolta": [
+        2,
+        3
+      ],
+      "ruolo": "meta",
+      "gradino": 7,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#cri:G2.2"
+    },
+    {
+      "numero": 17,
+      "id": "cri:A1.5",
+      "titolo": "Dubbio che cerca e dubbio che blocca",
+      "disciplina": "Fonti e spirito critico",
+      "area": "Pensare in modo critico",
+      "difficolta": [
+        1,
+        2
+      ],
+      "ruolo": "prerequisito",
+      "per": "cri:K1.8",
+      "gradino": 2,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#cri:A1.5"
+    },
+    {
+      "numero": 18,
+      "id": "cri:A1.6",
+      "titolo": "Scetticismo, cinismo, credulità",
+      "disciplina": "Fonti e spirito critico",
+      "area": "Pensare in modo critico",
+      "difficolta": [
+        1,
+        2
+      ],
+      "ruolo": "prerequisito",
+      "per": "cri:K1.8",
+      "gradino": 3,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#cri:A1.6"
+    },
+    {
+      "numero": 19,
+      "id": "cri:A1.18",
+      "titolo": "Quando fidarsi è ragionevole",
+      "disciplina": "Fonti e spirito critico",
+      "area": "Pensare in modo critico",
+      "difficolta": [
+        1,
+        2
+      ],
+      "ruolo": "prerequisito",
+      "per": "cri:K1.8",
+      "gradino": 4,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#cri:A1.18"
+    },
+    {
+      "numero": 20,
+      "id": "cri:K1.1",
+      "titolo": "Riconoscere un esperto: di che cosa, secondo chi",
+      "disciplina": "Fonti e spirito critico",
+      "area": "Fidarsi: esperti, istituzioni, macchine",
+      "difficolta": [
+        1,
+        2
+      ],
+      "ruolo": "prerequisito",
+      "per": "cri:K1.8",
+      "gradino": 5,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#cri:K1.1"
+    },
+    {
+      "numero": 21,
+      "id": "cri:K1.8",
+      "titolo": "Guru, influencer, venditori di certezze",
+      "disciplina": "Fonti e spirito critico",
+      "area": "Fidarsi: esperti, istituzioni, macchine",
+      "difficolta": [
+        1,
+        2
+      ],
+      "ruolo": "meta",
+      "gradino": 6,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#cri:K1.8"
+    }
+  ],
+  "legami": [
+    {
+      "da": "cri:A1.1",
+      "a": "cri:A1.3",
+      "tipo": "serve"
+    },
+    {
+      "da": "cri:A1.3",
+      "a": "cri:A1.4",
+      "tipo": "serve"
+    },
+    {
+      "da": "cri:A1.4",
+      "a": "cri:B1.1",
+      "tipo": "serve"
+    },
+    {
+      "da": "cri:B1.1",
+      "a": "cri:B1.2",
+      "tipo": "serve"
+    },
+    {
+      "da": "cri:B1.2",
+      "a": "cri:C1.1",
+      "tipo": "serve"
+    },
+    {
+      "da": "cri:A1.1",
+      "a": "cri:F1.1",
+      "tipo": "serve"
+    },
+    {
+      "da": "cri:F1.1",
+      "a": "cri:F1.2",
+      "tipo": "serve"
+    },
+    {
+      "da": "cri:F1.2",
+      "a": "cri:F1.3",
+      "tipo": "serve"
+    },
+    {
+      "da": "cri:F1.1",
+      "a": "cri:F2.1",
+      "tipo": "serve"
+    },
+    {
+      "da": "cri:F2.1",
+      "a": "cri:F2.9",
+      "tipo": "serve"
+    },
+    {
+      "da": "cri:F2.9",
+      "a": "cri:F2.10",
+      "tipo": "serve"
+    },
+    {
+      "da": "cri:F1.2",
+      "a": "cri:F1.7",
+      "tipo": "serve"
+    },
+    {
+      "da": "cri:F1.7",
+      "a": "cri:F1.9",
+      "tipo": "serve"
+    },
+    {
+      "da": "cri:F1.9",
+      "a": "cri:F1.11",
+      "tipo": "serve"
+    },
+    {
+      "da": "cri:F1.11",
+      "a": "cri:G2.2",
+      "tipo": "serve"
+    },
+    {
+      "da": "cri:A1.1",
+      "a": "cri:A1.5",
+      "tipo": "serve"
+    },
+    {
+      "da": "cri:A1.5",
+      "a": "cri:A1.6",
+      "tipo": "serve"
+    },
+    {
+      "da": "cri:A1.6",
+      "a": "cri:A1.18",
+      "tipo": "serve"
+    },
+    {
+      "da": "cri:A1.18",
+      "a": "cri:K1.1",
+      "tipo": "serve"
+    },
+    {
+      "da": "cri:K1.1",
+      "a": "cri:K1.8",
+      "tipo": "serve"
+    }
+  ],
+  "prerequisiti_mancanti": []
+}

@@ -68,6 +68,7 @@
    "tipo": "metodo",
    "prove": "",
    "sostiene": [
+    "cri:B1.4",
     "ped:U1.3"
    ]
   },
@@ -93,6 +94,7 @@
    "tipo": "metodo",
    "prove": "",
    "sostiene": [
+    "cri:C1.1",
     "ped:U1.2"
    ]
   },
@@ -283,7 +285,10 @@
    "vicini": [],
    "tipo": "metodo",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "abi:A1.9",
+    "cri:M2.12"
+   ]
   },
   {
    "id": "A1.11",
@@ -375,7 +380,9 @@
    "vicini": [],
    "tipo": "metodo",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "cri:B1.10"
+   ]
   },
   {
    "id": "A2.2",
@@ -400,7 +407,10 @@
    ],
    "tipo": "metodo",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "abi:C2.12",
+    "abi:F2.5"
+   ]
   },
   {
    "id": "A2.3",
@@ -423,7 +433,10 @@
    "vicini": [],
    "tipo": "metodo",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "abi:B2.1",
+    "cri:C1.1"
+   ]
   },
   {
    "id": "A2.4",
@@ -446,7 +459,9 @@
    "vicini": [],
    "tipo": "metodo",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "abi:C3.1"
+   ]
   },
   {
    "id": "A2.5",
@@ -1837,7 +1852,9 @@
    "vicini": [],
    "tipo": "storia",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "abi:C4.1"
+   ]
   },
   {
    "id": "B5.2",
@@ -4349,7 +4366,9 @@
    "vicini": [],
    "tipo": "storia",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "abi:E2.14"
+   ]
   },
   {
    "id": "C4.15",
@@ -5140,6 +5159,7 @@
    "tipo": "storia",
    "prove": "",
    "sostiene": [
+    "cri:C2.13",
     "psi:P4.10"
    ]
   },
@@ -6859,7 +6879,9 @@
    "vicini": [],
    "tipo": "storia",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "cri:G1.16"
+   ]
   },
   {
    "id": "D4.22",

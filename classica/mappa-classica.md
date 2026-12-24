@@ -113,7 +113,7 @@ Una mappa di lingua e cultura greca e latina: le due lingue, come leggerle e tra
 
 ## Collegamenti con le altre mappe
 
-492 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
+501 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
 
 | Mappa | Serve o aiuta prima (⟵) | Si apre dopo (⟶) | Stesso tema (≈) | Tema vicino (⇄) |
 |---|---|---|---|---|
@@ -129,19 +129,21 @@ Una mappa di lingua e cultura greca e latina: le due lingue, come leggerle e tra
 | Arte e immagine | 14 |  |  | 2 |
 | Antropologia | 14 |  |  |  |
 | Tecnica e vita pratica | 13 |  |  |  |
-| Religioni | 10 |  | 1 |  |
-| Matematica | 9 |  | 1 | 1 |
 | Diritto e politica | 10 |  |  | 1 |
-| Teatro e danza | 4 |  | 1 | 4 |
+| Matematica | 9 |  | 1 | 1 |
+| Religioni | 10 |  | 1 |  |
 | Logica |  |  |  | 9 |
+| Teatro e danza | 4 |  | 1 | 4 |
 | Chimica | 8 |  |  |  |
 | Medicina | 8 |  |  |  |
 | Pedagogia |  |  | 1 | 6 |
-| Fisica e astronomia | 6 |  |  |  |
 | Economia | 6 |  |  |  |
-| Musica | 4 |  |  | 1 |
+| Fisica e astronomia | 6 |  |  |  |
 | Biologia | 5 |  |  |  |
+| Musica | 4 |  |  | 1 |
+| Archivi e biblioteche |  |  |  | 5 |
 | Psicologia |  |  | 1 | 4 |
+| Fonti e spirito critico |  |  | 1 | 3 |
 
 **Attenzione ai falsi amici.** "Aspetto" non è tempo (G1.3). "Tiranno", "classe", "virtù", "ozio", "persona" non vogliono dire ciò che dicono in italiano (I1.5, I2). "Religione" e "paganesimo" sono categorie nate dopo (U2.11). "Lirica" per un Greco era poesia cantata (M3.1).
 

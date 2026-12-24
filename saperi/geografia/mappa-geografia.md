@@ -18,7 +18,7 @@ Copre i temi principali della disciplina, non tutti: è meno fitta delle mappe p
 
 - **Riceve da:** Fisica e astronomia 4, Chimica 3, Biologia 2, Medicina 1, Matematica 1, Storia 1.
 - **È prerequisito di argomenti in:** Biologia 5, Tecnica e vita pratica 5, Sociologia 4, Storia 4, Medicina 2, Fisica e astronomia 1, Economia 1, Diritto e politica 1, Religioni 1.
-- **Aiuta a capire argomenti in:** Greco e latino 16, Informatica 10, Psicologia 8, Studi contemplativi 6, Linguistica 6, Pedagogia 4, Sanscrito e pali 3, Lingue sinotibetane 3, Filosofia 2, Storia 1, Diritto e politica 1, Economia 1.
+- **Aiuta a capire argomenti in:** Greco e latino 16, Informatica 10, Psicologia 8, Studi contemplativi 6, Linguistica 6, Pedagogia 4, Sanscrito e pali 3, Fonti e spirito critico 3, Lingue sinotibetane 3, Filosofia 2, Archivi e biblioteche 1, Storia 1, Diritto e politica 1, Economia 1.
 
 ## Registro modifiche
 

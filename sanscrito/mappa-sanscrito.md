@@ -100,30 +100,32 @@ Una mappa di sanscrito e pali: le due lingue, la grammatica indiana, le letterat
 
 ## Collegamenti con le altre mappe
 
-319 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
+321 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
 
 | Mappa | Serve o aiuta prima (⟵) | Si apre dopo (⟶) | Stesso tema (≈) | Tema vicino (⇄) |
 |---|---|---|---|---|
 | Linguistica | 6 |  | 14 | 51 |
-| Studi contemplativi |  | 14 | 20 | 26 |
 | Greco e latino | 1 |  | 2 | 57 |
+| Studi contemplativi |  | 14 | 20 | 26 |
 | Lingue sinotibetane |  | 5 | 4 | 23 |
 | Filosofia |  | 2 | 8 | 19 |
 | Informatica |  |  |  | 13 |
 | Storia | 12 |  |  |  |
+| Logica |  |  | 1 | 5 |
 | Teatro e danza | 3 |  |  | 3 |
 | Religioni | 6 |  |  |  |
-| Logica |  |  | 1 | 5 |
 | Matematica | 4 |  |  |  |
-| Geografia, Terra, clima | 3 |  |  |  |
-| Antropologia | 3 |  |  |  |
 | Letteratura | 3 |  |  |  |
-| Fisica e astronomia | 2 |  |  |  |
+| Antropologia | 3 |  |  |  |
+| Geografia, Terra, clima | 3 |  |  |  |
 | Biologia | 2 |  |  |  |
 | Medicina | 2 |  |  |  |
 | Tecnica e vita pratica | 2 |  |  |  |
-| Musica | 1 |  |  |  |
+| Fisica e astronomia | 2 |  |  |  |
 | Chimica | 1 |  |  |  |
+| Fonti e spirito critico |  |  | 1 |  |
+| Musica | 1 |  |  |  |
+| Archivi e biblioteche |  |  |  | 1 |
 | Psicologia |  |  |  | 1 |
 
 **Attenzione ai falsi amici.** "Karma" non è destino (N1.2). "Nirvāṇa" non è un paradiso (N1.3). "Mantra" non vuol dire slogan (N3.3). Lo stesso termine cambia senso tra sanscrito e pali e tra una scuola e l'altra: sati e smṛti, saṃskāra e saṅkhāra (N2).

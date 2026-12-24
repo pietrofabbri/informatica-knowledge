@@ -18,7 +18,7 @@ Gli itinerari sono salvati nel browser (`localStorage`, chiave `mappe-itinerari`
 
 ## Il file
 
-Lo schema formale è in [`schema.json`](schema.json) (JSON Schema 2020-12). Esempi: [`violino-irlandese.json`](violino-irlandese.json), [`mente-e-meditazione.json`](mente-e-meditazione.json), [`reti-neurali.json`](reti-neurali.json).
+Lo schema formale è in [`schema.json`](schema.json) (JSON Schema 2020-12). Esempi: [`violino-irlandese.json`](violino-irlandese.json), [`mente-e-meditazione.json`](mente-e-meditazione.json), [`reti-neurali.json`](reti-neurali.json), [`controllare-una-notizia.json`](controllare-una-notizia.json).
 
 | Campo | Che cosa contiene |
 |---|---|

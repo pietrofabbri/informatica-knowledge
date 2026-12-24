@@ -20,7 +20,7 @@ Copre i temi principali della disciplina, non tutti: è meno fitta delle mappe p
 
 - **Riceve da:** Geografia, Terra, clima 5, Biologia 3, Tecnica e vita pratica 2, Chimica 1, Religioni 1, Fisica e astronomia 1, Diritto e politica 1.
 - **È prerequisito di argomenti in:** Religioni 7, Sociologia 6, Diritto e politica 5, Letteratura 4, Antropologia 3, Arte e immagine 3, Medicina 2.
-- **Aiuta a capire argomenti in:** Studi contemplativi 40, Filosofia 30, Greco e latino 16, Lingue sinotibetane 16, Pedagogia 15, Linguistica 13, Sanscrito e pali 12, Psicologia 8, Informatica 4, Musica 2, Diritto e politica 2, Logica 1, Letteratura 1, Teatro e danza 1, Geografia, Terra, clima 1.
+- **Aiuta a capire argomenti in:** Studi contemplativi 40, Filosofia 30, Greco e latino 16, Lingue sinotibetane 16, Pedagogia 15, Linguistica 13, Sanscrito e pali 12, Psicologia 8, Fonti e spirito critico 7, Archivi e biblioteche 7, Informatica 4, Musica 2, Diritto e politica 2, Logica 1, Letteratura 1, Teatro e danza 1, Geografia, Terra, clima 1.
 
 ## Registro modifiche
 

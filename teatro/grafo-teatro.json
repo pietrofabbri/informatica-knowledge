@@ -2,7 +2,7 @@
  "mappa": "teatro",
  "nome": "Teatro e danza",
  "codice": "tea",
- "versione": "0.1.0",
+ "versione": "0.1.1",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -39,15 +39,10 @@
    }
   },
   {
-   "nome": "Teatro e società",
+   "nome": "Altri spettacoli e società",
    "aree": {
+    "I": "Altri spettacoli",
     "J": "Teatro, società, pensiero"
-   }
-  },
-  {
-   "nome": "Altri spettacoli",
-   "aree": {
-    "I": "Altri spettacoli"
    }
   }
  ],

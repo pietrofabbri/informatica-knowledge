@@ -33,7 +33,7 @@
 - **B2.7** Keynes · [2] · ⟵ B2.6, B1.5 · ▸ teoria
 - **B2.8** Hayek, Friedman e il neoliberismo · [2–3] · ⟵ B2.7 · ▸ teoria
 - **B2.9** Economia femminista · [2–3] · ⟵ A1.4 · ⟶ fil:T3.2 · ▸ teoria
-- **B2.10** Economia della cultura e dell'arte · [2] · ⟵ A1.10 · ⟶ tea:J1.9 · ▸ teoria
+- **B2.10** Economia della cultura e dell'arte · [2] · ⟵ A1.10 · ⟶ abi:D2.15, tea:J1.9 · ▸ teoria
 - **B2.11** Sviluppo umano: Sen · [2] · ⟵ B1.3 · ⟶ ped:F2.13 · ▸ teoria
 
 ## B3 Economia mondiale e di settore

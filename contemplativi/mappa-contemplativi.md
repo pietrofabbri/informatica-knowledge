@@ -102,7 +102,7 @@ Una mappa delle tradizioni e delle pratiche contemplative, e di ciò che si stud
 
 ## Collegamenti con le altre discipline
 
-1634 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
+1638 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
 
 | Mappa | Serve o aiuta prima (⟵) | Si apre dopo (⟶) | Stesso tema (≈) | Tema vicino (⇄) |
 |---|---|---|---|---|
@@ -115,8 +115,8 @@ Una mappa delle tradizioni e delle pratiche contemplative, e di ciò che si stud
 | Religioni | 53 |  |  | 6 |
 | Medicina | 58 |  |  |  |
 | Antropologia | 39 |  |  | 3 |
-| Storia | 40 |  |  |  |
 | Lingue sinotibetane | 11 |  | 9 | 20 |
+| Storia | 40 |  |  |  |
 | Arte e immagine | 33 |  |  | 3 |
 | Musica | 25 |  |  | 6 |
 | Greco e latino | 2 |  | 7 | 10 |
@@ -124,13 +124,14 @@ Una mappa delle tradizioni e delle pratiche contemplative, e di ciò che si stud
 | Diritto e politica | 15 |  |  |  |
 | Sociologia | 13 |  |  | 1 |
 | Tecnica e vita pratica | 13 |  |  |  |
-| Pedagogia |  |  |  | 7 |
-| Geografia, Terra, clima | 6 |  |  | 1 |
 | Economia | 7 |  |  |  |
+| Pedagogia |  |  |  | 7 |
 | Letteratura | 7 |  |  |  |
+| Geografia, Terra, clima | 6 |  |  | 1 |
 | Fisica e astronomia | 5 |  |  |  |
-| Matematica | 4 |  |  |  |
 | Biologia | 4 |  |  |  |
+| Fonti e spirito critico |  |  | 2 | 2 |
+| Matematica | 4 |  |  |  |
 | Chimica | 2 |  |  |  |
 
 La mappa della logica aveva 79 nodi in attesa di questa mappa: 69 ora puntano a un nodo preciso, 10 restano da collegare (`log:A6.2`, `log:A6.3`, `log:B2.9`, `log:E2.5`, `log:I5.13`, `log:N1.2`, `log:N5.3`, `log:S2.2`, `log:S2.11`, `log:V1.1`).

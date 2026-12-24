@@ -26,7 +26,7 @@
 
 ## B2 La nostra specie
 - **B2.1** Primati: parenti stretti · [2] · ⟵ B1.8 · ⟶ lin:A5.6 · ▸ teoria
-- **B2.2** Da dove veniamo: ominini, Homo sapiens, migrazioni · [1–2] · ⟵ B1.1 · ⟶ lin:A5.8, lin:E1.8, lin:N3.12, mus:M1.12, psi:D1.12 · ▸ teoria
+- **B2.2** Da dove veniamo: ominini, Homo sapiens, migrazioni · [1–2] · ⟵ B1.1 · ⟶ cri:C2.5, lin:A5.8, lin:E1.8, lin:N3.12, mus:M1.12, psi:D1.12 · ▸ teoria
 - **B2.3** Neandertal, Denisova e noi · [2] · ⟵ B2.2, B2.1 · ▸ teoria
 - **B2.4** DNA antico: che cosa può dire e che cosa no · [2–3] · ⟵ B1.7, B2.3 · ⟶ cla:S1.6, cla:T1.3, cla:T3.5, lin:N2.12, san:G1.4 · ▸ teoria
 - **B2.5** Perché le razze umane non esistono in biologia · [1–2] · ⟵ A2.3 · ⟶ cla:W2.6, fil:T3.3, psi:N2.8, san:Q2.4 · ▸ teoria

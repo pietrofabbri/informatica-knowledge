@@ -110,7 +110,7 @@ Una mappa della psicologia come **grafo orientato aciclico delle propedeuticità
 
 ## Collegamenti con le altre discipline
 
-1324 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
+1347 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
 
 | Mappa | Serve o aiuta prima (⟵) | Si apre dopo (⟶) | Stesso tema (≈) | Tema vicino (⇄) |
 |---|---|---|---|---|
@@ -123,8 +123,9 @@ Una mappa della psicologia come **grafo orientato aciclico delle propedeuticità
 | Informatica | 8 |  | 15 | 66 |
 | Sociologia | 30 |  | 4 | 4 |
 | Biologia | 21 |  |  | 4 |
-| Antropologia | 18 |  |  | 2 |
+| Fonti e spirito critico |  |  | 19 | 3 |
 | Diritto e politica | 19 |  |  | 1 |
+| Antropologia | 18 |  |  | 2 |
 | Economia | 18 |  |  |  |
 | Musica | 6 |  |  | 9 |
 | Storia | 8 |  |  | 3 |
@@ -133,13 +134,14 @@ Una mappa della psicologia come **grafo orientato aciclico delle propedeuticità
 | Arte e immagine | 8 |  |  |  |
 | Matematica | 6 |  |  |  |
 | Greco e latino |  |  | 1 | 4 |
-| Religioni | 2 |  |  | 2 |
 | Tecnica e vita pratica | 3 |  |  | 1 |
-| Fisica e astronomia | 2 |  |  | 1 |
+| Religioni | 2 |  |  | 2 |
 | Chimica | 3 |  |  |  |
 | Letteratura | 3 |  |  |  |
+| Fisica e astronomia | 2 |  |  | 1 |
 | Lingue sinotibetane |  |  |  | 2 |
 | Sanscrito e pali |  |  |  | 1 |
+| Archivi e biblioteche |  |  | 1 |  |
 
 Le altre mappe avevano 583 nodi in attesa della psicologia: 549 ora puntano a un nodo preciso. Ne restano 34 (2 della logica, 32 degli studi contemplativi), quasi tutti dottrine o pratiche per cui un parallelo psicologico sarebbe forzato: si potranno collegare solo dopo una lettura più attenta.
 

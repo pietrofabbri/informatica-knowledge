@@ -10,13 +10,13 @@
 - **A1.2** Costituzione italiana: principi e diritti · [1] · ⟵ A1.1 · ⟶ con:V4.5, ped:A1.2, ped:Q3.5, ped:E2.1 · ▸ teoria
 - **A1.3** Come nacque la Costituzione · [1] · ⟵ sto:D1.4 · ▸ teoria
 - **A1.4** Uguaglianza formale e sostanziale (articolo 3) · [1–2] · ⟵ A1.2 · ⟶ ped:Q2.1 · ▸ teoria
-- **A1.5** Libertà di pensiero e i suoi limiti · [1–2] · ⟵ A1.2 · ▸ teoria
+- **A1.5** Libertà di pensiero e i suoi limiti · [1–2] · ⟵ A1.2 · ⟶ cri:M2.1 · ▸ teoria
 - **A1.6** Che cos'è uno Stato; forme di governo · [1] · ⟵ A1.2, sto:C2.4 · ⟶ cla:S2.6, cla:T1.4, fil:R3.2, fil:T1.1 · ▸ teoria
 - **A1.7** Divisione dei poteri e controlli · [1–2] · ⟵ A1.6, sto:C2.8 · ⟶ cla:W2.4, fil:D2.3 · ▸ teoria
 - **A1.8** Corte costituzionale · [2] · ⟵ A1.7 · ▸ teoria
 - **A1.9** Comuni, regioni, Stato: chi fa che cosa · [1] · ⟵ A1.6 · ▸ teoria
 - **A1.10** Laicità: modelli a confronto · [2] · ⟵ A1.4, sto:C2.3, rel:A1.9 · ⟶ con:V4.5, con:V4.6, fil:T2.5, ped:Q2.9, ped:Q3.6 · ▸ teoria
-- **A1.11** Rigidità e revisione: come si cambia la Costituzione · [2] · ⟵ A1.2 · ▸ teoria
+- **A1.11** Rigidità e revisione: come si cambia la Costituzione · [2] · ⟵ A1.2 · ⟶ cri:B1.12 · ▸ teoria
 - **A1.12** Referendum costituzionali: 2001, 2006, 2016, 2020, 2026 · [2] · ⟵ A1.11 · ▸ teoria
 - **A1.13** Parlamento: due camere, commissioni, voto · [1–2] · ⟵ A1.7 · ▸ teoria
 - **A1.14** Governo: fiducia, decreti, crisi · [1–2] · ⟵ A1.7 · ▸ teoria
@@ -35,10 +35,10 @@
 - **A2.2** Sistemi elettorali: stessi voti, eletti diversi · [2] · ⟵ A2.1 · ⟶ inf:U7.9 · ▸ teoria
 - **A2.3** Gruppi di interesse e trasparenza · [2] · ⟵ A2.1 · ⟶ psi:P4.9 · ▸ teoria
 - **A2.4** Propaganda e consenso · [1–2] · ⟵ A2.1 · ⟶ cla:V3.7, lin:M3.3, psi:P2.7 · ▸ teoria
-- **A2.5** Notizie false in politica: tecniche ricorrenti · [1–2] · ⟵ A2.4 · ⟶ lin:M3.3 · ▸ teoria
+- **A2.5** Notizie false in politica: tecniche ricorrenti · [1–2] · ⟵ A2.4 · ⟶ cri:F1.14, lin:M3.3 · ▸ teoria
 - **A2.6** Totalitarismi: come funzionavano · [1–2] · ⟵ A1.6 · ⟶ cla:W2.5, fil:T1.11, lin:Q1.8, psi:P4.5 · ▸ teoria
 - **A2.7** Populismo: un concetto discusso · [2–3] · ⟵ A2.1 · ⟶ fil:T1.6 · ▸ teoria
-- **A2.8** Democrazia diretta, rappresentativa, deliberativa · [2] · ⟵ A2.1 · ▸ teoria
+- **A2.8** Democrazia diretta, rappresentativa, deliberativa · [2] · ⟵ A2.1 · ⟶ cri:M2.10 · ▸ teoria
 - **A2.9** Come nasce una legge · [1] · ⟵ A1.7 · ▸ teoria
 - **A2.10** Referendum abrogativo e iniziativa popolare · [1–2] · ⟵ A2.1 · ▸ teoria
 - **A2.11** Leggi elettorali italiane, fino alla riforma del 2026 · [2–3] · ⟵ A2.2 · ▸ teoria
@@ -85,6 +85,6 @@
 - **A4.15** Dichiarazione universale del 1948 · [1] · ⟵ A3.1 · ▸ teoria
 - **A4.16** Tutela delle minoranze nel mondo · [2] · ⟵ A4.15 · ▸ teoria
 - **A4.17** Autodeterminazione e secessione · [2–3] · ⟵ A3.7 · ▸ teoria
-- **A4.18** Servizi segreti e segreto di Stato · [2] · ⟵ A1.7 · ▸ teoria
+- **A4.18** Servizi segreti e segreto di Stato · [2] · ⟵ A1.7 · ⟶ abi:H1.5 · ▸ teoria
 - **A4.19** Forze di polizia ed esercito · [1–2] · ⟵ A1.7 · ▸ teoria
 - **A4.20** Città e governo locale · [1] · ⟵ A1.9 · ▸ teoria
