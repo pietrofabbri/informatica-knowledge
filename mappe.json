@@ -305,6 +305,67 @@
    }
   ]
  },
+ "sinotibetane": {
+  "codice": "sin",
+  "nome": "Lingue sinotibetane",
+  "stato": "attiva",
+  "versione": "0.1.0",
+  "cartella": "sinotibetane",
+  "gruppi": [
+   {
+    "nome": "Orientarsi e scrittura",
+    "aree": {
+     "A": "Orientarsi",
+     "B": "La famiglia",
+     "D": "Caratteri",
+     "E": "Tradizionali, semplificati"
+    }
+   },
+   {
+    "nome": "Cinese di oggi",
+    "aree": {
+     "C": "Suoni e toni",
+     "F": "Frase",
+     "G": "Aspetto, costruzioni",
+     "H": "Parole e usi",
+     "I": "Altre lingue cinesi"
+    }
+   },
+   {
+    "nome": "Cinese antico e classico",
+    "aree": {
+     "J": "Cinese antico",
+     "K": "Cinese classico",
+     "L": "Testi classici",
+     "M": "Letteratura"
+    }
+   },
+   {
+    "nome": "Tibetano",
+    "aree": {
+     "N": "Scrittura tibetana",
+     "O": "Tibetano classico",
+     "P": "Testi tibetani",
+     "Q": "Tibetano parlato"
+    }
+   },
+   {
+    "nome": "Parole, traduzione, libri",
+    "aree": {
+     "R": "Parole chiave",
+     "S": "Tradurre",
+     "T": "Libri e digitale"
+    }
+   },
+   {
+    "nome": "Società e scuola",
+    "aree": {
+     "U": "Lingua e società",
+     "V": "Imparare"
+    }
+   }
+  ]
+ },
  "psicologia": {
   "codice": "psi",
   "nome": "Psicologia",

@@ -1,0 +1,331 @@
+id,area,titolo,liv_min,liv_max,profondita,prerequisiti_diretti
+A1.1,A,"Una famiglia, molte lingue, poche molto studiate",1,1,0,
+A1.2,A,"Lingua, scrittura, varietà: tre cose da non confondere",1,1,1,A1.1
+A1.3,A,"Mandarino, cinese standard, putonghua, guoyu, huayu",1,1,2,A1.2
+A1.4,A,"""Cinese tradizionale"" è un tipo di caratteri, non una lingua",1,1,2,A1.2
+A1.5,A,"Cinese antico, classico, letterario, moderno: quattro nomi",1,2,2,A1.2
+A1.6,A,Dialetti o lingue? Il caso del cantonese,1,2,2,A1.2
+A1.7,A,"Tibetano: una lingua scritta, molte lingue parlate",1,2,1,A1.1
+A2.1,A,Linea del tempo: dalle ossa oracolari a oggi,1,1,3,A1.5
+A2.2,A,"Dove si parlano: pianure, altopiano, Himalaya, diaspora",1,1,1,A1.1
+A2.3,A,Dinastie: un aiuto per datare i testi,1,2,4,A2.1
+A2.4,A,"Il Tibet: impero, monasteri, esilio",1,2,2,A1.7
+A2.5,A,"Il mondo che scriveva in caratteri: Corea, Giappone, Vietnam",2,2,4,A2.1
+A3.1,A,"Cercare un carattere: per radicale, tratti, suono, disegno",1,1,2,A1.2
+A3.2,A,"Dizionari cinesi: Pleco, Hanyu da cidian, Kroll",2,2,3,A3.1
+A3.3,A,Dizionari tibetani in rete,1,2,2,A1.7
+A3.4,A,"Testi in rete: Chinese Text Project, CBETA, BDRC",2,2,4,A3.2
+A3.5,A,"Trascrizioni: pinyin, Wade-Giles, Wylie",1,2,2,A1.2
+A3.6,A,"Riconoscere nomi scritti in modi diversi: Beijing, Pechino, Peking",1,1,3,A3.5
+B1.1,B,Come si riconosce una famiglia: parole corrispondenti,2,2,1,A1.1
+B1.2,B,Dove e quando nasce la famiglia?,3,3,2,B1.1
+B1.3,B,Un ramo cinese e uno tibeto-birmano? Il dibattito,3,3,2,B1.1
+B1.4,B,Ricostruire la protolingua: che cosa manca,3,4,3,B1.3
+B1.5,B,"""Sinotibetano"" o ""transhimalayano"": nomi e idee",3,3,3,B1.3
+B1.6,B,"Contatto o parentela? Vietnamita, thai, hmong",2,3,2,B1.1
+B2.1,B,Birmano: scrittura rotonda e toni,2,2,1,A1.1
+B2.2,B,Newar: una letteratura antica in Nepal,3,3,2,B2.1
+B2.3,B,Tangut: una scrittura decifrata,3,3,3,B2.2
+B2.4,B,"Yi, naxi, bai: lingue della Cina sud-occidentale",3,3,2,B2.1
+B2.5,B,"Lingue dei Naga, kuki-chin, karen",3,3,3,B2.4
+B2.6,B,Verbi che concordano: rgyalrong e kiranti,4,4,4,B2.5
+B2.7,B,Lingue in pericolo e documentazione,2,2,2,B2.1
+C1.1,C,"La sillaba: iniziale, finale, tono",1,1,3,A1.3
+C1.2,C,Pinyin: leggerlo senza farsi ingannare dalle lettere,1,1,4,C1.1
+C1.3,C,"Aspirate e non aspirate: b/p, d/t, g/k",1,1,5,C1.2
+C1.4,C,"Retroflesse e palatali: zh ch sh, j q x",1,1,6,C1.3
+C1.5,C,La ü e le regole di scrittura del pinyin,1,1,5,C1.2
+C1.6,C,"Zhuyin (bopomofo), usato a Taiwan",1,2,5,C1.2
+C2.1,C,Quattro toni e il tono neutro,1,1,4,C1.1
+C2.2,C,Che cosa succede quando due terzi toni si incontrano,1,1,5,C2.1
+C2.3,C,I cambi di tono di yī e bù,1,1,6,C2.2
+C2.4,C,Accento di frase e tono: come convivono,2,2,5,C2.1
+C2.5,C,Allenare l'orecchio e la voce,1,1,5,C2.1
+C2.6,C,Molti omofoni: come ci si capisce lo stesso?,1,2,5,C2.1
+C2.7,C,Cantare in cinese: che fine fanno i toni?,2,2,5,C2.1
+C2.8,C,Lingue tonali e orecchio assoluto,2,3,5,C2.1
+C2.9,C,Erhua e pronunce regionali,1,2,7,C1.4
+D1.1,D,Tratti e ordine dei tratti,1,1,2,A1.2
+D1.2,D,Componenti e chiavi (radicali),1,1,3,D1.1
+D1.3,D,"Un carattere, una sillaba, quasi sempre un significato",1,1,2,A1.2
+D1.4,D,"Pittogrammi, ideogrammi semplici e composti",1,1,4,D1.2
+D1.5,D,Caratteri con una parte che suggerisce il suono: la maggioranza,1,2,5,D1.4
+D1.6,D,Quanto aiuta davvero la parte fonetica?,2,2,6,D1.5
+D1.7,D,Prestiti di suono: caratteri riusati per altre parole,2,2,6,D1.5
+D1.8,D,"Il mito del ""disegno di idee""",1,2,6,D1.5
+D1.9,D,Le sei categorie di Xu Shen,2,3,7,D1.7
+D2.1,D,Quanti ne servono?,1,1,3,D1.3
+D2.2,D,Ripassare a intervalli e per componenti,1,1,4,D1.2
+D2.3,D,Scrivere a mano aiuta a leggere?,1,2,3,D1.1
+D2.4,D,Digitare in pinyin fa dimenticare i caratteri?,2,2,4,D2.3
+D2.5,D,"Storielle per ricordare: utili, ma non sono etimologie",1,1,5,D2.2
+D2.6,D,Leggere cinese e leggere alfabeti: cervelli diversi?,2,3,4,D2.1
+D2.7,D,Dislessia in cinese,2,3,5,D2.6
+E1.1,E,Ossa oracolari: le prime frasi cinesi,1,2,5,D1.4 A2.1
+E1.2,E,Iscrizioni su bronzo,2,2,6,E1.1
+E1.3,E,La scrittura del sigillo e l'unificazione di Qin,1,2,6,E1.1
+E1.4,E,Scrittura dei funzionari e scrittura regolare,2,2,7,E1.3
+E1.5,E,Corsiva ed erba: leggere i pennelli veloci,2,3,8,E1.4
+E1.6,E,"Calligrafia: tecnica, respiro, stile",1,2,8,E1.8
+E1.7,E,"Dizionari antichi: Shuowen jiezi, Kangxi",2,3,8,D1.9
+E1.8,E,"Pennello, bambù, seta, carta",1,2,7,E1.3
+E2.1,E,Che cosa sono e dove si usano,1,1,4,A1.4 D1.2
+E2.2,E,Perché semplificare: alfabetizzazione e politica,1,2,5,E2.1
+E2.3,E,"Come si è semplificato: corsivi, parti tolte, fusioni",2,2,5,E2.1
+E2.4,E,"Un semplificato per più tradizionali: 发, 后, 里",2,2,6,E2.3
+E2.5,E,Passare dagli uni agli altri: strategie di lettura,1,2,5,E2.1
+E2.6,E,"Forme diverse a Taiwan, Hong Kong, Giappone",2,2,5,E2.1
+E2.7,E,Imparare prima quali? Argomenti a confronto,1,2,6,E2.2
+E2.8,E,Semplificazioni ritirate: il secondo schema del 1977,2,3,6,E2.3
+E2.9,E,Identità e dibattito pubblico sui caratteri,2,2,6,E2.2
+E2.10,E,"Caratteri inventati per dialetti, nomi, scienze",2,3,6,E2.3
+E2.11,E,Convertire in automatico: perché non basta una tabella,2,2,7,E2.4
+F1.1,F,Parole che non cambiano forma,1,1,5,C1.2
+F1.2,F,"Soggetto, verbo, oggetto; tempo e luogo prima del verbo",1,1,6,F1.1
+F1.3,F,"Shì, yǒu, zài: essere, avere, trovarsi",1,1,7,F1.2
+F1.4,F,Aggettivi che fanno da verbo,1,1,8,F1.3
+F1.5,F,Negare: bù e méi,1,1,8,F1.3
+F1.6,F,"Domande: ma, A-non-A, parole interrogative al loro posto",1,1,7,F1.2
+F1.7,F,Parlare del tempo senza tempi verbali,1,1,7,F1.2
+F2.1,F,Pronomi e plurale con men,1,1,7,F1.2
+F2.2,F,"Numeri, date, prezzi",1,1,8,F2.1
+F2.3,F,"Classificatori: tre ""ge"" non bastano",1,1,9,F2.2
+F2.4,F,De tra modificatore e nome,1,1,9,F1.4
+F2.5,F,Relative prima del nome,1,2,10,F2.4
+F2.6,F,Definito e indefinito senza articoli,2,2,10,F2.3
+G1.1,G,Le dopo il verbo: l'azione compiuta,1,2,8,F1.7
+G1.2,G,Le a fine frase: la situazione è cambiata,1,2,9,G1.1
+G1.3,G,Guo: averne fatto esperienza,1,2,9,G1.1
+G1.4,G,Zài e zhe: in corso e stato,1,2,10,G1.3
+G1.5,G,Verbi raddoppiati,1,2,11,G1.4
+G2.1,G,Complementi di risultato,1,2,9,G1.1
+G2.2,G,Complementi di direzione,1,2,10,G2.1
+G2.3,G,Complementi di possibilità: ascoltare e non capire,2,2,10,G2.1
+G2.4,G,Complemento di grado con de,1,2,9,F1.4
+G2.5,G,Bǎ: che cosa si fa di un oggetto,2,2,10,G2.1
+G2.6,G,Bèi: subire,2,2,11,G2.5
+G2.7,G,Verbi in serie,2,2,7,F1.2
+G2.8,G,Shì… de: mettere a fuoco un dettaglio,2,2,9,G1.1
+G2.9,G,Tema e commento,2,2,7,F1.2
+G2.10,G,Confronti con bǐ,1,2,9,F1.4
+G2.11,G,"Ausiliari: potere, dovere, sapere",1,1,9,F1.5
+G3.1,G,"Perché, quindi, ma: connettivi in coppia",1,2,7,F1.2
+G3.2,G,Se: rúguǒ… jiù,1,2,8,G3.1
+G3.3,G,"Particelle finali: ne, ba, a",1,2,8,F1.6
+G3.4,G,Soggetti sottintesi: seguire il filo,2,2,8,G2.9
+H1.1,H,Parole di due sillabe,1,1,6,F1.1 D1.3
+H1.2,H,Dove finisce una parola? Non ci sono spazi,2,2,7,H1.1
+H1.3,H,Chengyu: quattro caratteri e una storia,1,2,7,H1.1
+H1.4,H,"Prestiti: suono, senso, o entrambi",1,2,7,H1.1
+H1.5,H,Parole tornate dal Giappone,2,2,8,H1.4
+H1.6,H,Numeri che portano parole: sigle e scherzi in rete,1,2,6,C2.6
+H1.7,H,Nomi propri e modi di chiamarsi,1,1,7,H1.1
+H2.1,H,"Salutare, ringraziare, rifiutare",1,1,6,C2.5
+H2.2,H,"""Faccia"" e cortesia: attenzione agli stereotipi",1,2,7,H2.1
+H2.3,H,Lingua scritta e parlata: due registri lontani,2,2,8,G2.9
+H2.4,H,"Messaggi, video, rete: lingua viva",1,2,7,H1.6
+H2.5,H,Leggere un giornale o un avviso,2,2,9,H2.3
+I1.1,I,Sette o dieci gruppi: come si dividono,1,2,3,A1.6
+I1.2,I,"Cantonese: sei toni, consonanti finali",1,2,4,I1.1
+I1.3,I,Min e taiwanese,2,2,5,I1.2
+I1.4,I,"Wu, hakka, gan, xiang, jin",2,2,4,I1.1
+I1.5,I,Gruppi di mandarino,2,2,4,I1.1
+I1.6,I,"Mandarino di Taiwan, Singapore, Malesia",1,2,3,A1.3
+I2.1,I,La stessa frase in mandarino e in cantonese,1,2,5,I1.2
+I2.2,I,Scrivere il cantonese,2,2,6,I2.1
+I2.3,I,Una parola che ha fatto il giro del mondo: tè e cha,1,1,3,A1.6
+I2.4,I,Mescolare lingue a Hong Kong e Taiwan,2,2,4,I1.6
+J1.1,J,Perché i caratteri nascondono i suoni antichi,2,2,7,D1.7 A1.5
+J1.2,J,Rime e dizionari di rime: il Qieyun,3,3,8,J1.1
+J1.3,J,Cinese medio: una pronuncia ricostruita,3,3,9,J1.2
+J1.4,J,Tavole delle rime,3,4,10,J1.3
+J1.5,J,"Indizi da prestiti: giapponese, coreano, vietnamita",3,3,10,J1.3
+J1.6,J,Nomi stranieri trascritti: indizi dal sanscrito,3,3,10,J1.3
+J2.1,J,Rime del Libro delle odi,3,3,9,J1.2
+J2.2,J,Serie fonetiche: caratteri con la stessa parte di suono,3,3,8,J1.1
+J2.3,J,Gruppi di consonanti e prefissi,4,4,9,J2.2
+J2.4,J,"Baxter e Sagart, Zhengzhang, Schuessler: proposte diverse",4,4,10,J2.3
+J2.5,J,Come nascono i toni,3,3,10,J1.3
+J2.6,J,Il cinese antico aveva una morfologia?,4,4,10,J2.3
+J2.7,J,Leggere poesia antica con la pronuncia di oggi: che cosa si perde,3,3,10,J1.3
+K1.1,K,Che cos'è il cinese classico (wenyan),1,2,3,A1.5 D1.3
+K1.2,K,Zhī: legame e pronome,1,2,4,K1.1
+K1.3,K,"Zhě e yě: chi, ciò che, è",1,2,5,K1.2
+K1.4,K,"Ér e zé: e, ma, allora",2,2,6,K1.3
+K1.5,K,"Yǐ, yú, yīn: con, in, a causa di",2,2,7,K1.4
+K1.6,K,Suǒ: ciò che,2,2,6,K1.3
+K1.7,K,"Negazioni: bù, wú, fēi, wèi, wù",2,2,4,K1.1
+K1.8,K,"Particelle finali: yǐ, hū, zāi, yé",2,2,6,K1.3
+K2.1,K,"Una parola, più funzioni: nome che diventa verbo",2,2,5,K1.2
+K2.2,K,Usi causativi e di giudizio,2,3,6,K2.1
+K2.3,K,Dire senza soggetto,2,2,6,K2.1
+K2.4,K,Parallelismo: capire una frase da quella accanto,2,2,7,K1.4
+K2.5,K,Domande retoriche,2,2,7,K1.8
+K2.6,K,"Se, anche se, piuttosto: frasi complesse",2,3,7,K1.4
+K2.7,K,Dove mettere la punteggiatura,2,3,8,K2.4
+K2.8,K,Cinese classico in frasi di oggi,1,2,5,K1.2
+L1.1,L,Prime frasi: aneddoti e favole,1,2,6,K1.3
+L1.2,L,Dialoghi di Confucio: leggere un passo,2,2,7,L1.1
+L1.3,L,Mencio: argomentare con storie,2,2,8,L1.2
+L1.4,L,"Daodejing: un testo, cento letture",2,2,5,K1.7
+L1.5,L,Zhuangzi: lo stile,2,3,6,L1.4
+L1.6,L,I moisti e i ragionamenti,3,3,9,L1.3
+L1.7,L,Memorie di uno storico: Sima Qian,2,3,7,L1.1
+L1.8,L,Arte della guerra: che cosa dice e che cosa le si fa dire,1,2,7,L1.1
+L2.1,L,Leggere con i commentatori,3,3,8,L1.2
+L2.2,L,"Testi trovati nelle tombe: Mawangdui, Guodian",3,3,6,L1.4
+L2.3,L,Cinese buddhista: una lingua a parte,3,3,6,K2.1
+L2.4,L,Kumārajīva e Xuanzang: due modi di tradurre,3,3,7,L2.3
+L2.5,L,Sūtra del Cuore in cinese,2,2,5,K1.7
+L2.6,L,Raccolte di kōan e detti Chan,3,3,6,L2.5
+L2.7,L,Il Classico dei tre caratteri: come imparavano i bambini,1,2,7,L1.1
+M1.1,M,Libro delle odi,1,2,5,A2.3
+M1.2,M,Canti di Chu,3,3,6,M1.1
+M1.3,M,"Poesia Tang: Li Bai, Du Fu, Wang Wei",1,2,6,M1.1
+M1.4,M,"Regole del verso: toni, rima, parallelismo",2,3,7,M1.3 C2.1
+M1.5,M,Leggere una quartina parola per parola,1,2,7,M1.3
+M1.6,M,"Poesie cantate dei Song: Su Shi, Li Qingzhao",2,2,7,M1.3
+M1.7,M,"Poetesse: Ban Zhao, Xue Tao, Li Qingzhao",2,2,8,M1.6
+M2.1,M,Racconti fantastici Tang; Pu Songling,1,2,5,A2.3
+M2.2,M,"I grandi romanzi: Tre regni, Viaggio in Occidente, Briganti",1,2,6,M2.1
+M2.3,M,Il sogno della camera rossa,2,2,7,M2.2
+M2.4,M,Teatro e opera,2,2,6,M2.1
+M3.1,M,Dal classico alla lingua parlata: il Quattro maggio,2,2,4,K1.1
+M3.2,M,Lu Xun,2,2,5,M3.1
+M3.3,M,"Eileen Chang, Shen Congwen",2,3,6,M3.2
+M3.4,M,"Letteratura di Taiwan, Hong Kong, diaspora",2,3,7,M3.3
+M3.5,M,"Mo Yan, Yu Hua, Can Xue",2,3,8,M3.4
+M3.6,M,Fantascienza: Liu Cixin e altri,1,2,4,A2.1
+N1.1,N,Trenta consonanti e quattro vocali,1,1,2,A1.7
+N1.2,N,Da dove viene l'alfabeto: storia e leggenda,2,2,3,N1.1
+N1.3,N,"Lettere impilate, prefisse, suffisse",1,2,3,N1.1
+N1.4,N,Il punto tra le sillabe e la fine della frase,1,1,3,N1.1
+N1.5,N,Traslitterazione Wylie,1,2,4,N1.3
+N1.6,N,Corsivi: umé e altre grafie,2,3,4,N1.3
+N1.7,N,Sillabare ad alta voce come nei monasteri,1,2,4,N1.3
+N2.1,N,"Perché si scrive brgyad e si dice ""ghié""",1,2,4,N1.3
+N2.2,N,Regole di lettura per il tibetano centrale,2,2,5,N2.1
+N2.3,N,Toni nati da consonanti cadute,2,3,6,N2.2
+N2.4,N,Pronuncia in Amdo: più vicina alla scrittura,3,3,5,N2.1
+N2.5,N,Trascrizioni semplificate: a che cosa servono,1,2,5,N1.5
+O1.1,O,Particelle al posto dei casi,1,2,4,N1.4
+O1.2,O,Genitivo e agentivo,2,2,5,O1.1
+O1.3,O,Ergatività: chi fa ha un segno,2,3,6,O1.2
+O1.4,O,"La don: verso, in, per",2,2,5,O1.1
+O1.5,O,"Dalle: tema, contrasto",2,2,5,O1.1
+O1.6,O,Ordine: il verbo alla fine,1,2,5,O1.1
+O1.7,O,"Plurali, numerali, dimostrativi",2,2,5,O1.1
+O2.1,O,"Quattro temi del verbo: presente, passato, futuro, imperativo",2,3,6,O1.2
+O2.2,O,Verbi volontari e involontari,2,3,7,O2.1
+O2.3,O,"Particelle che legano frasi: nas, te, kyang",2,2,6,O1.6
+O2.4,O,Nominalizzare con pa,2,3,7,O2.3
+O2.5,O,Essere: yin e yod,2,2,6,O1.6
+O2.6,O,Negazione e domande,2,2,7,O2.5
+O2.7,O,"Citare: ""così disse""",2,2,7,O2.3
+O2.8,O,Onorifici,2,3,7,O2.5
+O2.9,O,I trattati di Thonmi e la grammatica tibetana,3,4,7,O2.1
+P1.1,P,La grande impresa delle traduzioni,2,2,3,A2.4
+P1.2,P,Mahāvyutpatti: un vocabolario deciso insieme,3,3,4,P1.1
+P1.3,P,Kangyur e Tengyur,2,2,4,P1.1
+P1.4,P,"Parole inventate per tradurre: sangye, changchub",3,3,5,P1.2
+P1.5,P,Leggere un testo in sanscrito e tibetano insieme,3,4,6,P1.4
+P2.1,P,Manoscritti di Dunhuang e iscrizioni,3,3,3,A2.4
+P2.2,P,Biografie e canti di Milarepa,2,2,3,A2.4
+P2.3,P,Tesori ritrovati (terma),3,3,4,P2.2
+P2.4,P,L'epica di Gesar,2,2,3,A2.4
+P2.5,P,Trattati di dibattito e logica,3,3,8,O2.4
+P2.6,P,Versi per addestrare la mente: leggere una strofa,2,2,6,O1.4
+P2.7,P,Preghiere recitate: struttura e formule,2,2,7,P2.6
+P2.8,P,Medicina e astronomia,3,3,3,A2.4
+P2.9,P,Scrittrici e scrittori di oggi,2,3,3,A2.4
+Q1.1,Q,Tibetano di Lhasa e lingua comune della diaspora,1,2,5,N2.1
+Q1.2,Q,Salutare e presentarsi,1,1,3,N1.1
+Q1.3,Q,Come lo so? Forme per ciò che ho visto e ciò che mi riguarda,2,3,7,O2.5
+Q1.4,Q,Onorifico in conversazione,2,2,6,Q1.1
+Q1.5,Q,Dal parlato al classico: quanto aiutano a vicenda,2,2,6,Q1.1
+Q2.1,Q,"Amdo, Kham, Centro",2,2,6,Q1.1
+Q2.2,Q,"Dzongkha, ladakhi, sherpa, balti",2,2,7,Q2.1
+Q2.3,Q,Lingue piccole del Tibet e politiche,2,3,8,Q2.2
+R1.1,R,Dào 道,1,2,4,D1.2
+R1.2,R,"Rén 仁, lǐ 禮, yì 義",1,2,5,R1.1
+R1.3,R,Xīn 心: cuore e mente,1,2,6,R1.2
+R1.4,R,Qì 氣,1,2,7,R1.3
+R1.5,R,Yīn yáng 陰陽,1,2,8,R1.4
+R1.6,R,"Wúwéi 無為, zìrán 自然",2,2,5,R1.1
+R1.7,R,"Kōng 空, wú 無",2,2,5,R1.1
+R1.8,R,Chán 禪: il viaggio di una parola,1,2,2,A1.2
+R1.9,R,"Niàn 念: ricordare, recitare, essere presenti",2,2,7,R1.3
+R1.10,R,"Tiān 天, mìng 命",2,2,6,R1.2
+R1.11,R,Gōngfu 功夫 e le parole delle arti marziali,1,1,2,A1.2
+R1.12,R,"Etimologie fantasiose: ""crisi"" non è pericolo più opportunità",1,1,7,D1.8
+R2.1,R,"Lama, rinpoche, tulku",1,2,2,A1.7
+R2.2,R,"Sem, rigpa, yeshe: parole per la mente",2,3,3,R2.1
+R2.3,R,Gom: abituarsi,2,2,3,R2.1
+R2.4,R,Nyingje: la parola tradotta con compassione,2,2,4,R2.3
+R2.5,R,Tongpanyi: vacuità,2,3,4,R2.2
+R2.6,R,"Tendrel: connessione, buon segno",2,3,3,R2.1
+S1.1,S,Quanto scioglie una traduzione? Poesia e ambiguità,1,2,8,M1.5
+S1.2,S,"Una quartina, molte traduzioni",1,2,9,S1.1
+S1.3,S,"Tradurre termini: qi, dao, faccia",2,2,5,R1.1
+S1.4,S,Tradurre dal cinese moderno: ordine e punteggiatura,2,2,8,G2.9
+S1.5,S,"Traduzioni di altre traduzioni e versioni ""libere""",1,2,10,S1.2
+S1.6,S,"Citazioni false di Confucio e ""proverbi cinesi""",1,1,2,A1.2
+S2.1,S,Termini tecnici: lista comune o scelta libera?,3,3,5,P1.2
+S2.2,S,Tradurre per chi pratica,3,3,6,S2.1
+S2.3,S,Progetti di traduzione: 84000 e altri,2,2,5,P1.3
+S2.4,S,Traduzione automatica dal cinese,1,2,2,A1.2
+S2.5,S,Traduzione automatica dal tibetano: pochi dati,2,2,6,S2.3
+S2.6,S,Interpretare a voce: cinese e tibetano,3,3,9,S1.4
+T1.1,T,Classici incisi su pietra,1,2,5,A2.3
+T1.2,T,Stampa con matrici di legno; caratteri mobili,1,2,6,T1.1
+T1.3,T,Dunhuang: una biblioteca murata,1,2,4,A2.1
+T1.4,T,Stampare il canone tibetano: Derge e le altre,2,2,5,P1.3
+T1.5,T,"Libri tibetani: fogli lunghi, tavolette",1,2,4,N1.4
+T1.6,T,Biblioteche disperse e salvate,2,2,3,A2.4
+T1.7,T,Critica del testo in Cina e in Tibet,3,3,7,L2.2
+T2.1,T,Mettere decine di migliaia di caratteri in un codice,1,2,3,D1.3
+T2.2,T,Lo stesso carattere in Cina e Giappone: l'unificazione Han,2,3,6,T2.1 E2.6
+T2.3,T,"Scrivere con la tastiera: pinyin, forma, voce",1,1,5,C1.2
+T2.4,T,Tibetano a schermo: lettere impilate,2,2,4,N1.3
+T2.5,T,Dividere in parole un testo senza spazi,2,2,8,H1.2
+T2.6,T,Riconoscere caratteri scritti a mano,2,3,4,T2.1
+T2.7,T,Leggere libri tibetani con l'IA,3,3,6,T1.4
+T2.8,T,Corpora e treebank di cinese e tibetano,3,4,9,T2.5
+T2.9,T,I modelli linguistici e le lingue poco presenti in rete,2,2,7,S2.5
+U1.1,U,Una lingua comune per tutti: promuovere il mandarino,2,2,3,A1.3
+U1.2,U,Che ne è dei dialetti?,2,2,4,U1.1 I1.1
+U1.3,U,Lingue delle minoranze e scuola,2,3,4,U1.1
+U1.4,U,Taiwan: lingue nazionali,2,2,4,U1.1
+U1.5,U,Cinese nella diaspora; cinesi d'Italia,1,2,2,A2.2
+U1.6,U,"Censura, giochi di parole, lingua politica",2,2,7,H1.6
+U2.1,U,La lingua nelle scuole del Tibet e dell'esilio,2,2,3,A2.4
+U2.2,U,Lingua della religione e lingua di tutti i giorni,2,2,7,Q1.5
+U2.3,U,Uno standard per il tibetano?,2,3,7,Q2.1
+U3.1,U,"Missionari: Matteo Ricci, Michele Ruggieri",1,2,5,A2.3
+U3.2,U,Ippolito Desideri in Tibet,2,2,3,A2.4
+U3.3,U,"Il cinese immaginato: Leibniz, Hegel, Pound",3,3,7,D1.8
+U3.4,U,Sinologia e tibetologia in Italia,2,3,6,U3.1 U3.2
+U3.5,U,Orientalismo e studio della Cina,3,3,8,U3.3
+V1.1,V,"Da dove cominciare: suoni, frasi, caratteri",1,1,6,C2.5
+V1.2,V,Quanto tempo serve? Obiettivi realistici,1,1,7,V1.1
+V1.3,V,Certificazioni: HSK e TOCFL,1,2,8,V1.2
+V1.4,V,Cinese a scuola in Italia,1,2,7,V1.1
+V1.5,V,Usare app e chatbot: controllare toni ed esempi,1,2,7,V1.1
+V1.6,V,"Studiare tibetano: classico, parlato o entrambi?",1,2,6,Q1.1
+V1.7,V,"Studiare cinese classico partendo dal moderno, o da zero",2,2,6,K2.8
+V2.1,V,Scoprire la chiave di dieci caratteri,1,1,4,D1.2
+V2.2,V,"Una frase, quattro toni: gioco di ascolto",1,1,5,C2.1
+V2.3,V,Da tradizionale a semplificato: dieci coppie,1,1,5,E2.1
+V2.4,V,Dal disegno al carattere: seguire tre storie,1,1,6,E1.1
+V2.5,V,Scrivere il proprio nome: suono o senso?,1,1,8,H1.7
+V2.6,V,Tradurre una poesia in tre versioni,1,2,10,S1.2
+V2.7,V,Scrivere una sillaba tibetana,1,1,4,N1.3
+V2.8,V,Contare i caratteri più frequenti con Python,1,2,4,D2.1
+V2.9,V,Mappa dei nomi del tè,1,1,4,I2.3
+V2.10,V,Che cosa sbaglia un convertitore di caratteri?,2,2,7,E2.4
+V3.1,V,Cinese e filosofia,2,2,6,R1.6
+V3.2,V,"Lingue per chi pratica qigong, taijiquan, zen",1,2,8,R1.4
+V3.3,V,Tibetano per chi medita,2,2,4,R2.3
+V3.4,V,Cinese e informatica,1,2,6,T2.3
+V3.5,V,"Confrontare: latino flessivo, cinese isolante",1,2,6,F1.1
+V3.6,V,"Sanscrito, cinese, tibetano: un testo in tre lingue",3,3,7,P1.5 L2.5

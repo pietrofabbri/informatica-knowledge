@@ -5,7 +5,7 @@ Questo file spiega il disegno generale. Per riprendere il lavoro in pratica: `00
 
 ## Obiettivo
 
-Collegare informatica, logica, linguistica, greco e latino, sanscrito e pali, psicologia, studi contemplativi, filosofia con mappe dello stesso formato: grafi delle propedeuticità, un argomento per nodo. Ogni disciplina ha la propria mappa; i collegamenti tra discipline sono espliciti e controllati da uno script.
+Collegare informatica, logica, linguistica, greco e latino, sanscrito e pali, lingue sinotibetane, psicologia, studi contemplativi, filosofia con mappe dello stesso formato: grafi delle propedeuticità, un argomento per nodo. Ogni disciplina ha la propria mappa; i collegamenti tra discipline sono espliciti e controllati da uno script.
 
 ## Stato
 
@@ -16,11 +16,12 @@ Collegare informatica, logica, linguistica, greco e latino, sanscrito e pali, ps
 | Linguistica | `lin` | attiva, v0.1.1, 923 nodi, da rivedere | `linguistica/`, `linguistica/mappa-linguistica.md` |
 | Greco e latino | `cla` | attiva, v0.1.0, 586 nodi, da rivedere | `classica/`, `classica/mappa-classica.md` |
 | Sanscrito e pali | `san` | attiva, v0.1.0, 328 nodi, da rivedere | `sanscrito/`, `sanscrito/mappa-sanscrito.md` |
+| Lingue sinotibetane | `sin` | attiva, v0.1.0, 330 nodi, da rivedere | `sinotibetane/`, `sinotibetane/mappa-sinotibetane.md` |
 | Psicologia | `psi` | attiva, v0.2.2, 1075 nodi, da rivedere | `psicologia/`, `psicologia/mappa-psicologia.md` |
 | Studi contemplativi | `con` | attiva, v0.2.3, 1333 nodi, da rivedere | `contemplativi/`, `contemplativi/mappa-contemplativi.md` |
 | Filosofia | `fil` | attiva, v0.1.0, 712 nodi, da rivedere | `filosofia/`, `filosofia/mappa-filosofia.md` |
 
-**Collegamenti già fatti:** 3047 (studi contemplativi – psicologia 468; studi contemplativi – filosofia 341; filosofia – logica 278; informatica – logica 219; studi contemplativi – linguistica 186; linguistica – logica 184; logica – psicologia 170; studi contemplativi – logica 135; filosofia – psicologia 123; informatica – linguistica 111; linguistica – psicologia 109; greco e latino – linguistica 100; informatica – psicologia 92; greco e latino – filosofia 81; linguistica – sanscrito e pali 71; studi contemplativi – informatica 65; filosofia – linguistica 64; greco e latino – sanscrito e pali 61; studi contemplativi – sanscrito e pali 60; filosofia – sanscrito e pali 30; greco e latino – informatica 23; greco e latino – studi contemplativi 20; filosofia – informatica 17; informatica – sanscrito e pali 15; greco e latino – logica 11; greco e latino – psicologia 6; logica – sanscrito e pali 6; psicologia – sanscrito e pali 1). Si vedono nella mappa complessiva: <https://pietrofabbri.github.io/informatica-knowledge/insieme/>.
+**Collegamenti già fatti:** 3286 (studi contemplativi – psicologia 468; studi contemplativi – filosofia 341; filosofia – logica 278; informatica – logica 219; studi contemplativi – linguistica 186; linguistica – logica 184; logica – psicologia 170; studi contemplativi – logica 135; filosofia – psicologia 123; informatica – linguistica 111; linguistica – psicologia 109; linguistica – lingue sinotibetane 101; greco e latino – linguistica 100; informatica – psicologia 92; greco e latino – filosofia 81; linguistica – sanscrito e pali 71; studi contemplativi – informatica 65; filosofia – linguistica 64; greco e latino – sanscrito e pali 61; studi contemplativi – sanscrito e pali 60; studi contemplativi – lingue sinotibetane 43; sanscrito e pali – lingue sinotibetane 33; filosofia – sanscrito e pali 30; greco e latino – informatica 23; greco e latino – studi contemplativi 20; greco e latino – lingue sinotibetane 20; informatica – lingue sinotibetane 19; filosofia – informatica 17; informatica – sanscrito e pali 15; filosofia – lingue sinotibetane 15; greco e latino – logica 11; greco e latino – psicologia 6; logica – sanscrito e pali 6; logica – lingue sinotibetane 6; psicologia – lingue sinotibetane 2; psicologia – sanscrito e pali 1). Si vedono nella mappa complessiva: <https://pietrofabbri.github.io/informatica-knowledge/insieme/>.
 
 ## Perché si parte dalla logica
 
@@ -64,5 +65,6 @@ Quando nasce una mappa nuova, i suoi agganci `◇` si sostituiscono uno alla vol
 5. Rivedere la filosofia (A–F, Q, W; poi G–J con chi conosce quelle tradizioni).
 6. Rivedere greco e latino (C–H e J, poi le letterature).
 7. Rivedere sanscrito e pali (B–F) con chi conosce le lingue.
+8. Rivedere le lingue sinotibetane (C–G, N–O, poi J–K) con chi le conosce.
 
 Tutte le discipline previste all'inizio hanno una mappa. Il lavoro che resta è soprattutto di revisione umana.

@@ -305,6 +305,67 @@
     }
    ]
   },
+  "sinotibetane": {
+   "codice": "sin",
+   "nome": "Lingue sinotibetane",
+   "stato": "attiva",
+   "versione": "0.1.0",
+   "cartella": "sinotibetane",
+   "gruppi": [
+    {
+     "nome": "Orientarsi e scrittura",
+     "aree": {
+      "A": "Orientarsi",
+      "B": "La famiglia",
+      "D": "Caratteri",
+      "E": "Tradizionali, semplificati"
+     }
+    },
+    {
+     "nome": "Cinese di oggi",
+     "aree": {
+      "C": "Suoni e toni",
+      "F": "Frase",
+      "G": "Aspetto, costruzioni",
+      "H": "Parole e usi",
+      "I": "Altre lingue cinesi"
+     }
+    },
+    {
+     "nome": "Cinese antico e classico",
+     "aree": {
+      "J": "Cinese antico",
+      "K": "Cinese classico",
+      "L": "Testi classici",
+      "M": "Letteratura"
+     }
+    },
+    {
+     "nome": "Tibetano",
+     "aree": {
+      "N": "Scrittura tibetana",
+      "O": "Tibetano classico",
+      "P": "Testi tibetani",
+      "Q": "Tibetano parlato"
+     }
+    },
+    {
+     "nome": "Parole, traduzione, libri",
+     "aree": {
+      "R": "Parole chiave",
+      "S": "Tradurre",
+      "T": "Libri e digitale"
+     }
+    },
+    {
+     "nome": "Società e scuola",
+     "aree": {
+      "U": "Lingua e società",
+      "V": "Imparare"
+     }
+    }
+   ]
+  },
   "psicologia": {
    "codice": "psi",
    "nome": "Psicologia",
@@ -9549,6 +9610,1679 @@
    "titolo_da": "Sanscrito per chi conosce greco e latino",
    "a": "cla:W5.1",
    "titolo_a": "Greco, latino e filosofia",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:A1.1",
+   "titolo_da": "Una famiglia, molte lingue, poche molto studiate",
+   "a": "lin:O2.10",
+   "titolo_a": "Lingue sinotibetane",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "sin:A1.2",
+   "titolo_da": "Lingua, scrittura, varietà: tre cose da non confondere",
+   "a": "lin:A2.2",
+   "titolo_a": "Lingua e dialetto: una differenza sociale, non di struttura",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:A1.5",
+   "titolo_da": "Cinese antico, classico, letterario, moderno: quattro nomi",
+   "a": "lin:N3.11",
+   "titolo_a": "Il cinese antico e le lingue sinitiche",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:A1.6",
+   "titolo_da": "Dialetti o lingue? Il caso del cantonese",
+   "a": "lin:Q4.1",
+   "titolo_a": "I dialetti italiani non derivano dall'italiano",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:A2.4",
+   "titolo_da": "Il Tibet: impero, monasteri, esilio",
+   "a": "con:H2.11",
+   "titolo_a": "Dalai Lama e buddhismo tibetano in esilio",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:A2.5",
+   "titolo_da": "Il mondo che scriveva in caratteri: Corea, Giappone, Vietnam",
+   "a": "lin:F1.5",
+   "titolo_a": "Il giapponese: tre scritture insieme",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:A3.1",
+   "titolo_da": "Cercare un carattere: per radicale, tratti, suono, disegno",
+   "a": "lin:J3.1",
+   "titolo_a": "Leggere una voce di dizionario",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:A3.2",
+   "titolo_da": "Dizionari cinesi: Pleco, Hanyu da cidian, Kroll",
+   "a": "lin:J3.2",
+   "titolo_a": "Tipi di dizionario: d'uso, etimologico, storico, dei sinonimi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:A3.3",
+   "titolo_da": "Dizionari tibetani in rete",
+   "a": "san:A3.1",
+   "titolo_a": "Vocabolari: Monier-Williams, Apte, Pali Text Society",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:A3.4",
+   "titolo_da": "Testi in rete: Chinese Text Project, CBETA, BDRC",
+   "a": "cla:A3.6",
+   "titolo_a": "Biblioteche digitali: Perseus, PHI, TLG, Musisque Deoque",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:A3.4",
+   "titolo_da": "Testi in rete: Chinese Text Project, CBETA, BDRC",
+   "a": "san:A3.4",
+   "titolo_a": "Testi in rete: GRETIL, Digital Corpus of Sanskrit, SuttaCentral",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:A3.4",
+   "titolo_da": "Testi in rete: Chinese Text Project, CBETA, BDRC",
+   "a": "inf:P10.1",
+   "titolo_a": "L'informatica umanistica: panoramica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:A3.4",
+   "titolo_da": "Testi in rete: Chinese Text Project, CBETA, BDRC",
+   "a": "lin:U3.6",
+   "titolo_a": "Umanistica digitale e lingue antiche",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:A3.5",
+   "titolo_da": "Trascrizioni: pinyin, Wade-Giles, Wylie",
+   "a": "lin:D2.6",
+   "titolo_a": "Trascrizione traslitterata e pronuncia adattata",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:A3.5",
+   "titolo_da": "Trascrizioni: pinyin, Wade-Giles, Wylie",
+   "a": "san:B2.1",
+   "titolo_a": "Traslitterazione IAST: leggere i segni diacritici",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:B1.1",
+   "titolo_da": "Come si riconosce una famiglia: parole corrispondenti",
+   "a": "lin:N2.1",
+   "titolo_a": "Somiglianze tra lingue: caso, prestito, parentela",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "sin:B1.2",
+   "titolo_da": "Dove e quando nasce la famiglia?",
+   "a": "lin:N3.2",
+   "titolo_a": "La patria degli indoeuropei: steppe o Anatolia?",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:B1.4",
+   "titolo_da": "Ricostruire la protolingua: che cosa manca",
+   "a": "lin:N2.3",
+   "titolo_a": "Ricostruire una protolingua: che cosa vuol dire l'asterisco",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:B1.6",
+   "titolo_da": "Contatto o parentela? Vietnamita, thai, hmong",
+   "a": "lin:P1.6",
+   "titolo_a": "Parentela, contatto, caso: separare le cause",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:B2.2",
+   "titolo_da": "Newar: una letteratura antica in Nepal",
+   "a": "con:E3.4",
+   "titolo_a": "Religioni del Nepal e newar",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:B2.3",
+   "titolo_da": "Tangut: una scrittura decifrata",
+   "a": "lin:C4.7",
+   "titolo_a": "Decifrare una scrittura",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:B2.6",
+   "titolo_da": "Verbi che concordano: rgyalrong e kiranti",
+   "a": "lin:H4.3",
+   "titolo_a": "Parole-frase: groenlandese, mohawk, náhuatl",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:B2.7",
+   "titolo_da": "Lingue in pericolo e documentazione",
+   "a": "lin:C1.9",
+   "titolo_a": "Descrivere una lingua: grammatica, testi, dizionario",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:C1.1",
+   "titolo_da": "La sillaba: iniziale, finale, tono",
+   "a": "lin:E3.1",
+   "titolo_a": "La sillaba: attacco, nucleo, coda",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:C1.3",
+   "titolo_da": "Aspirate e non aspirate: b/p, d/t, g/k",
+   "a": "lin:D1.4",
+   "titolo_a": "Sorde e sonore",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:C1.4",
+   "titolo_da": "Retroflesse e palatali: zh ch sh, j q x",
+   "a": "lin:D1.3",
+   "titolo_a": "Consonanti: luogo e modo di articolazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:C2.1",
+   "titolo_da": "Quattro toni e il tono neutro",
+   "a": "lin:E4.2",
+   "titolo_a": "Toni: quando l'altezza cambia la parola",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "sin:C2.4",
+   "titolo_da": "Accento di frase e tono: come convivono",
+   "a": "lin:E4.4",
+   "titolo_a": "Fronti e frasi intonative",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:C2.6",
+   "titolo_da": "Molti omofoni: come ci si capisce lo stesso?",
+   "a": "lin:J2.5",
+   "titolo_a": "Omonimia e polisemia",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:C2.7",
+   "titolo_da": "Cantare in cinese: che fine fanno i toni?",
+   "a": "lin:E4.8",
+   "titolo_a": "Cantare in una lingua tonale",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "sin:C2.8",
+   "titolo_da": "Lingue tonali e orecchio assoluto",
+   "a": "lin:E4.6",
+   "titolo_a": "Tono e geni: un legame possibile?",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:D1.2",
+   "titolo_da": "Componenti e chiavi (radicali)",
+   "a": "lin:F1.4",
+   "titolo_a": "Il cinese: caratteri, chiavi, suoni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:D1.3",
+   "titolo_da": "Un carattere, una sillaba, quasi sempre un significato",
+   "a": "lin:F1.3",
+   "titolo_a": "Logografie, sillabari, alfabeti, abjad, abugida",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:D1.8",
+   "titolo_da": "Il mito del \"disegno di idee\"",
+   "a": "lin:W4.5",
+   "titolo_a": "Divulgare: smontare un mito linguistico",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:D2.1",
+   "titolo_da": "Quanti ne servono?",
+   "a": "inf:P4.3",
+   "titolo_a": "Legge di Zipf",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:D2.2",
+   "titolo_da": "Ripassare a intervalli e per componenti",
+   "a": "psi:G3.2",
+   "titolo_a": "Distribuire lo studio nel tempo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:D2.5",
+   "titolo_da": "Storielle per ricordare: utili, ma non sono etimologie",
+   "a": "lin:J4.2",
+   "titolo_a": "Paretimologie: storie belle e false",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:D2.6",
+   "titolo_da": "Leggere cinese e leggere alfabeti: cervelli diversi?",
+   "a": "lin:F4.1",
+   "titolo_a": "Imparare a leggere: dal segno al suono al senso",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:D2.7",
+   "titolo_da": "Dislessia in cinese",
+   "a": "lin:R5.2",
+   "titolo_a": "Dislessia e disortografia",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:D2.7",
+   "titolo_da": "Dislessia in cinese",
+   "a": "psi:R3.2",
+   "titolo_a": "Dislessia, disortografia, discalculia, disgrafia",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:E1.1",
+   "titolo_da": "Ossa oracolari: le prime frasi cinesi",
+   "a": "lin:F2.5",
+   "titolo_a": "Scritture inventate altrove: Cina, Mesoamerica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:E1.6",
+   "titolo_da": "Calligrafia: tecnica, respiro, stile",
+   "a": "con:I4.2",
+   "titolo_a": "Calligrafia e pittura a inchiostro",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "sin:E1.7",
+   "titolo_da": "Dizionari antichi: Shuowen jiezi, Kangxi",
+   "a": "lin:B1.10",
+   "titolo_a": "Cina: rettificare i nomi, dizionari, tavole delle rime",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:E1.8",
+   "titolo_da": "Pennello, bambù, seta, carta",
+   "a": "cla:W1.1",
+   "titolo_a": "Rotolo, codice, stampa",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:E2.2",
+   "titolo_da": "Perché semplificare: alfabetizzazione e politica",
+   "a": "lin:F4.11",
+   "titolo_a": "Alfabetismo e analfabetismo funzionale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:E2.6",
+   "titolo_da": "Forme diverse a Taiwan, Hong Kong, Giappone",
+   "a": "lin:F1.5",
+   "titolo_a": "Il giapponese: tre scritture insieme",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:E2.9",
+   "titolo_da": "Identità e dibattito pubblico sui caratteri",
+   "a": "lin:S5.5",
+   "titolo_a": "Diritti linguistici",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:E2.11",
+   "titolo_da": "Convertire in automatico: perché non basta una tabella",
+   "a": "inf:B4.4",
+   "titolo_a": "Unicode: punti di codice, piani, repertorio universale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:F1.1",
+   "titolo_da": "Parole che non cambiano forma",
+   "a": "lin:H4.1",
+   "titolo_a": "Lingue isolanti, agglutinanti, flessive, polisintetiche",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "sin:F1.2",
+   "titolo_da": "Soggetto, verbo, oggetto; tempo e luogo prima del verbo",
+   "a": "lin:P2.1",
+   "titolo_a": "Ordine di soggetto, verbo e oggetto nel mondo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:F1.7",
+   "titolo_da": "Parlare del tempo senza tempi verbali",
+   "a": "lin:H2.5",
+   "titolo_a": "Persona, tempo, modo del verbo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:F2.2",
+   "titolo_da": "Numeri, date, prezzi",
+   "a": "lin:P2.8",
+   "titolo_a": "Sistemi numerali: basi 10, 20, 60 e altre",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:F2.3",
+   "titolo_da": "Classificatori: tre \"ge\" non bastano",
+   "a": "lin:H2.3",
+   "titolo_a": "Classificatori nominali e classi di nomi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "sin:F2.5",
+   "titolo_da": "Relative prima del nome",
+   "a": "lin:P2.2",
+   "titolo_a": "Lingue con la testa all'inizio o alla fine",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:G1.1",
+   "titolo_da": "Le dopo il verbo: l'azione compiuta",
+   "a": "lin:H2.6",
+   "titolo_a": "Aspetto: azione compiuta, in corso, abituale",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "sin:G1.1",
+   "titolo_da": "Le dopo il verbo: l'azione compiuta",
+   "a": "cla:G1.2",
+   "titolo_a": "L'aspetto: durata, evento, risultato",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:G1.5",
+   "titolo_da": "Verbi raddoppiati",
+   "a": "lin:H3.6",
+   "titolo_a": "Riduplicazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:G2.6",
+   "titolo_da": "Bèi: subire",
+   "a": "lin:H2.7",
+   "titolo_a": "Voce attiva, media, passiva",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:G2.7",
+   "titolo_da": "Verbi in serie",
+   "a": "lin:P2.7",
+   "titolo_a": "Verbi seriali e catene di frasi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "sin:G2.8",
+   "titolo_da": "Shì… de: mettere a fuoco un dettaglio",
+   "a": "lin:I4.5",
+   "titolo_a": "Focus",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:G2.9",
+   "titolo_da": "Tema e commento",
+   "a": "lin:I4.4",
+   "titolo_a": "Tema e rema; dato e nuovo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "sin:G3.1",
+   "titolo_da": "Perché, quindi, ma: connettivi in coppia",
+   "a": "lin:M1.4",
+   "titolo_a": "Connettivi e segnali di struttura",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:G3.2",
+   "titolo_da": "Se: rúguǒ… jiù",
+   "a": "log:P1.1",
+   "titolo_a": "Se nel linguaggio: indicativi e congiuntivi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:G3.4",
+   "titolo_da": "Soggetti sottintesi: seguire il filo",
+   "a": "lin:I1.8",
+   "titolo_a": "Frasi senza soggetto, soggetto sottinteso",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:H1.1",
+   "titolo_da": "Parole di due sillabe",
+   "a": "lin:H3.3",
+   "titolo_a": "Composti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:H1.2",
+   "titolo_da": "Dove finisce una parola? Non ci sono spazi",
+   "a": "lin:H1.1",
+   "titolo_a": "Che cos'è una parola? Meno ovvio di quanto sembri",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:H1.2",
+   "titolo_da": "Dove finisce una parola? Non ci sono spazi",
+   "a": "inf:P3.3",
+   "titolo_a": "Suddivisione in parole e in frasi (tokenizzazione)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:H1.4",
+   "titolo_da": "Prestiti: suono, senso, o entrambi",
+   "a": "lin:J4.3",
+   "titolo_a": "Prestiti, calchi, adattamenti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:H1.6",
+   "titolo_da": "Numeri che portano parole: sigle e scherzi in rete",
+   "a": "lin:M4.15",
+   "titolo_a": "Umorismo e giochi linguistici",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:H2.2",
+   "titolo_da": "\"Faccia\" e cortesia: attenzione agli stereotipi",
+   "a": "lin:L3.2",
+   "titolo_a": "Cortesia e \"faccia\" (Goffman, Brown e Levinson)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:H2.3",
+   "titolo_da": "Lingua scritta e parlata: due registri lontani",
+   "a": "lin:S1.8",
+   "titolo_a": "Registro: formale, informale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:H2.4",
+   "titolo_da": "Messaggi, video, rete: lingua viva",
+   "a": "lin:M2.11",
+   "titolo_a": "Conversare in chat e con le macchine",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:I1.6",
+   "titolo_da": "Mandarino di Taiwan, Singapore, Malesia",
+   "a": "lin:S4.6",
+   "titolo_a": "L'inglese lingua globale: varietà e discussioni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:I2.3",
+   "titolo_da": "Una parola che ha fatto il giro del mondo: tè e cha",
+   "a": "lin:J4.3",
+   "titolo_a": "Prestiti, calchi, adattamenti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:I2.4",
+   "titolo_da": "Mescolare lingue a Hong Kong e Taiwan",
+   "a": "lin:S4.3",
+   "titolo_a": "Commutazione di codice: scelta, non confusione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:J1.2",
+   "titolo_da": "Rime e dizionari di rime: il Qieyun",
+   "a": "lin:B1.10",
+   "titolo_a": "Cina: rettificare i nomi, dizionari, tavole delle rime",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:J1.3",
+   "titolo_da": "Cinese medio: una pronuncia ricostruita",
+   "a": "lin:N2.3",
+   "titolo_a": "Ricostruire una protolingua: che cosa vuol dire l'asterisco",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:J1.5",
+   "titolo_da": "Indizi da prestiti: giapponese, coreano, vietnamita",
+   "a": "lin:N2.4",
+   "titolo_a": "Ricostruzione interna",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:J1.6",
+   "titolo_da": "Nomi stranieri trascritti: indizi dal sanscrito",
+   "a": "san:M2.1",
+   "titolo_a": "Dal sanscrito al cinese: squadre di traduttori",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:J2.5",
+   "titolo_da": "Come nascono i toni",
+   "a": "lin:N1.3",
+   "titolo_a": "Mutamento fonetico regolare",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:K1.1",
+   "titolo_da": "Che cos'è il cinese classico (wenyan)",
+   "a": "lin:S4.2",
+   "titolo_a": "Diglossia: una lingua alta e una bassa",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:K1.7",
+   "titolo_da": "Negazioni: bù, wú, fēi, wèi, wù",
+   "a": "log:V4.2",
+   "titolo_a": "Gongsun Long: \"un cavallo bianco non è un cavallo\"",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:K2.1",
+   "titolo_da": "Una parola, più funzioni: nome che diventa verbo",
+   "a": "lin:H3.5",
+   "titolo_a": "Conversione: cambiare categoria senza cambiare forma",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "sin:K2.3",
+   "titolo_da": "Dire senza soggetto",
+   "a": "lin:I1.8",
+   "titolo_a": "Frasi senza soggetto, soggetto sottinteso",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:K2.6",
+   "titolo_da": "Se, anche se, piuttosto: frasi complesse",
+   "a": "log:P1.1",
+   "titolo_a": "Se nel linguaggio: indicativi e congiuntivi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:K2.7",
+   "titolo_da": "Dove mettere la punteggiatura",
+   "a": "inf:P3.3",
+   "titolo_a": "Suddivisione in parole e in frasi (tokenizzazione)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:L1.1",
+   "titolo_da": "Prime frasi: aneddoti e favole",
+   "a": "cla:M4.1",
+   "titolo_a": "Esopo e la favola",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:L1.2",
+   "titolo_da": "Dialoghi di Confucio: leggere un passo",
+   "a": "fil:H1.2",
+   "titolo_a": "Confucio: umanità, rito, reciprocità",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "sin:L1.2",
+   "titolo_da": "Dialoghi di Confucio: leggere un passo",
+   "a": "con:K1.1",
+   "titolo_a": "Coltivazione di sé nei Dialoghi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "sin:L1.3",
+   "titolo_da": "Mencio: argomentare con storie",
+   "a": "fil:H1.3",
+   "titolo_a": "Mencio e Xunzi: la natura umana è buona?",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "sin:L1.3",
+   "titolo_da": "Mencio: argomentare con storie",
+   "a": "con:K1.3",
+   "titolo_a": "Mencio: i germogli della bontà",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:L1.4",
+   "titolo_da": "Daodejing: un testo, cento letture",
+   "a": "fil:H2.1",
+   "titolo_a": "Laozi: il dao che si può dire",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "sin:L1.4",
+   "titolo_da": "Daodejing: un testo, cento letture",
+   "a": "con:J1.2",
+   "titolo_a": "Laozi e il Daodejing",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "sin:L1.5",
+   "titolo_da": "Zhuangzi: lo stile",
+   "a": "fil:H2.3",
+   "titolo_a": "Zhuangzi: farfalle, punti di vista, il cuoco Ding",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:L1.5",
+   "titolo_da": "Zhuangzi: lo stile",
+   "a": "con:J1.3",
+   "titolo_a": "Zhuangzi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:L1.6",
+   "titolo_da": "I moisti e i ragionamenti",
+   "a": "log:V4.1",
+   "titolo_a": "Moisti: nomi, somiglianze, argomentazione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "sin:L1.6",
+   "titolo_da": "I moisti e i ragionamenti",
+   "a": "fil:H1.4",
+   "titolo_a": "Mozi: cura imparziale e criteri per giudicare",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:L1.7",
+   "titolo_da": "Memorie di uno storico: Sima Qian",
+   "a": "cla:N3.6",
+   "titolo_a": "Come lavora uno storico antico: fonti, verità, stile",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:L2.1",
+   "titolo_da": "Leggere con i commentatori",
+   "a": "cla:J3.2",
+   "titolo_a": "Commento linguistico, stilistico, storico",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:L2.1",
+   "titolo_da": "Leggere con i commentatori",
+   "a": "san:O1.3",
+   "titolo_a": "Leggere con un commento tradizionale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:L2.2",
+   "titolo_da": "Testi trovati nelle tombe: Mawangdui, Guodian",
+   "a": "cla:W1.2",
+   "titolo_a": "Papiri: Ossirinco ed Ercolano",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:L2.3",
+   "titolo_da": "Cinese buddhista: una lingua a parte",
+   "a": "con:G4.6",
+   "titolo_a": "Traduzione in cinese e tibetano",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "sin:L2.4",
+   "titolo_da": "Kumārajīva e Xuanzang: due modi di tradurre",
+   "a": "san:M2.1",
+   "titolo_a": "Dal sanscrito al cinese: squadre di traduttori",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "sin:L2.4",
+   "titolo_da": "Kumārajīva e Xuanzang: due modi di tradurre",
+   "a": "lin:V2.2",
+   "titolo_a": "Equivalenza, fedeltà, adattamento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:L2.5",
+   "titolo_da": "Sūtra del Cuore in cinese",
+   "a": "san:M1.3",
+   "titolo_a": "Sūtra del Cuore: leggere le parole",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:L2.5",
+   "titolo_da": "Sūtra del Cuore in cinese",
+   "a": "con:G2.1",
+   "titolo_a": "Prajñāpāramitā: Sūtra del Cuore e del Diamante",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:L2.6",
+   "titolo_da": "Raccolte di kōan e detti Chan",
+   "a": "con:I3.5",
+   "titolo_a": "Kōan",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:L2.6",
+   "titolo_da": "Raccolte di kōan e detti Chan",
+   "a": "log:V4.5",
+   "titolo_a": "Paradosso e linguaggio nel Chan e nello Zen",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:M1.3",
+   "titolo_da": "Poesia Tang: Li Bai, Du Fu, Wang Wei",
+   "a": "con:S4.7",
+   "titolo_a": "Poesia e attenzione: Dickinson, Rilke, Pozzi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:M1.4",
+   "titolo_da": "Regole del verso: toni, rima, parallelismo",
+   "a": "lin:M4.7",
+   "titolo_a": "Versi, rime, metrica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:M1.4",
+   "titolo_da": "Regole del verso: toni, rima, parallelismo",
+   "a": "cla:L1.1",
+   "titolo_a": "Una metrica fatta di durate",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:M2.4",
+   "titolo_da": "Teatro e opera",
+   "a": "cla:N1.7",
+   "titolo_a": "Attori, maschere, macchine, musica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:M3.1",
+   "titolo_da": "Dal classico alla lingua parlata: il Quattro maggio",
+   "a": "lin:S2.5",
+   "titolo_a": "Standardizzazione: come nasce una lingua comune",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:N1.1",
+   "titolo_da": "Trenta consonanti e quattro vocali",
+   "a": "lin:F1.8",
+   "titolo_a": "Devanāgarī e le scritture dell'India",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:N1.2",
+   "titolo_da": "Da dove viene l'alfabeto: storia e leggenda",
+   "a": "san:B2.4",
+   "titolo_a": "Brāhmī e kharoṣṭhī",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:N1.5",
+   "titolo_da": "Traslitterazione Wylie",
+   "a": "san:B2.1",
+   "titolo_a": "Traslitterazione IAST: leggere i segni diacritici",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:N2.1",
+   "titolo_da": "Perché si scrive brgyad e si dice \"ghié\"",
+   "a": "lin:F3.1",
+   "titolo_a": "Ortografie trasparenti e opache",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:N2.3",
+   "titolo_da": "Toni nati da consonanti cadute",
+   "a": "lin:N1.3",
+   "titolo_a": "Mutamento fonetico regolare",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:N2.5",
+   "titolo_da": "Trascrizioni semplificate: a che cosa servono",
+   "a": "lin:D2.6",
+   "titolo_a": "Trascrizione traslitterata e pronuncia adattata",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:O1.1",
+   "titolo_da": "Particelle al posto dei casi",
+   "a": "lin:H2.4",
+   "titolo_a": "Caso: chi fa che cosa detto con le desinenze",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:O1.1",
+   "titolo_da": "Particelle al posto dei casi",
+   "a": "san:C1.3",
+   "titolo_a": "Otto casi e che cosa dicono",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:O1.3",
+   "titolo_da": "Ergatività: chi fa ha un segno",
+   "a": "lin:P2.3",
+   "titolo_a": "Allineamento: accusativo, ergativo, attivo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "sin:O1.5",
+   "titolo_da": "Dalle: tema, contrasto",
+   "a": "lin:I4.4",
+   "titolo_a": "Tema e rema; dato e nuovo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:O1.6",
+   "titolo_da": "Ordine: il verbo alla fine",
+   "a": "lin:P2.1",
+   "titolo_a": "Ordine di soggetto, verbo e oggetto nel mondo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:O2.7",
+   "titolo_da": "Citare: \"così disse\"",
+   "a": "san:E2.4",
+   "titolo_a": "Iti: chiudere una citazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:O2.8",
+   "titolo_da": "Onorifici",
+   "a": "lin:L3.3",
+   "titolo_a": "Onorifici: giapponese, coreano, giavanese",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "sin:O2.9",
+   "titolo_da": "I trattati di Thonmi e la grammatica tibetana",
+   "a": "san:H1.1",
+   "titolo_a": "Quasi quattromila regole",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:P1.1",
+   "titolo_da": "La grande impresa delle traduzioni",
+   "a": "con:G4.6",
+   "titolo_a": "Traduzione in cinese e tibetano",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "sin:P1.1",
+   "titolo_da": "La grande impresa delle traduzioni",
+   "a": "san:M2.2",
+   "titolo_a": "Dal sanscrito al tibetano: un vocabolario ufficiale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:P1.2",
+   "titolo_da": "Mahāvyutpatti: un vocabolario deciso insieme",
+   "a": "san:M2.2",
+   "titolo_a": "Dal sanscrito al tibetano: un vocabolario ufficiale",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "sin:P1.3",
+   "titolo_da": "Kangyur e Tengyur",
+   "a": "san:L1.1",
+   "titolo_a": "Tre canestri: Tipiṭaka",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:P1.4",
+   "titolo_da": "Parole inventate per tradurre: sangye, changchub",
+   "a": "lin:J4.3",
+   "titolo_a": "Prestiti, calchi, adattamenti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:P1.5",
+   "titolo_da": "Leggere un testo in sanscrito e tibetano insieme",
+   "a": "san:M2.3",
+   "titolo_a": "Testi perduti in sanscrito, conservati altrove",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:P2.2",
+   "titolo_da": "Biografie e canti di Milarepa",
+   "a": "con:H2.2",
+   "titolo_a": "Kagyu: Marpa, Milarepa, Gampopa",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:P2.3",
+   "titolo_da": "Tesori ritrovati (terma)",
+   "a": "con:H2.1",
+   "titolo_a": "Nyingma",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:P2.4",
+   "titolo_da": "L'epica di Gesar",
+   "a": "cla:M1.4",
+   "titolo_a": "Poesia orale: Parry, Lord e gli aedi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:P2.5",
+   "titolo_da": "Trattati di dibattito e logica",
+   "a": "log:V2.11",
+   "titolo_a": "Il dibattito monastico tibetano come pratica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:P2.5",
+   "titolo_da": "Trattati di dibattito e logica",
+   "a": "con:H3.5",
+   "titolo_a": "Dibattito monastico",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:P2.6",
+   "titolo_da": "Versi per addestrare la mente: leggere una strofa",
+   "a": "con:H3.2",
+   "titolo_a": "Lojong: addestrare la mente",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:P2.7",
+   "titolo_da": "Preghiere recitate: struttura e formule",
+   "a": "lin:T4.3",
+   "titolo_a": "Formule, mantra, preghiere ripetute",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:Q1.3",
+   "titolo_da": "Come lo so? Forme per ciò che ho visto e ciò che mi riguarda",
+   "a": "lin:H2.8",
+   "titolo_a": "Evidenzialità: dire come lo si sa",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "sin:Q1.3",
+   "titolo_da": "Come lo so? Forme per ciò che ho visto e ciò che mi riguarda",
+   "a": "fil:L3.5",
+   "titolo_a": "Testimonianza: fidarsi di altri",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:Q2.2",
+   "titolo_da": "Dzongkha, ladakhi, sherpa, balti",
+   "a": "con:H2.12",
+   "titolo_a": "Buddhismo in Bhutan, Sikkim, Ladakh",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:Q2.3",
+   "titolo_da": "Lingue piccole del Tibet e politiche",
+   "a": "lin:S5.5",
+   "titolo_a": "Diritti linguistici",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:R1.1",
+   "titolo_da": "Dào 道",
+   "a": "con:J1.10",
+   "titolo_a": "Laozi e lingua: il dao che si può dire",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:R1.1",
+   "titolo_da": "Dào 道",
+   "a": "fil:H2.1",
+   "titolo_a": "Laozi: il dao che si può dire",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:R1.2",
+   "titolo_da": "Rén 仁, lǐ 禮, yì 義",
+   "a": "fil:H1.2",
+   "titolo_a": "Confucio: umanità, rito, reciprocità",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:R1.2",
+   "titolo_da": "Rén 仁, lǐ 禮, yì 義",
+   "a": "con:K1.2",
+   "titolo_a": "Rito (li) come disciplina dell'attenzione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:R1.3",
+   "titolo_da": "Xīn 心: cuore e mente",
+   "a": "con:J1.7",
+   "titolo_a": "Digiuno del cuore-mente (xinzhai)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:R1.3",
+   "titolo_da": "Xīn 心: cuore e mente",
+   "a": "lin:J4.11",
+   "titolo_a": "Il nome delle emozioni nelle lingue",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:R1.4",
+   "titolo_da": "Qì 氣",
+   "a": "con:J3.4",
+   "titolo_a": "Jing, qi, shen",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:R1.5",
+   "titolo_da": "Yīn yáng 陰陽",
+   "a": "con:J1.9",
+   "titolo_a": "Yin e yang, cinque fasi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "sin:R1.5",
+   "titolo_da": "Yīn yáng 陰陽",
+   "a": "fil:H2.4",
+   "titolo_a": "Yin e yang, cinque fasi: pensare per relazioni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:R1.6",
+   "titolo_da": "Wúwéi 無為, zìrán 自然",
+   "a": "con:J1.4",
+   "titolo_a": "Wuwei: agire senza forzare",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "sin:R1.6",
+   "titolo_da": "Wúwéi 無為, zìrán 自然",
+   "a": "fil:H2.2",
+   "titolo_a": "Agire senza forzare; spontaneità",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:R1.7",
+   "titolo_da": "Kōng 空, wú 無",
+   "a": "con:G2.2",
+   "titolo_a": "Vacuità: assenza di esistenza autonoma",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:R1.7",
+   "titolo_da": "Kōng 空, wú 無",
+   "a": "san:N2.10",
+   "titolo_a": "Śūnyatā: vuoto di che cosa?",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:R1.8",
+   "titolo_da": "Chán 禪: il viaggio di una parola",
+   "a": "san:N2.3",
+   "titolo_a": "Dhyāna / jhāna: e poi chan, sŏn, zen",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "sin:R1.8",
+   "titolo_da": "Chán 禪: il viaggio di una parola",
+   "a": "con:I1.7",
+   "titolo_a": "Chan: Bodhidharma e la nascita di una tradizione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:R1.9",
+   "titolo_da": "Niàn 念: ricordare, recitare, essere presenti",
+   "a": "san:N2.2",
+   "titolo_a": "Smṛti / sati: ricordare, essere presenti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:R1.9",
+   "titolo_da": "Niàn 念: ricordare, recitare, essere presenti",
+   "a": "con:I1.6",
+   "titolo_a": "Terra Pura cinese (nianfo)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:R1.11",
+   "titolo_da": "Gōngfu 功夫 e le parole delle arti marziali",
+   "a": "con:L3.1",
+   "titolo_a": "Shaolin: storia e mito",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:R1.12",
+   "titolo_da": "Etimologie fantasiose: \"crisi\" non è pericolo più opportunità",
+   "a": "lin:J4.2",
+   "titolo_a": "Paretimologie: storie belle e false",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "sin:R2.1",
+   "titolo_da": "Lama, rinpoche, tulku",
+   "a": "con:H1.8",
+   "titolo_a": "Rapporto maestro-discepolo: senso e rischi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:R2.2",
+   "titolo_da": "Sem, rigpa, yeshe: parole per la mente",
+   "a": "con:H3.7",
+   "titolo_a": "Dzogchen: riconoscere la natura della mente",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:R2.3",
+   "titolo_da": "Gom: abituarsi",
+   "a": "con:A1.3",
+   "titolo_a": "Contemplatio, theōria, dhyāna, bhāvanā, muraqaba: che cosa si perde traducendo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:R2.3",
+   "titolo_da": "Gom: abituarsi",
+   "a": "san:N2.5",
+   "titolo_a": "Bhāvanā: coltivare",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:R2.4",
+   "titolo_da": "Nyingje: la parola tradotta con compassione",
+   "a": "fil:Q3.2",
+   "titolo_a": "Compassione: emozione, motivo o virtù?",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:R2.4",
+   "titolo_da": "Nyingje: la parola tradotta con compassione",
+   "a": "con:T5.4",
+   "titolo_a": "Compassione: affetto, motivazione, virtù",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:R2.5",
+   "titolo_da": "Tongpanyi: vacuità",
+   "a": "con:G2.2",
+   "titolo_a": "Vacuità: assenza di esistenza autonoma",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "sin:R2.5",
+   "titolo_da": "Tongpanyi: vacuità",
+   "a": "san:N2.10",
+   "titolo_a": "Śūnyatā: vuoto di che cosa?",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "sin:R2.6",
+   "titolo_da": "Tendrel: connessione, buon segno",
+   "a": "con:F1.7",
+   "titolo_a": "Originazione dipendente",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:S1.1",
+   "titolo_da": "Quanto scioglie una traduzione? Poesia e ambiguità",
+   "a": "lin:V2.1",
+   "titolo_a": "Che cosa vuol dire tradurre",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:S1.2",
+   "titolo_da": "Una quartina, molte traduzioni",
+   "a": "cla:J2.5",
+   "titolo_a": "Confrontare traduzioni della stessa pagina",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "sin:S1.2",
+   "titolo_da": "Una quartina, molte traduzioni",
+   "a": "san:O2.2",
+   "titolo_a": "Un verso, cinque traduzioni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:S1.3",
+   "titolo_da": "Tradurre termini: qi, dao, faccia",
+   "a": "lin:V2.5",
+   "titolo_a": "Tradurre concetti senza equivalente",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "sin:S1.3",
+   "titolo_da": "Tradurre termini: qi, dao, faccia",
+   "a": "fil:A3.5",
+   "titolo_a": "Tradurre concetti: che cosa resta e che cosa si perde",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:S1.5",
+   "titolo_da": "Traduzioni di altre traduzioni e versioni \"libere\"",
+   "a": "con:W4.1",
+   "titolo_a": "Leggere un testo classico in traduzione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:S1.5",
+   "titolo_da": "Traduzioni di altre traduzioni e versioni \"libere\"",
+   "a": "san:O2.3",
+   "titolo_a": "Traduzioni di traduzioni: riconoscerle",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:S1.6",
+   "titolo_da": "Citazioni false di Confucio e \"proverbi cinesi\"",
+   "a": "cla:A3.8",
+   "titolo_a": "Riconoscere citazioni false attribuite agli antichi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:S1.6",
+   "titolo_da": "Citazioni false di Confucio e \"proverbi cinesi\"",
+   "a": "san:O2.4",
+   "titolo_a": "Citazioni false del Buddha: come controllare",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:S1.6",
+   "titolo_da": "Citazioni false di Confucio e \"proverbi cinesi\"",
+   "a": "lin:W4.5",
+   "titolo_a": "Divulgare: smontare un mito linguistico",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:S2.2",
+   "titolo_da": "Tradurre per chi pratica",
+   "a": "san:O2.7",
+   "titolo_a": "Tradurre un testo di pratica: precisione e uso",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:S2.2",
+   "titolo_da": "Tradurre per chi pratica",
+   "a": "con:A2.6",
+   "titolo_a": "Filologia: leggere testi di pratica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:S2.4",
+   "titolo_da": "Traduzione automatica dal cinese",
+   "a": "lin:V2.8",
+   "titolo_a": "Traduzione automatica: che cosa sa fare",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:S2.4",
+   "titolo_da": "Traduzione automatica dal cinese",
+   "a": "inf:P8.8",
+   "titolo_a": "Uso critico di traduttori automatici e strumenti di scrittura",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:S2.5",
+   "titolo_da": "Traduzione automatica dal tibetano: pochi dati",
+   "a": "inf:P7.5",
+   "titolo_a": "Modelli multilingue e lingue con poche risorse",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:S2.5",
+   "titolo_da": "Traduzione automatica dal tibetano: pochi dati",
+   "a": "con:W4.6",
+   "titolo_a": "Traduzione automatica dei testi contemplativi: aiuti ed errori",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:T1.2",
+   "titolo_da": "Stampa con matrici di legno; caratteri mobili",
+   "a": "cla:W1.1",
+   "titolo_a": "Rotolo, codice, stampa",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:T1.3",
+   "titolo_da": "Dunhuang: una biblioteca murata",
+   "a": "con:G4.5",
+   "titolo_a": "Diffusione lungo la Via della seta",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:T1.3",
+   "titolo_da": "Dunhuang: una biblioteca murata",
+   "a": "cla:W1.2",
+   "titolo_a": "Papiri: Ossirinco ed Ercolano",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:T1.5",
+   "titolo_da": "Libri tibetani: fogli lunghi, tavolette",
+   "a": "san:P2.1",
+   "titolo_a": "Foglie di palma e corteccia di betulla",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:T1.7",
+   "titolo_da": "Critica del testo in Cina e in Tibet",
+   "a": "lin:N2.11",
+   "titolo_a": "Critica del testo: varianti, copisti, edizioni",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "sin:T1.7",
+   "titolo_da": "Critica del testo in Cina e in Tibet",
+   "a": "cla:W1.5",
+   "titolo_a": "Stemma e critica del testo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:T2.1",
+   "titolo_da": "Mettere decine di migliaia di caratteri in un codice",
+   "a": "inf:B4.4",
+   "titolo_a": "Unicode: punti di codice, piani, repertorio universale",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "sin:T2.2",
+   "titolo_da": "Lo stesso carattere in Cina e Giappone: l'unificazione Han",
+   "a": "inf:B4.4",
+   "titolo_a": "Unicode: punti di codice, piani, repertorio universale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:T2.3",
+   "titolo_da": "Scrivere con la tastiera: pinyin, forma, voce",
+   "a": "inf:P5.5",
+   "titolo_a": "Correttori ortografici e predizione delle parole",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:T2.4",
+   "titolo_da": "Tibetano a schermo: lettere impilate",
+   "a": "inf:B4.10",
+   "titolo_a": "Scritture da destra a sinistra e non latine",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:T2.4",
+   "titolo_da": "Tibetano a schermo: lettere impilate",
+   "a": "san:B2.6",
+   "titolo_a": "Tastiere, Unicode, conversione tra alfabeti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:T2.5",
+   "titolo_da": "Dividere in parole un testo senza spazi",
+   "a": "inf:P3.3",
+   "titolo_a": "Suddivisione in parole e in frasi (tokenizzazione)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "sin:T2.6",
+   "titolo_da": "Riconoscere caratteri scritti a mano",
+   "a": "inf:P10.5",
+   "titolo_a": "Edizioni digitali; riconoscimento ottico di testi storici",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:T2.7",
+   "titolo_da": "Leggere libri tibetani con l'IA",
+   "a": "inf:P10.5",
+   "titolo_a": "Edizioni digitali; riconoscimento ottico di testi storici",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:T2.7",
+   "titolo_da": "Leggere libri tibetani con l'IA",
+   "a": "san:P3.4",
+   "titolo_a": "Leggere manoscritti indiani con l'IA",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:T2.7",
+   "titolo_da": "Leggere libri tibetani con l'IA",
+   "a": "cla:W1.8",
+   "titolo_a": "Restaurare iscrizioni con l'intelligenza artificiale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:T2.8",
+   "titolo_da": "Corpora e treebank di cinese e tibetano",
+   "a": "inf:P4.5",
+   "titolo_a": "Corpora annotati e treebank",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:T2.8",
+   "titolo_da": "Corpora e treebank di cinese e tibetano",
+   "a": "cla:W1.12",
+   "titolo_a": "Treebank di latino e greco",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:T2.8",
+   "titolo_da": "Corpora e treebank di cinese e tibetano",
+   "a": "san:P3.1",
+   "titolo_a": "Testi analizzati: sandhi sciolto e parole etichettate",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:T2.9",
+   "titolo_da": "I modelli linguistici e le lingue poco presenti in rete",
+   "a": "inf:P7.5",
+   "titolo_a": "Modelli multilingue e lingue con poche risorse",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:U1.1",
+   "titolo_da": "Una lingua comune per tutti: promuovere il mandarino",
+   "a": "lin:S2.5",
+   "titolo_a": "Standardizzazione: come nasce una lingua comune",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:U1.2",
+   "titolo_da": "Che ne è dei dialetti?",
+   "a": "lin:Q4.12",
+   "titolo_a": "Quanti parlano dialetto oggi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:U1.3",
+   "titolo_da": "Lingue delle minoranze e scuola",
+   "a": "lin:S5.5",
+   "titolo_a": "Diritti linguistici",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:U1.5",
+   "titolo_da": "Cinese nella diaspora; cinesi d'Italia",
+   "a": "lin:S4.5",
+   "titolo_a": "Lingue delle migrazioni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:U1.6",
+   "titolo_da": "Censura, giochi di parole, lingua politica",
+   "a": "lin:M3.3",
+   "titolo_a": "Lingua della politica e della propaganda",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:U2.1",
+   "titolo_da": "La lingua nelle scuole del Tibet e dell'esilio",
+   "a": "lin:S5.5",
+   "titolo_a": "Diritti linguistici",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:U2.2",
+   "titolo_da": "Lingua della religione e lingua di tutti i giorni",
+   "a": "lin:T4.1",
+   "titolo_a": "Lingue sacre: sanscrito, ebraico, arabo, latino, avestico",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:U2.3",
+   "titolo_da": "Uno standard per il tibetano?",
+   "a": "lin:S2.5",
+   "titolo_a": "Standardizzazione: come nasce una lingua comune",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:U3.2",
+   "titolo_da": "Ippolito Desideri in Tibet",
+   "a": "con:H4.6",
+   "titolo_a": "Tibetologia italiana: Desideri, Tucci",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "sin:U3.3",
+   "titolo_da": "Il cinese immaginato: Leibniz, Hegel, Pound",
+   "a": "fil:D1.7",
+   "titolo_a": "Leibniz: monadi, mondi possibili, calcolo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:U3.3",
+   "titolo_da": "Il cinese immaginato: Leibniz, Hegel, Pound",
+   "a": "lin:B2.6",
+   "titolo_a": "Lingue filosofiche universali: Wilkins, Leibniz",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:U3.4",
+   "titolo_da": "Sinologia e tibetologia in Italia",
+   "a": "san:Q2.6",
+   "titolo_a": "Indologia in Italia: Gorresio, de Gubernatis, Tucci, Gnoli",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:U3.4",
+   "titolo_da": "Sinologia e tibetologia in Italia",
+   "a": "con:H4.6",
+   "titolo_a": "Tibetologia italiana: Desideri, Tucci",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:U3.5",
+   "titolo_da": "Orientalismo e studio della Cina",
+   "a": "fil:J3.2",
+   "titolo_a": "Orientalismo: l'altro come specchio",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:U3.5",
+   "titolo_da": "Orientalismo e studio della Cina",
+   "a": "con:A3.7",
+   "titolo_a": "Orientalismo e immagini dell'Oriente mistico",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:V1.3",
+   "titolo_da": "Certificazioni: HSK e TOCFL",
+   "a": "lin:V1.9",
+   "titolo_a": "Certificazioni e prove di lingua",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:V1.5",
+   "titolo_da": "Usare app e chatbot: controllare toni ed esempi",
+   "a": "inf:P8.8",
+   "titolo_a": "Uso critico di traduttori automatici e strumenti di scrittura",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:V1.5",
+   "titolo_da": "Usare app e chatbot: controllare toni ed esempi",
+   "a": "cla:W3.9",
+   "titolo_a": "Usare un chatbot per studiare latino: controlli necessari",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:V1.6",
+   "titolo_da": "Studiare tibetano: classico, parlato o entrambi?",
+   "a": "san:R3.2",
+   "titolo_a": "Pali per chi medita",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:V2.7",
+   "titolo_da": "Scrivere una sillaba tibetana",
+   "a": "lin:W2.6",
+   "titolo_a": "Decifrare un alfabeto inventato",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:V2.7",
+   "titolo_da": "Scrivere una sillaba tibetana",
+   "a": "san:R2.1",
+   "titolo_a": "Scrivere il proprio nome in devanāgarī",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:V2.8",
+   "titolo_da": "Contare i caratteri più frequenti con Python",
+   "a": "inf:P4.2",
+   "titolo_a": "Frequenze delle parole e concordanze",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:V2.8",
+   "titolo_da": "Contare i caratteri più frequenti con Python",
+   "a": "cla:W4.10",
+   "titolo_a": "Analizzare le frequenze di un testo latino con Python",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:V3.1",
+   "titolo_da": "Cinese e filosofia",
+   "a": "fil:H1.1",
+   "titolo_a": "Cento scuole: come vivere e governare",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:V3.2",
+   "titolo_da": "Lingue per chi pratica qigong, taijiquan, zen",
+   "a": "con:L2.1",
+   "titolo_a": "Che cos'è il qigong: un nome moderno per pratiche antiche",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:V3.2",
+   "titolo_da": "Lingue per chi pratica qigong, taijiquan, zen",
+   "a": "con:W5.5",
+   "titolo_a": "Lingue: ascoltare prima di tradurre",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:V3.3",
+   "titolo_da": "Tibetano per chi medita",
+   "a": "con:W5.5",
+   "titolo_a": "Lingue: ascoltare prima di tradurre",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:V3.4",
+   "titolo_da": "Cinese e informatica",
+   "a": "inf:B4.4",
+   "titolo_a": "Unicode: punti di codice, piani, repertorio universale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:V3.5",
+   "titolo_da": "Confrontare: latino flessivo, cinese isolante",
+   "a": "cla:C1.1",
+   "titolo_a": "Che cosa cambia rispetto all'italiano: le desinenze parlano",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:V3.5",
+   "titolo_da": "Confrontare: latino flessivo, cinese isolante",
+   "a": "lin:H4.1",
+   "titolo_a": "Lingue isolanti, agglutinanti, flessive, polisintetiche",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sin:V3.6",
+   "titolo_da": "Sanscrito, cinese, tibetano: un testo in tre lingue",
+   "a": "san:L4.1",
+   "titolo_a": "Un discorso, più versioni: pali, sanscrito, cinese",
    "tipo": "vicino"
   },
   {

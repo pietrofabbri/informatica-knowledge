@@ -1,0 +1,7903 @@
+{
+ "mappa": "sinotibetane",
+ "nome": "Lingue sinotibetane",
+ "codice": "sin",
+ "versione": "0.1.0",
+ "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
+ "gruppi": [
+  {
+   "nome": "Orientarsi e scrittura",
+   "aree": {
+    "A": "Orientarsi",
+    "B": "La famiglia",
+    "D": "Caratteri",
+    "E": "Tradizionali, semplificati"
+   }
+  },
+  {
+   "nome": "Cinese di oggi",
+   "aree": {
+    "C": "Suoni e toni",
+    "F": "Frase",
+    "G": "Aspetto, costruzioni",
+    "H": "Parole e usi",
+    "I": "Altre lingue cinesi"
+   }
+  },
+  {
+   "nome": "Cinese antico e classico",
+   "aree": {
+    "J": "Cinese antico",
+    "K": "Cinese classico",
+    "L": "Testi classici",
+    "M": "Letteratura"
+   }
+  },
+  {
+   "nome": "Tibetano",
+   "aree": {
+    "N": "Scrittura tibetana",
+    "O": "Tibetano classico",
+    "P": "Testi tibetani",
+    "Q": "Tibetano parlato"
+   }
+  },
+  {
+   "nome": "Parole, traduzione, libri",
+   "aree": {
+    "R": "Parole chiave",
+    "S": "Tradurre",
+    "T": "Libri e digitale"
+   }
+  },
+  {
+   "nome": "Società e scuola",
+   "aree": {
+    "U": "Lingua e società",
+    "V": "Imparare"
+   }
+  }
+ ],
+ "rami": {
+  "A1": "Che cosa vuol dire \"cinese\"",
+  "A2": "Tempo e spazio",
+  "A3": "Strumenti",
+  "B1": "Origini e classificazione",
+  "B2": "Altre lingue della famiglia",
+  "C1": "Sillaba e pinyin",
+  "C2": "Toni",
+  "D1": "Struttura",
+  "D2": "Imparare i caratteri",
+  "E1": "Dalle ossa al pennello",
+  "E2": "Caratteri tradizionali e semplificati",
+  "F1": "Fondamenti",
+  "F2": "Gruppo nominale",
+  "G1": "Aspetto",
+  "G2": "Costruzioni",
+  "G3": "Collegare le frasi",
+  "H1": "Lessico",
+  "H2": "Conversazione e registri",
+  "I1": "Panorama",
+  "I2": "Confronti",
+  "J1": "Ricostruire",
+  "J2": "Cinese antico",
+  "K1": "Parole vuote",
+  "K2": "Frase",
+  "L1": "Prosa",
+  "L2": "Commenti e testi buddhisti",
+  "M1": "Poesia",
+  "M2": "Prosa, romanzo, teatro",
+  "M3": "Novecento e oggi",
+  "N1": "Scrittura",
+  "N2": "Pronuncia",
+  "O1": "Nome e particelle",
+  "O2": "Verbo e frase",
+  "P1": "Tradurre dal sanscrito",
+  "P2": "Letteratura tibetana",
+  "Q1": "Parlare oggi",
+  "Q2": "Varietà",
+  "R1": "Cinese",
+  "R2": "Tibetano",
+  "S1": "Dal cinese",
+  "S2": "Dal tibetano e con le macchine",
+  "T1": "Libri",
+  "T2": "Informatica",
+  "U1": "Cina e mondo sinofono",
+  "U2": "Tibetano",
+  "U3": "Studiare l'Asia dall'Europa",
+  "V1": "Imparare",
+  "V2": "Laboratori",
+  "V3": "Percorsi"
+ },
+ "nodi": [
+  {
+   "id": "A1.1",
+   "area": "A",
+   "titolo": "Una famiglia, molte lingue, poche molto studiate",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-A.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [
+    "lin:O2.10"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "A1.2",
+   "area": "A",
+   "titolo": "Lingua, scrittura, varietà: tre cose da non confondere",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:A2.2"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "A1.3",
+   "area": "A",
+   "titolo": "Mandarino, cinese standard, putonghua, guoyu, huayu",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "A1.4",
+   "area": "A",
+   "titolo": "\"Cinese tradizionale\" è un tipo di caratteri, non una lingua",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "A1.5",
+   "area": "A",
+   "titolo": "Cinese antico, classico, letterario, moderno: quattro nomi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:N3.11"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "A1.6",
+   "area": "A",
+   "titolo": "Dialetti o lingue? Il caso del cantonese",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:Q4.1"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "A1.7",
+   "area": "A",
+   "titolo": "Tibetano: una lingua scritta, molte lingue parlate",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "A2.1",
+   "area": "A",
+   "titolo": "Linea del tempo: dalle ossa oracolari a oggi",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-A.md",
+   "prereq_espansi": [
+    "A1.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "A2.2",
+   "area": "A",
+   "titolo": "Dove si parlano: pianure, altopiano, Himalaya, diaspora",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "A2.3",
+   "area": "A",
+   "titolo": "Dinastie: un aiuto per datare i testi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-A.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "A2.4",
+   "area": "A",
+   "titolo": "Il Tibet: impero, monasteri, esilio",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-A.md",
+   "prereq_espansi": [
+    "A1.7"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:H2.11"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "A2.5",
+   "area": "A",
+   "titolo": "Il mondo che scriveva in caratteri: Corea, Giappone, Vietnam",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-A.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:F1.5"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "A3.1",
+   "area": "A",
+   "titolo": "Cercare un carattere: per radicale, tratti, suono, disegno",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:J3.1"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "A3.2",
+   "area": "A",
+   "titolo": "Dizionari cinesi: Pleco, Hanyu da cidian, Kroll",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-A.md",
+   "prereq_espansi": [
+    "A3.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:J3.2"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "A3.3",
+   "area": "A",
+   "titolo": "Dizionari tibetani in rete",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-A.md",
+   "prereq_espansi": [
+    "A1.7"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "san:A3.1"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "A3.4",
+   "area": "A",
+   "titolo": "Testi in rete: Chinese Text Project, CBETA, BDRC",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-A.md",
+   "prereq_espansi": [
+    "A3.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:A3.6",
+    "san:A3.4",
+    "inf:P10.1",
+    "lin:U3.6"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "A3.5",
+   "area": "A",
+   "titolo": "Trascrizioni: pinyin, Wade-Giles, Wylie",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:D2.6",
+    "san:B2.1"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "A3.6",
+   "area": "A",
+   "titolo": "Riconoscere nomi scritti in modi diversi: Beijing, Pechino, Peking",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A3.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-A.md",
+   "prereq_espansi": [
+    "A3.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "B1.1",
+   "area": "B",
+   "titolo": "Come si riconosce una famiglia: parole corrispondenti",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-B.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [
+    "lin:N2.1"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "B1.2",
+   "area": "B",
+   "titolo": "Dove e quando nasce la famiglia?",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-B.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:N3.2"
+   ],
+   "tipo": "teoria",
+   "prove": "discussa",
+   "fonti": [
+    {
+     "autore": "Sagart",
+     "anno": 2019,
+     "titolo": "Dated language phylogenies shed light on the ancestry of Sino-Tibetan",
+     "doi": "10.1073/pnas.1817972116",
+     "lettura": "riassunto",
+     "esito": "origine tra i coltivatori di miglio della Cina del nord, circa 7200 anni fa",
+     "pmid": "31061123"
+    },
+    {
+     "autore": "Zhang",
+     "anno": 2019,
+     "titolo": "Phylogenetic evidence for Sino-Tibetan origin in northern China in the Late Neolithic",
+     "doi": "10.1038/s41586-019-1153-z",
+     "lettura": "riassunto",
+     "esito": "stessa zona, ma circa 5900 anni fa (tra 4200 e 7800): d'accordo sul luogo, non sulla data. A favore di due rami, cinese e tibeto-birmano",
+     "pmid": "31019300"
+    }
+   ],
+   "giudizio": "sostenuto"
+  },
+  {
+   "id": "B1.3",
+   "area": "B",
+   "titolo": "Un ramo cinese e uno tibeto-birmano? Il dibattito",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-B.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "B1.4",
+   "area": "B",
+   "titolo": "Ricostruire la protolingua: che cosa manca",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-B.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:N2.3"
+   ],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "B1.5",
+   "area": "B",
+   "titolo": "\"Sinotibetano\" o \"transhimalayano\": nomi e idee",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-B.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "B1.6",
+   "area": "B",
+   "titolo": "Contatto o parentela? Vietnamita, thai, hmong",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-B.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:P1.6"
+   ],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "B2.1",
+   "area": "B",
+   "titolo": "Birmano: scrittura rotonda e toni",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-B.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "B2.2",
+   "area": "B",
+   "titolo": "Newar: una letteratura antica in Nepal",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-B.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:E3.4"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "B2.3",
+   "area": "B",
+   "titolo": "Tangut: una scrittura decifrata",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "B2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-B.md",
+   "prereq_espansi": [
+    "B2.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:C4.7"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "B2.4",
+   "area": "B",
+   "titolo": "Yi, naxi, bai: lingue della Cina sud-occidentale",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-B.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "B2.5",
+   "area": "B",
+   "titolo": "Lingue dei Naga, kuki-chin, karen",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "B2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-B.md",
+   "prereq_espansi": [
+    "B2.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "B2.6",
+   "area": "B",
+   "titolo": "Verbi che concordano: rgyalrong e kiranti",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "B2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-B.md",
+   "prereq_espansi": [
+    "B2.5"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:H4.3"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "B2.7",
+   "area": "B",
+   "titolo": "Lingue in pericolo e documentazione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-B.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:C1.9"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "C1.1",
+   "area": "C",
+   "titolo": "La sillaba: iniziale, finale, tono",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-C.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:E3.1"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "C1.2",
+   "area": "C",
+   "titolo": "Pinyin: leggerlo senza farsi ingannare dalle lettere",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-C.md",
+   "prereq_espansi": [
+    "C1.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "C1.3",
+   "area": "C",
+   "titolo": "Aspirate e non aspirate: b/p, d/t, g/k",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-C.md",
+   "prereq_espansi": [
+    "C1.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:D1.4"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "C1.4",
+   "area": "C",
+   "titolo": "Retroflesse e palatali: zh ch sh, j q x",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-C.md",
+   "prereq_espansi": [
+    "C1.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:D1.3"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "C1.5",
+   "area": "C",
+   "titolo": "La ü e le regole di scrittura del pinyin",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-C.md",
+   "prereq_espansi": [
+    "C1.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "C1.6",
+   "area": "C",
+   "titolo": "Zhuyin (bopomofo), usato a Taiwan",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-C.md",
+   "prereq_espansi": [
+    "C1.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "C2.1",
+   "area": "C",
+   "titolo": "Quattro toni e il tono neutro",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-C.md",
+   "prereq_espansi": [
+    "C1.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [
+    "lin:E4.2"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "C2.2",
+   "area": "C",
+   "titolo": "Che cosa succede quando due terzi toni si incontrano",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-C.md",
+   "prereq_espansi": [
+    "C2.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "C2.3",
+   "area": "C",
+   "titolo": "I cambi di tono di yī e bù",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-C.md",
+   "prereq_espansi": [
+    "C2.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "C2.4",
+   "area": "C",
+   "titolo": "Accento di frase e tono: come convivono",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-C.md",
+   "prereq_espansi": [
+    "C2.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:E4.4"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "C2.5",
+   "area": "C",
+   "titolo": "Allenare l'orecchio e la voce",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-C.md",
+   "prereq_espansi": [
+    "C2.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "C2.6",
+   "area": "C",
+   "titolo": "Molti omofoni: come ci si capisce lo stesso?",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-C.md",
+   "prereq_espansi": [
+    "C2.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:J2.5"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "C2.7",
+   "area": "C",
+   "titolo": "Cantare in cinese: che fine fanno i toni?",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-C.md",
+   "prereq_espansi": [
+    "C2.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [
+    "lin:E4.8"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "C2.8",
+   "area": "C",
+   "titolo": "Lingue tonali e orecchio assoluto",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-C.md",
+   "prereq_espansi": [
+    "C2.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:E4.6"
+   ],
+   "tipo": "descrizione",
+   "prove": "discussa",
+   "fonti": [
+    {
+     "autore": "Deutsch",
+     "anno": 2006,
+     "titolo": "Absolute pitch among American and Chinese conservatory students: prevalence differences, and evidence for a speech-related critical period",
+     "doi": "10.1121/1.2151799",
+     "lettura": "riassunto",
+     "esito": "tra studenti di conservatorio l'orecchio assoluto è molto più frequente nel gruppo cinese che in quello statunitense, a parità di età di inizio. Lingua, scuola e genetica non sono separate",
+     "pmid": "16521731"
+    }
+   ],
+   "giudizio": "parziale"
+  },
+  {
+   "id": "C2.9",
+   "area": "C",
+   "titolo": "Erhua e pronunce regionali",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-C.md",
+   "prereq_espansi": [
+    "C1.4"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "D1.1",
+   "area": "D",
+   "titolo": "Tratti e ordine dei tratti",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-D.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "D1.2",
+   "area": "D",
+   "titolo": "Componenti e chiavi (radicali)",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-D.md",
+   "prereq_espansi": [
+    "D1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:F1.4"
+   ],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "D1.3",
+   "area": "D",
+   "titolo": "Un carattere, una sillaba, quasi sempre un significato",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-D.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:F1.3"
+   ],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "D1.4",
+   "area": "D",
+   "titolo": "Pittogrammi, ideogrammi semplici e composti",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-D.md",
+   "prereq_espansi": [
+    "D1.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "D1.5",
+   "area": "D",
+   "titolo": "Caratteri con una parte che suggerisce il suono: la maggioranza",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-D.md",
+   "prereq_espansi": [
+    "D1.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "D1.6",
+   "area": "D",
+   "titolo": "Quanto aiuta davvero la parte fonetica?",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-D.md",
+   "prereq_espansi": [
+    "D1.5"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "D1.7",
+   "area": "D",
+   "titolo": "Prestiti di suono: caratteri riusati per altre parole",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-D.md",
+   "prereq_espansi": [
+    "D1.5"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "D1.8",
+   "area": "D",
+   "titolo": "Il mito del \"disegno di idee\"",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-D.md",
+   "prereq_espansi": [
+    "D1.5"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:W4.5"
+   ],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "D1.9",
+   "area": "D",
+   "titolo": "Le sei categorie di Xu Shen",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "D1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-D.md",
+   "prereq_espansi": [
+    "D1.7"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "D2.1",
+   "area": "D",
+   "titolo": "Quanti ne servono?",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-D.md",
+   "prereq_espansi": [
+    "D1.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:P4.3"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "D2.2",
+   "area": "D",
+   "titolo": "Ripassare a intervalli e per componenti",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-D.md",
+   "prereq_espansi": [
+    "D1.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "psi:G3.2"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "D2.3",
+   "area": "D",
+   "titolo": "Scrivere a mano aiuta a leggere?",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-D.md",
+   "prereq_espansi": [
+    "D1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "discussa",
+   "fonti": [
+    {
+     "autore": "Tan",
+     "anno": 2005,
+     "titolo": "Reading depends on writing, in Chinese",
+     "doi": "10.1073/pnas.0503523102",
+     "lettura": "riassunto",
+     "esito": "nei bambini cinesi chi scrive meglio a mano legge meglio: è un legame tra abilità, non la prova che scrivere migliori la lettura",
+     "pmid": "15939871"
+    }
+   ],
+   "giudizio": "parziale"
+  },
+  {
+   "id": "D2.4",
+   "area": "D",
+   "titolo": "Digitare in pinyin fa dimenticare i caratteri?",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-D.md",
+   "prereq_espansi": [
+    "D2.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "discussa",
+   "fonti": [
+    {
+     "autore": "Tan",
+     "anno": 2013,
+     "titolo": "China's language input system in the digital age affects children's reading development",
+     "doi": "10.1073/pnas.1213586110",
+     "lettura": "riassunto",
+     "esito": "i bambini che usano di più il pinyin per digitare leggono peggio: correlazione, quindi la causa potrebbe andare nell'altro senso",
+     "pmid": "23277555"
+    }
+   ],
+   "giudizio": "parziale"
+  },
+  {
+   "id": "D2.5",
+   "area": "D",
+   "titolo": "Storielle per ricordare: utili, ma non sono etimologie",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-D.md",
+   "prereq_espansi": [
+    "D2.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:J4.2"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "D2.6",
+   "area": "D",
+   "titolo": "Leggere cinese e leggere alfabeti: cervelli diversi?",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "D2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-D.md",
+   "prereq_espansi": [
+    "D2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:F4.1"
+   ],
+   "tipo": "metodo",
+   "prove": "discussa",
+   "fonti": [
+    {
+     "autore": "Siok",
+     "anno": 2004,
+     "titolo": "Biological abnormality of impaired reading is constrained by culture",
+     "doi": "10.1038/nature02865",
+     "lettura": "riassunto",
+     "esito": "a favore di una differenza: la dislessia in cinese riguarda un'area frontale diversa da quella nota per gli alfabeti",
+     "pmid": "15343334"
+    },
+    {
+     "autore": "Hu",
+     "anno": 2010,
+     "titolo": "Developmental dyslexia in Chinese and English populations: dissociating the effect of dyslexia from language differences",
+     "doi": "10.1093/brain/awq106",
+     "lettura": "riassunto",
+     "esito": "di parere diverso: nei dislessici cinesi e inglesi si attivano le stesse aree; le differenze stanno tra chi legge bene",
+     "pmid": "20488886"
+    }
+   ],
+   "giudizio": "sostenuto"
+  },
+  {
+   "id": "D2.7",
+   "area": "D",
+   "titolo": "Dislessia in cinese",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "D2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-D.md",
+   "prereq_espansi": [
+    "D2.6"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:R5.2",
+    "psi:R3.2"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "E1.1",
+   "area": "E",
+   "titolo": "Ossa oracolari: le prime frasi cinesi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.4",
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-E.md",
+   "prereq_espansi": [
+    "A2.1",
+    "D1.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:F2.5"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "E1.2",
+   "area": "E",
+   "titolo": "Iscrizioni su bronzo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-E.md",
+   "prereq_espansi": [
+    "E1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "E1.3",
+   "area": "E",
+   "titolo": "La scrittura del sigillo e l'unificazione di Qin",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "E1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-E.md",
+   "prereq_espansi": [
+    "E1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "E1.4",
+   "area": "E",
+   "titolo": "Scrittura dei funzionari e scrittura regolare",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-E.md",
+   "prereq_espansi": [
+    "E1.3"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "E1.5",
+   "area": "E",
+   "titolo": "Corsiva ed erba: leggere i pennelli veloci",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "E1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-E.md",
+   "prereq_espansi": [
+    "E1.4"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "E1.6",
+   "area": "E",
+   "titolo": "Calligrafia: tecnica, respiro, stile",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "E1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-E.md",
+   "prereq_espansi": [
+    "E1.8"
+   ],
+   "profondita": 8,
+   "corrisponde": [
+    "con:I4.2"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "E1.7",
+   "area": "E",
+   "titolo": "Dizionari antichi: Shuowen jiezi, Kangxi",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "D1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-E.md",
+   "prereq_espansi": [
+    "D1.9"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:B1.10"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "E1.8",
+   "area": "E",
+   "titolo": "Pennello, bambù, seta, carta",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "E1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-E.md",
+   "prereq_espansi": [
+    "E1.3"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:W1.1"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "E2.1",
+   "area": "E",
+   "titolo": "Che cosa sono e dove si usano",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.4",
+    "D1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-E.md",
+   "prereq_espansi": [
+    "A1.4",
+    "D1.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "E2.2",
+   "area": "E",
+   "titolo": "Perché semplificare: alfabetizzazione e politica",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "E2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-E.md",
+   "prereq_espansi": [
+    "E2.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:F4.11"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "E2.3",
+   "area": "E",
+   "titolo": "Come si è semplificato: corsivi, parti tolte, fusioni",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-E.md",
+   "prereq_espansi": [
+    "E2.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "E2.4",
+   "area": "E",
+   "titolo": "Un semplificato per più tradizionali: 发, 后, 里",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-E.md",
+   "prereq_espansi": [
+    "E2.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "E2.5",
+   "area": "E",
+   "titolo": "Passare dagli uni agli altri: strategie di lettura",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "E2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-E.md",
+   "prereq_espansi": [
+    "E2.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "E2.6",
+   "area": "E",
+   "titolo": "Forme diverse a Taiwan, Hong Kong, Giappone",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-E.md",
+   "prereq_espansi": [
+    "E2.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:F1.5"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "E2.7",
+   "area": "E",
+   "titolo": "Imparare prima quali? Argomenti a confronto",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "E2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-E.md",
+   "prereq_espansi": [
+    "E2.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "E2.8",
+   "area": "E",
+   "titolo": "Semplificazioni ritirate: il secondo schema del 1977",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "E2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-E.md",
+   "prereq_espansi": [
+    "E2.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "E2.9",
+   "area": "E",
+   "titolo": "Identità e dibattito pubblico sui caratteri",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-E.md",
+   "prereq_espansi": [
+    "E2.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:S5.5"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "E2.10",
+   "area": "E",
+   "titolo": "Caratteri inventati per dialetti, nomi, scienze",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "E2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-E.md",
+   "prereq_espansi": [
+    "E2.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "E2.11",
+   "area": "E",
+   "titolo": "Convertire in automatico: perché non basta una tabella",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-E.md",
+   "prereq_espansi": [
+    "E2.4"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:B4.4"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "F1.1",
+   "area": "F",
+   "titolo": "Parole che non cambiano forma",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-F.md",
+   "prereq_espansi": [
+    "C1.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [
+    "lin:H4.1"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "F1.2",
+   "area": "F",
+   "titolo": "Soggetto, verbo, oggetto; tempo e luogo prima del verbo",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "F1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-F.md",
+   "prereq_espansi": [
+    "F1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:P2.1"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "F1.3",
+   "area": "F",
+   "titolo": "Shì, yǒu, zài: essere, avere, trovarsi",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "F1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-F.md",
+   "prereq_espansi": [
+    "F1.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "F1.4",
+   "area": "F",
+   "titolo": "Aggettivi che fanno da verbo",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "F1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-F.md",
+   "prereq_espansi": [
+    "F1.3"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "F1.5",
+   "area": "F",
+   "titolo": "Negare: bù e méi",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "F1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-F.md",
+   "prereq_espansi": [
+    "F1.3"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "F1.6",
+   "area": "F",
+   "titolo": "Domande: ma, A-non-A, parole interrogative al loro posto",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "F1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-F.md",
+   "prereq_espansi": [
+    "F1.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "F1.7",
+   "area": "F",
+   "titolo": "Parlare del tempo senza tempi verbali",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "F1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-F.md",
+   "prereq_espansi": [
+    "F1.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:H2.5"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "F2.1",
+   "area": "F",
+   "titolo": "Pronomi e plurale con men",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "F1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-F.md",
+   "prereq_espansi": [
+    "F1.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "F2.2",
+   "area": "F",
+   "titolo": "Numeri, date, prezzi",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "F2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-F.md",
+   "prereq_espansi": [
+    "F2.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:P2.8"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "F2.3",
+   "area": "F",
+   "titolo": "Classificatori: tre \"ge\" non bastano",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "F2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-F.md",
+   "prereq_espansi": [
+    "F2.2"
+   ],
+   "profondita": 9,
+   "corrisponde": [
+    "lin:H2.3"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "F2.4",
+   "area": "F",
+   "titolo": "De tra modificatore e nome",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "F1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-F.md",
+   "prereq_espansi": [
+    "F1.4"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "F2.5",
+   "area": "F",
+   "titolo": "Relative prima del nome",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "F2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-F.md",
+   "prereq_espansi": [
+    "F2.4"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:P2.2"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "F2.6",
+   "area": "F",
+   "titolo": "Definito e indefinito senza articoli",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-F.md",
+   "prereq_espansi": [
+    "F2.3"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "G1.1",
+   "area": "G",
+   "titolo": "Le dopo il verbo: l'azione compiuta",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "F1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-G.md",
+   "prereq_espansi": [
+    "F1.7"
+   ],
+   "profondita": 8,
+   "corrisponde": [
+    "lin:H2.6"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:G1.2"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "G1.2",
+   "area": "G",
+   "titolo": "Le a fine frase: la situazione è cambiata",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "G1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-G.md",
+   "prereq_espansi": [
+    "G1.1"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "G1.3",
+   "area": "G",
+   "titolo": "Guo: averne fatto esperienza",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "G1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-G.md",
+   "prereq_espansi": [
+    "G1.1"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "G1.4",
+   "area": "G",
+   "titolo": "Zài e zhe: in corso e stato",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "G1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-G.md",
+   "prereq_espansi": [
+    "G1.3"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "G1.5",
+   "area": "G",
+   "titolo": "Verbi raddoppiati",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "G1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-G.md",
+   "prereq_espansi": [
+    "G1.4"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:H3.6"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "G2.1",
+   "area": "G",
+   "titolo": "Complementi di risultato",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "G1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-G.md",
+   "prereq_espansi": [
+    "G1.1"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "G2.2",
+   "area": "G",
+   "titolo": "Complementi di direzione",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "G2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-G.md",
+   "prereq_espansi": [
+    "G2.1"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "G2.3",
+   "area": "G",
+   "titolo": "Complementi di possibilità: ascoltare e non capire",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "G2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-G.md",
+   "prereq_espansi": [
+    "G2.1"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "G2.4",
+   "area": "G",
+   "titolo": "Complemento di grado con de",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "F1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-G.md",
+   "prereq_espansi": [
+    "F1.4"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "G2.5",
+   "area": "G",
+   "titolo": "Bǎ: che cosa si fa di un oggetto",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "G2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-G.md",
+   "prereq_espansi": [
+    "G2.1"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "G2.6",
+   "area": "G",
+   "titolo": "Bèi: subire",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "G2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-G.md",
+   "prereq_espansi": [
+    "G2.5"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:H2.7"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "G2.7",
+   "area": "G",
+   "titolo": "Verbi in serie",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-G.md",
+   "prereq_espansi": [
+    "F1.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [
+    "lin:P2.7"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "G2.8",
+   "area": "G",
+   "titolo": "Shì… de: mettere a fuoco un dettaglio",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "G1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-G.md",
+   "prereq_espansi": [
+    "G1.1"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:I4.5"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "G2.9",
+   "area": "G",
+   "titolo": "Tema e commento",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-G.md",
+   "prereq_espansi": [
+    "F1.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [
+    "lin:I4.4"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "G2.10",
+   "area": "G",
+   "titolo": "Confronti con bǐ",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "F1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-G.md",
+   "prereq_espansi": [
+    "F1.4"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "G2.11",
+   "area": "G",
+   "titolo": "Ausiliari: potere, dovere, sapere",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "F1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-G.md",
+   "prereq_espansi": [
+    "F1.5"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "G3.1",
+   "area": "G",
+   "titolo": "Perché, quindi, ma: connettivi in coppia",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "F1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-G.md",
+   "prereq_espansi": [
+    "F1.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:M1.4"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "G3.2",
+   "area": "G",
+   "titolo": "Se: rúguǒ… jiù",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "G3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-G.md",
+   "prereq_espansi": [
+    "G3.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "log:P1.1"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "G3.3",
+   "area": "G",
+   "titolo": "Particelle finali: ne, ba, a",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "F1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-G.md",
+   "prereq_espansi": [
+    "F1.6"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "G3.4",
+   "area": "G",
+   "titolo": "Soggetti sottintesi: seguire il filo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "G2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-G.md",
+   "prereq_espansi": [
+    "G2.9"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:I1.8"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "H1.1",
+   "area": "H",
+   "titolo": "Parole di due sillabe",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "F1.1",
+    "D1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-H.md",
+   "prereq_espansi": [
+    "D1.3",
+    "F1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:H3.3"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "H1.2",
+   "area": "H",
+   "titolo": "Dove finisce una parola? Non ci sono spazi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "H1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-H.md",
+   "prereq_espansi": [
+    "H1.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:H1.1",
+    "inf:P3.3"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "H1.3",
+   "area": "H",
+   "titolo": "Chengyu: quattro caratteri e una storia",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "H1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-H.md",
+   "prereq_espansi": [
+    "H1.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "H1.4",
+   "area": "H",
+   "titolo": "Prestiti: suono, senso, o entrambi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "H1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-H.md",
+   "prereq_espansi": [
+    "H1.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:J4.3"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "H1.5",
+   "area": "H",
+   "titolo": "Parole tornate dal Giappone",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "H1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-H.md",
+   "prereq_espansi": [
+    "H1.4"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "H1.6",
+   "area": "H",
+   "titolo": "Numeri che portano parole: sigle e scherzi in rete",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-H.md",
+   "prereq_espansi": [
+    "C2.6"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:M4.15"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "H1.7",
+   "area": "H",
+   "titolo": "Nomi propri e modi di chiamarsi",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "H1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-H.md",
+   "prereq_espansi": [
+    "H1.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "H2.1",
+   "area": "H",
+   "titolo": "Salutare, ringraziare, rifiutare",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-H.md",
+   "prereq_espansi": [
+    "C2.5"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "H2.2",
+   "area": "H",
+   "titolo": "\"Faccia\" e cortesia: attenzione agli stereotipi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "H2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-H.md",
+   "prereq_espansi": [
+    "H2.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:L3.2"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "H2.3",
+   "area": "H",
+   "titolo": "Lingua scritta e parlata: due registri lontani",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "G2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-H.md",
+   "prereq_espansi": [
+    "G2.9"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:S1.8"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "H2.4",
+   "area": "H",
+   "titolo": "Messaggi, video, rete: lingua viva",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "H1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-H.md",
+   "prereq_espansi": [
+    "H1.6"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:M2.11"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "H2.5",
+   "area": "H",
+   "titolo": "Leggere un giornale o un avviso",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "H2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-H.md",
+   "prereq_espansi": [
+    "H2.3"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "I1.1",
+   "area": "I",
+   "titolo": "Sette o dieci gruppi: come si dividono",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-I.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "I1.2",
+   "area": "I",
+   "titolo": "Cantonese: sei toni, consonanti finali",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "I1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-I.md",
+   "prereq_espansi": [
+    "I1.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "I1.3",
+   "area": "I",
+   "titolo": "Min e taiwanese",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "I1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-I.md",
+   "prereq_espansi": [
+    "I1.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "I1.4",
+   "area": "I",
+   "titolo": "Wu, hakka, gan, xiang, jin",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "I1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-I.md",
+   "prereq_espansi": [
+    "I1.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "I1.5",
+   "area": "I",
+   "titolo": "Gruppi di mandarino",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "I1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-I.md",
+   "prereq_espansi": [
+    "I1.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "I1.6",
+   "area": "I",
+   "titolo": "Mandarino di Taiwan, Singapore, Malesia",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-I.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:S4.6"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "I2.1",
+   "area": "I",
+   "titolo": "La stessa frase in mandarino e in cantonese",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "I1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-I.md",
+   "prereq_espansi": [
+    "I1.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "I2.2",
+   "area": "I",
+   "titolo": "Scrivere il cantonese",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "I2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-I.md",
+   "prereq_espansi": [
+    "I2.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "I2.3",
+   "area": "I",
+   "titolo": "Una parola che ha fatto il giro del mondo: tè e cha",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-I.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:J4.3"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "I2.4",
+   "area": "I",
+   "titolo": "Mescolare lingue a Hong Kong e Taiwan",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "I1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-I.md",
+   "prereq_espansi": [
+    "I1.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:S4.3"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "J1.1",
+   "area": "J",
+   "titolo": "Perché i caratteri nascondono i suoni antichi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D1.7",
+    "A1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-J.md",
+   "prereq_espansi": [
+    "A1.5",
+    "D1.7"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "J1.2",
+   "area": "J",
+   "titolo": "Rime e dizionari di rime: il Qieyun",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "J1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-J.md",
+   "prereq_espansi": [
+    "J1.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:B1.10"
+   ],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "J1.3",
+   "area": "J",
+   "titolo": "Cinese medio: una pronuncia ricostruita",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "J1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-J.md",
+   "prereq_espansi": [
+    "J1.2"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:N2.3"
+   ],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "J1.4",
+   "area": "J",
+   "titolo": "Tavole delle rime",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "J1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-J.md",
+   "prereq_espansi": [
+    "J1.3"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "J1.5",
+   "area": "J",
+   "titolo": "Indizi da prestiti: giapponese, coreano, vietnamita",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "J1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-J.md",
+   "prereq_espansi": [
+    "J1.3"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:N2.4"
+   ],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "J1.6",
+   "area": "J",
+   "titolo": "Nomi stranieri trascritti: indizi dal sanscrito",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "J1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-J.md",
+   "prereq_espansi": [
+    "J1.3"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "san:M2.1"
+   ],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "J2.1",
+   "area": "J",
+   "titolo": "Rime del Libro delle odi",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "J1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-J.md",
+   "prereq_espansi": [
+    "J1.2"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "J2.2",
+   "area": "J",
+   "titolo": "Serie fonetiche: caratteri con la stessa parte di suono",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "J1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-J.md",
+   "prereq_espansi": [
+    "J1.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "J2.3",
+   "area": "J",
+   "titolo": "Gruppi di consonanti e prefissi",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "J2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-J.md",
+   "prereq_espansi": [
+    "J2.2"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "J2.4",
+   "area": "J",
+   "titolo": "Baxter e Sagart, Zhengzhang, Schuessler: proposte diverse",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "J2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-J.md",
+   "prereq_espansi": [
+    "J2.3"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "J2.5",
+   "area": "J",
+   "titolo": "Come nascono i toni",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "J1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-J.md",
+   "prereq_espansi": [
+    "J1.3"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:N1.3"
+   ],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "J2.6",
+   "area": "J",
+   "titolo": "Il cinese antico aveva una morfologia?",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "J2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-J.md",
+   "prereq_espansi": [
+    "J2.3"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "J2.7",
+   "area": "J",
+   "titolo": "Leggere poesia antica con la pronuncia di oggi: che cosa si perde",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "J1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-J.md",
+   "prereq_espansi": [
+    "J1.3"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "K1.1",
+   "area": "K",
+   "titolo": "Che cos'è il cinese classico (wenyan)",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.5",
+    "D1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-K.md",
+   "prereq_espansi": [
+    "A1.5",
+    "D1.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:S4.2"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "K1.2",
+   "area": "K",
+   "titolo": "Zhī: legame e pronome",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "K1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-K.md",
+   "prereq_espansi": [
+    "K1.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "K1.3",
+   "area": "K",
+   "titolo": "Zhě e yě: chi, ciò che, è",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "K1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-K.md",
+   "prereq_espansi": [
+    "K1.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "K1.4",
+   "area": "K",
+   "titolo": "Ér e zé: e, ma, allora",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "K1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-K.md",
+   "prereq_espansi": [
+    "K1.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "K1.5",
+   "area": "K",
+   "titolo": "Yǐ, yú, yīn: con, in, a causa di",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "K1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-K.md",
+   "prereq_espansi": [
+    "K1.4"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "K1.6",
+   "area": "K",
+   "titolo": "Suǒ: ciò che",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "K1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-K.md",
+   "prereq_espansi": [
+    "K1.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "K1.7",
+   "area": "K",
+   "titolo": "Negazioni: bù, wú, fēi, wèi, wù",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "K1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-K.md",
+   "prereq_espansi": [
+    "K1.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "log:V4.2"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "K1.8",
+   "area": "K",
+   "titolo": "Particelle finali: yǐ, hū, zāi, yé",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "K1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-K.md",
+   "prereq_espansi": [
+    "K1.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "K2.1",
+   "area": "K",
+   "titolo": "Una parola, più funzioni: nome che diventa verbo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "K1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-K.md",
+   "prereq_espansi": [
+    "K1.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [
+    "lin:H3.5"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "K2.2",
+   "area": "K",
+   "titolo": "Usi causativi e di giudizio",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "K2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-K.md",
+   "prereq_espansi": [
+    "K2.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "K2.3",
+   "area": "K",
+   "titolo": "Dire senza soggetto",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "K2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-K.md",
+   "prereq_espansi": [
+    "K2.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:I1.8"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "K2.4",
+   "area": "K",
+   "titolo": "Parallelismo: capire una frase da quella accanto",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "K1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-K.md",
+   "prereq_espansi": [
+    "K1.4"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "K2.5",
+   "area": "K",
+   "titolo": "Domande retoriche",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "K1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-K.md",
+   "prereq_espansi": [
+    "K1.8"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "K2.6",
+   "area": "K",
+   "titolo": "Se, anche se, piuttosto: frasi complesse",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "K1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-K.md",
+   "prereq_espansi": [
+    "K1.4"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "log:P1.1"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "K2.7",
+   "area": "K",
+   "titolo": "Dove mettere la punteggiatura",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "K2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-K.md",
+   "prereq_espansi": [
+    "K2.4"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:P3.3"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "K2.8",
+   "area": "K",
+   "titolo": "Cinese classico in frasi di oggi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "K1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-K.md",
+   "prereq_espansi": [
+    "K1.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "L1.1",
+   "area": "L",
+   "titolo": "Prime frasi: aneddoti e favole",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "K1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-L.md",
+   "prereq_espansi": [
+    "K1.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:M4.1"
+   ],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "L1.2",
+   "area": "L",
+   "titolo": "Dialoghi di Confucio: leggere un passo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "L1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-L.md",
+   "prereq_espansi": [
+    "L1.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [
+    "fil:H1.2",
+    "con:K1.1"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "L1.3",
+   "area": "L",
+   "titolo": "Mencio: argomentare con storie",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "L1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-L.md",
+   "prereq_espansi": [
+    "L1.2"
+   ],
+   "profondita": 8,
+   "corrisponde": [
+    "fil:H1.3"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:K1.3"
+   ],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "L1.4",
+   "area": "L",
+   "titolo": "Daodejing: un testo, cento letture",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "K1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-L.md",
+   "prereq_espansi": [
+    "K1.7"
+   ],
+   "profondita": 5,
+   "corrisponde": [
+    "fil:H2.1",
+    "con:J1.2"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "L1.5",
+   "area": "L",
+   "titolo": "Zhuangzi: lo stile",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "L1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-L.md",
+   "prereq_espansi": [
+    "L1.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:H2.3",
+    "con:J1.3"
+   ],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "L1.6",
+   "area": "L",
+   "titolo": "I moisti e i ragionamenti",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "L1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-L.md",
+   "prereq_espansi": [
+    "L1.3"
+   ],
+   "profondita": 9,
+   "corrisponde": [
+    "log:V4.1"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:H1.4"
+   ],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "L1.7",
+   "area": "L",
+   "titolo": "Memorie di uno storico: Sima Qian",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "L1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-L.md",
+   "prereq_espansi": [
+    "L1.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:N3.6"
+   ],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "L1.8",
+   "area": "L",
+   "titolo": "Arte della guerra: che cosa dice e che cosa le si fa dire",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "L1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-L.md",
+   "prereq_espansi": [
+    "L1.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "L2.1",
+   "area": "L",
+   "titolo": "Leggere con i commentatori",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "L1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-L.md",
+   "prereq_espansi": [
+    "L1.2"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:J3.2",
+    "san:O1.3"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "L2.2",
+   "area": "L",
+   "titolo": "Testi trovati nelle tombe: Mawangdui, Guodian",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "L1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-L.md",
+   "prereq_espansi": [
+    "L1.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:W1.2"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "L2.3",
+   "area": "L",
+   "titolo": "Cinese buddhista: una lingua a parte",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "K2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-L.md",
+   "prereq_espansi": [
+    "K2.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [
+    "con:G4.6"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "L2.4",
+   "area": "L",
+   "titolo": "Kumārajīva e Xuanzang: due modi di tradurre",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "L2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-L.md",
+   "prereq_espansi": [
+    "L2.3"
+   ],
+   "profondita": 7,
+   "corrisponde": [
+    "san:M2.1"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:V2.2"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "L2.5",
+   "area": "L",
+   "titolo": "Sūtra del Cuore in cinese",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "K1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-L.md",
+   "prereq_espansi": [
+    "K1.7"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "san:M1.3",
+    "con:G2.1"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "L2.6",
+   "area": "L",
+   "titolo": "Raccolte di kōan e detti Chan",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "L2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-L.md",
+   "prereq_espansi": [
+    "L2.5"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:I3.5",
+    "log:V4.5"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "L2.7",
+   "area": "L",
+   "titolo": "Il Classico dei tre caratteri: come imparavano i bambini",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "L1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-L.md",
+   "prereq_espansi": [
+    "L1.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "M1.1",
+   "area": "M",
+   "titolo": "Libro delle odi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-M.md",
+   "prereq_espansi": [
+    "A2.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "M1.2",
+   "area": "M",
+   "titolo": "Canti di Chu",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "M1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-M.md",
+   "prereq_espansi": [
+    "M1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "M1.3",
+   "area": "M",
+   "titolo": "Poesia Tang: Li Bai, Du Fu, Wang Wei",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "M1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-M.md",
+   "prereq_espansi": [
+    "M1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:S4.7"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "M1.4",
+   "area": "M",
+   "titolo": "Regole del verso: toni, rima, parallelismo",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "M1.3",
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-M.md",
+   "prereq_espansi": [
+    "C2.1",
+    "M1.3"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:M4.7",
+    "cla:L1.1"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "M1.5",
+   "area": "M",
+   "titolo": "Leggere una quartina parola per parola",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "M1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-M.md",
+   "prereq_espansi": [
+    "M1.3"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "M1.6",
+   "area": "M",
+   "titolo": "Poesie cantate dei Song: Su Shi, Li Qingzhao",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "M1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-M.md",
+   "prereq_espansi": [
+    "M1.3"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "M1.7",
+   "area": "M",
+   "titolo": "Poetesse: Ban Zhao, Xue Tao, Li Qingzhao",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "M1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-M.md",
+   "prereq_espansi": [
+    "M1.6"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "M2.1",
+   "area": "M",
+   "titolo": "Racconti fantastici Tang; Pu Songling",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-M.md",
+   "prereq_espansi": [
+    "A2.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "M2.2",
+   "area": "M",
+   "titolo": "I grandi romanzi: Tre regni, Viaggio in Occidente, Briganti",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "M2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-M.md",
+   "prereq_espansi": [
+    "M2.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "M2.3",
+   "area": "M",
+   "titolo": "Il sogno della camera rossa",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "M2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-M.md",
+   "prereq_espansi": [
+    "M2.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "M2.4",
+   "area": "M",
+   "titolo": "Teatro e opera",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "M2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-M.md",
+   "prereq_espansi": [
+    "M2.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:N1.7"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "M3.1",
+   "area": "M",
+   "titolo": "Dal classico alla lingua parlata: il Quattro maggio",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "K1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-M.md",
+   "prereq_espansi": [
+    "K1.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:S2.5"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "M3.2",
+   "area": "M",
+   "titolo": "Lu Xun",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "M3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-M.md",
+   "prereq_espansi": [
+    "M3.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "M3.3",
+   "area": "M",
+   "titolo": "Eileen Chang, Shen Congwen",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "M3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-M.md",
+   "prereq_espansi": [
+    "M3.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "M3.4",
+   "area": "M",
+   "titolo": "Letteratura di Taiwan, Hong Kong, diaspora",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "M3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-M.md",
+   "prereq_espansi": [
+    "M3.3"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "M3.5",
+   "area": "M",
+   "titolo": "Mo Yan, Yu Hua, Can Xue",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "M3.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-M.md",
+   "prereq_espansi": [
+    "M3.4"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "M3.6",
+   "area": "M",
+   "titolo": "Fantascienza: Liu Cixin e altri",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-M.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "N1.1",
+   "area": "N",
+   "titolo": "Trenta consonanti e quattro vocali",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-N.md",
+   "prereq_espansi": [
+    "A1.7"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:F1.8"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "N1.2",
+   "area": "N",
+   "titolo": "Da dove viene l'alfabeto: storia e leggenda",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "N1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-N.md",
+   "prereq_espansi": [
+    "N1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "san:B2.4"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "N1.3",
+   "area": "N",
+   "titolo": "Lettere impilate, prefisse, suffisse",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "N1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-N.md",
+   "prereq_espansi": [
+    "N1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "N1.4",
+   "area": "N",
+   "titolo": "Il punto tra le sillabe e la fine della frase",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "N1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-N.md",
+   "prereq_espansi": [
+    "N1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "N1.5",
+   "area": "N",
+   "titolo": "Traslitterazione Wylie",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "N1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-N.md",
+   "prereq_espansi": [
+    "N1.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "san:B2.1"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "N1.6",
+   "area": "N",
+   "titolo": "Corsivi: umé e altre grafie",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "N1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-N.md",
+   "prereq_espansi": [
+    "N1.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "N1.7",
+   "area": "N",
+   "titolo": "Sillabare ad alta voce come nei monasteri",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "N1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-N.md",
+   "prereq_espansi": [
+    "N1.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "N2.1",
+   "area": "N",
+   "titolo": "Perché si scrive brgyad e si dice \"ghié\"",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "N1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-N.md",
+   "prereq_espansi": [
+    "N1.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:F3.1"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "N2.2",
+   "area": "N",
+   "titolo": "Regole di lettura per il tibetano centrale",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "N2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-N.md",
+   "prereq_espansi": [
+    "N2.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "N2.3",
+   "area": "N",
+   "titolo": "Toni nati da consonanti cadute",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "N2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-N.md",
+   "prereq_espansi": [
+    "N2.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:N1.3"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "N2.4",
+   "area": "N",
+   "titolo": "Pronuncia in Amdo: più vicina alla scrittura",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "N2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-N.md",
+   "prereq_espansi": [
+    "N2.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "N2.5",
+   "area": "N",
+   "titolo": "Trascrizioni semplificate: a che cosa servono",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "N1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-N.md",
+   "prereq_espansi": [
+    "N1.5"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:D2.6"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "O1.1",
+   "area": "O",
+   "titolo": "Particelle al posto dei casi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "N1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-O.md",
+   "prereq_espansi": [
+    "N1.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:H2.4",
+    "san:C1.3"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "O1.2",
+   "area": "O",
+   "titolo": "Genitivo e agentivo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "O1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-O.md",
+   "prereq_espansi": [
+    "O1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "O1.3",
+   "area": "O",
+   "titolo": "Ergatività: chi fa ha un segno",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "O1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-O.md",
+   "prereq_espansi": [
+    "O1.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [
+    "lin:P2.3"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "O1.4",
+   "area": "O",
+   "titolo": "La don: verso, in, per",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "O1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-O.md",
+   "prereq_espansi": [
+    "O1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "O1.5",
+   "area": "O",
+   "titolo": "Dalle: tema, contrasto",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "O1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-O.md",
+   "prereq_espansi": [
+    "O1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:I4.4"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "O1.6",
+   "area": "O",
+   "titolo": "Ordine: il verbo alla fine",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "O1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-O.md",
+   "prereq_espansi": [
+    "O1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:P2.1"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "O1.7",
+   "area": "O",
+   "titolo": "Plurali, numerali, dimostrativi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "O1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-O.md",
+   "prereq_espansi": [
+    "O1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "O2.1",
+   "area": "O",
+   "titolo": "Quattro temi del verbo: presente, passato, futuro, imperativo",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "O1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-O.md",
+   "prereq_espansi": [
+    "O1.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "O2.2",
+   "area": "O",
+   "titolo": "Verbi volontari e involontari",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "O2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-O.md",
+   "prereq_espansi": [
+    "O2.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "O2.3",
+   "area": "O",
+   "titolo": "Particelle che legano frasi: nas, te, kyang",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "O1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-O.md",
+   "prereq_espansi": [
+    "O1.6"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "O2.4",
+   "area": "O",
+   "titolo": "Nominalizzare con pa",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "O2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-O.md",
+   "prereq_espansi": [
+    "O2.3"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "O2.5",
+   "area": "O",
+   "titolo": "Essere: yin e yod",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "O1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-O.md",
+   "prereq_espansi": [
+    "O1.6"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "O2.6",
+   "area": "O",
+   "titolo": "Negazione e domande",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "O2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-O.md",
+   "prereq_espansi": [
+    "O2.5"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "O2.7",
+   "area": "O",
+   "titolo": "Citare: \"così disse\"",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "O2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-O.md",
+   "prereq_espansi": [
+    "O2.3"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "san:E2.4"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "O2.8",
+   "area": "O",
+   "titolo": "Onorifici",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "O2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-O.md",
+   "prereq_espansi": [
+    "O2.5"
+   ],
+   "profondita": 7,
+   "corrisponde": [
+    "lin:L3.3"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "O2.9",
+   "area": "O",
+   "titolo": "I trattati di Thonmi e la grammatica tibetana",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "O2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-O.md",
+   "prereq_espansi": [
+    "O2.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "san:H1.1"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "P1.1",
+   "area": "P",
+   "titolo": "La grande impresa delle traduzioni",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-P.md",
+   "prereq_espansi": [
+    "A2.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [
+    "con:G4.6"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "san:M2.2"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "P1.2",
+   "area": "P",
+   "titolo": "Mahāvyutpatti: un vocabolario deciso insieme",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "P1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-P.md",
+   "prereq_espansi": [
+    "P1.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [
+    "san:M2.2"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "P1.3",
+   "area": "P",
+   "titolo": "Kangyur e Tengyur",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "P1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-P.md",
+   "prereq_espansi": [
+    "P1.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "san:L1.1"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "P1.4",
+   "area": "P",
+   "titolo": "Parole inventate per tradurre: sangye, changchub",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "P1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-P.md",
+   "prereq_espansi": [
+    "P1.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:J4.3"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "P1.5",
+   "area": "P",
+   "titolo": "Leggere un testo in sanscrito e tibetano insieme",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "P1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-P.md",
+   "prereq_espansi": [
+    "P1.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "san:M2.3"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "P2.1",
+   "area": "P",
+   "titolo": "Manoscritti di Dunhuang e iscrizioni",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-P.md",
+   "prereq_espansi": [
+    "A2.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "P2.2",
+   "area": "P",
+   "titolo": "Biografie e canti di Milarepa",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-P.md",
+   "prereq_espansi": [
+    "A2.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:H2.2"
+   ],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "P2.3",
+   "area": "P",
+   "titolo": "Tesori ritrovati (terma)",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "P2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-P.md",
+   "prereq_espansi": [
+    "P2.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:H2.1"
+   ],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "P2.4",
+   "area": "P",
+   "titolo": "L'epica di Gesar",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-P.md",
+   "prereq_espansi": [
+    "A2.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:M1.4"
+   ],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "P2.5",
+   "area": "P",
+   "titolo": "Trattati di dibattito e logica",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "O2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-P.md",
+   "prereq_espansi": [
+    "O2.4"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "log:V2.11",
+    "con:H3.5"
+   ],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "P2.6",
+   "area": "P",
+   "titolo": "Versi per addestrare la mente: leggere una strofa",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "O1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-P.md",
+   "prereq_espansi": [
+    "O1.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:H3.2"
+   ],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "P2.7",
+   "area": "P",
+   "titolo": "Preghiere recitate: struttura e formule",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "P2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-P.md",
+   "prereq_espansi": [
+    "P2.6"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:T4.3"
+   ],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "P2.8",
+   "area": "P",
+   "titolo": "Medicina e astronomia",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-P.md",
+   "prereq_espansi": [
+    "A2.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "P2.9",
+   "area": "P",
+   "titolo": "Scrittrici e scrittori di oggi",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-P.md",
+   "prereq_espansi": [
+    "A2.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": ""
+  },
+  {
+   "id": "Q1.1",
+   "area": "Q",
+   "titolo": "Tibetano di Lhasa e lingua comune della diaspora",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "N2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-Q.md",
+   "prereq_espansi": [
+    "N2.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "Q1.2",
+   "area": "Q",
+   "titolo": "Salutare e presentarsi",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "N1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-Q.md",
+   "prereq_espansi": [
+    "N1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "Q1.3",
+   "area": "Q",
+   "titolo": "Come lo so? Forme per ciò che ho visto e ciò che mi riguarda",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "O2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-Q.md",
+   "prereq_espansi": [
+    "O2.5"
+   ],
+   "profondita": 7,
+   "corrisponde": [
+    "lin:H2.8"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:L3.5"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "Q1.4",
+   "area": "Q",
+   "titolo": "Onorifico in conversazione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "Q1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-Q.md",
+   "prereq_espansi": [
+    "Q1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "Q1.5",
+   "area": "Q",
+   "titolo": "Dal parlato al classico: quanto aiutano a vicenda",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "Q1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-Q.md",
+   "prereq_espansi": [
+    "Q1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "Q2.1",
+   "area": "Q",
+   "titolo": "Amdo, Kham, Centro",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "Q1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-Q.md",
+   "prereq_espansi": [
+    "Q1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "Q2.2",
+   "area": "Q",
+   "titolo": "Dzongkha, ladakhi, sherpa, balti",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "Q2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-Q.md",
+   "prereq_espansi": [
+    "Q2.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:H2.12"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "Q2.3",
+   "area": "Q",
+   "titolo": "Lingue piccole del Tibet e politiche",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "Q2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-Q.md",
+   "prereq_espansi": [
+    "Q2.2"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:S5.5"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "R1.1",
+   "area": "R",
+   "titolo": "Dào 道",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-R.md",
+   "prereq_espansi": [
+    "D1.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:J1.10",
+    "fil:H2.1"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "R1.2",
+   "area": "R",
+   "titolo": "Rén 仁, lǐ 禮, yì 義",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "R1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-R.md",
+   "prereq_espansi": [
+    "R1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:H1.2",
+    "con:K1.2"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "R1.3",
+   "area": "R",
+   "titolo": "Xīn 心: cuore e mente",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "R1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-R.md",
+   "prereq_espansi": [
+    "R1.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:J1.7",
+    "lin:J4.11"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "R1.4",
+   "area": "R",
+   "titolo": "Qì 氣",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "R1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-R.md",
+   "prereq_espansi": [
+    "R1.3"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:J3.4"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "R1.5",
+   "area": "R",
+   "titolo": "Yīn yáng 陰陽",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "R1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-R.md",
+   "prereq_espansi": [
+    "R1.4"
+   ],
+   "profondita": 8,
+   "corrisponde": [
+    "con:J1.9"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:H2.4"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "R1.6",
+   "area": "R",
+   "titolo": "Wúwéi 無為, zìrán 自然",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "R1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-R.md",
+   "prereq_espansi": [
+    "R1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [
+    "con:J1.4"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:H2.2"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "R1.7",
+   "area": "R",
+   "titolo": "Kōng 空, wú 無",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "R1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-R.md",
+   "prereq_espansi": [
+    "R1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:G2.2",
+    "san:N2.10"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "R1.8",
+   "area": "R",
+   "titolo": "Chán 禪: il viaggio di una parola",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-R.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [
+    "san:N2.3"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:I1.7"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "R1.9",
+   "area": "R",
+   "titolo": "Niàn 念: ricordare, recitare, essere presenti",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "R1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-R.md",
+   "prereq_espansi": [
+    "R1.3"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "san:N2.2",
+    "con:I1.6"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "R1.10",
+   "area": "R",
+   "titolo": "Tiān 天, mìng 命",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "R1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-R.md",
+   "prereq_espansi": [
+    "R1.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "R1.11",
+   "area": "R",
+   "titolo": "Gōngfu 功夫 e le parole delle arti marziali",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-R.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:L3.1"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "R1.12",
+   "area": "R",
+   "titolo": "Etimologie fantasiose: \"crisi\" non è pericolo più opportunità",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-R.md",
+   "prereq_espansi": [
+    "D1.8"
+   ],
+   "profondita": 7,
+   "corrisponde": [
+    "lin:J4.2"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "R2.1",
+   "area": "R",
+   "titolo": "Lama, rinpoche, tulku",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-R.md",
+   "prereq_espansi": [
+    "A1.7"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:H1.8"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "R2.2",
+   "area": "R",
+   "titolo": "Sem, rigpa, yeshe: parole per la mente",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "R2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-R.md",
+   "prereq_espansi": [
+    "R2.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:H3.7"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "R2.3",
+   "area": "R",
+   "titolo": "Gom: abituarsi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "R2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-R.md",
+   "prereq_espansi": [
+    "R2.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:A1.3",
+    "san:N2.5"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "R2.4",
+   "area": "R",
+   "titolo": "Nyingje: la parola tradotta con compassione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "R2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-R.md",
+   "prereq_espansi": [
+    "R2.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:Q3.2",
+    "con:T5.4"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "R2.5",
+   "area": "R",
+   "titolo": "Tongpanyi: vacuità",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "R2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-R.md",
+   "prereq_espansi": [
+    "R2.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [
+    "con:G2.2",
+    "san:N2.10"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "R2.6",
+   "area": "R",
+   "titolo": "Tendrel: connessione, buon segno",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "R2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-R.md",
+   "prereq_espansi": [
+    "R2.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:F1.7"
+   ],
+   "tipo": "descrizione",
+   "prove": ""
+  },
+  {
+   "id": "S1.1",
+   "area": "S",
+   "titolo": "Quanto scioglie una traduzione? Poesia e ambiguità",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "M1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-S.md",
+   "prereq_espansi": [
+    "M1.5"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:V2.1"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "S1.2",
+   "area": "S",
+   "titolo": "Una quartina, molte traduzioni",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "S1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-S.md",
+   "prereq_espansi": [
+    "S1.1"
+   ],
+   "profondita": 9,
+   "corrisponde": [
+    "cla:J2.5"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "san:O2.2"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "S1.3",
+   "area": "S",
+   "titolo": "Tradurre termini: qi, dao, faccia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "R1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-S.md",
+   "prereq_espansi": [
+    "R1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [
+    "lin:V2.5"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:A3.5"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "S1.4",
+   "area": "S",
+   "titolo": "Tradurre dal cinese moderno: ordine e punteggiatura",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "G2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-S.md",
+   "prereq_espansi": [
+    "G2.9"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "S1.5",
+   "area": "S",
+   "titolo": "Traduzioni di altre traduzioni e versioni \"libere\"",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "S1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-S.md",
+   "prereq_espansi": [
+    "S1.2"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:W4.1",
+    "san:O2.3"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "S1.6",
+   "area": "S",
+   "titolo": "Citazioni false di Confucio e \"proverbi cinesi\"",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-S.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:A3.8",
+    "san:O2.4",
+    "lin:W4.5"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "S2.1",
+   "area": "S",
+   "titolo": "Termini tecnici: lista comune o scelta libera?",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "P1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-S.md",
+   "prereq_espansi": [
+    "P1.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "S2.2",
+   "area": "S",
+   "titolo": "Tradurre per chi pratica",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "S2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-S.md",
+   "prereq_espansi": [
+    "S2.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "san:O2.7",
+    "con:A2.6"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "S2.3",
+   "area": "S",
+   "titolo": "Progetti di traduzione: 84000 e altri",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "P1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-S.md",
+   "prereq_espansi": [
+    "P1.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "S2.4",
+   "area": "S",
+   "titolo": "Traduzione automatica dal cinese",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-S.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:V2.8",
+    "inf:P8.8"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "S2.5",
+   "area": "S",
+   "titolo": "Traduzione automatica dal tibetano: pochi dati",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "S2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-S.md",
+   "prereq_espansi": [
+    "S2.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:P7.5",
+    "con:W4.6"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "S2.6",
+   "area": "S",
+   "titolo": "Interpretare a voce: cinese e tibetano",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "S1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-S.md",
+   "prereq_espansi": [
+    "S1.4"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "T1.1",
+   "area": "T",
+   "titolo": "Classici incisi su pietra",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-T.md",
+   "prereq_espansi": [
+    "A2.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "T1.2",
+   "area": "T",
+   "titolo": "Stampa con matrici di legno; caratteri mobili",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "T1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-T.md",
+   "prereq_espansi": [
+    "T1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:W1.1"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "T1.3",
+   "area": "T",
+   "titolo": "Dunhuang: una biblioteca murata",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-T.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:G4.5",
+    "cla:W1.2"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "T1.4",
+   "area": "T",
+   "titolo": "Stampare il canone tibetano: Derge e le altre",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "P1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-T.md",
+   "prereq_espansi": [
+    "P1.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "T1.5",
+   "area": "T",
+   "titolo": "Libri tibetani: fogli lunghi, tavolette",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "N1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-T.md",
+   "prereq_espansi": [
+    "N1.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "san:P2.1"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "T1.6",
+   "area": "T",
+   "titolo": "Biblioteche disperse e salvate",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-T.md",
+   "prereq_espansi": [
+    "A2.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "T1.7",
+   "area": "T",
+   "titolo": "Critica del testo in Cina e in Tibet",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "L2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-T.md",
+   "prereq_espansi": [
+    "L2.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [
+    "lin:N2.11"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:W1.5"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "T2.1",
+   "area": "T",
+   "titolo": "Mettere decine di migliaia di caratteri in un codice",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-T.md",
+   "prereq_espansi": [
+    "D1.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [
+    "inf:B4.4"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "T2.2",
+   "area": "T",
+   "titolo": "Lo stesso carattere in Cina e Giappone: l'unificazione Han",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "T2.1",
+    "E2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-T.md",
+   "prereq_espansi": [
+    "E2.6",
+    "T2.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:B4.4"
+   ],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "T2.3",
+   "area": "T",
+   "titolo": "Scrivere con la tastiera: pinyin, forma, voce",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-T.md",
+   "prereq_espansi": [
+    "C1.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:P5.5"
+   ],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "T2.4",
+   "area": "T",
+   "titolo": "Tibetano a schermo: lettere impilate",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "N1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-T.md",
+   "prereq_espansi": [
+    "N1.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:B4.10",
+    "san:B2.6"
+   ],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "T2.5",
+   "area": "T",
+   "titolo": "Dividere in parole un testo senza spazi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "H1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-T.md",
+   "prereq_espansi": [
+    "H1.2"
+   ],
+   "profondita": 8,
+   "corrisponde": [
+    "inf:P3.3"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "T2.6",
+   "area": "T",
+   "titolo": "Riconoscere caratteri scritti a mano",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "T2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-T.md",
+   "prereq_espansi": [
+    "T2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:P10.5"
+   ],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "T2.7",
+   "area": "T",
+   "titolo": "Leggere libri tibetani con l'IA",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "T1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-T.md",
+   "prereq_espansi": [
+    "T1.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:P10.5",
+    "san:P3.4",
+    "cla:W1.8"
+   ],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "T2.8",
+   "area": "T",
+   "titolo": "Corpora e treebank di cinese e tibetano",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "T2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-T.md",
+   "prereq_espansi": [
+    "T2.5"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:P4.5",
+    "cla:W1.12",
+    "san:P3.1"
+   ],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "T2.9",
+   "area": "T",
+   "titolo": "I modelli linguistici e le lingue poco presenti in rete",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "S2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-T.md",
+   "prereq_espansi": [
+    "S2.5"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:P7.5"
+   ],
+   "tipo": "teoria",
+   "prove": ""
+  },
+  {
+   "id": "U1.1",
+   "area": "U",
+   "titolo": "Una lingua comune per tutti: promuovere il mandarino",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-U.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:S2.5"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "U1.2",
+   "area": "U",
+   "titolo": "Che ne è dei dialetti?",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "U1.1",
+    "I1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-U.md",
+   "prereq_espansi": [
+    "I1.1",
+    "U1.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:Q4.12"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "U1.3",
+   "area": "U",
+   "titolo": "Lingue delle minoranze e scuola",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "U1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-U.md",
+   "prereq_espansi": [
+    "U1.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:S5.5"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "U1.4",
+   "area": "U",
+   "titolo": "Taiwan: lingue nazionali",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "U1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-U.md",
+   "prereq_espansi": [
+    "U1.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "U1.5",
+   "area": "U",
+   "titolo": "Cinese nella diaspora; cinesi d'Italia",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-U.md",
+   "prereq_espansi": [
+    "A2.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:S4.5"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "U1.6",
+   "area": "U",
+   "titolo": "Censura, giochi di parole, lingua politica",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "H1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-U.md",
+   "prereq_espansi": [
+    "H1.6"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:M3.3"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "U2.1",
+   "area": "U",
+   "titolo": "La lingua nelle scuole del Tibet e dell'esilio",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-U.md",
+   "prereq_espansi": [
+    "A2.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:S5.5"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "U2.2",
+   "area": "U",
+   "titolo": "Lingua della religione e lingua di tutti i giorni",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "Q1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-U.md",
+   "prereq_espansi": [
+    "Q1.5"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:T4.1"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "U2.3",
+   "area": "U",
+   "titolo": "Uno standard per il tibetano?",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "Q2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-U.md",
+   "prereq_espansi": [
+    "Q2.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:S2.5"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "U3.1",
+   "area": "U",
+   "titolo": "Missionari: Matteo Ricci, Michele Ruggieri",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-U.md",
+   "prereq_espansi": [
+    "A2.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "U3.2",
+   "area": "U",
+   "titolo": "Ippolito Desideri in Tibet",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-U.md",
+   "prereq_espansi": [
+    "A2.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [
+    "con:H4.6"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "U3.3",
+   "area": "U",
+   "titolo": "Il cinese immaginato: Leibniz, Hegel, Pound",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "D1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-U.md",
+   "prereq_espansi": [
+    "D1.8"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:D1.7",
+    "lin:B2.6"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "U3.4",
+   "area": "U",
+   "titolo": "Sinologia e tibetologia in Italia",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "U3.1",
+    "U3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-U.md",
+   "prereq_espansi": [
+    "U3.1",
+    "U3.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "san:Q2.6",
+    "con:H4.6"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "U3.5",
+   "area": "U",
+   "titolo": "Orientalismo e studio della Cina",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "U3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-U.md",
+   "prereq_espansi": [
+    "U3.3"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:J3.2",
+    "con:A3.7"
+   ],
+   "tipo": "storia",
+   "prove": ""
+  },
+  {
+   "id": "V1.1",
+   "area": "V",
+   "titolo": "Da dove cominciare: suoni, frasi, caratteri",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-V.md",
+   "prereq_espansi": [
+    "C2.5"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "V1.2",
+   "area": "V",
+   "titolo": "Quanto tempo serve? Obiettivi realistici",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "V1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-V.md",
+   "prereq_espansi": [
+    "V1.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "V1.3",
+   "area": "V",
+   "titolo": "Certificazioni: HSK e TOCFL",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "V1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-V.md",
+   "prereq_espansi": [
+    "V1.2"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:V1.9"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "V1.4",
+   "area": "V",
+   "titolo": "Cinese a scuola in Italia",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "V1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-V.md",
+   "prereq_espansi": [
+    "V1.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "V1.5",
+   "area": "V",
+   "titolo": "Usare app e chatbot: controllare toni ed esempi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "V1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-V.md",
+   "prereq_espansi": [
+    "V1.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:P8.8",
+    "cla:W3.9"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "V1.6",
+   "area": "V",
+   "titolo": "Studiare tibetano: classico, parlato o entrambi?",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "Q1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-V.md",
+   "prereq_espansi": [
+    "Q1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "san:R3.2"
+   ],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "V1.7",
+   "area": "V",
+   "titolo": "Studiare cinese classico partendo dal moderno, o da zero",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "K2.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-V.md",
+   "prereq_espansi": [
+    "K2.8"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": ""
+  },
+  {
+   "id": "V2.1",
+   "area": "V",
+   "titolo": "Scoprire la chiave di dieci caratteri",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-V.md",
+   "prereq_espansi": [
+    "D1.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": ""
+  },
+  {
+   "id": "V2.2",
+   "area": "V",
+   "titolo": "Una frase, quattro toni: gioco di ascolto",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-V.md",
+   "prereq_espansi": [
+    "C2.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": ""
+  },
+  {
+   "id": "V2.3",
+   "area": "V",
+   "titolo": "Da tradizionale a semplificato: dieci coppie",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "E2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-V.md",
+   "prereq_espansi": [
+    "E2.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": ""
+  },
+  {
+   "id": "V2.4",
+   "area": "V",
+   "titolo": "Dal disegno al carattere: seguire tre storie",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "E1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-V.md",
+   "prereq_espansi": [
+    "E1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": ""
+  },
+  {
+   "id": "V2.5",
+   "area": "V",
+   "titolo": "Scrivere il proprio nome: suono o senso?",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "H1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-V.md",
+   "prereq_espansi": [
+    "H1.7"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": ""
+  },
+  {
+   "id": "V2.6",
+   "area": "V",
+   "titolo": "Tradurre una poesia in tre versioni",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "S1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-V.md",
+   "prereq_espansi": [
+    "S1.2"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": ""
+  },
+  {
+   "id": "V2.7",
+   "area": "V",
+   "titolo": "Scrivere una sillaba tibetana",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "N1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-V.md",
+   "prereq_espansi": [
+    "N1.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:W2.6",
+    "san:R2.1"
+   ],
+   "tipo": "pratica",
+   "prove": ""
+  },
+  {
+   "id": "V2.8",
+   "area": "V",
+   "titolo": "Contare i caratteri più frequenti con Python",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-V.md",
+   "prereq_espansi": [
+    "D2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:P4.2",
+    "cla:W4.10"
+   ],
+   "tipo": "pratica",
+   "prove": ""
+  },
+  {
+   "id": "V2.9",
+   "area": "V",
+   "titolo": "Mappa dei nomi del tè",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "I2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-V.md",
+   "prereq_espansi": [
+    "I2.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": ""
+  },
+  {
+   "id": "V2.10",
+   "area": "V",
+   "titolo": "Che cosa sbaglia un convertitore di caratteri?",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-V.md",
+   "prereq_espansi": [
+    "E2.4"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": ""
+  },
+  {
+   "id": "V3.1",
+   "area": "V",
+   "titolo": "Cinese e filosofia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "R1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-V.md",
+   "prereq_espansi": [
+    "R1.6"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:H1.1"
+   ],
+   "tipo": "pratica",
+   "prove": ""
+  },
+  {
+   "id": "V3.2",
+   "area": "V",
+   "titolo": "Lingue per chi pratica qigong, taijiquan, zen",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "R1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-V.md",
+   "prereq_espansi": [
+    "R1.4"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:L2.1",
+    "con:W5.5"
+   ],
+   "tipo": "pratica",
+   "prove": ""
+  },
+  {
+   "id": "V3.3",
+   "area": "V",
+   "titolo": "Tibetano per chi medita",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "R2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-V.md",
+   "prereq_espansi": [
+    "R2.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:W5.5"
+   ],
+   "tipo": "pratica",
+   "prove": ""
+  },
+  {
+   "id": "V3.4",
+   "area": "V",
+   "titolo": "Cinese e informatica",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "T2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-V.md",
+   "prereq_espansi": [
+    "T2.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:B4.4"
+   ],
+   "tipo": "pratica",
+   "prove": ""
+  },
+  {
+   "id": "V3.5",
+   "area": "V",
+   "titolo": "Confrontare: latino flessivo, cinese isolante",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "F1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-V.md",
+   "prereq_espansi": [
+    "F1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:C1.1",
+    "lin:H4.1"
+   ],
+   "tipo": "pratica",
+   "prove": ""
+  },
+  {
+   "id": "V3.6",
+   "area": "V",
+   "titolo": "Sanscrito, cinese, tibetano: un testo in tre lingue",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "P1.5",
+    "L2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-V.md",
+   "prereq_espansi": [
+    "L2.5",
+    "P1.5"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "san:L4.1"
+   ],
+   "tipo": "pratica",
+   "prove": ""
+  }
+ ]
+}
