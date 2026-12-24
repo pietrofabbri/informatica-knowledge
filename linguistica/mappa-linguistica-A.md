@@ -52,7 +52,7 @@
 - **A4.5** Paralinguaggio: tono, volume, pause · [1–2] · ⟵ A4.4 · ⇄ con:B10.4 · ▸ teoria
 - **A4.6** Ridondanza ed economia nella lingua · [2] · ⟵ A4.1 · ▸ teoria
 - **A4.7** Fraintendimento e riparazione · [1–2] · ⟵ A4.3 · ▸ teoria
-- **A4.8** Silenzio: quando non dire comunica · [1–2] · ⟵ A4.3 · ≈ con:B8.1 · ⇄ con:A7.2, con:I4.3 · ▸ teoria
+- **A4.8** Silenzio: quando non dire comunica · [1–2] · ⟵ A4.3 · ⇄ con:A7.2, con:I4.3, con:B8.1 · ▸ teoria
 - **A4.9** Comunicazione multimodale: parola, immagine, suono · [2] · ⟵ A4.4 · ⇄ log:B6.6, con:V8.6 · ▸ teoria
 
 ## A5 Il linguaggio umano e gli altri animali

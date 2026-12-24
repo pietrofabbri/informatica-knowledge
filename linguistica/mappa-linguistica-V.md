@@ -25,8 +25,8 @@
 - **V2.1** Che cosa vuol dire tradurre · [1–2] · ⟵ K1.3 · ▸ pratica
 - **V2.2** Equivalenza, fedeltà, adattamento · [2] · ⟵ V2.1 · ⟶ sin:L2.4 · ▸ pratica
 - **V2.3** Che cosa si perde: suono, doppi sensi, cultura · [2] · ⟵ V2.2 · ≈ con:A1.3 · ⇄ con:Q3.6 · ▸ pratica
-- **V2.4** Tradurre testi antichi e sacri · [2–3] · ⟵ V2.2, T4.1 · ≈ con:G4.6, con:W4.1, con:Q3.6 · ▸ pratica
-- **V2.5** Tradurre concetti senza equivalente · [2–3] · ⟵ V2.3 · ≈ con:R6.2 · ⇄ con:J1.3, con:G1.8 · ▸ pratica
+- **V2.4** Tradurre testi antichi e sacri · [2–3] · ⟵ V2.2, T4.1 · ≈ con:W4.1 · ⇄ con:G4.6, con:Q3.6 · ▸ pratica
+- **V2.5** Tradurre concetti senza equivalente · [2–3] · ⟵ V2.3 · ⇄ con:J1.3, con:G1.8, con:R6.2 · ▸ pratica
 - **V2.6** Interpretare: simultanea, consecutiva, in ambito sociale · [2] · ⟵ V2.1 · ▸ pratica
 - **V2.7** Sottotitoli, doppiaggio, audiodescrizione · [1–2] · ⟵ V2.1 · ▸ pratica
 - **V2.8** Traduzione automatica: che cosa sa fare · [2] · ⟵ V2.1, U3.1 · ≈ inf:P8.1, con:W4.6 · ▸ pratica

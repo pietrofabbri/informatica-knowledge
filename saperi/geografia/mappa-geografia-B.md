@@ -9,7 +9,7 @@
 - **B1.1** Orientarsi: punti cardinali, bussola, sole · [1] · ⟵ — · ▸ teoria
 - **B1.2** Leggere una carta: scala, simboli, orientamento · [1] · ⟵ mat:A1.10, B1.1 · ⟶ cla:A2.7, inf:S6.1, lin:P1.4, ped:U1.6, psi:E4.4 · ▸ teoria
 - **B1.3** Ogni carta deforma: le proiezioni · [1–2] · ⟵ B1.2 · ⟶ abi:C3.17, cri:H1.15, inf:S6.1 · ▸ teoria
-- **B1.4** Carte che raccontano un punto di vista · [2] · ⟵ B1.3 · ⟶ fil:K1.11 · ▸ teoria
+- **B1.4** Carte che raccontano un punto di vista · [2] · ⟵ B1.3 · ⇄ fil:K1.11 · ▸ teoria
 - **B1.5** Continenti e grandi regioni · [1] · ⟵ B1.2 · ⟶ cla:A2.4, lin:O1.6, san:A2.2, sin:A2.2 · ▸ teoria
 - **B1.6** Climi e ambienti · [1] · ⟵ B1.5, A3.4 · ⟶ con:B7.5, lin:E1.9, san:A2.2 · ▸ teoria
 - **B1.7** Fusi orari e linea del cambio di data · [1] · ⟵ B1.2 · ⟶ inf:J7.9 · ▸ teoria

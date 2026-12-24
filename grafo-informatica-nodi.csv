@@ -18,7 +18,7 @@ A1.3.5,A,"Identità di Bézout, algoritmo di Euclide esteso",3,3,5,A1.3.4 A1.1.2
 A1.4.1,A,"Congruenze, ""aritmetica dell'orologio""",1,2,2,A1.3.1
 A1.4.2,A,"Operazioni modulo n, inverso moltiplicativo",3,3,6,A1.4.1 A1.3.5
 A1.4.3,A,Esponenziazione modulare veloce (square-and-multiply),3,3,7,A1.4.2 A1.2.1
-A1.4.4,A,Piccolo teorema di Fermat; funzione φ e teorema di Eulero,3,3,7,A1.4.2 A1.3.3
+A1.4.4,A,Piccolo teorema di Fermat; funzione φ e teorema di Eulero,3,3,7,A1.4.2
 A1.4.5,A,Teorema cinese del resto,3,3,7,A1.4.2
 A1.5.1,A,"Espressioni letterali; la lettera come incognita, parametro, variabile",1,1,2,A1.1.2
 A1.5.2,A,Equazioni e disequazioni lineari,1,1,3,A1.5.1
@@ -68,7 +68,7 @@ A3.2.5,A,Chiusura transitiva,3,3,6,A3.2.2
 A3.3.1,A,"Funzione come relazione; dominio, codominio, immagine",1,2,5,A3.2.1
 A3.3.2,A,"Funzioni iniettive, suriettive, biiettive; funzione inversa",2,2,6,A3.3.1
 A3.3.3,A,Composizione di funzioni,2,2,6,A3.3.1
-A3.3.4,A,"Funzioni parziali, funzioni di più argomenti, currying",3,3,7,A3.3.3 A3.1.4
+A3.3.4,A,"Funzioni parziali, funzioni di più argomenti, currying",3,3,7,A3.3.3
 A3.3.5,A,"Funzioni notevoli per l'informatica: parte intera inferiore e superiore, mod, fattoriale",2,2,6,A3.3.1 A1.3.1
 A3.4.1,A,Cardinalità finita; corrispondenza biunivoca,1,1,1,A3.1.1
 A3.4.2,A,Insiemi infiniti numerabili,3,3,7,A3.4.1 A3.3.2
@@ -78,12 +78,12 @@ A4.1.1,A,Principi della somma e del prodotto; configurazioni possibili con n bit
 A4.1.2,A,"Permutazioni, disposizioni, combinazioni",2,2,7,A4.1.1 A3.3.5
 A4.1.3,A,"Coefficienti binomiali, triangolo di Tartaglia",2,2,8,A4.1.2
 A4.1.4,A,Principio dei cassetti,2,2,4,A4.1.1
-A4.1.5,A,Principio di inclusione-esclusione,3,3,8,A4.1.2 A3.1.3
+A4.1.5,A,Principio di inclusione-esclusione,3,3,8,A4.1.2
 A4.1.6,A,Funzioni generatrici,4,4,11,A4.1.3 A6.1.5
 A4.2.1,A,Successioni definite per ricorrenza (Fibonacci),2,2,7,A3.5
 A4.2.2,A,Progressioni aritmetiche e geometriche,2,2,4,A1.5.5
 A4.2.3,A,Soluzione di ricorrenze lineari,3,3,8,A4.2.1 A1.5.4
-A4.2.4,A,"Ricorrenze ""divide et impera"" e teorema master",3,3,10,A4.2.1 A1.2.5 E8.2
+A4.2.4,A,"Ricorrenze ""divide et impera"" e teorema master",3,3,10,A1.2.5 E8.2
 A4.2.5,A,La successione di Fibonacci e il rapporto aureo,2,3,8,A4.2.1
 A4.3.1,A,"Grafo: nodi, archi; orientato e non orientato; pesato",1,2,5,A3.2.1
 A4.3.2,A,"Grado, cammini, cicli, connessione (i ponti di Königsberg)",2,2,6,A4.3.1
@@ -108,7 +108,7 @@ A5.1.6,A,Prodotto matriciale,2,2,11,A5.1.5 A5.1.3
 A5.1.7,A,Determinante e matrice inversa,2,3,12,A5.1.6
 A5.1.8,A,Risoluzione di sistemi lineari: eliminazione di Gauss,2,3,7,A5.1.5 A1.5.3
 A5.2.1,A,"Spazio vettoriale, indipendenza lineare, base, dimensione",3,3,6,A5.1.2
-A5.2.2,A,"Trasformazioni lineari come matrici (rotazione, scala, riflessione)",2,3,12,A5.1.6 A6.1.2
+A5.2.2,A,"Trasformazioni lineari come matrici (rotazione, scala, riflessione)",2,3,12,A5.1.6
 A5.2.3,A,Coordinate omogenee e trasformazioni affini,3,3,13,A5.2.2
 A5.2.4,A,"Ortogonalità, proiezioni, minimi quadrati",3,3,11,A5.2.1 A5.1.3
 A5.3.1,A,Autovalori e autovettori,3,3,13,A5.2.2 A5.1.7
@@ -118,7 +118,7 @@ A5.4.1,A,"Numeri complessi: forma algebrica, trigonometrica, esponenziale",2,3,1
 A5.4.2,A,"Spazi vettoriali complessi, prodotto hermitiano, notazione di Dirac (bra-ket)",4,4,11,A5.4.1 A5.2.1
 A5.4.3,A,Matrici unitarie ed hermitiane,4,4,14,A5.4.2 A5.3.1
 A5.4.4,A,Prodotto tensoriale,4,4,12,A5.4.2
-A6.1.1,A,"Funzioni elementari e loro grafici: lineari, quadratiche, esponenziali, logaritmiche",2,2,8,A3.3.1 A1.2.5
+A6.1.1,A,"Funzioni elementari e loro grafici: lineari, quadratiche, esponenziali, logaritmiche",2,2,8,A1.2.5
 A6.1.2,A,"Funzioni trigonometriche; oscillazioni: periodo, frequenza, fase",2,2,9,A6.1.1
 A6.1.3,A,Limiti e comportamento asintotico,2,2,9,A6.1.1
 A6.1.4,A,Continuità,2,2,10,A6.1.3
@@ -133,7 +133,7 @@ A6.2.7,A,Serie di Taylor e approssimazione polinomiale,3,3,13,A6.2.2 A6.1.5
 A6.3.1,A,Integrale come area e come accumulo,2,2,11,A6.1.4
 A6.3.2,A,Teorema fondamentale del calcolo; tecniche di integrazione,2,3,13,A6.3.1 A6.2.2
 A6.3.3,A,Integrali multipli,3,3,14,A6.3.2 A6.2.4
-A6.4.1,A,Modelli dinamici elementari: crescita e decadimento,2,3,12,A6.2.1 A1.2.4
+A6.4.1,A,Modelli dinamici elementari: crescita e decadimento,2,3,12,A6.2.1
 A6.4.2,A,Equazioni differenziali ordinarie lineari di 1° e 2° ordine; oscillatori,3,3,14,A6.4.1 A6.3.2
 A6.4.3,A,Sistemi di equazioni differenziali; stabilità degli equilibri,3,3,15,A6.4.2 A5.3.1
 A6.4.4,A,Soluzione numerica (metodi di Eulero e di Runge-Kutta),3,3,13,A6.4.1 A10.1.1
@@ -178,13 +178,13 @@ A7.5.5,A,Processi decisionali di Markov (MDP),3,4,13,A7.5.1 A7.3.2
 A7.5.6,A,Modelli di Markov nascosti (HMM),4,4,16,A7.5.1 A7.4.3
 A8.1.1,A,Quantità di informazione di un evento (−log₂ p); il bit come unità di misura,2,2,9,A1.2.5 A7.2.2
 A8.1.2,A,Entropia di una sorgente,2,3,12,A8.1.1 A7.3.2
-A8.1.3,A,Entropia congiunta e condizionata; informazione mutua,3,3,13,A8.1.2 A7.2.3
+A8.1.3,A,Entropia congiunta e condizionata; informazione mutua,3,3,13,A8.1.2
 A8.1.4,A,Ridondanza del linguaggio naturale (esperimento di Shannon),2,3,13,A8.1.2
 A8.2.1,A,Codici a lunghezza fissa e variabile; codici prefissi,2,2,8,A3.1.5 A4.3.3
 A8.2.2,A,Disuguaglianza di Kraft,3,3,9,A8.2.1
 A8.2.3,A,Primo teorema di Shannon (limite alla compressione),3,3,13,A8.2.2 A8.1.2
 A8.2.4,A,Codifica di Huffman e codifica aritmetica,2,3,13,A8.2.1 A8.1.2
-A8.3.1,A,Modelli di canale (canale binario simmetrico); il rumore,3,3,13,A8.1.2 A7.3.1
+A8.3.1,A,Modelli di canale (canale binario simmetrico); il rumore,3,3,13,A8.1.2
 A8.3.2,A,Capacità di canale; secondo teorema di Shannon,3,3,14,A8.3.1 A8.1.3
 A8.3.3,A,Distanza di Hamming; ridondanza per rilevare e correggere errori,2,2,5,A3.1.5 A4.1.1
 A8.4.1,A,Entropia incrociata,3,3,13,A8.1.2
@@ -211,7 +211,7 @@ A10.1.2,A,"Aritmetica in virgola mobile: epsilon di macchina, cancellazione nume
 A10.1.3,A,Condizionamento di un problema e stabilità di un algoritmo,3,3,15,A10.1.2 A6.2.1
 A10.1.4,A,Incidenti causati da errori numerici (missile Patriot),3,3,15,A10.1.2
 A10.1.5,A,Aritmetica esatta: frazioni e decimali a precisione arbitraria in Python,3,3,15,A10.1.2
-A10.2.1,A,Zeri di funzioni: bisezione e metodo di Newton,2,3,12,A6.1.4 A6.2.1
+A10.2.1,A,Zeri di funzioni: bisezione e metodo di Newton,2,3,12,A6.2.1
 A10.2.2,A,Interpolazione polinomiale e spline,3,3,8,A1.5.4 A5.1.8
 A10.2.3,A,"Integrazione numerica (trapezi, Simpson)",3,3,12,A6.3.1 A10.1.1
 A10.2.4,A,Metodo delle secanti e regula falsi,3,3,13,A10.2.1
@@ -222,7 +222,7 @@ A10.3.1,A,"Fattorizzazione LU; metodi iterativi (Jacobi, Gauss-Seidel)",3,3,16,A
 A10.3.2,A,Matrici sparse,3,4,17,A10.3.1 E6.1
 A10.3.3,A,Calcolo numerico degli autovalori (metodo delle potenze),3,3,17,A5.3.1 A10.3.1
 A11.1,A,Test di primalità probabilistici (Miller-Rabin),3,4,10,A1.4.4 A7.2.3
-A11.2,A,Fattorizzazione di interi e sua difficoltà computazionale,4,4,8,A1.3.3 A1.4.3
+A11.2,A,Fattorizzazione di interi e sua difficoltà computazionale,4,4,8,A1.4.3
 A11.3,A,Logaritmo discreto,4,4,8,A4.4.2 A1.4.3
 A11.4,A,Reticoli (lattice) e problemi difficili su reticolo,4,4,9,A5.2.1 A11.2
 A11.5,A,Test di primalità deterministico AKS,4,4,11,A11.1
@@ -239,7 +239,7 @@ B1.7,B,"Vantaggi e limiti del digitale: copie identiche, robustezza al rumore, o
 B1.8,B,"Strumenti analogici e digitali a confronto (orologi, termometri, dischi in vinile e streaming)",1,1,2,B1.2
 B1.9,B,Il gioco delle venti domande: dimezzare le possibilità,1,1,5,B1.5
 B1.10,B,"Segnalazioni a due simboli nella storia (fuochi, bandiere, telegrafo)",1,1,2,B1.4
-B2.1.1,B,Sistemi additivi (numeri romani) e posizionali; la base,1,1,3,A1.1.1 A1.2.1
+B2.1.1,B,Sistemi additivi (numeri romani) e posizionali; la base,1,1,3,A1.2.1
 B2.1.2,B,Numerazione binaria: contare in binario,1,1,4,B2.1.1 A1.2.2
 B2.1.3,B,Conversione binario → decimale (somma di potenze),1,1,5,B2.1.2
 B2.1.4,B,Conversione decimale → binario (divisioni successive),1,1,5,B2.1.2 A1.3.1
@@ -297,7 +297,7 @@ B5.2.2,B,Modello CMYK e stampa,1,1,2,B5.1.2
 B5.2.3,B,"Modelli HSV e HSL: tinta, saturazione, luminosità",1,2,7,B5.2.1
 B5.2.4,B,Scala di grigi; conversione da RGB con media pesata,1,1,7,B5.2.1 A7.1.3
 B5.2.5,B,"Canale alfa, trasparenza e composizione",2,2,7,B5.2.1
-B5.3.1,B,"Profondità di colore (1, 8, 24, 32 bit); numero di colori 2ⁿ",1,1,7,B5.2.1 A4.1.1
+B5.3.1,B,"Profondità di colore (1, 8, 24, 32 bit); numero di colori 2ⁿ",1,1,7,B5.2.1
 B5.3.2,B,Palette e colori indicizzati,1,1,8,B5.3.1
 B5.3.3,B,Notazione esadecimale `#RRGGBB`,1,1,10,B5.2.1 B2.2.3
 B5.4.1,B,"Spazi colore e gamut (sRGB, Display P3)",2,2,7,B5.2.1
@@ -418,7 +418,7 @@ C6.4,C,Oscillatori e generatori di clock (quarzo),3,3,16,C2.4
 C6.5,C,"Guadagno, banda, rumore",2,3,11,C6.1
 C6.6,C,Alimentatori stabilizzati e regolatori,2,3,9,C3.3
 C6.7,C,Amplificatori audio e per sensori,3,3,12,C6.2
-C7.1,C,ADC: risoluzione e frequenza di conversione,2,2,12,B7.2 B7.3 C6.2
+C7.1,C,ADC: risoluzione e frequenza di conversione,2,2,12,B7.3 C6.2
 C7.2,C,"Architetture di ADC (a rampa, ad approssimazioni successive, flash)",3,3,13,C7.1
 C7.3,C,"DAC; la PWM come conversione ""povera""",2,2,13,C7.1
 C7.4,C,Modulazione sigma-delta,4,4,14,C7.2
@@ -458,7 +458,7 @@ C13.1,C,"Consumo di un dispositivo: potenza, energia, capacità delle batterie (
 C13.2,C,"Dissipazione termica: dissipatori, ventole, raffreddamento a liquido",1,2,10,C13.1
 C13.3,C,Gestione dinamica di tensione e frequenza (DVFS),3,3,11,C5.5
 C13.4,C,Consumi dei data center; indicatore PUE,2,3,10,C13.1
-C13.5,C,Alimentatori e conversione AC/DC,2,2,9,C3.3 C1.8
+C13.5,C,Alimentatori e conversione AC/DC,2,2,9,C3.3
 C13.6,C,"Batterie dei dispositivi: cicli, degrado, ricarica",1,2,10,C13.1
 C13.7,C,Consumi in standby e programmi di risparmio,1,2,10,C13.1
 C14.1,C,"Onde elettromagnetiche: frequenza, lunghezza d'onda, spettro",1,2,1,B7.1
@@ -486,11 +486,11 @@ C17.6,C,Diagnosi di un computer che non parte,1,2,0,
 C17.7,C,Smaltire e riciclare i rifiuti elettronici,1,1,0,
 C18.1,C,Memristori e calcolo in memoria,4,4,14,C10.8 C9.4
 C18.2,C,Spintronica,4,4,11,C15.4 C10.8
-C18.3,C,Transistor a nanotubi e materiali bidimensionali (grafene),4,4,13,C4.3 C9.6
+C18.3,C,Transistor a nanotubi e materiali bidimensionali (grafene),4,4,13,C9.6
 C18.4,C,Elettronica flessibile e stampata,3,4,11,C8.3
 C18.5,C,Fotonica integrata su silicio,4,4,11,C14.3 C8.3
 D1.1,D,Variabili e funzioni booleane; tabella di verità di una funzione,1,1,4,A2.1.4
-D1.2,D,"Operatori e porte logiche AND, OR, NOT, NAND, NOR, XOR e i loro simboli",1,1,5,D1.1 A2.1.3
+D1.2,D,"Operatori e porte logiche AND, OR, NOT, NAND, NOR, XOR e i loro simboli",1,1,5,D1.1
 D1.3,D,Proprietà e teoremi dell'algebra di Boole; De Morgan,1,2,6,D1.2 A2.1.5
 D1.4,D,Semplificazione algebrica,2,2,7,D1.3
 D1.5,D,Forme canoniche: mintermini e maxtermini,2,2,7,D1.3 A2.1.6
@@ -605,14 +605,14 @@ E3.5,E,Iterazione a conteggio (ciclo for),1,1,7,E3.4 E4.1
 E3.6,E,Cicli annidati,1,2,8,E3.5
 E3.7,E,Terminazione dei cicli; cicli infiniti,1,2,7,E3.4
 E3.8,E,Teorema di Böhm-Jacopini; programmazione strutturata,2,2,7,E3.4 E2.2
-E3.9,E,"Sottoprogrammi: funzioni, parametri, valore restituito",1,2,5,E3.1 E1.2
+E3.9,E,"Sottoprogrammi: funzioni, parametri, valore restituito",1,2,5,E3.1
 E3.10,E,Diagrammi di Nassi-Shneiderman,2,2,8,E3.8
 E3.11,E,"Programmare un personaggio con sequenze, scelte e ripetizioni (giochi di coding)",1,1,7,E3.4
 E3.12,E,Tabelline e schemi numerici stampati con i cicli,1,1,8,E3.5
 E3.13,E,Cicli infiniti voluti: il ciclo principale di un gioco o di un dispositivo,1,2,8,E3.7
 E3.14,E,"Disegnare figure con i caratteri: triangoli, scacchiere, rombi",1,1,9,E3.6
 E4.1,E,La variabile come contenitore con nome; assegnazione,1,1,4,E1.6
-E4.2,E,"Tipi elementari: intero, reale, booleano, carattere, stringa",1,1,7,E4.1 B2.1.2 B4.2
+E4.2,E,"Tipi elementari: intero, reale, booleano, carattere, stringa",1,1,7,E4.1 B4.2
 E4.3,E,"Espressioni aritmetiche, relazionali e logiche; precedenza degli operatori",1,1,8,E4.2 A2.1.4
 E4.4,E,Input e output,1,1,5,E4.1
 E4.5,E,Costanti; contatori e accumulatori,1,1,7,E4.1 E3.4
@@ -633,7 +633,7 @@ E6.1.1,E,"Array: accesso per indice, lunghezza",1,1,9,E4.7
 E6.1.2,E,"Scorrere un array: somma, massimo, conteggio",1,1,10,E6.1.1 E3.5 E4.5
 E6.1.3,E,Array dinamici (le liste di Python); crescita ammortizzata,2,2,10,E6.1.1
 E6.1.4,E,Matrici e array multidimensionali,1,2,11,E6.1.2 E3.6
-E6.1.5,E,Stringhe come sequenze di caratteri,1,1,10,E6.1.1 B4.2
+E6.1.5,E,Stringhe come sequenze di caratteri,1,1,10,E6.1.1
 E6.1.6,E,Dizionari (array associativi): uso,1,2,10,E6.1.1
 E6.1.7,E,Media mobile sui dati di un sensore,2,2,11,E6.1.2
 E6.2.1,E,Nodi e riferimenti; lista semplice,2,2,9,E4.7
@@ -677,10 +677,10 @@ E7.2.1,E,Il problema dell'ordinamento; stabilità e ordinamento in loco,1,1,11,E
 E7.2.2,E,Ordinamento per selezione (selection sort),1,1,13,E7.2.1 E7.1.2
 E7.2.3,E,Bubble sort,1,1,12,E7.2.1
 E7.2.4,E,Ordinamento per inserimento (insertion sort),1,2,12,E7.2.1
-E7.2.5,E,Merge sort,2,2,12,E7.2.1 E5.2 E8.2
-E7.2.6,E,Quick sort; scelta del pivot,2,3,12,E7.2.1 E5.2 E8.2
+E7.2.5,E,Merge sort,2,2,12,E7.2.1 E8.2
+E7.2.6,E,Quick sort; scelta del pivot,2,3,12,E7.2.1 E8.2
 E7.2.7,E,Heap sort,3,3,13,E6.4.5
-E7.2.8,E,"Ordinamenti non basati su confronti: counting, radix, bucket",3,3,12,E7.2.1 E6.1.1
+E7.2.8,E,"Ordinamenti non basati su confronti: counting, radix, bucket",3,3,12,E7.2.1
 E7.2.9,E,Limite inferiore Ω(n log n) per l'ordinamento per confronti,3,3,13,E7.2.5 E9.3
 E7.2.10,E,Fusione di sequenze ordinate,2,2,12,E7.2.1
 E7.2.11,E,"Visualizzare gli algoritmi di ordinamento (animazioni, danze)",2,2,13,E7.2.4
@@ -718,14 +718,14 @@ E9.1,E,"Correttezza: pre- e post-condizioni, invarianti di ciclo",2,3,9,E3.4 A2.
 E9.2,E,Costo di un algoritmo: contare le operazioni,1,2,9,E3.6
 E9.3,E,"Notazioni asintotiche O, Ω, Θ",2,3,10,E9.2 A1.2.6 A6.1.3
 E9.4,E,"Caso migliore, peggiore e medio",2,3,12,E9.3 A7.3.2
-E9.5,E,Costo degli algoritmi ricorsivi ed equazioni di ricorrenza,3,3,11,E9.3 A4.2.4 E5.2
+E9.5,E,Costo degli algoritmi ricorsivi ed equazioni di ricorrenza,3,3,11,E9.3 A4.2.4
 E9.6,E,Complessità spaziale,2,3,11,E9.3
 E9.7,E,Analisi ammortizzata,3,3,11,E9.3 E6.1.3
 E9.8,E,Misurare sperimentalmente i tempi,2,2,10,E9.2
 E9.9,E,Problemi trattabili e intrattabili (panoramica intuitiva),2,2,11,E9.3
 E9.10,E,Tempi di esecuzione reali: dai microsecondi ai secoli,2,2,10,E9.2 A1.2.6
 E9.11,E,Il commesso viaggiatore giocato a mano,2,2,9,A1.2.6
-E10.1,E,Algoritmi randomizzati: Las Vegas e Monte Carlo,3,4,13,E9.4 A7.3.2
+E10.1,E,Algoritmi randomizzati: Las Vegas e Monte Carlo,3,4,13,E9.4
 E10.2,E,Algoritmi di approssimazione; rapporto di approssimazione,4,4,15,E8.3 F5.4
 E10.3,E,Algoritmi online; analisi competitiva,4,4,11,E9.3
 E10.4,E,Algoritmi per flussi di dati,4,4,13,E6.7.3
@@ -767,7 +767,7 @@ F3.4,F,"Modelli equivalenti: funzioni ricorsive, macchine a registri, lambda cal
 F3.5,F,Tesi di Church-Turing,3,3,10,F3.3
 F3.6,F,Turing-completezza di linguaggi e sistemi (anche giochi e automi cellulari),3,3,11,F3.5
 F4.1,F,Funzioni calcolabili e non calcolabili; argomento di cardinalità,3,3,9,F3.1 A3.4.3
-F4.2,F,Il problema della fermata e la sua indecidibilità,3,3,10,F4.1 F3.3 A2.3.3
+F4.2,F,Il problema della fermata e la sua indecidibilità,3,3,10,F4.1 F3.3
 F4.3,F,"Linguaggi decidibili, semidecidibili, non semidecidibili",3,3,11,F4.2
 F4.4,F,Riduzioni fra problemi,3,3,12,F4.3 E8.7
 F4.5,F,Teorema di Rice,4,4,13,F4.4
@@ -789,7 +789,7 @@ F6.3,F,Codificare numeri e booleani (numerali di Church),3,3,10,F6.2
 F6.4,F,Ricorsione e combinatore di punto fisso,3,4,11,F6.3 E5.1
 F6.5,F,"Strategie di valutazione: per valore, per nome, pigra",3,3,10,F6.2
 F6.6,F,Lambda calcolo tipato semplice,3,4,10,F6.2
-F7.1,F,Tipi come insiemi di valori e come specifiche,3,3,8,A3.1.1 E4.2
+F7.1,F,Tipi come insiemi di valori e come specifiche,3,3,8,E4.2
 F7.2,F,Regole di tipizzazione e giudizi,3,4,11,F7.1 F6.6
 F7.3,F,Polimorfismo e inferenza di Hindley-Milner,4,4,12,F7.2
 F7.4,F,Tipi algebrici e ricorsivi,3,4,9,F7.1 A3.5
@@ -799,7 +799,7 @@ F7.7,F,Corrispondenza di Curry-Howard: proposizioni come tipi,4,4,13,F7.6 A2.6.5
 F7.8,F,Tipi lineari e affini (base teorica dell'ownership),4,4,12,F7.2
 F8.2,F,Semantica operazionale (a piccoli e a grandi passi),3,4,10,G1.1 F2.3 F6.2
 F8.3,F,Semantica denotazionale,4,4,9,G1.1 F2.3 A3.2.4
-F8.4,F,Semantica assiomatica: logica di Hoare,3,4,10,G1.1 F2.3 A2.3.6 E9.1
+F8.4,F,Semantica assiomatica: logica di Hoare,3,4,10,G1.1 F2.3 E9.1
 F8.5,F,Precondizione più debole (Dijkstra),4,4,11,F8.4
 F8.6,F,Sintassi astratta e regole di inferenza,3,3,0,
 F9.1,F,"Specifica formale (Z, TLA+, Alloy)",3,4,18,A2.2.2 H11
@@ -859,7 +859,7 @@ G1.15,G,Moduli e librerie,2,2,12,G1.8
 G1.16,G,Selezione multipla con match/case,2,2,11,G1.7
 G2.1.1,G,"L'ambiente Scratch: sprite, sfondi, script",1,1,6,E2.4
 G2.1.2,G,Eventi e messaggi fra sprite,1,1,7,G2.1.1
-G2.1.3,G,"Variabili, liste e cicli a blocchi",1,1,8,G2.1.1 E3.5 E4.1
+G2.1.3,G,"Variabili, liste e cicli a blocchi",1,1,8,G2.1.1 E3.5
 G2.1.4,G,Blocchi personalizzati,1,1,9,G2.1.3 E3.9
 G2.1.5,G,"Progetti: animazioni, storie, giochi",1,1,9,G2.1.2 G2.1.3
 G2.1.6,G,Il passaggio dai blocchi al testo,1,1,10,G2.1.4 G1.1
@@ -938,7 +938,7 @@ G4.4,G,Allocazione e deallocazione manuale,3,3,11,G4.2 G4.3
 G4.5,G,"Errori di memoria: perdite, puntatori pendenti, doppia deallocazione, overflow",3,3,12,G4.4
 G4.6,G,"Garbage collection: conteggio dei riferimenti, mark-and-sweep, generazionale",3,3,11,G4.2
 G4.7,G,RAII e puntatori intelligenti (C++),3,3,14,G4.4 G3.2.2
-G4.8,G,"Ownership, borrowing e lifetime (Rust)",3,3,12,G4.4 G4.3
+G4.8,G,"Ownership, borrowing e lifetime (Rust)",3,3,12,G4.4
 G4.9,G,"Mutabilità, aliasing e sicurezza della memoria",3,4,13,G4.8
 G5.1.1,G,Struttura di un programma C; compilazione,2,2,11,G1.7
 G5.1.2,G,"Tipi, dimensioni, rappresentazione",2,2,12,G5.1.1 B2.4.6
@@ -989,7 +989,7 @@ G5.9.2,G,Concorrenza intrinseca e segnali,3,3,10,G5.9.1 D3.3
 G5.10.1,G,"Framework quantistici in Python (Qiskit, Cirq, PennyLane)",4,4,18,G2.2.10 T3.4
 G5.10.2,G,"Linguaggi quantistici dedicati (Q#, OpenQASM)",4,4,19,G5.10.1
 G5.11,G,"Kotlin, Swift, PHP, Ruby, Lua, Dart, Zig: caratteristiche e ambiti d'uso",2,3,12,G1.8
-G6.1,G,Tipizzazione statica e dinamica,2,2,9,G1.4 E4.2
+G6.1,G,Tipizzazione statica e dinamica,2,2,9,G1.4
 G6.2,G,Tipizzazione forte e debole; conversioni implicite,2,2,10,G6.1
 G6.3,G,Tipizzazione nominale e strutturale; duck typing,3,3,18,G6.1 G3.2.6
 G6.4,G,Inferenza di tipo nei linguaggi,3,3,10,G6.1
@@ -1049,7 +1049,7 @@ H2.4,H,"Scrum: ruoli, sprint, backlog, cerimonie",2,2,17,H2.3
 H2.5,H,Kanban e lean,2,2,17,H2.3
 H2.6,H,"Extreme Programming: programmazione in coppia, integrazione continua",2,3,17,H2.3
 H2.7,H,DevOps: cultura e ciclo continuo,3,3,17,H2.3
-H2.8,H,Scegliere il processo in base al contesto,3,3,18,H2.4 H2.1
+H2.8,H,Scegliere il processo in base al contesto,3,3,18,H2.4
 H3.1,H,Perché modellare; UML: panoramica dei diagrammi,2,2,14,H1.2
 H3.2,H,Diagramma dei casi d'uso,2,2,15,H3.1
 H3.3,H,Diagramma delle classi,2,2,16,H3.1 G3.2.4
@@ -1077,7 +1077,7 @@ H5.6,H,Contribuire a un progetto open source,3,3,13,H5.5 U4.4
 H5.7,H,"Buone pratiche: messaggi di commit, .gitignore, tag",2,2,4,H5.2
 H5.8,H,Storia dei sistemi di controllo di versione,2,2,3,H5.1
 H6.1,H,"Verifica e validazione; errore, difetto, malfunzionamento",2,2,14,H1.2
-H6.2,H,"Test di unità e framework di test (pytest, JUnit)",2,2,15,H6.1 G1.8
+H6.2,H,"Test di unità e framework di test (pytest, JUnit)",2,2,15,H6.1
 H6.3,H,"Progettare i casi di test: classi di equivalenza, valori limite",2,3,16,H6.2
 H6.4,H,Test a scatola bianca e copertura del codice,3,3,17,H6.3 E3.3
 H6.5,H,"Test di integrazione, di sistema, di accettazione",3,3,16,H6.2
@@ -1161,7 +1161,7 @@ I1.2,I,"Funzioni: gestione delle risorse, astrazione, protezione",1,2,5,I1.1
 I1.3,I,Kernel e spazio utente; modalità privilegiata,2,2,7,I1.2 D9.3
 I1.4,I,Chiamate di sistema,2,3,8,I1.3
 I1.5,I,"Architetture del kernel: monolitico, microkernel, ibrido",3,3,8,I1.3
-I1.6,I,Timer e interruzioni come base del multitasking,2,3,8,I1.3 D9.3
+I1.6,I,Timer e interruzioni come base del multitasking,2,3,8,I1.3
 I2.1,I,Programma e processo; stati di un processo,2,2,6,I1.2
 I2.2,I,Descrittore di processo e cambio di contesto,2,3,7,I2.1 D5.1
 I2.3,I,"Creazione e terminazione dei processi (fork, exec, wait)",3,3,9,I2.1 I1.4
@@ -1273,7 +1273,7 @@ J5.1,J,"Indirizzi IPv4: struttura, notazione, classi storiche",2,2,9,J3.4 B2.1.4
 J5.2,J,Maschere di sottorete e CIDR; calcolo delle sottoreti,2,2,10,J5.1 B2.3.5
 J5.3,J,Indirizzi privati e pubblici; NAT,2,2,10,J5.1
 J5.4,J,"Instradamento: tabelle di routing, gateway predefinito",2,2,11,J5.2
-J5.5,J,Protocolli di instradamento: distance vector (RIP) e link state (OSPF),3,3,15,J5.4 E7.3.4 E7.3.5
+J5.5,J,Protocolli di instradamento: distance vector (RIP) e link state (OSPF),3,3,15,J5.4 E7.3.5
 J5.6,J,ICMP: ping e traceroute,2,2,10,J5.1
 J5.7,J,"IPv6: indirizzamento, autoconfigurazione, transizione",2,3,11,J5.2 B2.2.1
 J5.8,J,Frammentazione e MTU,3,3,10,J5.1
@@ -1287,7 +1287,7 @@ J6.5,J,Controllo della congestione,3,3,13,J6.4
 J6.6,J,QUIC e protocolli di trasporto recenti,3,4,14,J6.5 J6.2
 J6.7,J,I socket come interfaccia verso il trasporto,2,3,11,J6.1
 J7.1,J,"DNS: nomi di dominio, gerarchia, risoluzione",2,2,12,J6.2 A4.3.3
-J7.2,J,DHCP,2,2,12,J5.1 J6.2
+J7.2,J,DHCP,2,2,12,J6.2
 J7.3,J,"HTTP: richieste e risposte, metodi, codici di stato, intestazioni",2,2,12,J6.3
 J7.4,J,HTTPS e TLS: visione d'insieme,2,2,13,J7.3
 J7.5,J,"Posta elettronica: SMTP, IMAP, POP3",2,2,13,J6.3 J7.1
@@ -1448,7 +1448,7 @@ L4.1,L,"La relazione come tabella: attributi, tuple, domini",2,2,5,A3.1.4 L3.1
 L4.2,L,"Chiavi: superchiave, chiave candidata, primaria, esterna",2,2,6,L4.1
 L4.3,L,"Vincoli di integrità: di dominio, di entità, referenziale",2,2,7,L4.2
 L4.4,L,Traduzione dal modello E/R al modello relazionale,2,2,8,L4.3 L3.4
-L4.5,L,"Algebra relazionale: selezione, proiezione, join, unione, differenza",2,3,6,L4.1 A3.1.3
+L4.5,L,"Algebra relazionale: selezione, proiezione, join, unione, differenza",2,3,6,L4.1
 L4.6,L,Dipendenze funzionali,2,3,7,L4.2
 L4.7,L,"Normalizzazione: 1NF, 2NF, 3NF, BCNF",2,3,8,L4.6 L4.3
 L4.8,L,Denormalizzazione consapevole,3,3,9,L4.7
@@ -1505,7 +1505,7 @@ L9.1,L,Il ciclo di un progetto di analisi dei dati,2,2,4,L1.2
 L9.2,L,"Raccolta: fonti, API, web scraping",2,2,5,L9.1 B11.4
 L9.3,L,"Pulizia e preparazione: valori mancanti, duplicati, formati",2,2,5,L9.1 L1.3
 L9.4,L,Analisi esplorativa,2,2,6,L9.3 A7.1.4
-L9.5,L,Visualizzare i dati per analizzarli,2,2,7,L9.4 A7.1.2
+L9.5,L,Visualizzare i dati per analizzarli,2,2,7,L9.4
 L9.6,L,"Strumenti: pandas, R, notebook",2,2,15,L9.3 G2.2.13
 L9.7,L,Raccontare con i dati,2,2,8,L9.5 U11.4
 L9.8,L,Riproducibilità dell'analisi,3,3,16,L9.6 H5.1
@@ -1519,7 +1519,7 @@ L10.5,L,Principi FAIR,3,3,5,L10.4
 L10.6,L,Protezione dei dati personali nel trattamento dei dati,2,2,2,U4.1
 L11.1,L,Il problema della ricerca in documenti non strutturati,2,2,3,L1.1
 L11.2,L,L'indice invertito,2,3,12,L11.1 E6.5.4
-L11.3,L,Modello booleano e modello vettoriale; TF-IDF,3,3,13,L11.2 A5.1.3 A1.2.5
+L11.3,L,Modello booleano e modello vettoriale; TF-IDF,3,3,13,L11.2 A5.1.3
 L11.4,L,Valutazione: precisione e richiamo,3,3,4,L11.1
 L11.5,L,Crawler e architettura di un motore di ricerca,3,3,13,L11.2 J7.3
 L11.6,L,PageRank e analisi dei collegamenti,3,3,15,L11.5 A5.3.3 A7.5.3
@@ -1538,7 +1538,7 @@ L13.5,L,Archivi del web,2,2,5,L13.1
 L13.6,L,Conservazione digitale a norma dei documenti amministrativi,3,3,14,L13.4 B13.8
 L14.1,L,Replicazione dei dati,3,3,8,L6.2
 L14.2,L,Partizionamento (sharding),3,3,9,L14.1
-L14.3,L,"Transazioni distribuite: commit a due fasi, saghe",3,4,12,L14.1 L6.3 M3.4
+L14.3,L,"Transazioni distribuite: commit a due fasi, saghe",3,4,12,L6.3 M3.4
 L14.4,L,Pipeline di dati e loro orchestrazione,3,3,11,L8.4
 L14.5,L,Archiviazione e interrogazione di dati semi-strutturati e non strutturati,3,3,10,L7.3
 L14.6,L,Basi di dati nel cloud (servizi gestiti),3,3,10,L14.2
@@ -1635,8 +1635,8 @@ N3.2.3,N,Codici di autenticazione dei messaggi (HMAC),3,3,12,N3.2.1 N3.1.1
 N3.2.4,N,"Memorizzare le password: sale e funzioni lente (bcrypt, Argon2)",2,3,12,N3.2.1
 N3.2.5,N,Paradosso del compleanno e collisioni,3,3,12,N3.2.1 A7.2.2
 N3.3.1,N,L'idea della crittografia a chiave pubblica,2,2,7,N2.6
-N3.3.2,N,Scambio di chiavi Diffie-Hellman,2,3,8,N3.3.1 A1.4.1
-N3.3.3,N,RSA,3,3,8,N3.3.1 A1.4.4 A1.3.5
+N3.3.2,N,Scambio di chiavi Diffie-Hellman,2,3,8,N3.3.1
+N3.3.3,N,RSA,3,3,8,N3.3.1 A1.4.4
 N3.3.4,N,Crittografia su curve ellittiche,4,4,10,N3.3.1 A4.4.6
 N3.3.5,N,Cifratura ibrida,3,3,9,N3.3.3 N3.1.2
 N3.4.1,N,Firma digitale,2,3,12,N3.3.1 N3.2.1
@@ -1779,7 +1779,7 @@ O4.4.4,O,Esplorazione e sfruttamento; banditi multibraccio,3,3,12,O4.4.1 A7.3.2
 O4.4.5,O,Apprendimento per rinforzo profondo,4,4,17,O4.4.3 O5.1.5
 O4.4.6,O,Apprendimento per rinforzo da feedback umano (RLHF),4,4,18,O4.4.5 O6.1
 O5.1.1,O,Neurone artificiale e percettrone,2,2,11,O4.1.2 A5.1.3
-O5.1.2,O,Funzioni di attivazione,2,3,12,O5.1.1 A6.1.1
+O5.1.2,O,Funzioni di attivazione,2,3,12,O5.1.1
 O5.1.3,O,Reti multistrato; approssimazione universale,3,3,13,O5.1.2 A5.1.6
 O5.1.4,O,Funzione di perdita e discesa del gradiente,3,3,15,O5.1.3 A6.2.5 A8.4.1
 O5.1.5,O,Retropropagazione dell'errore,3,3,16,O5.1.4 A6.2.6
@@ -1791,11 +1791,11 @@ O5.2.2,O,"Pooling e architetture classiche (LeNet, ResNet)",3,3,18,O5.2.1
 O5.2.3,O,Apprendimento per trasferimento,3,3,19,O5.2.2
 O5.3.1,O,Reti ricorrenti per le sequenze,3,4,17,O5.1.5
 O5.3.2,O,LSTM e GRU,4,4,18,O5.3.1
-O5.4.1,O,Embedding: parole e oggetti come vettori,3,3,14,O5.1.3 A5.1.3
-O5.4.2,O,Il meccanismo di attenzione,3,4,15,O5.4.1 A5.1.6
+O5.4.1,O,Embedding: parole e oggetti come vettori,3,3,14,O5.1.3
+O5.4.2,O,Il meccanismo di attenzione,3,4,15,O5.4.1
 O5.4.3,O,L'architettura Transformer,4,4,16,O5.4.2
 O5.4.4,O,"Transformer per immagini, audio e dati multimodali",4,4,18,O5.4.3 O5.2.1
-O5.5,O,Reti neurali su grafi,4,4,17,O5.1.5 A4.3.1
+O5.5,O,Reti neurali su grafi,4,4,17,O5.1.5
 O5.6,O,Sperimentare con una rete neurale nel browser (TensorFlow Playground),3,3,14,O5.1.3
 O6.1,O,Modello linguistico: prevedere il token successivo,2,3,10,A7.2.3 O4.1.1
 O6.2,O,"Grandi modelli linguistici: pre-addestramento, scala, capacità emergenti",3,4,16,O6.1 O5.4.2
@@ -1943,8 +1943,8 @@ Q2.1,Q,"Coordinate 3D, modelli poligonali, mesh",2,3,10,A5.1.1 Q1.1
 Q2.2,Q,Trasformazioni 3D e coordinate omogenee,3,3,14,Q2.1 A5.2.3
 Q2.3,Q,Telecamera e proiezione prospettica,3,3,15,Q2.2
 Q2.4,Q,Rimozione delle superfici nascoste (z-buffer),3,3,16,Q2.3
-Q2.5,Q,Illuminazione e modelli di ombreggiatura (Phong),3,3,16,Q2.3 A5.1.3
-Q2.6,Q,Texture,3,3,17,Q2.5 B6.1
+Q2.5,Q,Illuminazione e modelli di ombreggiatura (Phong),3,3,16,Q2.3
+Q2.6,Q,Texture,3,3,17,Q2.5
 Q2.7,Q,Pipeline grafica e shader su GPU,3,4,17,Q2.4 D11.4
 Q2.8,Q,Ray tracing e path tracing,4,4,17,Q2.5 A7.3.4 A6.3.3
 Q2.9,Q,"Strumenti: Blender, OpenGL, Vulkan",2,3,11,Q2.1
@@ -2062,7 +2062,7 @@ R4.5,R,"Il controllore PID: azioni proporzionale, integrale, derivativa",2,3,12,
 R4.6,R,Taratura del PID,3,3,13,R4.5
 R4.7,R,Stabilità,3,3,17,R4.4 A6.4.3
 R4.8,R,Controllo digitale e campionamento,3,3,13,R4.5 B7.2
-R4.9,R,Controllo nello spazio degli stati e controllo ottimo,4,4,18,R4.7 A5.3.1
+R4.9,R,Controllo nello spazio degli stati e controllo ottimo,4,4,18,R4.7
 R4.10,R,Controllo fuzzy e basato sull'apprendimento,4,4,13,R4.5 O3.5
 R5.1,R,L'automazione industriale: dalla catena di montaggio a Industria 4.0,1,2,2,R4.1
 R5.2,R,Controllori a logica programmabile (PLC),2,2,6,R5.1 D1.2
@@ -2240,7 +2240,7 @@ S13.6,S,"Mente e tecnologia: effetti su memoria, attenzione, apprendimento",2,3,
 S14.1,S,Sistemi complessi: emergenza e non linearità,2,3,0,
 S14.2,S,Caos deterministico (mappa logistica),3,3,8,S14.1 A4.2.1
 S14.3,S,"Reti complesse: piccolo mondo, invarianza di scala, dinamiche sulle reti",3,4,7,S14.1 A4.3.2
-S14.4,S,Modelli epidemici (SIR),3,3,15,S14.1 A6.4.1 S1.4
+S14.4,S,Modelli epidemici (SIR),3,3,15,S14.1 S1.4
 S14.5,S,Frattali e dimensione frattale,2,3,8,S14.1 A1.2.5
 S15.1,S,Metodo degli elementi finiti,4,4,18,A6.4.5 A10.3.2
 S15.2,S,Fluidodinamica computazionale,4,4,19,S15.1
@@ -2254,8 +2254,8 @@ S16.4,S,Analisi automatica dei testi giuridici,4,4,18,S16.2 P8.4
 S16.5,S,Contratti intelligenti e diritto,4,4,15,M7.5 S16.1
 S16.6,S,Decisioni automatizzate e giustizia predittiva,3,4,11,S16.1 O10.3
 T1.1,T,Perché un computer quantistico: i limiti del calcolo classico e l'idea di Feynman,2,2,10,C9.1
-T1.2,T,Richiamo: numeri e vettori complessi,4,4,12,A5.4.1 A5.4.2
-T1.3,T,Richiamo: probabilità e misura,3,3,10,A7.2.2 C15.3
+T1.2,T,Richiamo: numeri e vettori complessi,4,4,12,A5.4.2
+T1.3,T,Richiamo: probabilità e misura,3,3,10,C15.3
 T1.4,T,I postulati della meccanica quantistica visti dall'informatica,4,4,13,C15.5 T1.2
 T1.5,T,"Storia: Feynman, Deutsch, Shor",2,2,11,T1.1
 T1.6,T,Fraintendimenti sul calcolo quantistico,2,2,11,T1.1
@@ -2357,7 +2357,7 @@ U3.4,U,Responsabilità: chi risponde degli errori di un sistema automatico,2,2,1
 U3.5,U,"Sorveglianza e ""capitalismo della sorveglianza""",2,2,14,U3.1 U5.1
 U3.6,U,"Principi e linee guida per un'IA etica (UE, UNESCO, OCSE)",2,3,10,U3.3 U3.4
 U3.7,U,Armi autonome e tecnologie a duplice uso,3,3,2,U3.4
-U3.8,U,Etica della ricerca informatica e trattamento di dati sensibili,3,3,2,U3.1 U4.1
+U3.8,U,Etica della ricerca informatica e trattamento di dati sensibili,3,3,2,U4.1
 U3.9,U,Hacking etico e divulgazione responsabile delle vulnerabilità,2,3,2,U3.1 N1.3
 U3.10,U,"Chatbot di compagnia: relazioni, dipendenza, tutela dei minori",1,2,3,U7.6 O6.4
 U4.1,U,"Protezione dei dati personali: GDPR, principi, basi giuridiche, diritti dell'interessato",1,2,1,U3.1

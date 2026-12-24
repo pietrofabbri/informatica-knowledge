@@ -39,7 +39,7 @@
 - **L4.2** Chiavi: superchiave, chiave candidata, primaria, esterna · [2] · ⟵ L4.1
 - **L4.3** Vincoli di integrità: di dominio, di entità, referenziale · [2] · ⟵ L4.2
 - **L4.4** Traduzione dal modello E/R al modello relazionale · [2] · ⟵ L4.3, L3.4
-- **L4.5** Algebra relazionale: selezione, proiezione, join, unione, differenza · [2–3] · ⟵ L4.1, A3.1.3
+- **L4.5** Algebra relazionale: selezione, proiezione, join, unione, differenza · [2–3] · ⟵ L4.1
 - **L4.6** Dipendenze funzionali · [2–3] · ⟵ L4.2
 - **L4.7** Normalizzazione: 1NF, 2NF, 3NF, BCNF · [2–3] · ⟵ L4.6, L4.3
 - **L4.8** Denormalizzazione consapevole · [3] · ⟵ L4.7
@@ -106,7 +106,7 @@
 - **L9.2** Raccolta: fonti, API, web scraping · [2] · ⟵ L9.1, B11.4
 - **L9.3** Pulizia e preparazione: valori mancanti, duplicati, formati · [2] · ⟵ L9.1, L1.3
 - **L9.4** Analisi esplorativa · [2] · ⟵ L9.3, A7.1.4
-- **L9.5** Visualizzare i dati per analizzarli · [2] · ⟵ L9.4, A7.1.2
+- **L9.5** Visualizzare i dati per analizzarli · [2] · ⟵ L9.4
 - **L9.6** Strumenti: pandas, R, notebook · [2] · ⟵ L9.3, G2.2.13
 - **L9.7** Raccontare con i dati · [2] · ⟵ L9.5, U11.4
 - **L9.8** Riproducibilità dell'analisi · [3] · ⟵ L9.6, H5.1
@@ -124,7 +124,7 @@
 ## L11 Information retrieval e motori di ricerca
 - **L11.1** Il problema della ricerca in documenti non strutturati · [2] · ⟵ L1.1
 - **L11.2** L'indice invertito · [2–3] · ⟵ L11.1, E6.5.4
-- **L11.3** Modello booleano e modello vettoriale; TF-IDF · [3] · ⟵ L11.2, A5.1.3, A1.2.5
+- **L11.3** Modello booleano e modello vettoriale; TF-IDF · [3] · ⟵ L11.2, A5.1.3
 - **L11.4** Valutazione: precisione e richiamo · [3] · ⟵ L11.1
 - **L11.5** Crawler e architettura di un motore di ricerca · [3] · ⟵ L11.2, J7.3
 - **L11.6** PageRank e analisi dei collegamenti · [3] · ⟵ L11.5, A5.3.3, A7.5.3
@@ -149,7 +149,7 @@
 ## L14 Basi di dati distribuite e ingegneria dei dati
 - **L14.1** Replicazione dei dati · [3] · ⟵ L6.2
 - **L14.2** Partizionamento (sharding) · [3] · ⟵ L14.1
-- **L14.3** Transazioni distribuite: commit a due fasi, saghe · [3–4] · ⟵ L14.1, L6.3, M3.4
+- **L14.3** Transazioni distribuite: commit a due fasi, saghe · [3–4] · ⟵ L6.3, M3.4
 - **L14.4** Pipeline di dati e loro orchestrazione · [3] · ⟵ L8.4
 - **L14.5** Archiviazione e interrogazione di dati semi-strutturati e non strutturati · [3] · ⟵ L7.3
 - **L14.6** Basi di dati nel cloud (servizi gestiti) · [3] · ⟵ L14.2 · ⟶ M4

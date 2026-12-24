@@ -22,7 +22,7 @@
 - **F2.2** Dimostrazione per contrapposizione · [2] · ⟵ F2.1, C4.3 · ≈ inf:A2.3.2
 - **F2.3** Dimostrazione per assurdo · [2] · ⟵ F2.1 · ≈ inf:A2.3.3
 - **F2.4** Dimostrazione per casi · [2] · ⟵ F2.1
-- **F2.5** Dimostrare un se e solo se · [2] · ⟵ F2.1, C1.6, C2.3
+- **F2.5** Dimostrare un se e solo se · [2] · ⟵ F2.1, C2.3
 - **F2.6** Dimostrazioni di esistenza costruttive e non costruttive · [2–3] · ⟵ F2.3
 - **F2.7** Dimostrazioni di unicità · [2–3] · ⟵ F2.1
 - **F2.8** Dimostrare enunciati con più quantificatori · [3] · ⟵ F2.1, D2.5
@@ -61,7 +61,7 @@
 ## F6 Dimostrazioni e calcolatore
 - **F6.1** Dimostrazioni con molti casi: il teorema dei quattro colori · [2–3] · ⟵ F2.4
 - **F6.2** Verificare una dimostrazione con un assistente · [3] · ⟵ F1.5 · ≈ inf:F9.3
-- **F6.3** Dimostrare giocando: Natural Number Game e altri ambienti per Lean · [2–3] · ⟵ F3.1 · ≈ inf:S12.5
+- **F6.3** Dimostrare giocando: Natural Number Game e altri ambienti per Lean · [2–3] · ⟵ F3.1 · ⇄ inf:S12.5
 - **F6.4** Che cosa vuol dire capire una dimostrazione · [3] · ⟵ F1.6
 - **F6.5** Fidarsi di una prova che nessuno ha letto · [3] · ⟵ F6.2
 - **F6.6** Biblioteche di matematica formalizzata · [3–4] · ⟵ F6.2

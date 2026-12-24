@@ -6,7 +6,7 @@
 ---
 
 ## R1 Come si studia l'educazione
-- **R1.1** Nascita della pedagogia sperimentale: Binet, Lay, Meumann · [2–3] · ⟵ D1.8 · ⇄ psi:A1.1 · ▸ metodo
+- **R1.1** Nascita della pedagogia sperimentale: Binet, Lay, Meumann · [2–3] · ⟵ D1.8 · ▸ metodo
 - **R1.2** Domanda, ipotesi, disegno di ricerca in educazione · [2] · ⟵ R1.1 · ▸ metodo
 - **R1.3** Esperimenti in classe: classi intere, non singoli alunni · [3] · ⟵ R1.2 · ▸ metodo
 - **R1.4** Quasi esperimenti: confrontare senza sorteggio · [3] · ⟵ R1.2 · ⇄ psi:B2.4 · ▸ metodo

@@ -1,6 +1,6 @@
 # Mappa: Tecnica e vita pratica. Documento madre
 
-**Versione:** 0.3.0 (prima stesura, ampliata due volte) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.3.1 (prima stesura, ampliata due volte) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Gruppo:** Scienze e tecnica · **Codice:** `tec` · **Regole comuni:** [`../README.md`](../README.md) · **Progetto:** `../../PROGETTO.md`
 
 **Ambito:** macchine, energia, materiali, trasporti, elettronica, costruzioni, libri, agricoltura e cibo, casa, abiti, lavoro manuale.
@@ -23,6 +23,7 @@ Copre i temi principali della disciplina, non tutti: è meno fitta delle mappe p
 
 ## Registro modifiche
 
+- **v0.3.1 (24/12/2026)**: controllo dei legami con le altre mappe; cambiati: 4 (tolti, spostati o ridimensionati da `≈` e `⟶` a `⇄`); tolti i prerequisiti già compresi in un altro. Nodi e codici invariati. Elenco: [`controlli/legami-2026-12-24.md`](../../controlli/legami-2026-12-24.md).
 - **v0.3.0 (24/12/2026)**: 146 nodi nuovi, scelti confrontando la mappa con le liste di voci fondamentali di Wikipedia (livelli 3–5, dati del 15/10/2026) e scartando i doppioni. Codici esistenti invariati.
 - **v0.2.0 (24/12/2026)**: 26 nodi nuovi, in coda ai rami o in rami nuovi; tolti dalla lista dei candidati quelli che un'altra mappa aveva già. Codici esistenti invariati.
 - **v0.1.0 (24/12/2026)**: la disciplina ha una mappa propria; prima era un'area della mappa unica "Saperi di supporto" (corrispondenza dei codici in `../../id-ritirati.json`).

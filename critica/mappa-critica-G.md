@@ -19,7 +19,7 @@
 - **G1.11** Il falso corre più del vero: una ricerca e la sua rilettura · [2–3] · ⟵ G1.1 · ≈ inf:S9.3 · ▸ ricerca · ⚖ discussa
 - **G1.12** Bolle e camere d'eco: quanto sono chiuse davvero · [2–3] · ⟵ G1.9 · ≈ fil:L4.4, inf:U7.4, psi:P6.2 · ⇄ soc:B2.3 · ▸ teoria
 - **G1.13** Quanta disinformazione vede una persona comune? · [2–3] · ⟵ G1.12 · ▸ teoria
-- **G1.14** Disinformazione su salute, clima, migranti, guerra · [1–2] · ⟵ G1.1 · ≈ med:B2.8 · ▸ teoria
+- **G1.14** Disinformazione su salute, clima, migranti, guerra · [1–2] · ⟵ G1.1 · ⇄ med:B2.8 · ▸ teoria
 - **G1.15** Notizie false prima di Internet: Orson Welles e altri miti · [1–2] · ⟵ G1.4 · ▸ teoria
 - **G1.16** Incitare all'odio con notizie false: Radio Mille Colline · [2] · ⟵ G1.3 · ▸ teoria
 - **G1.17** Greenwashing e pubblicità ingannevole · [1–2] · ⟵ G1.9 · ▸ teoria
@@ -35,5 +35,5 @@
 - **G2.8** Educazione ai media: che cosa cambia · [2–3] · ⟵ G2.6 · ▸ ricerca · ⚖ replicata
 - **G2.9** Rendere sospettosi di tutto: un effetto indesiderato · [2–3] · ⟵ G2.8 · ▸ ricerca
 - **G2.10** Parlare con chi crede a un complotto · [2] · ⟵ G2.5 · ▸ pratica
-- **G2.11** Etichette, retrocessioni, rimozioni: che cosa fanno le piattaforme · [2] · ⟵ G2.2 · ≈ inf:Q13.2 · ▸ descrizione
+- **G2.11** Etichette, retrocessioni, rimozioni: che cosa fanno le piattaforme · [2] · ⟵ G2.2 · ⇄ inf:Q13.2 · ▸ descrizione
 - **G2.12** Regole europee: DSA e codice sulla disinformazione · [2–3] · ⟵ G2.11 · ▸ dottrina

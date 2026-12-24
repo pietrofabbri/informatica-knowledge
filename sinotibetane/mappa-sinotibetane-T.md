@@ -13,7 +13,7 @@
 - **T1.4** Stampare il canone tibetano: Derge e le altre · [2] · ⟵ P1.3 · ▸ storia
 - **T1.5** Libri tibetani: fogli lunghi, tavolette · [1–2] · ⟵ N1.4 · ⇄ san:P2.1 · ▸ storia
 - **T1.6** Biblioteche disperse e salvate · [2] · ⟵ A2.4 · ▸ storia
-- **T1.7** Critica del testo in Cina e in Tibet · [3] · ⟵ L2.2 · ≈ lin:N2.11 · ⇄ cla:W1.5 · ▸ storia
+- **T1.7** Critica del testo in Cina e in Tibet · [3] · ⟵ L2.2 · ⇄ cla:W1.5, lin:N2.11 · ▸ storia
 
 ## T2 Informatica
 - **T2.1** Mettere decine di migliaia di caratteri in un codice · [1–2] · ⟵ D1.3 · ≈ inf:B4.4 · ▸ teoria

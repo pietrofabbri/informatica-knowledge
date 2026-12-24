@@ -10,7 +10,7 @@
 - **H1.2** Percentuali, punti percentuali, valori assoluti · [1] · ⟵ H1.1 · ▸ metodo
 - **H1.3** Rischio assoluto e rischio relativo · [2] · ⟵ H1.2 · ▸ metodo
 - **H1.4** Media, mediana e chi resta fuori · [1–2] · ⟵ H1.1 · ≈ inf:A7.1.3 · ▸ metodo
-- **H1.5** Frequenze di base dimenticate · [2] · ⟵ H1.3 · ≈ log:P4.2 · ▸ metodo
+- **H1.5** Frequenze di base dimenticate · [2] · ⟵ H1.3 · ≈ log:U1.10 · ⇄ log:P4.2 · ▸ metodo
 - **H1.6** Test medici: falsi positivi · [2] · ⟵ H1.5 · ▸ metodo
 - **H1.7** Campioni: chi ha risposto? · [1–2] · ⟵ H1.1 · ▸ metodo
 - **H1.8** Sondaggi: margine d'errore, domande, tempi · [1–2] · ⟵ H1.7 · ▸ metodo

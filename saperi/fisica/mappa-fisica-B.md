@@ -23,7 +23,7 @@
 - **B2.5** Campi elettrici e magnetici · [2] · ⟵ inf:C1.2, A1.4 · ▸ teoria
 - **B2.6** La luce è un'onda elettromagnetica · [2] · ⟵ B2.5, B2.2 · ▸ teoria
 - **B2.7** Polarizzazione, diffusione: perché il cielo è blu · [2] · ⟵ B2.2 · ▸ teoria
-- **B2.8** Laser · [2–3] · ⟵ B2.6, C2.1 · ▸ teoria
+- **B2.8** Laser · [2–3] · ⟵ C2.1 · ▸ teoria
 - **B2.9** Spettro elettromagnetico: dalle radio ai raggi gamma · [2] · ⟵ B2.6 · ▸ teoria
 - **B2.10** Maxwell: quattro equazioni · [3] · ⟵ B2.6 · ▸ teoria
 

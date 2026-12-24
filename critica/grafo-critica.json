@@ -2,7 +2,7 @@
  "mappa": "critica",
  "nome": "Fonti e spirito critico",
  "codice": "cri",
- "versione": "0.1.0",
+ "versione": "0.1.1",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -467,12 +467,12 @@
     "A1.1"
    ],
    "profondita": 1,
-   "corrisponde": [
-    "psi:I5.7"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "psi:I5.7"
+   ],
    "tipo": "teoria",
    "prove": "",
    "sostiene": []
@@ -1729,13 +1729,12 @@
     "D1.3"
    ],
    "profondita": 4,
-   "corrisponde": [
-    "inf:L11.1"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "inf:K11.3"
+    "inf:K11.3",
+    "inf:L11.1"
    ],
    "tipo": "metodo",
    "prove": "",
@@ -2041,12 +2040,12 @@
     "D1.5"
    ],
    "profondita": 5,
-   "corrisponde": [
-    "inf:O6.5"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "inf:O6.5"
+   ],
    "tipo": "metodo",
    "prove": "",
    "sostiene": []
@@ -2659,12 +2658,12 @@
     "F1.7"
    ],
    "profondita": 4,
-   "corrisponde": [
-    "soc:B2.11"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "soc:B2.11"
+   ],
    "tipo": "metodo",
    "prove": "",
    "sostiene": []
@@ -3162,12 +3161,12 @@
     "F2.9"
    ],
    "profondita": 4,
-   "corrisponde": [
-    "inf:U4.16"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "inf:U4.16"
+   ],
    "tipo": "metodo",
    "prove": "",
    "sostiene": []
@@ -3210,12 +3209,12 @@
     "F1.1"
    ],
    "profondita": 2,
-   "corrisponde": [
-    "psi:W2.2"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "psi:W2.2"
+   ],
    "tipo": "ricerca",
    "prove": "smentita in parte",
    "sostiene": [],
@@ -3590,12 +3589,12 @@
     "G1.1"
    ],
    "profondita": 6,
-   "corrisponde": [
-    "med:B2.8"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "med:B2.8"
+   ],
    "tipo": "teoria",
    "prove": "",
    "sostiene": []
@@ -4032,12 +4031,12 @@
     "G2.2"
    ],
    "profondita": 7,
-   "corrisponde": [
-    "inf:Q13.2"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "inf:Q13.2"
+   ],
    "tipo": "descrizione",
    "prove": "",
    "sostiene": []
@@ -4175,11 +4174,13 @@
    ],
    "profondita": 6,
    "corrisponde": [
-    "log:P4.2"
+    "log:U1.10"
    ],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "log:P4.2"
+   ],
    "tipo": "metodo",
    "prove": "",
    "sostiene": []
@@ -4578,12 +4579,12 @@
     "I1.1"
    ],
    "profondita": 5,
-   "corrisponde": [
-    "inf:U11.5"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "inf:U11.5"
+   ],
    "tipo": "metodo",
    "prove": "",
    "sostiene": []
@@ -4722,12 +4723,12 @@
     "I1.4"
    ],
    "profondita": 7,
-   "corrisponde": [
-    "psi:C1.6"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "psi:C1.6"
+   ],
    "tipo": "metodo",
    "prove": "",
    "sostiene": []
@@ -5209,12 +5210,13 @@
    ],
    "profondita": 9,
    "corrisponde": [
-    "psi:B4.1",
     "psi:B4.10"
    ],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "psi:B4.1"
+   ],
    "tipo": "descrizione",
    "prove": "",
    "sostiene": []
@@ -5681,12 +5683,12 @@
     "A1.2"
    ],
    "profondita": 2,
-   "corrisponde": [
-    "log:B5.1"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "log:B5.1"
+   ],
    "tipo": "teoria",
    "prove": "",
    "sostiene": []
@@ -7004,12 +7006,12 @@
     "B1.1"
    ],
    "profondita": 4,
-   "corrisponde": [
-    "soc:B2.11"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "soc:B2.11"
+   ],
    "tipo": "descrizione",
    "prove": "",
    "sostiene": []

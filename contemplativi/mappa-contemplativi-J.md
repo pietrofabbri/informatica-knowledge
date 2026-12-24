@@ -15,7 +15,7 @@
 - **J1.6** Sedere nella dimenticanza (zuowang) · [2–3] · ⟵ J1.3 · ▸ storia
 - **J1.7** Digiuno del cuore-mente (xinzhai) · [3] · ⟵ J1.3 · ▸ storia
 - **J1.8** Il cuoco Ding e l'abilità senza pensiero · [2] · ⟵ J1.3 · ▸ storia
-- **J1.9** Yin e yang, cinque fasi · [1–2] · ⟵ A1.6 · ⇄ log:O3.1 · ▸ storia
+- **J1.9** Yin e yang, cinque fasi · [1–2] · ⟵ A1.6 · ▸ storia
 - **J1.10** Laozi e lingua: il dao che si può dire · [2] · ⟵ J1.2 · ⇄ log:S4.6 · ▸ storia
 
 ## J2 Daoismo religioso

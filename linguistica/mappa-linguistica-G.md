@@ -42,4 +42,4 @@
 - **G4.3** I gesti italiani: vocabolario e storia · [1] · ⟵ G4.2 · ▸ ricerca
 - **G4.4** Indicare: il gesto prima della parola · [1–2] · ⟵ G4.1 · ⇄ psi:J2.1 · ▸ ricerca
 - **G4.5** Il gesto aiuta a pensare e imparare · [2–3] · ⟵ G4.1 · ⇄ psi:I1.8 · ▸ ricerca
-- **G4.6** Lingue segnate monastiche e di silenzio · [2–3] · ⟵ G4.2 · ≈ con:B8.4 · ▸ ricerca
+- **G4.6** Lingue segnate monastiche e di silenzio · [2–3] · ⟵ G4.2 · ⇄ con:B8.4 · ▸ ricerca

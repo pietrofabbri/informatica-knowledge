@@ -32,7 +32,7 @@
 - **D2.7** Tibet, 1950-1959, e l'esilio · [2] · ⟵ D2.6 · ⟶ con:H2.11, sin:A2.4, sin:T1.6, sin:U2.1 · ▸ storia
 - **D2.8** Diritti civili e femminismi · [1–2] · ⟵ D2.2, C1.6 · ⟶ con:S5.2, fil:F3.9, fil:T3.2, psi:W2.12 · ▸ storia
 - **D2.9** Chiudere i manicomi: Basaglia e la legge 180 · [2] · ⟵ D2.11 · ⟶ psi:U1.3 · ▸ storia
-- **D2.10** Dal Sessantotto alla cultura del benessere · [2] · ⟵ D2.1 · ⟶ con:S2.5, con:S3.5, con:V8.5, ped:D3.10, psi:A3.10 · ▸ storia
+- **D2.10** Dal Sessantotto alla cultura del benessere · [2] · ⟵ D2.1 · ⟶ con:S2.5, con:S3.5, con:V8.5, ped:D3.10 · ⇄ psi:A3.10 · ▸ storia
 - **D2.11** Italia repubblicana: scuola, lavoro, riforme · [1–2] · ⟵ D1.5 · ⟶ lin:Q1.9, ped:A2.1, ped:A2.2, psi:U1.3 · ▸ storia
 - **D2.12** 1989: la fine di un mondo · [1] · ⟵ D2.1 · ▸ storia
 - **D2.13** Dopo il 2001: terrorismo, guerre, reti · [1–2] · ⟵ D2.12 · ⟶ inf:U3.5 · ▸ storia

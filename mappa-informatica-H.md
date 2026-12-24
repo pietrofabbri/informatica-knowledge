@@ -22,7 +22,7 @@
 - **H2.5** Kanban e lean · [2] · ⟵ H2.3
 - **H2.6** Extreme Programming: programmazione in coppia, integrazione continua · [2–3] · ⟵ H2.3
 - **H2.7** DevOps: cultura e ciclo continuo · [3] · ⟵ H2.3
-- **H2.8** Scegliere il processo in base al contesto · [3] · ⟵ H2.4, H2.1
+- **H2.8** Scegliere il processo in base al contesto · [3] · ⟵ H2.4
 
 ## H3 Modellazione
 - **H3.1** Perché modellare; UML: panoramica dei diagrammi · [2] · ⟵ H1.2
@@ -58,7 +58,7 @@
 
 ## H6 Qualità: test, debugging, revisione
 - **H6.1** Verifica e validazione; errore, difetto, malfunzionamento · [2] · ⟵ H1.2
-- **H6.2** Test di unità e framework di test (pytest, JUnit) · [2] · ⟵ H6.1, G1.8
+- **H6.2** Test di unità e framework di test (pytest, JUnit) · [2] · ⟵ H6.1
 - **H6.3** Progettare i casi di test: classi di equivalenza, valori limite · [2–3] · ⟵ H6.2
 - **H6.4** Test a scatola bianca e copertura del codice · [3] · ⟵ H6.3, E3.3
 - **H6.5** Test di integrazione, di sistema, di accettazione · [3] · ⟵ H6.2

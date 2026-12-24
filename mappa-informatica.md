@@ -1,6 +1,6 @@
 # Mappa dell'informatica — alberatura propedeutica
 
-**Versione:** 0.9.1 (collegata ad archivi e fonti) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.9.2 (legami ricontrollati) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Stato:** alberatura di primo livello, confrontata con ACM CCS 2012, ACM/IEEE/AAAI CS2023, SWEBOK v4, categorie arXiv cs e proposta CINI (vedi §Verifica di copertura). In questo documento madre i prerequisiti sono indicati solo per i collegamenti principali; il grafo completo delle propedeuticità (un nodo per riga, con tutti i prerequisiti diretti) è nei 22 file di area ed è convalidato da `valida-mappa.py` (vedi §Stato del dettaglio e del grafo). Dal 22/12/2026 questa è una delle mappe di un progetto più ampio (`PROGETTO.md`), collegata alla mappa della logica (`logica/`). Repository: <https://github.com/pietrofabbri/informatica-knowledge>.
 
 ---
@@ -739,12 +739,12 @@ AI→O · AR→D · CC→F5 · CE→S1, S8, S15 · CG→E12 · CL→P · CR→N 
 
 ---
 
-## Stato del dettaglio e del grafo (aggiornato alla v0.9.1, 24/12/2026)
+## Stato del dettaglio e del grafo (aggiornato alla v0.9.2, 24/12/2026)
 
 Tutte le 22 aree hanno un file di dettaglio. Qui sopra resta l'alberatura sintetica; la versione di riferimento di ogni nodo è quella del file di area.
 
 **Numeri del grafo** (calcolati da `valida-mappa.py`):
-- **2476 nodi** e 3895 archi di prerequisito (con i riferimenti a nodi intermedi espansi nei loro figli). Storico: 2375 nodi nella v0.5 (che aveva aggiunto 99 nodi di approfondimento), 2443 nella v0.6 (+68), 2447 nella v0.7.1 (+4), 2441 nella v0.7.7 (sei argomenti uniti ad altri), 2388 nella v0.8.0 (tolta la didattica).
+- **2476 nodi** e 3842 archi di prerequisito (con i riferimenti a nodi intermedi espansi nei loro figli). Storico: 2375 nodi nella v0.5 (che aveva aggiunto 99 nodi di approfondimento), 2443 nella v0.6 (+68), 2447 nella v0.7.1 (+4), 2441 nella v0.7.7 (sei argomenti uniti ad altri), 2388 nella v0.8.0 (tolta la didattica).
 - **43 nodi radice**: sono i punti d'ingresso, cioè i nodi senza prerequisiti.
 - **Catena di prerequisiti più lunga: 23 passi.**
 - **Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello** (nessun nodo ha un livello più basso di un suo prerequisito). All'inizio il controllo ne aveva trovate 136: sono state corrette tutte, restringendo i riferimenti troppo generici oppure alzando il livello del nodo.
@@ -805,6 +805,7 @@ Controllo dei punti lasciati aperti dalla v0.6. Nodi nuovi, marcati `(v1.3, aggi
 **Da ricontrollare:** calendario rivisto del NIST; bozza di FIPS 206; pubblicazione delle Indicazioni per i licei; Linee guida per i tecnici.
 
 ## Registro modifiche
+- **v0.9.2 (24/12/2026)**: controllo dei legami con le altre mappe; cambiati: 24 (tolti, spostati o ridimensionati da `≈` e `⟶` a `⇄`); tolti i prerequisiti già compresi in un altro. Nodi e codici invariati. Elenco: [`controlli/legami-2026-12-24.md`](controlli/legami-2026-12-24.md).
 - **v0.9.1 (24/12/2026)**: nessun nodo nuovo; collegamenti con le mappe nuove, Archivi e biblioteche e Fonti e spirito critico.
 - **v0.9.0 (24/12/2026)**: 88 nodi nuovi in coda ai rami che avevano pochi argomenti, scelti rileggendo ogni ramo con meno di sei nodi e scartando ciò che la mappa, o un'altra, aveva già. Codici esistenti invariati.
 - **v0.8.0 (24/12/2026)**: il progetto raccoglie solo conoscenza, su richiesta dell'autore. Tolti 56 argomenti: l'area W (Didattica dell'informatica), E1.7, M4.8, O11.1, O11.5, R12 e U7.10 (DigComp 2.2, sostituito dalla versione 3.0 in U7.11). Tre temi di conoscenza che stavano in W hanno un nodo nuovo: E1.10 (pensiero computazionale: definizioni e dibattito), U1.20 (Logo, Smalltalk, Scratch), Q3.9 (ludicizzazione). La didattica dell'informatica come campo di studio è nella mappa della pedagogia (`ped:T3`). Titoli nuovi per Q7.5, R2.1, U4.2. I livelli indicano la difficoltà, non la classe. Codici tolti in `id-ritirati.json`; le tabelle storiche qui sopra possono ancora citarli.

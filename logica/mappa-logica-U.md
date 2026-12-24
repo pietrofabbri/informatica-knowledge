@@ -8,7 +8,7 @@
 
 ## U1 Compiti e fenomeni
 - **U1.1** Quanto siamo bravi a ragionare? Competenza e prestazione · [1–2] · ⟵ A1.1
-- **U1.2** Compito di selezione di Wason · [1–2] · ⟵ C5.2 · ⟶ inf:S13.1
+- **U1.2** Compito di selezione di Wason · [1–2] · ⟵ C5.2 · ⇄ inf:S13.1
 - **U1.3** Effetti del contenuto e del contesto; regole deontiche · [2] · ⟵ U1.2, M4.1
 - **U1.4** Effetto della credenza: accettare una conclusione perché credibile · [2] · ⟵ A2.2
 - **U1.5** Errori sistematici nei sillogismi · [2] · ⟵ E3.8

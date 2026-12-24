@@ -20,7 +20,7 @@
 ## E2 La Repubblica
 - **E2.1** Scuola nella Costituzione: articoli 9, 33, 34 · [1] · ⟵ A1.2 · ▸ storia
 - **E2.2** Avviamento professionale e scuola divisa · [2] · ⟵ E1.7 · ▸ storia
-- **E2.3** Scuola media unica (1962) · [2] · ⟵ A2.1, E2.2 · ▸ storia
+- **E2.3** Scuola media unica (1962) · [2] · ⟵ E2.2 · ▸ storia
 - **E2.4** Scuola materna statale (1968) e asili nido (1971) · [2] · ⟵ E2.3 · ▸ storia
 - **E2.5** Tempo pieno (1971) · [2] · ⟵ E2.3 · ▸ storia
 - **E2.6** Decreti delegati (1974): la scuola partecipata · [2] · ⟵ E2.3 · ▸ storia

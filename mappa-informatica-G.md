@@ -29,7 +29,7 @@
 ### G2.1 Programmazione a blocchi
 - **G2.1.1** L'ambiente Scratch: sprite, sfondi, script · [1] · ⟵ E2.4
 - **G2.1.2** Eventi e messaggi fra sprite · [1] · ⟵ G2.1.1
-- **G2.1.3** Variabili, liste e cicli a blocchi · [1] · ⟵ G2.1.1, E3.5, E4.1
+- **G2.1.3** Variabili, liste e cicli a blocchi · [1] · ⟵ G2.1.1, E3.5
 - **G2.1.4** Blocchi personalizzati · [1] · ⟵ G2.1.3, E3.9
 - **G2.1.5** Progetti: animazioni, storie, giochi · [1] · ⟵ G2.1.2, G2.1.3
 - **G2.1.6** Il passaggio dai blocchi al testo · [1] · ⟵ G2.1.4, G1.1
@@ -130,7 +130,7 @@
 - **G4.5** Errori di memoria: perdite, puntatori pendenti, doppia deallocazione, overflow · [3] · ⟵ G4.4 · ⟶ N6
 - **G4.6** Garbage collection: conteggio dei riferimenti, mark-and-sweep, generazionale · [3] · ⟵ G4.2
 - **G4.7** RAII e puntatori intelligenti (C++) · [3] · ⟵ G4.4, G3.2.2
-- **G4.8** Ownership, borrowing e lifetime (Rust) · [3] · ⟵ G4.4, G4.3
+- **G4.8** Ownership, borrowing e lifetime (Rust) · [3] · ⟵ G4.4
 - **G4.9** Mutabilità, aliasing e sicurezza della memoria · [3–4] · ⟵ G4.8
 
 ## G5 Linguaggi per famiglia
@@ -206,7 +206,7 @@
 - **G5.11** Kotlin, Swift, PHP, Ruby, Lua, Dart, Zig: caratteristiche e ambiti d'uso · [2–3] · ⟵ G1.8
 
 ## G6 Sistemi di tipi
-- **G6.1** Tipizzazione statica e dinamica · [2] · ⟵ G1.4, E4.2
+- **G6.1** Tipizzazione statica e dinamica · [2] · ⟵ G1.4
 - **G6.2** Tipizzazione forte e debole; conversioni implicite · [2] · ⟵ G6.1
 - **G6.3** Tipizzazione nominale e strutturale; duck typing · [3] · ⟵ G6.1, G3.2.6
 - **G6.4** Inferenza di tipo nei linguaggi · [3] · ⟵ G6.1

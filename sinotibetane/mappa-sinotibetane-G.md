@@ -7,7 +7,7 @@
 ---
 
 ## G1 Aspetto
-- **G1.1** Le dopo il verbo: l'azione compiuta · [1–2] · ⟵ F1.7 · ≈ lin:H2.6 · ⇄ cla:G1.2 · ▸ descrizione
+- **G1.1** Le dopo il verbo: l'azione compiuta · [1–2] · ⟵ F1.7 · ⇄ cla:G1.2, lin:H2.6 · ▸ descrizione
 - **G1.2** Le a fine frase: la situazione è cambiata · [1–2] · ⟵ G1.1 · ▸ descrizione
 - **G1.3** Guo: averne fatto esperienza · [1–2] · ⟵ G1.1 · ▸ descrizione
 - **G1.4** Zài e zhe: in corso e stato · [1–2] · ⟵ G1.3 · ▸ descrizione

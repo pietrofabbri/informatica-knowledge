@@ -8,7 +8,7 @@
 
 ## S1 Dal cinese
 - **S1.1** Quanto scioglie una traduzione? Poesia e ambiguità · [1–2] · ⟵ M1.5 · ⇄ lin:V2.1 · ▸ metodo
-- **S1.2** Una quartina, molte traduzioni · [1–2] · ⟵ S1.1 · ≈ cla:J2.5 · ⇄ san:O2.2 · ▸ metodo
+- **S1.2** Una quartina, molte traduzioni · [1–2] · ⟵ S1.1 · ⇄ san:O2.2, cla:J2.5 · ▸ metodo
 - **S1.3** Tradurre termini: qi, dao, faccia · [2] · ⟵ R1.1 · ≈ lin:V2.5 · ⇄ fil:A3.5 · ▸ metodo
 - **S1.4** Tradurre dal cinese moderno: ordine e punteggiatura · [2] · ⟵ G2.9 · ▸ metodo
 - **S1.5** Traduzioni di altre traduzioni e versioni "libere" · [1–2] · ⟵ S1.2 · ⇄ con:W4.1, san:O2.3 · ▸ metodo

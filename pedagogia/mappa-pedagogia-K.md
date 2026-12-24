@@ -19,7 +19,7 @@
 - **K1.11** Realtà virtuale e aumentata per imparare · [2] · ⟵ K1.5 · ⇄ inf:Q7.5 · ▸ teoria
 - **K1.12** Vietare i telefoni a scuola: effetti misurati · [2] · ⟵ K1.6 · ⇄ psi:M3.8 · ▸ ricerca · ⚖ discussa
 - **K1.13** IA generativa ed educazione: posizioni in campo · [3] · ⟵ K1.9 · ▸ teoria
-- **K1.14** Quadri UNESCO e linee guida sull'IA a scuola · [3] · ⟵ K1.13 · ⇄ inf:O11.4 · ▸ descrizione
+- **K1.14** Quadri UNESCO e linee guida sull'IA a scuola · [3] · ⟵ K1.13 · ▸ descrizione
 - **K1.15** Divari digitali: accesso, uso, benefici · [2] · ⟵ K1.7 · ⇄ inf:U7.8 · ▸ teoria
 
 ## K2 Educare ai media

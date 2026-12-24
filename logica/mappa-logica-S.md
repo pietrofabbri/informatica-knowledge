@@ -19,7 +19,7 @@
 
 ## S2 Verità e paradossi
 - **S2.1** Autoriferimento · [2] · ⟵ A4.3
-- **S2.2** Paradosso del mentitore · [1–2] · ⟵ A1.2 · ⟶ lin:A3.10 · ◇ con
+- **S2.2** Paradosso del mentitore · [1–2] · ⟵ A1.2 · ⇄ lin:A3.10 · ◇ con
 - **S2.3** Paradosso di Curry · [3] · ⟵ S2.2, C5.6
 - **S2.4** Convenzione T e gerarchia di linguaggi (Tarski) · [3] · ⟵ S2.2, D3.3
 - **S2.5** Punti fissi di Kripke · [4] · ⟵ S2.4, O1.8, K1.6

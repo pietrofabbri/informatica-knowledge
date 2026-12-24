@@ -6,7 +6,7 @@
 ---
 
 ## D1 Ottocento
-- **D1.1** Pestalozzi: testa, cuore, mano · [2] · ⟵ A1.3, C3.9 · ▸ storia
+- **D1.1** Pestalozzi: testa, cuore, mano · [2] · ⟵ C3.9 · ▸ storia
 - **D1.2** Fröbel e il giardino d'infanzia · [2] · ⟵ D1.1 · ▸ storia
 - **D1.3** Herbart: la pedagogia vuole essere scienza · [2–3] · ⟵ C3.12 · ▸ storia
 - **D1.4** Humboldt: Bildung e università di ricerca · [2–3] · ⟵ C3.12 · ▸ storia

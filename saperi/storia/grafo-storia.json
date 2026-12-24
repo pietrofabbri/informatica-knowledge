@@ -2,7 +2,7 @@
  "mappa": "storia",
  "nome": "Storia",
  "codice": "sto",
- "versione": "0.3.0",
+ "versione": "0.3.1",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -1233,12 +1233,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "sin:M3.1"
+   ],
    "tipo": "storia",
    "prove": "",
-   "sostiene": [
-    "sin:M3.1"
-   ]
+   "sostiene": []
   },
   {
    "id": "B3.6",
@@ -1494,7 +1494,7 @@
    "tipo": "storia",
    "prove": "",
    "sostiene": [
-    "fil:I2.1"
+    "fil:I2.4"
    ]
   },
   {
@@ -1540,12 +1540,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "cla:K2.6"
+   ],
    "tipo": "storia",
    "prove": "",
-   "sostiene": [
-    "cla:K2.6"
-   ]
+   "sostiene": []
   },
   {
    "id": "B4.8",
@@ -5565,15 +5565,16 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "psi:A3.10"
+   ],
    "tipo": "storia",
    "prove": "",
    "sostiene": [
     "con:S2.5",
     "con:S3.5",
     "con:V8.5",
-    "ped:D3.10",
-    "psi:A3.10"
+    "ped:D3.10"
    ]
   },
   {

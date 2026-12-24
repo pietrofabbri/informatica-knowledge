@@ -47,7 +47,7 @@
 - **C3.10** Dati aperti: Glottolog, WALS, Grambank, PHOIBLE · [2–3] · ⟵ C3.1 · ▸ metodo
 
 ## C4 Risolvere problemi linguistici
-- **C4.1** Trovare regolarità in una lingua sconosciuta · [1–2] · ⟵ A1.3 · ⇄ ped:U2.4 · ▸ metodo
+- **C4.1** Trovare regolarità in una lingua sconosciuta · [1–2] · ⟵ A1.3 · ▸ metodo
 - **C4.2** Coppie minime: una sola differenza cambia tutto · [1–2] · ⟵ C4.1 · ▸ metodo
 - **C4.3** Segmentare e confrontare forme · [1–2] · ⟵ C4.1 · ▸ metodo
 - **C4.4** Distribuzione complementare e contrasto · [2] · ⟵ C4.2 · ▸ metodo

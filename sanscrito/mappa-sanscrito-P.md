@@ -19,7 +19,7 @@
 - **P2.3** Copisti e biblioteche: Nepal, Kashmir, Kerala, Sri Lanka · [2–3] · ⟵ P2.1 · ⇄ cla:W1.4 · ▸ metodo
 - **P2.4** Iscrizioni: Aśoka, Rudradāman, re che scrivono in sanscrito · [2] · ⟵ P2.1, G2.2 · ⇄ cla:W1.7 · ▸ metodo
 - **P2.5** Manoscritti gandhārici e il deserto del Taklamakan · [3] · ⟵ G2.4 · ⇄ con:G4.5 · ▸ metodo
-- **P2.6** Edizione critica del Mahābhārata · [3] · ⟵ J1.6 · ≈ lin:N2.11 · ⇄ cla:W1.5 · ▸ metodo
+- **P2.6** Edizione critica del Mahābhārata · [3] · ⟵ J1.6 · ⇄ cla:W1.5, lin:N2.11 · ▸ metodo
 - **P2.7** Il canone inciso su marmo a Mandalay; il Sesto Concilio · [2] · ⟵ P2.2 · ⇄ con:F2.2 · ▸ metodo
 
 ## P3 In digitale

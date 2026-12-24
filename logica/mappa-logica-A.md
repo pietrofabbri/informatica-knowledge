@@ -19,7 +19,7 @@
 - **A1.10** Ragionare a partire da un'ipotesi: supporre senza affermare · [1] · ⟵ A1.4 · ⟶ psi:I2.11
 
 ## A2 Validità e verità
-- **A2.1** Verità delle premesse e tenuta del ragionamento sono due questioni distinte · [1] · ⟵ A1.4 · ⟶ psi:B1.4
+- **A2.1** Verità delle premesse e tenuta del ragionamento sono due questioni distinte · [1] · ⟵ A1.4
 - **A2.2** Validità: se le premesse sono vere, la conclusione non può essere falsa · [1–2] · ⟵ A2.1
 - **A2.3** Controesempio: un caso con premesse vere e conclusione falsa · [1–2] · ⟵ A2.2
 - **A2.4** Argomento fondato: valido e con premesse vere · [2] · ⟵ A2.2

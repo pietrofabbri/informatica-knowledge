@@ -21,7 +21,7 @@
 ## B2 Rappresentazione dei numeri
 
 ### B2.1 Sistemi posizionali e conversioni
-- **B2.1.1** Sistemi additivi (numeri romani) e posizionali; la base · [1] · ⟵ A1.1.1, A1.2.1
+- **B2.1.1** Sistemi additivi (numeri romani) e posizionali; la base · [1] · ⟵ A1.2.1
 - **B2.1.2** Numerazione binaria: contare in binario · [1] · ⟵ B2.1.1, A1.2.2
 - **B2.1.3** Conversione binario → decimale (somma di potenze) · [1] · ⟵ B2.1.2
 - **B2.1.4** Conversione decimale → binario (divisioni successive) · [1] · ⟵ B2.1.2, A1.3.1
@@ -101,7 +101,7 @@
 - **B5.2.5** Canale alfa, trasparenza e composizione · [2] · ⟵ B5.2.1
 
 ### B5.3 Profondità e notazione
-- **B5.3.1** Profondità di colore (1, 8, 24, 32 bit); numero di colori 2ⁿ · [1] · ⟵ B5.2.1, A4.1.1
+- **B5.3.1** Profondità di colore (1, 8, 24, 32 bit); numero di colori 2ⁿ · [1] · ⟵ B5.2.1
 - **B5.3.2** Palette e colori indicizzati · [1] · ⟵ B5.3.1
 - **B5.3.3** Notazione esadecimale `#RRGGBB` · [1] · ⟵ B5.2.1, B2.2.3 · ⟶ K3
 

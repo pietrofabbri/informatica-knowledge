@@ -20,7 +20,7 @@
 ## I2 Costituenti e dipendenze
 - **I2.1** Sintagmi: gruppi di parole · [1–2] · ⟵ I1.1, C4.5 · ≈ inf:P1.4 · ▸ teoria
 - **I2.2** Testa e modificatori · [2] · ⟵ I2.1 · ▸ teoria
-- **I2.3** Alberi a costituenti · [1–2] · ⟵ I2.1 · ⟶ inf:P6.3 · ≈ log:C1.9 · ▸ teoria
+- **I2.3** Alberi a costituenti · [1–2] · ⟵ I2.1 · ⟶ inf:P6.3 · ⇄ log:C1.9 · ▸ teoria
 - **I2.4** Alberi a dipendenze · [2] · ⟵ I2.2 · ⟶ inf:P2.4, inf:P6.4 · ▸ teoria
 - **I2.5** Ambiguità sintattica: una frase, due strutture · [1–2] · ⟵ I2.1 · ≈ inf:P2.1, log:A4.8 · ⇄ log:B4.10 · ▸ teoria
 - **I2.6** Ricorsività nella frase · [2] · ⟵ I2.3, A5.3 · ▸ teoria

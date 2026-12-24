@@ -7,13 +7,13 @@
 
 ## I1 Capire uno studio
 - **I1.1** Come nasce una conoscenza scientifica: dal dubbio al consenso · [2] · ⟵ A1.9 · ⇄ fil:P1.1 · ▸ metodo
-- **I1.2** Leggere un articolo: riassunto, metodi, risultati, limiti · [2] · ⟵ I1.1 · ≈ inf:U11.5 · ▸ metodo
+- **I1.2** Leggere un articolo: riassunto, metodi, risultati, limiti · [2] · ⟵ I1.1 · ⇄ inf:U11.5 · ▸ metodo
 - **I1.3** Osservare, sperimentare, simulare: tipi di studio · [2] · ⟵ I1.1 · ▸ metodo
 - **I1.4** Gruppo di controllo, sorteggio, doppio cieco · [2] · ⟵ I1.3 · ≈ med:B2.2 · ▸ metodo
 - **I1.5** Una gerarchia di prove, e i suoi limiti · [2] · ⟵ I1.4 · ▸ metodo
 - **I1.6** Un solo studio non basta · [2] · ⟵ I1.1 · ▸ metodo
 - **I1.7** Revisioni sistematiche e metanalisi · [2–3] · ⟵ I1.6 · ≈ med:B2.6 · ▸ metodo
-- **I1.8** Effetto grande, effetto certo: due cose diverse · [2–3] · ⟵ I1.4 · ≈ psi:C1.6 · ▸ metodo
+- **I1.8** Effetto grande, effetto certo: due cose diverse · [2–3] · ⟵ I1.4 · ⇄ psi:C1.6 · ▸ metodo
 - **I1.9** Studi su topi, cellule, studenti: a chi si applicano · [2] · ⟵ I1.3 · ▸ metodo
 - **I1.10** Consenso scientifico: come si riconosce · [2] · ⟵ I1.6 · ▸ metodo
 - **I1.11** Incertezza scientifica: non è ignoranza · [2] · ⟵ I1.10 · ▸ metodo
@@ -34,7 +34,7 @@
 - **I2.8** Indici: impact factor, h, e loro abusi · [2–3] · ⟵ I2.1 · ▸ descrizione
 - **I2.9** Valutare la ricerca in altro modo: DORA e CoARA · [3] · ⟵ I2.8 · ▸ descrizione
 - **I2.10** Ritrattazioni e correzioni · [2] · ⟵ I2.2 · ▸ descrizione
-- **I2.11** Frodi scientifiche: Wakefield, Stapel · [2] · ⟵ I2.10 · ≈ psi:B4.1, psi:B4.10 · ▸ descrizione
+- **I2.11** Frodi scientifiche: Wakefield, Stapel · [2] · ⟵ I2.10 · ≈ psi:B4.10 · ⇄ psi:B4.1 · ▸ descrizione
 - **I2.12** Pratiche discutibili: scegliere i risultati · [2–3] · ⟵ I2.10 · ⇄ psi:B4.7 · ▸ descrizione
 - **I2.13** Conflitti di interesse e finanziatori · [2] · ⟵ I2.1 · ⇄ med:B2.11 · ▸ descrizione
 - **I2.14** Crisi della replicabilità · [2–3] · ⟵ I2.12 · ≈ psi:B4.1, con:U1.6 · ⇄ lin:C3.9 · ▸ descrizione

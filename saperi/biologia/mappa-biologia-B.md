@@ -18,7 +18,7 @@
 - **B1.10** Evolvere insieme: ospiti, parassiti, geni e cultura · [2–3] · ⟵ B1.4 · ▸ teoria
 - **B1.11** Origine della vita: ipotesi · [2–3] · ⟵ B1.8, chi:B2.7 · ▸ teoria
 - **B1.12** Grandi transizioni: dalla cellula alla società · [3] · ⟵ B1.8 · ▸ teoria
-- **B1.13** Esplosione cambriana · [2] · ⟵ B1.1, geo:A1.5 · ▸ teoria
+- **B1.13** Esplosione cambriana · [2] · ⟵ B1.1 · ▸ teoria
 - **B1.14** Dinosauri e uccelli · [1] · ⟵ B1.1 · ▸ teoria
 - **B1.15** Convergenza: soluzioni simili, storie diverse · [2] · ⟵ B1.4 · ▸ teoria
 - **B1.16** Evoluzione e sviluppo: i geni della forma · [3] · ⟵ A2.6, B1.4 · ▸ teoria

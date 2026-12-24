@@ -6,7 +6,7 @@
 ---
 
 ## B1 Fonti e processo
-- **B1.1** Fonti del diritto: dalla legge al contratto · [1–2] · ⟵ A1.7, A3.2 · ⟶ fil:T2.2, inf:U4.1, lin:V3.2 · ▸ pratica
+- **B1.1** Fonti del diritto: dalla legge al contratto · [1–2] · ⟵ A1.7, A3.2 · ⟶ fil:T2.2, inf:U4.1, lin:V3.2, cri:B1.12 · ▸ pratica
 - **B1.2** Interpretare una legge · [2] · ⟵ B1.1, A1.8 · ⟶ lin:V3.2 · ▸ pratica
 - **B1.3** Contratto: quando ci si obbliga · [1–2] · ⟵ B1.1 · ▸ pratica
 - **B1.4** Civile, penale, amministrativo · [1–2] · ⟵ B1.1 · ⟶ cla:V2.2, fil:R3.1, inf:U4.7, psi:W2.1 · ▸ pratica
@@ -30,7 +30,7 @@
 ## B2 Persone, scuola, professioni
 - **B2.1** Capacità di agire e maggiore età · [1] · ⟵ B1.1 · ▸ pratica
 - **B2.2** Minori: tutela, consenso, segnalazione · [1–2] · ⟵ B2.1 · ⟶ con:V1.9, fil:R1.12, inf:U4.2, ped:O1.8, psi:U6.9, psi:W1.7 · ▸ pratica
-- **B2.3** Segreto professionale · [2] · ⟵ B2.7 · ⟶ psi:W1.7 · ▸ pratica
+- **B2.3** Segreto professionale · [2] · ⟵ B2.7 · ⟶ psi:W1.5 · ▸ pratica
 - **B2.4** Dati personali: diritti di ciascuno · [1] · ⟵ B1.1 · ⟶ inf:U4.2 · ▸ pratica
 - **B2.5** Responsabilità civile e assicurazione di chi insegna · [2] · ⟵ B1.4, B1.3, B2.6 · ⟶ con:V5.5, con:V5.8 · ▸ pratica
 - **B2.6** Sicurezza sul lavoro e a scuola · [1–2] · ⟵ B1.1 · ▸ pratica

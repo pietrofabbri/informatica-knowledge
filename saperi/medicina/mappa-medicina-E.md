@@ -6,7 +6,7 @@
 ---
 
 ## E1 Cuore, vasi, respiro
-- **E1.1** Aterosclerosi · [2] · ⟵ A1.8, C2.2 · ▸ clinica
+- **E1.1** Aterosclerosi · [2] · ⟵ C2.2 · ▸ clinica
 - **E1.2** Scompenso cardiaco · [2–3] · ⟵ E1.1 · ▸ clinica
 - **E1.3** Aritmie e fibrillazione atriale · [2–3] · ⟵ A1.8 · ▸ clinica
 - **E1.4** Malattie delle valvole · [2–3] · ⟵ A1.8 · ▸ clinica
@@ -14,7 +14,7 @@
 - **E1.6** Asma · [2] · ⟵ A1.10, A2.5 · ▸ clinica
 - **E1.7** Bronchite cronica ed enfisema (BPCO) · [2] · ⟵ A1.10, C2.10 · ▸ clinica
 - **E1.8** Polmonite · [1–2] · ⟵ A1.10, C1.8 · ▸ clinica
-- **E1.9** Apnee nel sonno · [2] · ⟵ A1.10, A2.10 · ⟶ psi:D3.1 · ▸ clinica
+- **E1.9** Apnee nel sonno · [2] · ⟵ A1.10, A2.10 · ⟶ psi:U4.8 · ▸ clinica
 
 ## E2 Digestione, reni, ormoni, sangue
 - **E2.1** Reflusso, gastrite, ulcera: il batterio di Marshall e Warren · [2] · ⟵ A1.13, C1.8 · ▸ clinica

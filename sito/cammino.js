@@ -56,11 +56,22 @@
     return strati;
   }
 
+  // dentro ogni colonna, ciascuno all'altezza di ciò a cui è legato: le frecce si incrociano meno
+  function pettina(S, w) {
+    const pos = {}, metti = l => l.forEach((x, i) => pos[x] = (i + .5) / l.length); S = S.map(l => [...l]); S.forEach(metti);
+    const incroci = () => { let n = 0; for (let i = 1; i < S.length; i++) { const E = []; S[i - 1].forEach(a => S[i].forEach(b => { if (w[a + '>' + b]) E.push([pos[a], pos[b]]); })); for (let j = 0; j < E.length; j++) for (let k = j + 1; k < E.length; k++) if ((E[j][0] - E[k][0]) * (E[j][1] - E[k][1]) < 0) n++; } return n; };
+    let bene = S.map(l => [...l]), min = incroci();
+    for (let g = 0; g < 10 && min; g++) { const avanti = g % 2 === 0, I_ = S.map((_, i) => i); (avanti ? I_ : I_.reverse()).forEach(i => { const m = {}; S[i].forEach(x => { let a = 0, t = 0; S.forEach((l, j) => { if (avanti ? j < i : j > i) l.forEach(y => { const v = (w[y + '>' + x] || 0) + (w[x + '>' + y] || 0); if (v) { const k = Math.sqrt(v) / Math.abs(j - i); a += k * pos[y]; t += k; } }); }); m[x] = t ? a / t : pos[x]; }); S[i].sort((x, y) => m[x] - m[y]); metti(S[i]); }); const n = incroci(); if (n < min) { min = n; bene = S.map(l => [...l]); } }
+    return bene;
+  }
+
   // ---------- che cosa si vede
   let F = '', tutto = false, scelto = null, W = {}, MOTIVI = {}, zonaDi = {}, aperti = new Set();
   const liv = n => { const f = '●'.repeat(n.liv_max) + '○'.repeat(4 - n.liv_max); return `<span class="liv" title="Difficoltà ${n.liv_min}${n.liv_max > n.liv_min ? '–' + n.liv_max : ''} su 4">${f}</span>`; };
   const sotto = x => N[x] ? liv(N[x]) + (F && cod(x) !== cod(F) ? ' ' + esc(DISC[cod(x)].nome) : '') : plur(quanti[x] || 0, 'argomento', 'argomenti') + (x.length > 3 && cod(x) !== cod(F) ? ', ' + esc(DISC[cod(x)].nome) : '');
-  const carta = (x, cl = '', nota = '') => { const b = `<button class="c ${N[x] ? 'foglia' : ''} ${cl}" data-x="${x}" style="--k:${COL(cod(x))}"><b>${esc(nomeSolo(x))}</b><small>${sotto(x)}${nota}</small></button>`; return N[x] ? `<div class="cw">${b}${piu(x)}</div>` : b; };
+  const carta = (x, cl = '', nota = '') => { const b = `<button class="c ${N[x] ? 'foglia' : ''} ${cl}" data-x="${x}" style="--k:${COL(cod(x))}"><b>${esc(nomeSolo(x))}</b><small>${sotto(x)}${nota}${N[x] ? conta(x) : ''}</small></button>`; return N[x] ? `<div class="cw">${b}${piu(x)}</div>` : b; };
+  // quanti argomenti servono subito prima e quanti si aprono subito dopo
+  const conta = x => { const n = [...(PRE[x]?.values() || [])].filter(k => k === 's').length, m = [...(DOPO[x]?.values() || [])].filter(k => k === 's').length; return ` <span class="conta">${n ? `<i class="p" title="Ne servono ${n} subito prima">←${n}</i>` : ''}${m ? `<i class="d" title="Ne apre ${m} subito dopo">${m}→</i>` : ''}</span>`; };
   const piu = x => { const k = I.posto(x); return `<button class="piu ${k < 0 ? '' : 'dentro'}" data-metti="${x}" title="${k < 0 ? 'Aggiungi all\'itinerario' : 'Togli dall\'itinerario'}" aria-label="${k < 0 ? 'Aggiungi all\'itinerario' : 'Togli dall\'itinerario, passo ' + (k + 1)}: ${esc(N[x].titolo)}">${k < 0 ? '+' : k + 1}</button>`; };
   // unità fuori dal fuoco: stesso gradino se è la stessa disciplina, altrimenti la disciplina intera
   const unita = (id, g) => cod(id) !== cod(F) ? cod(id) : VIA[id][Math.min(g, VIA[id].length - 1)];
@@ -83,11 +94,12 @@
   function disegna() {
     aperti.F === F + tutto || (aperti = new Set(), aperti.F = F + tutto); scelto = null; let h;
     if (F === IT) h = itinerario(); else if (N[F] && tutto) h = percorso(); else if (N[F]) h = argomento(); else {
-      const r = raccogli(), foglie = r.dentro.every(x => N[x]), S = strati(r.dentro, W, foglie), misti = [];
+      const r = raccogli(), foglie = r.dentro.every(x => N[x]), S0 = strati(r.dentro, W, foglie), taglia = (L, c) => aperti.has(c) ? L : L.slice(0, 9), S1 = pettina([taglia(r.prima, 'p'), ...S0, taglia(r.dopo, 'd')], W), S = S1.slice(1, -1);
+      r.prima = [...S1[0], ...r.prima.slice(S1[0].length)]; r.dopo = [...S1.at(-1), ...r.dopo.slice(S1.at(-1).length)]; const nota = i => S.length < 2 ? '' : foglie ? `passo ${i + 1}${i ? '' : ', si comincia qui'}` : `fascia ${i + 1}${i === 0 ? ', le basi' : i === S.length - 1 ? ', sopra le altre' : ''}`;
       const dice = !F ? ['Le discipline', stretto() ? 'dall\'alto in basso: prima quelle che servono a molte, poi quelle che si appoggiano ad altre' : 'da quelle che servono a molte (a sinistra) a quelle che si appoggiano ad altre (a destra)'] : [esc(nomeSolo(F)), S.length > 1 ? `dentro, ${stretto() ? 'dall\'alto in basso' : 'da sinistra a destra'}: ciò che viene prima e ciò che viene dopo` : 'argomenti senza un ordine obbligato'];
-      h = (r.prima.length ? zona('prima', 'Serve prima', 'viene da fuori', strato(elenco(r.prima, 9, 'p'))) : '') + zona('qui', dice[0], dice[1], S.map(l => strato(l.map(x => carta(x)).join(''))).join('')) + (r.dopo.length ? zona('dopo', 'Si apre dopo', 'porta fuori', strato(elenco(r.dopo, 9, 'd'))) : '');
+      h = (r.prima.length ? zona('prima', 'Serve prima', 'viene da fuori', strato(elenco(r.prima, 9, 'p'))) : '') + zona('qui', dice[0], dice[1], S.map((l, i) => strato(l.map(x => carta(x)).join(''), nota(i))).join('')) + (r.dopo.length ? zona('dopo', 'Si apre dopo', 'porta fuori', strato(elenco(r.dopo, 9, 'd'))) : '');
     }
-    piano.innerHTML = `<div id="tela" ${F === IT ? 'class="itin"' : ''}>${h}<svg id="fili" aria-hidden="true"></svg></div>`; briciole(); scheda(); frase(); misura(); fili();
+    piano.innerHTML = `<div id="tela" ${F === IT ? 'class="itin"' : ''}>${h}<svg id="fili" aria-hidden="true"></svg></div>`; briciole(); scheda(); frase(); segni(); misura(); fili();
     if (F === IT) { document.title = 'Itinerario: ' + I.it().nome; return; } const q = piano.querySelector('.fuoco') || piano.querySelector('.zona.qui'); if (!stretto() && q) { const t = $('#tela'); if (t.scrollWidth > piano.clientWidth) piano.scrollLeft = N[F] && !tutto ? q.getBoundingClientRect().left - piano.getBoundingClientRect().left + piano.scrollLeft - piano.clientWidth / 2 + q.offsetWidth / 2 : tutto ? t.scrollWidth : 0; }
     document.title = (F ? nomeSolo(F) + ': prima e dopo' : 'Mappe della conoscenza: che cosa viene prima, che cosa si apre dopo');
   }
@@ -101,6 +113,7 @@
     pr.forEach(([a]) => v(a, F)); dp.forEach(([b]) => v(F, b)); const P1 = pr.map(x => x[0]), D1 = dp.map(x => x[0]), visti = new Set([F, ...P1, ...D1]);
     const P2 = [], D2 = []; P1.filter(a => k[a] === 's').slice(0, aperti.has('p') ? 99 : 9).forEach(a => PRE[a]?.forEach((q, z) => { if (q === 's' && !visti.has(z)) { if (!P2.includes(z)) P2.push(z); v(z, a); } else if (q === 's' && P1.includes(z)) v(z, a); }));
     D1.filter(a => k[a] === 's').slice(0, aperti.has('d') ? 99 : 9).forEach(a => DOPO[a]?.forEach((q, z) => { if (q === 's' && !visti.has(z)) { if (!D2.includes(z)) D2.push(z); v(a, z); } }));
+    { const t = (L, c, m) => aperti.has(c) ? L : L.slice(0, m), Q = pettina([t(P2, 'pp', 7), t(P1, 'p', 9), [F], t(D1, 'd', 9), t(D2, 'dd', 7)], W); [[P2, Q[0]], [P1, Q[1]], [D1, Q[3]], [D2, Q[4]]].forEach(([L, q]) => L.splice(0, q.length, ...q)); }
     const cl = x => k[x] === 'a' ? 'aiuto' : '', n = chiusura(F, PRE).size, vic = VIC[F] || [];
     return (P1.length ? zona('prima', 'Serve prima', n > P1.length ? `in tutto ${plur(n, 'argomento', 'argomenti')}, fino alle basi` : 'i passi da cui si arriva qui', (P2.length ? strato(elenco(P2, 7, 'pp'), 'due passi prima') : '') + strato(elenco(P1, 9, 'p', cl), 'un passo prima')) : zona('prima', 'Serve prima', 'niente', strato('<p class="vuoto">Si può cominciare da qui: non ha prerequisiti.</p>')))
       + zona('qui', 'Sei qui', esc(su(F).slice(0, -1).map(nomeSolo).slice(-2).join(', ')), strato(`<div class="c fuoco" data-x="${F}" style="--k:${COL(cod(F))}"><b>${esc(N[F].titolo)}</b><small>${sotto(F)}</small></div>` + (vic.length ? `<div class="vicini"><span>Vicini in altre discipline, senza un prima e un dopo</span>${elenco(vic.map(x => x[0]), 5, 'v')}</div>` : '')))
@@ -111,17 +124,30 @@
     // ogni argomento il più tardi possibile: appena prima di quando serve
     X.forEach(f); const T = g[F], tardi = {}, h = x => { if (tardi[x] !== undefined) return tardi[x]; let m = x === F ? T : Infinity; DOPO[x]?.forEach((k, b) => { if (k === 's' && s.has(b)) m = Math.min(m, h(b) - 1); }); return tardi[x] = m; };
     X.forEach(x => (S[h(x)] ??= []).push(x));
+    pettina(S.filter(Boolean), W).forEach((l, i) => S.filter(Boolean)[i].splice(0, l.length, ...l));
     return zona('prima', `Tutto ciò che serve prima di «${esc(N[F].titolo)}»`, `${plur(X.length - 1, 'argomento', 'argomenti')} in ${plur(T, 'passo', 'passi')}: nello stesso passo l'ordine è libero`, S.map((l, i) => l ? strato(l.map(x => carta(x, x === F ? 'fuoco' : '')).join(''), i === T ? 'arrivo' : 'passo ' + (i + 1)) : '').join(''));
   }
 
-  // ---------- fili: sempre da sinistra a destra
+  // sul telefono le frecce diventano parole: ogni carta dice dopo che cosa viene
+  function segni() {
+    if (!stretto()) return; const V = {}, K = {}; piano.querySelectorAll('.zona .strato').forEach((c, i) => c.querySelectorAll(':scope > .c, :scope > .cw > .c').forEach(e => { V[e.dataset.x] = e; K[e.dataset.x] = i; })); const in_ = {};
+    Object.keys(W).forEach(k => { const [a, b] = k.split('>'), n = W[k] - (W[b + '>' + a] || 0); if (!V[a] || !V[b] || b === F || K[a] >= K[b] || (n <= 0 && !(N[a] && N[b]))) return; (in_[b] ??= []).push([a, n]); });
+    Object.entries(in_).forEach(([b, l]) => { if (l.length === 1 && l[0][0] === F || V[b].closest('.zona.prima') && !N[b]) return; l.sort((x, y) => y[1] - x[1]); const m = N[b] ? 1 : 2; V[b].insertAdjacentHTML('beforeend', `<small class="da"><span aria-hidden="true">↑</span> dopo ${l.slice(0, m).map(q => esc(nomeSolo(q[0]).split(/[:;(]/)[0].trim())).join(' · ')}${l.length > m && N[b] ? ` e ${l.length - m === 1 ? 'un altro' : `altri ${l.length - m}`}` : ''}</small>`); });
+  }
+
+  // ---------- fili: sempre da sinistra a destra. Azzurro: ciò che serve prima. Arancio: ciò che si apre dopo
   function fili() {
-    const svg = $('#fili'); if (!svg || stretto()) return; const t = $('#tela'), R = t.getBoundingClientRect(), C = {}; svg.setAttribute('width', t.scrollWidth); svg.setAttribute('height', t.scrollHeight);
-    piano.querySelectorAll('.zona .strato > .c, .zona .strato > .cw > .c').forEach(e => { const r = e.getBoundingClientRect(); C[e.dataset.x] = [r.left - R.left, r.right - R.left, (r.top + r.bottom) / 2 - R.top]; });
-    const foglie = !!N[F] || F === IT || FIGLI[F].every(x => N[x]), in_ = {}; Object.entries(W).forEach(([k, v]) => { const [a, b] = k.split('>'); if (!C[a] || !C[b] || C[a][1] > C[b][0] || (F === IT && !I.ha(b))) return; const n = v - (W[b + '>' + a] || 0); if (n > 0 || foglie) (in_[b] ??= []).push([a, Math.max(n, 1)]); });
-    const conto = {}; let h = ''; Object.entries(in_).forEach(([b, l]) => l.sort((x, y) => y[1] - x[1]).forEach(([a, n], i) => { const forte = foglie || i < 2 || (conto[a] = (conto[a] || 0)) < 1; if (forte) conto[a] = (conto[a] || 0) + 1;
-      const [, x1, y1] = C[a], [x2, , y2] = C[b], m = Math.max(14, (x2 - x1) * .45), aiuta = N[b] && PRE[b]?.get(a) !== 's'; h += `<path class="f ${aiuta ? 'aiuto' : ''}" data-a="${a}" data-b="${b}" ${forte ? '' : 'data-debole style="display:none"'} stroke-width="${foglie ? 1.6 : Math.min(6, .8 + Math.sqrt(n) * .55).toFixed(1)}" d="M${x1} ${y1}C${x1 + m} ${y1} ${x2 - m} ${y2} ${x2 - 7} ${y2}"/><path class="f" data-a="${a}" data-b="${b}" ${forte ? '' : 'data-debole style="display:none"'} stroke-width="1.8" d="M${x2 - 9} ${y2 - 4.5}l6 4.5l-6 4.5"/>`; }));
-    svg.innerHTML = h;
+    const svg = $('#fili'); if (!svg || stretto()) return; const t = $('#tela'), R = t.getBoundingClientRect(), C = {}, Z = {}, K = {}; svg.setAttribute('width', t.scrollWidth); svg.setAttribute('height', t.scrollHeight);
+    piano.querySelectorAll('.zona .strato').forEach((c, i) => c.querySelectorAll(':scope > .c, :scope > .cw > .c').forEach(e => { const r = e.getBoundingClientRect(), x = e.dataset.x; C[x] = [r.left - R.left, r.right - R.left, (r.top + r.bottom) / 2 - R.top, r.height]; K[x] = i; Z[x] = e.closest('.zona').classList; }));
+    const foglie = !!N[F] || F === IT || FIGLI[F].every(x => N[x]), in_ = {}, E = []; Object.entries(W).forEach(([k, v]) => { const [a, b] = k.split('>'); if (!C[a] || !C[b] || C[a][1] > C[b][0] || (F === IT && !I.ha(b))) return; const n = v - (W[b + '>' + a] || 0); if (n > 0 || foglie) (in_[b] ??= []).push([a, Math.max(n, 1)]); });
+    // a riposo, tra gruppi, solo il legame più forte di ciascuno: gli altri compaiono passando sopra
+    const esce = {}; Object.entries(in_).forEach(([b, l]) => l.sort((x, y) => y[1] - x[1]).forEach(([a, n], i) => { const forte = foglie || i < 1; if (forte) esce[a] = 1; E.push([a, b, n, forte]); }));
+    E.filter(e => !e[3]).sort((x, y) => y[2] - x[2] || (K[x[1]] - K[x[0]]) - (K[y[1]] - K[y[0]])).forEach(e => { if (!esce[e[0]]) esce[e[0]] = e[3] = 1; });
+    // ogni freccia ha il suo punto d'arrivo e di partenza sul bordo della carta
+    const lato = (i, j) => { const g = {}; E.filter(e => e[3]).forEach(e => (g[e[i]] ??= []).push(e)); Object.entries(g).forEach(([x, l]) => { l.sort((p, q) => C[p[j]][2] - C[q[j]][2]); const passo = Math.min(9, (C[x][3] - 18) / l.length); l.forEach((e, q) => e[4 + i] = (q - (l.length - 1) / 2) * passo); }); }; lato(0, 1); lato(1, 0);
+    svg.innerHTML = E.sort((x, y) => (K[y[1]] - K[y[0]]) - (K[x[1]] - K[x[0]])).map(([a, b, n, forte, da = 0, aa = 0]) => {
+      const x1 = C[a][1], y1 = C[a][2] + da, x2 = C[b][0], y2 = C[b][2] + aa, m = Math.max(14, (x2 - x1) * .45), w = foglie ? 1.8 : Math.min(5, 1.2 + Math.sqrt(n) * .4), aiuta = N[a] && N[b] && PRE[b]?.get(a) !== 's', colore = Z[b].contains('dopo') ? 'v-d' : Z[a].contains('prima') ? 'v-p' : '', cl = `f ${colore} ${K[b] - K[a] > 1 ? 'lontano' : ''}`, at = `data-a="${a}" data-b="${b}" ${forte ? '' : 'data-debole style="display:none"'}`;
+      return `<path class="${cl} ${aiuta ? 'aiuto' : ''}" ${at} stroke-width="${w.toFixed(1)}" d="M${x1} ${y1}C${x1 + m} ${y1} ${x2 - m - 6} ${y2} ${x2 - 8} ${y2}"/><path class="${cl} testa" ${at} d="M${x2 - 10} ${y2 - 5}L${x2 - 1} ${y2}L${x2 - 10} ${y2 + 5}Z"/>`; }).join('');
   }
   function accendi(x) {
     const t = $('#tela'), svg = $('#fili'); if (!t) return; t.querySelectorAll('.p,.d,.p2,.d2,.su').forEach(e => { if (!e.classList.contains('zona')) e.classList.remove('p', 'd', 'p2', 'd2', 'su'); }); t.classList.toggle('acceso', !!x); svg.classList.toggle('acceso', !!x);
@@ -136,11 +162,11 @@
   }
 
   // ---------- parole
-  const lista = L => { const v = L.slice(0, 4).map(nomeSolo).map(esc); return v.join(', ') + (L.length > 4 ? ` e altri ${L.length - 4}` : ''); }, peso = (L, k) => L.sort((a, b) => k(b) - k(a));
+  const lista = L => { const v = L.slice(0, 4).map(x => stretto() ? `<button class="nome" data-vai="${x}">${esc(nomeSolo(x))}</button>` : esc(nomeSolo(x))); return v.join(', ') + (L.length > 4 ? ` e altri ${L.length - 4}` : ''); }, peso = (L, k) => L.sort((a, b) => k(b) - k(a));
   function frase(x, P = [], D = []) {
-    const L = `<span class="legenda"><span><svg width="34" height="10"><path d="M1 5H31m-5 -4l5 4l-5 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>serve per</span><span><svg width="34" height="10"><path d="M1 5H31" fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="5 4"/></svg>aiuta a capire</span></span>`;
+    const L = `<span class="legenda">${N[F] || F && F !== IT && FIGLI[F]?.every(x => N[x]) ? '<span><b class="p">←2</b> <b class="d">5→</b> quanti ne servono e quanti ne apre</span>' : ''}<span><svg width="34" height="10"><path d="M1 5H31m-5 -4l5 4l-5 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>serve per</span><span><svg width="34" height="10"><path d="M1 5H31" fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="5 4"/></svg>aiuta a capire</span></span>`;
     if (F === IT && !x) { $('#frase').innerHTML = `<span>${I.it().passi.length ? 'Il + aggiunge un argomento, il numero lo toglie; un clic sul riquadro lo apre.' : ''}</span>` + L; return; }
-    if (!x || x === F) { $('#frase').innerHTML = (stretto() ? '' : `<span>${N[F] ? 'Scegli un passo prima o dopo per spostarti lì.' : 'Passa su un riquadro per vedere che cosa gli serve e che cosa apre; un clic lo apre.'}</span>` + L); return; }
+    if (!x || x === F) { $('#frase').innerHTML = (stretto() ? '' : `<span>${N[F] ? 'Scegli un passo prima o dopo per spostarti lì.' : FIGLI[F]?.every(x => N[x]) ? 'Passa su un argomento per seguirne la catena.' : 'Qui solo le frecce principali: passa su un riquadro per vederle tutte.'}</span>` + L); return; }
     const n = nomeSolo(x), pz = []; peso(P, a => W[a + '>' + x]); peso(D, b => W[x + '>' + b]); if (P.length) pz.push(`<span class="p">prima serve</span> ${lista(P)}`); if (D.length) pz.push(`<span class="d">dopo si apre</span> ${lista(D)}`);
     $('#frase').innerHTML = `<span><b>${esc(n)}</b>: ${pz.join('; ') || 'nessun legame con ciò che si vede qui'}.</span>` + (stretto() ? `<button class="tasto pieno" data-vai="${x}">Apri</button>` : '');
   }
@@ -153,7 +179,7 @@
       <p><button class="tasto pieno" data-it="apri">${I.it().passi.length ? 'Riprendi il tuo itinerario' : 'Costruisci un itinerario'}</button></p>
       <h3>Provane uno</h3>${['inf:E5.2', 'con:C6.2', 'fil:M1.1', 'ped:G1.5', 'med:C1.4', 'san:N2.4'].filter(x => N[x]).map(x => riga(x)).join('')}<p><button class="tasto" id="caso">Un argomento a caso</button></p>
       <h3>Altre viste</h3><p class="n"><a href="atlante/?mappa=insieme">Atlante 3D</a>, per esplorare a volo d'uccello. Le viste precedenti restano disponibili: <a href="strati/">strati di una disciplina</a>, <a href="insieme/">ruota dei collegamenti</a>, <a href="insieme/#temi">temi comuni</a>.</p>
-      <h3>Come leggere</h3><p class="n">Tra due argomenti il verso è esatto: il primo serve per il secondo, o aiuta a capirlo (tratteggio). Tra due discipline o due aree i legami possono andare nei due sensi: la posizione segue il verso prevalente. I pallini indicano la difficoltà, da 1 a 4.</p>
+      <h3>Come leggere</h3><p class="n">Tra due argomenti il verso è esatto: il primo serve per il secondo, o aiuta a capirlo (tratteggio). Tra due discipline o due aree i legami possono andare nei due sensi: la posizione segue il verso prevalente. I pallini indicano la difficoltà, da 1 a 4; ${stretto() ? 'la riga «↑ dopo…» dice da dove si arriva' : 'le frecce azzurre portano da ciò che serve prima, le arancio a ciò che si apre dopo'}.</p>
       <p class="n">Testi, dati e codice: <a href="https://github.com/pietrofabbri/informatica-knowledge">repository</a>. Autore: Pietro Fabbri. Contenuti con licenza <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.it">CC BY-SA 4.0</a>; prima stesura fatta con l'IA, da rivedere.</p>`;
     else if (N[F]) {
       const n = N[F], P = chiusura(F, PRE), D = chiusura(F, DOPO), radice = !P.size;
@@ -179,7 +205,7 @@
   }
   // ---------- itinerario: il disegno e il pannello per costruirlo
   function itinerario() {
-    const P = I.it().passi; W = {}; MOTIVI = {}; if (!P.length) return zona('qui', esc(I.it().nome), 'ancora senza passi', strato('<p class="vuoto">Scegli da dove partire: cerca un argomento qui a fianco, oppure esplora la mappa e premi + su un riquadro.</p>'));
+    const P = I.it().passi; W = {}; MOTIVI = {}; if (!P.length) return zona('qui', esc(I.it().nome), 'ancora senza passi', strato(`<p class="vuoto">Scegli da dove partire: cerca un argomento ${stretto() ? 'qui sotto' : 'qui a fianco'}, oppure esplora la mappa e premi + su un riquadro.</p>`));
     const { S, W: w } = I.gradini(), m = I.tuttiMancanti(), q = I.proposte(), M = [...m.keys()], D = q.dopo.slice(0, aperti.has('d') ? 60 : 6), V = q.vicini.slice(0, aperti.has('v') ? 60 : 4);
     Object.keys(w).forEach(k => W[k] = 1); M.forEach(a => m.get(a).forEach(b => W[a + '>' + b] = 1)); [...D, ...V].forEach(({ id }) => P.forEach(p => { if (PRE[id]?.has(p.id) || VIC[id]?.some(([y]) => y === p.id)) W[p.id + '>' + id] = 1; }));
     const altri = (L, l, c) => L.length > l.length && !aperti.has(c) ? `<button class="altri" data-altri="${c}">altri ${L.length - l.length}</button>` : '';
@@ -204,7 +230,7 @@
     h += '<h3>File e condivisione</h3>' + (P.length ? '<button class="tasto pieno" data-it="esporta">Esporta JSON</button><button class="tasto" data-it="link">Copia indirizzo</button>' : '') + '<button class="tasto" data-it="importa">Importa JSON</button>'
       + (incolla ? '<div class="scelta"><input type="file" id="filejson" accept=".json,application/json" aria-label="Scegli un file JSON"><p class="n">oppure incolla qui il contenuto</p><textarea id="testojson" rows="4" aria-label="Contenuto JSON"></textarea><button class="tasto" data-it="leggi">Apri</button></div>' : '')
       + `<p><button class="sott" data-it="nuovo">Nuovo itinerario</button>${P.length || T.length > 1 ? ' <button class="sott" data-it="elimina">Elimina questo</button>' : ''}</p><p class="n">Gli itinerari restano in questo browser: per conservarli o portarli altrove, esportali. <a href="https://github.com/pietrofabbri/informatica-knowledge/blob/main/sito/itinerari/README.md">Formato del file</a>.</p>`
-      + (P.length ? '' : `<h3>Esempi</h3>${[['violino-irlandese', 'Dal suono al violino irlandese'], ['mente-e-meditazione', 'Mente, attenzione, meditazione'], ['reti-neurali', 'Dalle basi alle reti neurali']].map(([f, t]) => `<button class="riga" data-esempio="${f}" style="--k:var(--dopo)"><i></i><span>${t}</span></button>`).join('')}`);
+      + (P.length ? '' : `<h3>Esempi</h3>${[['violino-irlandese', 'Dal suono al violino irlandese'], ['mente-e-meditazione', 'Mente, attenzione, meditazione'], ['reti-neurali', 'Dalle basi alle reti neurali'], ['controllare-una-notizia', 'Controllare una notizia']].map(([f, t]) => `<button class="riga" data-esempio="${f}" style="--k:var(--dopo)"><i></i><span>${t}</span></button>`).join('')}`);
     s.innerHTML = h; s.scrollTop = y;
     $('#nomeit').onchange = e => { I.scrivi('nome', e.target.value.trim() || 'Itinerario'); disegna(); }; if ($('#quale')) $('#quale').onchange = e => { I.scegli(+e.target.value); metaScelta = null; disegna(); };
     s.querySelectorAll('[data-fatto]').forEach(e => e.onchange = () => { I.segna(e.dataset.fatto, 'fatto', e.checked); disegna(); }); s.querySelectorAll('[data-nota]').forEach(e => e.onchange = () => I.segna(e.dataset.nota, 'nota', e.value));
@@ -258,7 +284,7 @@
   piano.addEventListener('pointerover', e => { if (e.pointerType === 'touch') return; const b = e.target.closest('.c'); accendi(b && b.dataset.x !== F ? b.dataset.x : null); });
   piano.addEventListener('pointerleave', () => { if (!tocco) accendi(null); }); piano.addEventListener('focusin', e => { const b = e.target.closest('.c'); if (b && !tocco) accendi(b.dataset.x !== F ? b.dataset.x : null); });
   addEventListener('keydown', e => { if (e.target.matches('input,textarea,select')) return; if (e.key === 'Escape') { if ($('#pari')) chiudi(); else if (F) vai(tutto ? F : PADRE[F] || ''); } });
-  addEventListener('popstate', daIndirizzo); addEventListener('hashchange', daIndirizzo); let att; addEventListener('resize', () => { clearTimeout(att); att = setTimeout(() => { misura(); fili(); }, 120); });
+  addEventListener('popstate', daIndirizzo); addEventListener('hashchange', daIndirizzo); let att, largo = stretto(); addEventListener('resize', () => { clearTimeout(att); att = setTimeout(() => { if (largo !== stretto()) { largo = stretto(); disegna(); } else { misura(); fili(); } }, 120); });
 
   // ---------- cercare
   const piatto = s => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase(), indice = [...Object.keys(DISC), ...Object.keys(AREA), ...d.nodi.map(n => n.id)].map(x => [x, piatto(nomeSolo(x))]); const cerca = $('#cerca'), sug = $('#sug');

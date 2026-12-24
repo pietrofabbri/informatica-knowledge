@@ -27,7 +27,7 @@
 - **A1.19** Preghiera, sacrificio, rito: parole comuni · [1–2] · ⟵ A1.4 · ⟶ con:W9.3, mus:M3.7 · ▸ metodo
 
 ## A2 Miti e credenze
-- **A2.1** Mitologia comparata: confrontare senza appiattire · [2] · ⟵ A1.2 · ≈ cla:U1.1 · ⇄ ant:B2.5 · ▸ tradizione
+- **A2.1** Mitologia comparata: confrontare senza appiattire · [2] · ⟵ A1.2 · ⇄ ant:B2.5, cla:U1.1 · ▸ tradizione
 - **A2.2** Miti di creazione · [2] · ⟵ A2.1 · ▸ tradizione
 - **A2.3** Diluvi · [2] · ⟵ A2.2 · ▸ tradizione
 - **A2.4** Fine del mondo: escatologie · [2] · ⟵ A2.1 · ▸ tradizione

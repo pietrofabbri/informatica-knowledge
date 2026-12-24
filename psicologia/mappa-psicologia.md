@@ -1,13 +1,13 @@
 # Mappa della psicologia: documento madre
 
-**Versione:** 0.4.0 (solo conoscenza) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.4.1 (solo conoscenza) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge>, cartella `psicologia/`. **Progetto generale:** `../PROGETTO.md`.
 
 ## Che cos'è
 
 Una mappa della psicologia come **grafo orientato aciclico delle propedeuticità**: ogni nodo è un argomento, ogni arco dice "per capire questo serve prima quello". Va dalla storia e dai metodi ai processi di base, alla persona, alla società, alla salute e alla professione.
 
-**Stato:** 1067 nodi, 1160 archi di prerequisito, 98 rami, 23 aree in 6 gruppi. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**.
+**Stato:** 1067 nodi, 1159 archi di prerequisito, 98 rami, 23 aree in 6 gruppi. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**.
 
 ## Che cosa la mappa non è
 
@@ -110,31 +110,31 @@ Una mappa della psicologia come **grafo orientato aciclico delle propedeuticità
 
 ## Collegamenti con le altre discipline
 
-1347 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
+1339 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
 
 | Mappa | Serve o aiuta prima (⟵) | Si apre dopo (⟶) | Stesso tema (≈) | Tema vicino (⇄) |
 |---|---|---|---|---|
-| Studi contemplativi |  | 61 | 77 | 311 |
-| Logica | 13 | 16 | 45 | 92 |
+| Studi contemplativi |  | 61 | 76 | 312 |
+| Logica | 11 | 16 | 44 | 93 |
 | Filosofia |  | 2 | 45 | 76 |
-| Linguistica | 10 |  | 43 | 54 |
+| Linguistica | 10 |  | 42 | 55 |
 | Medicina | 85 | 5 | 1 | 4 |
-| Pedagogia |  | 26 | 4 | 62 |
-| Informatica | 8 |  | 15 | 66 |
+| Pedagogia |  | 26 | 3 | 59 |
+| Informatica | 7 |  | 15 | 66 |
 | Sociologia | 30 |  | 4 | 4 |
 | Biologia | 21 |  |  | 4 |
-| Fonti e spirito critico |  |  | 19 | 3 |
-| Diritto e politica | 19 |  |  | 1 |
+| Fonti e spirito critico |  |  | 15 | 7 |
+| Diritto e politica | 18 |  |  | 1 |
 | Antropologia | 18 |  |  | 2 |
-| Economia | 18 |  |  |  |
+| Economia | 17 |  |  | 1 |
 | Musica | 6 |  |  | 9 |
-| Storia | 8 |  |  | 3 |
+| Storia | 7 |  |  | 4 |
 | Geografia, Terra, clima | 8 |  |  | 1 |
 | Teatro e danza | 4 |  |  | 4 |
-| Arte e immagine | 8 |  |  |  |
+| Arte e immagine | 7 |  |  | 1 |
 | Matematica | 6 |  |  |  |
 | Greco e latino |  |  | 1 | 4 |
-| Tecnica e vita pratica | 3 |  |  | 1 |
+| Tecnica e vita pratica | 2 |  |  | 2 |
 | Religioni | 2 |  |  | 2 |
 | Chimica | 3 |  |  |  |
 | Letteratura | 3 |  |  |  |
@@ -174,6 +174,7 @@ Le fonti dei giudizi `⚖` sono in [`fonti-prove.md`](fonti-prove.md). Qui sotto
 
 ## Registro modifiche
 
+- **v0.4.1 (24/12/2026)**: controllo dei legami con le altre mappe; cambiati: 23 (tolti, spostati o ridimensionati da `≈` e `⟶` a `⇄`); tolti i prerequisiti già compresi in un altro. Nodi e codici invariati. Elenco: [`controlli/legami-2026-12-24.md`](../controlli/legami-2026-12-24.md).
 - **v0.4.0 (24/12/2026)**: 4 nodi nuovi in coda ai rami che avevano pochi argomenti, scelti rileggendo ogni ramo con meno di sei nodi e scartando ciò che la mappa, o un'altra, aveva già. Codici esistenti invariati.
 - **v0.3.0 (24/12/2026)**: tolto il ramo W4 "Insegnare la psicologia" (12 nodi). L'area R resta: è psicologia dell'educazione, cioè conoscenza su come si impara a scuola. Collegamenti che ora hanno un verso (`⟶`, aiuta a capire) verso altre mappe principali; livelli intesi come difficoltà. Codici tolti in `../id-ritirati.json`.
 - **v0.2.3 (24/12/2026)**: controllo dei contenuti: 13 archi di prerequisito in più (erano impliciti); 17 collegamenti passati da `≈` (stesso tema) a `⇄` (tema vicino). Nessun nodo aggiunto, tolto o rinumerato.

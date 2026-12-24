@@ -2,7 +2,7 @@
  "mappa": "pedagogia",
  "nome": "Pedagogia",
  "codice": "ped",
- "versione": "0.2.0",
+ "versione": "0.2.1",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -1546,13 +1546,11 @@
    "liv_min": 2,
    "liv_max": 2,
    "prereq": [
-    "A1.3",
     "C3.9"
    ],
    "sblocca": [],
    "file": "mappa-pedagogia-D.md",
    "prereq_espansi": [
-    "A1.3",
     "C3.9"
    ],
    "profondita": 14,
@@ -2794,13 +2792,11 @@
    "liv_min": 2,
    "liv_max": 2,
    "prereq": [
-    "A2.1",
     "E2.2"
    ],
    "sblocca": [],
    "file": "mappa-pedagogia-E.md",
    "prereq_espansi": [
-    "A2.1",
     "E2.2"
    ],
    "profondita": 19,
@@ -5779,9 +5775,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "psi:R1.6"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
    "sostiene": []
@@ -6677,9 +6671,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:O11.4"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
    "sostiene": []
@@ -9156,9 +9148,7 @@
     "P1.1"
    ],
    "profondita": 2,
-   "corrisponde": [
-    "psi:R2.6"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
    "vicini": [],
@@ -10000,9 +9990,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "psi:A1.1"
-   ],
+   "vicini": [],
    "tipo": "metodo",
    "prove": "",
    "sostiene": []
@@ -11157,9 +11145,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "psi:R1.2"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
    "sostiene": []

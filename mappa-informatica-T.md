@@ -8,8 +8,8 @@
 
 ## T1 Prerequisiti e motivazioni
 - **T1.1** Perché un computer quantistico: i limiti del calcolo classico e l'idea di Feynman · [2] · ⟵ C9.1
-- **T1.2** Richiamo: numeri e vettori complessi · [4] · ⟵ A5.4.1, A5.4.2
-- **T1.3** Richiamo: probabilità e misura · [3] · ⟵ A7.2.2, C15.3
+- **T1.2** Richiamo: numeri e vettori complessi · [4] · ⟵ A5.4.2
+- **T1.3** Richiamo: probabilità e misura · [3] · ⟵ C15.3
 - **T1.4** I postulati della meccanica quantistica visti dall'informatica · [4] · ⟵ C15.5, T1.2
 - **T1.5** Storia: Feynman, Deutsch, Shor · [2] · ⟵ T1.1
 - **T1.6** Fraintendimenti sul calcolo quantistico · [2] · ⟵ T1.1

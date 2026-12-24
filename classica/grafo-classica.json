@@ -2,7 +2,7 @@
  "mappa": "classica",
  "nome": "Greco e latino",
  "codice": "cla",
- "versione": "0.3.0",
+ "versione": "0.3.1",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -1813,12 +1813,12 @@
     "D1.2"
    ],
    "profondita": 13,
-   "corrisponde": [
-    "lin:H2.6"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "lin:H2.6"
+   ],
    "tipo": "descrizione",
    "prove": "",
    "sostiene": []
@@ -1978,12 +1978,12 @@
     "D2.1"
    ],
    "profondita": 14,
-   "corrisponde": [
-    "lin:H2.7"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "lin:H2.7"
+   ],
    "tipo": "descrizione",
    "prove": "",
    "sostiene": []

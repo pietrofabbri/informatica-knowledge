@@ -41,7 +41,7 @@
 - **S4.2** Diglossia: una lingua alta e una bassa · [2] · ⟵ S4.1 · ▸ ricerca
 - **S4.3** Commutazione di codice: scelta, non confusione · [2] · ⟵ S4.1, R4.2 · ▸ ricerca
 - **S4.4** Interferenza, convergenza, leghe linguistiche · [3] · ⟵ S4.1 · ▸ ricerca
-- **S4.5** Lingue delle migrazioni · [1–2] · ⟵ S4.1 · ≈ psi:R3.8 · ▸ ricerca
+- **S4.5** Lingue delle migrazioni · [1–2] · ⟵ S4.1 · ⇄ psi:R3.8 · ▸ ricerca
 - **S4.6** L'inglese lingua globale: varietà e discussioni · [1–2] · ⟵ O1.7 · ▸ ricerca
 - **S4.7** Paesaggio linguistico: leggere le scritte di una città · [1] · ⟵ S4.1 · ▸ ricerca
 

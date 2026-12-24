@@ -48,7 +48,7 @@
 - **J5.2** Maschere di sottorete e CIDR; calcolo delle sottoreti · [2] · ⟵ J5.1, B2.3.5
 - **J5.3** Indirizzi privati e pubblici; NAT · [2] · ⟵ J5.1
 - **J5.4** Instradamento: tabelle di routing, gateway predefinito · [2] · ⟵ J5.2
-- **J5.5** Protocolli di instradamento: distance vector (RIP) e link state (OSPF) · [3] · ⟵ J5.4, E7.3.4, E7.3.5
+- **J5.5** Protocolli di instradamento: distance vector (RIP) e link state (OSPF) · [3] · ⟵ J5.4, E7.3.5
 - **J5.6** ICMP: ping e traceroute · [2] · ⟵ J5.1
 - **J5.7** IPv6: indirizzamento, autoconfigurazione, transizione · [2–3] · ⟵ J5.2, B2.2.1
 - **J5.8** Frammentazione e MTU · [3] · ⟵ J5.1
@@ -66,7 +66,7 @@
 
 ## J7 Livello applicativo
 - **J7.1** DNS: nomi di dominio, gerarchia, risoluzione · [2] · ⟵ J6.2, A4.3.3
-- **J7.2** DHCP · [2] · ⟵ J5.1, J6.2
+- **J7.2** DHCP · [2] · ⟵ J6.2
 - **J7.3** HTTP: richieste e risposte, metodi, codici di stato, intestazioni · [2] · ⟵ J6.3
 - **J7.4** HTTPS e TLS: visione d'insieme · [2] · ⟵ J7.3 · ⟶ N4
 - **J7.5** Posta elettronica: SMTP, IMAP, POP3 · [2] · ⟵ J6.3, J7.1

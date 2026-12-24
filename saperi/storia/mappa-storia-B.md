@@ -32,7 +32,7 @@
 - **B3.2** Gli esami imperiali cinesi · [1–2] · ⟵ B3.1 · ⟶ sin:M1.3 · ▸ storia
 - **B3.3** Il buddhismo arriva in Cina · [2] · ⟵ B3.1, rel:B2.6 · ⟶ sin:L2.3 · ▸ storia
 - **B3.4** Giappone: corte, samurai, Tokugawa · [1–2] · ⟵ B3.1 · ⟶ con:I4.2 · ▸ storia
-- **B3.5** Corea e Vietnam: scrivere in cinese, parlare altro · [2] · ⟵ B3.1 · ⟶ sin:M3.1 · ▸ storia
+- **B3.5** Corea e Vietnam: scrivere in cinese, parlare altro · [2] · ⟵ B3.1 · ⇄ sin:M3.1 · ▸ storia
 - **B3.6** Ming e Qing · [1–2] · ⟵ B3.1 · ▸ storia
 - **B3.7** Impero tibetano e Mongoli · [2] · ⟵ B3.1 · ⟶ con:H2.13, sin:A2.4, sin:P2.1 · ▸ storia
 - **B3.8** Vie della seta · [1–2] · ⟵ B1.8, B3.1 · ⟶ cla:S3.3, con:G4.5, san:P2.5, sin:T1.3 · ▸ storia
@@ -44,9 +44,9 @@
 - **B4.2** Bisanzio: la Roma che continua · [1–2] · ⟵ B4.1 · ▸ storia
 - **B4.3** Nascita ed espansione dell'islam · [1] · ⟵ B1.8 · ⟶ cla:T4.4, con:Q1.2, con:Q1.7, fil:I1.1 · ▸ storia
 - **B4.4** Bagdad e le traduzioni dal greco all'arabo · [2] · ⟵ B4.3 · ⟶ cla:W1.10, fil:I1.1, ped:C2.5 · ▸ storia
-- **B4.5** Al-Andalus: convivenze e conflitti · [2] · ⟵ B4.3 · ⟶ fil:I2.1 · ▸ storia
+- **B4.5** Al-Andalus: convivenze e conflitti · [2] · ⟵ B4.3 · ⟶ fil:I2.4 · ▸ storia
 - **B4.6** Crociate · [1] · ⟵ B4.1, B4.3 · ▸ storia
-- **B4.7** Terra, castelli, contadini · [1] · ⟵ B4.1 · ⟶ cla:K2.6 · ▸ storia
+- **B4.7** Terra, castelli, contadini · [1] · ⟵ B4.1 · ⇄ cla:K2.6 · ▸ storia
 - **B4.8** Nascono le università · [1–2] · ⟵ B4.1 · ⟶ fil:C2.1, ped:C2.6 · ▸ storia
 - **B4.9** La peste del Trecento · [1] · ⟵ B4.1 · ▸ storia
 - **B4.10** Ebrei, eretici, streghe: perseguitare in Europa · [2] · ⟵ B4.1 · ⟶ fil:T2.5 · ▸ storia

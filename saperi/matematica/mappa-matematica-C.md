@@ -16,7 +16,7 @@
 
 ## C2 Il caso
 - **C2.1** Caso e previsione: perché il passato non aiuta il dado · [1] · ⟵ inf:A7.2.1 · ▸ teoria
-- **C2.2** Rischio e frequenze naturali · [1–2] · ⟵ inf:A7.1.2, B1.4, C2.1, C2.3 · ⟶ psi:I3.15, psi:I3.5, psi:T1.10 · ▸ teoria
+- **C2.2** Rischio e frequenze naturali · [1–2] · ⟵ B1.4, C2.1, C2.3 · ⟶ psi:I3.15, psi:I3.5, psi:T1.10 · ▸ teoria
 - **C2.3** Grafici che ingannano · [1] · ⟵ inf:A7.1.2 · ▸ teoria
 - **C2.4** Ritorno verso la media · [2] · ⟵ inf:A7.1.4, C2.1 · ▸ teoria
 - **C2.5** Campione e margine d'errore, senza formule · [1–2] · ⟵ inf:A7.1.1, B1.4 · ⟶ ped:J2.5 · ▸ teoria

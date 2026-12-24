@@ -8,7 +8,7 @@
 ## A1 Organi e apparati
 - **A1.1** Parole del corpo: davanti, dietro, vicino, lontano · [1] · ⟵ — · ▸ teoria
 - **A1.2** Organi e apparati: uno sguardo d'insieme · [1] · ⟵ bio:A1.8, bio:A1.9, A1.1 · ⟶ cla:V4.6, psi:T1.1 · ▸ teoria
-- **A1.3** Ossa, muscoli, articolazioni · [1] · ⟵ A1.2 · ⟶ con:B6.1, con:L1.5, con:L6.1, con:L6.6, ped:H3.4, psi:E5.1 · ▸ teoria
+- **A1.3** Ossa, muscoli, articolazioni · [1] · ⟵ A1.2 · ⟶ con:B6.1, con:L1.5, con:L6.1, con:L6.6, psi:E5.1 · ▸ teoria
 - **A1.4** Come si contrae un muscolo · [2] · ⟵ A1.3, bio:A1.6 · ⟶ con:L6.6 · ▸ teoria
 - **A1.5** Tendini, legamenti, tessuto connettivo · [1–2] · ⟵ A1.3 · ▸ teoria
 - **A1.6** Colonna, bacino, anche: perché sedersi a terra può far male · [1–2] · ⟵ A1.3 · ⟶ con:C2.6, con:C5.5, con:L6.2, con:L6.8 · ▸ teoria
@@ -21,12 +21,12 @@
 - **A1.13** Digestione e nutrizione · [1] · ⟵ A1.2, chi:B1.2, chi:B2.2 · ⟶ con:B6.5, psi:D5.8, psi:L3.1, psi:T1.6 · ▸ teoria
 - **A1.14** Reni, liquidi, sali · [2] · ⟵ A1.8 · ⟶ con:V1.4 · ▸ teoria
 - **A1.15** Fegato: smontare e ripulire · [2] · ⟵ A1.13 · ⟶ psi:D5.6 · ▸ teoria
-- **A1.16** Quattro tessuti: epitelio, connettivo, muscolo, nervo · [1–2] · ⟵ A1.2, bio:A1.9 · ▸ teoria
-- **A1.17** Milza, linfonodi, circolo linfatico · [2] · ⟵ A1.7, A1.12 · ▸ teoria
+- **A1.16** Quattro tessuti: epitelio, connettivo, muscolo, nervo · [1–2] · ⟵ A1.2 · ▸ teoria
+- **A1.17** Milza, linfonodi, circolo linfatico · [2] · ⟵ A1.12 · ▸ teoria
 - **A1.18** Vescica, apparato urinario, pavimento pelvico · [1–2] · ⟵ A1.2 · ▸ teoria
 - **A1.19** Apparati riproduttori · [1] · ⟵ A1.2 · ⟶ psi:L3.2 · ▸ teoria
 - **A1.20** Bocca e denti · [1] · ⟵ A1.2 · ▸ teoria
-- **A1.21** Anatomia per immagini: riconoscere gli organi in una sezione · [2–3] · ⟵ A1.1, A1.2 · ▸ teoria
+- **A1.21** Anatomia per immagini: riconoscere gli organi in una sezione · [2–3] · ⟵ A1.2 · ▸ teoria
 
 ## A2 Regolare e difendere
 - **A2.1** Regolazione a retroazione: febbre, glicemia, sete · [2] · ⟵ bio:A1.8 · ⟶ inf:R13.3 · ▸ teoria

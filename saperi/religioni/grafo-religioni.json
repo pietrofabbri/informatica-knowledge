@@ -2,7 +2,7 @@
  "mappa": "religioni",
  "nome": "Religioni",
  "codice": "rel",
- "versione": "0.3.0",
+ "versione": "0.3.1",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -514,13 +514,12 @@
     "A1.2"
    ],
    "profondita": 2,
-   "corrisponde": [
-    "cla:U1.1"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "ant:B2.5"
+    "ant:B2.5",
+    "cla:U1.1"
    ],
    "tipo": "tradizione",
    "prove": "",
@@ -1394,7 +1393,7 @@
    "tipo": "tradizione",
    "prove": "",
    "sostiene": [
-    "fil:I1.2"
+    "fil:I1.7"
    ]
   },
   {
@@ -1561,7 +1560,7 @@
    "tipo": "tradizione",
    "prove": "",
    "sostiene": [
-    "con:O1.1"
+    "con:O3.3"
    ]
   },
   {

@@ -1,6 +1,6 @@
 # Knowledge tree dell'informatica: pacchetto di ripartenza
 
-**Data del pacchetto:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude) · **Versione della mappa:** 0.9.1
+**Data del pacchetto:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude) · **Versione della mappa:** 0.9.2
 **Il repository contiene più mappe.** Questo file riguarda soprattutto l'informatica; il progetto generale è in `PROGETTO.md`, la mappa della logica in `logica/mappa-logica.md`, quella degli studi contemplativi in `contemplativi/mappa-contemplativi.md`, quella della psicologia in `psicologia/mappa-psicologia.md`, quella della linguistica in `linguistica/mappa-linguistica.md`, quella della filosofia in `filosofia/mappa-filosofia.md`, quella di fonti e spirito critico in `critica/mappa-critica.md`, quella di archivi e biblioteche in `archivi/mappa-archivi.md`, quella di teatro e danza in `teatro/mappa-teatro.md`, quella di musica in `musica/mappa-musica.md`, quella di pedagogia in `pedagogia/mappa-pedagogia.md`, quella di saperi di supporto in `supporto/mappa-supporto.md`, quella di lingue sinotibetane in `sinotibetane/mappa-sinotibetane.md`, quella di sanscrito e pali in `sanscrito/mappa-sanscrito.md`, quella di greco e latino in `classica/mappa-classica.md`.
 **Mappa interattiva:** <https://pietrofabbri.github.io/informatica-knowledge/> (rigenerata a ogni push) · **Licenze:** contenuti CC BY-SA 4.0, codice MIT
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge> (copia di riferimento; ogni versione è un commit)
@@ -36,6 +36,7 @@ Questo file serve a riprendere il lavoro in una nuova conversazione, con qualsia
 | `teatro/` | mappa Teatro e danza: documento madre, 10 file di area, grafo esportato |
 | `archivi/` | mappa Archivi e biblioteche: documento madre, 8 file di area, grafo esportato |
 | `critica/` | mappa Fonti e spirito critico: documento madre, 13 file di area, fonti dei giudizi sulle prove, grafo esportato |
+| `controlli/` | riletture dei contenuti: criteri, limiti, elenco delle correzioni |
 | `sito/insieme/` | ruota dei collegamenti, non più in primo piano (<https://pietrofabbri.github.io/informatica-knowledge/insieme/>): ruota delle discipline e temi comuni (`insieme.js`, `temi.js`). Vedi §6-ter |
 | `ponti.json` | collegamenti tra le mappe (generato con `--ponti`) |
 | `sito/mappe.js` | parte comune alle tre pagine: scelta della mappa (`?mappa=logica`), ponti, tipi di contenuto |
@@ -98,7 +99,7 @@ Questo file serve a riprendere il lavoro in una nuova conversazione, con qualsia
 ## 5. Stato attuale (verificato il 24/12/2026)
 
 Esito di `python3 valida-mappa.py mappa-informatica-?.md`:
-- 2476 nodi, 3895 archi di prerequisito (espansi);
+- 2476 nodi, 3842 archi di prerequisito (espansi);
 - nessun duplicato, nessun prerequisito inesistente, nessun riferimento "sblocca" rotto;
 - **nessun ciclo**;
 - nessuna inversione di livello (nessun nodo ha un livello più basso di un suo prerequisito);
@@ -165,7 +166,7 @@ Due viste dello stesso grafo unito, che la Action genera con `valida-mappa.py --
   - *disposizione:* ogni disciplina si calcola da sola, poi le discipline si affiancano in cerchio e si ruotano per avvicinare le aree collegate (`galassiaAPezzi()`); il costo cresce con il numero di discipline e non con il quadrato di tutte le aree;
   - *calcolo su richiesta:* ogni forma si calcola la prima volta che si apre (`FAI`).
   - *Misure* (Chrome senza scheda grafica, 1500×900, vista Galassia iniziale): da 2,46 milioni di triangoli e 465 ms per fotogramma con 4529 argomenti a 0,39 milioni e 144 ms con 4814. Sono misure relative: su un computer con scheda grafica i tempi assoluti sono diversi e non sono stati provati.
-  - *Dati:* si scaricano ancora tutti insieme (circa 170 KB compressi). Dividerli per disciplina converrà quando supereranno circa 1 MB compresso.
+  - *Dati:* si scaricano ancora tutti insieme (circa 680 KB compressi al 24/12/2026: grafo 490, collegamenti 200). Dividerli per disciplina converrà quando supereranno circa 1 MB compresso.
 - **Link diretti:** `insieme/#con:G`, `insieme/#con:G2`, `insieme/#log/inf`, `insieme/#via/con:G2.4/inf:O4.1.2`, `insieme/#temi`, `insieme/#temi/cla`, `insieme/#temi/log:V2.8`.
 
 ## 6-quater. Pagina principale: come è fatta
@@ -175,10 +176,17 @@ Due viste dello stesso grafo unito, che la Action genera con `valida-mappa.py --
 - **Regola unica:** si legge da sinistra a destra (sul telefono dall'alto in basso). Blu = serve prima, arancione = si apre dopo; il colore della disciplina è solo una striscia sul bordo, sempre con il nome.
 - **Stessa forma a ogni scala:** discipline → aree → rami → argomenti. A sinistra ciò che arriva da fuori, al centro i pezzi in ordine, a destra ciò che si apre fuori. Per un argomento: due passi prima, un passo prima, l'argomento, un passo dopo, due passi dopo; `/tutto` mostra il percorso intero dalle basi, passo per passo.
 - **Ordine:** tra argomenti è esatto (catena dei prerequisiti). Tra aree e discipline i legami vanno anche nei due sensi: `ordina()` cerca una posizione per ogni pezzo in modo che i legami vadano il più possibile verso destra, pesati per numero; si disegna solo il verso prevalente, e la scheda a fianco elenca i legami concreti nei due versi.
-- **Linee:** piene = prerequisito, tratteggiate = "aiuta a capire" (`⟶`). `≈` e `⇄` non hanno un verso: stanno sotto l'argomento, come "vicini".
-- **Fili nascosti:** tra pezzi grandi si disegnano i due legami più forti in arrivo su ciascuno; gli altri compaiono passandoci sopra.
+- **Linee:** piene = prerequisito, tratteggiate = "aiuta a capire" (`⟶`). Azzurre se arrivano da ciò che serve prima, arancio se vanno verso ciò che si apre dopo, grigie dentro il gruppo; più tenui se saltano una o più colonne. Ognuna ha il suo punto di partenza e di arrivo sul bordo della carta. `≈` e `⇄` non hanno un verso: stanno sotto l'argomento, come "vicini".
+- **Ordine dentro le colonne:** `pettina()` mette ogni carta all'altezza di quelle a cui è legata e tiene la disposizione con meno incroci tra colonne vicine. L'ordine verticale non ha altro significato.
+- **Numeri sulle carte:** `←2 5→` = quanti argomenti servono subito prima e quanti se ne aprono subito dopo, contando tutta la mappa e solo i prerequisiti pieni.
+- **Colonne numerate:** "passo" tra argomenti (esatto), "fascia" tra aree e discipline (verso prevalente).
+- **Ordine dentro le colonne:** `pettina()` mette ogni carta all'altezza di quelle a cui è legata e tiene la disposizione con meno incroci tra colonne vicine. L'ordine verticale non ha altro significato.
+- **Numeri sulle carte:** `←2 5→` = quanti argomenti servono subito prima e quanti se ne aprono subito dopo, contando tutta la mappa e solo i prerequisiti pieni.
+- **Colonne numerate:** "passo" tra argomenti (esatto), "fascia" tra aree e discipline (verso prevalente).
+- **Fili nascosti:** tra pezzi grandi a riposo si disegna solo il legame più forte in arrivo su ciascuno, più uno in uscita per chi resterebbe senza; gli altri compaiono passandoci sopra. La riga in basso lo dice.
 - **Indirizzi:** `#inf:E3.1`, `#inf:E`, `#inf`, `#inf:E3.1/tutto`. Restano validi `?mappa=logica#A2.5`, `#E3.1` (informatica) e i codici ritirati.
 - **Colori:** variabili in cima a `index.html`; i colori delle discipline sono in `mappe.js` (`COLORE`), `insieme/index.html` (`--c-xxx`) e `atlante.js` (`TINTE`, `posto`): una mappa principale nuova va aggiunta in tutti e tre.
+- **Telefono:** fino a 900 px di larghezza si legge dall'alto in basso e le frecce diventano parole: `segni()` scrive su ogni carta "↑ dopo …", con ciò che la precede tra quanto è in vista. Un tocco accende la catena, il secondo apre; nella riga in basso i nomi si toccano. Bersagli di almeno 40 px, campi a 16 px perché il telefono non ingrandisca la pagina da solo. Le stesse misure valgono per ruota, strati e Atlante.
 - **Prove fatte:** tutte le 1.500 unità e un argomento ogni nove aperti senza errori; tastiera, tocco, telefono (390 px), tema scuro, tasto indietro.
 
 ## 6-quinquies. Itinerari: come sono fatti
@@ -219,6 +227,7 @@ Un itinerario è un elenco ordinato di argomenti, costruito nella pagina princip
 | 0.8.0 | 24/12/2026 | Solo conoscenza: tolti il kit di lezioni e 237 argomenti su come insegnare (96 con un erede nella pedagogia). **Pedagogia** mappa principale (532 nodi, 17 giudizi sulle prove con fonte). Saperi di supporto da 801 a 1550 nodi (medicina 220, diritto 161), con norme controllate sul web. 327 collegamenti tra mappe principali ora hanno un verso. Livelli intesi come difficoltà. Pagina principale nuova, "prima e dopo", al posto delle molte viste (§6-quater). In tutto 10610 nodi, 4978 collegamenti. |
 | 0.9.0 | 24/12/2026 | **Itinerari** nella pagina principale, esportabili in JSON (formato, schema, controllo). **Musica** diventa mappa principale (378 nodi) e nasce **Teatro e danza** (257 nodi). Contenuti ampliati in due giri: prima il confronto con le voci fondamentali di Wikipedia, poi i rami con meno di sei argomenti; da 10610 a 12619 nodi, collegamenti tra mappe da 4978 a 5314. Saperi di supporto: 2735 nodi in 15 mappe. Mappe principali: 12. |
 | 0.9.1 | 24/12/2026 | Due mappe principali nuove, su richiesta dell'autore: **Archivi e biblioteche** (`abi`, 250 nodi) e **Fonti e spirito critico** (`cri`, 307 nodi, 16 affermazioni con lo stato delle prove). Da 12619 a 13176 nodi; collegamenti tra mappe da 5314 a 5554. Mappe principali: 14. Teatro e danza passa a sei gruppi. Il controllo degli itinerari salta lo schema invece di fermarsi. |
+| 0.9.2 | 24/12/2026 | Riletti tutti i 5554 legami tra discipline: 128 coppie cambiate, ora 5520 (`controlli/`); tolti 84 prerequisiti già compresi in un altro. Pagina principale: frecce a colori con meno incroci, passi numerati, quanti ne servono e quanti ne apre. Tutte le pagine adattate al telefono. |
 
 Il videogioco "I 5 duchi" è un progetto separato che usa questa mappa. **Non fa parte di questo pacchetto.**
 

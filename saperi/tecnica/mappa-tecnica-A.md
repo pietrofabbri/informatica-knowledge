@@ -9,7 +9,7 @@
 - **A1.1** Macchine semplici e ingranaggi · [1] · ⟵ fis:A2.8 · ⟶ cla:V4.2, cla:V4.5, inf:R1.7, inf:U1.3, ped:U3.7 · ▸ pratica
 - **A1.2** Mulini, vapore, motori · [1–2] · ⟵ A1.1, fis:A3.2 · ▸ pratica
 - **A1.3** Automi: macchine che sembrano vive · [1–2] · ⟵ A1.1 · ⟶ cla:V4.5 · ▸ pratica
-- **A1.4** Orologi e misura del tempo · [1] · ⟵ A1.1, fis:D1.3 · ⟶ cla:A2.2, inf:C6.4, psi:E4.5 · ▸ pratica
+- **A1.4** Orologi e misura del tempo · [1] · ⟵ A1.1, fis:D1.3 · ⟶ cla:A2.2, inf:C6.4 · ⇄ psi:E4.5 · ▸ pratica
 - **A1.5** Unità di misura: dal braccio al metro · [1] · ⟵ inf:C1.1 · ▸ pratica
 - **A1.6** Disegno tecnico: viste e scale · [1] · ⟵ mat:A1.7 · ▸ pratica
 - **A1.7** Materiali e utensili: tornio, fresa, stampa 3D · [1–2] · ⟵ A1.6 · ▸ pratica
@@ -22,7 +22,7 @@
 ## A2 Edifici e acqua
 - **A2.1** Pesi e spinte in un edificio · [1] · ⟵ fis:A2.8 · ▸ pratica
 - **A2.2** Pietra, mattone, legno, cemento armato · [1] · ⟵ chi:C1.2 · ▸ pratica
-- **A2.3** Arco, volta, cupola: perché stanno in piedi · [1–2] · ⟵ A1.5, A1.6, A2.1, A2.2 · ⟶ cla:V3.5, cla:V3.6, con:S8.2 · ▸ pratica
+- **A2.3** Arco, volta, cupola: perché stanno in piedi · [1–2] · ⟵ A1.5, A1.6, A2.1, A2.2 · ⟶ cla:V3.5, cla:V3.6 · ⇄ con:S8.2 · ▸ pratica
 - **A2.4** Acquedotti, tubi, pompe · [1–2] · ⟵ fis:A2.10 · ⟶ cla:T4.2, cla:V4.7 · ▸ pratica
 - **A2.5** Fogne, acqua potabile, salute delle città · [1] · ⟵ A2.4 · ⟶ cla:T4.2 · ▸ pratica
 - **A2.6** Ponti · [1–2] · ⟵ A2.1 · ▸ pratica

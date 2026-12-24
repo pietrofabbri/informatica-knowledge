@@ -2,7 +2,7 @@
  "mappa": "chimica",
  "nome": "Chimica",
  "codice": "chi",
- "versione": "0.3.0",
+ "versione": "0.3.1",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -687,9 +687,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "fis:D4.2"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
    "sostiene": []
@@ -724,13 +722,11 @@
    "liv_min": 2,
    "liv_max": 2,
    "prereq": [
-    "A1.3",
     "A1.5"
    ],
    "sblocca": [],
    "file": "mappa-chimica-A.md",
    "prereq_espansi": [
-    "A1.3",
     "A1.5"
    ],
    "profondita": 5,
@@ -2156,12 +2152,13 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "abi:G1.1"
+   ],
    "tipo": "teoria",
    "prove": "",
    "sostiene": [
     "cla:W1.8",
-    "inf:L13.4",
     "san:M2.3"
    ]
   },

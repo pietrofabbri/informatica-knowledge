@@ -11,7 +11,7 @@
 - **C1.3** Vetro e ceramica · [1–2] · ⟵ A2.1 · ⟶ cla:V3.4, inf:C14.3 · ▸ teoria
 - **C1.4** Plastica e altri polimeri · [2] · ⟵ B2.1 · ⟶ inf:C18.4 · ▸ teoria
 - **C1.5** Pigmenti e coloranti · [1–2] · ⟵ A1.4, fis:B2.2 · ⟶ cla:V3.3 · ▸ teoria
-- **C1.6** Come si degradano carta, colori, pietra · [2] · ⟵ B1.3, C1.5 · ⟶ cla:W1.8, inf:L13.4, san:M2.3 · ▸ teoria
+- **C1.6** Come si degradano carta, colori, pietra · [2] · ⟵ B1.3, C1.5 · ⟶ cla:W1.8, san:M2.3 · ⇄ abi:G1.1 · ▸ teoria
 - **C1.7** Petrolio: dal greggio alla plastica · [2] · ⟵ C1.4 · ▸ teoria
 - **C1.8** Carta, inchiostri, colle · [1–2] · ⟵ B2.1 · ⟶ tec:A3.2 · ▸ teoria
 - **C1.9** Grafene, nanotubi, nanomateriali · [3] · ⟵ A2.7 · ▸ teoria

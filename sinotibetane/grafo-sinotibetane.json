@@ -2,7 +2,7 @@
  "mappa": "sinotibetane",
  "nome": "Lingue sinotibetane",
  "codice": "sin",
- "versione": "0.3.0",
+ "versione": "0.3.1",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -2458,13 +2458,12 @@
     "F1.7"
    ],
    "profondita": 8,
-   "corrisponde": [
-    "lin:H2.6"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "cla:G1.2"
+    "cla:G1.2",
+    "lin:H2.6"
    ],
    "tipo": "descrizione",
    "prove": "",
@@ -4478,12 +4477,12 @@
     "K2.1"
    ],
    "profondita": 6,
-   "corrisponde": [
-    "con:G4.6"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "con:G4.6"
+   ],
    "tipo": "metodo",
    "prove": "",
    "sostiene": []
@@ -6816,13 +6815,12 @@
     "S1.1"
    ],
    "profondita": 9,
-   "corrisponde": [
-    "cla:J2.5"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "san:O2.2"
+    "san:O2.2",
+    "cla:J2.5"
    ],
    "tipo": "metodo",
    "prove": "",
@@ -7237,13 +7235,12 @@
     "L2.2"
    ],
    "profondita": 7,
-   "corrisponde": [
-    "lin:N2.11"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "cla:W1.5"
+    "cla:W1.5",
+    "lin:N2.11"
    ],
    "tipo": "storia",
    "prove": "",

@@ -20,7 +20,7 @@
 ## G2 Digitalizzare e conservare il digitale
 - **G2.1** Digitalizzare: perché, che cosa, come · [1–2] · ⟵ G1.9 · ≈ inf:S10.1 · ▸ metodo
 - **G2.2** Risoluzione, formati, colore: scegliere bene · [2] · ⟵ G2.1 · ⇄ inf:B6.2 · ▸ metodo
-- **G2.3** Metadati descrittivi, gestionali, strutturali: METS · [3] · ⟵ G2.1 · ≈ inf:L13.2 · ▸ metodo
+- **G2.3** Metadati descrittivi, gestionali, strutturali: METS · [3] · ⟵ G2.1 · ⇄ inf:L13.2 · ▸ metodo
 - **G2.4** IIIF: immagini che si confrontano tra biblioteche · [3] · ⟵ G2.3 · ▸ metodo
 - **G2.5** Digitale fragile: supporti, formati, programmi che scompaiono · [1–2] · ⟵ G2.1 · ≈ inf:L13.4 · ▸ metodo
 - **G2.6** Modello OAIS · [3] · ⟵ G2.5 · ▸ metodo

@@ -22,7 +22,7 @@
 - **A1.14** Principio di carità: capire la versione migliore · [2] · ⟵ A1.2 · ▸ teoria
 - **A1.15** Critica come esame dei limiti: Kant · [3] · ⟵ A1.2 · ⇄ fil:D2.7 · ▸ teoria
 - **A1.16** Critica sociale: smascherare ciò che pare naturale · [3] · ⟵ A1.15 · ⇄ fil:F3.1 · ▸ teoria
-- **A1.17** Pensiero critico: definizioni a confronto, da Dewey a Ennis · [2–3] · ⟵ A1.1 · ≈ psi:I5.7 · ▸ teoria
+- **A1.17** Pensiero critico: definizioni a confronto, da Dewey a Ennis · [2–3] · ⟵ A1.1 · ⇄ psi:I5.7 · ▸ teoria
 - **A1.18** Quando fidarsi è ragionevole · [1–2] · ⟵ A1.6 · ≈ fil:L3.5 · ▸ teoria
 - **A1.19** Buone domande: chi, che cosa, quando, come, perché, a chi conviene · [1] · ⟵ A1.1 · ▸ teoria
 - **A1.20** Vero, falso, incerto, mal posto · [1–2] · ⟵ A1.3 · ▸ teoria

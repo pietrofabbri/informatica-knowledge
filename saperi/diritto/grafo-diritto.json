@@ -2,7 +2,7 @@
  "mappa": "diritto",
  "nome": "Diritto e politica",
  "codice": "dir",
- "versione": "0.3.0",
+ "versione": "0.3.1",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -326,9 +326,7 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": [
-    "cri:B1.12"
-   ]
+   "sostiene": []
   },
   {
    "id": "A1.12",
@@ -682,9 +680,7 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": [
-    "psi:P4.9"
-   ]
+   "sostiene": []
   },
   {
    "id": "A2.4",
@@ -1901,7 +1897,8 @@
    "sostiene": [
     "fil:T2.2",
     "inf:U4.1",
-    "lin:V3.2"
+    "lin:V3.2",
+    "cri:B1.12"
    ]
   },
   {
@@ -2449,7 +2446,7 @@
    "tipo": "pratica",
    "prove": "",
    "sostiene": [
-    "psi:W1.7"
+    "psi:W1.5"
    ]
   },
   {
@@ -4765,13 +4762,11 @@
    "liv_min": 2,
    "liv_max": 3,
    "prereq": [
-    "A2.1",
     "A2.2"
    ],
    "sblocca": [],
    "file": "mappa-diritto-E.md",
    "prereq_espansi": [
-    "A2.1",
     "A2.2"
    ],
    "profondita": 5,

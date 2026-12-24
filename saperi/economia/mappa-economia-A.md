@@ -30,7 +30,7 @@
 - **A2.7** Costi ed effetti di un servizio pubblico · [2–3] · ⟵ A2.6 · ⟶ con:U10.8, ped:Q2.5, psi:S2.6 · ▸ teoria
 - **A2.8** Capitale umano e rendimento della scuola · [2–3] · ⟵ A2.1 · ⟶ ped:Q2.10, psi:R2.8 · ▸ teoria
 - **A2.9** Teoria dei giochi in economia · [2–3] · ⟵ A2.1, inf:A9.4.2 · ▸ teoria
-- **A2.10** Economia comportamentale: Kahneman, Thaler e i dubbi · [2–3] · ⟵ A2.3 · ⟶ psi:I3.1 · ▸ teoria
+- **A2.10** Economia comportamentale: Kahneman, Thaler e i dubbi · [2–3] · ⟵ A2.3 · ⇄ psi:I3.1 · ▸ teoria
 - **A2.11** Tassare chi inquina: imposte e permessi · [2] · ⟵ A2.4 · ▸ teoria
 - **A2.12** Tasse progressive, IVA, evasione · [1–2] · ⟵ A2.6 · ▸ teoria
 - **A2.13** Debito pubblico · [2] · ⟵ A2.6, A3.3 · ▸ teoria

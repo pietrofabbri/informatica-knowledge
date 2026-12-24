@@ -1,13 +1,13 @@
 # Mappa della pedagogia: documento madre
 
-**Versione:** 0.2.0 (prima stesura) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.2.1 (prima stesura) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Codice:** `ped` · **Repository:** <https://github.com/pietrofabbri/informatica-knowledge>, cartella `pedagogia/`. **Progetto generale:** `../PROGETTO.md`.
 
 ## Che cos'è
 
 Una mappa della pedagogia come **grafo orientato aciclico delle propedeuticità**: ogni nodo è un argomento, ogni arco dice "per capire questo serve prima quello". Va dalla storia dell'educazione alle teorie, dalla didattica generale alle didattiche delle discipline, dall'infanzia agli adulti, dalle politiche scolastiche alla ricerca educativa.
 
-**Stato:** 532 nodi, 560 archi di prerequisito, 48 rami, 22 aree in 8 gruppi. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**.
+**Stato:** 532 nodi, 558 archi di prerequisito, 48 rami, 22 aree in 8 gruppi. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**.
 
 ## Che cosa la mappa non è
 
@@ -113,5 +113,6 @@ Politiche e sistemi scolastici (Q) e professione docente (P) attraversano più s
 
 ## Registro modifiche
 
+- **v0.2.1 (24/12/2026)**: controllo dei legami con le altre mappe; cambiati: 7 (tolti, spostati o ridimensionati da `≈` e `⟶` a `⇄`); tolti i prerequisiti già compresi in un altro. Nodi e codici invariati. Elenco: [`controlli/legami-2026-12-24.md`](../controlli/legami-2026-12-24.md).
 - **v0.2.0 (24/12/2026)**: da sapere di supporto (38 nodi) a mappa principale, su richiesta dell'autore: 532 nodi, 17 giudizi sulle prove con fonte. Raccoglie, come conoscenza, le didattiche tolte dalle altre mappe.
 - **v0.1.0 (24/12/2026)**: piccola mappa di supporto, due aree.

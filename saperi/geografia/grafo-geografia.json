@@ -2,7 +2,7 @@
  "mappa": "geografia",
  "nome": "Geografia, Terra, clima",
  "codice": "geo",
- "versione": "0.3.0",
+ "versione": "0.3.1",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -716,13 +716,11 @@
    "liv_min": 2,
    "liv_max": 2,
    "prereq": [
-    "A3.2",
     "A3.3"
    ],
    "sblocca": [],
    "file": "mappa-geografia-A.md",
    "prereq_espansi": [
-    "A3.2",
     "A3.3"
    ],
    "profondita": 2,
@@ -1915,12 +1913,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "fil:K1.11"
+   ],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": [
-    "fil:K1.11"
-   ]
+   "sostiene": []
   },
   {
    "id": "B1.5",

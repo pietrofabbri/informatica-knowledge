@@ -58,7 +58,7 @@ Ogni nodo è una riga con questo formato, pensato per essere estratto automatica
 - **A1.4.1** Congruenze, "aritmetica dell'orologio" · [1–2] · ⟵ A1.3.1 · ⟶ B2.4, B12, E6.5
 - **A1.4.2** Operazioni modulo n, inverso moltiplicativo · [3] · ⟵ A1.4.1, A1.3.5
 - **A1.4.3** Esponenziazione modulare veloce (square-and-multiply) · [3] · ⟵ A1.4.2, A1.2.1 · ⟶ N3.3
-- **A1.4.4** Piccolo teorema di Fermat; funzione φ e teorema di Eulero · [3] · ⟵ A1.4.2, A1.3.3 · ⟶ N3.3
+- **A1.4.4** Piccolo teorema di Fermat; funzione φ e teorema di Eulero · [3] · ⟵ A1.4.2 · ⟶ N3.3
 - **A1.4.5** Teorema cinese del resto · [3] · ⟵ A1.4.2
 
 ### A1.5 Algebra elementare *(nuovo in v1.0)*
@@ -74,7 +74,7 @@ Ogni nodo è una riga con questo formato, pensato per essere estratto automatica
 
 ### A2.1 Logica proposizionale
 - **A2.1.1** Enunciati e valori di verità · [1] · ⟵ —
-- **A2.1.2** Connettivi NOT, AND, OR · [1] · ⟵ A2.1.1 · ⟶ E3, D1
+- **A2.1.2** Connettivi NOT, AND, OR · [1] · ⟵ A2.1.1 · ⟶ E3, D1 · ≈ log:C1.4
 - **A2.1.3** XOR, implicazione, bicondizionale; NAND e NOR · [1] · ⟵ A2.1.2
 - **A2.1.4** Tavole di verità; tautologie e contraddizioni · [1] · ⟵ A2.1.3
 - **A2.1.5** Equivalenze logiche; leggi di De Morgan · [1] · ⟵ A2.1.4 · ⟶ D1
@@ -136,7 +136,7 @@ Ogni nodo è una riga con questo formato, pensato per essere estratto automatica
 - **A3.3.1** Funzione come relazione; dominio, codominio, immagine · [1–2] · ⟵ A3.2.1 · ⟶ G1
 - **A3.3.2** Funzioni iniettive, suriettive, biiettive; funzione inversa · [2] · ⟵ A3.3.1 · ⟶ B1 (una codifica è una funzione iniettiva), N3
 - **A3.3.3** Composizione di funzioni · [2] · ⟵ A3.3.1 · ⟶ G3.3
-- **A3.3.4** Funzioni parziali, funzioni di più argomenti, currying · [3] · ⟵ A3.3.3, A3.1.4 · ⟶ F6
+- **A3.3.4** Funzioni parziali, funzioni di più argomenti, currying · [3] · ⟵ A3.3.3 · ⟶ F6
 - **A3.3.5** Funzioni notevoli per l'informatica: parte intera inferiore e superiore, mod, fattoriale · [2] · ⟵ A3.3.1, A1.3.1 · ⟶ E9
 
 ### A3.4 Cardinalità
@@ -155,14 +155,14 @@ Ogni nodo è una riga con questo formato, pensato per essere estratto automatica
 - **A4.1.2** Permutazioni, disposizioni, combinazioni · [2] · ⟵ A4.1.1, A3.3.5
 - **A4.1.3** Coefficienti binomiali, triangolo di Tartaglia · [2] · ⟵ A4.1.2
 - **A4.1.4** Principio dei cassetti · [2] · ⟵ A4.1.1 · ⟶ E6.5 (collisioni), B9 (limiti della compressione)
-- **A4.1.5** Principio di inclusione-esclusione · [3] · ⟵ A4.1.2, A3.1.3
+- **A4.1.5** Principio di inclusione-esclusione · [3] · ⟵ A4.1.2
 - **A4.1.6** Funzioni generatrici · [4] · ⟵ A4.1.3, A6.1.5
 
 ### A4.2 Successioni e ricorrenze
 - **A4.2.1** Successioni definite per ricorrenza (Fibonacci) · [2] · ⟵ A3.5 · ⟶ E5
 - **A4.2.2** Progressioni aritmetiche e geometriche · [2] · ⟵ A1.5.5
 - **A4.2.3** Soluzione di ricorrenze lineari · [3] · ⟵ A4.2.1, A1.5.4
-- **A4.2.4** Ricorrenze "divide et impera" e teorema master · [3] · ⟵ A4.2.1, A1.2.5, E8.2 · ⟶ E9
+- **A4.2.4** Ricorrenze "divide et impera" e teorema master · [3] · ⟵ A1.2.5, E8.2 · ⟶ E9
 - **A4.2.5** La successione di Fibonacci e il rapporto aureo · [2–3] · ⟵ A4.2.1 · (v1.1, approfondimento)
 
 ### A4.3 Teoria dei grafi
@@ -199,7 +199,7 @@ Ogni nodo è una riga con questo formato, pensato per essere estratto automatica
 
 ### A5.2 Spazi vettoriali e trasformazioni lineari
 - **A5.2.1** Spazio vettoriale, indipendenza lineare, base, dimensione · [3] · ⟵ A5.1.2
-- **A5.2.2** Trasformazioni lineari come matrici (rotazione, scala, riflessione) · [2–3] · ⟵ A5.1.6, A6.1.2 · ⟶ Q1, R6.1
+- **A5.2.2** Trasformazioni lineari come matrici (rotazione, scala, riflessione) · [2–3] · ⟵ A5.1.6 · ⟶ Q1, R6.1
 - **A5.2.3** Coordinate omogenee e trasformazioni affini · [3] · ⟵ A5.2.2 · ⟶ Q2
 - **A5.2.4** Ortogonalità, proiezioni, minimi quadrati · [3] · ⟵ A5.2.1, A5.1.3 · ⟶ O4.1 (regressione)
 
@@ -219,7 +219,7 @@ Ogni nodo è una riga con questo formato, pensato per essere estratto automatica
 ## A6 Analisi
 
 ### A6.1 Funzioni reali
-- **A6.1.1** Funzioni elementari e loro grafici: lineari, quadratiche, esponenziali, logaritmiche · [2] · ⟵ A3.3.1, A1.2.5
+- **A6.1.1** Funzioni elementari e loro grafici: lineari, quadratiche, esponenziali, logaritmiche · [2] · ⟵ A1.2.5
 - **A6.1.2** Funzioni trigonometriche; oscillazioni: periodo, frequenza, fase · [2] · ⟵ A6.1.1 · ⟶ B7, J1
 - **A6.1.3** Limiti e comportamento asintotico · [2] · ⟵ A6.1.1 · ⟶ E9 (le notazioni O/Ω/Θ sono definite tramite limiti)
 - **A6.1.4** Continuità · [2] · ⟵ A6.1.3
@@ -240,7 +240,7 @@ Ogni nodo è una riga con questo formato, pensato per essere estratto automatica
 - **A6.3.3** Integrali multipli · [3] · ⟵ A6.3.2, A6.2.4 · ⟶ A7.3.5, Q2 (rendering)
 
 ### A6.4 Equazioni differenziali
-- **A6.4.1** Modelli dinamici elementari: crescita e decadimento · [2–3] · ⟵ A6.2.1, A1.2.4 · ⟶ S1
+- **A6.4.1** Modelli dinamici elementari: crescita e decadimento · [2–3] · ⟵ A6.2.1 · ⟶ S1
 - **A6.4.2** Equazioni differenziali ordinarie lineari di 1° e 2° ordine; oscillatori · [3] · ⟵ A6.4.1, A6.3.2 · ⟶ C2 (circuiti RC), R4
 - **A6.4.3** Sistemi di equazioni differenziali; stabilità degli equilibri · [3] · ⟵ A6.4.2, A5.3.1 · ⟶ R4
 - **A6.4.4** Soluzione numerica (metodi di Eulero e di Runge-Kutta) · [3] · ⟵ A6.4.1, A10.1.1 · ⟶ S1, Q3
@@ -307,7 +307,7 @@ Ogni nodo è una riga con questo formato, pensato per essere estratto automatica
 ### A8.1 Informazione ed entropia
 - **A8.1.1** Quantità di informazione di un evento (−log₂ p); il bit come unità di misura · [2] · ⟵ A1.2.5, A7.2.2 · ⟶ B1
 - **A8.1.2** Entropia di una sorgente · [2–3] · ⟵ A8.1.1, A7.3.2
-- **A8.1.3** Entropia congiunta e condizionata; informazione mutua · [3] · ⟵ A8.1.2, A7.2.3 · ⟶ O4.1 (alberi di decisione)
+- **A8.1.3** Entropia congiunta e condizionata; informazione mutua · [3] · ⟵ A8.1.2 · ⟶ O4.1 (alberi di decisione)
 - **A8.1.4** Ridondanza del linguaggio naturale (esperimento di Shannon) · [2–3] · ⟵ A8.1.2 · ⟶ P4, N2
 
 ### A8.2 Codifica di sorgente
@@ -317,7 +317,7 @@ Ogni nodo è una riga con questo formato, pensato per essere estratto automatica
 - **A8.2.4** Codifica di Huffman e codifica aritmetica · [2–3] · ⟵ A8.2.1, A8.1.2 · ⟶ B9.1
 
 ### A8.3 Canale e rumore
-- **A8.3.1** Modelli di canale (canale binario simmetrico); il rumore · [3] · ⟵ A8.1.2, A7.3.1 · ⟶ J1
+- **A8.3.1** Modelli di canale (canale binario simmetrico); il rumore · [3] · ⟵ A8.1.2 · ⟶ J1
 - **A8.3.2** Capacità di canale; secondo teorema di Shannon · [3] · ⟵ A8.3.1, A8.1.3
 - **A8.3.3** Distanza di Hamming; ridondanza per rilevare e correggere errori · [2] · ⟵ A3.1.5, A4.1.1 · ⟶ B10
 
@@ -366,7 +366,7 @@ Ogni nodo è una riga con questo formato, pensato per essere estratto automatica
 - **A10.1.5** Aritmetica esatta: frazioni e decimali a precisione arbitraria in Python · [3] · ⟵ A10.1.2 · (v1.1, approfondimento)
 
 ### A10.2 Metodi numerici di base
-- **A10.2.1** Zeri di funzioni: bisezione e metodo di Newton · [2–3] · ⟵ A6.1.4, A6.2.1
+- **A10.2.1** Zeri di funzioni: bisezione e metodo di Newton · [2–3] · ⟵ A6.2.1
 - **A10.2.2** Interpolazione polinomiale e spline · [3] · ⟵ A1.5.4, A5.1.8 · ⟶ Q11
 - **A10.2.3** Integrazione numerica (trapezi, Simpson) · [3] · ⟵ A6.3.1, A10.1.1
 - **A10.2.4** Metodo delle secanti e regula falsi · [3] · ⟵ A10.2.1 · (v1.1, approfondimento)
@@ -384,7 +384,7 @@ Ogni nodo è una riga con questo formato, pensato per essere estratto automatica
 
 ## A11 Teoria dei numeri computazionale · [3–4]
 - **A11.1** Test di primalità probabilistici (Miller-Rabin) · [3–4] · ⟵ A1.4.4, A7.2.3 · ⟶ N3.3
-- **A11.2** Fattorizzazione di interi e sua difficoltà computazionale · [4] · ⟵ A1.3.3, A1.4.3 · ⟶ N3.3, T4
+- **A11.2** Fattorizzazione di interi e sua difficoltà computazionale · [4] · ⟵ A1.4.3 · ⟶ N3.3, T4
 - **A11.3** Logaritmo discreto · [4] · ⟵ A4.4.2, A1.4.3 · ⟶ N3.3
 - **A11.4** Reticoli (lattice) e problemi difficili su reticolo · [4] · ⟵ A5.2.1, A11.2 · ⟶ N10
 - **A11.5** Test di primalità deterministico AKS · [4] · ⟵ A11.1

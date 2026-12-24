@@ -33,7 +33,7 @@
 - **M3.4** Tempo lineare: LTL · [3–4] · ⟵ M3.3 · ≈ inf:A2.6.4
 - **M3.5** Tempo ramificato: CTL e CTL* · [4] · ⟵ M3.4 · ≈ inf:A2.6.4
 - **M3.6** Logiche a intervalli · [4] · ⟵ M3.3
-- **M3.7** Model checking temporale · [4] · ⟵ M3.4, Q4.4 · ≈ inf:F9.2
+- **M3.7** Model checking temporale · [4] · ⟵ Q4.4 · ≈ inf:F9.2
 - **M3.8** Teorema di Kamp · [4] · ⟵ M3.4, D7.4
 - **M3.9** Impermanenza e istante: il tempo nelle analisi buddhiste · [3] · ⟵ M3.1
 

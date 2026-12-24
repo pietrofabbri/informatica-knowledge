@@ -15,7 +15,7 @@
 - **B1.7** Stato sociale: nascita e modelli · [2] · ⟵ B1.6 · ⟶ psi:Q3.6 · ▸ teoria
 - **B1.8** Globalizzazione: catene di produzione · [2] · ⟵ A1.8, geo:B3.5 · ⟶ inf:U5.6 · ▸ teoria
 - **B1.9** Crescita: perché alcuni paesi sono ricchi · [2–3] · ⟵ B1.1 · ▸ teoria
-- **B1.10** Commercio internazionale, dazi · [2] · ⟵ B1.8, A1.8 · ▸ teoria
+- **B1.10** Commercio internazionale, dazi · [2] · ⟵ B1.8 · ▸ teoria
 - **B1.11** Politiche fiscali e monetarie · [2–3] · ⟵ B1.5, A3.8 · ▸ teoria
 - **B1.12** Euro e unione monetaria · [2] · ⟵ A3.8 · ▸ teoria
 - **B1.13** Decrescita, crescita verde, economia della ciambella · [2] · ⟵ B1.1 · ▸ teoria

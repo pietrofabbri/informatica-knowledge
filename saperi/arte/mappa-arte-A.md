@@ -6,7 +6,7 @@
 ---
 
 ## A1 L'opera
-- **A1.1** Descrivere prima di giudicare · [1] · ⟵ — · ⟶ ped:H3.2, ped:K2.3, ped:U3.1 · ▸ metodo
+- **A1.1** Descrivere prima di giudicare · [1] · ⟵ — · ⟶ ped:K2.3, ped:U3.1 · ▸ metodo
 - **A1.2** Leggere un'opera: soggetto, forma, contesto · [1] · ⟵ A1.1 · ⟶ cla:V3.4, con:S4.4, con:S6.1, fil:U1.3, psi:S4.5 · ▸ metodo
 - **A1.3** Punto, linea, superficie · [1] · ⟵ A1.2 · ▸ metodo
 - **A1.4** Colore, luce, contrasto · [1] · ⟵ A1.2, med:A3.2 · ⟶ con:S4.6, inf:Q8.6, psi:E2.2 · ▸ metodo

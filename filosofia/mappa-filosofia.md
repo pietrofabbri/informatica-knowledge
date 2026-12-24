@@ -1,6 +1,6 @@
 # Mappa della filosofia: documento madre
 
-**Versione:** 0.2.0 (solo conoscenza) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.2.1 (solo conoscenza) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge>, cartella `filosofia/`. **Progetto generale:** `../PROGETTO.md`.
 
 ## Che cos'è
@@ -110,21 +110,21 @@ Una mappa della filosofia come **grafo orientato aciclico delle propedeuticità*
 
 ## Collegamenti con le altre discipline
 
-1177 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
+1172 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
 
 | Mappa | Serve o aiuta prima (⟵) | Si apre dopo (⟶) | Stesso tema (≈) | Tema vicino (⇄) |
 |---|---|---|---|---|
-| Studi contemplativi |  | 43 | 163 | 124 |
-| Logica | 4 |  | 122 | 149 |
+| Studi contemplativi |  | 43 | 162 | 125 |
+| Logica | 4 |  | 122 | 148 |
 | Psicologia | 2 |  | 45 | 76 |
 | Greco e latino |  |  | 9 | 69 |
 | Linguistica | 7 |  | 22 | 35 |
 | Storia | 30 |  |  | 1 |
-| Sanscrito e pali | 2 |  | 8 | 19 |
+| Sanscrito e pali | 2 |  | 8 | 17 |
 | Fonti e spirito critico |  |  | 14 | 12 |
 | Pedagogia |  | 8 | 1 | 15 |
 | Antropologia | 21 |  |  |  |
-| Sociologia | 16 |  | 1 | 3 |
+| Sociologia | 15 |  | 1 | 4 |
 | Diritto e politica | 17 | 1 |  | 1 |
 | Religioni | 14 |  | 1 | 4 |
 | Informatica |  |  | 16 | 2 |
@@ -133,13 +133,13 @@ Una mappa della filosofia come **grafo orientato aciclico delle propedeuticità*
 | Lingue sinotibetane | 2 |  | 3 | 9 |
 | Arte e immagine | 11 |  |  | 2 |
 | Economia | 10 |  |  |  |
-| Medicina | 9 | 1 |  |  |
-| Letteratura | 6 |  |  |  |
-| Musica | 1 |  |  | 4 |
+| Medicina | 8 | 1 |  |  |
+| Letteratura | 5 |  |  | 1 |
+| Musica | 1 |  |  | 3 |
 | Matematica | 3 |  |  | 1 |
 | Archivi e biblioteche |  |  |  | 3 |
 | Tecnica e vita pratica | 2 |  |  |  |
-| Geografia, Terra, clima | 2 |  |  |  |
+| Geografia, Terra, clima | 1 |  |  | 1 |
 | Teatro e danza |  |  |  | 1 |
 
 Dei 797 nodi in attesa, 788 ora puntano a un argomento preciso. Ne restano 9, troppo tecnici o troppo interni a una tradizione per un collegamento onesto: `log` H7.1, O5.4 e `con` A1.6, C2.10, C5.8, F4.5, G1.8, H3.6, H3.7.
@@ -179,6 +179,7 @@ Titoli, livelli e prerequisiti vengono in gran parte da conoscenza generale di C
 
 ## Registro modifiche
 
+- **v0.2.1 (24/12/2026)**: controllo dei legami con le altre mappe; cambiati: 13 (tolti, spostati o ridimensionati da `≈` e `⟶` a `⇄`); tolti i prerequisiti già compresi in un altro. Nodi e codici invariati. Elenco: [`controlli/legami-2026-12-24.md`](../controlli/legami-2026-12-24.md).
 - **v0.2.0 (24/12/2026)**: tolta l'area W "Insegnare filosofia" (28 nodi). La filosofia dell'educazione e la filosofia con i bambini sono nella mappa della pedagogia, con la loro fonte sulle prove. Collegamenti che ora hanno un verso (`⟶`, aiuta a capire) verso altre mappe principali; livelli intesi come difficoltà. Codici tolti in `../id-ritirati.json`.
 - **v0.1.1 (24/12/2026)**: controllo dei contenuti: 5 archi di prerequisito in più (erano impliciti); 16 collegamenti passati da `≈` (stesso tema) a `⇄` (tema vicino); 3 collegamenti nuovi o con destinazione corretta. Nessun nodo aggiunto, tolto o rinumerato.
 - **v0.1.0 (24/12/2026)**: prima stesura: 23 aree, 712 nodi, collegamenti con le altre cinque mappe, nuovo segno `⚖ sondaggio` distinto dallo stato delle prove, una o più fonti per ciascuno dei 105 segni.

@@ -2,7 +2,7 @@
  "mappa": "fisica",
  "nome": "Fisica e astronomia",
  "codice": "fis",
- "versione": "0.3.0",
+ "versione": "0.3.1",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -229,9 +229,7 @@
    ],
    "profondita": 3,
    "corrisponde": [],
-   "richiede": [
-    "inf:C1.1"
-   ],
+   "richiede": [],
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
@@ -765,13 +763,11 @@
    "liv_min": 2,
    "liv_max": 3,
    "prereq": [
-    "A3.5",
     "A3.8"
    ],
    "sblocca": [],
    "file": "mappa-fisica-A.md",
    "prereq_espansi": [
-    "A3.5",
     "A3.8"
    ],
    "profondita": 11,
@@ -1854,13 +1850,11 @@
    "liv_min": 2,
    "liv_max": 3,
    "prereq": [
-    "B2.6",
     "C2.1"
    ],
    "sblocca": [],
    "file": "mappa-fisica-B.md",
    "prereq_espansi": [
-    "B2.6",
     "C2.1"
    ],
    "profondita": 10,

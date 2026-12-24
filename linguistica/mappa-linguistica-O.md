@@ -48,7 +48,7 @@
 - **O4.2** Papua Nuova Guinea: il luogo più ricco di lingue · [1–2] · ⟵ O1.3 · ▸ descrizione
 - **O4.3** Lingue australiane · [2] · ⟵ O1.5 · ⇄ con:R6.3, con:R6.2 · ▸ descrizione
 - **O4.4** Lingue eschimo-aleutine · [2] · ⟵ O1.5 · ▸ descrizione
-- **O4.5** Lingue na-dené: il navajo · [2] · ⟵ O1.5 · ≈ con:R3.2 · ▸ descrizione
+- **O4.5** Lingue na-dené: il navajo · [2] · ⟵ O1.5 · ⇄ con:R3.2 · ▸ descrizione
 - **O4.6** Lingue algonchine, irochesi, sioux · [2] · ⟵ O1.5 · ▸ descrizione
 - **O4.7** Maya e náhuatl · [1–2] · ⟵ O1.5 · ⇄ con:R3.8 · ▸ descrizione
 - **O4.8** Quechua, aymara, mapudungun, guaraní · [1–2] · ⟵ O1.5 · ⇄ con:R3.11 · ▸ descrizione

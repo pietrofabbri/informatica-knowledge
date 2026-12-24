@@ -71,7 +71,7 @@
 - **I5.4** Pensiero divergente e convergente · [1–2] · ⟵ I5.1 · ⟶ con:U3.4 · ▸ ricerca
 - **I5.5** Creatività: persona, processo, prodotto, contesto · [2] · ⟵ I5.4 · ⇄ inf:Q14.4 · ▸ ricerca
 - **I5.6** Brainstorming: funziona? · [2] · ⟵ I5.5 · ▸ ricerca · ⚖ ridimensionata
-- **I5.7** Pensiero critico: si può insegnare? · [2] · ⟵ I3.12 · ⟶ con:U3.3, log:U4.6 · ≈ log:B7.4 · ▸ ricerca
+- **I5.7** Pensiero critico: si può insegnare? · [2] · ⟵ I3.12 · ⟶ con:U3.3, log:U4.6 · ⇄ log:B7.4 · ▸ ricerca
 - **I5.8** Saggezza · [3] · ⟵ I5.7 · ≈ con:T5.7 · ⇄ con:T7.8 · ▸ ricerca
 - **I5.9** Tolleranza dell'incertezza · [2] · ⟵ I3.6 · ⇄ con:V9.8 · ▸ ricerca
 

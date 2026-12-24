@@ -12,7 +12,7 @@
 - **I1.3** Kernel e spazio utente; modalità privilegiata · [2] · ⟵ I1.2, D9.3
 - **I1.4** Chiamate di sistema · [2–3] · ⟵ I1.3
 - **I1.5** Architetture del kernel: monolitico, microkernel, ibrido · [3] · ⟵ I1.3
-- **I1.6** Timer e interruzioni come base del multitasking · [2–3] · ⟵ I1.3, D9.3
+- **I1.6** Timer e interruzioni come base del multitasking · [2–3] · ⟵ I1.3
 
 ## I2 Processi e thread
 - **I2.1** Programma e processo; stati di un processo · [2] · ⟵ I1.2

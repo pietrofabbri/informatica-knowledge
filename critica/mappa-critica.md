@@ -1,6 +1,6 @@
 # Mappa: Fonti e spirito critico. Documento madre
 
-**Versione:** 0.1.0 (prima stesura) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude) · **Fonti:** `fonti-prove.md`
+**Versione:** 0.1.1 (prima stesura) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude) · **Fonti:** `fonti-prove.md`
 **Codice:** `cri` · **Repository:** <https://github.com/pietrofabbri/informatica-knowledge>, cartella `critica/`. **Progetto generale:** `../PROGETTO.md`.
 
 ## Che cos'è
@@ -70,4 +70,5 @@ Confronto con i temi ricorrenti di quattro ambiti: metodo storico, educazione al
 
 ## Registro modifiche
 
+- **v0.1.1 (24/12/2026)**: controllo dei legami con le altre mappe; cambiati: 17 (tolti, spostati o ridimensionati da `≈` e `⟶` a `⇄`); tolti i prerequisiti già compresi in un altro. Nodi e codici invariati. Elenco: [`controlli/legami-2026-12-24.md`](../controlli/legami-2026-12-24.md).
 - **v0.1.0 (24/12/2026)**: nasce la mappa, su richiesta dell'autore (307 nodi, 16 con lo stato delle prove e 24 lavori consultati).

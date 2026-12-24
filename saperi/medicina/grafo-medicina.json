@@ -2,7 +2,7 @@
  "mappa": "medicina",
  "nome": "Medicina",
  "codice": "med",
- "versione": "0.3.0",
+ "versione": "0.3.1",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -140,7 +140,6 @@
     "con:L1.5",
     "con:L6.1",
     "con:L6.6",
-    "ped:H3.4",
     "psi:E5.1"
    ]
   },
@@ -477,9 +476,7 @@
    ],
    "profondita": 2,
    "corrisponde": [],
-   "richiede": [
-    "bio:A1.9"
-   ],
+   "richiede": [],
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
@@ -493,14 +490,12 @@
    "liv_min": 2,
    "liv_max": 2,
    "prereq": [
-    "A1.7",
     "A1.12"
    ],
    "sblocca": [],
    "file": "mappa-medicina-A.md",
    "prereq_espansi": [
-    "A1.12",
-    "A1.7"
+    "A1.12"
    ],
    "profondita": 5,
    "corrisponde": [],
@@ -589,13 +584,11 @@
    "liv_min": 2,
    "liv_max": 3,
    "prereq": [
-    "A1.1",
     "A1.2"
    ],
    "sblocca": [],
    "file": "mappa-medicina-A.md",
    "prereq_espansi": [
-    "A1.1",
     "A1.2"
    ],
    "profondita": 2,
@@ -3342,7 +3335,6 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [
-    "inf:A7.1.2",
     "mat:C2.5",
     "mat:C3.3"
    ],
@@ -3399,9 +3391,7 @@
    ],
    "profondita": 7,
    "corrisponde": [],
-   "richiede": [
-    "bio:A3.3"
-   ],
+   "richiede": [],
    "agganci": [],
    "vicini": [],
    "tipo": "clinica",
@@ -4308,9 +4298,7 @@
    ],
    "profondita": 7,
    "corrisponde": [],
-   "richiede": [
-    "bio:A2.3"
-   ],
+   "richiede": [],
    "agganci": [],
    "vicini": [],
    "tipo": "clinica",
@@ -5546,13 +5534,11 @@
    "liv_min": 2,
    "liv_max": 2,
    "prereq": [
-    "A1.8",
     "C2.2"
    ],
    "sblocca": [],
    "file": "mappa-medicina-E.md",
    "prereq_espansi": [
-    "A1.8",
     "C2.2"
    ],
    "profondita": 7,
@@ -5755,7 +5741,7 @@
    "tipo": "clinica",
    "prove": "",
    "sostiene": [
-    "psi:D3.1"
+    "psi:U4.8"
    ]
   },
   {
@@ -6759,9 +6745,7 @@
    "vicini": [],
    "tipo": "clinica",
    "prove": "",
-   "sostiene": [
-    "fil:R1.3"
-   ]
+   "sostiene": []
   },
   {
    "id": "F1.8",
@@ -6973,9 +6957,7 @@
    ],
    "profondita": 8,
    "corrisponde": [],
-   "richiede": [
-    "mat:C3.3"
-   ],
+   "richiede": [],
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",

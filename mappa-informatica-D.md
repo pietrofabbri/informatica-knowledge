@@ -8,7 +8,7 @@
 
 ## D1 Algebra di Boole
 - **D1.1** Variabili e funzioni booleane; tabella di verità di una funzione · [1] · ⟵ A2.1.4
-- **D1.2** Operatori e porte logiche AND, OR, NOT, NAND, NOR, XOR e i loro simboli · [1] · ⟵ D1.1, A2.1.3
+- **D1.2** Operatori e porte logiche AND, OR, NOT, NAND, NOR, XOR e i loro simboli · [1] · ⟵ D1.1
 - **D1.3** Proprietà e teoremi dell'algebra di Boole; De Morgan · [1–2] · ⟵ D1.2, A2.1.5 · ⟶ log:K1.1
 - **D1.4** Semplificazione algebrica · [2] · ⟵ D1.3
 - **D1.5** Forme canoniche: mintermini e maxtermini · [2] · ⟵ D1.3, A2.1.6

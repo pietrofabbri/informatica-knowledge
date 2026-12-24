@@ -43,8 +43,8 @@
 
 ### N3.3 Crittografia asimmetrica
 - **N3.3.1** L'idea della crittografia a chiave pubblica · [2] · ⟵ N2.6
-- **N3.3.2** Scambio di chiavi Diffie-Hellman · [2–3] · ⟵ N3.3.1, A1.4.1
-- **N3.3.3** RSA · [3] · ⟵ N3.3.1, A1.4.4, A1.3.5
+- **N3.3.2** Scambio di chiavi Diffie-Hellman · [2–3] · ⟵ N3.3.1
+- **N3.3.3** RSA · [3] · ⟵ N3.3.1, A1.4.4
 - **N3.3.4** Crittografia su curve ellittiche · [4] · ⟵ N3.3.1, A4.4.6
 - **N3.3.5** Cifratura ibrida · [3] · ⟵ N3.3.3, N3.1.2
 

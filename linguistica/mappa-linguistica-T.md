@@ -27,7 +27,7 @@
 - **T2.7** Comunicazione tra culture · [1–2] · ⟵ A4.7 · ≈ psi:Q1.9 · ▸ ricerca
 
 ## T3 Oralità
-- **T3.1** Tradizione orale e memoria · [2] · ⟵ F2.11 · ≈ con:B5.8 · ⇄ con:F2.1 · ▸ tradizione
+- **T3.1** Tradizione orale e memoria · [2] · ⟵ F2.11 · ⇄ con:F2.1, con:B5.8 · ▸ tradizione
 - **T3.2** Formule e improvvisazione: Parry, Lord · [2–3] · ⟵ T3.1 · ▸ tradizione
 - **T3.3** Epica, fiaba, mito · [1–2] · ⟵ A1.4 · ▸ tradizione
 - **T3.4** Canto e parola: lamenti, joik, canti di lavoro · [2] · ⟵ T3.1 · ⇄ con:R5.6, con:R6.3, con:P4.12, con:R2.3 · ▸ tradizione
@@ -45,7 +45,7 @@
 - **T4.8** Leggere testi sacri: lettera, allegoria, commento · [2] · ⟵ T4.1 · ⟶ con:N2.8, con:O1.5 · ⇄ con:P1.5, con:N1.3 · ▸ tradizione
 - **T4.9** Scrivere in volgare di cose divine: Eckhart, Kabīr, Jacopone · [2] · ⟵ T4.2 · ⇄ con:P2.8, con:D5.1, con:P2.16 · ▸ tradizione
 - **T4.10** Parola che agisce: benedizioni, voti, maledizioni · [2] · ⟵ T4.3, L1.5 · ⇄ con:Q2.4 · ▸ tradizione
-- **T4.11** Etica della parola · [1–2] · ⟵ A4.7 · ≈ con:F3.12 · ▸ tradizione
+- **T4.11** Etica della parola · [1–2] · ⟵ A4.7 · ⇄ con:F3.12 · ▸ tradizione
 
 ## T5 Dire l'esperienza
 - **T5.1** Descrivere ciò che si prova: parole e limiti · [2] · ⟵ J4.9 · ≈ con:T1.1 · ▸ ricerca

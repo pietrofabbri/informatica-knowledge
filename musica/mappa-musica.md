@@ -1,6 +1,6 @@
 # Mappa: Musica. Documento madre
 
-**Versione:** 0.3.0 (prima stesura) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.3.1 (prima stesura) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Codice:** `mus` · **Repository:** <https://github.com/pietrofabbri/informatica-knowledge>, cartella `musica/`. **Progetto generale:** `../PROGETTO.md`.
 
 ## Che cos'è
@@ -67,5 +67,6 @@ Confronto con la sezione musica delle voci fondamentali di Wikipedia (livello 5,
 
 ## Registro modifiche
 
+- **v0.3.1 (24/12/2026)**: controllo dei legami con le altre mappe; cambiati: 2 (tolti, spostati o ridimensionati da `≈` e `⟶` a `⇄`); tolti i prerequisiti già compresi in un altro. Nodi e codici invariati. Elenco: [`controlli/legami-2026-12-24.md`](../controlli/legami-2026-12-24.md).
 - **v0.3.0 (24/12/2026)**: da sapere di supporto a mappa principale, su richiesta dell'autore: 295 nodi nuovi. Danza e teatro (area C) sono passati alla mappa `tea`, con i vecchi codici in `../id-ritirati.json`.
 - **v0.2.0 (24/12/2026)**: 87 nodi, tre aree, tra i saperi di supporto.

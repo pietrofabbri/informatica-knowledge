@@ -16,7 +16,7 @@
 - **J1.8** Limiti del gioco delle fallacie · [2] · ⟵ J1.7 · ≈ log:B4.15 · ▸ teoria
 - **J1.9** Parole che decidono prima: eufemismi, etichette, cornici · [1–2] · ⟵ A1.3 · ⇄ lin:M3.3 · ▸ teoria
 - **J1.10** Domande tendenziose · [1–2] · ⟵ J1.9 · ≈ log:M6.7, lin:L2.10 · ▸ teoria
-- **J1.11** Discutere per capire, discutere per vincere · [1–2] · ⟵ A1.2 · ≈ log:B5.1 · ▸ teoria
+- **J1.11** Discutere per capire, discutere per vincere · [1–2] · ⟵ A1.2 · ⇄ log:B5.1 · ▸ teoria
 - **J1.12** Ascoltare la posizione migliore dell'altro · [1–2] · ⟵ J1.11 · ▸ teoria
 - **J1.13** Pensare in gruppo: quando aiuta, quando peggiora · [2] · ⟵ J1.11 · ▸ teoria
 - **J1.14** Avvocato del diavolo e squadra rossa · [2] · ⟵ J1.13 · ▸ teoria

@@ -37,9 +37,9 @@
 - **A3.8** Metalli di transizione: ferro, rame, zinco · [1–2] · ⟵ A1.3 · ▸ descrizione
 - **A3.9** Oro, argento, platino · [1] · ⟵ A1.3 · ▸ descrizione
 - **A3.10** Alluminio, stagno, piombo · [1–2] · ⟵ A1.3 · ▸ descrizione
-- **A3.11** Mercurio · [1–2] · ⟵ A1.3 · ⇄ fis:D4.2 · ▸ descrizione
+- **A3.11** Mercurio · [1–2] · ⟵ A1.3 · ▸ descrizione
 - **A3.12** Terre rare · [2] · ⟵ A1.3 · ▸ descrizione
-- **A3.13** Uranio ed elementi artificiali · [2] · ⟵ A1.3, A1.5 · ▸ descrizione
+- **A3.13** Uranio ed elementi artificiali · [2] · ⟵ A1.5 · ▸ descrizione
 - **A3.14** Allotropi: diamante, grafite, ozono · [1–2] · ⟵ A1.4 · ▸ descrizione
 - **A3.15** Elettronegatività e altre proprietà periodiche · [2] · ⟵ A1.9 · ▸ descrizione
 

@@ -2,7 +2,7 @@
  "mappa": "contemplativi",
  "nome": "Studi contemplativi",
  "codice": "con",
- "versione": "0.4.0",
+ "versione": "0.4.1",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -10016,13 +10016,11 @@
    "liv_min": 4,
    "liv_max": 4,
    "prereq": [
-    "H1.2",
     "H2.2"
    ],
    "sblocca": [],
    "file": "mappa-contemplativi-H.md",
    "prereq_espansi": [
-    "H1.2",
     "H2.2"
    ],
    "profondita": 10,
@@ -12390,9 +12388,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "log:O3.1"
-   ],
+   "vicini": [],
    "tipo": "storia",
    "prove": "",
    "sostiene": []
@@ -23218,13 +23214,12 @@
     "A1.2"
    ],
    "profondita": 2,
-   "corrisponde": [
-    "inf:S13.6"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "inf:Q8.10"
+    "inf:Q8.10",
+    "inf:S13.6"
    ],
    "tipo": "pratica",
    "prove": "",
@@ -24441,12 +24436,12 @@
     "T1.1"
    ],
    "profondita": 4,
-   "corrisponde": [
-    "log:T2.10"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "log:T2.10"
+   ],
    "tipo": "metodo",
    "prove": "",
    "sostiene": []
@@ -24756,12 +24751,12 @@
     "A3.4"
    ],
    "profondita": 6,
-   "corrisponde": [
-    "log:S6.7"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "log:S6.7"
+   ],
    "tipo": "dottrina",
    "prove": "",
    "sostiene": []
@@ -28839,9 +28834,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "log:B1.8"
-   ],
+   "vicini": [],
    "tipo": "ricerca",
    "prove": "",
    "sostiene": []

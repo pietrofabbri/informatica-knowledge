@@ -30,7 +30,7 @@
 - **N2.8** Parentele lontanissime: nostratico, proto-mondo · [3] · ⟵ N2.2 · ▸ metodo · ⚖ non confermata
 - **N2.9** Paleontologia linguistica: dalle parole alla cultura · [3] · ⟵ N2.3 · ▸ metodo
 - **N2.10** Filologia: leggere testi antichi · [2] · ⟵ N2.1 · ≈ con:A2.6 · ▸ metodo
-- **N2.11** Critica del testo: varianti, copisti, edizioni · [2–3] · ⟵ N2.10 · ≈ inf:P10.5 · ▸ metodo
+- **N2.11** Critica del testo: varianti, copisti, edizioni · [2–3] · ⟵ N2.10 · ⇄ inf:P10.5 · ▸ metodo
 - **N2.12** Lingua, archeologia, genetica: incrociare le prove · [3] · ⟵ N2.9 · ▸ metodo
 
 ## N3 Storie di lingue

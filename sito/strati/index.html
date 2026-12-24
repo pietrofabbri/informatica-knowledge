@@ -69,7 +69,13 @@
   @media (max-width: 1100px) {
     #app { grid-template-columns:1fr; grid-template-rows:auto 70vh auto; height:auto; }
     #comandi, #dettaglio { border:none; border-bottom:1px solid var(--line); }
-    main { height:70vh; }
+    main { height:70vh; height:70dvh; }
+  }
+  @media (max-width: 900px) {
+    #app { display:flex; flex-direction:column; } main { order:1; flex:none; } #dettaglio { order:2; } #comandi { order:3; } aside { overflow:visible; }
+    button,#ponte,input[type=search] { min-height:40px; font-size:16px; } button { font-size:14px; } #barra { flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none; right:0; } #barra > * { flex:none; } #stato:empty { display:none; } #stato { position:fixed; display:none; }
+    .aree label { padding:8px 0 8px 10px; font-size:15px; } .aree input,.livelli input { width:20px; height:20px; } .livelli label { font-size:15px; display:inline-block; padding:8px 0; margin-right:18px; } #risultati li,.elenco li { padding:10px 6px; font-size:14px; } .scelta > * { display:inline-block; padding:7px 0; } .barre .riga { min-height:34px; }
+    table.mx td { min-width:34px; height:34px; } table.mx th.r { position:sticky; left:-16px; background:var(--surface); max-width:46vw; overflow:hidden; text-overflow:ellipsis; } #matrice { padding-top:62px; }
   }
 </style>
 </head>
@@ -409,7 +415,8 @@ function inquadra() {
     const el = $('#grafo'), W = el.clientWidth, H = el.clientHeight - 50;
     const xMin = -layout.CW * 0.6, xMax = (layout.maxD + 0.6) * layout.CW, yMin = -60, yMax = layout.altezza + 10;
     const z = Math.min((W - 215) / (xMax - xMin), H / (yMax - yMin));  // spazio a sinistra per i nomi delle aree
-    G.zoom(z); G.centerAt((xMin + xMax) / 2 - 90 / z, (yMin + yMax) / 2 - 25 / z);
+    if (W < 700) { const k = Math.max(z, H / (yMax - yMin + 60)); G.zoom(k); G.centerAt(xMin + (W / 2 - 104) / k, (yMin + yMax) / 2 - 25 / k); }   // telefono: righe leggibili, si trascina di lato
+    else { G.zoom(z); G.centerAt((xMin + xMax) / 2 - 90 / z, (yMin + yMax) / 2 - 25 / z); }
   }
 }
 function centra(k, z) {

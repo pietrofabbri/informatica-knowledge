@@ -1,6 +1,6 @@
 # Mappa della linguistica: documento madre
 
-**Versione:** 0.3.0 (solo conoscenza) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.3.1 (solo conoscenza) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge>, cartella `linguistica/`. **Progetto generale:** `../PROGETTO.md`.
 
 ## Che cos'è
@@ -111,21 +111,21 @@ Una mappa della linguistica come **grafo orientato aciclico delle propedeuticit�
 
 ## Collegamenti con le altre discipline
 
-1049 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
+1046 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
 
 | Mappa | Serve o aiuta prima (⟵) | Si apre dopo (⟶) | Stesso tema (≈) | Tema vicino (⇄) |
 |---|---|---|---|---|
-| Studi contemplativi |  | 10 | 42 | 128 |
-| Logica | 9 |  | 66 | 104 |
-| Informatica |  | 21 | 57 | 31 |
-| Psicologia |  | 10 | 43 | 54 |
-| Lingue sinotibetane |  | 13 | 16 | 68 |
-| Greco e latino | 6 | 12 | 23 | 55 |
-| Sanscrito e pali |  | 6 | 14 | 51 |
+| Studi contemplativi |  | 10 | 33 | 137 |
+| Logica | 8 |  | 62 | 108 |
+| Informatica |  | 21 | 56 | 31 |
+| Psicologia |  | 10 | 42 | 55 |
+| Lingue sinotibetane |  | 13 | 14 | 70 |
+| Greco e latino | 6 | 12 | 21 | 57 |
+| Sanscrito e pali |  | 6 | 13 | 52 |
 | Filosofia |  | 7 | 22 | 35 |
-| Letteratura | 20 |  |  | 1 |
+| Letteratura | 19 |  |  | 2 |
 | Storia | 13 |  |  | 1 |
-| Pedagogia |  | 3 | 3 | 7 |
+| Pedagogia |  | 3 | 1 | 8 |
 | Antropologia | 11 |  |  | 2 |
 | Medicina | 12 |  |  |  |
 | Biologia | 11 |  |  |  |
@@ -178,6 +178,7 @@ Titoli, livelli e prerequisiti vengono in gran parte da conoscenza generale di C
 
 ## Registro modifiche
 
+- **v0.3.1 (24/12/2026)**: controllo dei legami con le altre mappe; cambiati: 32 (tolti, spostati o ridimensionati da `≈` e `⟶` a `⇄`); tolti i prerequisiti già compresi in un altro. Nodi e codici invariati. Elenco: [`controlli/legami-2026-12-24.md`](../controlli/legami-2026-12-24.md).
 - **v0.3.0 (24/12/2026)**: 11 nodi nuovi in coda ai rami che avevano pochi argomenti, scelti rileggendo ogni ramo con meno di sei nodi e scartando ciò che la mappa, o un'altra, aveva già. Codici esistenti invariati.
 - **v0.2.0 (24/12/2026)**: tolti i rami W1, W2, i percorsi W3.1–W3.5, W4.1, W4.2, W4.5 e i nodi V1.9, V1.10 (31 nodi): quelli su come si insegna una lingua hanno un erede nella mappa della pedagogia (area S). L'area W si chiama ora "Incroci e questioni aperte". Collegamenti che ora hanno un verso (`⟶`, aiuta a capire) verso altre mappe principali; livelli intesi come difficoltà. Codici tolti in `../id-ritirati.json`.
 - **v0.1.2 (24/12/2026)**: controllo dei contenuti: 7 archi di prerequisito in più (erano impliciti); 64 collegamenti passati da `≈` (stesso tema) a `⇄` (tema vicino); 1 collegamento nuovo o con destinazione corretta; nota aggiornata su Shcherbakova 2023 (rettifica pubblicata, avviso di preoccupazione tolto). Nessun nodo aggiunto, tolto o rinumerato.

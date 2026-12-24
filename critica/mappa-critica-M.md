@@ -6,7 +6,7 @@
 ---
 
 ## M1 Giornali e giornalismo
-- **M1.1** Che cosa fa di un fatto una notizia · [1–2] · ⟵ B1.1 · ≈ soc:B2.11 · ▸ descrizione
+- **M1.1** Che cosa fa di un fatto una notizia · [1–2] · ⟵ B1.1 · ⇄ soc:B2.11 · ▸ descrizione
 - **M1.2** Dentro un giornale: cronaca, commento, inchiesta, pubblicità · [1] · ⟵ M1.1 · ▸ descrizione
 - **M1.3** Oggettività: ideale, metodo, critica · [2] · ⟵ M1.1 · ▸ descrizione
 - **M1.4** Agenzie di stampa · [1–2] · ⟵ M1.1 · ▸ descrizione

@@ -31,7 +31,7 @@
 ## E3 Scienza politica
 - **E3.1** Destra e sinistra: storia di una distinzione · [1–2] · ⟵ A2.1 · ▸ teoria
 - **E3.2** Liberalismo, socialismo, conservatorismo, ambientalismo · [2] · ⟵ E3.1 · ▸ teoria
-- **E3.3** Sistemi di partito · [2–3] · ⟵ A2.1, A2.2 · ▸ teoria
+- **E3.3** Sistemi di partito · [2–3] · ⟵ A2.2 · ▸ teoria
 - **E3.4** Relazioni internazionali: realismo, liberalismo, costruttivismo · [2–3] · ⟵ A3.3 · ▸ teoria
 - **E3.5** Politiche pubbliche: dal problema alla misura · [2–3] · ⟵ A2.9 · ▸ teoria
 - **E3.6** Lobby, burocrazia, tecnici · [2–3] · ⟵ A2.3, E3.5 · ▸ teoria

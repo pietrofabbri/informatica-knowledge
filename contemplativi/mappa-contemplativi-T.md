@@ -12,7 +12,7 @@
 - **T1.3** Campionamento dell'esperienza · [3] · ⟵ T1.1 · ▸ metodo
 - **T1.4** Limiti dell'introspezione · [3] · ⟵ T1.1 · ⇄ log:M1.3 · ▸ metodo
 - **T1.5** Scale e questionari di mindfulness ed esperienza mistica · [3] · ⟵ T1.1 · ⇄ inf:S13.4 · ▸ metodo
-- **T1.6** Metafore dell'esperienza interiore · [2–3] · ⟵ T1.1 · ≈ log:T2.10 · ▸ metodo
+- **T1.6** Metafore dell'esperienza interiore · [2–3] · ⟵ T1.1 · ⇄ log:T2.10 · ▸ metodo
 - **T1.7** Io, qui, ora: gli indicali e il punto di vista · [3] · ⟵ T1.1 · ≈ log:T2.6 · ▸ metodo
 
 ## T2 Attenzione, tempo, corpo
@@ -29,7 +29,7 @@
 ## T3 Sé e non sé
 - **T3.1** Sé narrativo e sé minimo · [3] · ⟵ A2.1 · ▸ dottrina
 - **T3.2** Dissoluzione del sé: descrizioni a confronto · [3] · ⟵ T3.1, B3.4 · ▸ dottrina
-- **T3.3** Unione, comunione, non dualità, isolamento: mete diverse · [2–3] · ⟵ A3.4 · ≈ log:S6.7 · ▸ dottrina
+- **T3.3** Unione, comunione, non dualità, isolamento: mete diverse · [2–3] · ⟵ A3.4 · ⇄ log:S6.7 · ▸ dottrina
 - **T3.4** Coscienza senza contenuto · [4] · ⟵ A3.3 · ▸ dottrina
 - **T3.5** Libero arbitrio e non sé · [3] · ⟵ F1.6 · ⇄ log:S6.3 · ▸ dottrina
 - **T3.6** Risveglio: una parola, molti significati · [2–3] · ⟵ T3.3 · ▸ dottrina

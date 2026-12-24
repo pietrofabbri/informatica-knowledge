@@ -1,13 +1,13 @@
 # Mappa degli studi contemplativi: documento madre
 
-**Versione:** 0.4.0 (solo conoscenza) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.4.1 (solo conoscenza) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge>, cartella `contemplativi/`. **Progetto generale:** `../PROGETTO.md`.
 
 ## Che cos'è
 
 Una mappa delle tradizioni e delle pratiche contemplative, e di ciò che si studia su di esse, come **grafo orientato aciclico delle propedeuticità**: ogni nodo è un argomento, ogni arco dice "per capire questo serve prima quello".
 
-**Stato:** 1303 nodi, 1496 archi di prerequisito, 138 rami, 23 aree in 6 gruppi. 581 nodi descrivono tradizioni, scuole, maestri e movimenti. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**.
+**Stato:** 1303 nodi, 1495 archi di prerequisito, 138 rami, 23 aree in 6 gruppi. 581 nodi descrivono tradizioni, scuole, maestri e movimenti. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**.
 
 **Due metà.** I nodi di tipo `tradizione` e le aree C–R descrivono le tradizioni. Le aree A, B, T, U, V, W e i rami S4–S9, L4–L7 raccolgono ciò che non dipende da una tradizione: concetti, tipi di pratica, stati, ricerca, etica, arti, natura, tecnologia, scuola, lavoro. Chi non è interessato alle religioni può usare solo questa parte.
 
@@ -102,31 +102,31 @@ Una mappa delle tradizioni e delle pratiche contemplative, e di ciò che si stud
 
 ## Collegamenti con le altre discipline
 
-1638 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
+1636 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
 
 | Mappa | Serve o aiuta prima (⟵) | Si apre dopo (⟶) | Stesso tema (≈) | Tema vicino (⇄) |
 |---|---|---|---|---|
-| Psicologia | 61 |  | 77 | 311 |
-| Filosofia | 43 |  | 163 | 124 |
-| Linguistica | 10 |  | 42 | 128 |
-| Logica |  |  | 32 | 95 |
-| Informatica |  |  | 1 | 61 |
+| Psicologia | 61 |  | 76 | 312 |
+| Filosofia | 43 |  | 162 | 125 |
+| Linguistica | 10 |  | 33 | 137 |
+| Logica |  |  | 30 | 95 |
+| Informatica |  |  |  | 62 |
 | Sanscrito e pali | 14 |  | 20 | 26 |
 | Religioni | 53 |  |  | 6 |
 | Medicina | 58 |  |  |  |
 | Antropologia | 39 |  |  | 3 |
-| Lingue sinotibetane | 11 |  | 9 | 20 |
+| Lingue sinotibetane | 11 |  | 8 | 21 |
 | Storia | 40 |  |  |  |
-| Arte e immagine | 33 |  |  | 3 |
+| Arte e immagine | 32 |  |  | 4 |
 | Musica | 25 |  |  | 6 |
 | Greco e latino | 2 |  | 7 | 10 |
 | Teatro e danza | 10 |  |  | 6 |
 | Diritto e politica | 15 |  |  |  |
 | Sociologia | 13 |  |  | 1 |
-| Tecnica e vita pratica | 13 |  |  |  |
+| Tecnica e vita pratica | 12 |  |  | 1 |
 | Economia | 7 |  |  |  |
 | Pedagogia |  |  |  | 7 |
-| Letteratura | 7 |  |  |  |
+| Letteratura | 6 |  |  | 1 |
 | Geografia, Terra, clima | 6 |  |  | 1 |
 | Fisica e astronomia | 5 |  |  |  |
 | Biologia | 4 |  |  |  |
@@ -190,6 +190,7 @@ Confronto con tre fonti. Un controllo del genere dice che i grandi temi ci sono,
 
 ## Registro modifiche
 
+- **v0.4.1 (24/12/2026)**: controllo dei legami con le altre mappe; cambiati: 22 (tolti, spostati o ridimensionati da `≈` e `⟶` a `⇄`); tolti i prerequisiti già compresi in un altro. Nodi e codici invariati. Elenco: [`controlli/legami-2026-12-24.md`](../controlli/legami-2026-12-24.md).
 - **v0.4.0 (24/12/2026)**: 7 nodi nuovi in coda ai rami che avevano pochi argomenti, scelti rileggendo ogni ramo con meno di sei nodi e scartando ciò che la mappa, o un'altra, aveva già. Codici esistenti invariati.
 - **v0.3.0 (24/12/2026)**: tolti i rami W2, W5, W6 e i nodi W1.5–W1.8, W9.7, S8.6, U8.8 (37 nodi): proposte da portare in classe. Restano la pedagogia contemplativa e le reti come fenomeni da studiare (W1.1–W1.4, W1.9). L'area W si chiama ora "Pratica e vita". Collegamenti che ora hanno un verso (`⟶`, aiuta a capire) verso altre mappe principali; livelli intesi come difficoltà. Codici tolti in `../id-ritirati.json`.
 - **v0.2.4 (24/12/2026)**: controllo dei contenuti: 4 archi di prerequisito in più (erano impliciti); 7 collegamenti passati da `≈` (stesso tema) a `⇄` (tema vicino). Nessun nodo aggiunto, tolto o rinumerato.

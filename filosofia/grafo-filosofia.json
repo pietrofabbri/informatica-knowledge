@@ -2,7 +2,7 @@
  "mappa": "filosofia",
  "nome": "Filosofia",
  "codice": "fil",
- "versione": "0.2.0",
+ "versione": "0.2.1",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -916,9 +916,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "log:B6.4"
-   ],
+   "vicini": [],
    "tipo": "pratica",
    "prove": "",
    "sostiene": []
@@ -5634,12 +5632,12 @@
     "H1.1"
    ],
    "profondita": 4,
-   "corrisponde": [
-    "con:K1.2"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "con:K1.2"
+   ],
    "tipo": "tradizione",
    "prove": "",
    "sostiene": [

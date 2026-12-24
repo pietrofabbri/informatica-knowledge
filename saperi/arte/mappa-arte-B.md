@@ -9,7 +9,7 @@
 - **B1.1** Immagini nelle grotte · [1] · ⟵ sto:B1.1 · ▸ storia
 - **B1.2** Arte antica: egizi, greci, romani · [1] · ⟵ sto:B1.5, A1.2, B1.1 · ▸ storia
 - **B1.3** Arte sacra: a che cosa servivano le immagini · [1–2] · ⟵ A1.8 · ⟶ cla:V3.2, con:D1.3, con:O2.10, fil:U1.11 · ▸ storia
-- **B1.4** Religioni senza immagini · [2] · ⟵ B1.3 · ⟶ con:N1.5, con:Q1.2 · ▸ storia
+- **B1.4** Religioni senza immagini · [2] · ⟵ B1.3 · ⟶ con:Q1.2 · ⇄ con:N1.5 · ▸ storia
 - **B1.5** Romanico, gotico, mosaici · [1] · ⟵ B1.3 · ▸ storia
 - **B1.6** Rinascimento e idea di artista · [1–2] · ⟵ A1.6, B1.2, B1.5 · ⟶ cla:W2.2, fil:C3.1 · ▸ storia
 - **B1.7** Barocco e Seicento · [1–2] · ⟵ B1.6 · ⟶ con:P3.3 · ▸ storia
@@ -56,7 +56,7 @@
 - **B3.2** Fotografie famose e la loro verità · [1–2] · ⟵ B3.1 · ⟶ inf:U7.5 · ▸ storia
 - **B3.3** Cinema: inquadratura, montaggio, durata · [1–2] · ⟵ B3.1, let:A1.3 · ⟶ cla:W2.7, con:S4.10, psi:S4.10, tea:I1.13 · ▸ storia
 - **B3.4** Muto, neorealismo, animazione · [1–2] · ⟵ B3.3 · ⟶ cla:W2.7 · ▸ storia
-- **B3.5** Fumetto: tempo dentro le vignette · [1] · ⟵ A1.6, let:A1.2 · ⟶ psi:E2.10 · ▸ storia
+- **B3.5** Fumetto: tempo dentro le vignette · [1] · ⟵ A1.6, let:A1.2 · ⇄ psi:E2.10 · ▸ storia
 - **B3.6** Architettura: spazio, luce, percorso · [1–2] · ⟵ A1.2 · ⟶ cla:V3.5, con:B7.6, con:S8.1, psi:Q4.8 · ▸ storia
 - **B3.7** Spazi sacri: tempio, chiesa, moschea, pagoda · [1–2] · ⟵ B3.6, rel:A1.1 · ⟶ con:S8.1 · ▸ storia
 - **B3.8** Architettura moderna: Bauhaus e Le Corbusier · [1–2] · ⟵ B3.6 · ⟶ con:B7.6 · ▸ storia

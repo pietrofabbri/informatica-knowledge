@@ -25,7 +25,7 @@
 - **D2.4** Viète, Descartes, Fermat · [2] · ⟵ D2.3 · ⇄ fil:D1.1 · ▸ storia
 - **D2.5** I Bernoulli e Lagrange · [2] · ⟵ D1.6 · ▸ storia
 - **D2.6** Cauchy, Weierstrass: il rigore · [3] · ⟵ D2.5 · ▸ storia
-- **D2.7** Cantor: quanti infiniti · [2–3] · ⟵ B1.7 · ≈ log:W3.1 · ▸ storia
+- **D2.7** Cantor: quanti infiniti · [2–3] · ⟵ B1.7 · ⇄ log:W3.1 · ▸ storia
 - **D2.8** Poincaré e Hilbert · [3] · ⟵ D2.6 · ⇄ log:W3.1 · ▸ storia
 - **D2.9** Bourbaki, Grothendieck · [3–4] · ⟵ D2.8 · ▸ storia
 - **D2.10** Turing, von Neumann, Shannon · [2] · ⟵ D2.7 · ▸ storia

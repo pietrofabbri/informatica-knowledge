@@ -20,7 +20,7 @@
 - **A1.12** Segnali tra cellule · [2–3] · ⟵ A1.4 · ▸ teoria
 - **A1.13** Morte cellulare programmata · [2–3] · ⟵ A1.7 · ▸ teoria
 - **A1.14** Cellule staminali e differenziamento · [2] · ⟵ A1.9 · ▸ teoria
-- **A1.15** Virus: vivi o no? · [1–2] · ⟵ A1.1, A3.3 · ▸ teoria
+- **A1.15** Virus: vivi o no? · [1–2] · ⟵ A3.3 · ▸ teoria
 
 ## A2 Ereditare
 - **A2.1** I piselli di Mendel: probabilità e caratteri · [1] · ⟵ mat:C2.1 · ▸ teoria
@@ -144,7 +144,7 @@
 - **A8.6** ATP, glicolisi, ciclo di Krebs · [3] · ⟵ A1.6 · ▸ metodo
 - **A8.7** Citoscheletro e motori molecolari · [3] · ⟵ A1.10 · ▸ metodo
 - **A8.8** Mitocondri e cloroplasti: ex batteri · [2] · ⟵ A1.10 · ▸ metodo
-- **A8.9** Cancro come problema cellulare · [2] · ⟵ A1.7, A2.4 · ▸ metodo
+- **A8.9** Cancro come problema cellulare · [2] · ⟵ A2.4 · ▸ metodo
 - **A8.10** PCR · [2] · ⟵ A8.3 · ▸ metodo
 - **A8.11** Sequenziare · [2–3] · ⟵ A8.10 · ⇄ inf:S2.4.1 · ▸ metodo
 - **A8.12** Clonare: Dolly e dopo · [2] · ⟵ A1.14 · ⇄ fil:R1.1 · ▸ metodo

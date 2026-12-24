@@ -16,14 +16,14 @@
 - **A1.8** Interazione: rituali quotidiani · [2] · ⟵ A1.2 · ▸ teoria
 - **A1.9** Capitale sociale: Putnam, Coleman · [2–3] · ⟵ A1.1 · ▸ teoria
 - **A1.10** Metodi qualitativi e quantitativi: che cosa vedono · [2] · ⟵ A1.5 · ▸ teoria
-- **A1.11** Analisi delle reti sociali · [2–3] · ⟵ A1.1, B2.4 · ⟶ inf:S9.3 · ▸ teoria
+- **A1.11** Analisi delle reti sociali · [2–3] · ⟵ B2.4 · ⟶ inf:S9.3 · ▸ teoria
 
 ## A2 I classici
 - **A2.1** Come nasce la sociologia · [1–2] · ⟵ sto:C3.1 · ▸ teoria
 - **A2.2** Fatto sociale ed effervescenza: Durkheim · [2] · ⟵ A1.2, A2.1 · ⟶ con:T9.4, fil:P3.8, ped:D1.8, psi:P3.11 · ▸ teoria
 - **A2.3** Integrazione e anomia · [2–3] · ⟵ A2.2 · ⟶ psi:P3.11 · ▸ teoria
 - **A2.4** Marx: lavoro, classi, conflitto · [2] · ⟵ A3.1, sto:C3.1 · ⟶ fil:E1.7, ped:D1.9 · ▸ teoria
-- **A2.5** Weber: comprendere l'azione; carisma, tradizione, legge · [2] · ⟵ A1.2 · ⟶ con:V3.1, fil:E2.6, psi:P3.10 · ▸ teoria
+- **A2.5** Weber: comprendere l'azione; carisma, tradizione, legge · [2] · ⟵ A1.2 · ⟶ con:V3.1, psi:P3.10 · ⇄ fil:E2.6 · ▸ teoria
 - **A2.6** Razionalizzazione e burocrazia · [2] · ⟵ A2.5 · ▸ teoria
 - **A2.7** Simmel: la vita nelle città · [2–3] · ⟵ B1.1 · ⟶ psi:Q3.9 · ▸ teoria
 - **A2.8** Parsons e il funzionalismo · [2–3] · ⟵ A2.2 · ▸ teoria

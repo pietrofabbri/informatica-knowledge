@@ -11,7 +11,7 @@
 - **H1.3** Consultabilità: limiti di quaranta e settant'anni · [2] · ⟵ H1.1 · ▸ dottrina
 - **H1.4** Trasparenza e accesso agli atti: tre strade · [2] · ⟵ H1.3 · ⇄ inf:V6.6, dir:D1.2 · ▸ dottrina
 - **H1.5** Segreto di Stato e declassificazione · [2] · ⟵ H1.3 · ▸ dottrina
-- **H1.6** Riservatezza e ricerca storica · [2–3] · ⟵ H1.3 · ≈ inf:U4.1 · ▸ dottrina
+- **H1.6** Riservatezza e ricerca storica · [2–3] · ⟵ H1.3 · ⇄ inf:U4.1 · ▸ dottrina
 - **H1.7** Diritto all'oblio e memoria · [2–3] · ⟵ H1.6 · ⇄ inf:U4.1 · ▸ dottrina
 - **H1.8** Deposito legale · [1–2] · ⟵ D1.5 · ▸ dottrina
 - **H1.9** Diritto d'autore in biblioteca: fotocopie, prestito, scansioni · [2] · ⟵ D2.4 · ▸ dottrina

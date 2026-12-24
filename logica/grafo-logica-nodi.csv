@@ -302,7 +302,7 @@ F2.1,F,Dimostrazione diretta,2,2,6,F1.2 C5.2
 F2.2,F,Dimostrazione per contrapposizione,2,2,7,F2.1 C4.3
 F2.3,F,Dimostrazione per assurdo,2,2,7,F2.1
 F2.4,F,Dimostrazione per casi,2,2,7,F2.1
-F2.5,F,Dimostrare un se e solo se,2,2,7,F2.1 C1.6 C2.3
+F2.5,F,Dimostrare un se e solo se,2,2,7,F2.1 C2.3
 F2.6,F,Dimostrazioni di esistenza costruttive e non costruttive,2,3,8,F2.3
 F2.7,F,Dimostrazioni di unicità,2,3,7,F2.1
 F2.8,F,Dimostrare enunciati con più quantificatori,3,3,14,F2.1 D2.5
@@ -639,7 +639,7 @@ M3.3,M,Logica dei tempi verbali di Prior,3,4,7,M3.1 L2.1
 M3.4,M,Tempo lineare: LTL,3,4,8,M3.3
 M3.5,M,Tempo ramificato: CTL e CTL*,4,4,9,M3.4
 M3.6,M,Logiche a intervalli,4,4,8,M3.3
-M3.7,M,Model checking temporale,4,4,10,M3.4 Q4.4
+M3.7,M,Model checking temporale,4,4,10,Q4.4
 M3.8,M,Teorema di Kamp,4,4,18,M3.4 D7.4
 M3.9,M,Impermanenza e istante: il tempo nelle analisi buddhiste,3,3,2,M3.1
 M4.1,M,"Obbligatorio, permesso, vietato",1,2,1,A1.2

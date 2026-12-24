@@ -21,8 +21,8 @@
 - **Q2.2** Trasformazioni 3D e coordinate omogenee · [3] · ⟵ Q2.1, A5.2.3
 - **Q2.3** Telecamera e proiezione prospettica · [3] · ⟵ Q2.2
 - **Q2.4** Rimozione delle superfici nascoste (z-buffer) · [3] · ⟵ Q2.3
-- **Q2.5** Illuminazione e modelli di ombreggiatura (Phong) · [3] · ⟵ Q2.3, A5.1.3
-- **Q2.6** Texture · [3] · ⟵ Q2.5, B6.1
+- **Q2.5** Illuminazione e modelli di ombreggiatura (Phong) · [3] · ⟵ Q2.3
+- **Q2.6** Texture · [3] · ⟵ Q2.5
 - **Q2.7** Pipeline grafica e shader su GPU · [3–4] · ⟵ Q2.4, D11.4
 - **Q2.8** Ray tracing e path tracing · [4] · ⟵ Q2.5, A7.3.4, A6.3.3
 - **Q2.9** Strumenti: Blender, OpenGL, Vulkan · [2–3] · ⟵ Q2.1

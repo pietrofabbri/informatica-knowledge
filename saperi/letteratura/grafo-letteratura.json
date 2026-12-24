@@ -2,7 +2,7 @@
  "mappa": "letteratura",
  "nome": "Letteratura",
  "codice": "let",
- "versione": "0.3.0",
+ "versione": "0.3.1",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -739,15 +739,15 @@
     "A2.4"
    ],
    "profondita": 5,
-   "corrisponde": [],
+   "corrisponde": [
+    "cla:J2.1"
+   ],
    "richiede": [],
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
    "prove": "",
-   "sostiene": [
-    "cla:J2.1"
-   ]
+   "sostiene": []
   },
   {
    "id": "A3.4",
@@ -1534,12 +1534,13 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "cla:W2.3"
+   ],
    "tipo": "storia",
    "prove": "",
    "sostiene": [
     "cla:J2.6",
-    "cla:W2.3",
     "lin:Q1.6"
    ]
   },
@@ -1636,12 +1637,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "lin:Q4.13"
+   ],
    "tipo": "storia",
    "prove": "",
-   "sostiene": [
-    "lin:Q1.7"
-   ]
+   "sostiene": []
   },
   {
    "id": "B1.11",
@@ -1942,7 +1943,6 @@
    "tipo": "storia",
    "prove": "",
    "sostiene": [
-    "cla:W2.2",
     "tea:E2.9"
    ]
   },
@@ -2066,12 +2066,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "san:J2.4"
+   ],
    "tipo": "storia",
    "prove": "",
-   "sostiene": [
-    "san:J2.4"
-   ]
+   "sostiene": []
   },
   {
    "id": "B2.7",
@@ -2089,12 +2089,12 @@
     "sto:C3.7"
    ],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "fil:G2.8"
+   ],
    "tipo": "storia",
    "prove": "",
-   "sostiene": [
-    "fil:G2.8"
-   ]
+   "sostiene": []
   },
   {
    "id": "B2.8",
@@ -2166,12 +2166,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "con:S6.7"
+   ],
    "tipo": "storia",
    "prove": "",
-   "sostiene": [
-    "con:S6.7"
-   ]
+   "sostiene": []
   },
   {
    "id": "B2.11",
@@ -2492,9 +2492,7 @@
    ],
    "profondita": 8,
    "corrisponde": [],
-   "richiede": [
-    "sto:D1.6"
-   ],
+   "richiede": [],
    "agganci": [],
    "vicini": [],
    "tipo": "storia",

@@ -17,7 +17,7 @@
 - **W3.13** Lingua e teatro: voce, turni, silenzi · [2] · ⟵ — · ⇄ psi:J4.9, tea:C2.3 · ▸ pratica
 
 ## W4 Fonti e domande aperte
-- **W4.3** Trovare e valutare fonti su una lingua · [2] · ⟵ C3.10 · ⇄ inf:E1.10 · ▸ pratica
+- **W4.3** Trovare e valutare fonti su una lingua · [2] · ⟵ C3.10 · ▸ pratica
 - **W4.4** Risorse aperte: atlanti, corpora, archivi sonori · [1–2] · ⟵ A1.7 · ▸ pratica
 - **W4.6** Domande ancora aperte sul linguaggio · [3] · ⟵ A5.8 · ▸ pratica
 - **W4.7** Lingue in pericolo: progetti e archivi · [2] · ⟵ W4.4 · ▸ pratica

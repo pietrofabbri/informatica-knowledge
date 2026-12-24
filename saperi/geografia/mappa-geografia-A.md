@@ -38,7 +38,7 @@
 - **A3.8** Ridurre le emissioni, adattarsi agli effetti · [1–2] · ⟵ A3.6 · ⟶ psi:Q4.7 · ▸ teoria
 - **A3.9** Prevedere il tempo: modelli e limiti · [2] · ⟵ A3.3 · ▸ teoria
 - **A3.10** Nubi, fronti, temporali, uragani · [1–2] · ⟵ A3.3 · ▸ teoria
-- **A3.11** El Niño · [2] · ⟵ A3.2, A3.3 · ▸ teoria
+- **A3.11** El Niño · [2] · ⟵ A3.3 · ▸ teoria
 - **A3.12** Ghiacciai che si ritirano · [1–2] · ⟵ A3.6 · ▸ teoria
 - **A3.13** Come si sa che la causa siamo noi: attribuzione e IPCC · [2–3] · ⟵ A3.6 · ▸ teoria
 - **A3.14** Punti di non ritorno climatici · [2–3] · ⟵ A3.13 · ▸ teoria

@@ -57,7 +57,7 @@
 - **C6.7** Amplificatori audio e per sensori · [3] · ⟵ C6.2
 
 ## C7 Conversione analogico-digitale e digitale-analogico
-- **C7.1** ADC: risoluzione e frequenza di conversione · [2] · ⟵ B7.2, B7.3, C6.2
+- **C7.1** ADC: risoluzione e frequenza di conversione · [2] · ⟵ B7.3, C6.2
 - **C7.2** Architetture di ADC (a rampa, ad approssimazioni successive, flash) · [3] · ⟵ C7.1
 - **C7.3** DAC; la PWM come conversione "povera" · [2] · ⟵ C7.1 · ⟶ R2
 - **C7.4** Modulazione sigma-delta · [4] · ⟵ C7.2
@@ -109,7 +109,7 @@
 - **C13.2** Dissipazione termica: dissipatori, ventole, raffreddamento a liquido · [1–2] · ⟵ C13.1
 - **C13.3** Gestione dinamica di tensione e frequenza (DVFS) · [3] · ⟵ C5.5
 - **C13.4** Consumi dei data center; indicatore PUE · [2–3] · ⟵ C13.1 · ⟶ M8, U6
-- **C13.5** Alimentatori e conversione AC/DC · [2] · ⟵ C3.3, C1.8
+- **C13.5** Alimentatori e conversione AC/DC · [2] · ⟵ C3.3
 - **C13.6** Batterie dei dispositivi: cicli, degrado, ricarica · [1–2] · ⟵ C13.1
 - **C13.7** Consumi in standby e programmi di risparmio · [1–2] · ⟵ C13.1
 
@@ -147,6 +147,6 @@
 ## C18 Tecnologie emergenti di dispositivo
 - **C18.1** Memristori e calcolo in memoria · [4] · ⟵ C10.8, C9.4
 - **C18.2** Spintronica · [4] · ⟵ C15.4, C10.8
-- **C18.3** Transistor a nanotubi e materiali bidimensionali (grafene) · [4] · ⟵ C4.3, C9.6
+- **C18.3** Transistor a nanotubi e materiali bidimensionali (grafene) · [4] · ⟵ C9.6
 - **C18.4** Elettronica flessibile e stampata · [3–4] · ⟵ C8.3
 - **C18.5** Fotonica integrata su silicio · [4] · ⟵ C14.3, C8.3 · ⟶ T10.3

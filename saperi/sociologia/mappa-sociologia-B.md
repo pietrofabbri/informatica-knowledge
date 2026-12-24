@@ -12,7 +12,7 @@
 - **B1.4** Credere senza appartenere · [2] · ⟵ B1.2 · ⟶ psi:Q2.5 · ▸ teoria
 - **B1.5** Movimenti sociali · [2] · ⟵ A1.2, B1.6, sto:C3.2 · ⟶ con:S5.4, fil:T1.7, fil:T3.2 · ▸ teoria
 - **B1.6** Perché è difficile agire insieme · [2] · ⟵ eco:A2.1 · ▸ teoria
-- **B1.7** Lavoro che cambia: fabbrica, uffici, piattaforme · [1–2] · ⟵ A3.1, sto:C3.1, dir:B2.9 · ⟶ fil:S1.3, inf:U5.5, psi:M4.4, psi:S1.1 · ▸ teoria
+- **B1.7** Lavoro che cambia: fabbrica, uffici, piattaforme · [1–2] · ⟵ A3.1, sto:C3.1 · ⟶ fil:S1.3, inf:U5.5, psi:M4.4, psi:S1.1 · ⇄ dir:B2.9 · ▸ teoria
 - **B1.8** Beni di consumo e benessere come merce · [2] · ⟵ B1.1, sto:D2.1 · ⟶ con:S1.9, con:V4.1, fil:F3.1, psi:S2.1 · ▸ teoria
 - **B1.9** Cultura terapeutica: parlare di sé come dovere · [2–3] · ⟵ B1.8, A2.6 · ⟶ psi:K4.11 · ▸ teoria
 - **B1.10** Società del rischio: Beck · [2–3] · ⟵ B1.1 · ▸ teoria

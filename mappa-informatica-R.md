@@ -45,7 +45,7 @@
 - **R4.6** Taratura del PID · [3] · ⟵ R4.5
 - **R4.7** Stabilità · [3] · ⟵ R4.4, A6.4.3
 - **R4.8** Controllo digitale e campionamento · [3] · ⟵ R4.5, B7.2
-- **R4.9** Controllo nello spazio degli stati e controllo ottimo · [4] · ⟵ R4.7, A5.3.1
+- **R4.9** Controllo nello spazio degli stati e controllo ottimo · [4] · ⟵ R4.7
 - **R4.10** Controllo fuzzy e basato sull'apprendimento · [4] · ⟵ R4.5, O3.5
 
 ## R5 Automazione industriale

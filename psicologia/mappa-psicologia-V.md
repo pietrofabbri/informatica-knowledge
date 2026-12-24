@@ -26,7 +26,7 @@
 - **V2.1** Esposizione · [2–3] · ⟵ G1.3, V1.1 · ▸ pratica · ⚖ replicata
 - **V2.2** Attivazione comportamentale · [3] · ⟵ G1.5, V1.1 · ▸ pratica
 - **V2.3** Terapia cognitiva di Beck · [2–3] · ⟵ V1.1, I3.2 · ≈ log:U4.5 · ▸ pratica
-- **V2.4** Terapia razionale-emotiva di Ellis · [2–3] · ⟵ V1.1 · ≈ con:M2.8 · ▸ pratica
+- **V2.4** Terapia razionale-emotiva di Ellis · [2–3] · ⟵ V1.1 · ⇄ con:M2.8 · ▸ pratica
 - **V2.5** Distorsioni cognitive · [2] · ⟵ I3.2 · ≈ log:U4.5 · ▸ pratica
 - **V2.6** Terapia dialettico-comportamentale · [3] · ⟵ V2.3 · ⇄ con:S1.6 · ▸ pratica
 - **V2.7** ACT: accettazione e impegno · [3] · ⟵ V2.3, K3.4 · ≈ con:S1.6 · ▸ pratica

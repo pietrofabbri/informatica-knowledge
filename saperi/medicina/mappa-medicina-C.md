@@ -11,9 +11,9 @@
 - **C1.3** Antibiotici e batteri resistenti · [1–2] · ⟵ C1.1, bio:B1.4 · ▸ clinica
 - **C1.4** Vaccini · [2] · ⟵ C1.1, A2.4 · ⟶ psi:T1.10 · ▸ clinica
 - **C1.5** Proteggere anche chi non può vaccinarsi · [2] · ⟵ C1.4, C1.6, C1.2 · ⟶ psi:T1.10 · ▸ clinica
-- **C1.6** Epidemiologia: contare la malattia in una popolazione · [2] · ⟵ C1.1, inf:A7.1.2, mat:C2.5, mat:C3.3, B2.4 · ⟶ con:V1.3, inf:S7.6, psi:U1.11 · ▸ clinica
+- **C1.6** Epidemiologia: contare la malattia in una popolazione · [2] · ⟵ C1.1, mat:C2.5, mat:C3.3, B2.4 · ⟶ con:V1.3, inf:S7.6, psi:U1.11 · ▸ clinica
 - **C1.7** Epidemie nella storia: peste, colera, influenza, Covid-19 · [1–2] · ⟵ C1.1, sto:B4.9 · ⟶ cla:T4.3 · ▸ clinica
-- **C1.8** Come fanno ammalare batteri, virus, funghi, parassiti · [1] · ⟵ C1.1, bio:A3.3 · ▸ clinica
+- **C1.8** Come fanno ammalare batteri, virus, funghi, parassiti · [1] · ⟵ C1.1 · ▸ clinica
 - **C1.9** Influenza e raffreddore · [1] · ⟵ C1.8 · ▸ clinica
 - **C1.10** HIV e AIDS: dalla strage alla cura quotidiana · [1–2] · ⟵ C1.8 · ▸ clinica
 - **C1.11** Infezioni sessualmente trasmesse e prevenzione · [1–2] · ⟵ C1.8, A1.19 · ▸ clinica
@@ -53,7 +53,7 @@
 - **C3.9** Il viaggio di un farmaco nel corpo: assorbire, distribuire, eliminare · [2–3] · ⟵ C3.1 · ▸ clinica
 - **C3.10** Generici e biosimilari · [1–2] · ⟵ C3.1 · ▸ clinica
 - **C3.11** Radioterapia, chemioterapia, immunoterapia · [2] · ⟵ C2.4 · ▸ clinica
-- **C3.12** Terapia genica e CRISPR · [3] · ⟵ bio:A2.3, C2.13 · ▸ clinica
+- **C3.12** Terapia genica e CRISPR · [3] · ⟵ C2.13 · ▸ clinica
 - **C3.13** Cellule staminali: realtà e promesse · [2–3] · ⟵ bio:A2.6, bio:A1.14 · ▸ clinica
 - **C3.14** Donare sangue, midollo, organi · [2] · ⟵ C3.7 · ▸ clinica
 - **C3.15** Medicina personalizzata · [3] · ⟵ B1.13 · ▸ clinica

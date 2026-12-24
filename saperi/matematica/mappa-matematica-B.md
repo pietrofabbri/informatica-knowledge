@@ -32,7 +32,7 @@
 - **B2.7** Numeri p-adici · [4] · ⟵ B2.6, B2.9 · ⟶ log:H6.3 · ▸ teoria
 - **B2.8** Lunghezza e angolo in uno spazio vettoriale · [3] · ⟵ inf:A5.2.1, A3.4 · ▸ teoria
 - **B2.9** Successioni di Cauchy e spazi completi · [3] · ⟵ inf:A6.1.5, A3.4 · ▸ teoria
-- **B2.10** Spazi vettoriali con prodotto scalare di dimensione infinita · [3–4] · ⟵ inf:A5.2.1, B2.8, B2.9 · ⟶ inf:C15.5, log:K2.5, log:O5.1 · ▸ teoria
+- **B2.10** Spazi vettoriali con prodotto scalare di dimensione infinita · [3–4] · ⟵ B2.8, B2.9 · ⟶ inf:C15.5, log:K2.5, log:O5.1 · ▸ teoria
 - **B2.11** Equazioni di terzo grado: Tartaglia, Cardano, una lite · [2] · ⟵ B2.1 · ▸ teoria
 - **B2.12** Galois: perché la quinta non ha formula · [3–4] · ⟵ B2.2, B2.5 · ▸ teoria
 - **B2.13** Teorema di Fermat: tre secoli per una dimostrazione · [3] · ⟵ B2.6 · ▸ teoria
@@ -44,7 +44,7 @@
 - **B3.3** Teorema dei numeri primi · [3] · ⟵ B1.9 · ▸ teoria
 - **B3.4** Equazioni diofantee · [3] · ⟵ B2.6 · ▸ teoria
 - **B3.5** Reciprocità quadratica · [4] · ⟵ B1.9 · ▸ teoria
-- **B3.6** Partizioni · [3] · ⟵ B1.9 · ⇄ log:J2.2 · ▸ teoria
+- **B3.6** Partizioni · [3] · ⟵ B1.9 · ▸ teoria
 - **B3.7** Quaternioni e ottetti · [3] · ⟵ B1.11 · ▸ teoria
 - **B3.8** Gruppi di permutazioni e cubo di Rubik · [2–3] · ⟵ B2.2 · ▸ teoria
 - **B3.9** Sottogruppi, quozienti, omomorfismi · [3] · ⟵ B2.2 · ▸ teoria

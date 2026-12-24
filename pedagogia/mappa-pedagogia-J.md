@@ -6,7 +6,7 @@
 ---
 
 ## J1 Fondamenti
-- **J1.1** Valutare, misurare, giudicare · [2] · ⟵ H1.1 · ⇄ J2.3, psi:R1.6 · ▸ teoria
+- **J1.1** Valutare, misurare, giudicare · [2] · ⟵ H1.1 · ⇄ J2.3 · ▸ teoria
 - **J1.2** Valutazione diagnostica, formativa, sommativa · [2] · ⟵ J1.1 · ⇄ psi:R1.6 · ▸ teoria
 - **J1.3** Valutazione per l'apprendimento: Black e Wiliam · [2–3] · ⟵ J1.2 · ▸ teoria
 - **J1.4** Validità e attendibilità di una prova · [2–3] · ⟵ J1.1 · ⇄ psi:C2.3 · ▸ teoria

@@ -22,7 +22,7 @@
 - **P2.5** Possesso, inclusivo ed esclusivo, duale · [2] · ⟵ P1.1, H2.2 · ▸ descrizione
 - **P2.6** Sistemi verbali: tempo, aspetto, modo nel mondo · [3] · ⟵ P1.1, H2.6 · ▸ descrizione
 - **P2.7** Verbi seriali e catene di frasi · [3] · ⟵ P1.1 · ▸ descrizione
-- **P2.8** Sistemi numerali: basi 10, 20, 60 e altre · [1–2] · ⟵ O1.1 · ⇄ inf:B1.1 · ▸ descrizione
+- **P2.8** Sistemi numerali: basi 10, 20, 60 e altre · [1–2] · ⟵ O1.1 · ▸ descrizione
 - **P2.9** Termini di parentela · [2] · ⟵ P1.1 · ▸ descrizione
 - **P2.10** Termini di colore · [1–2] · ⟵ O1.1 · ⟶ psi:J1.11 · ▸ descrizione · ⚖ discussa
 - **P2.11** Congiunzioni, disgiunzioni, negazioni nel mondo · [3] · ⟵ P1.1, L4.6 · ≈ log:T4.1 · ⇄ log:O5.3 · ▸ descrizione

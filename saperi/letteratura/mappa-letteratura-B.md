@@ -11,11 +11,11 @@
 - **B1.3** Petrarca, Boccaccio, umanisti · [1–2] · ⟵ B1.2 · ⟶ cla:W1.10, fil:C3.1, lin:Q1.2 · ▸ storia
 - **B1.4** Ariosto, Tasso, Machiavelli · [1–2] · ⟵ B1.3 · ⟶ cla:W2.1 · ▸ storia
 - **B1.5** Goldoni e la riforma del teatro · [1–2] · ⟵ B1.3, tea:A1.1 · ⟶ lin:Q4.13, tea:F1.1 · ▸ storia
-- **B1.6** Manzoni, Leopardi · [1–2] · ⟵ A2.1 · ⟶ cla:J2.6, cla:W2.3, lin:Q1.6 · ▸ storia
+- **B1.6** Manzoni, Leopardi · [1–2] · ⟵ A2.1 · ⟶ cla:J2.6, lin:Q1.6 · ⇄ cla:W2.3 · ▸ storia
 - **B1.7** Verga e il verismo · [1–2] · ⟵ B1.6 · ▸ storia
 - **B1.8** Pirandello, Svevo, Ungaretti, Montale · [1–2] · ⟵ B1.7 · ⟶ tea:F2.3 · ▸ storia
 - **B1.9** Levi, Calvino, Morante, Pasolini · [1–2] · ⟵ B1.8, sto:D1.6 · ⟶ lin:Q1.9 · ▸ storia
-- **B1.10** Scrivere in dialetto · [2] · ⟵ B1.6 · ⟶ lin:Q1.7 · ▸ storia
+- **B1.10** Scrivere in dialetto · [2] · ⟵ B1.6 · ⇄ lin:Q4.13 · ▸ storia
 - **B1.11** Scuola siciliana e stilnovo · [1–2] · ⟵ B1.1 · ▸ storia
 - **B1.12** Francesco d'Assisi e la poesia religiosa · [1–2] · ⟵ B1.1 · ⟶ con:P2.3, lin:Q1.3 · ▸ storia
 - **B1.13** Boccaccio: il Decameron · [1–2] · ⟵ B1.3 · ▸ storia
@@ -30,16 +30,16 @@
 - **B1.22** Narrativa italiana dopo il 1980 · [2] · ⟵ B1.9 · ▸ storia
 
 ## B2 Mondo
-- **B2.1** Shakespeare · [1–2] · ⟵ tea:A1.1 · ⟶ cla:W2.2, tea:E2.9 · ▸ storia
+- **B2.1** Shakespeare · [1–2] · ⟵ tea:A1.1 · ⟶ tea:E2.9 · ▸ storia
 - **B2.2** Cervantes e la nascita del romanzo · [1–2] · ⟵ A2.1 · ▸ storia
 - **B2.3** Romanticismo · [2] · ⟵ B2.2 · ⟶ con:S4.2, fil:U1.4, lin:B2.9 · ▸ storia
 - **B2.4** Il grande romanzo dell'Ottocento · [2] · ⟵ B2.3 · ▸ storia
 - **B2.5** Novecento: coscienza, frammento, silenzio · [2] · ⟵ B1.8, B2.4 · ⟶ con:S6.7, fil:V1.5, lin:M4.12 · ▸ storia
-- **B2.6** Mille e una notte · [1] · ⟵ A1.6 · ⟶ san:J2.4 · ▸ storia
-- **B2.7** Tagore · [2] · ⟵ sto:C3.7 · ⟶ fil:G2.8 · ▸ storia
+- **B2.6** Mille e una notte · [1] · ⟵ A1.6 · ⇄ san:J2.4 · ▸ storia
+- **B2.7** Tagore · [2] · ⟵ sto:C3.7 · ⇄ fil:G2.8 · ▸ storia
 - **B2.8** Letterature postcoloniali · [2] · ⟵ sto:D2.2, A2.1 · ⟶ fil:J1.7 · ▸ storia
 - **B2.9** Classici cinesi e giapponesi in traduzione · [2] · ⟵ A2.1 · ⟶ sin:M2.2 · ▸ storia
-- **B2.10** Simbolisti e avanguardie · [2] · ⟵ B2.3 · ⟶ con:S6.7 · ▸ storia
+- **B2.10** Simbolisti e avanguardie · [2] · ⟵ B2.3 · ⇄ con:S6.7 · ▸ storia
 - **B2.11** Romanzo cavalleresco e ciclo arturiano · [1–2] · ⟵ A2.2 · ▸ storia
 - **B2.12** Goethe e il romanzo di formazione · [2] · ⟵ B2.3 · ▸ storia
 - **B2.13** Austen, Brontë, Woolf · [2] · ⟵ B2.4 · ▸ storia
@@ -53,7 +53,7 @@
 - **B2.21** Poesia persiana: Rūmī, Ḥāfeẓ · [2] · ⟵ A2.4 · ⟶ con:Q3.1 · ▸ storia
 - **B2.22** Letteratura araba moderna: Mahfuz, Darwish · [2] · ⟵ B2.6 · ▸ storia
 - **B2.23** Genji monogatari e il romanzo di corte · [2] · ⟵ B2.9 · ▸ storia
-- **B2.24** Letteratura della Shoah · [2] · ⟵ B1.9, sto:D1.6 · ▸ storia
+- **B2.24** Letteratura della Shoah · [2] · ⟵ B1.9 · ▸ storia
 
 ## B3 Letterature per lingua
 - **B3.1** Francese: da Montaigne a Hugo · [2] · ⟵ B2.4 · ▸ storia

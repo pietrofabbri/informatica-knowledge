@@ -47,7 +47,7 @@
 - **U3.5** Sorveglianza e "capitalismo della sorveglianza" · [2] · ⟵ U3.1, U5.1
 - **U3.6** Principi e linee guida per un'IA etica (UE, UNESCO, OCSE) · [2–3] · ⟵ U3.3, U3.4
 - **U3.7** Armi autonome e tecnologie a duplice uso · [3] · ⟵ U3.4
-- **U3.8** Etica della ricerca informatica e trattamento di dati sensibili · [3] · ⟵ U3.1, U4.1
+- **U3.8** Etica della ricerca informatica e trattamento di dati sensibili · [3] · ⟵ U4.1
 - **U3.9** Hacking etico e divulgazione responsabile delle vulnerabilità · [2–3] · ⟵ U3.1, N1.3
 - **U3.10** Chatbot di compagnia: relazioni, dipendenza, tutela dei minori · [1–2] · ⟵ U7.6, O6.4 · (v1.2, aggiornamento 2026)
 
@@ -94,14 +94,14 @@
 ## U7 Cittadinanza digitale
 - **U7.1** Identità digitale e reputazione online · [1] · ⟵ — · ⟶ ped:K2.5
 - **U7.2** Impronta digitale e tracciamento · [1] · ⟵ U7.1
-- **U7.3** Valutare le fonti; disinformazione e misinformazione · [1] · ⟵ — · ⟶ psi:P2.7
+- **U7.3** Valutare le fonti; disinformazione e misinformazione · [1] · ⟵ — · ⟶ psi:P2.7 · ⇄ lin:W4.3
 - **U7.4** Bolle di filtro e algoritmi di raccomandazione (livello divulgativo) · [1–2] · ⟵ U7.3 · ⟶ psi:P6.2
 - **U7.5** Deepfake e contenuti generati dall'IA · [1–2] · ⟵ U7.3
 - **U7.6** Benessere digitale, uso problematico, design persuasivo · [1] · ⟵ U7.1 · ⟶ psi:M3.8, psi:U5.3
 - **U7.7** Cyberbullismo, comportamento online, netiquette · [1] · ⟵ U7.1
 - **U7.8** Divario digitale (di accesso e di competenze) · [1–2] · ⟵ —
 - **U7.9** Partecipazione civica digitale · [2] · ⟵ U7.3
-- **U7.11** Quadro europeo DigComp 3.0 (2025): l'IA in tutte le 21 competenze · [1–2] · ⟵ — · (v1.2, aggiornamento 2026) · ⟶ psi:R1.9
+- **U7.11** Quadro europeo DigComp 3.0 (2025): l'IA in tutte le 21 competenze · [1–2] · ⟵ — · (v1.2, aggiornamento 2026) · ⇄ psi:R1.9
 
 ## U8 Inclusione e questione di genere
 - **U8.1** Il divario di genere nelle STEM e nell'informatica · [1] · ⟵ U1.19

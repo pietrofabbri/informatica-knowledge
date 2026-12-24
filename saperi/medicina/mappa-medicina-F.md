@@ -12,7 +12,7 @@
 - **F1.4** Crescita e curve dei percentili · [2] · ⟵ F1.1, B1.5 · ▸ clinica
 - **F1.5** Malattie dell'infanzia di ieri e di oggi · [1] · ⟵ C1.8 · ▸ clinica
 - **F1.6** Contraccezione: metodi ed efficacia · [1–2] · ⟵ A1.19 · ▸ clinica
-- **F1.7** Infertilità e procreazione assistita · [2] · ⟵ A1.19, bio:A2.6 · ⟶ fil:R1.3 · ▸ clinica
+- **F1.7** Infertilità e procreazione assistita · [2] · ⟵ A1.19, bio:A2.6 · ▸ clinica
 - **F1.8** Interruzione di gravidanza: aspetti medici · [2] · ⟵ A2.7 · ▸ clinica
 - **F1.9** Parto: fisiologia, cesareo, assistenza · [2] · ⟵ A2.7 · ▸ clinica
 - **F1.10** Menopausa · [1–2] · ⟵ A2.2 · ▸ clinica
@@ -23,7 +23,7 @@
 ## F2 Salute pubblica
 - **F2.1** Speranza di vita e mortalità infantile · [2] · ⟵ C1.6 · ⟶ geo:B3.1 · ▸ ricerca
 - **F2.2** Incidenza e prevalenza · [2] · ⟵ C1.6 · ▸ ricerca
-- **F2.3** Come cresce un'epidemia: R0, picco, immunità · [2] · ⟵ C1.6, mat:C3.3 · ▸ ricerca
+- **F2.3** Come cresce un'epidemia: R0, picco, immunità · [2] · ⟵ C1.6 · ▸ ricerca
 - **F2.4** Cause e correlazioni in epidemiologia: criteri di Hill · [2–3] · ⟵ B2.4 · ▸ ricerca
 - **F2.5** Fumo e cancro: come si arrivò alla prova · [2] · ⟵ F2.4 · ▸ ricerca
 - **F2.6** Aria inquinata e salute · [2] · ⟵ A1.10, D1.8 · ▸ ricerca

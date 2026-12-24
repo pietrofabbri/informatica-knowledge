@@ -16,7 +16,7 @@
 - **E1.8** Modelli FRBR e IFLA LRM · [3] · ⟵ E1.7 · ▸ metodo
 - **E1.9** Formati MARC e UNIMARC · [3] · ⟵ E1.4 · ▸ metodo
 - **E1.10** BIBFRAME e cataloghi come dati collegati · [3–4] · ⟵ E1.9 · ⇄ inf:K10.4 · ▸ metodo
-- **E1.11** ISBN, ISSN, DOI, ORCID: dare un nome alle cose · [1–2] · ⟵ E1.3 · ≈ inf:B12.3 · ▸ metodo
+- **E1.11** ISBN, ISSN, DOI, ORCID: dare un nome alle cose · [1–2] · ⟵ E1.3 · ⇄ inf:B12.3 · ▸ metodo
 - **E1.12** Catalogare manoscritti, libri antichi, spartiti, mappe · [3] · ⟵ E1.4 · ▸ metodo
 - **E1.13** Catalogazione partecipata: copiare bene · [2] · ⟵ E1.6 · ▸ metodo
 - **E1.14** Fare il catalogo dei propri libri · [1] · ⟵ E1.3 · ▸ metodo

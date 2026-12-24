@@ -12,7 +12,7 @@
 - **T1.4** Emma Castelnuovo: geometria con le mani · [2] · ⟵ H1.6 · ▸ teoria
 - **T1.5** Matematica moderna: insiemi a scuola e retromarcia · [2] · ⟵ T1.2 · ▸ teoria
 - **T1.6** Problem solving: Pólya e dopo · [2] · ⟵ T1.2 · ⇄ log:F5.1 · ▸ teoria
-- **T1.7** Errori tipici e misconcezioni in matematica · [2] · ⟵ T1.2 · ⇄ psi:R1.2 · ▸ teoria
+- **T1.7** Errori tipici e misconcezioni in matematica · [2] · ⟵ T1.2 · ▸ teoria
 - **T1.8** Argomentare e dimostrare: continuità o rottura · [3] · ⟵ T1.6 · ⇄ log:F2.1 · ▸ teoria
 - **T1.9** Registri semiotici: Duval · [3] · ⟵ T1.1 · ▸ teoria
 - **T1.10** Calcolatrici, fogli, geometria dinamica · [2] · ⟵ T1.2 · ▸ teoria

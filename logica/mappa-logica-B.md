@@ -30,7 +30,7 @@
 
 ## B3 Fallacie formali
 - **B3.1** Che cos'è una fallacia · [1–2] · ⟵ A2.2
-- **B3.2** Affermare il conseguente · [1–2] · ⟵ B3.1, A2.11 · ⟶ psi:D2.4, psi:I2.2, psi:N2.8
+- **B3.2** Affermare il conseguente · [1–2] · ⟵ B3.1, A2.11 · ⟶ psi:D2.4, psi:I2.2
 - **B3.3** Negare l'antecedente · [1–2] · ⟵ B3.1, A2.11 · ⟶ psi:I2.4
 - **B3.4** Conversione illecita: da "tutti gli A sono B" a "tutti i B sono A" · [1–2] · ⟵ B3.1
 - **B3.5** Scambio dei quantificatori · [3] · ⟵ B3.4, D2.5

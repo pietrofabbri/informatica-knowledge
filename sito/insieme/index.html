@@ -46,7 +46,9 @@
   #viste { position:absolute; left:16px; top:12px; z-index:2; display:flex; gap:6px; } #viste .bt { background:var(--pan); }
   #come { position:absolute; left:16px; bottom:14px; max-width:330px; font-size:13px; } #come summary { cursor:pointer; font-weight:600; } #come p { margin:5px 0 0; color:var(--tx2); }
   th:first-child { white-space:nowrap; }
-  @media (max-width:900px) { #app main { padding-top:0; } #viste { left:8px; top:8px; } table { font-size:12px; } th,td { padding-right:5px; } thead th { font-size:11px; } #app { grid-template-columns:1fr; grid-template-rows:calc(100vw + 30px) auto; height:auto; } #pan { border:0; border-top:1px solid var(--line); overflow:visible; } #come { display:none; } text { font-size:9px; } text.d { font-size:12px; } }
+  @media (max-width:900px) { #app main { padding-top:0; } #viste { left:8px; top:8px; } table { font-size:12px; } th,td { padding-right:5px; } thead th { font-size:11px; } #app { grid-template-columns:minmax(0,1fr); grid-template-rows:calc(100vw + 40px) auto; height:auto; } #pan { border:0; border-top:1px solid var(--line); overflow:visible; } #come { display:none; } text { font-size:9px; } text.d,text.d.pic { font-size:10.5px; }
+    .tm { padding:6px 0; } #ruota { top:44px; height:calc(100% - 44px); } #app main { touch-action:pan-y; } .bt { min-height:40px; } input { font-size:16px; min-height:42px; } .sug button { padding:11px 12px; } summary { padding:9px 0; } .v { padding:10px 8px; } .cp a { padding:7px 0; } .scelta > * { display:inline-block; padding:7px 0; margin-right:14px; } #bric { gap:2px 6px; } #bric button { padding:9px 2px; } ol.via a { display:inline-block; padding:5px 0; }
+    tbody th:first-child { position:sticky; left:0; background:var(--pan); z-index:1; } td button { min-width:34px; min-height:34px; text-align:right; } tbody th button { min-height:34px; } th,td { padding-top:1px; padding-bottom:1px; } }
 </style>
 </head>
 <body>

@@ -21,10 +21,10 @@
 - **L2.2** Implicature conversazionali · [2] · ⟵ L2.1 · ≈ log:T2.3 · ⇄ psi:J1.8 · ▸ teoria
 - **L2.3** "Alcuni" vuol dire "non tutti"? · [2] · ⟵ L2.2 · ⇄ log:K4.6, log:C2.6 · ▸ teoria
 - **L2.4** Implicature convenzionali: "ma", "perfino" · [3] · ⟵ L2.2 · ▸ teoria
-- **L2.5** Presupposizioni · [2] · ⟵ L2.1 · ≈ log:T2.4, log:M6.3 · ▸ teoria
+- **L2.5** Presupposizioni · [2] · ⟵ L2.1 · ≈ log:T2.4 · ⇄ log:M6.3 · ▸ teoria
 - **L2.6** Teoria della pertinenza · [3] · ⟵ L2.2 · ≈ log:T3.6 · ▸ teoria
 - **L2.7** Ironia, sarcasmo, sottintesi · [1–2] · ⟵ K1.3 · ≈ psi:J1.9 · ▸ teoria
-- **L2.8** Mentire, ingannare, essere ambigui di proposito · [2] · ⟵ L2.1 · ⇄ log:N3.1 · ▸ teoria
+- **L2.8** Mentire, ingannare, essere ambigui di proposito · [2] · ⟵ L2.1 · ▸ teoria
 - **L2.9** Pragmatica sperimentale · [3] · ⟵ L2.3 · ⇄ psi:J1.8 · ▸ teoria
 - **L2.10** Domande tendenziose · [2] · ⟵ L2.5 · ≈ log:B4.12 · ▸ teoria
 - **L2.11** Parlare per paradossi, tacere, alludere: usi religiosi e poetici · [2–3] · ⟵ L2.2 · ≈ con:A4.5 · ⇄ con:G4.3, con:I3.5, log:M6.4 · ▸ teoria

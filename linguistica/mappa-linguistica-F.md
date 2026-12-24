@@ -48,9 +48,9 @@
 - **F4.3** L'occhio che legge: fissazioni e salti · [1–2] · ⟵ F4.1 · ▸ ricerca
 - **F4.4** "Sceondo una rcierca": leggere parole con le lettere mescolate · [1] · ⟵ F4.3 · ▸ ricerca · ⚖ smentita in parte
 - **F4.5** Lettura veloce: promesse e limiti · [1–2] · ⟵ F4.3 · ▸ ricerca · ⚖ smentita
-- **F4.6** Caratteri tipografici per la dislessia · [2] · ⟵ F4.1 · ⇄ psi:U6.5 · ▸ ricerca · ⚖ non confermata
+- **F4.6** Caratteri tipografici per la dislessia · [2] · ⟵ F4.1 · ⇄ psi:R3.2 · ▸ ricerca · ⚖ non confermata
 - **F4.7** Leggibilità di un testo: formule e limiti · [2] · ⟵ F4.1 · ≈ inf:P8.7 · ▸ ricerca
 - **F4.8** Capire un testo scritto · [1–2] · ⟵ F4.1 · ≈ psi:J1.6, psi:J3.3 · ▸ ricerca
 - **F4.9** Carta e schermo · [1–2] · ⟵ F4.8 · ≈ psi:J3.4 · ▸ ricerca
-- **F4.10** Leggere lentamente, rileggere, mandare a memoria · [1–2] · ⟵ F4.8 · ⟶ con:P1.5 · ≈ ped:V2.7, ped:S1.3 · ⇄ con:B5.3 · ▸ ricerca
+- **F4.10** Leggere lentamente, rileggere, mandare a memoria · [1–2] · ⟵ F4.8 · ⟶ con:P1.5 · ⇄ con:B5.3, ped:V2.7, ped:S1.3 · ▸ ricerca
 - **F4.11** Alfabetismo e analfabetismo funzionale · [2] · ⟵ F4.8 · ▸ ricerca

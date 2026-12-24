@@ -42,9 +42,9 @@
 - **M3.1** Musicologia storica e sistematica · [2–3] · ⟵ B1.1 · ▸ teoria
 - **M3.2** Analizzare un brano · [2] · ⟵ A1.10 · ▸ teoria
 - **M3.3** Che cosa esprime la musica? Hanslick e dopo · [3] · ⟵ A2.1 · ⇄ fil:U1.12 · ▸ teoria
-- **M3.4** Autenticità, opera, esecuzione · [2–3] · ⟵ L1.4 · ⇄ fil:V1.5 · ▸ teoria
+- **M3.4** Autenticità, opera, esecuzione · [2–3] · ⟵ L1.4 · ▸ teoria
 - **M3.5** Notazioni alternative: tabulature, grafiche · [2] · ⟵ A1.8 · ▸ teoria
-- **M3.6** Numeri e musica: da Pitagora a oggi · [2] · ⟵ A1.5 · ≈ mat:C3.9 · ▸ teoria
+- **M3.6** Numeri e musica: da Pitagora a oggi · [2] · ⟵ A1.5 · ⇄ mat:C3.9 · ▸ teoria
 - **M3.7** Musica sacra nelle religioni · [1–2] · ⟵ B1.1 · ▸ teoria
 - **M3.8** Corale luterano · [2] · ⟵ M3.7 · ▸ teoria
 - **M3.9** Canto sinagogale e canto bizantino · [2] · ⟵ B1.1 · ▸ teoria

@@ -29,7 +29,7 @@
 - **H2.3** Contraddanza e quadriglia · [1] · ⟵ B1.5 · ▸ tradizione
 - **H2.4** Danze irlandesi: set, step, céilí · [1] · ⟵ B1.4 · ⇄ mus:K1.1 · ▸ tradizione
 - **H2.5** Balfolk: bourrée, scottish, an dro · [1] · ⟵ B1.4 · ▸ tradizione
-- **H2.6** Danze del Sud Italia: pizzica, tammurriata, tarantella · [1] · ⟵ B1.4 · ≈ ant:B3.5 · ▸ tradizione
+- **H2.6** Danze del Sud Italia: pizzica, tammurriata, tarantella · [1] · ⟵ B1.4 · ⇄ ant:B3.5 · ▸ tradizione
 - **H2.7** Danze balcaniche e greche · [1–2] · ⟵ H2.1 · ▸ tradizione
 - **H2.8** Flamenco · [1–2] · ⟵ B1.4 · ▸ tradizione
 - **H2.9** Tango: storia, milonga, ruoli · [1–2] · ⟵ B1.6 · ▸ tradizione

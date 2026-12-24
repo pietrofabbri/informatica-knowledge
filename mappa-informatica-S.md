@@ -160,7 +160,7 @@
 - **S14.1** Sistemi complessi: emergenza e non linearità · [2–3] · ⟵ —
 - **S14.2** Caos deterministico (mappa logistica) · [3] · ⟵ S14.1, A4.2.1
 - **S14.3** Reti complesse: piccolo mondo, invarianza di scala, dinamiche sulle reti · [3–4] · ⟵ S14.1, A4.3.2
-- **S14.4** Modelli epidemici (SIR) · [3] · ⟵ S14.1, A6.4.1, S1.4
+- **S14.4** Modelli epidemici (SIR) · [3] · ⟵ S14.1, S1.4
 - **S14.5** Frattali e dimensione frattale · [2–3] · ⟵ S14.1, A1.2.5
 
 ## S15 Ingegneria e manifattura computazionale

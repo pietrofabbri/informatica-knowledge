@@ -11,7 +11,7 @@
 - **C1.3** Matrimonio, alleanze, divieti · [2] · ⟵ C1.2 · ▸ teoria
 - **C1.4** Bande, tribù, stati: come ci si organizza · [1–2] · ⟵ C1.2, sto:B1.3 · ⟶ cla:S2.1, con:R3.3 · ▸ teoria
 - **C1.5** Autorità senza Stato: anziani, capi, prestigio · [2] · ⟵ C1.4 · ⟶ con:R3.3 · ▸ teoria
-- **C1.6** Genere nelle società umane · [1–2] · ⟵ C1.2, soc:A3.4 · ⟶ fil:T3.1, psi:N3.9, psi:O2.2 · ▸ teoria
+- **C1.6** Genere nelle società umane · [1–2] · ⟵ C1.2 · ⟶ fil:T3.1, psi:N3.9, psi:O2.2 · ⇄ soc:A3.4 · ▸ teoria
 - **C1.7** Casta in India: norme e vite reali · [2–3] · ⟵ C1.2 · ⟶ con:E3.6, fil:G2.8, san:I2.3, san:Q1.1 · ▸ teoria
 - **C1.8** Popoli indigeni oggi: diritti, terra, voce · [1–2] · ⟵ A3.2 · ⟶ con:R1.4, fil:J2.2, lin:S5.4 · ▸ teoria
 - **C1.9** Terra: proprietà, uso, appartenenza · [2] · ⟵ C1.8 · ⟶ fil:J2.2 · ▸ teoria

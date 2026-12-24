@@ -49,7 +49,7 @@
 - **A3.7** Topologia: aperti, continuità, compattezza · [3] · ⟵ A3.5, A3.8 · ⟶ log:H4.1, log:J8.1, log:K1.5, log:K3.5, log:L6.5, log:N1.7 · ▸ teoria
 - **A3.8** Forme che si deformano: buchi, nodi, nastro di Möbius · [2] · ⟵ A2.3 · ▸ teoria
 - **A3.9** Gruppo fondamentale: contare i giri · [3–4] · ⟵ A3.7, B2.2 · ▸ teoria
-- **A3.10** Classificare le superfici · [3] · ⟵ A3.8, A3.7 · ▸ teoria
+- **A3.10** Classificare le superfici · [3] · ⟵ A3.7 · ▸ teoria
 - **A3.11** Congettura di Poincaré e Perel'man · [3–4] · ⟵ A3.9 · ▸ teoria
 - **A3.12** Geometria differenziale: curve e superfici · [3] · ⟵ A3.6 · ▸ teoria
 

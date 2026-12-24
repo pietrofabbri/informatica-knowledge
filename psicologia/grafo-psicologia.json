@@ -2,7 +2,7 @@
  "mappa": "psicologia",
  "nome": "Psicologia",
  "codice": "psi",
- "versione": "0.4.0",
+ "versione": "0.4.1",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -3081,13 +3081,11 @@
    "liv_min": 2,
    "liv_max": 3,
    "prereq": [
-    "C1.3",
     "C1.5"
    ],
    "sblocca": [],
    "file": "mappa-psicologia-C.md",
    "prereq_espansi": [
-    "C1.3",
     "C1.5"
    ],
    "profondita": 4,
@@ -3550,8 +3548,7 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "con:U8.4",
-    "inf:P8.1"
+    "con:U8.4"
    ],
    "tipo": "metodo",
    "prove": "",
@@ -10645,12 +10642,12 @@
     "I3.12"
    ],
    "profondita": 5,
-   "corrisponde": [
-    "log:B7.4"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "log:B7.4"
+   ],
    "tipo": "ricerca",
    "prove": "",
    "sostiene": [
@@ -25534,12 +25531,12 @@
     "V1.1"
    ],
    "profondita": 3,
-   "corrisponde": [
-    "con:M2.8"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "con:M2.8"
+   ],
    "tipo": "pratica",
    "prove": "",
    "sostiene": []

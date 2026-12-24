@@ -9,7 +9,7 @@
 ## D1 Impianto del verbo
 - **D1.1** Persona, numero, tempo, modo, diatesi · [1] · ⟵ C1.2 · ≈ lin:H2.5 · ▸ descrizione
 - **D1.2** Le quattro coniugazioni e il paradigma · [1] · ⟵ D1.1 · ▸ descrizione
-- **D1.3** Infectum e perfectum: il tempo come aspetto · [1–2] · ⟵ D1.2 · ≈ lin:H2.6 · ▸ descrizione
+- **D1.3** Infectum e perfectum: il tempo come aspetto · [1–2] · ⟵ D1.2 · ⇄ lin:H2.6 · ▸ descrizione
 - **D1.4** Sum e i suoi composti · [1] · ⟵ D1.1 · ▸ descrizione
 - **D1.5** Possum, fero, volo, eo, fio · [1] · ⟵ D1.4 · ▸ descrizione
 - **D1.6** Verbi difettivi: memini, odi, coepi · [2] · ⟵ D1.5 · ▸ descrizione
@@ -18,7 +18,7 @@
 - **D2.1** Presente, imperfetto, futuro indicativo · [1] · ⟵ D1.2 · ▸ descrizione
 - **D2.2** Perfetto e i tempi derivati · [1] · ⟵ D1.3 · ▸ descrizione
 - **D2.3** Come si forma il perfetto: -v-, -s-, raddoppiamento · [2] · ⟵ D2.2 · ⇄ lin:H3.6 · ▸ descrizione
-- **D2.4** Il passivo e il complemento d'agente · [1] · ⟵ D2.1 · ≈ lin:H2.7 · ▸ descrizione
+- **D2.4** Il passivo e il complemento d'agente · [1] · ⟵ D2.1 · ⇄ lin:H2.7 · ▸ descrizione
 - **D2.5** Congiuntivo: quattro tempi · [1] · ⟵ D2.2 · ▸ descrizione
 - **D2.6** Imperativo ed esortazioni · [1] · ⟵ D2.1 · ▸ descrizione
 - **D2.7** Verbi deponenti e semideponenti · [1] · ⟵ D2.4 · ⟶ lin:H2.7 · ▸ descrizione

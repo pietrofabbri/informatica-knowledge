@@ -2,7 +2,7 @@
  "mappa": "arte",
  "nome": "Arte e immagine",
  "codice": "art",
- "versione": "0.3.0",
+ "versione": "0.3.1",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -48,7 +48,6 @@
    "tipo": "metodo",
    "prove": "",
    "sostiene": [
-    "ped:H3.2",
     "ped:K2.3",
     "ped:U3.1"
    ]
@@ -1419,11 +1418,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "con:N1.5"
+   ],
    "tipo": "storia",
    "prove": "",
    "sostiene": [
-    "con:N1.5",
     "con:Q1.2"
    ]
   },
@@ -2484,12 +2484,12 @@
     "let:A1.2"
    ],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "psi:E2.10"
+   ],
    "tipo": "storia",
    "prove": "",
-   "sostiene": [
-    "psi:E2.10"
-   ]
+   "sostiene": []
   },
   {
    "id": "B3.6",

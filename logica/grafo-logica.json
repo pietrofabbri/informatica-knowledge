@@ -2,7 +2,7 @@
  "mappa": "logica",
  "nome": "Logica",
  "codice": "log",
- "versione": "0.3.0",
+ "versione": "0.3.1",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -447,9 +447,7 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": [
-    "psi:B1.4"
-   ]
+   "sostiene": []
   },
   {
    "id": "A2.2",
@@ -1879,8 +1877,7 @@
    "prove": "",
    "sostiene": [
     "psi:D2.4",
-    "psi:I2.2",
-    "psi:N2.8"
+    "psi:I2.2"
    ]
   },
   {
@@ -7613,13 +7610,11 @@
    "liv_max": 2,
    "prereq": [
     "F2.1",
-    "C1.6",
     "C2.3"
    ],
    "sblocca": [],
    "file": "mappa-logica-F.md",
    "prereq_espansi": [
-    "C1.6",
     "C2.3",
     "F2.1"
    ],
@@ -8379,12 +8374,12 @@
     "F3.1"
    ],
    "profondita": 8,
-   "corrisponde": [
-    "inf:S12.5"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "inf:S12.5"
+   ],
    "tipo": "",
    "prove": "",
    "sostiene": []
@@ -15785,13 +15780,11 @@
    "liv_min": 4,
    "liv_max": 4,
    "prereq": [
-    "M3.4",
     "Q4.4"
    ],
    "sblocca": [],
    "file": "mappa-logica-M.md",
    "prereq_espansi": [
-    "M3.4",
     "Q4.4"
    ],
    "profondita": 10,
@@ -21255,12 +21248,12 @@
    "agganci": [
     "con"
    ],
-   "vicini": [],
+   "vicini": [
+    "lin:A3.10"
+   ],
    "tipo": "",
    "prove": "",
-   "sostiene": [
-    "lin:A3.10"
-   ]
+   "sostiene": []
   },
   {
    "id": "S2.3",
@@ -22985,12 +22978,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "inf:S13.1"
+   ],
    "tipo": "",
    "prove": "",
-   "sostiene": [
-    "inf:S13.1"
-   ]
+   "sostiene": []
   },
   {
    "id": "U1.3",

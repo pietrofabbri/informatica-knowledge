@@ -2,7 +2,7 @@
  "mappa": "archivi",
  "nome": "Archivi e biblioteche",
  "codice": "abi",
- "versione": "0.1.0",
+ "versione": "0.1.1",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -3180,12 +3180,12 @@
     "E1.3"
    ],
    "profondita": 5,
-   "corrisponde": [
-    "inf:B12.3"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "inf:B12.3"
+   ],
    "tipo": "metodo",
    "prove": "",
    "sostiene": []
@@ -4942,12 +4942,12 @@
     "G2.1"
    ],
    "profondita": 9,
-   "corrisponde": [
-    "inf:L13.2"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "inf:L13.2"
+   ],
    "tipo": "metodo",
    "prove": "",
    "sostiene": []
@@ -5421,12 +5421,12 @@
     "H1.3"
    ],
    "profondita": 3,
-   "corrisponde": [
-    "inf:U4.1"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "inf:U4.1"
+   ],
    "tipo": "dottrina",
    "prove": "",
    "sostiene": []

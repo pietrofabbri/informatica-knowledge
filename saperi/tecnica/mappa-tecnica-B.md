@@ -14,7 +14,7 @@
 - **B1.6** Seminare, trapiantare, potare · [1] · ⟵ B1.2 · ▸ pratica
 - **B1.7** Parassiti dell'orto e difesa biologica · [2] · ⟵ B1.2, bio:C1.7 · ▸ pratica
 - **B1.8** Agricoltura biologica, rigenerativa, idroponica · [2] · ⟵ B1.1 · ▸ pratica
-- **B1.9** Pane e lievito madre · [1] · ⟵ B1.3, chi:B2.3 · ▸ pratica
+- **B1.9** Pane e lievito madre · [1] · ⟵ B1.3 · ▸ pratica
 - **B1.10** Legumi, cereali, stagioni: cucinare vegetale · [1] · ⟵ B1.5 · ▸ pratica
 - **B1.11** Sprecare meno: comprare, conservare, riusare · [1] · ⟵ B1.4 · ▸ pratica
 - **B1.12** Balcone e piante in vaso · [1] · ⟵ B1.2 · ▸ pratica
@@ -29,7 +29,7 @@
 - **B2.6** Falegnameria di base · [1] · ⟵ B2.1 · ▸ pratica
 - **B2.7** Cucire, rammendare · [1] · ⟵ B2.1 · ▸ pratica
 - **B2.8** Rifiuti: ridurre, riusare, riciclare · [1] · ⟵ B2.2 · ⟶ inf:U6.4 · ▸ pratica
-- **B2.9** Orientarsi e bivaccare · [1–2] · ⟵ B2.4, geo:B1.2 · ▸ pratica
+- **B2.9** Orientarsi e bivaccare · [1–2] · ⟵ B2.4 · ▸ pratica
 
 ## B3 Agricoltura e cibo
 - **B3.1** Aratro, rotazioni, irrigazione · [1–2] · ⟵ — · ▸ descrizione

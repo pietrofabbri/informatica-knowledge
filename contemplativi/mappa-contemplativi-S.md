@@ -61,7 +61,7 @@
 - **S4.11** Realtà virtuale e ambienti immersivi · [3] · ⟵ B5.5 · ⇄ inf:Q7.5 · ▸ pratica
 - **S4.12** Biofeedback e sensori: misurare per praticare? · [3] · ⟵ B2.2 · ⇄ inf:Q12.2, inf:S3.5 · ▸ pratica
 - **S4.13** Chatbot e maestri artificiali · [2–3] · ⟵ V3.1 · ⇄ inf:U3.10, inf:O13.3 · ▸ pratica
-- **S4.14** Attenzione nell'epoca degli schermi · [1–2] · ⟵ A1.2 · ≈ inf:S13.6 · ⇄ inf:Q8.10 · ▸ pratica
+- **S4.14** Attenzione nell'epoca degli schermi · [1–2] · ⟵ A1.2 · ⇄ inf:Q8.10, inf:S13.6 · ▸ pratica
 - **S4.15** Programmare come pratica di attenzione · [2] · ⟵ S4.14 · ⇄ inf:Q14.1 · ▸ pratica
 - **S4.16** Ozio, noia, lentezza · [1–2] · ⟵ A1.2 · ▸ pratica
 

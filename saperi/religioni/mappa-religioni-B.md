@@ -19,14 +19,14 @@
 - **B1.11** Il Concilio Vaticano II · [2] · ⟵ B1.9 · ⟶ cla:K2.7 · ▸ tradizione
 - **B1.12** Islam: cinque pilastri, Corano, sunniti e sciiti · [1] · ⟵ A1.1 · ⟶ con:Q1.1, con:Q1.2, con:Q6.1, cri:L1.7, fil:I1.2 · ▸ tradizione
 - **B1.13** Vita di Muhammad e prima comunità · [1] · ⟵ B1.12 · ⟶ con:Q1.2 · ▸ tradizione
-- **B1.14** Che cosa vuol dire sharia · [2] · ⟵ B1.12 · ⟶ fil:I1.2 · ▸ tradizione
+- **B1.14** Che cosa vuol dire sharia · [2] · ⟵ B1.12 · ⟶ fil:I1.7 · ▸ tradizione
 - **B1.15** Islam nel mondo: dall'Indonesia al Senegal · [1–2] · ⟵ B1.12, geo:B1.5 · ⟶ con:Q5.3 · ▸ tradizione
 - **B1.16** Bibbia ebraica: Torah, Profeti, Scritti · [1–2] · ⟵ B1.5 · ▸ tradizione
 - **B1.17** Gesù storico: fonti e metodi · [2] · ⟵ B1.7 · ▸ tradizione
 - **B1.18** Paolo e le prime comunità · [1–2] · ⟵ B1.7 · ▸ tradizione
 - **B1.19** Santi, reliquie, devozione popolare · [1–2] · ⟵ B1.6 · ▸ tradizione
 - **B1.20** Evangelici e pentecostali · [2] · ⟵ B1.9 · ▸ tradizione
-- **B1.21** Chiese orientali: copti, siriaci, etiopi, armeni · [2] · ⟵ B1.8 · ⟶ con:O1.1 · ▸ tradizione
+- **B1.21** Chiese orientali: copti, siriaci, etiopi, armeni · [2] · ⟵ B1.8 · ⟶ con:O3.3 · ▸ tradizione
 - **B1.22** Ebraismo ortodosso, riformato, conservativo · [2] · ⟵ B1.3 · ▸ tradizione
 - **B1.23** Corano: struttura, recitazione, interpretazione · [1–2] · ⟵ B1.12 · ⟶ con:Q1.2 · ▸ tradizione
 - **B1.24** Hadith e biografia del Profeta · [2] · ⟵ B1.13 · ▸ tradizione

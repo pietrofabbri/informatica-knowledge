@@ -19,7 +19,7 @@
 ## L2 Commenti e testi buddhisti
 - **L2.1** Leggere con i commentatori · [3] · ⟵ L1.2 · ⇄ cla:J3.2, san:O1.3 · ▸ metodo
 - **L2.2** Testi trovati nelle tombe: Mawangdui, Guodian · [3] · ⟵ L1.4 · ⇄ cla:W1.2 · ▸ metodo
-- **L2.3** Cinese buddhista: una lingua a parte · [3] · ⟵ K2.1 · ≈ con:G4.6 · ▸ metodo
+- **L2.3** Cinese buddhista: una lingua a parte · [3] · ⟵ K2.1 · ⇄ con:G4.6 · ▸ metodo
 - **L2.4** Kumārajīva e Xuanzang: due modi di tradurre · [3] · ⟵ L2.3 · ≈ san:M2.1 · ▸ metodo
 - **L2.5** Sūtra del Cuore in cinese · [2] · ⟵ K1.7 · ⇄ con:G2.1 · ▸ metodo
 - **L2.6** Raccolte di kōan e detti Chan · [3] · ⟵ L2.5 · ⇄ con:I3.5, log:V4.5 · ▸ metodo

@@ -37,7 +37,7 @@
 ## V4 Economia, politica, cultura
 - **V4.1** Il mercato del benessere · [2] · ⟵ A1.7 · ▸ ricerca
 - **V4.2** Yoga e meditazione come prodotti · [2] · ⟵ V4.1 · ▸ ricerca
-- **V4.3** Appropriazione culturale: argomenti e controargomenti · [2–3] · ⟵ A3.7 · ⇄ log:B1.8 · ▸ ricerca
+- **V4.3** Appropriazione culturale: argomenti e controargomenti · [2–3] · ⟵ A3.7 · ▸ ricerca
 - **V4.4** Accesso, costi, inclusione · [2] · ⟵ V4.1 · ▸ ricerca
 - **V4.5** Stato laico e pratiche contemplative nella scuola pubblica · [2–3] · ⟵ A1.7 · ▸ ricerca
 - **V4.6** Libertà religiosa e minoranze · [2–3] · ⟵ V4.5 · ▸ ricerca

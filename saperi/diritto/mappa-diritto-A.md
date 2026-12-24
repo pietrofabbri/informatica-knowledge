@@ -16,7 +16,7 @@
 - **A1.8** Corte costituzionale · [2] · ⟵ A1.7 · ▸ teoria
 - **A1.9** Comuni, regioni, Stato: chi fa che cosa · [1] · ⟵ A1.6 · ▸ teoria
 - **A1.10** Laicità: modelli a confronto · [2] · ⟵ A1.4, sto:C2.3, rel:A1.9 · ⟶ con:V4.5, con:V4.6, fil:T2.5, ped:Q2.9, ped:Q3.6 · ▸ teoria
-- **A1.11** Rigidità e revisione: come si cambia la Costituzione · [2] · ⟵ A1.2 · ⟶ cri:B1.12 · ▸ teoria
+- **A1.11** Rigidità e revisione: come si cambia la Costituzione · [2] · ⟵ A1.2 · ▸ teoria
 - **A1.12** Referendum costituzionali: 2001, 2006, 2016, 2020, 2026 · [2] · ⟵ A1.11 · ▸ teoria
 - **A1.13** Parlamento: due camere, commissioni, voto · [1–2] · ⟵ A1.7 · ▸ teoria
 - **A1.14** Governo: fiducia, decreti, crisi · [1–2] · ⟵ A1.7 · ▸ teoria
@@ -33,7 +33,7 @@
 ## A2 Democrazia e consenso
 - **A2.1** Elezioni, partiti, rappresentanza · [1] · ⟵ A1.6 · ⟶ fil:T1.6, inf:U7.9, ped:V1.1, psi:P4.9 · ▸ teoria
 - **A2.2** Sistemi elettorali: stessi voti, eletti diversi · [2] · ⟵ A2.1 · ⟶ inf:U7.9 · ▸ teoria
-- **A2.3** Gruppi di interesse e trasparenza · [2] · ⟵ A2.1 · ⟶ psi:P4.9 · ▸ teoria
+- **A2.3** Gruppi di interesse e trasparenza · [2] · ⟵ A2.1 · ▸ teoria
 - **A2.4** Propaganda e consenso · [1–2] · ⟵ A2.1 · ⟶ cla:V3.7, lin:M3.3, psi:P2.7 · ▸ teoria
 - **A2.5** Notizie false in politica: tecniche ricorrenti · [1–2] · ⟵ A2.4 · ⟶ cri:F1.14, lin:M3.3 · ▸ teoria
 - **A2.6** Totalitarismi: come funzionavano · [1–2] · ⟵ A1.6 · ⟶ cla:W2.5, fil:T1.11, lin:Q1.8, psi:P4.5 · ▸ teoria

@@ -15,7 +15,7 @@
 
 ## A2 Forze
 - **A2.1** Inerzia: perché un corpo continua a muoversi · [1] · ⟵ A1.2 · ▸ teoria
-- **A2.2** Forze e moto · [1] · ⟵ inf:C1.1, A2.1 · ⟶ inf:Q3.3, inf:R6.2.1, inf:S5.1 · ▸ teoria
+- **A2.2** Forze e moto · [1] · ⟵ A2.1 · ⟶ inf:Q3.3, inf:R6.2.1, inf:S5.1 · ▸ teoria
 - **A2.3** Massa e peso: non sono la stessa cosa · [1] · ⟵ A2.2 · ▸ teoria
 - **A2.4** Attrito · [1] · ⟵ A2.2 · ⟶ inf:R6.1.2, inf:S1.10 · ▸ teoria
 - **A2.5** Azione e reazione · [1] · ⟵ A2.2 · ▸ teoria
@@ -39,7 +39,7 @@
 - **A3.8** Entropia: perché il disordine cresce · [2–3] · ⟵ inf:A7.2.2, A3.7 · ⟶ fil:P3.3, inf:A8.1.2 · ▸ teoria
 - **A3.9** Potenza e rendimento · [1–2] · ⟵ A3.1 · ▸ teoria
 - **A3.10** Zero assoluto e basse temperature · [2] · ⟵ A3.6 · ▸ teoria
-- **A3.11** Transizioni di fase: perché tutto cambia di colpo · [2–3] · ⟵ A3.5, A3.8 · ▸ teoria
+- **A3.11** Transizioni di fase: perché tutto cambia di colpo · [2–3] · ⟵ A3.8 · ▸ teoria
 - **A3.12** Boltzmann: dal caso alle leggi del calore · [3] · ⟵ A3.8 · ▸ teoria
 
 ## A4 Fluidi, calore, materia

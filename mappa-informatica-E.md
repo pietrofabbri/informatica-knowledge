@@ -34,7 +34,7 @@
 - **E3.6** Cicli annidati · [1–2] · ⟵ E3.5
 - **E3.7** Terminazione dei cicli; cicli infiniti · [1–2] · ⟵ E3.4
 - **E3.8** Teorema di Böhm-Jacopini; programmazione strutturata · [2] · ⟵ E3.4, E2.2
-- **E3.9** Sottoprogrammi: funzioni, parametri, valore restituito · [1–2] · ⟵ E3.1, E1.2 · ⟶ G1
+- **E3.9** Sottoprogrammi: funzioni, parametri, valore restituito · [1–2] · ⟵ E3.1 · ⟶ G1
 - **E3.10** Diagrammi di Nassi-Shneiderman · [2] · ⟵ E3.8 · (v1.1, approfondimento)
 - **E3.11** Programmare un personaggio con sequenze, scelte e ripetizioni (giochi di coding) · [1] · ⟵ E3.4 · (v1.1, approfondimento)
 - **E3.12** Tabelline e schemi numerici stampati con i cicli · [1] · ⟵ E3.5 · (v1.1, approfondimento)
@@ -43,7 +43,7 @@
 
 ## E4 Variabili, tipi, espressioni
 - **E4.1** La variabile come contenitore con nome; assegnazione · [1] · ⟵ E1.6
-- **E4.2** Tipi elementari: intero, reale, booleano, carattere, stringa · [1] · ⟵ E4.1, B2.1.2, B4.2
+- **E4.2** Tipi elementari: intero, reale, booleano, carattere, stringa · [1] · ⟵ E4.1, B4.2
 - **E4.3** Espressioni aritmetiche, relazionali e logiche; precedenza degli operatori · [1] · ⟵ E4.2, A2.1.4
 - **E4.4** Input e output · [1] · ⟵ E4.1
 - **E4.5** Costanti; contatori e accumulatori · [1] · ⟵ E4.1, E3.4
@@ -70,7 +70,7 @@
 - **E6.1.2** Scorrere un array: somma, massimo, conteggio · [1] · ⟵ E6.1.1, E3.5, E4.5
 - **E6.1.3** Array dinamici (le liste di Python); crescita ammortizzata · [2] · ⟵ E6.1.1
 - **E6.1.4** Matrici e array multidimensionali · [1–2] · ⟵ E6.1.2, E3.6
-- **E6.1.5** Stringhe come sequenze di caratteri · [1] · ⟵ E6.1.1, B4.2
+- **E6.1.5** Stringhe come sequenze di caratteri · [1] · ⟵ E6.1.1
 - **E6.1.6** Dizionari (array associativi): uso · [1–2] · ⟵ E6.1.1
 - **E6.1.7** Media mobile sui dati di un sensore · [2] · ⟵ E6.1.2 · (v1.1, approfondimento)
 
@@ -133,10 +133,10 @@
 - **E7.2.2** Ordinamento per selezione (selection sort) · [1] · ⟵ E7.2.1, E7.1.2
 - **E7.2.3** Bubble sort · [1] · ⟵ E7.2.1
 - **E7.2.4** Ordinamento per inserimento (insertion sort) · [1–2] · ⟵ E7.2.1
-- **E7.2.5** Merge sort · [2] · ⟵ E7.2.1, E5.2, E8.2
-- **E7.2.6** Quick sort; scelta del pivot · [2–3] · ⟵ E7.2.1, E5.2, E8.2
+- **E7.2.5** Merge sort · [2] · ⟵ E7.2.1, E8.2
+- **E7.2.6** Quick sort; scelta del pivot · [2–3] · ⟵ E7.2.1, E8.2
 - **E7.2.7** Heap sort · [3] · ⟵ E6.4.5
-- **E7.2.8** Ordinamenti non basati su confronti: counting, radix, bucket · [3] · ⟵ E7.2.1, E6.1.1
+- **E7.2.8** Ordinamenti non basati su confronti: counting, radix, bucket · [3] · ⟵ E7.2.1
 - **E7.2.9** Limite inferiore Ω(n log n) per l'ordinamento per confronti · [3] · ⟵ E7.2.5, E9.3
 - **E7.2.10** Fusione di sequenze ordinate · [2] · ⟵ E7.2.1
 - **E7.2.11** Visualizzare gli algoritmi di ordinamento (animazioni, danze) · [2] · ⟵ E7.2.4 · (v1.1, approfondimento)
@@ -184,7 +184,7 @@
 - **E9.2** Costo di un algoritmo: contare le operazioni · [1–2] · ⟵ E3.6
 - **E9.3** Notazioni asintotiche O, Ω, Θ · [2–3] · ⟵ E9.2, A1.2.6, A6.1.3
 - **E9.4** Caso migliore, peggiore e medio · [2–3] · ⟵ E9.3, A7.3.2
-- **E9.5** Costo degli algoritmi ricorsivi ed equazioni di ricorrenza · [3] · ⟵ E9.3, A4.2.4, E5.2
+- **E9.5** Costo degli algoritmi ricorsivi ed equazioni di ricorrenza · [3] · ⟵ E9.3, A4.2.4
 - **E9.6** Complessità spaziale · [2–3] · ⟵ E9.3
 - **E9.7** Analisi ammortizzata · [3] · ⟵ E9.3, E6.1.3
 - **E9.8** Misurare sperimentalmente i tempi · [2] · ⟵ E9.2 · ⟶ I12
@@ -193,7 +193,7 @@
 - **E9.11** Il commesso viaggiatore giocato a mano · [2] · ⟵ A1.2.6 · (v1.1, approfondimento)
 
 ## E10 Algoritmi randomizzati, approssimati, online e di streaming
-- **E10.1** Algoritmi randomizzati: Las Vegas e Monte Carlo · [3–4] · ⟵ E9.4, A7.3.2
+- **E10.1** Algoritmi randomizzati: Las Vegas e Monte Carlo · [3–4] · ⟵ E9.4
 - **E10.2** Algoritmi di approssimazione; rapporto di approssimazione · [4] · ⟵ E8.3, F5.4
 - **E10.3** Algoritmi online; analisi competitiva · [4] · ⟵ E9.3
 - **E10.4** Algoritmi per flussi di dati · [4] · ⟵ E6.7.3

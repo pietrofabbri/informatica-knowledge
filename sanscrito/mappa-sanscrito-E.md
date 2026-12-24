@@ -14,7 +14,7 @@
 - **E1.5** Bahuvrīhi: chi ha una cosa · [2] · ⟵ E1.2 · ▸ descrizione
 - **E1.6** Avyayībhāva · [2] · ⟵ E1.5 · ▸ descrizione
 - **E1.7** Composti lunghissimi: scioglierli da destra · [2–3] · ⟵ E1.5 · ▸ descrizione
-- **E1.8** Ambiguità di un composto e scelte di dottrina · [3] · ⟵ E1.7 · ⇄ fil:N2.2 · ▸ descrizione
+- **E1.8** Ambiguità di un composto e scelte di dottrina · [3] · ⟵ E1.7 · ▸ descrizione
 
 ## E2 Frase
 - **E2.1** Frase nominale: tat tvam asi · [1–2] · ⟵ C3.4 · ⟶ fil:G1.2 · ⇄ cla:H1.2 · ▸ descrizione

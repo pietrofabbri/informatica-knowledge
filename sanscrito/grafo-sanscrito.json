@@ -2,7 +2,7 @@
  "mappa": "sanscrito",
  "nome": "Sanscrito e pali",
  "codice": "san",
- "versione": "0.3.0",
+ "versione": "0.3.1",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -2339,9 +2339,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "fil:N2.2"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
    "sostiene": []
@@ -4520,9 +4518,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "fil:J3.4"
-   ],
+   "vicini": [],
    "tipo": "storia",
    "prove": "",
    "sostiene": []
@@ -7153,12 +7149,12 @@
     "O2.1"
    ],
    "profondita": 9,
-   "corrisponde": [
-    "cla:J2.5"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "cla:J2.5"
+   ],
    "tipo": "metodo",
    "prove": "",
    "sostiene": []
@@ -7571,13 +7567,12 @@
     "J1.6"
    ],
    "profondita": 4,
-   "corrisponde": [
-    "lin:N2.11"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "cla:W1.5"
+    "cla:W1.5",
+    "lin:N2.11"
    ],
    "tipo": "metodo",
    "prove": "",

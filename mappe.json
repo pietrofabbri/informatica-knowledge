@@ -4,7 +4,7 @@
     "codice": "inf",
     "nome": "Informatica",
     "stato": "attiva",
-    "versione": "0.9.1",
+    "versione": "0.9.2",
     "cartella": ".",
     "gruppi": [
       {
@@ -65,7 +65,7 @@
     "codice": "log",
     "nome": "Logica",
     "stato": "attiva",
-    "versione": "0.3.0",
+    "versione": "0.3.1",
     "cartella": "logica",
     "gruppi": [
       {
@@ -127,7 +127,7 @@
     "codice": "lin",
     "nome": "Linguistica",
     "stato": "attiva",
-    "versione": "0.3.0",
+    "versione": "0.3.1",
     "cartella": "linguistica",
     "gruppi": [
       {
@@ -189,7 +189,7 @@
     "codice": "cla",
     "nome": "Greco e latino",
     "stato": "attiva",
-    "versione": "0.3.0",
+    "versione": "0.3.1",
     "cartella": "classica",
     "gruppi": [
       {
@@ -251,7 +251,7 @@
     "codice": "san",
     "nome": "Sanscrito e pali",
     "stato": "attiva",
-    "versione": "0.3.0",
+    "versione": "0.3.1",
     "cartella": "sanscrito",
     "gruppi": [
       {
@@ -308,7 +308,7 @@
     "codice": "sin",
     "nome": "Lingue sinotibetane",
     "stato": "attiva",
-    "versione": "0.3.0",
+    "versione": "0.3.1",
     "cartella": "sinotibetane",
     "gruppi": [
       {
@@ -369,7 +369,7 @@
     "codice": "psi",
     "nome": "Psicologia",
     "stato": "attiva",
-    "versione": "0.4.0",
+    "versione": "0.4.1",
     "cartella": "psicologia",
     "gruppi": [
       {
@@ -431,7 +431,7 @@
     "codice": "con",
     "nome": "Studi contemplativi",
     "stato": "attiva",
-    "versione": "0.4.0",
+    "versione": "0.4.1",
     "cartella": "contemplativi",
     "gruppi": [
       {
@@ -493,7 +493,7 @@
     "codice": "fil",
     "nome": "Filosofia",
     "stato": "attiva",
-    "versione": "0.2.0",
+    "versione": "0.2.1",
     "cartella": "filosofia",
     "gruppi": [
       {
@@ -554,7 +554,7 @@
     "codice": "ped",
     "nome": "Pedagogia",
     "stato": "attiva",
-    "versione": "0.2.0",
+    "versione": "0.2.1",
     "cartella": "pedagogia",
     "gruppi": [
       {
@@ -625,7 +625,7 @@
     "codice": "mus",
     "nome": "Musica",
     "stato": "attiva",
-    "versione": "0.3.0",
+    "versione": "0.3.1",
     "cartella": "musica",
     "gruppi": [
       {
@@ -671,7 +671,7 @@
     "codice": "tea",
     "nome": "Teatro e danza",
     "stato": "attiva",
-    "versione": "0.1.1",
+    "versione": "0.1.2",
     "cartella": "teatro",
     "gruppi": [
       {
@@ -720,7 +720,7 @@
     "codice": "abi",
     "nome": "Archivi e biblioteche",
     "stato": "attiva",
-    "versione": "0.1.0",
+    "versione": "0.1.1",
     "cartella": "archivi",
     "gruppi": [
       {
@@ -767,7 +767,7 @@
     "codice": "cri",
     "nome": "Fonti e spirito critico",
     "stato": "attiva",
-    "versione": "0.1.0",
+    "versione": "0.1.1",
     "cartella": "critica",
     "gruppi": [
       {
@@ -821,7 +821,7 @@
     "stato": "attiva",
     "supporto": true,
     "famiglia": "scienze",
-    "versione": "0.3.0",
+    "versione": "0.3.1",
     "cartella": "saperi/matematica",
     "gruppi": [
       {
@@ -856,7 +856,7 @@
     "stato": "attiva",
     "supporto": true,
     "famiglia": "scienze",
-    "versione": "0.3.0",
+    "versione": "0.3.1",
     "cartella": "saperi/fisica",
     "gruppi": [
       {
@@ -891,7 +891,7 @@
     "stato": "attiva",
     "supporto": true,
     "famiglia": "scienze",
-    "versione": "0.3.0",
+    "versione": "0.3.1",
     "cartella": "saperi/chimica",
     "gruppi": [
       {
@@ -920,7 +920,7 @@
     "stato": "attiva",
     "supporto": true,
     "famiglia": "scienze",
-    "versione": "0.3.0",
+    "versione": "0.3.1",
     "cartella": "saperi/biologia",
     "gruppi": [
       {
@@ -949,7 +949,7 @@
     "stato": "attiva",
     "supporto": true,
     "famiglia": "scienze",
-    "versione": "0.3.0",
+    "versione": "0.3.1",
     "cartella": "saperi/medicina",
     "gruppi": [
       {
@@ -996,7 +996,7 @@
     "stato": "attiva",
     "supporto": true,
     "famiglia": "scienze",
-    "versione": "0.3.0",
+    "versione": "0.3.1",
     "cartella": "saperi/geografia",
     "gruppi": [
       {
@@ -1019,7 +1019,7 @@
     "stato": "attiva",
     "supporto": true,
     "famiglia": "scienze",
-    "versione": "0.3.0",
+    "versione": "0.3.1",
     "cartella": "saperi/tecnica",
     "gruppi": [
       {
@@ -1048,7 +1048,7 @@
     "stato": "attiva",
     "supporto": true,
     "famiglia": "societa",
-    "versione": "0.3.0",
+    "versione": "0.3.1",
     "cartella": "saperi/antropologia",
     "gruppi": [
       {
@@ -1077,7 +1077,7 @@
     "stato": "attiva",
     "supporto": true,
     "famiglia": "societa",
-    "versione": "0.3.0",
+    "versione": "0.3.1",
     "cartella": "saperi/sociologia",
     "gruppi": [
       {
@@ -1100,7 +1100,7 @@
     "stato": "attiva",
     "supporto": true,
     "famiglia": "societa",
-    "versione": "0.3.0",
+    "versione": "0.3.1",
     "cartella": "saperi/economia",
     "gruppi": [
       {
@@ -1123,7 +1123,7 @@
     "stato": "attiva",
     "supporto": true,
     "famiglia": "societa",
-    "versione": "0.3.0",
+    "versione": "0.3.1",
     "cartella": "saperi/diritto",
     "gruppi": [
       {
@@ -1159,7 +1159,7 @@
     "stato": "attiva",
     "supporto": true,
     "famiglia": "arti",
-    "versione": "0.3.0",
+    "versione": "0.3.1",
     "cartella": "saperi/storia",
     "gruppi": [
       {
@@ -1194,7 +1194,7 @@
     "stato": "attiva",
     "supporto": true,
     "famiglia": "arti",
-    "versione": "0.3.0",
+    "versione": "0.3.1",
     "cartella": "saperi/religioni",
     "gruppi": [
       {
@@ -1217,7 +1217,7 @@
     "stato": "attiva",
     "supporto": true,
     "famiglia": "arti",
-    "versione": "0.3.0",
+    "versione": "0.3.1",
     "cartella": "saperi/letteratura",
     "gruppi": [
       {
@@ -1240,7 +1240,7 @@
     "stato": "attiva",
     "supporto": true,
     "famiglia": "arti",
-    "versione": "0.3.0",
+    "versione": "0.3.1",
     "cartella": "saperi/arte",
     "gruppi": [
       {

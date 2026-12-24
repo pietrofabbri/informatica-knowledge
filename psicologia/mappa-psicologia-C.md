@@ -27,7 +27,7 @@
 - **C2.1** Che cosa vuol dire misurare un costrutto · [2–3] · ⟵ B1.3 · ⇄ con:T1.5 · ▸ metodo
 - **C2.2** Attendibilità · [2–3] · ⟵ C2.1, C1.4 · ▸ metodo
 - **C2.3** Validità: tipi e prove · [3] · ⟵ C2.2 · ▸ metodo
-- **C2.4** Norme, campione di riferimento, punteggi · [2–3] · ⟵ C1.3, C1.5 · ▸ metodo
+- **C2.4** Norme, campione di riferimento, punteggi · [2–3] · ⟵ C1.5 · ▸ metodo
 - **C2.5** Costruire un questionario · [3] · ⟵ C2.3 · ▸ metodo
 - **C2.6** Risposte compiacenti e altre distorsioni · [2] · ⟵ B2.8 · ▸ metodo
 - **C2.7** Analisi fattoriale · [3–4] · ⟵ C2.3 · ⇄ con:B1.4 · ▸ metodo
@@ -47,6 +47,6 @@
 - **C3.7** Misure implicite: che cosa misurano · [3] · ⟵ C3.4 · ▸ metodo · ⚖ discussa
 - **C3.8** Diari e autovalutazioni · [1–2] · ⟵ B2.8 · ⇄ con:W3.4 · ▸ metodo
 - **C3.9** Dati digitali e comportamento in rete · [3] · ⟵ B2.13 · ⇄ inf:Q15.5 · ▸ metodo
-- **C3.10** Analisi automatica del linguaggio in psicologia · [3–4] · ⟵ C3.9 · ⇄ con:U8.4, inf:P8.1 · ▸ metodo
+- **C3.10** Analisi automatica del linguaggio in psicologia · [3–4] · ⟵ C3.9 · ⇄ con:U8.4 · ▸ metodo
 - **C3.11** Scale di sviluppo e prove sensoriali e motorie · [3] · ⟵ C2.4 · ▸ metodo
 - **C3.12** Sondaggi d'opinione e misura degli atteggiamenti · [2] · ⟵ B2.8 · ⇄ log:B7.3 · ▸ metodo

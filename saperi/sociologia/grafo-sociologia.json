@@ -2,7 +2,7 @@
  "mappa": "sociologia",
  "nome": "Sociologia",
  "codice": "soc",
- "versione": "0.3.0",
+ "versione": "0.3.1",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -271,13 +271,11 @@
    "liv_min": 2,
    "liv_max": 3,
    "prereq": [
-    "A1.1",
     "B2.4"
    ],
    "sblocca": [],
    "file": "mappa-sociologia-A.md",
    "prereq_espansi": [
-    "A1.1",
     "B2.4"
    ],
    "profondita": 2,
@@ -413,12 +411,13 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "fil:E2.6"
+   ],
    "tipo": "teoria",
    "prove": "",
    "sostiene": [
     "con:V3.1",
-    "fil:E2.6",
     "psi:P3.10"
    ]
   },
@@ -1731,11 +1730,12 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [
-    "sto:C3.1",
-    "dir:B2.9"
+    "sto:C3.1"
    ],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "dir:B2.9"
+   ],
    "tipo": "teoria",
    "prove": "",
    "sostiene": [

@@ -22,5 +22,5 @@
 - **P1.14** Etica professionale di chi insegna · [2] · ⟵ P1.1 · ≈ fil:R3.6 · ▸ ricerca
 - **P1.15** Neutralità, imparzialità, impegno: posizioni a confronto · [2–3] · ⟵ F1.9, P1.14 · ▸ ricerca
 - **P1.16** Chi si è, quando si insegna: Parker Palmer · [2] · ⟵ P1.1 · ⇄ con:W1.4 · ▸ ricerca
-- **P1.17** Fatica e burnout di chi insegna · [2] · ⟵ P1.1 · ≈ psi:R2.6 · ▸ ricerca
+- **P1.17** Fatica e burnout di chi insegna · [2] · ⟵ P1.1 · ▸ ricerca
 - **P1.18** Dirigere una scuola: leadership educativa · [2–3] · ⟵ P1.10 · ⇄ psi:R2.13 · ▸ ricerca

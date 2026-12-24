@@ -13,7 +13,7 @@
 - **F1.5** Liste di controllo per siti web: perché non bastano · [2] · ⟵ F1.2 · ▸ metodo
 - **F1.6** Ignorare in modo critico: non tutto merita attenzione · [1–2] · ⟵ F1.2 · ▸ metodo
 - **F1.7** Chi c'è dietro: proprietà, finanziatori, dominio · [1–2] · ⟵ F1.2 · ▸ metodo
-- **F1.8** Testate, blog, satira, propaganda travestita · [1] · ⟵ F1.7 · ≈ soc:B2.11 · ▸ metodo
+- **F1.8** Testate, blog, satira, propaganda travestita · [1] · ⟵ F1.7 · ⇄ soc:B2.11 · ▸ metodo
 - **F1.9** Verificare una notizia: due fonti indipendenti · [1–2] · ⟵ F1.7 · ▸ metodo
 - **F1.10** Leggere oltre il titolo · [1] · ⟵ F1.1 · ▸ metodo
 - **F1.11** Smentite, rettifiche, aggiornamenti · [1–2] · ⟵ F1.9 · ▸ metodo
@@ -36,6 +36,6 @@
 - **F2.9** Immagini e video sintetici: indizi che invecchiano in fretta · [1–2] · ⟵ F2.1 · ≈ inf:U7.5, inf:N12.6 · ▸ metodo
 - **F2.10** Riconoscere un deepfake a occhio · [2–3] · ⟵ F2.9 · ▸ ricerca · ⚖ smentita in parte
 - **F2.11** Audio e voci clonate · [1–2] · ⟵ F2.9 · ≈ inf:P9.5 · ▸ metodo
-- **F2.12** Provenienza certificata: C2PA · [2–3] · ⟵ F2.9 · ≈ inf:U4.16 · ▸ metodo
+- **F2.12** Provenienza certificata: C2PA · [2–3] · ⟵ F2.9 · ⇄ inf:U4.16 · ▸ metodo
 - **F2.13** Dividendo del bugiardo: negare ciò che è vero · [2] · ⟵ F2.9 · ▸ metodo
-- **F2.14** Capire da uno sguardo se qualcuno mente · [2–3] · ⟵ F1.1 · ≈ psi:W2.2 · ▸ ricerca · ⚖ smentita in parte
+- **F2.14** Capire da uno sguardo se qualcuno mente · [2–3] · ⟵ F1.1 · ⇄ psi:W2.2 · ▸ ricerca · ⚖ smentita in parte

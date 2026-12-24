@@ -1,6 +1,6 @@
 # Mappa: Lingue sinotibetane. Documento madre
 
-**Versione:** 0.3.0 (solo conoscenza) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.3.1 (solo conoscenza) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge>, cartella `sinotibetane/`. **Progetto generale:** `../PROGETTO.md`.
 
 ## Che cos'è
@@ -112,12 +112,12 @@ Una mappa delle lingue sinotibetane più studiate: cinese antico e classico, man
 
 | Mappa | Serve o aiuta prima (⟵) | Si apre dopo (⟶) | Stesso tema (≈) | Tema vicino (⇄) |
 |---|---|---|---|---|
-| Linguistica | 13 |  | 16 | 68 |
-| Studi contemplativi |  | 11 | 9 | 20 |
+| Linguistica | 13 |  | 14 | 70 |
+| Studi contemplativi |  | 11 | 8 | 21 |
 | Sanscrito e pali | 5 |  | 4 | 23 |
-| Greco e latino |  |  | 1 | 17 |
+| Greco e latino |  |  |  | 18 |
 | Informatica |  |  | 2 | 14 |
-| Storia | 16 |  |  |  |
+| Storia | 15 |  |  | 1 |
 | Filosofia |  | 2 | 3 | 9 |
 | Logica |  |  | 1 | 5 |
 | Letteratura | 4 |  |  |  |
@@ -167,6 +167,7 @@ Titoli, livelli e prerequisiti vengono in gran parte da conoscenza generale di C
 
 ## Registro modifiche
 
+- **v0.3.1 (24/12/2026)**: controllo dei legami con le altre mappe; cambiati: 5 (tolti, spostati o ridimensionati da `≈` e `⟶` a `⇄`); tolti i prerequisiti già compresi in un altro. Nodi e codici invariati. Elenco: [`controlli/legami-2026-12-24.md`](../controlli/legami-2026-12-24.md).
 - **v0.3.0 (24/12/2026)**: 13 nodi nuovi in coda ai rami che avevano pochi argomenti, scelti rileggendo ogni ramo con meno di sei nodi e scartando ciò che la mappa, o un'altra, aveva già. Codici esistenti invariati.
 - **v0.2.0 (24/12/2026)**: tolti i rami V1, V2 e quattro percorsi di V3 (21 nodi). L'area V si chiama ora "Confronti". Collegamenti che ora hanno un verso (`⟶`, aiuta a capire) verso altre mappe principali; livelli intesi come difficoltà. Codici tolti in `../id-ritirati.json`.
 - **v0.1.1 (24/12/2026)**: controllo dei contenuti: 4 archi di prerequisito in più (erano impliciti); 1 collegamento nuovo o con destinazione corretta; nota sull'esame HSK 3.0 aggiornata. Nessun nodo aggiunto, tolto o rinumerato.

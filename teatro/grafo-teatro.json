@@ -2,7 +2,7 @@
  "mappa": "teatro",
  "nome": "Teatro e danza",
  "codice": "tea",
- "versione": "0.1.1",
+ "versione": "0.1.2",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -4768,12 +4768,12 @@
     "B1.4"
    ],
    "profondita": 2,
-   "corrisponde": [
-    "ant:B3.5"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "ant:B3.5"
+   ],
    "tipo": "tradizione",
    "prove": "",
    "sostiene": []

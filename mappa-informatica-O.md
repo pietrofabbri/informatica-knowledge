@@ -91,7 +91,7 @@
 
 ### O5.1 Fondamenti
 - **O5.1.1** Neurone artificiale e percettrone · [2] · ⟵ O4.1.2, A5.1.3
-- **O5.1.2** Funzioni di attivazione · [2–3] · ⟵ O5.1.1, A6.1.1
+- **O5.1.2** Funzioni di attivazione · [2–3] · ⟵ O5.1.1
 - **O5.1.3** Reti multistrato; approssimazione universale · [3] · ⟵ O5.1.2, A5.1.6
 - **O5.1.4** Funzione di perdita e discesa del gradiente · [3] · ⟵ O5.1.3, A6.2.5, A8.4.1
 - **O5.1.5** Retropropagazione dell'errore · [3] · ⟵ O5.1.4, A6.2.6
@@ -109,12 +109,12 @@
 - **O5.3.2** LSTM e GRU · [4] · ⟵ O5.3.1
 
 ### O5.4 Attenzione e Transformer
-- **O5.4.1** Embedding: parole e oggetti come vettori · [3] · ⟵ O5.1.3, A5.1.3
-- **O5.4.2** Il meccanismo di attenzione · [3–4] · ⟵ O5.4.1, A5.1.6
+- **O5.4.1** Embedding: parole e oggetti come vettori · [3] · ⟵ O5.1.3
+- **O5.4.2** Il meccanismo di attenzione · [3–4] · ⟵ O5.4.1
 - **O5.4.3** L'architettura Transformer · [4] · ⟵ O5.4.2
 - **O5.4.4** Transformer per immagini, audio e dati multimodali · [4] · ⟵ O5.4.3, O5.2.1
 
-- **O5.5** Reti neurali su grafi · [4] · ⟵ O5.1.5, A4.3.1
+- **O5.5** Reti neurali su grafi · [4] · ⟵ O5.1.5
 - **O5.6** Sperimentare con una rete neurale nel browser (TensorFlow Playground) · [3] · ⟵ O5.1.3 · (v1.1, approfondimento)
 
 ## O6 IA generativa

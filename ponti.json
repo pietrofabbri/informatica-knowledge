@@ -4,7 +4,7 @@
    "codice": "inf",
    "nome": "Informatica",
    "stato": "attiva",
-   "versione": "0.9.1",
+   "versione": "0.9.2",
    "cartella": ".",
    "gruppi": [
     {
@@ -65,7 +65,7 @@
    "codice": "log",
    "nome": "Logica",
    "stato": "attiva",
-   "versione": "0.3.0",
+   "versione": "0.3.1",
    "cartella": "logica",
    "gruppi": [
     {
@@ -127,7 +127,7 @@
    "codice": "lin",
    "nome": "Linguistica",
    "stato": "attiva",
-   "versione": "0.3.0",
+   "versione": "0.3.1",
    "cartella": "linguistica",
    "gruppi": [
     {
@@ -189,7 +189,7 @@
    "codice": "cla",
    "nome": "Greco e latino",
    "stato": "attiva",
-   "versione": "0.3.0",
+   "versione": "0.3.1",
    "cartella": "classica",
    "gruppi": [
     {
@@ -251,7 +251,7 @@
    "codice": "san",
    "nome": "Sanscrito e pali",
    "stato": "attiva",
-   "versione": "0.3.0",
+   "versione": "0.3.1",
    "cartella": "sanscrito",
    "gruppi": [
     {
@@ -308,7 +308,7 @@
    "codice": "sin",
    "nome": "Lingue sinotibetane",
    "stato": "attiva",
-   "versione": "0.3.0",
+   "versione": "0.3.1",
    "cartella": "sinotibetane",
    "gruppi": [
     {
@@ -369,7 +369,7 @@
    "codice": "psi",
    "nome": "Psicologia",
    "stato": "attiva",
-   "versione": "0.4.0",
+   "versione": "0.4.1",
    "cartella": "psicologia",
    "gruppi": [
     {
@@ -431,7 +431,7 @@
    "codice": "con",
    "nome": "Studi contemplativi",
    "stato": "attiva",
-   "versione": "0.4.0",
+   "versione": "0.4.1",
    "cartella": "contemplativi",
    "gruppi": [
     {
@@ -493,7 +493,7 @@
    "codice": "fil",
    "nome": "Filosofia",
    "stato": "attiva",
-   "versione": "0.2.0",
+   "versione": "0.2.1",
    "cartella": "filosofia",
    "gruppi": [
     {
@@ -554,7 +554,7 @@
    "codice": "ped",
    "nome": "Pedagogia",
    "stato": "attiva",
-   "versione": "0.2.0",
+   "versione": "0.2.1",
    "cartella": "pedagogia",
    "gruppi": [
     {
@@ -625,7 +625,7 @@
    "codice": "mus",
    "nome": "Musica",
    "stato": "attiva",
-   "versione": "0.3.0",
+   "versione": "0.3.1",
    "cartella": "musica",
    "gruppi": [
     {
@@ -671,7 +671,7 @@
    "codice": "tea",
    "nome": "Teatro e danza",
    "stato": "attiva",
-   "versione": "0.1.1",
+   "versione": "0.1.2",
    "cartella": "teatro",
    "gruppi": [
     {
@@ -720,7 +720,7 @@
    "codice": "abi",
    "nome": "Archivi e biblioteche",
    "stato": "attiva",
-   "versione": "0.1.0",
+   "versione": "0.1.1",
    "cartella": "archivi",
    "gruppi": [
     {
@@ -767,7 +767,7 @@
    "codice": "cri",
    "nome": "Fonti e spirito critico",
    "stato": "attiva",
-   "versione": "0.1.0",
+   "versione": "0.1.1",
    "cartella": "critica",
    "gruppi": [
     {
@@ -821,7 +821,7 @@
    "stato": "attiva",
    "supporto": true,
    "famiglia": "scienze",
-   "versione": "0.3.0",
+   "versione": "0.3.1",
    "cartella": "saperi/matematica",
    "gruppi": [
     {
@@ -856,7 +856,7 @@
    "stato": "attiva",
    "supporto": true,
    "famiglia": "scienze",
-   "versione": "0.3.0",
+   "versione": "0.3.1",
    "cartella": "saperi/fisica",
    "gruppi": [
     {
@@ -891,7 +891,7 @@
    "stato": "attiva",
    "supporto": true,
    "famiglia": "scienze",
-   "versione": "0.3.0",
+   "versione": "0.3.1",
    "cartella": "saperi/chimica",
    "gruppi": [
     {
@@ -920,7 +920,7 @@
    "stato": "attiva",
    "supporto": true,
    "famiglia": "scienze",
-   "versione": "0.3.0",
+   "versione": "0.3.1",
    "cartella": "saperi/biologia",
    "gruppi": [
     {
@@ -949,7 +949,7 @@
    "stato": "attiva",
    "supporto": true,
    "famiglia": "scienze",
-   "versione": "0.3.0",
+   "versione": "0.3.1",
    "cartella": "saperi/medicina",
    "gruppi": [
     {
@@ -996,7 +996,7 @@
    "stato": "attiva",
    "supporto": true,
    "famiglia": "scienze",
-   "versione": "0.3.0",
+   "versione": "0.3.1",
    "cartella": "saperi/geografia",
    "gruppi": [
     {
@@ -1019,7 +1019,7 @@
    "stato": "attiva",
    "supporto": true,
    "famiglia": "scienze",
-   "versione": "0.3.0",
+   "versione": "0.3.1",
    "cartella": "saperi/tecnica",
    "gruppi": [
     {
@@ -1048,7 +1048,7 @@
    "stato": "attiva",
    "supporto": true,
    "famiglia": "societa",
-   "versione": "0.3.0",
+   "versione": "0.3.1",
    "cartella": "saperi/antropologia",
    "gruppi": [
     {
@@ -1077,7 +1077,7 @@
    "stato": "attiva",
    "supporto": true,
    "famiglia": "societa",
-   "versione": "0.3.0",
+   "versione": "0.3.1",
    "cartella": "saperi/sociologia",
    "gruppi": [
     {
@@ -1100,7 +1100,7 @@
    "stato": "attiva",
    "supporto": true,
    "famiglia": "societa",
-   "versione": "0.3.0",
+   "versione": "0.3.1",
    "cartella": "saperi/economia",
    "gruppi": [
     {
@@ -1123,7 +1123,7 @@
    "stato": "attiva",
    "supporto": true,
    "famiglia": "societa",
-   "versione": "0.3.0",
+   "versione": "0.3.1",
    "cartella": "saperi/diritto",
    "gruppi": [
     {
@@ -1159,7 +1159,7 @@
    "stato": "attiva",
    "supporto": true,
    "famiglia": "arti",
-   "versione": "0.3.0",
+   "versione": "0.3.1",
    "cartella": "saperi/storia",
    "gruppi": [
     {
@@ -1194,7 +1194,7 @@
    "stato": "attiva",
    "supporto": true,
    "famiglia": "arti",
-   "versione": "0.3.0",
+   "versione": "0.3.1",
    "cartella": "saperi/religioni",
    "gruppi": [
     {
@@ -1217,7 +1217,7 @@
    "stato": "attiva",
    "supporto": true,
    "famiglia": "arti",
-   "versione": "0.3.0",
+   "versione": "0.3.1",
    "cartella": "saperi/letteratura",
    "gruppi": [
     {
@@ -1240,7 +1240,7 @@
    "stato": "attiva",
    "supporto": true,
    "famiglia": "arti",
-   "versione": "0.3.0",
+   "versione": "0.3.1",
    "cartella": "saperi/arte",
    "gruppi": [
     {
@@ -1259,6 +1259,13 @@
   }
  },
  "ponti": [
+  {
+   "da": "inf:A2.1.2",
+   "titolo_da": "Connettivi NOT, AND, OR",
+   "a": "log:C1.4",
+   "titolo_a": "Disgiunzione inclusiva ed esclusiva",
+   "tipo": "corrisponde"
+  },
   {
    "da": "inf:A7.1.6",
    "titolo_da": "Correlazione e causalità; paradosso di Simpson",
@@ -1416,6 +1423,13 @@
   {
    "da": "inf:U7.3",
    "titolo_da": "Valutare le fonti; disinformazione e misinformazione",
+   "a": "lin:W4.3",
+   "titolo_a": "Trovare e valutare fonti su una lingua",
+   "tipo": "vicino"
+  },
+  {
+   "da": "inf:U7.3",
+   "titolo_da": "Valutare le fonti; disinformazione e misinformazione",
    "a": "psi:P2.7",
    "titolo_a": "Propaganda e disinformazione",
    "tipo": "sostiene"
@@ -1446,7 +1460,7 @@
    "titolo_da": "Quadro europeo DigComp 3.0 (2025): l'IA in tutte le 21 competenze",
    "a": "psi:R1.9",
    "titolo_a": "Imparare con le tecnologie",
-   "tipo": "sostiene"
+   "tipo": "vicino"
   },
   {
    "da": "log:A1.1",
@@ -1474,13 +1488,6 @@
    "titolo_da": "Ragionare a partire da un'ipotesi: supporre senza affermare",
    "a": "psi:I2.11",
    "titolo_a": "Controfattuali e rimpianto",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "log:A2.1",
-   "titolo_da": "Verità delle premesse e tenuta del ragionamento sono due questioni distinte",
-   "a": "psi:B1.4",
-   "titolo_a": "Validità interna ed esterna",
    "tipo": "sostiene"
   },
   {
@@ -1565,13 +1572,6 @@
    "titolo_da": "Affermare il conseguente",
    "a": "psi:I2.2",
    "titolo_a": "Compito di Wason",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "log:B3.2",
-   "titolo_da": "Affermare il conseguente",
-   "a": "psi:N2.8",
-   "titolo_a": "Differenze tra gruppi: errori e abusi",
    "tipo": "sostiene"
   },
   {
@@ -2209,7 +2209,7 @@
    "titolo_da": "Dimostrare giocando: Natural Number Game e altri ambienti per Lean",
    "a": "inf:S12.5",
    "titolo_a": "Dimostrazioni matematiche assistite dal calcolatore",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:H8.5",
@@ -3063,7 +3063,7 @@
    "titolo_da": "Paradosso del mentitore",
    "a": "lin:A3.10",
    "titolo_a": "Metalinguaggio: la lingua che parla di sé",
-   "tipo": "sostiene"
+   "tipo": "vicino"
   },
   {
    "da": "log:T1.6",
@@ -3112,7 +3112,7 @@
    "titolo_da": "Compito di selezione di Wason",
    "a": "inf:S13.1",
    "titolo_a": "Le scienze cognitive: la mente come elaborazione di informazione",
-   "tipo": "sostiene"
+   "tipo": "vicino"
   },
   {
    "da": "log:U2.5",
@@ -3327,13 +3327,6 @@
   {
    "da": "lin:A4.8",
    "titolo_da": "Silenzio: quando non dire comunica",
-   "a": "con:B8.1",
-   "titolo_a": "Tipi di silenzio: assenza di suono, di parola, di pensiero",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "lin:A4.8",
-   "titolo_da": "Silenzio: quando non dire comunica",
    "a": "con:A7.2",
    "titolo_a": "Quiete, calma, silenzio, vuoto: differenze",
    "tipo": "vicino"
@@ -3343,6 +3336,13 @@
    "titolo_da": "Silenzio: quando non dire comunica",
    "a": "con:I4.3",
    "titolo_a": "Haiku",
+   "tipo": "vicino"
+  },
+  {
+   "da": "lin:A4.8",
+   "titolo_da": "Silenzio: quando non dire comunica",
+   "a": "con:B8.1",
+   "titolo_a": "Tipi di silenzio: assenza di suono, di parola, di pensiero",
    "tipo": "vicino"
   },
   {
@@ -3759,13 +3759,6 @@
    "tipo": "vicino"
   },
   {
-   "da": "lin:C4.1",
-   "titolo_da": "Trovare regolarità in una lingua sconosciuta",
-   "a": "ped:U2.4",
-   "titolo_a": "Insegnare l'argomentazione e la logica",
-   "tipo": "vicino"
-  },
-  {
    "da": "lin:C4.7",
    "titolo_da": "Decifrare una scrittura",
    "a": "sin:B2.3",
@@ -4104,8 +4097,8 @@
   {
    "da": "lin:F4.6",
    "titolo_da": "Caratteri tipografici per la dislessia",
-   "a": "psi:U6.5",
-   "titolo_a": "Disturbi del linguaggio",
+   "a": "psi:R3.2",
+   "titolo_a": "Dislessia, disortografia, discalculia, disgrafia",
    "tipo": "vicino"
   },
   {
@@ -4139,22 +4132,22 @@
   {
    "da": "lin:F4.10",
    "titolo_da": "Leggere lentamente, rileggere, mandare a memoria",
+   "a": "con:B5.3",
+   "titolo_a": "Lettura meditativa",
+   "tipo": "vicino"
+  },
+  {
+   "da": "lin:F4.10",
+   "titolo_da": "Leggere lentamente, rileggere, mandare a memoria",
    "a": "ped:V2.7",
    "titolo_a": "Pedagogia contemplativa: attenzione e interiorità",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "lin:F4.10",
    "titolo_da": "Leggere lentamente, rileggere, mandare a memoria",
    "a": "ped:S1.3",
    "titolo_a": "Comprensione del testo: strategie e conoscenze",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "lin:F4.10",
-   "titolo_da": "Leggere lentamente, rileggere, mandare a memoria",
-   "a": "con:B5.3",
-   "titolo_a": "Lettura meditativa",
    "tipo": "vicino"
   },
   {
@@ -4197,7 +4190,7 @@
    "titolo_da": "Lingue segnate monastiche e di silenzio",
    "a": "con:B8.4",
    "titolo_a": "Il silenzio nella conversazione",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "lin:H1.1",
@@ -4358,7 +4351,7 @@
    "titolo_da": "Alberi a costituenti",
    "a": "log:C1.9",
    "titolo_a": "Albero sintattico di una formula; sottoformule",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "lin:I2.3",
@@ -5259,15 +5252,15 @@
   {
    "da": "lin:K3.12",
    "titolo_da": "Dominio sottinteso: \"tutti sono arrivati\" (chi?)",
-   "a": "log:D2.3",
-   "titolo_a": "Quantificazione ristretta: tutti con il condizionale, qualche con la congiunzione",
-   "tipo": "corrisponde"
+   "a": "log:D1.10",
+   "titolo_a": "Dominio del discorso",
+   "tipo": "vicino"
   },
   {
    "da": "lin:K3.12",
    "titolo_da": "Dominio sottinteso: \"tutti sono arrivati\" (chi?)",
-   "a": "log:D1.10",
-   "titolo_a": "Dominio del discorso",
+   "a": "log:D2.3",
+   "titolo_a": "Quantificazione ristretta: tutti con il condizionale, qualche con la congiunzione",
    "tipo": "vicino"
   },
   {
@@ -5287,15 +5280,15 @@
   {
    "da": "lin:K4.2",
    "titolo_da": "Metafore concettuali (Lakoff e Johnson)",
-   "a": "con:T1.6",
-   "titolo_a": "Metafore dell'esperienza interiore",
-   "tipo": "corrisponde"
+   "a": "con:A7.9",
+   "titolo_a": "\"Profondo\", \"sottile\", \"alto\": metafore spaziali dell'interiorità",
+   "tipo": "vicino"
   },
   {
    "da": "lin:K4.2",
    "titolo_da": "Metafore concettuali (Lakoff e Johnson)",
-   "a": "con:A7.9",
-   "titolo_a": "\"Profondo\", \"sottile\", \"alto\": metafore spaziali dell'interiorità",
+   "a": "con:T1.6",
+   "titolo_a": "Metafore dell'esperienza interiore",
    "tipo": "vicino"
   },
   {
@@ -5429,7 +5422,7 @@
    "titolo_da": "Presupposizioni",
    "a": "log:M6.3",
    "titolo_a": "Fare buone domande: presupposti e tipi di risposta",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "lin:L2.6",
@@ -5444,13 +5437,6 @@
    "a": "psi:J1.9",
    "titolo_a": "Metafora e ironia",
    "tipo": "corrisponde"
-  },
-  {
-   "da": "lin:L2.8",
-   "titolo_da": "Mentire, ingannare, essere ambigui di proposito",
-   "a": "log:N3.1",
-   "titolo_a": "Quando le premesse non c'entrano con la conclusione",
-   "tipo": "vicino"
   },
   {
    "da": "lin:L2.9",
@@ -6115,7 +6101,7 @@
    "titolo_da": "Critica del testo: varianti, copisti, edizioni",
    "a": "inf:P10.5",
    "titolo_a": "Edizioni digitali; riconoscimento ottico di testi storici",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "lin:N3.1",
@@ -6255,7 +6241,7 @@
    "titolo_da": "Lingue na-dené: il navajo",
    "a": "con:R3.2",
    "titolo_a": "Diné (Navajo): camminare nella bellezza",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "lin:O4.7",
@@ -6298,13 +6284,6 @@
    "a": "inf:P1.7",
    "titolo_a": "Varietà linguistiche, lingue del mondo, tipologia",
    "tipo": "corrisponde"
-  },
-  {
-   "da": "lin:P2.8",
-   "titolo_da": "Sistemi numerali: basi 10, 20, 60 e altre",
-   "a": "inf:B1.1",
-   "titolo_a": "Dato, informazione, conoscenza: differenze",
-   "tipo": "vicino"
   },
   {
    "da": "lin:P2.10",
@@ -6619,7 +6598,7 @@
    "titolo_da": "Lingue delle migrazioni",
    "a": "psi:R3.8",
    "titolo_a": "Studenti con background migratorio",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "lin:S5.4",
@@ -6680,15 +6659,15 @@
   {
    "da": "lin:T3.1",
    "titolo_da": "Tradizione orale e memoria",
-   "a": "con:B5.8",
-   "titolo_a": "Memorizzazione e ruminazione di testi",
-   "tipo": "corrisponde"
+   "a": "con:F2.1",
+   "titolo_a": "Il canone pāli",
+   "tipo": "vicino"
   },
   {
    "da": "lin:T3.1",
    "titolo_da": "Tradizione orale e memoria",
-   "a": "con:F2.1",
-   "titolo_a": "Il canone pāli",
+   "a": "con:B5.8",
+   "titolo_a": "Memorizzazione e ruminazione di testi",
    "tipo": "vicino"
   },
   {
@@ -6885,7 +6864,7 @@
    "titolo_da": "Etica della parola",
    "a": "con:F3.12",
    "titolo_a": "Retta parola",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "lin:T5.1",
@@ -6960,13 +6939,6 @@
   {
    "da": "lin:U1.6",
    "titolo_da": "Linguaggi controllati e traduzione in formule",
-   "a": "log:C2.1",
-   "titolo_a": "Tradurre e, o, non, se... allora",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "lin:U1.6",
-   "titolo_da": "Linguaggi controllati e traduzione in formule",
    "a": "log:A4.7",
    "titolo_a": "Perché formalizzare: che cosa si guadagna e che cosa si perde",
    "tipo": "vicino"
@@ -6990,6 +6962,13 @@
    "titolo_da": "Linguaggi controllati e traduzione in formule",
    "a": "log:E3.8",
    "titolo_a": "Sillogismi con premesse in lingua ordinaria",
+   "tipo": "vicino"
+  },
+  {
+   "da": "lin:U1.6",
+   "titolo_da": "Linguaggi controllati e traduzione in formule",
+   "a": "log:C2.1",
+   "titolo_a": "Tradurre e, o, non, se... allora",
    "tipo": "vicino"
   },
   {
@@ -7261,13 +7240,6 @@
   {
    "da": "lin:V2.4",
    "titolo_da": "Tradurre testi antichi e sacri",
-   "a": "con:G4.6",
-   "titolo_a": "Traduzione in cinese e tibetano",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "lin:V2.4",
-   "titolo_da": "Tradurre testi antichi e sacri",
    "a": "con:W4.1",
    "titolo_a": "Leggere un testo classico in traduzione",
    "tipo": "corrisponde"
@@ -7275,16 +7247,16 @@
   {
    "da": "lin:V2.4",
    "titolo_da": "Tradurre testi antichi e sacri",
-   "a": "con:Q3.6",
-   "titolo_a": "Traduzioni moderne di Rūmī: che cosa scompare",
-   "tipo": "corrisponde"
+   "a": "con:G4.6",
+   "titolo_a": "Traduzione in cinese e tibetano",
+   "tipo": "vicino"
   },
   {
-   "da": "lin:V2.5",
-   "titolo_da": "Tradurre concetti senza equivalente",
-   "a": "con:R6.2",
-   "titolo_a": "Il Tempo del Sogno: una traduzione problematica",
-   "tipo": "corrisponde"
+   "da": "lin:V2.4",
+   "titolo_da": "Tradurre testi antichi e sacri",
+   "a": "con:Q3.6",
+   "titolo_a": "Traduzioni moderne di Rūmī: che cosa scompare",
+   "tipo": "vicino"
   },
   {
    "da": "lin:V2.5",
@@ -7298,6 +7270,13 @@
    "titolo_da": "Tradurre concetti senza equivalente",
    "a": "con:G1.8",
    "titolo_a": "Mezzi abili (upāya)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "lin:V2.5",
+   "titolo_da": "Tradurre concetti senza equivalente",
+   "a": "con:R6.2",
+   "titolo_a": "Il Tempo del Sogno: una traduzione problematica",
    "tipo": "vicino"
   },
   {
@@ -7410,13 +7389,6 @@
    "titolo_da": "Lingua e teatro: voce, turni, silenzi",
    "a": "tea:C2.3",
    "titolo_a": "Intenzioni, sottotesto, pause",
-   "tipo": "vicino"
-  },
-  {
-   "da": "lin:W4.3",
-   "titolo_da": "Trovare e valutare fonti su una lingua",
-   "a": "inf:E1.10",
-   "titolo_a": "Pensiero computazionale: definizioni e dibattito (Papert, Wing)",
    "tipo": "vicino"
   },
   {
@@ -7620,7 +7592,7 @@
    "titolo_da": "Infectum e perfectum: il tempo come aspetto",
    "a": "lin:H2.6",
    "titolo_a": "Aspetto: azione compiuta, in corso, abituale",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "cla:D2.3",
@@ -7634,7 +7606,7 @@
    "titolo_da": "Il passivo e il complemento d'agente",
    "a": "lin:H2.7",
    "titolo_a": "Voce attiva, media, passiva",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "cla:D2.7",
@@ -9303,13 +9275,6 @@
    "tipo": "corrisponde"
   },
   {
-   "da": "san:E1.8",
-   "titolo_da": "Ambiguità di un composto e scelte di dottrina",
-   "a": "fil:N2.2",
-   "titolo_a": "Significato come uso; seguire una regola",
-   "tipo": "vicino"
-  },
-  {
    "da": "san:E2.1",
    "titolo_da": "Frase nominale: tat tvam asi",
    "a": "cla:H1.2",
@@ -9685,13 +9650,6 @@
    "titolo_da": "Rāmāyaṇa",
    "a": "cla:M1.2",
    "titolo_a": "Odissea: ritorno, racconti, riconoscimenti",
-   "tipo": "vicino"
-  },
-  {
-   "da": "san:J1.5",
-   "titolo_da": "Molti Rāmāyaṇa: versioni buddhiste, jaina, tamil, del Sud-est asiatico",
-   "a": "fil:J3.4",
-   "titolo_a": "Universali: ci sono pensieri che tutti hanno?",
    "tipo": "vicino"
   },
   {
@@ -10231,7 +10189,7 @@
    "titolo_da": "Un verso, cinque traduzioni",
    "a": "cla:J2.5",
    "titolo_a": "Confrontare traduzioni della stessa pagina",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "san:O2.3",
@@ -10369,15 +10327,15 @@
   {
    "da": "san:P2.6",
    "titolo_da": "Edizione critica del Mahābhārata",
-   "a": "lin:N2.11",
-   "titolo_a": "Critica del testo: varianti, copisti, edizioni",
-   "tipo": "corrisponde"
+   "a": "cla:W1.5",
+   "titolo_a": "Stemma e critica del testo",
+   "tipo": "vicino"
   },
   {
    "da": "san:P2.6",
    "titolo_da": "Edizione critica del Mahābhārata",
-   "a": "cla:W1.5",
-   "titolo_a": "Stemma e critica del testo",
+   "a": "lin:N2.11",
+   "titolo_a": "Critica del testo: varianti, copisti, edizioni",
    "tipo": "vicino"
   },
   {
@@ -10943,15 +10901,15 @@
   {
    "da": "sin:G1.1",
    "titolo_da": "Le dopo il verbo: l'azione compiuta",
-   "a": "lin:H2.6",
-   "titolo_a": "Aspetto: azione compiuta, in corso, abituale",
-   "tipo": "corrisponde"
+   "a": "cla:G1.2",
+   "titolo_a": "L'aspetto: durata, evento, risultato",
+   "tipo": "vicino"
   },
   {
    "da": "sin:G1.1",
    "titolo_da": "Le dopo il verbo: l'azione compiuta",
-   "a": "cla:G1.2",
-   "titolo_a": "L'aspetto: durata, evento, risultato",
+   "a": "lin:H2.6",
+   "titolo_a": "Aspetto: azione compiuta, in corso, abituale",
    "tipo": "vicino"
   },
   {
@@ -11239,7 +11197,7 @@
    "titolo_da": "Cinese buddhista: una lingua a parte",
    "a": "con:G4.6",
    "titolo_a": "Traduzione in cinese e tibetano",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "sin:L2.4",
@@ -11699,15 +11657,15 @@
   {
    "da": "sin:S1.2",
    "titolo_da": "Una quartina, molte traduzioni",
-   "a": "cla:J2.5",
-   "titolo_a": "Confrontare traduzioni della stessa pagina",
-   "tipo": "corrisponde"
+   "a": "san:O2.2",
+   "titolo_a": "Un verso, cinque traduzioni",
+   "tipo": "vicino"
   },
   {
    "da": "sin:S1.2",
    "titolo_da": "Una quartina, molte traduzioni",
-   "a": "san:O2.2",
-   "titolo_a": "Un verso, cinque traduzioni",
+   "a": "cla:J2.5",
+   "titolo_a": "Confrontare traduzioni della stessa pagina",
    "tipo": "vicino"
   },
   {
@@ -11818,15 +11776,15 @@
   {
    "da": "sin:T1.7",
    "titolo_da": "Critica del testo in Cina e in Tibet",
-   "a": "lin:N2.11",
-   "titolo_a": "Critica del testo: varianti, copisti, edizioni",
-   "tipo": "corrisponde"
+   "a": "cla:W1.5",
+   "titolo_a": "Stemma e critica del testo",
+   "tipo": "vicino"
   },
   {
    "da": "sin:T1.7",
    "titolo_da": "Critica del testo in Cina e in Tibet",
-   "a": "cla:W1.5",
-   "titolo_a": "Stemma e critica del testo",
+   "a": "lin:N2.11",
+   "titolo_a": "Critica del testo: varianti, copisti, edizioni",
    "tipo": "vicino"
   },
   {
@@ -12730,13 +12688,6 @@
    "titolo_da": "Analisi automatica del linguaggio in psicologia",
    "a": "con:U8.4",
    "titolo_a": "Analisi automatica di resoconti di esperienza",
-   "tipo": "vicino"
-  },
-  {
-   "da": "psi:C3.10",
-   "titolo_da": "Analisi automatica del linguaggio in psicologia",
-   "a": "inf:P8.1",
-   "titolo_a": "Traduzione automatica: a regole, statistica, neurale",
    "tipo": "vicino"
   },
   {
@@ -14445,7 +14396,7 @@
    "titolo_da": "Pensiero critico: si può insegnare?",
    "a": "log:B7.4",
    "titolo_a": "Disposizioni del pensiero critico: curiosità, umiltà, apertura attiva",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "psi:I5.7",
@@ -16748,7 +16699,7 @@
    "titolo_da": "Terapia razionale-emotiva di Ellis",
    "a": "con:M2.8",
    "titolo_a": "Stoicismo contemporaneo e terapia cognitiva",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "psi:V2.5",
@@ -17605,13 +17556,6 @@
    "tipo": "corrisponde"
   },
   {
-   "da": "con:J1.9",
-   "titolo_da": "Yin e yang, cinque fasi",
-   "a": "log:O3.1",
-   "titolo_a": "Convivere con le contraddizioni senza che tutto segua",
-   "tipo": "vicino"
-  },
-  {
    "da": "con:J1.10",
    "titolo_da": "Laozi e lingua: il dao che si può dire",
    "a": "log:S4.6",
@@ -17789,15 +17733,15 @@
   {
    "da": "con:S4.14",
    "titolo_da": "Attenzione nell'epoca degli schermi",
-   "a": "inf:S13.6",
-   "titolo_a": "Mente e tecnologia: effetti su memoria, attenzione, apprendimento",
-   "tipo": "corrisponde"
+   "a": "inf:Q8.10",
+   "titolo_a": "Design persuasivo e dark pattern",
+   "tipo": "vicino"
   },
   {
    "da": "con:S4.14",
    "titolo_da": "Attenzione nell'epoca degli schermi",
-   "a": "inf:Q8.10",
-   "titolo_a": "Design persuasivo e dark pattern",
+   "a": "inf:S13.6",
+   "titolo_a": "Mente e tecnologia: effetti su memoria, attenzione, apprendimento",
    "tipo": "vicino"
   },
   {
@@ -17924,7 +17868,7 @@
    "titolo_da": "Metafore dell'esperienza interiore",
    "a": "log:T2.10",
    "titolo_a": "Metafora e significato non letterale",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "con:T1.7",
@@ -17966,7 +17910,7 @@
    "titolo_da": "Unione, comunione, non dualità, isolamento: mete diverse",
    "a": "log:S6.7",
    "titolo_a": "Non dualità: uso e limiti di un concetto dal punto di vista logico",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "con:T3.5",
@@ -18204,13 +18148,6 @@
    "titolo_da": "Codici etici e responsabilità",
    "a": "inf:U9.4",
    "titolo_a": "Codici deontologici (ACM, IEEE)",
-   "tipo": "vicino"
-  },
-  {
-   "da": "con:V4.3",
-   "titolo_da": "Appropriazione culturale: argomenti e controargomenti",
-   "a": "log:B1.8",
-   "titolo_a": "Obiezioni, controargomenti e repliche",
    "tipo": "vicino"
   },
   {
@@ -18597,13 +18534,6 @@
    "a": "con:V8.8",
    "titolo_a": "Contemplazione, democrazia, disaccordo",
    "tipo": "sostiene"
-  },
-  {
-   "da": "fil:A3.3",
-   "titolo_da": "Scrivere un saggio argomentativo",
-   "a": "log:B6.4",
-   "titolo_a": "Definizioni persuasive",
-   "tipo": "vicino"
   },
   {
    "da": "fil:A3.4",
@@ -20059,7 +19989,7 @@
    "titolo_da": "Confucio: umanità, rito, reciprocità",
    "a": "con:K1.2",
    "titolo_a": "Rito (li) come disciplina dell'attenzione",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "fil:H1.2",
@@ -24325,13 +24255,6 @@
    "tipo": "vicino"
   },
   {
-   "da": "ped:J1.1",
-   "titolo_da": "Valutare, misurare, giudicare",
-   "a": "psi:R1.6",
-   "titolo_a": "Valutare per apprendere",
-   "tipo": "vicino"
-  },
-  {
    "da": "ped:J1.2",
    "titolo_da": "Valutazione diagnostica, formativa, sommativa",
    "a": "psi:R1.6",
@@ -24378,13 +24301,6 @@
    "titolo_da": "Vietare i telefoni a scuola: effetti misurati",
    "a": "psi:M3.8",
    "titolo_a": "Social media e benessere: che cosa dicono gli studi",
-   "tipo": "vicino"
-  },
-  {
-   "da": "ped:K1.14",
-   "titolo_da": "Quadri UNESCO e linee guida sull'IA a scuola",
-   "a": "inf:O11.4",
-   "titolo_a": "Analisi dei dati di apprendimento (learning analytics)",
    "tipo": "vicino"
   },
   {
@@ -24500,13 +24416,6 @@
    "tipo": "vicino"
   },
   {
-   "da": "ped:P1.17",
-   "titolo_da": "Fatica e burnout di chi insegna",
-   "a": "psi:R2.6",
-   "titolo_a": "Benessere e stress degli insegnanti",
-   "tipo": "corrisponde"
-  },
-  {
    "da": "ped:P1.18",
    "titolo_da": "Dirigere una scuola: leadership educativa",
    "a": "psi:R2.13",
@@ -24525,13 +24434,6 @@
    "titolo_da": "Educazione civica: legge 92/2019, temi, linee guida",
    "a": "inf:U7.1",
    "titolo_a": "Identità digitale e reputazione online",
-   "tipo": "vicino"
-  },
-  {
-   "da": "ped:R1.1",
-   "titolo_da": "Nascita della pedagogia sperimentale: Binet, Lay, Meumann",
-   "a": "psi:A1.1",
-   "titolo_a": "Che cosa studia la psicologia: comportamento, mente, relazioni",
    "tipo": "vicino"
   },
   {
@@ -24616,13 +24518,6 @@
    "titolo_da": "Problem solving: Pólya e dopo",
    "a": "log:F5.1",
    "titolo_a": "Euristica: capire, pianificare, eseguire, verificare (Pólya)",
-   "tipo": "vicino"
-  },
-  {
-   "da": "ped:T1.7",
-   "titolo_da": "Errori tipici e misconcezioni in matematica",
-   "a": "psi:R1.2",
-   "titolo_a": "Conoscenze precedenti e misconcezioni",
    "tipo": "vicino"
   },
   {
@@ -25466,18 +25361,11 @@
    "tipo": "vicino"
   },
   {
-   "da": "mus:M3.4",
-   "titolo_da": "Autenticità, opera, esecuzione",
-   "a": "fil:V1.5",
-   "titolo_a": "Autenticità",
-   "tipo": "vicino"
-  },
-  {
    "da": "mus:M3.6",
    "titolo_da": "Numeri e musica: da Pitagora a oggi",
    "a": "mat:C3.9",
    "titolo_a": "Analisi di Fourier: scomporre un segnale",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "mus:M3.10",
@@ -25869,7 +25757,7 @@
    "titolo_da": "Danze del Sud Italia: pizzica, tammurriata, tarantella",
    "a": "ant:B3.5",
    "titolo_a": "Tarantismo in Puglia",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "tea:H2.13",
@@ -26121,7 +26009,7 @@
    "titolo_da": "ISBN, ISSN, DOI, ORCID: dare un nome alle cose",
    "a": "inf:B12.3",
    "titolo_a": "Codici con controllo: ISBN, IBAN, codice fiscale, carte di pagamento (algoritmo di Luhn)",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "abi:E2.1",
@@ -26261,7 +26149,7 @@
    "titolo_da": "Metadati descrittivi, gestionali, strutturali: METS",
    "a": "inf:L13.2",
    "titolo_a": "Metadati descrittivi: Dublin Core",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "abi:G2.5",
@@ -26331,7 +26219,7 @@
    "titolo_da": "Riservatezza e ricerca storica",
    "a": "inf:U4.1",
    "titolo_a": "Protezione dei dati personali: GDPR, principi, basi giuridiche, diritti dell'interessato",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "abi:H1.7",
@@ -26436,7 +26324,7 @@
    "titolo_da": "Pensiero critico: definizioni a confronto, da Dewey a Ennis",
    "a": "psi:I5.7",
    "titolo_a": "Pensiero critico: si può insegnare?",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "cri:A1.18",
@@ -26504,15 +26392,15 @@
   {
    "da": "cri:D1.5",
    "titolo_da": "Motori di ricerca: che cosa mostrano prima, e perché",
-   "a": "inf:L11.1",
-   "titolo_a": "Il problema della ricerca in documenti non strutturati",
-   "tipo": "corrisponde"
+   "a": "inf:K11.3",
+   "titolo_a": "Ottimizzazione per i motori di ricerca (SEO)",
+   "tipo": "vicino"
   },
   {
    "da": "cri:D1.5",
    "titolo_da": "Motori di ricerca: che cosa mostrano prima, e perché",
-   "a": "inf:K11.3",
-   "titolo_a": "Ottimizzazione per i motori di ricerca (SEO)",
+   "a": "inf:L11.1",
+   "titolo_a": "Il problema della ricerca in documenti non strutturati",
    "tipo": "vicino"
   },
   {
@@ -26555,7 +26443,7 @@
    "titolo_da": "Cercare con un assistente di IA",
    "a": "inf:O6.5",
    "titolo_a": "Allucinazioni, limiti, verifica delle risposte",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "cri:E1.2",
@@ -26597,7 +26485,7 @@
    "titolo_da": "Testate, blog, satira, propaganda travestita",
    "a": "soc:B2.11",
    "titolo_a": "Giornalismo: verifica, fonti, crisi",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "cri:F2.4",
@@ -26632,14 +26520,14 @@
    "titolo_da": "Provenienza certificata: C2PA",
    "a": "inf:U4.16",
    "titolo_a": "Contenuti sintetici: obblighi di trasparenza, etichettatura, deepfake illeciti",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "cri:F2.14",
    "titolo_da": "Capire da uno sguardo se qualcuno mente",
    "a": "psi:W2.2",
    "titolo_a": "Interrogare un testimone",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "cri:G1.1",
@@ -26744,7 +26632,7 @@
    "titolo_da": "Disinformazione su salute, clima, migranti, guerra",
    "a": "med:B2.8",
    "titolo_a": "Leggere una notizia sulla salute",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "cri:G2.6",
@@ -26758,7 +26646,7 @@
    "titolo_da": "Etichette, retrocessioni, rimozioni: che cosa fanno le piattaforme",
    "a": "inf:Q13.2",
    "titolo_a": "Comunità online e piattaforme sociali",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "cri:H1.4",
@@ -26770,9 +26658,16 @@
   {
    "da": "cri:H1.5",
    "titolo_da": "Frequenze di base dimenticate",
+   "a": "log:U1.10",
+   "titolo_a": "Trascurare la frequenza di base",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "cri:H1.5",
+   "titolo_da": "Frequenze di base dimenticate",
    "a": "log:P4.2",
    "titolo_a": "Probabilità condizionata e teorema di Bayes",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "cri:H1.9",
@@ -26828,7 +26723,7 @@
    "titolo_da": "Leggere un articolo: riassunto, metodi, risultati, limiti",
    "a": "inf:U11.5",
    "titolo_a": "Scrittura scientifica: articolo, citazioni, revisione tra pari",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "cri:I1.4",
@@ -26849,7 +26744,7 @@
    "titolo_da": "Effetto grande, effetto certo: due cose diverse",
    "a": "psi:C1.6",
    "titolo_a": "Verifica di ipotesi e valore p: che cosa dice e non dice",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "cri:I1.13",
@@ -26868,16 +26763,16 @@
   {
    "da": "cri:I2.11",
    "titolo_da": "Frodi scientifiche: Wakefield, Stapel",
-   "a": "psi:B4.1",
-   "titolo_a": "La crisi della replicabilità",
+   "a": "psi:B4.10",
+   "titolo_a": "Frodi scientifiche: casi e controlli",
    "tipo": "corrisponde"
   },
   {
    "da": "cri:I2.11",
    "titolo_da": "Frodi scientifiche: Wakefield, Stapel",
-   "a": "psi:B4.10",
-   "titolo_a": "Frodi scientifiche: casi e controlli",
-   "tipo": "corrisponde"
+   "a": "psi:B4.1",
+   "titolo_a": "La crisi della replicabilità",
+   "tipo": "vicino"
   },
   {
    "da": "cri:I2.12",
@@ -27010,7 +26905,7 @@
    "titolo_da": "Discutere per capire, discutere per vincere",
    "a": "log:B5.1",
    "titolo_a": "Tipi di dialogo: persuasione, negoziazione, indagine, deliberazione, disputa",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "cri:J1.15",
@@ -27220,7 +27115,7 @@
    "titolo_da": "Che cosa fa di un fatto una notizia",
    "a": "soc:B2.11",
    "titolo_a": "Giornalismo: verifica, fonti, crisi",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "cri:M2.5",
@@ -27771,13 +27666,6 @@
   {
    "da": "mat:B2.10",
    "titolo_da": "Spazi vettoriali con prodotto scalare di dimensione infinita",
-   "a": "inf:A5.2.1",
-   "titolo_a": "Spazio vettoriale, indipendenza lineare, base, dimensione",
-   "tipo": "richiede"
-  },
-  {
-   "da": "mat:B2.10",
-   "titolo_da": "Spazi vettoriali con prodotto scalare di dimensione infinita",
    "a": "inf:C15.5",
    "titolo_a": "Postulati della meccanica quantistica (formalismo)",
    "tipo": "sostiene"
@@ -27801,13 +27689,6 @@
    "titolo_da": "Numeri perfetti, figurati, amicabili",
    "a": "inf:E7.5.6",
    "titolo_a": "Numeri perfetti, amicabili e congettura di Goldbach",
-   "tipo": "vicino"
-  },
-  {
-   "da": "mat:B3.6",
-   "titolo_da": "Partizioni",
-   "a": "log:J2.2",
-   "titolo_a": "Relazioni di equivalenza e partizioni",
    "tipo": "vicino"
   },
   {
@@ -27913,13 +27794,6 @@
    "titolo_da": "Caso e previsione: perché il passato non aiuta il dado",
    "a": "inf:A7.2.1",
    "titolo_a": "Esperimento aleatorio, spazio campionario, eventi",
-   "tipo": "richiede"
-  },
-  {
-   "da": "mat:C2.2",
-   "titolo_da": "Rischio e frequenze naturali",
-   "a": "inf:A7.1.2",
-   "titolo_a": "Distribuzioni di frequenza; tabelle e grafici",
    "tipo": "richiede"
   },
   {
@@ -28144,7 +28018,7 @@
    "titolo_da": "Cantor: quanti infiniti",
    "a": "log:W3.1",
    "titolo_a": "La crisi dei fondamenti",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "mat:D2.8",
@@ -28179,13 +28053,6 @@
    "titolo_da": "Forze come frecce: sommarle e scomporle",
    "a": "inf:A5.1.1",
    "titolo_a": "Vettori nel piano e nello spazio; componenti",
-   "tipo": "richiede"
-  },
-  {
-   "da": "fis:A2.2",
-   "titolo_da": "Forze e moto",
-   "a": "inf:C1.1",
-   "titolo_a": "Grandezze fisiche, unità SI, prefissi (milli, micro, nano)",
    "tipo": "richiede"
   },
   {
@@ -28910,13 +28777,6 @@
    "tipo": "richiede"
   },
   {
-   "da": "chi:A3.11",
-   "titolo_da": "Mercurio",
-   "a": "fis:D4.2",
-   "titolo_a": "Mercurio e Venere",
-   "tipo": "vicino"
-  },
-  {
    "da": "chi:B1.5",
    "titolo_da": "Gas che si respirano: ossigeno, anidride carbonica, idrocarburi",
    "a": "cla:U2.4",
@@ -29038,15 +28898,15 @@
   {
    "da": "chi:C1.6",
    "titolo_da": "Come si degradano carta, colori, pietra",
-   "a": "cla:W1.8",
-   "titolo_a": "Restaurare iscrizioni con l'intelligenza artificiale",
-   "tipo": "sostiene"
+   "a": "abi:G1.1",
+   "titolo_a": "Nemici della carta: acqua, luce, insetti, acidità",
+   "tipo": "vicino"
   },
   {
    "da": "chi:C1.6",
    "titolo_da": "Come si degradano carta, colori, pietra",
-   "a": "inf:L13.4",
-   "titolo_a": "Conservazione a lungo termine: obsolescenza dei formati, migrazione, emulazione",
+   "a": "cla:W1.8",
+   "titolo_a": "Restaurare iscrizioni con l'intelligenza artificiale",
    "tipo": "sostiene"
   },
   {
@@ -29463,13 +29323,6 @@
    "tipo": "richiede"
   },
   {
-   "da": "bio:B1.13",
-   "titolo_da": "Esplosione cambriana",
-   "a": "geo:A1.5",
-   "titolo_a": "Tempo profondo: miliardi di anni",
-   "tipo": "richiede"
-  },
-  {
    "da": "bio:B1.17",
    "titolo_da": "Darwinismo sociale: un uso sbagliato",
    "a": "sto:C3.5",
@@ -29843,13 +29696,6 @@
   {
    "da": "med:A1.3",
    "titolo_da": "Ossa, muscoli, articolazioni",
-   "a": "ped:H3.4",
-   "titolo_a": "Tempo scuola: orari, pause, calendario",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "med:A1.3",
-   "titolo_da": "Ossa, muscoli, articolazioni",
    "a": "psi:E5.1",
    "titolo_a": "Controllo motorio",
    "tipo": "sostiene"
@@ -30049,13 +29895,6 @@
    "a": "psi:D5.6",
    "titolo_a": "Psicofarmacologia: principi",
    "tipo": "sostiene"
-  },
-  {
-   "da": "med:A1.16",
-   "titolo_da": "Quattro tessuti: epitelio, connettivo, muscolo, nervo",
-   "a": "bio:A1.9",
-   "titolo_a": "Dalle cellule ai tessuti",
-   "tipo": "richiede"
   },
   {
    "da": "med:A1.19",
@@ -30788,13 +30627,6 @@
   {
    "da": "med:C1.6",
    "titolo_da": "Epidemiologia: contare la malattia in una popolazione",
-   "a": "inf:A7.1.2",
-   "titolo_a": "Distribuzioni di frequenza; tabelle e grafici",
-   "tipo": "richiede"
-  },
-  {
-   "da": "med:C1.6",
-   "titolo_da": "Epidemiologia: contare la malattia in una popolazione",
    "a": "mat:C2.5",
    "titolo_a": "Campione e margine d'errore, senza formule",
    "tipo": "richiede"
@@ -30840,13 +30672,6 @@
    "a": "cla:T4.3",
    "titolo_a": "La peste di Giustiniano: quanto contò?",
    "tipo": "sostiene"
-  },
-  {
-   "da": "med:C1.8",
-   "titolo_da": "Come fanno ammalare batteri, virus, funghi, parassiti",
-   "a": "bio:A3.3",
-   "titolo_a": "Batteri, virus, parassiti",
-   "tipo": "richiede"
   },
   {
    "da": "med:C2.1",
@@ -31136,13 +30961,6 @@
    "tipo": "sostiene"
   },
   {
-   "da": "med:C3.12",
-   "titolo_da": "Terapia genica e CRISPR",
-   "a": "bio:A2.3",
-   "titolo_a": "Ereditarietà: da Mendel ai geni",
-   "tipo": "richiede"
-  },
-  {
    "da": "med:C3.13",
    "titolo_da": "Cellule staminali: realtà e promesse",
    "a": "bio:A2.6",
@@ -31383,8 +31201,8 @@
   {
    "da": "med:E1.9",
    "titolo_da": "Apnee nel sonno",
-   "a": "psi:D3.1",
-   "titolo_a": "Orologi biologici",
+   "a": "psi:U4.8",
+   "titolo_a": "Disturbi del sonno",
    "tipo": "sostiene"
   },
   {
@@ -31437,13 +31255,6 @@
    "tipo": "richiede"
   },
   {
-   "da": "med:F1.7",
-   "titolo_da": "Infertilità e procreazione assistita",
-   "a": "fil:R1.3",
-   "titolo_a": "Aborto: gli argomenti",
-   "tipo": "sostiene"
-  },
-  {
    "da": "med:F1.11",
    "titolo_da": "Fragilità, delirio, cadute: geriatria",
    "a": "psi:M4.5",
@@ -31463,13 +31274,6 @@
    "a": "geo:B3.1",
    "titolo_a": "Popolazione: nascere, invecchiare, spostarsi",
    "tipo": "sostiene"
-  },
-  {
-   "da": "med:F2.3",
-   "titolo_da": "Come cresce un'epidemia: R0, picco, immunità",
-   "a": "mat:C3.3",
-   "titolo_a": "Raddoppi e dimezzamenti",
-   "tipo": "richiede"
   },
   {
    "da": "med:F2.8",
@@ -31875,7 +31679,7 @@
    "titolo_da": "Carte che raccontano un punto di vista",
    "a": "fil:K1.11",
    "titolo_a": "Oggetti sociali: denaro, confini, università",
-   "tipo": "sostiene"
+   "tipo": "vicino"
   },
   {
    "da": "geo:B1.5",
@@ -32265,6 +32069,13 @@
   {
    "da": "tec:A1.4",
    "titolo_da": "Orologi e misura del tempo",
+   "a": "psi:E4.5",
+   "titolo_a": "Percezione del tempo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tec:A1.4",
+   "titolo_da": "Orologi e misura del tempo",
    "a": "cla:A2.2",
    "titolo_a": "Contare gli anni: olimpiadi, consoli, fondazione di Roma",
    "tipo": "sostiene"
@@ -32274,13 +32085,6 @@
    "titolo_da": "Orologi e misura del tempo",
    "a": "inf:C6.4",
    "titolo_a": "Oscillatori e generatori di clock (quarzo)",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "tec:A1.4",
-   "titolo_da": "Orologi e misura del tempo",
-   "a": "psi:E4.5",
-   "titolo_a": "Percezione del tempo",
    "tipo": "sostiene"
   },
   {
@@ -32328,6 +32132,13 @@
   {
    "da": "tec:A2.3",
    "titolo_da": "Arco, volta, cupola: perché stanno in piedi",
+   "a": "con:S8.2",
+   "titolo_a": "Architetture contemplative del Novecento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tec:A2.3",
+   "titolo_da": "Arco, volta, cupola: perché stanno in piedi",
    "a": "cla:V3.5",
    "titolo_a": "Architettura romana: arco, volta, cupola",
    "tipo": "sostiene"
@@ -32337,13 +32148,6 @@
    "titolo_da": "Arco, volta, cupola: perché stanno in piedi",
    "a": "cla:V3.6",
    "titolo_a": "Il calcestruzzo romano si ripara da solo?",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "tec:A2.3",
-   "titolo_da": "Arco, volta, cupola: perché stanno in piedi",
-   "a": "con:S8.2",
-   "titolo_a": "Architetture contemplative del Novecento",
    "tipo": "sostiene"
   },
   {
@@ -32746,13 +32550,6 @@
    "tipo": "richiede"
   },
   {
-   "da": "tec:B1.9",
-   "titolo_da": "Pane e lievito madre",
-   "a": "chi:B2.3",
-   "titolo_a": "Fermentazioni: pane, vino, formaggio",
-   "tipo": "richiede"
-  },
-  {
    "da": "tec:B1.13",
    "titolo_da": "Piante spontanee: riconoscere prima di raccogliere",
    "a": "bio:A3.13",
@@ -32849,13 +32646,6 @@
    "a": "inf:U6.4",
    "titolo_a": "Rifiuti elettronici (RAEE), riuso, diritto alla riparazione",
    "tipo": "sostiene"
-  },
-  {
-   "da": "tec:B2.9",
-   "titolo_da": "Orientarsi e bivaccare",
-   "a": "geo:B1.2",
-   "titolo_a": "Leggere una carta: scala, simboli, orientamento",
-   "tipo": "richiede"
   },
   {
    "da": "tec:B3.10",
@@ -33674,7 +33464,7 @@
    "titolo_da": "Genere nelle società umane",
    "a": "soc:A3.4",
    "titolo_a": "Genere e lavoro di cura",
-   "tipo": "richiede"
+   "tipo": "vicino"
   },
   {
    "da": "ant:C1.6",
@@ -34043,15 +33833,15 @@
   {
    "da": "soc:A2.5",
    "titolo_da": "Weber: comprendere l'azione; carisma, tradizione, legge",
-   "a": "con:V3.1",
-   "titolo_a": "Autorità del maestro: funzioni e pericoli",
-   "tipo": "sostiene"
+   "a": "fil:E2.6",
+   "titolo_a": "Dilthey: spiegare e comprendere",
+   "tipo": "vicino"
   },
   {
    "da": "soc:A2.5",
    "titolo_da": "Weber: comprendere l'azione; carisma, tradizione, legge",
-   "a": "fil:E2.6",
-   "titolo_a": "Dilthey: spiegare e comprendere",
+   "a": "con:V3.1",
+   "titolo_a": "Autorità del maestro: funzioni e pericoli",
    "tipo": "sostiene"
   },
   {
@@ -34493,7 +34283,7 @@
    "titolo_da": "Lavoro che cambia: fabbrica, uffici, piattaforme",
    "a": "dir:B2.9",
    "titolo_a": "Lavorare in regola: contratti e tutele",
-   "tipo": "richiede"
+   "tipo": "vicino"
   },
   {
    "da": "soc:B1.7",
@@ -35074,7 +34864,7 @@
    "titolo_da": "Economia comportamentale: Kahneman, Thaler e i dubbi",
    "a": "psi:I3.1",
    "titolo_a": "Euristiche: scorciatoie della mente",
-   "tipo": "sostiene"
+   "tipo": "vicino"
   },
   {
    "da": "eco:A3.1",
@@ -35595,13 +35385,6 @@
    "tipo": "sostiene"
   },
   {
-   "da": "dir:A1.11",
-   "titolo_da": "Rigidità e revisione: come si cambia la Costituzione",
-   "a": "cri:B1.12",
-   "titolo_a": "Leggi, sentenze, verbali",
-   "tipo": "sostiene"
-  },
-  {
    "da": "dir:A1.22",
    "titolo_da": "Minoranze linguistiche e autonomie speciali",
    "a": "lin:Q4.9",
@@ -35641,13 +35424,6 @@
    "titolo_da": "Sistemi elettorali: stessi voti, eletti diversi",
    "a": "inf:U7.9",
    "titolo_a": "Partecipazione civica digitale",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "dir:A2.3",
-   "titolo_da": "Gruppi di interesse e trasparenza",
-   "a": "psi:P4.9",
-   "titolo_a": "Polarizzazione politica",
    "tipo": "sostiene"
   },
   {
@@ -35823,6 +35599,13 @@
    "titolo_da": "Fonti del diritto: dalla legge al contratto",
    "a": "lin:V3.2",
    "titolo_a": "Linguaggio giuridico e leggi leggibili",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "dir:B1.1",
+   "titolo_da": "Fonti del diritto: dalla legge al contratto",
+   "a": "cri:B1.12",
+   "titolo_a": "Leggi, sentenze, verbali",
    "tipo": "sostiene"
   },
   {
@@ -36017,8 +35800,8 @@
   {
    "da": "dir:B2.3",
    "titolo_da": "Segreto professionale",
-   "a": "psi:W1.7",
-   "titolo_a": "Consenso, minori, genitori separati",
+   "a": "psi:W1.5",
+   "titolo_a": "Segreto professionale e sue eccezioni",
    "tipo": "sostiene"
   },
   {
@@ -36824,7 +36607,7 @@
    "titolo_da": "Corea e Vietnam: scrivere in cinese, parlare altro",
    "a": "sin:M3.1",
    "titolo_a": "Dal classico alla lingua parlata: il Quattro maggio",
-   "tipo": "sostiene"
+   "tipo": "vicino"
   },
   {
    "da": "sto:B3.7",
@@ -36955,8 +36738,8 @@
   {
    "da": "sto:B4.5",
    "titolo_da": "Al-Andalus: convivenze e conflitti",
-   "a": "fil:I2.1",
-   "titolo_a": "Interpretare la Legge: argomenti e regole",
+   "a": "fil:I2.4",
+   "titolo_a": "Maimonide: attributi negativi, guida dei perplessi",
    "tipo": "sostiene"
   },
   {
@@ -36964,7 +36747,7 @@
    "titolo_da": "Terra, castelli, contadini",
    "a": "cla:K2.6",
    "titolo_a": "Latino medievale, umanistico, scientifico",
-   "tipo": "sostiene"
+   "tipo": "vicino"
   },
   {
    "da": "sto:B4.8",
@@ -37725,6 +37508,13 @@
   {
    "da": "sto:D2.10",
    "titolo_da": "Dal Sessantotto alla cultura del benessere",
+   "a": "psi:A3.10",
+   "titolo_a": "Psicologia umanistica: Maslow, Rogers",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sto:D2.10",
+   "titolo_da": "Dal Sessantotto alla cultura del benessere",
    "a": "con:S2.5",
    "titolo_a": "Maslow e le esperienze di picco",
    "tipo": "sostiene"
@@ -37748,13 +37538,6 @@
    "titolo_da": "Dal Sessantotto alla cultura del benessere",
    "a": "ped:D3.10",
    "titolo_a": "1968 e scuola: autorità in discussione",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "sto:D2.10",
-   "titolo_da": "Dal Sessantotto alla cultura del benessere",
-   "a": "psi:A3.10",
-   "titolo_a": "Psicologia umanistica: Maslow, Rogers",
    "tipo": "sostiene"
   },
   {
@@ -38047,15 +37830,15 @@
   {
    "da": "rel:A2.1",
    "titolo_da": "Mitologia comparata: confrontare senza appiattire",
-   "a": "cla:U1.1",
-   "titolo_a": "Che cos'è un mito",
-   "tipo": "corrisponde"
+   "a": "ant:B2.5",
+   "titolo_a": "Mito in antropologia: Lévi-Strauss e dopo",
+   "tipo": "vicino"
   },
   {
    "da": "rel:A2.1",
    "titolo_da": "Mitologia comparata: confrontare senza appiattire",
-   "a": "ant:B2.5",
-   "titolo_a": "Mito in antropologia: Lévi-Strauss e dopo",
+   "a": "cla:U1.1",
+   "titolo_a": "Che cos'è un mito",
    "tipo": "vicino"
   },
   {
@@ -38348,8 +38131,8 @@
   {
    "da": "rel:B1.14",
    "titolo_da": "Che cosa vuol dire sharia",
-   "a": "fil:I1.2",
-   "titolo_a": "Kalām: teologia che argomenta",
+   "a": "fil:I1.7",
+   "titolo_a": "Ragionare sulla legge: analogia e interpretazione",
    "tipo": "sostiene"
   },
   {
@@ -38369,8 +38152,8 @@
   {
    "da": "rel:B1.21",
    "titolo_da": "Chiese orientali: copti, siriaci, etiopi, armeni",
-   "a": "con:O1.1",
-   "titolo_a": "Preghiera nel Nuovo Testamento",
+   "a": "con:O3.3",
+   "titolo_a": "Monachesimo copto",
    "tipo": "sostiene"
   },
   {
@@ -38973,7 +38756,7 @@
    "titolo_da": "Tradurre è scegliere",
    "a": "cla:J2.1",
    "titolo_a": "Tradurre è scegliere",
-   "tipo": "sostiene"
+   "tipo": "corrisponde"
   },
   {
    "da": "let:A3.4",
@@ -39104,15 +38887,15 @@
   {
    "da": "let:B1.6",
    "titolo_da": "Manzoni, Leopardi",
-   "a": "cla:J2.6",
-   "titolo_a": "Traduttori celebri: Livio Andronico, Monti, Quasimodo",
-   "tipo": "sostiene"
+   "a": "cla:W2.3",
+   "titolo_a": "Winckelmann e il neoclassicismo",
+   "tipo": "vicino"
   },
   {
    "da": "let:B1.6",
    "titolo_da": "Manzoni, Leopardi",
-   "a": "cla:W2.3",
-   "titolo_a": "Winckelmann e il neoclassicismo",
+   "a": "cla:J2.6",
+   "titolo_a": "Traduttori celebri: Livio Andronico, Monti, Quasimodo",
    "tipo": "sostiene"
   },
   {
@@ -39146,9 +38929,9 @@
   {
    "da": "let:B1.10",
    "titolo_da": "Scrivere in dialetto",
-   "a": "lin:Q1.7",
-   "titolo_a": "Dopo l'Unità: scuola, emigrazione, esercito",
-   "tipo": "sostiene"
+   "a": "lin:Q4.13",
+   "titolo_a": "Poesia, teatro e canzone in dialetto",
+   "tipo": "vicino"
   },
   {
    "da": "let:B1.12",
@@ -39170,13 +38953,6 @@
    "a": "tea:A1.1",
    "titolo_a": "Teatro: testo, attore, spazio, pubblico",
    "tipo": "richiede"
-  },
-  {
-   "da": "let:B2.1",
-   "titolo_da": "Shakespeare",
-   "a": "cla:W2.2",
-   "titolo_a": "Rinascimento e riscoperta del greco",
-   "tipo": "sostiene"
   },
   {
    "da": "let:B2.1",
@@ -39232,7 +39008,7 @@
    "titolo_da": "Mille e una notte",
    "a": "san:J2.4",
    "titolo_a": "Pañcatantra: favole per principi",
-   "tipo": "sostiene"
+   "tipo": "vicino"
   },
   {
    "da": "let:B2.7",
@@ -39246,7 +39022,7 @@
    "titolo_da": "Tagore",
    "a": "fil:G2.8",
    "titolo_a": "Gandhi e Ambedkar: due idee di giustizia",
-   "tipo": "sostiene"
+   "tipo": "vicino"
   },
   {
    "da": "let:B2.8",
@@ -39274,7 +39050,7 @@
    "titolo_da": "Simbolisti e avanguardie",
    "a": "con:S6.7",
    "titolo_a": "Romanzo e saggio: attenzione nella prosa",
-   "tipo": "sostiene"
+   "tipo": "vicino"
   },
   {
    "da": "let:B2.19",
@@ -39289,13 +39065,6 @@
    "a": "con:Q3.1",
    "titolo_a": "Rūmī e il Mathnawī",
    "tipo": "sostiene"
-  },
-  {
-   "da": "let:B2.24",
-   "titolo_da": "Letteratura della Shoah",
-   "a": "sto:D1.6",
-   "titolo_a": "Shoah",
-   "tipo": "richiede"
   },
   {
    "da": "let:B3.3",
@@ -39324,13 +39093,6 @@
    "a": "lin:Q4.13",
    "titolo_a": "Poesia, teatro e canzone in dialetto",
    "tipo": "vicino"
-  },
-  {
-   "da": "art:A1.1",
-   "titolo_da": "Descrivere prima di giudicare",
-   "a": "ped:H3.2",
-   "titolo_a": "Architettura scolastica: aula, corridoio, scuola aperta",
-   "tipo": "sostiene"
   },
   {
    "da": "art:A1.1",
@@ -39729,7 +39491,7 @@
    "titolo_da": "Religioni senza immagini",
    "a": "con:N1.5",
    "titolo_a": "Salmi e canto",
-   "tipo": "sostiene"
+   "tipo": "vicino"
   },
   {
    "da": "art:B1.4",
@@ -40037,7 +39799,7 @@
    "titolo_da": "Fumetto: tempo dentro le vignette",
    "a": "psi:E2.10",
    "titolo_a": "Percezione delle immagini e dei grafici",
-   "tipo": "sostiene"
+   "tipo": "vicino"
   },
   {
    "da": "art:B3.6",

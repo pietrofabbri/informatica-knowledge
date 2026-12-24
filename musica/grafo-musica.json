@@ -2,7 +2,7 @@
  "mappa": "musica",
  "nome": "Musica",
  "codice": "mus",
- "versione": "0.3.0",
+ "versione": "0.3.1",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -8748,9 +8748,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "fil:V1.5"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
    "sostiene": []
@@ -8793,12 +8791,12 @@
     "A1.5"
    ],
    "profondita": 2,
-   "corrisponde": [
-    "mat:C3.9"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "mat:C3.9"
+   ],
    "tipo": "teoria",
    "prove": "",
    "sostiene": []

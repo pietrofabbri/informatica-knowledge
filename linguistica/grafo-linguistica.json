@@ -2,7 +2,7 @@
  "mappa": "linguistica",
  "nome": "Linguistica",
  "codice": "lin",
- "versione": "0.3.0",
+ "versione": "0.3.1",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -1204,14 +1204,13 @@
     "A4.3"
    ],
    "profondita": 7,
-   "corrisponde": [
-    "con:B8.1"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
    "vicini": [
     "con:A7.2",
-    "con:I4.3"
+    "con:I4.3",
+    "con:B8.1"
    ],
    "tipo": "teoria",
    "prove": "",
@@ -3582,9 +3581,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "ped:U2.4"
-   ],
+   "vicini": [],
    "tipo": "metodo",
    "prove": "",
    "sostiene": []
@@ -6373,7 +6370,7 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "psi:U6.5"
+    "psi:R3.2"
    ],
    "tipo": "ricerca",
    "prove": "non confermata",
@@ -6482,14 +6479,13 @@
     "F4.8"
    ],
    "profondita": 8,
-   "corrisponde": [
-    "ped:V2.7",
-    "ped:S1.3"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "con:B5.3"
+    "con:B5.3",
+    "ped:V2.7",
+    "ped:S1.3"
    ],
    "tipo": "ricerca",
    "prove": "",
@@ -7218,12 +7214,12 @@
     "G4.2"
    ],
    "profondita": 6,
-   "corrisponde": [
-    "con:B8.4"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "con:B8.4"
+   ],
    "tipo": "ricerca",
    "prove": "",
    "sostiene": []
@@ -8391,12 +8387,12 @@
     "I2.1"
    ],
    "profondita": 6,
-   "corrisponde": [
-    "log:C1.9"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "log:C1.9"
+   ],
    "tipo": "teoria",
    "prove": "",
    "sostiene": [
@@ -11477,13 +11473,12 @@
     "K3.2"
    ],
    "profondita": 7,
-   "corrisponde": [
-    "log:D2.3"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "log:D1.10"
+    "log:D1.10",
+    "log:D2.3"
    ],
    "tipo": "teoria",
    "prove": "",
@@ -11530,13 +11525,12 @@
     "K4.1"
    ],
    "profondita": 6,
-   "corrisponde": [
-    "con:T1.6"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "con:A7.9"
+    "con:A7.9",
+    "con:T1.6"
    ],
    "tipo": "teoria",
    "prove": "",
@@ -12070,12 +12064,13 @@
    ],
    "profondita": 7,
    "corrisponde": [
-    "log:T2.4",
-    "log:M6.3"
+    "log:T2.4"
    ],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "log:M6.3"
+   ],
    "tipo": "teoria",
    "prove": "",
    "sostiene": []
@@ -12148,9 +12143,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "log:N3.1"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
    "sostiene": []
@@ -14450,12 +14443,12 @@
     "N2.10"
    ],
    "profondita": 8,
-   "corrisponde": [
-    "inf:P10.5"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "inf:P10.5"
+   ],
    "tipo": "metodo",
    "prove": "",
    "sostiene": []
@@ -15693,12 +15686,12 @@
     "O1.5"
    ],
    "profondita": 8,
-   "corrisponde": [
-    "con:R3.2"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "con:R3.2"
+   ],
    "tipo": "descrizione",
    "prove": "",
    "sostiene": []
@@ -16370,9 +16363,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:B1.1"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
    "sostiene": []
@@ -19723,12 +19714,12 @@
     "S4.1"
    ],
    "profondita": 7,
-   "corrisponde": [
-    "psi:R3.8"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "psi:R3.8"
+   ],
    "tipo": "ricerca",
    "prove": "",
    "sostiene": []
@@ -20471,13 +20462,12 @@
     "F2.11"
    ],
    "profondita": 5,
-   "corrisponde": [
-    "con:B5.8"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "con:F2.1"
+    "con:F2.1",
+    "con:B5.8"
    ],
    "tipo": "tradizione",
    "prove": "",
@@ -20888,12 +20878,12 @@
     "A4.7"
    ],
    "profondita": 8,
-   "corrisponde": [
-    "con:F3.12"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "con:F3.12"
+   ],
    "tipo": "tradizione",
    "prove": "",
    "sostiene": []
@@ -21166,16 +21156,15 @@
     "U1.1"
    ],
    "profondita": 3,
-   "corrisponde": [
-    "log:C2.1"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
    "vicini": [
     "log:A4.7",
     "ped:U2.4",
     "log:B8.4",
-    "log:E3.8"
+    "log:E3.8",
+    "log:C2.1"
    ],
    "tipo": "teoria",
    "prove": "",
@@ -22368,13 +22357,14 @@
    ],
    "profondita": 9,
    "corrisponde": [
-    "con:G4.6",
-    "con:W4.1",
-    "con:Q3.6"
+    "con:W4.1"
    ],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "con:G4.6",
+    "con:Q3.6"
+   ],
    "tipo": "pratica",
    "prove": "",
    "sostiene": []
@@ -22394,14 +22384,13 @@
     "V2.3"
    ],
    "profondita": 8,
-   "corrisponde": [
-    "con:R6.2"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
    "vicini": [
     "con:J1.3",
-    "con:G1.8"
+    "con:G1.8",
+    "con:R6.2"
    ],
    "tipo": "pratica",
    "prove": "",
@@ -23225,9 +23214,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:E1.10"
-   ],
+   "vicini": [],
    "tipo": "pratica",
    "prove": "",
    "sostiene": []

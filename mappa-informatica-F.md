@@ -39,7 +39,7 @@
 
 ## F4 Calcolabilità
 - **F4.1** Funzioni calcolabili e non calcolabili; argomento di cardinalità · [3] · ⟵ F3.1, A3.4.3
-- **F4.2** Il problema della fermata e la sua indecidibilità · [3] · ⟵ F4.1, F3.3, A2.3.3
+- **F4.2** Il problema della fermata e la sua indecidibilità · [3] · ⟵ F4.1, F3.3
 - **F4.3** Linguaggi decidibili, semidecidibili, non semidecidibili · [3] · ⟵ F4.2
 - **F4.4** Riduzioni fra problemi · [3] · ⟵ F4.3, E8.7
 - **F4.5** Teorema di Rice · [4] · ⟵ F4.4
@@ -67,7 +67,7 @@
 - **F6.6** Lambda calcolo tipato semplice · [3–4] · ⟵ F6.2
 
 ## F7 Teoria dei tipi
-- **F7.1** Tipi come insiemi di valori e come specifiche · [3] · ⟵ A3.1.1, E4.2
+- **F7.1** Tipi come insiemi di valori e come specifiche · [3] · ⟵ E4.2
 - **F7.2** Regole di tipizzazione e giudizi · [3–4] · ⟵ F7.1, F6.6
 - **F7.3** Polimorfismo e inferenza di Hindley-Milner · [4] · ⟵ F7.2
 - **F7.4** Tipi algebrici e ricorsivi · [3–4] · ⟵ F7.1, A3.5
@@ -79,7 +79,7 @@
 ## F8 Semantica dei linguaggi
 - **F8.2** Semantica operazionale (a piccoli e a grandi passi) · [3–4] · ⟵ G1.1, F2.3, F6.2
 - **F8.3** Semantica denotazionale · [4] · ⟵ G1.1, F2.3, A3.2.4
-- **F8.4** Semantica assiomatica: logica di Hoare · [3–4] · ⟵ G1.1, F2.3, A2.3.6, E9.1
+- **F8.4** Semantica assiomatica: logica di Hoare · [3–4] · ⟵ G1.1, F2.3, E9.1
 - **F8.5** Precondizione più debole (Dijkstra) · [4] · ⟵ F8.4
 - **F8.6** Sintassi astratta e regole di inferenza · [3] · ⟵ —
 

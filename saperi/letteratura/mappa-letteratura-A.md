@@ -38,7 +38,7 @@
 ## A3 Interpretare
 - **A3.1** Che cosa voleva dire l'autore? E conta? · [2] · ⟵ A1.2 · ⟶ fil:U1.3 · ▸ metodo
 - **A3.2** Chi decide che cosa si legge a scuola · [2] · ⟵ A2.1 · ⟶ ped:S3.4, ped:S3.1, ped:S3.3 · ▸ metodo
-- **A3.3** Tradurre è scegliere · [1–2] · ⟵ A2.4 · ⟶ cla:J2.1 · ▸ metodo
+- **A3.3** Tradurre è scegliere · [1–2] · ⟵ A2.4 · ≈ cla:J2.1 · ▸ metodo
 - **A3.4** Tradurre letteratura: esempi italiani · [2] · ⟵ A3.3 · ⟶ cla:J2.6, lin:V2.3, sin:S1.2 · ▸ storia
 - **A3.5** Il lettore costruisce il testo? · [2–3] · ⟵ A3.1 · ▸ storia
 - **A3.6** Critica letteraria: scuole a confronto · [2–3] · ⟵ A3.1 · ▸ storia
