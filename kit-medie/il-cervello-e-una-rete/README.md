@@ -82,7 +82,7 @@ Tre esempi da raccontare:
 | 46-56 | Dove il paragone si rompe: scheda, pagina 2 |
 | 56-60 | Chiusura |
 
-**Se l'ora è di 50 minuti:** nei giri 2 e 3 si fa solo l'onda, e la domanda 6 della scheda si fa a voce tutti insieme.
+**Se l'ora è di 50 minuti:** nei giri 2 e 3 si fa solo l'onda, si racconta solo il verme e la domanda 6 della scheda si fa a voce, tutti insieme. Si risparmiano circa 10 minuti.
 
 ### 0-5 · Domanda d'inizio
 
