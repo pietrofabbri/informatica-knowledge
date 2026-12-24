@@ -54,7 +54,7 @@
 - **S4.1** Psicologia dello sport · [1–2] · ⟵ A1.4 · ⇄ con:L7.4 · ▸ ricerca
 - **S4.2** Preparazione mentale: immagini, routine, dialogo interno · [2] · ⟵ S4.1 · ⇄ con:L7.1 · ▸ ricerca
 - **S4.3** Squadra · [2] · ⟵ S4.1, P3.13 · ▸ ricerca
-- **S4.4** Attività fisica e umore · [1–2] · ⟵ A1.4 · ▸ ricerca · ⚖ replicata
+- **S4.4** Attività fisica e umore · [1–2] · ⟵ A1.4, T1.7 · ▸ ricerca · ⚖ replicata
 - **S4.5** Psicologia dell'arte · [2] · ⟵ E2.3 · ⇄ con:B9.7, con:S6.2 · ▸ ricerca
 - **S4.6** Psicologia della musica · [2] · ⟵ E3.2 · ⇄ con:U9.4 · ▸ ricerca
 - **S4.7** "Effetto Mozart" · [1] · ⟵ A1.6 · ▸ ricerca · ⚖ smentita in parte

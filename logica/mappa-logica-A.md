@@ -45,13 +45,13 @@
 - **A4.2** Tipo e occorrenza di un segno · [2–3] · ⟵ A4.1
 - **A4.3** Linguaggio oggetto e metalinguaggio · [2–3] · ⟵ A4.1
 - **A4.4** Sintassi, semantica e pragmatica · [2] · ⟵ A1.2
-- **A4.5** Linguaggi naturali e linguaggi formali · [2] · ⟵ A4.4 · ≈ inf:F2.1
+- **A4.5** Linguaggi naturali e linguaggi formali · [2] · ⟵ A4.4 · ⇄ inf:F2.1
 - **A4.6** Variabili schematiche: parlare di tutti gli enunciati di una certa forma · [3] · ⟵ A4.3, A2.5
 - **A4.7** Perché formalizzare: che cosa si guadagna e che cosa si perde · [2] · ⟵ A4.5
 - **A4.8** Ambiguità lessicale, sintattica e di portata · [1–2] · ⟵ A1.2
 
 ## A5 Concetti e definizioni
-- **A5.1** Concetto, intensione ed estensione · [2] · ⟵ A1.2 · ≈ inf:A3.1.1
+- **A5.1** Concetto, intensione ed estensione · [2] · ⟵ A1.2 · ⇄ inf:A3.1.1
 - **A5.2** Definire: genere prossimo e differenza specifica · [2] · ⟵ A5.1
 - **A5.3** Definizione nominale, reale, stipulativa, esplicativa · [2–3] · ⟵ A5.2
 - **A5.4** Difetti delle definizioni: circolari, troppo ampie, troppo strette, oscure · [2] · ⟵ A5.2

@@ -41,7 +41,7 @@
 - **G3.11** Musica, telefono, ambiente di studio · [1] · ⟵ F1.6 · ▸ pratica
 
 ## G4 Abitudini ed esperti
-- **G4.1** Come nasce un'abitudine · [1] · ⟵ G1.4 · ≈ con:W3.3 · ▸ ricerca
+- **G4.1** Come nasce un'abitudine · [1] · ⟵ G1.4 · ⇄ con:W3.3 · ▸ ricerca
 - **G4.2** Cambiare un'abitudine · [1–2] · ⟵ G4.1 · ⇄ con:B7.1 · ▸ ricerca
 - **G4.3** Intenzioni "se... allora" · [1–2] · ⟵ G4.2 · ⇄ log:C1.5 · ▸ ricerca · ⚖ replicata
 - **G4.4** Pratica deliberata: quanto conta · [2] · ⟵ G4.1 · ⇄ con:T7.1 · ▸ ricerca · ⚖ ridimensionata

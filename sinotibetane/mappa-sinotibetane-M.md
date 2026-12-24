@@ -10,7 +10,7 @@
 - **M1.1** Libro delle odi · [1–2] · ⟵ A2.3 · ▸ storia
 - **M1.2** Canti di Chu · [3] · ⟵ M1.1 · ▸ storia
 - **M1.3** Poesia Tang: Li Bai, Du Fu, Wang Wei · [1–2] · ⟵ M1.1 · ⇄ con:S4.7 · ▸ storia
-- **M1.4** Regole del verso: toni, rima, parallelismo · [2–3] · ⟵ M1.3, C2.1 · ⇄ lin:M4.7, cla:L1.1 · ▸ storia
+- **M1.4** Regole del verso: toni, rima, parallelismo · [2–3] · ⟵ M1.3, C2.1, K2.4 · ⇄ lin:M4.7, cla:L1.1 · ▸ storia
 - **M1.5** Leggere una quartina parola per parola · [1–2] · ⟵ M1.3 · ▸ storia
 - **M1.6** Poesie cantate dei Song: Su Shi, Li Qingzhao · [2] · ⟵ M1.3 · ▸ storia
 - **M1.7** Poetesse: Ban Zhao, Xue Tao, Li Qingzhao · [2] · ⟵ M1.6 · ▸ storia

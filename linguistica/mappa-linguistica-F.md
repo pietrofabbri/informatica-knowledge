@@ -16,7 +16,7 @@
 - **F1.7** L'arabo e l'ebraico: scrivere le consonanti · [2] · ⟵ F1.3 · ⇄ con:N2.2, con:N2.11 · ▸ teoria
 - **F1.8** Devanāgarī e le scritture dell'India · [2] · ⟵ F1.3 · ⇄ con:C1.5, con:I2.4 · ▸ teoria
 - **F1.9** Direzione, spazi, maiuscole, corsivo · [1–2] · ⟵ F1.1 · ⇄ inf:P3.2 · ▸ teoria
-- **F1.10** Unicode: tutte le scritture in un codice · [2] · ⟵ F1.2 · ≈ inf:P3.1 · ▸ teoria
+- **F1.10** Unicode: tutte le scritture in un codice · [2] · ⟵ F1.2 · ⇄ inf:P3.1 · ▸ teoria
 
 ## F2 Storia della scrittura
 - **F2.1** Dai contrassegni al cuneiforme · [1–2] · ⟵ F1.3 · ⇄ con:R7.3 · ▸ storia

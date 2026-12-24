@@ -82,7 +82,7 @@ Autori, anno, titolo e DOI sono stati confrontati con il registro Crossref il 23
 |  | |  | [Dunn 2011](https://doi.org/10.1038/nature09923) | riassunto | le dipendenze nell'ordine delle parole cambiano da una famiglia all'altra |
 | **P3.3** "Il mito degli universali": diversità contro grammatica universale | discussa | in parte | [Evans 2009](https://doi.org/10.1017/s0140525x0999094x) | riassunto | la diversità è reale a ogni livello; gli universali sono al massimo tendenze |
 | **P3.6** Società grandi, grammatiche semplici? | discussa | sì | [Lupyan 2010](https://doi.org/10.1371/journal.pone.0008559) | riassunto | a favore: le lingue con molti parlanti avrebbero una morfologia più semplice |
-|  | |  | [Shcherbakova 2023](https://doi.org/10.1126/sciadv.adf7704) | riassunto | contro: su un archivio più ampio nessun legame di questo tipo ⚠ avviso di preoccupazione della rivista e rettifica successiva, non letti |
+|  | |  | [Shcherbakova 2023](https://doi.org/10.1126/sciadv.adf7704) | riassunto | contro: su un archivio più ampio nessun legame di questo tipo ⚠ analisi corrette dagli autori con una rettifica (gennaio 2024); la rivista ha poi tolto l'avviso di preoccupazione del novembre 2023 |
 |  | |  | [Koplenig 2019](https://doi.org/10.1098/rsos.181274) | riassunto | conta il numero di parlanti per alcune misure, non la quota di chi la impara da adulto |
 | **R1.3** Trovare le parole nel flusso del parlato | replicata | sì | [Saffran 1996](https://doi.org/10.1126/science.274.5294.1926) | riassunto | a 8 mesi bastano due minuti di ascolto per riconoscere sequenze ricorrenti di sillabe |
 |  | |  | [Isbilen 2022](https://doi.org/10.1111/cogs.13198) | riassunto | 25 anni di studi: effetto solido, che dipende dal compito usato |

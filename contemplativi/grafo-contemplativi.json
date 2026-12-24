@@ -2,7 +2,7 @@
  "mappa": "contemplativi",
  "nome": "Studi contemplativi",
  "codice": "con",
- "versione": "0.2.3",
+ "versione": "0.2.4",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -2434,11 +2434,13 @@
    "liv_min": 2,
    "liv_max": 3,
    "prereq": [
-    "B4.1"
+    "B4.1",
+    "A7.5"
    ],
    "sblocca": [],
    "file": "mappa-contemplativi-B.md",
    "prereq_espansi": [
+    "A7.5",
     "B4.1"
    ],
    "profondita": 5,
@@ -6820,12 +6822,13 @@
    ],
    "profondita": 6,
    "corrisponde": [
-    "log:V3.1",
-    "log:V3.2"
+    "log:V3.1"
    ],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "log:V3.2"
+   ],
    "tipo": "tradizione",
    "prove": "",
    "sostiene": []
@@ -8955,13 +8958,13 @@
    ],
    "profondita": 10,
    "corrisponde": [
-    "log:V2.7",
-    "log:V2.10"
+    "log:V2.7"
    ],
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "log:O3.3"
+    "log:O3.3",
+    "log:V2.10"
    ],
    "tipo": "dottrina",
    "prove": "",
@@ -9227,14 +9230,14 @@
    ],
    "profondita": 8,
    "corrisponde": [
-    "log:V2.2",
-    "log:V2.4",
     "log:V1.2"
    ],
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "log:V1.3"
+    "log:V1.3",
+    "log:V2.2",
+    "log:V2.4"
    ],
    "tipo": "dottrina",
    "prove": "",
@@ -9281,13 +9284,13 @@
    ],
    "profondita": 9,
    "corrisponde": [
-    "log:V2.5",
-    "log:V2.6"
+    "log:V2.5"
    ],
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "log:A5.9"
+    "log:A5.9",
+    "log:V2.6"
    ],
    "tipo": "dottrina",
    "prove": "",
@@ -9966,14 +9969,16 @@
    "liv_min": 4,
    "liv_max": 4,
    "prereq": [
-    "H1.2"
+    "H1.2",
+    "H2.2"
    ],
    "sblocca": [],
    "file": "mappa-contemplativi-H.md",
    "prereq_espansi": [
-    "H1.2"
+    "H1.2",
+    "H2.2"
    ],
-   "profondita": 9,
+   "profondita": 10,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -11436,12 +11441,13 @@
    ],
    "profondita": 9,
    "corrisponde": [
-    "log:M6.4",
-    "log:V4.5"
+    "log:M6.4"
    ],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "log:V4.5"
+   ],
    "tipo": "tradizione",
    "prove": "",
    "sostiene": []
@@ -16866,12 +16872,12 @@
     "O1.5"
    ],
    "profondita": 4,
-   "corrisponde": [
-    "log:V6.5"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "log:V6.5"
+   ],
    "tipo": "tradizione",
    "prove": "",
    "sostiene": []
@@ -25885,11 +25891,13 @@
    "liv_min": 1,
    "liv_max": 2,
    "prereq": [
-    "B8.4"
+    "B8.4",
+    "B2.9"
    ],
    "sblocca": [],
    "file": "mappa-contemplativi-T.md",
    "prereq_espansi": [
+    "B2.9",
     "B8.4"
    ],
    "profondita": 6,
@@ -27429,11 +27437,13 @@
    "liv_max": 4,
    "prereq": [
     "U7.2",
-    "T1.2"
+    "T1.2",
+    "S2.10"
    ],
    "sblocca": [],
    "file": "mappa-contemplativi-U.md",
    "prereq_espansi": [
+    "S2.10",
     "T1.2",
     "U7.2"
    ],

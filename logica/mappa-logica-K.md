@@ -7,7 +7,7 @@
 ---
 
 ## K1 Algebre di Boole
-- **K1.1** Dalla logica all'algebra: Boole · [2] · ⟵ C4.2 · ≈ inf:D1.3
+- **K1.1** Dalla logica all'algebra: Boole · [2] · ⟵ C4.2 · ⇄ inf:D1.3
 - **K1.2** Assiomi delle algebre di Boole · [2–3] · ⟵ K1.1 · ≈ inf:A4.4.5
 - **K1.3** Reticoli distributivi e complementati · [3] · ⟵ K1.2, J2.4
 - **K1.4** Filtri, ideali, ultrafiltri · [3–4] · ⟵ K1.3
@@ -20,9 +20,9 @@
 - **K2.2** Algebre modali e dualità di Jónsson-Tarski · [4] · ⟵ K1.5, L2.1
 - **K2.3** MV-algebre · [4] · ⟵ K1.3, O1.4
 - **K2.4** Reticoli residuati · [4] · ⟵ K1.3, N4.1
-- **K2.5** Reticoli ortomodulari e logica quantistica · [4] · ⟵ K1.3 · ≈ inf:T2.1
+- **K2.5** Reticoli ortomodulari e logica quantistica · [4] · ⟵ K1.3, O5.1 · ⇄ inf:T2.1
 - **K2.6** Algebre cilindriche e poliadiche · [4] · ⟵ K1.7, D3.4
-- **K2.7** Algebre di relazioni · [3–4] · ⟵ K1.2, J2.1 · ≈ inf:L4.5
+- **K2.7** Algebre di relazioni · [3–4] · ⟵ K1.2, J2.1 · ⇄ inf:L4.5
 - **K2.8** Logica algebrica astratta: quando una logica ha un'algebra · [4] · ⟵ K2.1, K2.4
 - **K2.9** Algebra universale: varietà ed equazioni (Birkhoff) · [4] · ⟵ K1.2, H1.1
 

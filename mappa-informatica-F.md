@@ -114,7 +114,7 @@
 
 ## F13 Modelli formali della concorrenza
 - **F13.1** Reti di Petri: posti, transizioni, marcature · [3] · ⟵ A4.3.1
-- **F13.2** Proprietà: raggiungibilità, vivezza, stallo · [3–4] · ⟵ F13.1
+- **F13.2** Proprietà: raggiungibilità, vivezza, stallo · [3–4] · ⟵ F13.1, I3.6
 - **F13.3** Algebre di processi: CSP, CCS · [4] · ⟵ F1.1, F8.2
 - **F13.4** π-calcolo · [4] · ⟵ F13.3
 - **F13.5** Bisimulazione ed equivalenze comportamentali · [4] · ⟵ F13.3

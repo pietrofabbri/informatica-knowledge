@@ -41,6 +41,6 @@
 - **A3.2** Dialogo, trattato, aforisma, saggio, lettera: la forma conta · [1–2] · ⟵ A3.1 · ▸ pratica
 - **A3.3** Scrivere un saggio argomentativo · [2] · ⟵ A3.1 · ⇄ log:B6.4 · ▸ pratica
 - **A3.4** Discutere: regole di una buona conversazione filosofica · [1] · ⟵ A2.4 · ⇄ con:H3.5, log:B6.2 · ▸ pratica
-- **A3.5** Tradurre concetti: che cosa resta e che cosa si perde · [2–3] · ⟵ A3.1 · ≈ lin:V2.2 · ⇄ con:J1.10, con:A1.3 · ▸ pratica
+- **A3.5** Tradurre concetti: che cosa resta e che cosa si perde · [2–3] · ⟵ A3.1 · ⇄ con:J1.10, con:A1.3, lin:V2.2 · ▸ pratica
 - **A3.6** Ricostruire o contestualizzare: due modi di leggere il passato · [3] · ⟵ A3.1 · ⇄ log:V6.3 · ▸ pratica · ⚖ sondaggio
 - **A3.7** Trovare fonti affidabili: enciclopedie, archivi, edizioni · [1–2] · ⟵ A3.1 · ▸ pratica

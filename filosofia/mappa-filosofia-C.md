@@ -20,7 +20,7 @@
 - **C2.3** Abelardo: parole, cose, intenzioni · [2–3] · ⟵ C2.1 · ⇄ log:W1.5 · ▸ storia
 - **C2.4** Gli universali: esiste il "cavallo" in generale? · [2] · ⟵ C2.3 · ▸ storia
 - **C2.5** I vittorini e Bonaventura: gradi del conoscere · [3] · ⟵ C2.1 · ≈ con:P2.2, con:P2.5 · ▸ storia
-- **C2.6** Tommaso d'Aquino: essere, ragione, legge · [2] · ⟵ C2.2 · ≈ con:P2.6 · ▸ storia
+- **C2.6** Tommaso d'Aquino: essere, ragione, legge · [2] · ⟵ C2.2 · ⇄ con:P2.6 · ▸ storia
 - **C2.7** Ildegarda di Bingen e le autrici medievali · [2] · ⟵ C2.1 · ▸ storia
 - **C2.8** Duns Scoto e Ockham: volontà, individuo, rasoio · [2–3] · ⟵ C2.4 · ≈ log:W1.7 · ⇄ log:W1.6 · ▸ storia
 - **C2.9** Meister Eckhart: distacco e fondo dell'anima · [3] · ⟵ C2.6 · ≈ con:P2.8 · ▸ storia

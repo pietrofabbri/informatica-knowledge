@@ -2,7 +2,7 @@
  "mappa": "sanscrito",
  "nome": "Sanscrito e pali",
  "codice": "san",
- "versione": "0.1.0",
+ "versione": "0.1.1",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -557,12 +557,12 @@
     "A1.3"
    ],
    "profondita": 2,
-   "corrisponde": [
-    "lin:B1.3"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "lin:B1.3"
+   ],
    "tipo": "teoria",
    "prove": "",
    "sostiene": []
@@ -803,12 +803,12 @@
     "B2.1"
    ],
    "profondita": 5,
-   "corrisponde": [
-    "lin:F1.8"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "lin:F1.8"
+   ],
    "tipo": "metodo",
    "prove": "",
    "sostiene": []
@@ -1799,7 +1799,9 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "cla:G2.3"
+   ],
    "tipo": "descrizione",
    "prove": "",
    "sostiene": []
@@ -3130,12 +3132,13 @@
    ],
    "profondita": 2,
    "corrisponde": [
-    "lin:N3.1",
     "cla:K3.1"
    ],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "lin:N3.1"
+   ],
    "tipo": "storia",
    "prove": "",
    "sostiene": []
@@ -5965,13 +5968,12 @@
     "M1.4"
    ],
    "profondita": 11,
-   "corrisponde": [
-    "fil:G3.11"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "log:V2.2"
+    "log:V2.2",
+    "fil:G3.11"
    ],
    "tipo": "tradizione",
    "prove": "",
@@ -6611,12 +6613,12 @@
     "H2.2"
    ],
    "profondita": 6,
-   "corrisponde": [
-    "lin:J4.2"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "lin:J4.2"
+   ],
    "tipo": "metodo",
    "prove": "",
    "sostiene": []
@@ -7368,14 +7370,16 @@
    "liv_min": 3,
    "liv_max": 4,
    "prereq": [
-    "P3.1"
+    "P3.1",
+    "B3.5"
    ],
    "sblocca": [],
    "file": "mappa-sanscrito-P.md",
    "prereq_espansi": [
+    "B3.5",
     "P3.1"
    ],
-   "profondita": 5,
+   "profondita": 9,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -7727,12 +7731,12 @@
     "D1.4"
    ],
    "profondita": 8,
-   "corrisponde": [
-    "cla:K3.1"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "cla:K3.1"
+   ],
    "tipo": "metodo",
    "prove": "",
    "sostiene": []

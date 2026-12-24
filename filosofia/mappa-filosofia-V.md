@@ -33,7 +33,7 @@
 - **V3.2** Esame serale, distanza, parola franca · [1–2] · ⟵ V3.1 · ▸ pratica
 - **V3.3** Meditare è filosofare? Argomenti pro e contro · [2–3] · ⟵ V3.1 · ≈ con:A5.1 · ▸ pratica
 - **V3.4** Che cosa si può dedurre da un'esperienza contemplativa · [3] · ⟵ V3.3, L3.8 · ≈ con:A5.6 · ▸ pratica
-- **V3.5** Mete diverse: unione, estinzione, isolamento, comunione · [3] · ⟵ V3.3 · ≈ con:T3.3, con:T3.6 · ⇄ con:F1.10, log:S6.7 · ▸ pratica
+- **V3.5** Mete diverse: unione, estinzione, isolamento, comunione · [3] · ⟵ V3.3 · ≈ con:T3.3 · ⇄ con:F1.10, log:S6.7, con:T3.6 · ▸ pratica
 - **V3.6** Autocoltivazione in Asia e in Grecia: un confronto · [2–3] · ⟵ V3.1, H1.2 · ⇄ con:T7.8 · ▸ pratica
 - **V3.7** Consulenza e pratiche filosofiche: che cosa sono, che cosa non sono · [2] · ⟵ V3.1 · ⇄ psi:V4.9 · ▸ pratica
 - **V3.8** Silenzio: scelto, imposto, condiviso · [1–2] · ⟵ V3.1 · ≈ con:B8.2 · ⇄ con:S8.3 · ▸ pratica

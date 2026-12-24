@@ -1,6 +1,6 @@
 # Mappa della logica: documento madre
 
-**Versione:** 0.1.4 (collegata alla filosofia) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.1.5 (contenuti controllati) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge>, cartella `logica/`. **Progetto generale:** `../PROGETTO.md`.
 
 ## Che cos'è
@@ -9,7 +9,7 @@ Una mappa della logica come **grafo orientato aciclico delle propedeuticità**: 
 
 È la seconda mappa di un progetto che vuole collegare logica, informatica, linguistica, psicologia, studi contemplativi e alcuni temi di filosofia. La logica fa da cerniera: per questo ogni nodo può indicare con quali altre discipline va collegato.
 
-**Stato:** 1034 nodi, 1448 archi di prerequisito, 133 rami, 23 aree in 6 gruppi; 219 corrispondenze con la mappa dell'informatica e 135 collegamenti con quella degli studi contemplativi. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**: livelli e prerequisiti vanno controllati area per area.
+**Stato:** 1034 nodi, 1452 archi di prerequisito, 133 rami, 23 aree in 6 gruppi; 160 corrispondenze (`≈`) e 60 temi vicini (`⇄`) con la mappa dell'informatica e 135 collegamenti con quella degli studi contemplativi. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**: livelli e prerequisiti vanno controllati area per area.
 
 ## Formato di un nodo
 
@@ -379,6 +379,7 @@ Argomentazione (B), psicologia del ragionamento (U), tradizioni nel mondo (V) e 
 
 ## Registro modifiche
 
+- **v0.1.5 (24/12/2026)**: controllo dei contenuti: 4 archi di prerequisito in più (erano impliciti); 59 collegamenti passati da `≈` (stesso tema) a `⇄` (tema vicino); 3 collegamenti nuovi o con destinazione corretta. Nessun nodo aggiunto, tolto o rinumerato.
 - **v0.1.4 (24/12/2026)**: 278 collegamenti con la nuova mappa della filosofia; tolti gli agganci `◇ fil` ora sostituiti. Nodi, livelli e prerequisiti invariati.
 - **v0.1.3 (23/12/2026)**: 184 collegamenti con la nuova mappa della linguistica; tolti gli agganci `◇ lin` ora sostituiti. Nodi, livelli e prerequisiti invariati.
 - **v0.1.2 (22/12/2026)**: 127 nodi collegati alla nuova mappa della psicologia (169 collegamenti). Nodi e prerequisiti invariati.

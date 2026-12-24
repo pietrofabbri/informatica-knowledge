@@ -163,7 +163,7 @@ Ogni nodo è una riga con questo formato, pensato per essere estratto automatica
 - **A4.2.1** Successioni definite per ricorrenza (Fibonacci) · [2] · ⟵ A3.5 · ⟶ E5
 - **A4.2.2** Progressioni aritmetiche e geometriche · [2] · ⟵ A1.5.5
 - **A4.2.3** Soluzione di ricorrenze lineari · [3] · ⟵ A4.2.1, A1.5.4
-- **A4.2.4** Ricorrenze "divide et impera" e teorema master · [3] · ⟵ A4.2.1, A1.2.5 · ⟶ E9
+- **A4.2.4** Ricorrenze "divide et impera" e teorema master · [3] · ⟵ A4.2.1, A1.2.5, E8.2 · ⟶ E9
 - **A4.2.5** La successione di Fibonacci e il rapporto aureo · [2–3] · ⟵ A4.2.1 · (v1.1, approfondimento)
 
 ### A4.3 Teoria dei grafi

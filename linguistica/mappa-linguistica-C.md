@@ -27,7 +27,7 @@
 - **C2.4** Frequenza, liste di parole, parole chiave · [1–2] · ⟵ C2.1 · ≈ inf:P4.2 · ▸ metodo
 - **C2.5** Collocazioni: parole che stanno bene insieme · [2] · ⟵ C2.4 · ≈ inf:P4.4 · ▸ metodo
 - **C2.6** Lemma, forma, occorrenza · [1–2] · ⟵ C2.1 · ≈ log:A4.2, inf:P3.5 · ▸ metodo
-- **C2.7** Annotare: parti del discorso, sintassi, senso · [2–3] · ⟵ C2.6 · ≈ inf:P4.5 · ▸ metodo
+- **C2.7** Annotare: parti del discorso, sintassi, senso · [2–3] · ⟵ C2.6, I1.1 · ≈ inf:P4.5 · ▸ metodo
 - **C2.8** Accordo tra annotatori · [3] · ⟵ C2.7 · ≈ inf:P4.6 · ▸ metodo
 - **C2.9** Universal Dependencies: un'annotazione per molte lingue · [3] · ⟵ C2.7 · ⇄ inf:P4.5 · ▸ metodo
 - **C2.10** Corpora di parlato e corpora paralleli · [2–3] · ⟵ C2.1 · ▸ metodo

@@ -30,7 +30,7 @@
 - **O2.5** Identità morale · [3] · ⟵ O2.1 · ⇄ con:A5.5 · ▸ ricerca
 - **O2.6** Identità religiosa e spirituale · [2–3] · ⟵ O2.1 · ⇄ con:T7.6 · ▸ ricerca
 - **O2.7** Avatar e identità in rete · [2] · ⟵ O1.7 · ⇄ inf:U7.1 · ▸ ricerca
-- **O2.8** Stigma e identità · [2] · ⟵ O2.1 · ▸ ricerca
+- **O2.8** Stigma e identità · [2] · ⟵ O2.1, U1.4 · ▸ ricerca
 
 ## O3 Relazioni strette
 - **O3.1** Amicizia · [1] · ⟵ A1.1 · ▸ ricerca

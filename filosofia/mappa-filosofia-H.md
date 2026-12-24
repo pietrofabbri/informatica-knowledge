@@ -8,12 +8,12 @@
 
 ## H1 Cina: confuciani e moisti
 - **H1.1** Cento scuole: come vivere e governare · [1–2] · ⟵ A1.8 · ▸ tradizione
-- **H1.2** Confucio: umanità, rito, reciprocità · [1–2] · ⟵ H1.1 · ≈ con:K1.1, con:K1.2 · ▸ tradizione
+- **H1.2** Confucio: umanità, rito, reciprocità · [1–2] · ⟵ H1.1 · ≈ con:K1.2 · ⇄ con:K1.1 · ▸ tradizione
 - **H1.3** Mencio e Xunzi: la natura umana è buona? · [2] · ⟵ H1.2 · ≈ con:K1.3, con:K1.4 · ▸ tradizione
 - **H1.4** Mozi: cura imparziale e criteri per giudicare · [2–3] · ⟵ H1.1 · ⇄ log:V4.1 · ▸ tradizione
 - **H1.5** Rettificare i nomi; il cavallo bianco · [3] · ⟵ H1.1 · ≈ log:V4.2 · ⇄ lin:B1.10 · ▸ tradizione
 - **H1.6** Han Feizi: legge e potere · [2] · ⟵ H1.1 · ▸ tradizione
-- **H1.7** Zhu Xi: principio e investigazione delle cose · [3] · ⟵ H1.3 · ≈ con:K1.5, con:K1.7 · ▸ tradizione
+- **H1.7** Zhu Xi: principio e investigazione delle cose · [3] · ⟵ H1.3 · ≈ con:K1.7 · ⇄ con:K1.5 · ▸ tradizione
 - **H1.8** Wang Yangming: conoscere e agire sono uno · [3] · ⟵ H1.7 · ≈ con:K1.8 · ▸ tradizione
 - **H1.9** Corea e Giappone confuciani: Yi Hwang, Yi I · [3–4] · ⟵ H1.7 · ≈ con:K1.10, con:K1.11 · ▸ tradizione
 - **H1.10** Nuovo confucianesimo e Cina contemporanea · [3] · ⟵ H1.7 · ≈ con:K1.12 · ▸ tradizione

@@ -52,6 +52,19 @@
   #forme { position:absolute; top:14px; left:14px; display:flex; flex-wrap:wrap; gap:3px; background:var(--pan); border:1px solid var(--line); border-radius:10px; padding:4px; }
   #forme button { padding:6px 13px; border-radius:7px; font-weight:550; } #forme button:hover { background:var(--pan2); }
   #forme button[aria-pressed=true] { background:var(--acc); color:#0c1420; }
+  .et.num { background:var(--pan2); border:1px solid var(--line); font-variant-numeric:tabular-nums; font-weight:600; border-radius:9px; } .et.spenta { opacity:.25; } .et.prima { color:var(--prima); } .et.dopo { color:var(--dopo); }
+  #guidaCol { position:absolute; inset:0; width:100%; height:100%; pointer-events:none; } #guidaCol polyline { fill:none; stroke-width:1; }
+  #nomi { position:absolute; inset:0; overflow:hidden; pointer-events:none; font-size:13px; } .vo { position:absolute; left:0; top:0; display:flex; gap:4px; align-items:center; white-space:nowrap; height:22px; } .vo button { pointer-events:auto; background:rgba(27,31,39,.9); border-radius:5px; padding:1px 7px; } .vo button:hover { background:var(--pan2); text-decoration:underline; } .vo .pt { margin-right:5px; } .vo b { font-weight:600; color:var(--tx2); }
+  .vo .c { font-size:12px; font-weight:650; font-variant-numeric:tabular-nums; border:1px solid var(--line); border-radius:9px; padding:0 7px; } .vo .entra { color:var(--prima); border-color:var(--prima); } .vo .esce { color:var(--dopo); border-color:var(--dopo); }
+  #fuori { position:absolute; bottom:84px; left:50%; transform:translateX(-50%); font-size:12px; color:var(--tx2); pointer-events:none; white-space:nowrap; }
+  .et.cod { font-weight:650; background:rgba(19,22,28,.6); }
+  #leg:not([open]) { width:auto; } #scena:has(#leg[open]) #pari { right:298px; }
+  #pari { position:absolute; top:62px; left:14px; right:14px; display:flex; align-items:center; gap:6px; font-size:13px; }
+  #pari .lista { display:flex; gap:4px; overflow-x:auto; scrollbar-width:none; min-width:0; scroll-behavior:smooth; } #pari .lista::-webkit-scrollbar { display:none; }
+  #pari button { background:var(--pan); border:1px solid var(--line); border-radius:7px; padding:5px 9px; white-space:nowrap; flex:none; } #pari button:hover { border-color:var(--acc); }
+  #pari [aria-current] { background:var(--tx); color:var(--bg); border-color:var(--tx); font-weight:600; } #pari .fr { font-size:16px; line-height:1; padding:5px 9px 7px; } #pari .che { color:var(--tx2); flex:none; } #pari .pt { margin-right:5px; } #pari b { font-weight:600; opacity:.7; }
+  .vl { display:grid; grid-template-columns:1fr auto; gap:1px 8px; padding:4px 0; font-size:13px; align-items:center; } .vl button:first-child:hover { text-decoration:underline; } .vl .q { border:1px solid var(--line); border-radius:9px; padding:0 8px; font-size:12px; font-variant-numeric:tabular-nums; } .vl .q:hover { border-color:var(--acc); } .vl .b { grid-column:1; height:3px; background:var(--line); border-radius:2px; } .vl:hover .b { background:var(--acc); }
+  .lg { border-top:1px solid var(--line); padding:5px 0; font-size:13px; } .lg small { color:var(--tx2); font-size:12px; margin-left:26px; } .lg .v { padding:3px 8px; } h2 b { font-weight:650; } #corpo h2 { font-weight:450; }
   #leg { position:absolute; top:14px; right:14px; width:270px; background:var(--pan); border:1px solid var(--line); border-radius:10px; font-size:13px; max-height:calc(100% - 110px); overflow-y:auto; }
   #leg summary { padding:9px 13px; font-weight:600; cursor:pointer; } #leg > div { padding:0 13px 13px; }
   #leg dl { margin:0; } #leg dt { font-weight:600; margin-top:9px; } #leg dd { margin:1px 0 0; color:var(--tx2); }
@@ -68,6 +81,7 @@
   @media (max-width:900px) {
     #app { grid-template-columns:1fr; grid-template-rows:62dvh auto; height:auto; } #scena { order:-1; } #pan { border:0; } #corpo { overflow:visible; }
     #leg { width:auto; max-width:210px; top:62px; max-height:45%; } #passoT { min-width:0; } #basso .cr { flex-basis:100%; }
+    #pari { right:14px; top:58px; } #leg { top:auto !important; bottom:112px; right:8px; } #leg:not([open]) summary { padding:5px 9px; font-size:12px; } #fuori { bottom:122px; left:10px; transform:none; max-width:190px; white-space:normal; font-size:11px; } .vo { font-size:11px; height:19px; } .vo button { padding:1px 4px; } #pari .che { display:none; }
     #forme { right:14px; } #forme button { flex:1; text-align:center; padding:6px 4px; }
   }
 </style>
@@ -86,9 +100,13 @@
     <div id="corpo"></div>
   </section>
   <main id="scena">
+    <svg id="guidaCol" aria-hidden="true"></svg>
     <div id="et"></div>
+    <div id="nomi"></div>
+    <div id="fuori"></div>
     <div id="forme" role="group" aria-label="Forma della mappa"></div>
-    <details id="leg" open><summary>Come si legge</summary><div id="legC"></div></details>
+    <nav id="pari" aria-label="Pari grado"></nav>
+    <details id="leg"><summary>Come si legge, colori</summary><div id="legC"></div></details>
     <div id="basso">
       <div class="cr"><button class="bt" id="play">Fai crescere</button>
         <input type="range" id="passo" min="0" max="23" value="23" aria-label="Passi di prerequisiti dalla base"><span id="passoT"></span></div>

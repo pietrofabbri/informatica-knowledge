@@ -26,7 +26,7 @@
 - **J2.2** Contrari di tipo diverso · [1–2] · ⟵ J2.1 · ⇄ log:C1.2 · ▸ teoria
 - **J2.3** Iperonimi e iponimi · [1–2] · ⟵ J2.1 · ⇄ log:A5.1 · ▸ teoria
 - **J2.4** Parti e tutto · [1–2] · ⟵ J2.3 · ⇄ log:J5.12 · ▸ teoria
-- **J2.5** Omonimia e polisemia · [1–2] · ⟵ J2.1 · ≈ log:B4.10, inf:P6.6 · ▸ teoria
+- **J2.5** Omonimia e polisemia · [1–2] · ⟵ J2.1 · ⇄ log:B4.10, inf:P6.6 · ▸ teoria
 - **J2.6** Campi semantici · [1–2] · ⟵ J2.1 · ▸ teoria
 - **J2.7** Reti di parole: WordNet, FrameNet · [2–3] · ⟵ J2.3 · ≈ inf:P6.7 · ▸ teoria
 - **J2.8** Famiglie lessicali · [1] · ⟵ J2.1 · ▸ teoria
@@ -35,11 +35,11 @@
 ## J3 Dizionari
 - **J3.1** Leggere una voce di dizionario · [1] · ⟵ J1.1 · ▸ pratica
 - **J3.2** Tipi di dizionario: d'uso, etimologico, storico, dei sinonimi · [1] · ⟵ J3.1 · ▸ pratica
-- **J3.3** Come si fa un dizionario · [2] · ⟵ J3.1, C2.3 · ≈ inf:P6.7 · ▸ pratica
+- **J3.3** Come si fa un dizionario · [2] · ⟵ J3.1, C2.3 · ⇄ inf:P6.7 · ▸ pratica
 - **J3.4** Definire: genere e differenza, esempi, parafrasi · [2] · ⟵ J3.1 · ⇄ log:A5.1 · ▸ pratica
 - **J3.5** La Crusca e la storia dei dizionari italiani · [2] · ⟵ J3.2 · ▸ pratica
 - **J3.6** Chi decide se una parola "esiste" · [1] · ⟵ J3.1 · ▸ pratica
-- **J3.7** Glossari e terminologia · [2] · ⟵ J3.4 · ≈ con:A7.8 · ▸ pratica
+- **J3.7** Glossari e terminologia · [2] · ⟵ J3.4 · ⇄ con:A7.8 · ▸ pratica
 - **J3.8** Dizionari in rete e collaborativi · [1–2] · ⟵ J3.2 · ▸ pratica
 
 ## J4 Parole che viaggiano
@@ -50,8 +50,8 @@
 - **J4.5** Parole arabe, germaniche, greche in italiano · [1–2] · ⟵ J4.3 · ▸ storia
 - **J4.6** Italianismi nel mondo · [1] · ⟵ J4.3 · ▸ storia
 - **J4.7** Cambiamento di significato: allargarsi, restringersi, nobilitarsi · [1–2] · ⟵ J4.1 · ⇄ con:R1.2 · ▸ storia
-- **J4.8** "Contemplare", "meditare", "mindfulness": storia di parole · [2] · ⟵ J4.7 · ≈ con:A1.1, con:A6.1, con:S1.4 · ⇄ con:A1.3 · ▸ storia
-- **J4.9** Parole dell'esperienza interiore: distinguere i vicini · [2] · ⟵ J2.1 · ≈ con:A7.1, con:A7.3, con:A7.4, con:A7.5, con:A7.6 · ⇄ con:A7.7, con:T10.8 · ▸ storia
+- **J4.8** "Contemplare", "meditare", "mindfulness": storia di parole · [2] · ⟵ J4.7 · ≈ con:A1.1, con:A6.1 · ⇄ con:A1.3, con:S1.4 · ▸ storia
+- **J4.9** Parole dell'esperienza interiore: distinguere i vicini · [2] · ⟵ J2.1 · ⇄ con:A7.7, con:T10.8, con:A7.1, con:A7.3, con:A7.4, con:A7.5, con:A7.6 · ▸ storia
 - **J4.10** Parole senza traduzione? · [1–2] · ⟵ J4.3 · ⇄ con:R6.2 · ▸ storia
 - **J4.11** Il nome delle emozioni nelle lingue · [2–3] · ⟵ J2.1 · ⇄ psi:K1.11 · ▸ storia · ⚖ discussa
 

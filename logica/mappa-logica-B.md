@@ -69,7 +69,7 @@
 - **B6.2** Argomentare per un uditorio (Perelman e Olbrechts-Tyteca) · [3] · ⟵ B6.1
 - **B6.3** Cornici linguistiche e scelta delle parole · [2] · ⟵ B6.1
 - **B6.4** Definizioni persuasive · [3] · ⟵ B6.3, A5.3
-- **B6.5** Riconoscere propaganda e manipolazione · [1–2] · ⟵ B4.6 · ≈ inf:U7.4
+- **B6.5** Riconoscere propaganda e manipolazione · [1–2] · ⟵ B4.6 · ⇄ inf:U7.4
 - **B6.6** Argomentazione visiva e multimodale · [3] · ⟵ B6.1
 
 ## B7 Pensiero critico
@@ -79,9 +79,9 @@
 - **B7.4** Disposizioni del pensiero critico: curiosità, umiltà, apertura attiva · [2] · ⟵ B1.8
 - **B7.5** Teorie del complotto e argomenti non confutabili · [2] · ⟵ B2.5, B4.8
 - **B7.6** Argomenti morali: dal fatto al valore (il problema è-deve) · [2–3] · ⟵ B7.1
-- **B7.7** Argomentazione nel diritto: precedenti, interpretazione, prova · [3] · ⟵ B2.3, B1.7 · ≈ inf:S16.4
+- **B7.7** Argomentazione nel diritto: precedenti, interpretazione, prova · [3] · ⟵ B2.3, B1.7 · ⇄ inf:S16.4
 - **B7.8** Argomentazione nella scienza: ipotesi, prove, revisione · [2] · ⟵ A3.3, B1.8
-- **B7.9** Riconoscere ragionamenti plausibili ma errati prodotti da un'IA · [2] · ⟵ B3.1, B7.2 · ≈ inf:O6.5
+- **B7.9** Riconoscere ragionamenti plausibili ma errati prodotti da un'IA · [2] · ⟵ B3.1, B7.2 · ⇄ inf:O6.5
 
 ## B8 Argomentazione formale e computazionale
 - **B8.1** Reti di argomenti astratti: chi attacca chi (Dung) · [4] · ⟵ B1.8, J2.1

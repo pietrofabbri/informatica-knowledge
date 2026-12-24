@@ -22,7 +22,7 @@
 - **J2.4** Tradurre poesia: perdite e compensi · [2] · ⟵ J2.3 · ▸ metodo
 - **J2.5** Confrontare traduzioni della stessa pagina · [1–2] · ⟵ J2.1 · ⇄ lin:V2.10 · ▸ metodo
 - **J2.6** Traduttori celebri: Livio Andronico, Monti, Quasimodo · [2] · ⟵ J2.5 · ▸ metodo
-- **J2.7** Tradurre termini di pensiero: psyche, daimon, res publica · [2–3] · ⟵ J2.6 · ≈ fil:A3.5 · ⇄ lin:V2.5 · ▸ metodo
+- **J2.7** Tradurre termini di pensiero: psyche, daimon, res publica · [2–3] · ⟵ J2.6, I2.8 · ≈ fil:A3.5 · ⇄ lin:V2.5 · ▸ metodo
 - **J2.8** Traduzione automatica dal latino e dal greco: che cosa sbaglia · [1–2] · ⟵ J2.5 · ⇄ lin:V2.8, inf:P8.8 · ▸ metodo
 
 ## J3 Commentare

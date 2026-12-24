@@ -1,13 +1,13 @@
 # Mappa della linguistica: documento madre
 
-**Versione:** 0.1.1 (collegata alla filosofia) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.1.2 (contenuti controllati) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge>, cartella `linguistica/`. **Progetto generale:** `../PROGETTO.md`.
 
 ## Che cos'è
 
 Una mappa della linguistica come **grafo orientato aciclico delle propedeuticità**: ogni nodo è un argomento, ogni arco dice "per capire questo serve prima quello". Va dai suoni ai testi, dalle lingue del mondo all'italiano, dalla mente alla società, fino alla scuola e alle macchine.
 
-**Stato:** 923 nodi, 1011 archi di prerequisito, 98 rami, 23 aree in 6 gruppi. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**.
+**Stato:** 923 nodi, 1018 archi di prerequisito, 98 rami, 23 aree in 6 gruppi. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**.
 
 ## Che cosa la mappa non è
 
@@ -113,11 +113,11 @@ Una mappa della linguistica come **grafo orientato aciclico delle propedeuticit�
 
 | Verso | Stesso tema (≈) | Tema vicino (⇄) | Da collegare (◇) |
 |---|---|---|---|
-| Psicologia | 55 | 54 | |
-| Studi contemplativi | 64 | 122 | |
-| Logica | 84 | 100 | |
-| Informatica | 75 | 36 | |
-| Filosofia (scritti nella mappa della filosofia) | 24 | 40 | |
+| Psicologia | 45 | 64 | |
+| Studi contemplativi | 46 | 140 | |
+| Logica | 66 | 118 | |
+| Informatica | 57 | 54 | |
+| Filosofia (scritti nella mappa della filosofia) | 22 | 43 | |
 
 Le altre mappe avevano 394 nodi in attesa della linguistica: 388 ora puntano a un nodo preciso. Ne restano 6, in cui il legame con la lingua è troppo indiretto per un collegamento onesto: `log` H7.1, H7.2, I5.7, T4.4, W2.6 e `con` S4.2.
 
@@ -156,5 +156,6 @@ Titoli, livelli e prerequisiti vengono in gran parte da conoscenza generale di C
 
 ## Registro modifiche
 
+- **v0.1.2 (24/12/2026)**: controllo dei contenuti: 7 archi di prerequisito in più (erano impliciti); 64 collegamenti passati da `≈` (stesso tema) a `⇄` (tema vicino); 1 collegamento nuovo o con destinazione corretta; nota aggiornata su Shcherbakova 2023 (rettifica pubblicata, avviso di preoccupazione tolto). Nessun nodo aggiunto, tolto o rinumerato.
 - **v0.1.1 (24/12/2026)**: 64 collegamenti con la nuova mappa della filosofia; tolti gli agganci `◇ fil` ora sostituiti. Nodi, livelli e prerequisiti invariati.
 - **v0.1.0 (23/12/2026)**: prima stesura: 23 aree, 923 nodi, tipo di contenuto (con il nuovo tipo `descrizione`), stato delle prove con una o più fonti per ciascuno dei 64 giudizi, ponti con le altre quattro mappe.

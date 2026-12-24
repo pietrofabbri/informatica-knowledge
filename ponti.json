@@ -4,7 +4,7 @@
    "codice": "inf",
    "nome": "Informatica",
    "stato": "attiva",
-   "versione": "0.7.5",
+   "versione": "0.7.6",
    "cartella": ".",
    "gruppi": [
     {
@@ -66,7 +66,7 @@
    "codice": "log",
    "nome": "Logica",
    "stato": "attiva",
-   "versione": "0.1.4",
+   "versione": "0.1.5",
    "cartella": "logica",
    "gruppi": [
     {
@@ -128,7 +128,7 @@
    "codice": "lin",
    "nome": "Linguistica",
    "stato": "attiva",
-   "versione": "0.1.1",
+   "versione": "0.1.2",
    "cartella": "linguistica",
    "gruppi": [
     {
@@ -190,7 +190,7 @@
    "codice": "cla",
    "nome": "Greco e latino",
    "stato": "attiva",
-   "versione": "0.1.0",
+   "versione": "0.1.1",
    "cartella": "classica",
    "gruppi": [
     {
@@ -252,7 +252,7 @@
    "codice": "san",
    "nome": "Sanscrito e pali",
    "stato": "attiva",
-   "versione": "0.1.0",
+   "versione": "0.1.1",
    "cartella": "sanscrito",
    "gruppi": [
     {
@@ -309,7 +309,7 @@
    "codice": "sin",
    "nome": "Lingue sinotibetane",
    "stato": "attiva",
-   "versione": "0.1.0",
+   "versione": "0.1.1",
    "cartella": "sinotibetane",
    "gruppi": [
     {
@@ -370,7 +370,7 @@
    "codice": "psi",
    "nome": "Psicologia",
    "stato": "attiva",
-   "versione": "0.2.2",
+   "versione": "0.2.3",
    "cartella": "psicologia",
    "gruppi": [
     {
@@ -432,7 +432,7 @@
    "codice": "con",
    "nome": "Studi contemplativi",
    "stato": "attiva",
-   "versione": "0.2.3",
+   "versione": "0.2.4",
    "cartella": "contemplativi",
    "gruppi": [
     {
@@ -494,7 +494,7 @@
    "codice": "fil",
    "nome": "Filosofia",
    "stato": "attiva",
-   "versione": "0.1.0",
+   "versione": "0.1.1",
    "cartella": "filosofia",
    "gruppi": [
     {
@@ -638,14 +638,14 @@
    "titolo_da": "Linguaggi naturali e linguaggi formali",
    "a": "inf:F2.1",
    "titolo_a": "Grammatiche formali: terminali, non terminali, produzioni, derivazioni",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:A5.1",
    "titolo_da": "Concetto, intensione ed estensione",
    "a": "inf:A3.1.1",
    "titolo_a": "Insieme e appartenenza; rappresentazioni per elencazione, per proprietà, con diagrammi di Venn",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:A5.6",
@@ -666,7 +666,7 @@
    "titolo_da": "Riconoscere propaganda e manipolazione",
    "a": "inf:U7.4",
    "titolo_a": "Bolle di filtro e algoritmi di raccomandazione (livello divulgativo)",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:B7.2",
@@ -687,14 +687,14 @@
    "titolo_da": "Argomentazione nel diritto: precedenti, interpretazione, prova",
    "a": "inf:S16.4",
    "titolo_a": "Analisi automatica dei testi giuridici",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:B7.9",
    "titolo_da": "Riconoscere ragionamenti plausibili ma errati prodotti da un'IA",
    "a": "inf:O6.5",
    "titolo_a": "Allucinazioni, limiti, verifica delle risposte",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:C1.1",
@@ -750,7 +750,7 @@
    "titolo_da": "Albero sintattico di una formula; sottoformule",
    "a": "inf:A4.3.3",
    "titolo_a": "Alberi: radice, foglie, altezza; alberi ricoprenti",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:C1.11",
@@ -806,7 +806,7 @@
    "titolo_da": "Dimensione delle tavole: 2 alla n righe",
    "a": "inf:A4.1.1",
    "titolo_a": "Principi della somma e del prodotto; configurazioni possibili con n bit (2ⁿ)",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:C4.1",
@@ -855,7 +855,7 @@
    "titolo_da": "Regole di introduzione ed eliminazione",
    "a": "inf:A2.1.7",
    "titolo_a": "Conseguenza logica; regole di inferenza (modus ponens, modus tollens); deduzione naturale",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:C5.8",
@@ -911,7 +911,7 @@
    "titolo_da": "Griglie logiche e problemi alla Einstein",
    "a": "inf:E1.9",
    "titolo_a": "Rompicapi e giochi di logica come problemi computazionali (labirinti, travasi)",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:C8.3",
@@ -932,7 +932,7 @@
    "titolo_da": "Sudoku e colorazioni codificati come formule",
    "a": "inf:F14.1",
    "titolo_a": "Il problema SAT; formule in CNF",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:D1.2",
@@ -974,7 +974,7 @@
    "titolo_da": "Sostituzione e cattura di variabili",
    "a": "inf:F6.1",
    "titolo_a": "Sintassi: astrazione e applicazione",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:D1.10",
@@ -1009,7 +1009,7 @@
    "titolo_da": "Dalle domande in lingua alle interrogazioni su una base di dati",
    "a": "inf:L4.9",
    "titolo_a": "Calcolo relazionale",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:D3.1",
@@ -1107,21 +1107,21 @@
    "titolo_da": "Logica monadica del secondo ordine",
    "a": "inf:F1.4",
    "titolo_a": "Teorema di Kleene: equivalenza fra espressioni regolari e automi",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:D7.7",
    "titolo_da": "Logica degli ordini superiori e teoria semplice dei tipi",
    "a": "inf:F6.6",
    "titolo_a": "Lambda calcolo tipato semplice",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:E1.5",
    "titolo_da": "Rappresentare le forme con diagrammi di Venn",
    "a": "inf:A3.1.1",
    "titolo_a": "Insieme e appartenenza; rappresentazioni per elencazione, per proprietà, con diagrammi di Venn",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:F1.1",
@@ -1194,6 +1194,13 @@
    "tipo": "corrisponde"
   },
   {
+   "da": "log:F4.1",
+   "titolo_da": "Principio dei cassetti",
+   "a": "inf:A4.1.4",
+   "titolo_a": "Principio dei cassetti",
+   "tipo": "corrisponde"
+  },
+  {
    "da": "log:F4.2",
    "titolo_da": "Invarianti",
    "a": "inf:A2.3.6",
@@ -1212,7 +1219,7 @@
    "titolo_da": "Metodo probabilistico",
    "a": "inf:A7.2.2",
    "titolo_a": "Definizioni di probabilità (classica, frequentista, soggettiva); assiomi",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:F6.2",
@@ -1233,14 +1240,14 @@
    "titolo_da": "Complessità descrittiva: NP è la logica esistenziale del secondo ordine (Fagin)",
    "a": "inf:F5.2",
    "titolo_a": "La classe NP: certificati e verifica",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:H8.8",
    "titolo_da": "Modelli finiti e teoria delle basi di dati",
    "a": "inf:L4.9",
    "titolo_a": "Calcolo relazionale",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:I1.1",
@@ -1324,7 +1331,7 @@
    "titolo_da": "Riduzioni e indecidibilità della logica del primo ordine",
    "a": "inf:F4.4",
    "titolo_a": "Riduzioni fra problemi",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:I3.3",
@@ -1359,7 +1366,7 @@
    "titolo_da": "Che cosa dice (e non dice) l'indecidibilità su menti e macchine",
    "a": "inf:U2.4",
    "titolo_a": "Mente e macchina: funzionalismo, coscienza artificiale",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:I4.6",
@@ -1394,14 +1401,14 @@
    "titolo_da": "Fraintendimenti di Gödel: che cosa i teoremi non dicono",
    "a": "inf:U2.5",
    "titolo_a": "Limiti della conoscenza computabile: incompletezza, indecidibilità e loro portata filosofica",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:I5.14",
    "titolo_da": "Incompletezza e complessità di Kolmogorov (Chaitin)",
    "a": "inf:F10.3",
    "titolo_a": "Non calcolabilità della complessità di Kolmogorov",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:I6.1",
@@ -1534,7 +1541,7 @@
    "titolo_da": "Dalla logica all'algebra: Boole",
    "a": "inf:D1.3",
    "titolo_a": "Proprietà e teoremi dell'algebra di Boole; De Morgan",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:K1.2",
@@ -1548,14 +1555,14 @@
    "titolo_da": "Reticoli ortomodulari e logica quantistica",
    "a": "inf:T2.1",
    "titolo_a": "Dal bit al qubit: la sovrapposizione (visione intuitiva)",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:K2.7",
    "titolo_da": "Algebre di relazioni",
    "a": "inf:L4.5",
    "titolo_a": "Algebra relazionale: selezione, proiezione, join, unione, differenza",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:L1.3",
@@ -1618,21 +1625,21 @@
    "titolo_da": "Regole come codice: formalizzare leggi",
    "a": "inf:S16.2",
    "titolo_a": "Banche dati giuridiche e norme in formato digitale (Normattiva, Akoma Ntoso)",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:M5.1",
    "titolo_da": "Logica dinamica dei programmi (PDL)",
    "a": "inf:F8.4",
    "titolo_a": "Semantica assiomatica: logica di Hoare",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:M5.7",
    "titolo_da": "Logica e teoria dei giochi: razionalità comune",
    "a": "inf:A9.4.1",
    "titolo_a": "Decisioni in condizioni di incertezza; utilità attesa",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:N1.4",
@@ -1646,21 +1653,21 @@
    "titolo_da": "Calcolo di Lambek",
    "a": "inf:P2.4",
    "titolo_a": "Grammatiche a dipendenze e grammatiche categoriali",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:N4.3",
    "titolo_da": "Logica lineare: formule come risorse",
    "a": "inf:F7.8",
    "titolo_a": "Tipi lineari e affini (base teorica dell'ownership)",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:N4.6",
    "titolo_da": "Logica della separazione",
    "a": "inf:F8.4",
    "titolo_a": "Semantica assiomatica: logica di Hoare",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:O1.1",
@@ -1709,49 +1716,49 @@
    "titolo_da": "Ragionare con basi di dati incoerenti",
    "a": "inf:L1.4",
    "titolo_a": "Archivi tradizionali e basi di dati; i problemi di ridondanza e incoerenza",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:O5.1",
    "titolo_da": "Logica quantistica: la distributività in discussione",
    "a": "inf:T2.1",
    "titolo_a": "Dal bit al qubit: la sovrapposizione (visione intuitiva)",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:P1.10",
    "titolo_da": "Controfattuali e cause (Lewis, Pearl)",
    "a": "inf:A7.1.6",
    "titolo_a": "Correlazione e causalità; paradosso di Simpson",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:P2.2",
    "titolo_da": "Ipotesi del mondo chiuso",
    "a": "inf:O2.3.1",
    "titolo_a": "Regole, frame, reti semantiche",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:P2.7",
    "titolo_da": "Eredità con eccezioni",
    "a": "inf:O2.3.1",
    "titolo_a": "Regole, frame, reti semantiche",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:P2.8",
    "titolo_da": "Problema del frame",
    "a": "inf:O2.4.2",
    "titolo_a": "Pianificazione automatica (STRIPS, PDDL)",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:P3.8",
    "titolo_da": "Teoria formale dell'apprendimento",
    "a": "inf:F12.1",
    "titolo_a": "Apprendimento PAC",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:P4.1",
@@ -1772,20 +1779,20 @@
    "titolo_da": "Funzioni di credenza e possibilità",
    "a": "inf:O3.1",
    "titolo_a": "Rappresentare l'incertezza con la probabilità",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:P4.9",
    "titolo_da": "Logiche probabilistiche e programmi probabilistici",
    "a": "inf:O3.2",
    "titolo_a": "Reti bayesiane",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:P4.10",
    "titolo_da": "Monty Hall, tre prigionieri e altri rompicapi",
-   "a": "inf:A7.2.4",
-   "titolo_a": "Teorema di Bayes",
+   "a": "inf:A7.2.6",
+   "titolo_a": "Il problema di Monty Hall simulato",
    "tipo": "corrisponde"
   },
   {
@@ -1793,21 +1800,21 @@
    "titolo_da": "Diagrammi causali",
    "a": "inf:A7.1.6",
    "titolo_a": "Correlazione e causalità; paradosso di Simpson",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:P5.4",
    "titolo_da": "Logica dell'abduzione",
    "a": "inf:O2.3.2",
    "titolo_a": "Inferenza in avanti e all'indietro",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:Q1.1",
    "titolo_da": "Codificare un problema come formula",
    "a": "inf:F14.1",
    "titolo_a": "Il problema SAT; formule in CNF",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:Q1.2",
@@ -1912,7 +1919,7 @@
    "titolo_da": "Verificare i sistemi di IA: che cosa si può garantire",
    "a": "inf:F9.3",
    "titolo_a": "Verifica deduttiva e dimostratori interattivi (Coq/Rocq, Lean, Isabelle)",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:Q5.1",
@@ -1947,7 +1954,7 @@
    "titolo_da": "IA simbolica: rappresentare conoscenza con la logica",
    "a": "inf:O2.3.1",
    "titolo_a": "Regole, frame, reti semantiche",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:Q6.2",
@@ -1975,28 +1982,28 @@
    "titolo_da": "Valutare il ragionamento logico di un'IA: coerenza, effetto del contenuto",
    "a": "inf:O14.3",
    "titolo_a": "Valutare i modelli linguistici; contaminazione dei dati di test",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:Q6.7",
    "titolo_da": "Autoformalizzazione: dal testo matematico al codice formale",
-   "a": "inf:S12.5",
-   "titolo_a": "Dimostrazioni matematiche assistite dal calcolatore",
-   "tipo": "corrisponde"
+   "a": "inf:S12.6",
+   "titolo_a": "Dimostrare teoremi con l'IA e verificarli formalmente (AlphaProof e successori); autoformalizzazione",
+   "tipo": "vicino"
   },
   {
    "da": "log:Q6.10",
    "titolo_da": "Spiegare una decisione automatica con la logica",
    "a": "inf:O10.3",
    "titolo_a": "Trasparenza e responsabilità dei sistemi di IA",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:R1.1",
    "titolo_da": "Funzioni come regole di calcolo",
    "a": "inf:F6.1",
    "titolo_a": "Sintassi: astrazione e applicazione",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:R1.2",
@@ -2017,7 +2024,7 @@
    "titolo_da": "Modelli del lambda calcolo (Scott)",
    "a": "inf:F8.3",
    "titolo_a": "Semantica denotazionale",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:R2.1",
@@ -2031,7 +2038,7 @@
    "titolo_da": "Polimorfismo: Sistema F",
    "a": "inf:F7.3",
    "titolo_a": "Polimorfismo e inferenza di Hindley-Milner",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:R3.1",
@@ -2059,42 +2066,42 @@
    "titolo_da": "Semantica vettoriale e semantica logica a confronto",
    "a": "inf:P6.5",
    "titolo_a": "Semantica distribuzionale: vettori di parole (word2vec)",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:T2.3",
    "titolo_da": "Implicature conversazionali (Grice)",
    "a": "inf:P1.6",
    "titolo_a": "Pragmatica e discorso",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:T2.5",
    "titolo_da": "Atti linguistici",
    "a": "inf:P1.6",
    "titolo_a": "Pragmatica e discorso",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:T3.5",
    "titolo_da": "Implicazione testuale e inferenza automatica",
    "a": "inf:P6.7",
    "titolo_a": "Risorse lessicali: WordNet, dizionari computazionali",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:T4.6",
    "titolo_da": "La grammatica di Pāṇini come sistema di regole",
    "a": "inf:F2.1",
    "titolo_a": "Grammatiche formali: terminali, non terminali, produzioni, derivazioni",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:U1.2",
    "titolo_da": "Compito di selezione di Wason",
    "a": "inf:S13.1",
    "titolo_a": "Le scienze cognitive: la mente come elaborazione di informazione",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:U2.5",
@@ -2108,7 +2115,7 @@
    "titolo_da": "Leibniz: lingua universale e calcolo",
    "a": "inf:U1.3",
    "titolo_a": "Calcolatrici meccaniche: Schickard, Pascal, Leibniz",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:W2.4",
@@ -2129,7 +2136,7 @@
    "titolo_da": "Dalla logica al computer",
    "a": "inf:U1.10",
    "titolo_a": "ENIAC, EDVAC e l'architettura di von Neumann",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "log:W4.1",
@@ -2143,7 +2150,7 @@
    "titolo_da": "Logica attraverso la programmazione",
    "a": "inf:W1.1",
    "titolo_a": "Definizioni del pensiero computazionale (Wing, 2006) e dibattito",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "lin:A1.1",
@@ -2157,7 +2164,7 @@
    "titolo_da": "Che cos'è la linguistica: descrivere, non prescrivere",
    "a": "psi:A1.7",
    "titolo_a": "Psicologia e discipline vicine: biologia, sociologia, filosofia, linguistica",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "lin:A1.3",
@@ -2759,14 +2766,14 @@
    "titolo_da": "Consonanti: luogo e modo di articolazione",
    "a": "inf:P1.2",
    "titolo_a": "Fonetica e fonologia",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "lin:D1.5",
    "titolo_da": "Vocali: altezza, avanzamento, arrotondamento",
    "a": "inf:P1.2",
    "titolo_a": "Fonetica e fonologia",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "lin:D1.9",
@@ -2787,14 +2794,14 @@
    "titolo_da": "Frequenza, ampiezza, durata nel parlato",
    "a": "inf:P9.1",
    "titolo_a": "Il segnale vocale: fonemi e spettrogramma",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "lin:D3.2",
    "titolo_da": "Armoniche e formanti",
    "a": "inf:P9.1",
    "titolo_a": "Il segnale vocale: fonemi e spettrogramma",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "lin:D3.3",
@@ -2808,7 +2815,7 @@
    "titolo_da": "Voce e identità: che cosa rivela una voce",
    "a": "inf:P9.5",
    "titolo_a": "Riconoscimento del parlante; voci clonate e rischi",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "lin:D3.8",
@@ -2864,7 +2871,7 @@
    "titolo_da": "Fono e fonema",
    "a": "inf:P1.2",
    "titolo_a": "Fonetica e fonologia",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "lin:E2.9",
@@ -2976,7 +2983,7 @@
    "titolo_da": "Unicode: tutte le scritture in un codice",
    "a": "inf:P3.1",
    "titolo_a": "Il testo come sequenza di caratteri; problemi di codifica",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "lin:F2.1",
@@ -3144,7 +3151,7 @@
    "titolo_da": "Indicare: il gesto prima della parola",
    "a": "psi:J2.1",
    "titolo_a": "Tappe del linguaggio infantile",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "lin:G4.5",
@@ -3249,7 +3256,7 @@
    "titolo_da": "Parti del discorso",
    "a": "inf:P6.1",
    "titolo_a": "Etichettatura delle parti del discorso (POS tagging)",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "lin:I1.3",
@@ -3289,30 +3296,30 @@
   {
    "da": "lin:I2.3",
    "titolo_da": "Alberi a costituenti",
-   "a": "inf:P6.3",
-   "titolo_a": "Analisi sintattica a costituenti (CYK)",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "lin:I2.3",
-   "titolo_da": "Alberi a costituenti",
    "a": "log:C1.9",
    "titolo_a": "Albero sintattico di una formula; sottoformule",
    "tipo": "corrisponde"
   },
   {
-   "da": "lin:I2.4",
-   "titolo_da": "Alberi a dipendenze",
-   "a": "inf:P6.4",
-   "titolo_a": "Analisi sintattica a dipendenze",
-   "tipo": "corrisponde"
+   "da": "lin:I2.3",
+   "titolo_da": "Alberi a costituenti",
+   "a": "inf:P6.3",
+   "titolo_a": "Analisi sintattica a costituenti (CYK)",
+   "tipo": "vicino"
   },
   {
    "da": "lin:I2.4",
    "titolo_da": "Alberi a dipendenze",
    "a": "inf:P2.4",
    "titolo_a": "Grammatiche a dipendenze e grammatiche categoriali",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
+  },
+  {
+   "da": "lin:I2.4",
+   "titolo_da": "Alberi a dipendenze",
+   "a": "inf:P6.4",
+   "titolo_a": "Analisi sintattica a dipendenze",
+   "tipo": "vicino"
   },
   {
    "da": "lin:I2.5",
@@ -3338,15 +3345,15 @@
   {
    "da": "lin:I3.2",
    "titolo_da": "Dichiarative, interrogative, imperative, esclamative",
-   "a": "log:A1.3",
-   "titolo_a": "Frasi che non sono enunciati: domande, ordini, desideri, promesse",
-   "tipo": "corrisponde"
+   "a": "log:M6.1",
+   "titolo_a": "Logica delle domande (erotetica)",
+   "tipo": "vicino"
   },
   {
    "da": "lin:I3.2",
    "titolo_da": "Dichiarative, interrogative, imperative, esclamative",
-   "a": "log:M6.1",
-   "titolo_a": "Logica delle domande (erotetica)",
+   "a": "log:A1.3",
+   "titolo_a": "Frasi che non sono enunciati: domande, ordini, desideri, promesse",
    "tipo": "vicino"
   },
   {
@@ -3368,20 +3375,13 @@
    "titolo_da": "Completive e discorso indiretto",
    "a": "log:S4.4",
    "titolo_a": "Attribuzioni di credenza e contesti opachi",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "lin:I3.6",
    "titolo_da": "Periodo ipotetico",
    "a": "log:P1.1",
    "titolo_a": "Se nel linguaggio: indicativi e congiuntivi",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "lin:I3.6",
-   "titolo_da": "Periodo ipotetico",
-   "a": "psi:I2.4",
-   "titolo_a": "Condizionali nella mente",
    "tipo": "corrisponde"
   },
   {
@@ -3396,6 +3396,13 @@
    "titolo_da": "Periodo ipotetico",
    "a": "log:P1.4",
    "titolo_a": "Semantica della somiglianza (Stalnaker, Lewis)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "lin:I3.6",
+   "titolo_da": "Periodo ipotetico",
+   "a": "psi:I2.4",
+   "titolo_a": "Condizionali nella mente",
    "tipo": "vicino"
   },
   {
@@ -3422,22 +3429,22 @@
   {
    "da": "lin:I3.10",
    "titolo_da": "Causali, finali, concessive",
+   "a": "log:C2.5",
+   "titolo_a": "Che cosa la traduzione perde: tempo, causa, contrasto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "lin:I3.10",
+   "titolo_da": "Causali, finali, concessive",
    "a": "log:C2.2",
    "titolo_a": "Ma, sebbene, a meno che, solo se, né... né",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "lin:I3.10",
    "titolo_da": "Causali, finali, concessive",
    "a": "log:A1.5",
    "titolo_a": "Parole che segnalano premesse e conclusioni (perché, poiché, quindi, dunque)",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "lin:I3.10",
-   "titolo_da": "Causali, finali, concessive",
-   "a": "log:C2.5",
-   "titolo_a": "Che cosa la traduzione perde: tempo, causa, contrasto",
    "tipo": "vicino"
   },
   {
@@ -3564,14 +3571,14 @@
    "titolo_da": "Omonimia e polisemia",
    "a": "log:B4.10",
    "titolo_a": "Equivocazione e anfibolia",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "lin:J2.5",
    "titolo_da": "Omonimia e polisemia",
    "a": "inf:P6.6",
    "titolo_a": "Disambiguazione del senso delle parole",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "lin:J2.7",
@@ -3585,7 +3592,7 @@
    "titolo_da": "Come si fa un dizionario",
    "a": "inf:P6.7",
    "titolo_a": "Risorse lessicali: WordNet, dizionari computazionali",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "lin:J3.4",
@@ -3599,7 +3606,7 @@
    "titolo_da": "Glossari e terminologia",
    "a": "con:A7.8",
    "titolo_a": "Costruire un glossario tra lingue e discipline",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "lin:J4.7",
@@ -3625,51 +3632,16 @@
   {
    "da": "lin:J4.8",
    "titolo_da": "\"Contemplare\", \"meditare\", \"mindfulness\": storia di parole",
-   "a": "con:S1.4",
-   "titolo_a": "Definizioni operative di mindfulness",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "lin:J4.8",
-   "titolo_da": "\"Contemplare\", \"meditare\", \"mindfulness\": storia di parole",
    "a": "con:A1.3",
    "titolo_a": "Contemplatio, theōria, dhyāna, bhāvanā, muraqaba: che cosa si perde traducendo",
    "tipo": "vicino"
   },
   {
-   "da": "lin:J4.9",
-   "titolo_da": "Parole dell'esperienza interiore: distinguere i vicini",
-   "a": "con:A7.1",
-   "titolo_a": "Presenza, consapevolezza, vigilanza",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "lin:J4.9",
-   "titolo_da": "Parole dell'esperienza interiore: distinguere i vicini",
-   "a": "con:A7.3",
-   "titolo_a": "Concentrazione, raccoglimento, assorbimento",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "lin:J4.9",
-   "titolo_da": "Parole dell'esperienza interiore: distinguere i vicini",
-   "a": "con:A7.4",
-   "titolo_a": "Intuizione, comprensione improvvisa, visione",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "lin:J4.9",
-   "titolo_da": "Parole dell'esperienza interiore: distinguere i vicini",
-   "a": "con:A7.5",
-   "titolo_a": "Equanimità, distacco, indifferenza: non confonderli",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "lin:J4.9",
-   "titolo_da": "Parole dell'esperienza interiore: distinguere i vicini",
-   "a": "con:A7.6",
-   "titolo_a": "Accettazione e rassegnazione",
-   "tipo": "corrisponde"
+   "da": "lin:J4.8",
+   "titolo_da": "\"Contemplare\", \"meditare\", \"mindfulness\": storia di parole",
+   "a": "con:S1.4",
+   "titolo_a": "Definizioni operative di mindfulness",
+   "tipo": "vicino"
   },
   {
    "da": "lin:J4.9",
@@ -3683,6 +3655,41 @@
    "titolo_da": "Parole dell'esperienza interiore: distinguere i vicini",
    "a": "con:T10.8",
    "titolo_a": "Nostalgia, malinconia, senso del tempo che passa",
+   "tipo": "vicino"
+  },
+  {
+   "da": "lin:J4.9",
+   "titolo_da": "Parole dell'esperienza interiore: distinguere i vicini",
+   "a": "con:A7.1",
+   "titolo_a": "Presenza, consapevolezza, vigilanza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "lin:J4.9",
+   "titolo_da": "Parole dell'esperienza interiore: distinguere i vicini",
+   "a": "con:A7.3",
+   "titolo_a": "Concentrazione, raccoglimento, assorbimento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "lin:J4.9",
+   "titolo_da": "Parole dell'esperienza interiore: distinguere i vicini",
+   "a": "con:A7.4",
+   "titolo_a": "Intuizione, comprensione improvvisa, visione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "lin:J4.9",
+   "titolo_da": "Parole dell'esperienza interiore: distinguere i vicini",
+   "a": "con:A7.5",
+   "titolo_a": "Equanimità, distacco, indifferenza: non confonderli",
+   "tipo": "vicino"
+  },
+  {
+   "da": "lin:J4.9",
+   "titolo_da": "Parole dell'esperienza interiore: distinguere i vicini",
+   "a": "con:A7.6",
+   "titolo_a": "Accettazione e rassegnazione",
    "tipo": "vicino"
   },
   {
@@ -3767,7 +3774,7 @@
    "titolo_da": "Conseguenza tra frasi: se è vera questa, lo è anche quella",
    "a": "log:T3.5",
    "titolo_a": "Implicazione testuale e inferenza automatica",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "lin:K1.7",
@@ -3828,13 +3835,6 @@
   {
    "da": "lin:K2.4",
    "titolo_da": "Categorie e confini sfumati",
-   "a": "log:O4.1",
-   "titolo_a": "Il paradosso del mucchio",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "lin:K2.4",
-   "titolo_da": "Categorie e confini sfumati",
    "a": "psi:I1.1",
    "titolo_a": "Come classifichiamo il mondo",
    "tipo": "corrisponde"
@@ -3851,6 +3851,13 @@
    "titolo_da": "Categorie e confini sfumati",
    "a": "log:A5.9",
    "titolo_a": "Concetto e designazione: come le etichette ritagliano l'esperienza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "lin:K2.4",
+   "titolo_da": "Categorie e confini sfumati",
+   "a": "log:O4.1",
+   "titolo_a": "Il paradosso del mucchio",
    "tipo": "vicino"
   },
   {
@@ -3933,23 +3940,16 @@
   {
    "da": "lin:K3.1",
    "titolo_da": "Semantica formale: perché usare la logica",
-   "a": "log:T1.3",
-   "titolo_a": "Grammatica di Montague",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "lin:K3.1",
-   "titolo_da": "Semantica formale: perché usare la logica",
    "a": "inf:P1.5",
    "titolo_a": "Semantica lessicale e composizionale",
    "tipo": "vicino"
   },
   {
-   "da": "lin:K3.2",
-   "titolo_da": "Quantificatori nelle lingue",
-   "a": "log:D2.1",
-   "titolo_a": "Tutti, qualche, nessuno",
-   "tipo": "corrisponde"
+   "da": "lin:K3.1",
+   "titolo_da": "Semantica formale: perché usare la logica",
+   "a": "log:T1.3",
+   "titolo_a": "Grammatica di Montague",
+   "tipo": "vicino"
   },
   {
    "da": "lin:K3.2",
@@ -3980,6 +3980,13 @@
    "tipo": "vicino"
   },
   {
+   "da": "lin:K3.2",
+   "titolo_da": "Quantificatori nelle lingue",
+   "a": "log:D2.1",
+   "titolo_a": "Tutti, qualche, nessuno",
+   "tipo": "vicino"
+  },
+  {
    "da": "lin:K3.3",
    "titolo_da": "Portata: \"tutti amano qualcuno\"",
    "a": "log:D2.8",
@@ -4003,15 +4010,15 @@
   {
    "da": "lin:K3.4",
    "titolo_da": "Parole che vogliono la negazione: \"mai\", \"alcuno\"",
-   "a": "log:T3.3",
-   "titolo_a": "Monotonia dei quantificatori nelle lingue",
-   "tipo": "corrisponde"
+   "a": "log:E4.5",
+   "titolo_a": "Logica naturale: inferenze per monotonia direttamente sulla lingua",
+   "tipo": "vicino"
   },
   {
    "da": "lin:K3.4",
    "titolo_da": "Parole che vogliono la negazione: \"mai\", \"alcuno\"",
-   "a": "log:E4.5",
-   "titolo_a": "Logica naturale: inferenze per monotonia direttamente sulla lingua",
+   "a": "log:T3.3",
+   "titolo_a": "Monotonia dei quantificatori nelle lingue",
    "tipo": "vicino"
   },
   {
@@ -4108,15 +4115,15 @@
   {
    "da": "lin:K3.10",
    "titolo_da": "Significato delle domande",
-   "a": "log:M6.2",
-   "titolo_a": "Logica inquisitiva",
-   "tipo": "corrisponde"
+   "a": "log:B4.12",
+   "titolo_a": "Domanda complessa",
+   "tipo": "vicino"
   },
   {
    "da": "lin:K3.10",
    "titolo_da": "Significato delle domande",
-   "a": "log:B4.12",
-   "titolo_a": "Domanda complessa",
+   "a": "log:M6.2",
+   "titolo_a": "Logica inquisitiva",
    "tipo": "vicino"
   },
   {
@@ -4136,16 +4143,16 @@
   {
    "da": "lin:K3.12",
    "titolo_da": "Dominio sottinteso: \"tutti sono arrivati\" (chi?)",
-   "a": "log:D1.10",
-   "titolo_a": "Dominio del discorso",
+   "a": "log:D2.3",
+   "titolo_a": "Quantificazione ristretta: tutti con il condizionale, qualche con la congiunzione",
    "tipo": "corrisponde"
   },
   {
    "da": "lin:K3.12",
    "titolo_da": "Dominio sottinteso: \"tutti sono arrivati\" (chi?)",
-   "a": "log:D2.3",
-   "titolo_a": "Quantificazione ristretta: tutti con il condizionale, qualche con la congiunzione",
-   "tipo": "corrisponde"
+   "a": "log:D1.10",
+   "titolo_a": "Dominio del discorso",
+   "tipo": "vicino"
   },
   {
    "da": "lin:K4.1",
@@ -4285,20 +4292,20 @@
    "titolo_da": "Implicature conversazionali",
    "a": "psi:J1.8",
    "titolo_a": "Pragmatica: capire le intenzioni",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "lin:L2.3",
-   "titolo_da": "\"Alcuni\" vuol dire \"non tutti\"?",
-   "a": "log:C2.6",
-   "titolo_a": "O inclusivo o esclusivo: significato o implicatura?",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "lin:L2.3",
    "titolo_da": "\"Alcuni\" vuol dire \"non tutti\"?",
    "a": "log:K4.6",
    "titolo_a": "Geometria logica: diagrammi aristotelici",
+   "tipo": "vicino"
+  },
+  {
+   "da": "lin:L2.3",
+   "titolo_da": "\"Alcuni\" vuol dire \"non tutti\"?",
+   "a": "log:C2.6",
+   "titolo_a": "O inclusivo o esclusivo: significato o implicatura?",
    "tipo": "vicino"
   },
   {
@@ -4367,22 +4374,22 @@
   {
    "da": "lin:L2.11",
    "titolo_da": "Parlare per paradossi, tacere, alludere: usi religiosi e poetici",
-   "a": "log:M6.4",
-   "titolo_a": "Il koan e la domanda senza risposta: usi non inferenziali del linguaggio",
-   "tipo": "corrisponde"
+   "a": "con:G4.3",
+   "titolo_a": "Vimalakīrti: il silenzio e il laico",
+   "tipo": "vicino"
   },
   {
    "da": "lin:L2.11",
    "titolo_da": "Parlare per paradossi, tacere, alludere: usi religiosi e poetici",
    "a": "con:I3.5",
    "titolo_a": "Kōan",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "lin:L2.11",
    "titolo_da": "Parlare per paradossi, tacere, alludere: usi religiosi e poetici",
-   "a": "con:G4.3",
-   "titolo_a": "Vimalakīrti: il silenzio e il laico",
+   "a": "log:M6.4",
+   "titolo_a": "Il koan e la domanda senza risposta: usi non inferenziali del linguaggio",
    "tipo": "vicino"
   },
   {
@@ -4390,20 +4397,6 @@
    "titolo_da": "Dire l'indicibile: negazioni e silenzi",
    "a": "con:A4.4",
    "titolo_a": "Ineffabilità: dire che non si può dire",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "lin:L2.12",
-   "titolo_da": "Dire l'indicibile: negazioni e silenzi",
-   "a": "con:C4.4",
-   "titolo_a": "\"Non questo, non questo\" (neti neti)",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "lin:L2.12",
-   "titolo_da": "Dire l'indicibile: negazioni e silenzi",
-   "a": "con:O2.1",
-   "titolo_a": "Dionigi Areopagita: teologia mistica",
    "tipo": "corrisponde"
   },
   {
@@ -4421,17 +4414,24 @@
    "tipo": "vicino"
   },
   {
+   "da": "lin:L2.12",
+   "titolo_da": "Dire l'indicibile: negazioni e silenzi",
+   "a": "con:C4.4",
+   "titolo_a": "\"Non questo, non questo\" (neti neti)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "lin:L2.12",
+   "titolo_da": "Dire l'indicibile: negazioni e silenzi",
+   "a": "con:O2.1",
+   "titolo_a": "Dionigi Areopagita: teologia mistica",
+   "tipo": "vicino"
+  },
+  {
    "da": "lin:L3.6",
    "titolo_da": "Pragmatica interculturale: malintesi",
    "a": "psi:Q1.9",
    "titolo_a": "Comunicazione interculturale",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "lin:L4.1",
-   "titolo_da": "Anafora: a che cosa si riferisce \"lo\"?",
-   "a": "inf:P6.8",
-   "titolo_a": "Analisi del discorso e risoluzione delle coreferenze",
    "tipo": "corrisponde"
   },
   {
@@ -4449,6 +4449,13 @@
    "tipo": "vicino"
   },
   {
+   "da": "lin:L4.1",
+   "titolo_da": "Anafora: a che cosa si riferisce \"lo\"?",
+   "a": "inf:P6.8",
+   "titolo_a": "Analisi del discorso e risoluzione delle coreferenze",
+   "tipo": "vicino"
+  },
+  {
    "da": "lin:L4.4",
    "titolo_da": "Semantica dinamica: il significato che aggiorna",
    "a": "log:T3.1",
@@ -4460,13 +4467,6 @@
    "titolo_da": "Rappresentare un discorso (DRT)",
    "a": "log:T3.2",
    "titolo_a": "Teoria della rappresentazione del discorso (DRT)",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "lin:L4.6",
-   "titolo_da": "Connettivi nella lingua e nella logica",
-   "a": "log:C2.1",
-   "titolo_a": "Tradurre e, o, non, se... allora",
    "tipo": "corrisponde"
   },
   {
@@ -4491,6 +4491,13 @@
    "tipo": "vicino"
   },
   {
+   "da": "lin:L4.6",
+   "titolo_da": "Connettivi nella lingua e nella logica",
+   "a": "log:C2.1",
+   "titolo_a": "Tradurre e, o, non, se... allora",
+   "tipo": "vicino"
+  },
+  {
    "da": "lin:L4.7",
    "titolo_da": "Asserire, dubitare, discutere",
    "a": "log:O3.5",
@@ -4509,7 +4516,7 @@
    "titolo_da": "Che cosa fa di un insieme di frasi un testo",
    "a": "inf:P1.6",
    "titolo_a": "Pragmatica e discorso",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "lin:M1.3",
@@ -4528,15 +4535,15 @@
   {
    "da": "lin:M1.9",
    "titolo_da": "Riassumere e parafrasare",
-   "a": "inf:P8.5",
-   "titolo_a": "Riassunto automatico",
-   "tipo": "corrisponde"
+   "a": "inf:P8.4",
+   "titolo_a": "Estrazione di informazioni",
+   "tipo": "vicino"
   },
   {
    "da": "lin:M1.9",
    "titolo_da": "Riassumere e parafrasare",
-   "a": "inf:P8.4",
-   "titolo_a": "Estrazione di informazioni",
+   "a": "inf:P8.5",
+   "titolo_a": "Riassunto automatico",
    "tipo": "vicino"
   },
   {
@@ -4563,15 +4570,15 @@
   {
    "da": "lin:M1.12",
    "titolo_da": "Raccontare: struttura delle storie orali (Labov)",
-   "a": "psi:J4.10",
-   "titolo_a": "Narrazioni e identità",
-   "tipo": "corrisponde"
+   "a": "psi:V4.9",
+   "titolo_a": "Terapie narrative e costruttiviste",
+   "tipo": "vicino"
   },
   {
    "da": "lin:M1.12",
    "titolo_da": "Raccontare: struttura delle storie orali (Labov)",
-   "a": "psi:V4.9",
-   "titolo_a": "Terapie narrative e costruttiviste",
+   "a": "psi:J4.10",
+   "titolo_a": "Narrazioni e identità",
    "tipo": "vicino"
   },
   {
@@ -4579,7 +4586,7 @@
    "titolo_da": "Relazioni tra parti del discorso (RST)",
    "a": "inf:P6.8",
    "titolo_a": "Analisi del discorso e risoluzione delle coreferenze",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "lin:M2.2",
@@ -4677,7 +4684,7 @@
    "titolo_da": "Analisi del discorso",
    "a": "psi:A4.9",
    "titolo_a": "Costruzionismo e psicologia discorsiva",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "lin:M3.3",
@@ -4733,14 +4740,14 @@
    "titolo_da": "Retorica: arte e studio della persuasione",
    "a": "log:B6.1",
    "titolo_a": "Ethos, logos, pathos",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "lin:M4.1",
    "titolo_da": "Retorica: arte e studio della persuasione",
    "a": "log:B6.2",
    "titolo_a": "Argomentare per un uditorio (Perelman e Olbrechts-Tyteca)",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "lin:M4.5",
@@ -4766,13 +4773,6 @@
   {
    "da": "lin:M4.8",
    "titolo_da": "Poesia e attenzione alla parola",
-   "a": "con:I4.3",
-   "titolo_a": "Haiku",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "lin:M4.8",
-   "titolo_da": "Poesia e attenzione alla parola",
    "a": "con:P4.10",
    "titolo_a": "Anglicani: poeti metafisici, Evelyn Underhill",
    "tipo": "vicino"
@@ -4789,6 +4789,13 @@
    "titolo_da": "Poesia e attenzione alla parola",
    "a": "con:M1.3",
    "titolo_a": "Parmenide ed Empedocle: poesia, incubazione, visione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "lin:M4.8",
+   "titolo_da": "Poesia e attenzione alla parola",
+   "a": "con:I4.3",
+   "titolo_a": "Haiku",
    "tipo": "vicino"
   },
   {
@@ -5060,15 +5067,15 @@
   {
    "da": "lin:O4.3",
    "titolo_da": "Lingue australiane",
-   "a": "con:R6.2",
-   "titolo_a": "Il Tempo del Sogno: una traduzione problematica",
-   "tipo": "corrisponde"
+   "a": "con:R6.3",
+   "titolo_a": "Vie dei canti",
+   "tipo": "vicino"
   },
   {
    "da": "lin:O4.3",
    "titolo_da": "Lingue australiane",
-   "a": "con:R6.3",
-   "titolo_a": "Vie dei canti",
+   "a": "con:R6.2",
+   "titolo_a": "Il Tempo del Sogno: una traduzione problematica",
    "tipo": "vicino"
   },
   {
@@ -5090,7 +5097,7 @@
    "titolo_da": "Quechua, aymara, mapudungun, guaraní",
    "a": "con:R3.11",
    "titolo_a": "Mapuche e Guaraní",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "lin:O5.4",
@@ -5202,7 +5209,7 @@
    "titolo_da": "Trovare le parole nel flusso del parlato",
    "a": "psi:G2.5",
    "titolo_a": "Apprendimento statistico",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "lin:R1.7",
@@ -5235,15 +5242,15 @@
   {
    "da": "lin:R1.10",
    "titolo_da": "Povertà dello stimolo: l'argomento e le repliche",
-   "a": "psi:J2.2",
-   "titolo_a": "Innato o appreso: Chomsky, Skinner, Tomasello",
-   "tipo": "corrisponde"
+   "a": "psi:A4.4",
+   "titolo_a": "Modularità della mente (Fodor)",
+   "tipo": "vicino"
   },
   {
    "da": "lin:R1.10",
    "titolo_da": "Povertà dello stimolo: l'argomento e le repliche",
-   "a": "psi:A4.4",
-   "titolo_a": "Modularità della mente (Fodor)",
+   "a": "psi:J2.2",
+   "titolo_a": "Innato o appreso: Chomsky, Skinner, Tomasello",
    "tipo": "vicino"
   },
   {
@@ -5375,8 +5382,8 @@
   {
    "da": "lin:R5.2",
    "titolo_da": "Dislessia e disortografia",
-   "a": "psi:U6.5",
-   "titolo_a": "Disturbi del linguaggio",
+   "a": "psi:U6.4",
+   "titolo_a": "Disturbi specifici dell'apprendimento",
    "tipo": "corrisponde"
   },
   {
@@ -5391,7 +5398,7 @@
    "titolo_da": "Linguistica clinica: descrivere per aiutare",
    "a": "psi:V5.14",
    "titolo_a": "Logopedia e psicologia: lavorare insieme",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "lin:S1.10",
@@ -5501,13 +5508,6 @@
   {
    "da": "lin:T3.4",
    "titolo_da": "Canto e parola: lamenti, joik, canti di lavoro",
-   "a": "con:R2.3",
-   "titolo_a": "Sámi: joik e noaidi",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "lin:T3.4",
-   "titolo_da": "Canto e parola: lamenti, joik, canti di lavoro",
    "a": "con:R5.6",
    "titolo_a": "Canto a tenore, polifonie, lamenti funebri",
    "tipo": "vicino"
@@ -5524,6 +5524,13 @@
    "titolo_da": "Canto e parola: lamenti, joik, canti di lavoro",
    "a": "con:P4.12",
    "titolo_a": "Spirituals e silenzio nelle chiese afroamericane",
+   "tipo": "vicino"
+  },
+  {
+   "da": "lin:T3.4",
+   "titolo_da": "Canto e parola: lamenti, joik, canti di lavoro",
+   "a": "con:R2.3",
+   "titolo_a": "Sámi: joik e noaidi",
    "tipo": "vicino"
   },
   {
@@ -5571,13 +5578,6 @@
   {
    "da": "lin:T4.4",
    "titolo_da": "Salmodia e recitazione",
-   "a": "con:P1.11",
-   "titolo_a": "Canto gregoriano",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "lin:T4.4",
-   "titolo_da": "Salmodia e recitazione",
    "a": "con:N1.5",
    "titolo_a": "Salmi e canto",
    "tipo": "vicino"
@@ -5590,6 +5590,13 @@
    "tipo": "vicino"
   },
   {
+   "da": "lin:T4.4",
+   "titolo_da": "Salmodia e recitazione",
+   "a": "con:P1.11",
+   "titolo_a": "Canto gregoriano",
+   "tipo": "vicino"
+  },
+  {
    "da": "lin:T4.5",
    "titolo_da": "Suoni sacri e sillabe",
    "a": "con:C1.5",
@@ -5599,15 +5606,15 @@
   {
    "da": "lin:T4.5",
    "titolo_da": "Suoni sacri e sillabe",
-   "a": "con:I2.4",
-   "titolo_a": "Ajikan: contemplare la lettera A",
-   "tipo": "corrisponde"
+   "a": "con:I2.3",
+   "titolo_a": "Shingon: Kūkai",
+   "tipo": "vicino"
   },
   {
    "da": "lin:T4.5",
    "titolo_da": "Suoni sacri e sillabe",
-   "a": "con:I2.3",
-   "titolo_a": "Shingon: Kūkai",
+   "a": "con:I2.4",
+   "titolo_a": "Ajikan: contemplare la lettera A",
    "tipo": "vicino"
   },
   {
@@ -5622,7 +5629,7 @@
    "titolo_da": "Combinare lettere: cabbala e altre pratiche",
    "a": "con:N2.11",
    "titolo_a": "Abraham Abulafia: combinare le lettere",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "lin:T4.7",
@@ -6035,7 +6042,7 @@
    "titolo_da": "Italiano come seconda lingua",
    "a": "psi:R3.8",
    "titolo_a": "Studenti con background migratorio",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "lin:V1.14",
@@ -6147,14 +6154,14 @@
    "titolo_da": "Scrivere per farsi capire",
    "a": "inf:P8.7",
    "titolo_a": "Semplificazione del testo e indici di leggibilità (Gulpease)",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "lin:V3.2",
    "titolo_da": "Linguaggio giuridico e leggi leggibili",
    "a": "log:C8.7",
    "titolo_a": "Leggere regolamenti e contratti come formule",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "lin:V3.7",
@@ -6250,15 +6257,15 @@
   {
    "da": "lin:W3.4",
    "titolo_da": "Lingua e pratiche contemplative",
-   "a": "con:W2.8",
-   "titolo_a": "Percorso tra logica, mente e tradizioni",
-   "tipo": "corrisponde"
+   "a": "con:A7.8",
+   "titolo_a": "Costruire un glossario tra lingue e discipline",
+   "tipo": "vicino"
   },
   {
    "da": "lin:W3.4",
    "titolo_da": "Lingua e pratiche contemplative",
-   "a": "con:A7.8",
-   "titolo_a": "Costruire un glossario tra lingue e discipline",
+   "a": "con:W2.8",
+   "titolo_a": "Percorso tra logica, mente e tradizioni",
    "tipo": "vicino"
   },
   {
@@ -6434,7 +6441,7 @@
    "titolo_da": "Che cosa cambia rispetto all'italiano: le desinenze parlano",
    "a": "lin:H2.4",
    "titolo_a": "Caso: chi fa che cosa detto con le desinenze",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "cla:C1.2",
@@ -6952,14 +6959,14 @@
    "titolo_da": "Confrontare greco, latino, sanscrito",
    "a": "lin:N3.1",
    "titolo_a": "L'indoeuropeo",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "cla:K3.2",
    "titolo_da": "Leggi fonetiche: rotacismo, Grassmann, laringali",
    "a": "lin:N1.3",
    "titolo_a": "Mutamento fonetico regolare",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "cla:K3.4",
@@ -8051,7 +8058,7 @@
    "titolo_da": "Un alfabeto ordinato come una tavola della bocca",
    "a": "lin:B1.3",
    "titolo_a": "La lingua del rito: Veda, recitazione e fonetica indiana",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "san:B1.3",
@@ -8107,7 +8114,7 @@
    "titolo_da": "Devanāgarī: consonanti con la a dentro",
    "a": "lin:F1.8",
    "titolo_a": "Devanāgarī e le scritture dell'India",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "san:B2.4",
@@ -8278,6 +8285,13 @@
    "tipo": "vicino"
   },
   {
+   "da": "san:D2.4",
+   "titolo_da": "Futuro",
+   "a": "cla:G2.3",
+   "titolo_a": "Futuro",
+   "tipo": "vicino"
+  },
+  {
    "da": "san:D2.5",
    "titolo_da": "Perfetto con raddoppiamento",
    "a": "lin:H3.6",
@@ -8434,16 +8448,16 @@
   {
    "da": "san:G1.1",
    "titolo_da": "Parenti lontani: sanscrito, greco, latino",
-   "a": "lin:N3.1",
-   "titolo_a": "L'indoeuropeo",
+   "a": "cla:K3.1",
+   "titolo_a": "Confrontare greco, latino, sanscrito",
    "tipo": "corrisponde"
   },
   {
    "da": "san:G1.1",
    "titolo_da": "Parenti lontani: sanscrito, greco, latino",
-   "a": "cla:K3.1",
-   "titolo_a": "Confrontare greco, latino, sanscrito",
-   "tipo": "corrisponde"
+   "a": "lin:N3.1",
+   "titolo_a": "L'indoeuropeo",
+   "tipo": "vicino"
   },
   {
    "da": "san:G1.2",
@@ -9043,15 +9057,15 @@
   {
    "da": "san:M1.6",
    "titolo_da": "Trattati di logica buddhista",
-   "a": "fil:G3.11",
-   "titolo_a": "Dignāga e Dharmakīrti: percezione e inferenza",
-   "tipo": "corrisponde"
+   "a": "log:V2.2",
+   "titolo_a": "Le tre caratteristiche della ragione (Dignāga)",
+   "tipo": "vicino"
   },
   {
    "da": "san:M1.6",
    "titolo_da": "Trattati di logica buddhista",
-   "a": "log:V2.2",
-   "titolo_a": "Le tre caratteristiche della ragione (Dignāga)",
+   "a": "fil:G3.11",
+   "titolo_a": "Dignāga e Dharmakīrti: percezione e inferenza",
    "tipo": "vicino"
   },
   {
@@ -9227,7 +9241,7 @@
    "titolo_da": "Etimologie tradizionali: spiegare senza essere storici",
    "a": "lin:J4.2",
    "titolo_a": "Paretimologie: storie belle e false",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "san:N3.4",
@@ -9556,7 +9570,7 @@
    "titolo_da": "Un verbo in tre lingue: portare",
    "a": "cla:K3.1",
    "titolo_a": "Confrontare greco, latino, sanscrito",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "san:R1.2",
@@ -11232,6 +11246,13 @@
    "tipo": "vicino"
   },
   {
+   "da": "sin:V1.2",
+   "titolo_da": "Quanto tempo serve? Obiettivi realistici",
+   "a": "san:R3.6",
+   "titolo_a": "Quanto tempo serve? Obiettivi realistici",
+   "tipo": "corrisponde"
+  },
+  {
    "da": "sin:V1.3",
    "titolo_da": "Certificazioni: HSK e TOCFL",
    "a": "lin:V1.9",
@@ -11425,7 +11446,7 @@
    "titolo_da": "Psicologia analitica di Jung",
    "a": "con:S2.3",
    "titolo_a": "Jung: immaginazione attiva, Oriente e cautele",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "psi:A3.8",
@@ -12060,13 +12081,6 @@
   {
    "da": "psi:D1.4",
    "titolo_da": "Sistema nervoso autonomo",
-   "a": "con:L6.4",
-   "titolo_a": "Respiro, battito e sistema nervoso autonomo",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "psi:D1.4",
-   "titolo_da": "Sistema nervoso autonomo",
    "a": "con:U2.8",
    "titolo_a": "Sistema nervoso autonomo e respiro lento",
    "tipo": "vicino"
@@ -12076,6 +12090,13 @@
    "titolo_da": "Sistema nervoso autonomo",
    "a": "con:H3.10",
    "titolo_a": "Tummo: calore interno",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:D1.4",
+   "titolo_da": "Sistema nervoso autonomo",
+   "a": "con:L6.4",
+   "titolo_a": "Respiro, battito e sistema nervoso autonomo",
    "tipo": "vicino"
   },
   {
@@ -12118,7 +12139,7 @@
    "titolo_da": "Risonanza magnetica funzionale: che cosa mostra",
    "a": "con:U2.1",
    "titolo_a": "Tecniche: EEG, fMRI e che cosa possono dire",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "psi:D2.4",
@@ -12389,15 +12410,15 @@
   {
    "da": "psi:E2.10",
    "titolo_da": "Percezione delle immagini e dei grafici",
-   "a": "inf:Q9.2",
-   "titolo_a": "Codifiche visive: posizione, lunghezza, colore, forma",
-   "tipo": "corrisponde"
+   "a": "log:T4.4",
+   "titolo_a": "Diagrammi logici: Venn, Peirce, Carroll",
+   "tipo": "vicino"
   },
   {
    "da": "psi:E2.10",
    "titolo_da": "Percezione delle immagini e dei grafici",
-   "a": "log:T4.4",
-   "titolo_a": "Diagrammi logici: Venn, Peirce, Carroll",
+   "a": "inf:Q9.2",
+   "titolo_a": "Codifiche visive: posizione, lunghezza, colore, forma",
    "tipo": "vicino"
   },
   {
@@ -13133,7 +13154,7 @@
    "titolo_da": "Come nasce un'abitudine",
    "a": "con:W3.3",
    "titolo_a": "Abitudini e contesto",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "psi:G4.2",
@@ -13775,15 +13796,15 @@
   {
    "da": "psi:I5.7",
    "titolo_da": "Pensiero critico: si può insegnare?",
-   "a": "con:U3.3",
-   "titolo_a": "Meditazione e pensiero critico",
-   "tipo": "corrisponde"
+   "a": "log:U4.6",
+   "titolo_a": "Meditazione e pensiero critico: che cosa mostrano gli studi controllati",
+   "tipo": "vicino"
   },
   {
    "da": "psi:I5.7",
    "titolo_da": "Pensiero critico: si può insegnare?",
-   "a": "log:U4.6",
-   "titolo_a": "Meditazione e pensiero critico: che cosa mostrano gli studi controllati",
+   "a": "con:U3.3",
+   "titolo_a": "Meditazione e pensiero critico",
    "tipo": "vicino"
   },
   {
@@ -13845,13 +13866,6 @@
   {
    "da": "psi:I6.3",
    "titolo_da": "Ruminazione e rimuginio",
-   "a": "log:U4.8",
-   "titolo_a": "Ruminazione e ragionamento produttivo",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "psi:I6.3",
-   "titolo_da": "Ruminazione e rimuginio",
    "a": "con:F3.6",
    "titolo_a": "I cinque impedimenti",
    "tipo": "vicino"
@@ -13868,6 +13882,13 @@
    "titolo_da": "Ruminazione e rimuginio",
    "a": "con:O1.3",
    "titolo_a": "Evagrio Pontico: pensieri e quiete",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:I6.3",
+   "titolo_da": "Ruminazione e rimuginio",
+   "a": "log:U4.8",
+   "titolo_a": "Ruminazione e ragionamento produttivo",
    "tipo": "vicino"
   },
   {
@@ -13964,15 +13985,15 @@
   {
    "da": "psi:J1.8",
    "titolo_da": "Pragmatica: capire le intenzioni",
-   "a": "log:T2.3",
-   "titolo_a": "Implicature conversazionali (Grice)",
-   "tipo": "corrisponde"
+   "a": "log:T3.6",
+   "titolo_a": "Teoria della pertinenza (Sperber e Wilson)",
+   "tipo": "vicino"
   },
   {
    "da": "psi:J1.8",
    "titolo_da": "Pragmatica: capire le intenzioni",
-   "a": "log:T3.6",
-   "titolo_a": "Teoria della pertinenza (Sperber e Wilson)",
+   "a": "log:T2.3",
+   "titolo_a": "Implicature conversazionali (Grice)",
    "tipo": "vicino"
   },
   {
@@ -14307,15 +14328,15 @@
   {
    "da": "psi:K3.2",
    "titolo_da": "Strategie: evitare, distrarsi, rivalutare, reprimere",
-   "a": "con:T5.1",
-   "titolo_a": "Regolare, accogliere, trasformare le emozioni",
-   "tipo": "corrisponde"
+   "a": "con:M2.1",
+   "titolo_a": "Distinguere ciò che dipende da noi",
+   "tipo": "vicino"
   },
   {
    "da": "psi:K3.2",
    "titolo_da": "Strategie: evitare, distrarsi, rivalutare, reprimere",
-   "a": "con:M2.1",
-   "titolo_a": "Distinguere ciò che dipende da noi",
+   "a": "con:T5.1",
+   "titolo_a": "Regolare, accogliere, trasformare le emozioni",
    "tipo": "vicino"
   },
   {
@@ -14561,7 +14582,7 @@
    "titolo_da": "Numeri: come nasce il contare",
    "a": "log:J3.1",
    "titolo_a": "Contare è mettere in corrispondenza",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "psi:M2.16",
@@ -14610,7 +14631,7 @@
    "titolo_da": "Invecchiamento cognitivo",
    "a": "con:U5.5",
    "titolo_a": "Anziani e invecchiamento",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "psi:M4.9",
@@ -14923,15 +14944,15 @@
   {
    "da": "psi:P1.4",
    "titolo_da": "Stereotipi",
-   "a": "log:P2.9",
-   "titolo_a": "Ragionamento per default e stereotipi",
-   "tipo": "corrisponde"
+   "a": "log:T2.11",
+   "titolo_a": "Generici: \"i cani abbaiano\"",
+   "tipo": "vicino"
   },
   {
    "da": "psi:P1.4",
    "titolo_da": "Stereotipi",
-   "a": "log:T2.11",
-   "titolo_a": "Generici: \"i cani abbaiano\"",
+   "a": "log:P2.9",
+   "titolo_a": "Ragionamento per default e stereotipi",
    "tipo": "vicino"
   },
   {
@@ -15289,7 +15310,7 @@
    "titolo_da": "Disuguaglianze e salute mentale",
    "a": "con:V8.7",
    "titolo_a": "Benessere individuale e cause sociali del disagio",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "psi:Q3.8",
@@ -15485,14 +15506,14 @@
    "titolo_da": "Mindfulness a scuola",
    "a": "con:U5.2",
    "titolo_a": "Lo studio MYRIAD: nessun vantaggio dall'offerta universale",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "psi:R2.11",
    "titolo_da": "Mindfulness a scuola",
    "a": "con:U5.3",
    "titolo_a": "Per chi funziona, per chi no, chi può peggiorare",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "psi:R2.12",
@@ -15765,14 +15786,7 @@
    "titolo_da": "Stress acuto e cronico: effetti sul corpo",
    "a": "con:U4.3",
    "titolo_a": "Stress e indicatori biologici",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "psi:T2.6",
-   "titolo_da": "Rilassamento",
-   "a": "con:U3.10",
-   "titolo_a": "Rilassamento e meditazione: la stessa cosa?",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "psi:T2.6",
@@ -15793,6 +15807,13 @@
    "titolo_da": "Rilassamento",
    "a": "con:L6.6",
    "titolo_a": "Tono muscolare, rilascio, tremore",
+   "tipo": "vicino"
+  },
+  {
+   "da": "psi:T2.6",
+   "titolo_da": "Rilassamento",
+   "a": "con:U3.10",
+   "titolo_a": "Rilassamento e meditazione: la stessa cosa?",
    "tipo": "vicino"
   },
   {
@@ -16738,7 +16759,7 @@
    "titolo_da": "Molteplicità dei punti di vista",
    "a": "log:V3.2",
    "titolo_a": "Syādvāda e predicazione settuplice",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "con:E3.1",
@@ -16841,15 +16862,15 @@
   {
    "da": "con:G2.4",
    "titolo_da": "Il tetralemma",
-   "a": "log:V2.10",
-   "titolo_a": "Letture formali del tetralemma: FDE, quinto valore, critiche",
-   "tipo": "corrisponde"
+   "a": "log:O3.3",
+   "titolo_a": "Logica a quattro valori di Belnap e Dunn: vero, falso, entrambi, nessuno",
+   "tipo": "vicino"
   },
   {
    "da": "con:G2.4",
    "titolo_da": "Il tetralemma",
-   "a": "log:O3.3",
-   "titolo_a": "Logica a quattro valori di Belnap e Dunn: vero, falso, entrambi, nessuno",
+   "a": "log:V2.10",
+   "titolo_a": "Letture formali del tetralemma: FDE, quinto valore, critiche",
    "tipo": "vicino"
   },
   {
@@ -16890,20 +16911,6 @@
   {
    "da": "con:G3.6",
    "titolo_da": "Pramāṇa: conoscere in modo valido",
-   "a": "log:V2.2",
-   "titolo_a": "Le tre caratteristiche della ragione (Dignāga)",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "con:G3.6",
-   "titolo_da": "Pramāṇa: conoscere in modo valido",
-   "a": "log:V2.4",
-   "titolo_a": "Dharmakīrti: inferenza e connessione necessaria",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "con:G3.6",
-   "titolo_da": "Pramāṇa: conoscere in modo valido",
    "a": "log:V1.2",
    "titolo_a": "I mezzi di conoscenza (pramāṇa)",
    "tipo": "corrisponde"
@@ -16913,6 +16920,20 @@
    "titolo_da": "Pramāṇa: conoscere in modo valido",
    "a": "log:V1.3",
    "titolo_a": "L'inferenza a cinque membri del Nyāya",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:G3.6",
+   "titolo_da": "Pramāṇa: conoscere in modo valido",
+   "a": "log:V2.2",
+   "titolo_a": "Le tre caratteristiche della ragione (Dignāga)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "con:G3.6",
+   "titolo_da": "Pramāṇa: conoscere in modo valido",
+   "a": "log:V2.4",
+   "titolo_a": "Dharmakīrti: inferenza e connessione necessaria",
    "tipo": "vicino"
   },
   {
@@ -16932,15 +16953,15 @@
   {
    "da": "con:G3.8",
    "titolo_da": "Percezione nuda e concetto",
-   "a": "log:V2.6",
-   "titolo_a": "Apoha: il significato come esclusione",
-   "tipo": "corrisponde"
+   "a": "log:A5.9",
+   "titolo_a": "Concetto e designazione: come le etichette ritagliano l'esperienza",
+   "tipo": "vicino"
   },
   {
    "da": "con:G3.8",
    "titolo_da": "Percezione nuda e concetto",
-   "a": "log:A5.9",
-   "titolo_a": "Concetto e designazione: come le etichette ritagliano l'esperienza",
+   "a": "log:V2.6",
+   "titolo_a": "Apoha: il significato come esclusione",
    "tipo": "vicino"
   },
   {
@@ -16983,7 +17004,7 @@
    "titolo_da": "Kōan",
    "a": "log:V4.5",
    "titolo_a": "Paradosso e linguaggio nel Chan e nello Zen",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "con:I3.6",
@@ -17102,7 +17123,7 @@
    "titolo_da": "Gregorio di Nissa: la tenebra luminosa",
    "a": "log:V6.5",
    "titolo_a": "Teologia negativa: parlare per negazioni",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "con:O2.1",
@@ -18115,13 +18136,6 @@
   {
    "da": "fil:A3.5",
    "titolo_da": "Tradurre concetti: che cosa resta e che cosa si perde",
-   "a": "lin:V2.2",
-   "titolo_a": "Equivalenza, fedeltà, adattamento",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "fil:A3.5",
-   "titolo_da": "Tradurre concetti: che cosa resta e che cosa si perde",
    "a": "con:J1.10",
    "titolo_a": "Laozi e lingua: il dao che si può dire",
    "tipo": "vicino"
@@ -18131,6 +18145,13 @@
    "titolo_da": "Tradurre concetti: che cosa resta e che cosa si perde",
    "a": "con:A1.3",
    "titolo_a": "Contemplatio, theōria, dhyāna, bhāvanā, muraqaba: che cosa si perde traducendo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:A3.5",
+   "titolo_da": "Tradurre concetti: che cosa resta e che cosa si perde",
+   "a": "lin:V2.2",
+   "titolo_a": "Equivalenza, fedeltà, adattamento",
    "tipo": "vicino"
   },
   {
@@ -18222,7 +18243,7 @@
    "titolo_da": "Cratilo e Sofista: nomi, essere, falso",
    "a": "lin:B1.4",
    "titolo_a": "Cratilo: i nomi sono per natura o per convenzione?",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "fil:B3.3",
@@ -18390,7 +18411,7 @@
    "titolo_da": "Plotino: l'Uno e il ritorno",
    "a": "con:M3.2",
    "titolo_a": "Togliere, non aggiungere: scolpire la propria statua",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "fil:B4.8",
@@ -18530,7 +18551,7 @@
    "titolo_da": "Tommaso d'Aquino: essere, ragione, legge",
    "a": "con:P2.6",
    "titolo_a": "Tommaso d'Aquino sulla contemplazione",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "fil:C2.8",
@@ -19144,15 +19165,15 @@
   {
    "da": "fil:G2.1",
    "titolo_da": "Śaṅkara: non dualità",
-   "a": "con:C4.4",
-   "titolo_a": "\"Non questo, non questo\" (neti neti)",
-   "tipo": "corrisponde"
+   "a": "con:C4.1",
+   "titolo_a": "I testi fondativi e i Brahmasūtra",
+   "tipo": "vicino"
   },
   {
    "da": "fil:G2.1",
    "titolo_da": "Śaṅkara: non dualità",
-   "a": "con:C4.1",
-   "titolo_a": "I testi fondativi e i Brahmasūtra",
+   "a": "con:C4.4",
+   "titolo_a": "\"Non questo, non questo\" (neti neti)",
    "tipo": "vicino"
   },
   {
@@ -19279,14 +19300,14 @@
    "titolo_da": "Impermanenza e non sé",
    "a": "con:F1.6",
    "titolo_a": "Non sé (anattā)",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "fil:G3.2",
    "titolo_da": "Impermanenza e non sé",
    "a": "con:F1.8",
    "titolo_a": "I cinque aggregati",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "fil:G3.3",
@@ -19557,16 +19578,16 @@
   {
    "da": "fil:H1.2",
    "titolo_da": "Confucio: umanità, rito, reciprocità",
-   "a": "con:K1.1",
-   "titolo_a": "Coltivazione di sé nei Dialoghi",
+   "a": "con:K1.2",
+   "titolo_a": "Rito (li) come disciplina dell'attenzione",
    "tipo": "corrisponde"
   },
   {
    "da": "fil:H1.2",
    "titolo_da": "Confucio: umanità, rito, reciprocità",
-   "a": "con:K1.2",
-   "titolo_a": "Rito (li) come disciplina dell'attenzione",
-   "tipo": "corrisponde"
+   "a": "con:K1.1",
+   "titolo_a": "Coltivazione di sé nei Dialoghi",
+   "tipo": "vicino"
   },
   {
    "da": "fil:H1.3",
@@ -19606,16 +19627,16 @@
   {
    "da": "fil:H1.7",
    "titolo_da": "Zhu Xi: principio e investigazione delle cose",
-   "a": "con:K1.5",
-   "titolo_a": "Neoconfucianesimo: Zhou Dunyi, Cheng, Zhu Xi",
+   "a": "con:K1.7",
+   "titolo_a": "Investigare le cose",
    "tipo": "corrisponde"
   },
   {
    "da": "fil:H1.7",
    "titolo_da": "Zhu Xi: principio e investigazione delle cose",
-   "a": "con:K1.7",
-   "titolo_a": "Investigare le cose",
-   "tipo": "corrisponde"
+   "a": "con:K1.5",
+   "titolo_a": "Neoconfucianesimo: Zhou Dunyi, Cheng, Zhu Xi",
+   "tipo": "vicino"
   },
   {
    "da": "fil:H1.8",
@@ -19804,7 +19825,7 @@
    "titolo_da": "La traduzione dei Greci: Baghdad",
    "a": "log:V5.1",
    "titolo_a": "La trasmissione di Aristotele in arabo",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "fil:I1.2",
@@ -19888,7 +19909,7 @@
    "titolo_da": "\"Io sono il Vero\": pensare l'annullamento di sé",
    "a": "con:Q2.5",
    "titolo_a": "Fanāʾ e baqāʾ: estinzione e permanenza",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "fil:I2.1",
@@ -20103,15 +20124,15 @@
   {
    "da": "fil:J3.7",
    "titolo_da": "Perennialismo e costruttivismo: una mistica o molte?",
-   "a": "con:W9.4",
-   "titolo_a": "Esiste un nucleo comune?",
-   "tipo": "corrisponde"
+   "a": "con:Q6.9",
+   "titolo_a": "Tradizionalismo: Guénon, Schuon",
+   "tipo": "vicino"
   },
   {
    "da": "fil:J3.7",
    "titolo_da": "Perennialismo e costruttivismo: una mistica o molte?",
-   "a": "con:Q6.9",
-   "titolo_a": "Tradizionalismo: Guénon, Schuon",
+   "a": "con:W9.4",
+   "titolo_a": "Esiste un nucleo comune?",
    "tipo": "vicino"
   },
   {
@@ -20126,7 +20147,7 @@
    "titolo_da": "Appropriazione, scambio, rispetto",
    "a": "con:R1.1",
    "titolo_a": "Parlare di tradizioni altrui: consenso, proprietà, limiti",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "fil:K1.2",
@@ -20225,6 +20246,13 @@
    "a": "log:J5.12",
    "titolo_a": "Mereologia: parti e tutto senza insiemi",
    "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:K2.5",
+   "titolo_da": "Parti e tutto",
+   "a": "lin:J2.4",
+   "titolo_a": "Parti e tutto",
+   "tipo": "vicino"
   },
   {
    "da": "fil:K2.6",
@@ -20355,15 +20383,15 @@
   {
    "da": "fil:K3.6",
    "titolo_da": "Il tempo scorre?",
-   "a": "con:A5.10",
-   "titolo_a": "Tempo, presente, eternità",
-   "tipo": "corrisponde"
+   "a": "log:M3.1",
+   "titolo_a": "Il tempo nella logica: prima, dopo, sempre, a volte",
+   "tipo": "vicino"
   },
   {
    "da": "fil:K3.6",
    "titolo_da": "Il tempo scorre?",
-   "a": "log:M3.1",
-   "titolo_a": "Il tempo nella logica: prima, dopo, sempre, a volte",
+   "a": "con:A5.10",
+   "titolo_a": "Tempo, presente, eternità",
    "tipo": "vicino"
   },
   {
@@ -22558,6 +22586,13 @@
    "tipo": "corrisponde"
   },
   {
+   "da": "fil:Q3.4",
+   "titolo_da": "Perdono",
+   "a": "psi:O3.9",
+   "titolo_a": "Perdono",
+   "tipo": "corrisponde"
+  },
+  {
    "da": "fil:Q3.8",
    "titolo_da": "Integrità e identità morale",
    "a": "psi:O2.5",
@@ -22883,6 +22918,13 @@
    "da": "fil:S2.4",
    "titolo_da": "Economia dell'attenzione",
    "a": "con:V8.1",
+   "titolo_a": "Economia dell'attenzione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:S2.4",
+   "titolo_da": "Economia dell'attenzione",
+   "a": "psi:S2.5",
    "titolo_a": "Economia dell'attenzione",
    "tipo": "corrisponde"
   },
@@ -23283,7 +23325,7 @@
    "titolo_da": "Secolarizzazione e spiritualità senza religione",
    "a": "con:A6.12",
    "titolo_a": "Laicizzazione della contemplazione dall'Ottocento a oggi",
-   "tipo": "corrisponde"
+   "tipo": "vicino"
   },
   {
    "da": "fil:U2.11",
@@ -23477,13 +23519,6 @@
   {
    "da": "fil:V3.5",
    "titolo_da": "Mete diverse: unione, estinzione, isolamento, comunione",
-   "a": "con:T3.6",
-   "titolo_a": "Risveglio: una parola, molti significati",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "fil:V3.5",
-   "titolo_da": "Mete diverse: unione, estinzione, isolamento, comunione",
    "a": "con:F1.10",
    "titolo_a": "Nibbāna",
    "tipo": "vicino"
@@ -23493,6 +23528,13 @@
    "titolo_da": "Mete diverse: unione, estinzione, isolamento, comunione",
    "a": "log:S6.7",
    "titolo_a": "Non dualità: uso e limiti di un concetto dal punto di vista logico",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:V3.5",
+   "titolo_da": "Mete diverse: unione, estinzione, isolamento, comunione",
+   "a": "con:T3.6",
+   "titolo_a": "Risveglio: una parola, molti significati",
    "tipo": "vicino"
   },
   {

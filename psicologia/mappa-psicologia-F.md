@@ -33,7 +33,7 @@
 - **F3.1** Vagabondaggio mentale · [2] · ⟵ F1.7 · ≈ con:T2.1 · ▸ ricerca
 - **F3.2** Fantasticare: costi e benefici · [1–2] · ⟵ F1.1 · ≈ con:B9.4 · ▸ ricerca
 - **F3.3** Rete di default · [3] · ⟵ F3.2, D2.7 · ≈ con:U2.3 · ▸ ricerca
-- **F3.4** Metacognizione dell'attenzione: accorgersi di essere distratti · [2–3] · ⟵ F3.1 · ≈ con:T2.2 · ⇄ con:B2.4 · ▸ ricerca
+- **F3.4** Metacognizione dell'attenzione: accorgersi di essere distratti · [2–3] · ⟵ F3.1, I6.1 · ≈ con:T2.2 · ⇄ con:B2.4 · ▸ ricerca
 - **F3.5** Flow: immersione nel compito · [2] · ⟵ F1.7 · ≈ con:S2.7 · ▸ ricerca
 - **F3.6** Assorbimento come tratto · [3] · ⟵ F3.5 · ≈ con:T2.6 · ⇄ con:A7.3, con:F3.3, con:C2.9 · ▸ ricerca
 - **F3.7** Noia · [1–2] · ⟵ F1.1 · ≈ con:T10.5 · ⇄ con:S4.16, con:W3.5 · ▸ ricerca

@@ -73,7 +73,7 @@
 
 ### O4.3 Valutazione dei modelli
 - **O4.3.1** Insiemi di addestramento, di validazione e di test · [2] · ⟵ O4.1.2
-- **O4.3.2** Sovradattamento e sottoadattamento; compromesso fra distorsione e varianza · [2–3] · ⟵ O4.3.1
+- **O4.3.2** Sovradattamento e sottoadattamento; compromesso fra distorsione e varianza · [2–3] · ⟵ O4.3.1, A7.1.4
 - **O4.3.3** Metriche: accuratezza, precisione, richiamo, F1, matrice di confusione · [2] · ⟵ O4.3.1
 - **O4.3.4** Validazione incrociata · [3] · ⟵ O4.3.1, A7.4.6
 - **O4.3.5** Regolarizzazione · [3] · ⟵ O4.3.2, O4.1.4

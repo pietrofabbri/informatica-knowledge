@@ -1,6 +1,6 @@
 # Mappa dell'informatica — alberatura propedeutica
 
-**Versione:** 0.7.5 (collegata alla filosofia) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.7.6 (contenuti controllati) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Stato:** alberatura di primo livello, confrontata con ACM CCS 2012, ACM/IEEE/AAAI CS2023, SWEBOK v4, categorie arXiv cs e proposta CINI (vedi §Verifica di copertura). In questo documento madre i prerequisiti sono indicati solo per i collegamenti principali; il grafo completo delle propedeuticità (un nodo per riga, con tutti i prerequisiti diretti) è nei 23 file di area ed è convalidato da `valida-mappa.py` (vedi §Stato del dettaglio e del grafo). Dal 22/12/2026 questa è una delle mappe di un progetto più ampio (`PROGETTO.md`), collegata alla mappa della logica (`logica/`). Repository: <https://github.com/pietrofabbri/informatica-knowledge>.
 
 ---
@@ -763,7 +763,7 @@ AI→O · AR→D · CC→F5 · CE→S1, S8, S15 · CG→E12 · CL→P · CR→N 
 Tutte le 23 aree hanno un file di dettaglio. Qui sopra resta l'alberatura sintetica; la versione di riferimento di ogni nodo è quella del file di area.
 
 **Numeri del grafo** (calcolati da `valida-mappa.py`):
-- **2447 nodi** e 3870 archi di prerequisito (con i riferimenti a nodi intermedi espansi nei loro figli). Storico: 2375 nodi nella v0.5 (che aveva aggiunto 99 nodi di approfondimento), 2443 nella v0.6 (+68), 2447 nella v0.7.1 (+4).
+- **2447 nodi** e 3883 archi di prerequisito (con i riferimenti a nodi intermedi espansi nei loro figli). Storico: 2375 nodi nella v0.5 (che aveva aggiunto 99 nodi di approfondimento), 2443 nella v0.6 (+68), 2447 nella v0.7.1 (+4).
 - **40 nodi radice**: sono i punti d'ingresso, cioè i nodi senza prerequisiti.
 - **Catena di prerequisiti più lunga: 23 passi.**
 - **Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello** (nessun nodo ha un livello più basso di un suo prerequisito). All'inizio il controllo ne aveva trovate 136: sono state corrette tutte, restringendo i riferimenti troppo generici oppure alzando il livello del nodo.
@@ -808,7 +808,7 @@ Tutte le 23 aree hanno un file di dettaglio. Qui sopra resta l'alberatura sintet
 - DigComp 3.0 (Commissione europea, JRC, 27/11/2025): <https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/european-commission-updates-its-digital-competence-framework-digcomp-2025-11-27_en>
 - NIST, crittografia post-quantistica: HQC selezionato a marzo 2025 come secondo meccanismo di incapsulamento; FN-DSA (FIPS 206) non ancora pubblicato, neppure come bozza pubblica (correzione del 22/12/2026: qui prima si leggeva "ancora in bozza"): <https://www.nist.gov/node/1877116>
 - Nuove Indicazioni nazionali per i licei: bozza pubblicata dal MIM il 22/04/2026, schema di decreto all'esame per i pareri (CSPI, Consiglio di Stato) nell'autunno 2026.
-- Riforma degli istituti tecnici: DM 71 del 29/04/2026, in vigore dalle classi prime del 2026/27; "Informatica e telecomunicazioni" diventa ITT6, con articolazioni Informatica e Telecomunicazioni.
+- Riforma degli istituti tecnici: DM 29 del 19/02/2026 (indirizzi, quadri orari, risultati di apprendimento), in vigore dalle classi prime del 2026/27; il DM 71 del 29/04/2026 riguarda invece le classi di concorso. Il DL 170/2026 (convertito nella legge 219/2026) cambia il nome in "licei tecnologici" e porta nuovi quadri orari, previsti dal 2027/28 per prime e seconde: al 24/12/2026 il decreto è ancora in bozza; "Informatica e telecomunicazioni" diventa ITT6, con articolazioni Informatica e Telecomunicazioni.
 - Linee guida MIM per l'introduzione dell'IA nelle istituzioni scolastiche (09/08/2025).
 
 **Da ricontrollare al prossimo aggiornamento:** adozione definitiva delle Indicazioni per i licei e delle Linee guida per gli istituti tecnici (impatto sui tag per indirizzo); decreti attuativi della legge 132/2025; pubblicazione definitiva di FIPS 206 e della bozza HQC; stato dei portafogli EUDI.
@@ -826,6 +826,7 @@ Controllo dei punti lasciati aperti dalla v0.6. Nodi nuovi, marcati `(v1.3, aggi
 **Da ricontrollare:** calendario rivisto del NIST; bozza di FIPS 206; pubblicazione delle Indicazioni per i licei; Linee guida per i tecnici.
 
 ## Registro modifiche
+- **v0.7.6 (24/12/2026)**: controllo dei contenuti: 13 archi di prerequisito in più (erano impliciti); titoli I4.4 e Q4.6 distinti; W5.9 corretto (la riforma dei tecnici è nel DM 29/2026, non nel DM 71); U4.17 completato. Nessun nodo aggiunto, tolto o rinumerato.
 - **v0.7.5 (24/12/2026)**: 17 collegamenti con la nuova mappa della filosofia; tolti gli agganci `◇ fil` ora sostituiti. Nodi, livelli e prerequisiti invariati.
 - **v0.7.4 (23/12/2026)**: 111 collegamenti con la nuova mappa della linguistica; tolti gli agganci `◇ lin` ora sostituiti. Nodi, livelli e prerequisiti invariati.
 - **v0.7.3 (22/12/2026)**: 91 collegamenti con la nuova mappa della psicologia; tolti i 16 agganci `◇ psi`, ora sostituiti. Nodi, livelli e prerequisiti invariati.

@@ -2,7 +2,7 @@
  "mappa": "informatica",
  "nome": "Informatica",
  "codice": "inf",
- "versione": "0.7.5",
+ "versione": "0.7.6",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -70,15 +70,15 @@
   "A2.1": "Logica proposizionale",
   "A2.2": "Logica dei predicati",
   "A2.3": "Tecniche di dimostrazione",
-  "A2.4": "Sistemi formali · [3]",
-  "A2.5": "Incompletezza · [4]",
+  "A2.4": "Sistemi formali",
+  "A2.5": "Incompletezza",
   "A2.6": "Logiche non classiche",
   "A3": "Insiemi, relazioni, funzioni",
   "A3.1": "Insiemi",
   "A3.2": "Relazioni",
   "A3.3": "Funzioni",
   "A3.4": "Cardinalità",
-  "A3.5": "Definizioni ricorsive di insiemi e funzioni · [2–3]",
+  "A3.5": "Definizioni ricorsive di insiemi e funzioni",
   "A4": "Matematica discreta",
   "A4.1": "Combinatoria",
   "A4.2": "Successioni e ricorrenze",
@@ -115,7 +115,7 @@
   "A10.1": "Errori",
   "A10.2": "Metodi numerici di base",
   "A10.3": "Algebra lineare numerica",
-  "A11": "Teoria dei numeri computazionale · [3–4]",
+  "A11": "Teoria dei numeri computazionale",
   "B1": "Concetti base",
   "B2": "Rappresentazione dei numeri",
   "B2.1": "Sistemi posizionali e conversioni",
@@ -2597,7 +2597,8 @@
    "liv_max": 3,
    "prereq": [
     "A4.2.1",
-    "A1.2.5"
+    "A1.2.5",
+    "E8.2"
    ],
    "sblocca": [
     "E9"
@@ -2605,9 +2606,10 @@
    "file": "mappa-informatica-A.md",
    "prereq_espansi": [
     "A1.2.5",
-    "A4.2.1"
+    "A4.2.1",
+    "E8.2"
    ],
-   "profondita": 8,
+   "profondita": 10,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -11092,11 +11094,13 @@
    "liv_max": 3,
    "prereq": [
     "C9.2",
-    "C15.2"
+    "C15.2",
+    "C13.2"
    ],
    "sblocca": [],
    "file": "mappa-informatica-C.md",
    "prereq_espansi": [
+    "C13.2",
     "C15.2",
     "C9.2"
    ],
@@ -13579,13 +13583,15 @@
    "liv_max": 3,
    "prereq": [
     "D7.3",
-    "D6.7"
+    "D6.7",
+    "E3.9"
    ],
    "sblocca": [],
    "file": "mappa-informatica-D.md",
    "prereq_espansi": [
     "D6.7",
-    "D7.3"
+    "D7.3",
+    "E3.9"
    ],
    "profondita": 14,
    "corrisponde": [],
@@ -20385,14 +20391,16 @@
    "liv_min": 3,
    "liv_max": 4,
    "prereq": [
-    "F13.1"
+    "F13.1",
+    "I3.6"
    ],
    "sblocca": [],
    "file": "mappa-informatica-F.md",
    "prereq_espansi": [
-    "F13.1"
+    "F13.1",
+    "I3.6"
    ],
-   "profondita": 7,
+   "profondita": 12,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -27384,14 +27392,16 @@
    "liv_min": 3,
    "liv_max": 4,
    "prereq": [
-    "H12.3"
+    "H12.3",
+    "M4.1"
    ],
    "sblocca": [
     "M4"
    ],
    "file": "mappa-informatica-H.md",
    "prereq_espansi": [
-    "H12.3"
+    "H12.3",
+    "M4.1"
    ],
    "profondita": 18,
    "corrisponde": [],
@@ -28675,7 +28685,7 @@
   {
    "id": "I4.4",
    "area": "I",
-   "titolo": "Segmentazione",
+   "titolo": "Segmentazione della memoria",
    "liv_min": 3,
    "liv_max": 3,
    "prereq": [
@@ -29386,12 +29396,14 @@
    "liv_min": 4,
    "liv_max": 4,
    "prereq": [
-    "I9.2"
+    "I9.2",
+    "M4.1"
    ],
    "sblocca": [],
    "file": "mappa-informatica-I.md",
    "prereq_espansi": [
-    "I9.2"
+    "I9.2",
+    "M4.1"
    ],
    "profondita": 9,
    "corrisponde": [],
@@ -33914,12 +33926,14 @@
    "liv_max": 4,
    "prereq": [
     "K10.2",
-    "L5.3"
+    "L5.3",
+    "L10.1"
    ],
    "sblocca": [],
    "file": "mappa-informatica-K.md",
    "prereq_espansi": [
     "K10.2",
+    "L10.1",
     "L5.3"
    ],
    "profondita": 12,
@@ -36698,15 +36712,17 @@
    "liv_max": 4,
    "prereq": [
     "L11.3",
-    "L7.6"
+    "L7.6",
+    "O5.4.1"
    ],
    "sblocca": [],
    "file": "mappa-informatica-L.md",
    "prereq_espansi": [
     "L11.3",
-    "L7.6"
+    "L7.6",
+    "O5.4.1"
    ],
-   "profondita": 14,
+   "profondita": 15,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -37808,11 +37824,13 @@
    "liv_min": 4,
    "liv_max": 4,
    "prereq": [
-    "M3.6"
+    "M3.6",
+    "I12.6"
    ],
    "sblocca": [],
    "file": "mappa-informatica-M.md",
    "prereq_espansi": [
+    "I12.6",
     "M3.6"
    ],
    "profondita": 15,
@@ -37832,12 +37850,14 @@
    "liv_max": 4,
    "prereq": [
     "M3.3",
-    "E11.4"
+    "E11.4",
+    "I3.2"
    ],
    "sblocca": [],
    "file": "mappa-informatica-M.md",
    "prereq_espansi": [
     "E11.4",
+    "I3.2",
     "M3.3"
    ],
    "profondita": 14,
@@ -41307,12 +41327,14 @@
    "liv_max": 4,
    "prereq": [
     "N13.3",
-    "O6.14"
+    "O6.14",
+    "N6.3"
    ],
    "sblocca": [],
    "file": "mappa-informatica-N.md",
    "prereq_espansi": [
     "N13.3",
+    "N6.3",
     "O6.14"
    ],
    "profondita": 19,
@@ -42585,14 +42607,16 @@
    "liv_min": 2,
    "liv_max": 3,
    "prereq": [
-    "O4.3.1"
+    "O4.3.1",
+    "A7.1.4"
    ],
    "sblocca": [],
    "file": "mappa-informatica-O.md",
    "prereq_espansi": [
+    "A7.1.4",
     "O4.3.1"
    ],
-   "profondita": 5,
+   "profondita": 6,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -43818,7 +43842,7 @@
    "prereq_espansi": [
     "O4.3.2"
    ],
-   "profondita": 6,
+   "profondita": 7,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -47164,7 +47188,7 @@
   {
    "id": "Q4.6",
    "area": "Q",
-   "titolo": "Segmentazione",
+   "titolo": "Segmentazione di un'immagine",
    "liv_min": 3,
    "liv_max": 3,
    "prereq": [
@@ -56188,16 +56212,18 @@
    "liv_min": 2,
    "liv_max": 2,
    "prereq": [
-    "U4.1"
+    "U4.1",
+    "N3.4.1"
    ],
    "sblocca": [
     "V6"
    ],
    "file": "mappa-informatica-U.md",
    "prereq_espansi": [
+    "N3.4.1",
     "U4.1"
    ],
-   "profondita": 2,
+   "profondita": 13,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -56353,7 +56379,7 @@
   {
    "id": "U4.17",
    "area": "U",
-   "titolo": "Decreti attuativi della legge sull'IA: d.lgs. 160/2026 (attività di polizia, responsabilità) e d.lgs. 179/2026 (autorità, vigilanza, sanzioni)",
+   "titolo": "Decreti attuativi della legge sull'IA: d.lgs. 160/2026 (attività di polizia, responsabilità) e d.lgs. 179/2026 (autorità, sanzioni, formazione)",
    "liv_min": 3,
    "liv_max": 3,
    "prereq": [
@@ -58229,7 +58255,7 @@
    "prereq_espansi": [
     "U4.10"
    ],
-   "profondita": 3,
+   "profondita": 14,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -58300,7 +58326,7 @@
     "K7.3",
     "V6.1"
    ],
-   "profondita": 14,
+   "profondita": 15,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -58344,7 +58370,7 @@
     "L10.1",
     "V6.1"
    ],
-   "profondita": 4,
+   "profondita": 15,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -58390,7 +58416,7 @@
    "prereq_espansi": [
     "V6.1"
    ],
-   "profondita": 4,
+   "profondita": 15,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -59346,7 +59372,7 @@
   {
    "id": "W5.9",
    "area": "W",
-   "titolo": "Riforma degli istituti tecnici (DM 71/2026, dalle classi prime del 2026/27): indirizzo Informatica e telecomunicazioni",
+   "titolo": "Istituti tecnici, dal 2026 \"licei tecnologici\": riforma (DM 29/2026, prime del 2026/27), nuovi quadri orari previsti dal 2027/28, indirizzo Informatica e telecomunicazioni",
    "liv_min": 3,
    "liv_max": 3,
    "prereq": [

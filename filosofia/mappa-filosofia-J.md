@@ -31,5 +31,5 @@
 - **J3.4** Universali: ci sono pensieri che tutti hanno? · [3] · ⟵ J3.3 · ≈ log:S3.6 · ⇄ lin:P3.3, lin:I1.2 · ▸ metodo
 - **J3.5** Panikkar e il dialogo tra religioni · [3] · ⟵ J3.1 · ≈ con:P5.13 · ▸ metodo
 - **J3.6** Le parole dell'altro: tradurre "religione", "sé", "natura" · [2–3] · ⟵ J3.1 · ⇄ lin:P1.3, con:A1.7, psi:Q1.8, con:A1.1 · ▸ metodo
-- **J3.7** Perennialismo e costruttivismo: una mistica o molte? · [3] · ⟵ J3.4 · ≈ con:A3.1, con:A3.2, con:W9.4 · ⇄ con:Q6.9 · ▸ metodo
-- **J3.8** Appropriazione, scambio, rispetto · [2] · ⟵ J3.2 · ≈ con:V4.3, con:R1.1 · ▸ metodo
+- **J3.7** Perennialismo e costruttivismo: una mistica o molte? · [3] · ⟵ J3.4 · ≈ con:A3.1, con:A3.2 · ⇄ con:Q6.9, con:W9.4 · ▸ metodo
+- **J3.8** Appropriazione, scambio, rispetto · [2] · ⟵ J3.2 · ≈ con:V4.3 · ⇄ con:R1.1 · ▸ metodo

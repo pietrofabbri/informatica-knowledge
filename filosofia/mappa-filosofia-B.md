@@ -26,7 +26,7 @@
 - **B2.6** Conoscere è ricordare? Menone e l'anima · [2] · ⟵ B2.4 · ▸ storia
 - **B2.7** Eros, bellezza, ascesa: il Simposio · [2] · ⟵ B2.4 · ⇄ con:M1.5 · ▸ storia
 - **B2.8** La città giusta: Repubblica · [2] · ⟵ B2.4 · ▸ storia
-- **B2.9** Cratilo e Sofista: nomi, essere, falso · [3] · ⟵ B2.4 · ≈ lin:B1.4 · ▸ storia
+- **B2.9** Cratilo e Sofista: nomi, essere, falso · [3] · ⟵ B2.4 · ⇄ lin:B1.4 · ▸ storia
 
 ## B3 Aristotele
 - **B3.1** Sostanza, materia, forma · [2] · ⟵ B2.4 · ▸ storia
@@ -46,6 +46,6 @@
 - **B4.4** Stoici: ragione del mondo e assenso · [1–2] · ⟵ B4.1 · ⇄ log:W1.3, lin:B1.5, con:M2.4 · ▸ storia
 - **B4.5** Ciò che dipende da noi: Epitteto e Marco Aurelio · [1–2] · ⟵ B4.4 · ≈ con:M2.1, con:M2.3 · ▸ storia
 - **B4.6** Scettici: sospendere il giudizio · [2] · ⟵ B4.1 · ≈ con:M1.8 · ⇄ con:M1.9, con:A3.6 · ▸ storia
-- **B4.7** Plotino: l'Uno e il ritorno · [2–3] · ⟵ B2.7 · ≈ con:M3.1, con:M3.2 · ▸ storia
+- **B4.7** Plotino: l'Uno e il ritorno · [2–3] · ⟵ B2.7 · ≈ con:M3.1 · ⇄ con:M3.2 · ▸ storia
 - **B4.8** Porfirio, Giamblico, Proclo · [3] · ⟵ B4.7 · ≈ con:M3.3, con:M3.4 · ▸ storia
 - **B4.9** Ipazia e la scuola di Alessandria · [1–2] · ⟵ B4.1 · ≈ con:M3.5 · ▸ storia

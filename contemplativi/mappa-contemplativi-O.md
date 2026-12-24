@@ -12,7 +12,7 @@
 - **O1.3** Evagrio Pontico: pensieri e quiete · [2–3] · ⟵ O1.2 · ▸ tradizione
 - **O1.4** Gli otto pensieri · [2–3] · ⟵ O1.3 · ▸ tradizione
 - **O1.5** Origene e la lettura spirituale · [3] · ⟵ O1.1 · ▸ tradizione
-- **O1.6** Gregorio di Nissa: la tenebra luminosa · [3] · ⟵ O1.5 · ≈ log:V6.5 · ▸ tradizione
+- **O1.6** Gregorio di Nissa: la tenebra luminosa · [3] · ⟵ O1.5 · ⇄ log:V6.5 · ▸ tradizione
 - **O1.7** Macario e la preghiera del cuore · [2–3] · ⟵ O1.2 · ▸ tradizione
 - **O1.8** Diadoco, Barsanufio, Giovanni Climaco · [3–4] · ⟵ O1.3 · ▸ tradizione
 - **O1.9** Monachesimo di Pacomio e Basilio · [2–3] · ⟵ O1.2 · ▸ tradizione

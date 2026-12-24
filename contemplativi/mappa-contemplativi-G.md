@@ -20,7 +20,7 @@
 - **G2.1** Prajñāpāramitā: Sūtra del Cuore e del Diamante · [2–3] · ⟵ G1.1 · ▸ dottrina
 - **G2.2** Vacuità: assenza di esistenza autonoma · [3] · ⟵ G2.1, F1.7 · ⇄ log:S6.4, log:S6.6 · ▸ dottrina
 - **G2.3** Nāgārjuna e il Madhyamaka · [3] · ⟵ G2.2 · ≈ log:V2.8 · ▸ dottrina
-- **G2.4** Il tetralemma · [3] · ⟵ G2.3 · ≈ log:V2.7, log:V2.10 · ⇄ log:O3.3 · ▸ dottrina
+- **G2.4** Il tetralemma · [3] · ⟵ G2.3 · ≈ log:V2.7 · ⇄ log:O3.3, log:V2.10 · ▸ dottrina
 - **G2.5** Due verità · [3] · ⟵ G2.3 · ≈ log:S2.13 · ▸ dottrina
 - **G2.6** Prāsaṅgika e Svātantrika · [4] · ⟵ G2.3 · ≈ log:V2.9 · ▸ dottrina
 - **G2.7** Vacuità della vacuità; nessuna tesi · [3–4] · ⟵ G2.3 · ≈ log:V2.13 · ▸ dottrina
@@ -33,9 +33,9 @@
 - **G3.3** Coscienza deposito e semi · [3–4] · ⟵ G3.2 · ▸ dottrina
 - **G3.4** Tre nature · [4] · ⟵ G3.2 · ▸ dottrina
 - **G3.5** Trasformazione della base · [4] · ⟵ G3.3 · ▸ dottrina
-- **G3.6** Pramāṇa: conoscere in modo valido · [4] · ⟵ G3.1 · ≈ log:V2.2, log:V2.4, log:V1.2 · ⇄ log:V1.3 · ▸ dottrina
+- **G3.6** Pramāṇa: conoscere in modo valido · [4] · ⟵ G3.1 · ≈ log:V1.2 · ⇄ log:V1.3, log:V2.2, log:V2.4 · ▸ dottrina
 - **G3.7** Autoconsapevolezza riflessiva (svasaṃvedana) · [4] · ⟵ G3.6 · ⇄ log:M1.3 · ▸ dottrina
-- **G3.8** Percezione nuda e concetto · [4] · ⟵ G3.6 · ≈ log:V2.5, log:V2.6 · ⇄ log:A5.9 · ▸ dottrina
+- **G3.8** Percezione nuda e concetto · [4] · ⟵ G3.6 · ≈ log:V2.5 · ⇄ log:A5.9, log:V2.6 · ▸ dottrina
 - **G3.9** La ruota delle ragioni come addestramento · [4] · ⟵ G3.6 · ≈ log:V2.3 · ▸ dottrina
 
 ## G4 Sūtra e scuole

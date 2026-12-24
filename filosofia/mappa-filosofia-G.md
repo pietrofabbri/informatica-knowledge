@@ -18,7 +18,7 @@
 - **G1.9** Jaina: molti punti di vista, non violenza · [2] · ⟵ G1.1 · ≈ con:E1.3, log:V3.1 · ⇄ log:V3.2, log:V3.3, con:E1.2 · ▸ tradizione
 
 ## G2 Vedānta e scuole teiste
-- **G2.1** Śaṅkara: non dualità · [3] · ⟵ G1.2 · ≈ con:C4.2, con:C4.4 · ⇄ con:C4.1 · ▸ tradizione
+- **G2.1** Śaṅkara: non dualità · [3] · ⟵ G1.2 · ≈ con:C4.2 · ⇄ con:C4.1, con:C4.4 · ▸ tradizione
 - **G2.2** Rāmānuja e Madhva: Dio, anime, mondo · [3] · ⟵ G2.1 · ≈ con:C4.5, con:C4.6 · ⇄ con:C4.7 · ▸ tradizione
 - **G2.3** Coscienza testimone · [3] · ⟵ G2.1 · ≈ con:C4.8 · ▸ tradizione
 - **G2.4** Riconoscimento e vibrazione: lo śivaismo del Kashmir · [3–4] · ⟵ G2.1 · ≈ con:D2.4, con:D2.5 · ⇄ con:D2.3 · ▸ tradizione
@@ -30,7 +30,7 @@
 
 ## G3 Filosofia buddhista
 - **G3.1** Quattro verità: una diagnosi · [1–2] · ⟵ A1.8 · ≈ con:F1.3 · ▸ dottrina
-- **G3.2** Impermanenza e non sé · [2] · ⟵ G3.1 · ≈ con:F1.5, con:F1.6, con:F1.8 · ▸ dottrina
+- **G3.2** Impermanenza e non sé · [2] · ⟵ G3.1 · ≈ con:F1.5 · ⇄ con:F1.6, con:F1.8 · ▸ dottrina
 - **G3.3** Originazione dipendente · [2–3] · ⟵ G3.2 · ≈ con:F1.7, log:P5.5 · ▸ dottrina
 - **G3.4** Domande lasciate senza risposta · [2] · ⟵ G3.1 · ≈ con:F1.11 · ▸ dottrina
 - **G3.5** Abhidharma: analizzare l'esperienza in eventi · [3] · ⟵ G3.2 · ≈ con:F2.4 · ⇄ con:F2.5 · ▸ dottrina

@@ -15,7 +15,7 @@
 - **J1.6** Nomi stranieri trascritti: indizi dal sanscrito · [3] · ⟵ J1.3 · ⇄ san:M2.1 · ▸ teoria
 
 ## J2 Cinese antico
-- **J2.1** Rime del Libro delle odi · [3] · ⟵ J1.2 · ▸ teoria
+- **J2.1** Rime del Libro delle odi · [3] · ⟵ J1.2, M1.1 · ▸ teoria
 - **J2.2** Serie fonetiche: caratteri con la stessa parte di suono · [3] · ⟵ J1.1 · ▸ teoria
 - **J2.3** Gruppi di consonanti e prefissi · [4] · ⟵ J2.2 · ▸ teoria
 - **J2.4** Baxter e Sagart, Zhengzhang, Schuessler: proposte diverse · [4] · ⟵ J2.3 · ▸ teoria

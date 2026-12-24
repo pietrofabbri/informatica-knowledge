@@ -7,7 +7,7 @@
 ---
 
 ## R1 Confronti
-- **R1.1** Un verbo in tre lingue: portare · [1] · ⟵ D1.4 · ≈ cla:K3.1 · ▸ metodo
+- **R1.1** Un verbo in tre lingue: portare · [1] · ⟵ D1.4 · ⇄ cla:K3.1 · ▸ metodo
 - **R1.2** Casi a confronto: latino, greco, sanscrito · [1–2] · ⟵ C1.4 · ⇄ cla:F1.1, lin:H2.4 · ▸ metodo
 - **R1.3** Aspetto e tempo a confronto · [3] · ⟵ D2.6 · ⇄ cla:G1.3 · ▸ metodo
 - **R1.4** Epica a confronto: Omero e Mahābhārata · [2] · ⟵ J1.1 · ⇄ cla:M1.4, fil:J3.1 · ▸ metodo

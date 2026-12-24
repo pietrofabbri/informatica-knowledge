@@ -31,7 +31,7 @@
 - **O3.4** Logiche dell'incoerenza formale (da Costa) · [4] · ⟵ O3.1
 - **O3.5** Logiche discussive (Jaśkowski) · [4] · ⟵ O3.1, L3.2
 - **O3.6** Dialeteismo: esistono contraddizioni vere? · [3–4] · ⟵ O3.2
-- **O3.7** Ragionare con basi di dati incoerenti · [4] · ⟵ O3.3 · ≈ inf:L1.4
+- **O3.7** Ragionare con basi di dati incoerenti · [4] · ⟵ O3.3 · ⇄ inf:L1.4
 - **O3.8** Matematica incoerente · [4] · ⟵ O3.2
 
 ## O4 Vaghezza
@@ -44,7 +44,7 @@
 - **O4.7** Confini del sé e delle cose: il sorite nelle scuole buddhiste · [3] · ⟵ O4.1
 
 ## O5 Altre logiche devianti
-- **O5.1** Logica quantistica: la distributività in discussione · [3–4] · ⟵ C4.2 · ≈ inf:T2.1
+- **O5.1** Logica quantistica: la distributività in discussione · [3–4] · ⟵ C4.2 · ⇄ inf:T2.1
 - **O5.2** Perché "non lo so" non è un terzo valore di verità · [3] · ⟵ O1.2, O2.6
 - **O5.3** Quali proprietà deve avere una negazione? Classica, intuizionista, di De Morgan · [3–4] · ⟵ O1.8, N1.4
 - **O5.4** Logiche transconsistenti senza transitività o riflessività · [4] · ⟵ K4.1, S2.3 · ◇ fil

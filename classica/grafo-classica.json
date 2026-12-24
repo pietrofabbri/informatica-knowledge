@@ -2,7 +2,7 @@
  "mappa": "classica",
  "nome": "Greco e latino",
  "codice": "cla",
- "versione": "0.1.0",
+ "versione": "0.1.1",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -1161,12 +1161,12 @@
     "B2.5"
    ],
    "profondita": 9,
-   "corrisponde": [
-    "lin:H2.4"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "lin:H2.4"
+   ],
    "tipo": "descrizione",
    "prove": "",
    "sostiene": []
@@ -2423,11 +2423,13 @@
    "liv_min": 1,
    "liv_max": 1,
    "prereq": [
-    "D3.1"
+    "D3.1",
+    "C1.7"
    ],
    "sblocca": [],
    "file": "mappa-classica-E.md",
    "prereq_espansi": [
+    "C1.7",
     "D3.1"
    ],
    "profondita": 17,
@@ -2889,12 +2891,14 @@
    "liv_min": 3,
    "liv_max": 3,
    "prereq": [
-    "E4.2"
+    "E4.2",
+    "K2.4"
    ],
    "sblocca": [],
    "file": "mappa-classica-E.md",
    "prereq_espansi": [
-    "E4.2"
+    "E4.2",
+    "K2.4"
    ],
    "profondita": 21,
    "corrisponde": [],
@@ -5473,11 +5477,13 @@
    "liv_min": 2,
    "liv_max": 3,
    "prereq": [
-    "J2.6"
+    "J2.6",
+    "I2.8"
    ],
    "sblocca": [],
    "file": "mappa-classica-J.md",
    "prereq_espansi": [
+    "I2.8",
     "J2.6"
    ],
    "profondita": 20,
@@ -6158,12 +6164,12 @@
     "K2.1"
    ],
    "profondita": 5,
-   "corrisponde": [
-    "lin:N3.1"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "lin:N3.1"
+   ],
    "tipo": "metodo",
    "prove": "",
    "sostiene": []
@@ -6183,12 +6189,12 @@
     "K3.1"
    ],
    "profondita": 6,
-   "corrisponde": [
-    "lin:N1.3"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "lin:N1.3"
+   ],
    "tipo": "metodo",
    "prove": "",
    "sostiene": []

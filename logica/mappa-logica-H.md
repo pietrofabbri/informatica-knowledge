@@ -68,7 +68,7 @@
 - **H8.2** Teoria dei modelli finiti: perché la compattezza fallisce · [4] · ⟵ H1.8, D5.12
 - **H8.3** Teorema di Trakhtenbrot · [4] · ⟵ H8.2, I3.2
 - **H8.4** Leggi zero-uno · [4] · ⟵ H8.2
-- **H8.5** Complessità descrittiva: NP è la logica esistenziale del secondo ordine (Fagin) · [4] · ⟵ H8.2, D7.1, I6.2 · ≈ inf:F5.2
+- **H8.5** Complessità descrittiva: NP è la logica esistenziale del secondo ordine (Fagin) · [4] · ⟵ H8.2, D7.1, I6.2 · ⇄ inf:F5.2
 - **H8.6** Logiche con punto fisso e tempo polinomiale · [4] · ⟵ H8.5
 - **H8.7** Logiche infinitarie · [4] · ⟵ H8.1
-- **H8.8** Modelli finiti e teoria delle basi di dati · [4] · ⟵ H8.2 · ≈ inf:L4.9
+- **H8.8** Modelli finiti e teoria delle basi di dati · [4] · ⟵ H8.2 · ⇄ inf:L4.9

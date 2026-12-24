@@ -2,7 +2,7 @@
  "mappa": "filosofia",
  "nome": "Filosofia",
  "codice": "fil",
- "versione": "0.1.0",
+ "versione": "0.1.1",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -967,14 +967,13 @@
     "A3.1"
    ],
    "profondita": 4,
-   "corrisponde": [
-    "lin:V2.2"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
    "vicini": [
     "con:J1.10",
-    "con:A1.3"
+    "con:A1.3",
+    "lin:V2.2"
    ],
    "tipo": "pratica",
    "prove": "",
@@ -1477,12 +1476,12 @@
     "B2.4"
    ],
    "profondita": 6,
-   "corrisponde": [
-    "lin:B1.4"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "lin:B1.4"
+   ],
    "tipo": "storia",
    "prove": "",
    "sostiene": []
@@ -1884,12 +1883,13 @@
    ],
    "profondita": 7,
    "corrisponde": [
-    "con:M3.1",
-    "con:M3.2"
+    "con:M3.1"
    ],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "con:M3.2"
+   ],
    "tipo": "storia",
    "prove": "",
    "sostiene": []
@@ -2240,12 +2240,12 @@
     "C2.2"
    ],
    "profondita": 11,
-   "corrisponde": [
-    "con:P2.6"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "con:P2.6"
+   ],
    "tipo": "storia",
    "prove": "",
    "sostiene": []
@@ -2888,14 +2888,16 @@
    "liv_min": 2,
    "liv_max": 2,
    "prereq": [
-    "D2.1"
+    "D2.1",
+    "D1.8"
    ],
    "sblocca": [],
    "file": "mappa-filosofia-D.md",
    "prereq_espansi": [
+    "D1.8",
     "D2.1"
    ],
-   "profondita": 13,
+   "profondita": 14,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -2918,7 +2920,7 @@
    "prereq_espansi": [
     "D2.2"
    ],
-   "profondita": 14,
+   "profondita": 15,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -3014,7 +3016,7 @@
    "prereq_espansi": [
     "D2.3"
    ],
-   "profondita": 15,
+   "profondita": 16,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -3452,7 +3454,7 @@
    "prereq_espansi": [
     "D2.7"
    ],
-   "profondita": 16,
+   "profondita": 17,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -3475,7 +3477,7 @@
    "prereq_espansi": [
     "E2.1"
    ],
-   "profondita": 17,
+   "profondita": 18,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -3498,7 +3500,7 @@
    "prereq_espansi": [
     "E2.2"
    ],
-   "profondita": 18,
+   "profondita": 19,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -3521,7 +3523,7 @@
    "prereq_espansi": [
     "E2.1"
    ],
-   "profondita": 17,
+   "profondita": 18,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -3569,7 +3571,7 @@
    "prereq_espansi": [
     "E2.1"
    ],
-   "profondita": 17,
+   "profondita": 18,
    "corrisponde": [
     "psi:A5.4"
    ],
@@ -3619,7 +3621,7 @@
    "prereq_espansi": [
     "E2.1"
    ],
-   "profondita": 17,
+   "profondita": 18,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -3646,7 +3648,7 @@
    "prereq_espansi": [
     "E2.1"
    ],
-   "profondita": 17,
+   "profondita": 18,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -3672,7 +3674,7 @@
    "prereq_espansi": [
     "E2.1"
    ],
-   "profondita": 17,
+   "profondita": 18,
    "corrisponde": [
     "log:W2.4",
     "log:W2.6"
@@ -3700,7 +3702,7 @@
    "prereq_espansi": [
     "E2.1"
    ],
-   "profondita": 17,
+   "profondita": 18,
    "corrisponde": [
     "con:A6.8"
    ],
@@ -4091,7 +4093,7 @@
    "prereq_espansi": [
     "E2.10"
    ],
-   "profondita": 18,
+   "profondita": 19,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -4116,7 +4118,7 @@
    "prereq_espansi": [
     "F2.1"
    ],
-   "profondita": 19,
+   "profondita": 20,
    "corrisponde": [
     "log:S4.6"
    ],
@@ -4143,7 +4145,7 @@
    "prereq_espansi": [
     "F2.2"
    ],
-   "profondita": 20,
+   "profondita": 21,
    "corrisponde": [
     "log:S4.5"
    ],
@@ -4170,7 +4172,7 @@
    "prereq_espansi": [
     "E2.1"
    ],
-   "profondita": 17,
+   "profondita": 18,
    "corrisponde": [
     "log:W3.5"
    ],
@@ -4195,7 +4197,7 @@
    "prereq_espansi": [
     "E2.1"
    ],
-   "profondita": 17,
+   "profondita": 18,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -4218,7 +4220,7 @@
    "prereq_espansi": [
     "F2.4"
    ],
-   "profondita": 18,
+   "profondita": 19,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -4243,7 +4245,7 @@
    "prereq_espansi": [
     "F2.5"
    ],
-   "profondita": 18,
+   "profondita": 19,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -4266,7 +4268,7 @@
    "prereq_espansi": [
     "F2.3"
    ],
-   "profondita": 21,
+   "profondita": 22,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -4289,7 +4291,7 @@
    "prereq_espansi": [
     "F2.6"
    ],
-   "profondita": 19,
+   "profondita": 20,
    "corrisponde": [
     "log:W3.9"
    ],
@@ -4314,7 +4316,7 @@
    "prereq_espansi": [
     "F2.1"
    ],
-   "profondita": 19,
+   "profondita": 20,
    "corrisponde": [
     "log:W3.6"
    ],
@@ -4339,7 +4341,7 @@
    "prereq_espansi": [
     "E2.9"
    ],
-   "profondita": 18,
+   "profondita": 19,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -4532,7 +4534,7 @@
    "prereq_espansi": [
     "E2.2"
    ],
-   "profondita": 18,
+   "profondita": 19,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -4624,7 +4626,7 @@
    "prereq_espansi": [
     "E2.1"
    ],
-   "profondita": 17,
+   "profondita": 18,
    "corrisponde": [
     "inf:U2.7"
    ],
@@ -4649,7 +4651,7 @@
    "prereq_espansi": [
     "F3.8"
    ],
-   "profondita": 19,
+   "profondita": 20,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -4915,13 +4917,13 @@
    ],
    "profondita": 5,
    "corrisponde": [
-    "con:C4.2",
-    "con:C4.4"
+    "con:C4.2"
    ],
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "con:C4.1"
+    "con:C4.1",
+    "con:C4.4"
    ],
    "tipo": "tradizione",
    "prove": "",
@@ -5177,13 +5179,14 @@
    ],
    "profondita": 4,
    "corrisponde": [
-    "con:F1.5",
-    "con:F1.6",
-    "con:F1.8"
+    "con:F1.5"
    ],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "con:F1.6",
+    "con:F1.8"
+   ],
    "tipo": "dottrina",
    "prove": "",
    "sostiene": []
@@ -5632,12 +5635,13 @@
    ],
    "profondita": 4,
    "corrisponde": [
-    "con:K1.1",
     "con:K1.2"
    ],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "con:K1.1"
+   ],
    "tipo": "tradizione",
    "prove": "",
    "sostiene": []
@@ -5759,12 +5763,13 @@
    ],
    "profondita": 6,
    "corrisponde": [
-    "con:K1.5",
     "con:K1.7"
    ],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "con:K1.5"
+   ],
    "tipo": "tradizione",
    "prove": "",
    "sostiene": []
@@ -6172,12 +6177,12 @@
     "B3.4"
    ],
    "profondita": 9,
-   "corrisponde": [
-    "log:V5.1"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "log:V5.1"
+   ],
    "tipo": "tradizione",
    "prove": "",
    "sostiene": []
@@ -6447,12 +6452,13 @@
    ],
    "profondita": 13,
    "corrisponde": [
-    "con:Q2.4",
-    "con:Q2.5"
+    "con:Q2.4"
    ],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "con:Q2.5"
+   ],
    "tipo": "tradizione",
    "prove": "",
    "sostiene": []
@@ -7191,13 +7197,13 @@
    "profondita": 6,
    "corrisponde": [
     "con:A3.1",
-    "con:A3.2",
-    "con:W9.4"
+    "con:A3.2"
    ],
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "con:Q6.9"
+    "con:Q6.9",
+    "con:W9.4"
    ],
    "tipo": "metodo",
    "prove": "",
@@ -7219,12 +7225,13 @@
    ],
    "profondita": 5,
    "corrisponde": [
-    "con:V4.3",
-    "con:R1.1"
+    "con:V4.3"
    ],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "con:R1.1"
+   ],
    "tipo": "metodo",
    "prove": "",
    "sostiene": []
@@ -7673,7 +7680,9 @@
    ],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "lin:J2.4"
+   ],
    "tipo": "teoria",
    "prove": "sondaggio",
    "sostiene": [],
@@ -7952,13 +7961,12 @@
     "A2.7"
    ],
    "profondita": 4,
-   "corrisponde": [
-    "con:A5.10"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "log:M3.1"
+    "log:M3.1",
+    "con:A5.10"
    ],
    "tipo": "teoria",
    "prove": "sondaggio",
@@ -10004,12 +10012,14 @@
    "liv_min": 3,
    "liv_max": 3,
    "prereq": [
-    "L6.4"
+    "L6.4",
+    "L6.5"
    ],
    "sblocca": [],
    "file": "mappa-filosofia-L.md",
    "prereq_espansi": [
-    "L6.4"
+    "L6.4",
+    "L6.5"
    ],
    "profondita": 19,
    "corrisponde": [],
@@ -10045,7 +10055,7 @@
    "prereq_espansi": [
     "E2.9"
    ],
-   "profondita": 18,
+   "profondita": 19,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -11516,15 +11526,17 @@
    "liv_max": 3,
    "prereq": [
     "N1.3",
-    "F2.6"
+    "F2.6",
+    "D3.7"
    ],
    "sblocca": [],
    "file": "mappa-filosofia-N.md",
    "prereq_espansi": [
+    "D3.7",
     "F2.6",
     "N1.3"
    ],
-   "profondita": 19,
+   "profondita": 20,
    "corrisponde": [
     "log:S4.8"
    ],
@@ -12112,14 +12124,16 @@
    "liv_min": 3,
    "liv_max": 3,
    "prereq": [
-    "N1.2"
+    "N1.2",
+    "E2.8"
    ],
    "sblocca": [],
    "file": "mappa-filosofia-N.md",
    "prereq_espansi": [
+    "E2.8",
     "N1.2"
    ],
-   "profondita": 4,
+   "profondita": 19,
    "corrisponde": [
     "lin:A3.11"
    ],
@@ -13040,7 +13054,7 @@
    "prereq_espansi": [
     "F2.5"
    ],
-   "profondita": 18,
+   "profondita": 19,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -13065,7 +13079,7 @@
    "prereq_espansi": [
     "P1.1"
    ],
-   "profondita": 19,
+   "profondita": 20,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -13090,7 +13104,7 @@
    "prereq_espansi": [
     "P1.2"
    ],
-   "profondita": 20,
+   "profondita": 21,
    "corrisponde": [
     "log:P3.5"
    ],
@@ -13117,7 +13131,7 @@
    "prereq_espansi": [
     "P1.3"
    ],
-   "profondita": 21,
+   "profondita": 22,
    "corrisponde": [
     "log:P3.6"
    ],
@@ -13142,7 +13156,7 @@
    "prereq_espansi": [
     "P1.2"
    ],
-   "profondita": 20,
+   "profondita": 21,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -13167,7 +13181,7 @@
    "prereq_espansi": [
     "P1.5"
    ],
-   "profondita": 21,
+   "profondita": 22,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -13192,7 +13206,7 @@
    "prereq_espansi": [
     "P1.2"
    ],
-   "profondita": 20,
+   "profondita": 21,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -13215,7 +13229,7 @@
    "prereq_espansi": [
     "P1.7"
    ],
-   "profondita": 21,
+   "profondita": 22,
    "corrisponde": [
     "inf:U2.6"
    ],
@@ -13242,7 +13256,7 @@
    "prereq_espansi": [
     "P1.2"
    ],
-   "profondita": 20,
+   "profondita": 21,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -13268,7 +13282,7 @@
    "prereq_espansi": [
     "P1.5"
    ],
-   "profondita": 21,
+   "profondita": 22,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -13293,7 +13307,7 @@
    "prereq_espansi": [
     "F2.7"
    ],
-   "profondita": 19,
+   "profondita": 20,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -13318,7 +13332,7 @@
     "L3.9",
     "P1.2"
    ],
-   "profondita": 20,
+   "profondita": 21,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -13341,7 +13355,7 @@
    "prereq_espansi": [
     "P1.1"
    ],
-   "profondita": 19,
+   "profondita": 20,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -13375,7 +13389,7 @@
    "prereq_espansi": [
     "P2.1"
    ],
-   "profondita": 20,
+   "profondita": 21,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -13398,7 +13412,7 @@
    "prereq_espansi": [
     "P2.1"
    ],
-   "profondita": 20,
+   "profondita": 21,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -13432,7 +13446,7 @@
    "prereq_espansi": [
     "P2.3"
    ],
-   "profondita": 21,
+   "profondita": 22,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -13457,7 +13471,7 @@
    "prereq_espansi": [
     "P1.1"
    ],
-   "profondita": 19,
+   "profondita": 20,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -13494,7 +13508,7 @@
    "prereq_espansi": [
     "P1.2"
    ],
-   "profondita": 20,
+   "profondita": 21,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -13570,7 +13584,7 @@
    "prereq_espansi": [
     "P2.5"
    ],
-   "profondita": 20,
+   "profondita": 21,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -13595,7 +13609,7 @@
    "prereq_espansi": [
     "P2.1"
    ],
-   "profondita": 20,
+   "profondita": 21,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -13632,7 +13646,7 @@
    "prereq_espansi": [
     "P3.1"
    ],
-   "profondita": 21,
+   "profondita": 22,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -13691,7 +13705,7 @@
    "prereq_espansi": [
     "P1.1"
    ],
-   "profondita": 19,
+   "profondita": 20,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -13714,7 +13728,7 @@
    "prereq_espansi": [
     "E2.4"
    ],
-   "profondita": 18,
+   "profondita": 19,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -13750,7 +13764,7 @@
    "prereq_espansi": [
     "P2.1"
    ],
-   "profondita": 20,
+   "profondita": 21,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -13773,7 +13787,7 @@
    "prereq_espansi": [
     "E2.6"
    ],
-   "profondita": 18,
+   "profondita": 19,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -13800,7 +13814,7 @@
    "prereq_espansi": [
     "P3.7"
    ],
-   "profondita": 19,
+   "profondita": 20,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -13825,7 +13839,7 @@
    "prereq_espansi": [
     "P1.1"
    ],
-   "profondita": 19,
+   "profondita": 20,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -13851,7 +13865,7 @@
    "prereq_espansi": [
     "P2.4"
    ],
-   "profondita": 22,
+   "profondita": 23,
    "corrisponde": [
     "psi:A5.6"
    ],
@@ -13876,7 +13890,7 @@
    "prereq_espansi": [
     "P3.7"
    ],
-   "profondita": 19,
+   "profondita": 20,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -13901,7 +13915,7 @@
    "prereq_espansi": [
     "P1.7"
    ],
-   "profondita": 21,
+   "profondita": 22,
    "corrisponde": [
     "inf:U2.8"
    ],
@@ -14078,7 +14092,7 @@
    "prereq_espansi": [
     "E2.4"
    ],
-   "profondita": 18,
+   "profondita": 19,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -14094,14 +14108,16 @@
    "liv_min": 2,
    "liv_max": 2,
    "prereq": [
-    "Q1.2"
+    "Q1.2",
+    "A2.8"
    ],
    "sblocca": [],
    "file": "mappa-filosofia-Q.md",
    "prereq_espansi": [
+    "A2.8",
     "Q1.2"
    ],
-   "profondita": 4,
+   "profondita": 5,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -14766,7 +14782,8 @@
    ],
    "profondita": 5,
    "corrisponde": [
-    "con:B4.4"
+    "con:B4.4",
+    "psi:O3.9"
    ],
    "richiede": [],
    "agganci": [],
@@ -15916,7 +15933,8 @@
    ],
    "profondita": 3,
    "corrisponde": [
-    "con:V8.1"
+    "con:V8.1",
+    "psi:S2.5"
    ],
    "richiede": [],
    "agganci": [],
@@ -17668,12 +17686,13 @@
    ],
    "profondita": 3,
    "corrisponde": [
-    "con:A1.7",
-    "con:A6.12"
+    "con:A1.7"
    ],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "con:A6.12"
+   ],
    "tipo": "teoria",
    "prove": "",
    "sostiene": []
@@ -18214,7 +18233,7 @@
    "prereq_espansi": [
     "F1.1"
    ],
-   "profondita": 18,
+   "profondita": 19,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -18366,14 +18385,14 @@
    ],
    "profondita": 8,
    "corrisponde": [
-    "con:T3.3",
-    "con:T3.6"
+    "con:T3.3"
    ],
    "richiede": [],
    "agganci": [],
    "vicini": [
     "con:F1.10",
-    "log:S6.7"
+    "log:S6.7",
+    "con:T3.6"
    ],
    "tipo": "pratica",
    "prove": "",
@@ -19113,7 +19132,7 @@
    "prereq_espansi": [
     "P1.1"
    ],
-   "profondita": 19,
+   "profondita": 20,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],

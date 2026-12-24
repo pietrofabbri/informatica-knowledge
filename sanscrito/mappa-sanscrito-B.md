@@ -7,7 +7,7 @@
 ---
 
 ## B1 I suoni
-- **B1.1** Un alfabeto ordinato come una tavola della bocca · [1] · ⟵ A1.3 · ≈ lin:B1.3 · ▸ teoria
+- **B1.1** Un alfabeto ordinato come una tavola della bocca · [1] · ⟵ A1.3 · ⇄ lin:B1.3 · ▸ teoria
 - **B1.2** Vocali brevi e lunghe; ṛ vocale · [1] · ⟵ B1.1 · ▸ teoria
 - **B1.3** Cinque luoghi di articolazione · [1] · ⟵ B1.1 · ≈ lin:D1.3 · ▸ teoria
 - **B1.4** Sorde, sonore, aspirate · [1] · ⟵ B1.3 · ⇄ lin:D1.4 · ▸ teoria
@@ -19,7 +19,7 @@
 
 ## B2 Scrivere
 - **B2.1** Traslitterazione IAST: leggere i segni diacritici · [1] · ⟵ B1.3 · ⇄ lin:D2.6 · ▸ metodo
-- **B2.2** Devanāgarī: consonanti con la a dentro · [1] · ⟵ B2.1 · ≈ lin:F1.8 · ▸ metodo
+- **B2.2** Devanāgarī: consonanti con la a dentro · [1] · ⟵ B2.1 · ⇄ lin:F1.8 · ▸ metodo
 - **B2.3** Segni vocalici e legature · [1–2] · ⟵ B2.2 · ▸ metodo
 - **B2.4** Brāhmī e kharoṣṭhī · [1–2] · ⟵ A2.1 · ⇄ lin:F2.3 · ▸ metodo
 - **B2.5** Un testo, molti alfabeti: pali in singalese, birmano, khmer, thai · [2] · ⟵ B2.2, A2.4 · ▸ metodo

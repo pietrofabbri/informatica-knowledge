@@ -22,7 +22,7 @@
 
 ## D2 Politica e Lumi
 - **D2.1** Hobbes: il patto e la paura · [2] · ⟵ D1.1 · ▸ storia
-- **D2.2** Locke: diritti, governo limitato · [2] · ⟵ D2.1 · ▸ storia
+- **D2.2** Locke: diritti, governo limitato · [2] · ⟵ D2.1, D1.8 · ▸ storia
 - **D2.3** Montesquieu e Voltaire: leggi, tolleranza · [2] · ⟵ D2.2 · ▸ storia
 - **D2.4** Rousseau: natura, disuguaglianza, volontà generale · [2] · ⟵ D2.1 · ⇄ con:A6.5 · ▸ storia
 - **D2.5** Vico: la verità di ciò che si fa · [2–3] · ⟵ D2.1 · ⇄ lin:B2.7 · ▸ storia

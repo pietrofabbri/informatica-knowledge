@@ -7,7 +7,7 @@
 ---
 
 ## G1 Prima del sanscrito classico
-- **G1.1** Parenti lontani: sanscrito, greco, latino · [2] · ⟵ A1.3 · ≈ lin:N3.1, cla:K3.1 · ▸ storia
+- **G1.1** Parenti lontani: sanscrito, greco, latino · [2] · ⟵ A1.3 · ≈ cla:K3.1 · ⇄ lin:N3.1 · ▸ storia
 - **G1.2** William Jones e la scoperta della parentela · [2] · ⟵ G1.1 · ≈ lin:B2.8 · ▸ storia
 - **G1.3** Iranico e indiano: Avesta e Veda · [2–3] · ⟵ G1.2 · ⇄ con:R7.1 · ▸ storia
 - **G1.4** Arrivo delle lingue indoarie: lingua e DNA · [3] · ⟵ G1.3 · ⇄ lin:N3.2 · ▸ storia · ⚖ replicata

@@ -34,7 +34,7 @@
 - **A3.2** Comportamentismo di Watson · [1–2] · ⟵ A2.4 · ▸ teoria
 - **A3.3** Comportamentismo radicale di Skinner · [2] · ⟵ A3.2 · ▸ teoria
 - **A3.4** Psicoanalisi: l'inconscio di Freud · [1–2] · ⟵ A1.1 · ⇄ con:S2.2 · ▸ teoria
-- **A3.5** Psicologia analitica di Jung · [2] · ⟵ A3.4 · ≈ con:S2.3 · ▸ teoria
+- **A3.5** Psicologia analitica di Jung · [2] · ⟵ A3.4 · ⇄ con:S2.3 · ▸ teoria
 - **A3.6** Psicologia individuale di Adler · [2] · ⟵ A3.4 · ▸ teoria
 - **A3.7** Scuola storico-culturale: Vygotskij, Lurija, Leont'ev · [2] · ⟵ A2.4 · ▸ teoria
 - **A3.8** Piaget e l'epistemologia genetica · [2] · ⟵ A2.4 · ⇄ log:U3.2 · ▸ teoria

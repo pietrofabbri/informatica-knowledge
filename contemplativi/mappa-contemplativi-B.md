@@ -42,7 +42,7 @@
 - **B4.2** Compassione per altri e per sé · [2] · ⟵ B4.1 · ▸ pratica
 - **B4.3** Gratitudine · [1] · ⟵ A1.2 · ▸ pratica
 - **B4.4** Perdono · [2–3] · ⟵ B4.2 · ▸ pratica
-- **B4.5** Gioia per il bene altrui ed equanimità · [2–3] · ⟵ B4.1 · ▸ pratica
+- **B4.5** Gioia per il bene altrui ed equanimità · [2–3] · ⟵ B4.1, A7.5 · ▸ pratica
 - **B4.6** Dialogo contemplativo e ascolto profondo · [1–2] · ⟵ B2.7 · ⇄ log:B5.7 · ▸ pratica
 - **B4.7** Contemplare a coppie e in gruppo · [2] · ⟵ B4.6 · ▸ pratica
 - **B4.8** Servizio come pratica · [1–2] · ⟵ A1.5 · ▸ pratica

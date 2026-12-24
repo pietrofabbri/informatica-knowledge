@@ -11,7 +11,7 @@
 - **B1.2** Pāṇini: una grammatica fatta di regole · [2–3] · ⟵ B1.1 · ≈ log:T4.6, con:C1.8 · ▸ storia
 - **B1.3** La lingua del rito: Veda, recitazione e fonetica indiana · [3] · ⟵ B1.2 · ⇄ con:C1.1, con:C1.5 · ▸ storia
 - **B1.4** Cratilo: i nomi sono per natura o per convenzione? · [2] · ⟵ B1.1, A3.3 · ▸ storia
-- **B1.5** Aristotele e gli Stoici: parti del discorso, significato · [2–3] · ⟵ B1.4 · ⇄ log:E1.1 · ▸ storia
+- **B1.5** Aristotele e gli Stoici: parti del discorso, significato · [2–3] · ⟵ B1.4, I1.1 · ⇄ log:E1.1 · ▸ storia
 - **B1.6** I grammatici alessandrini e Dionisio Trace · [2] · ⟵ B1.4 · ▸ storia
 - **B1.7** Varrone, Donato, Prisciano: la grammatica latina · [2] · ⟵ B1.6 · ▸ storia
 - **B1.8** Sībawayhi e la tradizione grammaticale araba · [3] · ⟵ B1.1 · ⇄ con:Q1.2 · ▸ storia
@@ -43,7 +43,7 @@
 - **B3.6** Bloomfield e il distribuzionalismo · [3] · ⟵ B3.5 · ▸ storia
 - **B3.7** Firth, Halliday: la lingua come scelta in un contesto · [3] · ⟵ B3.1 · ▸ storia
 - **B3.8** Benveniste: l'enunciazione e il soggetto · [3] · ⟵ B3.1 · ⇄ con:T1.7 · ▸ storia
-- **B3.9** Tesnière: valenza e dipendenza · [3] · ⟵ B3.1 · ▸ storia
+- **B3.9** Tesnière: valenza e dipendenza · [3] · ⟵ B3.1, I1.5 · ▸ storia
 - **B3.10** Strutturalismo oltre la linguistica: Lévi-Strauss, Barthes, Lacan · [2–3] · ⟵ B3.1 · ⇄ psi:V3.8 · ▸ storia
 
 ## B4 Dal Novecento a oggi
@@ -53,7 +53,7 @@
 - **B4.4** Semantica generativa e "guerre linguistiche" · [4] · ⟵ B4.1 · ▸ storia
 - **B4.5** Wittgenstein, Austin, Grice: la lingua in azione · [2–3] · ⟵ B3.1 · ≈ log:S4.5 · ⇄ con:A6.13 · ▸ storia
 - **B4.6** Labov: la variazione si può misurare · [2–3] · ⟵ B3.1 · ▸ storia
-- **B4.7** Greenberg e la tipologia moderna · [2–3] · ⟵ B3.5 · ▸ storia
+- **B4.7** Greenberg e la tipologia moderna · [2–3] · ⟵ B3.5, P1.1 · ▸ storia
 - **B4.8** Linguistica cognitiva: Lakoff, Langacker, Fillmore · [3] · ⟵ B4.1 · ⇄ psi:I1.1 · ▸ storia
 - **B4.9** Approcci basati sull'uso: Bybee, Tomasello · [3] · ⟵ B4.8 · ⇄ psi:J2.2 · ▸ storia
 - **B4.10** Tullio De Mauro e la linguistica in Italia · [2] · ⟵ B3.1 · ⇄ inf:P8.7 · ▸ storia

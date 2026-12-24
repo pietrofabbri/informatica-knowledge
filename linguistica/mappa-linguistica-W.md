@@ -33,7 +33,7 @@
 - **W3.1** Lingua e logica · [2] · ⟵ K3.2 · ≈ log:W4.12 · ⇄ log:W4.2 · ▸ pratica
 - **W3.2** Lingua e informatica · [1–2] · ⟵ U3.1 · ⇄ inf:P1.8 · ▸ pratica
 - **W3.3** Lingua e psicologia · [1–2] · ⟵ R1.1 · ⇄ psi:J1.1 · ▸ pratica
-- **W3.4** Lingua e pratiche contemplative · [2] · ⟵ T5.1 · ≈ con:W2.8 · ⇄ con:A7.8 · ▸ pratica
+- **W3.4** Lingua e pratiche contemplative · [2] · ⟵ T5.1 · ⇄ con:A7.8, con:W2.8 · ▸ pratica
 - **W3.5** Lingua e storia · [1–2] · ⟵ N3.3 · ▸ pratica
 - **W3.6** Lingua e musica · [1–2] · ⟵ E4.1 · ⇄ con:B5.2 · ▸ pratica
 - **W3.7** Lingua e matematica: contare, misurare, ordinare · [1–2] · ⟵ P2.8 · ▸ pratica

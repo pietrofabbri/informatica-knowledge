@@ -44,7 +44,7 @@
 - **I3.2** Zen Sōtō: Dōgen · [2–3] · ⟵ I1.7 · ▸ tradizione
 - **I3.3** Zen Ōbaku · [4] · ⟵ I1.13 · ▸ tradizione
 - **I3.4** Zazen: solo sedersi (shikantaza) · [2–3] · ⟵ I3.2, B6.1 · ◇ psi · ▸ tradizione
-- **I3.5** Kōan · [3] · ⟵ I3.1 · ≈ log:M6.4, log:V4.5 · ▸ tradizione
+- **I3.5** Kōan · [3] · ⟵ I3.1 · ≈ log:M6.4 · ⇄ log:V4.5 · ▸ tradizione
 - **I3.6** Kenshō e satori · [3] · ⟵ I3.5, F4.5 · ⇄ log:F5.5 · ▸ tradizione
 - **I3.7** Sesshin e vita in monastero · [2–3] · ⟵ I3.4, B7.2 · ▸ tradizione
 - **I3.8** Dōgen: pratica e risveglio sono uno · [3–4] · ⟵ I3.2 · ▸ tradizione

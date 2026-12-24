@@ -43,7 +43,7 @@
 - **Q4.3** Filtri e convoluzione: sfocatura, nitidezza · [3] · ⟵ Q4.2, A6.5.5
 - **Q4.4** Rilevamento dei contorni · [3] · ⟵ Q4.3, A6.2.4
 - **Q4.5** Morfologia matematica · [3] · ⟵ Q4.2
-- **Q4.6** Segmentazione · [3] · ⟵ Q4.4
+- **Q4.6** Segmentazione di un'immagine · [3] · ⟵ Q4.4
 - **Q4.7** Elaborazione nel dominio della frequenza · [3–4] · ⟵ Q4.3, A6.5.4
 - **Q4.8** Strumenti: OpenCV, Pillow · [2–3] · ⟵ Q4.2, G2.2.10
 

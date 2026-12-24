@@ -24,7 +24,7 @@
 - **K2.2** Identità: che cosa vuol dire "lo stesso" · [1–2] · ⟵ K2.1 · ≈ log:D1.9 · ⇄ log:L4.3 · ▸ teoria
 - **K2.3** Persistere nel tempo · [3] · ⟵ K2.2 · ≈ log:S6.2 · ▸ teoria
 - **K2.4** La statua e il blocco di marmo · [2–3] · ⟵ K2.1 · ▸ teoria · ⚖ sondaggio
-- **K2.5** Parti e tutto · [2–3] · ⟵ K2.1 · ≈ log:J5.12 · ▸ teoria · ⚖ sondaggio
+- **K2.5** Parti e tutto · [2–3] · ⟵ K2.1 · ≈ log:J5.12 · ⇄ lin:J2.4 · ▸ teoria · ⚖ sondaggio
 - **K2.6** Confini vaghi delle cose · [3] · ⟵ K2.5 · ≈ log:O4.7 · ⇄ log:O4.1 · ▸ teoria
 - **K2.7** Processi e sostanze · [3] · ⟵ B3.1 · ⇄ con:B3.6 · ▸ teoria
 - **K2.8** Principio di ragion sufficiente · [2–3] · ⟵ K1.1 · ≈ log:A6.5 · ▸ teoria · ⚖ sondaggio
@@ -35,7 +35,7 @@
 - **K3.3** Essenza e proprietà necessarie · [3] · ⟵ K3.2 · ⇄ log:L4.2, log:L1.5 · ▸ teoria
 - **K3.4** Causa: abitudine, forza, differenza · [2–3] · ⟵ D1.10 · ≈ log:P5.1 · ⇄ log:P1.10 · ▸ teoria · ⚖ sondaggio
 - **K3.5** Controfattuali: se le cose fossero andate altrimenti · [2–3] · ⟵ K3.1 · ≈ log:P1.3 · ⇄ log:P1.4, log:P1.2 · ▸ teoria
-- **K3.6** Il tempo scorre? · [1–2] · ⟵ A2.7 · ≈ con:A5.10 · ⇄ log:M3.1 · ▸ teoria · ⚖ sondaggio
+- **K3.6** Il tempo scorre? · [1–2] · ⟵ A2.7 · ⇄ log:M3.1, con:A5.10 · ▸ teoria · ⚖ sondaggio
 - **K3.7** Esistono passato e futuro? · [3] · ⟵ K3.6 · ⇄ log:M3.9 · ▸ teoria · ⚖ sondaggio
 - **K3.8** Futuri contingenti: la battaglia di domani · [2–3] · ⟵ K3.1 · ≈ log:M3.2 · ▸ teoria
 - **K3.9** Viaggi nel tempo · [1–2] · ⟵ K3.6 · ▸ teoria · ⚖ sondaggio

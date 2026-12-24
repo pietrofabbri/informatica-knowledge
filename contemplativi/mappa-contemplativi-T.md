@@ -93,7 +93,7 @@
 - **T9.5** Empatia, contagio emotivo, compassione · [2–3] · ⟵ T5.4 · ▸ ricerca
 - **T9.6** Meditare insieme e meditare da soli · [2–3] · ⟵ T9.1 · ▸ ricerca
 - **T9.7** Presenza di chi cura, insegna, ascolta · [2–3] · ⟵ T9.1 · ▸ ricerca
-- **T9.8** Silenzio condiviso in coppia e in famiglia · [1–2] · ⟵ B8.4 · ▸ ricerca
+- **T9.8** Silenzio condiviso in coppia e in famiglia · [1–2] · ⟵ B8.4, B2.9 · ▸ ricerca
 
 ## T10 Emozioni contemplative
 - **T10.1** Stupore: definizione, effetti, ricerca · [2–3] · ⟵ B9.2 · ▸ ricerca

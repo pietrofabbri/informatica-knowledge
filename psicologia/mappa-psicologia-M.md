@@ -33,7 +33,7 @@
 - **M2.12** Temperamento · [2] · ⟵ M2.2 · ▸ ricerca
 - **M2.13** Regolazione delle emozioni nei bambini · [2] · ⟵ M2.12, K3.1 · ▸ ricerca
 - **M2.14** Sviluppo morale: Piaget, Kohlberg, Gilligan · [2] · ⟵ M2.5 · ⇄ con:K1.3 · ▸ ricerca
-- **M2.15** Numeri: come nasce il contare · [2] · ⟵ M2.4 · ≈ log:J3.1 · ▸ ricerca
+- **M2.15** Numeri: come nasce il contare · [2] · ⟵ M2.4 · ⇄ log:J3.1 · ▸ ricerca
 - **M2.16** Bambini e schermi · [1–2] · ⟵ F1.1 · ⇄ inf:U7.6 · ▸ ricerca · ⚖ discussa
 - **M2.17** Amicizie tra bambini · [1–2] · ⟵ M1.1 · ▸ ricerca
 
@@ -55,7 +55,7 @@
 - **M4.2** Crisi di mezza età: esiste? · [2] · ⟵ M4.1 · ▸ ricerca · ⚖ ridimensionata
 - **M4.3** Genitorialità · [2] · ⟵ M1.4 · ⇄ con:W7.4 · ▸ ricerca
 - **M4.4** Lavoro e transizioni · [2] · ⟵ M4.1 · ⇄ con:W7.3 · ▸ ricerca
-- **M4.5** Invecchiamento cognitivo · [2] · ⟵ M1.10 · ≈ con:U5.5 · ▸ ricerca
+- **M4.5** Invecchiamento cognitivo · [2] · ⟵ M1.10 · ⇄ con:U5.5 · ▸ ricerca
 - **M4.6** Riserva cognitiva · [2–3] · ⟵ M4.5 · ▸ ricerca
 - **M4.7** Selettività socio-emotiva · [3] · ⟵ M1.10 · ▸ ricerca
 - **M4.8** Pensionamento · [2] · ⟵ M1.10 · ▸ ricerca

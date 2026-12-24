@@ -36,11 +36,11 @@
 
 ## N4 Logiche sottostrutturali
 - **N4.1** Togliere regole strutturali · [4] · ⟵ G1.6
-- **N4.2** Calcolo di Lambek · [4] · ⟵ N4.1 · ≈ inf:P2.4
-- **N4.3** Logica lineare: formule come risorse · [4] · ⟵ N4.1 · ≈ inf:F7.8
+- **N4.2** Calcolo di Lambek · [4] · ⟵ N4.1 · ⇄ inf:P2.4
+- **N4.3** Logica lineare: formule come risorse · [4] · ⟵ N4.1 · ⇄ inf:F7.8
 - **N4.4** Connettivi additivi, moltiplicativi, esponenziali · [4] · ⟵ N4.3
 - **N4.5** Logica affine e logica stretta · [4] · ⟵ N4.1
-- **N4.6** Logica della separazione · [4] · ⟵ N4.3 · ≈ inf:F8.4
+- **N4.6** Logica della separazione · [4] · ⟵ N4.3 · ⇄ inf:F8.4
 - **N4.7** Logica dei fasci di risorse (BI) · [4] · ⟵ N4.6
 
 ## N5 Logica dualista e costruttività forte

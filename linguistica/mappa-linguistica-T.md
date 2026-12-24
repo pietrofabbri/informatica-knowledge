@@ -30,7 +30,7 @@
 - **T3.1** Tradizione orale e memoria · [2] · ⟵ F2.11 · ≈ con:B5.8 · ⇄ con:F2.1 · ▸ tradizione
 - **T3.2** Formule e improvvisazione: Parry, Lord · [2–3] · ⟵ T3.1 · ▸ tradizione
 - **T3.3** Epica, fiaba, mito · [1–2] · ⟵ A1.4 · ▸ tradizione
-- **T3.4** Canto e parola: lamenti, joik, canti di lavoro · [2] · ⟵ T3.1 · ≈ con:R2.3 · ⇄ con:R5.6, con:R6.3, con:P4.12 · ▸ tradizione
+- **T3.4** Canto e parola: lamenti, joik, canti di lavoro · [2] · ⟵ T3.1 · ⇄ con:R5.6, con:R6.3, con:P4.12, con:R2.3 · ▸ tradizione
 - **T3.5** Dibattere e ragionare a voce · [2] · ⟵ T3.1 · ≈ log:V6.2 · ⇄ con:R4.10 · ▸ tradizione
 - **T3.6** Storie personali e memoria collettiva · [1–2] · ⟵ M1.6 · ⇄ con:F2.6 · ▸ tradizione
 
@@ -38,9 +38,9 @@
 - **T4.1** Lingue sacre: sanscrito, ebraico, arabo, latino, avestico · [2] · ⟵ O1.5 · ▸ tradizione
 - **T4.2** Lingua del rito e lingua di tutti i giorni · [2] · ⟵ T4.1 · ▸ tradizione
 - **T4.3** Formule, mantra, preghiere ripetute · [2] · ⟵ T4.2 · ≈ con:B5.1 · ▸ tradizione
-- **T4.4** Salmodia e recitazione · [2] · ⟵ T4.3 · ≈ con:B5.2, con:Q1.2, con:P1.11 · ⇄ con:N1.5, con:E2.3 · ▸ tradizione
-- **T4.5** Suoni sacri e sillabe · [2–3] · ⟵ T4.3 · ≈ con:C1.5, con:I2.4 · ⇄ con:I2.3 · ▸ tradizione
-- **T4.6** Combinare lettere: cabbala e altre pratiche · [3] · ⟵ T4.3 · ≈ con:N2.2, con:N2.11 · ▸ tradizione
+- **T4.4** Salmodia e recitazione · [2] · ⟵ T4.3 · ≈ con:B5.2, con:Q1.2 · ⇄ con:N1.5, con:E2.3, con:P1.11 · ▸ tradizione
+- **T4.5** Suoni sacri e sillabe · [2–3] · ⟵ T4.3 · ≈ con:C1.5 · ⇄ con:I2.3, con:I2.4 · ▸ tradizione
+- **T4.6** Combinare lettere: cabbala e altre pratiche · [3] · ⟵ T4.3 · ≈ con:N2.2 · ⇄ con:N2.11 · ▸ tradizione
 - **T4.7** Parlare in lingue: la glossolalia vista dal linguista · [2–3] · ⟵ T4.2 · ≈ con:P4.11 · ▸ tradizione
 - **T4.8** Leggere testi sacri: lettera, allegoria, commento · [2] · ⟵ T4.1 · ⇄ con:O1.5, con:N2.8, con:P1.5, con:N1.3 · ▸ tradizione
 - **T4.9** Scrivere in volgare di cose divine: Eckhart, Kabīr, Jacopone · [2] · ⟵ T4.2 · ⇄ con:P2.8, con:D5.1, con:P2.16 · ▸ tradizione

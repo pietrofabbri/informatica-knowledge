@@ -22,6 +22,6 @@
 - **T2.4** Tibetano a schermo: lettere impilate · [2] · ⟵ N1.3 · ⇄ inf:B4.10, san:B2.6 · ▸ teoria
 - **T2.5** Dividere in parole un testo senza spazi · [2] · ⟵ H1.2 · ≈ inf:P3.3 · ▸ teoria
 - **T2.6** Riconoscere caratteri scritti a mano · [2–3] · ⟵ T2.1 · ⇄ inf:P10.5 · ▸ teoria
-- **T2.7** Leggere libri tibetani con l'IA · [3] · ⟵ T1.4 · ⇄ inf:P10.5, san:P3.4, cla:W1.8 · ▸ teoria
+- **T2.7** Leggere libri tibetani con l'IA · [3] · ⟵ T1.4, T1.5 · ⇄ inf:P10.5, san:P3.4, cla:W1.8 · ▸ teoria
 - **T2.8** Corpora e treebank di cinese e tibetano · [3–4] · ⟵ T2.5 · ⇄ inf:P4.5, cla:W1.12, san:P3.1 · ▸ teoria
 - **T2.9** I modelli linguistici e le lingue poco presenti in rete · [2] · ⟵ S2.5 · ⇄ inf:P7.5 · ▸ teoria

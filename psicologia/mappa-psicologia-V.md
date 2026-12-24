@@ -29,11 +29,11 @@
 - **V2.4** Terapia razionale-emotiva di Ellis · [2–3] · ⟵ V1.1 · ≈ con:M2.8 · ▸ pratica
 - **V2.5** Distorsioni cognitive · [2] · ⟵ I3.2 · ≈ log:U4.5 · ▸ pratica
 - **V2.6** Terapia dialettico-comportamentale · [3] · ⟵ V2.3 · ⇄ con:S1.6 · ▸ pratica
-- **V2.7** ACT: accettazione e impegno · [3] · ⟵ V2.3 · ≈ con:S1.6 · ▸ pratica
+- **V2.7** ACT: accettazione e impegno · [3] · ⟵ V2.3, K3.4 · ≈ con:S1.6 · ▸ pratica
 - **V2.8** MBCT · [3] · ⟵ V2.3 · ≈ con:S1.3 · ⇄ con:S1.5 · ▸ pratica
 - **V2.9** Schema therapy · [3–4] · ⟵ V2.3 · ▸ pratica
 - **V2.10** Terapia metacognitiva · [3–4] · ⟵ V2.3, I6.1 · ▸ pratica
-- **V2.11** Terapia focalizzata sulla compassione · [3–4] · ⟵ V2.3 · ≈ con:S2.12 · ▸ pratica
+- **V2.11** Terapia focalizzata sulla compassione · [3–4] · ⟵ V2.3, K2.10 · ≈ con:S2.12 · ▸ pratica
 - **V2.12** EMDR: efficacia e meccanismo · [3] · ⟵ V2.1 · ▸ pratica · ⚖ discussa
 - **V2.13** Analisi del comportamento applicata: usi e critiche · [3] · ⟵ G1.7 · ▸ pratica · ⚖ discussa
 

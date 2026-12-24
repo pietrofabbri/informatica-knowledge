@@ -141,7 +141,7 @@ J1.3,J,Cinese medio: una pronuncia ricostruita,3,3,9,J1.2
 J1.4,J,Tavole delle rime,3,4,10,J1.3
 J1.5,J,"Indizi da prestiti: giapponese, coreano, vietnamita",3,3,10,J1.3
 J1.6,J,Nomi stranieri trascritti: indizi dal sanscrito,3,3,10,J1.3
-J2.1,J,Rime del Libro delle odi,3,3,9,J1.2
+J2.1,J,Rime del Libro delle odi,3,3,9,J1.2 M1.1
 J2.2,J,Serie fonetiche: caratteri con la stessa parte di suono,3,3,8,J1.1
 J2.3,J,Gruppi di consonanti e prefissi,4,4,9,J2.2
 J2.4,J,"Baxter e Sagart, Zhengzhang, Schuessler: proposte diverse",4,4,10,J2.3
@@ -182,7 +182,7 @@ L2.7,L,Il Classico dei tre caratteri: come imparavano i bambini,1,2,7,L1.1
 M1.1,M,Libro delle odi,1,2,5,A2.3
 M1.2,M,Canti di Chu,3,3,6,M1.1
 M1.3,M,"Poesia Tang: Li Bai, Du Fu, Wang Wei",1,2,6,M1.1
-M1.4,M,"Regole del verso: toni, rima, parallelismo",2,3,7,M1.3 C2.1
+M1.4,M,"Regole del verso: toni, rima, parallelismo",2,3,8,M1.3 C2.1 K2.4
 M1.5,M,Leggere una quartina parola per parola,1,2,7,M1.3
 M1.6,M,"Poesie cantate dei Song: Su Shi, Li Qingzhao",2,2,7,M1.3
 M1.7,M,"Poetesse: Ban Zhao, Xue Tao, Li Qingzhao",2,2,8,M1.6
@@ -229,7 +229,7 @@ P1.2,P,Mahāvyutpatti: un vocabolario deciso insieme,3,3,4,P1.1
 P1.3,P,Kangyur e Tengyur,2,2,4,P1.1
 P1.4,P,"Parole inventate per tradurre: sangye, changchub",3,3,5,P1.2
 P1.5,P,Leggere un testo in sanscrito e tibetano insieme,3,4,6,P1.4
-P2.1,P,Manoscritti di Dunhuang e iscrizioni,3,3,3,A2.4
+P2.1,P,Manoscritti di Dunhuang e iscrizioni,3,3,5,A2.4 T1.3
 P2.2,P,Biografie e canti di Milarepa,2,2,3,A2.4
 P2.3,P,Tesori ritrovati (terma),3,3,4,P2.2
 P2.4,P,L'epica di Gesar,2,2,3,A2.4
@@ -289,7 +289,7 @@ T2.3,T,"Scrivere con la tastiera: pinyin, forma, voce",1,1,5,C1.2
 T2.4,T,Tibetano a schermo: lettere impilate,2,2,4,N1.3
 T2.5,T,Dividere in parole un testo senza spazi,2,2,8,H1.2
 T2.6,T,Riconoscere caratteri scritti a mano,2,3,4,T2.1
-T2.7,T,Leggere libri tibetani con l'IA,3,3,6,T1.4
+T2.7,T,Leggere libri tibetani con l'IA,3,3,6,T1.4 T1.5
 T2.8,T,Corpora e treebank di cinese e tibetano,3,4,9,T2.5
 T2.9,T,I modelli linguistici e le lingue poco presenti in rete,2,2,7,S2.5
 U1.1,U,Una lingua comune per tutti: promuovere il mandarino,2,2,3,A1.3

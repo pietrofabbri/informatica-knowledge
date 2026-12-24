@@ -2,7 +2,7 @@
  "mappa": "psicologia",
  "nome": "Psicologia",
  "codice": "psi",
- "versione": "0.2.2",
+ "versione": "0.2.3",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -719,12 +719,12 @@
     "A3.4"
    ],
    "profondita": 2,
-   "corrisponde": [
-    "con:S2.3"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "con:S2.3"
+   ],
    "tipo": "teoria",
    "prove": "",
    "sostiene": []
@@ -3079,14 +3079,16 @@
    "liv_min": 2,
    "liv_max": 3,
    "prereq": [
-    "C1.3"
+    "C1.3",
+    "C1.5"
    ],
    "sblocca": [],
    "file": "mappa-psicologia-C.md",
    "prereq_espansi": [
-    "C1.3"
+    "C1.3",
+    "C1.5"
    ],
-   "profondita": 3,
+   "profondita": 4,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -3567,7 +3569,7 @@
    "prereq_espansi": [
     "C2.4"
    ],
-   "profondita": 4,
+   "profondita": 5,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -3687,14 +3689,13 @@
     "D1.3"
    ],
    "profondita": 4,
-   "corrisponde": [
-    "con:L6.4"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
    "vicini": [
     "con:U2.8",
-    "con:H3.10"
+    "con:H3.10",
+    "con:L6.4"
    ],
    "tipo": "ricerca",
    "prove": "",
@@ -4002,12 +4003,12 @@
     "D1.6"
    ],
    "profondita": 5,
-   "corrisponde": [
-    "con:U2.1"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "con:U2.1"
+   ],
    "tipo": "metodo",
    "prove": "",
    "sostiene": []
@@ -5397,13 +5398,12 @@
     "E2.3"
    ],
    "profondita": 4,
-   "corrisponde": [
-    "inf:Q9.2"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "log:T4.4"
+    "log:T4.4",
+    "inf:Q9.2"
    ],
    "tipo": "ricerca",
    "prove": "",
@@ -6702,14 +6702,16 @@
    "liv_min": 2,
    "liv_max": 3,
    "prereq": [
-    "F3.1"
+    "F3.1",
+    "I6.1"
    ],
    "sblocca": [],
    "file": "mappa-psicologia-F.md",
    "prereq_espansi": [
-    "F3.1"
+    "F3.1",
+    "I6.1"
    ],
-   "profondita": 4,
+   "profondita": 5,
    "corrisponde": [
     "con:T2.2"
    ],
@@ -8091,12 +8093,12 @@
     "G1.4"
    ],
    "profondita": 4,
-   "corrisponde": [
-    "con:W3.3"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "con:W3.3"
+   ],
    "tipo": "ricerca",
    "prove": "",
    "sostiene": []
@@ -9455,14 +9457,16 @@
    "liv_min": 3,
    "liv_max": 4,
    "prereq": [
-    "I2.4"
+    "I2.4",
+    "C1.12"
    ],
    "sblocca": [],
    "file": "mappa-psicologia-I.md",
    "prereq_espansi": [
+    "C1.12",
     "I2.4"
    ],
-   "profondita": 5,
+   "profondita": 6,
    "corrisponde": [
     "log:U2.5"
    ],
@@ -10563,13 +10567,13 @@
    ],
    "profondita": 5,
    "corrisponde": [
-    "log:B7.4",
-    "con:U3.3"
+    "log:B7.4"
    ],
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "log:U4.6"
+    "log:U4.6",
+    "con:U3.3"
    ],
    "tipo": "ricerca",
    "prove": "",
@@ -10696,15 +10700,15 @@
    ],
    "profondita": 5,
    "corrisponde": [
-    "con:T2.9",
-    "log:U4.8"
+    "con:T2.9"
    ],
    "richiede": [],
    "agganci": [],
    "vicini": [
     "con:F3.6",
     "con:O1.4",
-    "con:O1.3"
+    "con:O1.3",
+    "log:U4.8"
    ],
    "tipo": "ricerca",
    "prove": "",
@@ -11107,13 +11111,12 @@
     "J1.2"
    ],
    "profondita": 3,
-   "corrisponde": [
-    "log:T2.3"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "log:T3.6"
+    "log:T3.6",
+    "log:T2.3"
    ],
    "tipo": "ricerca",
    "prove": "",
@@ -12648,13 +12651,12 @@
     "K3.1"
    ],
    "profondita": 3,
-   "corrisponde": [
-    "con:T5.1"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "con:M2.1"
+    "con:M2.1",
+    "con:T5.1"
    ],
    "tipo": "ricerca",
    "prove": "",
@@ -13080,12 +13082,14 @@
    "liv_max": 3,
    "prereq": [
     "K4.4",
-    "B4.6"
+    "B4.6",
+    "K2.9"
    ],
    "sblocca": [],
    "file": "mappa-psicologia-K.md",
    "prereq_espansi": [
     "B4.6",
+    "K2.9",
     "K4.4"
    ],
    "profondita": 9,
@@ -14556,12 +14560,12 @@
     "M2.4"
    ],
    "profondita": 4,
-   "corrisponde": [
-    "log:J3.1"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "log:J3.1"
+   ],
    "tipo": "ricerca",
    "prove": "",
    "sostiene": []
@@ -15033,12 +15037,12 @@
     "M1.10"
    ],
    "profondita": 3,
-   "corrisponde": [
-    "con:U5.5"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "con:U5.5"
+   ],
    "tipo": "ricerca",
    "prove": "",
    "sostiene": []
@@ -16897,12 +16901,14 @@
    "liv_min": 2,
    "liv_max": 2,
    "prereq": [
-    "O2.1"
+    "O2.1",
+    "U1.4"
    ],
    "sblocca": [],
    "file": "mappa-psicologia-O.md",
    "prereq_espansi": [
-    "O2.1"
+    "O2.1",
+    "U1.4"
    ],
    "profondita": 4,
    "corrisponde": [],
@@ -17359,13 +17365,12 @@
     "P1.1"
    ],
    "profondita": 2,
-   "corrisponde": [
-    "log:P2.9"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "log:T2.11"
+    "log:T2.11",
+    "log:P2.9"
    ],
    "tipo": "ricerca",
    "prove": "",
@@ -19666,12 +19671,12 @@
     "Q3.1"
    ],
    "profondita": 3,
-   "corrisponde": [
-    "con:V8.7"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "con:V8.7"
+   ],
    "tipo": "pratica",
    "prove": "",
    "sostiene": []
@@ -20607,11 +20612,13 @@
    "liv_min": 2,
    "liv_max": 2,
    "prereq": [
-    "M3.7"
+    "M3.7",
+    "L3.2"
    ],
    "sblocca": [],
    "file": "mappa-psicologia-R.md",
    "prereq_espansi": [
+    "L3.2",
     "M3.7"
    ],
    "profondita": 4,
@@ -20678,13 +20685,14 @@
    ],
    "profondita": 10,
    "corrisponde": [
-    "con:U5.1",
-    "con:U5.2",
-    "con:U5.3"
+    "con:U5.1"
    ],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "con:U5.2",
+    "con:U5.3"
+   ],
    "tipo": "ricerca",
    "prove": "ridimensionata",
    "sostiene": [],
@@ -20850,14 +20858,16 @@
    "liv_min": 2,
    "liv_max": 2,
    "prereq": [
-    "R3.1"
+    "R3.1",
+    "U6.2"
    ],
    "sblocca": [],
    "file": "mappa-psicologia-R.md",
    "prereq_espansi": [
-    "R3.1"
+    "R3.1",
+    "U6.2"
    ],
-   "profondita": 4,
+   "profondita": 5,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -22039,14 +22049,16 @@
    "liv_min": 1,
    "liv_max": 2,
    "prereq": [
-    "A1.4"
+    "A1.4",
+    "T1.7"
    ],
    "sblocca": [],
    "file": "mappa-psicologia-S.md",
    "prereq_espansi": [
-    "A1.4"
+    "A1.4",
+    "T1.7"
    ],
-   "profondita": 2,
+   "profondita": 3,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -22407,12 +22419,14 @@
    "liv_min": 2,
    "liv_max": 2,
    "prereq": [
-    "D5.7"
+    "D5.7",
+    "Q3.4"
    ],
    "sblocca": [],
    "file": "mappa-psicologia-T.md",
    "prereq_espansi": [
-    "D5.7"
+    "D5.7",
+    "Q3.4"
    ],
    "profondita": 5,
    "corrisponde": [],
@@ -22568,14 +22582,16 @@
    "liv_min": 2,
    "liv_max": 2,
    "prereq": [
-    "T1.1"
+    "T1.1",
+    "Q3.4"
    ],
    "sblocca": [],
    "file": "mappa-psicologia-T.md",
    "prereq_espansi": [
+    "Q3.4",
     "T1.1"
    ],
-   "profondita": 2,
+   "profondita": 4,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -22682,12 +22698,12 @@
     "T2.1"
    ],
    "profondita": 5,
-   "corrisponde": [
-    "con:U4.3"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [],
+   "vicini": [
+    "con:U4.3"
+   ],
    "tipo": "ricerca",
    "prove": "",
    "sostiene": []
@@ -22753,15 +22769,14 @@
     "T2.1"
    ],
    "profondita": 2,
-   "corrisponde": [
-    "con:U3.10"
-   ],
+   "corrisponde": [],
    "richiede": [],
    "agganci": [],
    "vicini": [
     "con:L5.8",
     "con:L5.7",
-    "con:L6.6"
+    "con:L6.6",
+    "con:U3.10"
    ],
    "tipo": "ricerca",
    "prove": "",
@@ -22894,14 +22909,16 @@
    "liv_min": 2,
    "liv_max": 3,
    "prereq": [
-    "T2.5"
+    "T2.5",
+    "K4.6"
    ],
    "sblocca": [],
    "file": "mappa-psicologia-T.md",
    "prereq_espansi": [
+    "K4.6",
     "T2.5"
    ],
-   "profondita": 3,
+   "profondita": 4,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -23143,7 +23160,7 @@
    "prereq_espansi": [
     "T1.11"
    ],
-   "profondita": 3,
+   "profondita": 5,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -25472,11 +25489,13 @@
    "liv_min": 3,
    "liv_max": 3,
    "prereq": [
-    "V2.3"
+    "V2.3",
+    "K3.4"
    ],
    "sblocca": [],
    "file": "mappa-psicologia-V.md",
    "prereq_espansi": [
+    "K3.4",
     "V2.3"
    ],
    "profondita": 5,
@@ -25572,11 +25591,13 @@
    "liv_min": 3,
    "liv_max": 4,
    "prereq": [
-    "V2.3"
+    "V2.3",
+    "K2.10"
    ],
    "sblocca": [],
    "file": "mappa-psicologia-V.md",
    "prereq_espansi": [
+    "K2.10",
     "V2.3"
    ],
    "profondita": 5,

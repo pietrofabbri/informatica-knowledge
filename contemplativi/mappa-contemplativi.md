@@ -1,13 +1,13 @@
 # Mappa degli studi contemplativi: documento madre
 
-**Versione:** 0.2.3 (collegata alla filosofia) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.2.4 (contenuti controllati) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge>, cartella `contemplativi/`. **Progetto generale:** `../PROGETTO.md`.
 
 ## Che cos'è
 
 Una mappa delle tradizioni e delle pratiche contemplative, e di ciò che si studia su di esse, come **grafo orientato aciclico delle propedeuticità**: ogni nodo è un argomento, ogni arco dice "per capire questo serve prima quello".
 
-**Stato:** 1333 nodi, 1526 archi di prerequisito, 141 rami, 23 aree in 6 gruppi. 578 nodi descrivono tradizioni, scuole, maestri e movimenti. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**.
+**Stato:** 1333 nodi, 1530 archi di prerequisito, 141 rami, 23 aree in 6 gruppi. 578 nodi descrivono tradizioni, scuole, maestri e movimenti. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**.
 
 **Due metà.** I nodi di tipo `tradizione` e le aree C–R descrivono le tradizioni. Le aree A, B, T, U, V, W e i rami S4–S9, L4–L7 raccolgono ciò che non dipende da una tradizione: concetti, tipi di pratica, stati, ricerca, etica, arti, natura, tecnologia, scuola, lavoro. Chi non è interessato alle religioni può usare solo questa parte.
 
@@ -104,11 +104,11 @@ Una mappa delle tradizioni e delle pratiche contemplative, e di ciò che si stud
 
 | Verso | Stesso tema (≈) | Tema vicino (⇄) | Da collegare (◇) |
 |---|---|---|---|
-| Logica | 41 | 94 | |
+| Logica | 34 | 101 | |
 | Informatica | 1 | 64 | |
-| Psicologia (scritti nella mappa della psicologia) | 91 | 373 | 32 |
-| Filosofia (scritti nella mappa della filosofia) | 179 | 162 | 7 |
-| Linguistica (scritti nella mappa della linguistica) | 64 | 122 | 1 |
+| Psicologia (scritti nella mappa della psicologia) | 80 | 388 | 32 |
+| Filosofia (scritti nella mappa della filosofia) | 166 | 175 | 7 |
+| Linguistica (scritti nella mappa della linguistica) | 46 | 140 | 1 |
 
 La mappa della logica aveva 79 nodi in attesa di questa mappa: 69 ora puntano a un nodo preciso, 10 restano da collegare (`log:A6.2`, `log:A6.3`, `log:B2.9`, `log:E2.5`, `log:I5.13`, `log:N1.2`, `log:N5.3`, `log:S2.2`, `log:S2.11`, `log:V1.1`).
 
@@ -166,6 +166,7 @@ Confronto con tre fonti. Un controllo del genere dice che i grandi temi ci sono,
 
 ## Registro modifiche
 
+- **v0.2.4 (24/12/2026)**: controllo dei contenuti: 4 archi di prerequisito in più (erano impliciti); 7 collegamenti passati da `≈` (stesso tema) a `⇄` (tema vicino). Nessun nodo aggiunto, tolto o rinumerato.
 - **v0.2.3 (24/12/2026)**: 341 collegamenti con la nuova mappa della filosofia; tolti gli agganci `◇ fil` ora sostituiti. Nodi, livelli e prerequisiti invariati.
 - **v0.2.2 (23/12/2026)**: 186 collegamenti con la nuova mappa della linguistica; tolti gli agganci `◇ lin` ora sostituiti. Nodi, livelli e prerequisiti invariati.
 - **v0.2.1 (22/12/2026)**: 406 nodi collegati alla nuova mappa della psicologia (464 collegamenti). Nodi e prerequisiti invariati.

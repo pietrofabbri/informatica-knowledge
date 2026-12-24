@@ -11,7 +11,7 @@
 - **E1.2** Le quattro forme: A, E, I, O · [1–2] · ⟵ E1.1
 - **E1.3** Quantità e qualità · [1–2] · ⟵ E1.2
 - **E1.4** Distribuzione dei termini · [2] · ⟵ E1.3
-- **E1.5** Rappresentare le forme con diagrammi di Venn · [1–2] · ⟵ E1.2, J1.4 · ≈ inf:A3.1.1
+- **E1.5** Rappresentare le forme con diagrammi di Venn · [1–2] · ⟵ E1.2, J1.4 · ⇄ inf:A3.1.1
 - **E1.6** Diagrammi di Eulero e confronto con Venn · [2] · ⟵ E1.5
 - **E1.7** Singolari e indefiniti nella logica tradizionale · [2–3] · ⟵ E1.2
 

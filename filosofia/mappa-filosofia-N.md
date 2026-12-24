@@ -15,7 +15,7 @@
 - **N1.6** Io, qui, ora · [2–3] · ⟵ N1.1 · ≈ log:T2.6, con:T1.7 · ▸ teoria
 - **N1.7** Credere che Espero sia il mattino: contesti opachi · [3] · ⟵ N1.3 · ≈ log:S4.4 · ▸ teoria
 - **N1.8** Metafora: che cosa aggiunge al pensiero · [2–3] · ⟵ N1.1 · ⇄ lin:K4.2 · ▸ teoria
-- **N1.9** Analitico e sintetico · [3] · ⟵ N1.3, F2.6 · ≈ log:S4.8 · ▸ teoria · ⚖ sondaggio
+- **N1.9** Analitico e sintetico · [3] · ⟵ N1.3, F2.6, D3.7 · ≈ log:S4.8 · ▸ teoria · ⚖ sondaggio
 
 ## N2 Che cos'è il significato
 - **N2.1** Condizioni di verità · [3] · ⟵ N1.3, L5.1 · ≈ log:T1.1, lin:K1.4 · ⇄ log:T1.4 · ▸ teoria
@@ -42,5 +42,5 @@
 - **N4.5** Vaghezza: dove finisce un mucchio · [1–2] · ⟵ A2.2 · ⇄ log:O4.1, log:A5.8 · ▸ teoria
 - **N4.6** Teorie della vaghezza · [3] · ⟵ N4.5 · ⇄ log:O4.4, log:O4.5, log:O4.2, log:O4.3 · ▸ teoria · ⚖ sondaggio
 - **N4.7** Domande ancora aperte sul linguaggio · [2–3] · ⟵ N4.1 · ≈ lin:W4.6 · ⇄ lin:A1.2 · ▸ teoria
-- **N4.8** Semiotica filosofica: Peirce, Eco · [3] · ⟵ N1.2 · ≈ lin:A3.11 · ▸ teoria
+- **N4.8** Semiotica filosofica: Peirce, Eco · [3] · ⟵ N1.2, E2.8 · ≈ lin:A3.11 · ▸ teoria
 - **N4.9** Linguistica cognitiva e filosofia: categorie del corpo · [3] · ⟵ N4.1 · ≈ lin:B4.8 · ▸ teoria

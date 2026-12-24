@@ -7,19 +7,19 @@
 ---
 
 ## R1 Lambda calcolo
-- **R1.1** Funzioni come regole di calcolo · [3] · ⟵ J2.5 · ≈ inf:F6.1
+- **R1.1** Funzioni come regole di calcolo · [3] · ⟵ J2.5 · ⇄ inf:F6.1
 - **R1.2** Astrazione, applicazione, riduzione · [3] · ⟵ R1.1, D1.8 · ≈ inf:F6.2
 - **R1.3** Codificare numeri, booleani, ricorsione · [3–4] · ⟵ R1.2 · ≈ inf:F6.3
 - **R1.4** Teorema di Church-Rosser · [4] · ⟵ R1.2
 - **R1.5** Logica combinatoria: S, K, I · [3–4] · ⟵ R1.2
-- **R1.6** Modelli del lambda calcolo (Scott) · [4] · ⟵ R1.3, K1.6 · ≈ inf:F8.3
+- **R1.6** Modelli del lambda calcolo (Scott) · [4] · ⟵ R1.3, K1.6 · ⇄ inf:F8.3
 - **R1.7** Paradosso di Curry nel lambda calcolo · [4] · ⟵ R1.3, S2.3
 
 ## R2 Tipi semplici
 - **R2.1** Lambda calcolo tipato semplice · [3–4] · ⟵ R1.2 · ≈ inf:F6.6
 - **R2.2** Normalizzazione forte · [4] · ⟵ R2.1
 - **R2.3** Sistema T di Gödel · [4] · ⟵ R2.2, I1.4
-- **R2.4** Polimorfismo: Sistema F · [4] · ⟵ R2.2 · ≈ inf:F7.3
+- **R2.4** Polimorfismo: Sistema F · [4] · ⟵ R2.2 · ⇄ inf:F7.3
 - **R2.5** Il cubo di Barendregt · [4] · ⟵ R2.4
 
 ## R3 Proposizioni come tipi

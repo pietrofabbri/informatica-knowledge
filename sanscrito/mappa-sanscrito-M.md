@@ -12,7 +12,7 @@
 - **M1.3** Sūtra del Cuore: leggere le parole · [1–2] · ⟵ A1.3 · ▸ tradizione
 - **M1.4** Nāgārjuna in versi · [3] · ⟵ M1.1 · ≈ con:G2.3, fil:G3.6 · ▸ tradizione
 - **M1.5** Śāntideva: Bodhicaryāvatāra · [3] · ⟵ M1.1 · ≈ con:G1.4, fil:G3.15 · ▸ tradizione
-- **M1.6** Trattati di logica buddhista · [4] · ⟵ M1.4 · ≈ fil:G3.11 · ⇄ log:V2.2 · ▸ tradizione
+- **M1.6** Trattati di logica buddhista · [4] · ⟵ M1.4 · ⇄ log:V2.2, fil:G3.11 · ▸ tradizione
 
 ## M2 Tradurre un'intera tradizione
 - **M2.1** Dal sanscrito al cinese: squadre di traduttori · [3] · ⟵ M1.2 · ≈ con:G4.6 · ▸ storia

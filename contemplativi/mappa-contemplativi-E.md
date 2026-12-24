@@ -9,7 +9,7 @@
 ## E1 Jainismo
 - **E1.1** Mahāvīra e i tīrthaṅkara · [2] · ⟵ C1.6 · ▸ tradizione
 - **E1.2** Non violenza (ahiṃsā) come disciplina totale · [2] · ⟵ E1.1 · ▸ tradizione
-- **E1.3** Molteplicità dei punti di vista · [2–3] · ⟵ E1.1 · ≈ log:V3.1, log:V3.2 · ▸ tradizione
+- **E1.3** Molteplicità dei punti di vista · [2–3] · ⟵ E1.1 · ≈ log:V3.1 · ⇄ log:V3.2 · ▸ tradizione
 - **E1.4** Quattro tipi di dhyāna nel jainismo · [3] · ⟵ E1.1 · ▸ tradizione
 - **E1.5** Sāmāyika: quarantotto minuti di equanimità · [2] · ⟵ E1.1 · ▸ tradizione
 - **E1.6** Kāyotsarga: abbandonare il corpo · [2–3] · ⟵ E1.5 · ▸ tradizione

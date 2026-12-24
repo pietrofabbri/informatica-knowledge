@@ -14,7 +14,7 @@
 - **D1.5** Variabili libere e vincolate; portata · [2] · ⟵ D1.4 · ≈ inf:A2.2.1
 - **D1.6** Simboli di funzione e termini · [3] · ⟵ D1.3, J2.5
 - **D1.7** Linguaggio del primo ordine: alfabeto e formule · [3] · ⟵ D1.5, D1.6, C1.7 · ≈ inf:A2.4.1
-- **D1.8** Sostituzione e cattura di variabili · [3] · ⟵ D1.5 · ≈ inf:F6.1
+- **D1.8** Sostituzione e cattura di variabili · [3] · ⟵ D1.5 · ⇄ inf:F6.1
 - **D1.9** Identità come relazione logica · [2–3] · ⟵ D1.3, A6.1
 - **D1.10** Dominio del discorso · [2] · ⟵ D1.4 · ≈ inf:A2.2.1
 - **D1.11** Logica polisorta · [3] · ⟵ D1.7
@@ -29,7 +29,7 @@
 - **D2.7** Descrizioni definite (Russell) · [3] · ⟵ D2.6
 - **D2.8** Ambiguità di portata nelle lingue · [3] · ⟵ D2.5, A4.8
 - **D2.9** Tradurre definizioni matematiche (limite, densità, iniettività) · [3] · ⟵ D2.5
-- **D2.10** Dalle domande in lingua alle interrogazioni su una base di dati · [2–3] · ⟵ D2.4 · ≈ inf:L4.9
+- **D2.10** Dalle domande in lingua alle interrogazioni su una base di dati · [2–3] · ⟵ D2.4 · ⇄ inf:L4.9
 
 ## D3 Semantica
 - **D3.1** Struttura: dominio e interpretazione dei simboli · [3] · ⟵ D1.7 · ≈ inf:A2.2.4
@@ -82,9 +82,9 @@
 - **D7.1** Logica del secondo ordine: quantificare su proprietà · [3] · ⟵ D3.4
 - **D7.2** Semantica piena e semantica di Henkin · [3–4] · ⟵ D7.1
 - **D7.3** Che cosa si guadagna e che cosa si perde al secondo ordine · [3–4] · ⟵ D7.2, D5.3
-- **D7.4** Logica monadica del secondo ordine · [4] · ⟵ D7.1 · ≈ inf:F1.4
+- **D7.4** Logica monadica del secondo ordine · [4] · ⟵ D7.1 · ⇄ inf:F1.4
 - **D7.5** Quantificatori plurali · [4] · ⟵ D7.1
 - **D7.6** Quantificatori generalizzati: la maggior parte, pochi, infiniti · [3–4] · ⟵ D3.2
-- **D7.7** Logica degli ordini superiori e teoria semplice dei tipi · [4] · ⟵ D7.1, R2.1 · ≈ inf:F6.6
+- **D7.7** Logica degli ordini superiori e teoria semplice dei tipi · [4] · ⟵ D7.1, R2.1 · ⇄ inf:F6.6
 - **D7.8** Logica libera: nomi che non denotano · [4] · ⟵ D3.10
 - **D7.9** Quantificatori ramificati e logica IF (indipendenza) · [4] · ⟵ D7.6, H7.1

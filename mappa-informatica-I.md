@@ -38,7 +38,7 @@
 - **I4.1** Lo spazio degli indirizzi di un processo · [2–3] · ⟵ I2.1, D8.1
 - **I4.2** Allocazione contigua e frammentazione · [3] · ⟵ I4.1
 - **I4.3** Paginazione e tabella delle pagine · [3] · ⟵ I4.2, D8.7
-- **I4.4** Segmentazione · [3] · ⟵ I4.2
+- **I4.4** Segmentazione della memoria · [3] · ⟵ I4.2
 - **I4.5** Memoria virtuale; page fault; paginazione su richiesta · [3] · ⟵ I4.3
 - **I4.6** Algoritmi di sostituzione delle pagine: FIFO, LRU, orologio · [3] · ⟵ I4.5
 - **I4.7** Thrashing e working set · [3] · ⟵ I4.6
@@ -76,7 +76,7 @@
 - **I8.4** Sistemi mobili (Android, iOS); permessi delle app · [1–2] · ⟵ I7.2
 - **I8.5** Sistemi operativi real-time (FreeRTOS, Zephyr) · [3] · ⟵ I2.7
 - **I8.6** Sistemi embedded e firmware · [3] · ⟵ D13.1, I1.2
-- **I8.7** Sistemi operativi distribuiti e per il cloud · [4] · ⟵ I9.2
+- **I8.7** Sistemi operativi distribuiti e per il cloud · [4] · ⟵ I9.2, M4.1
 
 ## I9 Virtualizzazione e container
 - **I9.1** La virtualizzazione: concetto e vantaggi · [2] · ⟵ I1.2

@@ -27,7 +27,7 @@
 - **C2.1** Che cosa vuol dire misurare un costrutto · [2–3] · ⟵ B1.3 · ⇄ con:T1.5 · ▸ metodo
 - **C2.2** Attendibilità · [2–3] · ⟵ C2.1, C1.4 · ▸ metodo
 - **C2.3** Validità: tipi e prove · [3] · ⟵ C2.2 · ▸ metodo
-- **C2.4** Norme, campione di riferimento, punteggi · [2–3] · ⟵ C1.3 · ▸ metodo
+- **C2.4** Norme, campione di riferimento, punteggi · [2–3] · ⟵ C1.3, C1.5 · ▸ metodo
 - **C2.5** Costruire un questionario · [3] · ⟵ C2.3 · ▸ metodo
 - **C2.6** Risposte compiacenti e altre distorsioni · [2] · ⟵ B2.8 · ▸ metodo
 - **C2.7** Analisi fattoriale · [3–4] · ⟵ C2.3 · ⇄ con:B1.4 · ▸ metodo

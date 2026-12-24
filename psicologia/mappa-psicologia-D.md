@@ -10,7 +10,7 @@
 - **D1.1** Neuroni e sinapsi · [1–2] · ⟵ A1.5 · ≈ inf:S3.1 · ▸ ricerca
 - **D1.2** Neurotrasmettitori · [2] · ⟵ D1.1 · ▸ ricerca
 - **D1.3** Il sistema nervoso centrale e periferico · [1–2] · ⟵ D1.1 · ▸ ricerca
-- **D1.4** Sistema nervoso autonomo · [2] · ⟵ D1.3 · ≈ con:L6.4 · ⇄ con:U2.8, con:H3.10 · ▸ ricerca
+- **D1.4** Sistema nervoso autonomo · [2] · ⟵ D1.3 · ⇄ con:U2.8, con:H3.10, con:L6.4 · ▸ ricerca
 - **D1.5** Ormoni e comportamento · [2] · ⟵ D1.3 · ▸ ricerca
 - **D1.6** Anatomia del cervello: lobi, aree, connessioni · [2] · ⟵ D1.3 · ▸ ricerca
 - **D1.7** Due emisferi: specializzazione e miti · [2] · ⟵ D1.6 · ▸ ricerca · ⚖ smentita in parte
@@ -24,7 +24,7 @@
 ## D2 Metodi delle neuroscienze
 - **D2.1** Lesioni e casi celebri: Broca, Gage, H.M. · [2] · ⟵ D1.6 · ▸ metodo
 - **D2.2** Elettroencefalogramma e potenziali evocati · [3] · ⟵ D1.6 · ⇄ con:U2.5, con:U2.10 · ▸ metodo
-- **D2.3** Risonanza magnetica funzionale: che cosa mostra · [3] · ⟵ D1.6 · ≈ con:U2.1 · ▸ metodo
+- **D2.3** Risonanza magnetica funzionale: che cosa mostra · [3] · ⟵ D1.6 · ⇄ con:U2.1 · ▸ metodo
 - **D2.4** Inferenza inversa: dedurre la mente dal cervello · [3] · ⟵ D2.3 · ⇄ log:B3.2 · ▸ metodo
 - **D2.5** Stimolazione magnetica e a corrente · [3–4] · ⟵ D2.3 · ⇄ con:S9.6 · ▸ metodo
 - **D2.6** Registrazioni intracraniche e optogenetica · [4] · ⟵ D2.2 · ▸ metodo

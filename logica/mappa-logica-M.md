@@ -33,7 +33,7 @@
 - **M3.4** Tempo lineare: LTL · [3–4] · ⟵ M3.3 · ≈ inf:A2.6.4
 - **M3.5** Tempo ramificato: CTL e CTL* · [4] · ⟵ M3.4 · ≈ inf:A2.6.4
 - **M3.6** Logiche a intervalli · [4] · ⟵ M3.3
-- **M3.7** Model checking temporale · [4] · ⟵ M3.4 · ≈ inf:F9.2
+- **M3.7** Model checking temporale · [4] · ⟵ M3.4, Q4.4 · ≈ inf:F9.2
 - **M3.8** Teorema di Kamp · [4] · ⟵ M3.4, D7.4
 - **M3.9** Impermanenza e istante: il tempo nelle analisi buddhiste · [3] · ⟵ M3.1
 
@@ -46,16 +46,16 @@
 - **M4.6** Conflitti di norme e dilemmi morali · [3] · ⟵ M4.1
 - **M4.7** Logica deontica diadica e obblighi condizionati · [4] · ⟵ M4.4, P1.4
 - **M4.8** Norme giuridiche: diritti, poteri, eccezioni (Hohfeld) · [3–4] · ⟵ M4.6
-- **M4.9** Regole come codice: formalizzare leggi · [3–4] · ⟵ M4.8, C8.7 · ≈ inf:S16.2
+- **M4.9** Regole come codice: formalizzare leggi · [3–4] · ⟵ M4.8, C8.7 · ⇄ inf:S16.2
 
 ## M5 Azione, scelta, interazione
-- **M5.1** Logica dinamica dei programmi (PDL) · [4] · ⟵ L3.6 · ≈ inf:F8.4
+- **M5.1** Logica dinamica dei programmi (PDL) · [4] · ⟵ L3.6 · ⇄ inf:F8.4
 - **M5.2** Logica dell'azione e "far sì che" (STIT) · [4] · ⟵ M3.5
 - **M5.3** Credenze, desideri, intenzioni (BDI) · [4] · ⟵ M1.2
 - **M5.4** Logica delle coalizioni e tempo alternante (ATL) · [4] · ⟵ M3.5
 - **M5.5** Ragionamento pratico: dai fini ai mezzi · [2–3] · ⟵ A1.4
 - **M5.6** Logica delle preferenze · [4] · ⟵ L2.1
-- **M5.7** Logica e teoria dei giochi: razionalità comune · [4] · ⟵ M1.5 · ≈ inf:A9.4.1
+- **M5.7** Logica e teoria dei giochi: razionalità comune · [4] · ⟵ M1.5 · ⇄ inf:A9.4.1
 - **M5.8** Logica imperativa · [3–4] · ⟵ A1.3
 
 ## M6 Domande e interazione linguistica

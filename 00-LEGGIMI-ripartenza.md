@@ -1,6 +1,6 @@
 # Knowledge tree dell'informatica: pacchetto di ripartenza
 
-**Data del pacchetto:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude) · **Versione della mappa:** 0.7.5
+**Data del pacchetto:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude) · **Versione della mappa:** 0.7.6
 **Il repository contiene più mappe.** Questo file riguarda soprattutto l'informatica; il progetto generale è in `PROGETTO.md`, la mappa della logica in `logica/mappa-logica.md`, quella degli studi contemplativi in `contemplativi/mappa-contemplativi.md`, quella della psicologia in `psicologia/mappa-psicologia.md`, quella della linguistica in `linguistica/mappa-linguistica.md`, quella della filosofia in `filosofia/mappa-filosofia.md`, quella di saperi di supporto in `supporto/mappa-supporto.md`, quella di lingue sinotibetane in `sinotibetane/mappa-sinotibetane.md`, quella di sanscrito e pali in `sanscrito/mappa-sanscrito.md`, quella di greco e latino in `classica/mappa-classica.md`.
 **Mappa interattiva:** <https://pietrofabbri.github.io/informatica-knowledge/> (rigenerata a ogni push) · **Licenze:** contenuti CC BY-SA 4.0, codice MIT
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge> (copia di riferimento; ogni versione è un commit)
@@ -91,10 +91,10 @@ Usi previsti:
 - **⟶** è facoltativo e indica gli sbocchi più significativi in altre aree.
 - I nodi aggiunti nella v0.5 come approfondimenti hanno in coda la dicitura `(v1.1, approfondimento)`; quelli aggiunti nella v0.6 la dicitura `(v1.2, aggiornamento 2026)`.
 
-## 5. Stato attuale (verificato il 17/12/2026)
+## 5. Stato attuale (verificato il 24/12/2026)
 
 Esito di `python3 valida-mappa.py mappa-informatica-?.md`:
-- 2447 nodi, 3870 archi di prerequisito (espansi);
+- 2447 nodi, 3883 archi di prerequisito (espansi);
 - nessun duplicato, nessun prerequisito inesistente, nessun riferimento "sblocca" rotto;
 - **nessun ciclo**;
 - nessuna inversione di livello (nessun nodo ha un livello più basso di un suo prerequisito);
@@ -122,16 +122,22 @@ Due filoni sugli stessi dati: la mappa 2D (`sito/index.html`) e l'Atlante 3D (`s
 
 | Forma | Domanda | Codifica |
 |---|---|---|
+| **Orbita** (forma iniziale) | A che cosa è legato ciò che guardo? | al centro il punto scelto con le sue parti; intorno gli altri dello stesso gradino; un filo per ogni legame, più spesso se i legami sono di più: blu = serve prima, arancio = si apre dopo, due colori sfumati = collegamento tra discipline; ogni sfera ha il nome a lato, unito da una linea, con il numero dei legami |
 | **Galassia** | Quali aree sono vicine tra loro? | distanza = dipendenza reciproca (tendenziale, vedi limiti); sfera = area, grappolo = ramo; archi = flussi più forti |
 | **Torre** | Da dove si parte e quanto si sale? | altezza = passi dalla base; distanza dal centro = livello; spicchio = area |
 | **Città** | Che cosa regge tutto il resto? | altezza = argomenti sbloccati, anche indirettamente (scala a radice quadrata); lastre annidate = gruppo, area, ramo, con superficie proporzionale al numero di argomenti |
 | **Clessidra** | Che cosa serve prima e che cosa si apre dopo un argomento? | orizzontale = passi prima (sinistra) e dopo (destra); larghezza del disco = argomenti a quel passo |
 
-- **Gerarchia:** gruppo › area › ramo › argomento. Il clic scende di un gradino, il doppio clic seleziona l'argomento, Esc risale. I gruppi e i nomi brevi delle aree sono in `mappe.json`, usato anche dalla mappa 2D: una nuova area va aggiunta solo lì.
+- **Gerarchia:** gruppo › area › ramo › argomento. Il clic scende di un gradino, il doppio clic seleziona l'argomento, Esc risale.
+- **Muoversi tra pari:** la striscia in alto (`#pari`, `striscia()`) elenca gli altri dello stesso gradino; stessi comandi con ← e → (`accanto()`), ↑ risale, ↓ entra (e torna da dove si è saliti, `daDove`). Ogni passaggio entra nella cronologia: Indietro del browser funziona.
+- **Aree cliccabili:** in ogni forma si può cliccare tutta la sfera, la lastra o lo spicchio di un'area, non solo i suoi punti (`trovaZona()`).
+- **Riconoscere i legami:** ogni arco disegnato è registrato in `curve` con i suoi due capi (`registra()`). Passandoci sopra si accende da solo e un riquadro dice che cosa unisce (`trovaCurva()`, `accendi()`); il clic apre l'elenco esatto degli argomenti legati (`scegliCurva()`, `pannelloCurva()`). Passando su una sfera o su un nome si accendono solo i suoi legami, e dei punti in movimento indicano il verso.
+- **Nomi in Orbita:** due colonne ai lati (`preparaColonne()`, `colonne()`), ordinate per altezza e mai sovrapposte. Se non ci stanno tutti (di solito sul telefono) restano quelli con più legami e una riga dice quanti mancano; l'elenco completo è nel pannello.
+- **Nomi delle aree:** I gruppi e i nomi brevi delle aree sono in `mappe.json`, usato anche dalla mappa 2D: una nuova area va aggiunta solo lì.
 - **Colore:** gruppo e livello, solo livello, passi dalla base argomenti sbloccati oppure discipline collegate. Con un argomento scelto il colore cambia significato: blu = prima, arancio = dopo, più chiaro = più vicino. Palette categoriale verificata per il daltonismo tra colori adiacenti; l'area è sempre indicata anche da posizione ed etichetta.
 - **Crescita:** il cursore mostra gli argomenti raggiungibili entro N passi dalla base; filtri per livello.
-- **Link diretti:** `atlante/#forma/ID`, per esempio `atlante/#clessidra/E5.2`, `atlante/#citta/E`, `atlante/#torre/g3` (gruppi da g0 a g5).
-- **Aggiungere una forma:** scrivere una funzione che riempie `F[nome] = {p, s}` (posizione e scala di ogni nodo) e `centri[nome]`, più una voce in `FORME` e in `DIR`.
+- **Link diretti:** `atlante/#forma/ID`, per esempio `atlante/#orbita/E`, `atlante/#clessidra/E5.2`, `atlante/#citta/E`, `atlante/#torre/g3` (gruppi da g0 a g5; con tutte le discipline, da g0 a g9).
+- **Aggiungere una forma:** scrivere una funzione che riempie `F[nome] = {p, s}` (posizione e scala di ogni nodo) e `centri[nome]`, più una voce in `FORME` e in `DIR`. L'Orbita fa eccezione: si ricalcola a ogni spostamento (`orbita()`, stato in `orb`).
 - **Limiti noti:** nella Galassia le distanze sono indicative (correlazione di Spearman tra dipendenza e vicinanza: 0,40 su 174 coppie di aree collegate), perché 23 aree non possono stare tutte alla distanza giusta e le sfere sono tenute separate; per i confronti usare lo spessore degli archi o la Matrice tra aree della mappa 2D. Serve WebGL: se manca, la pagina rimanda alla mappa 2D.
 
 ## 6-ter. Mappa complessiva: come è fatta
@@ -147,7 +153,7 @@ Due viste dello stesso grafo unito, che la Action genera con `valida-mappa.py --
   - *Uso:* si parte da almeno 4 discipline; i pulsanti cambiano la soglia; un clic su una disciplina accende solo i suoi temi; un clic su un tema elenca gli argomenti, disciplina per disciplina.
 - **Nelle altre pagine:** nella mappa 2D "Evidenzia i ponti verso › Tutte le discipline" disegna attorno a ogni argomento un anello con un arco per disciplina collegata; nell'Atlante il colore "Discipline collegate" va dal grigio (nessuna) al bianco (cinque o più; per le bolle conta la media dei loro argomenti).
 - **Colori delle discipline:** fissi, scritti in tre punti da tenere uguali: `sito/mappe.js` (`COLORE`), `sito/insieme/index.html` (`--c-xxx`, chiaro e scuro), `sito/atlante/atlante.js` (`TINTE` e `posto`). Dieci tinte non si distinguono tutte solo a occhio: accanto c'è sempre il nome.
-- **Atlante 3D** (`atlante/?mappa=insieme`): i gruppi diventano le discipline; i collegamenti tra discipline sono gialli. La distanza *tra* discipline è imposta per tenerle riconoscibili; ha significato solo quella tra aree della stessa disciplina, con i limiti già detti.
+- **Atlante 3D** (`atlante/?mappa=insieme`): i gruppi diventano le discipline; i collegamenti tra discipline hanno i colori delle due discipline (gialli attorno a un argomento scelto, fuori dall'Orbita). La distanza *tra* discipline è imposta per tenerle riconoscibili; ha significato solo quella tra aree della stessa disciplina, con i limiti già detti.
 - **Divide et impera (solo Atlante con tutte le discipline).** Il numero di oggetti disegnati non dipende da quanti argomenti contiene il progetto, ma da quanto si sta guardando:
   - *disegno:* ogni ramo è un "grano" (una bolla o un palazzo) che riassume i suoi argomenti; i singoli argomenti compaiono solo nell'area aperta, più quelli legati alla selezione. Regola nella funzione `mostra()`; alla scheda grafica arrivano solo gli oggetti visibili (`scrivi()`, `posto`);
   - *disposizione:* ogni disciplina si calcola da sola, poi le discipline si affiancano in cerchio e si ruotano per avvicinare le aree collegate (`galassiaAPezzi()`); il costo cresce con il numero di discipline e non con il quadrato di tutte le aree;
@@ -177,6 +183,7 @@ Due viste dello stesso grafo unito, che la Action genera con `valida-mappa.py --
 | 0.7.5 | 24/12/2026 | Nascono due mappe di lingue e culture: Greco e latino (586 nodi) e Sanscrito e pali (328 nodi), con 485 collegamenti nuovi e 25 giudizi sulle prove con fonte. Informatica invariata. |
 | 0.7.5 | 24/12/2026 | Nasce la mappa delle lingue sinotibetane: cinese antico e classico, caratteri tradizionali e semplificati, mandarino, tibetano (330 nodi, 5 giudizi sulle prove con fonte). Informatica invariata. |
 | 0.7.5 | 24/12/2026 | Nascono i saperi di supporto (297 nodi di 18 discipline, 936 legami di sostegno, nuovo segno `⟶ codice:ID`); il validatore controlla cicli e livelli anche tra mappe; vista "Temi comuni", anelli per disciplina nella mappa 2D e colore "Discipline collegate" nell'Atlante. Le altre mappe sono invariate. |
+| 0.7.6 | 24/12/2026 | Controllo dei contenuti di tutte le mappe: 172 collegamenti passati da `≈` a `⇄`, 9 aggiunti o corretti, 54 prerequisiti aggiunti, titoli e riferimenti di legge corretti, 303 fonti riviste (302 confermate da Crossref, nessuna ritirata; `10.1609/aimag.v6i1.466` non controllabile lì). Atlante 3D: nuova forma Orbita, legami riconoscibili e cliccabili, striscia dei pari grado, tastiera; corretta la Torre con tutte le discipline, che non si disegnava. Nessun nodo aggiunto, tolto o rinumerato. |
 
 Il videogioco "I 5 duchi" è un progetto separato che usa questa mappa. **Non fa parte di questo pacchetto.**
 
@@ -186,7 +193,8 @@ Il videogioco "I 5 duchi" è un progetto separato che usa questa mappa. **Non fa
 2. **Mappatura sugli indirizzi**: tag indirizzo e anno su ogni nodo (liceo scienze applicate, istituto tecnico Informatica e telecomunicazioni nel nuovo ordinamento, IPSIA), da confrontare con le nuove Indicazioni per i licei quando saranno adottate in via definitiva e con le Linee guida per i tecnici.
 3. **Visualizzazione interattiva**: fatta nella v0.6.1. Miglioramenti possibili: filtro per indirizzo e anno (quando ci saranno i tag), esportazione del percorso in PDF, vista per singola area.
 4. **Profondità più uniforme**: alcune aree (M, T, V, W) sono meno dettagliate delle altre.
-5. **Verifica periodica**: aree O, P, N, T, U ogni 3–4 mesi; copertura con le tassonomie e i documenti ministeriali ogni estate.
+5. **Quasi doppioni in informatica** (trovati il 24/12/2026, da unire solo su decisione dell'autore): L14.3/M3.12, G3.7.6/G5.6.2, E7.3.9/O2.1.3, U3.2/O10.2, F8.1/G1.1, N5.5/V6.2.
+6. **Verifica periodica**: aree O, P, N, T, U ogni 3–4 mesi; copertura con le tassonomie e i documenti ministeriali ogni estate.
 
 ## 9. Istruzioni per l'AI che riprende il lavoro
 

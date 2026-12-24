@@ -9,14 +9,14 @@
 ## R1 Acquisire la lingua madre
 - **R1.1** Le tappe: lallazione, prime parole, frasi · [1–2] · ⟵ A5.1 · ≈ psi:J2.1 · ▸ ricerca
 - **R1.2** Percepire i suoni prima di parlare · [2] · ⟵ R1.1 · ⇄ psi:J1.3 · ▸ ricerca
-- **R1.3** Trovare le parole nel flusso del parlato · [2–3] · ⟵ R1.2 · ≈ psi:G2.5 · ▸ ricerca · ⚖ replicata
+- **R1.3** Trovare le parole nel flusso del parlato · [2–3] · ⟵ R1.2 · ⇄ psi:G2.5 · ▸ ricerca · ⚖ replicata
 - **R1.4** Imparare il significato delle parole · [2] · ⟵ R1.1 · ▸ ricerca
 - **R1.5** "Aprito", "piangiuto": gli errori che rivelano regole · [1–2] · ⟵ R1.1 · ▸ ricerca
 - **R1.6** Imparare la sintassi · [2–3] · ⟵ R1.5 · ▸ ricerca
 - **R1.7** "Tutti", "non", "o" nei bambini · [3] · ⟵ R1.6 · ≈ psi:J2.7, log:T4.2 · ⇄ log:U1.12 · ▸ ricerca
 - **R1.8** Parlare ai bambini: la voce che i neonati preferiscono · [1–2] · ⟵ R1.1 · ≈ psi:J2.4 · ▸ ricerca · ⚖ replicata
 - **R1.9** Quante parole sente un bambino: il divario dei 30 milioni · [2] · ⟵ R1.8 · ▸ ricerca · ⚖ discussa
-- **R1.10** Povertà dello stimolo: l'argomento e le repliche · [3] · ⟵ R1.6 · ≈ psi:J2.2 · ⇄ psi:A4.4 · ▸ ricerca
+- **R1.10** Povertà dello stimolo: l'argomento e le repliche · [3] · ⟵ R1.6 · ⇄ psi:A4.4, psi:J2.2 · ▸ ricerca
 - **R1.11** Imparare a conversare · [2] · ⟵ R1.1 · ▸ ricerca
 - **R1.12** Imparare più lingue insieme · [1–2] · ⟵ R1.1 · ⇄ psi:J1.13 · ▸ ricerca
 - **R1.13** Periodo critico · [2] · ⟵ R1.1 · ≈ psi:J2.3 · ▸ ricerca · ⚖ discussa
@@ -54,9 +54,9 @@
 
 ## R5 Difficoltà di linguaggio
 - **R5.1** Disturbo primario del linguaggio · [2–3] · ⟵ R1.1 · ≈ psi:U6.5 · ▸ ricerca
-- **R5.2** Dislessia e disortografia · [2] · ⟵ F4.1 · ≈ psi:U6.5 · ▸ ricerca
+- **R5.2** Dislessia e disortografia · [2] · ⟵ F4.1 · ≈ psi:U6.4 · ▸ ricerca
 - **R5.3** Balbuzie · [2] · ⟵ R1.1 · ≈ psi:U6.12 · ▸ ricerca
 - **R5.4** Linguaggio nell'autismo · [2–3] · ⟵ R1.1 · ▸ ricerca
 - **R5.5** Linguaggio e invecchiamento · [2–3] · ⟵ J1.2 · ▸ ricerca
-- **R5.6** Linguistica clinica: descrivere per aiutare · [3] · ⟵ R5.1 · ≈ psi:V5.14 · ▸ ricerca
+- **R5.6** Linguistica clinica: descrivere per aiutare · [3] · ⟵ R5.1 · ⇄ psi:V5.14 · ▸ ricerca
 - **R5.7** Comunicazione aumentativa alternativa · [2] · ⟵ R5.1 · ▸ ricerca

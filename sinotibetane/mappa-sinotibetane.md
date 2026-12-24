@@ -1,6 +1,6 @@
 # Mappa: Lingue sinotibetane. Documento madre
 
-**Versione:** 0.1.0 (prima stesura completa) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.1.1 (contenuti controllati) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge>, cartella `sinotibetane/`. **Progetto generale:** `../PROGETTO.md`.
 
 ## Che cos'è
@@ -11,7 +11,7 @@ Una mappa delle lingue sinotibetane più studiate: cinese antico e classico, man
 
 È un **grafo orientato aciclico delle propedeuticità**: ogni nodo è un argomento, ogni arco dice "per capire questo serve prima quello".
 
-**Stato:** 330 nodi, 339 archi di prerequisito, 49 rami, 22 aree in 6 gruppi. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**.
+**Stato:** 330 nodi, 343 archi di prerequisito, 49 rami, 22 aree in 6 gruppi. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**.
 
 ## Che cosa la mappa non è
 
@@ -108,13 +108,13 @@ Una mappa delle lingue sinotibetane più studiate: cinese antico e classico, man
 
 ## Collegamenti con le altre mappe
 
-I 239 collegamenti scritti in questa mappa:
+I 240 collegamenti con le mappe nate prima:
 
 | Verso | Stesso tema (≈) | Tema vicino (⇄) |
 |---|---|---|
 | Linguistica | 16 | 85 |
 | Studi contemplativi | 9 | 34 |
-| Sanscrito e pali | 4 | 29 |
+| Sanscrito e pali | 5 | 29 |
 | Greco e latino | 1 | 19 |
 | Informatica | 2 | 17 |
 | Filosofia | 3 | 12 |
@@ -132,7 +132,7 @@ Non ho trovato una classificazione unica della disciplina. Confronto a occhio, f
 | Programma HSK 3.0 (nove livelli) | suoni, caratteri, lessico, grammatica, traduzione | struttura presente (C–H, S); mancano liste di parole e di caratteri, che stanno meglio in un dizionario |
 | Ambiti di un corso di studi tibetani | scrittura, grammatica classica, parlato, canone, letteratura, risorse digitali | presenti (N–Q, T) |
 
-**HSK al 24/12/2026.** Il programma con nove livelli è stato pubblicato a novembre 2025, con entrata in vigore prevista per luglio 2026. Le fonti consultate non concordano su quando tutte le sessioni ordinarie siano passate al nuovo esame: controllare sul sito ufficiale prima di iscriversi.
+**HSK al 24/12/2026.** Il programma con nove livelli è stato pubblicato a novembre 2025, con luglio 2026 come data di attuazione. Le prime sessioni ordinarie del nuovo esame, livelli 1–6, erano annunciate in tutto il mondo per il 13/12/2026 (fonte: <https://confucius.aueb.gr/en/exams/sk-exam>); prima di quella data vale il formato precedente. Controllare sul sito ufficiale prima di iscriversi.
 
 ## Fonti
 
@@ -154,4 +154,5 @@ Titoli, livelli e prerequisiti vengono in gran parte da conoscenza generale di C
 
 ## Registro modifiche
 
+- **v0.1.1 (24/12/2026)**: controllo dei contenuti: 4 archi di prerequisito in più (erano impliciti); 1 collegamento nuovo o con destinazione corretta; nota sull'esame HSK 3.0 aggiornata. Nessun nodo aggiunto, tolto o rinumerato.
 - **v0.1.0 (24/12/2026)**: prima stesura: 22 aree, 330 nodi, 239 collegamenti con le altre mappe, una o più fonti per ciascuno dei 5 giudizi sulle prove.

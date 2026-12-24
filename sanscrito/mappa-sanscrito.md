@@ -1,6 +1,6 @@
 # Mappa: Sanscrito e pali. Documento madre
 
-**Versione:** 0.1.0 (prima stesura completa) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.1.1 (contenuti controllati) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge>, cartella `sanscrito/`. **Progetto generale:** `../PROGETTO.md`.
 
 ## Che cos'è
@@ -9,7 +9,7 @@ Una mappa di sanscrito e pali: le due lingue, la grammatica indiana, le letterat
 
 È un **grafo orientato aciclico delle propedeuticità**: ogni nodo è un argomento, ogni arco dice "per capire questo serve prima quello".
 
-**Stato:** 328 nodi, 343 archi di prerequisito, 53 rami, 18 aree in 6 gruppi. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**.
+**Stato:** 328 nodi, 344 archi di prerequisito, 53 rami, 18 aree in 6 gruppi. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**.
 
 ## Che cosa la mappa non è
 
@@ -100,14 +100,14 @@ Una mappa di sanscrito e pali: le due lingue, la grammatica indiana, le letterat
 
 ## Collegamenti con le altre mappe
 
-I 244 collegamenti scritti in questa mappa:
+I 245 collegamenti con le mappe nate prima:
 
 | Verso | Stesso tema (≈) | Tema vicino (⇄) |
 |---|---|---|
-| Linguistica | 18 | 53 |
-| Greco e latino | 3 | 58 |
+| Linguistica | 14 | 57 |
+| Greco e latino | 2 | 60 |
 | Studi contemplativi | 19 | 41 |
-| Filosofia | 9 | 21 |
+| Filosofia | 8 | 22 |
 | Informatica | 0 | 15 |
 | Logica | 1 | 5 |
 | Psicologia | 0 | 1 |
@@ -148,4 +148,5 @@ Titoli, livelli e prerequisiti vengono in gran parte da conoscenza generale di C
 
 ## Registro modifiche
 
+- **v0.1.1 (24/12/2026)**: controllo dei contenuti: 1 arco di prerequisito in più (era implicito); 6 collegamenti passati da `≈` (stesso tema) a `⇄` (tema vicino); 1 collegamento nuovo o con destinazione corretta. Nessun nodo aggiunto, tolto o rinumerato.
 - **v0.1.0 (24/12/2026)**: prima stesura: 18 aree, 328 nodi, 244 collegamenti con le altre mappe, una o più fonti per ciascuno dei 6 giudizi sulle prove.

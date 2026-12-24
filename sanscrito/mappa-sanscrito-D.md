@@ -17,7 +17,7 @@
 - **D2.1** Presente · [1] · ⟵ D1.4 · ▸ descrizione
 - **D2.2** Imperfetto e aumento · [1–2] · ⟵ D2.1 · ⇄ cla:G1.6 · ▸ descrizione
 - **D2.3** Ottativo e imperativo · [1–2] · ⟵ D2.1 · ⇄ cla:G1.5 · ▸ descrizione
-- **D2.4** Futuro · [2] · ⟵ D2.1 · ▸ descrizione
+- **D2.4** Futuro · [2] · ⟵ D2.1 · ⇄ cla:G2.3 · ▸ descrizione
 - **D2.5** Perfetto con raddoppiamento · [2] · ⟵ D2.2 · ⇄ lin:H3.6, cla:G1.6 · ▸ descrizione
 - **D2.6** Aoristo · [3] · ⟵ D2.5 · ▸ descrizione
 - **D2.7** Passivo · [1–2] · ⟵ D2.1 · ▸ descrizione

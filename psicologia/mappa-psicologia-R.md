@@ -32,9 +32,9 @@
 - **R2.6** Benessere e stress degli insegnanti · [2] · ⟵ T2.1 · ≈ con:W2.7 · ▸ ricerca
 - **R2.7** Scuola e famiglia · [2] · ⟵ M5.1 · ▸ ricerca
 - **R2.8** Dispersione scolastica · [2] · ⟵ L3.7 · ▸ ricerca
-- **R2.9** Educazione affettiva e alla sessualità · [2] · ⟵ M3.7 · ▸ ricerca
+- **R2.9** Educazione affettiva e alla sessualità · [2] · ⟵ M3.7, L3.2 · ▸ ricerca
 - **R2.10** Programmi socio-emotivi: effetti · [3] · ⟵ K3.11, B4.6 · ⇄ con:U5.1 · ▸ ricerca · ⚖ replicata
-- **R2.11** Mindfulness a scuola · [3] · ⟵ R2.10 · ≈ con:U5.1, con:U5.2, con:U5.3 · ▸ ricerca · ⚖ ridimensionata
+- **R2.11** Mindfulness a scuola · [3] · ⟵ R2.10 · ≈ con:U5.1 · ⇄ con:U5.2, con:U5.3 · ▸ ricerca · ⚖ ridimensionata
 - **R2.12** Debate e discussione · [2] · ⟵ J4.7 · ⇄ log:W4.4 · ▸ ricerca
 - **R2.13** Dirigere una scuola: organizzazione e clima · [3] · ⟵ R2.1 · ▸ ricerca
 
@@ -43,7 +43,7 @@
 - **R3.2** Dislessia, disortografia, discalculia, disgrafia · [2] · ⟵ J3.1 · ▸ pratica
 - **R3.3** Strumenti compensativi e misure dispensative · [2] · ⟵ R3.2 · ▸ pratica
 - **R3.4** Attenzione e iperattività a scuola · [2] · ⟵ F2.1 · ⇄ con:U10.3 · ▸ pratica
-- **R3.5** Autismo a scuola · [2] · ⟵ R3.1 · ▸ pratica
+- **R3.5** Autismo a scuola · [2] · ⟵ R3.1, U6.2 · ▸ pratica
 - **R3.6** Disabilità intellettiva a scuola · [2] · ⟵ N2.10 · ▸ pratica
 - **R3.7** Studenti con alto potenziale · [2] · ⟵ N2.9 · ▸ pratica
 - **R3.8** Studenti con background migratorio · [2] · ⟵ Q1.5 · ▸ pratica

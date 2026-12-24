@@ -8,7 +8,7 @@
 
 ## V1 Imparare
 - **V1.1** Da dove cominciare: suoni, frasi, caratteri · [1] · ⟵ C2.5 · ▸ metodo
-- **V1.2** Quanto tempo serve? Obiettivi realistici · [1] · ⟵ V1.1 · ▸ metodo
+- **V1.2** Quanto tempo serve? Obiettivi realistici · [1] · ⟵ V1.1 · ≈ san:R3.6 · ▸ metodo
 - **V1.3** Certificazioni: HSK e TOCFL · [1–2] · ⟵ V1.2 · ⇄ lin:V1.9 · ▸ metodo
 - **V1.4** Cinese a scuola in Italia · [1–2] · ⟵ V1.1 · ▸ metodo
 - **V1.5** Usare app e chatbot: controllare toni ed esempi · [1–2] · ⟵ V1.1 · ⇄ inf:P8.8, cla:W3.9 · ▸ metodo

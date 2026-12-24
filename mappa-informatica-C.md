@@ -72,7 +72,7 @@
 - **C9.3** Conseguenze: multicore, acceleratori specializzati, "silicio scuro" · [3] · ⟵ C9.2 · ⟶ D11, D12, M1
 - **C9.4** Oltre Moore: impilamento 3D, chiplet, nuovi materiali, "More than Moore" · [3–4] · ⟵ C9.3, C8.4
 - **C9.5** Leggi analoghe: Kryder (memorie), Koomey (efficienza energetica), Nielsen (banda) · [2–3] · ⟵ C9.1
-- **C9.6** Limiti fisici: scala atomica, effetto tunnel, dissipazione termica · [3] · ⟵ C9.2, C15.2
+- **C9.6** Limiti fisici: scala atomica, effetto tunnel, dissipazione termica · [3] · ⟵ C9.2, C15.2, C13.2
 
 ## C10 Tecnologie di memoria
 - **C10.1** Principio della memorizzazione: stati fisici stabili · [1] · ⟵ B1.6

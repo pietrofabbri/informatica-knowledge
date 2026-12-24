@@ -27,7 +27,7 @@
 - **H2.7** Bön · [3–4] · ⟵ A1.6 · ▸ tradizione
 - **H2.8** Rimé: movimento non settario · [3–4] · ⟵ H2.1, H2.2, H2.4 · ▸ tradizione
 - **H2.9** Chöd e Shijé: Machig Labdrön · [4] · ⟵ H2.1 · ▸ tradizione
-- **H2.10** Shangpa Kagyu · [4] · ⟵ H1.2 · ▸ tradizione
+- **H2.10** Shangpa Kagyu · [4] · ⟵ H1.2, H2.2 · ▸ tradizione
 - **H2.11** Dalai Lama e buddhismo tibetano in esilio · [2] · ⟵ G1.2 · ▸ tradizione
 - **H2.12** Buddhismo in Bhutan, Sikkim, Ladakh · [3] · ⟵ H2.2 · ▸ tradizione
 - **H2.13** Buddhismo mongolo, buriato, tuvano, calmucco · [3–4] · ⟵ H2.5 · ▸ tradizione

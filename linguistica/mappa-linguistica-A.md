@@ -7,7 +7,7 @@
 ---
 
 ## A1 Che cosa studia la linguistica
-- **A1.1** Che cos'è la linguistica: descrivere, non prescrivere · [1] · ⟵ — · ≈ inf:P1.1, psi:A1.7 · ▸ metodo
+- **A1.1** Che cos'è la linguistica: descrivere, non prescrivere · [1] · ⟵ — · ≈ inf:P1.1 · ⇄ psi:A1.7 · ▸ metodo
 - **A1.2** Linguaggio, lingua, parola: tre cose diverse · [1] · ⟵ A1.1 · ▸ metodo
 - **A1.3** I livelli di analisi: suoni, parole, frasi, significati, usi · [1] · ⟵ A1.1 · ≈ psi:J1.2 · ⇄ log:A4.4 · ▸ metodo
 - **A1.4** Lingua parlata, scritta, segnata, trasmessa · [1] · ⟵ A1.2 · ⇄ psi:J2.5 · ▸ metodo

@@ -14,7 +14,7 @@
 - **J1.5** Capire le frasi: ambiguità e attese · [3] · ⟵ J1.4 · ▸ ricerca
 - **J1.6** Capire un testo · [2] · ⟵ J1.2 · ▸ ricerca
 - **J1.7** Produrre il linguaggio: lapsus ed errori · [2–3] · ⟵ J1.2 · ▸ ricerca
-- **J1.8** Pragmatica: capire le intenzioni · [2] · ⟵ J1.2 · ≈ log:T2.3 · ⇄ log:T3.6 · ▸ ricerca
+- **J1.8** Pragmatica: capire le intenzioni · [2] · ⟵ J1.2 · ⇄ log:T3.6, log:T2.3 · ▸ ricerca
 - **J1.9** Metafora e ironia · [2–3] · ⟵ J1.8 · ≈ log:T2.10 · ⇄ con:T1.6 · ▸ ricerca
 - **J1.10** Linguaggio e cervello · [3] · ⟵ J1.2, D1.6 · ▸ ricerca
 - **J1.11** Lingua e pensiero: l'ipotesi di Sapir-Whorf · [2] · ⟵ J1.1 · ⇄ con:A3.2 · ▸ ricerca · ⚖ discussa

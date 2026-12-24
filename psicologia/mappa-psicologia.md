@@ -1,13 +1,13 @@
 # Mappa della psicologia: documento madre
 
-**Versione:** 0.2.2 (collegata alla filosofia) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.2.3 (contenuti controllati) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge>, cartella `psicologia/`. **Progetto generale:** `../PROGETTO.md`.
 
 ## Che cos'è
 
 Una mappa della psicologia come **grafo orientato aciclico delle propedeuticità**: ogni nodo è un argomento, ogni arco dice "per capire questo serve prima quello". Va dalla storia e dai metodi ai processi di base, alla persona, alla società, alla salute e alla professione.
 
-**Stato:** 1075 nodi, 1155 archi di prerequisito, 99 rami, 23 aree in 6 gruppi. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**.
+**Stato:** 1075 nodi, 1168 archi di prerequisito, 99 rami, 23 aree in 6 gruppi. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**.
 
 ## Che cosa la mappa non è
 
@@ -112,11 +112,11 @@ Una mappa della psicologia come **grafo orientato aciclico delle propedeuticità
 
 | Verso | Stesso tema (≈) | Tema vicino (⇄) | Da collegare (◇) |
 |---|---|---|---|
-| Studi contemplativi | 92 | 376 | |
-| Logica | 49 | 121 | |
-| Informatica | 16 | 76 | |
-| Filosofia (scritti nella mappa della filosofia) | 43 | 80 | |
-| Linguistica (scritti nella mappa della linguistica) | 55 | 54 | |
+| Studi contemplativi | 80 | 388 | |
+| Logica | 45 | 125 | |
+| Informatica | 15 | 77 | |
+| Filosofia (scritti nella mappa della filosofia) | 45 | 80 | |
+| Linguistica (scritti nella mappa della linguistica) | 45 | 64 | |
 
 Le altre mappe avevano 583 nodi in attesa della psicologia: 549 ora puntano a un nodo preciso. Ne restano 34 (2 della logica, 32 degli studi contemplativi), quasi tutti dottrine o pratiche per cui un parallelo psicologico sarebbe forzato: si potranno collegare solo dopo una lettura più attenta.
 
@@ -149,6 +149,7 @@ Le fonti dei giudizi `⚖` sono in [`fonti-prove.md`](fonti-prove.md). Qui sotto
 
 ## Registro modifiche
 
+- **v0.2.3 (24/12/2026)**: controllo dei contenuti: 13 archi di prerequisito in più (erano impliciti); 17 collegamenti passati da `≈` (stesso tema) a `⇄` (tema vicino). Nessun nodo aggiunto, tolto o rinumerato.
 - **v0.2.2 (24/12/2026)**: 123 collegamenti con la nuova mappa della filosofia; tolti gli agganci `◇ fil` ora sostituiti. Nodi, livelli e prerequisiti invariati.
 - **v0.2.1 (23/12/2026)**: 109 collegamenti con la nuova mappa della linguistica; tolti gli agganci `◇ lin` ora sostituiti. Nodi, livelli e prerequisiti invariati.
 - **v0.2.0 (23/12/2026)**: confronto con le categorie APA e 28 nodi nuovi; una o più fonti per ognuno dei 131 giudizi `⚖`, con DOI verificato; 14 etichette corrette (elenco in `fonti-prove.md`); le fonti compaiono nella scheda del nodo sul sito.

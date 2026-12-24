@@ -98,7 +98,7 @@
 - **K10.1** Dati strutturati nelle pagine (schema.org, JSON-LD) · [3] · ⟵ K2.9, B11.4
 - **K10.2** RDF: triple soggetto-predicato-oggetto · [3–4] · ⟵ A3.2.1, K10.1
 - **K10.3** Ontologie (RDFS, OWL) · [4] · ⟵ K10.2, O2.3
-- **K10.4** SPARQL e linked open data (Wikidata) · [3–4] · ⟵ K10.2, L5.3
+- **K10.4** SPARQL e linked open data (Wikidata) · [3–4] · ⟵ K10.2, L5.3, L10.1
 - **K10.5** Grafi di conoscenza · [4] · ⟵ K10.3
 
 ## K11 Prestazioni, SEO, privacy

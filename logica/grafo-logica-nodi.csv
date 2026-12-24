@@ -299,7 +299,7 @@ F2.1,F,Dimostrazione diretta,2,2,6,F1.2 C5.2
 F2.2,F,Dimostrazione per contrapposizione,2,2,7,F2.1 C4.3
 F2.3,F,Dimostrazione per assurdo,2,2,7,F2.1
 F2.4,F,Dimostrazione per casi,2,2,7,F2.1
-F2.5,F,Dimostrare un se e solo se,2,2,7,F2.1 C1.6
+F2.5,F,Dimostrare un se e solo se,2,2,7,F2.1 C1.6 C2.3
 F2.6,F,Dimostrazioni di esistenza costruttive e non costruttive,2,3,8,F2.3
 F2.7,F,Dimostrazioni di unicità,2,3,7,F2.1
 F2.8,F,Dimostrare enunciati con più quantificatori,3,3,14,F2.1 D2.5
@@ -460,7 +460,7 @@ I5.2,I,Aritmetizzazione della sintassi (numeri di Gödel),3,4,19,I2.5 I5.1
 I5.3,I,Indecidibilità essenziale dell'aritmetica di Robinson,4,4,19,I5.1 I3.2
 I5.4,I,Primo teorema di incompletezza,3,4,21,I5.6
 I5.5,I,Variante di Rosser,4,4,22,I5.4
-I5.6,I,Lemma di diagonalizzazione,3,4,20,I5.2 S2.1
+I5.6,I,Lemma di diagonalizzazione,3,4,20,I5.2 S2.1 F4.3
 I5.7,I,Indefinibilità della verità (Tarski),3,4,21,I5.6
 I5.8,I,Condizioni di derivabilità,4,4,22,I5.4
 I5.9,I,Secondo teorema di incompletezza,4,4,23,I5.8
@@ -548,7 +548,7 @@ K2.1,K,Algebre di Heyting,4,4,13,K1.7 N1.4
 K2.2,K,Algebre modali e dualità di Jónsson-Tarski,4,4,12,K1.5 L2.1
 K2.3,K,MV-algebre,4,4,10,K1.3 O1.4
 K2.4,K,Reticoli residuati,4,4,16,K1.3 N4.1
-K2.5,K,Reticoli ortomodulari e logica quantistica,4,4,10,K1.3
+K2.5,K,Reticoli ortomodulari e logica quantistica,4,4,10,K1.3 O5.1
 K2.6,K,Algebre cilindriche e poliadiche,4,4,16,K1.7 D3.4
 K2.7,K,Algebre di relazioni,3,4,9,K1.2 J2.1
 K2.8,K,Logica algebrica astratta: quando una logica ha un'algebra,4,4,17,K2.1 K2.4
@@ -627,7 +627,7 @@ M3.3,M,Logica dei tempi verbali di Prior,3,4,7,M3.1 L2.1
 M3.4,M,Tempo lineare: LTL,3,4,8,M3.3
 M3.5,M,Tempo ramificato: CTL e CTL*,4,4,9,M3.4
 M3.6,M,Logiche a intervalli,4,4,8,M3.3
-M3.7,M,Model checking temporale,4,4,9,M3.4
+M3.7,M,Model checking temporale,4,4,10,M3.4 Q4.4
 M3.8,M,Teorema di Kamp,4,4,18,M3.4 D7.4
 M3.9,M,Impermanenza e istante: il tempo nelle analisi buddhiste,3,3,2,M3.1
 M4.1,M,"Obbligatorio, permesso, vietato",1,2,1,A1.2

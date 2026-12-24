@@ -14,7 +14,7 @@
 - **P1.5** Leggere un testo in sanscrito e tibetano insieme · [3–4] · ⟵ P1.4 · ⇄ san:M2.3 · ▸ storia
 
 ## P2 Letteratura tibetana
-- **P2.1** Manoscritti di Dunhuang e iscrizioni · [3] · ⟵ A2.4 · ▸ tradizione
+- **P2.1** Manoscritti di Dunhuang e iscrizioni · [3] · ⟵ A2.4, T1.3 · ▸ tradizione
 - **P2.2** Biografie e canti di Milarepa · [2] · ⟵ A2.4 · ⇄ con:H2.2 · ▸ tradizione
 - **P2.3** Tesori ritrovati (terma) · [3] · ⟵ P2.2 · ⇄ con:H2.1 · ▸ tradizione
 - **P2.4** L'epica di Gesar · [2] · ⟵ A2.4 · ⇄ cla:M1.4 · ▸ tradizione

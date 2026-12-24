@@ -32,7 +32,7 @@
 - **Q3.3** Empowerment · [2–3] · ⟵ Q3.2 · ▸ pratica
 - **Q3.4** Prevenzione: universale, selettiva, indicata · [2–3] · ⟵ Q3.1 · ▸ pratica
 - **Q3.5** Mutuo aiuto · [2] · ⟵ Q3.1 · ▸ pratica
-- **Q3.6** Disuguaglianze e salute mentale · [2–3] · ⟵ Q3.1 · ≈ con:V8.7 · ▸ pratica
+- **Q3.6** Disuguaglianze e salute mentale · [2–3] · ⟵ Q3.1 · ⇄ con:V8.7 · ▸ pratica
 - **Q3.7** Emergenze e catastrofi: primo soccorso psicologico · [2–3] · ⟵ Q3.1 · ▸ pratica
 - **Q3.8** Carcere · [3] · ⟵ Q3.1 · ⇄ con:V4.10 · ▸ pratica
 - **Q3.9** Quartieri, periferie, servizi · [2] · ⟵ Q3.1 · ▸ pratica

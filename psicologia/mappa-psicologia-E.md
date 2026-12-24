@@ -26,7 +26,7 @@
 - **E2.7** Illusioni ottiche · [1] · ⟵ E2.3 · ⇄ log:F1.7 · ▸ ricerca
 - **E2.8** Riconoscere oggetti · [2–3] · ⟵ E2.1 · ⇄ inf:S13.3 · ▸ ricerca
 - **E2.9** Riconoscere volti · [2–3] · ⟵ E2.8 · ▸ ricerca
-- **E2.10** Percezione delle immagini e dei grafici · [2] · ⟵ E2.3 · ≈ inf:Q9.2 · ⇄ log:T4.4 · ▸ ricerca
+- **E2.10** Percezione delle immagini e dei grafici · [2] · ⟵ E2.3 · ⇄ log:T4.4, inf:Q9.2 · ▸ ricerca
 
 ## E3 Altri sensi
 - **E3.1** Udito e localizzazione dei suoni · [2] · ⟵ E1.1 · ⇄ inf:B7.1, con:B8.6 · ▸ ricerca

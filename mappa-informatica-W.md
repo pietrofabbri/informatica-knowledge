@@ -42,7 +42,7 @@
 - **W5.6** Progettare un curricolo verticale con una mappa delle propedeuticità · [3] · ⟵ W5.1, A4.3.4
 - **W5.7** Indicazioni nazionali 2025 per il primo ciclo: l'informatica dalla primaria (dal 2026/27) · [3] · ⟵ W5.1 · (v1.2, aggiornamento 2026)
 - **W5.8** Nuove Indicazioni nazionali per i licei (parere favorevole con rilievi del Consiglio di Stato, 20/11/2026; applicazione prevista dalle prime del 2027/28) · [3] · ⟵ W5.1 · (v1.2, aggiornamento 2026)
-- **W5.9** Riforma degli istituti tecnici (DM 71/2026, dalle classi prime del 2026/27): indirizzo Informatica e telecomunicazioni · [3] · ⟵ W5.1 · (v1.2, aggiornamento 2026)
+- **W5.9** Istituti tecnici, dal 2026 "licei tecnologici": riforma (DM 29/2026, prime del 2026/27), nuovi quadri orari previsti dal 2027/28, indirizzo Informatica e telecomunicazioni · [3] · ⟵ W5.1 · (v1.2, aggiornamento 2026)
 - **W5.10** DigComp 3.0 nei curricoli d'istituto · [3] · ⟵ W5.4, U7.11 · (v1.2, aggiornamento 2026)
 
 ## W6 Valutazione nella programmazione

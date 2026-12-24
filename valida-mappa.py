@@ -106,7 +106,7 @@ nodes, dup, rami = {}, [], {}
 for f in files:
     for line in open(f, encoding='utf-8'):
         h = re.match(r'#{2,3} ([A-W]\d+(?:\.\d+)*) (.+)', line)
-        if h: rami[h.group(1)] = re.sub(r'\s*\*\(.*?\)\*', '', h.group(2)).strip()
+        if h: rami[h.group(1)] = re.sub(r'\s*\*\(.*?\)\*|\s*· \[\d(?:–\d)?\]', '', h.group(2)).strip()   # via note e livello: resta solo il nome
         m = re.match(r'- \*\*([A-W][\d.]+)\*\* (.*)', line)
         if not m: continue
         nid, rest = m.group(1), m.group(2)

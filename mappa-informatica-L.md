@@ -128,7 +128,7 @@
 - **L11.4** Valutazione: precisione e richiamo · [3] · ⟵ L11.1
 - **L11.5** Crawler e architettura di un motore di ricerca · [3] · ⟵ L11.2, J7.3
 - **L11.6** PageRank e analisi dei collegamenti · [3] · ⟵ L11.5, A5.3.3, A7.5.3
-- **L11.7** Ricerca semantica con embedding · [4] · ⟵ L11.3, L7.6
+- **L11.7** Ricerca semantica con embedding · [4] · ⟵ L11.3, L7.6, O5.4.1
 - **L11.8** Usare bene un motore di ricerca: operatori, valutazione dei risultati · [1] · ⟵ — · ⟶ U7.3
 
 ## L12 Sistemi di raccomandazione

@@ -112,7 +112,7 @@
 - **H12.3** Monoliti e microservizi · [3] · ⟵ H12.2, J10.5
 - **H12.4** Architetture orientate ai servizi e alle API · [3] · ⟵ H12.2, H4.7
 - **H12.5** Compromessi architetturali e loro valutazione · [3–4] · ⟵ H12.2
-- **H12.6** Architetture per il cloud e serverless · [3–4] · ⟵ H12.3 · ⟶ M4
+- **H12.6** Architetture per il cloud e serverless · [3–4] · ⟵ H12.3, M4.1 · ⟶ M4
 
 ## H13 Gestione della configurazione e manutenzione
 - **H13.1** Tipi di manutenzione: correttiva, adattativa, evolutiva, preventiva · [2–3] · ⟵ H1.2

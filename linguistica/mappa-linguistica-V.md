@@ -19,7 +19,7 @@
 - **V1.10** CLIL: insegnare una materia in lingua straniera · [2] · ⟵ V1.7 · ▸ pratica
 - **V1.11** Intercomprensione tra lingue parenti · [2] · ⟵ V1.1, N3.3 · ▸ pratica
 - **V1.12** Attitudine per le lingue: esiste? · [2–3] · ⟵ V1.1 · ▸ pratica
-- **V1.13** Italiano come seconda lingua · [2] · ⟵ V1.7, Q3.7 · ≈ psi:R3.8 · ▸ pratica
+- **V1.13** Italiano come seconda lingua · [2] · ⟵ V1.7, Q3.7 · ⇄ psi:R3.8 · ▸ pratica
 - **V1.14** Ascoltare una lingua prima di tradurla · [1–2] · ⟵ V1.1 · ≈ con:W5.5 · ▸ pratica
 - **V1.15** App e tutor artificiali per le lingue · [2] · ⟵ V1.7 · ⇄ psi:R1.10 · ▸ pratica
 
@@ -38,8 +38,8 @@
 - **V2.12** Tradurre e adattare questionari e test · [3] · ⟵ V2.2 · ≈ psi:C2.10 · ▸ pratica
 
 ## V3 Lingua chiara e professioni
-- **V3.1** Scrivere per farsi capire · [1–2] · ⟵ M1.8 · ≈ inf:P8.7 · ▸ pratica
-- **V3.2** Linguaggio giuridico e leggi leggibili · [2] · ⟵ V3.1 · ≈ log:C8.7 · ▸ pratica
+- **V3.1** Scrivere per farsi capire · [1–2] · ⟵ M1.8 · ⇄ inf:P8.7 · ▸ pratica
+- **V3.2** Linguaggio giuridico e leggi leggibili · [2] · ⟵ V3.1 · ⇄ log:C8.7 · ▸ pratica
 - **V3.3** Lingua della medicina e consenso informato · [2] · ⟵ V3.1 · ▸ pratica
 - **V3.4** Lingua facile da leggere per tutti · [1–2] · ⟵ V3.1 · ▸ pratica
 - **V3.5** Terminologia e norme tecniche · [2–3] · ⟵ J3.7 · ▸ pratica

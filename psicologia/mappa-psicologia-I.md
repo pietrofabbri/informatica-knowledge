@@ -25,7 +25,7 @@
 - **I2.5** Errori nei sillogismi · [2] · ⟵ I2.1 · ≈ log:U1.5 · ⇄ log:E3.8, log:E4.6 · ▸ ricerca
 - **I2.6** Modelli mentali · [3] · ⟵ I2.4 · ≈ log:U2.2 · ⇄ log:U1.7 · ▸ ricerca
 - **I2.7** Logica mentale · [3] · ⟵ I2.4 · ≈ log:U2.1 · ▸ ricerca
-- **I2.8** Approccio bayesiano al ragionamento · [3–4] · ⟵ I2.4 · ≈ log:U2.5 · ⇄ log:P4.7 · ▸ ricerca
+- **I2.8** Approccio bayesiano al ragionamento · [3–4] · ⟵ I2.4, C1.12 · ≈ log:U2.5 · ⇄ log:P4.7 · ▸ ricerca
 - **I2.9** Induzione e generalizzazione · [2] · ⟵ I1.1 · ≈ log:A3.2 · ⇄ log:P2.1 · ▸ ricerca
 - **I2.10** Spiegare e cercare cause · [2–3] · ⟵ I2.9 · ⇄ log:A3.3 · ▸ ricerca
 - **I2.11** Controfattuali e rimpianto · [2–3] · ⟵ I2.10 · ≈ log:U1.11 · ⇄ con:T5.5, log:P1.3, log:A1.10 · ▸ ricerca
@@ -71,14 +71,14 @@
 - **I5.4** Pensiero divergente e convergente · [1–2] · ⟵ I5.1 · ⇄ con:U3.4 · ▸ ricerca
 - **I5.5** Creatività: persona, processo, prodotto, contesto · [2] · ⟵ I5.4 · ⇄ inf:Q14.4 · ▸ ricerca
 - **I5.6** Brainstorming: funziona? · [2] · ⟵ I5.5 · ▸ ricerca · ⚖ ridimensionata
-- **I5.7** Pensiero critico: si può insegnare? · [2] · ⟵ I3.12 · ≈ log:B7.4, con:U3.3 · ⇄ log:U4.6 · ▸ ricerca
+- **I5.7** Pensiero critico: si può insegnare? · [2] · ⟵ I3.12 · ≈ log:B7.4 · ⇄ log:U4.6, con:U3.3 · ▸ ricerca
 - **I5.8** Saggezza · [3] · ⟵ I5.7 · ≈ con:T5.7 · ⇄ con:T7.8 · ▸ ricerca
 - **I5.9** Tolleranza dell'incertezza · [2] · ⟵ I3.6 · ⇄ con:V9.8 · ▸ ricerca
 
 ## I6 Conoscere il proprio pensiero
 - **I6.1** Metacognizione · [2] · ⟵ G3.6 · ≈ log:U4.3 · ▸ ricerca
 - **I6.2** Teoria della mente · [2] · ⟵ M2.7 · ≈ log:U3.3 · ⇄ log:M1.11, log:S4.4 · ▸ ricerca
-- **I6.3** Ruminazione e rimuginio · [2] · ⟵ I6.1 · ≈ con:T2.9, log:U4.8 · ⇄ con:F3.6, con:O1.4, con:O1.3 · ▸ ricerca
+- **I6.3** Ruminazione e rimuginio · [2] · ⟵ I6.1 · ≈ con:T2.9 · ⇄ con:F3.6, con:O1.4, con:O1.3, log:U4.8 · ▸ ricerca
 - **I6.4** Prendere distanza dai propri pensieri · [2–3] · ⟵ I6.3 · ≈ con:T2.3, log:U4.4 · ⇄ con:M2.5 · ▸ ricerca
 - **I6.5** Cambiare idea · [2] · ⟵ I3.14 · ≈ log:M2.4 · ⇄ con:T5.6, log:M2.1 · ▸ ricerca
 - **I6.6** Credenze: come nascono e si mantengono · [2] · ⟵ I3.7 · ⇄ log:M1.1 · ▸ ricerca

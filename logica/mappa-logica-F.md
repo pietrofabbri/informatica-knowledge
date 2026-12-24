@@ -22,7 +22,7 @@
 - **F2.2** Dimostrazione per contrapposizione · [2] · ⟵ F2.1, C4.3 · ≈ inf:A2.3.2
 - **F2.3** Dimostrazione per assurdo · [2] · ⟵ F2.1 · ≈ inf:A2.3.3
 - **F2.4** Dimostrazione per casi · [2] · ⟵ F2.1
-- **F2.5** Dimostrare un se e solo se · [2] · ⟵ F2.1, C1.6
+- **F2.5** Dimostrare un se e solo se · [2] · ⟵ F2.1, C1.6, C2.3
 - **F2.6** Dimostrazioni di esistenza costruttive e non costruttive · [2–3] · ⟵ F2.3
 - **F2.7** Dimostrazioni di unicità · [2–3] · ⟵ F2.1
 - **F2.8** Dimostrare enunciati con più quantificatori · [3] · ⟵ F2.1, D2.5
@@ -41,11 +41,11 @@
 - **F3.9** Induzione matematica e induzione empirica: stesso nome, cose diverse · [2] · ⟵ F3.1, A3.2
 
 ## F4 Strumenti del dimostrare
-- **F4.1** Principio dei cassetti · [2] · ⟵ F2.3
+- **F4.1** Principio dei cassetti · [2] · ⟵ F2.3 · ≈ inf:A4.1.4
 - **F4.2** Invarianti · [2–3] · ⟵ F3.1 · ≈ inf:A2.3.6
 - **F4.3** Diagonalizzazione · [3] · ⟵ F2.3, J2.6 · ≈ inf:A3.4.3
 - **F4.4** Doppio conteggio e biiezioni · [3] · ⟵ F2.1, J2.6
-- **F4.5** Metodo probabilistico · [4] · ⟵ F2.6 · ≈ inf:A7.2.2
+- **F4.5** Metodo probabilistico · [4] · ⟵ F2.6 · ⇄ inf:A7.2.2
 - **F4.6** Discesa infinita · [3] · ⟵ F3.3
 - **F4.7** Simmetria e "senza perdita di generalità" · [2–3] · ⟵ F2.4
 

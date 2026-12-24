@@ -13,14 +13,14 @@
 - **T1.4** Intensioni: funzioni dai mondi ai valori · [4] · ⟵ L2.1, T1.1
 - **T1.5** Tipi semantici ed entità, valori di verità, funzioni · [3–4] · ⟵ T1.2
 - **T1.6** Grammatica categoriale: la sintassi come deduzione · [4] · ⟵ T1.5, N4.2 · ≈ inf:P2.4
-- **T1.7** Semantica vettoriale e semantica logica a confronto · [3–4] · ⟵ T1.1 · ≈ inf:P6.5
+- **T1.7** Semantica vettoriale e semantica logica a confronto · [3–4] · ⟵ T1.1 · ⇄ inf:P6.5
 
 ## T2 Fenomeni
 - **T2.1** Articoli, plurali, nomi massa · [3–4] · ⟵ D2.7
 - **T2.2** Tempo verbale e aspetto · [3–4] · ⟵ M3.1
-- **T2.3** Implicature conversazionali (Grice) · [2–3] · ⟵ A4.4 · ≈ inf:P1.6
+- **T2.3** Implicature conversazionali (Grice) · [2–3] · ⟵ A4.4 · ⇄ inf:P1.6
 - **T2.4** Presupposizioni · [3] · ⟵ D2.7, T2.3
-- **T2.5** Atti linguistici · [2–3] · ⟵ A1.3 · ≈ inf:P1.6
+- **T2.5** Atti linguistici · [2–3] · ⟵ A1.3 · ⇄ inf:P1.6
 - **T2.6** Indicali: io, qui, ora (Kaplan) · [3] · ⟵ A1.2
 - **T2.7** Anafora e frasi con l'asino · [4] · ⟵ D2.5
 - **T2.8** Eventi: la semantica di Davidson · [3–4] · ⟵ D2.4
@@ -34,7 +34,7 @@
 - **T3.2** Teoria della rappresentazione del discorso (DRT) · [4] · ⟵ T2.7
 - **T3.3** Monotonia dei quantificatori nelle lingue · [3–4] · ⟵ D7.6
 - **T3.4** Universali semantici sui determinanti · [4] · ⟵ T3.3
-- **T3.5** Implicazione testuale e inferenza automatica · [3] · ⟵ A2.2 · ≈ inf:P6.7
+- **T3.5** Implicazione testuale e inferenza automatica · [3] · ⟵ A2.2 · ⇄ inf:P6.7
 - **T3.6** Teoria della pertinenza (Sperber e Wilson) · [3] · ⟵ T2.3
 
 ## T4 Lingue, segni, notazioni
@@ -43,4 +43,4 @@
 - **T4.3** Lingue logiche costruite (Leibniz, Loglan, Lojban) · [2–3] · ⟵ A4.5
 - **T4.4** Diagrammi logici: Venn, Peirce, Carroll · [2–3] · ⟵ E1.5 · ◇ lin
 - **T4.5** Ragionare con i diagrammi: sistemi formali visivi · [4] · ⟵ T4.4, C7.1
-- **T4.6** La grammatica di Pāṇini come sistema di regole · [3] · ⟵ A4.5 · ≈ inf:F2.1
+- **T4.6** La grammatica di Pāṇini come sistema di regole · [3] · ⟵ A4.5 · ⇄ inf:F2.1

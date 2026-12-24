@@ -18,7 +18,7 @@
 ## E2 Costrutti tipici
 - **E2.1** Accusativo con l'infinito · [1] · ⟵ D3.2 · ▸ descrizione
 - **E2.2** Nominativo con l'infinito: dicitur, videtur · [1–2] · ⟵ E2.1 · ▸ descrizione
-- **E2.3** Ablativo assoluto · [1] · ⟵ D3.1 · ▸ descrizione
+- **E2.3** Ablativo assoluto · [1] · ⟵ D3.1, C1.7 · ▸ descrizione
 - **E2.4** Participio congiunto · [1] · ⟵ E2.3 · ▸ descrizione
 - **E2.5** Gerundivo al posto del gerundio · [2] · ⟵ D3.3 · ▸ descrizione
 - **E2.6** Participio dominante: ab urbe condita · [2] · ⟵ E2.4 · ▸ descrizione
@@ -42,5 +42,5 @@
 - **E4.1** Congiuntivi indipendenti: esortare, desiderare, dubitare · [1–2] · ⟵ D2.5 · ▸ descrizione
 - **E4.2** Il periodo ciceroniano · [2] · ⟵ E3.12 · ▸ descrizione
 - **E4.3** Brevità e asimmetria: Sallustio, Tacito · [2] · ⟵ E4.2 · ▸ descrizione
-- **E4.4** Sintassi del latino parlato e tardo · [3] · ⟵ E4.2 · ⇄ lin:N3.4 · ▸ descrizione
+- **E4.4** Sintassi del latino parlato e tardo · [3] · ⟵ E4.2, K2.4 · ⇄ lin:N3.4 · ▸ descrizione
 - **E4.5** Latino e linguistica moderna: grammatica generativa, funzionale, dipendenze · [3–4] · ⟵ E3.1 · ⇄ lin:I5.3, inf:P2.4 · ▸ descrizione

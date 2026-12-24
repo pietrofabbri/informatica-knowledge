@@ -75,7 +75,7 @@
 - **U7.1** Perché costruire un modello di una pratica · [3] · ⟵ A2.1 · ▸ ricerca
 - **U7.2** Inferenza attiva e meditazione · [4] · ⟵ U2.7 · ⇄ inf:S13.5 · ▸ ricerca
 - **U7.3** Peso della precisione: un meccanismo proposto · [4] · ⟵ U7.2 · ▸ ricerca
-- **U7.4** Fenomenologia computazionale · [4] · ⟵ U7.2, T1.2 · ⇄ inf:S13.3 · ▸ ricerca
+- **U7.4** Fenomenologia computazionale · [4] · ⟵ U7.2, T1.2, S2.10 · ⇄ inf:S13.3 · ▸ ricerca
 - **U7.5** Attenzione nei modelli linguistici e attenzione umana: stesso nome, cose diverse · [3] · ⟵ A7.1 · ⇄ inf:O5.4.2 · ▸ ricerca
 - **U7.6** Sistemi dinamici: stati, transizioni, attrattori · [4] · ⟵ U7.1 · ⇄ inf:S14.1 · ▸ ricerca
 - **U7.7** Simulare agenti che si distraggono · [3] · ⟵ U7.1 · ⇄ inf:O12.4 · ▸ ricerca

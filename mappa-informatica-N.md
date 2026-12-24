@@ -143,7 +143,7 @@
 - **N13.3** Prompt injection e sicurezza degli agenti · [3] · ⟵ O6.7
 - **N13.4** Estrazione del modello e attacchi alla privacy (membership inference) · [4] · ⟵ O4.3, N11.2
 - **N13.5** L'IA per difendere e per attaccare · [3] · ⟵ O4.3.3, N7.4
-- **N13.6** Sicurezza degli agenti: privilegi minimi, isolamento, iniezioni indirette · [3–4] · ⟵ N13.3, O6.14 · (v1.2, aggiornamento 2026)
+- **N13.6** Sicurezza degli agenti: privilegi minimi, isolamento, iniezioni indirette · [3–4] · ⟵ N13.3, O6.14, N6.3 · (v1.2, aggiornamento 2026)
 - **N13.7** Filiera dei modelli di IA: pesi, dataset, dipendenze · [4] · ⟵ H7.7, N13.2 · (v1.2, aggiornamento 2026)
 
 ## N14 Governance della sicurezza

@@ -1,6 +1,6 @@
 # Mappa: Greco e latino. Documento madre
 
-**Versione:** 0.1.0 (prima stesura completa) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.1.1 (contenuti controllati) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge>, cartella `classica/`. **Progetto generale:** `../PROGETTO.md`.
 
 ## Che cos'è
@@ -9,7 +9,7 @@ Una mappa di lingua e cultura greca e latina: le due lingue, come leggerle e tra
 
 È un **grafo orientato aciclico delle propedeuticità**: ogni nodo è un argomento, ogni arco dice "per capire questo serve prima quello".
 
-**Stato:** 586 nodi, 609 archi di prerequisito, 82 rami, 23 aree in 6 gruppi. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**.
+**Stato:** 586 nodi, 612 archi di prerequisito, 82 rami, 23 aree in 6 gruppi. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**.
 
 ## Che cosa la mappa non è
 
@@ -113,11 +113,11 @@ Una mappa di lingua e cultura greca e latina: le due lingue, come leggerle e tra
 
 ## Collegamenti con le altre mappe
 
-I 241 collegamenti scritti in questa mappa:
+I 241 collegamenti con le mappe nate prima:
 
 | Verso | Stesso tema (≈) | Tema vicino (⇄) |
 |---|---|---|
-| Linguistica | 27 | 73 |
+| Linguistica | 24 | 76 |
 | Filosofia | 8 | 73 |
 | Informatica | 2 | 21 |
 | Studi contemplativi | 7 | 13 |
@@ -158,4 +158,5 @@ Titoli, livelli e prerequisiti vengono in gran parte da conoscenza generale di C
 
 ## Registro modifiche
 
+- **v0.1.1 (24/12/2026)**: controllo dei contenuti: 3 archi di prerequisito in più (erano impliciti); 3 collegamenti passati da `≈` (stesso tema) a `⇄` (tema vicino). Nessun nodo aggiunto, tolto o rinumerato.
 - **v0.1.0 (24/12/2026)**: prima stesura: 23 aree, 586 nodi, 241 collegamenti con le altre mappe, una o più fonti per ciascuno dei 19 giudizi sulle prove.

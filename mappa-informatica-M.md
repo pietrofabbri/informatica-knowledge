@@ -32,8 +32,8 @@
 - **M3.4** Replicazione e modelli di consistenza · [3–4] · ⟵ M3.1, L14.1
 - **M3.5** Teoremi CAP e PACELC · [3–4] · ⟵ M3.4
 - **M3.6** Consenso: Paxos e Raft · [4] · ⟵ M3.2, M3.3
-- **M3.7** Tolleranza ai guasti bizantini · [4] · ⟵ M3.6
-- **M3.8** Mutua esclusione ed elezione distribuite · [4] · ⟵ M3.3, E11.4
+- **M3.7** Tolleranza ai guasti bizantini · [4] · ⟵ M3.6, I12.6
+- **M3.8** Mutua esclusione ed elezione distribuite · [4] · ⟵ M3.3, E11.4, I3.2
 - **M3.9** Tabelle hash distribuite e reti sovrapposte · [4] · ⟵ M3.1, E6.5.1, J10.6
 - **M3.10** Code di messaggi e sistemi publish-subscribe · [3] · ⟵ M3.1, G3.6.4
 - **M3.11** Elaborazione di flussi di dati (stream processing) · [3–4] · ⟵ M3.10 · (v1.2, aggiornamento 2026)

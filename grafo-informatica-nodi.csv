@@ -83,7 +83,7 @@ A4.1.6,A,Funzioni generatrici,4,4,11,A4.1.3 A6.1.5
 A4.2.1,A,Successioni definite per ricorrenza (Fibonacci),2,2,7,A3.5
 A4.2.2,A,Progressioni aritmetiche e geometriche,2,2,4,A1.5.5
 A4.2.3,A,Soluzione di ricorrenze lineari,3,3,8,A4.2.1 A1.5.4
-A4.2.4,A,"Ricorrenze ""divide et impera"" e teorema master",3,3,8,A4.2.1 A1.2.5
+A4.2.4,A,"Ricorrenze ""divide et impera"" e teorema master",3,3,10,A4.2.1 A1.2.5 E8.2
 A4.2.5,A,La successione di Fibonacci e il rapporto aureo,2,3,8,A4.2.1
 A4.3.1,A,"Grafo: nodi, archi; orientato e non orientato; pesato",1,2,5,A3.2.1
 A4.3.2,A,"Grado, cammini, cicli, connessione (i ponti di Königsberg)",2,2,6,A4.3.1
@@ -425,7 +425,7 @@ C9.2,C,Scaling di Dennard e sua fine (~2005); power wall,3,3,11,C9.1 C5.5
 C9.3,C,"Conseguenze: multicore, acceleratori specializzati, ""silicio scuro""",3,3,12,C9.2
 C9.4,C,"Oltre Moore: impilamento 3D, chiplet, nuovi materiali, ""More than Moore""",3,4,13,C9.3 C8.4
 C9.5,C,"Leggi analoghe: Kryder (memorie), Koomey (efficienza energetica), Nielsen (banda)",2,3,10,C9.1
-C9.6,C,"Limiti fisici: scala atomica, effetto tunnel, dissipazione termica",3,3,12,C9.2 C15.2
+C9.6,C,"Limiti fisici: scala atomica, effetto tunnel, dissipazione termica",3,3,12,C9.2 C15.2 C13.2
 C10.1,C,Principio della memorizzazione: stati fisici stabili,1,1,6,B1.6
 C10.2,C,"SRAM (flip-flop) e DRAM (condensatore, refresh)",2,3,9,C10.1 C2.2 C4.1
 C10.3,C,"Memorie non volatili: ROM, EEPROM, flash NAND e NOR; usura",2,3,9,C10.1 C4.3
@@ -527,7 +527,7 @@ D6.8,D,Ordine dei byte e allineamento in memoria,2,3,10,D6.1 B2.6.4
 D7.1,D,Dal linguaggio macchina all'assembly: i mnemonici,2,2,11,D6.2
 D7.2,D,"Programmi semplici: somme, confronti, cicli",2,2,12,D7.1 E3.4
 D7.3,D,Accesso alla memoria e agli array,2,3,13,D7.2 D6.3
-D7.4,D,Sottoprogrammi e uso dello stack,3,3,14,D7.3 D6.7
+D7.4,D,Sottoprogrammi e uso dello stack,3,3,14,D7.3 D6.7 E3.9
 D7.5,D,"Assemblatore, linker e formato dei file eseguibili",3,3,12,D7.1
 D7.6,D,Leggere l'assembly prodotto da un compilatore,3,3,15,D7.4
 D8.1,D,Indirizzi e celle di memoria; spazio di indirizzamento,1,2,4,D4.2 A1.2.2
@@ -808,7 +808,7 @@ F12.2,F,Dimensione di Vapnik-Chervonenkis,4,4,16,F12.1
 F12.3,F,Apprendimento online e rimpianto,4,4,16,F12.1
 F12.4,F,"Teoremi ""no free lunch""",4,4,16,F12.1
 F13.1,F,"Reti di Petri: posti, transizioni, marcature",3,3,6,A4.3.1
-F13.2,F,"Proprietà: raggiungibilità, vivezza, stallo",3,4,7,F13.1
+F13.2,F,"Proprietà: raggiungibilità, vivezza, stallo",3,4,12,F13.1 I3.6
 F13.3,F,"Algebre di processi: CSP, CCS",4,4,11,F1.1 F8.2
 F13.4,F,π-calcolo,4,4,12,F13.3
 F13.5,F,Bisimulazione ed equivalenze comportamentali,4,4,12,F13.3
@@ -1098,7 +1098,7 @@ H12.2,H,"Stili architetturali: a strati, client-server, pipe and filter, a event
 H12.3,H,Monoliti e microservizi,3,3,17,H12.2 J10.5
 H12.4,H,Architetture orientate ai servizi e alle API,3,3,17,H12.2 H4.7
 H12.5,H,Compromessi architetturali e loro valutazione,3,4,17,H12.2
-H12.6,H,Architetture per il cloud e serverless,3,4,18,H12.3
+H12.6,H,Architetture per il cloud e serverless,3,4,18,H12.3 M4.1
 H13.1,H,"Tipi di manutenzione: correttiva, adattativa, evolutiva, preventiva",2,3,14,H1.2
 H13.2,H,"Gestione della configurazione: elementi, baseline, rilasci",3,3,5,H5.3
 H13.3,H,Software legacy e modernizzazione,3,3,15,H13.1
@@ -1152,7 +1152,7 @@ I3.8,I,Strutture dati senza lock,4,4,10,I3.2
 I4.1,I,Lo spazio degli indirizzi di un processo,2,3,7,I2.1 D8.1
 I4.2,I,Allocazione contigua e frammentazione,3,3,8,I4.1
 I4.3,I,Paginazione e tabella delle pagine,3,3,11,I4.2 D8.7
-I4.4,I,Segmentazione,3,3,9,I4.2
+I4.4,I,Segmentazione della memoria,3,3,9,I4.2
 I4.5,I,Memoria virtuale; page fault; paginazione su richiesta,3,3,12,I4.3
 I4.6,I,"Algoritmi di sostituzione delle pagine: FIFO, LRU, orologio",3,3,13,I4.5
 I4.7,I,Thrashing e working set,3,3,14,I4.6
@@ -1182,7 +1182,7 @@ I8.3,I,macOS,1,1,1,I7.2
 I8.4,I,"Sistemi mobili (Android, iOS); permessi delle app",1,2,1,I7.2
 I8.5,I,"Sistemi operativi real-time (FreeRTOS, Zephyr)",3,3,15,I2.7
 I8.6,I,Sistemi embedded e firmware,3,3,6,D13.1 I1.2
-I8.7,I,Sistemi operativi distribuiti e per il cloud,4,4,9,I9.2
+I8.7,I,Sistemi operativi distribuiti e per il cloud,4,4,9,I9.2 M4.1
 I9.1,I,La virtualizzazione: concetto e vantaggi,2,2,6,I1.2
 I9.2,I,Macchine virtuali e hypervisor di tipo 1 e 2,2,3,8,I9.1 I1.3
 I9.3,I,Container: isolamento con namespace e cgroup,3,3,7,I9.1 I2.1
@@ -1369,7 +1369,7 @@ K9.6,K,Pubblicazione negli store e permessi,2,3,8,K9.1
 K10.1,K,"Dati strutturati nelle pagine (schema.org, JSON-LD)",3,3,10,K2.9 B11.4
 K10.2,K,RDF: triple soggetto-predicato-oggetto,3,4,11,A3.2.1 K10.1
 K10.3,K,"Ontologie (RDFS, OWL)",4,4,12,K10.2 O2.3
-K10.4,K,SPARQL e linked open data (Wikidata),3,4,12,K10.2 L5.3
+K10.4,K,SPARQL e linked open data (Wikidata),3,4,12,K10.2 L5.3 L10.1
 K10.5,K,Grafi di conoscenza,4,4,13,K10.3
 K11.1,K,Prestazioni web: tempi di caricamento e metriche,3,3,14,K1.4
 K11.2,K,"Ottimizzazione: compressione, cache, immagini, CDN",3,3,15,K11.1 J12.2
@@ -1485,7 +1485,7 @@ L11.3,L,Modello booleano e modello vettoriale; TF-IDF,3,3,13,L11.2 A5.1.3 A1.2.5
 L11.4,L,Valutazione: precisione e richiamo,3,3,4,L11.1
 L11.5,L,Crawler e architettura di un motore di ricerca,3,3,13,L11.2 J7.3
 L11.6,L,PageRank e analisi dei collegamenti,3,3,15,L11.5 A5.3.3 A7.5.3
-L11.7,L,Ricerca semantica con embedding,4,4,14,L11.3 L7.6
+L11.7,L,Ricerca semantica con embedding,4,4,15,L11.3 L7.6 O5.4.1
 L11.8,L,"Usare bene un motore di ricerca: operatori, valutazione dei risultati",1,1,0,
 L12.1,L,Tipi di sistemi di raccomandazione,2,3,3,L1.1
 L12.2,L,Raccomandazione basata sui contenuti,3,3,14,L12.1 L11.3
@@ -1531,8 +1531,8 @@ M3.3,M,"Il tempo: orologi fisici, orologi logici di Lamport, orologi vettoriali"
 M3.4,M,Replicazione e modelli di consistenza,3,4,9,M3.1 L14.1
 M3.5,M,Teoremi CAP e PACELC,3,4,10,M3.4
 M3.6,M,Consenso: Paxos e Raft,4,4,14,M3.2 M3.3
-M3.7,M,Tolleranza ai guasti bizantini,4,4,15,M3.6
-M3.8,M,Mutua esclusione ed elezione distribuite,4,4,14,M3.3 E11.4
+M3.7,M,Tolleranza ai guasti bizantini,4,4,15,M3.6 I12.6
+M3.8,M,Mutua esclusione ed elezione distribuite,4,4,14,M3.3 E11.4 I3.2
 M3.9,M,Tabelle hash distribuite e reti sovrapposte,4,4,14,M3.1 E6.5.1 J10.6
 M3.10,M,Code di messaggi e sistemi publish-subscribe,3,3,14,M3.1 G3.6.4
 M3.11,M,Elaborazione di flussi di dati (stream processing),3,4,15,M3.10
@@ -1675,7 +1675,7 @@ N13.2,N,Avvelenamento dei dati e backdoor,4,4,17,O4.3
 N13.3,N,Prompt injection e sicurezza degli agenti,3,3,18,O6.7
 N13.4,N,Estrazione del modello e attacchi alla privacy (membership inference),4,4,17,O4.3 N11.2
 N13.5,N,L'IA per difendere e per attaccare,3,3,13,O4.3.3 N7.4
-N13.6,N,"Sicurezza degli agenti: privilegi minimi, isolamento, iniezioni indirette",3,4,19,N13.3 O6.14
+N13.6,N,"Sicurezza degli agenti: privilegi minimi, isolamento, iniezioni indirette",3,4,19,N13.3 O6.14 N6.3
 N13.7,N,"Filiera dei modelli di IA: pesi, dataset, dipendenze",4,4,18,H7.7 N13.2
 N14.1,N,Gestione del rischio informatico,3,3,2,N1.3
 N14.2,N,Politiche di sicurezza e classificazione delle informazioni,3,3,3,N14.1
@@ -1728,7 +1728,7 @@ O4.2.4,O,"Visualizzare dati ad alta dimensione (t-SNE, UMAP)",4,4,16,O4.2.3
 O4.2.5,O,Rilevamento di anomalie,3,3,13,O4.2.1 A7.3.3
 O4.2.6,O,Apprendimento autosupervisionato,4,4,17,O4.2.3 O5.1.5
 O4.3.1,O,"Insiemi di addestramento, di validazione e di test",2,2,4,O4.1.2
-O4.3.2,O,Sovradattamento e sottoadattamento; compromesso fra distorsione e varianza,2,3,5,O4.3.1
+O4.3.2,O,Sovradattamento e sottoadattamento; compromesso fra distorsione e varianza,2,3,6,O4.3.1 A7.1.4
 O4.3.3,O,"Metriche: accuratezza, precisione, richiamo, F1, matrice di confusione",2,2,5,O4.3.1
 O4.3.4,O,Validazione incrociata,3,3,16,O4.3.1 A7.4.6
 O4.3.5,O,Regolarizzazione,3,3,8,O4.3.2 O4.1.4
@@ -1778,7 +1778,7 @@ O6.16,O,Agenti che usano il computer e il browser,3,4,18,O6.7
 O6.17,O,Modelli linguistici piccoli ed esecuzione sul dispositivo,3,4,19,O6.10 M6.3
 O6.18,O,Dati sintetici e addestramento su dati generati da altri modelli,4,4,17,O6.2 O4.3.6
 O6.19,O,"Programmare conversando con l'IA (""vibe coding""): possibilità e limiti",2,2,9,O6.4 H10.1
-O7.1,O,Robustezza e generalizzazione fuori distribuzione,3,4,6,O4.3.2
+O7.1,O,Robustezza e generalizzazione fuori distribuzione,3,4,7,O4.3.2
 O7.2,O,"Spiegabilità: importanza delle caratteristiche, SHAP",3,4,15,O4.1.7
 O7.3,O,Interpretabilità meccanicistica,4,4,17,O7.2 O5.4.3
 O7.4,O,Allineamento ai valori umani,4,4,18,O6.3
@@ -1917,7 +1917,7 @@ Q4.2,Q,"Operazioni puntuali: luminosità, contrasto, soglia",2,2,10,Q4.1
 Q4.3,Q,"Filtri e convoluzione: sfocatura, nitidezza",3,3,17,Q4.2 A6.5.5
 Q4.4,Q,Rilevamento dei contorni,3,3,18,Q4.3 A6.2.4
 Q4.5,Q,Morfologia matematica,3,3,11,Q4.2
-Q4.6,Q,Segmentazione,3,3,19,Q4.4
+Q4.6,Q,Segmentazione di un'immagine,3,3,19,Q4.4
 Q4.7,Q,Elaborazione nel dominio della frequenza,3,4,18,Q4.3 A6.5.4
 Q4.8,Q,"Strumenti: OpenCV, Pillow",2,3,14,Q4.2 G2.2.10
 Q5.1,Q,Dall'immagine alla comprensione: i compiti della visione,2,2,10,Q4.1
@@ -2290,14 +2290,14 @@ U4.6,U,Brevetti software e segreto industriale,3,3,1,U4.3
 U4.7,U,"Reati informatici (accesso abusivo, frode informatica, danneggiamento)",2,2,2,N1.3
 U4.8,U,Regolamento europeo sull'IA (AI Act): livelli di rischio e obblighi,2,3,11,U3.6
 U4.9,U,"Altre norme UE sul digitale: DSA, DMA, Data Act, NIS2",3,3,2,U4.1
-U4.10,U,"Codice dell'amministrazione digitale; firma digitale, PEC, SPID",2,2,2,U4.1
+U4.10,U,"Codice dell'amministrazione digitale; firma digitale, PEC, SPID",2,2,13,U4.1 N3.4.1
 U4.11,U,"Contratti digitali, commercio elettronico, tutela del consumatore",2,2,2,U4.1
 U4.12,U,"IA e diritto d'autore: addestramento sui dati, opere generate",3,3,12,U4.3 U4.8
 U4.13,U,Calendario di applicazione dell'AI Act e modifiche del Digital Omnibus (regolamento UE 2026/1744),3,3,12,U4.8
 U4.14,U,"Legge italiana sull'IA (legge 23 settembre 2025, n. 132) e decreti attuativi",2,3,12,U4.8
 U4.15,U,European Accessibility Act: obblighi di accessibilità per prodotti e servizi (dal 28/06/2025),2,3,3,U8.3 U4.11
 U4.16,U,"Contenuti sintetici: obblighi di trasparenza, etichettatura, deepfake illeciti",2,3,12,U4.8 U7.5
-U4.17,U,"Decreti attuativi della legge sull'IA: d.lgs. 160/2026 (attività di polizia, responsabilità) e d.lgs. 179/2026 (autorità, vigilanza, sanzioni)",3,3,13,U4.14
+U4.17,U,"Decreti attuativi della legge sull'IA: d.lgs. 160/2026 (attività di polizia, responsabilità) e d.lgs. 179/2026 (autorità, sanzioni, formazione)",3,3,13,U4.14
 U5.1,U,"Economia delle piattaforme: effetti di rete, mercati a due versanti",2,2,13,U1.16
 U5.2,U,"Modelli di business digitali: pubblicità, abbonamento, freemium",1,2,13,U1.16
 U5.3,U,Economia dei dati: i dati come risorsa,2,2,14,U5.2
@@ -2377,14 +2377,14 @@ V5.3,V,"Pagamenti digitali: carte, portafogli elettronici, circuiti",2,2,15,V5.1
 V5.4,V,"Sicurezza dei pagamenti (PSD2, autenticazione forte)",3,3,16,V5.3 N5.3
 V5.5,V,Logistica e marketing digitale,2,2,15,V5.1
 V5.6,V,"Bonifici istantanei, euro digitale e nuovi strumenti di pagamento",2,3,16,V5.3
-V6.1,V,Servizi pubblici digitali; il piano triennale per l'informatica nella PA,2,2,3,U4.10
+V6.1,V,Servizi pubblici digitali; il piano triennale per l'informatica nella PA,2,2,14,U4.10
 V6.2,V,"Identità e domicilio digitale (SPID, CIE, PEC)",1,2,5,N5.5
 V6.3,V,PagoPA e app IO,1,2,6,V6.2
-V6.4,V,"Interoperabilità fra amministrazioni (API, piattaforma PDND)",3,3,14,V6.1 K7.3
+V6.4,V,"Interoperabilità fra amministrazioni (API, piattaforma PDND)",3,3,15,V6.1 K7.3
 V6.5,V,Il registro elettronico e il digitale nella scuola,1,1,0,
-V6.6,V,Open government e trasparenza,2,2,4,V6.1 L10.1
+V6.6,V,Open government e trasparenza,2,2,15,V6.1 L10.1
 V6.7,V,Portafogli digitali: IT-Wallet e portafoglio europeo di identità digitale (EUDI),2,2,6,V6.2
-V6.8,V,"Sanità digitale: fascicolo sanitario elettronico, telemedicina, spazio europeo dei dati sanitari",2,3,4,V6.1
+V6.8,V,"Sanità digitale: fascicolo sanitario elettronico, telemedicina, spazio europeo dei dati sanitari",2,3,15,V6.1
 V7.1,V,Allineare strategia aziendale e informatica,3,3,6,V1.3
 V7.2,V,Architettura d'impresa (TOGAF),3,4,16,V7.1 H12.1
 V7.3,V,Gestione dei servizi IT (ITIL),3,3,21,V7.1 H14.1
@@ -2425,7 +2425,7 @@ W5.5,W,Curricoli universitari (ACM/IEEE CS2023),3,4,2,W5.3
 W5.6,W,Progettare un curricolo verticale con una mappa delle propedeuticità,3,3,8,W5.1 A4.3.4
 W5.7,W,Indicazioni nazionali 2025 per il primo ciclo: l'informatica dalla primaria (dal 2026/27),3,3,1,W5.1
 W5.8,W,"Nuove Indicazioni nazionali per i licei (parere favorevole con rilievi del Consiglio di Stato, 20/11/2026; applicazione prevista dalle prime del 2027/28)",3,3,1,W5.1
-W5.9,W,"Riforma degli istituti tecnici (DM 71/2026, dalle classi prime del 2026/27): indirizzo Informatica e telecomunicazioni",3,3,1,W5.1
+W5.9,W,"Istituti tecnici, dal 2026 ""licei tecnologici"": riforma (DM 29/2026, prime del 2026/27), nuovi quadri orari previsti dal 2027/28, indirizzo Informatica e telecomunicazioni",3,3,1,W5.1
 W5.10,W,DigComp 3.0 nei curricoli d'istituto,3,3,3,W5.4 U7.11
 W6.1,W,Valutare progetti di programmazione: rubriche,3,3,1,W5.1
 W6.2,W,Correzione automatica e feedback,3,3,16,W6.1 H6.2

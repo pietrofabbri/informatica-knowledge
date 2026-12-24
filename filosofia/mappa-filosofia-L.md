@@ -67,5 +67,5 @@
 - **L6.3** Inferenza alla spiegazione migliore · [2–3] · ⟵ L6.1 · ≈ log:P3.7, log:A3.3 · ▸ teoria
 - **L6.4** Aggiornare le credenze: idee bayesiane · [3] · ⟵ L6.3 · ≈ log:P4.5 · ⇄ log:M2.1 · ▸ teoria
 - **L6.5** Razionalità: ideale o a misura d'uomo? · [2–3] · ⟵ L6.1 · ⇄ log:U2.10, psi:I2.1, psi:I3.11, log:U2.9 · ▸ teoria
-- **L6.6** Paradossi della razionalità: Newcomb, la bella addormentata · [3] · ⟵ L6.4 · ▸ teoria · ⚖ sondaggio
+- **L6.6** Paradossi della razionalità: Newcomb, la bella addormentata · [3] · ⟵ L6.4, L6.5 · ▸ teoria · ⚖ sondaggio
 - **L6.7** Credere per utilità: la volontà di credere · [2] · ⟵ E2.9 · ⇄ log:B2.8 · ▸ teoria

@@ -1,13 +1,13 @@
 # Mappa della filosofia: documento madre
 
-**Versione:** 0.1.0 (prima stesura completa) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.1.1 (contenuti controllati) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge>, cartella `filosofia/`. **Progetto generale:** `../PROGETTO.md`.
 
 ## Che cos'è
 
 Una mappa della filosofia come **grafo orientato aciclico delle propedeuticità**: ogni nodo è un argomento, ogni arco dice "per capire questo serve prima quello". È nata per ultima e con uno scopo preciso: dare un posto ai 797 argomenti delle altre cinque mappe che richiamavano la filosofia. Attorno c'è lo scheletro della disciplina: storia, problemi, vita pratica, scuola.
 
-**Stato:** 712 nodi, 733 archi di prerequisito, 74 rami, 23 aree in 6 gruppi. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**.
+**Stato:** 712 nodi, 738 archi di prerequisito, 74 rami, 23 aree in 6 gruppi. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**.
 
 ## Che cosa la mappa non è
 
@@ -114,10 +114,10 @@ Una mappa della filosofia come **grafo orientato aciclico delle propedeuticità*
 
 | Verso | Stesso tema (≈) | Tema vicino (⇄) |
 |---|---|---|
-| Studi contemplativi | 179 | 162 |
-| Logica | 124 | 154 |
-| Psicologia | 43 | 80 |
-| Linguistica | 24 | 40 |
+| Studi contemplativi | 166 | 175 |
+| Logica | 123 | 155 |
+| Psicologia | 45 | 80 |
+| Linguistica | 22 | 43 |
 | Informatica | 15 | 2 |
 
 Dei 797 nodi in attesa, 788 ora puntano a un argomento preciso. Ne restano 9, troppo tecnici o troppo interni a una tradizione per un collegamento onesto: `log` H7.1, O5.4 e `con` A1.6, C2.10, C5.8, F4.5, G1.8, H3.6, H3.7.
@@ -157,4 +157,5 @@ Titoli, livelli e prerequisiti vengono in gran parte da conoscenza generale di C
 
 ## Registro modifiche
 
+- **v0.1.1 (24/12/2026)**: controllo dei contenuti: 5 archi di prerequisito in più (erano impliciti); 16 collegamenti passati da `≈` (stesso tema) a `⇄` (tema vicino); 3 collegamenti nuovi o con destinazione corretta. Nessun nodo aggiunto, tolto o rinumerato.
 - **v0.1.0 (24/12/2026)**: prima stesura: 23 aree, 712 nodi, collegamenti con le altre cinque mappe, nuovo segno `⚖ sondaggio` distinto dallo stato delle prove, una o più fonti per ciascuno dei 105 segni.

@@ -24,6 +24,6 @@
 
 ## P3 In digitale
 - **P3.1** Testi analizzati: sandhi sciolto e parole etichettate · [3] · ⟵ A3.4 · ⇄ inf:P4.5, cla:W1.12 · ▸ metodo
-- **P3.2** Sciogliere il sandhi in automatico · [3–4] · ⟵ P3.1 · ⇄ inf:P3.7 · ▸ metodo
+- **P3.2** Sciogliere il sandhi in automatico · [3–4] · ⟵ P3.1, B3.5 · ⇄ inf:P3.7 · ▸ metodo
 - **P3.3** Datare testi e autori con la statistica · [3–4] · ⟵ P3.1 · ⇄ lin:M4.5, inf:P10.3 · ▸ metodo
 - **P3.4** Leggere manoscritti indiani con l'IA · [3] · ⟵ P2.3 · ⇄ inf:P10.5, cla:W1.8 · ▸ metodo

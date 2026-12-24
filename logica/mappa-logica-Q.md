@@ -7,7 +7,7 @@
 ---
 
 ## Q1 Soddisfacibilità
-- **Q1.1** Codificare un problema come formula · [2–3] · ⟵ C4.7, C3.5 · ≈ inf:F14.1
+- **Q1.1** Codificare un problema come formula · [2–3] · ⟵ C4.7, C3.5 · ⇄ inf:F14.1
 - **Q1.2** Algoritmo DPLL · [3] · ⟵ Q1.1 · ≈ inf:F14.2
 - **Q1.3** Apprendimento di clausole (CDCL) · [4] · ⟵ Q1.2 · ≈ inf:F14.2
 - **Q1.4** Casi facili: 2-SAT e clausole di Horn · [3] · ⟵ Q1.1
@@ -45,7 +45,7 @@
 - **Q4.5** Sintesi: costruire il programma dalla specifica · [4] · ⟵ Q4.4, H7.3
 - **Q4.6** Modellare con Alloy, TLA+ e simili · [3–4] · ⟵ D3.5, M3.1 · ≈ inf:F9.1
 - **Q4.7** Contratti e asserzioni nel codice · [2–3] · ⟵ C3.3, A2.11
-- **Q4.8** Verificare i sistemi di IA: che cosa si può garantire · [4] · ⟵ Q4.2 · ≈ inf:F9.3
+- **Q4.8** Verificare i sistemi di IA: che cosa si può garantire · [4] · ⟵ Q4.2 · ⇄ inf:F9.3
 
 ## Q5 Assistenti alla dimostrazione
 - **Q5.1** Nucleo fidato e tattiche · [4] · ⟵ F1.5, R4.1 · ≈ inf:F9.3
@@ -57,13 +57,13 @@
 - **Q5.7** L'enunciato formale dice davvero ciò che volevamo? · [4] · ⟵ Q5.1, A4.7
 
 ## Q6 Logica e intelligenza artificiale
-- **Q6.1** IA simbolica: rappresentare conoscenza con la logica · [2–3] · ⟵ D2.3 · ≈ inf:O2.3.1
+- **Q6.1** IA simbolica: rappresentare conoscenza con la logica · [2–3] · ⟵ D2.3 · ⇄ inf:O2.3.1
 - **Q6.2** Grafi di conoscenza e ontologie · [3] · ⟵ Q6.1 · ≈ inf:O2.3.3
 - **Q6.3** Pianificazione e calcolo delle situazioni · [4] · ⟵ Q6.1, P2.8 · ≈ inf:O2.4.2
 - **Q6.4** Modelli linguistici e ragionamento: che cosa riescono a fare · [2–3] · ⟵ A3.1, B3.2 · ≈ inf:O6.12
-- **Q6.5** Valutare il ragionamento logico di un'IA: coerenza, effetto del contenuto · [3] · ⟵ Q6.4, U1.4 · ≈ inf:O14.3
+- **Q6.5** Valutare il ragionamento logico di un'IA: coerenza, effetto del contenuto · [3] · ⟵ Q6.4, U1.4 · ⇄ inf:O14.3
 - **Q6.6** Sistemi neuro-simbolici · [4] · ⟵ Q6.1, Q6.4
-- **Q6.7** Autoformalizzazione: dal testo matematico al codice formale · [4] · ⟵ Q5.7, Q6.4 · ≈ inf:S12.5
+- **Q6.7** Autoformalizzazione: dal testo matematico al codice formale · [4] · ⟵ Q5.7, Q6.4 · ⇄ inf:S12.6
 - **Q6.8** Dimostratori basati su apprendimento e verifica formale (AlphaProof e successori) · [4] · ⟵ Q6.7
 - **Q6.9** Risultati nuovi ottenuti con IA e verificati formalmente · [4] · ⟵ Q6.8
-- **Q6.10** Spiegare una decisione automatica con la logica · [3–4] · ⟵ Q6.1 · ≈ inf:O10.3
+- **Q6.10** Spiegare una decisione automatica con la logica · [3–4] · ⟵ Q6.1 · ⇄ inf:O10.3

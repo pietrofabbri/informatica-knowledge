@@ -13,7 +13,7 @@
 - **Q1.4** Relativismo morale · [1–2] · ⟵ Q1.1 · ▸ teoria
 - **Q1.5** Perché essere morali? · [1–2] · ⟵ Q1.1 · ▸ teoria · ⚖ sondaggio
 - **Q1.6** Evoluzione e morale · [2] · ⟵ E2.4 · ▸ teoria
-- **Q1.7** Intuizioni morali e ragionamento · [2] · ⟵ Q1.2 · ⇄ psi:P5.8, psi:P5.7 · ▸ teoria
+- **Q1.7** Intuizioni morali e ragionamento · [2] · ⟵ Q1.2, A2.8 · ⇄ psi:P5.8, psi:P5.7 · ▸ teoria
 - **Q1.8** Sviluppo morale: che cosa vuol dire maturare · [2] · ⟵ Q1.1 · ≈ psi:M2.14 · ▸ teoria
 - **Q1.9** Ragion pratica: dai fini ai mezzi · [2–3] · ⟵ Q1.5 · ≈ log:M5.5 · ⇄ log:M5.6, psi:I4.1 · ▸ teoria · ⚖ sondaggio
 - **Q1.10** Che cosa hanno in comune ragioni, doveri, valori · [4] · ⟵ Q1.3 · ▸ teoria · ⚖ sondaggio
@@ -39,7 +39,7 @@
 - **Q3.1** Egoismo, altruismo, empatia · [1–2] · ⟵ Q1.5 · ≈ psi:P5.2 · ▸ teoria
 - **Q3.2** Compassione: emozione, motivo o virtù? · [2] · ⟵ Q3.1 · ≈ con:T5.4 · ⇄ con:V9.3 · ▸ teoria
 - **Q3.3** Colpa, rimorso, vergogna · [2] · ⟵ Q3.1 · ⇄ con:T5.5 · ▸ teoria
-- **Q3.4** Perdono · [1–2] · ⟵ Q3.1 · ≈ con:B4.4 · ▸ teoria
+- **Q3.4** Perdono · [1–2] · ⟵ Q3.1 · ≈ con:B4.4, psi:O3.9 · ▸ teoria
 - **Q3.5** Sincerità, lealtà, promesse · [1] · ⟵ N3.3 · ▸ teoria
 - **Q3.6** Fortuna morale · [2] · ⟵ Q3.1 · ▸ teoria
 - **Q3.7** Parzialità: amici, famiglia, estranei · [2] · ⟵ Q3.1 · ▸ teoria

@@ -30,7 +30,7 @@
 - **N2.11** Prāṇa, cakra, nāḍī · [2] · ⟵ N1.5 · ⇄ con:C5.8 · ▸ descrizione
 
 ## N3 Etimologie e usi
-- **N3.1** Etimologie tradizionali: spiegare senza essere storici · [3] · ⟵ H2.2 · ≈ lin:J4.2 · ▸ metodo
+- **N3.1** Etimologie tradizionali: spiegare senza essere storici · [3] · ⟵ H2.2 · ⇄ lin:J4.2 · ▸ metodo
 - **N3.2** Parole yoga nella vita di oggi: che cosa è cambiato · [1–2] · ⟵ N1.5 · ▸ metodo
 - **N3.3** "Namaste", "mantra", "karma": usi comuni e fraintendimenti · [1] · ⟵ N1.8 · ▸ metodo
 - **N3.4** Nomi delle posizioni yoga: capirli dalle parole · [1] · ⟵ A1.7, E1.1 · ⇄ con:C5.5 · ▸ metodo

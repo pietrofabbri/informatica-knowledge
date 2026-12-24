@@ -11,7 +11,7 @@
 - **G1.2** Una sola lingua dei segni per tutti? No, sono molte · [1] · ⟵ G1.1 · ▸ teoria
 - **G1.3** Stokoe: configurazione, luogo, movimento, orientamento · [2] · ⟵ G1.1, E1.1 · ▸ teoria
 - **G1.4** Espressione del viso e corpo nella grammatica · [2] · ⟵ G1.3 · ▸ teoria
-- **G1.5** Lo spazio come grammatica: accordo, luoghi, ruoli · [2–3] · ⟵ G1.4 · ▸ teoria
+- **G1.5** Lo spazio come grammatica: accordo, luoghi, ruoli · [2–3] · ⟵ G1.4, H2.9 · ▸ teoria
 - **G1.6** Classificatori e costruzioni illustrative · [3] · ⟵ G1.5 · ▸ teoria
 - **G1.7** Iconicità nei segni · [2] · ⟵ G1.3, A3.4 · ▸ teoria
 - **G1.8** Alfabeto manuale e prestiti dalle lingue vocali · [1–2] · ⟵ G1.1 · ▸ teoria
@@ -37,6 +37,6 @@
 - **G4.1** Gesti che accompagnano la parola · [1–2] · ⟵ A4.4 · ▸ ricerca
 - **G4.2** Gesti emblematici: capirsi (e no) tra culture · [1] · ⟵ G4.1 · ▸ ricerca
 - **G4.3** I gesti italiani: vocabolario e storia · [1] · ⟵ G4.2 · ▸ ricerca
-- **G4.4** Indicare: il gesto prima della parola · [1–2] · ⟵ G4.1 · ≈ psi:J2.1 · ▸ ricerca
+- **G4.4** Indicare: il gesto prima della parola · [1–2] · ⟵ G4.1 · ⇄ psi:J2.1 · ▸ ricerca
 - **G4.5** Il gesto aiuta a pensare e imparare · [2–3] · ⟵ G4.1 · ⇄ psi:I1.8 · ▸ ricerca
 - **G4.6** Lingue segnate monastiche e di silenzio · [2–3] · ⟵ G4.2 · ≈ con:B8.4 · ▸ ricerca

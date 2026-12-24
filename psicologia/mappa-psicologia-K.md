@@ -39,7 +39,7 @@
 
 ## K3 Regolare le emozioni
 - **K3.1** Riconoscere e nominare ciò che si prova · [1] · ⟵ K1.1 · ⇄ con:B3.1, con:B3.2 · ▸ ricerca
-- **K3.2** Strategie: evitare, distrarsi, rivalutare, reprimere · [2] · ⟵ K3.1 · ≈ con:T5.1 · ⇄ con:M2.1 · ▸ ricerca
+- **K3.2** Strategie: evitare, distrarsi, rivalutare, reprimere · [2] · ⟵ K3.1 · ⇄ con:M2.1, con:T5.1 · ▸ ricerca
 - **K3.3** Rivalutazione cognitiva · [2] · ⟵ K3.2 · ⇄ con:M2.8 · ▸ ricerca
 - **K3.4** Accettazione · [2] · ⟵ K3.2 · ≈ con:A7.6 · ▸ ricerca
 - **K3.5** Sfogare la rabbia la fa passare? · [1–2] · ⟵ K2.2 · ▸ ricerca · ⚖ smentita
@@ -58,7 +58,7 @@
 - **K4.5** Benessere psicologico (Ryff) · [3] · ⟵ K4.1 · ⇄ con:V9.6 · ▸ ricerca
 - **K4.6** Resilienza · [2] · ⟵ K4.1 · ▸ ricerca
 - **K4.7** Senso della vita · [2] · ⟵ K4.1 · ⇄ con:V9.2 · ▸ ricerca
-- **K4.8** Esercizi di gratitudine e altri interventi: effetti medi · [3] · ⟵ K4.4, B4.6 · ⇄ con:U1.1 · ▸ ricerca · ⚖ ridimensionata
+- **K4.8** Esercizi di gratitudine e altri interventi: effetti medi · [3] · ⟵ K4.4, B4.6, K2.9 · ⇄ con:U1.1 · ▸ ricerca · ⚖ ridimensionata
 - **K4.9** Assaporare · [1–2] · ⟵ K4.1 · ⇄ con:B9.1 · ▸ ricerca
 - **K4.10** Umorismo · [1–2] · ⟵ K1.9 · ▸ ricerca
 - **K4.11** Benessere imposto e positività tossica · [2] · ⟵ K4.4 · ⇄ con:V8.7 · ▸ ricerca

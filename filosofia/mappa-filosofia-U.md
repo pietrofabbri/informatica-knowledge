@@ -30,7 +30,7 @@
 - **U2.7** Esperienza religiosa: che cosa dimostra? · [2–3] · ⟵ U2.2 · ⇄ con:T7.6, psi:F5.6, con:T4.2 · ▸ teoria
 - **U2.8** Mistica: storia di una categoria · [2–3] · ⟵ U2.7 · ≈ con:A1.8 · ▸ teoria
 - **U2.9** Pluralismo religioso · [2] · ⟵ U2.2 · ⇄ con:A2.7 · ▸ teoria
-- **U2.10** Secolarizzazione e spiritualità senza religione · [2] · ⟵ U2.1 · ≈ con:A1.7, con:A6.12 · ▸ teoria
+- **U2.10** Secolarizzazione e spiritualità senza religione · [2] · ⟵ U2.1 · ≈ con:A1.7 · ⇄ con:A6.12 · ▸ teoria
 - **U2.11** Trascendenza e immanenza · [2–3] · ⟵ U2.1 · ≈ con:A7.7 · ▸ teoria
 - **U2.12** Dottrina, testimonianza, istruzione, risultato: che cosa si afferma · [2] · ⟵ U2.7 · ≈ con:A4.2 · ⇄ con:A4.1, con:A3.5 · ▸ teoria
 - **U2.13** Religione e politica: teologie, guerre, liberazione · [2] · ⟵ U2.9 · ▸ teoria

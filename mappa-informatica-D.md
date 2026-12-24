@@ -70,7 +70,7 @@
 - **D7.1** Dal linguaggio macchina all'assembly: i mnemonici · [2] · ⟵ D6.2
 - **D7.2** Programmi semplici: somme, confronti, cicli · [2] · ⟵ D7.1, E3.4
 - **D7.3** Accesso alla memoria e agli array · [2–3] · ⟵ D7.2, D6.3
-- **D7.4** Sottoprogrammi e uso dello stack · [3] · ⟵ D7.3, D6.7
+- **D7.4** Sottoprogrammi e uso dello stack · [3] · ⟵ D7.3, D6.7, E3.9
 - **D7.5** Assemblatore, linker e formato dei file eseguibili · [3] · ⟵ D7.1
 - **D7.6** Leggere l'assembly prodotto da un compilatore · [3] · ⟵ D7.4 · ⟶ G7
 
