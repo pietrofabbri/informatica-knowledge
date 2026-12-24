@@ -13,10 +13,10 @@
 - **U1.4** Studi longitudinali e studi su esperti · [3] · ⟵ U1.1 · ▸ metodo
 - **U1.5** Meta-analisi: come leggerle · [3] · ⟵ U1.2 · ▸ metodo
 - **U1.6** Crisi di replicabilità · [3] · ⟵ U1.5 · ⇄ log:B7.8 · ▸ metodo
-- **U1.7** Conflitti di interesse e ricercatori praticanti · [3] · ⟵ U1.3 · ◇ fil · ▸ metodo
+- **U1.7** Conflitti di interesse e ricercatori praticanti · [3] · ⟵ U1.3 · ▸ metodo
 - **U1.8** "Mind the hype": critiche metodologiche · [3] · ⟵ U1.6 · ▸ metodo
 - **U1.9** Misurare la dose di pratica · [3] · ⟵ U1.4 · ▸ metodo
-- **U1.10** Fenomeni eccezionali e parapsicologia: valutare le prove · [3] · ⟵ U1.6 · ⇄ log:P3.5 · ◇ fil · ▸ metodo
+- **U1.10** Fenomeni eccezionali e parapsicologia: valutare le prove · [3] · ⟵ U1.6 · ⇄ log:P3.5 · ▸ metodo
 
 ## U2 Neuroscienze
 - **U2.1** Tecniche: EEG, fMRI e che cosa possono dire · [3] · ⟵ U1.1 · ⇄ inf:S3.4 · ▸ ricerca
@@ -25,7 +25,7 @@
 - **U2.4** Cambiamenti strutturali: risultati e mancate repliche · [3–4] · ⟵ U2.1, U1.6 · ▸ ricerca
 - **U2.5** Onde gamma e meditatori esperti · [3–4] · ⟵ U2.1 · ▸ ricerca
 - **U2.6** Assorbimenti e stati avanzati in laboratorio · [4] · ⟵ U2.1, B2.8 · ▸ ricerca
-- **U2.7** Codifica predittiva e meditazione: ipotesi · [4] · ⟵ U2.3 · ⇄ inf:S13.5 · ◇ fil · ▸ ricerca
+- **U2.7** Codifica predittiva e meditazione: ipotesi · [4] · ⟵ U2.3 · ⇄ inf:S13.5 · ▸ ricerca
 - **U2.8** Sistema nervoso autonomo e respiro lento · [3] · ⟵ B6.4 · ⇄ inf:Q12.2 · ▸ ricerca
 - **U2.9** Enterocezione · [3] · ⟵ L5.9 · ▸ ricerca
 - **U2.10** Studi EEG su monaci e yogin: la prima stagione · [3] · ⟵ U2.1 · ▸ ricerca
@@ -69,18 +69,18 @@
 - **U6.4** Variabilità cardiaca: che cosa indica davvero · [3] · ⟵ L6.4 · ⇄ inf:Q12.2 · ▸ ricerca
 - **U6.5** Dolore, aspettativa, oppioidi endogeni · [3–4] · ⟵ U4.2, U1.3 · ▸ ricerca
 - **U6.6** Genetica e risposta individuale · [4] · ⟵ U3.11 · ▸ ricerca
-- **U6.7** Comportamenti simili in altri animali? Quiete, attenzione, lutto · [3] · ⟵ T2.1 · ◇ fil · ▸ ricerca
+- **U6.7** Comportamenti simili in altri animali? Quiete, attenzione, lutto · [3] · ⟵ T2.1 · ▸ ricerca
 
 ## U7 Modelli formali e computazionali
 - **U7.1** Perché costruire un modello di una pratica · [3] · ⟵ A2.1 · ▸ ricerca
 - **U7.2** Inferenza attiva e meditazione · [4] · ⟵ U2.7 · ⇄ inf:S13.5 · ▸ ricerca
 - **U7.3** Peso della precisione: un meccanismo proposto · [4] · ⟵ U7.2 · ▸ ricerca
-- **U7.4** Fenomenologia computazionale · [4] · ⟵ U7.2, T1.2 · ⇄ inf:S13.3 · ◇ fil · ▸ ricerca
+- **U7.4** Fenomenologia computazionale · [4] · ⟵ U7.2, T1.2 · ⇄ inf:S13.3 · ▸ ricerca
 - **U7.5** Attenzione nei modelli linguistici e attenzione umana: stesso nome, cose diverse · [3] · ⟵ A7.1 · ⇄ inf:O5.4.2 · ▸ ricerca
 - **U7.6** Sistemi dinamici: stati, transizioni, attrattori · [4] · ⟵ U7.1 · ⇄ inf:S14.1 · ▸ ricerca
 - **U7.7** Simulare agenti che si distraggono · [3] · ⟵ U7.1 · ⇄ inf:O12.4 · ▸ ricerca
 - **U7.8** Reti di sintomi e di pratiche · [4] · ⟵ U7.6 · ⇄ inf:S14.3 · ▸ ricerca
-- **U7.9** Limiti: un modello che riproduce non sempre spiega · [3] · ⟵ U7.1 · ⇄ log:P3.6 · ◇ fil · ▸ ricerca
+- **U7.9** Limiti: un modello che riproduce non sempre spiega · [3] · ⟵ U7.1 · ⇄ log:P3.6 · ▸ ricerca
 
 ## U8 Dati, strumenti, ricerca aperta
 - **U8.1** Registrare uno studio prima di farlo · [3] · ⟵ U1.6 · ⇄ inf:L9.8 · ▸ metodo

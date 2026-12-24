@@ -24,7 +24,7 @@
 - **C1.15** Causalità con dati non sperimentali · [4] · ⟵ C1.10 · ⇄ log:P5.2 · ▸ metodo
 
 ## C2 Misurare la mente
-- **C2.1** Che cosa vuol dire misurare un costrutto · [2–3] · ⟵ B1.3 · ⇄ con:T1.5 · ◇ fil · ▸ metodo
+- **C2.1** Che cosa vuol dire misurare un costrutto · [2–3] · ⟵ B1.3 · ⇄ con:T1.5 · ▸ metodo
 - **C2.2** Attendibilità · [2–3] · ⟵ C2.1, C1.4 · ▸ metodo
 - **C2.3** Validità: tipi e prove · [3] · ⟵ C2.2 · ▸ metodo
 - **C2.4** Norme, campione di riferimento, punteggi · [2–3] · ⟵ C1.3 · ▸ metodo
@@ -34,8 +34,8 @@
 - **C2.8** Teoria della risposta all'item · [4] · ⟵ C2.3 · ▸ metodo
 - **C2.9** Test adattivi al computer · [4] · ⟵ C2.8 · ≈ inf:S13.4 · ▸ metodo
 - **C2.10** Tradurre e adattare un test a un'altra cultura · [3–4] · ⟵ C2.3 · ▸ metodo
-- **C2.11** Test equo: differenze di gruppo e discriminazione · [3] · ⟵ C2.3 · ⇄ inf:U3.2 · ◇ fil · ▸ metodo
-- **C2.12** Critiche alla misura in psicologia · [3–4] · ⟵ C2.3 · ◇ fil · ▸ metodo
+- **C2.11** Test equo: differenze di gruppo e discriminazione · [3] · ⟵ C2.3 · ⇄ inf:U3.2 · ▸ metodo
+- **C2.12** Critiche alla misura in psicologia · [3–4] · ⟵ C2.3 · ▸ metodo
 
 ## C3 Strumenti
 - **C3.1** Test di livello e test di personalità · [2] · ⟵ C2.1 · ▸ metodo

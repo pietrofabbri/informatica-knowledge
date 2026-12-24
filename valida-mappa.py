@@ -19,7 +19,7 @@ import re, sys, json, csv, os, glob
 QUI = os.path.dirname(os.path.abspath(__file__))
 MAPPE = {k: v for k, v in json.load(open(os.path.join(QUI, 'mappe.json'), encoding='utf-8')).items() if not k.startswith('_')}
 TIPI = ('metodo', 'storia', 'dottrina', 'pratica', 'tradizione', 'ricerca', 'teoria', 'clinica', 'descrizione')   # che genere di contenuto è un nodo (mappe che ne hanno bisogno)
-PROVE = ('replicata', 'discussa', 'ridimensionata', 'smentita in parte', 'non confermata', 'smentita')   # stato delle prove (mappa della psicologia)
+PROVE = ('replicata', 'discussa', 'ridimensionata', 'smentita in parte', 'non confermata', 'smentita', 'sondaggio')   # stato delle prove; 'sondaggio' = opinioni dei filosofi, non prove
 CODICI = {v['codice']: k for k, v in MAPPE.items()}
 EST = r'\b([a-z]{3}):([A-W]\d+(?:\.\d+)*)'
 def leggi_ponti(nome):
@@ -89,7 +89,7 @@ fonti = json.load(open(FONTI, encoding='utf-8')) if os.path.exists(FONTI) else N
 if fonti is not None:
     con_prove = {n for n, x in estern.items() if x[6]}
     tipi_errati += [(n, 'stato delle prove senza fonte, o fonte senza stato') for n in sorted(con_prove ^ set(fonti))]
-    tipi_errati += [(n, 'fonte incompleta') for n, v in fonti.items() if not v['fonti'] or not all(x.get('doi', '').startswith('10.') and x.get('esito') and x.get('lettura') in ('intero', 'riassunto', 'estratto', 'scheda') for x in v['fonti'])]
+    tipi_errati += [(n, 'fonte incompleta') for n, v in fonti.items() if not v['fonti'] or not all(x.get('doi', '').startswith('10.') and x.get('esito') and x.get('lettura') in ('intero', 'riassunto', 'estratto', 'scheda', 'dati') for x in v['fonti'])]
 for n, (_, pari, pre, ganci, vicini, tipo, prove) in estern.items():
     if tipo and tipo not in TIPI: tipi_errati.append((n, tipo))
     if prove and prove not in PROVE: tipi_errati.append((n, prove))

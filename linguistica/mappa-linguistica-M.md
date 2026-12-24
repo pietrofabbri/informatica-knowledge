@@ -37,7 +37,7 @@
 
 ## M3 Discorso e potere
 - **M3.1** Analisi del discorso · [2] · ⟵ M1.7 · ≈ psi:B3.5, psi:A4.9 · ▸ ricerca
-- **M3.2** Analisi critica del discorso · [3] · ⟵ M3.1 · ◇ fil · ▸ ricerca
+- **M3.2** Analisi critica del discorso · [3] · ⟵ M3.1 · ▸ ricerca
 - **M3.3** Lingua della politica e della propaganda · [1–2] · ⟵ M1.7 · ⇄ log:B6.1 · ▸ ricerca
 - **M3.4** Lingua dei giornali e dei titoli · [1–2] · ⟵ M1.7 · ⇄ con:V8.6 · ▸ ricerca
 - **M3.5** Lingua della pubblicità · [1] · ⟵ M1.7 · ▸ ricerca
@@ -60,5 +60,5 @@
 - **M4.11** Diario, lettera, saggio: scrivere in prima persona · [1–2] · ⟵ M1.7 · ≈ con:S6.8, con:B5.4 · ⇄ con:A6.3, con:S4.1 · ▸ teoria
 - **M4.12** Romanzo e prosa che descrive la mente · [2] · ⟵ M4.10 · ≈ con:S6.7 · ⇄ psi:S4.10, psi:W4.5 · ▸ teoria
 - **M4.13** Leggere a distanza molti testi insieme · [2–3] · ⟵ M4.5 · ≈ inf:P10.4 · ▸ teoria
-- **M4.14** Estetica del suono e del gusto: il rasa · [3] · ⟵ M4.6 · ≈ con:D2.8 · ⇄ con:D4.6 · ◇ fil · ▸ teoria
+- **M4.14** Estetica del suono e del gusto: il rasa · [3] · ⟵ M4.6 · ≈ con:D2.8 · ⇄ con:D4.6 · ▸ teoria
 - **M4.15** Umorismo e giochi linguistici · [1] · ⟵ J2.5 · ⇄ log:W2.8 · ▸ teoria

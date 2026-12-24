@@ -39,7 +39,7 @@
 - **R2.13** Dirigere una scuola: organizzazione e clima · [3] · ⟵ R2.1 · ▸ ricerca
 
 ## R3 Bisogni educativi e inclusione
-- **R3.1** Inclusione: principi · [2] · ⟵ N3.5 · ◇ fil · ▸ pratica
+- **R3.1** Inclusione: principi · [2] · ⟵ N3.5 · ▸ pratica
 - **R3.2** Dislessia, disortografia, discalculia, disgrafia · [2] · ⟵ J3.1 · ▸ pratica
 - **R3.3** Strumenti compensativi e misure dispensative · [2] · ⟵ R3.2 · ▸ pratica
 - **R3.4** Attenzione e iperattività a scuola · [2] · ⟵ F2.1 · ⇄ con:U10.3 · ▸ pratica

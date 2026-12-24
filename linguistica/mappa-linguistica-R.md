@@ -16,7 +16,7 @@
 - **R1.7** "Tutti", "non", "o" nei bambini · [3] · ⟵ R1.6 · ≈ psi:J2.7, log:T4.2 · ⇄ log:U1.12 · ▸ ricerca
 - **R1.8** Parlare ai bambini: la voce che i neonati preferiscono · [1–2] · ⟵ R1.1 · ≈ psi:J2.4 · ▸ ricerca · ⚖ replicata
 - **R1.9** Quante parole sente un bambino: il divario dei 30 milioni · [2] · ⟵ R1.8 · ▸ ricerca · ⚖ discussa
-- **R1.10** Povertà dello stimolo: l'argomento e le repliche · [3] · ⟵ R1.6 · ≈ psi:J2.2 · ⇄ psi:A4.4 · ◇ fil · ▸ ricerca
+- **R1.10** Povertà dello stimolo: l'argomento e le repliche · [3] · ⟵ R1.6 · ≈ psi:J2.2 · ⇄ psi:A4.4 · ▸ ricerca
 - **R1.11** Imparare a conversare · [2] · ⟵ R1.1 · ▸ ricerca
 - **R1.12** Imparare più lingue insieme · [1–2] · ⟵ R1.1 · ⇄ psi:J1.13 · ▸ ricerca
 - **R1.13** Periodo critico · [2] · ⟵ R1.1 · ≈ psi:J2.3 · ▸ ricerca · ⚖ discussa
@@ -37,7 +37,7 @@
 - **R3.1** Dove sta il linguaggio nel cervello · [2] · ⟵ A5.1 · ≈ psi:J1.10 · ▸ ricerca
 - **R3.2** L'area di Broca: più di quanto dica il manuale · [2–3] · ⟵ R3.1 · ▸ ricerca · ⚖ smentita in parte
 - **R3.3** Afasie: che cosa si perde, che cosa resta · [2–3] · ⟵ R3.1 · ≈ psi:D4.2 · ▸ ricerca
-- **R3.4** Linguaggio e pensiero nel cervello: separati? · [3] · ⟵ R3.1 · ⇄ psi:J1.10 · ◇ fil · ▸ ricerca
+- **R3.4** Linguaggio e pensiero nel cervello: separati? · [3] · ⟵ R3.1 · ⇄ psi:J1.10 · ▸ ricerca
 - **R3.5** Lettura e cervello · [2] · ⟵ R3.1, F4.1 · ≈ psi:J3.1 · ▸ ricerca
 - **R3.6** Due lingue, un cervello · [2–3] · ⟵ R3.1 · ▸ ricerca
 - **R3.7** Decodificare il linguaggio dall'attività cerebrale · [4] · ⟵ R3.1 · ▸ ricerca

@@ -14,7 +14,7 @@
 - **B1.5** Correlazione non è causa · [1–2] · ⟵ B1.3 · ≈ log:B2.5, inf:A7.1.6 · ▸ metodo
 - **B1.6** Senno di poi, conferme, aneddoti: errori di chi osserva · [1–2] · ⟵ B1.2 · ⇄ log:U1.8, log:B4.8 · ▸ metodo
 - **B1.7** Cercare e leggere un articolo scientifico · [2] · ⟵ B1.1 · ⇄ inf:U7.3 · ▸ metodo
-- **B1.8** Falsificabilità e teorie psicologiche · [2–3] · ⟵ B1.1 · ⇄ log:P3.5 · ◇ fil · ▸ metodo
+- **B1.8** Falsificabilità e teorie psicologiche · [2–3] · ⟵ B1.1 · ⇄ log:P3.5 · ▸ metodo
 
 ## B2 Disegni di ricerca
 - **B2.1** Esperimento: manipolare, controllare, assegnare a caso · [2] · ⟵ B1.4 · ≈ inf:Q15.3 · ▸ metodo
@@ -34,10 +34,10 @@
 - **B2.15** Studi clinici controllati · [3] · ⟵ B2.2 · ⇄ con:U1.9, con:U4.6, con:U4.7 · ▸ metodo
 
 ## B3 Metodi qualitativi e misti
-- **B3.1** Quando la qualità conta più del numero · [2–3] · ⟵ B1.2 · ≈ con:U8.5 · ◇ fil · ▸ metodo
+- **B3.1** Quando la qualità conta più del numero · [2–3] · ⟵ B1.2 · ≈ con:U8.5 · ▸ metodo
 - **B3.2** Analisi tematica · [3] · ⟵ B3.1 · ≈ inf:Q15.4 · ▸ metodo
 - **B3.3** Teoria fondata (grounded theory) · [3] · ⟵ B3.2 · ▸ metodo
-- **B3.4** Analisi fenomenologica interpretativa · [3–4] · ⟵ B3.1 · ◇ fil · ▸ metodo
+- **B3.4** Analisi fenomenologica interpretativa · [3–4] · ⟵ B3.1 · ▸ metodo
 - **B3.5** Analisi del discorso e della conversazione · [3–4] · ⟵ B3.1 · ▸ metodo
 - **B3.6** Etnografia e osservazione partecipante · [3] · ⟵ B3.1 · ⇄ con:A2.9 · ▸ metodo
 - **B3.7** Ricerca-azione · [3] · ⟵ B3.1 · ▸ metodo
@@ -54,14 +54,14 @@
 - **B4.7** Distorsione di pubblicazione · [3] · ⟵ B4.6 · ▸ ricerca
 - **B4.8** Dati e materiali aperti · [2–3] · ⟵ B4.1 · ⇄ inf:L9.8, inf:L10.1 · ▸ ricerca
 - **B4.9** Collaborazioni tra avversari · [3] · ⟵ B4.5 · ▸ ricerca
-- **B4.10** Frodi scientifiche: casi e controlli · [2–3] · ⟵ B4.1 · ◇ fil · ▸ ricerca
+- **B4.10** Frodi scientifiche: casi e controlli · [2–3] · ⟵ B4.1 · ▸ ricerca
 - **B4.11** Come leggere una notizia di psicologia sui giornali · [1–2] · ⟵ B1.5 · ⇄ log:B7.3, con:V8.6 · ▸ ricerca
 
 ## B5 Etica della ricerca
 - **B5.1** Consenso informato e diritto di ritirarsi · [2] · ⟵ B2.1 · ⇄ con:V1.8 · ▸ metodo
 - **B5.2** Inganno e spiegazione finale (debriefing) · [2] · ⟵ B5.1 · ▸ metodo
-- **B5.3** Milgram, Zimbardo, Piccolo Albert: che cosa oggi non si farebbe · [2] · ⟵ B5.2 · ◇ fil · ▸ metodo
+- **B5.3** Milgram, Zimbardo, Piccolo Albert: che cosa oggi non si farebbe · [2] · ⟵ B5.2 · ▸ metodo
 - **B5.4** Comitati etici · [2–3] · ⟵ B5.1 · ⇄ con:V6.1 · ▸ metodo
 - **B5.5** Ricerca con minori e persone vulnerabili · [3] · ⟵ B5.4 · ⇄ con:V1.9 · ▸ metodo
-- **B5.6** Ricerca con animali: argomenti e limiti · [2–3] · ⟵ B5.4 · ◇ fil · ▸ metodo
+- **B5.6** Ricerca con animali: argomenti e limiti · [2–3] · ⟵ B5.4 · ▸ metodo
 - **B5.7** Dati psicologici e riservatezza · [2] · ⟵ B5.1 · ⇄ inf:U4.1, con:V6.4 · ▸ metodo

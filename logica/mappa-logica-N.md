@@ -7,8 +7,8 @@
 ---
 
 ## N1 Logica intuizionista
-- **N1.1** Costruire o dimostrare per assurdo: due idee di esistenza · [2–3] · ⟵ F2.6 · ◇ fil
-- **N1.2** L'intuizionismo di Brouwer · [3] · ⟵ N1.1 · ◇ fil, con
+- **N1.1** Costruire o dimostrare per assurdo: due idee di esistenza · [2–3] · ⟵ F2.6
+- **N1.2** L'intuizionismo di Brouwer · [3] · ⟵ N1.1 · ◇ con
 - **N1.3** Interpretazione BHK: una prova è una costruzione · [3] · ⟵ N1.2
 - **N1.4** Regole intuizioniste: senza terzo escluso · [3] · ⟵ N1.3, C5.4 · ≈ inf:A2.6.5
 - **N1.5** Rapporto con la logica classica: traduzione di Glivenko · [4] · ⟵ N1.4
@@ -27,12 +27,12 @@
 - **N2.6** Scelta e terzo escluso: teorema di Diaconescu · [4] · ⟵ N2.5, J5.5
 
 ## N3 Logica della rilevanza
-- **N3.1** Quando le premesse non c'entrano con la conclusione · [2–3] · ⟵ C2.4, A6.6 · ◇ fil
+- **N3.1** Quando le premesse non c'entrano con la conclusione · [2–3] · ⟵ C2.4, A6.6
 - **N3.2** Condivisione di variabili · [3–4] · ⟵ N3.1
 - **N3.3** Sistemi R ed E · [4] · ⟵ N3.2, C6.1
 - **N3.4** Implicazione tautologica (FDE) · [4] · ⟵ N3.2, O1.2
 - **N3.5** Semantica di Routley-Meyer · [4] · ⟵ N3.3, L2.1
-- **N3.6** Logica connessiva · [4] · ⟵ N3.1 · ◇ fil
+- **N3.6** Logica connessiva · [4] · ⟵ N3.1
 
 ## N4 Logiche sottostrutturali
 - **N4.1** Togliere regole strutturali · [4] · ⟵ G1.6
@@ -46,4 +46,4 @@
 ## N5 Logica dualista e costruttività forte
 - **N5.1** Negazione costruttiva di Nelson · [4] · ⟵ N1.4
 - **N5.2** Logica bi-intuizionista e dualità prova-confutazione · [4] · ⟵ N1.6
-- **N5.3** Bilateralismo: accettare e rifiutare · [4] · ⟵ G7.1 · ◇ fil, con
+- **N5.3** Bilateralismo: accettare e rifiutare · [4] · ⟵ G7.1 · ◇ con

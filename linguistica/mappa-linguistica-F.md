@@ -29,7 +29,7 @@
 - **F2.8** Champollion, Ventris: grandi decifrazioni · [2] · ⟵ C4.7, F2.2 · ▸ storia
 - **F2.9** Scritture non decifrate: Lineare A, valle dell'Indo, rongorongo · [2–3] · ⟵ F2.8 · ▸ storia
 - **F2.10** Dal rotolo alla stampa allo schermo · [1–2] · ⟵ F2.4 · ⇄ inf:P10.5 · ▸ storia
-- **F2.11** Culture orali e culture scritte (Ong, Goody) · [2–3] · ⟵ F1.1 · ⇄ log:V6.2, con:B5.8 · ◇ fil · ▸ storia
+- **F2.11** Culture orali e culture scritte (Ong, Goody) · [2–3] · ⟵ F1.1 · ⇄ log:V6.2, con:B5.8 · ▸ storia
 
 ## F3 Ortografia
 - **F3.1** Ortografie trasparenti e opache · [1–2] · ⟵ F1.2, E1.1 · ⇄ psi:J3.1 · ▸ pratica

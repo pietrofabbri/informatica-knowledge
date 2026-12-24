@@ -110,9 +110,9 @@ function pannello() {
   $('#bric').innerHTML = g.map((x, i) => i === g.length - 1 ? (i ? `<span aria-current="page">${esc(nm(x))}</span>` : '') : `<button data-z="${az(x)}">${esc(nm(x))}</button><span>›</span>`).join('');
   let h = ''; const L = coppie.filter(p => tocca(p)), G = ganci.filter(p => tocca(p));
   if (f.t === 'tutto') {
-    const n = (a, b) => [...coppie, ...ganci].filter(p => (cod(p.a) === a && cod(p.b) === b) || (cod(p.a) === b && cod(p.b) === a)).length, att = DISC.filter(d => !d.prevista);
+    const n = (a, b) => [...coppie, ...ganci].filter(p => (cod(p.a) === a && cod(p.b) === b) || (cod(p.a) === b && cod(p.b) === a)).length, att = DISC.filter(d => !d.prevista).slice(0, ganci.length ? undefined : -1);
     h = `<h3>Quanti collegamenti</h3><table><thead><tr><th></th>${att.map(d => `<th><abbr title="${esc(d.nome)}" style="text-decoration:none">${esc(d.nome.replace('Studi c', 'C').slice(0, 4))}.</abbr></th>`).join('')}</tr></thead><tbody>${DISC.slice(1).map(d => `<tr><th>${punto(d.c)} <button data-z="${az({ t: 'disc', id: d.c })}">${esc(d.nome.replace('Studi c', 'C'))}</button></th>${att.map(e => { const k = DISC.indexOf(e) < DISC.indexOf(d) ? n(d.c, e.c) : 0; return `<td>${k ? `<button data-z="${az({ t: 'coppia', a: d.c, b: e.c })}">${k}</button>` : ''}</td>`; }).join('')}</tr>`).join('')}</tbody></table>
-      <p class="nota" style="margin-top:8px">Punto pieno: collegamenti fra argomenti precisi. Punto vuoto: disciplina ancora senza mappa, argomenti da collegare.</p>
+      ${ganci.length ? `<p class="nota" style="margin-top:8px">Punto pieno: collegamenti fra argomenti precisi. Punto vuoto: disciplina ancora senza mappa, argomenti da collegare.</p>` : ''}
       <h3>Argomenti cerniera</h3><p class="nota">Toccano più discipline: buoni punti di partenza per una lezione interdisciplinare.</p>${cerniere().map(c => `<div class="cp">${voce(c.id)}<small>${c.t.map(x => `<span style="white-space:nowrap;margin-right:9px">${punto(x)} ${esc(DISC.find(d => d.c === x).nome)}</span>`).join(' ')}</small></div>`).join('')}`;
   } else {
     const d = f.t === 'disc' ? DISC.find(x => x.c === f.id) : null, altro = p => dentro(p.a) ? p.b : p.a, kA = id => corto(id) ? areaDi(id) : id;

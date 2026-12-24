@@ -9,7 +9,7 @@
 ## P1 Confrontare le lingue
 - **P1.1** Tipologia: classificare per struttura, non per parentela · [2] · ⟵ A1.7, H4.1 · ≈ inf:P1.7 · ▸ metodo
 - **P1.2** Campionare le lingue del mondo · [3] · ⟵ P1.1 · ▸ metodo
-- **P1.3** Concetti per confrontare: comparativi o descrittivi? · [3] · ⟵ P1.2 · ◇ fil · ▸ metodo
+- **P1.3** Concetti per confrontare: comparativi o descrittivi? · [3] · ⟵ P1.2 · ▸ metodo
 - **P1.4** WALS e Grambank: leggere una mappa tipologica · [2–3] · ⟵ P1.1, C3.10 · ▸ metodo
 - **P1.5** Aree linguistiche: i Balcani, l'Europa, l'Asia meridionale · [2–3] · ⟵ P1.1 · ▸ metodo
 - **P1.6** Parentela, contatto, caso: separare le cause · [3–4] · ⟵ P1.2, N2.1 · ▸ metodo
@@ -30,7 +30,7 @@
 ## P3 Universali
 - **P3.1** Universali assoluti, implicazionali, tendenze · [2–3] · ⟵ P1.1 · ▸ teoria
 - **P3.2** Gli universali di Greenberg alla prova dei dati · [3] · ⟵ P3.1, P2.1 · ▸ teoria · ⚖ ridimensionata
-- **P3.3** "Il mito degli universali": diversità contro grammatica universale · [3] · ⟵ P3.1, I5.3 · ◇ fil · ▸ teoria · ⚖ discussa
+- **P3.3** "Il mito degli universali": diversità contro grammatica universale · [3] · ⟵ P3.1, I5.3 · ▸ teoria · ⚖ discussa
 - **P3.4** Spiegazioni: innatismo, elaborazione, storia, uso · [3] · ⟵ P3.1 · ▸ teoria
 - **P3.5** Le lingue sono efficienti? · [3] · ⟵ P3.4, I2.7 · ⇄ inf:A8.1.2 · ▸ teoria
 - **P3.6** Società grandi, grammatiche semplici? · [3] · ⟵ P3.4, A2.9 · ▸ teoria · ⚖ discussa

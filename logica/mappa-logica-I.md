@@ -13,7 +13,7 @@
 - **I1.4** Funzioni ricorsive primitive · [3] · ⟵ I1.1, F3.4 · ≈ inf:F3.4
 - **I1.5** Minimizzazione e funzioni ricorsive generali · [3] · ⟵ I1.4 · ≈ inf:F3.4
 - **I1.6** Lambda-definibilità · [3–4] · ⟵ R1.3, I1.5 · ≈ inf:F3.4
-- **I1.7** Tesi di Church-Turing · [3] · ⟵ I1.3, I1.5 · ≈ inf:F3.5, inf:U2.2 · ◇ fil
+- **I1.7** Tesi di Church-Turing · [3] · ⟵ I1.3, I1.5 · ≈ inf:F3.5, inf:U2.2
 - **I1.8** Funzione di Ackermann: calcolabile ma non primitiva · [3] · ⟵ I1.4
 
 ## I2 Insiemi decidibili e semidecidibili
@@ -32,7 +32,7 @@
 - **I3.4** Problema della parola per i gruppi · [4] · ⟵ I3.2 · ≈ inf:F4.6
 - **I3.5** Decimo problema di Hilbert (teorema MRDP) · [4] · ⟵ I3.2 · ≈ inf:F4.6
 - **I3.6** Piastrellature e corrispondenza di Post · [3–4] · ⟵ I3.2 · ≈ inf:F4.6
-- **I3.7** Che cosa dice (e non dice) l'indecidibilità su menti e macchine · [3] · ⟵ I3.1 · ≈ inf:U2.4 · ◇ fil
+- **I3.7** Che cosa dice (e non dice) l'indecidibilità su menti e macchine · [3] · ⟵ I3.1 · ≈ inf:U2.4
 
 ## I4 Gradi e gerarchie
 - **I4.1** Oracoli e riducibilità di Turing · [4] · ⟵ I3.1
@@ -48,18 +48,18 @@
 - **I5.1** Rappresentare le funzioni calcolabili nell'aritmetica · [3–4] · ⟵ D6.3, I1.5
 - **I5.2** Aritmetizzazione della sintassi (numeri di Gödel) · [3–4] · ⟵ I2.5, I5.1
 - **I5.3** Indecidibilità essenziale dell'aritmetica di Robinson · [4] · ⟵ I5.1, I3.2
-- **I5.4** Primo teorema di incompletezza · [3–4] · ⟵ I5.6 · ≈ inf:A2.5.2 · ◇ fil
+- **I5.4** Primo teorema di incompletezza · [3–4] · ⟵ I5.6 · ≈ inf:A2.5.2
 - **I5.5** Variante di Rosser · [4] · ⟵ I5.4
 - **I5.6** Lemma di diagonalizzazione · [3–4] · ⟵ I5.2, S2.1
-- **I5.7** Indefinibilità della verità (Tarski) · [3–4] · ⟵ I5.6 · ◇ fil, lin
+- **I5.7** Indefinibilità della verità (Tarski) · [3–4] · ⟵ I5.6 · ◇ lin
 - **I5.8** Condizioni di derivabilità · [4] · ⟵ I5.4
-- **I5.9** Secondo teorema di incompletezza · [4] · ⟵ I5.8 · ≈ inf:A2.5.2 · ◇ fil
+- **I5.9** Secondo teorema di incompletezza · [4] · ⟵ I5.8 · ≈ inf:A2.5.2
 - **I5.10** Teorema di Löb · [4] · ⟵ I5.8
 - **I5.11** Incompletezza via problema della fermata · [3] · ⟵ I3.1, D6.4 · ≈ inf:A2.5.2
 - **I5.12** Incompletezze concrete: Paris-Harrington e altre · [4] · ⟵ I5.4
-- **I5.13** Fraintendimenti di Gödel: che cosa i teoremi non dicono · [3] · ⟵ I5.11 · ≈ inf:U2.5 · ◇ fil, con
+- **I5.13** Fraintendimenti di Gödel: che cosa i teoremi non dicono · [3] · ⟵ I5.11 · ≈ inf:U2.5 · ◇ con
 - **I5.14** Incompletezza e complessità di Kolmogorov (Chaitin) · [4] · ⟵ I5.11 · ≈ inf:F10.3
-- **I5.15** L'argomento di Lucas e Penrose contro il meccanicismo · [3–4] · ⟵ I5.4, I3.7 · ◇ fil
+- **I5.15** L'argomento di Lucas e Penrose contro il meccanicismo · [3–4] · ⟵ I5.4, I3.7
 
 ## I6 Logica e complessità
 - **I6.1** Tempo polinomiale e problemi trattabili · [3] · ⟵ I1.3 · ≈ inf:F5.1

@@ -25,7 +25,7 @@
 
 ## V2 Tradurre
 - **V2.1** Che cosa vuol dire tradurre · [1–2] · ⟵ K1.3 · ▸ pratica
-- **V2.2** Equivalenza, fedeltà, adattamento · [2] · ⟵ V2.1 · ◇ fil · ▸ pratica
+- **V2.2** Equivalenza, fedeltà, adattamento · [2] · ⟵ V2.1 · ▸ pratica
 - **V2.3** Che cosa si perde: suono, doppi sensi, cultura · [2] · ⟵ V2.2 · ≈ con:A1.3 · ⇄ con:Q3.6 · ▸ pratica
 - **V2.4** Tradurre testi antichi e sacri · [2–3] · ⟵ V2.2, T4.1 · ≈ con:G4.6, con:W4.1, con:Q3.6 · ▸ pratica
 - **V2.5** Tradurre concetti senza equivalente · [2–3] · ⟵ V2.3 · ≈ con:R6.2 · ⇄ con:J1.3, con:G1.8 · ▸ pratica

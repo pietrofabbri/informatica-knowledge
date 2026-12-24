@@ -2,7 +2,7 @@
  "mappa": "contemplativi",
  "nome": "Studi contemplativi",
  "codice": "con",
- "versione": "0.2.2",
+ "versione": "0.2.3",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -216,9 +216,7 @@
    "profondita": 0,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "metodo",
    "prove": ""
@@ -262,9 +260,7 @@
    "profondita": 1,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "metodo",
    "prove": ""
@@ -286,9 +282,7 @@
    "profondita": 2,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:A5.8"
    ],
@@ -358,9 +352,7 @@
    "profondita": 2,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "metodo",
    "prove": ""
@@ -382,9 +374,7 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "metodo",
    "prove": ""
@@ -406,9 +396,7 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "metodo",
    "prove": ""
@@ -452,9 +440,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "metodo",
    "prove": ""
@@ -476,9 +462,7 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "metodo",
    "prove": ""
@@ -500,9 +484,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "metodo",
    "prove": ""
@@ -546,9 +528,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "metodo",
    "prove": ""
@@ -594,9 +574,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "metodo",
    "prove": ""
@@ -618,9 +596,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "metodo",
    "prove": ""
@@ -642,9 +618,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "metodo",
    "prove": ""
@@ -666,9 +640,7 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "metodo",
    "prove": ""
@@ -692,9 +664,7 @@
     "log:V6.3"
    ],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:S4.5",
     "log:S3.6"
@@ -719,9 +689,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "metodo",
    "prove": ""
@@ -743,9 +711,7 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "metodo",
    "prove": ""
@@ -767,9 +733,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "metodo",
    "prove": ""
@@ -835,9 +799,7 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:S1.9"
    ],
@@ -863,9 +825,7 @@
     "log:U4.7"
    ],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "metodo",
    "prove": ""
@@ -887,9 +847,7 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "metodo",
    "prove": ""
@@ -911,9 +869,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:P3.5"
    ],
@@ -937,9 +893,7 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:S4.6"
    ],
@@ -963,9 +917,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:S2.12"
    ],
@@ -991,9 +943,7 @@
     "log:B1.4"
    ],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "metodo",
    "prove": ""
@@ -1015,9 +965,7 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "dottrina",
    "prove": ""
@@ -1039,9 +987,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:S1.9"
    ],
@@ -1067,9 +1013,7 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:M1.3"
    ],
@@ -1093,9 +1037,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "dottrina",
    "prove": ""
@@ -1117,9 +1059,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:B7.6"
    ],
@@ -1143,9 +1083,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:P3.7"
    ],
@@ -1169,9 +1107,7 @@
    "profondita": 2,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "dottrina",
    "prove": ""
@@ -1193,9 +1129,7 @@
    "profondita": 2,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "dottrina",
    "prove": ""
@@ -1217,9 +1151,7 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "dottrina",
    "prove": ""
@@ -1241,9 +1173,7 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:M3.9"
    ],
@@ -1267,9 +1197,7 @@
    "profondita": 2,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "storia",
    "prove": ""
@@ -1291,9 +1219,7 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "storia",
    "prove": ""
@@ -1315,9 +1241,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "storia",
    "prove": ""
@@ -1339,9 +1263,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "storia",
    "prove": ""
@@ -1363,9 +1285,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "storia",
    "prove": ""
@@ -1387,9 +1307,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "storia",
    "prove": ""
@@ -1411,9 +1329,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "storia",
    "prove": ""
@@ -1436,7 +1352,6 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "fil",
     "psi"
    ],
    "vicini": [],
@@ -1460,9 +1375,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "storia",
    "prove": ""
@@ -1484,9 +1397,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "storia",
    "prove": ""
@@ -1508,9 +1419,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "storia",
    "prove": ""
@@ -1534,9 +1443,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "storia",
    "prove": ""
@@ -1558,9 +1465,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:S4.6"
    ],
@@ -1676,9 +1581,7 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "metodo",
    "prove": ""
@@ -1722,9 +1625,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "metodo",
    "prove": ""
@@ -1841,9 +1742,7 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "metodo",
    "prove": ""
@@ -2243,9 +2142,7 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:M1.3"
    ],
@@ -2272,7 +2169,6 @@
    ],
    "richiede": [],
    "agganci": [
-    "fil",
     "psi"
    ],
    "vicini": [],
@@ -2296,9 +2192,7 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:S6.2"
    ],
@@ -2322,9 +2216,7 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "pratica",
    "prove": ""
@@ -2346,9 +2238,7 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:M6.3"
    ],
@@ -2438,9 +2328,7 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "pratica",
    "prove": ""
@@ -3128,9 +3016,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "pratica",
    "prove": ""
@@ -3288,9 +3174,7 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "pratica",
    "prove": ""
@@ -3422,9 +3306,7 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "pratica",
    "prove": ""
@@ -3722,9 +3604,7 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:F5.1"
    ],
@@ -3748,9 +3628,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:J3.3"
    ],
@@ -3870,9 +3748,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "pratica",
    "prove": ""
@@ -3938,9 +3814,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "storia",
    "prove": ""
@@ -3962,9 +3836,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "storia",
    "prove": ""
@@ -4098,9 +3970,7 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -4123,7 +3993,6 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "fil",
     "psi"
    ],
    "vicini": [],
@@ -4169,9 +4038,7 @@
    "profondita": 2,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -4338,9 +4205,7 @@
    "profondita": 11,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -4406,9 +4271,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "dottrina",
    "prove": ""
@@ -4430,9 +4293,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "dottrina",
    "prove": ""
@@ -4454,9 +4315,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "dottrina",
    "prove": ""
@@ -4522,9 +4381,7 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -4546,9 +4403,7 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:S6.7"
    ],
@@ -4594,9 +4449,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:V6.5"
    ],
@@ -4620,9 +4473,7 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -4644,9 +4495,7 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -4668,9 +4517,7 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -4693,7 +4540,6 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "fil",
     "psi"
    ],
    "vicini": [],
@@ -5259,9 +5105,7 @@
    "profondita": 9,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -5623,9 +5467,7 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -5647,9 +5489,7 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -5671,9 +5511,7 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -5741,9 +5579,7 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -6343,9 +6179,7 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -6619,9 +6453,7 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -6687,9 +6519,7 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -6714,9 +6544,7 @@
     "log:V3.2"
    ],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -6894,9 +6722,7 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -7120,9 +6946,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:S6.3"
    ],
@@ -7236,9 +7060,7 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -7304,9 +7126,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "dottrina",
    "prove": ""
@@ -7350,9 +7170,7 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:M3.9"
    ],
@@ -7376,9 +7194,7 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:S6.2"
    ],
@@ -7404,9 +7220,7 @@
     "log:P5.5"
    ],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "dottrina",
    "prove": ""
@@ -7428,9 +7242,7 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "dottrina",
    "prove": ""
@@ -7452,9 +7264,7 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "dottrina",
    "prove": ""
@@ -7476,9 +7286,7 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "dottrina",
    "prove": ""
@@ -7500,9 +7308,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:M6.4"
    ],
@@ -7526,9 +7332,7 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "dottrina",
    "prove": ""
@@ -7550,9 +7354,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:B7.4",
     "log:U1.4"
@@ -7643,9 +7445,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "storia",
    "prove": ""
@@ -7669,9 +7469,7 @@
     "log:V2.1"
    ],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "storia",
    "prove": ""
@@ -8315,9 +8113,7 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -8559,9 +8355,7 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "dottrina",
    "prove": ""
@@ -8606,7 +8400,6 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "fil",
     "psi"
    ],
    "vicini": [],
@@ -8674,9 +8467,7 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "dottrina",
    "prove": ""
@@ -8722,9 +8513,7 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "dottrina",
    "prove": ""
@@ -8748,9 +8537,7 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:S6.4",
     "log:S6.6"
@@ -8777,9 +8564,7 @@
     "log:V2.8"
    ],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "dottrina",
    "prove": ""
@@ -8804,9 +8589,7 @@
     "log:V2.10"
    ],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:O3.3"
    ],
@@ -8832,9 +8615,7 @@
     "log:S2.13"
    ],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "dottrina",
    "prove": ""
@@ -8858,9 +8639,7 @@
     "log:V2.9"
    ],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "dottrina",
    "prove": ""
@@ -8884,9 +8663,7 @@
     "log:V2.13"
    ],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "dottrina",
    "prove": ""
@@ -8911,7 +8688,6 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "fil",
     "psi"
    ],
    "vicini": [],
@@ -8937,9 +8713,7 @@
     "log:O4.7"
    ],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:J5.12"
    ],
@@ -8963,9 +8737,7 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "dottrina",
    "prove": ""
@@ -8987,9 +8759,7 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "dottrina",
    "prove": ""
@@ -9033,9 +8803,7 @@
    "profondita": 9,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "dottrina",
    "prove": ""
@@ -9083,9 +8851,7 @@
     "log:V1.2"
    ],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:V1.3"
    ],
@@ -9109,9 +8875,7 @@
    "profondita": 9,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:M1.3"
    ],
@@ -9138,9 +8902,7 @@
     "log:V2.6"
    ],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:A5.9"
    ],
@@ -9210,9 +8972,7 @@
    "profondita": 9,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:S6.6"
    ],
@@ -9236,9 +8996,7 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "storia",
    "prove": ""
@@ -9714,9 +9472,7 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -10012,9 +9768,7 @@
     "log:V2.11"
    ],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "pratica",
    "prove": ""
@@ -10484,9 +10238,7 @@
    "profondita": 10,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -10508,9 +10260,7 @@
    "profondita": 10,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -10802,9 +10552,7 @@
     "log:V4.4"
    ],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -10964,9 +10712,7 @@
    "profondita": 10,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -11148,9 +10894,7 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -11223,9 +10967,7 @@
     "log:V4.5"
    ],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -11297,9 +11039,7 @@
    "profondita": 9,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -11321,9 +11061,7 @@
    "profondita": 10,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:M3.9"
    ],
@@ -11419,9 +11157,7 @@
    "profondita": 10,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -11467,9 +11203,7 @@
     "log:V4.6"
    ],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -11689,9 +11423,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "pratica",
    "prove": ""
@@ -11869,9 +11601,7 @@
    "profondita": 10,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -11937,9 +11667,7 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "storia",
    "prove": ""
@@ -11963,9 +11691,7 @@
     "log:V4.3"
    ],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "storia",
    "prove": ""
@@ -11989,9 +11715,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "storia",
    "prove": ""
@@ -12013,9 +11737,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "storia",
    "prove": ""
@@ -12081,9 +11803,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "storia",
    "prove": ""
@@ -12105,9 +11825,7 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:O3.1"
    ],
@@ -12131,9 +11849,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:S4.6"
    ],
@@ -12427,9 +12143,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "pratica",
    "prove": ""
@@ -12633,9 +12347,7 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -12657,9 +12369,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -12681,9 +12391,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -12705,9 +12413,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -12731,9 +12437,7 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -12779,9 +12483,7 @@
    "profondita": 9,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -12803,9 +12505,7 @@
    "profondita": 9,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -12849,9 +12549,7 @@
    "profondita": 9,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -12873,9 +12571,7 @@
    "profondita": 9,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -12897,9 +12593,7 @@
    "profondita": 10,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -14653,9 +14347,7 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:U2.3"
    ],
@@ -14679,9 +14371,7 @@
    "profondita": 2,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -14703,9 +14393,7 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -14727,9 +14415,7 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -14751,9 +14437,7 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:B5.3"
    ],
@@ -14777,9 +14461,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -14801,9 +14483,7 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -14825,9 +14505,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -14849,9 +14527,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:V2.9"
    ],
@@ -14877,9 +14553,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -14901,9 +14575,7 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -14925,9 +14597,7 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "pratica",
    "prove": ""
@@ -14973,9 +14643,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "pratica",
    "prove": ""
@@ -14997,9 +14665,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:U4.4"
    ],
@@ -15115,9 +14781,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -15139,9 +14803,7 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:V6.5"
    ],
@@ -15165,9 +14827,7 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -15189,9 +14849,7 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -15213,9 +14871,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -15459,9 +15115,7 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:V6.1"
    ],
@@ -15687,9 +15341,7 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -15711,9 +15363,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:V6.5"
    ],
@@ -15827,9 +15477,7 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:S6.4"
    ],
@@ -16183,9 +15831,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -16207,9 +15853,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -16297,9 +15941,7 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -16321,9 +15963,7 @@
    "profondita": 2,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -16501,9 +16141,7 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -16527,9 +16165,7 @@
     "log:V6.5"
    ],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -16643,9 +16279,7 @@
     "log:V6.5"
    ],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -16667,9 +16301,7 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -16785,9 +16417,7 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -17227,9 +16857,7 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -17524,8 +17152,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "psi",
-    "fil"
+    "psi"
    ],
    "vicini": [],
    "tipo": "tradizione",
@@ -17592,9 +17219,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -17616,9 +17241,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -17662,9 +17285,7 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -17884,9 +17505,7 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:O3.6"
    ],
@@ -18274,9 +17893,7 @@
    "profondita": 9,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -18518,9 +18135,7 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -18724,9 +18339,7 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -18770,9 +18383,7 @@
    "profondita": 9,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -18794,9 +18405,7 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -19060,9 +18669,7 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:S2.12"
    ],
@@ -19086,9 +18693,7 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -19156,9 +18761,7 @@
     "log:V5.6"
    ],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -19204,9 +18807,7 @@
    "profondita": 10,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -19228,9 +18829,7 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -19996,9 +19595,7 @@
    "profondita": 9,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -20020,9 +19617,7 @@
    "profondita": 10,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -20176,9 +19771,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -20266,9 +19859,7 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "metodo",
    "prove": ""
@@ -20382,9 +19973,7 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "metodo",
    "prove": ""
@@ -20678,9 +20267,7 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -20790,9 +20377,7 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -21242,9 +20827,7 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -21378,9 +20961,7 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -21628,9 +21209,7 @@
    "profondita": 10,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -21652,9 +21231,7 @@
    "profondita": 11,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -21676,9 +21253,7 @@
    "profondita": 11,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -21768,9 +21343,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "storia",
    "prove": ""
@@ -21968,9 +21541,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "storia",
    "prove": ""
@@ -21992,9 +21563,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "inf:U2.4"
    ],
@@ -22174,9 +21743,7 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -22264,9 +21831,7 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "pratica",
    "prove": ""
@@ -22289,7 +21854,6 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "fil",
     "lin"
    ],
    "vicini": [],
@@ -22313,9 +21877,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "pratica",
    "prove": ""
@@ -22615,9 +22177,7 @@
    "profondita": 2,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "pratica",
    "prove": ""
@@ -22641,9 +22201,7 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -22665,9 +22223,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -22689,9 +22245,7 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -22735,9 +22289,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
    "prove": ""
@@ -22781,9 +22333,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "pratica",
    "prove": ""
@@ -22987,9 +22537,7 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "inf:S10.1"
    ],
@@ -23149,9 +22697,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "pratica",
    "prove": ""
@@ -23217,9 +22763,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "pratica",
    "prove": ""
@@ -23307,9 +22851,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "storia",
    "prove": ""
@@ -23687,9 +23229,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "metodo",
    "prove": ""
@@ -23733,9 +23273,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:M1.3"
    ],
@@ -23809,9 +23347,7 @@
     "log:T2.6"
    ],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "metodo",
    "prove": ""
@@ -24041,9 +23577,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "dottrina",
    "prove": ""
@@ -24067,9 +23601,7 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "dottrina",
    "prove": ""
@@ -24093,9 +23625,7 @@
     "log:S6.7"
    ],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "dottrina",
    "prove": ""
@@ -24117,9 +23647,7 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "dottrina",
    "prove": ""
@@ -24141,9 +23669,7 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:S6.3"
    ],
@@ -24167,9 +23693,7 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "dottrina",
    "prove": ""
@@ -24235,9 +23759,7 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
    "prove": ""
@@ -24423,9 +23945,7 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "dottrina",
    "prove": ""
@@ -24469,9 +23989,7 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "dottrina",
    "prove": ""
@@ -24493,9 +24011,7 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:U1.11"
    ],
@@ -24543,9 +24059,7 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "dottrina",
    "prove": ""
@@ -24567,9 +24081,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "inf:U2.4"
    ],
@@ -24615,9 +24127,7 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "inf:A8.1.3"
    ],
@@ -24643,9 +24153,7 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
    "prove": ""
@@ -24667,9 +24175,7 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
    "prove": ""
@@ -24691,9 +24197,7 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
    "prove": ""
@@ -24715,9 +24219,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
    "prove": ""
@@ -24740,8 +24242,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [
-    "psi",
-    "fil"
+    "psi"
    ],
    "vicini": [
     "log:B2.2"
@@ -24766,9 +24267,7 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
    "prove": ""
@@ -24924,9 +24423,7 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
    "prove": ""
@@ -24974,9 +24471,7 @@
    "profondita": 9,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
    "prove": ""
@@ -25114,9 +24609,7 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
    "prove": ""
@@ -25226,9 +24719,7 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
    "prove": ""
@@ -25404,9 +24895,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
    "prove": ""
@@ -25654,9 +25143,7 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "metodo",
    "prove": ""
@@ -25722,9 +25209,7 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:P3.5"
    ],
@@ -25890,9 +25375,7 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "inf:S13.5"
    ],
@@ -26712,9 +26195,7 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
    "prove": ""
@@ -26806,9 +26287,7 @@
    "profondita": 10,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "inf:S13.3"
    ],
@@ -26928,9 +26407,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:P3.6"
    ],
@@ -27694,9 +27171,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "metodo",
    "prove": ""
@@ -27740,9 +27215,7 @@
    "profondita": 2,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "dottrina",
    "prove": ""
@@ -27764,9 +27237,7 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "dottrina",
    "prove": ""
@@ -27812,9 +27283,7 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "dottrina",
    "prove": ""
@@ -27836,9 +27305,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:B7.4",
     "log:M1.9"
@@ -27863,9 +27330,7 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "dottrina",
    "prove": ""
@@ -27887,9 +27352,7 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
    "prove": ""
@@ -27911,9 +27374,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
    "prove": ""
@@ -27957,9 +27418,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
    "prove": ""
@@ -27981,9 +27440,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "inf:U9.4"
    ],
@@ -28029,9 +27486,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
    "prove": ""
@@ -28053,9 +27508,7 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
    "prove": ""
@@ -28099,9 +27552,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:B1.8"
    ],
@@ -28125,9 +27576,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
    "prove": ""
@@ -28149,9 +27598,7 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
    "prove": ""
@@ -28173,9 +27620,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
    "prove": ""
@@ -28219,9 +27664,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
    "prove": ""
@@ -28243,9 +27686,7 @@
    "profondita": 11,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "inf:U4.1",
     "inf:U7.2"
@@ -28270,9 +27711,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
    "prove": ""
@@ -28454,9 +27893,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "metodo",
    "prove": ""
@@ -28500,9 +27937,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "inf:U3.8"
    ],
@@ -28528,9 +27963,7 @@
    "profondita": 11,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "dottrina",
    "prove": ""
@@ -28552,9 +27985,7 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "inf:U4.4"
    ],
@@ -28578,9 +28009,7 @@
    "profondita": 12,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "inf:S7.5"
    ],
@@ -28604,9 +28033,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "dottrina",
    "prove": ""
@@ -28628,9 +28055,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "dottrina",
    "prove": ""
@@ -28652,9 +28077,7 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "inf:U2.4"
    ],
@@ -28746,9 +28169,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "metodo",
    "prove": ""
@@ -28770,9 +28191,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "metodo",
    "prove": ""
@@ -28794,9 +28213,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "metodo",
    "prove": ""
@@ -28862,9 +28279,7 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "inf:U3.5"
    ],
@@ -28888,9 +28303,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
    "prove": ""
@@ -28912,9 +28325,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
    "prove": ""
@@ -29006,9 +28417,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
    "prove": ""
@@ -29030,9 +28439,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:B5.7"
    ],
@@ -29056,9 +28463,7 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "dottrina",
    "prove": ""
@@ -29080,9 +28485,7 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "dottrina",
    "prove": ""
@@ -29106,9 +28509,7 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "dottrina",
    "prove": ""
@@ -29130,9 +28531,7 @@
    "profondita": 9,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:S6.3"
    ],
@@ -29156,9 +28555,7 @@
    "profondita": 9,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:J3.3"
    ],
@@ -29182,9 +28579,7 @@
    "profondita": 4,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "dottrina",
    "prove": ""
@@ -29206,9 +28601,7 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "dottrina",
    "prove": ""
@@ -29230,9 +28623,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:P4.1"
    ],
@@ -29256,9 +28647,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "metodo",
    "prove": ""
@@ -29302,9 +28691,7 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "metodo",
    "prove": ""
@@ -29326,9 +28713,7 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "metodo",
    "prove": ""
@@ -29418,9 +28803,7 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "metodo",
    "prove": ""
@@ -29468,9 +28851,7 @@
    "profondita": 6,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "metodo",
    "prove": ""
@@ -29536,9 +28917,7 @@
    "profondita": 7,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "metodo",
    "prove": ""
@@ -29586,9 +28965,7 @@
     "log:W4.9"
    ],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "metodo",
    "prove": ""
@@ -29636,9 +29013,7 @@
     "log:W4.12"
    ],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "metodo",
    "prove": ""
@@ -30208,9 +29583,7 @@
    "profondita": 3,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "metodo",
    "prove": ""
@@ -30322,9 +29695,7 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "metodo",
    "prove": ""
@@ -30638,9 +30009,7 @@
    "profondita": 9,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "metodo",
    "prove": ""
@@ -30776,9 +30145,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [
     "log:B5.7"
    ],
@@ -30846,9 +30213,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "metodo",
    "prove": ""
@@ -30936,9 +30301,7 @@
    "profondita": 5,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
    "prove": ""
@@ -30962,9 +30325,7 @@
    "profondita": 12,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
    "prove": ""
@@ -30986,9 +30347,7 @@
    "profondita": 11,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
    "prove": ""
@@ -31012,9 +30371,7 @@
    "profondita": 9,
    "corrisponde": [],
    "richiede": [],
-   "agganci": [
-    "fil"
-   ],
+   "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
    "prove": ""

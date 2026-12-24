@@ -1,6 +1,6 @@
 # Mappa dell'informatica — alberatura propedeutica
 
-**Versione:** 0.7.4 (collegata alla linguistica) · **Data:** 23/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.7.5 (collegata alla filosofia) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Stato:** alberatura di primo livello, confrontata con ACM CCS 2012, ACM/IEEE/AAAI CS2023, SWEBOK v4, categorie arXiv cs e proposta CINI (vedi §Verifica di copertura). In questo documento madre i prerequisiti sono indicati solo per i collegamenti principali; il grafo completo delle propedeuticità (un nodo per riga, con tutti i prerequisiti diretti) è nei 23 file di area ed è convalidato da `valida-mappa.py` (vedi §Stato del dettaglio e del grafo). Dal 22/12/2026 questa è una delle mappe di un progetto più ampio (`PROGETTO.md`), collegata alla mappa della logica (`logica/`). Repository: <https://github.com/pietrofabbri/informatica-knowledge>.
 
 ---
@@ -826,6 +826,7 @@ Controllo dei punti lasciati aperti dalla v0.6. Nodi nuovi, marcati `(v1.3, aggi
 **Da ricontrollare:** calendario rivisto del NIST; bozza di FIPS 206; pubblicazione delle Indicazioni per i licei; Linee guida per i tecnici.
 
 ## Registro modifiche
+- **v0.7.5 (24/12/2026)**: 17 collegamenti con la nuova mappa della filosofia; tolti gli agganci `◇ fil` ora sostituiti. Nodi, livelli e prerequisiti invariati.
 - **v0.7.4 (23/12/2026)**: 111 collegamenti con la nuova mappa della linguistica; tolti gli agganci `◇ lin` ora sostituiti. Nodi, livelli e prerequisiti invariati.
 - **v0.7.3 (22/12/2026)**: 91 collegamenti con la nuova mappa della psicologia; tolti i 16 agganci `◇ psi`, ora sostituiti. Nodi, livelli e prerequisiti invariati.
 - **v0.7.2 (22/12/2026)**: aggiunti gli agganci `◇` verso linguistica (66 nodi), psicologia (16) e filosofia (16); 65 collegamenti con la mappa degli studi contemplativi; nuova mappa complessiva `sito/insieme/`. Nodi, livelli e prerequisiti invariati.

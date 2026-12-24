@@ -45,4 +45,4 @@
 - **W4.3** Trovare e valutare fonti su una lingua · [2] · ⟵ C3.10 · ⇄ inf:W1.1 · ▸ pratica
 - **W4.4** Risorse aperte: atlanti, corpora, archivi sonori · [1–2] · ⟵ A1.7 · ▸ pratica
 - **W4.5** Divulgare: smontare un mito linguistico · [1–2] · ⟵ A2.4 · ▸ pratica
-- **W4.6** Domande ancora aperte sul linguaggio · [3] · ⟵ A5.8 · ◇ fil · ▸ pratica
+- **W4.6** Domande ancora aperte sul linguaggio · [3] · ⟵ A5.8 · ▸ pratica

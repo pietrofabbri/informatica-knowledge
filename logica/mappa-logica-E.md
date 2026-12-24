@@ -16,9 +16,9 @@
 - **E1.7** Singolari e indefiniti nella logica tradizionale · [2–3] · ⟵ E1.2
 
 ## E2 Inferenze immediate
-- **E2.1** Quadrato delle opposizioni · [2] · ⟵ E1.3, A2.8 · ◇ fil
+- **E2.1** Quadrato delle opposizioni · [2] · ⟵ E1.3, A2.8
 - **E2.2** Conversione, obversione, contrapposizione · [2] · ⟵ E1.3
-- **E2.3** Importo esistenziale · [2–3] · ⟵ E2.1 · ◇ fil
+- **E2.3** Importo esistenziale · [2–3] · ⟵ E2.1
 - **E2.4** Quadrato aristotelico e quadrato moderno · [2–3] · ⟵ E2.3, D2.3
 - **E2.5** Esagono delle opposizioni ed estensioni · [3] · ⟵ E2.1 · ◇ con
 
@@ -36,8 +36,8 @@
 ## E4 Oltre la sillogistica classica
 - **E4.1** Tradurre la sillogistica nella logica dei predicati · [2–3] · ⟵ E3.3, D2.3
 - **E4.2** Perché la sillogistica non tratta le relazioni · [2–3] · ⟵ E4.1, D1.3
-- **E4.3** Sillogistica modale di Aristotele · [4] · ⟵ E3.6, L1.1 · ◇ fil
+- **E4.3** Sillogistica modale di Aristotele · [4] · ⟵ E3.6, L1.1
 - **E4.4** Logica dei termini moderna (Sommers) · [4] · ⟵ E4.1
 - **E4.5** Logica naturale: inferenze per monotonia direttamente sulla lingua · [4] · ⟵ E4.1, T3.3
 - **E4.6** Sillogismi con quantificatori generalizzati (la maggior parte) · [3–4] · ⟵ E4.1, D7.6
-- **E4.7** Dimostrazione scientifica negli Analitici secondi · [3] · ⟵ E3.5 · ◇ fil
+- **E4.7** Dimostrazione scientifica negli Analitici secondi · [3] · ⟵ E3.5

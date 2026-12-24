@@ -23,7 +23,7 @@
 - **C2.1** Tradurre e, o, non, se... allora · [1–2] · ⟵ C1.2, C1.3, C1.4, C1.5
 - **C2.2** Ma, sebbene, a meno che, solo se, né... né · [2] · ⟵ C2.1
 - **C2.3** Solo se, se, se e solo se · [2] · ⟵ C2.1, A2.11, C1.6
-- **C2.4** I paradossi dell'implicazione materiale · [2–3] · ⟵ C1.5, C3.2 · ◇ fil
+- **C2.4** I paradossi dell'implicazione materiale · [2–3] · ⟵ C1.5, C3.2
 - **C2.5** Che cosa la traduzione perde: tempo, causa, contrasto · [2–3] · ⟵ C2.2
 - **C2.6** O inclusivo o esclusivo: significato o implicatura? · [3] · ⟵ C1.4, T2.3
 

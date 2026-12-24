@@ -40,5 +40,5 @@
 - **H4.1** Tecniche di memoria: immagini, luoghi, acronimi · [1] · ⟵ H1.1 · ⇄ con:B5.8 · ▸ pratica
 - **H4.2** Campioni di memoria: talento o tecnica? · [2] · ⟵ H4.1 · ▸ pratica
 - **H4.3** Memoria e strumenti digitali · [1–2] · ⟵ H1.1 · ⇄ inf:S13.6 · ▸ pratica
-- **H4.4** Memoria collettiva · [2–3] · ⟵ H3.3 · ◇ fil · ▸ pratica
+- **H4.4** Memoria collettiva · [2–3] · ⟵ H3.3 · ▸ pratica
 - **H4.5** Memoria nell'invecchiamento · [2] · ⟵ H1.3 · ⇄ con:W7.5 · ▸ pratica

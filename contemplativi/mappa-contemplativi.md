@@ -1,6 +1,6 @@
 # Mappa degli studi contemplativi: documento madre
 
-**Versione:** 0.2.2 (collegata alla linguistica) · **Data:** 23/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.2.3 (collegata alla filosofia) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge>, cartella `contemplativi/`. **Progetto generale:** `../PROGETTO.md`.
 
 ## Che cos'è
@@ -107,7 +107,7 @@ Una mappa delle tradizioni e delle pratiche contemplative, e di ciò che si stud
 | Logica | 41 | 94 | |
 | Informatica | 1 | 64 | |
 | Psicologia (scritti nella mappa della psicologia) | 91 | 373 | 32 |
-| Filosofia | | | 333 |
+| Filosofia (scritti nella mappa della filosofia) | 179 | 162 | 7 |
 | Linguistica (scritti nella mappa della linguistica) | 64 | 122 | 1 |
 
 La mappa della logica aveva 79 nodi in attesa di questa mappa: 69 ora puntano a un nodo preciso, 10 restano da collegare (`log:A6.2`, `log:A6.3`, `log:B2.9`, `log:E2.5`, `log:I5.13`, `log:N1.2`, `log:N5.3`, `log:S2.2`, `log:S2.11`, `log:V1.1`).
@@ -166,6 +166,7 @@ Confronto con tre fonti. Un controllo del genere dice che i grandi temi ci sono,
 
 ## Registro modifiche
 
+- **v0.2.3 (24/12/2026)**: 341 collegamenti con la nuova mappa della filosofia; tolti gli agganci `◇ fil` ora sostituiti. Nodi, livelli e prerequisiti invariati.
 - **v0.2.2 (23/12/2026)**: 186 collegamenti con la nuova mappa della linguistica; tolti gli agganci `◇ lin` ora sostituiti. Nodi, livelli e prerequisiti invariati.
 - **v0.2.1 (22/12/2026)**: 406 nodi collegati alla nuova mappa della psicologia (464 collegamenti). Nodi e prerequisiti invariati.
 - **v0.2.0 (22/12/2026)**: 285 nodi in 33 rami nuovi, non legati a una tradizione (A5–A7, B8–B11, L6–L7, S6–S9, T6–T10, U6–U10, V5–V9, W5–W9); 77 collegamenti in più con logica e informatica. Nodi esistenti, livelli e ID invariati.

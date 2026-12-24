@@ -28,21 +28,21 @@
 - **U1.19** Le donne nella storia dell'informatica: Lovelace, Hopper, le programmatrici dell'ENIAC, Hamilton · [1] · ⟵ U1.5 · ⟶ U8
 
 ## U2 Filosofia dell'informatica e della mente
-- **U2.1** Che cos'è l'informazione: prospettive filosofiche · [2] · ⟵ B1.1 · ◇ fil
-- **U2.2** Che cos'è calcolare; la tesi di Church-Turing come tesi filosofica · [3] · ⟵ F3 · ◇ fil
-- **U2.3** Il test di Turing e l'argomento della stanza cinese · [2] · ⟵ O1 · ◇ fil
-- **U2.4** Mente e macchina: funzionalismo, coscienza artificiale · [3] · ⟵ U2.3 · ◇ fil
-- **U2.5** Limiti della conoscenza computabile: incompletezza, indecidibilità e loro portata filosofica · [4] · ⟵ A2.5.2, U2.2 · ◇ fil
-- **U2.6** Epistemologia della simulazione e dei dati · [3–4] · ⟵ U2.1, S1.6 · ◇ fil
-- **U2.7** Filosofia della tecnologia; l'infosfera (Floridi) · [2–3] · ⟵ U2.1 · ◇ fil
-- **U2.8** Cibernetica e pensiero sistemico · [3] · ⟵ R13.2 · ◇ fil
-- **U2.9** Scienze nate con il calcolatore: bioinformatica, climatologia computazionale, scienze sociali computazionali · [3] · ⟵ U2.6 · (v1.1, approfondimento) · ◇ fil
+- **U2.1** Che cos'è l'informazione: prospettive filosofiche · [2] · ⟵ B1.1
+- **U2.2** Che cos'è calcolare; la tesi di Church-Turing come tesi filosofica · [3] · ⟵ F3
+- **U2.3** Il test di Turing e l'argomento della stanza cinese · [2] · ⟵ O1
+- **U2.4** Mente e macchina: funzionalismo, coscienza artificiale · [3] · ⟵ U2.3
+- **U2.5** Limiti della conoscenza computabile: incompletezza, indecidibilità e loro portata filosofica · [4] · ⟵ A2.5.2, U2.2
+- **U2.6** Epistemologia della simulazione e dei dati · [3–4] · ⟵ U2.1, S1.6
+- **U2.7** Filosofia della tecnologia; l'infosfera (Floridi) · [2–3] · ⟵ U2.1
+- **U2.8** Cibernetica e pensiero sistemico · [3] · ⟵ R13.2
+- **U2.9** Scienze nate con il calcolatore: bioinformatica, climatologia computazionale, scienze sociali computazionali · [3] · ⟵ U2.6 · (v1.1, approfondimento)
 
 ## U3 Etica
-- **U3.1** Tecnologia e valori: la tecnologia non è neutrale · [1] · ⟵ — · ◇ fil
-- **U3.2** Bias algoritmico e discriminazione · [2] · ⟵ U3.1, A7.1.6 · ◇ fil
+- **U3.1** Tecnologia e valori: la tecnologia non è neutrale · [1] · ⟵ —
+- **U3.2** Bias algoritmico e discriminazione · [2] · ⟵ U3.1, A7.1.6
 - **U3.3** Trasparenza, spiegabilità, diritto alla spiegazione · [2–3] · ⟵ U3.2
-- **U3.4** Responsabilità: chi risponde degli errori di un sistema automatico · [2] · ⟵ U3.1 · ◇ fil
+- **U3.4** Responsabilità: chi risponde degli errori di un sistema automatico · [2] · ⟵ U3.1
 - **U3.5** Sorveglianza e "capitalismo della sorveglianza" · [2] · ⟵ U3.1, U5.1
 - **U3.6** Principi e linee guida per un'IA etica (UE, UNESCO, OCSE) · [2–3] · ⟵ U3.3, U3.4
 - **U3.7** Armi autonome e tecnologie a duplice uso · [3] · ⟵ U3.4

@@ -34,7 +34,7 @@
 - **S2.3** Prezzi e percezione · [2] · ⟵ I3.3 · ▸ ricerca
 - **S2.4** Gioco d'azzardo · [2] · ⟵ G1.6 · ▸ ricerca
 - **S2.5** Economia dell'attenzione · [2] · ⟵ F1.8 · ≈ con:V8.1 · ⇄ inf:U3.5 · ▸ ricerca
-- **S2.6** Politiche pubbliche basate sul comportamento · [3] · ⟵ I4.10 · ◇ fil · ▸ ricerca
+- **S2.6** Politiche pubbliche basate sul comportamento · [3] · ⟵ I4.10 · ▸ ricerca
 
 ## S3 Errore umano, sicurezza, tecnologia
 - **S3.1** Fattori umani ed ergonomia · [2] · ⟵ E5.4 · ⇄ inf:Q8.2 · ▸ ricerca
@@ -55,7 +55,7 @@
 - **S4.2** Preparazione mentale: immagini, routine, dialogo interno · [2] · ⟵ S4.1 · ⇄ con:L7.1 · ▸ ricerca
 - **S4.3** Squadra · [2] · ⟵ S4.1, P3.13 · ▸ ricerca
 - **S4.4** Attività fisica e umore · [1–2] · ⟵ A1.4 · ▸ ricerca · ⚖ replicata
-- **S4.5** Psicologia dell'arte · [2] · ⟵ E2.3 · ⇄ con:B9.7, con:S6.2 · ◇ fil · ▸ ricerca
+- **S4.5** Psicologia dell'arte · [2] · ⟵ E2.3 · ⇄ con:B9.7, con:S6.2 · ▸ ricerca
 - **S4.6** Psicologia della musica · [2] · ⟵ E3.2 · ⇄ con:U9.4 · ▸ ricerca
 - **S4.7** "Effetto Mozart" · [1] · ⟵ A1.6 · ▸ ricerca · ⚖ smentita in parte
 - **S4.8** Studiare musica rende più intelligenti? · [2] · ⟵ S4.6 · ⇄ con:L7.7 · ▸ ricerca · ⚖ ridimensionata

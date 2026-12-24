@@ -9,24 +9,24 @@
 ## F1 Il Buddha e l'insegnamento
 - **F1.1** Vita di Siddhattha Gotama: storia e leggenda · [1] · ⟵ A1.6 · ▸ dottrina
 - **F1.2** La via di mezzo · [1–2] · ⟵ F1.1 · ▸ dottrina
-- **F1.3** Le quattro nobili verità · [1–2] · ⟵ F1.2 · ◇ fil · ▸ dottrina
+- **F1.3** Le quattro nobili verità · [1–2] · ⟵ F1.2 · ▸ dottrina
 - **F1.4** Il nobile ottuplice sentiero · [2] · ⟵ F1.3 · ▸ dottrina
-- **F1.5** Tre caratteristiche: impermanenza, insoddisfazione, non sé · [2] · ⟵ F1.3 · ⇄ log:M3.9 · ◇ fil · ▸ dottrina
-- **F1.6** Non sé (anattā) · [2–3] · ⟵ F1.5 · ⇄ log:S6.2 · ◇ fil · ▸ dottrina
-- **F1.7** Originazione dipendente · [3] · ⟵ F1.3 · ≈ log:P5.5 · ◇ fil · ▸ dottrina
-- **F1.8** I cinque aggregati · [2–3] · ⟵ F1.6 · ◇ fil · ▸ dottrina
-- **F1.9** Karma e rinascita: interpretazioni · [2–3] · ⟵ F1.3 · ◇ fil · ▸ dottrina
-- **F1.10** Nibbāna · [3] · ⟵ F1.5 · ◇ fil · ▸ dottrina
-- **F1.11** Le domande lasciate senza risposta · [2–3] · ⟵ F1.1 · ⇄ log:M6.4 · ◇ fil · ▸ dottrina
-- **F1.12** I cinque precetti · [2] · ⟵ F1.4 · ◇ fil · ▸ dottrina
-- **F1.13** Kālāma Sutta: mettere alla prova gli insegnamenti · [1–2] · ⟵ F1.1 · ⇄ log:B7.4, log:U1.4 · ◇ fil · ▸ dottrina
+- **F1.5** Tre caratteristiche: impermanenza, insoddisfazione, non sé · [2] · ⟵ F1.3 · ⇄ log:M3.9 · ▸ dottrina
+- **F1.6** Non sé (anattā) · [2–3] · ⟵ F1.5 · ⇄ log:S6.2 · ▸ dottrina
+- **F1.7** Originazione dipendente · [3] · ⟵ F1.3 · ≈ log:P5.5 · ▸ dottrina
+- **F1.8** I cinque aggregati · [2–3] · ⟵ F1.6 · ▸ dottrina
+- **F1.9** Karma e rinascita: interpretazioni · [2–3] · ⟵ F1.3 · ▸ dottrina
+- **F1.10** Nibbāna · [3] · ⟵ F1.5 · ▸ dottrina
+- **F1.11** Le domande lasciate senza risposta · [2–3] · ⟵ F1.1 · ⇄ log:M6.4 · ▸ dottrina
+- **F1.12** I cinque precetti · [2] · ⟵ F1.4 · ▸ dottrina
+- **F1.13** Kālāma Sutta: mettere alla prova gli insegnamenti · [1–2] · ⟵ F1.1 · ⇄ log:B7.4, log:U1.4 · ▸ dottrina
 
 ## F2 Testi e scuole antiche
 - **F2.1** Il canone pāli · [2–3] · ⟵ F1.1 · ▸ storia
 - **F2.2** Concili e scismi · [2–3] · ⟵ F2.1 · ▸ storia
 - **F2.3** Le scuole antiche: Sarvāstivāda, Mahāsāṃghika e altre · [3–4] · ⟵ F2.2 · ▸ storia
-- **F2.4** Abhidhamma: analisi degli eventi mentali · [3–4] · ⟵ F2.1 · ◇ fil · ▸ storia
-- **F2.5** Kathāvatthu · [4] · ⟵ F2.4 · ≈ log:V2.1 · ◇ fil · ▸ storia
+- **F2.4** Abhidhamma: analisi degli eventi mentali · [3–4] · ⟵ F2.1 · ▸ storia
+- **F2.5** Kathāvatthu · [4] · ⟵ F2.4 · ≈ log:V2.1 · ▸ storia
 - **F2.6** Le monache antiche: Therīgāthā · [2–3] · ⟵ F2.1 · ▸ storia
 - **F2.7** Vinaya e vita monastica · [3] · ⟵ F2.1 · ▸ storia
 
@@ -60,7 +60,7 @@
 - **F5.6** U Pandita, Sayadaw U Tejaniya · [3–4] · ⟵ F5.3 · ▸ tradizione
 - **F5.7** Tradizione thailandese della foresta: Ajahn Mun · [3] · ⟵ F2.7 · ▸ tradizione
 - **F5.8** Ajahn Chah e i monasteri in Occidente · [3] · ⟵ F5.7 · ▸ tradizione
-- **F5.9** Buddhadasa Bhikkhu · [3] · ⟵ F5.7 · ◇ fil · ▸ tradizione
+- **F5.9** Buddhadasa Bhikkhu · [3] · ⟵ F5.7 · ▸ tradizione
 - **F5.10** Dhammakaya · [3–4] · ⟵ F2.7 · ▸ tradizione
 - **F5.11** Luang Por Teean: meditazione dinamica del movimento · [3–4] · ⟵ B6.3 · ▸ tradizione
 - **F5.12** Borān kammaṭṭhāna: la tradizione esoterica · [4] · ⟵ F2.3 · ▸ tradizione

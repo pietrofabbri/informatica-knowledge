@@ -1,0 +1,713 @@
+id,area,titolo,liv_min,liv_max,profondita,prerequisiti_diretti
+A1.1,A,Che cos'è una domanda filosofica,1,1,0,
+A1.2,A,"Meraviglia, dubbio, disagio: da dove nasce il filosofare",1,1,1,A1.1
+A1.3,A,"Filosofia, scienza, religione, saggezza popolare: confini",1,2,1,A1.1
+A1.4,A,A che cosa serve la filosofia? Risposte diverse,1,2,1,A1.1
+A1.5,A,"Le grandi aree: essere, conoscere, agire, bello, vivere insieme",1,1,1,A1.1
+A1.6,A,"Filosofia e altre discipline: chi pone le domande, chi raccoglie i dati",2,2,2,A1.3
+A1.7,A,La filosofia fa progressi?,2,2,2,A1.4
+A1.8,A,Una filosofia o molte? Il canone e chi ne resta fuori,1,2,2,A1.5
+A1.9,A,"Scuole, stili, tradizioni: analitici e continentali",2,3,3,A1.8
+A1.10,A,Donne nella storia della filosofia,1,2,2,A1.5
+A2.1,A,Fare distinzioni,1,1,1,A1.1
+A2.2,A,"Chiarire un concetto: esempi, casi limite, controesempi",1,1,2,A2.1
+A2.3,A,Definire: che cosa si chiede a una definizione,1,2,3,A2.2
+A2.4,A,"Ragioni, obiezioni, repliche: come cammina un dibattito",1,1,2,A2.1
+A2.5,A,"Regresso, circolo, assunzione: il trilemma di chi giustifica",2,2,3,A2.4
+A2.6,A,Leggere con carità e con severità,1,2,3,A2.4
+A2.7,A,"Esperimenti mentali: a che cosa servono, quando ingannano",1,2,3,A2.2
+A2.8,A,Intuizioni: prove o pregiudizi?,2,3,4,A2.7
+A2.9,A,Analisi concettuale e ingegneria concettuale,3,3,3,A2.2
+A2.10,A,Filosofia sperimentale: chiedere alla gente,2,3,5,A2.8
+A2.11,A,Fenomenologia come metodo: descrivere ciò che appare,2,3,3,A2.2
+A2.12,A,Ermeneutica come metodo: comprendere un testo e un altro,2,3,4,A2.6
+A2.13,A,Genealogia: smontare un'idea raccontandone la storia,3,3,3,A2.2
+A2.14,A,Dialettica: dal dialogo al movimento dei concetti,2,2,3,A2.4
+A2.15,A,Usare un paradosso senza farsi bloccare,2,2,3,A2.2
+A2.16,A,Quando due persone ragionevoli non sono d'accordo,2,2,3,A2.4
+A3.1,A,"Leggere un testo filosofico: tesi, argomento, bersaglio",1,2,3,A2.4
+A3.2,A,"Dialogo, trattato, aforisma, saggio, lettera: la forma conta",1,2,4,A3.1
+A3.3,A,Scrivere un saggio argomentativo,2,2,4,A3.1
+A3.4,A,Discutere: regole di una buona conversazione filosofica,1,1,3,A2.4
+A3.5,A,Tradurre concetti: che cosa resta e che cosa si perde,2,3,4,A3.1
+A3.6,A,Ricostruire o contestualizzare: due modi di leggere il passato,3,3,4,A3.1
+A3.7,A,"Trovare fonti affidabili: enciclopedie, archivi, edizioni",1,2,4,A3.1
+B1.1,B,Dal mito al ragionamento? Una storia da maneggiare con cura,1,2,2,A1.2
+B1.2,B,"Talete, Anassimandro, Anassimene: di che cosa è fatto il mondo",1,2,3,B1.1
+B1.3,B,"Pitagorici: numero, armonia, forma di vita",2,2,4,B1.2
+B1.4,B,"Eraclito: tutto scorre, e c'è una misura",2,2,4,B1.2
+B1.5,B,Parmenide: l'essere e il non essere,2,2,5,B1.4
+B1.6,B,Zenone: moto e molteplicità messi alla prova,2,2,6,B1.5
+B1.7,B,"Empedocle e Anassagora: molti elementi, una mente",2,2,6,B1.5
+B1.8,B,Democrito: atomi e vuoto,2,2,7,B1.7
+B1.9,B,"Sofisti: linguaggio, potere, convenzione",1,2,3,B1.1
+B2.1,B,Socrate: sapere di non sapere,1,2,3,B1.1
+B2.2,B,"Il dialogo socratico: domanda, confutazione, cura dell'anima",1,2,4,B2.1
+B2.3,B,Processo e morte di Socrate,1,2,4,B2.1
+B2.4,B,Platone: le Idee,1,2,5,B2.2
+B2.5,B,La caverna,1,2,6,B2.4
+B2.6,B,Conoscere è ricordare? Menone e l'anima,2,2,6,B2.4
+B2.7,B,"Eros, bellezza, ascesa: il Simposio",2,2,6,B2.4
+B2.8,B,La città giusta: Repubblica,2,2,6,B2.4
+B2.9,B,"Cratilo e Sofista: nomi, essere, falso",3,3,6,B2.4
+B3.1,B,"Sostanza, materia, forma",2,2,6,B2.4
+B3.2,B,Quattro cause; potenza e atto,2,2,7,B3.1
+B3.3,B,L'anima come forma del corpo,2,3,8,B3.2
+B3.4,B,Conoscere le cause: scienza e dimostrazione,2,3,8,B3.2
+B3.5,B,"Virtù, giusto mezzo, saggezza pratica",2,2,7,B3.1
+B3.6,B,La vita contemplativa come vita migliore,2,2,8,B3.5
+B3.7,B,L'uomo animale politico,2,2,8,B3.5
+B3.8,B,"Poetica: imitare, commuovere, purificare",2,2,7,B3.1
+B3.9,B,"Principi primi: identità, non contraddizione, terzo escluso",2,2,9,B3.4
+B4.1,B,Filosofia come cura e modo di vivere,1,2,5,B2.2
+B4.2,B,"Cinici: vivere secondo natura, dire tutto",2,2,6,B4.1
+B4.3,B,"Epicuro: piacere, paura, morte",1,2,6,B4.1
+B4.4,B,Stoici: ragione del mondo e assenso,1,2,6,B4.1
+B4.5,B,Ciò che dipende da noi: Epitteto e Marco Aurelio,1,2,7,B4.4
+B4.6,B,Scettici: sospendere il giudizio,2,2,6,B4.1
+B4.7,B,Plotino: l'Uno e il ritorno,2,3,7,B2.7
+B4.8,B,"Porfirio, Giamblico, Proclo",3,3,8,B4.7
+B4.9,B,Ipazia e la scuola di Alessandria,1,2,6,B4.1
+C1.1,C,Fede e ragione: il problema,2,2,7,B4.6
+C1.2,C,"Origene e Gregorio di Nissa: leggere, salire, non vedere",3,3,8,C1.1
+C1.3,C,"Agostino: interiorità, tempo, volontà",2,2,8,C1.1
+C1.4,C,Dionigi e la via negativa,3,3,8,C1.1
+C1.5,C,Massimo il Confessore e Gregorio Palamas,3,4,9,C1.4
+C1.6,C,"Boezio: consolazione, eternità, logica",2,2,8,C1.1
+C2.1,C,"Scuole, università, dispute",2,2,9,C1.6
+C2.2,C,Anselmo: l'argomento ontologico,2,2,10,C2.1
+C2.3,C,"Abelardo: parole, cose, intenzioni",2,3,10,C2.1
+C2.4,C,"Gli universali: esiste il ""cavallo"" in generale?",2,2,11,C2.3
+C2.5,C,I vittorini e Bonaventura: gradi del conoscere,3,3,10,C2.1
+C2.6,C,"Tommaso d'Aquino: essere, ragione, legge",2,2,11,C2.2
+C2.7,C,Ildegarda di Bingen e le autrici medievali,2,2,10,C2.1
+C2.8,C,"Duns Scoto e Ockham: volontà, individuo, rasoio",2,3,12,C2.4
+C2.9,C,Meister Eckhart: distacco e fondo dell'anima,3,3,12,C2.6
+C2.10,C,Modisti: la lingua come specchio del mondo,3,3,11,C2.3
+C2.11,C,Raimondo Lullo: combinare i concetti,2,3,10,C2.1
+C3.1,C,Umanesimo: dignità e possibilità dell'uomo,2,2,10,C2.1
+C3.2,C,Cusano: dotta ignoranza,3,3,13,C2.9
+C3.3,C,"Ficino, Pico, Bruno: anima, magia, infiniti mondi",2,3,11,C3.1
+C3.4,C,Machiavelli: il potere com'è,2,2,11,C3.1
+C3.5,C,"Erasmo, Moro, utopie",2,2,11,C3.1
+C3.6,C,Montaigne: saggiare sé stessi,1,2,2,A1.2
+C3.7,C,Böhme e la natura vivente,3,4,12,C3.3
+D1.1,D,Bacone e Galileo: un nuovo modo di sapere,2,2,11,C3.1
+D1.2,D,"Cartesio: dubbio, cogito, due sostanze",2,2,12,D1.1
+D1.3,D,Elisabetta di Boemia: come può l'anima muovere il corpo?,2,2,13,D1.2
+D1.4,D,"Pascal: ragioni del cuore, scommessa",1,2,3,A2.4
+D1.5,D,Port-Royal: logica e grammatica,3,3,13,D1.2
+D1.6,D,"Spinoza: una sola sostanza, conoscere come gioia",2,2,13,D1.2
+D1.7,D,"Leibniz: monadi, mondi possibili, calcolo",2,3,13,D1.2
+D1.8,D,"Locke: esperienza, persona, tolleranza",2,2,13,D1.2
+D1.9,D,Berkeley: essere è essere percepito,2,2,14,D1.8
+D1.10,D,"Hume: abitudine, causa, io",2,2,15,D1.9
+D1.11,D,Idee innate ed esperienza: il confronto,2,2,14,D1.8
+D1.12,D,"Cavendish, Conway, du Châtelet: filosofe della natura",2,3,13,D1.2
+D2.1,D,Hobbes: il patto e la paura,2,2,12,D1.1
+D2.2,D,"Locke: diritti, governo limitato",2,2,13,D2.1
+D2.3,D,"Montesquieu e Voltaire: leggi, tolleranza",2,2,14,D2.2
+D2.4,D,"Rousseau: natura, disuguaglianza, volontà generale",2,2,13,D2.1
+D2.5,D,Vico: la verità di ciò che si fa,2,3,13,D2.1
+D2.6,D,Smith e Hume: simpatia e morale,2,2,16,D1.10
+D2.7,D,Che cos'è l'Illuminismo?,2,2,15,D2.3
+D2.8,D,Wollstonecraft: ragione e diritti delle donne,2,2,14,D2.4
+D2.9,D,Beccaria: pene e tortura,1,2,3,A2.4
+D3.1,D,Che cosa posso sapere: la svolta copernicana,2,2,16,D1.10 D1.7
+D3.2,D,"Spazio, tempo, categorie",2,3,17,D3.1
+D3.3,D,Fenomeno e cosa in sé,2,3,18,D3.2
+D3.4,D,Che cosa devo fare: dovere e autonomia,2,2,17,D3.1
+D3.5,D,Bello e sublime,2,2,17,D3.1
+D3.6,D,"Che cosa posso sperare: storia, religione, pace",2,2,18,D3.4
+D3.7,D,"Analitico, sintetico, a priori",2,3,17,D3.1
+E1.1,E,Fichte e Schelling: io e natura,2,3,19,D3.3
+E1.2,E,"Hegel: dialettica, spirito, storia",2,3,20,E1.1
+E1.3,E,Servo e padrone: il riconoscimento,2,3,21,E1.2
+E1.4,E,"Schopenhauer: volontà, compassione, arte",2,2,19,D3.3
+E1.5,E,"Kierkegaard: scelta, angoscia, fede",2,2,21,E1.2
+E1.6,E,Feuerbach: Dio a immagine dell'uomo,2,2,21,E1.2
+E1.7,E,"Marx: lavoro, alienazione, storia",2,2,21,E1.2
+E1.8,E,"Nietzsche: morte di Dio, volontà di potenza, lentezza",2,2,20,E1.4
+E2.1,E,Comte e il positivismo,2,2,16,D2.7
+E2.2,E,"Mill: utilità, libertà, induzione",2,2,17,E2.1
+E2.3,E,Harriet Taylor Mill e i diritti delle donne,2,2,18,E2.2
+E2.4,E,Darwin e la filosofia,2,2,17,E2.1
+E2.5,E,Humboldt: lingua e visione del mondo,3,3,17,D3.1
+E2.6,E,Dilthey: spiegare e comprendere,2,3,17,E2.1
+E2.7,E,Emerson e Thoreau: trascendentalismo,2,2,18,D3.5
+E2.8,E,"Peirce: segni, abduzione, chiarezza",3,3,17,E2.1
+E2.9,E,"William James: verità, esperienza, pluralismo",2,2,17,E2.1
+E2.10,E,"Boole, De Morgan, Frege: la logica diventa calcolo",3,3,17,E2.1
+F1.1,F,Bergson: durata e intuizione,2,3,17,E2.1
+F1.2,F,Husserl: intenzionalità e mondo della vita,3,3,21,E1.2
+F1.3,F,Edith Stein: empatia e persona,3,3,22,F1.2
+F1.4,F,"Heidegger: essere, tempo, tecnica",3,3,22,F1.2
+F1.5,F,Jaspers: situazioni-limite,2,2,22,E1.5
+F1.6,F,Sartre: libertà e malafede,2,2,22,E1.5
+F1.7,F,De Beauvoir: diventare donna,2,2,23,F1.6
+F1.8,F,Camus: l'assurdo e la rivolta,2,2,23,F1.5
+F1.9,F,Merleau-Ponty: il corpo che percepisce,3,3,22,F1.2
+F1.10,F,Gadamer e Ricoeur: interpretare sé e i testi,3,3,23,F1.4
+F1.11,F,"Simone Weil: attenzione, forza, radici",2,2,22,E1.7
+F1.12,F,"Hannah Arendt: pensare, agire, banalità del male",2,2,9,B3.7
+F1.13,F,María Zambrano: ragione poetica,3,3,23,F1.4
+F1.14,F,Buber: io e tu,2,2,23,F1.5
+F1.15,F,Levinas: il volto dell'altro,3,3,22,F1.2
+F1.16,F,"Marx, Nietzsche, Freud: i maestri del sospetto",2,2,22,E1.8 E1.7
+F2.1,F,Frege e Russell: nasce la filosofia analitica,3,3,18,E2.10
+F2.2,F,Il primo Wittgenstein: dire e mostrare,3,3,19,F2.1
+F2.3,F,"Il secondo Wittgenstein: usi, giochi, forme di vita",3,3,20,F2.2
+F2.4,F,Circolo di Vienna: verificare e chiarire,2,3,17,E2.1
+F2.5,F,Popper: congetture e confutazioni,2,2,17,E2.1
+F2.6,F,Quine: contro due dogmi,3,3,18,F2.4
+F2.7,F,"Kuhn, Lakatos, Feyerabend: come cambia la scienza",2,3,18,F2.5
+F2.8,F,"Austin, Strawson, Anscombe, Ryle: Oxford e il linguaggio comune",3,3,21,F2.3
+F2.9,F,Kripke e il ritorno della metafisica,3,4,19,F2.6
+F2.10,F,Scuola di Leopoli-Varsavia,3,3,19,F2.1
+F2.11,F,"Pragmatismo e neopragmatismo: Dewey, Rorty",2,3,18,E2.9
+F3.1,F,"Scuola di Francoforte: ragione strumentale, industria culturale",2,3,22,E1.7
+F3.2,F,Gramsci: egemonia e intellettuali,2,2,22,E1.7
+F3.3,F,Croce e Gentile: l'idealismo italiano,2,2,21,E1.2
+F3.4,F,"Strutturalismo: Lévi-Strauss, Lacan, Barthes",3,3,18,E2.5
+F3.5,F,"Foucault: sapere, potere, cura di sé",3,3,19,F3.4
+F3.6,F,Derrida e Deleuze: differenza,4,4,20,F3.5
+F3.7,F,Habermas: discutere per decidere,3,3,23,F3.1
+F3.8,F,"Rawls, Nozick, Nussbaum: la giustizia torna al centro",2,3,18,E2.2
+F3.9,F,"Pensiero femminista: Irigaray, Butler, hooks",2,3,24,F1.7
+F3.10,F,"Filosofia italiana recente: Eco, Vattimo, Agamben, Cavarero, Esposito",3,3,19,F3.4
+F3.11,F,Hans Jonas: responsabilità verso il futuro,2,2,18,D3.4
+F3.12,F,Floridi: filosofia dell'informazione,2,2,17,E2.1
+F3.13,F,La filosofia oggi: temi in movimento,2,3,19,F3.8
+G1.1,G,"Darśana: visioni, scuole, dispute",2,2,3,A1.8
+G1.2,G,Upaniṣad: ātman e brahman,2,2,4,G1.1
+G1.3,G,"Karma, rinascita, liberazione",2,2,5,G1.2
+G1.4,G,Mezzi di conoscenza (pramāṇa),2,3,4,G1.1
+G1.5,G,"Nyāya: ragionare bene, conoscere il mondo",3,3,5,G1.4
+G1.6,G,Sāṃkhya e Yoga: coscienza e natura,2,3,5,G1.2
+G1.7,G,Bhagavadgītā: agire senza attaccarsi al frutto,2,2,6,G1.3
+G1.8,G,Cārvāka: materialismo e critica,2,2,4,G1.1
+G1.9,G,"Jaina: molti punti di vista, non violenza",2,2,4,G1.1
+G2.1,G,Śaṅkara: non dualità,3,3,5,G1.2
+G2.2,G,"Rāmānuja e Madhva: Dio, anime, mondo",3,3,6,G2.1
+G2.3,G,Coscienza testimone,3,3,6,G2.1
+G2.4,G,Riconoscimento e vibrazione: lo śivaismo del Kashmir,3,4,6,G2.1
+G2.5,G,Bhartṛhari: linguaggio e realtà,4,4,4,G1.1
+G2.6,G,Rasa: teoria dell'esperienza estetica,3,3,7,G2.4
+G2.7,G,"Aurobindo, Tagore, Radhakrishnan: India moderna",2,3,5,G1.2
+G2.8,G,Gandhi e Ambedkar: due idee di giustizia,2,2,7,G1.7
+G2.9,G,Ramana Maharshi e Krishnamurti: domanda e libertà,2,3,5,G1.2
+G3.1,G,Quattro verità: una diagnosi,1,2,3,A1.8
+G3.2,G,Impermanenza e non sé,2,2,4,G3.1
+G3.3,G,Originazione dipendente,2,3,5,G3.2
+G3.4,G,Domande lasciate senza risposta,2,2,4,G3.1
+G3.5,G,Abhidharma: analizzare l'esperienza in eventi,3,3,5,G3.2
+G3.6,G,Nāgārjuna: vacuità,3,3,6,G3.3
+G3.7,G,Due verità,3,3,7,G3.6
+G3.8,G,"Il tetralemma e il ""non ho tesi""",3,4,7,G3.6
+G3.9,G,Prāsaṅgika e Svātantrika: come discute chi non afferma,4,4,8,G3.8
+G3.10,G,Solo mente (Yogācāra),3,3,6,G3.5
+G3.11,G,Dignāga e Dharmakīrti: percezione e inferenza,3,4,5,G1.4
+G3.12,G,Apoha: il significato come esclusione,4,4,6,G3.11
+G3.13,G,Autoconsapevolezza: la mente conosce sé stessa?,3,4,7,G3.10
+G3.14,G,"Natura di Buddha e ""vacuità d'altro""",4,4,7,G3.6
+G3.15,G,Śāntideva: mi importa del dolore di chiunque,2,3,5,G3.2
+G3.16,G,Contemplare la vacuità: argomento e pratica,3,3,7,G3.6
+G3.17,G,"Buddhismo moderno: impegno, critica, dialogo con la scienza",2,3,4,G3.1
+H1.1,H,Cento scuole: come vivere e governare,1,2,3,A1.8
+H1.2,H,"Confucio: umanità, rito, reciprocità",1,2,4,H1.1
+H1.3,H,Mencio e Xunzi: la natura umana è buona?,2,2,5,H1.2
+H1.4,H,Mozi: cura imparziale e criteri per giudicare,2,3,4,H1.1
+H1.5,H,Rettificare i nomi; il cavallo bianco,3,3,4,H1.1
+H1.6,H,Han Feizi: legge e potere,2,2,4,H1.1
+H1.7,H,Zhu Xi: principio e investigazione delle cose,3,3,6,H1.3
+H1.8,H,Wang Yangming: conoscere e agire sono uno,3,3,7,H1.7
+H1.9,H,"Corea e Giappone confuciani: Yi Hwang, Yi I",3,4,7,H1.7
+H1.10,H,Nuovo confucianesimo e Cina contemporanea,3,3,7,H1.7
+H2.1,H,Laozi: il dao che si può dire,2,2,4,H1.1
+H2.2,H,Agire senza forzare; spontaneità,2,2,5,H2.1
+H2.3,H,"Zhuangzi: farfalle, punti di vista, il cuoco Ding",2,2,6,H2.2
+H2.4,H,"Yin e yang, cinque fasi: pensare per relazioni",2,2,5,H2.1
+H2.5,H,Huayan: la rete di Indra,3,3,7,G3.6
+H2.6,H,Tiantai: tremila mondi in un pensiero,3,4,8,G3.7
+H3.1,H,Shinran: affidarsi,3,3,6,G3.3
+H3.2,H,"Dōgen: pratica e risveglio, essere-tempo",3,3,5,G3.2
+H3.3,H,Kōan e pensiero,2,3,5,G3.2
+H3.4,H,"Scuola di Kyoto: Nishida, Nishitani, Watsuji",3,4,23,F1.4
+H3.5,H,Zen e guerra: filosofi davanti alla politica,3,3,24,H3.4
+H3.6,H,"Impermanenza e bellezza: wabi, sabi, ma",2,2,5,G3.2
+I1.1,I,La traduzione dei Greci: Baghdad,2,2,9,B3.4
+I1.2,I,Kalām: teologia che argomenta,2,3,10,I1.1
+I1.3,I,Al-Kindī e al-Fārābī,2,3,10,I1.1
+I1.4,I,"Avicenna: essenza, esistenza, l'uomo sospeso",2,3,11,I1.3
+I1.5,I,"Al-Ghazālī: dubbio, cause, limiti della ragione",2,3,12,I1.4
+I1.6,I,Averroè: ragione e legge,2,2,13,I1.5
+I1.7,I,Ragionare sulla legge: analogia e interpretazione,3,3,11,I1.2
+I1.8,I,Suhrawardī: luce e presenza,3,3,12,I1.4
+I1.9,I,Ibn ʿArabī: unità dell'essere e immaginazione,3,3,12,I1.4
+I1.10,I,Mullā Ṣadrā: l'esistenza prima di tutto,4,4,13,I1.8
+I1.11,I,Ibn Khaldūn: spiegare la storia,2,2,14,I1.6
+I1.12,I,"""Io sono il Vero"": pensare l'annullamento di sé",3,3,13,I1.5
+I1.13,I,Pensiero islamico moderno,2,3,14,I1.6
+I2.1,I,Interpretare la Legge: argomenti e regole,2,2,4,A2.6
+I2.2,I,Filone di Alessandria: Mosè e Platone,3,3,9,B4.8
+I2.3,I,Baḥya ibn Paquda: i doveri del cuore,3,3,11,I1.2
+I2.4,I,"Maimonide: attributi negativi, guida dei perplessi",2,3,14,I1.6
+I2.5,I,Il nulla divino e l'infinito nella cabbala,3,4,15,I2.4
+I2.6,I,"Mendelssohn, Rosenzweig, Heschel",3,3,15,I2.4
+I2.7,I,Lavorare sul carattere: il musar,2,3,5,I2.1
+I2.8,I,Pensare dopo Auschwitz,2,2,10,F1.12
+J1.1,J,Esiste una filosofia africana? Il dibattito,1,2,3,A1.8
+J1.2,J,Ubuntu: persona attraverso le persone,1,2,4,J1.1
+J1.3,J,Saggi e tradizione orale,2,2,4,J1.1
+J1.4,J,Zera Yacob e l'Etiopia: un'attribuzione contesa,3,3,4,J1.1
+J1.5,J,"Du Bois, Fanon, Césaire: razza e colonialismo",2,2,4,J1.1
+J1.6,J,"Wiredu, Oruka, Hountondji: decolonizzare i concetti",3,3,4,J1.1
+J1.7,J,"Mariama Bâ, Oyěwùmí: genere e concetti importati",3,3,5,J1.6
+J2.1,J,"Pensiero nahua: verità, fiore, canto",2,3,3,A1.8
+J2.2,J,"Relazione, terra, reciprocità",2,2,4,J2.1
+J2.3,J,Tempo del Sogno: attenti alla traduzione,2,3,5,A3.5
+J2.4,J,Sor Juana Inés de la Cruz,1,2,3,A1.8
+J2.5,J,Filosofia della liberazione: Dussel e altri,3,3,4,J2.1
+J2.6,J,Buen vivir: vivere bene con altri viventi,2,2,5,J2.2
+J2.7,J,"Zoroastrismo: bene, male, scelta",2,2,3,A1.8
+J3.1,J,Filosofia comparata: rischi e guadagni,2,3,3,A1.8
+J3.2,J,Orientalismo: l'altro come specchio,2,2,4,J3.1
+J3.3,J,Relativismo culturale: versione descrittiva e normativa,2,2,4,A2.16
+J3.4,J,Universali: ci sono pensieri che tutti hanno?,3,3,5,J3.3
+J3.5,J,Panikkar e il dialogo tra religioni,3,3,4,J3.1
+J3.6,J,"Le parole dell'altro: tradurre ""religione"", ""sé"", ""natura""",2,3,4,J3.1
+J3.7,J,Perennialismo e costruttivismo: una mistica o molte?,3,3,6,J3.4
+J3.8,J,"Appropriazione, scambio, rispetto",2,2,5,J3.2
+K1.1,K,Ontologia: fare l'inventario del mondo,2,2,2,A1.5
+K1.2,K,Esistere: è una proprietà come le altre?,2,3,3,K1.1
+K1.3,K,Impegno ontologico: di che cosa parliamo sul serio,3,3,4,K1.2
+K1.4,K,"Oggetti astratti: numeri, storie, giochi",2,3,3,K1.1
+K1.5,K,Universali e particolari,2,3,12,C2.4
+K1.6,K,"Realismo, antirealismo, idealismo",2,3,3,K1.1
+K1.7,K,Di che cosa discutono gli ontologi? Metaontologia,4,4,5,K1.3
+K1.8,K,Vuoto e nulla,2,3,3,K1.1
+K1.9,K,"Fondazione: ""in virtù di""",3,4,3,K1.1
+K1.10,K,Le relazioni vengono prima delle cose?,3,3,13,K1.5
+K1.11,K,"Oggetti sociali: denaro, confini, università",2,2,3,K1.1
+K2.1,K,La nave di Teseo,1,1,4,A2.7
+K2.2,K,"Identità: che cosa vuol dire ""lo stesso""",1,2,5,K2.1
+K2.3,K,Persistere nel tempo,3,3,6,K2.2
+K2.4,K,La statua e il blocco di marmo,2,3,5,K2.1
+K2.5,K,Parti e tutto,2,3,5,K2.1
+K2.6,K,Confini vaghi delle cose,3,3,6,K2.5
+K2.7,K,Processi e sostanze,3,3,7,B3.1
+K2.8,K,Principio di ragion sufficiente,2,3,3,K1.1
+K3.1,K,"Possibile, necessario, contingente",2,2,2,A2.1
+K3.2,K,Mondi possibili: che cosa sono?,3,3,3,K3.1
+K3.3,K,Essenza e proprietà necessarie,3,3,4,K3.2
+K3.4,K,"Causa: abitudine, forza, differenza",2,3,16,D1.10
+K3.5,K,Controfattuali: se le cose fossero andate altrimenti,2,3,3,K3.1
+K3.6,K,Il tempo scorre?,1,2,4,A2.7
+K3.7,K,Esistono passato e futuro?,3,3,5,K3.6
+K3.8,K,Futuri contingenti: la battaglia di domani,2,3,3,K3.1
+K3.9,K,Viaggi nel tempo,1,2,5,K3.6
+K3.10,K,Spazio: contenitore o relazioni?,3,3,5,K3.6
+K4.1,K,Determinismo e libertà: il problema,1,2,4,A2.7
+K4.2,K,"Compatibilismo, libertarismo, scetticismo",2,2,5,K4.1
+K4.3,K,Fatalismo: argomenti e confutazioni,2,3,6,K4.2
+K4.4,K,Responsabilità senza libertà?,2,3,6,K4.2
+K4.5,K,Gli esperimenti di Libet e che cosa non dimostrano,2,3,6,K4.2
+K4.6,K,Credere nel libero arbitrio cambia il comportamento?,2,2,6,K4.2
+K4.7,K,Libero arbitrio e non sé,3,3,6,K4.2 G3.2
+K4.8,K,Azione: fare qualcosa e qualcosa che accade,2,3,5,K4.1
+K5.1,K,Che cosa mi rende la stessa persona nel tempo?,1,2,6,K2.2
+K5.2,K,Il teletrasporto,1,2,7,K5.1
+K5.3,K,Caricare la mente su un computer: sopravviverei?,2,2,8,K5.2
+K5.4,K,Sé narrativo e sé minimo,2,3,7,K5.1
+K5.5,K,L'io è un'illusione?,2,3,16,D1.10 G3.2
+K5.6,K,"Dualismo, materialismo, idealismo",2,2,14,D1.3
+K5.7,K,"Persona: concetto metafisico, morale, giuridico",2,3,7,K5.1
+K5.8,K,Vorresti essere immortale?,1,2,7,K5.1
+L1.1,L,"Opinione, credenza, conoscenza",1,2,2,A2.1
+L1.2,L,Conoscenza come credenza vera giustificata; i casi di Gettier,2,2,3,L1.1
+L1.3,L,I casi di Gettier convincono in tutte le culture?,2,3,4,L1.2
+L1.4,L,"Giustificazione: fondamenta, reti, catene infinite",2,3,4,L1.2 A2.5
+L1.5,L,Internalismo ed esternalismo,3,3,5,L1.4
+L1.6,L,"Sapere che, sapere come, conoscere direttamente",2,2,3,L1.1
+L1.7,L,Sapere di sapere,3,3,4,L1.2
+L1.8,L,Ciò che non si può conoscere: Fitch e altri limiti,3,4,5,L1.7
+L1.9,L,"""So che"": il significato cambia con il contesto?",3,3,4,L1.2
+L1.10,L,Grado di fiducia e credenza piena,3,3,3,L1.1
+L1.11,L,"Virtù e vizi di chi conosce: umiltà, coraggio, pigrizia",2,2,3,L1.1
+L1.12,L,A priori ed esperienza,2,3,18,D3.7
+L2.1,L,E se tutto fosse un sogno?,1,1,4,A2.7
+L2.2,L,"Cervello in una vasca, simulazione",1,2,5,L2.1
+L2.3,L,Il mondo esterno: come rispondere allo scettico,2,3,6,L2.2
+L2.4,L,"Risposte: buon senso, spiegazione migliore, contesto",3,3,7,L2.3
+L2.5,L,Le altre menti,1,2,5,L2.1
+L2.6,L,Non sapere come atteggiamento,1,2,4,B2.1
+L2.7,L,Fallibilismo: sapere senza certezza,2,2,7,L2.3
+L3.1,L,Percezione: finestra o costruzione?,1,2,3,L1.1
+L3.2,L,Quanto le aspettative cambiano ciò che vediamo?,3,3,4,L3.1
+L3.3,L,Memoria,2,2,4,L3.1
+L3.4,L,Introspezione: conosco bene me stesso?,2,2,4,L3.1
+L3.5,L,Testimonianza: fidarsi di altri,1,2,4,L3.1
+L3.6,L,Ragione e intuizione razionale,2,3,4,L3.1
+L3.7,L,Immaginare aiuta a conoscere?,2,3,5,L3.6
+L3.8,L,Autorità dell'esperienza vissuta,2,3,5,L3.4
+L3.9,L,"Prima, seconda, terza persona",3,3,5,L3.4
+L4.1,L,Epistemologia sociale,1,2,5,L3.5
+L4.2,L,Esperti: come fidarsi senza capire tutto,1,2,6,L4.1
+L4.3,L,Ingiustizia epistemica: non essere creduti,2,2,6,L4.1
+L4.4,L,"Bolle, camere d'eco, disinformazione",1,2,6,L4.1
+L4.5,L,Teorie del complotto: quando un sospetto è ragionevole,2,2,7,L4.4
+L4.6,L,Aggregare giudizi: dal singolo al gruppo,3,3,6,L4.1
+L4.7,L,Ignoranza prodotta e ignoranza strategica,2,2,6,L4.1
+L4.8,L,"Costruzione sociale: di che cosa, esattamente?",2,3,6,L4.1
+L4.9,L,Dare e chiedere ragioni: conoscenza come pratica,3,3,6,L4.1
+L5.1,L,"Vero: corrispondenza, coerenza, utilità, poco da dire",1,2,3,L1.1
+L5.2,L,Il mentitore,2,2,4,L5.1
+L5.3,L,Tarski: verità e livelli di linguaggio,3,3,5,L5.2
+L5.4,L,"Altre vie: Kripke, assiomi, Yablo",4,4,6,L5.3
+L5.5,L,Relativismo sulla verità,2,2,4,L5.1
+L5.6,L,Verità e contemplazione,3,3,4,L5.1
+L5.7,L,"Postverità, menzogna, chiacchiere",1,2,4,L5.1
+L5.8,L,Vero e verosimile: dire bugie con le storie,2,2,4,L5.1
+L6.1,L,Il sole sorgerà domani? Il problema di Hume,2,2,16,D1.10
+L6.2,L,Corvi neri e verblù,3,3,17,L6.1
+L6.3,L,Inferenza alla spiegazione migliore,2,3,17,L6.1
+L6.4,L,Aggiornare le credenze: idee bayesiane,3,3,18,L6.3
+L6.5,L,Razionalità: ideale o a misura d'uomo?,2,3,17,L6.1
+L6.6,L,"Paradossi della razionalità: Newcomb, la bella addormentata",3,3,19,L6.4
+L6.7,L,Credere per utilità: la volontà di credere,2,2,18,E2.9
+M1.1,M,Il problema mente-corpo,1,2,4,A2.7
+M1.2,M,Comportamentismo e identità mente-cervello,2,3,5,M1.1
+M1.3,M,Funzionalismo: la mente come programma,2,3,6,M1.2
+M1.4,M,Riduzionismo: spiegare la mente con il cervello,2,3,5,M1.1
+M1.5,M,Emergenza e sopravvenienza,3,3,6,M1.4
+M1.6,M,Eliminativismo,3,3,6,M1.4
+M1.7,M,"Mente estesa, incarnata, situata",2,3,7,M1.3
+M1.8,M,Moduli e architettura della mente,3,3,7,M1.3
+M1.9,M,Neuroetica: quando il cervello entra nelle decisioni,2,2,6,M1.4
+M2.1,M,Che effetto fa essere un pipistrello?,1,2,5,M1.1
+M2.2,M,Coscienza: quante cose vuol dire,2,2,6,M2.1
+M2.3,M,Il problema difficile,2,3,6,M2.1
+M2.4,M,Zombi e Mary: esperimenti mentali sui qualia,2,3,7,M2.3
+M2.5,M,Teorie filosofiche della coscienza,3,3,7,M2.3
+M2.6,M,Teorie di ordine superiore,3,3,8,M2.5
+M2.7,M,"Informazione integrata: che cosa afferma, che cosa le si obietta",3,3,8,M2.5
+M2.8,M,Correlati neurali: che cosa spiegano,2,3,7,M2.3
+M2.9,M,Illusionismo,3,3,8,M2.5
+M2.10,M,Panpsichismo e idealismo oggi,3,3,8,M2.5
+M2.11,M,"Coscienza senza contenuto, coscienza nel sonno",3,3,7,M2.2
+M2.12,M,Osservare chi osserva,3,3,7,M2.2
+M2.13,M,Neurofenomenologia: unire i due punti di vista,3,3,7,M2.2 A2.11
+M2.14,M,Mettere alla prova le teorie rivali,3,3,8,M2.5
+M3.1,M,Intenzionalità: la mente è rivolta a qualcosa,2,3,5,M1.1
+M3.2,M,Da dove viene il riferimento dei pensieri?,3,3,6,M3.1
+M3.3,M,Il contenuto sta nella testa? La Terra Gemella,3,3,7,M3.2
+M3.4,M,Rappresentazioni mentali,2,3,6,M3.1
+M3.5,M,Concetti: innati o appresi?,2,3,7,M3.4
+M3.6,M,Pensare senza parole; linguaggio del pensiero,2,3,7,M3.4
+M3.7,M,"Emozioni: giudizi, sensazioni, valutazioni",2,2,6,M3.1
+M3.8,M,Empatia e comprensione degli altri,2,2,6,L2.5
+M3.9,M,Autoinganno,2,2,5,L3.4
+M3.10,M,Attenzione e libertà,2,3,6,M3.1
+M3.11,M,Desiderio,2,2,6,M3.1
+M4.1,M,Gli animali pensano e sentono?,1,2,6,L2.5
+M4.2,M,Una macchina può pensare? Il test di Turing,1,2,7,M4.1 M1.1
+M4.3,M,La stanza cinese,2,2,8,M4.2
+M4.4,M,Coscienza artificiale: come porre la domanda,2,3,8,M4.2 M2.1
+M4.5,M,"IA debole, forte, generale: chiarire i termini",1,2,8,M4.2
+M4.6,M,Gödel e le macchine: l'argomento di Lucas e Penrose,3,3,8,M4.2
+M4.7,M,Intelligenza umana e artificiale: che cosa si confronta?,2,2,9,M4.5
+M4.8,M,La mente come macchina che prevede: letture filosofiche,3,3,7,M1.3
+M4.9,M,Cervello diviso: quante menti?,2,3,7,K5.1
+M4.10,M,Coscienza dopo un danno grave,2,3,7,M2.2
+N1.1,N,Come fanno le parole a riferirsi alle cose?,2,2,2,A1.5
+N1.2,N,"Segno, convenzione, arbitrarietà",2,2,3,N1.1
+N1.3,N,Senso e riferimento (Frege),2,3,4,N1.2
+N1.4,N,Nomi propri: descrizioni o etichette?,3,3,5,N1.3
+N1.5,N,Come si fissa il riferimento,3,3,6,N1.4
+N1.6,N,"Io, qui, ora",2,3,3,N1.1
+N1.7,N,Credere che Espero sia il mattino: contesti opachi,3,3,5,N1.3
+N1.8,N,Metafora: che cosa aggiunge al pensiero,2,3,3,N1.1
+N1.9,N,Analitico e sintetico,3,3,19,N1.3 F2.6
+N2.1,N,Condizioni di verità,3,3,5,N1.3 L5.1
+N2.2,N,Significato come uso; seguire una regola,2,3,3,N1.1
+N2.3,N,Proposizioni,3,3,6,N2.1
+N2.4,N,Verificazionismo e indeterminatezza della traduzione,3,4,6,N2.1
+N2.5,N,Significati dati dalle regole di inferenza,4,4,4,N2.2
+N2.6,N,Quanto conta il contesto?,3,3,6,N2.1
+N2.7,N,I limiti del dicibile,2,3,3,N1.1
+N3.1,N,Atti linguistici,2,2,3,N1.1
+N3.2,N,Implicature e massime (Grice),2,3,4,N3.1
+N3.3,N,"Mentire, promettere, giurare: etica della parola",1,2,1,A1.1
+N3.4,N,"Insulti, propaganda, silenziamento",2,3,4,N3.1
+N3.5,N,Linguaggio e potere: chi decide le parole,2,2,4,N3.1
+N3.6,N,Soggetto ed enunciazione,3,3,4,N3.1
+N4.1,N,La lingua modella il pensiero?,2,2,3,N1.1
+N4.2,N,Linguaggio innato o appreso: l'aspetto filosofico,2,3,4,N4.1
+N4.3,N,Origine del linguaggio: racconti filosofici e ipotesi scientifiche,2,2,4,N4.1
+N4.4,N,Capire senza corpo? Il caso dei modelli linguistici,2,3,9,N4.1 M4.3
+N4.5,N,Vaghezza: dove finisce un mucchio,1,2,3,A2.2
+N4.6,N,Teorie della vaghezza,3,3,4,N4.5
+N4.7,N,Domande ancora aperte sul linguaggio,2,3,4,N4.1
+N4.8,N,"Semiotica filosofica: Peirce, Eco",3,3,4,N1.2
+N4.9,N,Linguistica cognitiva e filosofia: categorie del corpo,3,3,4,N4.1
+O1.1,O,Di che cosa parla la logica?,2,3,3,A2.4
+O1.2,O,Conseguenza logica: che cosa la rende necessaria,3,3,4,O1.1
+O1.3,O,La logica dice come dobbiamo pensare?,2,3,4,O1.1
+O1.4,O,Quali parole sono logiche?,4,4,5,O1.2
+O1.5,O,Giustificare la deduzione: Achille e la tartaruga,2,3,4,A2.5
+O1.6,O,Una logica o molte?,3,3,5,O1.2
+O1.7,O,"Cambiare logica, cambiare argomento",4,4,6,O1.6
+O1.8,O,Contraddizioni vere?,3,3,6,O1.6
+O1.9,O,Bivalenza e terzo escluso,3,3,6,O1.6
+O1.10,O,Il condizionale e i suoi paradossi,3,3,5,O1.2
+O1.11,O,Negare e rifiutare,4,4,7,O1.9
+O1.12,O,Quale logica è la logica: primo o secondo ordine,4,4,6,O1.4
+O1.13,O,Mettere in formule: enunciato e intenzione,3,3,4,O1.1
+O2.1,O,I numeri esistono?,2,2,4,K1.4
+O2.2,O,"Logicismo, formalismo, intuizionismo",3,3,5,O2.1
+O2.3,O,Esistere è costruire? Brouwer,3,4,6,O2.2
+O2.4,O,"Hilbert, Gödel e che cosa resta",3,4,6,O2.2
+O2.5,O,Fraintendere Gödel,2,3,5,O2.1
+O2.6,O,Infinito potenziale e attuale,2,3,5,O2.1
+O2.7,O,Insiemi: un universo o molti?,4,4,6,O2.6
+O2.8,O,Strutturalismo e categorie,4,4,6,O2.2
+O2.9,O,Perché la matematica funziona nel mondo?,2,3,5,O2.1
+O2.10,O,Principio di Hume e neologicismo,4,4,6,O2.2
+O2.11,O,Predicatività,4,4,6,O2.2
+O3.1,O,Che cosa fa di un ragionamento una dimostrazione,2,3,5,O2.1
+O3.2,O,Bellezza e comprensione in matematica,2,2,6,O3.1
+O3.3,O,Dimostrazioni al computer: conoscenza a priori?,2,3,6,O3.1
+O3.4,O,Quando due prove sono la stessa,4,4,6,O3.1
+O3.5,O,"Prove, programmi, tipi: letture filosofiche",4,4,6,O3.1
+O3.6,O,"Tesi di Church e Turing: definizione, ipotesi, legge?",3,3,6,O3.1
+O3.7,O,"Certezza, errore, revisione nella matematica",3,3,6,O3.1
+P1.1,P,Che cosa distingue la scienza?,2,2,18,F2.5
+P1.2,P,"Osservazione, ipotesi, esperimento: oltre lo schema",2,2,19,P1.1
+P1.3,P,Falsificare: idea e limiti,2,2,20,P1.2
+P1.4,P,Duhem-Quine: non si controlla mai una sola ipotesi,3,3,21,P1.3
+P1.5,P,"Spiegare: leggi, cause, meccanismi, unificazione",2,3,20,P1.2
+P1.6,P,Capire e prevedere non sono la stessa cosa,2,2,21,P1.5
+P1.7,P,Modelli e idealizzazioni: il falso che aiuta,2,3,20,P1.2
+P1.8,P,Simulazioni e grandi dati: un modo nuovo di sapere?,2,3,21,P1.7
+P1.9,P,Misurare: scoprire o costruire?,2,3,20,P1.2
+P1.10,P,Pluralismo: più teorie per lo stesso oggetto,2,3,21,P1.5
+P1.11,P,Rivoluzioni e paradigmi,2,2,19,F2.7
+P1.12,P,Studiare la prima persona con metodo scientifico,3,3,20,P1.2 L3.9
+P2.1,P,Le teorie scientifiche sono vere?,2,3,19,P1.1
+P2.2,P,Argomento del miracolo e pessimismo storico,3,3,20,P2.1
+P2.3,P,Leggi di natura,3,3,20,P2.1
+P2.4,P,Generi naturali e classificazioni,3,3,21,P2.3
+P2.5,P,"Scienza e valori: neutralità, interessi, responsabilità",2,2,19,P1.1
+P2.6,P,Replicazione: la filosofia che c'è dietro,2,2,20,P1.2
+P2.7,P,Scienza e pseudoscienza,1,2,2,A1.3
+P2.8,P,Etica della ricerca,1,2,3,Q1.1
+P2.9,P,Femminismo e scienza: da quale punto di vista?,3,3,20,P2.5
+P3.1,P,Meccanica quantistica: che cosa dice del mondo?,3,3,20,P2.1
+P3.2,P,Cosmologia e regolazione fine,3,3,21,P3.1
+P3.3,P,Freccia del tempo,3,3,5,K3.6
+P3.4,P,Che cos'è la vita?,2,2,19,P1.1
+P3.5,P,Selezione naturale: di che cosa? Funzioni e adattamenti,3,3,18,E2.4
+P3.6,P,Riduzione: tutto è fisica?,2,3,20,P2.1
+P3.7,P,"Scienze umane: spiegare, comprendere, criticare",2,3,18,E2.6
+P3.8,P,Individuo o società: che cosa viene prima?,2,3,19,P3.7
+P3.9,P,La salute e la malattia: concetti e valori,2,2,19,P1.1
+P3.10,P,Filosofia della psicologia: costrutti e realtà,3,3,22,P2.4
+P3.11,P,"Fare storia: fatti, racconti, memoria",2,2,19,P3.7
+P3.12,P,Sistemi e cibernetica: pensare per retroazioni,2,2,21,P1.7
+Q1.1,Q,Fatti e valori: dall'è al deve,1,2,2,A2.1
+Q1.2,Q,I giudizi morali possono essere veri?,2,3,3,Q1.1
+Q1.3,Q,"Realismo, costruttivismo, espressivismo, errore",3,3,4,Q1.2
+Q1.4,Q,Relativismo morale,1,2,3,Q1.1
+Q1.5,Q,Perché essere morali?,1,2,3,Q1.1
+Q1.6,Q,Evoluzione e morale,2,2,18,E2.4
+Q1.7,Q,Intuizioni morali e ragionamento,2,2,4,Q1.2
+Q1.8,Q,Sviluppo morale: che cosa vuol dire maturare,2,2,3,Q1.1
+Q1.9,Q,Ragion pratica: dai fini ai mezzi,2,3,4,Q1.5
+Q1.10,Q,"Che cosa hanno in comune ragioni, doveri, valori",4,4,5,Q1.3
+Q2.1,Q,Conseguenze: massimizzare il bene,1,2,3,Q1.1
+Q2.2,Q,Doveri e principi: Kant oggi,2,2,18,D3.4
+Q2.3,Q,Virtù e carattere,2,2,8,B3.5
+Q2.4,Q,Tre teorie a confronto,2,2,19,Q2.1 Q2.2 Q2.3
+Q2.5,Q,Cura: l'etica delle relazioni,2,2,20,Q2.4
+Q2.6,Q,Contrattualismo: regole che nessuno può rifiutare,3,3,20,Q2.4
+Q2.7,Q,Principi o casi? Generalismo e particolarismo,3,3,20,Q2.4
+Q2.8,Q,Dovere implica potere?,2,3,19,Q2.2
+Q2.9,Q,Il carrello ferroviario,1,1,4,A2.7
+Q2.10,Q,Spingere l'uomo dal ponte,1,2,5,Q2.9
+Q2.11,Q,Dilemmi morali: tragedie senza via d'uscita,2,2,20,Q2.4
+Q2.12,Q,"Obbligatorio, permesso, vietato, eroico",2,2,20,Q2.4
+Q2.13,Q,Intenzioni ed effetti collaterali,2,2,20,Q2.4
+Q2.14,Q,La gente giudica più intenzionali gli effetti dannosi?,2,3,21,Q2.13
+Q2.15,Q,Chi studia etica si comporta meglio?,2,2,20,Q2.4
+Q3.1,Q,"Egoismo, altruismo, empatia",1,2,4,Q1.5
+Q3.2,Q,"Compassione: emozione, motivo o virtù?",2,2,5,Q3.1
+Q3.3,Q,"Colpa, rimorso, vergogna",2,2,5,Q3.1
+Q3.4,Q,Perdono,1,2,5,Q3.1
+Q3.5,Q,"Sincerità, lealtà, promesse",1,1,2,N3.3
+Q3.6,Q,Fortuna morale,2,2,5,Q3.1
+Q3.7,Q,"Parzialità: amici, famiglia, estranei",2,2,5,Q3.1
+Q3.8,Q,Integrità e identità morale,2,2,5,Q3.1
+Q3.9,Q,Coraggio civile e obbedienza,1,2,5,Q3.1
+Q3.10,Q,Elevazione morale e modelli da ammirare,2,2,5,Q3.1
+Q3.11,Q,"Etica prima, durante o dopo una pratica interiore?",2,2,9,Q2.3
+Q3.12,Q,Male: spiegarlo senza giustificarlo,2,2,10,F1.12
+R1.1,R,"Bioetica: autonomia, beneficenza, giustizia",2,2,20,Q2.4
+R1.2,R,Consenso informato,1,2,3,Q1.1
+R1.3,R,Aborto: gli argomenti,2,2,21,R1.1
+R1.4,R,"Fine vita: accompagnare, sospendere, aiutare a morire",2,2,21,R1.1
+R1.5,R,"Donazione, trapianti, risorse scarse",2,2,21,R1.1
+R1.6,R,Modificare il genoma umano,2,2,21,R1.1
+R1.7,R,Potenziare corpo e mente,2,2,21,R1.1
+R1.8,R,Segreto professionale e dovere di proteggere,2,2,4,R1.2
+R1.9,R,Riduzione del danno,2,2,21,R1.1
+R1.10,R,Eugenetica: storia e avvertimenti,2,2,22,R1.6
+R1.11,R,Neurodiversità e disabilità: differenza o mancanza?,2,2,21,R1.1
+R1.12,R,Interventi educativi e consenso dei bambini,2,3,4,R1.2
+R2.1,R,Che cosa dobbiamo agli animali?,1,2,7,M4.1 Q1.1
+R2.2,R,Mangiare animali,1,2,8,R2.1
+R2.3,R,La natura ha valore in sé?,1,2,3,Q1.1
+R2.4,R,Ecologia profonda e altre etiche ambientali,2,2,4,R2.3
+R2.5,R,Clima e giustizia tra generazioni,1,2,4,R2.3
+R2.6,R,Animali e attenzione reciproca,2,2,8,R2.1
+R3.1,R,"Pena, pena di morte, carcere",2,2,4,D2.9
+R3.2,R,"Guerra e pace: guerra giusta, pacifismo",1,2,3,Q1.1
+R3.3,R,Nonviolenza,1,2,4,R3.2
+R3.4,R,Etica degli affari e del lavoro,2,2,20,Q2.4
+R3.5,R,Aiutare chi è lontano: quanto dobbiamo dare?,1,2,4,Q2.1
+R3.6,R,Etica dell'insegnamento,1,2,3,Q1.1
+R3.7,R,Il mercato può vendere tutto?,2,2,21,R3.4
+R3.8,R,"Autorità, fiducia, abuso",2,2,3,Q1.1
+S1.1,S,La tecnica è neutrale?,1,2,1,A1.1
+S1.2,S,"Strumenti che ci cambiano: mediazione, abitudine",2,2,2,S1.1
+S1.3,S,"Lavoro, automazione, tempo liberato",1,2,2,S1.1
+S1.4,S,Accelerazione e risonanza,2,2,2,S1.1
+S1.5,S,"Rischio, precauzione, progresso",2,2,2,S1.1
+S1.6,S,Transumanesimo e critiche,2,2,3,S1.2
+S2.1,S,Che cos'è l'informazione?,1,2,3,A2.2
+S2.2,S,"Dati, segni, significato",2,2,4,S2.1
+S2.3,S,"Vita in rete: identità, presenza, amicizia",1,2,2,S1.1
+S2.4,S,Economia dell'attenzione,1,2,3,S2.3
+S2.5,S,Privacy: perché conta,1,2,3,S2.3
+S2.6,S,Realtà virtuale: è reale?,1,2,3,S2.3
+S2.7,S,La macchina dell'esperienza,1,1,4,A2.7
+S3.1,S,"Allineare un'IA ai valori: quali, di chi?",1,2,9,Q1.1 M4.5
+S3.2,S,Discriminazione algoritmica ed equità,2,2,10,S3.1
+S3.3,S,Chi risponde degli errori di una macchina?,1,2,2,S1.1
+S3.4,S,Auto autonome: che cosa preferisce la gente e che cosa è giusto,1,2,10,Q2.9 S3.1
+S3.5,S,Trasparenza e spiegazione,2,2,11,S3.2
+S3.6,S,Una macchina può creare?,1,2,9,M4.5
+S3.7,S,Diritti ai robot? Statuto morale delle macchine,2,2,9,M4.4
+S3.8,S,"Spinte gentili, manipolazione, autonomia",2,2,19,Q2.2
+S3.9,S,Affidare il pensiero alle macchine: che cosa si perde,1,2,7,L4.2
+S3.10,S,IA e consigli morali: meglio di un esperto?,2,3,8,S3.9
+T1.1,T,Perché obbedire allo Stato?,1,2,2,A1.5
+T1.2,T,"Libertà negativa, positiva, non dominio",1,2,3,T1.1
+T1.3,T,Uguaglianza: di che cosa?,1,2,3,T1.1
+T1.4,T,Il velo di ignoranza,1,2,4,T1.3
+T1.5,T,"Proprietà, mercato, socialismo",2,2,4,T1.3
+T1.6,T,Democrazia: perché vale,1,2,3,T1.1
+T1.7,T,Disobbedienza civile,1,2,3,T1.1
+T1.8,T,Tolleranza e paradosso della tolleranza,1,2,4,T1.2
+T1.9,T,Teoria ideale o ingiustizie reali?,3,3,5,T1.4
+T1.10,T,"Popolo, nazione, cittadinanza, migrazioni",2,2,4,T1.6
+T1.11,T,"Potere, violenza, totalitarismo",2,2,10,F1.12
+T1.12,T,Contemplazione e impegno politico,2,2,4,T1.6
+T2.1,T,Che cos'è una legge? Diritto e morale,1,2,3,T1.1
+T2.2,T,"Norma, diritto, dovere, potere",3,3,4,T2.1
+T2.3,T,Interpretare e argomentare nel diritto,3,3,5,T2.2
+T2.4,T,Diritti umani: fondamento e critiche,1,2,4,T2.1
+T2.5,T,Laicità e libertà religiosa,1,2,4,T2.1
+T2.6,T,Giustizia riparativa e mediazione,2,2,4,T2.1
+T2.7,T,Responsabilità penale e malattia mentale,2,2,4,T2.1
+T3.1,T,"Genere: natura, società, esperienza",1,2,3,A2.2
+T3.2,T,Femminismi,1,2,4,T3.1
+T3.3,T,"Razza: un concetto senza basi biologiche, con effetti reali",2,2,5,J1.5
+T3.4,T,"Tenere, cambiare, eliminare una categoria",3,3,6,T3.3
+T3.5,T,"Classe, privilegio, tempo",2,2,4,T1.3
+T3.6,T,Intrecci di disuguaglianze,2,2,5,T3.5
+T3.7,T,Riconoscimento e rispetto,2,2,22,E1.3
+T3.8,T,Ideologia e critica,2,3,23,F3.1
+T3.9,T,"Medicalizzare, adattare, produrre: critica del benessere",2,2,24,T3.8
+T3.10,T,"Memoria, colpa collettiva, riparazione",2,2,23,T3.7
+T3.11,T,Valori che cambiano tra persone e società,2,2,4,Q1.4
+U1.1,U,Il gusto si può discutere?,1,1,3,A2.2
+U1.2,U,Che cos'è l'arte?,1,2,4,U1.1
+U1.3,U,Che cosa succede davanti a un'opera,2,2,5,U1.2
+U1.4,U,"Sublime, brutto, comico, inquietante",2,2,4,U1.1
+U1.5,U,"Forma, espressione, imitazione",2,2,5,U1.2
+U1.6,U,Arte e verità,2,3,6,U1.5
+U1.7,U,Arte e morale: separare l'opera dall'autore?,1,2,5,U1.2
+U1.8,U,"Copie, riproduzioni, falsi",2,2,5,U1.2
+U1.9,U,Bellezza della natura,1,2,4,U1.1
+U1.10,U,Neuroestetica: che cosa spiega e che cosa no,2,3,6,U1.3
+U1.11,U,"Mostrare il sacro: musei, contesti, sguardi",2,2,6,U1.8
+U1.12,U,Musica: che cosa esprime senza parole,2,2,6,U1.5
+U2.1,U,Filosofia della religione: ragionare su Dio senza catechismo,1,2,2,A1.3
+U2.2,U,Dio esiste? Panorama delle posizioni,1,2,3,U2.1
+U2.3,U,Argomenti per l'esistenza di Dio,2,2,11,U2.2 C2.2
+U2.4,U,Il problema del male,1,2,4,U2.2
+U2.5,U,"Fede, dubbio, scommessa",2,2,4,U2.2
+U2.6,U,Perché si crede: spiegare una credenza la confuta?,2,2,4,U2.2
+U2.7,U,Esperienza religiosa: che cosa dimostra?,2,3,4,U2.2
+U2.8,U,Mistica: storia di una categoria,2,3,5,U2.7
+U2.9,U,Pluralismo religioso,2,2,4,U2.2
+U2.10,U,Secolarizzazione e spiritualità senza religione,2,2,3,U2.1
+U2.11,U,Trascendenza e immanenza,2,3,3,U2.1
+U2.12,U,"Dottrina, testimonianza, istruzione, risultato: che cosa si afferma",2,2,5,U2.7
+U2.13,U,"Religione e politica: teologie, guerre, liberazione",2,2,5,U2.9
+U2.14,U,"Mistica quotidiana: Rahner, de Certeau",3,3,6,U2.8
+V1.1,V,Che cosa vuol dire stare bene,1,2,2,A1.5
+V1.2,V,"Felicità, piacere, fioritura",1,2,3,V1.1
+V1.3,V,La vita ha un senso?,1,2,4,V1.2
+V1.4,V,Saggezza,2,2,3,V1.1
+V1.5,V,Autenticità,2,2,23,F1.6
+V1.6,V,Fine in sé o mezzo: il valore delle attività,1,2,3,V1.1
+V1.7,V,"Ozio, noia, lentezza",1,2,4,V1.6
+V1.8,V,Amicizia e amore,1,1,3,V1.1
+V1.9,V,Persona e valori nella psicologia umanistica,2,2,3,V1.1
+V2.1,V,Morire: è un male per chi muore?,1,2,2,A1.5
+V2.2,V,Lutto e memoria dei morti,1,2,3,V2.1
+V2.3,V,Sofferenza e senso,2,2,5,V1.3
+V2.4,V,Finitezza e desiderio di infinito,2,2,3,V2.1
+V2.5,V,"Angoscia, disperazione, speranza",2,2,22,E1.5
+V2.6,V,Situazioni-limite e soglie,2,2,23,F1.5
+V2.7,V,Impermanenza: consolazione o minaccia?,2,2,5,G3.2 V2.1
+V2.8,V,Tempo vissuto,2,2,18,F1.1
+V2.9,V,Una fine liberamente scelta? Dottrine antiche e cautele di oggi,3,3,22,R1.4
+V3.1,V,Esercizi spirituali: la tesi di Hadot,1,2,6,B4.1
+V3.2,V,"Esame serale, distanza, parola franca",1,2,7,V3.1
+V3.3,V,Meditare è filosofare? Argomenti pro e contro,2,3,7,V3.1
+V3.4,V,Che cosa si può dedurre da un'esperienza contemplativa,3,3,8,V3.3 L3.8
+V3.5,V,"Mete diverse: unione, estinzione, isolamento, comunione",3,3,8,V3.3
+V3.6,V,Autocoltivazione in Asia e in Grecia: un confronto,2,3,7,V3.1 H1.2
+V3.7,V,"Consulenza e pratiche filosofiche: che cosa sono, che cosa non sono",2,2,7,V3.1
+V3.8,V,"Silenzio: scelto, imposto, condiviso",1,2,7,V3.1
+V3.9,V,"Equanimità, distacco, indifferenza",2,2,8,B4.5
+W1.1,W,Storia della filosofia o problemi? Due modi di insegnarla,1,2,2,A1.5
+W1.2,W,Filosofia con i bambini e comunità di ricerca,1,1,4,A3.4
+W1.3,W,Discutere di filosofia migliora i risultati scolastici?,1,2,5,W1.2
+W1.4,W,Filosofia negli istituti tecnici e professionali,1,2,3,W1.1
+W1.5,W,Dibattito regolamentato,1,2,4,A3.4
+W1.6,W,Scrivere e valutare un argomento,2,2,5,A3.3
+W1.7,W,"Temi delicati in classe: neutralità, imparzialità, passione",2,2,4,R3.6
+W1.8,W,Indicazioni nazionali per la filosofia nei licei,1,2,3,W1.1
+W1.9,W,Insegnare chi si è: la persona che insegna,2,2,4,R3.6
+W1.10,W,Pedagogia contemplativa: domande filosofiche,2,2,5,W1.7
+W1.11,W,"Filosofia dell'educazione: Dewey, Montessori, Freire, don Milani",2,2,3,W1.1
+W2.1,W,Un esperimento mentale al mese,1,1,4,A2.7
+W2.2,W,Il carrello e l'auto autonoma,1,1,11,S3.4
+W2.3,W,Smontare una dimostrazione dell'esistenza di Dio,2,2,12,U2.3
+W2.4,W,Costituzione e velo di ignoranza,1,2,5,T1.4
+W2.5,W,Intervistare una macchina: capisce?,1,1,8,M4.2
+W2.6,W,Mappa di un dibattito,1,2,3,A2.4
+W2.7,W,Diario degli esercizi stoici: provarli e criticarli,1,2,8,V3.2
+W2.8,W,Sondaggio in classe e sondaggio dei filosofi,1,2,3,A2.4
+W3.1,W,Filosofia e logica,2,2,4,O1.1
+W3.2,W,Filosofia e informatica,1,2,8,M4.2 S1.1
+W3.3,W,Filosofia e matematica,2,2,5,O2.1
+W3.4,W,"Filosofia, mente e psicologia",2,2,5,M1.1
+W3.5,W,Filosofia e lingue,2,2,3,N1.1
+W3.6,W,Filosofia e pratiche contemplative,2,2,7,V3.1
+W3.7,W,Filosofia e scienze naturali,2,2,19,P1.1
+W3.8,W,"Filosofia, diritto, cittadinanza",1,2,5,T2.4
+W3.9,W,Studiare filosofia in Italia e dopo,1,2,3,W1.1

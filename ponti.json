@@ -4,7 +4,7 @@
    "codice": "inf",
    "nome": "Informatica",
    "stato": "attiva",
-   "versione": "0.7.4",
+   "versione": "0.7.5",
    "cartella": ".",
    "gruppi": [
     {
@@ -66,7 +66,7 @@
    "codice": "log",
    "nome": "Logica",
    "stato": "attiva",
-   "versione": "0.1.3",
+   "versione": "0.1.4",
    "cartella": "logica",
    "gruppi": [
     {
@@ -128,7 +128,7 @@
    "codice": "lin",
    "nome": "Linguistica",
    "stato": "attiva",
-   "versione": "0.1.0",
+   "versione": "0.1.1",
    "cartella": "linguistica",
    "gruppi": [
     {
@@ -190,7 +190,7 @@
    "codice": "psi",
    "nome": "Psicologia",
    "stato": "attiva",
-   "versione": "0.2.1",
+   "versione": "0.2.2",
    "cartella": "psicologia",
    "gruppi": [
     {
@@ -252,7 +252,7 @@
    "codice": "con",
    "nome": "Studi contemplativi",
    "stato": "attiva",
-   "versione": "0.2.2",
+   "versione": "0.2.3",
    "cartella": "contemplativi",
    "gruppi": [
     {
@@ -313,7 +313,64 @@
   "filosofia": {
    "codice": "fil",
    "nome": "Filosofia",
-   "stato": "prevista"
+   "stato": "attiva",
+   "versione": "0.1.0",
+   "cartella": "filosofia",
+   "gruppi": [
+    {
+     "nome": "Storia del pensiero occidentale",
+     "aree": {
+      "A": "Orientarsi",
+      "B": "Antica",
+      "C": "Medioevo, Rinascimento",
+      "D": "Moderna",
+      "E": "Ottocento",
+      "F": "Novecento e oggi"
+     }
+    },
+    {
+     "nome": "Pensiero nel mondo",
+     "aree": {
+      "G": "India",
+      "H": "Asia orientale",
+      "I": "Mondo islamico, ebraico",
+      "J": "Africa, Americhe, confronti"
+     }
+    },
+    {
+     "nome": "Essere, sapere, mente",
+     "aree": {
+      "K": "Metafisica",
+      "L": "Conoscenza",
+      "M": "Mente e coscienza"
+     }
+    },
+    {
+     "nome": "Linguaggio, logica, scienza",
+     "aree": {
+      "N": "Linguaggio",
+      "O": "Logica e matematica",
+      "P": "Scienza e natura"
+     }
+    },
+    {
+     "nome": "Agire e vivere insieme",
+     "aree": {
+      "Q": "Etica",
+      "R": "Etica applicata",
+      "S": "Tecnica, informazione",
+      "T": "Politica e diritto"
+     }
+    },
+    {
+     "nome": "Arte, esistenza, scuola",
+     "aree": {
+      "U": "Arte e religione",
+      "V": "Vivere",
+      "W": "Didattica"
+     }
+    }
+   ]
   }
  },
  "ponti": [
@@ -12488,6 +12545,5767 @@
    "titolo_da": "Giustizia, mediazione, conflitto",
    "a": "log:B5.7",
    "titolo_a": "Ascolto e discussione non violenta: criticare la tesi, non la persona",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:A1.2",
+   "titolo_da": "Meraviglia, dubbio, disagio: da dove nasce il filosofare",
+   "a": "con:B9.2",
+   "titolo_a": "Stupore e meraviglia",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:A1.3",
+   "titolo_da": "Filosofia, scienza, religione, saggezza popolare: confini",
+   "a": "con:A4.3",
+   "titolo_a": "Affermazioni verificabili e affermazioni di senso",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:A1.6",
+   "titolo_da": "Filosofia e altre discipline: chi pone le domande, chi raccoglie i dati",
+   "a": "lin:A1.8",
+   "titolo_a": "Discipline vicine: filologia, filosofia, psicologia, informatica, antropologia",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:A1.6",
+   "titolo_da": "Filosofia e altre discipline: chi pone le domande, chi raccoglie i dati",
+   "a": "psi:A1.7",
+   "titolo_a": "Psicologia e discipline vicine: biologia, sociologia, filosofia, linguistica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:A1.8",
+   "titolo_da": "Una filosofia o molte? Il canone e chi ne resta fuori",
+   "a": "con:V7.4",
+   "titolo_a": "Genere: chi insegna, chi pratica, chi è citato",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:A1.10",
+   "titolo_da": "Donne nella storia della filosofia",
+   "a": "log:W3.11",
+   "titolo_a": "Donne nella storia della logica: Ladd-Franklin, Langer, Péter, Barcan Marcus, Rasiowa, J. Robinson",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:A2.2",
+   "titolo_da": "Chiarire un concetto: esempi, casi limite, controesempi",
+   "a": "log:A5.1",
+   "titolo_a": "Concetto, intensione ed estensione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:A2.2",
+   "titolo_da": "Chiarire un concetto: esempi, casi limite, controesempi",
+   "a": "log:F5.4",
+   "titolo_a": "Congetture, controesempi e revisione dei concetti (Lakatos)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:A2.3",
+   "titolo_da": "Definire: che cosa si chiede a una definizione",
+   "a": "log:A5.2",
+   "titolo_a": "Definire: genere prossimo e differenza specifica",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:A2.3",
+   "titolo_da": "Definire: che cosa si chiede a una definizione",
+   "a": "log:A5.3",
+   "titolo_a": "Definizione nominale, reale, stipulativa, esplicativa",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:A2.3",
+   "titolo_da": "Definire: che cosa si chiede a una definizione",
+   "a": "log:A5.5",
+   "titolo_a": "Definizioni esplicite, implicite e contestuali",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:A2.3",
+   "titolo_da": "Definire: che cosa si chiede a una definizione",
+   "a": "lin:J3.4",
+   "titolo_a": "Definire: genere e differenza, esempi, parafrasi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:A2.3",
+   "titolo_da": "Definire: che cosa si chiede a una definizione",
+   "a": "con:A1.4",
+   "titolo_a": "Perché definire la meditazione è difficile",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:A2.4",
+   "titolo_da": "Ragioni, obiezioni, repliche: come cammina un dibattito",
+   "a": "log:A1.6",
+   "titolo_a": "Argomentare e spiegare: due attività diverse",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:A2.4",
+   "titolo_da": "Ragioni, obiezioni, repliche: come cammina un dibattito",
+   "a": "log:B1.7",
+   "titolo_a": "Onere della prova",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:A2.5",
+   "titolo_da": "Regresso, circolo, assunzione: il trilemma di chi giustifica",
+   "a": "log:B2.9",
+   "titolo_a": "Regresso all'infinito come strumento argomentativo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:A2.5",
+   "titolo_da": "Regresso, circolo, assunzione: il trilemma di chi giustifica",
+   "a": "log:B4.5",
+   "titolo_a": "Petizione di principio e circolarità",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:A2.6",
+   "titolo_da": "Leggere con carità e con severità",
+   "a": "log:B1.4",
+   "titolo_a": "Principio di carità interpretativa",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:A2.6",
+   "titolo_da": "Leggere con carità e con severità",
+   "a": "con:A4.6",
+   "titolo_a": "Carità interpretativa e critica insieme",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:A2.6",
+   "titolo_da": "Leggere con carità e con severità",
+   "a": "log:B4.15",
+   "titolo_a": "Limiti delle liste di fallacie; la fallacia della fallacia",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:A2.9",
+   "titolo_da": "Analisi concettuale e ingegneria concettuale",
+   "a": "log:A4.7",
+   "titolo_a": "Perché formalizzare: che cosa si guadagna e che cosa si perde",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:A2.9",
+   "titolo_da": "Analisi concettuale e ingegneria concettuale",
+   "a": "psi:A5.6",
+   "titolo_a": "Costrutti psicologici: esistono o sono etichette?",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:A2.11",
+   "titolo_da": "Fenomenologia come metodo: descrivere ciò che appare",
+   "a": "con:S2.10",
+   "titolo_a": "Fenomenologia: epoché e meditazione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:A2.11",
+   "titolo_da": "Fenomenologia come metodo: descrivere ciò che appare",
+   "a": "psi:B3.4",
+   "titolo_a": "Analisi fenomenologica interpretativa",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:A2.12",
+   "titolo_da": "Ermeneutica come metodo: comprendere un testo e un altro",
+   "a": "con:A2.4",
+   "titolo_a": "Storia delle religioni e contemplazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:A2.13",
+   "titolo_da": "Genealogia: smontare un'idea raccontandone la storia",
+   "a": "con:A1.8",
+   "titolo_a": "Mistica: storia di una categoria",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:A2.14",
+   "titolo_da": "Dialettica: dal dialogo al movimento dei concetti",
+   "a": "log:B5.3",
+   "titolo_a": "Il metodo socratico: domande e confutazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:A2.14",
+   "titolo_da": "Dialettica: dal dialogo al movimento dei concetti",
+   "a": "log:B5.4",
+   "titolo_a": "Dialettica aristotelica: opinioni accreditate e luoghi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:A2.15",
+   "titolo_da": "Usare un paradosso senza farsi bloccare",
+   "a": "log:S2.12",
+   "titolo_a": "Che fare con un paradosso: rifiutare una premessa, una regola o il linguaggio",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:A2.15",
+   "titolo_da": "Usare un paradosso senza farsi bloccare",
+   "a": "con:A4.5",
+   "titolo_a": "Paradosso come strumento, non come errore",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:A2.15",
+   "titolo_da": "Usare un paradosso senza farsi bloccare",
+   "a": "log:S2.10",
+   "titolo_a": "Paradosso dell'esame a sorpresa",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:A2.16",
+   "titolo_da": "Quando due persone ragionevoli non sono d'accordo",
+   "a": "log:B5.8",
+   "titolo_a": "Disaccordo profondo e disaccordo tra pari",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:A2.16",
+   "titolo_da": "Quando due persone ragionevoli non sono d'accordo",
+   "a": "con:V8.8",
+   "titolo_a": "Contemplazione, democrazia, disaccordo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:A2.16",
+   "titolo_da": "Quando due persone ragionevoli non sono d'accordo",
+   "a": "log:M2.5",
+   "titolo_a": "Aggregare giudizi: il dilemma discorsivo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:A3.3",
+   "titolo_da": "Scrivere un saggio argomentativo",
+   "a": "log:B6.4",
+   "titolo_a": "Definizioni persuasive",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:A3.4",
+   "titolo_da": "Discutere: regole di una buona conversazione filosofica",
+   "a": "con:H3.5",
+   "titolo_a": "Dibattito monastico",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:A3.4",
+   "titolo_da": "Discutere: regole di una buona conversazione filosofica",
+   "a": "log:B6.2",
+   "titolo_a": "Argomentare per un uditorio (Perelman e Olbrechts-Tyteca)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:A3.5",
+   "titolo_da": "Tradurre concetti: che cosa resta e che cosa si perde",
+   "a": "lin:V2.2",
+   "titolo_a": "Equivalenza, fedeltà, adattamento",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:A3.5",
+   "titolo_da": "Tradurre concetti: che cosa resta e che cosa si perde",
+   "a": "con:J1.10",
+   "titolo_a": "Laozi e lingua: il dao che si può dire",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:A3.5",
+   "titolo_da": "Tradurre concetti: che cosa resta e che cosa si perde",
+   "a": "con:A1.3",
+   "titolo_a": "Contemplatio, theōria, dhyāna, bhāvanā, muraqaba: che cosa si perde traducendo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:A3.6",
+   "titolo_da": "Ricostruire o contestualizzare: due modi di leggere il passato",
+   "a": "log:V6.3",
+   "titolo_a": "Fare storia comparata senza forzature: anacronismo e carità",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:B1.3",
+   "titolo_da": "Pitagorici: numero, armonia, forma di vita",
+   "a": "con:M1.2",
+   "titolo_a": "Orfici e pitagorici: silenzio, memoria, esame serale",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:B1.4",
+   "titolo_da": "Eraclito: tutto scorre, e c'è una misura",
+   "a": "con:B3.6",
+   "titolo_a": "Contemplare il cambiamento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:B1.5",
+   "titolo_da": "Parmenide: l'essere e il non essere",
+   "a": "log:W1.1",
+   "titolo_a": "Parmenide, Zenone e le prime dimostrazioni per assurdo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:B1.5",
+   "titolo_da": "Parmenide: l'essere e il non essere",
+   "a": "con:M1.3",
+   "titolo_a": "Parmenide ed Empedocle: poesia, incubazione, visione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:B1.5",
+   "titolo_da": "Parmenide: l'essere e il non essere",
+   "a": "log:S6.4",
+   "titolo_a": "Vuoto, nulla, negazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:B1.6",
+   "titolo_da": "Zenone: moto e molteplicità messi alla prova",
+   "a": "log:S2.11",
+   "titolo_a": "Paradossi di Zenone e infinito",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:B1.9",
+   "titolo_da": "Sofisti: linguaggio, potere, convenzione",
+   "a": "lin:B1.4",
+   "titolo_a": "Cratilo: i nomi sono per natura o per convenzione?",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:B2.1",
+   "titolo_da": "Socrate: sapere di non sapere",
+   "a": "con:M1.4",
+   "titolo_a": "Socrate: stare fermo, domandare, il demone",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:B2.1",
+   "titolo_da": "Socrate: sapere di non sapere",
+   "a": "con:V9.8",
+   "titolo_a": "Non sapere: restare nell'incertezza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:B2.2",
+   "titolo_da": "Il dialogo socratico: domanda, confutazione, cura dell'anima",
+   "a": "log:B5.3",
+   "titolo_a": "Il metodo socratico: domande e confutazione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:B2.7",
+   "titolo_da": "Eros, bellezza, ascesa: il Simposio",
+   "a": "con:M1.5",
+   "titolo_a": "Platone: contemplazione delle Idee e preparazione alla morte",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:B2.9",
+   "titolo_da": "Cratilo e Sofista: nomi, essere, falso",
+   "a": "lin:B1.4",
+   "titolo_a": "Cratilo: i nomi sono per natura o per convenzione?",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:B3.3",
+   "titolo_da": "L'anima come forma del corpo",
+   "a": "psi:A2.1",
+   "titolo_a": "L'anima da Aristotele al Medioevo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:B3.4",
+   "titolo_da": "Conoscere le cause: scienza e dimostrazione",
+   "a": "log:E4.7",
+   "titolo_a": "Dimostrazione scientifica negli Analitici secondi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:B3.4",
+   "titolo_da": "Conoscere le cause: scienza e dimostrazione",
+   "a": "log:E4.3",
+   "titolo_a": "Sillogistica modale di Aristotele",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:B3.4",
+   "titolo_da": "Conoscere le cause: scienza e dimostrazione",
+   "a": "log:W1.2",
+   "titolo_a": "Aristotele e l'Organon",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:B3.6",
+   "titolo_da": "La vita contemplativa come vita migliore",
+   "a": "con:M1.6",
+   "titolo_a": "Aristotele: la vita contemplativa",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:B3.6",
+   "titolo_da": "La vita contemplativa come vita migliore",
+   "a": "con:A6.1",
+   "titolo_a": "Dal tempio alla teoria: come nasce la parola",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:B3.9",
+   "titolo_da": "Principi primi: identità, non contraddizione, terzo escluso",
+   "a": "log:A6.1",
+   "titolo_a": "Principio di identità",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:B3.9",
+   "titolo_da": "Principi primi: identità, non contraddizione, terzo escluso",
+   "a": "log:A6.2",
+   "titolo_a": "Principio di non contraddizione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:B3.9",
+   "titolo_da": "Principi primi: identità, non contraddizione, terzo escluso",
+   "a": "log:A6.3",
+   "titolo_a": "Principio del terzo escluso",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:B3.9",
+   "titolo_da": "Principi primi: identità, non contraddizione, terzo escluso",
+   "a": "log:A2.8",
+   "titolo_a": "Contraddittori, contrari, subcontrari",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:B3.9",
+   "titolo_da": "Principi primi: identità, non contraddizione, terzo escluso",
+   "a": "log:E2.1",
+   "titolo_a": "Quadrato delle opposizioni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:B4.1",
+   "titolo_da": "Filosofia come cura e modo di vivere",
+   "a": "con:M1.1",
+   "titolo_a": "Esercizi spirituali: la lettura di Pierre Hadot",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:B4.2",
+   "titolo_da": "Cinici: vivere secondo natura, dire tutto",
+   "a": "con:M1.7",
+   "titolo_a": "Cinici: ascesi e franchezza",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:B4.3",
+   "titolo_da": "Epicuro: piacere, paura, morte",
+   "a": "con:M1.10",
+   "titolo_a": "Epicuro: il giardino e il piacere sobrio",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:B4.4",
+   "titolo_da": "Stoici: ragione del mondo e assenso",
+   "a": "log:W1.3",
+   "titolo_a": "Megarici e stoici: la logica degli enunciati",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:B4.4",
+   "titolo_da": "Stoici: ragione del mondo e assenso",
+   "a": "lin:B1.5",
+   "titolo_a": "Aristotele e gli Stoici: parti del discorso, significato",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:B4.4",
+   "titolo_da": "Stoici: ragione del mondo e assenso",
+   "a": "con:M2.4",
+   "titolo_a": "Epitteto: rappresentazioni e assenso",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:B4.5",
+   "titolo_da": "Ciò che dipende da noi: Epitteto e Marco Aurelio",
+   "a": "con:M2.1",
+   "titolo_a": "Distinguere ciò che dipende da noi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:B4.5",
+   "titolo_da": "Ciò che dipende da noi: Epitteto e Marco Aurelio",
+   "a": "con:M2.3",
+   "titolo_a": "Marco Aurelio: scrivere a se stessi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:B4.6",
+   "titolo_da": "Scettici: sospendere il giudizio",
+   "a": "con:M1.8",
+   "titolo_a": "Scettici: sospendere il giudizio",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:B4.6",
+   "titolo_da": "Scettici: sospendere il giudizio",
+   "a": "con:M1.9",
+   "titolo_a": "Pirrone in India: ipotesi e prove",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:B4.6",
+   "titolo_da": "Scettici: sospendere il giudizio",
+   "a": "con:A3.6",
+   "titolo_a": "Agnosticismo metodologico: descrivere una dottrina senza affermarla né negarla",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:B4.7",
+   "titolo_da": "Plotino: l'Uno e il ritorno",
+   "a": "con:M3.1",
+   "titolo_a": "Plotino: ritorno all'Uno",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:B4.7",
+   "titolo_da": "Plotino: l'Uno e il ritorno",
+   "a": "con:M3.2",
+   "titolo_a": "Togliere, non aggiungere: scolpire la propria statua",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:B4.8",
+   "titolo_da": "Porfirio, Giamblico, Proclo",
+   "a": "con:M3.3",
+   "titolo_a": "Porfirio, Giamblico e la teurgia",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:B4.8",
+   "titolo_da": "Porfirio, Giamblico, Proclo",
+   "a": "con:M3.4",
+   "titolo_a": "Proclo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:B4.9",
+   "titolo_da": "Ipazia e la scuola di Alessandria",
+   "a": "con:M3.5",
+   "titolo_a": "Ipazia e la scuola di Alessandria",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:C1.1",
+   "titolo_da": "Fede e ragione: il problema",
+   "a": "log:V6.4",
+   "titolo_a": "Contemplazione e ragione nella tradizione cristiana",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:C1.2",
+   "titolo_da": "Origene e Gregorio di Nissa: leggere, salire, non vedere",
+   "a": "con:O1.5",
+   "titolo_a": "Origene e la lettura spirituale",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:C1.2",
+   "titolo_da": "Origene e Gregorio di Nissa: leggere, salire, non vedere",
+   "a": "con:O1.6",
+   "titolo_a": "Gregorio di Nissa: la tenebra luminosa",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:C1.3",
+   "titolo_da": "Agostino: interiorità, tempo, volontà",
+   "a": "con:P1.1",
+   "titolo_a": "Agostino: interiorità e memoria",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:C1.4",
+   "titolo_da": "Dionigi e la via negativa",
+   "a": "con:O2.1",
+   "titolo_a": "Dionigi Areopagita: teologia mistica",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:C1.4",
+   "titolo_da": "Dionigi e la via negativa",
+   "a": "log:V6.5",
+   "titolo_a": "Teologia negativa: parlare per negazioni",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:C1.4",
+   "titolo_da": "Dionigi e la via negativa",
+   "a": "con:B1.3",
+   "titolo_a": "Pratiche catafatiche e apofatiche: con immagini o senza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:C1.4",
+   "titolo_da": "Dionigi e la via negativa",
+   "a": "lin:L2.12",
+   "titolo_a": "Dire l'indicibile: negazioni e silenzi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:C1.5",
+   "titolo_da": "Massimo il Confessore e Gregorio Palamas",
+   "a": "con:O2.2",
+   "titolo_a": "Massimo il Confessore",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:C1.5",
+   "titolo_da": "Massimo il Confessore e Gregorio Palamas",
+   "a": "con:O2.7",
+   "titolo_a": "Gregorio Palamas: essenza ed energie",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:C1.6",
+   "titolo_da": "Boezio: consolazione, eternità, logica",
+   "a": "log:W1.4",
+   "titolo_a": "Boezio e la logica nelle scuole",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:C1.6",
+   "titolo_da": "Boezio: consolazione, eternità, logica",
+   "a": "con:A5.10",
+   "titolo_a": "Tempo, presente, eternità",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:C2.2",
+   "titolo_da": "Anselmo: l'argomento ontologico",
+   "a": "log:L4.5",
+   "titolo_a": "Argomenti ontologici modali: analisi della forma",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:C2.3",
+   "titolo_da": "Abelardo: parole, cose, intenzioni",
+   "a": "log:W1.5",
+   "titolo_a": "Abelardo e la teoria delle conseguenze",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:C2.5",
+   "titolo_da": "I vittorini e Bonaventura: gradi del conoscere",
+   "a": "con:P2.2",
+   "titolo_a": "Vittorini: pensare, meditare, contemplare",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:C2.5",
+   "titolo_da": "I vittorini e Bonaventura: gradi del conoscere",
+   "a": "con:P2.5",
+   "titolo_a": "Bonaventura: itinerario della mente",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:C2.6",
+   "titolo_da": "Tommaso d'Aquino: essere, ragione, legge",
+   "a": "con:P2.6",
+   "titolo_a": "Tommaso d'Aquino sulla contemplazione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:C2.8",
+   "titolo_da": "Duns Scoto e Ockham: volontà, individuo, rasoio",
+   "a": "log:W1.7",
+   "titolo_a": "Ockham, Buridano e gli insolubili",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:C2.8",
+   "titolo_da": "Duns Scoto e Ockham: volontà, individuo, rasoio",
+   "a": "log:W1.6",
+   "titolo_a": "Teoria della supposizione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:C2.9",
+   "titolo_da": "Meister Eckhart: distacco e fondo dell'anima",
+   "a": "con:P2.8",
+   "titolo_a": "Meister Eckhart: distacco e fondo dell'anima",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:C2.10",
+   "titolo_da": "Modisti: la lingua come specchio del mondo",
+   "a": "lin:B2.2",
+   "titolo_a": "I modisti e la grammatica speculativa",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:C2.11",
+   "titolo_da": "Raimondo Lullo: combinare i concetti",
+   "a": "log:W1.8",
+   "titolo_a": "Raimondo Lullo e l'arte combinatoria",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:C3.2",
+   "titolo_da": "Cusano: dotta ignoranza",
+   "a": "con:P2.18",
+   "titolo_a": "Nicola Cusano: dotta ignoranza e coincidenza degli opposti",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:C3.3",
+   "titolo_da": "Ficino, Pico, Bruno: anima, magia, infiniti mondi",
+   "a": "con:S3.7",
+   "titolo_a": "Alchimia e Rinascimento: Ficino, Bruno",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:C3.6",
+   "titolo_da": "Montaigne: saggiare sé stessi",
+   "a": "con:A6.3",
+   "titolo_a": "Montaigne, Pascal: stare in una stanza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:C3.7",
+   "titolo_da": "Böhme e la natura vivente",
+   "a": "con:P4.4",
+   "titolo_a": "Jakob Böhme",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:D1.3",
+   "titolo_da": "Elisabetta di Boemia: come può l'anima muovere il corpo?",
+   "a": "psi:A1.8",
+   "titolo_a": "Mente e corpo: le posizioni di fondo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:D1.4",
+   "titolo_da": "Pascal: ragioni del cuore, scommessa",
+   "a": "log:B2.8",
+   "titolo_a": "Argomento pragmatico e ragionamento sui valori",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:D1.4",
+   "titolo_da": "Pascal: ragioni del cuore, scommessa",
+   "a": "con:B11.3",
+   "titolo_a": "Contemplare l'infinitamente grande e l'infinitamente piccolo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:D1.5",
+   "titolo_da": "Port-Royal: logica e grammatica",
+   "a": "log:W2.2",
+   "titolo_a": "La logica di Port-Royal",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:D1.5",
+   "titolo_da": "Port-Royal: logica e grammatica",
+   "a": "lin:B2.5",
+   "titolo_a": "Port-Royal: la grammatica generale e ragionata",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:D1.6",
+   "titolo_da": "Spinoza: una sola sostanza, conoscere come gioia",
+   "a": "con:A6.4",
+   "titolo_a": "Spinoza: conoscere come gioia",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:D1.7",
+   "titolo_da": "Leibniz: monadi, mondi possibili, calcolo",
+   "a": "log:W2.1",
+   "titolo_a": "Leibniz: lingua universale e calcolo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:D1.7",
+   "titolo_da": "Leibniz: monadi, mondi possibili, calcolo",
+   "a": "lin:B2.6",
+   "titolo_a": "Lingue filosofiche universali: Wilkins, Leibniz",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:D1.11",
+   "titolo_da": "Idee innate ed esperienza: il confronto",
+   "a": "psi:A2.2",
+   "titolo_a": "Razionalismo ed empirismo: idee innate ed esperienza",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:D2.4",
+   "titolo_da": "Rousseau: natura, disuguaglianza, volontà generale",
+   "a": "con:A6.5",
+   "titolo_a": "Rousseau: fantasticare passeggiando",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:D2.5",
+   "titolo_da": "Vico: la verità di ciò che si fa",
+   "a": "lin:B2.7",
+   "titolo_a": "Vico, Herder, Rousseau: linguaggio e umanità",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:D3.1",
+   "titolo_da": "Che cosa posso sapere: la svolta copernicana",
+   "a": "log:W2.3",
+   "titolo_a": "Kant: logica generale e trascendentale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:D3.5",
+   "titolo_da": "Bello e sublime",
+   "a": "con:S4.2",
+   "titolo_a": "Romanticismo e sublime",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:D3.5",
+   "titolo_da": "Bello e sublime",
+   "a": "con:A6.6",
+   "titolo_a": "Kant e Schopenhauer: contemplazione estetica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:D3.7",
+   "titolo_da": "Analitico, sintetico, a priori",
+   "a": "log:S4.8",
+   "titolo_a": "Analitico e sintetico",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:E1.4",
+   "titolo_da": "Schopenhauer: volontà, compassione, arte",
+   "a": "con:F1.3",
+   "titolo_a": "Le quattro nobili verità",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:E1.8",
+   "titolo_da": "Nietzsche: morte di Dio, volontà di potenza, lentezza",
+   "a": "con:A6.7",
+   "titolo_a": "Nietzsche: contro e a favore della lentezza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:E2.5",
+   "titolo_da": "Humboldt: lingua e visione del mondo",
+   "a": "lin:B2.9",
+   "titolo_a": "Humboldt: ogni lingua una visione del mondo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:E2.6",
+   "titolo_da": "Dilthey: spiegare e comprendere",
+   "a": "psi:A5.4",
+   "titolo_a": "Spiegare o comprendere",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:E2.7",
+   "titolo_da": "Emerson e Thoreau: trascendentalismo",
+   "a": "con:S4.1",
+   "titolo_a": "Trascendentalismo: Thoreau ed Emerson",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:E2.8",
+   "titolo_da": "Peirce: segni, abduzione, chiarezza",
+   "a": "log:A3.5",
+   "titolo_a": "Deduzione, induzione e abduzione a confronto (Peirce)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:E2.8",
+   "titolo_da": "Peirce: segni, abduzione, chiarezza",
+   "a": "log:W2.5",
+   "titolo_a": "Peirce e Schröder: relazioni e quantificatori",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:E2.8",
+   "titolo_da": "Peirce: segni, abduzione, chiarezza",
+   "a": "lin:A3.2",
+   "titolo_a": "Icona, indice, simbolo (Peirce)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:E2.9",
+   "titolo_da": "William James: verità, esperienza, pluralismo",
+   "a": "psi:A2.7",
+   "titolo_a": "William James e il funzionalismo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:E2.9",
+   "titolo_da": "William James: verità, esperienza, pluralismo",
+   "a": "con:S2.1",
+   "titolo_a": "William James e le varietà dell'esperienza religiosa",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:E2.10",
+   "titolo_da": "Boole, De Morgan, Frege: la logica diventa calcolo",
+   "a": "log:W2.4",
+   "titolo_a": "Boole e De Morgan: l'algebra della logica",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:E2.10",
+   "titolo_da": "Boole, De Morgan, Frege: la logica diventa calcolo",
+   "a": "log:W2.6",
+   "titolo_a": "Frege: l'Ideografia",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:E2.10",
+   "titolo_da": "Boole, De Morgan, Frege: la logica diventa calcolo",
+   "a": "log:W2.7",
+   "titolo_a": "Peano e la scuola italiana: simboli e assiomi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:F1.1",
+   "titolo_da": "Bergson: durata e intuizione",
+   "a": "con:A6.8",
+   "titolo_a": "Bergson: durata e intuizione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:F1.3",
+   "titolo_da": "Edith Stein: empatia e persona",
+   "a": "con:P5.2",
+   "titolo_a": "Teresa di Lisieux ed Edith Stein",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:F1.4",
+   "titolo_da": "Heidegger: essere, tempo, tecnica",
+   "a": "con:A6.9",
+   "titolo_a": "Heidegger: pensiero che calcola e pensiero che medita",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:F1.6",
+   "titolo_da": "Sartre: libertà e malafede",
+   "a": "psi:A3.11",
+   "titolo_a": "Psicologia fenomenologica ed esistenziale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:F1.11",
+   "titolo_da": "Simone Weil: attenzione, forza, radici",
+   "a": "con:N5.4",
+   "titolo_a": "Simone Weil: attenzione e attesa",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:F1.12",
+   "titolo_da": "Hannah Arendt: pensare, agire, banalità del male",
+   "a": "con:A6.10",
+   "titolo_a": "Hannah Arendt: pensare, agire, fermarsi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:F1.12",
+   "titolo_da": "Hannah Arendt: pensare, agire, banalità del male",
+   "a": "psi:P4.10",
+   "titolo_a": "Genocidi: spiegazioni psicologiche e limiti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:F1.13",
+   "titolo_da": "María Zambrano: ragione poetica",
+   "a": "con:A6.11",
+   "titolo_a": "María Zambrano: ragione poetica",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:F1.14",
+   "titolo_da": "Buber: io e tu",
+   "a": "con:N4.8",
+   "titolo_a": "Buber e il dialogo io-tu",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:F1.14",
+   "titolo_da": "Buber: io e tu",
+   "a": "psi:O3.13",
+   "titolo_a": "Incontro io-tu: la relazione che cura",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:F1.16",
+   "titolo_da": "Marx, Nietzsche, Freud: i maestri del sospetto",
+   "a": "psi:A3.4",
+   "titolo_a": "Psicoanalisi: l'inconscio di Freud",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:F2.1",
+   "titolo_da": "Frege e Russell: nasce la filosofia analitica",
+   "a": "log:W3.2",
+   "titolo_a": "Russell, Whitehead e i Principia",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:F2.2",
+   "titolo_da": "Il primo Wittgenstein: dire e mostrare",
+   "a": "log:S4.6",
+   "titolo_a": "Dire e mostrare: i limiti del linguaggio (Wittgenstein)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:F2.2",
+   "titolo_da": "Il primo Wittgenstein: dire e mostrare",
+   "a": "con:A6.13",
+   "titolo_a": "Wittgenstein: meraviglia che il mondo esista",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:F2.3",
+   "titolo_da": "Il secondo Wittgenstein: usi, giochi, forme di vita",
+   "a": "log:S4.5",
+   "titolo_a": "Significato come uso; giochi linguistici",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:F2.3",
+   "titolo_da": "Il secondo Wittgenstein: usi, giochi, forme di vita",
+   "a": "lin:B4.5",
+   "titolo_a": "Wittgenstein, Austin, Grice: la lingua in azione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:F2.4",
+   "titolo_da": "Circolo di Vienna: verificare e chiarire",
+   "a": "log:W3.5",
+   "titolo_a": "Wittgenstein, Circolo di Vienna, Carnap",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:F2.6",
+   "titolo_da": "Quine: contro due dogmi",
+   "a": "log:S1.9",
+   "titolo_a": "Conoscenza a priori e revisione della logica (Quine)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:F2.9",
+   "titolo_da": "Kripke e il ritorno della metafisica",
+   "a": "log:W3.9",
+   "titolo_a": "Kripke e la svolta modale",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:F2.10",
+   "titolo_da": "Scuola di Leopoli-Varsavia",
+   "a": "log:W3.6",
+   "titolo_a": "Scuola di Leopoli-Varsavia",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:F3.4",
+   "titolo_da": "Strutturalismo: Lévi-Strauss, Lacan, Barthes",
+   "a": "lin:B3.10",
+   "titolo_a": "Strutturalismo oltre la linguistica: Lévi-Strauss, Barthes, Lacan",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:F3.4",
+   "titolo_da": "Strutturalismo: Lévi-Strauss, Lacan, Barthes",
+   "a": "lin:B3.1",
+   "titolo_a": "Saussure e il Corso di linguistica generale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:F3.4",
+   "titolo_da": "Strutturalismo: Lévi-Strauss, Lacan, Barthes",
+   "a": "lin:B3.4",
+   "titolo_a": "Hjelmslev e la glossematica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:F3.4",
+   "titolo_da": "Strutturalismo: Lévi-Strauss, Lacan, Barthes",
+   "a": "psi:V3.8",
+   "titolo_a": "Lacan",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:F3.5",
+   "titolo_da": "Foucault: sapere, potere, cura di sé",
+   "a": "psi:U1.2",
+   "titolo_a": "Storia della follia e delle istituzioni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:F3.5",
+   "titolo_da": "Foucault: sapere, potere, cura di sé",
+   "a": "lin:M3.2",
+   "titolo_a": "Analisi critica del discorso",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:F3.12",
+   "titolo_da": "Floridi: filosofia dell'informazione",
+   "a": "inf:U2.7",
+   "titolo_a": "Filosofia della tecnologia; l'infosfera (Floridi)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G1.1",
+   "titolo_da": "Darśana: visioni, scuole, dispute",
+   "a": "log:V1.1",
+   "titolo_a": "Dibattito pubblico e regole della discussione nell'India antica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:G1.2",
+   "titolo_da": "Upaniṣad: ātman e brahman",
+   "a": "con:C1.3",
+   "titolo_a": "Upaniṣad: interiorizzare il rito",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G1.2",
+   "titolo_da": "Upaniṣad: ātman e brahman",
+   "a": "con:C1.4",
+   "titolo_a": "Ātman e brahman",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G1.3",
+   "titolo_da": "Karma, rinascita, liberazione",
+   "a": "con:F1.9",
+   "titolo_a": "Karma e rinascita: interpretazioni",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G1.4",
+   "titolo_da": "Mezzi di conoscenza (pramāṇa)",
+   "a": "log:V1.2",
+   "titolo_a": "I mezzi di conoscenza (pramāṇa)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G1.4",
+   "titolo_da": "Mezzi di conoscenza (pramāṇa)",
+   "a": "con:G3.6",
+   "titolo_a": "Pramāṇa: conoscere in modo valido",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G1.5",
+   "titolo_da": "Nyāya: ragionare bene, conoscere il mondo",
+   "a": "log:V1.3",
+   "titolo_a": "L'inferenza a cinque membri del Nyāya",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G1.5",
+   "titolo_da": "Nyāya: ragionare bene, conoscere il mondo",
+   "a": "log:V1.5",
+   "titolo_a": "Ragioni apparenti e fallacie nel Nyāya",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:G1.5",
+   "titolo_da": "Nyāya: ragionare bene, conoscere il mondo",
+   "a": "log:V1.4",
+   "titolo_a": "Vyāpti: la concomitanza tra ragione e conseguenza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:G1.5",
+   "titolo_da": "Nyāya: ragionare bene, conoscere il mondo",
+   "a": "log:V1.6",
+   "titolo_a": "Navya-Nyāya: un linguaggio tecnico per relazioni e assenze",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:G1.6",
+   "titolo_da": "Sāṃkhya e Yoga: coscienza e natura",
+   "a": "con:C2.3",
+   "titolo_a": "Yogasūtra di Patañjali: arresto delle fluttuazioni della mente",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:G1.6",
+   "titolo_da": "Sāṃkhya e Yoga: coscienza e natura",
+   "a": "con:C2.12",
+   "titolo_a": "Kaivalya: isolamento della coscienza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:G1.6",
+   "titolo_da": "Sāṃkhya e Yoga: coscienza e natura",
+   "a": "con:C2.2",
+   "titolo_a": "Sāṃkhya: coscienza e natura",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:G1.7",
+   "titolo_da": "Bhagavadgītā: agire senza attaccarsi al frutto",
+   "a": "con:C3.1",
+   "titolo_a": "La Gītā e il suo contesto",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G1.7",
+   "titolo_da": "Bhagavadgītā: agire senza attaccarsi al frutto",
+   "a": "con:C3.2",
+   "titolo_a": "Karma yoga: agire senza attaccamento al frutto",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G1.7",
+   "titolo_da": "Bhagavadgītā: agire senza attaccarsi al frutto",
+   "a": "con:C3.3",
+   "titolo_a": "Jñāna yoga: via della conoscenza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:G1.8",
+   "titolo_da": "Cārvāka: materialismo e critica",
+   "a": "con:E3.1",
+   "titolo_a": "Ājīvika e Lokāyata: le vie scomparse",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:G1.9",
+   "titolo_da": "Jaina: molti punti di vista, non violenza",
+   "a": "con:E1.3",
+   "titolo_a": "Molteplicità dei punti di vista",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G1.9",
+   "titolo_da": "Jaina: molti punti di vista, non violenza",
+   "a": "log:V3.1",
+   "titolo_a": "Anekāntavāda: molteplicità dei punti di vista",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G1.9",
+   "titolo_da": "Jaina: molti punti di vista, non violenza",
+   "a": "log:V3.2",
+   "titolo_a": "Syādvāda e predicazione settuplice",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:G1.9",
+   "titolo_da": "Jaina: molti punti di vista, non violenza",
+   "a": "log:V3.3",
+   "titolo_a": "Letture formali: modali, polivalenti, discussive",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:G1.9",
+   "titolo_da": "Jaina: molti punti di vista, non violenza",
+   "a": "con:E1.2",
+   "titolo_a": "Non violenza (ahiṃsā) come disciplina totale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:G2.1",
+   "titolo_da": "Śaṅkara: non dualità",
+   "a": "con:C4.2",
+   "titolo_a": "Advaita Vedānta: Gauḍapāda e Śaṅkara",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G2.1",
+   "titolo_da": "Śaṅkara: non dualità",
+   "a": "con:C4.4",
+   "titolo_a": "\"Non questo, non questo\" (neti neti)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G2.1",
+   "titolo_da": "Śaṅkara: non dualità",
+   "a": "con:C4.1",
+   "titolo_a": "I testi fondativi e i Brahmasūtra",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:G2.2",
+   "titolo_da": "Rāmānuja e Madhva: Dio, anime, mondo",
+   "a": "con:C4.5",
+   "titolo_a": "Viśiṣṭādvaita di Rāmānuja",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G2.2",
+   "titolo_da": "Rāmānuja e Madhva: Dio, anime, mondo",
+   "a": "con:C4.6",
+   "titolo_a": "Dvaita di Madhva",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G2.2",
+   "titolo_da": "Rāmānuja e Madhva: Dio, anime, mondo",
+   "a": "con:C4.7",
+   "titolo_a": "Bhedābheda e altre scuole",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:G2.3",
+   "titolo_da": "Coscienza testimone",
+   "a": "con:C4.8",
+   "titolo_a": "Coscienza testimone (sākṣin)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G2.4",
+   "titolo_da": "Riconoscimento e vibrazione: lo śivaismo del Kashmir",
+   "a": "con:D2.4",
+   "titolo_a": "Riconoscimento (Pratyabhijñā): Utpaladeva e Abhinavagupta",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G2.4",
+   "titolo_da": "Riconoscimento e vibrazione: lo śivaismo del Kashmir",
+   "a": "con:D2.5",
+   "titolo_a": "Spanda: la vibrazione della coscienza",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G2.4",
+   "titolo_da": "Riconoscimento e vibrazione: lo śivaismo del Kashmir",
+   "a": "con:D2.3",
+   "titolo_a": "Śivaismo del Kashmir: panoramica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:G2.5",
+   "titolo_da": "Bhartṛhari: linguaggio e realtà",
+   "a": "lin:B1.12",
+   "titolo_a": "Bhartṛhari: la frase prima delle parole",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G2.6",
+   "titolo_da": "Rasa: teoria dell'esperienza estetica",
+   "a": "con:D2.8",
+   "titolo_a": "Estetica e assorbimento: il rasa in Abhinavagupta",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G2.6",
+   "titolo_da": "Rasa: teoria dell'esperienza estetica",
+   "a": "lin:M4.14",
+   "titolo_a": "Estetica del suono e del gusto: il rasa",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G2.7",
+   "titolo_da": "Aurobindo, Tagore, Radhakrishnan: India moderna",
+   "a": "con:C6.11",
+   "titolo_a": "Yoga integrale di Aurobindo e Mirra Alfassa",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:G2.8",
+   "titolo_da": "Gandhi e Ambedkar: due idee di giustizia",
+   "a": "con:S5.1",
+   "titolo_a": "Gandhi: satyāgraha e disciplina interiore",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:G2.8",
+   "titolo_da": "Gandhi e Ambedkar: due idee di giustizia",
+   "a": "con:E3.6",
+   "titolo_a": "Ambedkar e il Navayāna",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:G2.9",
+   "titolo_da": "Ramana Maharshi e Krishnamurti: domanda e libertà",
+   "a": "con:D6.1",
+   "titolo_a": "Ramana Maharshi e la domanda \"chi sono io?\"",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G2.9",
+   "titolo_da": "Ramana Maharshi e Krishnamurti: domanda e libertà",
+   "a": "con:D6.13",
+   "titolo_a": "Jiddu Krishnamurti: la verità è una terra senza sentieri",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G3.1",
+   "titolo_da": "Quattro verità: una diagnosi",
+   "a": "con:F1.3",
+   "titolo_a": "Le quattro nobili verità",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G3.2",
+   "titolo_da": "Impermanenza e non sé",
+   "a": "con:F1.5",
+   "titolo_a": "Tre caratteristiche: impermanenza, insoddisfazione, non sé",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G3.2",
+   "titolo_da": "Impermanenza e non sé",
+   "a": "con:F1.6",
+   "titolo_a": "Non sé (anattā)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G3.2",
+   "titolo_da": "Impermanenza e non sé",
+   "a": "con:F1.8",
+   "titolo_a": "I cinque aggregati",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G3.3",
+   "titolo_da": "Originazione dipendente",
+   "a": "con:F1.7",
+   "titolo_a": "Originazione dipendente",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G3.3",
+   "titolo_da": "Originazione dipendente",
+   "a": "log:P5.5",
+   "titolo_a": "Originazione dipendente: un'analisi non lineare delle cause",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G3.4",
+   "titolo_da": "Domande lasciate senza risposta",
+   "a": "con:F1.11",
+   "titolo_a": "Le domande lasciate senza risposta",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G3.5",
+   "titolo_da": "Abhidharma: analizzare l'esperienza in eventi",
+   "a": "con:F2.4",
+   "titolo_a": "Abhidhamma: analisi degli eventi mentali",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G3.5",
+   "titolo_da": "Abhidharma: analizzare l'esperienza in eventi",
+   "a": "con:F2.5",
+   "titolo_a": "Kathāvatthu",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:G3.6",
+   "titolo_da": "Nāgārjuna: vacuità",
+   "a": "con:G2.2",
+   "titolo_a": "Vacuità: assenza di esistenza autonoma",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G3.6",
+   "titolo_da": "Nāgārjuna: vacuità",
+   "a": "con:G2.3",
+   "titolo_a": "Nāgārjuna e il Madhyamaka",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G3.6",
+   "titolo_da": "Nāgārjuna: vacuità",
+   "a": "log:V2.8",
+   "titolo_a": "Nāgārjuna: negazione implicativa e non implicativa",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:G3.6",
+   "titolo_da": "Nāgārjuna: vacuità",
+   "a": "con:G2.1",
+   "titolo_a": "Prajñāpāramitā: Sūtra del Cuore e del Diamante",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:G3.7",
+   "titolo_da": "Due verità",
+   "a": "con:G2.5",
+   "titolo_a": "Due verità",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G3.7",
+   "titolo_da": "Due verità",
+   "a": "log:S2.13",
+   "titolo_a": "Verità convenzionale e verità ultima: un confronto",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G3.8",
+   "titolo_da": "Il tetralemma e il \"non ho tesi\"",
+   "a": "con:G2.4",
+   "titolo_a": "Il tetralemma",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G3.8",
+   "titolo_da": "Il tetralemma e il \"non ho tesi\"",
+   "a": "log:V2.7",
+   "titolo_a": "Tetralemma (catuṣkoṭi): è, non è, entrambi, nessuno",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G3.8",
+   "titolo_da": "Il tetralemma e il \"non ho tesi\"",
+   "a": "con:G2.7",
+   "titolo_a": "Vacuità della vacuità; nessuna tesi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G3.8",
+   "titolo_da": "Il tetralemma e il \"non ho tesi\"",
+   "a": "log:V2.13",
+   "titolo_a": "Vacuità e autoconfutazione: \"non ho nessuna tesi\"",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G3.8",
+   "titolo_da": "Il tetralemma e il \"non ho tesi\"",
+   "a": "log:V2.10",
+   "titolo_a": "Letture formali del tetralemma: FDE, quinto valore, critiche",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:G3.8",
+   "titolo_da": "Il tetralemma e il \"non ho tesi\"",
+   "a": "log:V2.9",
+   "titolo_a": "Prasaṅga: confutare senza sostenere una tesi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:G3.9",
+   "titolo_da": "Prāsaṅgika e Svātantrika: come discute chi non afferma",
+   "a": "con:G2.6",
+   "titolo_a": "Prāsaṅgika e Svātantrika",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G3.10",
+   "titolo_da": "Solo mente (Yogācāra)",
+   "a": "con:G3.2",
+   "titolo_a": "Solo mente: le interpretazioni",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G3.10",
+   "titolo_da": "Solo mente (Yogācāra)",
+   "a": "con:G3.4",
+   "titolo_a": "Tre nature",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:G3.10",
+   "titolo_da": "Solo mente (Yogācāra)",
+   "a": "con:G3.1",
+   "titolo_a": "Asaṅga e Vasubandhu",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:G3.11",
+   "titolo_da": "Dignāga e Dharmakīrti: percezione e inferenza",
+   "a": "con:G3.8",
+   "titolo_a": "Percezione nuda e concetto",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G3.11",
+   "titolo_da": "Dignāga e Dharmakīrti: percezione e inferenza",
+   "a": "log:V2.5",
+   "titolo_a": "Percezione e concettualizzazione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G3.11",
+   "titolo_da": "Dignāga e Dharmakīrti: percezione e inferenza",
+   "a": "log:V2.2",
+   "titolo_a": "Le tre caratteristiche della ragione (Dignāga)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G3.11",
+   "titolo_da": "Dignāga e Dharmakīrti: percezione e inferenza",
+   "a": "log:V2.4",
+   "titolo_a": "Dharmakīrti: inferenza e connessione necessaria",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G3.11",
+   "titolo_da": "Dignāga e Dharmakīrti: percezione e inferenza",
+   "a": "log:V2.3",
+   "titolo_a": "La ruota delle ragioni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:G3.11",
+   "titolo_da": "Dignāga e Dharmakīrti: percezione e inferenza",
+   "a": "con:I1.16",
+   "titolo_a": "Logica buddhista in Cina e Giappone",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:G3.12",
+   "titolo_da": "Apoha: il significato come esclusione",
+   "a": "log:V2.6",
+   "titolo_a": "Apoha: il significato come esclusione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G3.13",
+   "titolo_da": "Autoconsapevolezza: la mente conosce sé stessa?",
+   "a": "con:G3.7",
+   "titolo_a": "Autoconsapevolezza riflessiva (svasaṃvedana)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G3.14",
+   "titolo_da": "Natura di Buddha e \"vacuità d'altro\"",
+   "a": "con:G1.7",
+   "titolo_a": "Natura di Buddha",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G3.14",
+   "titolo_da": "Natura di Buddha e \"vacuità d'altro\"",
+   "a": "con:H2.6",
+   "titolo_a": "Jonang e la \"vacuità d'altro\"",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G3.15",
+   "titolo_da": "Śāntideva: mi importa del dolore di chiunque",
+   "a": "con:G1.4",
+   "titolo_a": "Śāntideva",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G3.15",
+   "titolo_da": "Śāntideva: mi importa del dolore di chiunque",
+   "a": "con:G1.2",
+   "titolo_a": "Bodhicitta: la mente del risveglio",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:G3.16",
+   "titolo_da": "Contemplare la vacuità: argomento e pratica",
+   "a": "con:G2.8",
+   "titolo_a": "Contemplare la vacuità",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:G3.16",
+   "titolo_da": "Contemplare la vacuità: argomento e pratica",
+   "a": "con:B3.5",
+   "titolo_a": "Meditazione analitica: ragionare come pratica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:G3.17",
+   "titolo_da": "Buddhismo moderno: impegno, critica, dialogo con la scienza",
+   "a": "con:F5.9",
+   "titolo_a": "Buddhadasa Bhikkhu",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:G3.17",
+   "titolo_da": "Buddhismo moderno: impegno, critica, dialogo con la scienza",
+   "a": "con:F1.13",
+   "titolo_a": "Kālāma Sutta: mettere alla prova gli insegnamenti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:G3.17",
+   "titolo_da": "Buddhismo moderno: impegno, critica, dialogo con la scienza",
+   "a": "con:I5.8",
+   "titolo_a": "Buddhismo impegnato",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:H1.2",
+   "titolo_da": "Confucio: umanità, rito, reciprocità",
+   "a": "con:K1.1",
+   "titolo_a": "Coltivazione di sé nei Dialoghi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:H1.2",
+   "titolo_da": "Confucio: umanità, rito, reciprocità",
+   "a": "con:K1.2",
+   "titolo_a": "Rito (li) come disciplina dell'attenzione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:H1.3",
+   "titolo_da": "Mencio e Xunzi: la natura umana è buona?",
+   "a": "con:K1.3",
+   "titolo_a": "Mencio: i germogli della bontà",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:H1.3",
+   "titolo_da": "Mencio e Xunzi: la natura umana è buona?",
+   "a": "con:K1.4",
+   "titolo_a": "Xunzi e l'educazione del desiderio",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:H1.4",
+   "titolo_da": "Mozi: cura imparziale e criteri per giudicare",
+   "a": "log:V4.1",
+   "titolo_a": "Moisti: nomi, somiglianze, argomentazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:H1.5",
+   "titolo_da": "Rettificare i nomi; il cavallo bianco",
+   "a": "log:V4.2",
+   "titolo_a": "Gongsun Long: \"un cavallo bianco non è un cavallo\"",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:H1.5",
+   "titolo_da": "Rettificare i nomi; il cavallo bianco",
+   "a": "lin:B1.10",
+   "titolo_a": "Cina: rettificare i nomi, dizionari, tavole delle rime",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:H1.7",
+   "titolo_da": "Zhu Xi: principio e investigazione delle cose",
+   "a": "con:K1.5",
+   "titolo_a": "Neoconfucianesimo: Zhou Dunyi, Cheng, Zhu Xi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:H1.7",
+   "titolo_da": "Zhu Xi: principio e investigazione delle cose",
+   "a": "con:K1.7",
+   "titolo_a": "Investigare le cose",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:H1.8",
+   "titolo_da": "Wang Yangming: conoscere e agire sono uno",
+   "a": "con:K1.8",
+   "titolo_a": "Wang Yangming: conoscere e agire sono uno",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:H1.9",
+   "titolo_da": "Corea e Giappone confuciani: Yi Hwang, Yi I",
+   "a": "con:K1.10",
+   "titolo_a": "Confucianesimo coreano: Yi Hwang, Yi I",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:H1.9",
+   "titolo_da": "Corea e Giappone confuciani: Yi Hwang, Yi I",
+   "a": "con:K1.11",
+   "titolo_a": "Confucianesimo giapponese",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:H1.10",
+   "titolo_da": "Nuovo confucianesimo e Cina contemporanea",
+   "a": "con:K1.12",
+   "titolo_a": "Nuovo confucianesimo del Novecento",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:H2.1",
+   "titolo_da": "Laozi: il dao che si può dire",
+   "a": "con:J1.2",
+   "titolo_a": "Laozi e il Daodejing",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:H2.1",
+   "titolo_da": "Laozi: il dao che si può dire",
+   "a": "con:J1.10",
+   "titolo_a": "Laozi e lingua: il dao che si può dire",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:H2.2",
+   "titolo_da": "Agire senza forzare; spontaneità",
+   "a": "con:J1.4",
+   "titolo_a": "Wuwei: agire senza forzare",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:H2.2",
+   "titolo_da": "Agire senza forzare; spontaneità",
+   "a": "con:J1.5",
+   "titolo_a": "Ziran: spontaneità",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:H2.3",
+   "titolo_da": "Zhuangzi: farfalle, punti di vista, il cuoco Ding",
+   "a": "con:J1.3",
+   "titolo_a": "Zhuangzi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:H2.3",
+   "titolo_da": "Zhuangzi: farfalle, punti di vista, il cuoco Ding",
+   "a": "con:J1.8",
+   "titolo_a": "Il cuoco Ding e l'abilità senza pensiero",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:H2.3",
+   "titolo_da": "Zhuangzi: farfalle, punti di vista, il cuoco Ding",
+   "a": "log:V4.3",
+   "titolo_a": "Zhuangzi: dispute e punti di vista",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:H2.4",
+   "titolo_da": "Yin e yang, cinque fasi: pensare per relazioni",
+   "a": "con:J1.9",
+   "titolo_a": "Yin e yang, cinque fasi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:H2.4",
+   "titolo_da": "Yin e yang, cinque fasi: pensare per relazioni",
+   "a": "con:J3.4",
+   "titolo_a": "Jing, qi, shen",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:H2.5",
+   "titolo_da": "Huayan: la rete di Indra",
+   "a": "con:I1.3",
+   "titolo_a": "Huayan",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:H2.5",
+   "titolo_da": "Huayan: la rete di Indra",
+   "a": "con:G4.2",
+   "titolo_a": "Avataṃsaka e la rete di Indra",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:H2.5",
+   "titolo_da": "Huayan: la rete di Indra",
+   "a": "log:S6.6",
+   "titolo_a": "Relazioni e interdipendenza: esistono termini senza relazioni?",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:H2.6",
+   "titolo_da": "Tiantai: tremila mondi in un pensiero",
+   "a": "con:I1.2",
+   "titolo_a": "Tremila mondi in un pensiero",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:H3.1",
+   "titolo_da": "Shinran: affidarsi",
+   "a": "con:I2.6",
+   "titolo_a": "Shinran e la Jōdo Shinshū",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:H3.2",
+   "titolo_da": "Dōgen: pratica e risveglio, essere-tempo",
+   "a": "con:I3.2",
+   "titolo_a": "Zen Sōtō: Dōgen",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:H3.2",
+   "titolo_da": "Dōgen: pratica e risveglio, essere-tempo",
+   "a": "con:I3.8",
+   "titolo_a": "Dōgen: pratica e risveglio sono uno",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:H3.2",
+   "titolo_da": "Dōgen: pratica e risveglio, essere-tempo",
+   "a": "con:I3.9",
+   "titolo_a": "Essere-tempo (uji)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:H3.3",
+   "titolo_da": "Kōan e pensiero",
+   "a": "con:I3.5",
+   "titolo_a": "Kōan",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:H3.4",
+   "titolo_da": "Scuola di Kyoto: Nishida, Nishitani, Watsuji",
+   "a": "con:I3.15",
+   "titolo_a": "Scuola di Kyoto",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:H3.4",
+   "titolo_da": "Scuola di Kyoto: Nishida, Nishitani, Watsuji",
+   "a": "log:V4.6",
+   "titolo_a": "Scuola di Kyoto: luogo e contraddizione (Nishida)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:H3.5",
+   "titolo_da": "Zen e guerra: filosofi davanti alla politica",
+   "a": "con:I3.13",
+   "titolo_a": "Zen e guerra: la critica di Victoria",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:H3.6",
+   "titolo_da": "Impermanenza e bellezza: wabi, sabi, ma",
+   "a": "con:I4.9",
+   "titolo_a": "Estetica: wabi, sabi, ma, yūgen",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:I1.1",
+   "titolo_da": "La traduzione dei Greci: Baghdad",
+   "a": "log:V5.1",
+   "titolo_a": "La trasmissione di Aristotele in arabo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:I1.2",
+   "titolo_da": "Kalām: teologia che argomenta",
+   "a": "log:V5.4",
+   "titolo_a": "Teoria della disputa (munāẓara)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:I1.4",
+   "titolo_da": "Avicenna: essenza, esistenza, l'uomo sospeso",
+   "a": "log:V5.2",
+   "titolo_a": "Avicenna: sillogistica modale e temporale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:I1.5",
+   "titolo_da": "Al-Ghazālī: dubbio, cause, limiti della ragione",
+   "a": "con:Q2.8",
+   "titolo_a": "Al-Ghazālī: crisi e vivificazione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:I1.5",
+   "titolo_da": "Al-Ghazālī: dubbio, cause, limiti della ragione",
+   "a": "log:V5.6",
+   "titolo_a": "Al-Ghazālī e lo statuto della logica",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:I1.6",
+   "titolo_da": "Averroè: ragione e legge",
+   "a": "log:V5.3",
+   "titolo_a": "Averroè e i commentatori",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:I1.7",
+   "titolo_da": "Ragionare sulla legge: analogia e interpretazione",
+   "a": "log:V5.5",
+   "titolo_a": "Ragionamento giuridico: analogia (qiyās)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:I1.8",
+   "titolo_da": "Suhrawardī: luce e presenza",
+   "a": "con:Q2.10",
+   "titolo_a": "Suhrawardī e la filosofia dell'illuminazione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:I1.9",
+   "titolo_da": "Ibn ʿArabī: unità dell'essere e immaginazione",
+   "a": "con:Q2.11",
+   "titolo_a": "Ibn ʿArabī: unità dell'essere e immaginazione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:I1.10",
+   "titolo_da": "Mullā Ṣadrā: l'esistenza prima di tutto",
+   "a": "con:Q6.2",
+   "titolo_a": "Mullā Ṣadrā",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:I1.10",
+   "titolo_da": "Mullā Ṣadrā: l'esistenza prima di tutto",
+   "a": "con:Q6.1",
+   "titolo_a": "Contemplazione nello sciismo: ʿirfān",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:I1.12",
+   "titolo_da": "\"Io sono il Vero\": pensare l'annullamento di sé",
+   "a": "con:Q2.4",
+   "titolo_a": "Ḥallāj: \"Io sono il Vero\"",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:I1.12",
+   "titolo_da": "\"Io sono il Vero\": pensare l'annullamento di sé",
+   "a": "con:Q2.5",
+   "titolo_a": "Fanāʾ e baqāʾ: estinzione e permanenza",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:I2.1",
+   "titolo_da": "Interpretare la Legge: argomenti e regole",
+   "a": "log:V6.1",
+   "titolo_a": "Logica nelle tradizioni ebraiche: le regole ermeneutiche",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:I2.1",
+   "titolo_da": "Interpretare la Legge: argomenti e regole",
+   "a": "con:N1.3",
+   "titolo_a": "Studio della Torah come contemplazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:I2.3",
+   "titolo_da": "Baḥya ibn Paquda: i doveri del cuore",
+   "a": "con:N2.4",
+   "titolo_a": "Baḥya ibn Paquda e i doveri del cuore",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:I2.4",
+   "titolo_da": "Maimonide: attributi negativi, guida dei perplessi",
+   "a": "con:N2.5",
+   "titolo_a": "Maimonide: contemplazione intellettuale e attributi negativi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:I2.5",
+   "titolo_da": "Il nulla divino e l'infinito nella cabbala",
+   "a": "con:N2.10",
+   "titolo_a": "Ein Sof e il nulla divino",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:I2.6",
+   "titolo_da": "Mendelssohn, Rosenzweig, Heschel",
+   "a": "con:N5.3",
+   "titolo_a": "Heschel: stupore e azione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:I2.7",
+   "titolo_da": "Lavorare sul carattere: il musar",
+   "a": "con:N4.7",
+   "titolo_a": "Musar: lavorare sul carattere",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:J1.2",
+   "titolo_da": "Ubuntu: persona attraverso le persone",
+   "a": "con:R4.1",
+   "titolo_a": "Ubuntu: persona attraverso le persone",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:J1.3",
+   "titolo_da": "Saggi e tradizione orale",
+   "a": "log:V6.2",
+   "titolo_a": "Ragionamento e dibattito in tradizioni orali",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:J1.3",
+   "titolo_da": "Saggi e tradizione orale",
+   "a": "lin:F2.11",
+   "titolo_a": "Culture orali e culture scritte (Ong, Goody)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:J2.1",
+   "titolo_da": "Pensiero nahua: verità, fiore, canto",
+   "a": "con:R3.8",
+   "titolo_a": "Nahua: fiore e canto",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:J2.2",
+   "titolo_da": "Relazione, terra, reciprocità",
+   "a": "con:R1.6",
+   "titolo_a": "Terra, parentela, comunità: contemplazione come relazione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:J2.3",
+   "titolo_da": "Tempo del Sogno: attenti alla traduzione",
+   "a": "con:R6.2",
+   "titolo_a": "Il Tempo del Sogno: una traduzione problematica",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:J2.5",
+   "titolo_da": "Filosofia della liberazione: Dussel e altri",
+   "a": "con:P5.11",
+   "titolo_a": "Teologia della liberazione e contemplazione nell'azione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:J2.7",
+   "titolo_da": "Zoroastrismo: bene, male, scelta",
+   "a": "con:R7.1",
+   "titolo_a": "Zoroastrismo: pensieri, parole, azioni",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:J3.1",
+   "titolo_da": "Filosofia comparata: rischi e guadagni",
+   "a": "con:A3.4",
+   "titolo_a": "Confrontare senza appiattire: somiglianze di famiglia",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:J3.1",
+   "titolo_da": "Filosofia comparata: rischi e guadagni",
+   "a": "log:V1.7",
+   "titolo_a": "Confronto tra inferenza indiana e sillogismo: analogie e cautele",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:J3.1",
+   "titolo_da": "Filosofia comparata: rischi e guadagni",
+   "a": "con:A2.7",
+   "titolo_a": "Teologia comparata e studi interreligiosi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:J3.2",
+   "titolo_da": "Orientalismo: l'altro come specchio",
+   "a": "con:A3.7",
+   "titolo_a": "Orientalismo e immagini dell'Oriente mistico",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:J3.3",
+   "titolo_da": "Relativismo culturale: versione descrittiva e normativa",
+   "a": "psi:Q1.1",
+   "titolo_a": "Mente e cultura",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:J3.4",
+   "titolo_da": "Universali: ci sono pensieri che tutti hanno?",
+   "a": "log:S3.6",
+   "titolo_a": "Principi logici in culture diverse: universali o locali?",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:J3.4",
+   "titolo_da": "Universali: ci sono pensieri che tutti hanno?",
+   "a": "lin:P3.3",
+   "titolo_a": "\"Il mito degli universali\": diversità contro grammatica universale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:J3.4",
+   "titolo_da": "Universali: ci sono pensieri che tutti hanno?",
+   "a": "lin:I1.2",
+   "titolo_a": "Le categorie sono universali?",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:J3.5",
+   "titolo_da": "Panikkar e il dialogo tra religioni",
+   "a": "con:P5.13",
+   "titolo_a": "Raimon Panikkar",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:J3.6",
+   "titolo_da": "Le parole dell'altro: tradurre \"religione\", \"sé\", \"natura\"",
+   "a": "lin:P1.3",
+   "titolo_a": "Concetti per confrontare: comparativi o descrittivi?",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:J3.6",
+   "titolo_da": "Le parole dell'altro: tradurre \"religione\", \"sé\", \"natura\"",
+   "a": "con:A1.7",
+   "titolo_a": "Religione, spiritualità, secolare: confini mobili",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:J3.6",
+   "titolo_da": "Le parole dell'altro: tradurre \"religione\", \"sé\", \"natura\"",
+   "a": "psi:Q1.8",
+   "titolo_a": "Psicologie indigene",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:J3.6",
+   "titolo_da": "Le parole dell'altro: tradurre \"religione\", \"sé\", \"natura\"",
+   "a": "con:A1.1",
+   "titolo_a": "Contemplare, meditare, pregare, riflettere: parole vicine, non sinonimi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:J3.7",
+   "titolo_da": "Perennialismo e costruttivismo: una mistica o molte?",
+   "a": "con:A3.1",
+   "titolo_a": "Perennialismo: tutte le vie dicono la stessa cosa?",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:J3.7",
+   "titolo_da": "Perennialismo e costruttivismo: una mistica o molte?",
+   "a": "con:A3.2",
+   "titolo_a": "Costruttivismo: l'esperienza è plasmata da lingua e cultura (Katz)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:J3.7",
+   "titolo_da": "Perennialismo e costruttivismo: una mistica o molte?",
+   "a": "con:W9.4",
+   "titolo_a": "Esiste un nucleo comune?",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:J3.7",
+   "titolo_da": "Perennialismo e costruttivismo: una mistica o molte?",
+   "a": "con:Q6.9",
+   "titolo_a": "Tradizionalismo: Guénon, Schuon",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:J3.8",
+   "titolo_da": "Appropriazione, scambio, rispetto",
+   "a": "con:V4.3",
+   "titolo_a": "Appropriazione culturale: argomenti e controargomenti",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:J3.8",
+   "titolo_da": "Appropriazione, scambio, rispetto",
+   "a": "con:R1.1",
+   "titolo_a": "Parlare di tradizioni altrui: consenso, proprietà, limiti",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:K1.2",
+   "titolo_da": "Esistere: è una proprietà come le altre?",
+   "a": "log:S6.1",
+   "titolo_a": "Esistenza e quantificatore: l'esistenza è un predicato?",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:K1.2",
+   "titolo_da": "Esistere: è una proprietà come le altre?",
+   "a": "log:D3.10",
+   "titolo_a": "Dominio vuoto e assunzioni di esistenza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:K1.2",
+   "titolo_da": "Esistere: è una proprietà come le altre?",
+   "a": "log:D7.8",
+   "titolo_a": "Logica libera: nomi che non denotano",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:K1.2",
+   "titolo_da": "Esistere: è una proprietà come le altre?",
+   "a": "log:E2.3",
+   "titolo_a": "Importo esistenziale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:K1.3",
+   "titolo_da": "Impegno ontologico: di che cosa parliamo sul serio",
+   "a": "log:S4.3",
+   "titolo_a": "Impegno ontologico: esistere è essere valore di una variabile",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:K1.4",
+   "titolo_da": "Oggetti astratti: numeri, storie, giochi",
+   "a": "log:S5.4",
+   "titolo_a": "Platonismo, nominalismo, strutturalismo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:K1.8",
+   "titolo_da": "Vuoto e nulla",
+   "a": "log:S6.4",
+   "titolo_a": "Vuoto, nulla, negazione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:K1.9",
+   "titolo_da": "Fondazione: \"in virtù di\"",
+   "a": "log:S6.5",
+   "titolo_a": "Fondazione metafisica: logica del \"in virtù di\"",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:K1.10",
+   "titolo_da": "Le relazioni vengono prima delle cose?",
+   "a": "log:S6.6",
+   "titolo_a": "Relazioni e interdipendenza: esistono termini senza relazioni?",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:K2.1",
+   "titolo_da": "La nave di Teseo",
+   "a": "con:G2.9",
+   "titolo_a": "Le cose e i loro confini: il carro di Milinda",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:K2.2",
+   "titolo_da": "Identità: che cosa vuol dire \"lo stesso\"",
+   "a": "log:D1.9",
+   "titolo_a": "Identità come relazione logica",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:K2.2",
+   "titolo_da": "Identità: che cosa vuol dire \"lo stesso\"",
+   "a": "log:L4.3",
+   "titolo_a": "Designatori rigidi e identità necessaria",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:K2.3",
+   "titolo_da": "Persistere nel tempo",
+   "a": "log:S6.2",
+   "titolo_a": "Identità, mutamento, persistenza",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:K2.5",
+   "titolo_da": "Parti e tutto",
+   "a": "log:J5.12",
+   "titolo_a": "Mereologia: parti e tutto senza insiemi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:K2.6",
+   "titolo_da": "Confini vaghi delle cose",
+   "a": "log:O4.7",
+   "titolo_a": "Confini del sé e delle cose: il sorite nelle scuole buddhiste",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:K2.6",
+   "titolo_da": "Confini vaghi delle cose",
+   "a": "log:O4.1",
+   "titolo_a": "Il paradosso del mucchio",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:K2.7",
+   "titolo_da": "Processi e sostanze",
+   "a": "con:B3.6",
+   "titolo_a": "Contemplare il cambiamento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:K2.8",
+   "titolo_da": "Principio di ragion sufficiente",
+   "a": "log:A6.5",
+   "titolo_a": "Principio di ragion sufficiente (principio metafisico, non logico in senso stretto)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:K3.1",
+   "titolo_da": "Possibile, necessario, contingente",
+   "a": "log:L1.1",
+   "titolo_a": "Possibile, necessario, contingente",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:K3.1",
+   "titolo_da": "Possibile, necessario, contingente",
+   "a": "log:L1.4",
+   "titolo_a": "Tipi di modalità: logica, fisica, morale, epistemica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:K3.2",
+   "titolo_da": "Mondi possibili: che cosa sono?",
+   "a": "log:L2.4",
+   "titolo_a": "Che cosa sono i mondi possibili",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:K3.2",
+   "titolo_da": "Mondi possibili: che cosa sono?",
+   "a": "lin:K3.8",
+   "titolo_a": "Mondi possibili e intensioni",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:K3.2",
+   "titolo_da": "Mondi possibili: che cosa sono?",
+   "a": "log:L2.8",
+   "titolo_a": "Mondi impossibili",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:K3.2",
+   "titolo_da": "Mondi possibili: che cosa sono?",
+   "a": "log:L4.4",
+   "titolo_a": "Teoria delle controparti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:K3.2",
+   "titolo_da": "Mondi possibili: che cosa sono?",
+   "a": "log:L2.1",
+   "titolo_a": "Mondi, accessibilità, verità in un mondo (Kripke)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:K3.3",
+   "titolo_da": "Essenza e proprietà necessarie",
+   "a": "log:L4.2",
+   "titolo_a": "Formule di Barcan",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:K3.3",
+   "titolo_da": "Essenza e proprietà necessarie",
+   "a": "log:L1.5",
+   "titolo_a": "Modalità de re e de dicto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:K3.4",
+   "titolo_da": "Causa: abitudine, forza, differenza",
+   "a": "log:P5.1",
+   "titolo_a": "Causa: regolarità, controfattuale, intervento",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:K3.4",
+   "titolo_da": "Causa: abitudine, forza, differenza",
+   "a": "log:P1.10",
+   "titolo_a": "Controfattuali e cause (Lewis, Pearl)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:K3.5",
+   "titolo_da": "Controfattuali: se le cose fossero andate altrimenti",
+   "a": "log:P1.3",
+   "titolo_a": "Controfattuali",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:K3.5",
+   "titolo_da": "Controfattuali: se le cose fossero andate altrimenti",
+   "a": "log:P1.4",
+   "titolo_a": "Semantica della somiglianza (Stalnaker, Lewis)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:K3.5",
+   "titolo_da": "Controfattuali: se le cose fossero andate altrimenti",
+   "a": "log:P1.2",
+   "titolo_a": "Test di Ramsey: supponi l'antecedente e guarda",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:K3.6",
+   "titolo_da": "Il tempo scorre?",
+   "a": "con:A5.10",
+   "titolo_a": "Tempo, presente, eternità",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:K3.6",
+   "titolo_da": "Il tempo scorre?",
+   "a": "log:M3.1",
+   "titolo_a": "Il tempo nella logica: prima, dopo, sempre, a volte",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:K3.7",
+   "titolo_da": "Esistono passato e futuro?",
+   "a": "log:M3.9",
+   "titolo_a": "Impermanenza e istante: il tempo nelle analisi buddhiste",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:K3.8",
+   "titolo_da": "Futuri contingenti: la battaglia di domani",
+   "a": "log:M3.2",
+   "titolo_a": "Il problema della battaglia navale: i futuri contingenti",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:K4.1",
+   "titolo_da": "Determinismo e libertà: il problema",
+   "a": "psi:A5.2",
+   "titolo_a": "Libertà e determinismo in psicologia",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:K4.3",
+   "titolo_da": "Fatalismo: argomenti e confutazioni",
+   "a": "log:S6.3",
+   "titolo_a": "Determinismo e argomenti fatalisti",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:K4.3",
+   "titolo_da": "Fatalismo: argomenti e confutazioni",
+   "a": "con:V9.4",
+   "titolo_a": "Caso, destino, responsabilità",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:K4.4",
+   "titolo_da": "Responsabilità senza libertà?",
+   "a": "psi:W2.4",
+   "titolo_a": "Capacità di intendere e di volere",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:K4.5",
+   "titolo_da": "Gli esperimenti di Libet e che cosa non dimostrano",
+   "a": "psi:E5.8",
+   "titolo_a": "Esperimenti di Libet e volontà",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:K4.7",
+   "titolo_da": "Libero arbitrio e non sé",
+   "a": "con:T3.5",
+   "titolo_a": "Libero arbitrio e non sé",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:K4.8",
+   "titolo_da": "Azione: fare qualcosa e qualcosa che accade",
+   "a": "psi:E5.6",
+   "titolo_a": "Agentività: sentirsi autori delle proprie azioni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:K4.8",
+   "titolo_da": "Azione: fare qualcosa e qualcosa che accade",
+   "a": "log:M5.2",
+   "titolo_a": "Logica dell'azione e \"far sì che\" (STIT)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:K4.8",
+   "titolo_da": "Azione: fare qualcosa e qualcosa che accade",
+   "a": "log:T2.8",
+   "titolo_a": "Eventi: la semantica di Davidson",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:K5.4",
+   "titolo_da": "Sé narrativo e sé minimo",
+   "a": "psi:O1.9",
+   "titolo_a": "Sé narrativo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:K5.4",
+   "titolo_da": "Sé narrativo e sé minimo",
+   "a": "psi:O1.10",
+   "titolo_a": "Sé minimo e senso di sé corporeo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:K5.4",
+   "titolo_da": "Sé narrativo e sé minimo",
+   "a": "con:T3.1",
+   "titolo_a": "Sé narrativo e sé minimo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:K5.4",
+   "titolo_da": "Sé narrativo e sé minimo",
+   "a": "psi:J4.10",
+   "titolo_a": "Narrazioni e identità",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:K5.4",
+   "titolo_da": "Sé narrativo e sé minimo",
+   "a": "psi:O1.1",
+   "titolo_a": "Io e me: William James",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:K5.5",
+   "titolo_da": "L'io è un'illusione?",
+   "a": "psi:O1.11",
+   "titolo_a": "L'io è un'illusione? Psicologia e filosofia",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:K5.5",
+   "titolo_da": "L'io è un'illusione?",
+   "a": "con:T3.2",
+   "titolo_a": "Dissoluzione del sé: descrizioni a confronto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:K5.5",
+   "titolo_da": "L'io è un'illusione?",
+   "a": "psi:F5.8",
+   "titolo_a": "Alterazioni del sé",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:K5.6",
+   "titolo_da": "Dualismo, materialismo, idealismo",
+   "a": "psi:A1.8",
+   "titolo_a": "Mente e corpo: le posizioni di fondo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:K5.6",
+   "titolo_da": "Dualismo, materialismo, idealismo",
+   "a": "con:T6.9",
+   "titolo_a": "Panpsichismo e idealismo: perché tornano",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:L1.1",
+   "titolo_da": "Opinione, credenza, conoscenza",
+   "a": "log:M1.1",
+   "titolo_a": "Sapere e credere: differenze logiche",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:L1.2",
+   "titolo_da": "Conoscenza come credenza vera giustificata; i casi di Gettier",
+   "a": "log:M1.2",
+   "titolo_a": "Operatore di conoscenza e sue proprietà",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:L1.4",
+   "titolo_da": "Giustificazione: fondamenta, reti, catene infinite",
+   "a": "log:L5.4",
+   "titolo_a": "Logiche della giustificazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:L1.6",
+   "titolo_da": "Sapere che, sapere come, conoscere direttamente",
+   "a": "con:L7.9",
+   "titolo_a": "Abilità, automatismo, presenza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:L1.7",
+   "titolo_da": "Sapere di sapere",
+   "a": "log:M1.3",
+   "titolo_a": "Introspezione positiva e negativa",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:L1.7",
+   "titolo_da": "Sapere di sapere",
+   "a": "log:M1.4",
+   "titolo_a": "Onniscienza logica: gli agenti reali non sono ideali",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:L1.8",
+   "titolo_da": "Ciò che non si può conoscere: Fitch e altri limiti",
+   "a": "log:M1.8",
+   "titolo_a": "Conoscibilità e paradosso di Fitch",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:L1.10",
+   "titolo_da": "Grado di fiducia e credenza piena",
+   "a": "log:O2.6",
+   "titolo_a": "Grado di verità e probabilità: due cose diverse",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:L1.10",
+   "titolo_da": "Grado di fiducia e credenza piena",
+   "a": "log:P4.3",
+   "titolo_a": "Coerenza e scommesse olandesi (de Finetti)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:L1.10",
+   "titolo_da": "Grado di fiducia e credenza piena",
+   "a": "log:P4.6",
+   "titolo_a": "Paradosso della lotteria e della prefazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:L1.11",
+   "titolo_da": "Virtù e vizi di chi conosce: umiltà, coraggio, pigrizia",
+   "a": "con:V2.5",
+   "titolo_a": "Umiltà e certezza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:L1.12",
+   "titolo_da": "A priori ed esperienza",
+   "a": "log:F3.9",
+   "titolo_a": "Induzione matematica e induzione empirica: stesso nome, cose diverse",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:L1.12",
+   "titolo_da": "A priori ed esperienza",
+   "a": "psi:A3.8",
+   "titolo_a": "Piaget e l'epistemologia genetica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:L2.4",
+   "titolo_da": "Risposte: buon senso, spiegazione migliore, contesto",
+   "a": "log:A3.3",
+   "titolo_a": "Abduzione: l'ipotesi che spiega meglio i fatti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:L2.6",
+   "titolo_da": "Non sapere come atteggiamento",
+   "a": "con:V9.8",
+   "titolo_a": "Non sapere: restare nell'incertezza",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:L2.6",
+   "titolo_da": "Non sapere come atteggiamento",
+   "a": "con:B3.8",
+   "titolo_a": "Domanda viva: restare in una domanda",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:L3.1",
+   "titolo_da": "Percezione: finestra o costruzione?",
+   "a": "psi:E1.6",
+   "titolo_a": "Percezione come inferenza",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:L3.1",
+   "titolo_da": "Percezione: finestra o costruzione?",
+   "a": "psi:E1.7",
+   "titolo_a": "Percezione diretta: Gibson e le affordance",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:L3.2",
+   "titolo_da": "Quanto le aspettative cambiano ciò che vediamo?",
+   "a": "psi:E1.8",
+   "titolo_a": "L'aspettativa modifica ciò che percepiamo?",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:L3.4",
+   "titolo_da": "Introspezione: conosco bene me stesso?",
+   "a": "psi:O1.8",
+   "titolo_a": "Conoscere sé stessi: quanto ci riusciamo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:L3.4",
+   "titolo_da": "Introspezione: conosco bene me stesso?",
+   "a": "psi:A2.5",
+   "titolo_a": "Introspezione: metodo e crisi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:L3.4",
+   "titolo_da": "Introspezione: conosco bene me stesso?",
+   "a": "con:T1.4",
+   "titolo_a": "Limiti dell'introspezione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:L3.5",
+   "titolo_da": "Testimonianza: fidarsi di altri",
+   "a": "lin:H2.8",
+   "titolo_a": "Evidenzialità: dire come lo si sa",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:L3.6",
+   "titolo_da": "Ragione e intuizione razionale",
+   "a": "log:F1.6",
+   "titolo_a": "Rigore, evidenza, eleganza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:L3.8",
+   "titolo_da": "Autorità dell'esperienza vissuta",
+   "a": "con:A3.10",
+   "titolo_a": "Autorità dell'esperienza: che cosa prova un'esperienza?",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:L3.8",
+   "titolo_da": "Autorità dell'esperienza vissuta",
+   "a": "con:T6.8",
+   "titolo_a": "I meditatori come osservatori esperti: quanto fidarsi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:L3.8",
+   "titolo_da": "Autorità dell'esperienza vissuta",
+   "a": "con:A5.2",
+   "titolo_a": "Che cosa si può conoscere contemplando",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:L3.9",
+   "titolo_da": "Prima, seconda, terza persona",
+   "a": "con:A2.1",
+   "titolo_a": "Studiare la contemplazione: prima, seconda e terza persona",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:L3.9",
+   "titolo_da": "Prima, seconda, terza persona",
+   "a": "con:W9.6",
+   "titolo_a": "Come unire prima e terza persona",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:L3.9",
+   "titolo_da": "Prima, seconda, terza persona",
+   "a": "con:A2.3",
+   "titolo_a": "Prima persona critica: provare una pratica senza doverci credere",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:L4.3",
+   "titolo_da": "Ingiustizia epistemica: non essere creduti",
+   "a": "con:V7.4",
+   "titolo_a": "Genere: chi insegna, chi pratica, chi è citato",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:L4.4",
+   "titolo_da": "Bolle, camere d'eco, disinformazione",
+   "a": "psi:I6.6",
+   "titolo_a": "Credenze: come nascono e si mantengono",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:L4.6",
+   "titolo_da": "Aggregare giudizi: dal singolo al gruppo",
+   "a": "log:M2.5",
+   "titolo_a": "Aggregare giudizi: il dilemma discorsivo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:L4.8",
+   "titolo_da": "Costruzione sociale: di che cosa, esattamente?",
+   "a": "psi:A4.9",
+   "titolo_a": "Costruzionismo e psicologia discorsiva",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:L4.9",
+   "titolo_da": "Dare e chiedere ragioni: conoscenza come pratica",
+   "a": "lin:L2.1",
+   "titolo_a": "Principio di cooperazione e massime (Grice)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:L5.1",
+   "titolo_da": "Vero: corrispondenza, coerenza, utilità, poco da dire",
+   "a": "log:S2.7",
+   "titolo_a": "Teorie della verità: corrispondenza, coerenza, deflazionismo, pragmatismo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:L5.2",
+   "titolo_da": "Il mentitore",
+   "a": "log:S2.2",
+   "titolo_a": "Paradosso del mentitore",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:L5.2",
+   "titolo_da": "Il mentitore",
+   "a": "log:S2.3",
+   "titolo_a": "Paradosso di Curry",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:L5.2",
+   "titolo_da": "Il mentitore",
+   "a": "log:S2.1",
+   "titolo_a": "Autoriferimento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:L5.3",
+   "titolo_da": "Tarski: verità e livelli di linguaggio",
+   "a": "log:S2.4",
+   "titolo_a": "Convenzione T e gerarchia di linguaggi (Tarski)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:L5.3",
+   "titolo_da": "Tarski: verità e livelli di linguaggio",
+   "a": "log:I5.7",
+   "titolo_a": "Indefinibilità della verità (Tarski)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:L5.3",
+   "titolo_da": "Tarski: verità e livelli di linguaggio",
+   "a": "log:A4.3",
+   "titolo_a": "Linguaggio oggetto e metalinguaggio",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:L5.4",
+   "titolo_da": "Altre vie: Kripke, assiomi, Yablo",
+   "a": "log:S2.5",
+   "titolo_a": "Punti fissi di Kripke",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:L5.4",
+   "titolo_da": "Altre vie: Kripke, assiomi, Yablo",
+   "a": "log:S2.6",
+   "titolo_a": "Teorie assiomatiche della verità",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:L5.4",
+   "titolo_da": "Altre vie: Kripke, assiomi, Yablo",
+   "a": "log:S2.9",
+   "titolo_a": "Paradosso di Yablo: serve l'autoriferimento?",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:L5.4",
+   "titolo_da": "Altre vie: Kripke, assiomi, Yablo",
+   "a": "log:S2.8",
+   "titolo_a": "Paradossi semantici e insiemistici: classificazione di Ramsey",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:L5.5",
+   "titolo_da": "Relativismo sulla verità",
+   "a": "log:T2.12",
+   "titolo_a": "Predicati di gusto e disaccordo senza errore",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:L5.6",
+   "titolo_da": "Verità e contemplazione",
+   "a": "con:A5.4",
+   "titolo_a": "Contemplazione e verità: corrispondenza, coerenza, trasformazione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:L5.7",
+   "titolo_da": "Postverità, menzogna, chiacchiere",
+   "a": "lin:L2.8",
+   "titolo_a": "Mentire, ingannare, essere ambigui di proposito",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:L6.1",
+   "titolo_da": "Il sole sorgerà domani? Il problema di Hume",
+   "a": "log:P3.1",
+   "titolo_a": "Il problema di Hume",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:L6.1",
+   "titolo_da": "Il sole sorgerà domani? Il problema di Hume",
+   "a": "log:A3.2",
+   "titolo_a": "Induzione: dai casi osservati alla generalizzazione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:L6.1",
+   "titolo_da": "Il sole sorgerà domani? Il problema di Hume",
+   "a": "log:A3.6",
+   "titolo_a": "Forza di un argomento non deduttivo: gradi, non sì o no",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:L6.2",
+   "titolo_da": "Corvi neri e verblù",
+   "a": "log:P3.2",
+   "titolo_a": "Paradosso dei corvi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:L6.2",
+   "titolo_da": "Corvi neri e verblù",
+   "a": "log:P3.3",
+   "titolo_a": "Il nuovo enigma dell'induzione (verblù)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:L6.3",
+   "titolo_da": "Inferenza alla spiegazione migliore",
+   "a": "log:P3.7",
+   "titolo_a": "Inferenza alla miglior spiegazione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:L6.3",
+   "titolo_da": "Inferenza alla spiegazione migliore",
+   "a": "log:A3.3",
+   "titolo_a": "Abduzione: l'ipotesi che spiega meglio i fatti",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:L6.4",
+   "titolo_da": "Aggiornare le credenze: idee bayesiane",
+   "a": "log:P4.5",
+   "titolo_a": "Conferma bayesiana",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:L6.4",
+   "titolo_da": "Aggiornare le credenze: idee bayesiane",
+   "a": "log:M2.1",
+   "titolo_a": "Cambiare idea: espansione, contrazione, revisione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:L6.5",
+   "titolo_da": "Razionalità: ideale o a misura d'uomo?",
+   "a": "log:U2.10",
+   "titolo_a": "Che cosa conta come errore: normativismo e critiche",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:L6.5",
+   "titolo_da": "Razionalità: ideale o a misura d'uomo?",
+   "a": "psi:I2.1",
+   "titolo_a": "Ragionamento ingenuo e logica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:L6.5",
+   "titolo_da": "Razionalità: ideale o a misura d'uomo?",
+   "a": "psi:I3.11",
+   "titolo_a": "Razionalità ecologica e critiche ai bias",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:L6.5",
+   "titolo_da": "Razionalità: ideale o a misura d'uomo?",
+   "a": "log:U2.9",
+   "titolo_a": "Quale norma? Logica, probabilità, razionalità limitata",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:L6.7",
+   "titolo_da": "Credere per utilità: la volontà di credere",
+   "a": "log:B2.8",
+   "titolo_a": "Argomento pragmatico e ragionamento sui valori",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:M1.2",
+   "titolo_da": "Comportamentismo e identità mente-cervello",
+   "a": "psi:A3.3",
+   "titolo_a": "Comportamentismo radicale di Skinner",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:M1.3",
+   "titolo_da": "Funzionalismo: la mente come programma",
+   "a": "inf:U2.4",
+   "titolo_a": "Mente e macchina: funzionalismo, coscienza artificiale",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:M1.3",
+   "titolo_da": "Funzionalismo: la mente come programma",
+   "a": "log:P2.8",
+   "titolo_a": "Problema del frame",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:M1.3",
+   "titolo_da": "Funzionalismo: la mente come programma",
+   "a": "psi:A4.2",
+   "titolo_a": "Mente come calcolatore: la metafora e i suoi limiti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:M1.4",
+   "titolo_da": "Riduzionismo: spiegare la mente con il cervello",
+   "a": "psi:A5.5",
+   "titolo_a": "Riduzionismo: la mente è solo il cervello?",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:M1.4",
+   "titolo_da": "Riduzionismo: spiegare la mente con il cervello",
+   "a": "psi:D2.4",
+   "titolo_a": "Inferenza inversa: dedurre la mente dal cervello",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:M1.7",
+   "titolo_da": "Mente estesa, incarnata, situata",
+   "a": "psi:A4.6",
+   "titolo_a": "Mente incarnata, situata, estesa, enattiva",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:M1.7",
+   "titolo_da": "Mente estesa, incarnata, situata",
+   "a": "con:T6.7",
+   "titolo_a": "Mente incarnata, situata, enattiva",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:M1.8",
+   "titolo_da": "Moduli e architettura della mente",
+   "a": "psi:A4.4",
+   "titolo_a": "Modularità della mente (Fodor)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:M1.9",
+   "titolo_da": "Neuroetica: quando il cervello entra nelle decisioni",
+   "a": "psi:D5.10",
+   "titolo_a": "Neuroetica",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:M2.2",
+   "titolo_da": "Coscienza: quante cose vuol dire",
+   "a": "psi:F4.1",
+   "titolo_a": "Livelli e contenuti della coscienza",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:M2.3",
+   "titolo_da": "Il problema difficile",
+   "a": "con:T6.1",
+   "titolo_a": "Il problema difficile della coscienza",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:M2.6",
+   "titolo_da": "Teorie di ordine superiore",
+   "a": "psi:F4.8",
+   "titolo_a": "Teorie di ordine superiore",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:M2.6",
+   "titolo_da": "Teorie di ordine superiore",
+   "a": "con:T6.4",
+   "titolo_a": "Teorie di ordine superiore e meta-consapevolezza",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:M2.7",
+   "titolo_da": "Informazione integrata: che cosa afferma, che cosa le si obietta",
+   "a": "psi:F4.7",
+   "titolo_a": "Informazione integrata",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:M2.7",
+   "titolo_da": "Informazione integrata: che cosa afferma, che cosa le si obietta",
+   "a": "con:T6.3",
+   "titolo_a": "Informazione integrata: teoria e critiche",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:M2.8",
+   "titolo_da": "Correlati neurali: che cosa spiegano",
+   "a": "psi:F4.5",
+   "titolo_a": "Correlati neurali della coscienza",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:M2.9",
+   "titolo_da": "Illusionismo",
+   "a": "con:T6.6",
+   "titolo_a": "Illusionismo sulla coscienza e resoconti contemplativi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:M2.10",
+   "titolo_da": "Panpsichismo e idealismo oggi",
+   "a": "con:T6.9",
+   "titolo_a": "Panpsichismo e idealismo: perché tornano",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:M2.11",
+   "titolo_da": "Coscienza senza contenuto, coscienza nel sonno",
+   "a": "con:T3.4",
+   "titolo_a": "Coscienza senza contenuto",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:M2.11",
+   "titolo_da": "Coscienza senza contenuto, coscienza nel sonno",
+   "a": "con:A3.3",
+   "titolo_a": "Eventi di coscienza pura: il dibattito Forman-Katz",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:M2.11",
+   "titolo_da": "Coscienza senza contenuto, coscienza nel sonno",
+   "a": "psi:D3.9",
+   "titolo_a": "Coscienza nel sonno senza sogni",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:M2.11",
+   "titolo_da": "Coscienza senza contenuto, coscienza nel sonno",
+   "a": "con:T8.6",
+   "titolo_a": "Coscienza durante il sonno senza sogni: un dibattito",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:M2.11",
+   "titolo_da": "Coscienza senza contenuto, coscienza nel sonno",
+   "a": "con:T6.5",
+   "titolo_a": "Esperienza fenomenica minima: la proposta di Metzinger",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:M2.12",
+   "titolo_da": "Osservare chi osserva",
+   "a": "con:A5.3",
+   "titolo_a": "Il paradosso dell'autocoscienza: osservare chi osserva",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:M2.12",
+   "titolo_da": "Osservare chi osserva",
+   "a": "con:B3.4",
+   "titolo_a": "Indagine su chi osserva",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:M2.13",
+   "titolo_da": "Neurofenomenologia: unire i due punti di vista",
+   "a": "con:S2.11",
+   "titolo_a": "Varela e la neurofenomenologia",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:M2.13",
+   "titolo_da": "Neurofenomenologia: unire i due punti di vista",
+   "a": "con:T1.2",
+   "titolo_a": "Intervista microfenomenologica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:M2.13",
+   "titolo_da": "Neurofenomenologia: unire i due punti di vista",
+   "a": "con:U7.4",
+   "titolo_a": "Fenomenologia computazionale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:M2.14",
+   "titolo_da": "Mettere alla prova le teorie rivali",
+   "a": "psi:F4.9",
+   "titolo_a": "Mettere alla prova le teorie: la collaborazione Cogitate",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:M3.4",
+   "titolo_da": "Rappresentazioni mentali",
+   "a": "psi:I1.5",
+   "titolo_a": "Rappresentazioni mentali: immagini e proposizioni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:M3.4",
+   "titolo_da": "Rappresentazioni mentali",
+   "a": "lin:K1.10",
+   "titolo_a": "Significato come rappresentazione mentale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:M3.5",
+   "titolo_da": "Concetti: innati o appresi?",
+   "a": "psi:J2.2",
+   "titolo_a": "Innato o appreso: Chomsky, Skinner, Tomasello",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:M3.6",
+   "titolo_da": "Pensare senza parole; linguaggio del pensiero",
+   "a": "lin:R3.4",
+   "titolo_a": "Linguaggio e pensiero nel cervello: separati?",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:M3.6",
+   "titolo_da": "Pensare senza parole; linguaggio del pensiero",
+   "a": "psi:J1.12",
+   "titolo_a": "Linguaggio interiore",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:M3.9",
+   "titolo_da": "Autoinganno",
+   "a": "psi:O1.13",
+   "titolo_a": "Inganno di sé",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:M3.10",
+   "titolo_da": "Attenzione e libertà",
+   "a": "con:A5.7",
+   "titolo_a": "Attenzione e libertà: scegliere a che cosa badare",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:M3.11",
+   "titolo_da": "Desiderio",
+   "a": "con:T5.2",
+   "titolo_a": "Desiderio e attaccamento: le tradizioni a confronto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:M4.1",
+   "titolo_da": "Gli animali pensano e sentono?",
+   "a": "psi:F4.11",
+   "titolo_a": "Coscienza negli animali",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:M4.2",
+   "titolo_da": "Una macchina può pensare? Il test di Turing",
+   "a": "inf:O1.3",
+   "titolo_a": "Il test di Turing",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:M4.2",
+   "titolo_da": "Una macchina può pensare? Il test di Turing",
+   "a": "inf:U2.3",
+   "titolo_a": "Il test di Turing e l'argomento della stanza cinese",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:M4.3",
+   "titolo_da": "La stanza cinese",
+   "a": "inf:U2.3",
+   "titolo_a": "Il test di Turing e l'argomento della stanza cinese",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:M4.3",
+   "titolo_da": "La stanza cinese",
+   "a": "lin:U4.3",
+   "titolo_a": "Forma senza significato? Il dibattito sul riferimento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:M4.4",
+   "titolo_da": "Coscienza artificiale: come porre la domanda",
+   "a": "psi:F4.12",
+   "titolo_a": "Coscienza nelle macchine: come porre la domanda",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:M4.4",
+   "titolo_da": "Coscienza artificiale: come porre la domanda",
+   "a": "con:V6.7",
+   "titolo_a": "Coscienza artificiale e contemplazione: domande premature?",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:M4.5",
+   "titolo_da": "IA debole, forte, generale: chiarire i termini",
+   "a": "inf:O1.4",
+   "titolo_a": "IA ristretta e generale; IA debole e forte",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:M4.6",
+   "titolo_da": "Gödel e le macchine: l'argomento di Lucas e Penrose",
+   "a": "log:I5.15",
+   "titolo_a": "L'argomento di Lucas e Penrose contro il meccanicismo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:M4.6",
+   "titolo_da": "Gödel e le macchine: l'argomento di Lucas e Penrose",
+   "a": "log:I3.7",
+   "titolo_a": "Che cosa dice (e non dice) l'indecidibilità su menti e macchine",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:M4.7",
+   "titolo_da": "Intelligenza umana e artificiale: che cosa si confronta?",
+   "a": "psi:N2.11",
+   "titolo_a": "Intelligenza artificiale e intelligenza umana",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:M4.8",
+   "titolo_da": "La mente come macchina che prevede: letture filosofiche",
+   "a": "psi:A4.11",
+   "titolo_a": "Cervello come macchina di previsione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:M4.8",
+   "titolo_da": "La mente come macchina che prevede: letture filosofiche",
+   "a": "con:U2.7",
+   "titolo_a": "Codifica predittiva e meditazione: ipotesi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:M4.9",
+   "titolo_da": "Cervello diviso: quante menti?",
+   "a": "psi:D4.12",
+   "titolo_a": "Epilessia e cervello diviso",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:M4.10",
+   "titolo_da": "Coscienza dopo un danno grave",
+   "a": "psi:F4.10",
+   "titolo_a": "Disturbi di coscienza: coma, stato vegetativo, minima coscienza",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:N1.1",
+   "titolo_da": "Come fanno le parole a riferirsi alle cose?",
+   "a": "lin:K1.1",
+   "titolo_a": "Che cosa vuol dire \"significare\"",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:N1.2",
+   "titolo_da": "Segno, convenzione, arbitrarietà",
+   "a": "lin:A3.6",
+   "titolo_a": "Convenzione e codice",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:N1.2",
+   "titolo_da": "Segno, convenzione, arbitrarietà",
+   "a": "lin:A3.3",
+   "titolo_a": "Arbitrarietà del segno",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:N1.2",
+   "titolo_da": "Segno, convenzione, arbitrarietà",
+   "a": "lin:A3.1",
+   "titolo_a": "Segno: significante e significato (Saussure)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:N1.2",
+   "titolo_da": "Segno, convenzione, arbitrarietà",
+   "a": "lin:A3.8",
+   "titolo_a": "Valore: un segno vale per differenza dagli altri",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:N1.3",
+   "titolo_da": "Senso e riferimento (Frege)",
+   "a": "log:S4.1",
+   "titolo_a": "Senso e riferimento (Frege)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:N1.3",
+   "titolo_da": "Senso e riferimento (Frege)",
+   "a": "lin:K1.2",
+   "titolo_a": "Senso e riferimento",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:N1.4",
+   "titolo_da": "Nomi propri: descrizioni o etichette?",
+   "a": "log:S4.2",
+   "titolo_a": "Nomi propri: descrizioni o etichette",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:N1.4",
+   "titolo_da": "Nomi propri: descrizioni o etichette?",
+   "a": "lin:J1.11",
+   "titolo_a": "Nomi propri",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:N1.4",
+   "titolo_da": "Nomi propri: descrizioni o etichette?",
+   "a": "log:D2.7",
+   "titolo_a": "Descrizioni definite (Russell)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:N1.6",
+   "titolo_da": "Io, qui, ora",
+   "a": "log:T2.6",
+   "titolo_a": "Indicali: io, qui, ora (Kaplan)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:N1.6",
+   "titolo_da": "Io, qui, ora",
+   "a": "con:T1.7",
+   "titolo_a": "Io, qui, ora: gli indicali e il punto di vista",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:N1.7",
+   "titolo_da": "Credere che Espero sia il mattino: contesti opachi",
+   "a": "log:S4.4",
+   "titolo_a": "Attribuzioni di credenza e contesti opachi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:N1.8",
+   "titolo_da": "Metafora: che cosa aggiunge al pensiero",
+   "a": "lin:K4.2",
+   "titolo_a": "Metafore concettuali (Lakoff e Johnson)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:N1.9",
+   "titolo_da": "Analitico e sintetico",
+   "a": "log:S4.8",
+   "titolo_a": "Analitico e sintetico",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:N2.1",
+   "titolo_da": "Condizioni di verità",
+   "a": "log:T1.1",
+   "titolo_a": "Significato come condizioni di verità",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:N2.1",
+   "titolo_da": "Condizioni di verità",
+   "a": "lin:K1.4",
+   "titolo_a": "Significato come condizione di verità",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:N2.1",
+   "titolo_da": "Condizioni di verità",
+   "a": "log:T1.4",
+   "titolo_a": "Intensioni: funzioni dai mondi ai valori",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:N2.2",
+   "titolo_da": "Significato come uso; seguire una regola",
+   "a": "lin:K1.9",
+   "titolo_a": "Significato come uso",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:N2.3",
+   "titolo_da": "Proposizioni",
+   "a": "log:S4.7",
+   "titolo_a": "Proposizioni: che cosa sono",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:N2.3",
+   "titolo_da": "Proposizioni",
+   "a": "lin:L1.8",
+   "titolo_a": "Enunciati, proposizioni, enunciazioni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:N2.5",
+   "titolo_da": "Significati dati dalle regole di inferenza",
+   "a": "log:G7.1",
+   "titolo_a": "Il significato dei connettivi dato dalle regole",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:N2.5",
+   "titolo_da": "Significati dati dalle regole di inferenza",
+   "a": "log:G2.9",
+   "titolo_a": "Armonia tra introduzione ed eliminazione (Dummett, tonk)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:N2.5",
+   "titolo_da": "Significati dati dalle regole di inferenza",
+   "a": "log:A3.7",
+   "titolo_a": "Inferenza materiale: validità che dipende dal significato delle parole (è scapolo, quindi non è sposato)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:N2.7",
+   "titolo_da": "I limiti del dicibile",
+   "a": "con:A4.4",
+   "titolo_a": "Ineffabilità: dire che non si può dire",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:N2.7",
+   "titolo_da": "I limiti del dicibile",
+   "a": "log:V2.7",
+   "titolo_a": "Tetralemma (catuṣkoṭi): è, non è, entrambi, nessuno",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:N2.7",
+   "titolo_da": "I limiti del dicibile",
+   "a": "con:G4.3",
+   "titolo_a": "Vimalakīrti: il silenzio e il laico",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:N3.1",
+   "titolo_da": "Atti linguistici",
+   "a": "log:T2.5",
+   "titolo_a": "Atti linguistici",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:N3.1",
+   "titolo_da": "Atti linguistici",
+   "a": "lin:L1.4",
+   "titolo_a": "Atti linguistici: fare cose con le parole (Austin, Searle)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:N3.2",
+   "titolo_da": "Implicature e massime (Grice)",
+   "a": "lin:L2.1",
+   "titolo_a": "Principio di cooperazione e massime (Grice)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:N3.4",
+   "titolo_da": "Insulti, propaganda, silenziamento",
+   "a": "lin:M3.2",
+   "titolo_a": "Analisi critica del discorso",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:N3.5",
+   "titolo_da": "Linguaggio e potere: chi decide le parole",
+   "a": "lin:S2.7",
+   "titolo_a": "Ideologie linguistiche",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:N3.6",
+   "titolo_da": "Soggetto ed enunciazione",
+   "a": "lin:B3.8",
+   "titolo_a": "Benveniste: l'enunciazione e il soggetto",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:N3.6",
+   "titolo_da": "Soggetto ed enunciazione",
+   "a": "lin:I1.9",
+   "titolo_a": "Soggetto grammaticale, logico, psicologico",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:N4.1",
+   "titolo_da": "La lingua modella il pensiero?",
+   "a": "lin:T1.1",
+   "titolo_a": "L'ipotesi di Sapir-Whorf: versione forte e versione debole",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:N4.1",
+   "titolo_da": "La lingua modella il pensiero?",
+   "a": "psi:J1.11",
+   "titolo_a": "Lingua e pensiero: l'ipotesi di Sapir-Whorf",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:N4.2",
+   "titolo_da": "Linguaggio innato o appreso: l'aspetto filosofico",
+   "a": "lin:B4.1",
+   "titolo_a": "Chomsky e la svolta generativa",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:N4.2",
+   "titolo_da": "Linguaggio innato o appreso: l'aspetto filosofico",
+   "a": "lin:A1.9",
+   "titolo_a": "Competenza ed esecuzione; sistema e uso",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:N4.2",
+   "titolo_da": "Linguaggio innato o appreso: l'aspetto filosofico",
+   "a": "lin:R1.10",
+   "titolo_a": "Povertà dello stimolo: l'argomento e le repliche",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:N4.2",
+   "titolo_da": "Linguaggio innato o appreso: l'aspetto filosofico",
+   "a": "lin:I5.3",
+   "titolo_a": "Universali innati: la grammatica universale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:N4.3",
+   "titolo_da": "Origine del linguaggio: racconti filosofici e ipotesi scientifiche",
+   "a": "lin:A5.8",
+   "titolo_a": "Origini del linguaggio: ipotesi e indizi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:N4.3",
+   "titolo_da": "Origine del linguaggio: racconti filosofici e ipotesi scientifiche",
+   "a": "lin:A5.3",
+   "titolo_a": "Ricorsività: strutture dentro strutture",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:N4.4",
+   "titolo_da": "Capire senza corpo? Il caso dei modelli linguistici",
+   "a": "lin:U4.3",
+   "titolo_a": "Forma senza significato? Il dibattito sul riferimento",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:N4.4",
+   "titolo_da": "Capire senza corpo? Il caso dei modelli linguistici",
+   "a": "lin:B4.12",
+   "titolo_a": "I modelli linguistici artificiali e la teoria: il dibattito in corso",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:N4.5",
+   "titolo_da": "Vaghezza: dove finisce un mucchio",
+   "a": "log:O4.1",
+   "titolo_a": "Il paradosso del mucchio",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:N4.5",
+   "titolo_da": "Vaghezza: dove finisce un mucchio",
+   "a": "log:A5.8",
+   "titolo_a": "Concetti senza confini netti: prototipi e somiglianze di famiglia",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:N4.6",
+   "titolo_da": "Teorie della vaghezza",
+   "a": "log:O4.4",
+   "titolo_a": "Vaghezza con i gradi di verità",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:N4.6",
+   "titolo_da": "Teorie della vaghezza",
+   "a": "log:O4.5",
+   "titolo_a": "Vaghezza di ordine superiore",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:N4.6",
+   "titolo_da": "Teorie della vaghezza",
+   "a": "log:O4.2",
+   "titolo_a": "Supervalutazionismo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:N4.6",
+   "titolo_da": "Teorie della vaghezza",
+   "a": "log:O4.3",
+   "titolo_a": "Vaghezza come ignoranza (epistemicismo)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:N4.7",
+   "titolo_da": "Domande ancora aperte sul linguaggio",
+   "a": "lin:W4.6",
+   "titolo_a": "Domande ancora aperte sul linguaggio",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:N4.7",
+   "titolo_da": "Domande ancora aperte sul linguaggio",
+   "a": "lin:A1.2",
+   "titolo_a": "Linguaggio, lingua, parola: tre cose diverse",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:N4.8",
+   "titolo_da": "Semiotica filosofica: Peirce, Eco",
+   "a": "lin:A3.11",
+   "titolo_a": "Semiotica: segni oltre le parole (Eco, Barthes)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:N4.9",
+   "titolo_da": "Linguistica cognitiva e filosofia: categorie del corpo",
+   "a": "lin:B4.8",
+   "titolo_a": "Linguistica cognitiva: Lakoff, Langacker, Fillmore",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:O1.1",
+   "titolo_da": "Di che cosa parla la logica?",
+   "a": "log:S1.1",
+   "titolo_a": "Di che cosa parla la logica: pensiero, linguaggio, mondo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:O1.1",
+   "titolo_da": "Di che cosa parla la logica?",
+   "a": "log:S1.2",
+   "titolo_a": "Psicologismo e antipsicologismo (Mill, Frege, Husserl)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:O1.2",
+   "titolo_da": "Conseguenza logica: che cosa la rende necessaria",
+   "a": "log:A2.6",
+   "titolo_a": "Conseguenza logica: necessità e formalità",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:O1.2",
+   "titolo_da": "Conseguenza logica: che cosa la rende necessaria",
+   "a": "log:S1.6",
+   "titolo_a": "Conseguenza logica: modelli o prove?",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:O1.2",
+   "titolo_da": "Conseguenza logica: che cosa la rende necessaria",
+   "a": "log:G7.2",
+   "titolo_a": "Validità basata sulle prove (Dummett, Prawitz)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:O1.3",
+   "titolo_da": "La logica dice come dobbiamo pensare?",
+   "a": "log:S1.3",
+   "titolo_a": "La logica è normativa per il pensiero?",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:O1.4",
+   "titolo_da": "Quali parole sono logiche?",
+   "a": "log:S1.4",
+   "titolo_a": "Costanti logiche: dove finisce la logica",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:O1.4",
+   "titolo_da": "Quali parole sono logiche?",
+   "a": "log:S1.5",
+   "titolo_a": "Invarianza per permutazioni (Tarski-Sher)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:O1.5",
+   "titolo_da": "Giustificare la deduzione: Achille e la tartaruga",
+   "a": "log:S1.8",
+   "titolo_a": "La giustificazione della deduzione; Achille e la tartaruga",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:O1.6",
+   "titolo_da": "Una logica o molte?",
+   "a": "log:S3.1",
+   "titolo_a": "C'è una sola logica corretta?",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:O1.6",
+   "titolo_da": "Una logica o molte?",
+   "a": "log:S3.2",
+   "titolo_a": "Pluralismo di Beall e Restall",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:O1.6",
+   "titolo_da": "Una logica o molte?",
+   "a": "log:S3.5",
+   "titolo_a": "Scegliere una teoria logica: criteri abduttivi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:O1.7",
+   "titolo_da": "Cambiare logica, cambiare argomento",
+   "a": "log:S3.3",
+   "titolo_a": "Cambiare logica è cambiare argomento? (Quine)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:O1.7",
+   "titolo_da": "Cambiare logica, cambiare argomento",
+   "a": "log:S3.4",
+   "titolo_a": "Tolleranza di Carnap",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:O1.8",
+   "titolo_da": "Contraddizioni vere?",
+   "a": "log:O3.6",
+   "titolo_a": "Dialeteismo: esistono contraddizioni vere?",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:O1.8",
+   "titolo_da": "Contraddizioni vere?",
+   "a": "log:O3.1",
+   "titolo_a": "Convivere con le contraddizioni senza che tutto segua",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:O1.8",
+   "titolo_da": "Contraddizioni vere?",
+   "a": "log:O1.8",
+   "titolo_a": "Riempire o lasciare vuoti: gap e glut",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:O1.9",
+   "titolo_da": "Bivalenza e terzo escluso",
+   "a": "log:A6.4",
+   "titolo_a": "Bivalenza e terzo escluso: perché non sono la stessa cosa",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:O1.9",
+   "titolo_da": "Bivalenza e terzo escluso",
+   "a": "log:O1.1",
+   "titolo_a": "Più di due valori: perché",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:O1.9",
+   "titolo_da": "Bivalenza e terzo escluso",
+   "a": "log:O5.2",
+   "titolo_a": "Perché \"non lo so\" non è un terzo valore di verità",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:O1.9",
+   "titolo_da": "Bivalenza e terzo escluso",
+   "a": "log:O1.6",
+   "titolo_a": "Tesi di Suszko: i valori sono sempre due?",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:O1.10",
+   "titolo_da": "Il condizionale e i suoi paradossi",
+   "a": "log:C2.4",
+   "titolo_a": "I paradossi dell'implicazione materiale",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:O1.10",
+   "titolo_da": "Il condizionale e i suoi paradossi",
+   "a": "log:N3.1",
+   "titolo_a": "Quando le premesse non c'entrano con la conclusione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:O1.10",
+   "titolo_da": "Il condizionale e i suoi paradossi",
+   "a": "log:N3.6",
+   "titolo_a": "Logica connessiva",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:O1.11",
+   "titolo_da": "Negare e rifiutare",
+   "a": "log:O5.3",
+   "titolo_a": "Quali proprietà deve avere una negazione? Classica, intuizionista, di De Morgan",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:O1.11",
+   "titolo_da": "Negare e rifiutare",
+   "a": "log:N5.3",
+   "titolo_a": "Bilateralismo: accettare e rifiutare",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:O1.12",
+   "titolo_da": "Quale logica è la logica: primo o secondo ordine",
+   "a": "log:S1.7",
+   "titolo_a": "Logica del primo o del secondo ordine: quale è la logica?",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:O1.12",
+   "titolo_da": "Quale logica è la logica: primo o secondo ordine",
+   "a": "log:D7.1",
+   "titolo_a": "Logica del secondo ordine: quantificare su proprietà",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:O1.12",
+   "titolo_da": "Quale logica è la logica: primo o secondo ordine",
+   "a": "log:D7.5",
+   "titolo_a": "Quantificatori plurali",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:O1.13",
+   "titolo_da": "Mettere in formule: enunciato e intenzione",
+   "a": "log:Q5.7",
+   "titolo_a": "L'enunciato formale dice davvero ciò che volevamo?",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:O2.2",
+   "titolo_da": "Logicismo, formalismo, intuizionismo",
+   "a": "log:S5.1",
+   "titolo_a": "Logicismo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:O2.2",
+   "titolo_da": "Logicismo, formalismo, intuizionismo",
+   "a": "log:S5.2",
+   "titolo_a": "Formalismo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:O2.2",
+   "titolo_da": "Logicismo, formalismo, intuizionismo",
+   "a": "log:S5.3",
+   "titolo_a": "Intuizionismo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:O2.2",
+   "titolo_da": "Logicismo, formalismo, intuizionismo",
+   "a": "log:W3.1",
+   "titolo_a": "La crisi dei fondamenti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:O2.3",
+   "titolo_da": "Esistere è costruire? Brouwer",
+   "a": "log:N1.2",
+   "titolo_a": "L'intuizionismo di Brouwer",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:O2.3",
+   "titolo_da": "Esistere è costruire? Brouwer",
+   "a": "log:W3.4",
+   "titolo_a": "Brouwer, Weyl e la polemica sull'infinito",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:O2.3",
+   "titolo_da": "Esistere è costruire? Brouwer",
+   "a": "log:F2.6",
+   "titolo_a": "Dimostrazioni di esistenza costruttive e non costruttive",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:O2.3",
+   "titolo_da": "Esistere è costruire? Brouwer",
+   "a": "log:N1.1",
+   "titolo_a": "Costruire o dimostrare per assurdo: due idee di esistenza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:O2.4",
+   "titolo_da": "Hilbert, Gödel e che cosa resta",
+   "a": "log:S5.7",
+   "titolo_a": "Che cosa resta del programma di Hilbert dopo Gödel",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:O2.4",
+   "titolo_da": "Hilbert, Gödel e che cosa resta",
+   "a": "log:I5.4",
+   "titolo_a": "Primo teorema di incompletezza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:O2.4",
+   "titolo_da": "Hilbert, Gödel e che cosa resta",
+   "a": "log:I5.9",
+   "titolo_a": "Secondo teorema di incompletezza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:O2.4",
+   "titolo_da": "Hilbert, Gödel e che cosa resta",
+   "a": "log:W3.3",
+   "titolo_a": "Hilbert e la metamatematica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:O2.4",
+   "titolo_da": "Hilbert, Gödel e che cosa resta",
+   "a": "log:W3.7",
+   "titolo_a": "Gödel",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:O2.4",
+   "titolo_da": "Hilbert, Gödel e che cosa resta",
+   "a": "log:G1.2",
+   "titolo_a": "Il programma di Hilbert",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:O2.5",
+   "titolo_da": "Fraintendere Gödel",
+   "a": "log:I5.13",
+   "titolo_a": "Fraintendimenti di Gödel: che cosa i teoremi non dicono",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:O2.5",
+   "titolo_da": "Fraintendere Gödel",
+   "a": "inf:U2.5",
+   "titolo_a": "Limiti della conoscenza computabile: incompletezza, indecidibilità e loro portata filosofica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:O2.6",
+   "titolo_da": "Infinito potenziale e attuale",
+   "a": "log:J3.3",
+   "titolo_a": "Infinito potenziale e infinito attuale",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:O2.7",
+   "titolo_da": "Insiemi: un universo o molti?",
+   "a": "log:J7.7",
+   "titolo_a": "Universo o multiverso degli insiemi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:O2.7",
+   "titolo_da": "Insiemi: un universo o molti?",
+   "a": "log:J5.5",
+   "titolo_a": "Assioma di scelta",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:O2.7",
+   "titolo_da": "Insiemi: un universo o molti?",
+   "a": "log:J1.7",
+   "titolo_a": "Antinomia di Russell",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:O2.7",
+   "titolo_da": "Insiemi: un universo o molti?",
+   "a": "log:D5.7",
+   "titolo_a": "Paradosso di Skolem",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:O2.7",
+   "titolo_da": "Insiemi: un universo o molti?",
+   "a": "log:W3.10",
+   "titolo_a": "Cohen e il forcing: una storia",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:O2.8",
+   "titolo_da": "Strutturalismo e categorie",
+   "a": "log:K3.7",
+   "titolo_a": "Fondare la matematica sulle categorie",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:O2.9",
+   "titolo_da": "Perché la matematica funziona nel mondo?",
+   "a": "log:S5.5",
+   "titolo_a": "L'applicabilità della matematica",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:O2.10",
+   "titolo_da": "Principio di Hume e neologicismo",
+   "a": "log:S5.6",
+   "titolo_a": "Neologicismo e principio di Hume",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:O2.11",
+   "titolo_da": "Predicatività",
+   "a": "log:G3.5",
+   "titolo_a": "Predicatività e limite di Feferman-Schütte",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:O3.1",
+   "titolo_da": "Che cosa fa di un ragionamento una dimostrazione",
+   "a": "log:F1.5",
+   "titolo_a": "Dimostrazione formale e dimostrazione dei matematici",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:O3.1",
+   "titolo_da": "Che cosa fa di un ragionamento una dimostrazione",
+   "a": "log:F1.8",
+   "titolo_a": "Il metodo assiomatico, da Euclide a Hilbert",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:O3.1",
+   "titolo_da": "Che cosa fa di un ragionamento una dimostrazione",
+   "a": "log:F5.7",
+   "titolo_a": "Perché dimostrare di nuovo ciò che è già dimostrato",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:O3.2",
+   "titolo_da": "Bellezza e comprensione in matematica",
+   "a": "log:F6.4",
+   "titolo_a": "Che cosa vuol dire capire una dimostrazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:O3.2",
+   "titolo_da": "Bellezza e comprensione in matematica",
+   "a": "con:B11.2",
+   "titolo_a": "Contemplare una dimostrazione o una figura",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:O3.3",
+   "titolo_da": "Dimostrazioni al computer: conoscenza a priori?",
+   "a": "log:Q6.9",
+   "titolo_a": "Risultati nuovi ottenuti con IA e verificati formalmente",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:O3.3",
+   "titolo_da": "Dimostrazioni al computer: conoscenza a priori?",
+   "a": "log:F6.1",
+   "titolo_a": "Dimostrazioni con molti casi: il teorema dei quattro colori",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:O3.4",
+   "titolo_da": "Quando due prove sono la stessa",
+   "a": "log:G7.3",
+   "titolo_a": "Identità tra prove: quando due prove sono la stessa",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:O3.5",
+   "titolo_da": "Prove, programmi, tipi: letture filosofiche",
+   "a": "log:R3.1",
+   "titolo_a": "Corrispondenza di Curry-Howard",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:O3.5",
+   "titolo_da": "Prove, programmi, tipi: letture filosofiche",
+   "a": "log:R4.2",
+   "titolo_a": "Teoria intuizionista dei tipi di Martin-Löf",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:O3.6",
+   "titolo_da": "Tesi di Church e Turing: definizione, ipotesi, legge?",
+   "a": "log:I1.7",
+   "titolo_a": "Tesi di Church-Turing",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:O3.6",
+   "titolo_da": "Tesi di Church e Turing: definizione, ipotesi, legge?",
+   "a": "inf:U2.2",
+   "titolo_a": "Che cos'è calcolare; la tesi di Church-Turing come tesi filosofica",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:O3.6",
+   "titolo_da": "Tesi di Church e Turing: definizione, ipotesi, legge?",
+   "a": "log:W3.8",
+   "titolo_a": "Turing e Church",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:P1.1",
+   "titolo_da": "Che cosa distingue la scienza?",
+   "a": "psi:A5.7",
+   "titolo_a": "La psicologia è una scienza? Statuto e dibattiti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:P1.2",
+   "titolo_da": "Osservazione, ipotesi, esperimento: oltre lo schema",
+   "a": "log:B7.8",
+   "titolo_a": "Argomentazione nella scienza: ipotesi, prove, revisione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:P1.3",
+   "titolo_da": "Falsificare: idea e limiti",
+   "a": "log:P3.5",
+   "titolo_a": "Falsificazione (Popper)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:P1.3",
+   "titolo_da": "Falsificare: idea e limiti",
+   "a": "psi:B1.8",
+   "titolo_a": "Falsificabilità e teorie psicologiche",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:P1.4",
+   "titolo_da": "Duhem-Quine: non si controlla mai una sola ipotesi",
+   "a": "log:P3.6",
+   "titolo_a": "Conferma ipotetico-deduttiva; tesi di Duhem-Quine",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:P1.5",
+   "titolo_da": "Spiegare: leggi, cause, meccanismi, unificazione",
+   "a": "log:P5.3",
+   "titolo_a": "Spiegazione nomologico-deduttiva e suoi limiti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:P1.6",
+   "titolo_da": "Capire e prevedere non sono la stessa cosa",
+   "a": "con:U7.9",
+   "titolo_a": "Limiti: un modello che riproduce non sempre spiega",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:P1.8",
+   "titolo_da": "Simulazioni e grandi dati: un modo nuovo di sapere?",
+   "a": "inf:U2.6",
+   "titolo_a": "Epistemologia della simulazione e dei dati",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:P1.8",
+   "titolo_da": "Simulazioni e grandi dati: un modo nuovo di sapere?",
+   "a": "inf:U2.9",
+   "titolo_a": "Scienze nate con il calcolatore: bioinformatica, climatologia computazionale, scienze sociali computazionali",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:P1.9",
+   "titolo_da": "Misurare: scoprire o costruire?",
+   "a": "psi:C2.12",
+   "titolo_a": "Critiche alla misura in psicologia",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:P1.9",
+   "titolo_da": "Misurare: scoprire o costruire?",
+   "a": "psi:C2.1",
+   "titolo_a": "Che cosa vuol dire misurare un costrutto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:P1.10",
+   "titolo_da": "Pluralismo: più teorie per lo stesso oggetto",
+   "a": "psi:A5.8",
+   "titolo_a": "Pluralismo teorico: perché non c'è una teoria sola",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:P2.4",
+   "titolo_da": "Generi naturali e classificazioni",
+   "a": "psi:U1.1",
+   "titolo_a": "Che cosa si intende per disturbo mentale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:P2.5",
+   "titolo_da": "Scienza e valori: neutralità, interessi, responsabilità",
+   "a": "con:U1.7",
+   "titolo_a": "Conflitti di interesse e ricercatori praticanti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:P2.5",
+   "titolo_da": "Scienza e valori: neutralità, interessi, responsabilità",
+   "a": "psi:B4.10",
+   "titolo_a": "Frodi scientifiche: casi e controlli",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:P2.7",
+   "titolo_da": "Scienza e pseudoscienza",
+   "a": "con:U1.10",
+   "titolo_a": "Fenomeni eccezionali e parapsicologia: valutare le prove",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:P2.8",
+   "titolo_da": "Etica della ricerca",
+   "a": "con:V1.8",
+   "titolo_a": "Selezione, informazione, consenso",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:P2.8",
+   "titolo_da": "Etica della ricerca",
+   "a": "con:V6.2",
+   "titolo_a": "Restituire i risultati a chi ha partecipato",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:P2.8",
+   "titolo_da": "Etica della ricerca",
+   "a": "psi:B5.3",
+   "titolo_a": "Milgram, Zimbardo, Piccolo Albert: che cosa oggi non si farebbe",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:P2.8",
+   "titolo_da": "Etica della ricerca",
+   "a": "con:V6.1",
+   "titolo_a": "Studiare esperienze intime senza invaderle",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:P2.9",
+   "titolo_da": "Femminismo e scienza: da quale punto di vista?",
+   "a": "psi:A4.10",
+   "titolo_a": "Psicologia critica e femminista",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:P3.1",
+   "titolo_da": "Meccanica quantistica: che cosa dice del mondo?",
+   "a": "log:O5.1",
+   "titolo_a": "Logica quantistica: la distributività in discussione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:P3.1",
+   "titolo_da": "Meccanica quantistica: che cosa dice del mondo?",
+   "a": "log:K2.5",
+   "titolo_a": "Reticoli ortomodulari e logica quantistica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:P3.2",
+   "titolo_da": "Cosmologia e regolazione fine",
+   "a": "con:B11.8",
+   "titolo_a": "Contemplare tempi lunghi: geologia, evoluzione, cosmo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:P3.5",
+   "titolo_da": "Selezione naturale: di che cosa? Funzioni e adattamenti",
+   "a": "psi:A4.7",
+   "titolo_a": "Psicologia evoluzionistica: ipotesi e critiche",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:P3.7",
+   "titolo_da": "Scienze umane: spiegare, comprendere, criticare",
+   "a": "psi:B3.1",
+   "titolo_a": "Quando la qualità conta più del numero",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:P3.7",
+   "titolo_da": "Scienze umane: spiegare, comprendere, criticare",
+   "a": "con:A2.5",
+   "titolo_a": "Antropologia delle pratiche contemplative",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:P3.7",
+   "titolo_da": "Scienze umane: spiegare, comprendere, criticare",
+   "a": "con:A2.9",
+   "titolo_a": "Etnografia: studiare le pratiche dal vivo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:P3.8",
+   "titolo_da": "Individuo o società: che cosa viene prima?",
+   "a": "con:T9.4",
+   "titolo_a": "Effervescenza collettiva (Durkheim) e fusione di gruppo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:P3.9",
+   "titolo_da": "La salute e la malattia: concetti e valori",
+   "a": "psi:U1.8",
+   "titolo_a": "Critiche alla diagnosi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:P3.9",
+   "titolo_da": "La salute e la malattia: concetti e valori",
+   "a": "psi:U1.15",
+   "titolo_a": "\"Un disagio per tutto\": medicalizzare la vita",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:P3.10",
+   "titolo_da": "Filosofia della psicologia: costrutti e realtà",
+   "a": "psi:A5.6",
+   "titolo_a": "Costrutti psicologici: esistono o sono etichette?",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:P3.11",
+   "titolo_da": "Fare storia: fatti, racconti, memoria",
+   "a": "psi:H4.4",
+   "titolo_a": "Memoria collettiva",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:P3.12",
+   "titolo_da": "Sistemi e cibernetica: pensare per retroazioni",
+   "a": "inf:U2.8",
+   "titolo_a": "Cibernetica e pensiero sistemico",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:Q1.1",
+   "titolo_da": "Fatti e valori: dall'è al deve",
+   "a": "log:B7.6",
+   "titolo_a": "Argomenti morali: dal fatto al valore (il problema è-deve)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:Q1.2",
+   "titolo_da": "I giudizi morali possono essere veri?",
+   "a": "log:M4.5",
+   "titolo_a": "Norme e verità: il dilemma di Jørgensen",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:Q1.7",
+   "titolo_da": "Intuizioni morali e ragionamento",
+   "a": "psi:P5.8",
+   "titolo_a": "Fondamenti morali",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:Q1.7",
+   "titolo_da": "Intuizioni morali e ragionamento",
+   "a": "psi:P5.7",
+   "titolo_a": "Giudizio morale e intuizioni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:Q1.8",
+   "titolo_da": "Sviluppo morale: che cosa vuol dire maturare",
+   "a": "psi:M2.14",
+   "titolo_a": "Sviluppo morale: Piaget, Kohlberg, Gilligan",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:Q1.9",
+   "titolo_da": "Ragion pratica: dai fini ai mezzi",
+   "a": "log:M5.5",
+   "titolo_a": "Ragionamento pratico: dai fini ai mezzi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:Q1.9",
+   "titolo_da": "Ragion pratica: dai fini ai mezzi",
+   "a": "log:M5.6",
+   "titolo_a": "Logica delle preferenze",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:Q1.9",
+   "titolo_da": "Ragion pratica: dai fini ai mezzi",
+   "a": "psi:I4.1",
+   "titolo_a": "Utilità attesa",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:Q2.3",
+   "titolo_da": "Virtù e carattere",
+   "a": "con:A5.5",
+   "titolo_a": "Meditare rende migliori? Contemplazione e virtù",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:Q2.3",
+   "titolo_da": "Virtù e carattere",
+   "a": "con:V2.2",
+   "titolo_a": "Precetti e virtù a confronto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:Q2.8",
+   "titolo_da": "Dovere implica potere?",
+   "a": "log:M4.4",
+   "titolo_a": "Paradossi: Ross, Chisholm, il buon samaritano",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:Q2.9",
+   "titolo_da": "Il carrello ferroviario",
+   "a": "psi:I4.11",
+   "titolo_a": "Dilemmi morali",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:Q2.11",
+   "titolo_da": "Dilemmi morali: tragedie senza via d'uscita",
+   "a": "log:M4.6",
+   "titolo_a": "Conflitti di norme e dilemmi morali",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:Q2.12",
+   "titolo_da": "Obbligatorio, permesso, vietato, eroico",
+   "a": "log:M4.1",
+   "titolo_a": "Obbligatorio, permesso, vietato",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:Q3.1",
+   "titolo_da": "Egoismo, altruismo, empatia",
+   "a": "psi:P5.2",
+   "titolo_a": "Altruismo: esiste quello puro?",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:Q3.2",
+   "titolo_da": "Compassione: emozione, motivo o virtù?",
+   "a": "con:T5.4",
+   "titolo_a": "Compassione: affetto, motivazione, virtù",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:Q3.2",
+   "titolo_da": "Compassione: emozione, motivo o virtù?",
+   "a": "con:V9.3",
+   "titolo_a": "Male e compassione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:Q3.3",
+   "titolo_da": "Colpa, rimorso, vergogna",
+   "a": "con:T5.5",
+   "titolo_a": "Rimpianto, colpa, pentimento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:Q3.4",
+   "titolo_da": "Perdono",
+   "a": "con:B4.4",
+   "titolo_a": "Perdono",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:Q3.8",
+   "titolo_da": "Integrità e identità morale",
+   "a": "psi:O2.5",
+   "titolo_a": "Identità morale",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:Q3.9",
+   "titolo_da": "Coraggio civile e obbedienza",
+   "a": "psi:W4.6",
+   "titolo_a": "Discutere un esperimento controverso",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:Q3.10",
+   "titolo_da": "Elevazione morale e modelli da ammirare",
+   "a": "con:T10.4",
+   "titolo_a": "Commozione ed elevazione morale",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:Q3.10",
+   "titolo_da": "Elevazione morale e modelli da ammirare",
+   "a": "psi:L3.9",
+   "titolo_a": "Trascendere sé stessi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:Q3.11",
+   "titolo_da": "Etica prima, durante o dopo una pratica interiore?",
+   "a": "con:V2.1",
+   "titolo_a": "Etica prima, durante o dopo la meditazione?",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:Q3.11",
+   "titolo_da": "Etica prima, durante o dopo una pratica interiore?",
+   "a": "con:C2.5",
+   "titolo_a": "Yama e niyama: le basi etiche",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:Q3.11",
+   "titolo_da": "Etica prima, durante o dopo una pratica interiore?",
+   "a": "con:F1.12",
+   "titolo_a": "I cinque precetti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:Q3.11",
+   "titolo_da": "Etica prima, durante o dopo una pratica interiore?",
+   "a": "con:W9.5",
+   "titolo_a": "Può esistere una contemplazione senza valori?",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:Q3.11",
+   "titolo_da": "Etica prima, durante o dopo una pratica interiore?",
+   "a": "con:S1.10",
+   "titolo_a": "La mindfulness senza etica è la stessa cosa?",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:Q3.12",
+   "titolo_da": "Male: spiegarlo senza giustificarlo",
+   "a": "psi:P4.4",
+   "titolo_a": "Deumanizzazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:R1.1",
+   "titolo_da": "Bioetica: autonomia, beneficenza, giustizia",
+   "a": "psi:W1.4",
+   "titolo_a": "Codice deontologico",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:R1.2",
+   "titolo_da": "Consenso informato",
+   "a": "con:V5.7",
+   "titolo_a": "Consenso informato per una pratica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:R1.4",
+   "titolo_da": "Fine vita: accompagnare, sospendere, aiutare a morire",
+   "a": "psi:M4.10",
+   "titolo_a": "Morire: accompagnamento e fasi discusse",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:R1.4",
+   "titolo_da": "Fine vita: accompagnare, sospendere, aiutare a morire",
+   "a": "con:E1.11",
+   "titolo_a": "Sallekhanā: il voto di fine vita, dibattito etico e giuridico",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:R1.4",
+   "titolo_da": "Fine vita: accompagnare, sospendere, aiutare a morire",
+   "a": "con:W7.6",
+   "titolo_a": "Fine vita: presenza e accompagnamento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:R1.5",
+   "titolo_da": "Donazione, trapianti, risorse scarse",
+   "a": "psi:T3.11",
+   "titolo_a": "Donazione, trapianti, decisioni difficili",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:R1.7",
+   "titolo_da": "Potenziare corpo e mente",
+   "a": "con:V6.6",
+   "titolo_a": "Potenziare la mente: chi decide che cosa è meglio",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:R1.8",
+   "titolo_da": "Segreto professionale e dovere di proteggere",
+   "a": "psi:W1.5",
+   "titolo_a": "Segreto professionale e sue eccezioni",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:R1.9",
+   "titolo_da": "Riduzione del danno",
+   "a": "psi:U5.4",
+   "titolo_a": "Riduzione del danno",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:R1.10",
+   "titolo_da": "Eugenetica: storia e avvertimenti",
+   "a": "psi:N2.12",
+   "titolo_a": "Storia nera dei test: eugenetica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:R1.11",
+   "titolo_da": "Neurodiversità e disabilità: differenza o mancanza?",
+   "a": "psi:N3.5",
+   "titolo_a": "Neurodiversità: un cambio di prospettiva",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:R1.11",
+   "titolo_da": "Neurodiversità e disabilità: differenza o mancanza?",
+   "a": "psi:R3.1",
+   "titolo_a": "Inclusione: principi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:R1.12",
+   "titolo_da": "Interventi educativi e consenso dei bambini",
+   "a": "psi:V2.13",
+   "titolo_a": "Analisi del comportamento applicata: usi e critiche",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:R2.1",
+   "titolo_da": "Che cosa dobbiamo agli animali?",
+   "a": "psi:B5.6",
+   "titolo_a": "Ricerca con animali: argomenti e limiti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:R2.4",
+   "titolo_da": "Ecologia profonda e altre etiche ambientali",
+   "a": "con:S7.9",
+   "titolo_a": "Ecologia contemplativa come campo di studi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:R2.4",
+   "titolo_da": "Ecologia profonda e altre etiche ambientali",
+   "a": "con:S4.3",
+   "titolo_a": "Ecologia profonda e spiritualità della terra",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:R2.6",
+   "titolo_da": "Animali e attenzione reciproca",
+   "a": "con:S7.6",
+   "titolo_a": "Animali e attenzione reciproca",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:R2.6",
+   "titolo_da": "Animali e attenzione reciproca",
+   "a": "con:U6.7",
+   "titolo_a": "Comportamenti simili in altri animali? Quiete, attenzione, lutto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:R3.1",
+   "titolo_da": "Pena, pena di morte, carcere",
+   "a": "con:V4.10",
+   "titolo_a": "Meditazione e yoga in carcere",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:R3.2",
+   "titolo_da": "Guerra e pace: guerra giusta, pacifismo",
+   "a": "con:V2.6",
+   "titolo_a": "Violenza legittimata con argomenti contemplativi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:R3.2",
+   "titolo_da": "Guerra e pace: guerra giusta, pacifismo",
+   "a": "psi:W3.2",
+   "titolo_a": "Psicologia militare e della pace",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:R3.2",
+   "titolo_da": "Guerra e pace: guerra giusta, pacifismo",
+   "a": "con:V9.7",
+   "titolo_a": "Si può contemplare in tempo di guerra?",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:R3.3",
+   "titolo_da": "Nonviolenza",
+   "a": "con:S5.3",
+   "titolo_a": "Capitini e Dolci: nonviolenza in Italia",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:R3.3",
+   "titolo_da": "Nonviolenza",
+   "a": "con:S5.2",
+   "titolo_a": "Martin Luther King e la preparazione interiore",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:R3.4",
+   "titolo_da": "Etica degli affari e del lavoro",
+   "a": "con:W8.8",
+   "titolo_a": "Quando il problema è l'organizzazione e non chi lavora",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:R3.6",
+   "titolo_da": "Etica dell'insegnamento",
+   "a": "con:W1.8",
+   "titolo_a": "Valutare senza giudicare l'interiorità",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:R3.6",
+   "titolo_da": "Etica dell'insegnamento",
+   "a": "con:W2.1",
+   "titolo_a": "Presentare una pratica in modo laico e volontario",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:R3.7",
+   "titolo_da": "Il mercato può vendere tutto?",
+   "a": "con:V6.3",
+   "titolo_a": "Brevettare o registrare pratiche tradizionali",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:R3.7",
+   "titolo_da": "Il mercato può vendere tutto?",
+   "a": "con:V4.1",
+   "titolo_a": "Il mercato del benessere",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:R3.8",
+   "titolo_da": "Autorità, fiducia, abuso",
+   "a": "con:V3.1",
+   "titolo_a": "Autorità del maestro: funzioni e pericoli",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:R3.8",
+   "titolo_da": "Autorità, fiducia, abuso",
+   "a": "con:V3.2",
+   "titolo_a": "Abusi nei gruppi spirituali: schemi ricorrenti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:R3.8",
+   "titolo_da": "Autorità, fiducia, abuso",
+   "a": "con:V3.5",
+   "titolo_a": "Codici etici e responsabilità",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:S1.1",
+   "titolo_da": "La tecnica è neutrale?",
+   "a": "inf:U3.1",
+   "titolo_a": "Tecnologia e valori: la tecnologia non è neutrale",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:S1.3",
+   "titolo_da": "Lavoro, automazione, tempo liberato",
+   "a": "con:S4.16",
+   "titolo_a": "Ozio, noia, lentezza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:S1.4",
+   "titolo_da": "Accelerazione e risonanza",
+   "a": "con:V8.2",
+   "titolo_a": "Accelerazione e risonanza (Hartmut Rosa)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:S2.1",
+   "titolo_da": "Che cos'è l'informazione?",
+   "a": "inf:U2.1",
+   "titolo_a": "Che cos'è l'informazione: prospettive filosofiche",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:S2.4",
+   "titolo_da": "Economia dell'attenzione",
+   "a": "con:V8.1",
+   "titolo_a": "Economia dell'attenzione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:S2.4",
+   "titolo_da": "Economia dell'attenzione",
+   "a": "con:V8.3",
+   "titolo_a": "Attenzione come bene comune",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:S2.5",
+   "titolo_da": "Privacy: perché conta",
+   "a": "con:V4.9",
+   "titolo_a": "Dati personali e app di meditazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:S2.5",
+   "titolo_da": "Privacy: perché conta",
+   "a": "con:V6.4",
+   "titolo_a": "Dati su respiro, sonno, umore: a chi servono",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:S3.1",
+   "titolo_da": "Allineare un'IA ai valori: quali, di chi?",
+   "a": "inf:O7.4",
+   "titolo_a": "Allineamento ai valori umani",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:S3.2",
+   "titolo_da": "Discriminazione algoritmica ed equità",
+   "a": "inf:U3.2",
+   "titolo_a": "Bias algoritmico e discriminazione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:S3.2",
+   "titolo_da": "Discriminazione algoritmica ed equità",
+   "a": "psi:C2.11",
+   "titolo_a": "Test equo: differenze di gruppo e discriminazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:S3.3",
+   "titolo_da": "Chi risponde degli errori di una macchina?",
+   "a": "inf:U3.4",
+   "titolo_a": "Responsabilità: chi risponde degli errori di un sistema automatico",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:S3.6",
+   "titolo_da": "Una macchina può creare?",
+   "a": "inf:Q14.4",
+   "titolo_a": "Una macchina può essere creativa?",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:S3.8",
+   "titolo_da": "Spinte gentili, manipolazione, autonomia",
+   "a": "psi:I4.10",
+   "titolo_a": "Spinte gentili (nudge): effetti ed etica",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:S3.8",
+   "titolo_da": "Spinte gentili, manipolazione, autonomia",
+   "a": "psi:S2.6",
+   "titolo_a": "Politiche pubbliche basate sul comportamento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:T1.4",
+   "titolo_da": "Il velo di ignoranza",
+   "a": "psi:P5.9",
+   "titolo_a": "Giustizia e reciprocità",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:T1.6",
+   "titolo_da": "Democrazia: perché vale",
+   "a": "con:V8.8",
+   "titolo_a": "Contemplazione, democrazia, disaccordo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:T1.11",
+   "titolo_da": "Potere, violenza, totalitarismo",
+   "a": "con:V3.4",
+   "titolo_a": "Istituzioni contemplative e potere politico",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:T1.12",
+   "titolo_da": "Contemplazione e impegno politico",
+   "a": "con:V4.8",
+   "titolo_a": "Contemplazione e politica: ritiro o resistenza?",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:T1.12",
+   "titolo_da": "Contemplazione e impegno politico",
+   "a": "con:V2.4",
+   "titolo_a": "Compassione e indignazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:T1.12",
+   "titolo_da": "Contemplazione e impegno politico",
+   "a": "con:A6.2",
+   "titolo_a": "Vita attiva e vita contemplativa: una distinzione e le sue critiche",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:T2.2",
+   "titolo_da": "Norma, diritto, dovere, potere",
+   "a": "log:M4.8",
+   "titolo_a": "Norme giuridiche: diritti, poteri, eccezioni (Hohfeld)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:T2.3",
+   "titolo_da": "Interpretare e argomentare nel diritto",
+   "a": "log:B7.7",
+   "titolo_a": "Argomentazione nel diritto: precedenti, interpretazione, prova",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:T2.4",
+   "titolo_da": "Diritti umani: fondamento e critiche",
+   "a": "lin:S5.5",
+   "titolo_a": "Diritti linguistici",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:T2.4",
+   "titolo_da": "Diritti umani: fondamento e critiche",
+   "a": "psi:W2.12",
+   "titolo_a": "Psicologia e diritti civili",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:T2.5",
+   "titolo_da": "Laicità e libertà religiosa",
+   "a": "con:V4.6",
+   "titolo_a": "Libertà religiosa e minoranze",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:T2.5",
+   "titolo_da": "Laicità e libertà religiosa",
+   "a": "con:V3.7",
+   "titolo_a": "\"Setta\" e \"nuovo movimento religioso\": parole e ricerca",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:T2.5",
+   "titolo_da": "Laicità e libertà religiosa",
+   "a": "con:W2.4",
+   "titolo_a": "Studiare le tradizioni senza proselitismo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:T2.5",
+   "titolo_da": "Laicità e libertà religiosa",
+   "a": "con:W5.12",
+   "titolo_a": "Religione o attività alternativa: confronto informato",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:T2.5",
+   "titolo_da": "Laicità e libertà religiosa",
+   "a": "con:V4.5",
+   "titolo_a": "Stato laico e pratiche contemplative nella scuola pubblica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:T2.6",
+   "titolo_da": "Giustizia riparativa e mediazione",
+   "a": "con:W8.5",
+   "titolo_a": "Giustizia, mediazione, conflitto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:T2.7",
+   "titolo_da": "Responsabilità penale e malattia mentale",
+   "a": "psi:W2.4",
+   "titolo_a": "Capacità di intendere e di volere",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:T3.1",
+   "titolo_da": "Genere: natura, società, esperienza",
+   "a": "psi:N3.9",
+   "titolo_a": "Ruoli di genere: come si imparano, come cambiano",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:T3.1",
+   "titolo_da": "Genere: natura, società, esperienza",
+   "a": "psi:O2.2",
+   "titolo_a": "Identità di genere: concetti e ricerca",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:T3.3",
+   "titolo_da": "Razza: un concetto senza basi biologiche, con effetti reali",
+   "a": "psi:N2.8",
+   "titolo_a": "Differenze tra gruppi: errori e abusi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:T3.3",
+   "titolo_da": "Razza: un concetto senza basi biologiche, con effetti reali",
+   "a": "con:V7.6",
+   "titolo_a": "Razza, migrazioni e spazi di pratica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:T3.5",
+   "titolo_da": "Classe, privilegio, tempo",
+   "a": "con:V4.4",
+   "titolo_a": "Accesso, costi, inclusione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:T3.5",
+   "titolo_da": "Classe, privilegio, tempo",
+   "a": "psi:Q3.6",
+   "titolo_a": "Disuguaglianze e salute mentale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:T3.5",
+   "titolo_da": "Classe, privilegio, tempo",
+   "a": "con:V7.5",
+   "titolo_a": "Classe sociale e tempo per contemplare",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:T3.6",
+   "titolo_da": "Intrecci di disuguaglianze",
+   "a": "con:S5.5",
+   "titolo_a": "Contemplazione, genere, razza, classe",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:T3.7",
+   "titolo_da": "Riconoscimento e rispetto",
+   "a": "psi:O2.6",
+   "titolo_a": "Identità religiosa e spirituale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:T3.9",
+   "titolo_da": "Medicalizzare, adattare, produrre: critica del benessere",
+   "a": "con:S1.8",
+   "titolo_a": "Mindfulness nelle aziende e nell'esercito: usi contestati",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:T3.9",
+   "titolo_da": "Medicalizzare, adattare, produrre: critica del benessere",
+   "a": "psi:K4.4",
+   "titolo_a": "Psicologia positiva: contributi e critiche",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:T3.9",
+   "titolo_da": "Medicalizzare, adattare, produrre: critica del benessere",
+   "a": "con:V8.7",
+   "titolo_a": "Benessere individuale e cause sociali del disagio",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:T3.9",
+   "titolo_da": "Medicalizzare, adattare, produrre: critica del benessere",
+   "a": "con:S1.9",
+   "titolo_a": "McMindfulness: la critica di Purser",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:T3.9",
+   "titolo_da": "Medicalizzare, adattare, produrre: critica del benessere",
+   "a": "con:V6.5",
+   "titolo_a": "Pratiche come strumenti di produttività o di controllo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:T3.11",
+   "titolo_da": "Valori che cambiano tra persone e società",
+   "a": "psi:N3.2",
+   "titolo_a": "Valori",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:U1.3",
+   "titolo_da": "Che cosa succede davanti a un'opera",
+   "a": "con:S6.1",
+   "titolo_a": "Che cosa rende contemplativa un'opera",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:U1.3",
+   "titolo_da": "Che cosa succede davanti a un'opera",
+   "a": "psi:S4.5",
+   "titolo_a": "Psicologia dell'arte",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:U1.10",
+   "titolo_da": "Neuroestetica: che cosa spiega e che cosa no",
+   "a": "psi:D5.5",
+   "titolo_a": "Neuroestetica",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:U1.11",
+   "titolo_da": "Mostrare il sacro: musei, contesti, sguardi",
+   "a": "con:S6.10",
+   "titolo_a": "Mostrare il sacro in un museo",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:U2.1",
+   "titolo_da": "Filosofia della religione: ragionare su Dio senza catechismo",
+   "a": "con:A2.4",
+   "titolo_a": "Storia delle religioni e contemplazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:U2.3",
+   "titolo_da": "Argomenti per l'esistenza di Dio",
+   "a": "log:L4.5",
+   "titolo_a": "Argomenti ontologici modali: analisi della forma",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:U2.4",
+   "titolo_da": "Il problema del male",
+   "a": "con:V9.3",
+   "titolo_a": "Male e compassione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:U2.6",
+   "titolo_da": "Perché si crede: spiegare una credenza la confuta?",
+   "a": "psi:Q2.1",
+   "titolo_a": "Perché si crede: spiegazioni psicologiche",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:U2.7",
+   "titolo_da": "Esperienza religiosa: che cosa dimostra?",
+   "a": "con:T7.6",
+   "titolo_a": "Esperienze di svolta e conversione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:U2.7",
+   "titolo_da": "Esperienza religiosa: che cosa dimostra?",
+   "a": "psi:F5.6",
+   "titolo_a": "Esperienze mistiche e psicologia della religione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:U2.7",
+   "titolo_da": "Esperienza religiosa: che cosa dimostra?",
+   "a": "con:T4.2",
+   "titolo_a": "Esperienze mistiche: criteri di Stace e critiche",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:U2.8",
+   "titolo_da": "Mistica: storia di una categoria",
+   "a": "con:A1.8",
+   "titolo_a": "Mistica: storia di una categoria",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:U2.9",
+   "titolo_da": "Pluralismo religioso",
+   "a": "con:A2.7",
+   "titolo_a": "Teologia comparata e studi interreligiosi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:U2.10",
+   "titolo_da": "Secolarizzazione e spiritualità senza religione",
+   "a": "con:A1.7",
+   "titolo_a": "Religione, spiritualità, secolare: confini mobili",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:U2.10",
+   "titolo_da": "Secolarizzazione e spiritualità senza religione",
+   "a": "con:A6.12",
+   "titolo_a": "Laicizzazione della contemplazione dall'Ottocento a oggi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:U2.11",
+   "titolo_da": "Trascendenza e immanenza",
+   "a": "con:A7.7",
+   "titolo_a": "Trascendenza, autotrascendenza, immanenza",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:U2.12",
+   "titolo_da": "Dottrina, testimonianza, istruzione, risultato: che cosa si afferma",
+   "a": "con:A4.2",
+   "titolo_a": "Dottrina, istruzione pratica, testimonianza, risultato di ricerca",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:U2.12",
+   "titolo_da": "Dottrina, testimonianza, istruzione, risultato: che cosa si afferma",
+   "a": "con:A4.1",
+   "titolo_a": "Racconto di un'esperienza e interpretazione dell'esperienza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:U2.12",
+   "titolo_da": "Dottrina, testimonianza, istruzione, risultato: che cosa si afferma",
+   "a": "con:A3.5",
+   "titolo_a": "Punto di vista interno ed esterno (emico ed etico)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:U2.14",
+   "titolo_da": "Mistica quotidiana: Rahner, de Certeau",
+   "a": "con:P5.14",
+   "titolo_a": "Mistica quotidiana di Rahner e de Certeau",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:V1.1",
+   "titolo_da": "Che cosa vuol dire stare bene",
+   "a": "con:V9.6",
+   "titolo_a": "Che cosa vuol dire stare bene",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:V1.1",
+   "titolo_da": "Che cosa vuol dire stare bene",
+   "a": "psi:K4.1",
+   "titolo_a": "Felicità: piacere e significato",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:V1.1",
+   "titolo_da": "Che cosa vuol dire stare bene",
+   "a": "psi:K4.5",
+   "titolo_a": "Benessere psicologico (Ryff)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:V1.3",
+   "titolo_da": "La vita ha un senso?",
+   "a": "psi:K4.7",
+   "titolo_a": "Senso della vita",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:V1.4",
+   "titolo_da": "Saggezza",
+   "a": "psi:I5.8",
+   "titolo_a": "Saggezza",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:V1.4",
+   "titolo_da": "Saggezza",
+   "a": "con:T5.7",
+   "titolo_a": "Saggezza: si può studiare?",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:V1.6",
+   "titolo_da": "Fine in sé o mezzo: il valore delle attività",
+   "a": "con:A5.8",
+   "titolo_a": "Valore del contemplare: fine in sé o mezzo?",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:V1.6",
+   "titolo_da": "Fine in sé o mezzo: il valore delle attività",
+   "a": "con:A5.9",
+   "titolo_a": "Contemplazione e vita buona",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:V1.7",
+   "titolo_da": "Ozio, noia, lentezza",
+   "a": "con:S4.16",
+   "titolo_a": "Ozio, noia, lentezza",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:V1.9",
+   "titolo_da": "Persona e valori nella psicologia umanistica",
+   "a": "psi:A3.10",
+   "titolo_a": "Psicologia umanistica: Maslow, Rogers",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:V2.1",
+   "titolo_da": "Morire: è un male per chi muore?",
+   "a": "con:V9.1",
+   "titolo_a": "Morte: pensarci senza evitarla",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:V2.1",
+   "titolo_da": "Morire: è un male per chi muore?",
+   "a": "con:B3.7",
+   "titolo_a": "Contemplare la morte",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:V2.3",
+   "titolo_da": "Sofferenza e senso",
+   "a": "con:V9.2",
+   "titolo_a": "Sofferenza e senso",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:V2.3",
+   "titolo_da": "Sofferenza e senso",
+   "a": "psi:V4.4",
+   "titolo_a": "Logoterapia ed esistenziale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:V2.4",
+   "titolo_da": "Finitezza e desiderio di infinito",
+   "a": "con:V9.5",
+   "titolo_a": "Finitezza e desiderio di infinito",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:V2.6",
+   "titolo_da": "Situazioni-limite e soglie",
+   "a": "con:B9.8",
+   "titolo_a": "Soglie della vita: nascite, partenze, morti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:V2.8",
+   "titolo_da": "Tempo vissuto",
+   "a": "psi:E4.5",
+   "titolo_a": "Percezione del tempo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:V3.1",
+   "titolo_da": "Esercizi spirituali: la tesi di Hadot",
+   "a": "con:W5.7",
+   "titolo_a": "Filosofia: esercizi, non solo teorie",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:V3.1",
+   "titolo_da": "Esercizi spirituali: la tesi di Hadot",
+   "a": "con:A5.1",
+   "titolo_a": "La meditazione è una forma di filosofia? Argomenti pro e contro",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:V3.3",
+   "titolo_da": "Meditare è filosofare? Argomenti pro e contro",
+   "a": "con:A5.1",
+   "titolo_a": "La meditazione è una forma di filosofia? Argomenti pro e contro",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:V3.4",
+   "titolo_da": "Che cosa si può dedurre da un'esperienza contemplativa",
+   "a": "con:A5.6",
+   "titolo_a": "Metafisica dell'esperienza contemplativa: che cosa se ne può dedurre",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:V3.5",
+   "titolo_da": "Mete diverse: unione, estinzione, isolamento, comunione",
+   "a": "con:T3.3",
+   "titolo_a": "Unione, comunione, non dualità, isolamento: mete diverse",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:V3.5",
+   "titolo_da": "Mete diverse: unione, estinzione, isolamento, comunione",
+   "a": "con:T3.6",
+   "titolo_a": "Risveglio: una parola, molti significati",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:V3.5",
+   "titolo_da": "Mete diverse: unione, estinzione, isolamento, comunione",
+   "a": "con:F1.10",
+   "titolo_a": "Nibbāna",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:V3.5",
+   "titolo_da": "Mete diverse: unione, estinzione, isolamento, comunione",
+   "a": "log:S6.7",
+   "titolo_a": "Non dualità: uso e limiti di un concetto dal punto di vista logico",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:V3.6",
+   "titolo_da": "Autocoltivazione in Asia e in Grecia: un confronto",
+   "a": "con:T7.8",
+   "titolo_a": "Maturità contemplativa: criteri possibili",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:V3.7",
+   "titolo_da": "Consulenza e pratiche filosofiche: che cosa sono, che cosa non sono",
+   "a": "psi:V4.9",
+   "titolo_a": "Terapie narrative e costruttiviste",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:V3.8",
+   "titolo_da": "Silenzio: scelto, imposto, condiviso",
+   "a": "con:B8.2",
+   "titolo_a": "Silenzio scelto e silenzio imposto",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:V3.8",
+   "titolo_da": "Silenzio: scelto, imposto, condiviso",
+   "a": "con:S8.3",
+   "titolo_a": "Stanze del silenzio in ospedali, aeroporti, scuole",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:V3.9",
+   "titolo_da": "Equanimità, distacco, indifferenza",
+   "a": "con:A7.5",
+   "titolo_a": "Equanimità, distacco, indifferenza: non confonderli",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:W1.2",
+   "titolo_da": "Filosofia con i bambini e comunità di ricerca",
+   "a": "log:W4.9",
+   "titolo_a": "Debate e comunità di ricerca (philosophy for children)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:W1.2",
+   "titolo_da": "Filosofia con i bambini e comunità di ricerca",
+   "a": "con:W2.6",
+   "titolo_a": "Comunità di ricerca filosofica",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:W1.5",
+   "titolo_da": "Dibattito regolamentato",
+   "a": "log:W4.9",
+   "titolo_a": "Debate e comunità di ricerca (philosophy for children)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:W1.7",
+   "titolo_da": "Temi delicati in classe: neutralità, imparzialità, passione",
+   "a": "con:W9.7",
+   "titolo_a": "Che cosa va insegnato a tutti e che cosa no",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:W1.9",
+   "titolo_da": "Insegnare chi si è: la persona che insegna",
+   "a": "con:W1.4",
+   "titolo_a": "Parker Palmer: chi è la persona che insegna",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:W1.9",
+   "titolo_da": "Insegnare chi si è: la persona che insegna",
+   "a": "con:W1.3",
+   "titolo_a": "Attenzione come tema educativo: Weil, James, Montessori",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:W1.10",
+   "titolo_da": "Pedagogia contemplativa: domande filosofiche",
+   "a": "con:W1.1",
+   "titolo_a": "Che cos'è la pedagogia contemplativa",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:W3.1",
+   "titolo_da": "Filosofia e logica",
+   "a": "log:W4.12",
+   "titolo_a": "Percorsi interdisciplinari: logica, lingua, mente, pratiche contemplative",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:W3.5",
+   "titolo_da": "Filosofia e lingue",
+   "a": "lin:A1.8",
+   "titolo_a": "Discipline vicine: filologia, filosofia, psicologia, informatica, antropologia",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:W3.6",
+   "titolo_da": "Filosofia e pratiche contemplative",
+   "a": "con:W2.8",
+   "titolo_a": "Percorso tra logica, mente e tradizioni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:W3.6",
+   "titolo_da": "Filosofia e pratiche contemplative",
+   "a": "psi:W3.9",
+   "titolo_a": "Psicologia contemplativa",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fil:W3.9",
+   "titolo_da": "Studiare filosofia in Italia e dopo",
+   "a": "log:W3.13",
+   "titolo_a": "La logica in Italia nel Novecento",
    "tipo": "vicino"
   }
  ]

@@ -7,25 +7,25 @@
 ---
 
 ## W1 Pedagogia contemplativa
-- **W1.1** Che cos'è la pedagogia contemplativa · [2–3] · ⟵ A2.3 · ◇ fil · ▸ metodo
+- **W1.1** Che cos'è la pedagogia contemplativa · [2–3] · ⟵ A2.3 · ▸ metodo
 - **W1.2** Contemplative Education Network e altre reti · [2–3] · ⟵ W1.1 · ▸ metodo
-- **W1.3** Attenzione come tema educativo: Weil, James, Montessori · [2–3] · ⟵ W1.1 · ◇ fil · ▸ metodo
-- **W1.4** Parker Palmer: chi è la persona che insegna · [3] · ⟵ W1.1 · ◇ fil · ▸ metodo
+- **W1.3** Attenzione come tema educativo: Weil, James, Montessori · [2–3] · ⟵ W1.1 · ▸ metodo
+- **W1.4** Parker Palmer: chi è la persona che insegna · [3] · ⟵ W1.1 · ▸ metodo
 - **W1.5** Tacere in classe: usi del silenzio · [2] · ⟵ W1.1, B2.9 · ▸ metodo
 - **W1.6** Leggere e scrivere lentamente · [1–2] · ⟵ B5.3 · ▸ metodo
 - **W1.7** Osservare a lungo: arte, natura, dati · [1–2] · ⟵ S4.4 · ▸ metodo
-- **W1.8** Valutare senza giudicare l'interiorità · [3] · ⟵ W1.1 · ◇ fil · ▸ metodo
+- **W1.8** Valutare senza giudicare l'interiorità · [3] · ⟵ W1.1 · ▸ metodo
 - **W1.9** Contemplazione e discipline scientifiche · [2–3] · ⟵ W1.7 · ⇄ log:F5.5 · ▸ metodo
 
 ## W2 A scuola
-- **W2.1** Presentare una pratica in modo laico e volontario · [2] · ⟵ V4.5, V1.9 · ◇ fil · ▸ metodo
+- **W2.1** Presentare una pratica in modo laico e volontario · [2] · ⟵ V4.5, V1.9 · ▸ metodo
 - **W2.2** Un minuto di quiete · [1] · ⟵ B2.1 · ▸ metodo
 - **W2.3** Movimento e respiro naturale in classe · [1] · ⟵ B6.3 · ▸ metodo
-- **W2.4** Studiare le tradizioni senza proselitismo · [2] · ⟵ A3.6 · ◇ fil · ▸ metodo
+- **W2.4** Studiare le tradizioni senza proselitismo · [2] · ⟵ A3.6 · ▸ metodo
 - **W2.5** Dialogo e ascolto a coppie · [1–2] · ⟵ B4.6 · ⇄ log:B5.7 · ▸ metodo
-- **W2.6** Comunità di ricerca filosofica · [2–3] · ⟵ B3.8 · ≈ log:W4.9 · ◇ fil · ▸ metodo
+- **W2.6** Comunità di ricerca filosofica · [2–3] · ⟵ B3.8 · ≈ log:W4.9 · ▸ metodo
 - **W2.7** Benessere dei docenti · [2] · ⟵ V1.2 · ▸ metodo
-- **W2.8** Percorso tra logica, mente e tradizioni · [2–3] · ⟵ W2.4, A4.5 · ≈ log:W4.12 · ◇ fil · ▸ metodo
+- **W2.8** Percorso tra logica, mente e tradizioni · [2–3] · ⟵ W2.4, A4.5 · ≈ log:W4.12 · ▸ metodo
 - **W2.9** Percorso tra tecnologia e attenzione · [2] · ⟵ S4.14 · ⇄ inf:U7.6 · ▸ metodo
 - **W2.10** Che cosa non fare: diagnosi, terapia, promesse · [2] · ⟵ W2.1 · ▸ metodo
 
@@ -56,12 +56,12 @@
 - **W5.4** Lettere: lettura lenta di un testo · [1–2] · ⟵ B5.3 · ▸ metodo
 - **W5.5** Lingue: ascoltare prima di tradurre · [1–2] · ⟵ B2.7 · ▸ metodo
 - **W5.6** Storia: contemplare un documento, una fotografia · [1–2] · ⟵ S6.2 · ▸ metodo
-- **W5.7** Filosofia: esercizi, non solo teorie · [2] · ⟵ M1.1 · ◇ fil · ▸ metodo
+- **W5.7** Filosofia: esercizi, non solo teorie · [2] · ⟵ M1.1 · ▸ metodo
 - **W5.8** Arte e musica: durata dell'attenzione · [1] · ⟵ S6.2 · ▸ metodo
 - **W5.9** Scienze motorie: respiro e movimento · [1] · ⟵ B6.3 · ▸ metodo
 - **W5.10** Laboratori tecnici: attenzione, sicurezza, cura del gesto · [1–2] · ⟵ B6.7 · ▸ metodo
 - **W5.11** Educazione civica: attenzione, dissenso, ascolto · [1–2] · ⟵ B4.6 · ⇄ log:B5.7 · ▸ metodo
-- **W5.12** Religione o attività alternativa: confronto informato · [2] · ⟵ W2.4 · ◇ fil · ▸ metodo
+- **W5.12** Religione o attività alternativa: confronto informato · [2] · ⟵ W2.4 · ▸ metodo
 
 ## W6 Progettare e valutare un percorso
 - **W6.1** Obiettivi realistici e non terapeutici · [2] · ⟵ W2.10 · ▸ metodo
@@ -79,7 +79,7 @@
 - **W7.3** Età adulta: tempo scarso e pratiche brevi · [1–2] · ⟵ W3.2 · ▸ metodo
 - **W7.4** Genitori e cura dei figli · [2] · ⟵ W7.3 · ▸ metodo
 - **W7.5** Vecchiaia: memoria, bilancio, gratitudine · [3] · ⟵ U5.5 · ▸ metodo
-- **W7.6** Fine vita: presenza e accompagnamento · [3] · ⟵ U4.9 · ◇ fil · ▸ metodo
+- **W7.6** Fine vita: presenza e accompagnamento · [3] · ⟵ U4.9 · ▸ metodo
 - **W7.7** Pratica tra generazioni · [2] · ⟵ W7.1 · ▸ metodo
 
 ## W8 Lavoro e professioni
@@ -87,16 +87,16 @@
 - **W8.2** Riunioni con un momento di silenzio · [1–2] · ⟵ B2.9 · ▸ metodo
 - **W8.3** Cura e professioni d'aiuto · [2–3] · ⟵ T9.7 · ▸ metodo
 - **W8.4** Decidere sotto pressione · [2–3] · ⟵ W8.3, L3.9 · ⇄ log:U2.3 · ▸ metodo
-- **W8.5** Giustizia, mediazione, conflitto · [3] · ⟵ B4.6 · ⇄ log:B5.7 · ◇ fil · ▸ metodo
+- **W8.5** Giustizia, mediazione, conflitto · [3] · ⟵ B4.6 · ⇄ log:B5.7 · ▸ metodo
 - **W8.6** Informatici e lavoro concentrato · [2] · ⟵ W3.9 · ▸ metodo
 - **W8.7** Artisti, artigiani, musicisti · [2] · ⟵ L7.5 · ▸ metodo
-- **W8.8** Quando il problema è l'organizzazione e non chi lavora · [2] · ⟵ V8.7 · ◇ fil · ▸ metodo
+- **W8.8** Quando il problema è l'organizzazione e non chi lavora · [2] · ⟵ V8.7 · ▸ metodo
 
 ## W9 Questioni aperte
 - **W9.1** Che cosa non sappiamo ancora: una lista ragionata · [3] · ⟵ U1.8 · ▸ ricerca
 - **W9.2** Quali effetti dipendono dalla pratica e quali dal contesto · [3] · ⟵ U1.3 · ▸ ricerca
 - **W9.3** Pratiche poco studiate: preghiera, canto, pellegrinaggio, silenzio · [3] · ⟵ A2.8 · ▸ ricerca
-- **W9.4** Esiste un nucleo comune? · [3] · ⟵ A3.1 · ◇ fil · ▸ ricerca
-- **W9.5** Può esistere una contemplazione senza valori? · [3] · ⟵ V2.1, S1.10 · ◇ fil · ▸ ricerca
-- **W9.6** Come unire prima e terza persona · [4] · ⟵ U7.4 · ◇ fil · ▸ ricerca
-- **W9.7** Che cosa va insegnato a tutti e che cosa no · [3] · ⟵ U5.2, W6.1 · ◇ fil · ▸ ricerca
+- **W9.4** Esiste un nucleo comune? · [3] · ⟵ A3.1 · ▸ ricerca
+- **W9.5** Può esistere una contemplazione senza valori? · [3] · ⟵ V2.1, S1.10 · ▸ ricerca
+- **W9.6** Come unire prima e terza persona · [4] · ⟵ U7.4 · ▸ ricerca
+- **W9.7** Che cosa va insegnato a tutti e che cosa no · [3] · ⟵ U5.2, W6.1 · ▸ ricerca

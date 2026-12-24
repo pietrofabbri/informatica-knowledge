@@ -23,14 +23,14 @@
 - **R2.5** Il cubo di Barendregt · [4] · ⟵ R2.4
 
 ## R3 Proposizioni come tipi
-- **R3.1** Corrispondenza di Curry-Howard · [3–4] · ⟵ R2.1, N1.3 · ≈ inf:F7.7 · ◇ fil
+- **R3.1** Corrispondenza di Curry-Howard · [3–4] · ⟵ R2.1, N1.3 · ≈ inf:F7.7
 - **R3.2** Prove come programmi, normalizzare come calcolare · [4] · ⟵ R3.1, G2.5
 - **R3.3** Logica classica e operatori di controllo · [4] · ⟵ R3.2
 - **R3.4** Prove senza rilevanza computazionale · [4] · ⟵ R3.2
 
 ## R4 Teoria dei tipi dipendenti
 - **R4.1** Tipi dipendenti · [4] · ⟵ R3.1 · ≈ inf:F7.6
-- **R4.2** Teoria intuizionista dei tipi di Martin-Löf · [4] · ⟵ R4.1 · ◇ fil
+- **R4.2** Teoria intuizionista dei tipi di Martin-Löf · [4] · ⟵ R4.1
 - **R4.3** Tipo identità · [4] · ⟵ R4.2
 - **R4.4** Calcolo delle costruzioni induttive · [4] · ⟵ R4.1, R2.5
 - **R4.5** Teoria omotopica dei tipi e univalenza · [4] · ⟵ R4.3

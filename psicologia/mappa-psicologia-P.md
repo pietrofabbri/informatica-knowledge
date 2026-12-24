@@ -54,24 +54,24 @@
 - **P4.1** Noi e loro: identità sociale (Tajfel) · [1–2] · ⟵ O2.1 · ▸ ricerca · ⚖ replicata
 - **P4.2** Conflitto realistico: la Caverna dei ladri · [2] · ⟵ P4.1 · ▸ ricerca
 - **P4.3** Ipotesi del contatto · [2] · ⟵ P1.5, P4.2 · ▸ ricerca · ⚖ replicata
-- **P4.4** Deumanizzazione · [2–3] · ⟵ P4.1 · ◇ fil · ▸ ricerca
+- **P4.4** Deumanizzazione · [2–3] · ⟵ P4.1 · ▸ ricerca
 - **P4.5** Autoritarismo e dominanza sociale · [3] · ⟵ P4.1 · ▸ ricerca
 - **P4.6** Giustificazione del sistema · [3] · ⟵ P4.5 · ▸ ricerca · ⚖ discussa
 - **P4.7** Riconciliazione · [3] · ⟵ P4.3 · ⇄ con:W8.5 · ▸ ricerca
 - **P4.8** Discriminazione vissuta e salute · [2–3] · ⟵ P1.5 · ▸ ricerca
 - **P4.9** Polarizzazione politica · [2] · ⟵ P4.1, P3.9 · ⇄ con:V8.8 · ▸ ricerca
-- **P4.10** Genocidi: spiegazioni psicologiche e limiti · [3] · ⟵ P4.4, P3.3 · ◇ fil · ▸ ricerca
+- **P4.10** Genocidi: spiegazioni psicologiche e limiti · [3] · ⟵ P4.4, P3.3 · ▸ ricerca
 
 ## P5 Aiutare e nuocere
 - **P5.1** Comportamento prosociale · [1–2] · ⟵ P1.11 · ⇄ con:U3.5 · ▸ ricerca
-- **P5.2** Altruismo: esiste quello puro? · [2] · ⟵ P5.1 · ◇ fil · ▸ ricerca
+- **P5.2** Altruismo: esiste quello puro? · [2] · ⟵ P5.1 · ▸ ricerca
 - **P5.3** Aggressività: teorie · [2] · ⟵ K2.2 · ▸ ricerca
 - **P5.4** Videogiochi e violenza: lo stato delle prove · [2] · ⟵ P5.3 · ⇄ inf:Q3.7 · ▸ ricerca · ⚖ ridimensionata
 - **P5.5** Bullismo e cyberbullismo · [2] · ⟵ P5.3 · ≈ inf:U7.7 · ▸ ricerca
 - **P5.6** Bullismo: che cosa funziona per prevenirlo · [2] · ⟵ P5.5 · ▸ ricerca · ⚖ replicata
-- **P5.7** Giudizio morale e intuizioni · [2–3] · ⟵ I4.11 · ⇄ log:B7.6 · ◇ fil · ▸ ricerca
-- **P5.8** Fondamenti morali · [3] · ⟵ P5.7 · ◇ fil · ▸ ricerca · ⚖ discussa
-- **P5.9** Giustizia e reciprocità · [2] · ⟵ P5.1 · ◇ fil · ▸ ricerca
+- **P5.7** Giudizio morale e intuizioni · [2–3] · ⟵ I4.11 · ⇄ log:B7.6 · ▸ ricerca
+- **P5.8** Fondamenti morali · [3] · ⟵ P5.7 · ▸ ricerca · ⚖ discussa
+- **P5.9** Giustizia e reciprocità · [2] · ⟵ P5.1 · ▸ ricerca
 
 ## P6 Vita sociale digitale
 - **P6.1** Reti sociali: quante relazioni reggiamo · [2] · ⟵ O3.1 · ▸ ricerca · ⚖ discussa

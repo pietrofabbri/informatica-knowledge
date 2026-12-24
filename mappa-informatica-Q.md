@@ -122,7 +122,7 @@
 - **Q14.1** Creative coding: Processing, p5.js · [1–2] · ⟵ Q1.2, G1.7
 - **Q14.2** Arte generativa: casualità, regole, rumore di Perlin · [2–3] · ⟵ Q14.1, E7.5.2
 - **Q14.3** Arte e musica con l'IA · [3] · ⟵ Q14.2, O6.4
-- **Q14.4** Una macchina può essere creativa? · [3] · ⟵ Q14.3, U2.4 · ◇ fil
+- **Q14.4** Una macchina può essere creativa? · [3] · ⟵ Q14.3, U2.4
 - **Q14.5** Installazioni interattive e arte digitale · [2–3] · ⟵ Q14.1, R2
 
 ## Q15 Metodi di valutazione in HCI

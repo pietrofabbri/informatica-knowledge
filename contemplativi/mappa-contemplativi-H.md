@@ -23,7 +23,7 @@
 - **H2.3** Karma, Drikung, Drukpa e altri rami Kagyu · [4] · ⟵ H2.2 · ▸ tradizione
 - **H2.4** Sakya · [3] · ⟵ H1.1 · ▸ tradizione
 - **H2.5** Kadam e Geluk: Atiśa e Tsongkhapa · [3] · ⟵ G2.3, H1.1 · ▸ tradizione
-- **H2.6** Jonang e la "vacuità d'altro" · [4] · ⟵ G1.7 · ◇ fil · ▸ tradizione
+- **H2.6** Jonang e la "vacuità d'altro" · [4] · ⟵ G1.7 · ▸ tradizione
 - **H2.7** Bön · [3–4] · ⟵ A1.6 · ▸ tradizione
 - **H2.8** Rimé: movimento non settario · [3–4] · ⟵ H2.1, H2.2, H2.4 · ▸ tradizione
 - **H2.9** Chöd e Shijé: Machig Labdrön · [4] · ⟵ H2.1 · ▸ tradizione
@@ -38,7 +38,7 @@
 - **H3.2** Lojong: addestrare la mente · [2–3] · ⟵ G1.2 · ◇ psi · ▸ pratica
 - **H3.3** Tonglen: dare e ricevere · [3] · ⟵ H3.2 · ▸ pratica
 - **H3.4** Lamrim: contemplazioni graduali · [3] · ⟵ H2.5 · ▸ pratica
-- **H3.5** Dibattito monastico · [2–3] · ⟵ G4.7 · ≈ log:V2.11 · ◇ fil · ▸ pratica
+- **H3.5** Dibattito monastico · [2–3] · ⟵ G4.7 · ≈ log:V2.11 · ▸ pratica
 - **H3.6** Mahāmudrā · [4] · ⟵ H2.2, H1.4 · ◇ psi, fil · ▸ pratica
 - **H3.7** Dzogchen: riconoscere la natura della mente · [4] · ⟵ H2.1, H1.4 · ◇ psi, fil · ▸ pratica
 - **H3.8** Trekchö e tögal: descrizione · [4] · ⟵ H3.7 · ▸ pratica

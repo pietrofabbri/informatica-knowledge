@@ -7,7 +7,7 @@
 ---
 
 ## P1 Monachesimo latino
-- **P1.1** Agostino: interiorità e memoria · [2–3] · ⟵ O1.1 · ◇ fil · ▸ tradizione
+- **P1.1** Agostino: interiorità e memoria · [2–3] · ⟵ O1.1 · ▸ tradizione
 - **P1.2** Cassiano: ponte tra Egitto e Occidente · [3] · ⟵ O1.3 · ▸ tradizione
 - **P1.3** Benedetto: preghiera, lavoro, stabilità · [2] · ⟵ O1.2 · ▸ tradizione
 - **P1.4** Liturgia delle ore · [2] · ⟵ P1.3, B7.7 · ▸ tradizione
@@ -22,13 +22,13 @@
 
 ## P2 Medioevo
 - **P2.1** Ildegarda di Bingen · [2] · ⟵ P1.3 · ▸ tradizione
-- **P2.2** Vittorini: pensare, meditare, contemplare · [3] · ⟵ P1.5 · ◇ psi, fil · ▸ tradizione
+- **P2.2** Vittorini: pensare, meditare, contemplare · [3] · ⟵ P1.5 · ◇ psi · ▸ tradizione
 - **P2.3** Francesco d'Assisi e la contemplazione del creato · [1–2] · ⟵ O1.1 · ▸ tradizione
 - **P2.4** Chiara d'Assisi: lo specchio · [2–3] · ⟵ P2.3 · ▸ tradizione
-- **P2.5** Bonaventura: itinerario della mente · [3] · ⟵ P2.3 · ◇ fil · ▸ tradizione
-- **P2.6** Tommaso d'Aquino sulla contemplazione · [3] · ⟵ P1.10 · ◇ fil · ▸ tradizione
+- **P2.5** Bonaventura: itinerario della mente · [3] · ⟵ P2.3 · ▸ tradizione
+- **P2.6** Tommaso d'Aquino sulla contemplazione · [3] · ⟵ P1.10 · ▸ tradizione
 - **P2.7** Beghine: Hadewijch, Matilde, Margherita Porete · [3] · ⟵ P1.7 · ▸ tradizione
-- **P2.8** Meister Eckhart: distacco e fondo dell'anima · [3] · ⟵ O2.1 · ◇ fil · ▸ tradizione
+- **P2.8** Meister Eckhart: distacco e fondo dell'anima · [3] · ⟵ O2.1 · ▸ tradizione
 - **P2.9** Taulero, Suso, Teologia tedesca · [3–4] · ⟵ P2.8 · ▸ tradizione
 - **P2.10** Ruusbroec · [4] · ⟵ P2.7 · ▸ tradizione
 - **P2.11** Nube della non conoscenza · [3] · ⟵ O2.1 · ▸ tradizione
@@ -38,7 +38,7 @@
 - **P2.15** Devotio moderna e Imitazione di Cristo · [3] · ⟵ P2.7 · ▸ tradizione
 - **P2.16** Jacopone da Todi e la lauda · [2–3] · ⟵ P2.3 · ▸ tradizione
 - **P2.17** Gioacchino da Fiore · [3–4] · ⟵ P1.7 · ▸ tradizione
-- **P2.18** Nicola Cusano: dotta ignoranza e coincidenza degli opposti · [3–4] · ⟵ P2.8 · ⇄ log:O3.6 · ◇ fil · ▸ tradizione
+- **P2.18** Nicola Cusano: dotta ignoranza e coincidenza degli opposti · [3–4] · ⟵ P2.8 · ⇄ log:O3.6 · ▸ tradizione
 
 ## P3 Età moderna
 - **P3.1** Ignazio di Loyola: Esercizi spirituali · [2–3] · ⟵ P1.5, B5.5 · ◇ psi · ▸ tradizione
@@ -59,7 +59,7 @@
 - **P4.1** Lutero: oratio, meditatio, tentatio · [2–3] · ⟵ P1.5 · ▸ tradizione
 - **P4.2** Puritani e meditazione · [3–4] · ⟵ P4.1 · ▸ tradizione
 - **P4.3** Quaccheri: attesa silenziosa · [1–2] · ⟵ B2.9 · ▸ tradizione
-- **P4.4** Jakob Böhme · [3–4] · ⟵ P2.9 · ◇ fil · ▸ tradizione
+- **P4.4** Jakob Böhme · [3–4] · ⟵ P2.9 · ▸ tradizione
 - **P4.5** Pietismo e Fratelli moravi · [3] · ⟵ P4.1 · ▸ tradizione
 - **P4.6** Metodismo: disciplina del metodo · [3] · ⟵ P4.5 · ▸ tradizione
 - **P4.7** Anabattisti e Gelassenheit · [3] · ⟵ P4.1 · ▸ tradizione
@@ -72,7 +72,7 @@
 
 ## P5 Novecento e oggi
 - **P5.1** Charles de Foucauld · [2–3] · ⟵ O1.2 · ▸ tradizione
-- **P5.2** Teresa di Lisieux ed Edith Stein · [2–3] · ⟵ P3.3 · ◇ fil · ▸ tradizione
+- **P5.2** Teresa di Lisieux ed Edith Stein · [2–3] · ⟵ P3.3 · ▸ tradizione
 - **P5.3** Thomas Merton · [2–3] · ⟵ P1.7 · ▸ tradizione
 - **P5.4** Centering Prayer · [3] · ⟵ P2.11, B5.1 · ▸ tradizione
 - **P5.5** John Main e la World Community for Christian Meditation · [2] · ⟵ O2.5 · ▸ tradizione
@@ -81,7 +81,7 @@
 - **P5.8** Zen cristiano: Lassalle, Jäger, Kadowaki · [3] · ⟵ I3.10, P3.1 · ▸ tradizione
 - **P5.9** Dialogo interreligioso monastico · [3] · ⟵ P5.3 · ▸ tradizione
 - **P5.10** Bose, Romena, Camaldoli e altri luoghi italiani · [2] · ⟵ P1.3 · ▸ tradizione
-- **P5.11** Teologia della liberazione e contemplazione nell'azione · [3] · ⟵ P3.1 · ◇ fil · ▸ tradizione
+- **P5.11** Teologia della liberazione e contemplazione nell'azione · [3] · ⟵ P3.1 · ▸ tradizione
 - **P5.12** Richard Rohr e la spiritualità contemplativa popolare · [2] · ⟵ P5.3 · ▸ tradizione
-- **P5.13** Raimon Panikkar · [3–4] · ⟵ P5.7 · ◇ fil · ▸ tradizione
-- **P5.14** Mistica quotidiana di Rahner e de Certeau · [3–4] · ⟵ P3.2 · ◇ fil · ▸ tradizione
+- **P5.13** Raimon Panikkar · [3–4] · ⟵ P5.7 · ▸ tradizione
+- **P5.14** Mistica quotidiana di Rahner e de Certeau · [3–4] · ⟵ P3.2 · ▸ tradizione

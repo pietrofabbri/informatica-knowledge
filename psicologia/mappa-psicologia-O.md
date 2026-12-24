@@ -7,28 +7,28 @@
 ---
 
 ## O1 Il sé
-- **O1.1** Io e me: William James · [2] · ⟵ A2.7 · ◇ fil · ▸ teoria
+- **O1.1** Io e me: William James · [2] · ⟵ A2.7 · ▸ teoria
 - **O1.2** Riconoscersi allo specchio · [1–2] · ⟵ M2.2 · ▸ teoria
 - **O1.3** Concetto di sé · [1] · ⟵ N1.1 · ▸ teoria
 - **O1.4** Autostima: benefici reali e promesse · [1–2] · ⟵ O1.3 · ▸ teoria · ⚖ discussa
 - **O1.5** Sé reale, ideale, doveroso · [2] · ⟵ O1.3 · ▸ teoria
 - **O1.6** Confronto sociale · [1–2] · ⟵ O1.3 · ▸ teoria
 - **O1.7** Presentarsi agli altri · [1–2] · ⟵ O1.3 · ⇄ inf:U7.1 · ▸ teoria
-- **O1.8** Conoscere sé stessi: quanto ci riusciamo · [2–3] · ⟵ O1.3 · ⇄ con:K1.9, con:M2.2, con:P3.2, con:Q2.1, con:M2.7 · ◇ fil · ▸ teoria
-- **O1.9** Sé narrativo · [3] · ⟵ J4.10 · ≈ con:T3.1 · ◇ fil · ▸ teoria
-- **O1.10** Sé minimo e senso di sé corporeo · [3] · ⟵ E4.1 · ≈ con:T3.1 · ◇ fil · ▸ teoria
-- **O1.11** L'io è un'illusione? Psicologia e filosofia · [3] · ⟵ O1.9 · ⇄ con:F1.6, con:F1.8, con:A5.3, con:B3.4 · ◇ fil · ▸ teoria
+- **O1.8** Conoscere sé stessi: quanto ci riusciamo · [2–3] · ⟵ O1.3 · ⇄ con:K1.9, con:M2.2, con:P3.2, con:Q2.1, con:M2.7 · ▸ teoria
+- **O1.9** Sé narrativo · [3] · ⟵ J4.10 · ≈ con:T3.1 · ▸ teoria
+- **O1.10** Sé minimo e senso di sé corporeo · [3] · ⟵ E4.1 · ≈ con:T3.1 · ▸ teoria
+- **O1.11** L'io è un'illusione? Psicologia e filosofia · [3] · ⟵ O1.9 · ⇄ con:F1.6, con:F1.8, con:A5.3, con:B3.4 · ▸ teoria
 - **O1.12** Meccanismi di difesa · [2] · ⟵ A3.4 · ⇄ con:V2.3 · ▸ teoria
-- **O1.13** Inganno di sé · [2–3] · ⟵ O1.8 · ⇄ log:U4.2 · ◇ fil · ▸ teoria
+- **O1.13** Inganno di sé · [2–3] · ⟵ O1.8 · ⇄ log:U4.2 · ▸ teoria
 - **O1.14** Intimità con sé: stare da soli · [2] · ⟵ O1.3 · ⇄ con:U9.2, con:B8.3 · ▸ teoria
 
 ## O2 Identità
 - **O2.1** Identità personale e sociale · [1–2] · ⟵ O1.3 · ▸ ricerca
-- **O2.2** Identità di genere: concetti e ricerca · [2] · ⟵ O2.1 · ◇ fil · ▸ ricerca
+- **O2.2** Identità di genere: concetti e ricerca · [2] · ⟵ O2.1 · ▸ ricerca
 - **O2.3** Orientamento sessuale: che cosa sappiamo · [2] · ⟵ O2.1 · ▸ ricerca
 - **O2.4** Identità etnica e culturale · [2] · ⟵ O2.1 · ▸ ricerca
-- **O2.5** Identità morale · [3] · ⟵ O2.1 · ⇄ con:A5.5 · ◇ fil · ▸ ricerca
-- **O2.6** Identità religiosa e spirituale · [2–3] · ⟵ O2.1 · ⇄ con:T7.6 · ◇ fil · ▸ ricerca
+- **O2.5** Identità morale · [3] · ⟵ O2.1 · ⇄ con:A5.5 · ▸ ricerca
+- **O2.6** Identità religiosa e spirituale · [2–3] · ⟵ O2.1 · ⇄ con:T7.6 · ▸ ricerca
 - **O2.7** Avatar e identità in rete · [2] · ⟵ O1.7 · ⇄ inf:U7.1 · ▸ ricerca
 - **O2.8** Stigma e identità · [2] · ⟵ O2.1 · ▸ ricerca
 
@@ -45,4 +45,4 @@
 - **O3.10** Solitudine e isolamento · [1–2] · ⟵ O3.1 · ⇄ con:B8.3, con:T9.6 · ▸ ricerca
 - **O3.11** Relazioni con animali · [1–2] · ⟵ O3.1 · ⇄ con:B9.6, con:S7.6 · ▸ ricerca
 - **O3.12** Relazioni con chatbot · [2] · ⟵ O3.10 · ≈ inf:U3.10 · ⇄ con:S4.13 · ▸ ricerca · ⚖ discussa
-- **O3.13** Incontro io-tu: la relazione che cura · [3] · ⟵ O3.1 · ⇄ con:N4.8 · ◇ fil · ▸ ricerca
+- **O3.13** Incontro io-tu: la relazione che cura · [3] · ⟵ O3.1 · ⇄ con:N4.8 · ▸ ricerca

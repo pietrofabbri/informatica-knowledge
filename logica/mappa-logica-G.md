@@ -8,7 +8,7 @@
 
 ## G1 Le prove come oggetti
 - **G1.1** Le derivazioni come oggetti matematici · [3] · ⟵ C5.9
-- **G1.2** Il programma di Hilbert · [3] · ⟵ F1.8, G1.1 · ◇ fil
+- **G1.2** Il programma di Hilbert · [3] · ⟵ F1.8, G1.1
 - **G1.3** Prove di coerenza relativa · [4] · ⟵ G1.1, D6.6
 - **G1.4** Regole ammissibili e regole derivabili · [3–4] · ⟵ G1.1
 - **G1.5** Calcoli dei sequenti classico (LK) e intuizionista (LJ) · [3–4] · ⟵ C6.4, N1.4
@@ -24,14 +24,14 @@
 - **G2.6** Teorema dell'intervallo (midsequent) e legame con Herbrand · [4] · ⟵ G2.2, D4.11
 - **G2.7** Interpolazione dimostrata con il taglio · [4] · ⟵ G2.2, C7.7
 - **G2.8** Quanto si allungano le prove senza taglio · [4] · ⟵ G2.2
-- **G2.9** Armonia tra introduzione ed eliminazione (Dummett, tonk) · [4] · ⟵ G2.5 · ◇ fil
+- **G2.9** Armonia tra introduzione ed eliminazione (Dummett, tonk) · [4] · ⟵ G2.5
 
 ## G3 Analisi ordinale
 - **G3.1** Coerenza dell'aritmetica secondo Gentzen · [4] · ⟵ G2.4, D6.3, F3.7
 - **G3.2** L'ordinale ε₀ · [4] · ⟵ J4.3
 - **G3.3** Ordinale di una teoria · [4] · ⟵ G3.1, G3.2
 - **G3.4** Teorema di Goodstein e idra: verità non dimostrabili in PA · [4] · ⟵ G3.2, I5.4
-- **G3.5** Predicatività e limite di Feferman-Schütte · [4] · ⟵ G3.3 · ◇ fil
+- **G3.5** Predicatività e limite di Feferman-Schütte · [4] · ⟵ G3.3
 - **G3.6** Teorie impredicative e notazioni ordinali · [4] · ⟵ G3.5
 
 ## G4 Interpretazioni e contenuto computazionale
@@ -55,9 +55,9 @@
 - **G6.4** Fenomeni fuori dalla classificazione: Ramsey per le coppie · [4] · ⟵ G6.3
 
 ## G7 Semantica basata sulle prove
-- **G7.1** Il significato dei connettivi dato dalle regole · [3–4] · ⟵ C5.4, A4.4 · ◇ fil
-- **G7.2** Validità basata sulle prove (Dummett, Prawitz) · [4] · ⟵ G7.1, G2.9 · ◇ fil
-- **G7.3** Identità tra prove: quando due prove sono la stessa · [4] · ⟵ G2.5 · ◇ fil
+- **G7.1** Il significato dei connettivi dato dalle regole · [3–4] · ⟵ C5.4, A4.4
+- **G7.2** Validità basata sulle prove (Dummett, Prawitz) · [4] · ⟵ G7.1, G2.9
+- **G7.3** Identità tra prove: quando due prove sono la stessa · [4] · ⟵ G2.5
 - **G7.4** Reti di prova · [4] · ⟵ G7.3, N4.3
 - **G7.5** Inferenza profonda e calcoli ciclici · [4] · ⟵ G1.7
 - **G7.6** Sequenti etichettati, ipersequenti e altri formalismi · [4] · ⟵ G1.7, L2.1

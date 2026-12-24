@@ -1,6 +1,6 @@
 # Mappa della psicologia: documento madre
 
-**Versione:** 0.2.1 (collegata alla linguistica) · **Data:** 23/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.2.2 (collegata alla filosofia) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge>, cartella `psicologia/`. **Progetto generale:** `../PROGETTO.md`.
 
 ## Che cos'è
@@ -115,7 +115,7 @@ Una mappa della psicologia come **grafo orientato aciclico delle propedeuticità
 | Studi contemplativi | 92 | 376 | |
 | Logica | 49 | 121 | |
 | Informatica | 16 | 76 | |
-| Filosofia | | | 120 |
+| Filosofia (scritti nella mappa della filosofia) | 43 | 80 | |
 | Linguistica (scritti nella mappa della linguistica) | 55 | 54 | |
 
 Le altre mappe avevano 583 nodi in attesa della psicologia: 549 ora puntano a un nodo preciso. Ne restano 34 (2 della logica, 32 degli studi contemplativi), quasi tutti dottrine o pratiche per cui un parallelo psicologico sarebbe forzato: si potranno collegare solo dopo una lettura più attenta.
@@ -149,6 +149,7 @@ Le fonti dei giudizi `⚖` sono in [`fonti-prove.md`](fonti-prove.md). Qui sotto
 
 ## Registro modifiche
 
+- **v0.2.2 (24/12/2026)**: 123 collegamenti con la nuova mappa della filosofia; tolti gli agganci `◇ fil` ora sostituiti. Nodi, livelli e prerequisiti invariati.
 - **v0.2.1 (23/12/2026)**: 109 collegamenti con la nuova mappa della linguistica; tolti gli agganci `◇ lin` ora sostituiti. Nodi, livelli e prerequisiti invariati.
 - **v0.2.0 (23/12/2026)**: confronto con le categorie APA e 28 nodi nuovi; una o più fonti per ognuno dei 131 giudizi `⚖`, con DOI verificato; 14 etichette corrette (elenco in `fonti-prove.md`); le fonti compaiono nella scheda del nodo sul sito.
 - **v0.1.0 (22/12/2026)**: prima stesura: 23 aree, 1047 nodi, tipo di contenuto, stato delle prove, ponti con le altre tre mappe.

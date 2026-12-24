@@ -7,18 +7,18 @@
 ---
 
 ## K1 Confucianesimo
-- **K1.1** Coltivazione di sé nei Dialoghi · [2] · ⟵ A1.6 · ◇ fil · ▸ tradizione
-- **K1.2** Rito (li) come disciplina dell'attenzione · [2–3] · ⟵ K1.1 · ◇ fil · ▸ tradizione
-- **K1.3** Mencio: i germogli della bontà · [2–3] · ⟵ K1.1 · ◇ fil · ▸ tradizione
-- **K1.4** Xunzi e l'educazione del desiderio · [3] · ⟵ K1.1 · ◇ fil · ▸ tradizione
-- **K1.5** Neoconfucianesimo: Zhou Dunyi, Cheng, Zhu Xi · [3] · ⟵ K1.3, I1.7 · ◇ fil · ▸ tradizione
+- **K1.1** Coltivazione di sé nei Dialoghi · [2] · ⟵ A1.6 · ▸ tradizione
+- **K1.2** Rito (li) come disciplina dell'attenzione · [2–3] · ⟵ K1.1 · ▸ tradizione
+- **K1.3** Mencio: i germogli della bontà · [2–3] · ⟵ K1.1 · ▸ tradizione
+- **K1.4** Xunzi e l'educazione del desiderio · [3] · ⟵ K1.1 · ▸ tradizione
+- **K1.5** Neoconfucianesimo: Zhou Dunyi, Cheng, Zhu Xi · [3] · ⟵ K1.3, I1.7 · ▸ tradizione
 - **K1.6** Sedersi in quiete e mezza giornata di studio · [3] · ⟵ K1.5, B2.1 · ▸ tradizione
-- **K1.7** Investigare le cose · [3] · ⟵ K1.5 · ◇ fil · ▸ tradizione
-- **K1.8** Wang Yangming: conoscere e agire sono uno · [3] · ⟵ K1.5 · ◇ fil · ▸ tradizione
+- **K1.7** Investigare le cose · [3] · ⟵ K1.5 · ▸ tradizione
+- **K1.8** Wang Yangming: conoscere e agire sono uno · [3] · ⟵ K1.5 · ▸ tradizione
 - **K1.9** Esame quotidiano di sé · [2] · ⟵ K1.1 · ▸ tradizione
-- **K1.10** Confucianesimo coreano: Yi Hwang, Yi I · [4] · ⟵ K1.5 · ◇ fil · ▸ tradizione
-- **K1.11** Confucianesimo giapponese · [4] · ⟵ K1.5 · ◇ fil · ▸ tradizione
-- **K1.12** Nuovo confucianesimo del Novecento · [4] · ⟵ K1.8 · ◇ fil · ▸ tradizione
+- **K1.10** Confucianesimo coreano: Yi Hwang, Yi I · [4] · ⟵ K1.5 · ▸ tradizione
+- **K1.11** Confucianesimo giapponese · [4] · ⟵ K1.5 · ▸ tradizione
+- **K1.12** Nuovo confucianesimo del Novecento · [4] · ⟵ K1.8 · ▸ tradizione
 
 ## K2 Giappone
 - **K2.1** Shintō: kami, purezza, luoghi · [1–2] · ⟵ A1.6 · ▸ tradizione

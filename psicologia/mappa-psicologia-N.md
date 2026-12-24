@@ -31,19 +31,19 @@
 - **N2.5** Intelligenze multiple: fascino e prove · [1–2] · ⟵ N2.1 · ▸ ricerca · ⚖ smentita in parte
 - **N2.6** Effetto Flynn · [2] · ⟵ N2.2 · ▸ ricerca · ⚖ replicata
 - **N2.7** Geni, ambiente, povertà · [3] · ⟵ N2.2, D1.11 · ▸ ricerca
-- **N2.8** Differenze tra gruppi: errori e abusi · [3] · ⟵ N2.7, C2.11 · ⇄ log:B3.2 · ◇ fil · ▸ ricerca
+- **N2.8** Differenze tra gruppi: errori e abusi · [3] · ⟵ N2.7, C2.11 · ⇄ log:B3.2 · ▸ ricerca
 - **N2.9** Alto potenziale · [2] · ⟵ N2.2 · ▸ ricerca
 - **N2.10** Disabilità intellettiva · [2] · ⟵ N2.2 · ▸ ricerca
-- **N2.11** Intelligenza artificiale e intelligenza umana · [2] · ⟵ N2.1 · ⇄ inf:O1.4 · ◇ fil · ▸ ricerca
-- **N2.12** Storia nera dei test: eugenetica · [2–3] · ⟵ N2.2 · ◇ fil · ▸ ricerca
+- **N2.11** Intelligenza artificiale e intelligenza umana · [2] · ⟵ N2.1 · ⇄ inf:O1.4 · ▸ ricerca
+- **N2.12** Storia nera dei test: eugenetica · [2–3] · ⟵ N2.2 · ▸ ricerca
 
 ## N3 Differenze
 - **N3.1** Differenze di sesso e di genere: grandezza ed equivoci · [2] · ⟵ N1.3 · ▸ ricerca
-- **N3.2** Valori · [2] · ⟵ N1.1 · ⇄ log:B7.1 · ◇ fil · ▸ ricerca
+- **N3.2** Valori · [2] · ⟵ N1.1 · ⇄ log:B7.1 · ▸ ricerca
 - **N3.3** Interessi e vocazioni · [1–2] · ⟵ N1.1 · ▸ ricerca
 - **N3.4** Stili cognitivi · [3] · ⟵ N1.2 · ▸ ricerca · ⚖ discussa
-- **N3.5** Neurodiversità: un cambio di prospettiva · [2] · ⟵ N1.1 · ⇄ con:V7.2 · ◇ fil · ▸ ricerca
+- **N3.5** Neurodiversità: un cambio di prospettiva · [2] · ⟵ N1.1 · ⇄ con:V7.2 · ▸ ricerca
 - **N3.6** Persone altamente sensibili: costrutto e dibattito · [3] · ⟵ N1.3 · ▸ ricerca · ⚖ discussa
 - **N3.7** Mancinismo · [2] · ⟵ D1.7 · ▸ ricerca
 - **N3.8** Quanto spiegano le differenze individuali · [3] · ⟵ N1.8, C1.4 · ⇄ con:U3.11 · ▸ ricerca
-- **N3.9** Ruoli di genere: come si imparano, come cambiano · [2] · ⟵ N3.1 · ◇ fil · ▸ ricerca
+- **N3.9** Ruoli di genere: come si imparano, come cambiano · [2] · ⟵ N3.1 · ▸ ricerca

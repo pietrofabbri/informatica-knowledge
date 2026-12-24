@@ -29,8 +29,8 @@
 - **U2.6** Teoria argomentativa della ragione (Mercier e Sperber) · [3] · ⟵ B1.8, U1.8
 - **U2.7** Contratti sociali e schemi pragmatici · [3] · ⟵ U1.3
 - **U2.8** Euristiche e razionalità ecologica (Gigerenzer) · [3] · ⟵ U1.10
-- **U2.9** Quale norma? Logica, probabilità, razionalità limitata · [3–4] · ⟵ U2.5, S1.3 · ◇ fil
-- **U2.10** Che cosa conta come errore: normativismo e critiche · [3–4] · ⟵ U2.9 · ◇ fil
+- **U2.9** Quale norma? Logica, probabilità, razionalità limitata · [3–4] · ⟵ U2.5, S1.3
+- **U2.10** Che cosa conta come errore: normativismo e critiche · [3–4] · ⟵ U2.9
 
 ## U3 Sviluppo e cervello
 - **U3.1** Il ragionamento nei bambini · [2–3] · ⟵ U1.1

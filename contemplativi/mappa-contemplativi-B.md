@@ -9,7 +9,7 @@
 ## B1 Classificare le pratiche
 - **B1.1** Attenzione focalizzata e monitoraggio aperto · [2] · ⟵ A1.2 · ▸ metodo
 - **B1.2** Famiglie attentive, costruttive, decostruttive (Dahl, Lutz, Davidson) · [3] · ⟵ B1.1 · ▸ metodo
-- **B1.3** Pratiche catafatiche e apofatiche: con immagini o senza · [3] · ⟵ B1.1 · ◇ fil · ▸ metodo
+- **B1.3** Pratiche catafatiche e apofatiche: con immagini o senza · [3] · ⟵ B1.1 · ▸ metodo
 - **B1.4** Classificazione empirica delle tecniche (Matko e Sedlmeier) · [3–4] · ⟵ B1.2 · ▸ metodo
 - **B1.5** L'albero delle pratiche contemplative: quiete, movimento, relazione, creatività, attivismo, rito · [1–2] · ⟵ A1.5 · ▸ metodo
 - **B1.6** Con oggetto e senza oggetto · [2–3] · ⟵ B1.1 · ◇ psi · ▸ metodo
@@ -31,17 +31,17 @@
 - **B3.1** Osservare sensazioni, emozioni, pensieri · [1–2] · ⟵ B2.4 · ⇄ log:U4.4 · ▸ pratica
 - **B3.2** Annotazione mentale · [2] · ⟵ B3.1 · ▸ pratica
 - **B3.3** Consapevolezza senza scelta · [3] · ⟵ B3.1 · ▸ pratica
-- **B3.4** Indagine su chi osserva · [3] · ⟵ B3.1 · ⇄ log:M1.3 · ◇ fil · ▸ pratica
-- **B3.5** Meditazione analitica: ragionare come pratica · [3] · ⟵ B3.1 · ≈ log:V2.12 · ◇ fil, psi · ▸ pratica
-- **B3.6** Contemplare il cambiamento · [2] · ⟵ B3.1 · ⇄ log:S6.2 · ◇ fil · ▸ pratica
-- **B3.7** Contemplare la morte · [2–3] · ⟵ B3.6 · ◇ fil · ▸ pratica
-- **B3.8** Domanda viva: restare in una domanda · [2–3] · ⟵ B3.1 · ⇄ log:M6.3 · ◇ fil · ▸ pratica
+- **B3.4** Indagine su chi osserva · [3] · ⟵ B3.1 · ⇄ log:M1.3 · ▸ pratica
+- **B3.5** Meditazione analitica: ragionare come pratica · [3] · ⟵ B3.1 · ≈ log:V2.12 · ◇ psi · ▸ pratica
+- **B3.6** Contemplare il cambiamento · [2] · ⟵ B3.1 · ⇄ log:S6.2 · ▸ pratica
+- **B3.7** Contemplare la morte · [2–3] · ⟵ B3.6 · ▸ pratica
+- **B3.8** Domanda viva: restare in una domanda · [2–3] · ⟵ B3.1 · ⇄ log:M6.3 · ▸ pratica
 
 ## B4 Cuore e relazione
 - **B4.1** Gentilezza amorevole · [1–2] · ⟵ B2.2 · ▸ pratica
 - **B4.2** Compassione per altri e per sé · [2] · ⟵ B4.1 · ▸ pratica
 - **B4.3** Gratitudine · [1] · ⟵ A1.2 · ▸ pratica
-- **B4.4** Perdono · [2–3] · ⟵ B4.2 · ◇ fil · ▸ pratica
+- **B4.4** Perdono · [2–3] · ⟵ B4.2 · ▸ pratica
 - **B4.5** Gioia per il bene altrui ed equanimità · [2–3] · ⟵ B4.1 · ▸ pratica
 - **B4.6** Dialogo contemplativo e ascolto profondo · [1–2] · ⟵ B2.7 · ⇄ log:B5.7 · ▸ pratica
 - **B4.7** Contemplare a coppie e in gruppo · [2] · ⟵ B4.6 · ▸ pratica
@@ -80,7 +80,7 @@
 
 ## B8 Silenzio e solitudine
 - **B8.1** Tipi di silenzio: assenza di suono, di parola, di pensiero · [1–2] · ⟵ B2.9 · ▸ pratica
-- **B8.2** Silenzio scelto e silenzio imposto · [2] · ⟵ B8.1 · ◇ fil · ▸ pratica
+- **B8.2** Silenzio scelto e silenzio imposto · [2] · ⟵ B8.1 · ▸ pratica
 - **B8.3** Stare soli senza sentirsi soli · [2] · ⟵ A1.2 · ▸ pratica
 - **B8.4** Il silenzio nella conversazione · [1–2] · ⟵ B4.6 · ▸ pratica
 - **B8.5** Giorno senza schermi · [1] · ⟵ A1.2 · ⇄ inf:U7.6 · ▸ pratica
@@ -89,13 +89,13 @@
 
 ## B9 Contemplazione spontanea
 - **B9.1** Momenti non cercati di presenza · [1] · ⟵ A1.2 · ▸ pratica
-- **B9.2** Stupore e meraviglia · [1] · ⟵ B9.1 · ◇ fil · ▸ pratica
+- **B9.2** Stupore e meraviglia · [1] · ⟵ B9.1 · ▸ pratica
 - **B9.3** Guardare il cielo, il mare, il fuoco · [1] · ⟵ B9.2 · ▸ pratica
 - **B9.4** Fantasticare: quando la mente vaga bene · [1–2] · ⟵ B2.4 · ▸ pratica
 - **B9.5** Gioco e immersione · [1] · ⟵ B9.1 · ▸ pratica
 - **B9.6** Contemplare un bambino, un animale, una persona cara · [1] · ⟵ B9.1 · ▸ pratica
 - **B9.7** Incontro con un'opera che ferma · [1–2] · ⟵ B9.2 · ▸ pratica
-- **B9.8** Soglie della vita: nascite, partenze, morti · [2–3] · ⟵ B9.1 · ◇ fil · ▸ pratica
+- **B9.8** Soglie della vita: nascite, partenze, morti · [2–3] · ⟵ B9.1 · ▸ pratica
 - **B9.9** Coltivare le condizioni senza forzare l'esperienza · [2] · ⟵ B9.2, B1.7 · ◇ psi · ▸ pratica
 
 ## B10 Anatomia di una pratica
@@ -112,10 +112,10 @@
 
 ## B11 Contemplare idee, forme, conoscenza
 - **B11.1** Restare su un problema senza risolverlo · [2] · ⟵ B3.8 · ⇄ log:F5.5 · ▸ pratica
-- **B11.2** Contemplare una dimostrazione o una figura · [2] · ⟵ B11.1 · ⇄ log:F5.1 · ◇ fil · ▸ pratica
-- **B11.3** Contemplare l'infinitamente grande e l'infinitamente piccolo · [1–2] · ⟵ B9.2 · ⇄ log:J3.3 · ◇ fil · ▸ pratica
+- **B11.2** Contemplare una dimostrazione o una figura · [2] · ⟵ B11.1 · ⇄ log:F5.1 · ▸ pratica
+- **B11.3** Contemplare l'infinitamente grande e l'infinitamente piccolo · [1–2] · ⟵ B9.2 · ⇄ log:J3.3 · ▸ pratica
 - **B11.4** Osservare un fenomeno prima di spiegarlo · [1–2] · ⟵ B3.1 · ⇄ log:U4.7 · ▸ pratica
 - **B11.5** Contemplare una mappa, un grafo, una rete · [1–2] · ⟵ B2.6 · ⇄ inf:Q9.4 · ▸ pratica
 - **B11.6** Frattali, simmetrie, ritmi: forme che trattengono lo sguardo · [2] · ⟵ B2.6 · ⇄ inf:S14.5 · ▸ pratica
 - **B11.7** Mettersi nella prospettiva di altri · [2] · ⟵ B4.6 · ⇄ log:B5.6 · ▸ pratica
-- **B11.8** Contemplare tempi lunghi: geologia, evoluzione, cosmo · [1–2] · ⟵ B9.2 · ◇ fil · ▸ pratica
+- **B11.8** Contemplare tempi lunghi: geologia, evoluzione, cosmo · [1–2] · ⟵ B9.2 · ▸ pratica

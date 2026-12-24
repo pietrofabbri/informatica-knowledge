@@ -12,9 +12,9 @@
 - **E1.3** Teoria della detezione del segnale · [3] · ⟵ E1.2 · ▸ ricerca
 - **E1.4** Dal basso e dall'alto: dati e aspettative · [1–2] · ⟵ E1.1 · ▸ ricerca
 - **E1.5** Adattamento sensoriale · [1–2] · ⟵ E1.1 · ▸ ricerca
-- **E1.6** Percezione come inferenza · [3] · ⟵ E1.4 · ⇄ inf:S13.5, con:U7.2, con:U7.3, con:U7.4 · ◇ fil · ▸ ricerca
-- **E1.7** Percezione diretta: Gibson e le affordance · [3] · ⟵ E1.4 · ◇ fil · ▸ ricerca
-- **E1.8** L'aspettativa modifica ciò che percepiamo? · [3–4] · ⟵ E1.4 · ⇄ con:G3.2, con:G3.7 · ◇ fil · ▸ ricerca
+- **E1.6** Percezione come inferenza · [3] · ⟵ E1.4 · ⇄ inf:S13.5, con:U7.2, con:U7.3, con:U7.4 · ▸ ricerca
+- **E1.7** Percezione diretta: Gibson e le affordance · [3] · ⟵ E1.4 · ▸ ricerca
+- **E1.8** L'aspettativa modifica ciò che percepiamo? · [3–4] · ⟵ E1.4 · ⇄ con:G3.2, con:G3.7 · ▸ ricerca
 
 ## E2 Visione
 - **E2.1** Dall'occhio alla corteccia · [2] · ⟵ E1.1, D1.6 · ▸ ricerca
@@ -46,7 +46,7 @@
 - **E4.2** Mano di gomma e confini del corpo · [3] · ⟵ E4.1 · ≈ con:T2.5 · ▸ ricerca
 - **E4.3** Esperienze fuori dal corpo · [3–4] · ⟵ E4.2 · ⇄ con:T4.3 · ▸ ricerca
 - **E4.4** Percezione dello spazio e orientamento · [2] · ⟵ E2.4 · ▸ ricerca
-- **E4.5** Percezione del tempo · [2–3] · ⟵ E1.4 · ≈ con:T2.4 · ⇄ con:A5.10 · ◇ fil · ▸ ricerca
+- **E4.5** Percezione del tempo · [2–3] · ⟵ E1.4 · ≈ con:T2.4 · ⇄ con:A5.10 · ▸ ricerca
 - **E4.6** Realtà virtuale e presenza · [3] · ⟵ E4.2 · ⇄ inf:Q7.2, con:S4.11 · ▸ ricerca
 
 ## E5 Azione
@@ -55,6 +55,6 @@
 - **E5.3** Imparare un movimento · [2] · ⟵ G4.6 · ⇄ con:L5.1, con:L5.2 · ▸ ricerca
 - **E5.4** Automatismo e abilità esperta · [2–3] · ⟵ E5.3 · ≈ con:L7.9 · ⇄ con:J1.8, con:L3.5, con:J1.4 · ▸ ricerca
 - **E5.5** Blocco sotto pressione · [2–3] · ⟵ E5.4 · ⇄ con:L3.9 · ▸ ricerca
-- **E5.6** Agentività: sentirsi autori delle proprie azioni · [3] · ⟵ E5.1 · ◇ fil · ▸ ricerca
+- **E5.6** Agentività: sentirsi autori delle proprie azioni · [3] · ⟵ E5.1 · ▸ ricerca
 - **E5.7** Legge di Fitts · [2] · ⟵ C3.4 · ≈ inf:Q8.9 · ▸ ricerca
-- **E5.8** Esperimenti di Libet e volontà · [3] · ⟵ E5.6, D2.2 · ⇄ con:T3.5 · ◇ fil · ▸ ricerca · ⚖ discussa
+- **E5.8** Esperimenti di Libet e volontà · [3] · ⟵ E5.6, D2.2 · ⇄ con:T3.5 · ▸ ricerca · ⚖ discussa

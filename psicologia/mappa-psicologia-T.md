@@ -44,7 +44,7 @@
 - **T3.8** Chi assiste · [2] · ⟵ T3.1 · ⇄ con:W8.3 · ▸ ricerca
 - **T3.9** Psicologia delle cure primarie · [2–3] · ⟵ T1.8 · ▸ ricerca
 - **T3.10** Sanità digitale e app per la salute mentale · [2] · ⟵ T1.11 · ⇄ con:S1.7, inf:V6.8 · ▸ ricerca · ⚖ discussa
-- **T3.11** Donazione, trapianti, decisioni difficili · [3] · ⟵ T3.1 · ◇ fil · ▸ ricerca
+- **T3.11** Donazione, trapianti, decisioni difficili · [3] · ⟵ T3.1 · ▸ ricerca
 - **T3.12** Biofeedback · [3] · ⟵ T2.7 · ⇄ con:S4.12 · ▸ ricerca
 - **T3.13** Cuore e psicologia: stress, depressione, riabilitazione · [3] · ⟵ T2.3 · ▸ ricerca
 - **T3.14** Stress e sistema immunitario · [3–4] · ⟵ T2.3 · ≈ con:U6.2 · ▸ ricerca

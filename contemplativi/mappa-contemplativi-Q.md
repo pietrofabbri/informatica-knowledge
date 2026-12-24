@@ -20,14 +20,14 @@
 - **Q2.1** Muḥāsibī: esame di sé · [3] · ⟵ Q1.7 · ▸ tradizione
 - **Q2.2** Junayd e la sobrietà · [3] · ⟵ Q2.1 · ▸ tradizione
 - **Q2.3** Bisṭāmī e l'ebbrezza · [3] · ⟵ Q2.2 · ▸ tradizione
-- **Q2.4** Ḥallāj: "Io sono il Vero" · [3] · ⟵ Q2.3 · ⇄ log:S2.12 · ◇ fil · ▸ tradizione
-- **Q2.5** Fanāʾ e baqāʾ: estinzione e permanenza · [3–4] · ⟵ Q2.2 · ◇ fil · ▸ tradizione
+- **Q2.4** Ḥallāj: "Io sono il Vero" · [3] · ⟵ Q2.3 · ⇄ log:S2.12 · ▸ tradizione
+- **Q2.5** Fanāʾ e baqāʾ: estinzione e permanenza · [3–4] · ⟵ Q2.2 · ▸ tradizione
 - **Q2.6** Stazioni e stati · [3] · ⟵ Q2.2 · ▸ tradizione
 - **Q2.7** Al-Qushayrī, al-Hujwīrī, al-Sarrāj: i manuali · [3–4] · ⟵ Q2.6 · ▸ tradizione
-- **Q2.8** Al-Ghazālī: crisi e vivificazione · [3] · ⟵ Q2.7 · ≈ log:V5.6 · ◇ fil · ▸ tradizione
+- **Q2.8** Al-Ghazālī: crisi e vivificazione · [3] · ⟵ Q2.7 · ≈ log:V5.6 · ▸ tradizione
 - **Q2.9** L'anima e i suoi gradi (nafs) · [3] · ⟵ Q2.6 · ◇ psi · ▸ tradizione
-- **Q2.10** Suhrawardī e la filosofia dell'illuminazione · [4] · ⟵ Q2.8 · ◇ fil · ▸ tradizione
-- **Q2.11** Ibn ʿArabī: unità dell'essere e immaginazione · [4] · ⟵ Q2.5 · ◇ fil · ▸ tradizione
+- **Q2.10** Suhrawardī e la filosofia dell'illuminazione · [4] · ⟵ Q2.8 · ▸ tradizione
+- **Q2.11** Ibn ʿArabī: unità dell'essere e immaginazione · [4] · ⟵ Q2.5 · ▸ tradizione
 - **Q2.12** Najm al-Dīn Kubrā: visioni di luci · [4] · ⟵ Q2.6 · ▸ tradizione
 
 ## Q3 Poesia
@@ -69,15 +69,15 @@
 - **Q5.17** Malāmatiyya: nascondere la virtù · [4] · ⟵ Q2.2 · ◇ psi · ▸ tradizione
 
 ## Q6 Altre correnti, religioni vicine, oggi
-- **Q6.1** Contemplazione nello sciismo: ʿirfān · [4] · ⟵ Q2.11 · ◇ fil · ▸ tradizione
-- **Q6.2** Mullā Ṣadrā · [4] · ⟵ Q6.1 · ◇ fil · ▸ tradizione
+- **Q6.1** Contemplazione nello sciismo: ʿirfān · [4] · ⟵ Q2.11 · ▸ tradizione
+- **Q6.2** Mullā Ṣadrā · [4] · ⟵ Q6.1 · ▸ tradizione
 - **Q6.3** Ismailiti · [4] · ⟵ Q1.3 · ▸ tradizione
 - **Q6.4** Drusi · [4] · ⟵ Q6.3 · ▸ tradizione
 - **Q6.5** Yarsan e Yazidi: religioni distinte dall'islam · [4] · ⟵ A1.6 · ▸ tradizione
 - **Q6.6** Fede bahá'í: preghiera e meditazione in una religione autonoma · [2–3] · ⟵ Q1.1 · ▸ tradizione
 - **Q6.7** Critica salafita e riforma · [3] · ⟵ Q5.1 · ▸ tradizione
 - **Q6.8** Sufismo in Occidente: Inayat Khan · [2–3] · ⟵ Q4.6 · ▸ tradizione
-- **Q6.9** Tradizionalismo: Guénon, Schuon · [3–4] · ⟵ A3.1 · ◇ fil · ▸ tradizione
+- **Q6.9** Tradizionalismo: Guénon, Schuon · [3–4] · ⟵ A3.1 · ▸ tradizione
 - **Q6.10** Donne nel sufismo · [3] · ⟵ Q1.8 · ▸ tradizione
 - **Q6.11** Islam e mindfulness: adattamenti e dibattiti · [3] · ⟵ S1.4 · ▸ tradizione
 - **Q6.12** Emiro ʿAbd al-Qādir, Aḥmad al-ʿAlawī · [3–4] · ⟵ Q5.5 · ▸ tradizione

@@ -18,12 +18,12 @@
 ## D2 Śivaismi
 - **D2.1** Pāśupata · [4] · ⟵ C1.6 · ▸ tradizione
 - **D2.2** Śaiva Siddhānta · [3–4] · ⟵ D1.1 · ▸ tradizione
-- **D2.3** Śivaismo del Kashmir: panoramica · [3] · ⟵ D1.1 · ◇ fil · ▸ tradizione
-- **D2.4** Riconoscimento (Pratyabhijñā): Utpaladeva e Abhinavagupta · [4] · ⟵ D2.3 · ◇ fil · ▸ tradizione
-- **D2.5** Spanda: la vibrazione della coscienza · [4] · ⟵ D2.3 · ◇ fil · ▸ tradizione
+- **D2.3** Śivaismo del Kashmir: panoramica · [3] · ⟵ D1.1 · ▸ tradizione
+- **D2.4** Riconoscimento (Pratyabhijñā): Utpaladeva e Abhinavagupta · [4] · ⟵ D2.3 · ▸ tradizione
+- **D2.5** Spanda: la vibrazione della coscienza · [4] · ⟵ D2.3 · ▸ tradizione
 - **D2.6** Trika e Krama · [4] · ⟵ D2.3 · ▸ tradizione
 - **D2.7** Vijñānabhairava: 112 modi di entrare nella presenza · [3] · ⟵ D2.3 · ◇ psi · ▸ tradizione
-- **D2.8** Estetica e assorbimento: il rasa in Abhinavagupta · [4] · ⟵ D2.4 · ◇ fil · ▸ tradizione
+- **D2.8** Estetica e assorbimento: il rasa in Abhinavagupta · [4] · ⟵ D2.4 · ▸ tradizione
 - **D2.9** Vīraśaiva e poeti vacana · [3] · ⟵ D2.2 · ▸ tradizione
 - **D2.10** Kāpālika e Aghorī · [4] · ⟵ D2.1 · ▸ tradizione
 - **D2.11** Siddha tamil e Tirumūlar · [4] · ⟵ D2.2 · ▸ tradizione
@@ -58,7 +58,7 @@
 - **D5.6** Lāldāsī, Satnāmī e altri gruppi · [4] · ⟵ D5.3 · ▸ tradizione
 
 ## D6 Maestri e movimenti moderni
-- **D6.1** Ramana Maharshi e la domanda "chi sono io?" · [2–3] · ⟵ C1.3, B3.1 · ◇ fil · ▸ tradizione
+- **D6.1** Ramana Maharshi e la domanda "chi sono io?" · [2–3] · ⟵ C1.3, B3.1 · ▸ tradizione
 - **D6.2** Nisargadatta Maharaj · [3] · ⟵ C4.8 · ▸ tradizione
 - **D6.3** Yogananda e il Kriya Yoga · [2–3] · ⟵ C6.1 · ▸ tradizione
 - **D6.4** Meditazione Trascendentale · [2] · ⟵ B5.1, C6.1 · ▸ tradizione
@@ -70,5 +70,5 @@
 - **D6.10** Mata Amritanandamayi · [3] · ⟵ C3.4 · ▸ tradizione
 - **D6.11** Art of Living e Isha Foundation · [2–3] · ⟵ C6.1 · ▸ tradizione
 - **D6.12** Neo-Advaita: insegnamento diretto e critiche · [3] · ⟵ D6.1, D6.2 · ▸ tradizione
-- **D6.13** Jiddu Krishnamurti: la verità è una terra senza sentieri · [2–3] · ⟵ B3.1 · ◇ fil · ▸ tradizione
+- **D6.13** Jiddu Krishnamurti: la verità è una terra senza sentieri · [2–3] · ⟵ B3.1 · ▸ tradizione
 - **D6.14** Anandamarga e altri movimenti sociali · [4] · ⟵ D1.1 · ▸ tradizione

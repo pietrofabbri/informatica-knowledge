@@ -35,7 +35,7 @@
 - **V2.10** Terapia metacognitiva · [3–4] · ⟵ V2.3, I6.1 · ▸ pratica
 - **V2.11** Terapia focalizzata sulla compassione · [3–4] · ⟵ V2.3 · ≈ con:S2.12 · ▸ pratica
 - **V2.12** EMDR: efficacia e meccanismo · [3] · ⟵ V2.1 · ▸ pratica · ⚖ discussa
-- **V2.13** Analisi del comportamento applicata: usi e critiche · [3] · ⟵ G1.7 · ◇ fil · ▸ pratica · ⚖ discussa
+- **V2.13** Analisi del comportamento applicata: usi e critiche · [3] · ⟵ G1.7 · ▸ pratica · ⚖ discussa
 
 ## V3 Approcci psicodinamici
 - **V3.1** Psicoanalisi come cura · [2] · ⟵ A3.4, V1.1 · ▸ pratica
@@ -45,7 +45,7 @@
 - **V3.5** Approccio relazionale · [4] · ⟵ V3.2 · ▸ pratica
 - **V3.6** Terapie psicodinamiche brevi: prove · [3–4] · ⟵ V3.2, V1.6 · ▸ pratica
 - **V3.7** Mentalizzazione · [3–4] · ⟵ M2.10, I6.2 · ▸ pratica
-- **V3.8** Lacan · [4] · ⟵ V3.1 · ◇ fil · ▸ pratica
+- **V3.8** Lacan · [4] · ⟵ V3.1 · ▸ pratica
 - **V3.9** Terapia junghiana · [3–4] · ⟵ A3.5, V1.1 · ⇄ con:S2.3 · ▸ pratica
 - **V3.10** Interpretare i sogni: teoria e critiche · [2–3] · ⟵ V3.1, D3.5 · ⇄ con:T8.4 · ▸ pratica · ⚖ discussa
 
@@ -53,12 +53,12 @@
 - **V4.1** Terapia centrata sul cliente · [2] · ⟵ A3.10, V1.1 · ▸ pratica
 - **V4.2** Gestalt · [3] · ⟵ V1.1 · ≈ con:S2.9 · ▸ pratica
 - **V4.3** Analisi transazionale · [3] · ⟵ V1.1 · ▸ pratica
-- **V4.4** Logoterapia ed esistenziale · [3] · ⟵ K4.7, V1.1 · ◇ fil · ▸ pratica
+- **V4.4** Logoterapia ed esistenziale · [3] · ⟵ K4.7, V1.1 · ▸ pratica
 - **V4.5** Terapia sistemico-familiare · [3] · ⟵ M5.1, V1.1 · ▸ pratica
 - **V4.6** Terapia di coppia · [3] · ⟵ O3.5, V1.1 · ▸ pratica
 - **V4.7** Terapia di gruppo · [3] · ⟵ P3.13, V1.1 · ▸ pratica
 - **V4.8** Terapia interpersonale · [3] · ⟵ V1.6 · ▸ pratica
-- **V4.9** Terapie narrative e costruttiviste · [3–4] · ⟵ J4.10, V1.1 · ◇ fil · ▸ pratica
+- **V4.9** Terapie narrative e costruttiviste · [3–4] · ⟵ J4.10, V1.1 · ▸ pratica
 - **V4.10** Terapie corporee e bioenergetica: prove disponibili · [3–4] · ⟵ V4.2 · ⇄ con:L5.6, con:L5.4 · ▸ pratica · ⚖ discussa
 - **V4.11** Arteterapia, musicoterapia, danza · [2–3] · ⟵ V1.1 · ⇄ con:L4.8 · ▸ pratica
 - **V4.12** Naikan e Morita · [3] · ⟵ V1.1 · ≈ con:I2.11, con:K2.5 · ▸ pratica

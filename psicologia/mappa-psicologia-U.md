@@ -7,21 +7,21 @@
 ---
 
 ## U1 Normalità e disturbo
-- **U1.1** Che cosa si intende per disturbo mentale · [2] · ⟵ A4.8 · ◇ fil · ▸ teoria
-- **U1.2** Storia della follia e delle istituzioni · [2] · ⟵ U1.1 · ◇ fil · ▸ teoria
+- **U1.1** Che cosa si intende per disturbo mentale · [2] · ⟵ A4.8 · ▸ teoria
+- **U1.2** Storia della follia e delle istituzioni · [2] · ⟵ U1.1 · ▸ teoria
 - **U1.3** Legge Basaglia (1978) e servizi di salute mentale · [1–2] · ⟵ A1.3 · ▸ teoria
 - **U1.4** Stigma · [1] · ⟵ A1.3 · ⇄ log:B4.1 · ▸ teoria
 - **U1.5** DSM-5-TR e ICD-11 · [2–3] · ⟵ U1.1 · ▸ teoria
 - **U1.6** Categorie o dimensioni: HiTOP e RDoC · [3–4] · ⟵ U1.5 · ⇄ log:A5.7 · ▸ teoria
 - **U1.7** Il futuro del DSM: la proposta del 2026 · [3–4] · ⟵ U1.6 · ▸ teoria
-- **U1.8** Critiche alla diagnosi · [3] · ⟵ U1.5 · ◇ fil · ▸ teoria
+- **U1.8** Critiche alla diagnosi · [3] · ⟵ U1.5 · ▸ teoria
 - **U1.9** Diatesi e stress · [2] · ⟵ U1.1 · ▸ teoria
 - **U1.10** Sintomi come reti · [4] · ⟵ U1.6, C1.14 · ≈ con:U7.8 · ▸ teoria · ⚖ discussa
 - **U1.11** Epidemiologia dei disturbi mentali · [3] · ⟵ U1.5 · ▸ teoria
 - **U1.12** Comorbilità · [3] · ⟵ U1.5 · ▸ teoria
 - **U1.13** Cercarsi una diagnosi in rete: aiuti e trappole · [1–2] · ⟵ U1.4 · ⇄ inf:U7.3 · ▸ teoria
 - **U1.14** Formulazione del caso · [3–4] · ⟵ U1.8 · ▸ teoria
-- **U1.15** "Un disagio per tutto": medicalizzare la vita · [3] · ⟵ U1.8 · ◇ fil · ▸ teoria
+- **U1.15** "Un disagio per tutto": medicalizzare la vita · [3] · ⟵ U1.8 · ▸ teoria
 - **U1.16** Dove si cura: ambulatorio, ospedale, comunità, domicilio · [2] · ⟵ U1.3 · ▸ teoria
 
 ## U2 Ansia, trauma, ossessioni
@@ -63,7 +63,7 @@
 - **U5.1** Dipendenze: modelli · [2] · ⟵ L3.6 · ⇄ con:U4.4 · ▸ clinica
 - **U5.2** Dipendenza da sostanze · [2] · ⟵ U5.1 · ▸ clinica
 - **U5.3** Dipendenze comportamentali · [2] · ⟵ U5.2 · ⇄ inf:U7.6 · ▸ clinica · ⚖ discussa
-- **U5.4** Riduzione del danno · [3] · ⟵ U5.2 · ◇ fil · ▸ clinica
+- **U5.4** Riduzione del danno · [3] · ⟵ U5.2 · ▸ clinica
 - **U5.5** Disturbi dell'alimentazione: riconoscere e chiedere aiuto · [2] · ⟵ T1.6 · ▸ clinica
 - **U5.6** Disturbi dell'alimentazione: modelli e cure · [3] · ⟵ U5.5 · ▸ clinica
 - **U5.7** Immagine del corpo e media · [1] · ⟵ E1.1 · ▸ clinica

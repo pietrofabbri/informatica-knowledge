@@ -4,7 +4,7 @@
   "codice": "inf",
   "nome": "Informatica",
   "stato": "attiva",
-  "versione": "0.7.4",
+  "versione": "0.7.5",
   "cartella": ".",
   "gruppi": [
    {
@@ -66,7 +66,7 @@
   "codice": "log",
   "nome": "Logica",
   "stato": "attiva",
-  "versione": "0.1.3",
+  "versione": "0.1.4",
   "cartella": "logica",
   "gruppi": [
    {
@@ -128,7 +128,7 @@
   "codice": "lin",
   "nome": "Linguistica",
   "stato": "attiva",
-  "versione": "0.1.0",
+  "versione": "0.1.1",
   "cartella": "linguistica",
   "gruppi": [
    {
@@ -190,7 +190,7 @@
   "codice": "psi",
   "nome": "Psicologia",
   "stato": "attiva",
-  "versione": "0.2.1",
+  "versione": "0.2.2",
   "cartella": "psicologia",
   "gruppi": [
    {
@@ -252,7 +252,7 @@
   "codice": "con",
   "nome": "Studi contemplativi",
   "stato": "attiva",
-  "versione": "0.2.2",
+  "versione": "0.2.3",
   "cartella": "contemplativi",
   "gruppi": [
    {
@@ -313,6 +313,63 @@
  "filosofia": {
   "codice": "fil",
   "nome": "Filosofia",
-  "stato": "prevista"
+  "stato": "attiva",
+  "versione": "0.1.0",
+  "cartella": "filosofia",
+  "gruppi": [
+   {
+    "nome": "Storia del pensiero occidentale",
+    "aree": {
+     "A": "Orientarsi",
+     "B": "Antica",
+     "C": "Medioevo, Rinascimento",
+     "D": "Moderna",
+     "E": "Ottocento",
+     "F": "Novecento e oggi"
+    }
+   },
+   {
+    "nome": "Pensiero nel mondo",
+    "aree": {
+     "G": "India",
+     "H": "Asia orientale",
+     "I": "Mondo islamico, ebraico",
+     "J": "Africa, Americhe, confronti"
+    }
+   },
+   {
+    "nome": "Essere, sapere, mente",
+    "aree": {
+     "K": "Metafisica",
+     "L": "Conoscenza",
+     "M": "Mente e coscienza"
+    }
+   },
+   {
+    "nome": "Linguaggio, logica, scienza",
+    "aree": {
+     "N": "Linguaggio",
+     "O": "Logica e matematica",
+     "P": "Scienza e natura"
+    }
+   },
+   {
+    "nome": "Agire e vivere insieme",
+    "aree": {
+     "Q": "Etica",
+     "R": "Etica applicata",
+     "S": "Tecnica, informazione",
+     "T": "Politica e diritto"
+    }
+   },
+   {
+    "nome": "Arte, esistenza, scuola",
+    "aree": {
+     "U": "Arte e religione",
+     "V": "Vivere",
+     "W": "Didattica"
+    }
+   }
+  ]
  }
 }

@@ -7,7 +7,7 @@
 ---
 
 ## T1 Relatività linguistica
-- **T1.1** L'ipotesi di Sapir-Whorf: versione forte e versione debole · [2] · ⟵ B3.5 · ≈ psi:J1.11 · ⇄ con:A3.2 · ◇ fil · ▸ ricerca · ⚖ discussa
+- **T1.1** L'ipotesi di Sapir-Whorf: versione forte e versione debole · [2] · ⟵ B3.5 · ≈ psi:J1.11 · ⇄ con:A3.2 · ▸ ricerca · ⚖ discussa
 - **T1.2** Colori: i russi e i due azzurri · [2–3] · ⟵ T1.1, P2.10 · ▸ ricerca · ⚖ discussa
 - **T1.3** Il tempo in verticale: parlanti cinesi e inglesi · [3] · ⟵ T1.1 · ▸ ricerca · ⚖ non confermata
 - **T1.4** Destra e sinistra, nord e sud: orientarsi con la lingua · [2] · ⟵ T1.1 · ▸ ricerca · ⚖ discussa

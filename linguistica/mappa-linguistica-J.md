@@ -17,7 +17,7 @@
 - **J1.8** Parolacce e insulti: funzioni e uso · [2] · ⟵ J1.7 · ⇄ log:B4.7 · ▸ teoria
 - **J1.9** Onomatopee e ideofoni · [1–2] · ⟵ J1.1, A3.4 · ▸ teoria
 - **J1.10** Espressioni idiomatiche, proverbi, fraseologia · [1–2] · ⟵ J1.1 · ▸ teoria
-- **J1.11** Nomi propri · [1–2] · ⟵ J1.1 · ⇄ log:S4.2 · ◇ fil · ▸ teoria
+- **J1.11** Nomi propri · [1–2] · ⟵ J1.1 · ⇄ log:S4.2 · ▸ teoria
 - **J1.12** Legge di Zipf: poche parole frequentissime, molte rare · [2] · ⟵ J1.3, C2.4 · ≈ inf:P4.3 · ▸ teoria · ⚖ replicata
 - **J1.13** Le parole più usate sono più corte · [2] · ⟵ J1.12 · ▸ teoria · ⚖ replicata
 
@@ -36,7 +36,7 @@
 - **J3.1** Leggere una voce di dizionario · [1] · ⟵ J1.1 · ▸ pratica
 - **J3.2** Tipi di dizionario: d'uso, etimologico, storico, dei sinonimi · [1] · ⟵ J3.1 · ▸ pratica
 - **J3.3** Come si fa un dizionario · [2] · ⟵ J3.1, C2.3 · ≈ inf:P6.7 · ▸ pratica
-- **J3.4** Definire: genere e differenza, esempi, parafrasi · [2] · ⟵ J3.1 · ⇄ log:A5.1 · ◇ fil · ▸ pratica
+- **J3.4** Definire: genere e differenza, esempi, parafrasi · [2] · ⟵ J3.1 · ⇄ log:A5.1 · ▸ pratica
 - **J3.5** La Crusca e la storia dei dizionari italiani · [2] · ⟵ J3.2 · ▸ pratica
 - **J3.6** Chi decide se una parola "esiste" · [1] · ⟵ J3.1 · ▸ pratica
 - **J3.7** Glossari e terminologia · [2] · ⟵ J3.4 · ≈ con:A7.8 · ▸ pratica

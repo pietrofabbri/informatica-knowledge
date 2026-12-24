@@ -82,4 +82,4 @@
 - **L7.6** Cucinare e mangiare con attenzione · [1] · ⟵ B6.7 · ▸ pratica
 - **L7.7** Suonare uno strumento: ripetizione e ascolto · [1–2] · ⟵ B2.7 · ▸ pratica
 - **L7.8** Ballare in coppia: ascolto attraverso il contatto · [2] · ⟵ B4.7 · ▸ pratica
-- **L7.9** Abilità, automatismo, presenza · [3] · ⟵ L7.4 · ⇄ log:U2.3 · ◇ fil · ▸ pratica
+- **L7.9** Abilità, automatismo, presenza · [3] · ⟵ L7.4 · ⇄ log:U2.3 · ▸ pratica

@@ -20,7 +20,7 @@
 - **K2.2** Algebre modali e dualità di Jónsson-Tarski · [4] · ⟵ K1.5, L2.1
 - **K2.3** MV-algebre · [4] · ⟵ K1.3, O1.4
 - **K2.4** Reticoli residuati · [4] · ⟵ K1.3, N4.1
-- **K2.5** Reticoli ortomodulari e logica quantistica · [4] · ⟵ K1.3 · ≈ inf:T2.1 · ◇ fil
+- **K2.5** Reticoli ortomodulari e logica quantistica · [4] · ⟵ K1.3 · ≈ inf:T2.1
 - **K2.6** Algebre cilindriche e poliadiche · [4] · ⟵ K1.7, D3.4
 - **K2.7** Algebre di relazioni · [3–4] · ⟵ K1.2, J2.1 · ≈ inf:L4.5
 - **K2.8** Logica algebrica astratta: quando una logica ha un'algebra · [4] · ⟵ K2.1, K2.4
@@ -33,7 +33,7 @@
 - **K3.4** Categorie cartesiane chiuse e lambda calcolo · [4] · ⟵ K3.2, R2.1
 - **K3.5** Topos e logica interna · [4] · ⟵ K3.3, K2.1
 - **K3.6** Dottrine e semantica categoriale · [4] · ⟵ K3.3
-- **K3.7** Fondare la matematica sulle categorie · [4] · ⟵ K3.5, J5.1 · ◇ fil
+- **K3.7** Fondare la matematica sulle categorie · [4] · ⟵ K3.5, J5.1
 - **K3.8** Categorie superiori e teoria omotopica dei tipi · [4] · ⟵ K3.4, R4.3
 
 ## K4 Logica universale

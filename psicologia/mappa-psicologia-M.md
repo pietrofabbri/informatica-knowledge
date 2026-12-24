@@ -32,7 +32,7 @@
 - **M2.11** Harlow e il contatto · [1–2] · ⟵ M1.1 · ▸ ricerca
 - **M2.12** Temperamento · [2] · ⟵ M2.2 · ▸ ricerca
 - **M2.13** Regolazione delle emozioni nei bambini · [2] · ⟵ M2.12, K3.1 · ▸ ricerca
-- **M2.14** Sviluppo morale: Piaget, Kohlberg, Gilligan · [2] · ⟵ M2.5 · ⇄ con:K1.3 · ◇ fil · ▸ ricerca
+- **M2.14** Sviluppo morale: Piaget, Kohlberg, Gilligan · [2] · ⟵ M2.5 · ⇄ con:K1.3 · ▸ ricerca
 - **M2.15** Numeri: come nasce il contare · [2] · ⟵ M2.4 · ≈ log:J3.1 · ▸ ricerca
 - **M2.16** Bambini e schermi · [1–2] · ⟵ F1.1 · ⇄ inf:U7.6 · ▸ ricerca · ⚖ discussa
 - **M2.17** Amicizie tra bambini · [1–2] · ⟵ M1.1 · ▸ ricerca
@@ -60,7 +60,7 @@
 - **M4.7** Selettività socio-emotiva · [3] · ⟵ M1.10 · ▸ ricerca
 - **M4.8** Pensionamento · [2] · ⟵ M1.10 · ▸ ricerca
 - **M4.9** Bilancio di vita e reminiscenza · [2–3] · ⟵ M1.5 · ⇄ con:W7.5 · ▸ ricerca
-- **M4.10** Morire: accompagnamento e fasi discusse · [2–3] · ⟵ K2.13 · ⇄ con:W7.6, con:V9.1, con:B3.7 · ◇ fil · ▸ ricerca
+- **M4.10** Morire: accompagnamento e fasi discusse · [2–3] · ⟵ K2.13 · ⇄ con:W7.6, con:V9.1, con:B3.7 · ▸ ricerca
 - **M4.11** Lutto: modelli attuali · [3] · ⟵ K2.13 · ▸ ricerca
 - **M4.12** Solitudine negli anziani · [2] · ⟵ M1.10 · ⇄ con:B8.3 · ▸ ricerca
 

@@ -11,21 +11,21 @@
 - **O1.2** Padri e Madri del deserto · [2] · ⟵ O1.1 · ▸ tradizione
 - **O1.3** Evagrio Pontico: pensieri e quiete · [2–3] · ⟵ O1.2 · ▸ tradizione
 - **O1.4** Gli otto pensieri · [2–3] · ⟵ O1.3 · ▸ tradizione
-- **O1.5** Origene e la lettura spirituale · [3] · ⟵ O1.1 · ◇ fil · ▸ tradizione
-- **O1.6** Gregorio di Nissa: la tenebra luminosa · [3] · ⟵ O1.5 · ≈ log:V6.5 · ◇ fil · ▸ tradizione
+- **O1.5** Origene e la lettura spirituale · [3] · ⟵ O1.1 · ▸ tradizione
+- **O1.6** Gregorio di Nissa: la tenebra luminosa · [3] · ⟵ O1.5 · ≈ log:V6.5 · ▸ tradizione
 - **O1.7** Macario e la preghiera del cuore · [2–3] · ⟵ O1.2 · ▸ tradizione
 - **O1.8** Diadoco, Barsanufio, Giovanni Climaco · [3–4] · ⟵ O1.3 · ▸ tradizione
 - **O1.9** Monachesimo di Pacomio e Basilio · [2–3] · ⟵ O1.2 · ▸ tradizione
 - **O1.10** Stiliti e forme estreme di ascesi · [3] · ⟵ O1.2 · ▸ tradizione
 
 ## O2 Bisanzio e Slavia
-- **O2.1** Dionigi Areopagita: teologia mistica · [3] · ⟵ O1.6, M3.1 · ≈ log:V6.5 · ◇ fil · ▸ tradizione
-- **O2.2** Massimo il Confessore · [4] · ⟵ O2.1 · ◇ fil · ▸ tradizione
+- **O2.1** Dionigi Areopagita: teologia mistica · [3] · ⟵ O1.6, M3.1 · ≈ log:V6.5 · ▸ tradizione
+- **O2.2** Massimo il Confessore · [4] · ⟵ O2.1 · ▸ tradizione
 - **O2.3** Simeone il Nuovo Teologo · [3–4] · ⟵ O1.7 · ▸ tradizione
 - **O2.4** Esicasmo · [3] · ⟵ O1.8 · ▸ tradizione
 - **O2.5** Preghiera di Gesù · [2] · ⟵ O1.7, B5.1 · ▸ tradizione
 - **O2.6** Preghiera e respiro nell'esicasmo: cautele dei maestri · [3–4] · ⟵ O2.4, O2.5, V1.2 · ▸ tradizione
-- **O2.7** Gregorio Palamas: essenza ed energie · [4] · ⟵ O2.4 · ◇ fil · ▸ tradizione
+- **O2.7** Gregorio Palamas: essenza ed energie · [4] · ⟵ O2.4 · ▸ tradizione
 - **O2.8** Filocalia · [3] · ⟵ O2.4 · ▸ tradizione
 - **O2.9** Monte Athos · [2] · ⟵ O1.2 · ▸ tradizione
 - **O2.10** Icone: teologia dello sguardo · [2] · ⟵ B5.6 · ▸ tradizione

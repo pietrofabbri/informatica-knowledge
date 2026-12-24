@@ -11,10 +11,10 @@
 - **F1.2** Ipotesi e tesi · [1–2] · ⟵ F1.1 · ≈ inf:A2.3.1
 - **F1.3** Perché gli esempi non bastano e un controesempio sì · [1] · ⟵ A2.3 · ≈ inf:A2.3.1
 - **F1.4** Assiomi, definizioni, lemmi, corollari · [2] · ⟵ F1.2, A5.2
-- **F1.5** Dimostrazione formale e dimostrazione dei matematici · [3] · ⟵ F1.4, C5.4 · ◇ fil
-- **F1.6** Rigore, evidenza, eleganza · [2–3] · ⟵ F1.4 · ◇ fil
+- **F1.5** Dimostrazione formale e dimostrazione dei matematici · [3] · ⟵ F1.4, C5.4
+- **F1.6** Rigore, evidenza, eleganza · [2–3] · ⟵ F1.4
 - **F1.7** Dimostrazioni visive e loro insidie · [1–2] · ⟵ F1.1
-- **F1.8** Il metodo assiomatico, da Euclide a Hilbert · [2–3] · ⟵ F1.4 · ◇ fil
+- **F1.8** Il metodo assiomatico, da Euclide a Hilbert · [2–3] · ⟵ F1.4
 - **F1.9** Geometrie non euclidee: assiomi diversi, mondi coerenti · [2–3] · ⟵ F1.8
 
 ## F2 Tecniche di base
@@ -23,7 +23,7 @@
 - **F2.3** Dimostrazione per assurdo · [2] · ⟵ F2.1 · ≈ inf:A2.3.3
 - **F2.4** Dimostrazione per casi · [2] · ⟵ F2.1
 - **F2.5** Dimostrare un se e solo se · [2] · ⟵ F2.1, C1.6
-- **F2.6** Dimostrazioni di esistenza costruttive e non costruttive · [2–3] · ⟵ F2.3 · ◇ fil
+- **F2.6** Dimostrazioni di esistenza costruttive e non costruttive · [2–3] · ⟵ F2.3
 - **F2.7** Dimostrazioni di unicità · [2–3] · ⟵ F2.1
 - **F2.8** Dimostrare enunciati con più quantificatori · [3] · ⟵ F2.1, D2.5
 - **F2.9** Errori tipici nelle dimostrazioni · [2] · ⟵ F2.1, B3.2
@@ -38,7 +38,7 @@
 - **F3.6** Induzione ben fondata · [3] · ⟵ F3.3, J2.3
 - **F3.7** Induzione transfinita · [3–4] · ⟵ F3.6, J4.3
 - **F3.8** Coinduzione · [4] · ⟵ F3.5, K1.6
-- **F3.9** Induzione matematica e induzione empirica: stesso nome, cose diverse · [2] · ⟵ F3.1, A3.2 · ◇ fil
+- **F3.9** Induzione matematica e induzione empirica: stesso nome, cose diverse · [2] · ⟵ F3.1, A3.2
 
 ## F4 Strumenti del dimostrare
 - **F4.1** Principio dei cassetti · [2] · ⟵ F2.3
@@ -53,13 +53,13 @@
 - **F5.1** Euristica: capire, pianificare, eseguire, verificare (Pólya) · [2] · ⟵ F1.1
 - **F5.2** Lavorare all'indietro dalla tesi · [2] · ⟵ F5.1, F2.1
 - **F5.3** Casi particolari, generalizzazione, analogia · [2] · ⟵ F5.1, A3.4
-- **F5.4** Congetture, controesempi e revisione dei concetti (Lakatos) · [3] · ⟵ F5.3, F1.3 · ◇ fil
+- **F5.4** Congetture, controesempi e revisione dei concetti (Lakatos) · [3] · ⟵ F5.3, F1.3
 - **F5.5** Intuizione e scoperta: il momento dell'insight · [2–3] · ⟵ F5.1
 - **F5.6** Scrivere bene una dimostrazione · [2] · ⟵ F2.1
-- **F5.7** Perché dimostrare di nuovo ciò che è già dimostrato · [3] · ⟵ F1.6 · ◇ fil
+- **F5.7** Perché dimostrare di nuovo ciò che è già dimostrato · [3] · ⟵ F1.6
 
 ## F6 Dimostrazioni e calcolatore
-- **F6.1** Dimostrazioni con molti casi: il teorema dei quattro colori · [2–3] · ⟵ F2.4 · ◇ fil
+- **F6.1** Dimostrazioni con molti casi: il teorema dei quattro colori · [2–3] · ⟵ F2.4
 - **F6.2** Verificare una dimostrazione con un assistente · [3] · ⟵ F1.5 · ≈ inf:F9.3
 - **F6.3** Dimostrare giocando: ambienti didattici per Lean · [2–3] · ⟵ F3.1 · ≈ inf:S12.5
-- **F6.4** Che cosa vuol dire capire una dimostrazione · [3] · ⟵ F1.6 · ◇ fil
+- **F6.4** Che cosa vuol dire capire una dimostrazione · [3] · ⟵ F1.6

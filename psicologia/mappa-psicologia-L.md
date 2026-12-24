@@ -38,4 +38,4 @@
 - **L3.6** Desiderio e dipendenza · [2–3] · ⟵ D5.1 · ⇄ con:T5.2, con:U4.4, con:F1.3, con:C2.14 · ▸ ricerca
 - **L3.7** Motivazione allo studio · [1–2] · ⟵ L1.4 · ▸ ricerca
 - **L3.8** Motivazione al lavoro · [2] · ⟵ L1.4 · ▸ ricerca
-- **L3.9** Trascendere sé stessi · [3] · ⟵ L1.3 · ⇄ con:A7.7 · ◇ fil · ▸ ricerca
+- **L3.9** Trascendere sé stessi · [3] · ⟵ L1.3 · ⇄ con:A7.7 · ▸ ricerca

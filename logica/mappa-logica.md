@@ -1,6 +1,6 @@
 # Mappa della logica: documento madre
 
-**Versione:** 0.1.3 (collegata alla linguistica) · **Data:** 23/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.1.4 (collegata alla filosofia) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge>, cartella `logica/`. **Progetto generale:** `../PROGETTO.md`.
 
 ## Che cos'è
@@ -89,7 +89,7 @@ Una mappa della logica come **grafo orientato aciclico delle propedeuticità**: 
 | Linguistica (`lin`) | 5 ancora da collegare; 147 hanno già un ponte preciso |
 | Psicologia (`psi`) | 2 ancora da collegare; 127 hanno già un ponte preciso |
 | Studi contemplativi (`con`) | 10 ancora da collegare; 69 hanno già un ponte preciso |
-| Filosofia (`fil`) | 269 |
+| Filosofia (`fil`) | 2 ancora da collegare; 267 hanno già un ponte preciso |
 
 ### Nodi agganciati agli studi contemplativi
 
@@ -379,6 +379,7 @@ Argomentazione (B), psicologia del ragionamento (U), tradizioni nel mondo (V) e 
 
 ## Registro modifiche
 
+- **v0.1.4 (24/12/2026)**: 278 collegamenti con la nuova mappa della filosofia; tolti gli agganci `◇ fil` ora sostituiti. Nodi, livelli e prerequisiti invariati.
 - **v0.1.3 (23/12/2026)**: 184 collegamenti con la nuova mappa della linguistica; tolti gli agganci `◇ lin` ora sostituiti. Nodi, livelli e prerequisiti invariati.
 - **v0.1.2 (22/12/2026)**: 127 nodi collegati alla nuova mappa della psicologia (169 collegamenti). Nodi e prerequisiti invariati.
 - **v0.1.1 (22/12/2026)**: 69 nodi collegati alla nuova mappa degli studi contemplativi (il ponte è scritto in quella mappa, qui è tolto l'aggancio `◇ con`). Nodi e prerequisiti invariati.

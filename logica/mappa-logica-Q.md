@@ -54,7 +54,7 @@
 - **Q5.4** Grandi formalizzazioni: quattro colori, Feit-Thompson, Keplero, impacchettamento di sfere · [4] · ⟵ Q5.3
 - **Q5.5** Progetti a blueprint e collaborazione aperta · [4] · ⟵ Q5.3
 - **Q5.6** Software verificato: compilatori e nuclei di sistema · [4] · ⟵ Q5.1, Q4.2 · ≈ inf:F9.6
-- **Q5.7** L'enunciato formale dice davvero ciò che volevamo? · [4] · ⟵ Q5.1, A4.7 · ◇ fil
+- **Q5.7** L'enunciato formale dice davvero ciò che volevamo? · [4] · ⟵ Q5.1, A4.7
 
 ## Q6 Logica e intelligenza artificiale
 - **Q6.1** IA simbolica: rappresentare conoscenza con la logica · [2–3] · ⟵ D2.3 · ≈ inf:O2.3.1
@@ -65,5 +65,5 @@
 - **Q6.6** Sistemi neuro-simbolici · [4] · ⟵ Q6.1, Q6.4
 - **Q6.7** Autoformalizzazione: dal testo matematico al codice formale · [4] · ⟵ Q5.7, Q6.4 · ≈ inf:S12.5
 - **Q6.8** Dimostratori basati su apprendimento e verifica formale (AlphaProof e successori) · [4] · ⟵ Q6.7
-- **Q6.9** Risultati nuovi ottenuti con IA e verificati formalmente · [4] · ⟵ Q6.8 · ◇ fil
+- **Q6.9** Risultati nuovi ottenuti con IA e verificati formalmente · [4] · ⟵ Q6.8
 - **Q6.10** Spiegare una decisione automatica con la logica · [3–4] · ⟵ Q6.1 · ≈ inf:O10.3

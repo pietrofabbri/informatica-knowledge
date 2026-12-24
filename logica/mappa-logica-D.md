@@ -15,7 +15,7 @@
 - **D1.6** Simboli di funzione e termini · [3] · ⟵ D1.3, J2.5
 - **D1.7** Linguaggio del primo ordine: alfabeto e formule · [3] · ⟵ D1.5, D1.6, C1.7 · ≈ inf:A2.4.1
 - **D1.8** Sostituzione e cattura di variabili · [3] · ⟵ D1.5 · ≈ inf:F6.1
-- **D1.9** Identità come relazione logica · [2–3] · ⟵ D1.3, A6.1 · ◇ fil
+- **D1.9** Identità come relazione logica · [2–3] · ⟵ D1.3, A6.1
 - **D1.10** Dominio del discorso · [2] · ⟵ D1.4 · ≈ inf:A2.2.1
 - **D1.11** Logica polisorta · [3] · ⟵ D1.7
 
@@ -26,7 +26,7 @@
 - **D2.4** Quantificatori multipli · [2–3] · ⟵ D2.3, D1.3
 - **D2.5** L'ordine dei quantificatori: ognuno ama qualcuno · [2–3] · ⟵ D2.4
 - **D2.6** Almeno, al massimo, esattamente n · [2–3] · ⟵ D2.4, D1.9
-- **D2.7** Descrizioni definite (Russell) · [3] · ⟵ D2.6 · ◇ fil
+- **D2.7** Descrizioni definite (Russell) · [3] · ⟵ D2.6
 - **D2.8** Ambiguità di portata nelle lingue · [3] · ⟵ D2.5, A4.8
 - **D2.9** Tradurre definizioni matematiche (limite, densità, iniettività) · [3] · ⟵ D2.5
 - **D2.10** Dalle domande in lingua alle interrogazioni su una base di dati · [2–3] · ⟵ D2.4 · ≈ inf:L4.9
@@ -41,7 +41,7 @@
 - **D3.7** Equivalenze con quantificatori · [2–3] · ⟵ D2.2
 - **D3.8** Forma prenessa · [3] · ⟵ D3.7
 - **D3.9** Lemma di sostituzione; dipendenza solo dalle variabili libere · [3] · ⟵ D3.2, D1.8
-- **D3.10** Dominio vuoto e assunzioni di esistenza · [3] · ⟵ D3.4 · ◇ fil
+- **D3.10** Dominio vuoto e assunzioni di esistenza · [3] · ⟵ D3.4
 
 ## D4 Sistemi di prova
 - **D4.1** Regole per il quantificatore universale · [3] · ⟵ C5.4, D1.5
@@ -63,7 +63,7 @@
 - **D5.4** Teorema di compattezza · [3] · ⟵ D5.3
 - **D5.5** Teorema di Löwenheim-Skolem discendente · [3] · ⟵ D5.2, J3.4
 - **D5.6** Teorema di Löwenheim-Skolem ascendente · [3] · ⟵ D5.4, J3.5
-- **D5.7** Paradosso di Skolem · [3] · ⟵ D5.5, J3.5 · ◇ fil
+- **D5.7** Paradosso di Skolem · [3] · ⟵ D5.5, J3.5
 - **D5.8** Indecidibilità della validità (Church-Turing) · [3–4] · ⟵ D5.3, I3.2 · ≈ inf:A2.4.4
 - **D5.9** Semidecidibilità della validità · [3–4] · ⟵ D5.3, I2.6 · ≈ inf:A2.4.4
 - **D5.10** Frammenti decidibili: monadico, a due variabili, guardato, di Bernays-Schönfinkel · [4] · ⟵ D5.8
@@ -79,12 +79,12 @@
 - **D6.6** Interpretare una teoria in un'altra · [4] · ⟵ D6.5
 
 ## D7 Ordini superiori e quantificatori generalizzati
-- **D7.1** Logica del secondo ordine: quantificare su proprietà · [3] · ⟵ D3.4 · ◇ fil
+- **D7.1** Logica del secondo ordine: quantificare su proprietà · [3] · ⟵ D3.4
 - **D7.2** Semantica piena e semantica di Henkin · [3–4] · ⟵ D7.1
 - **D7.3** Che cosa si guadagna e che cosa si perde al secondo ordine · [3–4] · ⟵ D7.2, D5.3
 - **D7.4** Logica monadica del secondo ordine · [4] · ⟵ D7.1 · ≈ inf:F1.4
-- **D7.5** Quantificatori plurali · [4] · ⟵ D7.1 · ◇ fil
+- **D7.5** Quantificatori plurali · [4] · ⟵ D7.1
 - **D7.6** Quantificatori generalizzati: la maggior parte, pochi, infiniti · [3–4] · ⟵ D3.2
 - **D7.7** Logica degli ordini superiori e teoria semplice dei tipi · [4] · ⟵ D7.1, R2.1 · ≈ inf:F6.6
-- **D7.8** Logica libera: nomi che non denotano · [4] · ⟵ D3.10 · ◇ fil
+- **D7.8** Logica libera: nomi che non denotano · [4] · ⟵ D3.10
 - **D7.9** Quantificatori ramificati e logica IF (indipendenza) · [4] · ⟵ D7.6, H7.1

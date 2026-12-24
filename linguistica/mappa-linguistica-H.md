@@ -24,7 +24,7 @@
 - **H2.5** Persona, tempo, modo del verbo · [1–2] · ⟵ H2.1 · ▸ teoria
 - **H2.6** Aspetto: azione compiuta, in corso, abituale · [2] · ⟵ H2.5 · ⇄ log:T2.2 · ▸ teoria
 - **H2.7** Voce attiva, media, passiva · [2] · ⟵ H2.5 · ▸ teoria
-- **H2.8** Evidenzialità: dire come lo si sa · [2–3] · ⟵ H2.5 · ⇄ con:T1.1 · ◇ fil · ▸ teoria
+- **H2.8** Evidenzialità: dire come lo si sa · [2–3] · ⟵ H2.5 · ⇄ con:T1.1 · ▸ teoria
 - **H2.9** Accordo · [1–2] · ⟵ H2.2 · ▸ teoria
 - **H2.10** Paradigmi e forme irregolari · [1–2] · ⟵ H2.5 · ▸ teoria
 - **H2.11** Suppletivismo: vado, andiamo · [2] · ⟵ H2.10 · ▸ teoria

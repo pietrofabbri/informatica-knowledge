@@ -8,14 +8,14 @@
 
 ## I1 Categorie e funzioni
 - **I1.1** Parti del discorso · [1] · ⟵ H1.5 · ≈ inf:P6.1 · ▸ teoria
-- **I1.2** Le categorie sono universali? · [3] · ⟵ I1.1 · ◇ fil · ▸ teoria
+- **I1.2** Le categorie sono universali? · [3] · ⟵ I1.1 · ▸ teoria
 - **I1.3** Soggetto e predicato · [1] · ⟵ I1.1 · ⇄ log:E1.1, log:D1.2 · ▸ teoria
 - **I1.4** Oggetto, complementi, aggiunti · [1–2] · ⟵ I1.3 · ▸ teoria
 - **I1.5** Valenza: quanti partecipanti chiede un verbo · [2] · ⟵ I1.4 · ⇄ log:D1.3 · ▸ teoria
 - **I1.6** Ruoli tematici: agente, paziente, strumento · [2] · ⟵ I1.5 · ▸ teoria
 - **I1.7** Transitivi, intransitivi, inaccusativi · [2–3] · ⟵ I1.5 · ▸ teoria
 - **I1.8** Frasi senza soggetto, soggetto sottinteso · [1–2] · ⟵ I1.3 · ▸ teoria
-- **I1.9** Soggetto grammaticale, logico, psicologico · [2–3] · ⟵ I1.6 · ⇄ log:E4.4 · ◇ fil · ▸ teoria
+- **I1.9** Soggetto grammaticale, logico, psicologico · [2–3] · ⟵ I1.6 · ⇄ log:E4.4 · ▸ teoria
 
 ## I2 Costituenti e dipendenze
 - **I2.1** Sintagmi: gruppi di parole · [1–2] · ⟵ I1.1, C4.5 · ≈ inf:P1.4 · ▸ teoria
@@ -54,7 +54,7 @@
 ## I5 Teorie della sintassi
 - **I5.1** Perché servono teorie diverse · [2–3] · ⟵ I2.3 · ▸ teoria
 - **I5.2** Grammatica generativa trasformazionale · [3] · ⟵ I5.1, I4.6 · ⇄ inf:P2.2 · ▸ teoria
-- **I5.3** Universali innati: la grammatica universale · [3] · ⟵ I5.2 · ⇄ psi:J2.2 · ◇ fil · ▸ teoria · ⚖ discussa
+- **I5.3** Universali innati: la grammatica universale · [3] · ⟵ I5.2 · ⇄ psi:J2.2 · ▸ teoria · ⚖ discussa
 - **I5.4** Minimalismo · [4] · ⟵ I5.2 · ▸ teoria
 - **I5.5** Grammatiche a vincoli: HPSG, LFG · [4] · ⟵ I5.1 · ▸ teoria
 - **I5.6** Grammatica categoriale · [3–4] · ⟵ I5.1 · ≈ log:T1.6, inf:P2.4 · ⇄ log:N4.2 · ▸ teoria

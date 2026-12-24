@@ -51,13 +51,13 @@
 - **K3.11** Educazione emotiva a scuola · [2] · ⟵ K3.1 · ▸ ricerca
 
 ## K4 Benessere
-- **K4.1** Felicità: piacere e significato · [1–2] · ⟵ K1.1 · ⇄ con:M1.10 · ◇ fil · ▸ ricerca
+- **K4.1** Felicità: piacere e significato · [1–2] · ⟵ K1.1 · ⇄ con:M1.10 · ▸ ricerca
 - **K4.2** Benessere soggettivo e soldi · [2] · ⟵ K4.1 · ▸ ricerca
 - **K4.3** Adattamento edonico · [2] · ⟵ K4.2 · ▸ ricerca
-- **K4.4** Psicologia positiva: contributi e critiche · [2–3] · ⟵ K4.1 · ◇ fil · ▸ ricerca
-- **K4.5** Benessere psicologico (Ryff) · [3] · ⟵ K4.1 · ⇄ con:V9.6 · ◇ fil · ▸ ricerca
+- **K4.4** Psicologia positiva: contributi e critiche · [2–3] · ⟵ K4.1 · ▸ ricerca
+- **K4.5** Benessere psicologico (Ryff) · [3] · ⟵ K4.1 · ⇄ con:V9.6 · ▸ ricerca
 - **K4.6** Resilienza · [2] · ⟵ K4.1 · ▸ ricerca
-- **K4.7** Senso della vita · [2] · ⟵ K4.1 · ⇄ con:V9.2 · ◇ fil · ▸ ricerca
+- **K4.7** Senso della vita · [2] · ⟵ K4.1 · ⇄ con:V9.2 · ▸ ricerca
 - **K4.8** Esercizi di gratitudine e altri interventi: effetti medi · [3] · ⟵ K4.4, B4.6 · ⇄ con:U1.1 · ▸ ricerca · ⚖ ridimensionata
 - **K4.9** Assaporare · [1–2] · ⟵ K4.1 · ⇄ con:B9.1 · ▸ ricerca
 - **K4.10** Umorismo · [1–2] · ⟵ K1.9 · ▸ ricerca

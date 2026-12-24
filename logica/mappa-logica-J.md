@@ -13,7 +13,7 @@
 - **J1.4** Diagrammi di Venn · [1] · ⟵ J1.3 · ≈ inf:A3.1.1
 - **J1.5** Insieme delle parti · [1–2] · ⟵ J1.2 · ≈ inf:A3.1.2
 - **J1.6** Definire un insieme con una proprietà · [1–2] · ⟵ J1.1 · ≈ inf:A3.1.1
-- **J1.7** Antinomia di Russell · [2–3] · ⟵ J1.6, F2.3 · ◇ fil
+- **J1.7** Antinomia di Russell · [2–3] · ⟵ J1.6, F2.3
 
 ## J2 Relazioni e funzioni
 - **J2.1** Coppie ordinate, prodotto cartesiano, relazioni · [1–2] · ⟵ J1.3 · ≈ inf:A3.2.1
@@ -26,7 +26,7 @@
 ## J3 Infinito e cardinalità
 - **J3.1** Contare è mettere in corrispondenza · [1] · ⟵ J1.1 · ≈ inf:A3.4.1
 - **J3.2** L'albergo di Hilbert · [1–2] · ⟵ J3.1
-- **J3.3** Infinito potenziale e infinito attuale · [2] · ⟵ J3.2 · ◇ fil
+- **J3.3** Infinito potenziale e infinito attuale · [2] · ⟵ J3.2
 - **J3.4** Insiemi numerabili · [2–3] · ⟵ J3.2, J2.6 · ≈ inf:A3.4.2
 - **J3.5** I reali non sono numerabili · [3] · ⟵ J3.4, F4.3 · ≈ inf:A3.4.3
 - **J3.6** Teorema di Cantor: le parti sono sempre di più · [3] · ⟵ J3.5, J1.5
@@ -48,14 +48,14 @@
 - **J5.2** Assiomi di Zermelo-Fraenkel · [3] · ⟵ J5.1, D6.1
 - **J5.3** Separazione e rimpiazzamento · [3] · ⟵ J5.2
 - **J5.4** Costruire i numeri dentro gli insiemi · [3] · ⟵ J5.2
-- **J5.5** Assioma di scelta · [3] · ⟵ J5.2 · ◇ fil
+- **J5.5** Assioma di scelta · [3] · ⟵ J5.2
 - **J5.6** Lemma di Zorn, buon ordinamento e altri equivalenti · [3–4] · ⟵ J5.5, J4.1
 - **J5.7** Conseguenze sorprendenti: Banach-Tarski · [3–4] · ⟵ J5.5
 - **J5.8** Assioma di fondazione e gerarchia cumulativa · [3–4] · ⟵ J4.4
 - **J5.9** Classi e teoria NBG · [4] · ⟵ J5.2
 - **J5.10** Insiemi non ben fondati · [4] · ⟵ J5.8, F3.8
 - **J5.11** Nuovi fondamenti di Quine (NF) e altre teorie · [4] · ⟵ J5.2
-- **J5.12** Mereologia: parti e tutto senza insiemi · [3–4] · ⟵ D6.1 · ◇ fil
+- **J5.12** Mereologia: parti e tutto senza insiemi · [3–4] · ⟵ D6.1
 
 ## J6 Indipendenza
 - **J6.1** Che cosa vuol dire indipendente · [3] · ⟵ J5.2, F1.9
@@ -74,7 +74,7 @@
 - **J7.4** Assioma di determinatezza · [4] · ⟵ J5.5
 - **J7.5** Determinatezza proiettiva e grandi cardinali · [4] · ⟵ J7.4, J7.2
 - **J7.6** Programma dei modelli interni · [4] · ⟵ J7.2, J6.2
-- **J7.7** Universo o multiverso degli insiemi · [4] · ⟵ J6.5 · ◇ fil
+- **J7.7** Universo o multiverso degli insiemi · [4] · ⟵ J6.5
 
 ## J8 Teoria descrittiva e combinatoria
 - **J8.1** Spazi polacchi e insiemi boreliani · [4] · ⟵ J3.5

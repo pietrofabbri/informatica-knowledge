@@ -36,7 +36,7 @@
 ## U4 Modelli linguistici
 - **U4.1** Che cosa fa un modello linguistico, spiegato a un linguista · [2] · ⟵ U2.4 · ≈ inf:P7.3 · ▸ ricerca
 - **U4.2** I modelli conoscono la grammatica? · [3] · ⟵ U4.1, C1.2 · ≈ inf:P7.6 · ⇄ inf:P7.4 · ▸ ricerca · ⚖ discussa
-- **U4.3** Forma senza significato? Il dibattito sul riferimento · [3] · ⟵ U4.1, K1.10 · ⇄ log:Q6.4 · ◇ fil · ▸ ricerca
+- **U4.3** Forma senza significato? Il dibattito sul riferimento · [3] · ⟵ U4.1, K1.10 · ⇄ log:Q6.4 · ▸ ricerca
 - **U4.4** Lingue impossibili: i modelli le imparano? · [4] · ⟵ U4.2 · ▸ ricerca
 - **U4.5** Imparare con poche parole: la sfida BabyLM · [3–4] · ⟵ U4.2, R1.6 · ▸ ricerca
 - **U4.6** "Attenzione" nei modelli e attenzione umana · [3] · ⟵ U4.1 · ≈ con:U7.5 · ▸ ricerca
