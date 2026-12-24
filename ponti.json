@@ -4,7 +4,7 @@
    "codice": "inf",
    "nome": "Informatica",
    "stato": "attiva",
-   "versione": "0.8.0",
+   "versione": "0.9.0",
    "cartella": ".",
    "gruppi": [
     {
@@ -65,7 +65,7 @@
    "codice": "log",
    "nome": "Logica",
    "stato": "attiva",
-   "versione": "0.2.0",
+   "versione": "0.3.0",
    "cartella": "logica",
    "gruppi": [
     {
@@ -127,7 +127,7 @@
    "codice": "lin",
    "nome": "Linguistica",
    "stato": "attiva",
-   "versione": "0.2.0",
+   "versione": "0.3.0",
    "cartella": "linguistica",
    "gruppi": [
     {
@@ -189,7 +189,7 @@
    "codice": "cla",
    "nome": "Greco e latino",
    "stato": "attiva",
-   "versione": "0.2.0",
+   "versione": "0.3.0",
    "cartella": "classica",
    "gruppi": [
     {
@@ -251,7 +251,7 @@
    "codice": "san",
    "nome": "Sanscrito e pali",
    "stato": "attiva",
-   "versione": "0.2.0",
+   "versione": "0.3.0",
    "cartella": "sanscrito",
    "gruppi": [
     {
@@ -308,7 +308,7 @@
    "codice": "sin",
    "nome": "Lingue sinotibetane",
    "stato": "attiva",
-   "versione": "0.2.0",
+   "versione": "0.3.0",
    "cartella": "sinotibetane",
    "gruppi": [
     {
@@ -369,7 +369,7 @@
    "codice": "psi",
    "nome": "Psicologia",
    "stato": "attiva",
-   "versione": "0.3.0",
+   "versione": "0.4.0",
    "cartella": "psicologia",
    "gruppi": [
     {
@@ -431,7 +431,7 @@
    "codice": "con",
    "nome": "Studi contemplativi",
    "stato": "attiva",
-   "versione": "0.3.0",
+   "versione": "0.4.0",
    "cartella": "contemplativi",
    "gruppi": [
     {
@@ -621,13 +621,113 @@
     }
    ]
   },
+  "musica": {
+   "codice": "mus",
+   "nome": "Musica",
+   "stato": "attiva",
+   "versione": "0.3.0",
+   "cartella": "musica",
+   "gruppi": [
+    {
+     "nome": "Elementi e strumenti",
+     "aree": {
+      "A": "Elementi",
+      "D": "Strumenti e voce"
+     }
+    },
+    {
+     "nome": "Teoria e composizione",
+     "aree": {
+      "E": "Armonia, forma, composizione",
+      "L": "Suonare, comporre, ascoltare"
+     }
+    },
+    {
+     "nome": "Storia",
+     "aree": {
+      "B": "Tradizioni: uno sguardo",
+      "F": "Storia della musica europea",
+      "G": "Opera e teatro musicale"
+     }
+    },
+    {
+     "nome": "Popolari e del mondo",
+     "aree": {
+      "H": "Jazz, blues, musiche nere",
+      "I": "Rock, pop, canzone",
+      "J": "Elettronica e registrazione",
+      "K": "Musiche dei popoli"
+     }
+    },
+    {
+     "nome": "Suono, mente, società",
+     "aree": {
+      "M": "Suono, mente, società"
+     }
+    }
+   ]
+  },
+  "teatro": {
+   "codice": "tea",
+   "nome": "Teatro e danza",
+   "stato": "attiva",
+   "versione": "0.1.0",
+   "cartella": "teatro",
+   "gruppi": [
+    {
+     "nome": "Le basi",
+     "aree": {
+      "A": "Teatro: le basi",
+      "B": "Danza: le basi"
+     }
+    },
+    {
+     "nome": "Fare teatro",
+     "aree": {
+      "C": "Recitare",
+      "D": "Regia, scena, tecnica"
+     }
+    },
+    {
+     "nome": "Storia",
+     "aree": {
+      "E": "Storia del teatro: dalle origini al Seicento",
+      "F": "Storia del teatro: dal Settecento a oggi"
+     }
+    },
+    {
+     "nome": "Teatri del mondo",
+     "aree": {
+      "G": "Teatri del mondo"
+     }
+    },
+    {
+     "nome": "Danza",
+     "aree": {
+      "H": "Danza"
+     }
+    },
+    {
+     "nome": "Teatro e società",
+     "aree": {
+      "J": "Teatro, società, pensiero"
+     }
+    },
+    {
+     "nome": "Altri spettacoli",
+     "aree": {
+      "I": "Altri spettacoli"
+     }
+    }
+   ]
+  },
   "matematica": {
    "codice": "mat",
    "nome": "Matematica",
    "stato": "attiva",
    "supporto": true,
    "famiglia": "scienze",
-   "versione": "0.2.0",
+   "versione": "0.3.0",
    "cartella": "saperi/matematica",
    "gruppi": [
     {
@@ -662,7 +762,7 @@
    "stato": "attiva",
    "supporto": true,
    "famiglia": "scienze",
-   "versione": "0.2.0",
+   "versione": "0.3.0",
    "cartella": "saperi/fisica",
    "gruppi": [
     {
@@ -697,7 +797,7 @@
    "stato": "attiva",
    "supporto": true,
    "famiglia": "scienze",
-   "versione": "0.2.0",
+   "versione": "0.3.0",
    "cartella": "saperi/chimica",
    "gruppi": [
     {
@@ -726,7 +826,7 @@
    "stato": "attiva",
    "supporto": true,
    "famiglia": "scienze",
-   "versione": "0.2.0",
+   "versione": "0.3.0",
    "cartella": "saperi/biologia",
    "gruppi": [
     {
@@ -755,7 +855,7 @@
    "stato": "attiva",
    "supporto": true,
    "famiglia": "scienze",
-   "versione": "0.2.0",
+   "versione": "0.3.0",
    "cartella": "saperi/medicina",
    "gruppi": [
     {
@@ -802,7 +902,7 @@
    "stato": "attiva",
    "supporto": true,
    "famiglia": "scienze",
-   "versione": "0.2.0",
+   "versione": "0.3.0",
    "cartella": "saperi/geografia",
    "gruppi": [
     {
@@ -825,7 +925,7 @@
    "stato": "attiva",
    "supporto": true,
    "famiglia": "scienze",
-   "versione": "0.2.0",
+   "versione": "0.3.0",
    "cartella": "saperi/tecnica",
    "gruppi": [
     {
@@ -839,6 +939,12 @@
      "aree": {
       "B": "Vita pratica"
      }
+    },
+    {
+     "nome": "Fare con le mani",
+     "aree": {
+      "C": "Casa e vita quotidiana"
+     }
     }
    ]
   },
@@ -848,7 +954,7 @@
    "stato": "attiva",
    "supporto": true,
    "famiglia": "societa",
-   "versione": "0.2.0",
+   "versione": "0.3.0",
    "cartella": "saperi/antropologia",
    "gruppi": [
     {
@@ -877,7 +983,7 @@
    "stato": "attiva",
    "supporto": true,
    "famiglia": "societa",
-   "versione": "0.2.0",
+   "versione": "0.3.0",
    "cartella": "saperi/sociologia",
    "gruppi": [
     {
@@ -900,7 +1006,7 @@
    "stato": "attiva",
    "supporto": true,
    "famiglia": "societa",
-   "versione": "0.2.0",
+   "versione": "0.3.0",
    "cartella": "saperi/economia",
    "gruppi": [
     {
@@ -923,7 +1029,7 @@
    "stato": "attiva",
    "supporto": true,
    "famiglia": "societa",
-   "versione": "0.2.0",
+   "versione": "0.3.0",
    "cartella": "saperi/diritto",
    "gruppi": [
     {
@@ -959,7 +1065,7 @@
    "stato": "attiva",
    "supporto": true,
    "famiglia": "arti",
-   "versione": "0.2.0",
+   "versione": "0.3.0",
    "cartella": "saperi/storia",
    "gruppi": [
     {
@@ -994,7 +1100,7 @@
    "stato": "attiva",
    "supporto": true,
    "famiglia": "arti",
-   "versione": "0.2.0",
+   "versione": "0.3.0",
    "cartella": "saperi/religioni",
    "gruppi": [
     {
@@ -1017,7 +1123,7 @@
    "stato": "attiva",
    "supporto": true,
    "famiglia": "arti",
-   "versione": "0.2.0",
+   "versione": "0.3.0",
    "cartella": "saperi/letteratura",
    "gruppi": [
     {
@@ -1040,7 +1146,7 @@
    "stato": "attiva",
    "supporto": true,
    "famiglia": "arti",
-   "versione": "0.2.0",
+   "versione": "0.3.0",
    "cartella": "saperi/arte",
    "gruppi": [
     {
@@ -1053,35 +1159,6 @@
      "nome": "Storie dell'arte",
      "aree": {
       "B": "Storie dell'arte"
-     }
-    }
-   ]
-  },
-  "musica": {
-   "codice": "mus",
-   "nome": "Musica, danza, teatro",
-   "stato": "attiva",
-   "supporto": true,
-   "famiglia": "arti",
-   "versione": "0.2.0",
-   "cartella": "saperi/musica",
-   "gruppi": [
-    {
-     "nome": "Suoni",
-     "aree": {
-      "A": "Suoni"
-     }
-    },
-    {
-     "nome": "Musiche",
-     "aree": {
-      "B": "Musiche"
-     }
-    },
-    {
-     "nome": "Corpo in scena",
-     "aree": {
-      "C": "Corpo in scena"
      }
     }
    ]
@@ -1122,6 +1199,13 @@
    "a": "log:A5.6",
    "titolo_a": "Definizioni ricorsive: caso base e passo",
    "tipo": "corrisponde"
+  },
+  {
+   "da": "inf:F10.6",
+   "titolo_da": "Sequenze casuali secondo Martin-Löf",
+   "a": "log:R3.7",
+   "titolo_a": "Una storia: da Curry a Martin-Löf",
+   "tipo": "vicino"
   },
   {
    "da": "inf:K5.1",
@@ -1171,6 +1255,20 @@
    "a": "ped:J2.13",
    "titolo_a": "Valutare quando esiste l'IA generativa",
    "tipo": "sostiene"
+  },
+  {
+   "da": "inf:R9.6",
+   "titolo_da": "Dilemmi del carrello e guida reale",
+   "a": "fil:Q2.9",
+   "titolo_a": "Il carrello ferroviario",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "inf:S11.5",
+   "titolo_da": "Autoriproduzione: l'automa di von Neumann",
+   "a": "mat:D2.10",
+   "titolo_a": "Turing, von Neumann, Shannon",
+   "tipo": "vicino"
   },
   {
    "da": "inf:T2.1",
@@ -2426,6 +2524,20 @@
    "tipo": "vicino"
   },
   {
+   "da": "log:M6.6",
+   "titolo_da": "Venti domande e quantità d'informazione",
+   "a": "inf:A8.1.1",
+   "titolo_a": "Quantità di informazione di un evento (−log₂ p); il bit come unità di misura",
+   "tipo": "vicino"
+  },
+  {
+   "da": "log:M6.7",
+   "titolo_da": "Presupposti nascosti nelle domande tendenziose",
+   "a": "lin:L2.10",
+   "titolo_a": "Domande tendenziose",
+   "tipo": "corrisponde"
+  },
+  {
    "da": "log:N1.4",
    "titolo_da": "Regole intuizioniste: senza terzo escluso",
    "a": "inf:A2.6.5",
@@ -2830,6 +2942,20 @@
    "a": "inf:F7.7",
    "titolo_a": "Corrispondenza di Curry-Howard: proposizioni come tipi",
    "tipo": "corrisponde"
+  },
+  {
+   "da": "log:R3.5",
+   "titolo_da": "Quantificatori come tipi dipendenti",
+   "a": "inf:F7.6",
+   "titolo_a": "Tipi dipendenti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "log:R3.6",
+   "titolo_da": "Uguaglianza come tipo e cammini",
+   "a": "fil:K2.1",
+   "titolo_a": "La nave di Teseo",
+   "tipo": "vicino"
   },
   {
    "da": "log:R4.1",
@@ -7179,10 +7305,31 @@
    "tipo": "vicino"
   },
   {
+   "da": "lin:W3.13",
+   "titolo_da": "Lingua e teatro: voce, turni, silenzi",
+   "a": "psi:J4.9",
+   "titolo_a": "Silenzio e turni di parola",
+   "tipo": "vicino"
+  },
+  {
+   "da": "lin:W3.13",
+   "titolo_da": "Lingua e teatro: voce, turni, silenzi",
+   "a": "tea:C2.3",
+   "titolo_a": "Intenzioni, sottotesto, pause",
+   "tipo": "vicino"
+  },
+  {
    "da": "lin:W4.3",
    "titolo_da": "Trovare e valutare fonti su una lingua",
    "a": "inf:E1.10",
    "titolo_a": "Pensiero computazionale: definizioni e dibattito (Papert, Wing)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "lin:W4.9",
+   "titolo_da": "Risultati che non si replicano in linguistica",
+   "a": "psi:B4.5",
+   "titolo_a": "Repliche in molti laboratori",
    "tipo": "vicino"
   },
   {
@@ -7961,6 +8108,13 @@
    "a": "fil:B1.2",
    "titolo_a": "Talete, Anassimandro, Anassimene: di che cosa è fatto il mondo",
    "tipo": "vicino"
+  },
+  {
+   "da": "cla:M4.4",
+   "titolo_da": "Eraclito: scrivere per enigmi",
+   "a": "fil:B1.4",
+   "titolo_a": "Eraclito: tutto scorre, e c'è una misura",
+   "tipo": "corrisponde"
   },
   {
    "da": "cla:N1.4",
@@ -9790,6 +9944,13 @@
    "tipo": "vicino"
   },
   {
+   "da": "san:M3.6",
+   "titolo_da": "Digambara e Śvetāmbara: due canoni",
+   "a": "con:E1.9",
+   "titolo_a": "Śvetāmbara e Digambara",
+   "tipo": "corrisponde"
+  },
+  {
    "da": "san:N1.1",
    "titolo_da": "Dharma / dhamma",
    "a": "fil:J3.6",
@@ -9935,6 +10096,13 @@
    "a": "con:C5.5",
    "titolo_a": "Āsana non sedute: quando e perché nascono",
    "tipo": "sostiene"
+  },
+  {
+   "da": "san:N3.6",
+   "titolo_da": "Falsi amici tra sanscrito e lingue indiane di oggi",
+   "a": "lin:J2.9",
+   "titolo_a": "Falsi amici",
+   "tipo": "vicino"
   },
   {
    "da": "san:O1.2",
@@ -10172,6 +10340,20 @@
    "titolo_da": "Leggere manoscritti indiani con l'IA",
    "a": "cla:W1.8",
    "titolo_a": "Restaurare iscrizioni con l'intelligenza artificiale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:P3.5",
+   "titolo_da": "Dizionari e corpora in rete",
+   "a": "sin:A3.3",
+   "titolo_a": "Dizionari tibetani in rete",
+   "tipo": "vicino"
+  },
+  {
+   "da": "san:P3.5",
+   "titolo_da": "Dizionari e corpora in rete",
+   "a": "lin:J3.8",
+   "titolo_a": "Dizionari in rete e collaborativi",
    "tipo": "vicino"
   },
   {
@@ -17019,6 +17201,13 @@
    "a": "log:T4.6",
    "titolo_a": "La grammatica di Pāṇini come sistema di regole",
    "tipo": "corrisponde"
+  },
+  {
+   "da": "con:C3.7",
+   "titolo_da": "Guṇa: tre qualità dell'agire",
+   "a": "san:K4.7",
+   "titolo_a": "Rīti e guṇa: stili e qualità",
+   "tipo": "vicino"
   },
   {
    "da": "con:C4.2",
@@ -24469,6 +24658,1189 @@
    "tipo": "vicino"
   },
   {
+   "da": "mus:A1.1",
+   "titolo_da": "Ascoltare: che cosa succede, quando, chi suona",
+   "a": "ped:U3.3",
+   "titolo_a": "Kodály, Orff, Dalcroze, Suzuki: quattro strade per la musica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:A1.2",
+   "titolo_da": "Ritmo, metro, durata",
+   "a": "cla:L1.8",
+   "titolo_a": "Leggere ad alta voce: ritmo e accento",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:A1.2",
+   "titolo_da": "Ritmo, metro, durata",
+   "a": "con:R4.12",
+   "titolo_a": "Ritmo, canto, comunità: contemplare insieme",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:A1.2",
+   "titolo_da": "Ritmo, metro, durata",
+   "a": "inf:Q6.6",
+   "titolo_a": "Analisi dell'audio: spettro, altezza, ritmo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:A1.2",
+   "titolo_da": "Ritmo, metro, durata",
+   "a": "lin:E3.7",
+   "titolo_a": "Ritmo della poesia e ritmo della lingua",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:A1.2",
+   "titolo_da": "Ritmo, metro, durata",
+   "a": "psi:E3.2",
+   "titolo_a": "Percezione della musica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:A1.3",
+   "titolo_da": "Poliritmi e tempi irregolari",
+   "a": "con:R4.12",
+   "titolo_a": "Ritmo, canto, comunità: contemplare insieme",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:A1.4",
+   "titolo_da": "Altezze, scale, intervalli",
+   "a": "cla:V4.9",
+   "titolo_a": "Musica antica: teoria e frammenti",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:A1.4",
+   "titolo_da": "Altezze, scale, intervalli",
+   "a": "fil:B1.3",
+   "titolo_a": "Pitagorici: numero, armonia, forma di vita",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:A1.4",
+   "titolo_da": "Altezze, scale, intervalli",
+   "a": "inf:B7.7",
+   "titolo_a": "MIDI: rappresentazione simbolica della musica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:A1.4",
+   "titolo_da": "Altezze, scale, intervalli",
+   "a": "lin:E4.2",
+   "titolo_a": "Toni: quando l'altezza cambia la parola",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:A1.5",
+   "titolo_da": "Pitagora e il temperamento: accordare è un compromesso",
+   "a": "cla:V4.9",
+   "titolo_a": "Musica antica: teoria e frammenti",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:A1.6",
+   "titolo_da": "Timbro e strumenti",
+   "a": "con:B5.9",
+   "titolo_a": "Suono, risonanza e musica rituale",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:A1.6",
+   "titolo_da": "Timbro e strumenti",
+   "a": "con:I4.6",
+   "titolo_a": "Shakuhachi e soffio",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:A1.6",
+   "titolo_da": "Timbro e strumenti",
+   "a": "inf:Q6.2",
+   "titolo_a": "Sintesi del suono: oscillatori, inviluppi, sintesi sottrattiva",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:A1.7",
+   "titolo_da": "Registri della voce cantata",
+   "a": "lin:V5.1",
+   "titolo_a": "Voce e dizione: usare bene la propria voce",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:A1.8",
+   "titolo_da": "Leggere e scrivere la musica",
+   "a": "con:L7.7",
+   "titolo_a": "Suonare uno strumento: ripetizione e ascolto",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:A1.8",
+   "titolo_da": "Leggere e scrivere la musica",
+   "a": "inf:B7.7",
+   "titolo_a": "MIDI: rappresentazione simbolica della musica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:A1.8",
+   "titolo_da": "Leggere e scrivere la musica",
+   "a": "psi:S4.8",
+   "titolo_a": "Studiare musica rende più intelligenti?",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:A1.13",
+   "titolo_da": "Orecchio assoluto e relativo",
+   "a": "sin:C2.8",
+   "titolo_a": "Lingue tonali e orecchio assoluto",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:A2.1",
+   "titolo_da": "Polifonia, armonia, tensione",
+   "a": "con:R5.6",
+   "titolo_a": "Canto a tenore, polifonie, lamenti funebri",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:A2.1",
+   "titolo_da": "Polifonia, armonia, tensione",
+   "a": "psi:E3.2",
+   "titolo_a": "Percezione della musica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:A2.3",
+   "titolo_da": "Bordone: un suono che resta",
+   "a": "con:B5.9",
+   "titolo_a": "Suono, risonanza e musica rituale",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:A2.4",
+   "titolo_da": "Improvvisare dentro una regola",
+   "a": "con:Q4.4",
+   "titolo_a": "Samāʿ: ascolto, musica, movimento",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:A2.4",
+   "titolo_da": "Improvvisare dentro una regola",
+   "a": "lin:T3.2",
+   "titolo_a": "Formule e improvvisazione: Parry, Lord",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:A2.4",
+   "titolo_da": "Improvvisare dentro una regola",
+   "a": "psi:I5.5",
+   "titolo_a": "Creatività: persona, processo, prodotto, contesto",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:A2.5",
+   "titolo_da": "Studiare uno strumento: lentezza, ripetizione, ascolto",
+   "a": "psi:S4.8",
+   "titolo_a": "Studiare musica rende più intelligenti?",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:A2.6",
+   "titolo_da": "Suonare insieme",
+   "a": "lin:W3.6",
+   "titolo_a": "Lingua e musica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:B1.1",
+   "titolo_da": "Modi e canto monodico: gregoriano, salmodia",
+   "a": "con:B5.2",
+   "titolo_a": "Canto e salmodia",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:B1.1",
+   "titolo_da": "Modi e canto monodico: gregoriano, salmodia",
+   "a": "con:N1.5",
+   "titolo_a": "Salmi e canto",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:B1.1",
+   "titolo_da": "Modi e canto monodico: gregoriano, salmodia",
+   "a": "con:P1.11",
+   "titolo_a": "Canto gregoriano",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:B1.1",
+   "titolo_da": "Modi e canto monodico: gregoriano, salmodia",
+   "a": "lin:T4.4",
+   "titolo_a": "Salmodia e recitazione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:B1.2",
+   "titolo_da": "Bach, Mozart, Beethoven",
+   "a": "psi:E3.2",
+   "titolo_a": "Percezione della musica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:B1.3",
+   "titolo_da": "Opera: teatro cantato",
+   "a": "tea:A1.1",
+   "titolo_a": "Teatro: testo, attore, spazio, pubblico",
+   "tipo": "richiede"
+  },
+  {
+   "da": "mus:B1.3",
+   "titolo_da": "Opera: teatro cantato",
+   "a": "cla:N1.7",
+   "titolo_a": "Attori, maschere, macchine, musica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:B1.4",
+   "titolo_da": "Dal cromatismo alla dodecafonia",
+   "a": "inf:Q6.7",
+   "titolo_a": "Informatica musicale e musica generata dall'IA",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:B1.5",
+   "titolo_da": "Rumore, silenzio, musica sperimentale",
+   "a": "con:B8.6",
+   "titolo_a": "Suoni del luogo: ascoltare un paesaggio sonoro",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:B1.5",
+   "titolo_da": "Rumore, silenzio, musica sperimentale",
+   "a": "con:S4.5",
+   "titolo_a": "Musica e silenzio: Cage, Oliveros, Pärt",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:B1.5",
+   "titolo_da": "Rumore, silenzio, musica sperimentale",
+   "a": "con:S6.3",
+   "titolo_a": "Musica minimale, ambient, drone",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:B1.6",
+   "titolo_da": "Cage: il silenzio come musica",
+   "a": "con:S4.5",
+   "titolo_a": "Musica e silenzio: Cage, Oliveros, Pärt",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:B1.7",
+   "titolo_da": "Minimalismo e ripetizione",
+   "a": "con:S6.3",
+   "titolo_a": "Musica minimale, ambient, drone",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:B1.15",
+   "titolo_da": "Compositrici: Hildegard, Strozzi, Clara Schumann, Saariaho",
+   "a": "con:P2.1",
+   "titolo_a": "Ildegarda di Bingen",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:B1.16",
+   "titolo_da": "Pärt, Górecki: musica e silenzio",
+   "a": "con:S4.5",
+   "titolo_a": "Musica e silenzio: Cage, Oliveros, Pärt",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:B2.1",
+   "titolo_da": "Musiche del mondo: ascoltare senza esotismo",
+   "a": "con:Q4.4",
+   "titolo_a": "Samāʿ: ascolto, musica, movimento",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:B2.1",
+   "titolo_da": "Musiche del mondo: ascoltare senza esotismo",
+   "a": "con:R5.6",
+   "titolo_a": "Canto a tenore, polifonie, lamenti funebri",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:B2.1",
+   "titolo_da": "Musiche del mondo: ascoltare senza esotismo",
+   "a": "lin:T3.4",
+   "titolo_a": "Canto e parola: lamenti, joik, canti di lavoro",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:B2.2",
+   "titolo_da": "Rāga e tāla: musica dell'India",
+   "a": "san:K3.1",
+   "titolo_a": "Il Nāṭyaśāstra",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:B2.3",
+   "titolo_da": "Maqām e musica dei sufi",
+   "a": "con:Q4.4",
+   "titolo_a": "Samāʿ: ascolto, musica, movimento",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:B2.4",
+   "titolo_da": "Campane, gong, gamelan",
+   "a": "con:B5.9",
+   "titolo_a": "Suono, risonanza e musica rituale",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:B2.5",
+   "titolo_da": "Spiritual, blues, jazz",
+   "a": "con:P4.12",
+   "titolo_a": "Spirituals e silenzio nelle chiese afroamericane",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:B2.6",
+   "titolo_da": "Ballate e musica da ballo irlandese",
+   "a": "lin:T3.4",
+   "titolo_a": "Canto e parola: lamenti, joik, canti di lavoro",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:B2.7",
+   "titolo_da": "Canti di lavoro e tradizione orale italiana",
+   "a": "con:R5.6",
+   "titolo_a": "Canto a tenore, polifonie, lamenti funebri",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:B2.8",
+   "titolo_da": "Canzone, rock, hip hop",
+   "a": "lin:Q4.13",
+   "titolo_a": "Poesia, teatro e canzone in dialetto",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:B2.9",
+   "titolo_da": "Registrare e produrre musica",
+   "a": "inf:Q6.2",
+   "titolo_a": "Sintesi del suono: oscillatori, inviluppi, sintesi sottrattiva",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:B2.13",
+   "titolo_da": "Musica cinese e giapponese: qin, koto, shakuhachi",
+   "a": "con:I4.6",
+   "titolo_a": "Shakuhachi e soffio",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "mus:D2.4",
+   "titolo_da": "Canto difonico: due suoni da una gola",
+   "a": "fis:B1.4",
+   "titolo_a": "Risonanza e suoni armonici",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:E3.2",
+   "titolo_da": "Suite di danze",
+   "a": "tea:H1.1",
+   "titolo_a": "Danze di corte e nascita del balletto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:F1.2",
+   "titolo_da": "Musica in Mesopotamia ed Egitto: gli inni hurriti",
+   "a": "rel:B3.11",
+   "titolo_a": "Religioni di Mesopotamia ed Egitto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:F1.2",
+   "titolo_da": "Musica in Mesopotamia ed Egitto: gli inni hurriti",
+   "a": "mat:D1.1",
+   "titolo_a": "Matematica in Mesopotamia ed Egitto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:F1.3",
+   "titolo_da": "Musica greca e romana",
+   "a": "cla:V4.9",
+   "titolo_a": "Musica antica: teoria e frammenti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:F1.17",
+   "titolo_da": "Bach: vita e opere",
+   "a": "mat:A2.4",
+   "titolo_a": "Simmetrie e trasformazioni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:G1.8",
+   "titolo_da": "Wagner: l'opera d'arte totale",
+   "a": "tea:D3.5",
+   "titolo_a": "Bayreuth: il buio in sala",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:G1.14",
+   "titolo_da": "Teatri d'opera: Scala, Fenice, Comunale di Ferrara",
+   "a": "tea:D3.3",
+   "titolo_a": "Teatro all'italiana",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:G2.3",
+   "titolo_da": "Brecht e Weill",
+   "a": "tea:F2.5",
+   "titolo_a": "Brecht: Madre Coraggio, Galileo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:G2.6",
+   "titolo_da": "Musica per balletto: Čajkovskij, Stravinskij",
+   "a": "tea:H1.4",
+   "titolo_a": "Petipa e Čajkovskij: Il lago dei cigni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:G2.7",
+   "titolo_da": "La sagra della primavera: lo scandalo del 1913",
+   "a": "tea:H1.5",
+   "titolo_a": "Ballets Russes: Djagilev, Nižinskij",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:H2.2",
+   "titolo_da": "Swing e grandi orchestre: Ellington, Basie",
+   "a": "tea:H2.11",
+   "titolo_a": "Swing: lindy hop, charleston, blues",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:I2.9",
+   "titolo_da": "Hip hop: Bronx 1973",
+   "a": "tea:H2.15",
+   "titolo_a": "Breaking, popping, locking, voguing",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:I2.10",
+   "titolo_da": "Rap: metrica, rima, flow",
+   "a": "let:A2.8",
+   "titolo_a": "Poesia a voce: aedi, trovatori, rapper",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:J1.8",
+   "titolo_da": "Musica con il computer: Csound, Max, live coding",
+   "a": "inf:Q6.6",
+   "titolo_a": "Analisi dell'audio: spettro, altezza, ritmo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:J1.8",
+   "titolo_da": "Musica con il computer: Csound, Max, live coding",
+   "a": "inf:Q14.1",
+   "titolo_a": "Creative coding: Processing, p5.js",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:J1.9",
+   "titolo_da": "Generare musica con l'IA",
+   "a": "inf:O6.8",
+   "titolo_a": "Modelli di diffusione per immagini, audio, video",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:J2.5",
+   "titolo_da": "Compressione, riverbero, effetti",
+   "a": "inf:Q6.3",
+   "titolo_a": "Effetti: filtri, riverbero, compressione dinamica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:J2.8",
+   "titolo_da": "Sintesi sottrattiva, additiva, granulare",
+   "a": "inf:Q6.6",
+   "titolo_a": "Analisi dell'audio: spettro, altezza, ritmo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:K1.9",
+   "titolo_da": "Trallalero, stornelli, maggi",
+   "a": "tea:H2.18",
+   "titolo_a": "Danze delle Alpi e dell'Appennino: courenta, trescone, furlana",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:K1.18",
+   "titolo_da": "Flamenco: compás, cante, chitarra",
+   "a": "tea:H2.8",
+   "titolo_a": "Flamenco",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:K2.5",
+   "titolo_da": "Qawwali e Nusrat Fateh Ali Khan",
+   "a": "con:Q4.4",
+   "titolo_a": "Samāʿ: ascolto, musica, movimento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:K3.6",
+   "titolo_da": "Rumba, son, mambo, salsa",
+   "a": "tea:H2.12",
+   "titolo_a": "Salsa, bachata, rumba",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:K3.8",
+   "titolo_da": "Samba, choro, tropicália",
+   "a": "con:L3.8",
+   "titolo_a": "Capoeira",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:K3.9",
+   "titolo_da": "Tango: da Gardel a Piazzolla",
+   "a": "tea:H2.9",
+   "titolo_a": "Tango: storia, milonga, ruoli",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:L1.5",
+   "titolo_da": "Ansia da palcoscenico",
+   "a": "psi:S4.1",
+   "titolo_a": "Psicologia dello sport",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:L1.6",
+   "titolo_da": "Imparare a memoria un brano",
+   "a": "psi:H4.1",
+   "titolo_a": "Tecniche di memoria: immagini, luoghi, acronimi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:L1.10",
+   "titolo_da": "Improvvisazione libera",
+   "a": "tea:C3.4",
+   "titolo_a": "Long form: Harold e Del Close",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:L1.11",
+   "titolo_da": "Paesaggio sonoro: Murray Schafer",
+   "a": "con:S6.11",
+   "titolo_a": "Ascoltare musica senza fare altro",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:M1.1",
+   "titolo_da": "Spettro, armonici, inviluppo",
+   "a": "fis:B1.4",
+   "titolo_a": "Risonanza e suoni armonici",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:M1.1",
+   "titolo_da": "Spettro, armonici, inviluppo",
+   "a": "inf:A6.5.1",
+   "titolo_a": "Idea di spettro: un segnale come somma di sinusoidi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:M1.5",
+   "titolo_da": "Percepire altezza e timbro",
+   "a": "psi:E3.1",
+   "titolo_a": "Udito e localizzazione dei suoni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:M1.8",
+   "titolo_da": "Emozioni in musica: attesa e sorpresa",
+   "a": "psi:K1.1",
+   "titolo_a": "Emozioni, umori, sentimenti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:M1.9",
+   "titolo_da": "Musica e cervello",
+   "a": "psi:S4.6",
+   "titolo_a": "Psicologia della musica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:M1.9",
+   "titolo_da": "Musica e cervello",
+   "a": "psi:J1.10",
+   "titolo_a": "Linguaggio e cervello",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:M1.11",
+   "titolo_da": "Effetto Mozart: che cosa resta",
+   "a": "psi:S4.8",
+   "titolo_a": "Studiare musica rende più intelligenti?",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:M1.11",
+   "titolo_da": "Effetto Mozart: che cosa resta",
+   "a": "psi:S4.7",
+   "titolo_a": "\"Effetto Mozart\"",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:M2.3",
+   "titolo_da": "Musica e politica: inni, protesta, propaganda",
+   "a": "lin:M3.3",
+   "titolo_a": "Lingua della politica e della propaganda",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:M2.5",
+   "titolo_da": "Adorno e la critica alla musica leggera",
+   "a": "fil:F3.1",
+   "titolo_a": "Scuola di Francoforte: ragione strumentale, industria culturale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:M2.5",
+   "titolo_da": "Adorno e la critica alla musica leggera",
+   "a": "soc:B4.4",
+   "titolo_a": "Industria culturale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:M2.8",
+   "titolo_da": "Appropriazione e scambio tra culture musicali",
+   "a": "fil:J3.8",
+   "titolo_a": "Appropriazione, scambio, rispetto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:M2.8",
+   "titolo_da": "Appropriazione e scambio tra culture musicali",
+   "a": "con:V4.3",
+   "titolo_a": "Appropriazione culturale: argomenti e controargomenti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:M2.11",
+   "titolo_da": "Streaming e algoritmi: chi guadagna",
+   "a": "inf:U7.4",
+   "titolo_a": "Bolle di filtro e algoritmi di raccomandazione (livello divulgativo)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:M2.12",
+   "titolo_da": "Musicoterapia: che cosa è e che cosa dicono gli studi",
+   "a": "psi:V4.11",
+   "titolo_a": "Arteterapia, musicoterapia, danza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:M2.14",
+   "titolo_da": "Musica nei videogiochi",
+   "a": "inf:Q3.7",
+   "titolo_a": "Progettazione di videogiochi (game design)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:M2.15",
+   "titolo_da": "Danza e musica: chi segue chi",
+   "a": "tea:B1.1",
+   "titolo_a": "Danza: peso, spazio, tempo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:M3.3",
+   "titolo_da": "Che cosa esprime la musica? Hanslick e dopo",
+   "a": "fil:U1.12",
+   "titolo_a": "Musica: che cosa esprime senza parole",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:M3.4",
+   "titolo_da": "Autenticità, opera, esecuzione",
+   "a": "fil:V1.5",
+   "titolo_a": "Autenticità",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:M3.6",
+   "titolo_da": "Numeri e musica: da Pitagora a oggi",
+   "a": "mat:C3.9",
+   "titolo_a": "Analisi di Fourier: scomporre un segnale",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "mus:M3.10",
+   "titolo_da": "Mantra e kīrtan",
+   "a": "con:D4.5",
+   "titolo_a": "Japa e kīrtana del nome",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mus:M3.10",
+   "titolo_da": "Mantra e kīrtan",
+   "a": "con:E2.3",
+   "titolo_a": "Kīrtan e Guru Granth Sahib",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tea:A1.1",
+   "titolo_da": "Teatro: testo, attore, spazio, pubblico",
+   "a": "cla:N1.7",
+   "titolo_a": "Attori, maschere, macchine, musica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "tea:A1.1",
+   "titolo_da": "Teatro: testo, attore, spazio, pubblico",
+   "a": "con:L4.3",
+   "titolo_a": "Nō e gesto essenziale",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "tea:A1.1",
+   "titolo_da": "Teatro: testo, attore, spazio, pubblico",
+   "a": "ped:U3.5",
+   "titolo_a": "Teatro a scuola",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "tea:A1.1",
+   "titolo_da": "Teatro: testo, attore, spazio, pubblico",
+   "a": "san:K3.1",
+   "titolo_a": "Il Nāṭyaśāstra",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "tea:A1.1",
+   "titolo_da": "Teatro: testo, attore, spazio, pubblico",
+   "a": "sin:M2.4",
+   "titolo_a": "Teatro e opera",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "tea:A1.2",
+   "titolo_da": "Spazio scenico: dal cerchio alla scatola",
+   "a": "cla:N1.7",
+   "titolo_a": "Attori, maschere, macchine, musica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "tea:A1.3",
+   "titolo_da": "Diventare un altro: Stanislavskij, Brecht, Grotowski",
+   "a": "con:L4.3",
+   "titolo_a": "Nō e gesto essenziale",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "tea:A1.4",
+   "titolo_da": "Voce in scena: respiro, dizione, intenzione",
+   "a": "lin:V2.7",
+   "titolo_a": "Sottotitoli, doppiaggio, audiodescrizione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "tea:A1.4",
+   "titolo_da": "Voce in scena: respiro, dizione, intenzione",
+   "a": "lin:V5.1",
+   "titolo_a": "Voce e dizione: usare bene la propria voce",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "tea:A1.4",
+   "titolo_da": "Voce in scena: respiro, dizione, intenzione",
+   "a": "lin:V5.2",
+   "titolo_a": "Leggere ad alta voce",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "tea:A1.5",
+   "titolo_da": "Maschera, clown, commedia dell'arte",
+   "a": "cla:N1.7",
+   "titolo_a": "Attori, maschere, macchine, musica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "tea:A1.6",
+   "titolo_da": "Nō, kathakali, opera di Pechino",
+   "a": "san:K3.1",
+   "titolo_a": "Il Nāṭyaśāstra",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "tea:A1.6",
+   "titolo_da": "Nō, kathakali, opera di Pechino",
+   "a": "sin:M2.4",
+   "titolo_a": "Teatro e opera",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "tea:A1.7",
+   "titolo_da": "Improvvisazione teatrale: dire sì",
+   "a": "psi:I5.5",
+   "titolo_a": "Creatività: persona, processo, prodotto, contesto",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "tea:A1.8",
+   "titolo_da": "Teatro dell'oppresso",
+   "a": "ped:A1.7",
+   "titolo_a": "Don Milani, Freire: parola e uguaglianza",
+   "tipo": "richiede"
+  },
+  {
+   "da": "tea:A1.9",
+   "titolo_da": "Tragedia, commedia, dramma: una storia",
+   "a": "cla:N1.1",
+   "titolo_a": "Teatro e città: le Dionisie",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "tea:A1.13",
+   "titolo_da": "Doppiaggio e lettura ad alta voce",
+   "a": "lin:V2.7",
+   "titolo_a": "Sottotitoli, doppiaggio, audiodescrizione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "tea:B1.1",
+   "titolo_da": "Danza: peso, spazio, tempo",
+   "a": "mus:A1.2",
+   "titolo_a": "Ritmo, metro, durata",
+   "tipo": "richiede"
+  },
+  {
+   "da": "tea:B1.1",
+   "titolo_da": "Danza: peso, spazio, tempo",
+   "a": "con:B6.8",
+   "titolo_a": "Danza e movimento estatico",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "tea:B1.1",
+   "titolo_da": "Danza: peso, spazio, tempo",
+   "a": "con:L4.2",
+   "titolo_a": "Danze classiche indiane come offerta",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "tea:B1.1",
+   "titolo_da": "Danza: peso, spazio, tempo",
+   "a": "con:L4.7",
+   "titolo_a": "Contact improvisation",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "tea:B1.1",
+   "titolo_da": "Danza: peso, spazio, tempo",
+   "a": "psi:S4.9",
+   "titolo_a": "Danza e movimento espressivo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "tea:B1.2",
+   "titolo_da": "Laban: descrivere un movimento",
+   "a": "psi:S4.9",
+   "titolo_a": "Danza e movimento espressivo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "tea:B1.3",
+   "titolo_da": "Balletto e danza moderna: Duncan, Graham",
+   "a": "psi:S4.9",
+   "titolo_a": "Danza e movimento espressivo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "tea:B1.4",
+   "titolo_da": "Danze sacre e danze popolari",
+   "a": "con:L4.10",
+   "titolo_a": "Danza e trance nel Mediterraneo: tarantismo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "tea:B1.5",
+   "titolo_da": "Ballare in coppia: guidare, seguire",
+   "a": "con:L4.7",
+   "titolo_a": "Contact improvisation",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "tea:B1.5",
+   "titolo_da": "Ballare in coppia: guidare, seguire",
+   "a": "con:L7.8",
+   "titolo_a": "Ballare in coppia: ascolto attraverso il contatto",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "tea:B1.6",
+   "titolo_da": "Tango: abbraccio, ascolto, improvvisazione",
+   "a": "con:L7.8",
+   "titolo_a": "Ballare in coppia: ascolto attraverso il contatto",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "tea:B1.7",
+   "titolo_da": "Contact improvisation",
+   "a": "con:L4.7",
+   "titolo_a": "Contact improvisation",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "tea:B1.8",
+   "titolo_da": "Danza classica indiana",
+   "a": "san:K3.1",
+   "titolo_a": "Il Nāṭyaśāstra",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "tea:C1.12",
+   "titolo_da": "Presenza scenica: che cosa la rende",
+   "a": "con:S6.5",
+   "titolo_a": "Teatro, performance, durata",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tea:C2.1",
+   "titolo_da": "Respirare e sostenere la voce",
+   "a": "lin:V5.1",
+   "titolo_a": "Voce e dizione: usare bene la propria voce",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tea:C2.1",
+   "titolo_da": "Respirare e sostenere la voce",
+   "a": "lin:D1.2",
+   "titolo_a": "Respiro, voce, risonanza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tea:C2.9",
+   "titolo_da": "Tecnica Alexander e Feldenkrais per chi sta in scena",
+   "a": "con:L5.1",
+   "titolo_a": "Feldenkrais",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tea:C2.9",
+   "titolo_da": "Tecnica Alexander e Feldenkrais per chi sta in scena",
+   "a": "con:L5.2",
+   "titolo_a": "Tecnica Alexander",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tea:C3.7",
+   "titolo_da": "Psicodramma: Moreno",
+   "a": "psi:V4.11",
+   "titolo_a": "Arteterapia, musicoterapia, danza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tea:D1.7",
+   "titolo_da": "Tradurre per il teatro",
+   "a": "lin:V2.2",
+   "titolo_a": "Equivalenza, fedeltà, adattamento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tea:D1.10",
+   "titolo_da": "Aristotele: la Poetica e il teatro",
+   "a": "fil:B3.8",
+   "titolo_a": "Poetica: imitare, commuovere, purificare",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tea:D2.3",
+   "titolo_da": "Costume",
+   "a": "tec:C2.1",
+   "titolo_a": "Abiti nella storia: tunica, toga, corsetto, jeans",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tea:D2.5",
+   "titolo_da": "Suono e musica di scena",
+   "a": "mus:J2.9",
+   "titolo_a": "Musica dal vivo: impianto, monitor, fonico",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tea:D2.8",
+   "titolo_da": "Sicurezza in teatro",
+   "a": "inf:C1.10",
+   "titolo_a": "Sicurezza elettrica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tea:D3.1",
+   "titolo_da": "Teatro greco e teatro romano: come sono fatti",
+   "a": "cla:V3.1",
+   "titolo_a": "Ordini, tempio, teatro",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tea:E1.2",
+   "titolo_da": "Eschilo, Sofocle, Euripide",
+   "a": "cla:N1.1",
+   "titolo_a": "Teatro e città: le Dionisie",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tea:E1.3",
+   "titolo_da": "Aristofane e Menandro",
+   "a": "cla:N2.1",
+   "titolo_a": "Commedia antica: Aristofane",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tea:E1.5",
+   "titolo_da": "Plauto, Terenzio, Seneca",
+   "a": "cla:P1.3",
+   "titolo_a": "Plauto: servi, equivoci, giochi di parole",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tea:F2.5",
+   "titolo_da": "Brecht: Madre Coraggio, Galileo",
+   "a": "sto:D1.11",
+   "titolo_a": "Repubblica di Weimar",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tea:G1.1",
+   "titolo_da": "Nāṭyaśāstra: rasa e teatro",
+   "a": "san:K3.1",
+   "titolo_a": "Il Nāṭyaśāstra",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tea:G1.1",
+   "titolo_da": "Nāṭyaśāstra: rasa e teatro",
+   "a": "san:K4.2",
+   "titolo_a": "Rasa",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tea:G1.2",
+   "titolo_da": "Kūṭiyāṭṭam e kathakali",
+   "a": "san:K3.5",
+   "titolo_a": "Teatro sanscrito vivo: il kūṭiyāṭṭam",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tea:G1.8",
+   "titolo_da": "Opera di Pechino e kunqu",
+   "a": "sin:M2.4",
+   "titolo_a": "Teatro e opera",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tea:G2.3",
+   "titolo_da": "Boal: teatro dell'oppresso in Brasile",
+   "a": "ped:D3.1",
+   "titolo_a": "Freire: educazione depositaria e coscienza critica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tea:H1.9",
+   "titolo_da": "Mary Wigman e la danza espressionista",
+   "a": "psi:S4.9",
+   "titolo_a": "Danza e movimento espressivo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tea:H2.4",
+   "titolo_da": "Danze irlandesi: set, step, céilí",
+   "a": "mus:K1.1",
+   "titolo_a": "Reel, jig, hornpipe: la musica irlandese da ballo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tea:H2.6",
+   "titolo_da": "Danze del Sud Italia: pizzica, tammurriata, tarantella",
+   "a": "ant:B3.5",
+   "titolo_a": "Tarantismo in Puglia",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "tea:H2.13",
+   "titolo_da": "Capoeira",
+   "a": "con:L3.8",
+   "titolo_a": "Capoeira",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tea:H3.2",
+   "titolo_da": "Danze sufi: il sema",
+   "a": "con:Q4.4",
+   "titolo_a": "Samāʿ: ascolto, musica, movimento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tea:H3.6",
+   "titolo_da": "Danzaterapia e danzamovimentoterapia",
+   "a": "psi:S4.9",
+   "titolo_a": "Danza e movimento espressivo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tea:I1.14",
+   "titolo_da": "Doppiaggio: il mestiere",
+   "a": "lin:V2.7",
+   "titolo_a": "Sottotitoli, doppiaggio, audiodescrizione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tea:I1.16",
+   "titolo_da": "Gioco di ruolo e larp come forme teatrali",
+   "a": "ped:I1.11",
+   "titolo_a": "Simulazione e gioco di ruolo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tea:J1.1",
+   "titolo_da": "Teatrologia: storia, semiotica, performance studies",
+   "a": "con:S6.5",
+   "titolo_a": "Teatro, performance, durata",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tea:J1.4",
+   "titolo_da": "Catarsi dopo Aristotele",
+   "a": "cla:N1.6",
+   "titolo_a": "Catarsi: che cosa voleva dire Aristotele",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "tea:J1.7",
+   "titolo_da": "Teatro e politica: agit-prop, teatro civile",
+   "a": "sto:D1.4",
+   "titolo_a": "Fascismo, nazismo, stalinismo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tea:J1.12",
+   "titolo_da": "Teatroterapia: che cosa si sa",
+   "a": "psi:V4.11",
+   "titolo_a": "Arteterapia, musicoterapia, danza",
+   "tipo": "vicino"
+  },
+  {
    "da": "mat:A1.2",
    "titolo_da": "Geometria euclidea: punti, rette, angoli, triangoli",
    "a": "cla:V3.1",
@@ -24756,6 +26128,34 @@
    "tipo": "sostiene"
   },
   {
+   "da": "mat:A4.1",
+   "titolo_da": "Vettori nella geometria: somma, prodotto, piani",
+   "a": "inf:A5.1.2",
+   "titolo_a": "Somma di vettori e prodotto per uno scalare",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mat:A4.1",
+   "titolo_da": "Vettori nella geometria: somma, prodotto, piani",
+   "a": "inf:A5.1.4",
+   "titolo_a": "Prodotto vettoriale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mat:A4.4",
+   "titolo_da": "Area e volume come integrali",
+   "a": "inf:A6.3.1",
+   "titolo_a": "Integrale come area e come accumulo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mat:A4.10",
+   "titolo_da": "Impacchettare sfere: da Keplero a Vjazovs'ka",
+   "a": "log:Q5.4",
+   "titolo_a": "Grandi formalizzazioni: quattro colori, Feit-Thompson, Keplero, impacchettamento di sfere",
+   "tipo": "vicino"
+  },
+  {
    "da": "mat:B1.2",
    "titolo_da": "Zero come numero e come cifra",
    "a": "inf:B2.1.1",
@@ -24789,6 +26189,13 @@
    "a": "inf:A1.1.3",
    "titolo_a": "Razionali: frazioni, rappresentazione decimale limitata e periodica",
    "tipo": "richiede"
+  },
+  {
+   "da": "mat:B1.3",
+   "titolo_da": "Frazioni e proporzioni nella vita di ogni giorno",
+   "a": "mus:A1.5",
+   "titolo_a": "Pitagora e il temperamento: accordare è un compromesso",
+   "tipo": "sostiene"
   },
   {
    "da": "mat:B1.3",
@@ -24992,6 +26399,34 @@
    "a": "log:O5.1",
    "titolo_a": "Logica quantistica: la distributività in discussione",
    "tipo": "sostiene"
+  },
+  {
+   "da": "mat:B3.2",
+   "titolo_da": "Numeri perfetti, figurati, amicabili",
+   "a": "inf:E7.5.6",
+   "titolo_a": "Numeri perfetti, amicabili e congettura di Goldbach",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mat:B3.6",
+   "titolo_da": "Partizioni",
+   "a": "log:J2.2",
+   "titolo_a": "Relazioni di equivalenza e partizioni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mat:B3.15",
+   "titolo_da": "Cardinali, ordinali, ipotesi del continuo",
+   "a": "log:J4.5",
+   "titolo_a": "Cardinali come ordinali iniziali; numeri aleph",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mat:B3.15",
+   "titolo_da": "Cardinali, ordinali, ipotesi del continuo",
+   "a": "log:J3.8",
+   "titolo_a": "Ipotesi del continuo",
+   "tipo": "vicino"
   },
   {
    "da": "mat:C1.1",
@@ -25204,11 +26639,130 @@
    "tipo": "sostiene"
   },
   {
+   "da": "mat:C4.1",
+   "titolo_da": "Funzioni: leggere un grafico",
+   "a": "inf:A6.1.1",
+   "titolo_a": "Funzioni elementari e loro grafici: lineari, quadratiche, esponenziali, logaritmiche",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mat:C4.10",
+   "titolo_da": "Equazioni del calore e delle onde",
+   "a": "inf:A6.4.5",
+   "titolo_a": "Equazioni alle derivate parziali (calore, onde)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "mat:C5.4",
+   "titolo_da": "Bayes con le figure",
+   "a": "inf:A7.2.4",
+   "titolo_a": "Teorema di Bayes",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mat:C5.6",
+   "titolo_da": "Processi di ramificazione, moto browniano",
+   "a": "inf:A7.5.3",
+   "titolo_a": "Passeggiate aleatorie",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mat:C5.7",
+   "titolo_da": "Epidemie in equazioni: il modello SIR",
+   "a": "inf:S14.4",
+   "titolo_a": "Modelli epidemici (SIR)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "mat:C5.7",
+   "titolo_da": "Epidemie in equazioni: il modello SIR",
+   "a": "med:F2.3",
+   "titolo_a": "Come cresce un'epidemia: R0, picco, immunità",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mat:C5.8",
+   "titolo_da": "Matematica delle reti",
+   "a": "soc:A1.11",
+   "titolo_a": "Analisi delle reti sociali",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mat:C5.8",
+   "titolo_da": "Matematica delle reti",
+   "a": "inf:S14.3",
+   "titolo_a": "Reti complesse: piccolo mondo, invarianza di scala, dinamiche sulle reti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mat:C5.10",
+   "titolo_da": "Matematica delle carte geografiche",
+   "a": "geo:B1.3",
+   "titolo_a": "Ogni carta deforma: le proiezioni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mat:C5.12",
+   "titolo_da": "Giochi matematici: Gardner, sudoku, Nim",
+   "a": "inf:A9.4.3",
+   "titolo_a": "Giochi a somma zero e strategia minimax",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mat:C5.13",
+   "titolo_da": "Dimostrazioni al computer: quattro colori, Lean",
+   "a": "log:F6.3",
+   "titolo_a": "Dimostrare giocando: Natural Number Game e altri ambienti per Lean",
+   "tipo": "vicino"
+  },
+  {
    "da": "mat:D1.2",
    "titolo_da": "Matematica indiana: seno, zero, serie infinite",
    "a": "san:I2.8",
    "titolo_a": "Lo zero e il manoscritto di Bakhshali",
    "tipo": "sostiene"
+  },
+  {
+   "da": "mat:D2.2",
+   "titolo_da": "Archimede ed Eratostene",
+   "a": "cla:V4.2",
+   "titolo_a": "Archimede",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "mat:D2.3",
+   "titolo_da": "Euclide: gli Elementi",
+   "a": "cla:V4.1",
+   "titolo_a": "Euclide e la dimostrazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mat:D2.4",
+   "titolo_da": "Viète, Descartes, Fermat",
+   "a": "fil:D1.1",
+   "titolo_a": "Bacone e Galileo: un nuovo modo di sapere",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mat:D2.7",
+   "titolo_da": "Cantor: quanti infiniti",
+   "a": "log:W3.1",
+   "titolo_a": "La crisi dei fondamenti",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "mat:D2.8",
+   "titolo_da": "Poincaré e Hilbert",
+   "a": "log:W3.1",
+   "titolo_a": "La crisi dei fondamenti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "mat:D2.14",
+   "titolo_da": "Etnomatematica",
+   "a": "ant:B2.9",
+   "titolo_a": "Colori, numeri, animali: classificare il mondo",
+   "tipo": "vicino"
   },
   {
    "da": "fis:A1.1",
@@ -25379,6 +26933,13 @@
    "tipo": "sostiene"
   },
   {
+   "da": "fis:A5.7",
+   "titolo_da": "Caos deterministico e pendolo doppio",
+   "a": "inf:S14.2",
+   "titolo_a": "Caos deterministico (mappa logistica)",
+   "tipo": "vicino"
+  },
+  {
    "da": "fis:B1.2",
    "titolo_da": "Onde: frequenza, ampiezza, interferenza",
    "a": "inf:B7.1",
@@ -25425,6 +26986,27 @@
    "titolo_da": "Risonanza e suoni armonici",
    "a": "lin:D3.2",
    "titolo_a": "Armoniche e formanti",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "fis:B1.4",
+   "titolo_da": "Risonanza e suoni armonici",
+   "a": "mus:A1.11",
+   "titolo_a": "Consonanza e dissonanza: orecchio, fisica, cultura",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "fis:B1.4",
+   "titolo_da": "Risonanza e suoni armonici",
+   "a": "mus:A1.4",
+   "titolo_a": "Altezze, scale, intervalli",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "fis:B1.4",
+   "titolo_da": "Risonanza e suoni armonici",
+   "a": "mus:A1.6",
+   "titolo_a": "Timbro e strumenti",
    "tipo": "sostiene"
   },
   {
@@ -25475,6 +27057,69 @@
    "a": "inf:C1.2",
    "titolo_a": "Carica elettrica; conduttori e isolanti",
    "tipo": "richiede"
+  },
+  {
+   "da": "fis:B3.2",
+   "titolo_da": "Conduttori e isolanti",
+   "a": "inf:C1.2",
+   "titolo_a": "Carica elettrica; conduttori e isolanti",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fis:B3.2",
+   "titolo_da": "Conduttori e isolanti",
+   "a": "inf:C3.1",
+   "titolo_a": "Bande di energia: conduttori, isolanti, semiconduttori",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fis:B3.3",
+   "titolo_da": "Corrente e tensione: elettroni in movimento",
+   "a": "inf:C1.3",
+   "titolo_a": "Corrente, tensione, resistenza",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "fis:B3.6",
+   "titolo_da": "Condensatori e bobine",
+   "a": "inf:C2.2",
+   "titolo_a": "Condensatori: carica e scarica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fis:B3.10",
+   "titolo_da": "Corrente continua e alternata: Edison e Tesla",
+   "a": "inf:C1.8",
+   "titolo_a": "Corrente continua e alternata; la rete elettrica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fis:B3.13",
+   "titolo_da": "Semiconduttori, diodi, transistor",
+   "a": "inf:C3.3",
+   "titolo_a": "Giunzione PN; diodo e raddrizzamento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fis:B3.13",
+   "titolo_da": "Semiconduttori, diodi, transistor",
+   "a": "inf:C4.1",
+   "titolo_a": "Il transistor come interruttore comandato (idea intuitiva)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fis:B4.5",
+   "titolo_da": "Colore come lunghezza d'onda e colore come percezione",
+   "a": "psi:E2.2",
+   "titolo_a": "Colore",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fis:B4.6",
+   "titolo_da": "Occhio, occhiali, difetti della vista",
+   "a": "med:A3.3",
+   "titolo_a": "Difetti della vista e correzioni",
+   "tipo": "vicino"
   },
   {
    "da": "fis:C1.1",
@@ -25601,6 +27246,34 @@
    "a": "inf:T5.3",
    "titolo_a": "Che cosa i computer quantistici sanno (e non sanno) fare: miti e realtà",
    "tipo": "sostiene"
+  },
+  {
+   "da": "fis:C3.4",
+   "titolo_da": "Equazione di Schrödinger",
+   "a": "inf:C15.5",
+   "titolo_a": "Postulati della meccanica quantistica (formalismo)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fis:C3.5",
+   "titolo_da": "Spin e principio di Pauli",
+   "a": "inf:C15.4",
+   "titolo_a": "Lo spin",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fis:C3.11",
+   "titolo_da": "Progetto Manhattan: scienza e responsabilità",
+   "a": "fil:P2.5",
+   "titolo_a": "Scienza e valori: neutralità, interessi, responsabilità",
+   "tipo": "vicino"
+  },
+  {
+   "da": "fis:C4.12",
+   "titolo_da": "Solidi: bande, elettroni, isolanti topologici",
+   "a": "inf:C3.1",
+   "titolo_a": "Bande di energia: conduttori, isolanti, semiconduttori",
+   "tipo": "vicino"
   },
   {
    "da": "fis:D1.2",
@@ -25785,6 +27458,13 @@
    "tipo": "sostiene"
   },
   {
+   "da": "fis:D5.18",
+   "titolo_da": "Calendari e cielo: solstizi, bisestili",
+   "a": "rel:A1.7",
+   "titolo_a": "Calendari lunari, solari, liturgici",
+   "tipo": "vicino"
+  },
+  {
    "da": "chi:A1.3",
    "titolo_da": "Tavola periodica: leggere le famiglie",
    "a": "fis:C1.2",
@@ -25825,6 +27505,13 @@
    "a": "mat:B1.4",
    "titolo_a": "Percentuali: aumenti, sconti, trappole",
    "tipo": "richiede"
+  },
+  {
+   "da": "chi:A3.11",
+   "titolo_da": "Mercurio",
+   "a": "fis:D4.2",
+   "titolo_a": "Mercurio e Venere",
+   "tipo": "vicino"
   },
   {
    "da": "chi:B1.5",
@@ -25874,6 +27561,20 @@
    "a": "med:A1.13",
    "titolo_a": "Digestione e nutrizione",
    "tipo": "sostiene"
+  },
+  {
+   "da": "chi:B3.14",
+   "titolo_da": "Farmaci: dalla corteccia di salice all'aspirina",
+   "a": "med:C3.1",
+   "titolo_a": "Farmaci: dose, effetti, interazioni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "chi:B4.7",
+   "titolo_da": "Energia di attivazione",
+   "a": "bio:A1.5",
+   "titolo_a": "Enzimi",
+   "tipo": "vicino"
   },
   {
    "da": "chi:C1.1",
@@ -26149,6 +27850,90 @@
    "tipo": "sostiene"
   },
   {
+   "da": "bio:A4.4",
+   "titolo_da": "Archei e ambienti estremi",
+   "a": "psi:W3.10",
+   "titolo_a": "Psicologia dello spazio e degli ambienti estremi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "bio:A5.13",
+   "titolo_da": "Piante medicinali e aromatiche",
+   "a": "med:C3.2",
+   "titolo_a": "Integratori ed erbe: \"naturale\" non vuol dire sicuro",
+   "tipo": "vicino"
+  },
+  {
+   "da": "bio:A5.13",
+   "titolo_da": "Piante medicinali e aromatiche",
+   "a": "ant:B3.10",
+   "titolo_a": "Guarire con le piante: etnobotanica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "bio:A6.31",
+   "titolo_da": "Scimmie e lemuri",
+   "a": "bio:B2.1",
+   "titolo_a": "Primati: parenti stretti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "bio:A7.7",
+   "titolo_da": "Sensi degli altri: ecolocalizzazione, campo elettrico, ultravioletto",
+   "a": "psi:E1.5",
+   "titolo_a": "Adattamento sensoriale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "bio:A7.8",
+   "titolo_da": "Sistemi nervosi: dalla rete al cervello",
+   "a": "psi:D1.1",
+   "titolo_a": "Neuroni e sinapsi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "bio:A7.11",
+   "titolo_da": "Ritmi circadiani",
+   "a": "med:A2.10",
+   "titolo_a": "Sonno: che cosa accade nel corpo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "bio:A8.1",
+   "titolo_da": "Trascrizione e traduzione",
+   "a": "inf:S2.1.2",
+   "titolo_a": "Il dogma centrale: trascrizione e traduzione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "bio:A8.2",
+   "titolo_da": "Codice genetico",
+   "a": "inf:S2.2.2",
+   "titolo_a": "Il codice genetico: codoni e ridondanza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "bio:A8.5",
+   "titolo_da": "Ripiegamento delle proteine e AlphaFold",
+   "a": "inf:S2.6.2",
+   "titolo_a": "Struttura delle proteine e sua predizione (AlphaFold)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "bio:A8.11",
+   "titolo_da": "Sequenziare",
+   "a": "inf:S2.4.1",
+   "titolo_a": "Allineamento globale (Needleman-Wunsch)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "bio:A8.12",
+   "titolo_da": "Clonare: Dolly e dopo",
+   "a": "fil:R1.1",
+   "titolo_a": "Bioetica: autonomia, beneficenza, giustizia",
+   "tipo": "vicino"
+  },
+  {
    "da": "bio:B1.1",
    "titolo_da": "Prove dell'evoluzione",
    "a": "geo:A1.5",
@@ -26314,6 +28099,13 @@
    "titolo_da": "Da dove veniamo: ominini, Homo sapiens, migrazioni",
    "a": "lin:N3.12",
    "titolo_a": "L'espansione delle lingue bantu e austronesiane",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "bio:B2.2",
+   "titolo_da": "Da dove veniamo: ominini, Homo sapiens, migrazioni",
+   "a": "mus:M1.12",
+   "titolo_a": "Origini della musica: ipotesi evolutive",
    "tipo": "sostiene"
   },
   {
@@ -26513,6 +28305,13 @@
    "tipo": "sostiene"
   },
   {
+   "da": "bio:C2.3",
+   "titolo_da": "Come comunicano gli animali",
+   "a": "mus:M1.14",
+   "titolo_a": "Animali e musica: canto degli uccelli, pappagalli che ballano",
+   "tipo": "sostiene"
+  },
+  {
    "da": "bio:C2.5",
    "titolo_da": "Addomesticamento",
    "a": "psi:O3.11",
@@ -26553,6 +28352,27 @@
    "a": "fil:R2.1",
    "titolo_a": "Che cosa dobbiamo agli animali?",
    "tipo": "sostiene"
+  },
+  {
+   "da": "bio:C3.6",
+   "titolo_da": "Fiumi, laghi, paludi",
+   "a": "geo:A3.1",
+   "titolo_a": "Fiumi, laghi, falde",
+   "tipo": "vicino"
+  },
+  {
+   "da": "bio:C3.13",
+   "titolo_da": "Aree protette e corridoi",
+   "a": "psi:Q4.1",
+   "titolo_a": "Psicologia ambientale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "bio:C3.14",
+   "titolo_da": "Servizi ecosistemici: contare la natura?",
+   "a": "eco:A2.4",
+   "titolo_a": "Beni comuni, beni pubblici, esternalità",
+   "tipo": "vicino"
   },
   {
    "da": "med:A1.2",
@@ -27054,6 +28874,13 @@
   {
    "da": "med:A3.5",
    "titolo_da": "Laringe, bocca, lingua: come si fa una voce",
+   "a": "mus:A1.7",
+   "titolo_a": "Registri della voce cantata",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "med:A3.5",
+   "titolo_da": "Laringe, bocca, lingua: come si fa una voce",
    "a": "san:B1.3",
    "titolo_a": "Cinque luoghi di articolazione",
    "tipo": "sostiene"
@@ -27063,6 +28890,13 @@
    "titolo_da": "Laringe, bocca, lingua: come si fa una voce",
    "a": "sin:C1.3",
    "titolo_a": "Aspirate e non aspirate: b/p, d/t, g/k",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "med:A3.6",
+   "titolo_da": "Prendersi cura della voce",
+   "a": "tea:A1.4",
+   "titolo_a": "Voce in scena: respiro, dizione, intenzione",
    "tipo": "sostiene"
   },
   {
@@ -27136,6 +28970,13 @@
    "tipo": "sostiene"
   },
   {
+   "da": "med:A3.8",
+   "titolo_da": "Allenarsi: carico, recupero, gradualità",
+   "a": "tea:H3.4",
+   "titolo_a": "Anatomia per chi danza",
+   "tipo": "sostiene"
+  },
+  {
    "da": "med:A3.9",
    "titolo_da": "Infortuni: prevenire, fermarsi, chiedere aiuto",
    "a": "con:L6.8",
@@ -27147,6 +28988,13 @@
    "titolo_da": "Infortuni: prevenire, fermarsi, chiedere aiuto",
    "a": "con:V1.6",
    "titolo_a": "Quando fermarsi e a chi chiedere aiuto",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "med:A3.9",
+   "titolo_da": "Infortuni: prevenire, fermarsi, chiedere aiuto",
+   "a": "tea:H3.5",
+   "titolo_a": "Infortuni di chi danza",
    "tipo": "sostiene"
   },
   {
@@ -27169,6 +29017,34 @@
    "a": "ped:U3.6",
    "titolo_a": "Educazione motoria: dalla ginnastica al benessere",
    "tipo": "sostiene"
+  },
+  {
+   "da": "med:A4.9",
+   "titolo_da": "Naso, olfatto, gusto",
+   "a": "psi:E3.4",
+   "titolo_a": "Olfatto e gusto",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "med:A4.11",
+   "titolo_da": "Seno: anatomia e controlli",
+   "a": "med:C2.5",
+   "titolo_a": "Screening: chi, quando, con quali rischi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "med:A4.13",
+   "titolo_da": "Surreni e risposta allo stress",
+   "a": "psi:T2.1",
+   "titolo_a": "Che cos'è lo stress",
+   "tipo": "vicino"
+  },
+  {
+   "da": "med:A4.14",
+   "titolo_da": "Ipofisi e ipotalamo",
+   "a": "psi:D5.2",
+   "titolo_a": "Stress: asse ipotalamo-ipofisi-surrene",
+   "tipo": "vicino"
   },
   {
    "da": "med:B1.2",
@@ -27864,6 +29740,13 @@
    "tipo": "richiede"
   },
   {
+   "da": "med:C4.17",
+   "titolo_da": "Ittero, colera, malaria nella Ferrara delle paludi",
+   "a": "geo:B2.12",
+   "titolo_a": "Delta del Po e bonifiche",
+   "tipo": "vicino"
+  },
+  {
    "da": "med:D1.1",
    "titolo_da": "Chi fa che cosa: medico, infermiere, psicologo, fisioterapista",
    "a": "con:V5.4",
@@ -28221,6 +30104,41 @@
    "tipo": "sostiene"
   },
   {
+   "da": "med:F4.1",
+   "titolo_da": "Carboidrati, grassi, proteine, fibre",
+   "a": "chi:B2.2",
+   "titolo_a": "Zuccheri, grassi, proteine",
+   "tipo": "vicino"
+  },
+  {
+   "da": "med:F4.2",
+   "titolo_da": "Vitamine e minerali",
+   "a": "chi:B2.9",
+   "titolo_a": "Vitamine",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "med:F4.4",
+   "titolo_da": "Diete vegetariane e vegane: che cosa controllare",
+   "a": "tec:B1.5",
+   "titolo_a": "Mangiare senza carne: equilibrio e varietà",
+   "tipo": "vicino"
+  },
+  {
+   "da": "med:F4.10",
+   "titolo_da": "Cannabis, stimolanti, allucinogeni: effetti e rischi",
+   "a": "psi:U5.1",
+   "titolo_a": "Dipendenze: modelli",
+   "tipo": "vicino"
+  },
+  {
+   "da": "med:F4.11",
+   "titolo_da": "Terapie assistite da psichedelici: a che punto è la ricerca",
+   "a": "psi:V4.16",
+   "titolo_a": "Terapie con sostanze psichedeliche",
+   "tipo": "vicino"
+  },
+  {
    "da": "geo:A1.1",
    "titolo_da": "Com'è fatta la Terra dentro",
    "a": "fis:A3.3",
@@ -28436,6 +30354,27 @@
    "a": "psi:Q4.7",
    "titolo_a": "Perché rimandiamo il problema del clima",
    "tipo": "sostiene"
+  },
+  {
+   "da": "geo:A4.14",
+   "titolo_da": "Deserti e dune",
+   "a": "bio:C3.4",
+   "titolo_a": "Deserto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "geo:A5.21",
+   "titolo_da": "Accordi sul clima: da Rio a Parigi",
+   "a": "dir:A3.1",
+   "titolo_a": "Organizzazioni internazionali e diritti umani",
+   "tipo": "vicino"
+  },
+  {
+   "da": "geo:A5.21",
+   "titolo_da": "Accordi sul clima: da Rio a Parigi",
+   "a": "dir:A3.15",
+   "titolo_a": "Accordi sul clima e sull'ambiente",
+   "tipo": "vicino"
   },
   {
    "da": "geo:B1.2",
@@ -28716,6 +30655,97 @@
    "a": "eco:B1.2",
    "titolo_a": "Misurare ricchezza e disuguaglianza",
    "tipo": "sostiene"
+  },
+  {
+   "da": "geo:B4.1",
+   "titolo_da": "Mediterraneo: isole e penisole",
+   "a": "cla:A2.4",
+   "titolo_a": "Il Mediterraneo: mare, isole, rotte",
+   "tipo": "vicino"
+  },
+  {
+   "da": "geo:B4.8",
+   "titolo_da": "Balcani",
+   "a": "tea:H2.7",
+   "titolo_a": "Danze balcaniche e greche",
+   "tipo": "vicino"
+  },
+  {
+   "da": "geo:B4.8",
+   "titolo_da": "Balcani",
+   "a": "sto:B6.17",
+   "titolo_a": "Balcani medievali: Serbia, Bulgaria",
+   "tipo": "vicino"
+  },
+  {
+   "da": "geo:B4.9",
+   "titolo_da": "Russia e steppe",
+   "a": "sto:B1.12",
+   "titolo_a": "Popoli delle steppe",
+   "tipo": "vicino"
+  },
+  {
+   "da": "geo:B4.13",
+   "titolo_da": "Sud-est asiatico: penisola e arcipelaghi",
+   "a": "sto:B3.9",
+   "titolo_a": "Sud-est asiatico: Angkor, Srivijaya",
+   "tipo": "vicino"
+  },
+  {
+   "da": "geo:B4.13",
+   "titolo_da": "Sud-est asiatico: penisola e arcipelaghi",
+   "a": "con:K3.9",
+   "titolo_a": "Culti dei nat e degli spiriti nel Sud-est asiatico",
+   "tipo": "vicino"
+  },
+  {
+   "da": "geo:B4.14",
+   "titolo_da": "Giappone e Corea",
+   "a": "sto:D4.15",
+   "titolo_a": "Giappone e Coree dopo il 1945",
+   "tipo": "vicino"
+  },
+  {
+   "da": "geo:B4.14",
+   "titolo_da": "Giappone e Corea",
+   "a": "sin:A2.5",
+   "titolo_a": "Il mondo che scriveva in caratteri: Corea, Giappone, Vietnam",
+   "tipo": "vicino"
+  },
+  {
+   "da": "geo:B4.16",
+   "titolo_da": "Sahel e Africa occidentale",
+   "a": "mus:B2.12",
+   "titolo_a": "Musiche dell'Africa occidentale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "geo:B4.16",
+   "titolo_da": "Sahel e Africa occidentale",
+   "a": "tea:G2.1",
+   "titolo_a": "Maschere e danze in Africa occidentale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "geo:B5.6",
+   "titolo_da": "Geografia della salute",
+   "a": "med:F2.1",
+   "titolo_a": "Speranza di vita e mortalità infantile",
+   "tipo": "vicino"
+  },
+  {
+   "da": "geo:B5.7",
+   "titolo_da": "Geografia culturale e senso del luogo",
+   "a": "psi:Q4.4",
+   "titolo_a": "Attaccamento ai luoghi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "geo:B5.9",
+   "titolo_da": "Telerilevamento",
+   "a": "inf:S6.5",
+   "titolo_a": "Telerilevamento e immagini satellitari",
+   "tipo": "vicino"
   },
   {
    "da": "tec:A1.1",
@@ -29033,6 +31063,111 @@
    "tipo": "richiede"
   },
   {
+   "da": "tec:A4.7",
+   "titolo_da": "Accumulare energia: pompaggi, batterie, idrogeno",
+   "a": "chi:B1.9",
+   "titolo_a": "Elettrochimica: batterie, elettrolisi, idrogeno",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tec:A5.14",
+   "titolo_da": "Telaio: da quello a pesi a Jacquard",
+   "a": "inf:U1.4",
+   "titolo_a": "Il telaio Jacquard e le schede perforate",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tec:A6.3",
+   "titolo_da": "Navigare senza GPS: astrolabio, sestante, cronometro",
+   "a": "fis:D1.2",
+   "titolo_a": "Costellazioni e punti di riferimento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tec:A6.3",
+   "titolo_da": "Navigare senza GPS: astrolabio, sestante, cronometro",
+   "a": "mat:A1.10",
+   "titolo_a": "Cerchio, sfera, longitudine e latitudine",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tec:A7.6",
+   "titolo_da": "Resistenze, condensatori, transistor: leggere uno schema",
+   "a": "inf:C4.1",
+   "titolo_a": "Il transistor come interruttore comandato (idea intuitiva)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tec:A7.7",
+   "titolo_da": "Circuiti integrati: come si fabbrica un chip",
+   "a": "inf:C8.3",
+   "titolo_a": "Fotolitografia (anche EUV), drogaggio, strati di metallizzazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tec:A7.8",
+   "titolo_da": "Sensori e attuatori",
+   "a": "inf:R5.4",
+   "titolo_a": "Sensori e attuatori industriali; pneumatica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tec:A7.8",
+   "titolo_da": "Sensori e attuatori",
+   "a": "inf:R1.1",
+   "titolo_a": "Sistemi che percepiscono e agiscono: sensori, controllore, attuatori",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tec:A7.9",
+   "titolo_da": "Automazione industriale e PLC",
+   "a": "inf:R5.1",
+   "titolo_a": "L'automazione industriale: dalla catena di montaggio a Industria 4.0",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tec:A7.10",
+   "titolo_da": "Robot: dai bracci agli umanoidi",
+   "a": "inf:R6.1.1",
+   "titolo_a": "Tipi di robot (manipolatori, mobili, umanoidi); gradi di libertà",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tec:A7.13",
+   "titolo_da": "Tecnologia assistiva: ausili e accessibilità",
+   "a": "inf:U8.3",
+   "titolo_a": "Accessibilità come diritto; disabilità e tecnologie assistive",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tec:A7.13",
+   "titolo_da": "Tecnologia assistiva: ausili e accessibilità",
+   "a": "ped:N1.16",
+   "titolo_a": "Tecnologie assistive",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tec:A8.2",
+   "titolo_da": "Brevetti e segreto",
+   "a": "inf:U4.6",
+   "titolo_a": "Brevetti software e segreto industriale",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "tec:A8.2",
+   "titolo_da": "Brevetti e segreto",
+   "a": "dir:B3.1",
+   "titolo_a": "Proprietà intellettuale: autore, marchio, brevetto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tec:A8.6",
+   "titolo_da": "Disastri tecnologici: Titanic, Challenger, Vajont",
+   "a": "psi:S1.9",
+   "titolo_a": "Gruppi di lavoro e sicurezza psicologica",
+   "tipo": "vicino"
+  },
+  {
    "da": "tec:B1.1",
    "titolo_da": "Suolo, acqua, compost",
    "a": "bio:C1.1",
@@ -29250,6 +31385,48 @@
    "tipo": "richiede"
   },
   {
+   "da": "tec:B3.10",
+   "titolo_da": "Formaggi e latte fermentato",
+   "a": "chi:B2.3",
+   "titolo_a": "Fermentazioni: pane, vino, formaggio",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tec:B3.17",
+   "titolo_da": "Industria alimentare e cibi ultraprocessati",
+   "a": "med:F2.1",
+   "titolo_a": "Speranza di vita e mortalità infantile",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tec:C1.10",
+   "titolo_da": "Animali di casa: cane, gatto e gli altri",
+   "a": "bio:C2.5",
+   "titolo_a": "Addomesticamento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tec:C2.6",
+   "titolo_da": "Profumi e trucco: una storia",
+   "a": "chi:C3.10",
+   "titolo_a": "Cosmetici: che cosa c'è dentro",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tec:C2.9",
+   "titolo_da": "Maschere e costumi di festa",
+   "a": "tea:A1.5",
+   "titolo_a": "Maschera, clown, commedia dell'arte",
+   "tipo": "vicino"
+  },
+  {
+   "da": "tec:C5.3",
+   "titolo_da": "Rompicapi: tangram, puzzle, cubo di Rubik",
+   "a": "mat:B3.8",
+   "titolo_a": "Gruppi di permutazioni e cubo di Rubik",
+   "tipo": "vicino"
+  },
+  {
    "da": "ant:A1.1",
    "titolo_da": "Che cosa vuol dire \"cultura\"",
    "a": "fil:J3.3",
@@ -29303,6 +31480,13 @@
    "titolo_da": "Etnocentrismo e relativismo culturale",
    "a": "fil:Q1.4",
    "titolo_a": "Relativismo morale",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "ant:A1.4",
+   "titolo_da": "Esotismo: ammirare senza capire",
+   "a": "mus:B2.1",
+   "titolo_a": "Musiche del mondo: ascoltare senza esotismo",
    "tipo": "sostiene"
   },
   {
@@ -29373,6 +31557,13 @@
    "titolo_da": "Fare etnografia: stare, osservare, scrivere",
    "a": "lin:C1.4",
    "titolo_a": "Lavoro sul campo: lavorare con chi parla la lingua",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "ant:A2.2",
+   "titolo_da": "Fare etnografia: stare, osservare, scrivere",
+   "a": "mus:B2.18",
+   "titolo_a": "Etnomusicologia: studiare le musiche sul campo",
    "tipo": "sostiene"
   },
   {
@@ -29537,6 +31728,27 @@
    "tipo": "sostiene"
   },
   {
+   "da": "ant:B1.2",
+   "titolo_da": "Rito: che cosa fa un'azione ripetuta e condivisa",
+   "a": "tea:B1.4",
+   "titolo_a": "Danze sacre e danze popolari",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "ant:B1.2",
+   "titolo_da": "Rito: che cosa fa un'azione ripetuta e condivisa",
+   "a": "tea:E1.1",
+   "titolo_a": "Rito e teatro: un'origine discussa",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "ant:B1.2",
+   "titolo_da": "Rito: che cosa fa un'azione ripetuta e condivisa",
+   "a": "tea:H3.3",
+   "titolo_a": "Danza e rito",
+   "tipo": "sostiene"
+  },
+  {
    "da": "ant:B1.3",
    "titolo_da": "Riti di passaggio: separarsi, stare sulla soglia, rientrare",
    "a": "con:B9.8",
@@ -29576,6 +31788,13 @@
    "titolo_da": "Soglia e comunità: Turner",
    "a": "con:W3.10",
    "titolo_a": "Pratica, lutto, malattia, passaggi di vita",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "ant:B1.4",
+   "titolo_da": "Soglia e comunità: Turner",
+   "a": "tea:J1.2",
+   "titolo_a": "Turner e Schechner: dal rito al teatro",
    "tipo": "sostiene"
   },
   {
@@ -30118,6 +32337,90 @@
    "tipo": "sostiene"
   },
   {
+   "da": "ant:C3.7",
+   "titolo_da": "Quechua, Aymara, Mapuche",
+   "a": "lin:O4.8",
+   "titolo_a": "Quechua, aymara, mapudungun, guaraní",
+   "tipo": "vicino"
+  },
+  {
+   "da": "ant:C3.7",
+   "titolo_da": "Quechua, Aymara, Mapuche",
+   "a": "con:R3.10",
+   "titolo_a": "Ande: Pachamama e reciprocità",
+   "tipo": "vicino"
+  },
+  {
+   "da": "ant:C3.8",
+   "titolo_da": "Aborigeni australiani e Tempo del sogno",
+   "a": "art:B1.24",
+   "titolo_a": "Arte aborigena australiana",
+   "tipo": "vicino"
+  },
+  {
+   "da": "ant:C3.8",
+   "titolo_da": "Aborigeni australiani e Tempo del sogno",
+   "a": "lin:O4.3",
+   "titolo_a": "Lingue australiane",
+   "tipo": "vicino"
+  },
+  {
+   "da": "ant:C3.10",
+   "titolo_da": "Ainu e popoli della Siberia",
+   "a": "con:R2.5",
+   "titolo_a": "Ainu",
+   "tipo": "vicino"
+  },
+  {
+   "da": "ant:C3.11",
+   "titolo_da": "Rom, Sinti, Camminanti",
+   "a": "ped:N2.4",
+   "titolo_a": "Rom e sinti: una storia di esclusione scolastica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "ant:C3.12",
+   "titolo_da": "Adivasi dell'India",
+   "a": "con:E3.3",
+   "titolo_a": "Tradizioni adivasi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "ant:C3.14",
+   "titolo_da": "Diaspore indiana, cinese, africana",
+   "a": "sin:U1.5",
+   "titolo_a": "Cinese nella diaspora; cinesi d'Italia",
+   "tipo": "vicino"
+  },
+  {
+   "da": "ant:C3.15",
+   "titolo_da": "Antropologia fisica e forense",
+   "a": "bio:B2.2",
+   "titolo_a": "Da dove veniamo: ominini, Homo sapiens, migrazioni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "ant:C3.17",
+   "titolo_da": "Antropologia economica",
+   "a": "eco:A3.1",
+   "titolo_a": "Dal baratto alla moneta: una storia discussa",
+   "tipo": "vicino"
+  },
+  {
+   "da": "ant:C3.18",
+   "titolo_da": "Antropologia delle emozioni",
+   "a": "psi:K1.1",
+   "titolo_a": "Emozioni, umori, sentimenti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "ant:C3.18",
+   "titolo_da": "Antropologia delle emozioni",
+   "a": "psi:K1.11",
+   "titolo_a": "Cultura ed emozioni",
+   "tipo": "vicino"
+  },
+  {
    "da": "soc:A1.2",
    "titolo_da": "Norme, ruoli, istituzioni",
    "a": "fil:K1.11",
@@ -30351,13 +32654,6 @@
   {
    "da": "soc:A3.2",
    "titolo_da": "Capitale culturale, habitus: Bourdieu",
-   "a": "ped:S3.6",
-   "titolo_a": "Latino per tutti o per pochi: il dibattito sociale",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "soc:A3.2",
-   "titolo_da": "Capitale culturale, habitus: Bourdieu",
    "a": "lin:S1.5",
    "titolo_a": "Prestigio nascosto e solidarietà",
    "tipo": "sostiene"
@@ -30365,8 +32661,22 @@
   {
    "da": "soc:A3.2",
    "titolo_da": "Capitale culturale, habitus: Bourdieu",
+   "a": "mus:M2.6",
+   "titolo_a": "Gusto musicale e classe sociale",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "soc:A3.2",
+   "titolo_da": "Capitale culturale, habitus: Bourdieu",
    "a": "ped:F2.10",
    "titolo_a": "Riproduzione sociale: Bourdieu e Passeron",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "soc:A3.2",
+   "titolo_da": "Capitale culturale, habitus: Bourdieu",
+   "a": "ped:S3.6",
+   "titolo_a": "Latino per tutti o per pochi: il dibattito sociale",
    "tipo": "sostiene"
   },
   {
@@ -30468,6 +32778,13 @@
    "tipo": "sostiene"
   },
   {
+   "da": "soc:A3.7",
+   "titolo_da": "La vita quotidiana come scena",
+   "a": "tea:J1.3",
+   "titolo_a": "Goffman: la vita come rappresentazione",
+   "tipo": "sostiene"
+  },
+  {
    "da": "soc:A3.8",
    "titolo_da": "Sorveglianza e controllo sociale: Foucault, Goffman",
    "a": "fil:F3.5",
@@ -30494,6 +32811,83 @@
    "a": "psi:U1.2",
    "titolo_a": "Storia della follia e delle istituzioni",
    "tipo": "sostiene"
+  },
+  {
+   "da": "soc:A4.4",
+   "titolo_da": "Educazione e disuguaglianza",
+   "a": "soc:A3.1",
+   "titolo_a": "Classi, disuguaglianza, mobilità",
+   "tipo": "vicino"
+  },
+  {
+   "da": "soc:A4.7",
+   "titolo_da": "Professioni",
+   "a": "lin:S3.3",
+   "titolo_a": "Nomi di professione al femminile",
+   "tipo": "vicino"
+  },
+  {
+   "da": "soc:A4.10",
+   "titolo_da": "Morte nelle società contemporanee",
+   "a": "fil:V2.2",
+   "titolo_a": "Lutto e memoria dei morti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "soc:A4.11",
+   "titolo_da": "Amicizia: come cambia nella società",
+   "a": "psi:O3.1",
+   "titolo_a": "Amicizia",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "soc:A4.12",
+   "titolo_da": "Solitudine come problema pubblico",
+   "a": "psi:O3.10",
+   "titolo_a": "Solitudine e isolamento",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "soc:A4.13",
+   "titolo_da": "Fiducia",
+   "a": "psi:I3.6",
+   "titolo_a": "Eccesso di fiducia",
+   "tipo": "vicino"
+  },
+  {
+   "da": "soc:A4.15",
+   "titolo_da": "Organizzazioni",
+   "a": "psi:S1.11",
+   "titolo_a": "Cultura organizzativa",
+   "tipo": "vicino"
+  },
+  {
+   "da": "soc:A4.16",
+   "titolo_da": "Volontariato e associazionismo",
+   "a": "dir:B2.8",
+   "titolo_a": "Associazioni, volontariato, terzo settore",
+   "tipo": "vicino"
+  },
+  {
+   "da": "soc:A4.19",
+   "titolo_da": "Adozione e affido visti dalla sociologia",
+   "a": "psi:M5.5",
+   "titolo_a": "Adozione e affido",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "soc:A4.19",
+   "titolo_da": "Adozione e affido visti dalla sociologia",
+   "a": "dir:C1.6",
+   "titolo_a": "Adozione e affido nella legge",
+   "tipo": "vicino"
+  },
+  {
+   "da": "soc:A4.21",
+   "titolo_da": "Animali in famiglia",
+   "a": "psi:O3.11",
+   "titolo_a": "Relazioni con animali",
+   "tipo": "vicino"
   },
   {
    "da": "soc:B1.1",
@@ -30916,6 +33310,83 @@
    "tipo": "richiede"
   },
   {
+   "da": "soc:B4.2",
+   "titolo_da": "Storia della pubblicità",
+   "a": "psi:P2.6",
+   "titolo_a": "Pubblicità",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "soc:B4.4",
+   "titolo_da": "Industria culturale",
+   "a": "fil:F3.1",
+   "titolo_a": "Scuola di Francoforte: ragione strumentale, industria culturale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "soc:B4.9",
+   "titolo_da": "Libertà di stampa",
+   "a": "dir:A1.5",
+   "titolo_a": "Libertà di pensiero e i suoi limiti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "soc:B4.10",
+   "titolo_da": "Fotogiornalismo",
+   "a": "art:B3.1",
+   "titolo_a": "Fotografia: scegliere, inquadrare, credere",
+   "tipo": "vicino"
+  },
+  {
+   "da": "soc:B4.11",
+   "titolo_da": "Moda e status",
+   "a": "art:B3.14",
+   "titolo_a": "Moda come linguaggio",
+   "tipo": "vicino"
+  },
+  {
+   "da": "soc:B4.17",
+   "titolo_da": "Montagna, cammino, avventura",
+   "a": "con:L7.2",
+   "titolo_a": "Camminare in città e in montagna",
+   "tipo": "vicino"
+  },
+  {
+   "da": "soc:B4.28",
+   "titolo_da": "Doping, denaro, scommesse nello sport",
+   "a": "med:F4.14",
+   "titolo_a": "Medicina dello sport e doping",
+   "tipo": "vicino"
+  },
+  {
+   "da": "soc:B4.29",
+   "titolo_da": "Gioco d'azzardo: numeri e tutela",
+   "a": "psi:S2.4",
+   "titolo_a": "Gioco d'azzardo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "soc:B5.2",
+   "titolo_da": "Costruire la pace: mediazione, riconciliazione",
+   "a": "fil:R3.3",
+   "titolo_a": "Nonviolenza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "soc:B5.6",
+   "titolo_da": "Movimento operaio, ambientalista, femminista",
+   "a": "sto:C3.19",
+   "titolo_a": "Movimento operaio e Internazionali",
+   "tipo": "vicino"
+  },
+  {
+   "da": "soc:B5.11",
+   "titolo_da": "Biopolitica: leggere la società con Foucault",
+   "a": "fil:F3.5",
+   "titolo_a": "Foucault: sapere, potere, cura di sé",
+   "tipo": "corrisponde"
+  },
+  {
    "da": "eco:A1.2",
    "titolo_da": "Scarsità, scelta, costo opportunità",
    "a": "psi:I4.1",
@@ -31196,6 +33667,20 @@
    "tipo": "sostiene"
   },
   {
+   "da": "eco:A4.3",
+   "titolo_da": "Organizzare: gerarchia, funzioni, processi",
+   "a": "inf:V1.1",
+   "titolo_a": "Organizzazione, processi, informazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eco:A4.6",
+   "titolo_da": "Finanziare un'impresa",
+   "a": "mat:C5.9",
+   "titolo_a": "Matematica finanziaria",
+   "tipo": "vicino"
+  },
+  {
    "da": "eco:B1.2",
    "titolo_da": "Misurare ricchezza e disuguaglianza",
    "a": "soc:A1.6",
@@ -31378,11 +33863,46 @@
    "tipo": "sostiene"
   },
   {
+   "da": "eco:B2.10",
+   "titolo_da": "Economia della cultura e dell'arte",
+   "a": "tea:J1.9",
+   "titolo_a": "Chi paga il teatro: impresari, stabili, fondi pubblici",
+   "tipo": "sostiene"
+  },
+  {
    "da": "eco:B2.11",
    "titolo_da": "Sviluppo umano: Sen",
    "a": "ped:F2.13",
    "titolo_a": "Pedagogia delle capacità: Sen, Nussbaum",
    "tipo": "sostiene"
+  },
+  {
+   "da": "eco:B3.1",
+   "titolo_da": "Fondo monetario, Banca mondiale, OMC",
+   "a": "dir:A3.1",
+   "titolo_a": "Organizzazioni internazionali e diritti umani",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eco:B3.7",
+   "titolo_da": "Criptovalute",
+   "a": "inf:U5.7",
+   "titolo_a": "Criptovalute: aspetti economici",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eco:B3.15",
+   "titolo_da": "Economia della casa e delle città",
+   "a": "soc:B3.5",
+   "titolo_a": "Case, sfratti, quartieri popolari",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eco:B3.21",
+   "titolo_da": "Econometria",
+   "a": "inf:A7.1.5",
+   "titolo_a": "Correlazione e regressione lineare semplice",
+   "tipo": "vicino"
   },
   {
    "da": "dir:A1.1",
@@ -31714,6 +34234,13 @@
    "tipo": "sostiene"
   },
   {
+   "da": "dir:A4.6",
+   "titolo_da": "Anarchismo",
+   "a": "fil:T1.1",
+   "titolo_a": "Perché obbedire allo Stato?",
+   "tipo": "vicino"
+  },
+  {
    "da": "dir:B1.1",
    "titolo_da": "Fonti del diritto: dalla legge al contratto",
    "a": "fil:T2.2",
@@ -32029,6 +34556,20 @@
    "tipo": "sostiene"
   },
   {
+   "da": "dir:B3.1",
+   "titolo_da": "Proprietà intellettuale: autore, marchio, brevetto",
+   "a": "mus:J1.7",
+   "titolo_a": "Campionare: arte e diritto",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "dir:B3.1",
+   "titolo_da": "Proprietà intellettuale: autore, marchio, brevetto",
+   "a": "mus:M2.9",
+   "titolo_a": "Diritto d'autore, SIAE, licenze",
+   "tipo": "sostiene"
+  },
+  {
    "da": "dir:B3.2",
    "titolo_da": "Licenze aperte e pubblico dominio",
    "a": "inf:U4.3",
@@ -32106,6 +34647,13 @@
    "tipo": "sostiene"
   },
   {
+   "da": "dir:B3.4",
+   "titolo_da": "Appropriazione culturale: i termini del dibattito",
+   "a": "mus:M2.8",
+   "titolo_a": "Appropriazione e scambio tra culture musicali",
+   "tipo": "sostiene"
+  },
+  {
    "da": "dir:C1.4",
    "titolo_da": "Separazione e divorzio: che cosa dice la legge",
    "a": "psi:M5.4",
@@ -32146,6 +34694,48 @@
    "a": "con:V4.6",
    "titolo_a": "Libertà religiosa e minoranze",
    "tipo": "sostiene"
+  },
+  {
+   "da": "dir:D3.7",
+   "titolo_da": "Reati informatici",
+   "a": "inf:N1.1",
+   "titolo_a": "Sicurezza informatica: riservatezza, integrità, disponibilità",
+   "tipo": "vicino"
+  },
+  {
+   "da": "dir:D3.12",
+   "titolo_da": "Vittime: diritti e sostegno",
+   "a": "psi:W2.7",
+   "titolo_a": "Vittimologia",
+   "tipo": "vicino"
+  },
+  {
+   "da": "dir:D3.14",
+   "titolo_da": "Diritto sanitario",
+   "a": "med:D1.5",
+   "titolo_a": "Consenso informato: capire prima di firmare",
+   "tipo": "vicino"
+  },
+  {
+   "da": "dir:D3.15",
+   "titolo_da": "Diritto dell'informatica e delle piattaforme",
+   "a": "inf:U4.1",
+   "titolo_a": "Protezione dei dati personali: GDPR, principi, basi giuridiche, diritti dell'interessato",
+   "tipo": "vicino"
+  },
+  {
+   "da": "dir:D3.16",
+   "titolo_da": "Diritto degli animali",
+   "a": "med:F3.6",
+   "titolo_a": "Animali nella ricerca",
+   "tipo": "vicino"
+  },
+  {
+   "da": "dir:D3.17",
+   "titolo_da": "Diritto romano: eredità",
+   "a": "cla:V2.1",
+   "titolo_a": "Dodici Tavole: la legge scritta",
+   "tipo": "vicino"
   },
   {
    "da": "dir:E1.1",
@@ -32237,6 +34827,27 @@
    "a": "ped:U1.5",
    "titolo_a": "Storia nazionale, europea, mondiale",
    "tipo": "sostiene"
+  },
+  {
+   "da": "sto:A2.2",
+   "titolo_da": "Numismatica, epigrafia, paleografia",
+   "a": "cla:W1.7",
+   "titolo_a": "Epigrafia: leggere le pietre",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sto:A2.7",
+   "titolo_da": "Storia militare",
+   "a": "psi:W3.2",
+   "titolo_a": "Psicologia militare e della pace",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sto:A2.9",
+   "titolo_da": "Storia delle mentalità e delle emozioni",
+   "a": "psi:K1.11",
+   "titolo_a": "Cultura ed emozioni",
+   "tipo": "vicino"
   },
   {
    "da": "sto:B1.1",
@@ -32680,6 +35291,55 @@
    "tipo": "sostiene"
   },
   {
+   "da": "sto:B4.18",
+   "titolo_da": "Estensi e Ferrara: una corte",
+   "a": "tea:E2.1",
+   "titolo_a": "Teatro alla corte estense: Ariosto e la commedia",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sto:B5.7",
+   "titolo_da": "Micenei e crollo del 1200 a.C.",
+   "a": "cla:S1.4",
+   "titolo_a": "Il crollo del 1200: molte cause",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sto:B5.8",
+   "titolo_da": "Cartagine",
+   "a": "cla:T1.7",
+   "titolo_a": "Guerre puniche",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sto:B5.9",
+   "titolo_da": "Ciro, Dario, Serse",
+   "a": "cla:S2.5",
+   "titolo_a": "Guerre persiane",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sto:B5.10",
+   "titolo_da": "Etruschi e popoli italici",
+   "a": "cla:T1.1",
+   "titolo_a": "Roma arcaica tra leggenda e scavi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sto:B5.18",
+   "titolo_da": "Popolare il Pacifico",
+   "a": "geo:B2.10",
+   "titolo_a": "Oceania e Pacifico",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sto:B6.23",
+   "titolo_da": "Marco Polo e i viaggiatori",
+   "a": "geo:B1.11",
+   "titolo_a": "Esplorazioni e cartografia: una storia",
+   "tipo": "vicino"
+  },
+  {
    "da": "sto:C1.2",
    "titolo_da": "Conquista delle Americhe",
    "a": "con:R1.5",
@@ -32740,6 +35400,13 @@
    "titolo_da": "Tratta atlantica e schiavitù moderna",
    "a": "con:R4.5",
    "titolo_a": "Vodun e Vodou: oltre gli stereotipi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sto:C1.5",
+   "titolo_da": "Tratta atlantica e schiavitù moderna",
+   "a": "mus:B2.5",
+   "titolo_a": "Spiritual, blues, jazz",
    "tipo": "sostiene"
   },
   {
@@ -33037,6 +35704,27 @@
    "tipo": "sostiene"
   },
   {
+   "da": "sto:C4.20",
+   "titolo_da": "Napoleone: ascesa, codice, caduta",
+   "a": "dir:E2.6",
+   "titolo_a": "Codice napoleonico",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sto:C5.16",
+   "titolo_da": "Seconda rivoluzione industriale",
+   "a": "cla:V4.8",
+   "titolo_a": "Perché non ci fu una rivoluzione industriale antica?",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sto:C5.17",
+   "titolo_da": "Medicina, città, igiene nell'Ottocento",
+   "a": "med:B3.2",
+   "titolo_a": "Germi, igiene, anestesia: l'Ottocento cambia la chirurgia",
+   "tipo": "vicino"
+  },
+  {
    "da": "sto:D1.1",
    "titolo_da": "Prima guerra mondiale e dopoguerra",
    "a": "psi:U2.7",
@@ -33160,6 +35848,13 @@
    "titolo_da": "Guerra fredda e società dei consumi",
    "a": "inf:U1.14",
    "titolo_a": "Nascita di Internet (ARPANET, TCP/IP) e del Web (Berners-Lee, CERN, 1989–91)",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sto:D2.1",
+   "titolo_da": "Guerra fredda e società dei consumi",
+   "a": "mus:B2.8",
+   "titolo_a": "Canzone, rock, hip hop",
    "tipo": "sostiene"
   },
   {
@@ -33387,6 +36082,48 @@
    "tipo": "sostiene"
   },
   {
+   "da": "sto:D3.8",
+   "titolo_da": "Leggi razziali del 1938",
+   "a": "ped:E1.9",
+   "titolo_a": "Leggi razziali a scuola (1938)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "sto:D3.17",
+   "titolo_da": "Guerra nel Pacifico, Hiroshima",
+   "a": "fil:R3.2",
+   "titolo_a": "Guerra e pace: guerra giusta, pacifismo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sto:D4.5",
+   "titolo_da": "Corsa allo spazio",
+   "a": "fis:D2.15",
+   "titolo_a": "Storia dell'esplorazione spaziale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sto:D4.27",
+   "titolo_da": "Migrazioni nel Mediterraneo",
+   "a": "soc:B3.1",
+   "titolo_a": "Migrazioni: perché si parte, come ci si inserisce",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sto:D4.27",
+   "titolo_da": "Migrazioni nel Mediterraneo",
+   "a": "lin:S4.5",
+   "titolo_a": "Lingue delle migrazioni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "sto:D4.27",
+   "titolo_da": "Migrazioni nel Mediterraneo",
+   "a": "psi:Q1.6",
+   "titolo_a": "Psicologia delle migrazioni",
+   "tipo": "vicino"
+  },
+  {
    "da": "rel:A1.1",
    "titolo_da": "Studiare le religioni senza doverci credere",
    "a": "con:A2.4",
@@ -33560,6 +36297,76 @@
    "a": "con:W9.3",
    "titolo_a": "Pratiche poco studiate: preghiera, canto, pellegrinaggio, silenzio",
    "tipo": "sostiene"
+  },
+  {
+   "da": "rel:A1.19",
+   "titolo_da": "Preghiera, sacrificio, rito: parole comuni",
+   "a": "mus:M3.7",
+   "titolo_a": "Musica sacra nelle religioni",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "rel:A2.1",
+   "titolo_da": "Mitologia comparata: confrontare senza appiattire",
+   "a": "cla:U1.1",
+   "titolo_a": "Che cos'è un mito",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "rel:A2.1",
+   "titolo_da": "Mitologia comparata: confrontare senza appiattire",
+   "a": "ant:B2.5",
+   "titolo_a": "Mito in antropologia: Lévi-Strauss e dopo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "rel:A2.12",
+   "titolo_da": "Superstizioni",
+   "a": "psi:I6.8",
+   "titolo_a": "Superstizione e pensiero magico",
+   "tipo": "vicino"
+  },
+  {
+   "da": "rel:A2.15",
+   "titolo_da": "Teologia: ragionare sul divino",
+   "a": "fil:U2.1",
+   "titolo_a": "Filosofia della religione: ragionare su Dio senza catechismo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "rel:A2.16",
+   "titolo_da": "Apofatismo: dire Dio per negazione",
+   "a": "con:B1.3",
+   "titolo_a": "Pratiche catafatiche e apofatiche: con immagini o senza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "rel:A2.17",
+   "titolo_da": "Religione e scienza: conflitto, separazione, dialogo",
+   "a": "fil:A1.3",
+   "titolo_a": "Filosofia, scienza, religione, saggezza popolare: confini",
+   "tipo": "vicino"
+  },
+  {
+   "da": "rel:A2.20",
+   "titolo_da": "Missioni e conversioni",
+   "a": "psi:Q2.3",
+   "titolo_a": "Conversione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "rel:A2.22",
+   "titolo_da": "Monachesimi a confronto",
+   "a": "con:P1.6",
+   "titolo_a": "Monachesimo irlandese",
+   "tipo": "vicino"
+  },
+  {
+   "da": "rel:A2.22",
+   "titolo_da": "Monachesimi a confronto",
+   "a": "con:O3.3",
+   "titolo_a": "Monachesimo copto",
+   "tipo": "vicino"
   },
   {
    "da": "rel:B1.1",
@@ -34115,6 +36922,55 @@
    "tipo": "sostiene"
   },
   {
+   "da": "rel:B4.6",
+   "titolo_da": "Papato e curia",
+   "a": "sto:B4.13",
+   "titolo_a": "Impero e papato",
+   "tipo": "vicino"
+  },
+  {
+   "da": "rel:B4.12",
+   "titolo_da": "Teologia della liberazione",
+   "a": "con:P5.11",
+   "titolo_a": "Teologia della liberazione e contemplazione nell'azione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "rel:B4.12",
+   "titolo_da": "Teologia della liberazione",
+   "a": "fil:U2.13",
+   "titolo_a": "Religione e politica: teologie, guerre, liberazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "rel:B4.14",
+   "titolo_da": "Padri della Chiesa",
+   "a": "con:O1.2",
+   "titolo_a": "Padri e Madri del deserto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "rel:B4.23",
+   "titolo_da": "Kalām: teologia islamica",
+   "a": "fil:I1.2",
+   "titolo_a": "Kalām: teologia che argomenta",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "rel:B4.24",
+   "titolo_da": "Riforma e pensiero islamico contemporaneo",
+   "a": "fil:I1.13",
+   "titolo_a": "Pensiero islamico moderno",
+   "tipo": "vicino"
+  },
+  {
+   "da": "rel:B5.24",
+   "titolo_da": "Rosacroce, massoneria, occultismo",
+   "a": "con:S3.8",
+   "titolo_a": "Rosacroce e massoneria: contemplare simboli",
+   "tipo": "vicino"
+  },
+  {
    "da": "let:A1.2",
    "titolo_da": "Narratore, trama, punto di vista",
    "a": "cla:M1.2",
@@ -34255,6 +37111,13 @@
    "tipo": "sostiene"
   },
   {
+   "da": "let:A2.3",
+   "titolo_da": "Tragico e comico",
+   "a": "tea:J1.5",
+   "titolo_a": "Comico, tragico, grottesco",
+   "tipo": "sostiene"
+  },
+  {
    "da": "let:A2.4",
    "titolo_da": "Poesia: verso, immagine, suono",
    "a": "cla:L1.9",
@@ -34297,6 +37160,13 @@
    "tipo": "sostiene"
   },
   {
+   "da": "let:A2.6",
+   "titolo_da": "Sillabe, accenti, rima: la metrica italiana",
+   "a": "tea:C2.4",
+   "titolo_a": "Dire un verso",
+   "tipo": "sostiene"
+  },
+  {
    "da": "let:A2.7",
    "titolo_da": "Haiku e poesia breve",
    "a": "con:S4.7",
@@ -34308,6 +37178,13 @@
    "titolo_da": "Poesia a voce: aedi, trovatori, rapper",
    "a": "lin:T4.4",
    "titolo_a": "Salmodia e recitazione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "let:A2.8",
+   "titolo_da": "Poesia a voce: aedi, trovatori, rapper",
+   "a": "tea:I1.12",
+   "titolo_a": "Poetry slam e parola in scena",
    "tipo": "sostiene"
   },
   {
@@ -34381,6 +37258,34 @@
    "tipo": "sostiene"
   },
   {
+   "da": "let:A4.1",
+   "titolo_da": "Romanzo storico",
+   "a": "cla:O2.3",
+   "titolo_a": "Il romanzo greco",
+   "tipo": "vicino"
+  },
+  {
+   "da": "let:A4.10",
+   "titolo_da": "Libri per bambini e ragazzi: classici e generi",
+   "a": "ped:L2.4",
+   "titolo_a": "Letteratura per l'infanzia: storia e critica",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "let:A4.12",
+   "titolo_da": "Favola: Esopo, Fedro, La Fontaine",
+   "a": "cla:R1.15",
+   "titolo_a": "Fedro e la favola latina",
+   "tipo": "vicino"
+  },
+  {
+   "da": "let:A4.15",
+   "titolo_da": "Fumetto, manga, graphic novel",
+   "a": "art:B3.5",
+   "titolo_a": "Fumetto: tempo dentro le vignette",
+   "tipo": "vicino"
+  },
+  {
    "da": "let:B1.2",
    "titolo_da": "Dante: il viaggio della Commedia",
    "a": "cla:Q1.8",
@@ -34432,7 +37337,7 @@
   {
    "da": "let:B1.5",
    "titolo_da": "Goldoni e la riforma del teatro",
-   "a": "mus:C2.1",
+   "a": "tea:A1.1",
    "titolo_a": "Teatro: testo, attore, spazio, pubblico",
    "tipo": "richiede"
   },
@@ -34441,6 +37346,13 @@
    "titolo_da": "Goldoni e la riforma del teatro",
    "a": "lin:Q4.13",
    "titolo_a": "Poesia, teatro e canzone in dialetto",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "let:B1.5",
+   "titolo_da": "Goldoni e la riforma del teatro",
+   "a": "tea:F1.1",
+   "titolo_a": "Goldoni: dalla maschera al carattere",
    "tipo": "sostiene"
   },
   {
@@ -34462,6 +37374,13 @@
    "titolo_da": "Manzoni, Leopardi",
    "a": "lin:Q1.6",
    "titolo_a": "Manzoni e l'unità linguistica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "let:B1.8",
+   "titolo_da": "Pirandello, Svevo, Ungaretti, Montale",
+   "a": "tea:F2.3",
+   "titolo_a": "Pirandello: Sei personaggi, Enrico IV",
    "tipo": "sostiene"
   },
   {
@@ -34502,7 +37421,7 @@
   {
    "da": "let:B2.1",
    "titolo_da": "Shakespeare",
-   "a": "mus:C2.1",
+   "a": "tea:A1.1",
    "titolo_a": "Teatro: testo, attore, spazio, pubblico",
    "tipo": "richiede"
   },
@@ -34511,6 +37430,13 @@
    "titolo_da": "Shakespeare",
    "a": "cla:W2.2",
    "titolo_a": "Rinascimento e riscoperta del greco",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "let:B2.1",
+   "titolo_da": "Shakespeare",
+   "a": "tea:E2.9",
+   "titolo_a": "Shakespeare: tragedie",
    "tipo": "sostiene"
   },
   {
@@ -34605,6 +37531,13 @@
    "tipo": "sostiene"
   },
   {
+   "da": "let:B2.19",
+   "titolo_da": "Beckett e Ionesco: teatro dell'assurdo",
+   "a": "tea:F2.10",
+   "titolo_a": "Beckett: Aspettando Godot",
+   "tipo": "sostiene"
+  },
+  {
    "da": "let:B2.21",
    "titolo_da": "Poesia persiana: Rūmī, Ḥāfeẓ",
    "a": "con:Q3.1",
@@ -34617,6 +37550,34 @@
    "a": "sto:D1.6",
    "titolo_a": "Shoah",
    "tipo": "richiede"
+  },
+  {
+   "da": "let:B3.3",
+   "titolo_da": "Camus, Sartre, Beauvoir, Duras",
+   "a": "tea:F2.23",
+   "titolo_a": "Sartre e Camus a teatro",
+   "tipo": "vicino"
+  },
+  {
+   "da": "let:B4.3",
+   "titolo_da": "Inferno, Purgatorio, Paradiso",
+   "a": "rel:A2.5",
+   "titolo_a": "Aldilà: inferni, paradisi, rinascite",
+   "tipo": "vicino"
+  },
+  {
+   "da": "let:B4.23",
+   "titolo_da": "Canzone d'autore come poesia?",
+   "a": "mus:I2.4",
+   "titolo_a": "De André, De Gregori, Battiato, Mina",
+   "tipo": "vicino"
+  },
+  {
+   "da": "let:B4.23",
+   "titolo_da": "Canzone d'autore come poesia?",
+   "a": "lin:Q4.13",
+   "titolo_a": "Poesia, teatro e canzone in dialetto",
+   "tipo": "vicino"
   },
   {
    "da": "art:A1.1",
@@ -34878,6 +37839,90 @@
    "tipo": "sostiene"
   },
   {
+   "da": "art:A3.1",
+   "titolo_da": "Ritratto e autoritratto",
+   "a": "cla:V3.7",
+   "titolo_a": "Ritratto e propaganda",
+   "tipo": "vicino"
+  },
+  {
+   "da": "art:A3.2",
+   "titolo_da": "Paesaggio",
+   "a": "dir:D1.9",
+   "titolo_a": "Beni culturali e paesaggio",
+   "tipo": "vicino"
+  },
+  {
+   "da": "art:A3.2",
+   "titolo_da": "Paesaggio",
+   "a": "geo:B1.10",
+   "titolo_a": "Paesaggio: natura, lavoro, memoria",
+   "tipo": "vicino"
+  },
+  {
+   "da": "art:A3.11",
+   "titolo_da": "Estetica del brutto, del kitsch, del camp",
+   "a": "fil:U1.4",
+   "titolo_a": "Sublime, brutto, comico, inquietante",
+   "tipo": "vicino"
+  },
+  {
+   "da": "art:A4.8",
+   "titolo_da": "Illustrazione",
+   "a": "let:A4.11",
+   "titolo_a": "Albi illustrati",
+   "tipo": "vicino"
+  },
+  {
+   "da": "art:A4.8",
+   "titolo_da": "Illustrazione",
+   "a": "ped:L2.5",
+   "titolo_a": "Albo illustrato",
+   "tipo": "vicino"
+  },
+  {
+   "da": "art:A4.9",
+   "titolo_da": "Grafica: manifesto, marchio, libro",
+   "a": "tec:A3.7",
+   "titolo_a": "Tipografia: caratteri, pagina, leggibilità",
+   "tipo": "vicino"
+  },
+  {
+   "da": "art:A4.10",
+   "titolo_da": "Origami, kirigami",
+   "a": "mat:A4.12",
+   "titolo_a": "Origami e matematica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "art:A4.11",
+   "titolo_da": "Ikebana, bonsai",
+   "a": "con:I4.5",
+   "titolo_a": "Ikebana",
+   "tipo": "vicino"
+  },
+  {
+   "da": "art:A4.12",
+   "titolo_da": "Kintsugi e wabi-sabi",
+   "a": "con:I4.1",
+   "titolo_a": "Via del tè",
+   "tipo": "vicino"
+  },
+  {
+   "da": "art:A4.12",
+   "titolo_da": "Kintsugi e wabi-sabi",
+   "a": "con:I4.9",
+   "titolo_a": "Estetica: wabi, sabi, ma, yūgen",
+   "tipo": "vicino"
+  },
+  {
+   "da": "art:A4.12",
+   "titolo_da": "Kintsugi e wabi-sabi",
+   "a": "fil:H3.6",
+   "titolo_a": "Impermanenza e bellezza: wabi, sabi, ma",
+   "tipo": "vicino"
+  },
+  {
    "da": "art:B1.1",
    "titolo_da": "Immagini nelle grotte",
    "a": "sto:B1.1",
@@ -35022,6 +38067,13 @@
    "titolo_da": "Maschere e sculture africane: contesto d'uso",
    "a": "fil:U1.11",
    "titolo_a": "Mostrare il sacro: musei, contesti, sguardi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "art:B1.11",
+   "titolo_da": "Maschere e sculture africane: contesto d'uso",
+   "a": "tea:G2.1",
+   "titolo_a": "Maschere e danze in Africa occidentale",
    "tipo": "sostiene"
   },
   {
@@ -35186,6 +38238,13 @@
    "tipo": "sostiene"
   },
   {
+   "da": "art:B3.3",
+   "titolo_da": "Cinema: inquadratura, montaggio, durata",
+   "a": "tea:I1.13",
+   "titolo_a": "Cinema e teatro: due modi di recitare",
+   "tipo": "sostiene"
+  },
+  {
    "da": "art:B3.4",
    "titolo_da": "Muto, neorealismo, animazione",
    "a": "cla:W2.7",
@@ -35277,662 +38336,32 @@
    "tipo": "richiede"
   },
   {
-   "da": "mus:A1.1",
-   "titolo_da": "Ascoltare: che cosa succede, quando, chi suona",
-   "a": "ped:U3.3",
-   "titolo_a": "Kodály, Orff, Dalcroze, Suzuki: quattro strade per la musica",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:A1.2",
-   "titolo_da": "Ritmo, metro, durata",
-   "a": "cla:L1.8",
-   "titolo_a": "Leggere ad alta voce: ritmo e accento",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:A1.2",
-   "titolo_da": "Ritmo, metro, durata",
-   "a": "con:R4.12",
-   "titolo_a": "Ritmo, canto, comunità: contemplare insieme",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:A1.2",
-   "titolo_da": "Ritmo, metro, durata",
-   "a": "inf:Q6.6",
-   "titolo_a": "Analisi dell'audio: spettro, altezza, ritmo",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:A1.2",
-   "titolo_da": "Ritmo, metro, durata",
-   "a": "lin:E3.7",
-   "titolo_a": "Ritmo della poesia e ritmo della lingua",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:A1.2",
-   "titolo_da": "Ritmo, metro, durata",
-   "a": "psi:E3.2",
-   "titolo_a": "Percezione della musica",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:A1.3",
-   "titolo_da": "Poliritmi e tempi irregolari",
-   "a": "con:R4.12",
-   "titolo_a": "Ritmo, canto, comunità: contemplare insieme",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:A1.4",
-   "titolo_da": "Altezze, scale, intervalli",
-   "a": "fis:B1.4",
-   "titolo_a": "Risonanza e suoni armonici",
-   "tipo": "richiede"
-  },
-  {
-   "da": "mus:A1.4",
-   "titolo_da": "Altezze, scale, intervalli",
-   "a": "cla:V4.9",
-   "titolo_a": "Musica antica: teoria e frammenti",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:A1.4",
-   "titolo_da": "Altezze, scale, intervalli",
-   "a": "fil:B1.3",
-   "titolo_a": "Pitagorici: numero, armonia, forma di vita",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:A1.4",
-   "titolo_da": "Altezze, scale, intervalli",
-   "a": "inf:B7.7",
-   "titolo_a": "MIDI: rappresentazione simbolica della musica",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:A1.4",
-   "titolo_da": "Altezze, scale, intervalli",
-   "a": "lin:E4.2",
-   "titolo_a": "Toni: quando l'altezza cambia la parola",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:A1.5",
-   "titolo_da": "Pitagora e il temperamento: accordare è un compromesso",
-   "a": "mat:B1.3",
-   "titolo_a": "Frazioni e proporzioni nella vita di ogni giorno",
-   "tipo": "richiede"
-  },
-  {
-   "da": "mus:A1.5",
-   "titolo_da": "Pitagora e il temperamento: accordare è un compromesso",
-   "a": "cla:V4.9",
-   "titolo_a": "Musica antica: teoria e frammenti",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:A1.6",
-   "titolo_da": "Timbro e strumenti",
-   "a": "fis:B1.4",
-   "titolo_a": "Risonanza e suoni armonici",
-   "tipo": "richiede"
-  },
-  {
-   "da": "mus:A1.6",
-   "titolo_da": "Timbro e strumenti",
-   "a": "con:B5.9",
-   "titolo_a": "Suono, risonanza e musica rituale",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:A1.6",
-   "titolo_da": "Timbro e strumenti",
-   "a": "con:I4.6",
-   "titolo_a": "Shakuhachi e soffio",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:A1.6",
-   "titolo_da": "Timbro e strumenti",
-   "a": "inf:Q6.2",
-   "titolo_a": "Sintesi del suono: oscillatori, inviluppi, sintesi sottrattiva",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:A1.7",
-   "titolo_da": "Registri della voce cantata",
-   "a": "med:A3.5",
-   "titolo_a": "Laringe, bocca, lingua: come si fa una voce",
-   "tipo": "richiede"
-  },
-  {
-   "da": "mus:A1.7",
-   "titolo_da": "Registri della voce cantata",
-   "a": "lin:V5.1",
-   "titolo_a": "Voce e dizione: usare bene la propria voce",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:A1.8",
-   "titolo_da": "Leggere e scrivere la musica",
-   "a": "con:L7.7",
-   "titolo_a": "Suonare uno strumento: ripetizione e ascolto",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:A1.8",
-   "titolo_da": "Leggere e scrivere la musica",
-   "a": "inf:B7.7",
-   "titolo_a": "MIDI: rappresentazione simbolica della musica",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:A1.8",
-   "titolo_da": "Leggere e scrivere la musica",
-   "a": "psi:S4.8",
-   "titolo_a": "Studiare musica rende più intelligenti?",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:A1.11",
-   "titolo_da": "Consonanza e dissonanza: orecchio, fisica, cultura",
-   "a": "fis:B1.4",
-   "titolo_a": "Risonanza e suoni armonici",
-   "tipo": "richiede"
-  },
-  {
-   "da": "mus:A1.13",
-   "titolo_da": "Orecchio assoluto e relativo",
-   "a": "sin:C2.8",
-   "titolo_a": "Lingue tonali e orecchio assoluto",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:A2.1",
-   "titolo_da": "Polifonia, armonia, tensione",
-   "a": "con:R5.6",
-   "titolo_a": "Canto a tenore, polifonie, lamenti funebri",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:A2.1",
-   "titolo_da": "Polifonia, armonia, tensione",
-   "a": "psi:E3.2",
-   "titolo_a": "Percezione della musica",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:A2.3",
-   "titolo_da": "Bordone: un suono che resta",
-   "a": "con:B5.9",
-   "titolo_a": "Suono, risonanza e musica rituale",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:A2.4",
-   "titolo_da": "Improvvisare dentro una regola",
-   "a": "con:Q4.4",
-   "titolo_a": "Samāʿ: ascolto, musica, movimento",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:A2.4",
-   "titolo_da": "Improvvisare dentro una regola",
-   "a": "lin:T3.2",
-   "titolo_a": "Formule e improvvisazione: Parry, Lord",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:A2.4",
-   "titolo_da": "Improvvisare dentro una regola",
-   "a": "psi:I5.5",
-   "titolo_a": "Creatività: persona, processo, prodotto, contesto",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:A2.5",
-   "titolo_da": "Studiare uno strumento: lentezza, ripetizione, ascolto",
-   "a": "psi:S4.8",
-   "titolo_a": "Studiare musica rende più intelligenti?",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:A2.6",
-   "titolo_da": "Suonare insieme",
-   "a": "lin:W3.6",
-   "titolo_a": "Lingua e musica",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:B1.1",
-   "titolo_da": "Modi e canto monodico: gregoriano, salmodia",
-   "a": "con:B5.2",
-   "titolo_a": "Canto e salmodia",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:B1.1",
-   "titolo_da": "Modi e canto monodico: gregoriano, salmodia",
-   "a": "con:N1.5",
-   "titolo_a": "Salmi e canto",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:B1.1",
-   "titolo_da": "Modi e canto monodico: gregoriano, salmodia",
-   "a": "con:P1.11",
-   "titolo_a": "Canto gregoriano",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:B1.1",
-   "titolo_da": "Modi e canto monodico: gregoriano, salmodia",
-   "a": "lin:T4.4",
-   "titolo_a": "Salmodia e recitazione",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:B1.2",
-   "titolo_da": "Bach, Mozart, Beethoven",
-   "a": "psi:E3.2",
-   "titolo_a": "Percezione della musica",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:B1.3",
-   "titolo_da": "Opera: teatro cantato",
-   "a": "cla:N1.7",
-   "titolo_a": "Attori, maschere, macchine, musica",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:B1.4",
-   "titolo_da": "Dal cromatismo alla dodecafonia",
-   "a": "inf:Q6.7",
-   "titolo_a": "Informatica musicale e musica generata dall'IA",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:B1.5",
-   "titolo_da": "Rumore, silenzio, musica sperimentale",
-   "a": "con:B8.6",
-   "titolo_a": "Suoni del luogo: ascoltare un paesaggio sonoro",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:B1.5",
-   "titolo_da": "Rumore, silenzio, musica sperimentale",
-   "a": "con:S4.5",
-   "titolo_a": "Musica e silenzio: Cage, Oliveros, Pärt",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:B1.5",
-   "titolo_da": "Rumore, silenzio, musica sperimentale",
-   "a": "con:S6.3",
-   "titolo_a": "Musica minimale, ambient, drone",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:B1.6",
-   "titolo_da": "Cage: il silenzio come musica",
-   "a": "con:S4.5",
-   "titolo_a": "Musica e silenzio: Cage, Oliveros, Pärt",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:B1.7",
-   "titolo_da": "Minimalismo e ripetizione",
-   "a": "con:S6.3",
-   "titolo_a": "Musica minimale, ambient, drone",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:B1.15",
-   "titolo_da": "Compositrici: Hildegard, Strozzi, Clara Schumann, Saariaho",
-   "a": "con:P2.1",
-   "titolo_a": "Ildegarda di Bingen",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:B1.16",
-   "titolo_da": "Pärt, Górecki: musica e silenzio",
-   "a": "con:S4.5",
-   "titolo_a": "Musica e silenzio: Cage, Oliveros, Pärt",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:B2.1",
-   "titolo_da": "Musiche del mondo: ascoltare senza esotismo",
-   "a": "ant:A1.4",
-   "titolo_a": "Esotismo: ammirare senza capire",
-   "tipo": "richiede"
-  },
-  {
-   "da": "mus:B2.1",
-   "titolo_da": "Musiche del mondo: ascoltare senza esotismo",
-   "a": "con:Q4.4",
-   "titolo_a": "Samāʿ: ascolto, musica, movimento",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:B2.1",
-   "titolo_da": "Musiche del mondo: ascoltare senza esotismo",
-   "a": "con:R5.6",
-   "titolo_a": "Canto a tenore, polifonie, lamenti funebri",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:B2.1",
-   "titolo_da": "Musiche del mondo: ascoltare senza esotismo",
-   "a": "lin:T3.4",
-   "titolo_a": "Canto e parola: lamenti, joik, canti di lavoro",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:B2.2",
-   "titolo_da": "Rāga e tāla: musica dell'India",
-   "a": "san:K3.1",
-   "titolo_a": "Il Nāṭyaśāstra",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:B2.3",
-   "titolo_da": "Maqām e musica dei sufi",
-   "a": "con:Q4.4",
-   "titolo_a": "Samāʿ: ascolto, musica, movimento",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:B2.4",
-   "titolo_da": "Campane, gong, gamelan",
-   "a": "con:B5.9",
-   "titolo_a": "Suono, risonanza e musica rituale",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:B2.5",
-   "titolo_da": "Spiritual, blues, jazz",
-   "a": "sto:C1.5",
-   "titolo_a": "Tratta atlantica e schiavitù moderna",
-   "tipo": "richiede"
-  },
-  {
-   "da": "mus:B2.5",
-   "titolo_da": "Spiritual, blues, jazz",
-   "a": "con:P4.12",
-   "titolo_a": "Spirituals e silenzio nelle chiese afroamericane",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:B2.6",
-   "titolo_da": "Ballate e musica da ballo irlandese",
-   "a": "lin:T3.4",
-   "titolo_a": "Canto e parola: lamenti, joik, canti di lavoro",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:B2.7",
-   "titolo_da": "Canti di lavoro e tradizione orale italiana",
-   "a": "con:R5.6",
-   "titolo_a": "Canto a tenore, polifonie, lamenti funebri",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:B2.8",
-   "titolo_da": "Canzone, rock, hip hop",
-   "a": "sto:D2.1",
-   "titolo_a": "Guerra fredda e società dei consumi",
-   "tipo": "richiede"
-  },
-  {
-   "da": "mus:B2.8",
-   "titolo_da": "Canzone, rock, hip hop",
-   "a": "lin:Q4.13",
-   "titolo_a": "Poesia, teatro e canzone in dialetto",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:B2.9",
-   "titolo_da": "Registrare e produrre musica",
-   "a": "inf:Q6.2",
-   "titolo_a": "Sintesi del suono: oscillatori, inviluppi, sintesi sottrattiva",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:B2.13",
-   "titolo_da": "Musica cinese e giapponese: qin, koto, shakuhachi",
-   "a": "con:I4.6",
-   "titolo_a": "Shakuhachi e soffio",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:B2.18",
-   "titolo_da": "Etnomusicologia: studiare le musiche sul campo",
-   "a": "ant:A2.2",
-   "titolo_a": "Fare etnografia: stare, osservare, scrivere",
-   "tipo": "richiede"
-  },
-  {
-   "da": "mus:C1.1",
-   "titolo_da": "Danza: peso, spazio, tempo",
-   "a": "con:B6.8",
-   "titolo_a": "Danza e movimento estatico",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:C1.1",
-   "titolo_da": "Danza: peso, spazio, tempo",
-   "a": "con:L4.2",
-   "titolo_a": "Danze classiche indiane come offerta",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:C1.1",
-   "titolo_da": "Danza: peso, spazio, tempo",
-   "a": "con:L4.7",
-   "titolo_a": "Contact improvisation",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:C1.1",
-   "titolo_da": "Danza: peso, spazio, tempo",
-   "a": "psi:S4.9",
-   "titolo_a": "Danza e movimento espressivo",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:C1.2",
-   "titolo_da": "Laban: descrivere un movimento",
-   "a": "psi:S4.9",
-   "titolo_a": "Danza e movimento espressivo",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:C1.3",
-   "titolo_da": "Balletto e danza moderna: Duncan, Graham",
-   "a": "psi:S4.9",
-   "titolo_a": "Danza e movimento espressivo",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:C1.4",
-   "titolo_da": "Danze sacre e danze popolari",
-   "a": "ant:B1.2",
-   "titolo_a": "Rito: che cosa fa un'azione ripetuta e condivisa",
-   "tipo": "richiede"
-  },
-  {
-   "da": "mus:C1.4",
-   "titolo_da": "Danze sacre e danze popolari",
-   "a": "con:L4.10",
-   "titolo_a": "Danza e trance nel Mediterraneo: tarantismo",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:C1.5",
-   "titolo_da": "Ballare in coppia: guidare, seguire",
-   "a": "con:L4.7",
-   "titolo_a": "Contact improvisation",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:C1.5",
-   "titolo_da": "Ballare in coppia: guidare, seguire",
-   "a": "con:L7.8",
-   "titolo_a": "Ballare in coppia: ascolto attraverso il contatto",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:C1.6",
-   "titolo_da": "Tango: abbraccio, ascolto, improvvisazione",
-   "a": "con:L7.8",
-   "titolo_a": "Ballare in coppia: ascolto attraverso il contatto",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:C1.7",
-   "titolo_da": "Contact improvisation",
-   "a": "con:L4.7",
-   "titolo_a": "Contact improvisation",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:C1.8",
-   "titolo_da": "Danza classica indiana",
-   "a": "san:K3.1",
-   "titolo_a": "Il Nāṭyaśāstra",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:C2.1",
-   "titolo_da": "Teatro: testo, attore, spazio, pubblico",
-   "a": "cla:N1.7",
-   "titolo_a": "Attori, maschere, macchine, musica",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:C2.1",
-   "titolo_da": "Teatro: testo, attore, spazio, pubblico",
-   "a": "con:L4.3",
-   "titolo_a": "Nō e gesto essenziale",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:C2.1",
-   "titolo_da": "Teatro: testo, attore, spazio, pubblico",
-   "a": "ped:U3.5",
-   "titolo_a": "Teatro a scuola",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:C2.1",
-   "titolo_da": "Teatro: testo, attore, spazio, pubblico",
-   "a": "san:K3.1",
-   "titolo_a": "Il Nāṭyaśāstra",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:C2.1",
-   "titolo_da": "Teatro: testo, attore, spazio, pubblico",
-   "a": "sin:M2.4",
-   "titolo_a": "Teatro e opera",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:C2.2",
-   "titolo_da": "Spazio scenico: dal cerchio alla scatola",
-   "a": "cla:N1.7",
-   "titolo_a": "Attori, maschere, macchine, musica",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:C2.3",
-   "titolo_da": "Diventare un altro: Stanislavskij, Brecht, Grotowski",
-   "a": "con:L4.3",
-   "titolo_a": "Nō e gesto essenziale",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:C2.4",
-   "titolo_da": "Voce in scena: respiro, dizione, intenzione",
-   "a": "med:A3.6",
-   "titolo_a": "Prendersi cura della voce",
-   "tipo": "richiede"
-  },
-  {
-   "da": "mus:C2.4",
-   "titolo_da": "Voce in scena: respiro, dizione, intenzione",
-   "a": "lin:V2.7",
-   "titolo_a": "Sottotitoli, doppiaggio, audiodescrizione",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:C2.4",
-   "titolo_da": "Voce in scena: respiro, dizione, intenzione",
-   "a": "lin:V5.1",
-   "titolo_a": "Voce e dizione: usare bene la propria voce",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:C2.4",
-   "titolo_da": "Voce in scena: respiro, dizione, intenzione",
-   "a": "lin:V5.2",
-   "titolo_a": "Leggere ad alta voce",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:C2.5",
-   "titolo_da": "Maschera, clown, commedia dell'arte",
-   "a": "cla:N1.7",
-   "titolo_a": "Attori, maschere, macchine, musica",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:C2.6",
-   "titolo_da": "Nō, kathakali, opera di Pechino",
-   "a": "san:K3.1",
-   "titolo_a": "Il Nāṭyaśāstra",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:C2.6",
-   "titolo_da": "Nō, kathakali, opera di Pechino",
-   "a": "sin:M2.4",
-   "titolo_a": "Teatro e opera",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:C2.7",
-   "titolo_da": "Improvvisazione teatrale: dire sì",
-   "a": "psi:I5.5",
-   "titolo_a": "Creatività: persona, processo, prodotto, contesto",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:C2.8",
-   "titolo_da": "Teatro dell'oppresso",
-   "a": "ped:A1.7",
-   "titolo_a": "Don Milani, Freire: parola e uguaglianza",
-   "tipo": "richiede"
-  },
-  {
-   "da": "mus:C2.9",
-   "titolo_da": "Tragedia, commedia, dramma: una storia",
-   "a": "cla:N1.1",
-   "titolo_a": "Teatro e città: le Dionisie",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "mus:C2.13",
-   "titolo_da": "Doppiaggio e lettura ad alta voce",
-   "a": "lin:V2.7",
-   "titolo_a": "Sottotitoli, doppiaggio, audiodescrizione",
-   "tipo": "sostiene"
+   "da": "art:B4.32",
+   "titolo_da": "Arte di Oceania",
+   "a": "geo:B2.10",
+   "titolo_a": "Oceania e Pacifico",
+   "tipo": "vicino"
+  },
+  {
+   "da": "art:B5.2",
+   "titolo_da": "Partenone, Pantheon, Colosseo",
+   "a": "cla:V3.1",
+   "titolo_a": "Ordini, tempio, teatro",
+   "tipo": "vicino"
+  },
+  {
+   "da": "art:B5.31",
+   "titolo_da": "Videogioco come arte",
+   "a": "inf:Q3.7",
+   "titolo_a": "Progettazione di videogiochi (game design)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "art:B5.31",
+   "titolo_da": "Videogioco come arte",
+   "a": "mus:M2.14",
+   "titolo_a": "Musica nei videogiochi",
+   "tipo": "vicino"
   }
  ],
  "ritirati": {
@@ -36235,10 +38664,10 @@
   "sup:N1.5": "mus:B1.1",
   "sup:N1.8": "mus:B1.5",
   "sup:N1.9": "mus:B2.1",
-  "sup:N2.1": "mus:C1.1",
-  "sup:N2.2": "mus:C1.5",
-  "sup:N2.3": "mus:C2.1",
-  "sup:N2.4": "mus:C2.4",
+  "sup:N2.1": "tea:B1.1",
+  "sup:N2.2": "tea:B1.5",
+  "sup:N2.3": "tea:A1.1",
+  "sup:N2.4": "tea:A1.4",
   "inf:W1.1": "inf:E1.10",
   "inf:W1.2": "ped:T3.2",
   "inf:W1.3": "ped:T3.2",
@@ -36495,6 +38924,32 @@
   "ped:B3.5": "ped:J1.9",
   "ped:B4.1": "ped:Q3.5",
   "ped:B4.2": "ped:V1.8",
-  "ped:B4.3": "ped:V1.6"
+  "ped:B4.3": "ped:V1.6",
+  "mus:C1.1": "tea:B1.1",
+  "mus:C1.2": "tea:B1.2",
+  "mus:C1.3": "tea:B1.3",
+  "mus:C1.4": "tea:B1.4",
+  "mus:C1.5": "tea:B1.5",
+  "mus:C1.6": "tea:B1.6",
+  "mus:C1.7": "tea:B1.7",
+  "mus:C1.8": "tea:B1.8",
+  "mus:C1.9": "tea:B1.9",
+  "mus:C1.10": "tea:B1.10",
+  "mus:C1.11": "tea:B1.11",
+  "mus:C2.1": "tea:A1.1",
+  "mus:C2.2": "tea:A1.2",
+  "mus:C2.3": "tea:A1.3",
+  "mus:C2.4": "tea:A1.4",
+  "mus:C2.5": "tea:A1.5",
+  "mus:C2.6": "tea:A1.6",
+  "mus:C2.7": "tea:A1.7",
+  "mus:C2.8": "tea:A1.8",
+  "mus:C2.9": "tea:A1.9",
+  "mus:C2.10": "tea:A1.10",
+  "mus:C2.11": "tea:A1.11",
+  "mus:C2.12": "tea:A1.12",
+  "mus:C2.13": "tea:A1.13",
+  "mus:C2.14": "tea:A1.14",
+  "mus:C2.15": "tea:A1.15"
  }
 }

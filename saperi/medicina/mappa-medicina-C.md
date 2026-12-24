@@ -60,3 +60,36 @@
 - **C3.16** Cure non convenzionali: omeopatia, agopuntura, osteopatia davanti alle prove · [2] · ⟵ psi:T1.9, B2.7 · ▸ clinica
 - **C3.17** Troppi farmaci insieme: prescrivere meno · [2] · ⟵ C3.1, C2.14 · ▸ clinica
 - **C3.18** Dispositivi impiantati: pacemaker, protesi, pompe · [2] · ⟵ C3.7 · ▸ clinica
+
+## C4 Infezioni, una per una
+- **C4.1** COVID-19 · [1] · ⟵ C1.8 · ▸ descrizione
+- **C4.2** Varicella, parotite, rosolia · [1] · ⟵ C1.8 · ▸ descrizione
+- **C4.3** Meningite · [1–2] · ⟵ C1.8 · ▸ descrizione
+- **C4.4** Tetano, difterite, pertosse · [1] · ⟵ C1.8 · ▸ descrizione
+- **C4.5** Poliomielite · [1–2] · ⟵ C1.8 · ▸ descrizione
+- **C4.6** Colera, tifo, salmonella · [1–2] · ⟵ C1.8 · ▸ descrizione
+- **C4.7** Peste, ieri e oggi · [1–2] · ⟵ C1.8 · ▸ descrizione
+- **C4.8** Lebbra · [1–2] · ⟵ C1.8 · ▸ descrizione
+- **C4.9** Ebola e febbri emorragiche · [2] · ⟵ C1.15 · ▸ descrizione
+- **C4.10** Dengue, Zika, West Nile · [2] · ⟵ C1.15 · ▸ descrizione
+- **C4.11** Rabbia · [2] · ⟵ C1.15 · ▸ descrizione
+- **C4.12** Malattia di Lyme e zecche · [2] · ⟵ C1.15 · ▸ descrizione
+- **C4.13** Papillomavirus e vaccino · [1–2] · ⟵ C1.11 · ▸ descrizione
+- **C4.14** Herpes e mononucleosi · [1–2] · ⟵ C1.8 · ▸ descrizione
+- **C4.15** Vermi, scabbia, pidocchi · [1] · ⟵ C1.8 · ▸ descrizione
+- **C4.16** Infezioni prese in ospedale · [2] · ⟵ C1.3 · ▸ descrizione
+- **C4.17** Ittero, colera, malaria nella Ferrara delle paludi · [2] · ⟵ C1.12 · ⇄ geo:B2.12 · ▸ descrizione
+- **C4.18** Micosi: piede d'atleta, candida · [1] · ⟵ C1.8 · ▸ descrizione
+- **C4.19** Bronchiolite e virus respiratori dei bambini · [1–2] · ⟵ C1.9 · ▸ descrizione
+
+## C5 Urgenze, ferite, veleni
+- **C5.1** Ustioni e congelamento · [1] · ⟵ D1.4 · ▸ descrizione
+- **C5.2** Fratture e distorsioni · [1] · ⟵ A1.3 · ▸ descrizione
+- **C5.3** Ferite e sanguinamenti · [1] · ⟵ D1.4 · ▸ descrizione
+- **C5.4** Arresto cardiaco: perché contano i primi minuti · [1] · ⟵ D1.4 · ▸ descrizione
+- **C5.5** Soffocamento · [1] · ⟵ D1.4 · ▸ descrizione
+- **C5.6** Shock anafilattico · [2] · ⟵ A2.5 · ▸ descrizione
+- **C5.7** Colpo di calore · [2] · ⟵ A2.1 · ▸ descrizione
+- **C5.8** Avvelenamenti e centri antiveleni · [2] · ⟵ C3.3 · ▸ descrizione
+- **C5.9** Punture, morsi, meduse · [1] · ⟵ D1.4 · ▸ descrizione
+- **C5.10** Terapia intensiva · [2] · ⟵ C3.5 · ▸ descrizione

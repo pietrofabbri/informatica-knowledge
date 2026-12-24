@@ -25,3 +25,25 @@
 - **C2.5** PFAS e sostanze che non si degradano · [2] · ⟵ C2.3 · ▸ teoria
 - **C2.6** Seveso, Bhopal: incidenti che hanno cambiato le leggi · [2] · ⟵ C2.3 · ▸ teoria
 - **C2.7** Spettrometria e cromatografia: scoprire che cosa c'è · [2–3] · ⟵ A1.1 · ▸ teoria
+
+## C3 Laboratorio e mestieri
+- **C3.1** Distillare, filtrare, cristallizzare, estrarre · [1–2] · ⟵ A1.1 · ▸ metodo
+- **C3.2** Analisi qualitativa: saggi e fiamme · [1–2] · ⟵ A1.2 · ▸ metodo
+- **C3.3** Spettroscopie: infrarosso, NMR, massa · [3] · ⟵ C2.7 · ▸ metodo
+- **C3.4** Diffrazione a raggi X: vedere gli atomi · [3] · ⟵ A2.7 · ▸ metodo
+- **C3.5** Sicurezza in laboratorio · [1] · ⟵ C2.1 · ▸ metodo
+- **C3.6** Chimica dell'atmosfera: ozono e CFC · [2] · ⟵ C2.3 · ▸ metodo
+- **C3.7** Chimica del suolo e delle acque · [2] · ⟵ C2.3 · ▸ metodo
+- **C3.8** Geochimica · [2–3] · ⟵ C3.7 · ▸ metodo
+- **C3.9** Chimica degli alimenti: additivi e conservanti · [1–2] · ⟵ B2.8 · ▸ metodo
+- **C3.10** Cosmetici: che cosa c'è dentro · [1–2] · ⟵ A4.7 · ▸ metodo
+- **C3.11** Batterie al litio · [2] · ⟵ B1.9 · ▸ metodo
+- **C3.12** Chimici e chimiche: Boyle, Dalton, Pauling, Hodgkin · [1–2] · ⟵ A1.8 · ▸ storia
+- **C3.13** Fuoco: che cosa brucia e perché si spegne · [1] · ⟵ B1.3 · ▸ storia
+- **C3.14** Pulizie di casa: candeggina, aceto, che cosa non mescolare · [1] · ⟵ B1.2 · ▸ storia
+- **C3.15** Inchiostri simpatici, cavolo rosso, bicarbonato: indicatori in casa · [1] · ⟵ B1.6 · ▸ storia
+- **C3.16** Chimica della fotografia · [2] · ⟵ B4.5 · ▸ storia
+- **C3.17** Trattare l'acqua: filtri, cloro, dissalazione · [1–2] · ⟵ A2.3 · ▸ storia
+- **C3.18** Chimica del vino e della birra · [1–2] · ⟵ B2.3 · ▸ storia
+- **C3.19** Riciclare: vetro, carta, plastica, metalli · [2] · ⟵ C1.10 · ▸ storia
+- **C3.20** Biocarburanti · [2] · ⟵ C1.7 · ▸ storia

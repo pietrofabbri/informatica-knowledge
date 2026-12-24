@@ -92,6 +92,9 @@
 - **R7.2** Apprendimento per rinforzo in robotica; dalla simulazione al reale · [4] · ⟵ R7.1, O4.4.5
 - **R7.3** Apprendimento per imitazione · [4] · ⟵ R7.1, O4.1.2
 - **R7.4** Modelli di fondazione per la robotica · [4] · ⟵ R7.2, O6.2
+- **R7.5** Esplorare e costruire mappe da soli · [4] · ⟵ R7.1
+- **R7.6** Imparare la manipolazione di oggetti · [4] · ⟵ R7.3
+- **R7.7** Sicurezza di politiche apprese · [4] · ⟵ R7.2
 
 ## R8 Robot collaborativi, sociali, umanoidi
 - **R8.1** Robot collaborativi e sicurezza nell'interazione fisica · [3] · ⟵ R6.2.2
@@ -105,6 +108,10 @@
 - **R9.2** Architettura di un veicolo autonomo: percezione, previsione, pianificazione, controllo · [4] · ⟵ R6.4.3, R6.5.2, R6.3.3
 - **R9.3** Droni: stabilizzazione e controllo del volo · [3–4] · ⟵ R4.5, R1.4
 - **R9.4** Norme e questioni di responsabilità · [2–3] · ⟵ R9.1, U3.4
+- **R9.5** Sensori di un'auto: telecamere, radar, lidar · [4] · ⟵ R9.2
+- **R9.6** Dilemmi del carrello e guida reale · [2–3] · ⟵ R9.4 · ≈ fil:Q2.9
+- **R9.7** Droni in agricoltura, soccorso, rilievo · [3] · ⟵ R9.3
+- **R9.8** Navi e treni senza conducente · [2–3] · ⟵ R9.1
 
 ## R10 Internet delle cose
 - **R10.1** L'Internet delle cose: dal sensore al cloud · [2] · ⟵ R2.1, J2.1
@@ -119,9 +126,16 @@
 - **R11.1** Sistemi cyber-fisici: definizione · [3] · ⟵ R10.1, R4.1
 - **R11.2** Gemelli digitali · [3–4] · ⟵ R11.1, S1.4
 - **R11.3** Sistemi critici per la sicurezza: requisiti e certificazione · [4] · ⟵ R11.1, F9.2
+- **R11.4** Sistemi ibridi: tempo continuo ed eventi · [4] · ⟵ R11.1
+- **R11.5** Reti elettriche intelligenti · [3] · ⟵ R11.1
 
 ## R13 Cibernetica e teoria dei sistemi
 - **R13.1** Wiener e la cibernetica: comunicazione e controllo · [2–3] · ⟵ R4.1
 - **R13.2** La retroazione nei sistemi naturali e sociali · [2–3] · ⟵ R13.1
 - **R13.3** Omeostasi e autoregolazione · [3] · ⟵ R13.2
 - **R13.4** Cibernetica di secondo ordine e autopoiesi · [4] · ⟵ R13.3
+- **R13.5** Varietà necessaria: Ashby · [3] · ⟵ R13.1
+- **R13.6** Conferenze Macy: dove nacque la cibernetica · [2–3] · ⟵ R13.1
+- **R13.7** Von Bertalanffy e la teoria generale dei sistemi · [3] · ⟵ R13.2
+- **R13.8** Dinamica dei sistemi: scorte, flussi, ritardi · [3] · ⟵ R13.2
+- **R13.9** Cybersyn: un'economia guidata dai calcolatori? · [2–3] · ⟵ R13.1

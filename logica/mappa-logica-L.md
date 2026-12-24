@@ -48,6 +48,7 @@
 - **L5.2** La logica GL e il teorema di Solovay · [4] · ⟵ L5.1, I5.10
 - **L5.3** Punti fissi modali · [4] · ⟵ L5.2
 - **L5.4** Logiche della giustificazione · [4] · ⟵ L5.1, M1.2
+- **L5.5** Dimostrabilità in teorie diverse · [4] · ⟵ L5.2
 
 ## L6 Logiche modali in informatica
 - **L6.1** Logiche descrittive e ontologie · [4] · ⟵ L2.5 · ≈ inf:O2.3.3

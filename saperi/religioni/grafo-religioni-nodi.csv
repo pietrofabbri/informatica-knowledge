@@ -18,6 +18,28 @@ A1.16,A,Dialogo tra religioni,2,2,2,A1.3
 A1.17,A,Cibo e religioni,1,1,2,A1.4
 A1.18,A,Donne nelle religioni,2,2,2,A1.4
 A1.19,A,"Preghiera, sacrificio, rito: parole comuni",1,2,2,A1.4
+A2.1,A,Mitologia comparata: confrontare senza appiattire,2,2,2,A1.2
+A2.2,A,Miti di creazione,2,2,3,A2.1
+A2.3,A,Diluvi,2,2,4,A2.2
+A2.4,A,Fine del mondo: escatologie,2,2,3,A2.1
+A2.5,A,"Aldilà: inferni, paradisi, rinascite",2,2,3,A2.1
+A2.6,A,"Angeli, demoni, spiriti",2,2,3,A2.1
+A2.7,A,"Draghi, sirene, fenici: creature leggendarie",2,2,3,A2.1
+A2.8,A,Eroi e tricksters,2,2,3,A2.1
+A2.9,A,Profeti e profezie,1,2,2,A1.5
+A2.10,A,Miracoli,1,2,2,A1.4
+A2.11,A,"Divinazione: tarocchi, rune, I Ching",1,2,3,A1.19
+A2.12,A,Superstizioni,1,1,2,A1.4
+A2.13,A,"Simboli religiosi: croce, stella, mezzaluna, ruota",2,2,3,A1.12
+A2.14,A,"Monoteismo, politeismo, panteismo, dualismo",2,2,2,A1.2
+A2.15,A,Teologia: ragionare sul divino,2,2,2,A1.5
+A2.16,A,Apofatismo: dire Dio per negazione,2,3,3,A2.15
+A2.17,A,"Religione e scienza: conflitto, separazione, dialogo",2,2,2,A1.2
+A2.18,A,Religione e violenza,2,2,3,A1.15
+A2.19,A,Religione ed ecologia,2,2,3,A1.16
+A2.20,A,Missioni e conversioni,1,2,1,A1.9
+A2.21,A,Eresie e ortodossie,2,2,2,A1.5
+A2.22,A,Monachesimi a confronto,1,2,3,A1.19
 B1.1,B,"Ebraismo: patto, Torah, sinagoga",1,1,1,A1.1
 B1.2,B,Shabbat e feste ebraiche,1,1,2,B1.1 A1.7
 B1.3,B,"Diaspore: ashkenaziti, sefarditi e altri",1,2,2,B1.1
@@ -72,3 +94,56 @@ B3.11,B,Religioni di Mesopotamia ed Egitto,1,2,2,B3.4
 B3.12,B,Religioni precolombiane,1,2,2,B3.4
 B3.13,B,Mitologia nordica e celtica,1,1,2,B3.4
 B3.16,B,"Testimoni di Geova, mormoni, avventisti",2,2,2,B3.8
+B4.1,B,Trinità e incarnazione,2,2,6,B1.8
+B4.2,B,"Grazia, peccato, salvezza",2,2,5,B1.6
+B4.3,B,Sacramenti,1,1,5,B1.6
+B4.4,B,Maria: culto e dogmi,1,2,6,B1.19
+B4.5,B,Apostoli ed evangelisti,1,1,4,B1.7
+B4.6,B,Papato e curia,1,2,6,B1.9
+B4.7,B,"Luterani, calvinisti, anglicani",1,2,6,B1.9
+B4.8,B,"Battisti, metodisti, quaccheri",1,2,7,B4.7
+B4.9,B,Valdesi,1,2,6,B1.9
+B4.10,B,"Ortodossia: liturgia, icone, Athos",1,2,6,B1.9
+B4.11,B,Ecumenismo,2,2,6,B1.9
+B4.12,B,Teologia della liberazione,2,2,7,B1.11
+B4.13,B,Teologia femminista,2,3,3,A1.18
+B4.14,B,Padri della Chiesa,2,2,6,B1.8
+B4.15,B,Apocrifi e Nag Hammadi,2,3,4,B1.7
+B4.16,B,Manoscritti del Mar Morto,2,2,3,B1.5
+B4.17,B,"Pessach, Yom Kippur, Hanukkah",1,1,3,B1.2
+B4.18,B,Messianismo,2,2,2,B1.1
+B4.19,B,Chassidismo e Haskalah,2,2,4,B1.22
+B4.20,B,Sionismo religioso e laico,2,2,4,B1.22
+B4.21,B,"Sciiti: duodecimani, ismailiti, zaiditi",2,2,2,B1.12
+B4.22,B,"Moschea, imam, comunità",1,1,2,B1.12
+B4.23,B,Kalām: teologia islamica,3,3,3,B1.23
+B4.24,B,Riforma e pensiero islamico contemporaneo,3,3,4,B4.23
+B4.25,B,"Drusi, aleviti, yazidi",2,2,2,B1.12
+B5.1,B,"Viṣṇu, Śiva, Devī: correnti hindu",2,2,3,B2.2
+B5.2,B,"Gaṇeśa, Hanumān, Kṛṣṇa",1,1,3,B2.2
+B5.3,B,Tempio hindu e pūjā,1,1,2,B2.1
+B5.4,B,"Riformatori hindu: Rammohan Roy, Vivekananda",2,2,2,B2.1
+B5.5,B,"Avalokiteśvara, Tārā, Amitābha",1,2,3,B2.8
+B5.6,B,"Buddhismo e politica: Sri Lanka, Myanmar",2,2,3,B2.7
+B5.7,B,Pantheon cinese e feste,1,2,2,B3.1
+B5.8,B,Daoismo religioso,2,2,2,B3.1
+B5.9,B,"Kami, santuari, matsuri",1,1,3,B3.3
+B5.10,B,Nuove religioni giapponesi,2,2,4,B5.9
+B5.11,B,"Osiride, Iside, Ra",1,1,3,B3.11
+B5.12,B,"Gilgamesh, Ištar, Marduk",1,1,3,B3.11
+B5.13,B,"Odino, Thor, Ragnarök",1,1,3,B3.13
+B5.14,B,Druidi e dèi celtici,1,2,3,B3.13
+B5.15,B,Miti slavi e baltici,1,2,2,B3.4
+B5.16,B,Miti finnici: il Kalevala,1,2,2,B3.4
+B5.17,B,"Quetzalcóatl, Popol Vuh, Inti",1,2,3,B3.12
+B5.18,B,"Miti africani: Anansi, orisha",2,2,2,B3.6
+B5.19,B,Miti dei nativi nordamericani,2,2,2,B3.6
+B5.20,B,Miti polinesiani: Māui,2,2,2,B3.6
+B5.21,B,Mandei e altre minoranze del Vicino Oriente,2,2,3,B3.5
+B5.22,B,Gnosticismo,2,2,2,B3.4
+B5.23,B,"Ermetismo, alchimia, cabala cristiana",2,3,3,B5.22
+B5.24,B,"Rosacroce, massoneria, occultismo",2,2,4,B5.23
+B5.25,B,Satanismo: storia di un'accusa e di un movimento,2,2,2,B3.8
+B5.26,B,UFO e credenze di oggi,2,2,3,B3.9
+B5.27,B,Rastafari,2,2,2,B3.8
+B5.28,B,Scientology e controversie,2,2,3,B3.10

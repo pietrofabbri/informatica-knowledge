@@ -98,6 +98,7 @@
 - **Q10.1** Grafica vettoriale e raster nel browser · [2] · ⟵ K12.2, K12.3
 - **Q10.2** Rendering 3D nel browser · [3–4] · ⟵ K12.4
 - **Q10.3** Animazioni e interazioni grafiche nelle pagine · [2–3] · ⟵ K3.9, K4.3
+- **Q10.4** Grafica che si adatta: densità, tema scuro, movimento ridotto · [2–3] · ⟵ Q10.1
 
 ## Q11 Modellazione geometrica
 - **Q11.1** Curve e superfici parametriche: spline e NURBS · [3–4] · ⟵ Q1.5, A10.2.2
@@ -111,6 +112,7 @@
 - **Q12.2** Dispositivi indossabili · [2–3] · ⟵ Q12.1, R1
 - **Q12.3** Interfacce tangibili · [3] · ⟵ Q12.1, R2
 - **Q12.4** Ambienti intelligenti e sensibili al contesto · [3] · ⟵ Q12.1, R10
+- **Q12.5** Tecnologia calma: chiedere poca attenzione · [2–3] · ⟵ Q12.1
 
 ## Q13 Lavoro cooperativo e social computing
 - **Q13.1** Strumenti di collaborazione: documenti condivisi, videoconferenza · [1] · ⟵ —

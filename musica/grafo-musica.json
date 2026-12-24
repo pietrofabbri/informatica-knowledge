@@ -1,0 +1,8948 @@
+{
+ "mappa": "musica",
+ "nome": "Musica",
+ "codice": "mus",
+ "versione": "0.3.0",
+ "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
+ "gruppi": [
+  {
+   "nome": "Elementi e strumenti",
+   "aree": {
+    "A": "Elementi",
+    "D": "Strumenti e voce"
+   }
+  },
+  {
+   "nome": "Teoria e composizione",
+   "aree": {
+    "E": "Armonia, forma, composizione",
+    "L": "Suonare, comporre, ascoltare"
+   }
+  },
+  {
+   "nome": "Storia",
+   "aree": {
+    "B": "Tradizioni: uno sguardo",
+    "F": "Storia della musica europea",
+    "G": "Opera e teatro musicale"
+   }
+  },
+  {
+   "nome": "Popolari e del mondo",
+   "aree": {
+    "H": "Jazz, blues, musiche nere",
+    "I": "Rock, pop, canzone",
+    "J": "Elettronica e registrazione",
+    "K": "Musiche dei popoli"
+   }
+  },
+  {
+   "nome": "Suono, mente, società",
+   "aree": {
+    "M": "Suono, mente, società"
+   }
+  }
+ ],
+ "rami": {
+  "A1": "Gli elementi",
+  "A2": "Mettere insieme",
+  "B1": "Tradizione europea",
+  "B2": "Musiche del mondo e popolari",
+  "D1": "Classificare e conoscere",
+  "D2": "La voce",
+  "E1": "Armonia",
+  "E2": "Contrappunto e tecniche",
+  "E3": "Forme e generi",
+  "F1": "Dalle origini al Barocco",
+  "F2": "Classici e romantici",
+  "F3": "Novecento e oggi",
+  "G1": "Opera",
+  "G2": "Operetta, musical, balletto in musica",
+  "H1": "Blues e gospel",
+  "H2": "Jazz",
+  "I1": "Rock e dintorni",
+  "I2": "Pop, canzone, culture urbane",
+  "J1": "Musica elettronica",
+  "J2": "Registrare e produrre",
+  "K1": "Europa e Mediterraneo",
+  "K2": "Asia e Pacifico",
+  "K3": "Africa e Americhe",
+  "L1": "Interpretare e studiare",
+  "M1": "Acustica e percezione",
+  "M2": "Musica e società",
+  "M3": "Studiare e pensare la musica"
+ },
+ "nodi": [
+  {
+   "id": "A1.1",
+   "area": "A",
+   "titolo": "Ascoltare: che cosa succede, quando, chi suona",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-musica-A.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "ped:U3.3"
+   ]
+  },
+  {
+   "id": "A1.2",
+   "area": "A",
+   "titolo": "Ritmo, metro, durata",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:L1.8",
+    "con:R4.12",
+    "inf:Q6.6",
+    "lin:E3.7",
+    "psi:E3.2"
+   ]
+  },
+  {
+   "id": "A1.3",
+   "area": "A",
+   "titolo": "Poliritmi e tempi irregolari",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:R4.12"
+   ]
+  },
+  {
+   "id": "A1.4",
+   "area": "A",
+   "titolo": "Altezze, scale, intervalli",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-musica-A.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:V4.9",
+    "fil:B1.3",
+    "inf:B7.7",
+    "lin:E4.2"
+   ]
+  },
+  {
+   "id": "A1.5",
+   "area": "A",
+   "titolo": "Pitagora e il temperamento: accordare è un compromesso",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-A.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "cla:V4.9"
+   ]
+  },
+  {
+   "id": "A1.6",
+   "area": "A",
+   "titolo": "Timbro e strumenti",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:B5.9",
+    "con:I4.6",
+    "inf:Q6.2"
+   ]
+  },
+  {
+   "id": "A1.7",
+   "area": "A",
+   "titolo": "Registri della voce cantata",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-A.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "lin:V5.1"
+   ]
+  },
+  {
+   "id": "A1.8",
+   "area": "A",
+   "titolo": "Leggere e scrivere la musica",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.2",
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-A.md",
+   "prereq_espansi": [
+    "A1.2",
+    "A1.4"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:L7.7",
+    "inf:B7.7",
+    "psi:S4.8"
+   ]
+  },
+  {
+   "id": "A1.9",
+   "area": "A",
+   "titolo": "Melodia: frasi, respiri, ripetizioni",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-A.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.10",
+   "area": "A",
+   "titolo": "Canone, rondò, variazioni: la forma",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-A.md",
+   "prereq_espansi": [
+    "A1.9"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.11",
+   "area": "A",
+   "titolo": "Consonanza e dissonanza: orecchio, fisica, cultura",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-A.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.12",
+   "area": "A",
+   "titolo": "Dinamica, fraseggio, interpretazione",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-A.md",
+   "prereq_espansi": [
+    "A1.9"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.13",
+   "area": "A",
+   "titolo": "Orecchio assoluto e relativo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-A.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "sin:C2.8"
+   ]
+  },
+  {
+   "id": "A1.14",
+   "area": "A",
+   "titolo": "Famiglie di strumenti: archi, fiati, percussioni, elettronici",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-A.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.15",
+   "area": "A",
+   "titolo": "Battute, accenti, sincope",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.16",
+   "area": "A",
+   "titolo": "Scala maggiore e scala minore",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-A.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.17",
+   "area": "A",
+   "titolo": "Tonalità, alterazioni, circolo delle quinte",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.16"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-A.md",
+   "prereq_espansi": [
+    "A1.16"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.18",
+   "area": "A",
+   "titolo": "Scale pentatoniche, modali, esatonali",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-A.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.19",
+   "area": "A",
+   "titolo": "Agogica: rubato, accelerando, corona",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.1",
+   "area": "A",
+   "titolo": "Polifonia, armonia, tensione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.10",
+    "A2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-A.md",
+   "prereq_espansi": [
+    "A1.10",
+    "A2.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:R5.6",
+    "psi:E3.2"
+   ]
+  },
+  {
+   "id": "A2.2",
+   "area": "A",
+   "titolo": "Accordi e tonalità",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-A.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.3",
+   "area": "A",
+   "titolo": "Bordone: un suono che resta",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-A.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:B5.9"
+   ]
+  },
+  {
+   "id": "A2.4",
+   "area": "A",
+   "titolo": "Improvvisare dentro una regola",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:Q4.4",
+    "lin:T3.2",
+    "psi:I5.5"
+   ]
+  },
+  {
+   "id": "A2.5",
+   "area": "A",
+   "titolo": "Studiare uno strumento: lentezza, ripetizione, ascolto",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-A.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "psi:S4.8"
+   ]
+  },
+  {
+   "id": "A2.6",
+   "area": "A",
+   "titolo": "Suonare insieme",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "lin:W3.6"
+   ]
+  },
+  {
+   "id": "A2.7",
+   "area": "A",
+   "titolo": "Contrappunto",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-A.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.8",
+   "area": "A",
+   "titolo": "Progressioni di accordi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-A.md",
+   "prereq_espansi": [
+    "A2.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.9",
+   "area": "A",
+   "titolo": "Orchestrazione",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A2.1",
+    "A1.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-A.md",
+   "prereq_espansi": [
+    "A1.14",
+    "A2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.10",
+   "area": "A",
+   "titolo": "Forma sonata",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-A.md",
+   "prereq_espansi": [
+    "A1.10"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.11",
+   "area": "A",
+   "titolo": "Comporre: vincoli e invenzione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-A.md",
+   "prereq_espansi": [
+    "A2.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.12",
+   "area": "A",
+   "titolo": "Direttore, orchestra, coro",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-A.md",
+   "prereq_espansi": [
+    "A2.6"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.13",
+   "area": "A",
+   "titolo": "Cadenze: come si chiude una frase",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-A.md",
+   "prereq_espansi": [
+    "A2.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.14",
+   "area": "A",
+   "titolo": "Tessitura: melodia accompagnata, omofonia, eterofonia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-A.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.15",
+   "area": "A",
+   "titolo": "Motivo, tema, sviluppo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-A.md",
+   "prereq_espansi": [
+    "A1.9"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.1",
+   "area": "B",
+   "titolo": "Modi e canto monodico: gregoriano, salmodia",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-B.md",
+   "prereq_espansi": [
+    "A1.9"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:B5.2",
+    "con:N1.5",
+    "con:P1.11",
+    "lin:T4.4"
+   ]
+  },
+  {
+   "id": "B1.2",
+   "area": "B",
+   "titolo": "Bach, Mozart, Beethoven",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-B.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "psi:E3.2"
+   ]
+  },
+  {
+   "id": "B1.3",
+   "area": "B",
+   "titolo": "Opera: teatro cantato",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-B.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [
+    "tea:A1.1"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "cla:N1.7"
+   ]
+  },
+  {
+   "id": "B1.4",
+   "area": "B",
+   "titolo": "Dal cromatismo alla dodecafonia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-B.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "inf:Q6.7"
+   ]
+  },
+  {
+   "id": "B1.5",
+   "area": "B",
+   "titolo": "Rumore, silenzio, musica sperimentale",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-B.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:B8.6",
+    "con:S4.5",
+    "con:S6.3"
+   ]
+  },
+  {
+   "id": "B1.6",
+   "area": "B",
+   "titolo": "Cage: il silenzio come musica",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.5",
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-B.md",
+   "prereq_espansi": [
+    "B1.4",
+    "B1.5"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "con:S4.5"
+   ]
+  },
+  {
+   "id": "B1.7",
+   "area": "B",
+   "titolo": "Minimalismo e ripetizione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-B.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "con:S6.3"
+   ]
+  },
+  {
+   "id": "B1.8",
+   "area": "B",
+   "titolo": "Ars nova, madrigale, Monteverdi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-B.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.9",
+   "area": "B",
+   "titolo": "Frescobaldi e la musica alla corte estense",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-B.md",
+   "prereq_espansi": [
+    "B1.8"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.10",
+   "area": "B",
+   "titolo": "Vivaldi e il concerto",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-B.md",
+   "prereq_espansi": [
+    "B1.8"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.11",
+   "area": "B",
+   "titolo": "Romantici: Schubert, Chopin, Liszt, Brahms",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-B.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.12",
+   "area": "B",
+   "titolo": "Verdi, Puccini, Wagner",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-B.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.13",
+   "area": "B",
+   "titolo": "Debussy, Ravel, Stravinskij",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-B.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.14",
+   "area": "B",
+   "titolo": "Musica elettronica: da Stockhausen ai sintetizzatori",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-B.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.15",
+   "area": "B",
+   "titolo": "Compositrici: Hildegard, Strozzi, Clara Schumann, Saariaho",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-B.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "con:P2.1"
+   ]
+  },
+  {
+   "id": "B1.16",
+   "area": "B",
+   "titolo": "Pärt, Górecki: musica e silenzio",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-B.md",
+   "prereq_espansi": [
+    "B1.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "con:S4.5"
+   ]
+  },
+  {
+   "id": "B2.1",
+   "area": "B",
+   "titolo": "Musiche del mondo: ascoltare senza esotismo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-B.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": [
+    "con:Q4.4",
+    "con:R5.6",
+    "lin:T3.4"
+   ]
+  },
+  {
+   "id": "B2.2",
+   "area": "B",
+   "titolo": "Rāga e tāla: musica dell'India",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1",
+    "A2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-B.md",
+   "prereq_espansi": [
+    "A2.4",
+    "B2.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "san:K3.1"
+   ]
+  },
+  {
+   "id": "B2.3",
+   "area": "B",
+   "titolo": "Maqām e musica dei sufi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-B.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "con:Q4.4"
+   ]
+  },
+  {
+   "id": "B2.4",
+   "area": "B",
+   "titolo": "Campane, gong, gamelan",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1",
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-B.md",
+   "prereq_espansi": [
+    "A1.6",
+    "B2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "con:B5.9"
+   ]
+  },
+  {
+   "id": "B2.5",
+   "area": "B",
+   "titolo": "Spiritual, blues, jazz",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-B.md",
+   "prereq_espansi": [
+    "A2.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "con:P4.12"
+   ]
+  },
+  {
+   "id": "B2.6",
+   "area": "B",
+   "titolo": "Ballate e musica da ballo irlandese",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-B.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "lin:T3.4"
+   ]
+  },
+  {
+   "id": "B2.7",
+   "area": "B",
+   "titolo": "Canti di lavoro e tradizione orale italiana",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-B.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "con:R5.6"
+   ]
+  },
+  {
+   "id": "B2.8",
+   "area": "B",
+   "titolo": "Canzone, rock, hip hop",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-B.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "lin:Q4.13"
+   ]
+  },
+  {
+   "id": "B2.9",
+   "area": "B",
+   "titolo": "Registrare e produrre musica",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-B.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "inf:Q6.2"
+   ]
+  },
+  {
+   "id": "B2.10",
+   "area": "B",
+   "titolo": "Folk revival: Irlanda, Bretagna, Italia",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-B.md",
+   "prereq_espansi": [
+    "B2.6"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.11",
+   "area": "B",
+   "titolo": "Pizzica, tammurriata, saltarello",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-B.md",
+   "prereq_espansi": [
+    "B2.7"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.12",
+   "area": "B",
+   "titolo": "Musiche dell'Africa occidentale",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-B.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.13",
+   "area": "B",
+   "titolo": "Musica cinese e giapponese: qin, koto, shakuhachi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-B.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": [
+    "con:I4.6"
+   ]
+  },
+  {
+   "id": "B2.14",
+   "area": "B",
+   "titolo": "Flamenco, fado, rebetiko",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-B.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.15",
+   "area": "B",
+   "titolo": "Samba, son, reggae",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-B.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.16",
+   "area": "B",
+   "titolo": "Cantautori italiani",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-B.md",
+   "prereq_espansi": [
+    "B2.8"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.17",
+   "area": "B",
+   "titolo": "Colonne sonore",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-B.md",
+   "prereq_espansi": [
+    "B2.8"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.18",
+   "area": "B",
+   "titolo": "Etnomusicologia: studiare le musiche sul campo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-B.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B2.19",
+   "area": "B",
+   "titolo": "Industria musicale e streaming",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-B.md",
+   "prereq_espansi": [
+    "B2.9"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.1",
+   "area": "D",
+   "titolo": "Hornbostel e Sachs: classificare per come nasce il suono",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-D.md",
+   "prereq_espansi": [
+    "A1.14"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.2",
+   "area": "D",
+   "titolo": "Archi: violino, viola, violoncello, contrabbasso",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-D.md",
+   "prereq_espansi": [
+    "A1.14"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.3",
+   "area": "D",
+   "titolo": "Corde pizzicate: chitarra, liuto, arpa",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-D.md",
+   "prereq_espansi": [
+    "A1.14"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.4",
+   "area": "D",
+   "titolo": "Legni: flauto, oboe, clarinetto, fagotto, sassofono",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-D.md",
+   "prereq_espansi": [
+    "A1.14"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.5",
+   "area": "D",
+   "titolo": "Ottoni: tromba, corno, trombone, tuba",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-D.md",
+   "prereq_espansi": [
+    "A1.14"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.6",
+   "area": "D",
+   "titolo": "Percussioni intonate e non intonate",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-D.md",
+   "prereq_espansi": [
+    "A1.14"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.7",
+   "area": "D",
+   "titolo": "Pianoforte: martelli, pedali, repertorio",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-D.md",
+   "prereq_espansi": [
+    "A1.14"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.8",
+   "area": "D",
+   "titolo": "Clavicembalo e clavicordo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-D.md",
+   "prereq_espansi": [
+    "D1.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.9",
+   "area": "D",
+   "titolo": "Organo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-D.md",
+   "prereq_espansi": [
+    "A1.14"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.10",
+   "area": "D",
+   "titolo": "Fisarmonica, organetto, concertina",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-D.md",
+   "prereq_espansi": [
+    "A1.14"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.11",
+   "area": "D",
+   "titolo": "Chitarra elettrica e basso",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-D.md",
+   "prereq_espansi": [
+    "D1.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.12",
+   "area": "D",
+   "titolo": "Batteria",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-D.md",
+   "prereq_espansi": [
+    "D1.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.13",
+   "area": "D",
+   "titolo": "Cornamuse, ghironda, zampogna",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-D.md",
+   "prereq_espansi": [
+    "A1.14"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.14",
+   "area": "D",
+   "titolo": "Theremin, onde Martenot, organo Hammond",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-D.md",
+   "prereq_espansi": [
+    "A1.14"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.15",
+   "area": "D",
+   "titolo": "Costruire strumenti: la liuteria",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-D.md",
+   "prereq_espansi": [
+    "D1.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.16",
+   "area": "D",
+   "titolo": "Violino popolare e violino classico: due modi di suonarlo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-D.md",
+   "prereq_espansi": [
+    "D1.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.17",
+   "area": "D",
+   "titolo": "Orchestra: chi siede dove e perché",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A2.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-D.md",
+   "prereq_espansi": [
+    "A2.13"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.18",
+   "area": "D",
+   "titolo": "Banda e fanfara",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-D.md",
+   "prereq_espansi": [
+    "D1.5"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.19",
+   "area": "D",
+   "titolo": "Armonica, ocarina, kazoo",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-D.md",
+   "prereq_espansi": [
+    "A1.14"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.20",
+   "area": "D",
+   "titolo": "Campane e carillon",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-D.md",
+   "prereq_espansi": [
+    "A1.14"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.21",
+   "area": "D",
+   "titolo": "Handpan, campane tibetane, gong",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-D.md",
+   "prereq_espansi": [
+    "A1.14"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.22",
+   "area": "D",
+   "titolo": "Sarod, erhu, koto, shamisen, oud, saz",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-D.md",
+   "prereq_espansi": [
+    "A1.14"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.1",
+   "area": "D",
+   "titolo": "Estensione e registri: soprano, contralto, tenore, basso",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-D.md",
+   "prereq_espansi": [
+    "A1.7"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.2",
+   "area": "D",
+   "titolo": "Belcanto e tecnica lirica",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-D.md",
+   "prereq_espansi": [
+    "D2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.3",
+   "area": "D",
+   "titolo": "Vibrato, falsetto, voce mista",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-D.md",
+   "prereq_espansi": [
+    "D2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.4",
+   "area": "D",
+   "titolo": "Canto difonico: due suoni da una gola",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-D.md",
+   "prereq_espansi": [
+    "D2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fis:B1.4"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.5",
+   "area": "D",
+   "titolo": "Yodel, growl, scat: usare la voce in altri modi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-D.md",
+   "prereq_espansi": [
+    "D2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.6",
+   "area": "D",
+   "titolo": "Voce al microfono: cantare senza proiettare",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-D.md",
+   "prereq_espansi": [
+    "D2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.7",
+   "area": "D",
+   "titolo": "Coro: voci pari, miste, bianche",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A2.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-D.md",
+   "prereq_espansi": [
+    "A2.12"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.8",
+   "area": "D",
+   "titolo": "Cantare a cappella",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-D.md",
+   "prereq_espansi": [
+    "D2.7"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.9",
+   "area": "D",
+   "titolo": "Ninne nanne",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-musica-D.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.10",
+   "area": "D",
+   "titolo": "Castrati e controtenori",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-D.md",
+   "prereq_espansi": [
+    "D2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.1",
+   "area": "E",
+   "titolo": "Triadi e rivolti",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-E.md",
+   "prereq_espansi": [
+    "A2.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.2",
+   "area": "E",
+   "titolo": "Accordi di settima e tensioni",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-E.md",
+   "prereq_espansi": [
+    "E1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.3",
+   "area": "E",
+   "titolo": "Funzioni: tonica, sottodominante, dominante",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-E.md",
+   "prereq_espansi": [
+    "E1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.4",
+   "area": "E",
+   "titolo": "Condurre le voci",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "E1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-E.md",
+   "prereq_espansi": [
+    "E1.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.5",
+   "area": "E",
+   "titolo": "Modulare: cambiare tonalità",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-E.md",
+   "prereq_espansi": [
+    "E1.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.6",
+   "area": "E",
+   "titolo": "Cromatismo e accordi alterati",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "E1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-E.md",
+   "prereq_espansi": [
+    "E1.5"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.7",
+   "area": "E",
+   "titolo": "Armonia modale",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-E.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.8",
+   "area": "E",
+   "titolo": "Armonia jazz: sostituzioni e riarmonizzazioni",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "E1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-E.md",
+   "prereq_espansi": [
+    "E1.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.9",
+   "area": "E",
+   "titolo": "Politonalità e atonalità",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "E1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-E.md",
+   "prereq_espansi": [
+    "E1.6"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.10",
+   "area": "E",
+   "titolo": "Analisi schenkeriana",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "E1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-E.md",
+   "prereq_espansi": [
+    "E1.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.1",
+   "area": "E",
+   "titolo": "Le cinque specie del contrappunto",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-E.md",
+   "prereq_espansi": [
+    "A2.7"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.2",
+   "area": "E",
+   "titolo": "Imitazione e canone",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-E.md",
+   "prereq_espansi": [
+    "A1.10"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.3",
+   "area": "E",
+   "titolo": "Fuga: soggetto, risposta, stretto",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "E2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-E.md",
+   "prereq_espansi": [
+    "E2.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.4",
+   "area": "E",
+   "titolo": "Basso continuo",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "E1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-E.md",
+   "prereq_espansi": [
+    "E1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.5",
+   "area": "E",
+   "titolo": "Leitmotiv",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.15"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-E.md",
+   "prereq_espansi": [
+    "A2.15"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.6",
+   "area": "E",
+   "titolo": "Serie dodecafonica",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "E1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-E.md",
+   "prereq_espansi": [
+    "E1.9"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.7",
+   "area": "E",
+   "titolo": "Serialismo integrale",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "E2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-E.md",
+   "prereq_espansi": [
+    "E2.6"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.8",
+   "area": "E",
+   "titolo": "Musica aleatoria",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-E.md",
+   "prereq_espansi": [
+    "B1.6"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.9",
+   "area": "E",
+   "titolo": "Minimalismo: fase, addizione, processo",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-E.md",
+   "prereq_espansi": [
+    "B1.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.10",
+   "area": "E",
+   "titolo": "Musica spettrale",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-E.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E3.1",
+   "area": "E",
+   "titolo": "Forma strofica, ritornello, bridge",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-E.md",
+   "prereq_espansi": [
+    "A1.10"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E3.2",
+   "area": "E",
+   "titolo": "Suite di danze",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-E.md",
+   "prereq_espansi": [
+    "A1.10"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "tea:H1.1"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E3.3",
+   "area": "E",
+   "titolo": "Concerto: solista e orchestra",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-E.md",
+   "prereq_espansi": [
+    "A1.10"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E3.4",
+   "area": "E",
+   "titolo": "Sinfonia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-E.md",
+   "prereq_espansi": [
+    "A2.10"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E3.5",
+   "area": "E",
+   "titolo": "Musica da camera: trio, quartetto, quintetto",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-E.md",
+   "prereq_espansi": [
+    "A2.10"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E3.6",
+   "area": "E",
+   "titolo": "Sonata per pianoforte",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-E.md",
+   "prereq_espansi": [
+    "A2.10"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E3.7",
+   "area": "E",
+   "titolo": "Lied e canzone da camera",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-E.md",
+   "prereq_espansi": [
+    "E3.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E3.8",
+   "area": "E",
+   "titolo": "Preludio, studio, notturno, rapsodia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-E.md",
+   "prereq_espansi": [
+    "D1.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E3.9",
+   "area": "E",
+   "titolo": "Poema sinfonico e musica a programma",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E3.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-E.md",
+   "prereq_espansi": [
+    "E3.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E3.10",
+   "area": "E",
+   "titolo": "Ouverture e intermezzo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E3.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-E.md",
+   "prereq_espansi": [
+    "E3.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E3.11",
+   "area": "E",
+   "titolo": "Cantata e oratorio",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-E.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E3.12",
+   "area": "E",
+   "titolo": "Messa in musica e requiem",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-E.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E3.13",
+   "area": "E",
+   "titolo": "Inni nazionali",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "E3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-E.md",
+   "prereq_espansi": [
+    "E3.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.1",
+   "area": "F",
+   "titolo": "Musica nella preistoria: flauti d'osso",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.2",
+   "area": "F",
+   "titolo": "Musica in Mesopotamia ed Egitto: gli inni hurriti",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "F1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "rel:B3.11",
+    "mat:D1.1"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.3",
+   "area": "F",
+   "titolo": "Musica greca e romana",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "F1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:V4.9"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.4",
+   "area": "F",
+   "titolo": "Guido d'Arezzo e il rigo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.5",
+   "area": "F",
+   "titolo": "Trovatori, trovieri, Minnesänger",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.6",
+   "area": "F",
+   "titolo": "Notre-Dame: nasce la polifonia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.7",
+   "area": "F",
+   "titolo": "Machaut e l'Ars nova",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "F1.6"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.8",
+   "area": "F",
+   "titolo": "Fiamminghi: Dufay, Josquin",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "F1.7"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.9",
+   "area": "F",
+   "titolo": "Palestrina e la polifonia sacra",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "F1.8"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.10",
+   "area": "F",
+   "titolo": "Musica a Ferrara: il Concerto delle dame, Gesualdo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "B1.8"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.11",
+   "area": "F",
+   "titolo": "Gabrieli e la scuola veneziana",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "F1.9"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.12",
+   "area": "F",
+   "titolo": "Stampare musica: Petrucci",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "F1.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.13",
+   "area": "F",
+   "titolo": "Camerata de' Bardi e recitar cantando",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "B1.8"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.14",
+   "area": "F",
+   "titolo": "Corelli, Scarlatti, Vivaldi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "B1.10"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.15",
+   "area": "F",
+   "titolo": "Lully, Couperin, Rameau",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F1.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "F1.13"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.16",
+   "area": "F",
+   "titolo": "Purcell e Händel",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F1.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "F1.13"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.17",
+   "area": "F",
+   "titolo": "Bach: vita e opere",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "mat:A2.4"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.18",
+   "area": "F",
+   "titolo": "Il clavicembalo ben temperato",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "F1.17",
+    "A1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "A1.5",
+    "F1.17"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.1",
+   "area": "F",
+   "titolo": "Stile galante e figli di Bach",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F1.17"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "F1.17"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.2",
+   "area": "F",
+   "titolo": "Haydn",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.3",
+   "area": "F",
+   "titolo": "Mozart: vita e opere",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.4",
+   "area": "F",
+   "titolo": "Beethoven: tre periodi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.5",
+   "area": "F",
+   "titolo": "Rossini, Bellini, Donizetti",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.6",
+   "area": "F",
+   "titolo": "Schubert, Schumann, Mendelssohn",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "B1.11"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.7",
+   "area": "F",
+   "titolo": "Berlioz e l'orchestra romantica",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "F2.6"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.8",
+   "area": "F",
+   "titolo": "Paganini, Liszt: il virtuoso",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "B1.11"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.9",
+   "area": "F",
+   "titolo": "Chopin",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "B1.11"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.10",
+   "area": "F",
+   "titolo": "Brahms e Bruckner",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "F2.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.11",
+   "area": "F",
+   "titolo": "Čajkovskij e i Cinque russi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "B1.11"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.12",
+   "area": "F",
+   "titolo": "Scuole nazionali: Smetana, Dvořák, Grieg, Sibelius",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F2.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "F2.11"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.13",
+   "area": "F",
+   "titolo": "Mahler e Strauss",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "F2.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "F2.10"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.14",
+   "area": "F",
+   "titolo": "Satie",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "B1.13"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.1",
+   "area": "F",
+   "titolo": "Schönberg, Berg, Webern",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.2",
+   "area": "F",
+   "titolo": "Bartók, Kodály: raccogliere e comporre",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F2.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "F2.12"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.3",
+   "area": "F",
+   "titolo": "Prokof'ev, Šostakovič e il potere",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F2.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "F2.11"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.4",
+   "area": "F",
+   "titolo": "Gershwin, Copland, Bernstein",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "B1.13"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.5",
+   "area": "F",
+   "titolo": "Messiaen: tempo, uccelli, colori",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B1.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "B1.13"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.6",
+   "area": "F",
+   "titolo": "Varèse e Xenakis",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.7",
+   "area": "F",
+   "titolo": "Darmstadt: Boulez, Stockhausen, Nono",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "E2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "E2.7"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.8",
+   "area": "F",
+   "titolo": "Berio, Maderna e lo studio di fonologia di Milano",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "F3.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "F3.7"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.9",
+   "area": "F",
+   "titolo": "Ligeti",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "F3.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "F3.7"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.10",
+   "area": "F",
+   "titolo": "Reich, Glass, Riley",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "B1.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.11",
+   "area": "F",
+   "titolo": "Scelsi: dentro un suono solo",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "F3.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "F3.7"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.12",
+   "area": "F",
+   "titolo": "Compositrici del Novecento: Gubaidulina, Oliveros, Saariaho",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B1.15"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "B1.15"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.13",
+   "area": "F",
+   "titolo": "Musica dei campi e dei regimi: Terezín, \"arte degenerata\"",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "F3.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.14",
+   "area": "F",
+   "titolo": "Dove va la musica scritta oggi",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "F3.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "F3.10"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.15",
+   "area": "F",
+   "titolo": "Novecento italiano: Respighi, Casella, Dallapiccola",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "B1.12"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.16",
+   "area": "F",
+   "titolo": "Ravel, Fauré e Poulenc",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "B1.13"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.17",
+   "area": "F",
+   "titolo": "Britten e la musica inglese",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F3.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "F3.4"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.18",
+   "area": "F",
+   "titolo": "Pärt, Górecki, Tavener: semplicità sacra",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F3.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "F3.10"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.19",
+   "area": "F",
+   "titolo": "Morricone, Rota, Williams: comporre per il cinema",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.17"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "B2.17"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.20",
+   "area": "F",
+   "titolo": "Einaudi, Richter, Frahm: neoclassico contemporaneo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F3.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "F3.10"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.21",
+   "area": "F",
+   "titolo": "Grandi interpreti: Toscanini, Gould, Argerich, Abbado",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F1.17"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-F.md",
+   "prereq_espansi": [
+    "F1.17"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.1",
+   "area": "G",
+   "titolo": "Libretto, aria, recitativo, coro",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-G.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.2",
+   "area": "G",
+   "titolo": "Orfeo di Monteverdi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F1.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-G.md",
+   "prereq_espansi": [
+    "F1.13"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.3",
+   "area": "G",
+   "titolo": "Opera seria e opera buffa",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "G1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-G.md",
+   "prereq_espansi": [
+    "G1.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.4",
+   "area": "G",
+   "titolo": "Riforma di Gluck",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "G1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-G.md",
+   "prereq_espansi": [
+    "G1.3"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.5",
+   "area": "G",
+   "titolo": "Nozze di Figaro, Don Giovanni, Flauto magico",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-G.md",
+   "prereq_espansi": [
+    "F2.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.6",
+   "area": "G",
+   "titolo": "Barbiere di Siviglia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-G.md",
+   "prereq_espansi": [
+    "F2.5"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.7",
+   "area": "G",
+   "titolo": "Verdi: Nabucco, Traviata, Otello",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-G.md",
+   "prereq_espansi": [
+    "B1.12"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.8",
+   "area": "G",
+   "titolo": "Wagner: l'opera d'arte totale",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "E2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-G.md",
+   "prereq_espansi": [
+    "E2.5"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "tea:D3.5"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.9",
+   "area": "G",
+   "titolo": "Carmen e l'opéra-comique",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "G1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-G.md",
+   "prereq_espansi": [
+    "G1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.10",
+   "area": "G",
+   "titolo": "Verismo: Mascagni, Leoncavallo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "G1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-G.md",
+   "prereq_espansi": [
+    "G1.7"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.11",
+   "area": "G",
+   "titolo": "Puccini: Bohème, Tosca, Turandot",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "G1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-G.md",
+   "prereq_espansi": [
+    "G1.7"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.12",
+   "area": "G",
+   "titolo": "Opera nel Novecento: Berg, Janáček, Britten",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "F3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-G.md",
+   "prereq_espansi": [
+    "F3.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.13",
+   "area": "G",
+   "titolo": "Cantare l'opera: Callas, Caruso, Pavarotti",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-G.md",
+   "prereq_espansi": [
+    "D2.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.14",
+   "area": "G",
+   "titolo": "Teatri d'opera: Scala, Fenice, Comunale di Ferrara",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "G1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-G.md",
+   "prereq_espansi": [
+    "G1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "tea:D3.3"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G2.1",
+   "area": "G",
+   "titolo": "Offenbach, Strauss, Gilbert e Sullivan",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "G1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-G.md",
+   "prereq_espansi": [
+    "G1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G2.2",
+   "area": "G",
+   "titolo": "Broadway: da Show Boat a West Side Story",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "G2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-G.md",
+   "prereq_espansi": [
+    "G2.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G2.3",
+   "area": "G",
+   "titolo": "Brecht e Weill",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "G2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-G.md",
+   "prereq_espansi": [
+    "G2.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "tea:F2.5"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G2.4",
+   "area": "G",
+   "titolo": "Rock opera: Hair, Jesus Christ Superstar",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "G2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-G.md",
+   "prereq_espansi": [
+    "G2.2"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G2.5",
+   "area": "G",
+   "titolo": "Commedia musicale italiana: Garinei e Giovannini",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "G2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-G.md",
+   "prereq_espansi": [
+    "G2.2"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G2.6",
+   "area": "G",
+   "titolo": "Musica per balletto: Čajkovskij, Stravinskij",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F2.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-G.md",
+   "prereq_espansi": [
+    "F2.11"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "tea:H1.4"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G2.7",
+   "area": "G",
+   "titolo": "La sagra della primavera: lo scandalo del 1913",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "G2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-G.md",
+   "prereq_espansi": [
+    "G2.6"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "tea:H1.5"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.1",
+   "area": "H",
+   "titolo": "Canti di lavoro e spiritual degli schiavi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-H.md",
+   "prereq_espansi": [
+    "B2.5"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.2",
+   "area": "H",
+   "titolo": "Blues del Delta e di Chicago",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "H1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-H.md",
+   "prereq_espansi": [
+    "H1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.3",
+   "area": "H",
+   "titolo": "Dodici battute e nota blu",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "H1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-H.md",
+   "prereq_espansi": [
+    "H1.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.4",
+   "area": "H",
+   "titolo": "Gospel",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "H1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-H.md",
+   "prereq_espansi": [
+    "H1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.5",
+   "area": "H",
+   "titolo": "Rhythm and blues e soul",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "H1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-H.md",
+   "prereq_espansi": [
+    "H1.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.6",
+   "area": "H",
+   "titolo": "Funk",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "H1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-H.md",
+   "prereq_espansi": [
+    "H1.5"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.1",
+   "area": "H",
+   "titolo": "Ragtime e New Orleans",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-H.md",
+   "prereq_espansi": [
+    "B2.5"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.2",
+   "area": "H",
+   "titolo": "Swing e grandi orchestre: Ellington, Basie",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "H2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-H.md",
+   "prereq_espansi": [
+    "H2.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "tea:H2.11"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.3",
+   "area": "H",
+   "titolo": "Louis Armstrong e l'assolo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "H2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-H.md",
+   "prereq_espansi": [
+    "H2.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.4",
+   "area": "H",
+   "titolo": "Bebop: Parker, Gillespie, Monk",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "H2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-H.md",
+   "prereq_espansi": [
+    "H2.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.5",
+   "area": "H",
+   "titolo": "Billie Holiday, Ella Fitzgerald: la voce jazz",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "H2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-H.md",
+   "prereq_espansi": [
+    "H2.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.6",
+   "area": "H",
+   "titolo": "Cool e hard bop",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "H2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-H.md",
+   "prereq_espansi": [
+    "H2.4"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.7",
+   "area": "H",
+   "titolo": "Kind of Blue: il jazz modale",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-H.md",
+   "prereq_espansi": [
+    "E1.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.8",
+   "area": "H",
+   "titolo": "Coltrane: A Love Supreme",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "H2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-H.md",
+   "prereq_espansi": [
+    "H2.7"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.9",
+   "area": "H",
+   "titolo": "Free jazz",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "H2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-H.md",
+   "prereq_espansi": [
+    "H2.4"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.10",
+   "area": "H",
+   "titolo": "Fusion",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "H2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-H.md",
+   "prereq_espansi": [
+    "H2.7"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.11",
+   "area": "H",
+   "titolo": "Improvvisare nel jazz: standard, giro, interplay",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "E1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-H.md",
+   "prereq_espansi": [
+    "E1.8"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.12",
+   "area": "H",
+   "titolo": "Jazz in Italia e in Europa: Django, Rava, Bollani",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "H2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-H.md",
+   "prereq_espansi": [
+    "H2.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.13",
+   "area": "H",
+   "titolo": "Bossa nova: Jobim, Gilberto",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "H2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-H.md",
+   "prereq_espansi": [
+    "H2.6"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I1.1",
+   "area": "I",
+   "titolo": "Country, folk e nascita del rock and roll",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-I.md",
+   "prereq_espansi": [
+    "B2.8"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I1.2",
+   "area": "I",
+   "titolo": "Elvis, Chuck Berry, Little Richard",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "I1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-I.md",
+   "prereq_espansi": [
+    "I1.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I1.3",
+   "area": "I",
+   "titolo": "Beatles",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "I1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-I.md",
+   "prereq_espansi": [
+    "I1.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I1.4",
+   "area": "I",
+   "titolo": "Rolling Stones, Who, Hendrix",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "I1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-I.md",
+   "prereq_espansi": [
+    "I1.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I1.5",
+   "area": "I",
+   "titolo": "Dylan e la canzone di protesta",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "I1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-I.md",
+   "prereq_espansi": [
+    "I1.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I1.6",
+   "area": "I",
+   "titolo": "Psichedelia e controcultura",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "I1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-I.md",
+   "prereq_espansi": [
+    "I1.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I1.7",
+   "area": "I",
+   "titolo": "Progressive: Pink Floyd, King Crimson, PFM, Banco",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "I1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-I.md",
+   "prereq_espansi": [
+    "I1.6"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I1.8",
+   "area": "I",
+   "titolo": "Hard rock e heavy metal",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "I1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-I.md",
+   "prereq_espansi": [
+    "I1.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I1.9",
+   "area": "I",
+   "titolo": "Punk e post-punk",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "I1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-I.md",
+   "prereq_espansi": [
+    "I1.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I1.10",
+   "area": "I",
+   "titolo": "New wave e synth-pop",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "I1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-I.md",
+   "prereq_espansi": [
+    "I1.9"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I1.11",
+   "area": "I",
+   "titolo": "Grunge e rock alternativo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "I1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-I.md",
+   "prereq_espansi": [
+    "I1.9"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I1.12",
+   "area": "I",
+   "titolo": "Rock in Italia: Area, CCCP, Litfiba",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "I1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-I.md",
+   "prereq_espansi": [
+    "I1.9"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I2.1",
+   "area": "I",
+   "titolo": "Tin Pan Alley e la canzone americana",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-musica-I.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I2.2",
+   "area": "I",
+   "titolo": "Canzone napoletana",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-I.md",
+   "prereq_espansi": [
+    "B2.7"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I2.3",
+   "area": "I",
+   "titolo": "Festival di Sanremo: la canzone italiana",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.16"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-I.md",
+   "prereq_espansi": [
+    "B2.16"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I2.4",
+   "area": "I",
+   "titolo": "De André, De Gregori, Battiato, Mina",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.16"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-I.md",
+   "prereq_espansi": [
+    "B2.16"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I2.5",
+   "area": "I",
+   "titolo": "Chanson: Piaf, Brel, Brassens",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "I2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-I.md",
+   "prereq_espansi": [
+    "I2.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I2.6",
+   "area": "I",
+   "titolo": "Motown e la fabbrica dei successi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "H1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-I.md",
+   "prereq_espansi": [
+    "H1.5"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I2.7",
+   "area": "I",
+   "titolo": "Disco",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "I2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-I.md",
+   "prereq_espansi": [
+    "I2.6"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I2.8",
+   "area": "I",
+   "titolo": "Michael Jackson, Madonna, Prince",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "I2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-I.md",
+   "prereq_espansi": [
+    "I2.7"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I2.9",
+   "area": "I",
+   "titolo": "Hip hop: Bronx 1973",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "H1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-I.md",
+   "prereq_espansi": [
+    "H1.6"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "tea:H2.15"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I2.10",
+   "area": "I",
+   "titolo": "Rap: metrica, rima, flow",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "I2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-I.md",
+   "prereq_espansi": [
+    "I2.9"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "let:A2.8"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I2.11",
+   "area": "I",
+   "titolo": "Trap, drill e rap italiano",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "I2.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-I.md",
+   "prereq_espansi": [
+    "I2.10"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I2.12",
+   "area": "I",
+   "titolo": "K-pop e pop globale",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "I2.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-I.md",
+   "prereq_espansi": [
+    "I2.8"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I2.13",
+   "area": "I",
+   "titolo": "Come è fatta una canzone di successo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-I.md",
+   "prereq_espansi": [
+    "E3.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I2.14",
+   "area": "I",
+   "titolo": "Videoclip",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "I2.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-I.md",
+   "prereq_espansi": [
+    "I2.8"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J1.1",
+   "area": "J",
+   "titolo": "Musica concreta: Schaeffer e Henry",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-J.md",
+   "prereq_espansi": [
+    "B1.14"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J1.2",
+   "area": "J",
+   "titolo": "Sintetizzatori: Moog, Buchla, FM",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "J1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-J.md",
+   "prereq_espansi": [
+    "J1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J1.3",
+   "area": "J",
+   "titolo": "Kraftwerk e l'elettronica tedesca",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "J1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-J.md",
+   "prereq_espansi": [
+    "J1.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J1.4",
+   "area": "J",
+   "titolo": "House e techno: Chicago, Detroit",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "J1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-J.md",
+   "prereq_espansi": [
+    "J1.3"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J1.5",
+   "area": "J",
+   "titolo": "Drum and bass, dubstep, garage",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "J1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-J.md",
+   "prereq_espansi": [
+    "J1.4"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J1.6",
+   "area": "J",
+   "titolo": "Ambient: Eno",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "J1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-J.md",
+   "prereq_espansi": [
+    "J1.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J1.7",
+   "area": "J",
+   "titolo": "Campionare: arte e diritto",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "I2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-J.md",
+   "prereq_espansi": [
+    "I2.9"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J1.8",
+   "area": "J",
+   "titolo": "Musica con il computer: Csound, Max, live coding",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "J1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-J.md",
+   "prereq_espansi": [
+    "J1.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:Q6.6",
+    "inf:Q14.1"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J1.9",
+   "area": "J",
+   "titolo": "Generare musica con l'IA",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "J1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-J.md",
+   "prereq_espansi": [
+    "J1.8"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:O6.8"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J2.1",
+   "area": "J",
+   "titolo": "Dal fonografo al vinile",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-J.md",
+   "prereq_espansi": [
+    "B2.9"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J2.2",
+   "area": "J",
+   "titolo": "Nastro, multitraccia, George Martin",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "J2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-J.md",
+   "prereq_espansi": [
+    "J2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J2.3",
+   "area": "J",
+   "titolo": "Microfoni",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-J.md",
+   "prereq_espansi": [
+    "B2.9"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J2.4",
+   "area": "J",
+   "titolo": "Mixaggio: volumi, spazio, equalizzazione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "J2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-J.md",
+   "prereq_espansi": [
+    "J2.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J2.5",
+   "area": "J",
+   "titolo": "Compressione, riverbero, effetti",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "J2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-J.md",
+   "prereq_espansi": [
+    "J2.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:Q6.3"
+   ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J2.6",
+   "area": "J",
+   "titolo": "Mastering e guerra del volume",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "J2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-J.md",
+   "prereq_espansi": [
+    "J2.5"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J2.7",
+   "area": "J",
+   "titolo": "MIDI e DAW: Ableton e gli altri",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-J.md",
+   "prereq_espansi": [
+    "B2.9"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J2.8",
+   "area": "J",
+   "titolo": "Sintesi sottrattiva, additiva, granulare",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "J1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-J.md",
+   "prereq_espansi": [
+    "J1.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:Q6.6"
+   ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J2.9",
+   "area": "J",
+   "titolo": "Musica dal vivo: impianto, monitor, fonico",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "J2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-J.md",
+   "prereq_espansi": [
+    "J2.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J2.10",
+   "area": "J",
+   "titolo": "Hi-fi e ascolto: cuffie, casse, stanza",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "J2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-J.md",
+   "prereq_espansi": [
+    "J2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K1.1",
+   "area": "K",
+   "titolo": "Reel, jig, hornpipe: la musica irlandese da ballo",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "B2.6"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K1.2",
+   "area": "K",
+   "titolo": "Fiddle, uilleann pipes, bodhrán, tin whistle",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "K1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "K1.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K1.3",
+   "area": "K",
+   "titolo": "Musica bretone: fest-noz, bombarde",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "B2.10"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K1.4",
+   "area": "K",
+   "titolo": "Scozia: pibroch e ballate",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "B2.10"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K1.5",
+   "area": "K",
+   "titolo": "Klezmer",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K1.6",
+   "area": "K",
+   "titolo": "Musica rom e tzigana",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K1.7",
+   "area": "K",
+   "titolo": "Balcani: ritmi dispari e ottoni",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K1.8",
+   "area": "K",
+   "titolo": "Tenores, launeddas: Sardegna",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "B2.7"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K1.9",
+   "area": "K",
+   "titolo": "Trallalero, stornelli, maggi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "B2.7"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "tea:H2.18"
+   ],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K1.10",
+   "area": "K",
+   "titolo": "Diego Carpitella e Alan Lomax in Italia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.18"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "B2.18"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K1.11",
+   "area": "K",
+   "titolo": "Canto delle mondine e canzoniere politico",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "B2.7"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K1.12",
+   "area": "K",
+   "titolo": "Musica araba: taqsīm, oud",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "B2.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K1.13",
+   "area": "K",
+   "titolo": "Musica turca e persiana",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "B2.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K1.14",
+   "area": "K",
+   "titolo": "Gnawa e musiche berbere",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "B2.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K1.15",
+   "area": "K",
+   "titolo": "Irlanda oltre la danza: sean-nós, arpa, ballate",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "K1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "K1.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K1.16",
+   "area": "K",
+   "titolo": "Bal folk in Italia: valzer musette, organetti del Nord",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "B2.10"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K1.17",
+   "area": "K",
+   "titolo": "Fado",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K1.18",
+   "area": "K",
+   "titolo": "Flamenco: compás, cante, chitarra",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "tea:H2.8"
+   ],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K1.19",
+   "area": "K",
+   "titolo": "Musica scandinava: nyckelharpa, hardanger",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K1.20",
+   "area": "K",
+   "titolo": "Polifonie georgiane, corse, bulgare",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K1.21",
+   "area": "K",
+   "titolo": "Canti di Natale, di lavoro, di mare",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K1.22",
+   "area": "K",
+   "titolo": "Rebetiko",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K2.1",
+   "area": "K",
+   "titolo": "Musica indostana e carnatica",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "B2.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K2.2",
+   "area": "K",
+   "titolo": "Sitar, tabla, vīṇā, tanpura",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "K2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "K2.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K2.3",
+   "area": "K",
+   "titolo": "Improvvisare un rāga: ālāp, jor, jhālā",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "K2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "K2.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K2.4",
+   "area": "K",
+   "titolo": "Gharana e trasmissione orale",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "K2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "K2.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K2.5",
+   "area": "K",
+   "titolo": "Qawwali e Nusrat Fateh Ali Khan",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "B2.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:Q4.4"
+   ],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K2.6",
+   "area": "K",
+   "titolo": "Bollywood: canzone e film",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "K2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "K2.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K2.7",
+   "area": "K",
+   "titolo": "Guqin e musica dei letterati",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "B2.13"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K2.8",
+   "area": "K",
+   "titolo": "Gagaku e musica di corte",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "B2.13"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K2.9",
+   "area": "K",
+   "titolo": "Enka, min'yō, taiko",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "B2.13"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K2.10",
+   "area": "K",
+   "titolo": "Pansori coreano",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "B2.13"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K2.11",
+   "area": "K",
+   "titolo": "Gamelan: Giava e Bali",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "B2.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K2.12",
+   "area": "K",
+   "titolo": "Canto rituale tibetano",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "B2.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K2.13",
+   "area": "K",
+   "titolo": "Canto mongolo e tuvano",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "D2.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K2.14",
+   "area": "K",
+   "titolo": "Didgeridoo e canti aborigeni",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K2.15",
+   "area": "K",
+   "titolo": "Musiche della Polinesia: himene, haka, ukulele",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K3.1",
+   "area": "K",
+   "titolo": "Poliritmia africana: come si intreccia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K3.2",
+   "area": "K",
+   "titolo": "Griot, kora, balafon",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "B2.12"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K3.3",
+   "area": "K",
+   "titolo": "Mbira dello Zimbabwe",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "B2.12"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K3.4",
+   "area": "K",
+   "titolo": "Highlife e afrobeat: Fela Kuti",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "B2.12"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K3.5",
+   "area": "K",
+   "titolo": "Musica sudafricana: isicathamiya, kwaito",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "B2.12"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K3.6",
+   "area": "K",
+   "titolo": "Rumba, son, mambo, salsa",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.15"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "B2.15"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "tea:H2.12"
+   ],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K3.7",
+   "area": "K",
+   "titolo": "Reggae e dub: Marley, King Tubby",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.15"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "B2.15"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K3.8",
+   "area": "K",
+   "titolo": "Samba, choro, tropicália",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.15"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "B2.15"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:L3.8"
+   ],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K3.9",
+   "area": "K",
+   "titolo": "Tango: da Gardel a Piazzolla",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "B2.14"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "tea:H2.9"
+   ],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K3.10",
+   "area": "K",
+   "titolo": "Cumbia, vallenato, merengue",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.15"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "B2.15"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K3.11",
+   "area": "K",
+   "titolo": "Musica andina: siku, charango",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K3.12",
+   "area": "K",
+   "titolo": "Nueva canción: Violeta Parra, Víctor Jara",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "K3.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "K3.11"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K3.13",
+   "area": "K",
+   "titolo": "Mariachi, corrido, son jarocho",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K3.14",
+   "area": "K",
+   "titolo": "Musiche dei nativi nordamericani",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K3.15",
+   "area": "K",
+   "titolo": "Musica cajun e zydeco",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-K.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "L1.1",
+   "area": "L",
+   "titolo": "Leggere a prima vista",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-L.md",
+   "prereq_espansi": [
+    "A1.8"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "L1.2",
+   "area": "L",
+   "titolo": "Suonare a orecchio",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-L.md",
+   "prereq_espansi": [
+    "A1.9"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "L1.3",
+   "area": "L",
+   "titolo": "Diteggiatura, postura, gesto",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-L.md",
+   "prereq_espansi": [
+    "A2.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "L1.4",
+   "area": "L",
+   "titolo": "Interpretazione storicamente informata",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "F1.17"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-L.md",
+   "prereq_espansi": [
+    "F1.17"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "L1.5",
+   "area": "L",
+   "titolo": "Ansia da palcoscenico",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-L.md",
+   "prereq_espansi": [
+    "A2.6"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "psi:S4.1"
+   ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "L1.6",
+   "area": "L",
+   "titolo": "Imparare a memoria un brano",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-L.md",
+   "prereq_espansi": [
+    "A2.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "psi:H4.1"
+   ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "L1.7",
+   "area": "L",
+   "titolo": "Dirigere: gesto e prova",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-L.md",
+   "prereq_espansi": [
+    "A2.12"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "L1.8",
+   "area": "L",
+   "titolo": "Arrangiare un brano",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-L.md",
+   "prereq_espansi": [
+    "A2.9"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "L1.9",
+   "area": "L",
+   "titolo": "Scrivere una canzone",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "E3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-L.md",
+   "prereq_espansi": [
+    "E3.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "L1.10",
+   "area": "L",
+   "titolo": "Improvvisazione libera",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-L.md",
+   "prereq_espansi": [
+    "A2.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "tea:C3.4"
+   ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "L1.11",
+   "area": "L",
+   "titolo": "Paesaggio sonoro: Murray Schafer",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-L.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:S6.11"
+   ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "L1.12",
+   "area": "L",
+   "titolo": "Ascolto profondo: Pauline Oliveros",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "L1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-L.md",
+   "prereq_espansi": [
+    "L1.11"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "L1.13",
+   "area": "L",
+   "titolo": "Educare l'orecchio: intervalli, accordi, ritmi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-L.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M1.1",
+   "area": "M",
+   "titolo": "Spettro, armonici, inviluppo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-M.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fis:B1.4",
+    "inf:A6.5.1"
+   ],
+   "tipo": "ricerca",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M1.2",
+   "area": "M",
+   "titolo": "Battimenti e consonanza",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-M.md",
+   "prereq_espansi": [
+    "A1.11"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "ricerca",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M1.3",
+   "area": "M",
+   "titolo": "Temperamenti: pitagorico, mesotonico, equabile",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-M.md",
+   "prereq_espansi": [
+    "A1.5"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "ricerca",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M1.4",
+   "area": "M",
+   "titolo": "Acustica delle sale",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "M1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-M.md",
+   "prereq_espansi": [
+    "M1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "ricerca",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M1.5",
+   "area": "M",
+   "titolo": "Percepire altezza e timbro",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "M1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-M.md",
+   "prereq_espansi": [
+    "M1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "psi:E3.1"
+   ],
+   "tipo": "ricerca",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M1.6",
+   "area": "M",
+   "titolo": "Raggruppare i suoni: scene uditive",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "M1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-M.md",
+   "prereq_espansi": [
+    "M1.5"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "ricerca",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M1.7",
+   "area": "M",
+   "titolo": "Ritmo e corpo: perché si batte il piede",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-M.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "ricerca",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M1.8",
+   "area": "M",
+   "titolo": "Emozioni in musica: attesa e sorpresa",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-M.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "psi:K1.1"
+   ],
+   "tipo": "ricerca",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M1.9",
+   "area": "M",
+   "titolo": "Musica e cervello",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "M1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-M.md",
+   "prereq_espansi": [
+    "M1.5"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "psi:S4.6",
+    "psi:J1.10"
+   ],
+   "tipo": "ricerca",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M1.10",
+   "area": "M",
+   "titolo": "Amusia e tarli dell'orecchio",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "M1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-M.md",
+   "prereq_espansi": [
+    "M1.9"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "ricerca",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M1.11",
+   "area": "M",
+   "titolo": "Effetto Mozart: che cosa resta",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "M1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-M.md",
+   "prereq_espansi": [
+    "M1.9"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "psi:S4.8",
+    "psi:S4.7"
+   ],
+   "tipo": "ricerca",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M1.12",
+   "area": "M",
+   "titolo": "Origini della musica: ipotesi evolutive",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "F1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-M.md",
+   "prereq_espansi": [
+    "F1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "ricerca",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M1.13",
+   "area": "M",
+   "titolo": "Universali musicali",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B2.18"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-M.md",
+   "prereq_espansi": [
+    "B2.18"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "ricerca",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M1.14",
+   "area": "M",
+   "titolo": "Animali e musica: canto degli uccelli, pappagalli che ballano",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "M1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-M.md",
+   "prereq_espansi": [
+    "M1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "ricerca",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M2.1",
+   "area": "M",
+   "titolo": "A che cosa serve la musica: funzioni sociali",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.18"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-M.md",
+   "prereq_espansi": [
+    "B2.18"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M2.2",
+   "area": "M",
+   "titolo": "Musica e identità: generazioni, sottoculture",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "M2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-M.md",
+   "prereq_espansi": [
+    "M2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M2.3",
+   "area": "M",
+   "titolo": "Musica e politica: inni, protesta, propaganda",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "M2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-M.md",
+   "prereq_espansi": [
+    "M2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:M3.3"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M2.4",
+   "area": "M",
+   "titolo": "Musica e guerra",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "M2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-M.md",
+   "prereq_espansi": [
+    "M2.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M2.5",
+   "area": "M",
+   "titolo": "Adorno e la critica alla musica leggera",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "M2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-M.md",
+   "prereq_espansi": [
+    "M2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:F3.1",
+    "soc:B4.4"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M2.6",
+   "area": "M",
+   "titolo": "Gusto musicale e classe sociale",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "M2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-M.md",
+   "prereq_espansi": [
+    "M2.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M2.7",
+   "area": "M",
+   "titolo": "Donne nella musica: chi è stato dimenticato",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.15"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-M.md",
+   "prereq_espansi": [
+    "B1.15"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M2.8",
+   "area": "M",
+   "titolo": "Appropriazione e scambio tra culture musicali",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.18"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-M.md",
+   "prereq_espansi": [
+    "B2.18"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:J3.8",
+    "con:V4.3"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M2.9",
+   "area": "M",
+   "titolo": "Diritto d'autore, SIAE, licenze",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.19"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-M.md",
+   "prereq_espansi": [
+    "B2.19"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M2.10",
+   "area": "M",
+   "titolo": "Case discografiche, etichette, concerti",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.19"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-M.md",
+   "prereq_espansi": [
+    "B2.19"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M2.11",
+   "area": "M",
+   "titolo": "Streaming e algoritmi: chi guadagna",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "M2.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-M.md",
+   "prereq_espansi": [
+    "M2.10"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:U7.4"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M2.12",
+   "area": "M",
+   "titolo": "Musicoterapia: che cosa è e che cosa dicono gli studi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "M1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-M.md",
+   "prereq_espansi": [
+    "M1.9"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "psi:V4.11"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M2.13",
+   "area": "M",
+   "titolo": "Musica nei film: diegetica e no",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.17"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-M.md",
+   "prereq_espansi": [
+    "B2.17"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M2.14",
+   "area": "M",
+   "titolo": "Musica nei videogiochi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "M2.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-M.md",
+   "prereq_espansi": [
+    "M2.13"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:Q3.7"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M2.15",
+   "area": "M",
+   "titolo": "Danza e musica: chi segue chi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-M.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "tea:B1.1"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M3.1",
+   "area": "M",
+   "titolo": "Musicologia storica e sistematica",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-M.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M3.2",
+   "area": "M",
+   "titolo": "Analizzare un brano",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-M.md",
+   "prereq_espansi": [
+    "A1.10"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M3.3",
+   "area": "M",
+   "titolo": "Che cosa esprime la musica? Hanslick e dopo",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-M.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:U1.12"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M3.4",
+   "area": "M",
+   "titolo": "Autenticità, opera, esecuzione",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "L1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-M.md",
+   "prereq_espansi": [
+    "L1.4"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:V1.5"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M3.5",
+   "area": "M",
+   "titolo": "Notazioni alternative: tabulature, grafiche",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-M.md",
+   "prereq_espansi": [
+    "A1.8"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M3.6",
+   "area": "M",
+   "titolo": "Numeri e musica: da Pitagora a oggi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-M.md",
+   "prereq_espansi": [
+    "A1.5"
+   ],
+   "profondita": 2,
+   "corrisponde": [
+    "mat:C3.9"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M3.7",
+   "area": "M",
+   "titolo": "Musica sacra nelle religioni",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-M.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M3.8",
+   "area": "M",
+   "titolo": "Corale luterano",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "M3.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-M.md",
+   "prereq_espansi": [
+    "M3.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M3.9",
+   "area": "M",
+   "titolo": "Canto sinagogale e canto bizantino",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-M.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M3.10",
+   "area": "M",
+   "titolo": "Mantra e kīrtan",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-M.md",
+   "prereq_espansi": [
+    "B2.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:D4.5",
+    "con:E2.3"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M3.11",
+   "area": "M",
+   "titolo": "Musica e silenzio nella liturgia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-M.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M3.12",
+   "area": "M",
+   "titolo": "Archivi, fonti, edizioni critiche",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "M3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-musica-M.md",
+   "prereq_espansi": [
+    "M3.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  }
+ ]
+}

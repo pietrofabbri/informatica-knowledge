@@ -1,18 +1,19 @@
 # Mappa: Tecnica e vita pratica. Documento madre
 
-**Versione:** 0.2.0 (prima stesura, ampliata) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.3.0 (prima stesura, ampliata due volte) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Gruppo:** Scienze e tecnica · **Codice:** `tec` · **Regole comuni:** [`../README.md`](../README.md) · **Progetto:** `../../PROGETTO.md`
 
-**Ambito:** macchine, costruzioni, libri e strumenti, orto, cucina, lavoro manuale.
+**Ambito:** macchine, energia, materiali, trasporti, elettronica, costruzioni, libri, agricoltura e cibo, casa, abiti, lavoro manuale.
 
-**Stato:** 53 nodi in 2 aree, 39 archi di prerequisito; 26 nodi aggiunti nella versione 0.2.0. È una **prima stesura non ancora rivista da una persona**.
+**Stato:** 199 nodi in 3 aree, 184 archi di prerequisito; 146 nodi aggiunti nella versione 0.3.0. È una **prima stesura non ancora rivista da una persona**.
 
 Copre i temi principali della disciplina, non tutti: è meno fitta delle mappe principali.
 
 ## Alberatura
 
-- **[A](mappa-tecnica-A.md) Costruire e misurare** (31 nodi): A1 Macchine; A2 Edifici e acqua; A3 Libri e strumenti.
-- **[B](mappa-tecnica-B.md) Vita pratica** (22 nodi): B1 Terra e cucina; B2 Mani e strada.
+- **[A](mappa-tecnica-A.md) Costruire e misurare** (99 nodi): A1 Macchine; A2 Edifici e acqua; A3 Libri e strumenti; A4 Energia; A5 Materiali e lavorazioni; A6 Trasporti e spazio; A7 Elettronica e comunicazione; A8 Pensare la tecnica.
+- **[B](mappa-tecnica-B.md) Vita pratica** (44 nodi): B1 Terra e cucina; B2 Mani e strada; B3 Agricoltura e cibo.
+- **[C](mappa-tecnica-C.md) Casa e vita quotidiana** (56 nodi): C1 Abitare; C2 Vestirsi; C3 A tavola; C4 Utensili, strumenti, mezzi; C5 Nascere, crescere, stare insieme.
 
 ## Legami
 
@@ -22,5 +23,6 @@ Copre i temi principali della disciplina, non tutti: è meno fitta delle mappe p
 
 ## Registro modifiche
 
+- **v0.3.0 (24/12/2026)**: 146 nodi nuovi, scelti confrontando la mappa con le liste di voci fondamentali di Wikipedia (livelli 3–5, dati del 15/10/2026) e scartando i doppioni. Codici esistenti invariati.
 - **v0.2.0 (24/12/2026)**: 26 nodi nuovi, in coda ai rami o in rami nuovi; tolti dalla lista dei candidati quelli che un'altra mappa aveva già. Codici esistenti invariati.
 - **v0.1.0 (24/12/2026)**: la disciplina ha una mappa propria; prima era un'area della mappa unica "Saperi di supporto" (corrispondenza dei codici in `../../id-ritirati.json`).

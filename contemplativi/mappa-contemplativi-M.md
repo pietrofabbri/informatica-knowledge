@@ -34,6 +34,8 @@
 - **M3.3** Porfirio, Giamblico e la teurgia · [4] · ⟵ M3.1 · ▸ tradizione
 - **M3.4** Proclo · [4] · ⟵ M3.3 · ▸ tradizione
 - **M3.5** Ipazia e la scuola di Alessandria · [2–3] · ⟵ M1.5 · ▸ tradizione
+- **M3.6** Bellezza come via: Enneade I 6 · [3] · ⟵ M3.1 · ▸ tradizione
+- **M3.7** Neoplatonismo in terra d'islam e nel Rinascimento · [4] · ⟵ M3.4 · ▸ tradizione
 
 ## M4 Misteri, gnosi, ermetismo
 - **M4.1** Misteri eleusini · [2–3] · ⟵ A1.6 · ▸ tradizione

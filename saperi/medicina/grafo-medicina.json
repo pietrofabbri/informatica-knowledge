@@ -2,7 +2,7 @@
  "mappa": "medicina",
  "nome": "Medicina",
  "codice": "med",
- "versione": "0.2.0",
+ "versione": "0.3.0",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -46,19 +46,24 @@
   "A1": "Organi e apparati",
   "A2": "Regolare e difendere",
   "A3": "Sensi, voce, movimento",
+  "A4": "Corpo, regione per regione",
   "B1": "Dalla domanda alla diagnosi",
   "B2": "Le prove",
   "B3": "Una storia",
+  "B4": "Medicina: rami e protagonisti",
   "C1": "Infezioni",
   "C2": "Malattie non contagiose",
   "C3": "Curare",
+  "C4": "Infezioni, una per una",
+  "C5": "Urgenze, ferite, veleni",
   "D1": "Persone e servizi",
   "E1": "Cuore, vasi, respiro",
   "E2": "Digestione, reni, ormoni, sangue",
   "E3": "Nervi, ossa, pelle, sensi",
   "F1": "Le età della vita",
   "F2": "Salute pubblica",
-  "F3": "Scelte difficili"
+  "F3": "Scelte difficili",
+  "F4": "Cibo, sostanze, vita quotidiana"
  },
  "nodi": [
   {
@@ -1061,6 +1066,7 @@
     "lin:A5.9",
     "lin:D1.1",
     "lin:V5.1",
+    "mus:A1.7",
     "san:B1.3",
     "sin:C1.3"
    ]
@@ -1086,7 +1092,9 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "tea:A1.4"
+   ]
   },
   {
    "id": "A3.7",
@@ -1146,7 +1154,8 @@
     "con:B7.1",
     "con:L7.1",
     "psi:S4.1",
-    "psi:T1.7"
+    "psi:T1.7",
+    "tea:H3.4"
    ]
   },
   {
@@ -1174,7 +1183,8 @@
    "prove": "",
    "sostiene": [
     "con:L6.8",
-    "con:V1.6"
+    "con:V1.6",
+    "tea:H3.5"
    ]
   },
   {
@@ -1304,6 +1314,405 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.1",
+   "area": "A",
+   "titolo": "Testa e collo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.2",
+   "area": "A",
+   "titolo": "Torace",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.3",
+   "area": "A",
+   "titolo": "Addome",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.4",
+   "area": "A",
+   "titolo": "Bacino",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.5",
+   "area": "A",
+   "titolo": "Spalla, braccio, mano",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.6",
+   "area": "A",
+   "titolo": "Anca, gamba, piede",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.7",
+   "area": "A",
+   "titolo": "Encefalo: lobi, cervelletto, tronco",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A2.11"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.8",
+   "area": "A",
+   "titolo": "Nervi cranici e periferici",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A4.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A4.7"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.9",
+   "area": "A",
+   "titolo": "Naso, olfatto, gusto",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A3.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [
+    "psi:E3.4"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.10",
+   "area": "A",
+   "titolo": "Capelli, unghie, sudore",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A2.6"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.11",
+   "area": "A",
+   "titolo": "Seno: anatomia e controlli",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.19"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A1.19"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "med:C2.5"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.12",
+   "area": "A",
+   "titolo": "Pancreas e insulina",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A2.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.13",
+   "area": "A",
+   "titolo": "Surreni e risposta allo stress",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A2.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "psi:T2.1"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.14",
+   "area": "A",
+   "titolo": "Ipofisi e ipotalamo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A2.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "psi:D5.2"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.15",
+   "area": "A",
+   "titolo": "Midollo osseo e produzione del sangue",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A1.12"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.16",
+   "area": "A",
+   "titolo": "Gruppi sanguigni",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A1.12"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.17",
+   "area": "A",
+   "titolo": "Fasce e tessuto connettivo: che cosa si sa",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-A.md",
+   "prereq_espansi": [
+    "A1.5"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
    "prove": "",
    "sostiene": []
   },
@@ -2318,6 +2727,466 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.1",
+   "area": "B",
+   "titolo": "Medicina interna, chirurgia, medicina generale",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-B.md",
+   "prereq_espansi": [
+    "D1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.2",
+   "area": "B",
+   "titolo": "Cardiologia, pneumologia, gastroenterologia: chi cura che cosa",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-B.md",
+   "prereq_espansi": [
+    "B4.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.3",
+   "area": "B",
+   "titolo": "Neurologia e psichiatria: una frontiera mobile",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-B.md",
+   "prereq_espansi": [
+    "B4.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.4",
+   "area": "B",
+   "titolo": "Pediatria e geriatria",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-B.md",
+   "prereq_espansi": [
+    "B4.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.5",
+   "area": "B",
+   "titolo": "Ostetricia e ginecologia",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-B.md",
+   "prereq_espansi": [
+    "B4.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.6",
+   "area": "B",
+   "titolo": "Radiologia e medicina nucleare",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-B.md",
+   "prereq_espansi": [
+    "B4.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.7",
+   "area": "B",
+   "titolo": "Medicina legale",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-B.md",
+   "prereq_espansi": [
+    "B4.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.8",
+   "area": "B",
+   "titolo": "Medicina d'urgenza",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-B.md",
+   "prereq_espansi": [
+    "B4.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.9",
+   "area": "B",
+   "titolo": "Odontoiatria",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.20"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-B.md",
+   "prereq_espansi": [
+    "A1.20"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.10",
+   "area": "B",
+   "titolo": "Oculistica e otorino",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-B.md",
+   "prereq_espansi": [
+    "B4.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.11",
+   "area": "B",
+   "titolo": "Dermatologia",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-B.md",
+   "prereq_espansi": [
+    "B4.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.12",
+   "area": "B",
+   "titolo": "Fisioterapia, logopedia, terapia occupazionale",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-B.md",
+   "prereq_espansi": [
+    "B4.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.13",
+   "area": "B",
+   "titolo": "Infermieristica: Nightingale e dopo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-B.md",
+   "prereq_espansi": [
+    "B4.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.14",
+   "area": "B",
+   "titolo": "Farmacia: dal mortaio al banco",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-B.md",
+   "prereq_espansi": [
+    "B4.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.15",
+   "area": "B",
+   "titolo": "Medicina veterinaria",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-B.md",
+   "prereq_espansi": [
+    "B4.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.16",
+   "area": "B",
+   "titolo": "Medicina dei viaggi e tropicale",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-B.md",
+   "prereq_espansi": [
+    "B4.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.17",
+   "area": "B",
+   "titolo": "Medicina antica indiana: Āyurveda, una storia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B3.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-B.md",
+   "prereq_espansi": [
+    "B3.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.18",
+   "area": "B",
+   "titolo": "Medicina cinese: una storia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B3.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-B.md",
+   "prereq_espansi": [
+    "B3.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.19",
+   "area": "B",
+   "titolo": "Medicina araba e monastica",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B3.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-B.md",
+   "prereq_espansi": [
+    "B3.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.20",
+   "area": "B",
+   "titolo": "Ospedali: da ospizi a cliniche",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-B.md",
+   "prereq_espansi": [
+    "B3.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
    "prove": "",
    "sostiene": []
   },
@@ -3588,6 +4457,675 @@
    "sostiene": []
   },
   {
+   "id": "C4.1",
+   "area": "C",
+   "titolo": "COVID-19",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "C1.8"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.2",
+   "area": "C",
+   "titolo": "Varicella, parotite, rosolia",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "C1.8"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.3",
+   "area": "C",
+   "titolo": "Meningite",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "C1.8"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.4",
+   "area": "C",
+   "titolo": "Tetano, difterite, pertosse",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "C1.8"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.5",
+   "area": "C",
+   "titolo": "Poliomielite",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "C1.8"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.6",
+   "area": "C",
+   "titolo": "Colera, tifo, salmonella",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "C1.8"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.7",
+   "area": "C",
+   "titolo": "Peste, ieri e oggi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "C1.8"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.8",
+   "area": "C",
+   "titolo": "Lebbra",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "C1.8"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.9",
+   "area": "C",
+   "titolo": "Ebola e febbri emorragiche",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.15"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "C1.15"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.10",
+   "area": "C",
+   "titolo": "Dengue, Zika, West Nile",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.15"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "C1.15"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.11",
+   "area": "C",
+   "titolo": "Rabbia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.15"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "C1.15"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.12",
+   "area": "C",
+   "titolo": "Malattia di Lyme e zecche",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.15"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "C1.15"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.13",
+   "area": "C",
+   "titolo": "Papillomavirus e vaccino",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "C1.11"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.14",
+   "area": "C",
+   "titolo": "Herpes e mononucleosi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "C1.8"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.15",
+   "area": "C",
+   "titolo": "Vermi, scabbia, pidocchi",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "C1.8"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.16",
+   "area": "C",
+   "titolo": "Infezioni prese in ospedale",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "C1.3"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.17",
+   "area": "C",
+   "titolo": "Ittero, colera, malaria nella Ferrara delle paludi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "C1.12"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "geo:B2.12"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.18",
+   "area": "C",
+   "titolo": "Micosi: piede d'atleta, candida",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "C1.8"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.19",
+   "area": "C",
+   "titolo": "Bronchiolite e virus respiratori dei bambini",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "C1.9"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.1",
+   "area": "C",
+   "titolo": "Ustioni e congelamento",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "D1.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.2",
+   "area": "C",
+   "titolo": "Fratture e distorsioni",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.3",
+   "area": "C",
+   "titolo": "Ferite e sanguinamenti",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "D1.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.4",
+   "area": "C",
+   "titolo": "Arresto cardiaco: perché contano i primi minuti",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "D1.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.5",
+   "area": "C",
+   "titolo": "Soffocamento",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "D1.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.6",
+   "area": "C",
+   "titolo": "Shock anafilattico",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "A2.5"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.7",
+   "area": "C",
+   "titolo": "Colpo di calore",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.8",
+   "area": "C",
+   "titolo": "Avvelenamenti e centri antiveleni",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "C3.3"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.9",
+   "area": "C",
+   "titolo": "Punture, morsi, meduse",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "D1.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.10",
+   "area": "C",
+   "titolo": "Terapia intensiva",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C3.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-C.md",
+   "prereq_espansi": [
+    "C3.5"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "D1.1",
    "area": "D",
    "titolo": "Chi fa che cosa: medico, infermiere, psicologo, fisioterapista",
@@ -4513,6 +6051,98 @@
    "sostiene": []
   },
   {
+   "id": "E2.13",
+   "area": "E",
+   "titolo": "Calcoli renali e della colecisti",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-E.md",
+   "prereq_espansi": [
+    "A1.14"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "clinica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.14",
+   "area": "E",
+   "titolo": "Appendicite ed ernie",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-E.md",
+   "prereq_espansi": [
+    "A1.13"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "clinica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.15",
+   "area": "E",
+   "titolo": "Stitichezza e diarrea",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-E.md",
+   "prereq_espansi": [
+    "A1.13"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "clinica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.16",
+   "area": "E",
+   "titolo": "Gotta",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-E.md",
+   "prereq_espansi": [
+    "A1.14"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "clinica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "E3.1",
    "area": "E",
    "titolo": "Epilessia",
@@ -4789,6 +6419,167 @@
    "file": "mappa-medicina-E.md",
    "prereq_espansi": [
     "A3.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "clinica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E3.13",
+   "area": "E",
+   "titolo": "Scoliosi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-E.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "clinica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E3.14",
+   "area": "E",
+   "titolo": "Tunnel carpale e tendiniti",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-E.md",
+   "prereq_espansi": [
+    "A1.5"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "clinica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E3.15",
+   "area": "E",
+   "titolo": "Paralisi cerebrale e spina bifida",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-E.md",
+   "prereq_espansi": [
+    "A2.11"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "clinica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E3.16",
+   "area": "E",
+   "titolo": "Neuropatie",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-E.md",
+   "prereq_espansi": [
+    "A2.11"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "clinica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E3.17",
+   "area": "E",
+   "titolo": "Verruche, orticaria, eczemi",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-E.md",
+   "prereq_espansi": [
+    "A2.6"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "clinica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E3.18",
+   "area": "E",
+   "titolo": "Carie e gengive",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.20"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-E.md",
+   "prereq_espansi": [
+    "A1.20"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "clinica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E3.19",
+   "area": "E",
+   "titolo": "Congiuntivite e otite",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-E.md",
+   "prereq_espansi": [
+    "A3.2"
    ],
    "profondita": 3,
    "corrisponde": [],
@@ -5574,6 +7365,338 @@
    "sostiene": [
     "psi:U1.1"
    ]
+  },
+  {
+   "id": "F4.1",
+   "area": "F",
+   "titolo": "Carboidrati, grassi, proteine, fibre",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-F.md",
+   "prereq_espansi": [
+    "A1.13"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "chi:B2.2"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F4.2",
+   "area": "F",
+   "titolo": "Vitamine e minerali",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "F4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-F.md",
+   "prereq_espansi": [
+    "F4.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [
+    "chi:B2.9"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F4.3",
+   "area": "F",
+   "titolo": "Malnutrizione: per difetto e per eccesso",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "F4.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-F.md",
+   "prereq_espansi": [
+    "F4.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F4.4",
+   "area": "F",
+   "titolo": "Diete vegetariane e vegane: che cosa controllare",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "F4.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-F.md",
+   "prereq_espansi": [
+    "F4.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "tec:B1.5"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F4.5",
+   "area": "F",
+   "titolo": "Dieta mediterranea",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "F4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-F.md",
+   "prereq_espansi": [
+    "F4.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F4.6",
+   "area": "F",
+   "titolo": "Alcol: effetti e rischi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C2.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-F.md",
+   "prereq_espansi": [
+    "C2.10"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F4.7",
+   "area": "F",
+   "titolo": "Tabacco e sigarette elettroniche",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C2.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-F.md",
+   "prereq_espansi": [
+    "C2.10"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F4.8",
+   "area": "F",
+   "titolo": "Caffeina",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-F.md",
+   "prereq_espansi": [
+    "C3.1"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F4.9",
+   "area": "F",
+   "titolo": "Oppioidi: cura e crisi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C3.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-F.md",
+   "prereq_espansi": [
+    "C3.4"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F4.10",
+   "area": "F",
+   "titolo": "Cannabis, stimolanti, allucinogeni: effetti e rischi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C3.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-F.md",
+   "prereq_espansi": [
+    "C3.4"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "psi:U5.1"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F4.11",
+   "area": "F",
+   "titolo": "Terapie assistite da psichedelici: a che punto è la ricerca",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "F4.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-F.md",
+   "prereq_espansi": [
+    "F4.10"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "psi:V4.16"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F4.12",
+   "area": "F",
+   "titolo": "Sedentarietà e movimento",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A3.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-F.md",
+   "prereq_espansi": [
+    "A3.8"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F4.13",
+   "area": "F",
+   "titolo": "Igiene quotidiana",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-F.md",
+   "prereq_espansi": [
+    "C1.2"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F4.14",
+   "area": "F",
+   "titolo": "Medicina dello sport e doping",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.15"
+   ],
+   "sblocca": [],
+   "file": "mappa-medicina-F.md",
+   "prereq_espansi": [
+    "A3.15"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
   }
  ]
 }

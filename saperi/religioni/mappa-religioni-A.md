@@ -24,4 +24,28 @@
 - **A1.16** Dialogo tra religioni · [2] · ⟵ A1.3 · ⟶ fil:J3.5 · ▸ metodo
 - **A1.17** Cibo e religioni · [1] · ⟵ A1.4 · ⟶ ant:B1.8 · ▸ metodo
 - **A1.18** Donne nelle religioni · [2] · ⟵ A1.4 · ▸ metodo
-- **A1.19** Preghiera, sacrificio, rito: parole comuni · [1–2] · ⟵ A1.4 · ⟶ con:W9.3 · ▸ metodo
+- **A1.19** Preghiera, sacrificio, rito: parole comuni · [1–2] · ⟵ A1.4 · ⟶ con:W9.3, mus:M3.7 · ▸ metodo
+
+## A2 Miti e credenze
+- **A2.1** Mitologia comparata: confrontare senza appiattire · [2] · ⟵ A1.2 · ≈ cla:U1.1 · ⇄ ant:B2.5 · ▸ tradizione
+- **A2.2** Miti di creazione · [2] · ⟵ A2.1 · ▸ tradizione
+- **A2.3** Diluvi · [2] · ⟵ A2.2 · ▸ tradizione
+- **A2.4** Fine del mondo: escatologie · [2] · ⟵ A2.1 · ▸ tradizione
+- **A2.5** Aldilà: inferni, paradisi, rinascite · [2] · ⟵ A2.1 · ▸ tradizione
+- **A2.6** Angeli, demoni, spiriti · [2] · ⟵ A2.1 · ▸ tradizione
+- **A2.7** Draghi, sirene, fenici: creature leggendarie · [2] · ⟵ A2.1 · ▸ tradizione
+- **A2.8** Eroi e tricksters · [2] · ⟵ A2.1 · ▸ tradizione
+- **A2.9** Profeti e profezie · [1–2] · ⟵ A1.5 · ▸ tradizione
+- **A2.10** Miracoli · [1–2] · ⟵ A1.4 · ▸ tradizione
+- **A2.11** Divinazione: tarocchi, rune, I Ching · [1–2] · ⟵ A1.19 · ▸ tradizione
+- **A2.12** Superstizioni · [1] · ⟵ A1.4 · ⇄ psi:I6.8 · ▸ tradizione
+- **A2.13** Simboli religiosi: croce, stella, mezzaluna, ruota · [2] · ⟵ A1.12 · ▸ tradizione
+- **A2.14** Monoteismo, politeismo, panteismo, dualismo · [2] · ⟵ A1.2 · ▸ tradizione
+- **A2.15** Teologia: ragionare sul divino · [2] · ⟵ A1.5 · ⇄ fil:U2.1 · ▸ tradizione
+- **A2.16** Apofatismo: dire Dio per negazione · [2–3] · ⟵ A2.15 · ⇄ con:B1.3 · ▸ tradizione
+- **A2.17** Religione e scienza: conflitto, separazione, dialogo · [2] · ⟵ A1.2 · ⇄ fil:A1.3 · ▸ tradizione
+- **A2.18** Religione e violenza · [2] · ⟵ A1.15 · ▸ tradizione
+- **A2.19** Religione ed ecologia · [2] · ⟵ A1.16 · ▸ tradizione
+- **A2.20** Missioni e conversioni · [1–2] · ⟵ A1.9 · ⇄ psi:Q2.3 · ▸ tradizione
+- **A2.21** Eresie e ortodossie · [2] · ⟵ A1.5 · ▸ tradizione
+- **A2.22** Monachesimi a confronto · [1–2] · ⟵ A1.19 · ⇄ con:P1.6, con:O3.3 · ▸ tradizione

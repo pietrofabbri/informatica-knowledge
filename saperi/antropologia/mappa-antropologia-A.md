@@ -9,7 +9,7 @@
 - **A1.1** Che cosa vuol dire "cultura" · [1] · ⟵ — · ⟶ fil:J3.3, lin:T2.1, lin:T2.7, psi:Q1.1 · ▸ metodo
 - **A1.2** Ciò che sembra naturale e invece si impara · [1] · ⟵ A1.1 · ▸ metodo
 - **A1.3** Etnocentrismo e relativismo culturale · [1–2] · ⟵ A1.1 · ⟶ cla:N3.2, con:R1.1, fil:J3.3, fil:Q1.4 · ▸ metodo
-- **A1.4** Esotismo: ammirare senza capire · [1–2] · ⟵ A1.3 · ▸ metodo
+- **A1.4** Esotismo: ammirare senza capire · [1–2] · ⟵ A1.3 · ⟶ mus:B2.1 · ▸ metodo
 - **A1.5** Relativismo culturale e relativismo morale non sono la stessa cosa · [2] · ⟵ A1.3 · ⟶ fil:Q1.4 · ▸ metodo
 - **A1.6** Natura e cultura: un confine che si sposta · [2] · ⟵ bio:C2.7, A1.2 · ⟶ fil:F3.4, fil:T3.1, psi:A5.1 · ▸ metodo
 - **A1.7** Contatto, prestito, mescolanza · [1–2] · ⟵ A1.1 · ⟶ lin:S4.1 · ▸ metodo
@@ -19,7 +19,7 @@
 
 ## A2 Il mestiere
 - **A2.1** Fare domande buone: l'intervista · [1] · ⟵ A1.1 · ⟶ ped:R1.7 · ▸ metodo
-- **A2.2** Fare etnografia: stare, osservare, scrivere · [2] · ⟵ A2.1 · ⟶ con:A2.5, con:A2.9, lin:C1.4, ped:R1.6, psi:B3.6 · ▸ metodo
+- **A2.2** Fare etnografia: stare, osservare, scrivere · [2] · ⟵ A2.1 · ⟶ con:A2.5, con:A2.9, lin:C1.4, mus:B2.18, ped:R1.6, psi:B3.6 · ▸ metodo
 - **A2.3** Malinowski, Boas e la nascita del lavoro sul campo · [2] · ⟵ A2.2 · ▸ metodo
 - **A2.4** Dentro e fuori: emico ed etico · [2–3] · ⟵ A2.6 · ⟶ con:A3.5, lin:P1.3, psi:Q1.8 · ▸ metodo
 - **A2.5** Descrizione densa: interpretare un gesto (Geertz) · [2–3] · ⟵ A2.3 · ⟶ con:A2.5, fil:P3.7 · ▸ metodo

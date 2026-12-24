@@ -2,7 +2,7 @@
  "mappa": "economia",
  "nome": "Economia",
  "codice": "eco",
- "versione": "0.2.0",
+ "versione": "0.3.0",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -22,8 +22,10 @@
   "A1": "Le basi",
   "A2": "Incentivi e regole",
   "A3": "Denaro",
+  "A4": "Impresa e gestione",
   "B1": "Misurare e distribuire",
-  "B2": "Economie di altri tempi"
+  "B2": "Economie di altri tempi",
+  "B3": "Economia mondiale e di settore"
  },
  "nodi": [
   {
@@ -1005,6 +1007,332 @@
    "sostiene": []
   },
   {
+   "id": "A4.1",
+   "area": "A",
+   "titolo": "Che cos'è un'impresa",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-A.md",
+   "prereq_espansi": [
+    "A1.10"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.2",
+   "area": "A",
+   "titolo": "Forme d'impresa: individuale, società, cooperativa",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-A.md",
+   "prereq_espansi": [
+    "A4.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.3",
+   "area": "A",
+   "titolo": "Organizzare: gerarchia, funzioni, processi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A4.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-A.md",
+   "prereq_espansi": [
+    "A4.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:V1.1"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.4",
+   "area": "A",
+   "titolo": "Marketing: mercato, prodotto, prezzo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-A.md",
+   "prereq_espansi": [
+    "A1.13"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.5",
+   "area": "A",
+   "titolo": "Contabilità: bilancio, costi, partita doppia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-A.md",
+   "prereq_espansi": [
+    "A1.10"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.6",
+   "area": "A",
+   "titolo": "Finanziare un'impresa",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-A.md",
+   "prereq_espansi": [
+    "A3.9"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "mat:C5.9"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.7",
+   "area": "A",
+   "titolo": "Startup e innovazione: Schumpeter",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-A.md",
+   "prereq_espansi": [
+    "A4.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.8",
+   "area": "A",
+   "titolo": "Logistica e magazzino",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-A.md",
+   "prereq_espansi": [
+    "A4.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.9",
+   "area": "A",
+   "titolo": "Risorse umane",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A4.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-A.md",
+   "prereq_espansi": [
+    "A4.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.10",
+   "area": "A",
+   "titolo": "Taylor, Ford, Toyota",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A4.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-A.md",
+   "prereq_espansi": [
+    "A4.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.11",
+   "area": "A",
+   "titolo": "Responsabilità sociale e criteri ESG",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-A.md",
+   "prereq_espansi": [
+    "A4.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.12",
+   "area": "A",
+   "titolo": "Società benefit e imprese sociali",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A4.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-A.md",
+   "prereq_espansi": [
+    "A4.11"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.13",
+   "area": "A",
+   "titolo": "Piano economico",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A4.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-A.md",
+   "prereq_espansi": [
+    "A4.5"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.14",
+   "area": "A",
+   "titolo": "Artigianato e commercio",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-A.md",
+   "prereq_espansi": [
+    "A4.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "B1.1",
    "area": "B",
    "titolo": "PIL: che cosa conta e che cosa lascia fuori",
@@ -1649,7 +1977,9 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "tea:J1.9"
+   ]
   },
   {
    "id": "B2.11",
@@ -1675,6 +2005,520 @@
    "sostiene": [
     "ped:F2.13"
    ]
+  },
+  {
+   "id": "B3.1",
+   "area": "B",
+   "titolo": "Fondo monetario, Banca mondiale, OMC",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-B.md",
+   "prereq_espansi": [
+    "B1.10"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "dir:A3.1"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.2",
+   "area": "B",
+   "titolo": "G7, G20, BRICS",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-B.md",
+   "prereq_espansi": [
+    "B3.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.3",
+   "area": "B",
+   "titolo": "Dollaro, euro, yuan: valute e cambi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-B.md",
+   "prereq_espansi": [
+    "A3.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.4",
+   "area": "B",
+   "titolo": "Bretton Woods e la sua fine",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-B.md",
+   "prereq_espansi": [
+    "B3.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.5",
+   "area": "B",
+   "titolo": "Borse: come funzionano",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-B.md",
+   "prereq_espansi": [
+    "A3.9"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.6",
+   "area": "B",
+   "titolo": "Derivati e crisi del 2008",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "B3.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-B.md",
+   "prereq_espansi": [
+    "B3.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.7",
+   "area": "B",
+   "titolo": "Criptovalute",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-B.md",
+   "prereq_espansi": [
+    "A3.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:U5.7"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.8",
+   "area": "B",
+   "titolo": "Inflazione e iperinflazione: Weimar, Zimbabwe",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-B.md",
+   "prereq_espansi": [
+    "A3.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.9",
+   "area": "B",
+   "titolo": "Paradisi fiscali",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-B.md",
+   "prereq_espansi": [
+    "A2.12"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.10",
+   "area": "B",
+   "titolo": "Economia del lavoro",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-B.md",
+   "prereq_espansi": [
+    "A1.12"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.11",
+   "area": "B",
+   "titolo": "Economia sommersa e criminale",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-B.md",
+   "prereq_espansi": [
+    "A2.12"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.12",
+   "area": "B",
+   "titolo": "Economia dell'energia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-B.md",
+   "prereq_espansi": [
+    "B1.13"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.13",
+   "area": "B",
+   "titolo": "Economia della salute",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-B.md",
+   "prereq_espansi": [
+    "A2.7"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.14",
+   "area": "B",
+   "titolo": "Economia agraria",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-B.md",
+   "prereq_espansi": [
+    "A1.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.15",
+   "area": "B",
+   "titolo": "Economia della casa e delle città",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-B.md",
+   "prereq_espansi": [
+    "A1.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "soc:B3.5"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.16",
+   "area": "B",
+   "titolo": "Economia dell'ambiente: quanto vale un bosco",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-B.md",
+   "prereq_espansi": [
+    "A2.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.17",
+   "area": "B",
+   "titolo": "Economia della conoscenza e dell'attenzione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-B.md",
+   "prereq_espansi": [
+    "A2.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.18",
+   "area": "B",
+   "titolo": "Aiuti allo sviluppo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-B.md",
+   "prereq_espansi": [
+    "B1.9"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.19",
+   "area": "B",
+   "titolo": "Marx economista: valore, plusvalore, crisi",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-B.md",
+   "prereq_espansi": [
+    "B2.6"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.20",
+   "area": "B",
+   "titolo": "Polanyi, Sraffa, scuola istituzionalista",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "B2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-B.md",
+   "prereq_espansi": [
+    "B2.6"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.21",
+   "area": "B",
+   "titolo": "Econometria",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-B.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:A7.1.5"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.22",
+   "area": "B",
+   "titolo": "Tigri asiatiche e Cina: due vie allo sviluppo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-economia-B.md",
+   "prereq_espansi": [
+    "B1.9"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
   }
  ]
 }

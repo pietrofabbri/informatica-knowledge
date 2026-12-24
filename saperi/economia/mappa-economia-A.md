@@ -50,3 +50,19 @@
 - **A3.11** Pensioni: ripartizione e capitalizzazione · [2] · ⟵ A3.6 · ▸ teoria
 - **A3.12** Mutui e prestiti: leggere un piano di ammortamento · [2] · ⟵ A3.3 · ▸ teoria
 - **A3.13** Microcredito: promesse e verifiche · [2] · ⟵ A3.4 · ▸ teoria
+
+## A4 Impresa e gestione
+- **A4.1** Che cos'è un'impresa · [1] · ⟵ A1.10 · ▸ teoria
+- **A4.2** Forme d'impresa: individuale, società, cooperativa · [1–2] · ⟵ A4.1 · ▸ teoria
+- **A4.3** Organizzare: gerarchia, funzioni, processi · [2] · ⟵ A4.2 · ⇄ inf:V1.1 · ▸ teoria
+- **A4.4** Marketing: mercato, prodotto, prezzo · [2] · ⟵ A1.13 · ▸ teoria
+- **A4.5** Contabilità: bilancio, costi, partita doppia · [2] · ⟵ A1.10 · ▸ teoria
+- **A4.6** Finanziare un'impresa · [2] · ⟵ A3.9 · ⇄ mat:C5.9 · ▸ teoria
+- **A4.7** Startup e innovazione: Schumpeter · [2] · ⟵ A4.1 · ▸ teoria
+- **A4.8** Logistica e magazzino · [1–2] · ⟵ A4.1 · ▸ teoria
+- **A4.9** Risorse umane · [2] · ⟵ A4.3 · ▸ teoria
+- **A4.10** Taylor, Ford, Toyota · [2] · ⟵ A4.3 · ▸ teoria
+- **A4.11** Responsabilità sociale e criteri ESG · [2] · ⟵ A4.1 · ▸ teoria
+- **A4.12** Società benefit e imprese sociali · [2] · ⟵ A4.11 · ▸ teoria
+- **A4.13** Piano economico · [2] · ⟵ A4.5 · ▸ teoria
+- **A4.14** Artigianato e commercio · [1] · ⟵ A4.1 · ▸ teoria

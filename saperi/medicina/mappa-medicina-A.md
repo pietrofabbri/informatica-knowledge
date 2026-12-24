@@ -48,13 +48,32 @@
 - **A3.2** Occhio: dalla luce al segnale · [1] · ⟵ A1.2, A3.1 · ⟶ inf:B5.1.1, psi:E2.1 · ▸ teoria
 - **A3.3** Difetti della vista e correzioni · [1] · ⟵ A3.2 · ⟶ psi:E3.11 · ▸ teoria
 - **A3.4** Orecchio e vestibolo · [1–2] · ⟵ A1.2, fis:B1.3, A3.1 · ⟶ con:L6.7, lin:D4.7, psi:E3.1, psi:E3.6 · ▸ teoria
-- **A3.5** Laringe, bocca, lingua: come si fa una voce · [1–2] · ⟵ A1.10 · ⟶ lin:A5.9, lin:D1.1, lin:V5.1, san:B1.3, sin:C1.3 · ▸ teoria
-- **A3.6** Prendersi cura della voce · [1] · ⟵ A3.5 · ▸ teoria
+- **A3.5** Laringe, bocca, lingua: come si fa una voce · [1–2] · ⟵ A1.10 · ⟶ lin:A5.9, lin:D1.1, lin:V5.1, mus:A1.7, san:B1.3, sin:C1.3 · ▸ teoria
+- **A3.6** Prendersi cura della voce · [1] · ⟵ A3.5 · ⟶ tea:A1.4 · ▸ teoria
 - **A3.7** Dolore: dal tessuto al cervello · [2] · ⟵ A1.2, psi:D1.3, A3.1 · ⟶ con:T5.3, con:U4.2, con:U6.5, psi:E3.5, psi:T3.2 · ▸ teoria
-- **A3.8** Allenarsi: carico, recupero, gradualità · [1–2] · ⟵ A3.12 · ⟶ con:B7.1, con:L7.1, psi:S4.1, psi:T1.7 · ▸ teoria
-- **A3.9** Infortuni: prevenire, fermarsi, chiedere aiuto · [1–2] · ⟵ A3.8, A1.5 · ⟶ con:L6.8, con:V1.6 · ▸ teoria
+- **A3.8** Allenarsi: carico, recupero, gradualità · [1–2] · ⟵ A3.12 · ⟶ con:B7.1, con:L7.1, psi:S4.1, psi:T1.7, tea:H3.4 · ▸ teoria
+- **A3.9** Infortuni: prevenire, fermarsi, chiedere aiuto · [1–2] · ⟵ A3.8, A1.5 · ⟶ con:L6.8, con:V1.6, tea:H3.5 · ▸ teoria
 - **A3.10** Equilibrio, cadute, invecchiamento · [2] · ⟵ A3.4, A2.9, A3.11 · ⟶ con:L1.5, con:U4.7 · ▸ teoria
 - **A3.11** Sentire dove si è: propriocezione · [1–2] · ⟵ A3.1, A1.3 · ▸ teoria
 - **A3.12** Forza, resistenza, mobilità · [1] · ⟵ A1.3 · ⟶ ped:U3.6 · ▸ teoria
 - **A3.14** Passo e corsa: come si cammina · [2] · ⟵ A1.4, A3.11 · ▸ teoria
 - **A3.15** Fatica: muscolo, cuore, cervello · [2] · ⟵ A1.4, A3.8 · ▸ teoria
+
+## A4 Corpo, regione per regione
+- **A4.1** Testa e collo · [1–2] · ⟵ A1.1 · ▸ descrizione
+- **A4.2** Torace · [1–2] · ⟵ A1.1 · ▸ descrizione
+- **A4.3** Addome · [1–2] · ⟵ A1.1 · ▸ descrizione
+- **A4.4** Bacino · [1–2] · ⟵ A1.1 · ▸ descrizione
+- **A4.5** Spalla, braccio, mano · [1–2] · ⟵ A1.3 · ▸ descrizione
+- **A4.6** Anca, gamba, piede · [1–2] · ⟵ A1.3 · ▸ descrizione
+- **A4.7** Encefalo: lobi, cervelletto, tronco · [2] · ⟵ A2.11 · ▸ descrizione
+- **A4.8** Nervi cranici e periferici · [2–3] · ⟵ A4.7 · ▸ descrizione
+- **A4.9** Naso, olfatto, gusto · [1–2] · ⟵ A3.1 · ≈ psi:E3.4 · ▸ descrizione
+- **A4.10** Capelli, unghie, sudore · [1] · ⟵ A2.6 · ▸ descrizione
+- **A4.11** Seno: anatomia e controlli · [1–2] · ⟵ A1.19 · ⇄ med:C2.5 · ▸ descrizione
+- **A4.12** Pancreas e insulina · [1–2] · ⟵ A2.2 · ▸ descrizione
+- **A4.13** Surreni e risposta allo stress · [2] · ⟵ A2.2 · ⇄ psi:T2.1 · ▸ descrizione
+- **A4.14** Ipofisi e ipotalamo · [2] · ⟵ A2.2 · ⇄ psi:D5.2 · ▸ descrizione
+- **A4.15** Midollo osseo e produzione del sangue · [2] · ⟵ A1.12 · ▸ descrizione
+- **A4.16** Gruppi sanguigni · [1–2] · ⟵ A1.12 · ▸ descrizione
+- **A4.17** Fasce e tessuto connettivo: che cosa si sa · [2] · ⟵ A1.5 · ▸ descrizione

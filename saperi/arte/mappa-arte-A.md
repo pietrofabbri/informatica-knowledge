@@ -32,3 +32,36 @@
 - **A2.9** Disegnare dal vero · [1] · ⟵ A1.3 · ▸ storia
 - **A2.10** Arte e legge: tutela, furti, restituzioni · [2] · ⟵ A2.6 · ⟶ dir:B3.3 · ▸ storia
 - **A2.11** Arte digitale e generata dall'IA · [2] · ⟵ A2.4 · ⟶ inf:O6.8 · ▸ storia
+
+## A3 Generi e saperi
+- **A3.1** Ritratto e autoritratto · [1] · ⟵ A1.2 · ⇄ cla:V3.7 · ▸ descrizione
+- **A3.2** Paesaggio · [1] · ⟵ A1.2 · ⇄ dir:D1.9, geo:B1.10 · ▸ descrizione
+- **A3.3** Natura morta · [1] · ⟵ A1.2 · ▸ descrizione
+- **A3.4** Nudo e figura umana · [1–2] · ⟵ A1.2 · ▸ descrizione
+- **A3.5** Pittura di storia e di genere · [1–2] · ⟵ A1.2 · ▸ descrizione
+- **A3.6** Arte sacra cristiana: Annunciazioni, Crocifissioni · [1] · ⟵ A1.9 · ▸ descrizione
+- **A3.7** Mitologia nell'arte · [1] · ⟵ A1.9 · ▸ descrizione
+- **A3.8** Arte e potere · [2] · ⟵ A1.13 · ▸ descrizione
+- **A3.9** Arte e scienza · [1–2] · ⟵ A1.2 · ▸ descrizione
+- **A3.10** Outsider art · [2] · ⟵ A1.12 · ▸ descrizione
+- **A3.11** Estetica del brutto, del kitsch, del camp · [2] · ⟵ A1.12 · ⇄ fil:U1.4 · ▸ descrizione
+- **A3.12** Storia dell'arte: Vasari, Winckelmann, Longhi · [2] · ⟵ A1.12 · ▸ descrizione
+- **A3.13** Biennali, gallerie, aste · [2] · ⟵ A1.13 · ▸ descrizione
+- **A3.14** Grandi musei: Louvre, Uffizi, Prado, British · [1] · ⟵ A2.6 · ▸ descrizione
+- **A3.15** Patrimonio di Ferrara: castello, mura, Diamanti · [1] · ⟵ A2.6 · ▸ descrizione
+
+## A4 Arti applicate
+- **A4.1** Ceramica e porcellana · [1] · ⟵ A2.3 · ▸ pratica
+- **A4.2** Oreficeria e gioielli · [1–2] · ⟵ A2.3 · ▸ pratica
+- **A4.3** Arazzo, tappeto, tessuto · [1–2] · ⟵ A2.1 · ▸ pratica
+- **A4.4** Mobili e intarsio · [1–2] · ⟵ A2.1 · ▸ pratica
+- **A4.5** Vetro di Murano · [1] · ⟵ A2.8 · ▸ pratica
+- **A4.6** Miniatura · [1–2] · ⟵ A2.1 · ▸ pratica
+- **A4.7** Collage e assemblaggio · [1] · ⟵ A2.1 · ▸ pratica
+- **A4.8** Illustrazione · [1] · ⟵ A2.9 · ⇄ let:A4.11, ped:L2.5 · ▸ pratica
+- **A4.9** Grafica: manifesto, marchio, libro · [1–2] · ⟵ A2.4 · ⇄ tec:A3.7 · ▸ pratica
+- **A4.10** Origami, kirigami · [1] · ⟵ A2.1 · ⇄ mat:A4.12 · ▸ pratica
+- **A4.11** Ikebana, bonsai · [1–2] · ⟵ B1.9 · ⇄ con:I4.5 · ▸ pratica
+- **A4.12** Kintsugi e wabi-sabi · [1–2] · ⟵ B1.9 · ⇄ con:I4.1, con:I4.9, fil:H3.6 · ▸ pratica
+- **A4.13** Decorare: motivi e ornamento · [1–2] · ⟵ A1.3 · ▸ pratica
+- **A4.14** Installazione, video arte, net art · [2] · ⟵ A2.11 · ▸ pratica

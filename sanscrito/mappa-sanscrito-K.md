@@ -37,3 +37,7 @@
 - **K4.2** Rasa · [2–3] · ⟵ K3.1 · ≈ fil:G2.6, lin:M4.14 · ⇄ con:D2.8 · ▸ teoria
 - **K4.3** Dhvani: ciò che il verso fa risuonare · [3] · ⟵ K4.2 · ⇄ lin:L2.1 · ▸ teoria
 - **K4.4** Il lettore dal cuore simile (sahṛdaya) · [3] · ⟵ K4.3 · ⇄ fil:U1.3 · ▸ teoria
+- **K4.5** Bhāmaha e Daṇḍin: che cosa fa bella una frase · [3] · ⟵ K4.1 · ▸ teoria
+- **K4.6** Abhinavagupta: gustare un'emozione · [3–4] · ⟵ K4.2 · ▸ teoria
+- **K4.7** Rīti e guṇa: stili e qualità · [3] · ⟵ K4.1 · ▸ teoria
+- **K4.8** Vakrokti: dire in modo obliquo · [3–4] · ⟵ K4.1 · ▸ teoria

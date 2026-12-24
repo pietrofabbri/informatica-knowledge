@@ -2,7 +2,7 @@
  "mappa": "sociologia",
  "nome": "Sociologia",
  "codice": "soc",
- "versione": "0.2.0",
+ "versione": "0.3.0",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -22,9 +22,12 @@
   "A1": "Le basi",
   "A2": "I classici",
   "A3": "Differenze e potere",
+  "A4": "Vita quotidiana e istituzioni",
   "B1": "Cambiamento",
   "B2": "Comunicare",
-  "B3": "Muoversi e abitare"
+  "B3": "Muoversi e abitare",
+  "B4": "Media, cultura, tempo libero",
+  "B5": "Pace, conflitto, cambiamento"
  },
  "nodi": [
   {
@@ -662,9 +665,10 @@
    "tipo": "teoria",
    "prove": "",
    "sostiene": [
-    "ped:S3.6",
     "lin:S1.5",
+    "mus:M2.6",
     "ped:F2.10",
+    "ped:S3.6",
     "psi:R2.8"
    ]
   },
@@ -802,7 +806,9 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "tea:J1.3"
+   ]
   },
   {
    "id": "A3.8",
@@ -985,6 +991,557 @@
    "file": "mappa-sociologia-A.md",
    "prereq_espansi": [
     "A3.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.1",
+   "area": "A",
+   "titolo": "Matrimonio e coppia che cambiano",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-A.md",
+   "prereq_espansi": [
+    "B1.13"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.2",
+   "area": "A",
+   "titolo": "Genere: che cosa intendono i sociologi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-A.md",
+   "prereq_espansi": [
+    "A3.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.3",
+   "area": "A",
+   "titolo": "Sessualità e società",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A4.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-A.md",
+   "prereq_espansi": [
+    "A4.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.4",
+   "area": "A",
+   "titolo": "Educazione e disuguaglianza",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-A.md",
+   "prereq_espansi": [
+    "A3.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "soc:A3.1"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.5",
+   "area": "A",
+   "titolo": "Religione e società",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-A.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.6",
+   "area": "A",
+   "titolo": "Burocrazia vista dallo sportello",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-A.md",
+   "prereq_espansi": [
+    "A2.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.7",
+   "area": "A",
+   "titolo": "Professioni",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-A.md",
+   "prereq_espansi": [
+    "A1.7"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:S3.3"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.8",
+   "area": "A",
+   "titolo": "Emozioni in società: Hochschild",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-A.md",
+   "prereq_espansi": [
+    "A1.8"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.9",
+   "area": "A",
+   "titolo": "Corpo e società",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-A.md",
+   "prereq_espansi": [
+    "A3.8"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.10",
+   "area": "A",
+   "titolo": "Morte nelle società contemporanee",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-A.md",
+   "prereq_espansi": [
+    "B1.14"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:V2.2"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.11",
+   "area": "A",
+   "titolo": "Amicizia: come cambia nella società",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [
+    "psi:O3.1"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.12",
+   "area": "A",
+   "titolo": "Solitudine come problema pubblico",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-A.md",
+   "prereq_espansi": [
+    "A1.9"
+   ],
+   "profondita": 2,
+   "corrisponde": [
+    "psi:O3.10"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.13",
+   "area": "A",
+   "titolo": "Fiducia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-A.md",
+   "prereq_espansi": [
+    "A1.9"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "psi:I3.6"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.14",
+   "area": "A",
+   "titolo": "Sociologia economica",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-A.md",
+   "prereq_espansi": [
+    "A2.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.15",
+   "area": "A",
+   "titolo": "Organizzazioni",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-A.md",
+   "prereq_espansi": [
+    "A2.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "psi:S1.11"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.16",
+   "area": "A",
+   "titolo": "Volontariato e associazionismo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-A.md",
+   "prereq_espansi": [
+    "A1.9"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "dir:B2.8"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.17",
+   "area": "A",
+   "titolo": "Corteggiamento, convivenza, coppie dello stesso sesso",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-A.md",
+   "prereq_espansi": [
+    "A4.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.18",
+   "area": "A",
+   "titolo": "Fratelli, nonni, famiglie allargate",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-A.md",
+   "prereq_espansi": [
+    "B1.13"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.19",
+   "area": "A",
+   "titolo": "Adozione e affido visti dalla sociologia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-A.md",
+   "prereq_espansi": [
+    "B1.13"
+   ],
+   "profondita": 4,
+   "corrisponde": [
+    "psi:M5.5"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "dir:C1.6"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.20",
+   "area": "A",
+   "titolo": "Vacanze e lavoro: come nasce il tempo libero",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.17"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-A.md",
+   "prereq_espansi": [
+    "B1.17"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.21",
+   "area": "A",
+   "titolo": "Animali in famiglia",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-A.md",
+   "prereq_espansi": [
+    "B1.13"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "psi:O3.11"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.22",
+   "area": "A",
+   "titolo": "Classe media: che cosa si intende",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-A.md",
+   "prereq_espansi": [
+    "A3.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.23",
+   "area": "A",
+   "titolo": "Adolescenza come costruzione sociale",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B3.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-A.md",
+   "prereq_espansi": [
+    "B3.6"
    ],
    "profondita": 4,
    "corrisponde": [],
@@ -1884,6 +2441,1040 @@
    "richiede": [
     "geo:B3.2"
    ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.1",
+   "area": "B",
+   "titolo": "Libri, giornali, radio, tv: una storia dei media",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.2",
+   "area": "B",
+   "titolo": "Storia della pubblicità",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "B2.8"
+   ],
+   "profondita": 4,
+   "corrisponde": [
+    "psi:P2.6"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.3",
+   "area": "B",
+   "titolo": "Cultura di massa e cultura alta",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "B2.8"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.4",
+   "area": "B",
+   "titolo": "Industria culturale",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B4.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "B4.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:F3.1"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.5",
+   "area": "B",
+   "titolo": "Sottoculture: punk, mod, hip hop",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "B2.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.6",
+   "area": "B",
+   "titolo": "Fan e fandom",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B4.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "B4.5"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.7",
+   "area": "B",
+   "titolo": "Meme",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "B2.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.8",
+   "area": "B",
+   "titolo": "Podcast e newsletter",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.9",
+   "area": "B",
+   "titolo": "Libertà di stampa",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "B2.11"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "dir:A1.5"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.10",
+   "area": "B",
+   "titolo": "Fotogiornalismo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "B2.11"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "art:B3.1"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.11",
+   "area": "B",
+   "titolo": "Moda e status",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "B1.8"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "art:B3.14"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.12",
+   "area": "B",
+   "titolo": "Gioco: Huizinga e Caillois",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.17"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "B1.17"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.13",
+   "area": "B",
+   "titolo": "Carte, scacchi, go, giochi da tavolo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B4.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "B4.12"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.14",
+   "area": "B",
+   "titolo": "Calcio",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.16"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "B1.16"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.15",
+   "area": "B",
+   "titolo": "Olimpiadi moderne",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.16"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "B1.16"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.16",
+   "area": "B",
+   "titolo": "Sport individuali, di squadra, da combattimento",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.16"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "B1.16"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.17",
+   "area": "B",
+   "titolo": "Montagna, cammino, avventura",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.17"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "B1.17"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:L7.2"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.18",
+   "area": "B",
+   "titolo": "Atletica: correre, saltare, lanciare",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B4.16"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "B4.16"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.19",
+   "area": "B",
+   "titolo": "Nuoto e sport d'acqua",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B4.16"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "B4.16"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.20",
+   "area": "B",
+   "titolo": "Ciclismo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B4.16"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "B4.16"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.21",
+   "area": "B",
+   "titolo": "Pallacanestro, pallavolo, rugby, baseball",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B4.16"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "B4.16"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.22",
+   "area": "B",
+   "titolo": "Tennis, tennistavolo, badminton",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B4.16"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "B4.16"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.23",
+   "area": "B",
+   "titolo": "Ginnastica e pattinaggio",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B4.16"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "B4.16"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.24",
+   "area": "B",
+   "titolo": "Sci e sport invernali",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B4.16"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "B4.16"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.25",
+   "area": "B",
+   "titolo": "Pugilato, lotta, scherma, judo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B4.16"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "B4.16"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.26",
+   "area": "B",
+   "titolo": "Equitazione e gare con animali",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B4.16"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "B4.16"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.27",
+   "area": "B",
+   "titolo": "Paralimpiadi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B4.15"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "B4.15"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.28",
+   "area": "B",
+   "titolo": "Doping, denaro, scommesse nello sport",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B4.16"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "B4.16"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "med:F4.14"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.29",
+   "area": "B",
+   "titolo": "Gioco d'azzardo: numeri e tutela",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B4.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "B4.12"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "psi:S2.4"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.30",
+   "area": "B",
+   "titolo": "Donne nello sport",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B4.16"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "B4.16"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.31",
+   "area": "B",
+   "titolo": "Hobby: fare qualcosa per il gusto di farlo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.17"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "B1.17"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.1",
+   "area": "B",
+   "titolo": "Conflitto: tipi e dinamiche",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "A2.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.2",
+   "area": "B",
+   "titolo": "Costruire la pace: mediazione, riconciliazione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B5.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "B5.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:R3.3"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.3",
+   "area": "B",
+   "titolo": "Violenza strutturale e culturale: Galtung",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B5.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "B5.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.4",
+   "area": "B",
+   "titolo": "Terrorismo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B5.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "B5.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.5",
+   "area": "B",
+   "titolo": "Rivoluzioni: perché avvengono",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.6",
+   "area": "B",
+   "titolo": "Movimento operaio, ambientalista, femminista",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "sto:C3.19"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.7",
+   "area": "B",
+   "titolo": "Decolonizzare: che cosa si intende",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "A3.12"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.8",
+   "area": "B",
+   "titolo": "Teorie della modernizzazione e della dipendenza",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.9",
+   "area": "B",
+   "titolo": "Teoria dei sistemi: Luhmann",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "A2.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "A2.8"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.10",
+   "area": "B",
+   "titolo": "Habermas: agire comunicativo",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.11",
+   "area": "B",
+   "titolo": "Biopolitica: leggere la società con Foucault",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A3.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "A3.8"
+   ],
+   "profondita": 5,
+   "corrisponde": [
+    "fil:F3.5"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.12",
+   "area": "B",
+   "titolo": "Butler e la performatività",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A4.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "A4.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.13",
+   "area": "B",
+   "titolo": "Comunità intenzionali ed ecovillaggi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sociologia-B.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",

@@ -1,0 +1,429 @@
+{
+  "formato": "itinerario-mappe-della-conoscenza",
+  "versione_formato": "1.0",
+  "nome": "Dal suono al violino irlandese",
+  "descrizione": "Come nasce il suono di una corda, la famiglia degli archi, la musica irlandese da ballo e le danze che accompagna.",
+  "creato": "2026-12-24T18:00:00Z",
+  "modificato": "2026-12-24T18:00:00Z",
+  "origine": {
+    "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/",
+    "argomenti": 12619,
+    "licenza": "CC BY-SA 4.0"
+  },
+  "conosciuti": [],
+  "passi": [
+    {
+      "numero": 1,
+      "id": "fis:B1.1",
+      "titolo": "Oscillazioni: molla e pendolo",
+      "disciplina": "Fisica e astronomia",
+      "area": "Onde e luce",
+      "difficolta": [
+        1,
+        2
+      ],
+      "ruolo": "partenza",
+      "gradino": 1,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#fis:B1.1"
+    },
+    {
+      "numero": 2,
+      "id": "fis:B1.2",
+      "titolo": "Onde: frequenza, ampiezza, interferenza",
+      "disciplina": "Fisica e astronomia",
+      "area": "Onde e luce",
+      "difficolta": [
+        1,
+        2
+      ],
+      "ruolo": "prerequisito",
+      "per": "fis:B1.6",
+      "gradino": 2,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#fis:B1.2"
+    },
+    {
+      "numero": 3,
+      "id": "fis:B1.4",
+      "titolo": "Risonanza e suoni armonici",
+      "disciplina": "Fisica e astronomia",
+      "area": "Onde e luce",
+      "difficolta": [
+        1,
+        2
+      ],
+      "ruolo": "prerequisito",
+      "per": "fis:B1.6",
+      "gradino": 3,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#fis:B1.4"
+    },
+    {
+      "numero": 4,
+      "id": "fis:B1.6",
+      "titolo": "Onde stazionarie: corde e canne",
+      "disciplina": "Fisica e astronomia",
+      "area": "Onde e luce",
+      "difficolta": [
+        2,
+        2
+      ],
+      "ruolo": "meta",
+      "gradino": 4,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#fis:B1.6"
+    },
+    {
+      "numero": 5,
+      "id": "mus:A1.1",
+      "titolo": "Ascoltare: che cosa succede, quando, chi suona",
+      "disciplina": "Musica",
+      "area": "Elementi",
+      "difficolta": [
+        1,
+        1
+      ],
+      "ruolo": "prerequisito",
+      "per": "mus:D1.2",
+      "gradino": 1,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#mus:A1.1"
+    },
+    {
+      "numero": 6,
+      "id": "mus:A1.6",
+      "titolo": "Timbro e strumenti",
+      "disciplina": "Musica",
+      "area": "Elementi",
+      "difficolta": [
+        1,
+        1
+      ],
+      "ruolo": "prerequisito",
+      "per": "mus:D1.2",
+      "gradino": 4,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#mus:A1.6"
+    },
+    {
+      "numero": 7,
+      "id": "mus:A1.14",
+      "titolo": "Famiglie di strumenti: archi, fiati, percussioni, elettronici",
+      "disciplina": "Musica",
+      "area": "Elementi",
+      "difficolta": [
+        1,
+        1
+      ],
+      "ruolo": "prerequisito",
+      "per": "mus:D1.2",
+      "gradino": 5,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#mus:A1.14"
+    },
+    {
+      "numero": 8,
+      "id": "mus:D1.2",
+      "titolo": "Archi: violino, viola, violoncello, contrabbasso",
+      "disciplina": "Musica",
+      "area": "Strumenti e voce",
+      "difficolta": [
+        1,
+        1
+      ],
+      "ruolo": "meta",
+      "gradino": 6,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#mus:D1.2"
+    },
+    {
+      "numero": 9,
+      "id": "mus:A1.4",
+      "titolo": "Altezze, scale, intervalli",
+      "disciplina": "Musica",
+      "area": "Elementi",
+      "difficolta": [
+        1,
+        1
+      ],
+      "ruolo": "prerequisito",
+      "per": "mus:B2.10",
+      "gradino": 4,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#mus:A1.4"
+    },
+    {
+      "numero": 10,
+      "id": "mus:B2.1",
+      "titolo": "Musiche del mondo: ascoltare senza esotismo",
+      "disciplina": "Musica",
+      "area": "Tradizioni: uno sguardo",
+      "difficolta": [
+        1,
+        2
+      ],
+      "ruolo": "prerequisito",
+      "per": "mus:B2.10",
+      "gradino": 5,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#mus:B2.1"
+    },
+    {
+      "numero": 11,
+      "id": "mus:B2.6",
+      "titolo": "Ballate e musica da ballo irlandese",
+      "disciplina": "Musica",
+      "area": "Tradizioni: uno sguardo",
+      "difficolta": [
+        1,
+        1
+      ],
+      "ruolo": "prerequisito",
+      "per": "mus:B2.10",
+      "gradino": 6,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#mus:B2.6"
+    },
+    {
+      "numero": 12,
+      "id": "mus:B2.10",
+      "titolo": "Folk revival: Irlanda, Bretagna, Italia",
+      "disciplina": "Musica",
+      "area": "Tradizioni: uno sguardo",
+      "difficolta": [
+        1,
+        2
+      ],
+      "ruolo": "meta",
+      "gradino": 7,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#mus:B2.10"
+    },
+    {
+      "numero": 13,
+      "id": "mus:K1.1",
+      "titolo": "Reel, jig, hornpipe: la musica irlandese da ballo",
+      "disciplina": "Musica",
+      "area": "Musiche dei popoli",
+      "difficolta": [
+        1,
+        1
+      ],
+      "ruolo": "meta",
+      "gradino": 7,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#mus:K1.1"
+    },
+    {
+      "numero": 14,
+      "id": "mus:K1.2",
+      "titolo": "Fiddle, uilleann pipes, bodhrán, tin whistle",
+      "disciplina": "Musica",
+      "area": "Musiche dei popoli",
+      "difficolta": [
+        1,
+        1
+      ],
+      "ruolo": "meta",
+      "gradino": 8,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#mus:K1.2"
+    },
+    {
+      "numero": 15,
+      "id": "mus:A1.2",
+      "titolo": "Ritmo, metro, durata",
+      "disciplina": "Musica",
+      "area": "Elementi",
+      "difficolta": [
+        1,
+        1
+      ],
+      "ruolo": "prerequisito",
+      "per": "tea:H2.4",
+      "gradino": 2,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#mus:A1.2"
+    },
+    {
+      "numero": 16,
+      "id": "tea:B1.1",
+      "titolo": "Danza: peso, spazio, tempo",
+      "disciplina": "Teatro e danza",
+      "area": "Danza: le basi",
+      "difficolta": [
+        1,
+        1
+      ],
+      "ruolo": "prerequisito",
+      "per": "tea:H2.4",
+      "gradino": 3,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#tea:B1.1"
+    },
+    {
+      "numero": 17,
+      "id": "tea:B1.4",
+      "titolo": "Danze sacre e danze popolari",
+      "disciplina": "Teatro e danza",
+      "area": "Danza: le basi",
+      "difficolta": [
+        1,
+        2
+      ],
+      "ruolo": "prerequisito",
+      "per": "tea:H2.4",
+      "gradino": 4,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#tea:B1.4"
+    },
+    {
+      "numero": 18,
+      "id": "tea:H2.4",
+      "titolo": "Danze irlandesi: set, step, céilí",
+      "disciplina": "Teatro e danza",
+      "area": "Danza",
+      "difficolta": [
+        1,
+        1
+      ],
+      "ruolo": "meta",
+      "gradino": 8,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#tea:H2.4"
+    },
+    {
+      "numero": 19,
+      "id": "mus:K1.15",
+      "titolo": "Irlanda oltre la danza: sean-nós, arpa, ballate",
+      "disciplina": "Musica",
+      "area": "Musiche dei popoli",
+      "difficolta": [
+        1,
+        2
+      ],
+      "ruolo": "meta",
+      "gradino": 8,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#mus:K1.15"
+    }
+  ],
+  "legami": [
+    {
+      "da": "fis:B1.1",
+      "a": "fis:B1.2",
+      "tipo": "serve"
+    },
+    {
+      "da": "fis:B1.2",
+      "a": "fis:B1.4",
+      "tipo": "serve"
+    },
+    {
+      "da": "fis:B1.4",
+      "a": "fis:B1.6",
+      "tipo": "serve"
+    },
+    {
+      "da": "fis:B1.4",
+      "a": "mus:A1.6",
+      "tipo": "aiuta"
+    },
+    {
+      "da": "mus:A1.1",
+      "a": "mus:A1.6",
+      "tipo": "serve"
+    },
+    {
+      "da": "mus:A1.6",
+      "a": "mus:A1.14",
+      "tipo": "serve"
+    },
+    {
+      "da": "mus:A1.14",
+      "a": "mus:D1.2",
+      "tipo": "serve"
+    },
+    {
+      "da": "fis:B1.4",
+      "a": "mus:A1.4",
+      "tipo": "aiuta"
+    },
+    {
+      "da": "mus:A1.4",
+      "a": "mus:B2.1",
+      "tipo": "serve"
+    },
+    {
+      "da": "mus:B2.1",
+      "a": "mus:B2.6",
+      "tipo": "serve"
+    },
+    {
+      "da": "mus:B2.6",
+      "a": "mus:B2.10",
+      "tipo": "serve"
+    },
+    {
+      "da": "mus:B2.6",
+      "a": "mus:K1.1",
+      "tipo": "serve"
+    },
+    {
+      "da": "mus:K1.1",
+      "a": "mus:K1.2",
+      "tipo": "serve"
+    },
+    {
+      "da": "mus:A1.1",
+      "a": "mus:A1.2",
+      "tipo": "serve"
+    },
+    {
+      "da": "mus:A1.2",
+      "a": "tea:B1.1",
+      "tipo": "serve"
+    },
+    {
+      "da": "tea:B1.1",
+      "a": "tea:B1.4",
+      "tipo": "serve"
+    },
+    {
+      "da": "mus:K1.1",
+      "a": "tea:H2.4",
+      "tipo": "vicino"
+    },
+    {
+      "da": "tea:B1.4",
+      "a": "tea:H2.4",
+      "tipo": "serve"
+    },
+    {
+      "da": "mus:K1.1",
+      "a": "mus:K1.15",
+      "tipo": "serve"
+    }
+  ],
+  "prerequisiti_mancanti": []
+}

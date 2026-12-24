@@ -387,6 +387,10 @@ Ogni nodo è una riga con questo formato, pensato per essere estratto automatica
 - **A11.2** Fattorizzazione di interi e sua difficoltà computazionale · [4] · ⟵ A1.3.3, A1.4.3 · ⟶ N3.3, T4
 - **A11.3** Logaritmo discreto · [4] · ⟵ A4.4.2, A1.4.3 · ⟶ N3.3
 - **A11.4** Reticoli (lattice) e problemi difficili su reticolo · [4] · ⟵ A5.2.1, A11.2 · ⟶ N10
+- **A11.5** Test di primalità deterministico AKS · [4] · ⟵ A11.1
+- **A11.6** Crivello quadratico e dei campi di numeri · [4] · ⟵ A11.2
+- **A11.7** Algoritmi rho di Pollard · [4] · ⟵ A11.2
+- **A11.8** Radici primitive e residui quadratici · [3–4] · ⟵ A1.4.4
 
 ---
 

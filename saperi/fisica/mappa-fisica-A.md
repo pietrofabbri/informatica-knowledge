@@ -41,3 +41,36 @@
 - **A3.10** Zero assoluto e basse temperature · [2] · ⟵ A3.6 · ▸ teoria
 - **A3.11** Transizioni di fase: perché tutto cambia di colpo · [2–3] · ⟵ A3.5, A3.8 · ▸ teoria
 - **A3.12** Boltzmann: dal caso alle leggi del calore · [3] · ⟵ A3.8 · ▸ teoria
+
+## A4 Fluidi, calore, materia
+- **A4.1** Viscosità: miele e acqua · [1–2] · ⟵ A2.10 · ▸ teoria
+- **A4.2** Turbolenza e numero di Reynolds · [2–3] · ⟵ A4.1, A2.12 · ▸ teoria
+- **A4.3** Bernoulli e Venturi · [2] · ⟵ A2.12 · ▸ teoria
+- **A4.4** Tensione superficiale e capillarità · [1–2] · ⟵ A2.10 · ▸ teoria
+- **A4.5** Navier-Stokes: equazioni che sappiamo scrivere e non risolvere · [3–4] · ⟵ A4.2 · ▸ teoria
+- **A4.6** Calore specifico e calore latente · [1–2] · ⟵ A3.3 · ▸ teoria
+- **A4.7** Dilatazione termica · [1] · ⟵ A3.3 · ▸ teoria
+- **A4.8** Cicli termodinamici: Carnot, Otto, frigorifero · [2–3] · ⟵ A3.7 · ▸ teoria
+- **A4.9** Entalpia ed energia libera · [3] · ⟵ A3.8 · ▸ teoria
+- **A4.10** Corpo nero e irraggiamento · [2–3] · ⟵ A3.4 · ▸ teoria
+- **A4.11** Plasma: il quarto stato · [2] · ⟵ A3.5 · ▸ teoria
+- **A4.12** Cristalli liquidi · [2] · ⟵ A3.5 · ▸ teoria
+- **A4.13** Attrito, usura, lubrificazione · [2] · ⟵ A2.4 · ▸ teoria
+
+## A5 Meccanica più a fondo
+- **A5.1** Tensione, deformazione, modulo di Young · [2–3] · ⟵ A2.13 · ▸ teoria
+- **A5.2** Momento d'inerzia e giroscopio · [2–3] · ⟵ A2.11 · ▸ teoria
+- **A5.3** Energia potenziale e cinetica: i conti · [2] · ⟵ A3.1 · ▸ teoria
+- **A5.4** Minima azione: Lagrange · [3–4] · ⟵ A5.3 · ▸ teoria
+- **A5.5** Hamilton e lo spazio delle fasi · [4] · ⟵ A5.4 · ▸ teoria
+- **A5.6** Noether: a ogni simmetria una quantità conservata · [3–4] · ⟵ A3.2 · ▸ teoria
+- **A5.7** Caos deterministico e pendolo doppio · [2–3] · ⟵ B1.1 · ⇄ inf:S14.2 · ▸ teoria
+- **A5.8** Grandezze, dimensioni, unità del SI · [1–2] · ⟵ A1.1 · ▸ teoria
+- **A5.9** Costanti fondamentali · [2–3] · ⟵ A5.8 · ▸ teoria
+- **A5.10** Misurare il tempo: meridiana, pendolo, quarzo · [1] · ⟵ B1.1 · ▸ teoria
+- **A5.11** Misurare lunghezze: dal regolo all'interferometro · [1–2] · ⟵ A5.8 · ▸ teoria
+- **A5.12** Misurare la temperatura: scale e termometri · [1] · ⟵ A3.3 · ▸ teoria
+- **A5.13** Pianta, vela, aereo: forze in equilibrio · [1–2] · ⟵ A1.4 · ▸ teoria
+- **A5.14** Fisica dello sport: palla, salto, bicicletta · [2] · ⟵ A2.12 · ▸ teoria
+- **A5.15** Fisica in cucina: pentola a pressione, microonde, schiuma · [1–2] · ⟵ A3.5 · ▸ teoria
+- **A5.16** Meteorite in caduta e velocità limite · [2] · ⟵ A2.4 · ▸ teoria

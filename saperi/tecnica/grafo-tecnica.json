@@ -2,7 +2,7 @@
  "mappa": "tecnica",
  "nome": "Tecnica e vita pratica",
  "codice": "tec",
- "versione": "0.2.0",
+ "versione": "0.3.0",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -16,14 +16,31 @@
    "aree": {
     "B": "Vita pratica"
    }
+  },
+  {
+   "nome": "Fare con le mani",
+   "aree": {
+    "C": "Casa e vita quotidiana"
+   }
   }
  ],
  "rami": {
   "A1": "Macchine",
   "A2": "Edifici e acqua",
   "A3": "Libri e strumenti",
+  "A4": "Energia",
+  "A5": "Materiali e lavorazioni",
+  "A6": "Trasporti e spazio",
+  "A7": "Elettronica e comunicazione",
+  "A8": "Pensare la tecnica",
   "B1": "Terra e cucina",
-  "B2": "Mani e strada"
+  "B2": "Mani e strada",
+  "B3": "Agricoltura e cibo",
+  "C1": "Abitare",
+  "C2": "Vestirsi",
+  "C3": "A tavola",
+  "C4": "Utensili, strumenti, mezzi",
+  "C5": "Nascere, crescere, stare insieme"
  },
  "nodi": [
   {
@@ -774,6 +791,1597 @@
    "sostiene": []
   },
   {
+   "id": "A4.1",
+   "area": "A",
+   "titolo": "Carbone, petrolio, gas",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.2",
+   "area": "A",
+   "titolo": "Acqua: dighe e turbine",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.3",
+   "area": "A",
+   "titolo": "Vento",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.4",
+   "area": "A",
+   "titolo": "Sole: fotovoltaico e termico",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.5",
+   "area": "A",
+   "titolo": "Geotermia e biomasse",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.6",
+   "area": "A",
+   "titolo": "Rete elettrica: equilibrio a ogni istante",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.10"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.7",
+   "area": "A",
+   "titolo": "Accumulare energia: pompaggi, batterie, idrogeno",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A4.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A4.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "chi:B1.9"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.8",
+   "area": "A",
+   "titolo": "Reattori nucleari: come funzionano",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.9",
+   "area": "A",
+   "titolo": "Efficienza e consumi: leggere una bolletta",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A4.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A4.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.10",
+   "area": "A",
+   "titolo": "Motore a scoppio e diesel",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.11",
+   "area": "A",
+   "titolo": "Turbine e motori a reazione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A4.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A4.10"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.1",
+   "area": "A",
+   "titolo": "Selce, osso, legno: i primi attrezzi",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.11"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.2",
+   "area": "A",
+   "titolo": "Ceramica: tornio, cottura, smalto",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.7"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.3",
+   "area": "A",
+   "titolo": "Fondere e forgiare: rame, bronzo, ferro",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.7"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.4",
+   "area": "A",
+   "titolo": "Acciaio: altoforno, Bessemer, forno elettrico",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A5.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A5.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.5",
+   "area": "A",
+   "titolo": "Vetro soffiato, float, temprato",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.7"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.6",
+   "area": "A",
+   "titolo": "Gomma: Goodyear e vulcanizzazione",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.7"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.7",
+   "area": "A",
+   "titolo": "Cuoio e concia",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.7"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.8",
+   "area": "A",
+   "titolo": "Compositi: vetroresina, fibra di carbonio",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.7"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.9",
+   "area": "A",
+   "titolo": "Saldare, incollare, avvitare",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.7"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.10",
+   "area": "A",
+   "titolo": "Stampaggio e catena di montaggio",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.7"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.11",
+   "area": "A",
+   "titolo": "Officina: tolleranze e misura",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.12",
+   "area": "A",
+   "titolo": "Fibre naturali: lana, lino, cotone, seta",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A3.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A3.6"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.13",
+   "area": "A",
+   "titolo": "Fibre artificiali e sintetiche",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A5.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A5.12"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.14",
+   "area": "A",
+   "titolo": "Telaio: da quello a pesi a Jacquard",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A3.6"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:U1.4"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.15",
+   "area": "A",
+   "titolo": "Maglia, feltro, ricamo, merletto",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A3.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A3.6"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.1",
+   "area": "A",
+   "titolo": "Ruota e carro",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.8"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.2",
+   "area": "A",
+   "titolo": "Barche, vele, timone",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.8"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.3",
+   "area": "A",
+   "titolo": "Navigare senza GPS: astrolabio, sestante, cronometro",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A6.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A6.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fis:D1.2",
+    "mat:A1.10"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.4",
+   "area": "A",
+   "titolo": "Ferrovia: vapore, elettrico, alta velocità",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.8"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.5",
+   "area": "A",
+   "titolo": "Automobile: come è fatta",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.8"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.6",
+   "area": "A",
+   "titolo": "Bicicletta: storia ed equilibrio",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.8"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.7",
+   "area": "A",
+   "titolo": "Mongolfiere e dirigibili",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.8"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.8",
+   "area": "A",
+   "titolo": "Aeroplano: dai Wright al jet",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.8"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.9",
+   "area": "A",
+   "titolo": "Elicotteri e droni",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A6.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A6.8"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.10",
+   "area": "A",
+   "titolo": "Navi portacontainer",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A6.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A6.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.11",
+   "area": "A",
+   "titolo": "Razzi e propulsione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.8"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.12",
+   "area": "A",
+   "titolo": "Satelliti e orbite utili",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A6.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A6.11"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.13",
+   "area": "A",
+   "titolo": "Stazione spaziale e vita in orbita",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A6.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A6.12"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.14",
+   "area": "A",
+   "titolo": "Ritorno alla Luna: Artemis",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A6.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A6.11"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.15",
+   "area": "A",
+   "titolo": "Strade, gallerie, canali",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A2.6"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.16",
+   "area": "A",
+   "titolo": "Trasporto pubblico e mobilità urbana",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.8"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A7.1",
+   "area": "A",
+   "titolo": "Telegrafo e Morse",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.10"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A7.2",
+   "area": "A",
+   "titolo": "Telefono",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A7.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A7.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A7.3",
+   "area": "A",
+   "titolo": "Radio: Marconi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A7.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A7.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A7.4",
+   "area": "A",
+   "titolo": "Televisione",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A7.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A7.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A7.5",
+   "area": "A",
+   "titolo": "Lampadina, LED, luce nelle case",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.10"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A7.6",
+   "area": "A",
+   "titolo": "Resistenze, condensatori, transistor: leggere uno schema",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.10"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:C4.1"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A7.7",
+   "area": "A",
+   "titolo": "Circuiti integrati: come si fabbrica un chip",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A7.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A7.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:C8.3"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A7.8",
+   "area": "A",
+   "titolo": "Sensori e attuatori",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A7.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A7.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:R5.4",
+    "inf:R1.1"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A7.9",
+   "area": "A",
+   "titolo": "Automazione industriale e PLC",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A7.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A7.8"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:R5.1"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A7.10",
+   "area": "A",
+   "titolo": "Robot: dai bracci agli umanoidi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A7.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A7.9"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:R6.1.1"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A7.11",
+   "area": "A",
+   "titolo": "Fotografia: dalla lastra al sensore",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A3.5"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A7.12",
+   "area": "A",
+   "titolo": "Elettrodomestici: come hanno cambiato la casa",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.9"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A7.13",
+   "area": "A",
+   "titolo": "Tecnologia assistiva: ausili e accessibilità",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.12"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:U8.3",
+    "ped:N1.16"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A8.1",
+   "area": "A",
+   "titolo": "Che cos'è un'invenzione; che cos'è un'innovazione",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.11"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A8.2",
+   "area": "A",
+   "titolo": "Brevetti e segreto",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.11"
+   ],
+   "profondita": 3,
+   "corrisponde": [
+    "inf:U4.6"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "dir:B3.1"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A8.3",
+   "area": "A",
+   "titolo": "Tecnica e lavoro: che cosa cambia con le macchine",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A8.4",
+   "area": "A",
+   "titolo": "Progettare: requisiti, prototipi, prove",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A8.5",
+   "area": "A",
+   "titolo": "Sistemi complessi e affidabilità",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A8.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A8.4"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A8.6",
+   "area": "A",
+   "titolo": "Disastri tecnologici: Titanic, Challenger, Vajont",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A8.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A8.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "psi:S1.9"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A8.7",
+   "area": "A",
+   "titolo": "Standard: perché le viti si avvitano",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.5"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A8.8",
+   "area": "A",
+   "titolo": "Tecnologie appropriate e low-tech",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.12"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A8.9",
+   "area": "A",
+   "titolo": "Leonardo e gli ingegneri del Rinascimento",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.11"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A8.10",
+   "area": "A",
+   "titolo": "Tecnica in Cina: polvere da sparo, bussola, stampa",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.11"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A8.11",
+   "area": "A",
+   "titolo": "Tecnica nel mondo islamico: al-Jazarī",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A8.12",
+   "area": "A",
+   "titolo": "Armi e storia: dalla spada al drone",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "A1.11"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A8.13",
+   "area": "A",
+   "titolo": "Obsolescenza e diritto alla riparazione",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-A.md",
+   "prereq_espansi": [
+    "B2.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "B1.1",
    "area": "B",
    "titolo": "Suolo, acqua, compost",
@@ -1304,6 +2912,1808 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.1",
+   "area": "B",
+   "titolo": "Aratro, rotazioni, irrigazione",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-tecnica-B.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.2",
+   "area": "B",
+   "titolo": "Rivoluzione verde: rese e costi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-B.md",
+   "prereq_espansi": [
+    "B3.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.3",
+   "area": "B",
+   "titolo": "Allevare: bovini, ovini, suini, pollame",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-B.md",
+   "prereq_espansi": [
+    "B1.8"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.4",
+   "area": "B",
+   "titolo": "Pesca e acquacoltura",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-B.md",
+   "prereq_espansi": [
+    "B1.8"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.5",
+   "area": "B",
+   "titolo": "Apicoltura",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-B.md",
+   "prereq_espansi": [
+    "B1.8"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.6",
+   "area": "B",
+   "titolo": "Selvicoltura",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-B.md",
+   "prereq_espansi": [
+    "B1.8"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.7",
+   "area": "B",
+   "titolo": "Vite e vino",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-B.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.8",
+   "area": "B",
+   "titolo": "Olivo e olio",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-B.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.9",
+   "area": "B",
+   "titolo": "Birra e distillati",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-B.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.10",
+   "area": "B",
+   "titolo": "Formaggi e latte fermentato",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-B.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "chi:B2.3"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.11",
+   "area": "B",
+   "titolo": "Riso, mais, patata: piante che cambiano la storia",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-B.md",
+   "prereq_espansi": [
+    "B1.10"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.12",
+   "area": "B",
+   "titolo": "Zucchero, caffè, tè, cacao",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-B.md",
+   "prereq_espansi": [
+    "B1.10"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.13",
+   "area": "B",
+   "titolo": "Spezie",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-B.md",
+   "prereq_espansi": [
+    "B1.10"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.14",
+   "area": "B",
+   "titolo": "Pasta, polenta, pane: cucine regionali italiane",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-B.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.15",
+   "area": "B",
+   "titolo": "Cucine del mondo: indiana, cinese, giapponese, messicana, araba",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-B.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.16",
+   "area": "B",
+   "titolo": "Tecniche di cottura",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-B.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.17",
+   "area": "B",
+   "titolo": "Industria alimentare e cibi ultraprocessati",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-B.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "med:F2.1"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.18",
+   "area": "B",
+   "titolo": "Permacultura e agroforestazione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-B.md",
+   "prereq_espansi": [
+    "B1.8"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.19",
+   "area": "B",
+   "titolo": "Orti urbani e comunitari",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-B.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.20",
+   "area": "B",
+   "titolo": "Rose, bulbi, siepi: giardinaggio",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-B.md",
+   "prereq_espansi": [
+    "B1.6"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.21",
+   "area": "B",
+   "titolo": "Compostare in casa",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-B.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.22",
+   "area": "B",
+   "titolo": "Conserve, fermentati, essiccati",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-B.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.1",
+   "area": "C",
+   "titolo": "Casa: capanna, casa a corte, palazzo, condominio",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "A2.2"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.2",
+   "area": "C",
+   "titolo": "Cucina, bagno, camera: storia delle stanze",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "C1.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.3",
+   "area": "C",
+   "titolo": "Mobili: letto, sedia, tavolo, armadio",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "C1.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.4",
+   "area": "C",
+   "titolo": "Riscaldare e raffrescare: camino, stufa, radiatore",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "C1.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.5",
+   "area": "C",
+   "titolo": "Lavarsi e lavare: sapone, lavatoio, lavatrice",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "C1.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.6",
+   "area": "C",
+   "titolo": "Bagno e servizi igienici: una storia",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "A2.5"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.7",
+   "area": "C",
+   "titolo": "Fuoco, candela, lampada a olio",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "C1.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.8",
+   "area": "C",
+   "titolo": "Tende, igloo, iurte, case mobili",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "C1.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.9",
+   "area": "C",
+   "titolo": "Piccole riparazioni in casa",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.10",
+   "area": "C",
+   "titolo": "Animali di casa: cane, gatto e gli altri",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "C1.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "bio:C2.5"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.1",
+   "area": "C",
+   "titolo": "Abiti nella storia: tunica, toga, corsetto, jeans",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A3.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "A3.6"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.2",
+   "area": "C",
+   "titolo": "Scarpe, cappelli, guanti, borse",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "C2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.3",
+   "area": "C",
+   "titolo": "Biancheria e igiene",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "C2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.4",
+   "area": "C",
+   "titolo": "Abiti da lavoro e uniformi",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "C2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.5",
+   "area": "C",
+   "titolo": "Capelli, barbe, parrucche",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "C2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.6",
+   "area": "C",
+   "titolo": "Profumi e trucco: una storia",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "C2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "chi:C3.10"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.7",
+   "area": "C",
+   "titolo": "Tagliare e cucire un capo: il cartamodello",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "B2.7"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.8",
+   "area": "C",
+   "titolo": "Uncinetto, ferri, telaio a mano",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A3.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "A3.6"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.9",
+   "area": "C",
+   "titolo": "Maschere e costumi di festa",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "C2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "tea:A1.5"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.1",
+   "area": "C",
+   "titolo": "Pasti della giornata nella storia",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.2",
+   "area": "C",
+   "titolo": "Pentole, forno, fornelli, microonde",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.3",
+   "area": "C",
+   "titolo": "Posate, piatti, bicchieri",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "C3.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.4",
+   "area": "C",
+   "titolo": "Burro, panna, yogurt, gelato",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.5",
+   "area": "C",
+   "titolo": "Carne e salumi",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.6",
+   "area": "C",
+   "titolo": "Pesce e frutti di mare",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.7",
+   "area": "C",
+   "titolo": "Uova, farine, pasta fresca",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.8",
+   "area": "C",
+   "titolo": "Salse e condimenti: aceto, soia, senape",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.9",
+   "area": "C",
+   "titolo": "Dolci: torte, biscotti, cioccolato",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.10",
+   "area": "C",
+   "titolo": "Zuppe, stufati, insalate",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.11",
+   "area": "C",
+   "titolo": "Tofu, tempeh, seitan",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "B1.10"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.12",
+   "area": "C",
+   "titolo": "Sale: conservare, commerciare, tassare",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.13",
+   "area": "C",
+   "titolo": "Ristoranti, osterie, cibo di strada, fast food",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "C3.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.14",
+   "area": "C",
+   "titolo": "Succhi, bibite, acqua del rubinetto",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "C3.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.15",
+   "area": "C",
+   "titolo": "Pizza: storia di un piatto diventato mondiale",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "B1.9"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.1",
+   "area": "C",
+   "titolo": "Martello, sega, lima, chiave: la cassetta degli attrezzi",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.2",
+   "area": "C",
+   "titolo": "Zappa, falce, aratro, trattore",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.3",
+   "area": "C",
+   "titolo": "Coltelli e affilatura",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "A1.7"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.4",
+   "area": "C",
+   "titolo": "Vite, chiodo, rivetto, dado",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.5",
+   "area": "C",
+   "titolo": "Corde e nodi",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "B2.9"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.6",
+   "area": "C",
+   "titolo": "Penna, matita, pennello, gomma",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "A3.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.7",
+   "area": "C",
+   "titolo": "Macchina da scrivere e fotocopiatrice",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "A3.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.8",
+   "area": "C",
+   "titolo": "Posta: dai corrieri al francobollo",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "B2.5"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.9",
+   "area": "C",
+   "titolo": "Bilance, termometri, barometri, calibri",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "A1.5"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.10",
+   "area": "C",
+   "titolo": "Radar e sonar",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "A1.8"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.11",
+   "area": "C",
+   "titolo": "Metropolitana, tram, funivia, ascensore",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "A1.8"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.12",
+   "area": "C",
+   "titolo": "Porti, aeroporti, stazioni",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "A1.8"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.13",
+   "area": "C",
+   "titolo": "Canoa, zattera, barca a remi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "A1.8"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.14",
+   "area": "C",
+   "titolo": "Carrozze, selle, finimenti: muoversi con gli animali",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "A1.8"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.15",
+   "area": "C",
+   "titolo": "Armature, scudi, castelli",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "A1.11"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.1",
+   "area": "C",
+   "titolo": "Giocattoli: bambola, trottola, aquilone, mattoncini",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "A1.11"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.2",
+   "area": "C",
+   "titolo": "Parco giochi e luna park",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C5.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "C5.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.3",
+   "area": "C",
+   "titolo": "Rompicapi: tangram, puzzle, cubo di Rubik",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C5.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "C5.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "mat:B3.8"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.4",
+   "area": "C",
+   "titolo": "Collezionismo e modellismo",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C5.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "C5.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.5",
+   "area": "C",
+   "titolo": "Zoo, acquari, orti botanici",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C5.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "C5.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.6",
+   "area": "C",
+   "titolo": "Radioamatori, maker, fab lab",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "A1.7"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.7",
+   "area": "C",
+   "titolo": "Accessibilità della casa e della città",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-tecnica-C.md",
+   "prereq_espansi": [
+    "A1.12"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
    "prove": "",
    "sostiene": []
   }

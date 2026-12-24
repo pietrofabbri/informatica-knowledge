@@ -2,7 +2,7 @@
  "mappa": "contemplativi",
  "nome": "Studi contemplativi",
  "codice": "con",
- "versione": "0.3.0",
+ "versione": "0.4.0",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -4543,6 +4543,54 @@
    "richiede": [],
    "agganci": [],
    "vicini": [],
+   "tipo": "dottrina",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.6",
+   "area": "C",
+   "titolo": "La Gītā commentata: Śaṅkara, Rāmānuja, Gandhi",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "C3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-C.md",
+   "prereq_espansi": [
+    "C3.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "dottrina",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.7",
+   "area": "C",
+   "titolo": "Guṇa: tre qualità dell'agire",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-C.md",
+   "prereq_espansi": [
+    "C3.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "san:K4.7"
+   ],
    "tipo": "dottrina",
    "prove": "",
    "sostiene": []
@@ -15530,6 +15578,52 @@
    "sostiene": []
   },
   {
+   "id": "M3.6",
+   "area": "M",
+   "titolo": "Bellezza come via: Enneade I 6",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "M3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-M.md",
+   "prereq_espansi": [
+    "M3.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M3.7",
+   "area": "M",
+   "titolo": "Neoplatonismo in terra d'islam e nel Rinascimento",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "M3.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-M.md",
+   "prereq_espansi": [
+    "M3.4"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "M4.1",
    "area": "M",
    "titolo": "Misteri eleusini",
@@ -21952,6 +22046,29 @@
     "A3.9"
    ],
    "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "R7.5",
+   "area": "R",
+   "titolo": "Inni a Inanna: Enheduanna",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "R7.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-R.md",
+   "prereq_espansi": [
+    "R7.3"
+   ],
+   "profondita": 5,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -29960,6 +30077,52 @@
    "vicini": [
     "log:F5.5"
    ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "W1.10",
+   "area": "W",
+   "titolo": "Critiche: neutralità, neoliberismo, religione a scuola",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "W1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-W.md",
+   "prereq_espansi": [
+    "W1.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "W1.11",
+   "area": "W",
+   "titolo": "Studi contemplativi in università: corsi e centri",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "W1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-contemplativi-W.md",
+   "prereq_espansi": [
+    "W1.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
    "tipo": "metodo",
    "prove": "",
    "sostiene": []

@@ -25,3 +25,31 @@
 - **A2.6** Forze tra molecole: perché bolle, perché attacca · [2] · ⟵ A2.5 · ▸ teoria
 - **A2.7** Cristalli e solidi amorfi · [2] · ⟵ A2.1 · ▸ teoria
 - **A2.8** Colloidi, gel, schiume · [2] · ⟵ A2.4 · ▸ teoria
+
+## A3 Elementi uno per uno
+- **A3.1** Idrogeno ed elio · [1] · ⟵ A1.3 · ▸ descrizione
+- **A3.2** Metalli alcalini e alcalino-terrosi · [1–2] · ⟵ A1.3 · ▸ descrizione
+- **A3.3** Alogeni · [1–2] · ⟵ A1.3 · ▸ descrizione
+- **A3.4** Gas nobili · [1] · ⟵ A1.3 · ▸ descrizione
+- **A3.5** Carbonio e silicio · [1–2] · ⟵ A1.3 · ▸ descrizione
+- **A3.6** Azoto e fosforo · [1–2] · ⟵ A1.3 · ▸ descrizione
+- **A3.7** Ossigeno e zolfo · [1–2] · ⟵ A1.3 · ▸ descrizione
+- **A3.8** Metalli di transizione: ferro, rame, zinco · [1–2] · ⟵ A1.3 · ▸ descrizione
+- **A3.9** Oro, argento, platino · [1] · ⟵ A1.3 · ▸ descrizione
+- **A3.10** Alluminio, stagno, piombo · [1–2] · ⟵ A1.3 · ▸ descrizione
+- **A3.11** Mercurio · [1–2] · ⟵ A1.3 · ⇄ fis:D4.2 · ▸ descrizione
+- **A3.12** Terre rare · [2] · ⟵ A1.3 · ▸ descrizione
+- **A3.13** Uranio ed elementi artificiali · [2] · ⟵ A1.3, A1.5 · ▸ descrizione
+- **A3.14** Allotropi: diamante, grafite, ozono · [1–2] · ⟵ A1.4 · ▸ descrizione
+- **A3.15** Elettronegatività e altre proprietà periodiche · [2] · ⟵ A1.9 · ▸ descrizione
+
+## A4 Composti inorganici
+- **A4.1** Dare nome ai composti · [1–2] · ⟵ A1.4 · ▸ descrizione
+- **A4.2** Ossidi, idrossidi, acidi · [2] · ⟵ A4.1 · ▸ descrizione
+- **A4.3** Sali · [1–2] · ⟵ A2.1 · ▸ descrizione
+- **A4.4** Complessi e chimica di coordinazione · [3–4] · ⟵ A1.9 · ▸ descrizione
+- **A4.5** Silicati · [2–3] · ⟵ A2.7 · ▸ descrizione
+- **A4.6** Leghe: bronzo, ottone, acciaio · [1–2] · ⟵ A3.8 · ▸ descrizione
+- **A4.7** Emulsioni e tensioattivi · [1–2] · ⟵ A2.4 · ▸ descrizione
+- **A4.8** Osmosi e proprietà colligative · [2–3] · ⟵ A2.3 · ▸ descrizione
+- **A4.9** Diagrammi di fase · [2–3] · ⟵ A2.6 · ▸ descrizione

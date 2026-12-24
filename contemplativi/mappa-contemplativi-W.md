@@ -12,6 +12,8 @@
 - **W1.3** Attenzione come tema educativo: Weil, James, Montessori · [2–3] · ⟵ W1.1 · ▸ metodo
 - **W1.4** Parker Palmer: chi è la persona che insegna · [3] · ⟵ W1.1 · ▸ metodo
 - **W1.9** Contemplazione e discipline scientifiche · [2–3] · ⟵ S4.4 · ⇄ log:F5.5 · ▸ metodo
+- **W1.10** Critiche: neutralità, neoliberismo, religione a scuola · [3] · ⟵ W1.1 · ▸ metodo
+- **W1.11** Studi contemplativi in università: corsi e centri · [2–3] · ⟵ W1.2 · ▸ metodo
 
 ## W3 Costruire una pratica
 - **W3.1** Scegliere una pratica adatta · [1–2] · ⟵ B1.5, V1.2 · ▸ pratica

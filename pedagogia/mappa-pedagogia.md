@@ -77,8 +77,8 @@ Una mappa della pedagogia come **grafo orientato aciclico delle propedeuticità*
 
 ## Legami con le altre mappe
 
-- **Riceve da:** Psicologia 26, Sociologia 20, Diritto e politica 19, Storia 15, Medicina 9, Informatica 8, Filosofia 8, Economia 7, Antropologia 5, Letteratura 5, Geografia, Terra, clima 4, Arte e immagine 4, Linguistica 3, Matematica 3, Tecnica e vita pratica 2, Musica, danza, teatro 2, Religioni 1.
-- **È prerequisito di argomenti in:** Musica, danza, teatro 1.
+- **Riceve da:** Psicologia 26, Sociologia 20, Diritto e politica 19, Storia 15, Medicina 9, Informatica 8, Filosofia 8, Economia 7, Antropologia 5, Letteratura 5, Geografia, Terra, clima 4, Arte e immagine 4, Linguistica 3, Matematica 3, Tecnica e vita pratica 2, Musica 1, Teatro e danza 1, Religioni 1.
+- **È prerequisito di argomenti in:** Teatro e danza 1.
 
 96 argomenti di didattica che stavano nelle altre mappe hanno qui il loro erede.
 

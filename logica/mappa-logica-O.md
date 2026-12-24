@@ -48,3 +48,5 @@
 - **O5.2** Perché "non lo so" non è un terzo valore di verità · [3] · ⟵ O1.2, O2.6
 - **O5.3** Quali proprietà deve avere una negazione? Classica, intuizionista, di De Morgan · [3–4] · ⟵ O1.8, N1.4
 - **O5.4** Logiche transconsistenti senza transitività o riflessività · [4] · ⟵ K4.1, S2.3 · ◇ fil
+- **O5.5** Logiche dell'insensato: Bochvar e Halldén · [4] · ⟵ O5.2
+- **O5.6** Logiche senza contrazione · [4] · ⟵ O5.4

@@ -81,6 +81,7 @@
 - **F8.3** Semantica denotazionale · [4] · ⟵ G1.1, F2.3, A3.2.4
 - **F8.4** Semantica assiomatica: logica di Hoare · [3–4] · ⟵ G1.1, F2.3, A2.3.6, E9.1
 - **F8.5** Precondizione più debole (Dijkstra) · [4] · ⟵ F8.4
+- **F8.6** Sintassi astratta e regole di inferenza · [3] · ⟵ —
 
 ## F9 Metodi formali e verifica
 - **F9.1** Specifica formale (Z, TLA+, Alloy) · [3–4] · ⟵ A2.2.2, H11
@@ -96,6 +97,9 @@
 - **F10.2** Incomprimibilità e casualità · [4] · ⟵ F10.1
 - **F10.3** Non calcolabilità della complessità di Kolmogorov · [4] · ⟵ F10.1, F4.2
 - **F10.4** Induzione di Solomonoff e principio MDL · [4] · ⟵ F10.1, A8.4.3
+- **F10.5** Numero Omega di Chaitin · [4] · ⟵ F10.3
+- **F10.6** Sequenze casuali secondo Martin-Löf · [4] · ⟵ F10.2 · ⇄ log:R3.7
+- **F10.7** Compressione come misura di somiglianza · [4] · ⟵ F10.1
 
 ## F11 Crittografia teorica e teoria dei giochi algoritmica
 - **F11.1** Funzioni unidirezionali e generatori pseudocasuali · [4] · ⟵ F5.2, A7.2.5
@@ -110,6 +114,9 @@
 - **F12.2** Dimensione di Vapnik-Chervonenkis · [4] · ⟵ F12.1
 - **F12.3** Apprendimento online e rimpianto · [4] · ⟵ F12.1
 - **F12.4** Teoremi "no free lunch" · [4] · ⟵ F12.1
+- **F12.5** Compromesso tra distorsione e varianza, in teoria · [4] · ⟵ F12.1
+- **F12.6** Boosting: unire apprendenti deboli · [4] · ⟵ F12.1
+- **F12.7** Perché le reti enormi generalizzano: un problema aperto · [4] · ⟵ F12.2
 
 ## F13 Modelli formali della concorrenza
 - **F13.1** Reti di Petri: posti, transizioni, marcature · [3] · ⟵ A4.3.1

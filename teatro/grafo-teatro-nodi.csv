@@ -1,0 +1,258 @@
+id,area,titolo,liv_min,liv_max,profondita,prerequisiti_diretti
+A1.1,A,"Teatro: testo, attore, spazio, pubblico",1,1,0,
+A1.2,A,Spazio scenico: dal cerchio alla scatola,1,1,1,A1.1
+A1.3,A,"Diventare un altro: Stanislavskij, Brecht, Grotowski",2,2,1,A1.1
+A1.4,A,"Voce in scena: respiro, dizione, intenzione",1,2,1,A1.1
+A1.5,A,"Maschera, clown, commedia dell'arte",1,2,1,A1.1
+A1.6,A,"Nō, kathakali, opera di Pechino",2,2,1,A1.1
+A1.7,A,Improvvisazione teatrale: dire sì,1,1,1,A1.1
+A1.8,A,Teatro dell'oppresso,2,2,1,A1.1
+A1.9,A,"Tragedia, commedia, dramma: una storia",1,2,1,A1.1
+A1.10,A,"Artaud, Brook, Living Theatre",2,2,2,A1.3
+A1.11,A,Drammaturgia: costruire una scena,1,2,1,A1.1
+A1.12,A,"Luci, scene, costumi",1,1,2,A1.2
+A1.13,A,Doppiaggio e lettura ad alta voce,1,2,2,A1.4
+A1.14,A,Marionette e burattini,1,1,1,A1.1
+A1.15,A,"Teatro di narrazione: Fo, Paolini, Curino",1,2,1,A1.1
+A1.16,A,"Pubblico: chi guarda, come, perché",1,1,1,A1.1
+A1.17,A,Prove: come nasce uno spettacolo,1,2,1,A1.1
+A1.18,A,"Monologo, dialogo, a parte",1,1,2,A1.11
+A1.19,A,Quarta parete,1,2,2,A1.2
+B1.1,B,"Danza: peso, spazio, tempo",1,1,0,
+B1.2,B,Laban: descrivere un movimento,2,2,1,B1.1
+B1.3,B,"Balletto e danza moderna: Duncan, Graham",1,2,1,B1.1
+B1.4,B,Danze sacre e danze popolari,1,2,1,B1.1
+B1.5,B,"Ballare in coppia: guidare, seguire",1,2,1,B1.1
+B1.6,B,"Tango: abbraccio, ascolto, improvvisazione",1,2,2,B1.5
+B1.7,B,Contact improvisation,2,2,2,B1.5
+B1.8,B,Danza classica indiana,2,2,2,B1.4
+B1.9,B,Hip hop e danze urbane,1,1,1,B1.1
+B1.10,B,Teatrodanza: Pina Bausch,2,2,2,B1.3
+B1.11,B,Butoh,2,3,2,B1.3
+B1.12,B,Coreografia: comporre il movimento,1,2,1,B1.1
+B1.13,B,Improvvisare danzando,1,2,1,B1.1
+B1.14,B,Notare la danza: da Feuillet alla Labanotation,2,2,2,B1.2
+C1.1,C,Che cosa fa un attore? Immedesimazione e distanza,2,2,2,A1.3
+C1.2,C,Paradosso dell'attore: Diderot,2,2,3,C1.1
+C1.3,C,Stanislavskij: azioni fisiche e circostanze date,2,2,2,A1.3
+C1.4,C,"Actors Studio: Strasberg, Adler, Meisner",2,2,3,C1.3
+C1.5,C,Mejerchol'd e la biomeccanica,2,3,3,C1.3
+C1.6,C,Michail Čechov: gesto psicologico,2,3,3,C1.3
+C1.7,C,Brecht: straniamento,2,2,2,A1.3
+C1.8,C,Grotowski: teatro povero,2,2,3,A1.10
+C1.9,C,Barba e l'antropologia teatrale,2,3,4,C1.8
+C1.10,C,"Lecoq: corpo, maschera, clown",2,2,2,A1.5
+C1.11,C,"Viewpoints: Overlie, Bogart",2,3,3,C1.1
+C1.12,C,Presenza scenica: che cosa la rende,2,2,3,C1.1
+C2.1,C,Respirare e sostenere la voce,1,2,2,A1.4
+C2.2,C,"Dizione: accenti, vocali aperte e chiuse",1,1,2,A1.4
+C2.3,C,"Intenzioni, sottotesto, pause",1,2,2,A1.4
+C2.4,C,Dire un verso,2,2,3,C2.3
+C2.5,C,"Linklater, Fitzmaurice, Roy Hart: metodi per la voce",2,3,3,C2.1
+C2.6,C,"Mimo e pantomima: Decroux, Marceau",1,2,2,A1.5
+C2.7,C,Maschera neutra,2,2,3,C1.10
+C2.8,C,Combattimento scenico,1,2,3,C2.1
+C2.9,C,Tecnica Alexander e Feldenkrais per chi sta in scena,2,2,3,C2.1
+C3.1,C,Viola Spolin e i giochi teatrali,1,2,2,A1.7
+C3.2,C,"Keith Johnstone: status, accettare, rilanciare",1,2,2,A1.7
+C3.3,C,Match d'improvvisazione,1,1,3,C3.2
+C3.4,C,Long form: Harold e Del Close,2,2,3,C3.2
+C3.5,C,Playback theatre,2,2,2,A1.7
+C3.6,C,Teatro-forum e teatro invisibile,2,2,2,A1.8
+C3.7,C,Psicodramma: Moreno,2,2,2,A1.7
+D1.1,D,"Nasce il regista: Meiningen, Antoine",2,2,1,A1.1
+D1.2,D,Appia e Craig: scena come visione,2,2,2,A1.2
+D1.3,D,"Struttura di un dramma: atti, scene, conflitto",1,2,2,A1.11
+D1.4,D,"Unità di tempo, luogo, azione",1,2,3,D1.3
+D1.5,D,"Drammaturgia dell'attore, della scena, dello spettatore",2,3,3,D1.3
+D1.6,D,Adattare un testo,2,2,3,D1.3
+D1.7,D,Tradurre per il teatro,2,2,4,D1.6
+D1.8,D,Drammaturgia postdrammatica: Lehmann,3,3,4,D1.5
+D1.9,D,"Provare: tavolino, piedi, filata, generale",1,2,2,A1.17
+D1.10,D,Aristotele: la Poetica e il teatro,2,2,3,D1.3
+D2.1,D,Scenografia,1,2,3,A1.12
+D2.2,D,"Luci: colore, angolo, atmosfera",1,2,3,A1.12
+D2.3,D,Costume,1,1,3,A1.12
+D2.4,D,Trucco e parrucco,1,1,3,A1.12
+D2.5,D,Suono e musica di scena,1,2,3,A1.12
+D2.6,D,"Macchineria: argani, quinte, botole",1,2,2,A1.2
+D2.7,D,"Direttore di scena, attrezzista, macchinista",1,1,4,D2.1
+D2.8,D,Sicurezza in teatro,1,2,5,D2.7
+D2.9,D,Video e tecnologie in scena,2,2,4,D2.2
+D3.1,D,Teatro greco e teatro romano: come sono fatti,1,1,2,A1.2
+D3.2,D,Globe e corrales,1,2,3,D3.1
+D3.3,D,Teatro all'italiana,1,2,3,D3.1
+D3.4,D,"Teatro Olimpico, Farnese, Comunale di Ferrara",1,2,4,D3.3
+D3.5,D,Bayreuth: il buio in sala,2,2,4,D3.3
+D3.6,D,"Spazi non teatrali: strade, fabbriche, carceri",1,2,2,A1.2
+D3.7,D,Teatri di Ferrara e della via Emilia,1,1,5,D3.4
+D3.8,D,Teatro nell'antica Asia: palcoscenici del nō e del kathakali,2,2,2,A1.6
+D3.9,D,"Palcoscenico, graticcio, golfo mistico: le parole del teatro",1,1,4,D3.3
+D3.10,D,"Biglietteria, maschere, foyer: andare a teatro",1,1,2,A1.16
+E1.1,E,Rito e teatro: un'origine discussa,2,2,2,A1.9
+E1.2,E,"Eschilo, Sofocle, Euripide",1,2,2,A1.9
+E1.3,E,Aristofane e Menandro,1,2,3,E1.2
+E1.4,E,"Coro, attore, maschera in Grecia",1,2,3,E1.2
+E1.5,E,"Plauto, Terenzio, Seneca",1,2,4,E1.3
+E1.6,E,"Mimi, pantomimi, giochi a Roma",1,2,5,E1.5
+E1.7,E,Sacre rappresentazioni e misteri,2,2,3,E1.1
+E1.8,E,Giullari e feste dei folli,2,2,4,E1.7
+E2.1,E,Teatro alla corte estense: Ariosto e la commedia,1,2,5,E1.5
+E2.2,E,Mandragola,1,2,6,E2.1
+E2.3,E,Aminta e la favola pastorale,2,2,6,E2.1
+E2.4,E,Ruzante,2,2,6,E2.1
+E2.5,E,Commedia dell'arte: canovacci e lazzi,1,1,2,A1.5
+E2.6,E,"Arlecchino, Pantalone, Dottore, Colombina",1,1,3,E2.5
+E2.7,E,Isabella Andreini e le prime attrici,1,2,3,E2.5
+E2.8,E,Teatro elisabettiano: Marlowe e i teatri di Londra,1,2,2,A1.9
+E2.9,E,Shakespeare: tragedie,1,2,3,E2.8
+E2.10,E,"Shakespeare: commedie, drammi storici, romanzeschi",1,2,3,E2.8
+E2.11,E,"Lope de Vega, Calderón: La vita è sogno",2,2,2,A1.9
+E2.12,E,Corneille e Racine,2,2,4,D1.4
+E2.13,E,Molière,1,2,3,E2.5
+E2.14,E,"Intermezzi, macchine, feste barocche",2,2,3,D2.6
+F1.1,F,Goldoni: dalla maschera al carattere,1,2,4,E2.6
+F1.2,F,Gozzi e le fiabe teatrali,2,2,5,F1.1
+F1.3,F,Alfieri tragico,2,2,4,D1.4
+F1.4,F,"Lessing, Goethe, Schiller",2,2,3,D1.3
+F1.5,F,"Dramma romantico: Hugo, Manzoni",2,2,4,F1.4
+F1.6,F,"Grande attore: Duse, Salvini, Bernhardt",1,2,2,A1.9
+F1.7,F,"Melodramma, vaudeville, pièce bien faite",2,2,5,F1.5
+F1.8,F,Naturalismo e verismo in scena,2,2,6,F1.7
+F1.9,F,Ibsen: Casa di bambola,2,2,7,F1.8
+F1.10,F,Strindberg,2,2,8,F1.9
+F1.11,F,Čechov: Il giardino dei ciliegi,2,2,8,F1.9
+F1.12,F,Wilde e Shaw,2,2,6,F1.7
+F2.1,F,Ubu re: Jarry,2,2,6,F1.7
+F2.2,F,Futuristi e dadaisti in scena,2,2,7,F2.1
+F2.3,F,"Pirandello: Sei personaggi, Enrico IV",1,2,3,A1.18
+F2.4,F,Artaud: teatro della crudeltà,2,3,3,A1.10
+F2.5,F,"Brecht: Madre Coraggio, Galileo",2,2,3,C1.7
+F2.6,F,García Lorca,2,2,5,F1.5
+F2.7,F,"O'Neill, Miller, Williams",2,2,8,F1.9
+F2.8,F,Eduardo De Filippo,1,1,3,F1.6
+F2.9,F,"Totò, Petrolini, varietà e avanspettacolo",1,1,3,F1.6
+F2.10,F,Beckett: Aspettando Godot,2,2,7,F2.1
+F2.11,F,"Ionesco, Genet, Pinter",2,2,8,F2.10
+F2.12,F,Piccolo Teatro: Strehler e Grassi,2,2,2,D1.1
+F2.13,F,"Living Theatre, Bread and Puppet",2,2,4,F2.4
+F2.14,F,Kantor,2,3,4,F2.4
+F2.15,F,Peter Brook: lo spazio vuoto,2,2,3,A1.10
+F2.16,F,"Ronconi, Bene, Leo de Berardinis",2,3,3,F2.12
+F2.17,F,Dario Fo e Franca Rame,1,1,3,E2.5
+F2.18,F,Mnouchkine e il Théâtre du Soleil,2,2,4,F2.15
+F2.19,F,"O'Casey, Synge, l'Abbey Theatre",2,2,6,F1.7
+F2.20,F,"Strehler, Ronconi, Castri: la regia critica",2,2,3,F2.12
+F2.21,F,Copeau e il ritorno alla scena nuda,2,2,3,A1.10
+F2.22,F,Meno di trenta minuti: atti unici e sketch,1,1,4,F2.9
+F2.23,F,Sartre e Camus a teatro,2,2,8,F2.10
+F2.24,F,Dürrenmatt e Weiss,2,2,4,F2.5
+F2.25,F,"Vaudeville, music-hall, Café Chantant",1,1,4,F2.9
+F3.1,F,"Teatro di ricerca italiano: Raffaello Sanzio, Valdoca, Motus",2,3,4,F2.16
+F3.2,F,"Wilson, Lepage: teatro di immagini",2,2,5,D2.9
+F3.3,F,Sarah Kane e la nuova drammaturgia,3,3,9,F2.11
+F3.4,F,Teatro documentario,2,2,2,A1.15
+F3.5,F,"Narrazione: Paolini, Celestini, Baliani",1,2,2,A1.15
+F3.6,F,"Teatro e disabilità, carcere, comunità",2,2,2,A1.8
+F3.7,F,Teatro immersivo e site-specific,2,2,3,D3.6
+F3.8,F,"Festival: Avignone, Edimburgo, Santarcangelo",1,1,1,A1.1
+F3.9,F,Stand-up comedy,1,1,2,A1.17
+F3.10,F,Teatro per l'infanzia,1,2,1,A1.1
+F3.11,F,Teatro e intelligenza artificiale,2,3,5,D2.9
+G1.1,G,Nāṭyaśāstra: rasa e teatro,2,3,2,A1.6
+G1.2,G,Kūṭiyāṭṭam e kathakali,2,2,2,A1.6
+G1.3,G,Rāmlīlā e teatri popolari indiani,2,2,3,G1.2
+G1.4,G,Nō: Zeami e il fiore,2,2,2,A1.6
+G1.5,G,Kyōgen,2,2,3,G1.4
+G1.6,G,Kabuki,2,2,2,A1.6
+G1.7,G,Bunraku,1,2,2,A1.14
+G1.8,G,Opera di Pechino e kunqu,2,2,2,A1.6
+G1.9,G,"Teatro d'ombre: wayang, Karagöz",1,2,2,A1.14
+G1.10,G,Topeng e danze balinesi,2,2,2,A1.5
+G1.11,G,Taʿziyeh persiano,2,2,2,A1.6
+G1.12,G,Hijikata e Ōno: il butoh,2,2,3,B1.11
+G1.13,G,Suzuki Tadashi: allenare l'attore,2,3,3,G1.4
+G2.1,G,Maschere e danze in Africa occidentale,1,2,2,A1.5
+G2.2,G,Soyinka e il teatro africano contemporaneo,2,2,3,G2.1
+G2.3,G,Boal: teatro dell'oppresso in Brasile,2,2,2,A1.8
+G2.4,G,Teatro campesino e chicano,2,2,2,A1.8
+G2.5,G,Teatro yiddish,2,2,6,F1.7
+G2.6,G,Teatro indigeno e decoloniale,2,3,3,G2.1
+H1.1,H,Danze di corte e nascita del balletto,1,2,2,B1.3
+H1.2,H,Posizioni e passi: la tecnica accademica,1,2,3,H1.1
+H1.3,H,Balletto romantico: Giselle,1,2,3,H1.1
+H1.4,H,Petipa e Čajkovskij: Il lago dei cigni,1,1,4,H1.3
+H1.5,H,"Ballets Russes: Djagilev, Nižinskij",1,2,5,H1.4
+H1.6,H,Balanchine e il balletto astratto,2,2,6,H1.5
+H1.7,H,"Fuller, Duncan, St. Denis",1,2,2,B1.3
+H1.8,H,Martha Graham: contrazione e rilascio,2,2,3,H1.7
+H1.9,H,Mary Wigman e la danza espressionista,2,2,3,H1.7
+H1.10,H,Limón e Humphrey: caduta e recupero,2,2,3,H1.7
+H1.11,H,Merce Cunningham: caso e movimento,2,2,4,H1.8
+H1.12,H,Judson Church e danza postmoderna,2,3,5,H1.11
+H1.13,H,"Release, Gaga, floorwork: tecniche contemporanee",2,2,6,H1.12
+H1.14,H,"Pina Bausch: Café Müller, Kontakthof",2,2,3,B1.10
+H1.15,H,Danza contemporanea in Italia e in Europa,2,2,7,H1.13
+H1.16,H,"Danza jazz e Broadway: Fosse, Ailey",1,2,3,H1.7
+H2.1,H,Danze in cerchio e in catena,1,1,2,B1.4
+H2.2,H,"Valzer, polka, mazurca",1,1,2,B1.5
+H2.3,H,Contraddanza e quadriglia,1,1,2,B1.5
+H2.4,H,"Danze irlandesi: set, step, céilí",1,1,2,B1.4
+H2.5,H,"Balfolk: bourrée, scottish, an dro",1,1,2,B1.4
+H2.6,H,"Danze del Sud Italia: pizzica, tammurriata, tarantella",1,1,2,B1.4
+H2.7,H,Danze balcaniche e greche,1,2,3,H2.1
+H2.8,H,Flamenco,1,2,2,B1.4
+H2.9,H,"Tango: storia, milonga, ruoli",1,2,3,B1.6
+H2.10,H,"Tango: passi, ocho, giro, musicalità",1,2,4,H2.9
+H2.11,H,"Swing: lindy hop, charleston, blues",1,1,2,B1.5
+H2.12,H,"Salsa, bachata, rumba",1,1,2,B1.5
+H2.13,H,Capoeira,1,2,2,B1.4
+H2.14,H,Danza del ventre,1,1,2,B1.4
+H2.15,H,"Breaking, popping, locking, voguing",1,1,2,B1.9
+H2.16,H,Balli sportivi e da sala,1,1,3,H2.2
+H2.17,H,"Vogue, club, rave: ballare insieme oggi",1,2,3,H2.15
+H2.18,H,"Danze delle Alpi e dell'Appennino: courenta, trescone, furlana",1,1,3,H2.1
+H2.19,H,Polska e danze scandinave,1,1,3,H2.2
+H2.20,H,Danze africane e afrobrasiliane,1,2,2,B1.4
+H2.21,H,"Danze polinesiane: hula, haka",1,1,2,B1.4
+H2.22,H,Danze di corte e di festa in Asia orientale,1,2,2,B1.4
+H2.23,H,Tip tap,1,1,3,H2.11
+H2.24,H,"Milonghe, codici, abbracci: la cultura del tango",1,2,4,H2.9
+H2.25,H,"Danze caucasiche, turche, persiane",1,2,2,B1.4
+H3.1,H,"Bharatanatyam, odissi, kathak",2,2,3,B1.8
+H3.2,H,Danze sufi: il sema,1,2,2,B1.4
+H3.3,H,Danza e rito,2,2,2,B1.4
+H3.4,H,Anatomia per chi danza,1,2,1,B1.1
+H3.5,H,Infortuni di chi danza,1,2,2,H3.4
+H3.6,H,Danzaterapia e danzamovimentoterapia,2,2,2,B1.2
+H3.7,H,Danza e disabilità,2,2,3,H3.6
+H3.8,H,Filosofia della danza,3,3,1,B1.1
+H3.9,H,Danza sullo schermo,1,2,2,B1.3
+I1.1,I,Circo tradizionale: storia,1,1,1,A1.1
+I1.2,I,Nouveau cirque,1,2,2,I1.1
+I1.3,I,"Giocoleria, equilibrismo, acrobatica",1,1,2,I1.1
+I1.4,I,Clown: bianco e augusto,1,1,2,A1.5
+I1.5,I,Clownterapia: che cosa si sa,1,2,3,I1.4
+I1.6,I,"Teatro di figura: burattini, marionette, pupi",1,1,2,A1.14
+I1.7,I,Teatro d'oggetti,2,2,3,I1.6
+I1.8,I,Cabaret e varietà,1,2,4,F2.9
+I1.9,I,"Burlesque, drag, performance queer",1,2,5,I1.8
+I1.10,I,Illusionismo e magia da scena,1,1,1,A1.1
+I1.11,I,Arte di strada,1,1,1,A1.1
+I1.12,I,Poetry slam e parola in scena,1,1,3,C2.3
+I1.13,I,Cinema e teatro: due modi di recitare,2,2,3,C1.1
+I1.14,I,Doppiaggio: il mestiere,1,2,3,A1.13
+I1.15,I,"Audiolibri, radiodramma, podcast",1,1,3,A1.13
+I1.16,I,Gioco di ruolo e larp come forme teatrali,1,2,2,A1.7
+J1.1,J,"Teatrologia: storia, semiotica, performance studies",2,3,1,A1.1
+J1.2,J,Turner e Schechner: dal rito al teatro,2,3,2,J1.1
+J1.3,J,Goffman: la vita come rappresentazione,2,2,2,J1.1
+J1.4,J,Catarsi dopo Aristotele,2,2,4,D1.10
+J1.5,J,"Comico, tragico, grottesco",2,2,2,A1.9
+J1.6,J,Censura e teatro,1,2,2,A1.9
+J1.7,J,"Teatro e politica: agit-prop, teatro civile",2,2,2,A1.8
+J1.8,J,"Attrici, attori, status sociale",1,2,4,E2.7
+J1.9,J,"Chi paga il teatro: impresari, stabili, fondi pubblici",2,2,3,F2.12
+J1.10,J,Critica teatrale,2,2,2,A1.16
+J1.11,J,Documentare uno spettacolo che finisce,2,2,3,J1.10
+J1.12,J,Teatroterapia: che cosa si sa,2,2,3,C3.7

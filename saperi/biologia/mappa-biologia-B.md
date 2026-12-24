@@ -26,7 +26,7 @@
 
 ## B2 La nostra specie
 - **B2.1** Primati: parenti stretti · [2] · ⟵ B1.8 · ⟶ lin:A5.6 · ▸ teoria
-- **B2.2** Da dove veniamo: ominini, Homo sapiens, migrazioni · [1–2] · ⟵ B1.1 · ⟶ lin:A5.8, lin:E1.8, lin:N3.12, psi:D1.12 · ▸ teoria
+- **B2.2** Da dove veniamo: ominini, Homo sapiens, migrazioni · [1–2] · ⟵ B1.1 · ⟶ lin:A5.8, lin:E1.8, lin:N3.12, mus:M1.12, psi:D1.12 · ▸ teoria
 - **B2.3** Neandertal, Denisova e noi · [2] · ⟵ B2.2, B2.1 · ▸ teoria
 - **B2.4** DNA antico: che cosa può dire e che cosa no · [2–3] · ⟵ B1.7, B2.3 · ⟶ cla:S1.6, cla:T1.3, cla:T3.5, lin:N2.12, san:G1.4 · ▸ teoria
 - **B2.5** Perché le razze umane non esistono in biologia · [1–2] · ⟵ A2.3 · ⟶ cla:W2.6, fil:T3.3, psi:N2.8, san:Q2.4 · ▸ teoria
@@ -34,3 +34,21 @@
 - **B2.7** Cervello grande: perché e a che prezzo · [2] · ⟵ B2.2 · ⟶ psi:D1.1 · ▸ teoria
 - **B2.8** Fuoco e cottura nell'evoluzione umana · [2] · ⟵ B2.2 · ▸ teoria
 - **B2.9** Siamo ancora in evoluzione? Latte, altitudine, malattie · [2] · ⟵ B1.4, B2.2 · ▸ teoria
+
+## B3 Storia della vita
+- **B3.1** Ediacara e i primi animali · [2–3] · ⟵ B1.13 · ▸ storia
+- **B3.2** Vita sulla terraferma · [2] · ⟵ B3.1 · ▸ storia
+- **B3.3** Tetrapodi: dal mare alla terra · [2] · ⟵ B3.2 · ▸ storia
+- **B3.4** Permiano: la più grande estinzione · [2] · ⟵ B1.13 · ▸ storia
+- **B3.5** Rettili del Mesozoico · [1–2] · ⟵ B1.14 · ▸ storia
+- **B3.6** Asteroide di 66 milioni di anni fa · [1–2] · ⟵ B1.14 · ▸ storia
+- **B3.7** Ascesa dei mammiferi · [2] · ⟵ B3.6 · ▸ storia
+- **B3.8** Megafauna e sue estinzioni · [2] · ⟵ B3.7 · ▸ storia
+- **B3.9** Fossili viventi: un'espressione da usare con cautela · [2] · ⟵ B1.8 · ▸ storia
+- **B3.10** Cladistica · [3] · ⟵ B1.8 · ▸ storia
+- **B3.11** Orologio molecolare · [3] · ⟵ B1.8, A2.4 · ▸ storia
+- **B3.12** Selezione di gruppo, di parentela, a più livelli · [3] · ⟵ B1.9 · ▸ storia
+- **B3.13** Teoria neutrale · [3–4] · ⟵ B1.7 · ▸ storia
+- **B3.14** Sintesi estesa: il dibattito · [4] · ⟵ B1.16 · ▸ storia
+- **B3.15** Lamarck: che cosa disse davvero · [2] · ⟵ B1.2 · ▸ storia
+- **B3.16** Australopiteci, Homo erectus · [2] · ⟵ B2.2 · ▸ storia

@@ -1,0 +1,524 @@
+{
+  "formato": "itinerario-mappe-della-conoscenza",
+  "versione_formato": "1.0",
+  "nome": "Dalle basi alle reti neurali",
+  "descrizione": "I prerequisiti matematici e informatici per capire il neurone artificiale e il meccanismo di attenzione, partendo da funzioni e vettori.",
+  "creato": "2026-12-24T18:00:00Z",
+  "modificato": "2026-12-24T18:00:00Z",
+  "origine": {
+    "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/",
+    "argomenti": 12619,
+    "licenza": "CC BY-SA 4.0"
+  },
+  "conosciuti": [],
+  "passi": [
+    {
+      "numero": 1,
+      "id": "inf:A3.3.1",
+      "titolo": "Funzione come relazione; dominio, codominio, immagine",
+      "disciplina": "Informatica",
+      "area": "Matematica e logica",
+      "difficolta": [
+        1,
+        2
+      ],
+      "ruolo": "partenza",
+      "gradino": 1,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#inf:A3.3.1"
+    },
+    {
+      "numero": 2,
+      "id": "inf:A5.1.1",
+      "titolo": "Vettori nel piano e nello spazio; componenti",
+      "disciplina": "Informatica",
+      "area": "Matematica e logica",
+      "difficolta": [
+        1,
+        2
+      ],
+      "ruolo": "partenza",
+      "gradino": 1,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#inf:A5.1.1"
+    },
+    {
+      "numero": 3,
+      "id": "inf:A5.1.2",
+      "titolo": "Somma di vettori e prodotto per uno scalare",
+      "disciplina": "Informatica",
+      "area": "Matematica e logica",
+      "difficolta": [
+        2,
+        2
+      ],
+      "ruolo": "prerequisito",
+      "per": "inf:O5.1.1",
+      "gradino": 2,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#inf:A5.1.2"
+    },
+    {
+      "numero": 4,
+      "id": "inf:A1.2.1",
+      "titolo": "Potenze a esponente intero e loro proprietà",
+      "disciplina": "Informatica",
+      "area": "Matematica e logica",
+      "difficolta": [
+        1,
+        1
+      ],
+      "ruolo": "prerequisito",
+      "per": "inf:O5.1.1",
+      "gradino": 1,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#inf:A1.2.1"
+    },
+    {
+      "numero": 5,
+      "id": "inf:A1.2.3",
+      "titolo": "Radici ed esponenti razionali",
+      "disciplina": "Informatica",
+      "area": "Matematica e logica",
+      "difficolta": [
+        1,
+        1
+      ],
+      "ruolo": "prerequisito",
+      "per": "inf:O5.1.1",
+      "gradino": 2,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#inf:A1.2.3"
+    },
+    {
+      "numero": 6,
+      "id": "inf:A1.2.4",
+      "titolo": "Funzione esponenziale; crescita esponenziale",
+      "disciplina": "Informatica",
+      "area": "Matematica e logica",
+      "difficolta": [
+        2,
+        2
+      ],
+      "ruolo": "prerequisito",
+      "per": "inf:O5.1.1",
+      "gradino": 3,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#inf:A1.2.4"
+    },
+    {
+      "numero": 7,
+      "id": "inf:A1.2.5",
+      "titolo": "Logaritmi (in particolare log₂), proprietà, cambiamento di base",
+      "disciplina": "Informatica",
+      "area": "Matematica e logica",
+      "difficolta": [
+        2,
+        2
+      ],
+      "ruolo": "prerequisito",
+      "per": "inf:O5.1.1",
+      "gradino": 4,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#inf:A1.2.5"
+    },
+    {
+      "numero": 8,
+      "id": "inf:A6.1.1",
+      "titolo": "Funzioni elementari e loro grafici: lineari, quadratiche, esponenziali, logaritmiche",
+      "disciplina": "Informatica",
+      "area": "Matematica e logica",
+      "difficolta": [
+        2,
+        2
+      ],
+      "ruolo": "prerequisito",
+      "per": "inf:O5.1.1",
+      "gradino": 5,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#inf:A6.1.1"
+    },
+    {
+      "numero": 9,
+      "id": "inf:A6.1.2",
+      "titolo": "Funzioni trigonometriche; oscillazioni: periodo, frequenza, fase",
+      "disciplina": "Informatica",
+      "area": "Matematica e logica",
+      "difficolta": [
+        2,
+        2
+      ],
+      "ruolo": "prerequisito",
+      "per": "inf:O5.1.1",
+      "gradino": 6,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#inf:A6.1.2"
+    },
+    {
+      "numero": 10,
+      "id": "inf:A5.1.3",
+      "titolo": "Prodotto scalare, norma, distanza, similarità del coseno",
+      "disciplina": "Informatica",
+      "area": "Matematica e logica",
+      "difficolta": [
+        2,
+        2
+      ],
+      "ruolo": "prerequisito",
+      "per": "inf:O5.1.1",
+      "gradino": 7,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#inf:A5.1.3"
+    },
+    {
+      "numero": 11,
+      "id": "inf:B1.1",
+      "titolo": "Dato, informazione, conoscenza: differenze",
+      "disciplina": "Informatica",
+      "area": "Informazione",
+      "difficolta": [
+        1,
+        1
+      ],
+      "ruolo": "prerequisito",
+      "per": "inf:O5.1.1",
+      "gradino": 1,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#inf:B1.1"
+    },
+    {
+      "numero": 12,
+      "id": "inf:B11.1",
+      "titolo": "Dati tabellari: record e campi",
+      "disciplina": "Informatica",
+      "area": "Informazione",
+      "difficolta": [
+        1,
+        1
+      ],
+      "ruolo": "prerequisito",
+      "per": "inf:O5.1.1",
+      "gradino": 2,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#inf:B11.1"
+    },
+    {
+      "numero": 13,
+      "id": "inf:O1.1",
+      "titolo": "Che cos'è l'intelligenza artificiale: definizioni e approcci",
+      "disciplina": "Informatica",
+      "area": "Intelligenza artificiale",
+      "difficolta": [
+        1,
+        1
+      ],
+      "ruolo": "prerequisito",
+      "per": "inf:O5.1.1",
+      "gradino": 1,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#inf:O1.1"
+    },
+    {
+      "numero": 14,
+      "id": "inf:O4.1.1",
+      "titolo": "Imparare dai dati: esempi, caratteristiche, etichette",
+      "disciplina": "Informatica",
+      "area": "Intelligenza artificiale",
+      "difficolta": [
+        1,
+        2
+      ],
+      "ruolo": "prerequisito",
+      "per": "inf:O5.1.1",
+      "gradino": 3,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#inf:O4.1.1"
+    },
+    {
+      "numero": 15,
+      "id": "inf:O4.1.2",
+      "titolo": "Classificazione e regressione",
+      "disciplina": "Informatica",
+      "area": "Intelligenza artificiale",
+      "difficolta": [
+        2,
+        2
+      ],
+      "ruolo": "prerequisito",
+      "per": "inf:O5.1.1",
+      "gradino": 4,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#inf:O4.1.2"
+    },
+    {
+      "numero": 16,
+      "id": "inf:O5.1.1",
+      "titolo": "Neurone artificiale e percettrone",
+      "disciplina": "Informatica",
+      "area": "Intelligenza artificiale",
+      "difficolta": [
+        2,
+        2
+      ],
+      "ruolo": "meta",
+      "gradino": 8,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#inf:O5.1.1"
+    },
+    {
+      "numero": 17,
+      "id": "inf:A5.1.5",
+      "titolo": "Matrici e operazioni elementari; un'immagine come matrice",
+      "disciplina": "Informatica",
+      "area": "Matematica e logica",
+      "difficolta": [
+        2,
+        2
+      ],
+      "ruolo": "prerequisito",
+      "per": "inf:O5.4.2",
+      "gradino": 3,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#inf:A5.1.5"
+    },
+    {
+      "numero": 18,
+      "id": "inf:A5.1.6",
+      "titolo": "Prodotto matriciale",
+      "disciplina": "Informatica",
+      "area": "Matematica e logica",
+      "difficolta": [
+        2,
+        2
+      ],
+      "ruolo": "prerequisito",
+      "per": "inf:O5.4.2",
+      "gradino": 8,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#inf:A5.1.6"
+    },
+    {
+      "numero": 19,
+      "id": "inf:O5.1.2",
+      "titolo": "Funzioni di attivazione",
+      "disciplina": "Informatica",
+      "area": "Intelligenza artificiale",
+      "difficolta": [
+        2,
+        3
+      ],
+      "ruolo": "prerequisito",
+      "per": "inf:O5.4.2",
+      "gradino": 9,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#inf:O5.1.2"
+    },
+    {
+      "numero": 20,
+      "id": "inf:O5.1.3",
+      "titolo": "Reti multistrato; approssimazione universale",
+      "disciplina": "Informatica",
+      "area": "Intelligenza artificiale",
+      "difficolta": [
+        3,
+        3
+      ],
+      "ruolo": "prerequisito",
+      "per": "inf:O5.4.2",
+      "gradino": 10,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#inf:O5.1.3"
+    },
+    {
+      "numero": 21,
+      "id": "inf:O5.4.1",
+      "titolo": "Embedding: parole e oggetti come vettori",
+      "disciplina": "Informatica",
+      "area": "Intelligenza artificiale",
+      "difficolta": [
+        3,
+        3
+      ],
+      "ruolo": "prerequisito",
+      "per": "inf:O5.4.2",
+      "gradino": 11,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#inf:O5.4.1"
+    },
+    {
+      "numero": 22,
+      "id": "inf:O5.4.2",
+      "titolo": "Il meccanismo di attenzione",
+      "disciplina": "Informatica",
+      "area": "Intelligenza artificiale",
+      "difficolta": [
+        3,
+        4
+      ],
+      "ruolo": "meta",
+      "gradino": 12,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#inf:O5.4.2"
+    }
+  ],
+  "legami": [
+    {
+      "da": "inf:A5.1.1",
+      "a": "inf:A5.1.2",
+      "tipo": "serve"
+    },
+    {
+      "da": "inf:A1.2.1",
+      "a": "inf:A1.2.3",
+      "tipo": "serve"
+    },
+    {
+      "da": "inf:A3.3.1",
+      "a": "inf:A1.2.4",
+      "tipo": "serve"
+    },
+    {
+      "da": "inf:A1.2.3",
+      "a": "inf:A1.2.4",
+      "tipo": "serve"
+    },
+    {
+      "da": "inf:A1.2.4",
+      "a": "inf:A1.2.5",
+      "tipo": "serve"
+    },
+    {
+      "da": "inf:A3.3.1",
+      "a": "inf:A6.1.1",
+      "tipo": "serve"
+    },
+    {
+      "da": "inf:A1.2.5",
+      "a": "inf:A6.1.1",
+      "tipo": "serve"
+    },
+    {
+      "da": "inf:A6.1.1",
+      "a": "inf:A6.1.2",
+      "tipo": "serve"
+    },
+    {
+      "da": "inf:A5.1.2",
+      "a": "inf:A5.1.3",
+      "tipo": "serve"
+    },
+    {
+      "da": "inf:A6.1.2",
+      "a": "inf:A5.1.3",
+      "tipo": "serve"
+    },
+    {
+      "da": "inf:B1.1",
+      "a": "inf:B11.1",
+      "tipo": "serve"
+    },
+    {
+      "da": "inf:B11.1",
+      "a": "inf:O4.1.1",
+      "tipo": "serve"
+    },
+    {
+      "da": "inf:O1.1",
+      "a": "inf:O4.1.1",
+      "tipo": "serve"
+    },
+    {
+      "da": "inf:O4.1.1",
+      "a": "inf:O4.1.2",
+      "tipo": "serve"
+    },
+    {
+      "da": "inf:A5.1.3",
+      "a": "inf:O5.1.1",
+      "tipo": "serve"
+    },
+    {
+      "da": "inf:O4.1.2",
+      "a": "inf:O5.1.1",
+      "tipo": "serve"
+    },
+    {
+      "da": "inf:A5.1.2",
+      "a": "inf:A5.1.5",
+      "tipo": "serve"
+    },
+    {
+      "da": "inf:A5.1.3",
+      "a": "inf:A5.1.6",
+      "tipo": "serve"
+    },
+    {
+      "da": "inf:A5.1.5",
+      "a": "inf:A5.1.6",
+      "tipo": "serve"
+    },
+    {
+      "da": "inf:A6.1.1",
+      "a": "inf:O5.1.2",
+      "tipo": "serve"
+    },
+    {
+      "da": "inf:O5.1.1",
+      "a": "inf:O5.1.2",
+      "tipo": "serve"
+    },
+    {
+      "da": "inf:A5.1.6",
+      "a": "inf:O5.1.3",
+      "tipo": "serve"
+    },
+    {
+      "da": "inf:O5.1.2",
+      "a": "inf:O5.1.3",
+      "tipo": "serve"
+    },
+    {
+      "da": "inf:A5.1.3",
+      "a": "inf:O5.4.1",
+      "tipo": "serve"
+    },
+    {
+      "da": "inf:O5.1.3",
+      "a": "inf:O5.4.1",
+      "tipo": "serve"
+    },
+    {
+      "da": "inf:A5.1.6",
+      "a": "inf:O5.4.2",
+      "tipo": "serve"
+    },
+    {
+      "da": "inf:O5.4.1",
+      "a": "inf:O5.4.2",
+      "tipo": "serve"
+    }
+  ],
+  "prerequisiti_mancanti": []
+}

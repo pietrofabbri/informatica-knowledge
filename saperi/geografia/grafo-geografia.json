@@ -2,7 +2,7 @@
  "mappa": "geografia",
  "nome": "Geografia, Terra, clima",
  "codice": "geo",
- "versione": "0.2.0",
+ "versione": "0.3.0",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -22,9 +22,13 @@
   "A1": "Rocce e tempo",
   "A2": "Datare",
   "A3": "Aria, acqua, clima",
+  "A4": "Rocce, suoli, forme",
+  "A5": "Aria e acqua",
   "B1": "Leggere lo spazio",
   "B2": "Regioni richiamate dalle altre mappe",
-  "B3": "Popolazioni"
+  "B3": "Popolazioni",
+  "B4": "Regioni del mondo più da vicino",
+  "B5": "Geografia umana"
  },
  "nodi": [
   {
@@ -818,6 +822,1000 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.1",
+   "area": "A",
+   "titolo": "Rocce magmatiche",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.2",
+   "area": "A",
+   "titolo": "Rocce sedimentarie",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.3",
+   "area": "A",
+   "titolo": "Rocce metamorfiche",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.4",
+   "area": "A",
+   "titolo": "Scala di Mohs: riconoscere un minerale",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A1.9"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.5",
+   "area": "A",
+   "titolo": "Gemme e metalli: giacimenti",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A1.9"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.6",
+   "area": "A",
+   "titolo": "Tipi di suolo e loro profilo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.7",
+   "area": "A",
+   "titolo": "Pangea e supercontinenti",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.8",
+   "area": "A",
+   "titolo": "Dorsali, fosse, faglie, punti caldi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.9",
+   "area": "A",
+   "titolo": "Magnitudo e intensità di un terremoto",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.10",
+   "area": "A",
+   "titolo": "Tsunami",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A4.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A4.9"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.11",
+   "area": "A",
+   "titolo": "Tipi di eruzione: Vesuvio, Etna, Campi Flegrei",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.12",
+   "area": "A",
+   "titolo": "Carsismo e grotte",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A4.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A4.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.13",
+   "area": "A",
+   "titolo": "Forme glaciali: valli a U, morene, fiordi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A1.11"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.14",
+   "area": "A",
+   "titolo": "Deserti e dune",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A1.11"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "bio:C3.4"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.15",
+   "area": "A",
+   "titolo": "Coste: spiagge, falesie, lagune",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A1.11"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.16",
+   "area": "A",
+   "titolo": "Meandri, terrazzi, delta",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A1.11"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.17",
+   "area": "A",
+   "titolo": "Pianure, altopiani, bacini",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A1.11"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.18",
+   "area": "A",
+   "titolo": "Subsidenza: la pianura che scende",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A4.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A4.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.19",
+   "area": "A",
+   "titolo": "Campo magnetico terrestre e inversioni",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.20",
+   "area": "A",
+   "titolo": "Archeano, Proterozoico: la Terra giovane",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A1.13"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.21",
+   "area": "A",
+   "titolo": "Paleozoico, Mesozoico, Cenozoico",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A1.13"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.22",
+   "area": "A",
+   "titolo": "Cinque estinzioni di massa a confronto",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A1.7"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.1",
+   "area": "A",
+   "titolo": "Strati dell'atmosfera",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A3.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.2",
+   "area": "A",
+   "titolo": "Pressione, venti, brezze",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A3.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.3",
+   "area": "A",
+   "titolo": "Circolazione globale e correnti a getto",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A5.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A5.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.4",
+   "area": "A",
+   "titolo": "Umidità, rugiada, nebbia",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A3.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.5",
+   "area": "A",
+   "titolo": "Pioggia, neve, grandine",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A5.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A5.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.6",
+   "area": "A",
+   "titolo": "Tipi di nube",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A3.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A3.10"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.7",
+   "area": "A",
+   "titolo": "Tornado e cicloni tropicali",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A3.10"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.8",
+   "area": "A",
+   "titolo": "Ondate di calore e siccità",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A3.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.9",
+   "area": "A",
+   "titolo": "Classificare i climi: Köppen",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "B1.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.10",
+   "area": "A",
+   "titolo": "Albedo e bilancio energetico",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A3.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.11",
+   "area": "A",
+   "titolo": "Ciclo del carbonio e oceano che si acidifica",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A3.6"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.12",
+   "area": "A",
+   "titolo": "Circolazione termoalina e AMOC",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A3.2"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.13",
+   "area": "A",
+   "titolo": "Onde e maree",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A3.2"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.14",
+   "area": "A",
+   "titolo": "Fondali e pianure abissali",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A3.2"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.15",
+   "area": "A",
+   "titolo": "Ghiaccio marino, calotte, permafrost",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A3.12"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.16",
+   "area": "A",
+   "titolo": "Livello del mare",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A3.6"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.17",
+   "area": "A",
+   "titolo": "Bacini idrografici",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A3.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.18",
+   "area": "A",
+   "titolo": "Zone umide",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A3.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.19",
+   "area": "A",
+   "titolo": "Desertificazione",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A5.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A5.8"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.20",
+   "area": "A",
+   "titolo": "Qualità dell'aria e pianura padana",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A3.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.21",
+   "area": "A",
+   "titolo": "Accordi sul clima: da Rio a Parigi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A3.8"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "dir:A3.1",
+    "dir:A3.15"
+   ],
+   "tipo": "descrizione",
    "prove": "",
    "sostiene": []
   },
@@ -1726,6 +2724,1270 @@
    "prereq_espansi": [
     "B2.8",
     "B3.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.1",
+   "area": "B",
+   "titolo": "Mediterraneo: isole e penisole",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:A2.4"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.2",
+   "area": "B",
+   "titolo": "Alpi e Appennini",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B2.8"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.3",
+   "area": "B",
+   "titolo": "Fiumi e laghi d'Italia",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B2.8"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.4",
+   "area": "B",
+   "titolo": "Regioni italiane: nord, centro, sud, isole",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B2.8"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.5",
+   "area": "B",
+   "titolo": "Europa atlantica: Irlanda, Bretagna, Galizia",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B2.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.6",
+   "area": "B",
+   "titolo": "Europa centrale e danubiana",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B2.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.7",
+   "area": "B",
+   "titolo": "Scandinavia e Baltico",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B2.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.8",
+   "area": "B",
+   "titolo": "Balcani",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B2.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "tea:H2.7",
+    "sto:B6.17"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.9",
+   "area": "B",
+   "titolo": "Russia e steppe",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B2.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "sto:B1.12"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.10",
+   "area": "B",
+   "titolo": "Penisola arabica e Golfo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B2.5"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.11",
+   "area": "B",
+   "titolo": "Iran, Afghanistan, Asia centrale",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B2.5"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.12",
+   "area": "B",
+   "titolo": "Pakistan, Bangladesh, Sri Lanka",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B2.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.13",
+   "area": "B",
+   "titolo": "Sud-est asiatico: penisola e arcipelaghi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "sto:B3.9",
+    "con:K3.9"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.14",
+   "area": "B",
+   "titolo": "Giappone e Corea",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "sto:D4.15",
+    "sin:A2.5"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.15",
+   "area": "B",
+   "titolo": "Nordafrica e Sahara",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B2.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.16",
+   "area": "B",
+   "titolo": "Sahel e Africa occidentale",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B2.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "mus:B2.12",
+    "tea:G2.1"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.17",
+   "area": "B",
+   "titolo": "Africa orientale e Rift",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B2.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.18",
+   "area": "B",
+   "titolo": "Africa centrale: il bacino del Congo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B2.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.19",
+   "area": "B",
+   "titolo": "Africa australe",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B2.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.20",
+   "area": "B",
+   "titolo": "Nord America: scudo, praterie, Rocciose",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B2.9"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.21",
+   "area": "B",
+   "titolo": "Messico, America centrale, Caraibi",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B2.9"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.22",
+   "area": "B",
+   "titolo": "Ande",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B2.9"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.23",
+   "area": "B",
+   "titolo": "Amazzonia",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B2.9"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.24",
+   "area": "B",
+   "titolo": "Australia e Nuova Zelanda",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B2.10"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.25",
+   "area": "B",
+   "titolo": "Melanesia, Micronesia, Polinesia",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B2.10"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.26",
+   "area": "B",
+   "titolo": "Stretti e canali: Suez, Panama, Hormuz, Malacca",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B3.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B3.10"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.27",
+   "area": "B",
+   "titolo": "Metropoli del mondo: Tokyo, Lagos, San Paolo, Delhi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B3.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B3.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.28",
+   "area": "B",
+   "titolo": "Emilia-Romagna: tra Po, Appennino e Adriatico",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B2.12"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.29",
+   "area": "B",
+   "titolo": "Sicilia e Sardegna",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B4.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B4.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.30",
+   "area": "B",
+   "titolo": "Isole britanniche",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B4.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B4.5"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.31",
+   "area": "B",
+   "titolo": "Penisola iberica",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B2.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.32",
+   "area": "B",
+   "titolo": "Francia: mari, massicci, pianure",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B2.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.33",
+   "area": "B",
+   "titolo": "Germania e Paesi Bassi",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B2.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.34",
+   "area": "B",
+   "titolo": "Grecia, Cipro, Turchia",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B4.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.35",
+   "area": "B",
+   "titolo": "Caucaso",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B4.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B4.9"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.36",
+   "area": "B",
+   "titolo": "Vietnam, Thailandia, Birmania",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B4.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B4.13"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.37",
+   "area": "B",
+   "titolo": "Indonesia, Filippine, Malaysia",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B4.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B4.13"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.38",
+   "area": "B",
+   "titolo": "Etiopia, Kenya, Tanzania",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B4.17"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B4.17"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.39",
+   "area": "B",
+   "titolo": "Nigeria, Ghana, Senegal",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B4.16"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B4.16"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.40",
+   "area": "B",
+   "titolo": "Brasile",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B4.23"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B4.23"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.41",
+   "area": "B",
+   "titolo": "Argentina, Cile, Uruguay",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B4.22"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B4.22"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.42",
+   "area": "B",
+   "titolo": "Canada e Alaska",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B4.20"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B4.20"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.1",
+   "area": "B",
+   "titolo": "Città: funzioni, reti, gerarchie",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B3.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B3.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.2",
+   "area": "B",
+   "titolo": "Quartieri informali",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B3.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B3.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.3",
+   "area": "B",
+   "titolo": "Paesaggi agrari: terrazze, campi aperti, bonifiche",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B3.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B3.9"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.4",
+   "area": "B",
+   "titolo": "Land grabbing",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B3.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B3.9"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.5",
+   "area": "B",
+   "titolo": "Miniere e metalli critici",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B3.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B3.5"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.6",
+   "area": "B",
+   "titolo": "Geografia della salute",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B3.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B3.13"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "med:F2.1"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.7",
+   "area": "B",
+   "titolo": "Geografia culturale e senso del luogo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B1.10"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "psi:Q4.4"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.8",
+   "area": "B",
+   "titolo": "Geografie femministe e postcoloniali",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.9",
+   "area": "B",
+   "titolo": "Telerilevamento",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B1.8"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:S6.5"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.10",
+   "area": "B",
+   "titolo": "Rotte dei migranti",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B3.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.11",
+   "area": "B",
+   "titolo": "Diaspore",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B5.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B5.10"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.12",
+   "area": "B",
+   "titolo": "Patrimonio UNESCO",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-B.md",
+   "prereq_espansi": [
+    "B1.10"
    ],
    "profondita": 5,
    "corrisponde": [],

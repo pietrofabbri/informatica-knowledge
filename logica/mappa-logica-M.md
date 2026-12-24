@@ -63,3 +63,6 @@
 - **M6.2** Logica inquisitiva · [4] · ⟵ M6.1, L2.1
 - **M6.3** Fare buone domande: presupposti e tipi di risposta · [1–2] · ⟵ A1.3
 - **M6.4** Il koan e la domanda senza risposta: usi non inferenziali del linguaggio · [3] · ⟵ M6.3
+- **M6.5** Sì o no, quale, perché: forme di domanda · [3] · ⟵ M6.1
+- **M6.6** Venti domande e quantità d'informazione · [3] · ⟵ M6.1 · ⇄ inf:A8.1.1
+- **M6.7** Presupposti nascosti nelle domande tendenziose · [3] · ⟵ M6.3 · ≈ lin:L2.10

@@ -2,7 +2,7 @@
  "mappa": "letteratura",
  "nome": "Letteratura",
  "codice": "let",
- "versione": "0.2.0",
+ "versione": "0.3.0",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -22,8 +22,11 @@
   "A1": "Raccontare",
   "A2": "Generi e versi",
   "A3": "Interpretare",
+  "A4": "Generi da vicino",
   "B1": "Italia",
-  "B2": "Mondo"
+  "B2": "Mondo",
+  "B3": "Letterature per lingua",
+  "B4": "Opere e poeti italiani"
  },
  "nodi": [
   {
@@ -439,7 +442,8 @@
    "tipo": "metodo",
    "prove": "",
    "sostiene": [
-    "cla:N1.1"
+    "cla:N1.1",
+    "tea:J1.5"
    ]
   },
   {
@@ -519,7 +523,8 @@
    "tipo": "metodo",
    "prove": "",
    "sostiene": [
-    "cla:L1.9"
+    "cla:L1.9",
+    "tea:C2.4"
    ]
   },
   {
@@ -569,7 +574,8 @@
    "tipo": "metodo",
    "prove": "",
    "sostiene": [
-    "lin:T4.4"
+    "lin:T4.4",
+    "tea:I1.12"
    ]
   },
   {
@@ -890,6 +896,497 @@
    ]
   },
   {
+   "id": "A4.1",
+   "area": "A",
+   "titolo": "Romanzo storico",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-A.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:O2.3"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.2",
+   "area": "A",
+   "titolo": "Giallo e noir",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-A.md",
+   "prereq_espansi": [
+    "A1.9"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.3",
+   "area": "A",
+   "titolo": "Horror e gotico",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-A.md",
+   "prereq_espansi": [
+    "A1.9"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.4",
+   "area": "A",
+   "titolo": "Fantascienza: Verne, Wells, Asimov, Le Guin",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-A.md",
+   "prereq_espansi": [
+    "A1.9"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.5",
+   "area": "A",
+   "titolo": "Fantasy: Tolkien e dopo",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-A.md",
+   "prereq_espansi": [
+    "A1.9"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.6",
+   "area": "A",
+   "titolo": "Distopie: Orwell, Huxley, Atwood",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-A.md",
+   "prereq_espansi": [
+    "A1.9"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.7",
+   "area": "A",
+   "titolo": "Avventura e viaggio",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-A.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.8",
+   "area": "A",
+   "titolo": "Romanzo epistolare",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-A.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.9",
+   "area": "A",
+   "titolo": "Letteratura rosa",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-A.md",
+   "prereq_espansi": [
+    "A2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.10",
+   "area": "A",
+   "titolo": "Libri per bambini e ragazzi: classici e generi",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-A.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 3,
+   "corrisponde": [
+    "ped:L2.4"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.11",
+   "area": "A",
+   "titolo": "Albi illustrati",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A4.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-A.md",
+   "prereq_espansi": [
+    "A4.10"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.12",
+   "area": "A",
+   "titolo": "Favola: Esopo, Fedro, La Fontaine",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-A.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:R1.15"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.13",
+   "area": "A",
+   "titolo": "Leggende e saghe",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-A.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.14",
+   "area": "A",
+   "titolo": "Aforisma e frammento",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-A.md",
+   "prereq_espansi": [
+    "A2.9"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.15",
+   "area": "A",
+   "titolo": "Fumetto, manga, graphic novel",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-A.md",
+   "prereq_espansi": [
+    "A1.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "art:B3.5"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.16",
+   "area": "A",
+   "titolo": "Autofiction",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-A.md",
+   "prereq_espansi": [
+    "A1.10"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.17",
+   "area": "A",
+   "titolo": "Scrivere: officina e revisione",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.18",
+   "area": "A",
+   "titolo": "Traduzioni famose e infedeli",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-A.md",
+   "prereq_espansi": [
+    "A3.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.19",
+   "area": "A",
+   "titolo": "Letteratura elettronica e scritta con l'IA",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-A.md",
+   "prereq_espansi": [
+    "A1.14"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.20",
+   "area": "A",
+   "titolo": "Letteratura comparata",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-A.md",
+   "prereq_espansi": [
+    "A1.8"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.21",
+   "area": "A",
+   "titolo": "Premi: Nobel, Strega, Booker",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-A.md",
+   "prereq_espansi": [
+    "A3.8"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "B1.1",
    "area": "B",
    "titolo": "Dal latino al volgare: le prime voci",
@@ -1008,14 +1505,15 @@
    "profondita": 8,
    "corrisponde": [],
    "richiede": [
-    "mus:C2.1"
+    "tea:A1.1"
    ],
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
    "prove": "",
    "sostiene": [
-    "lin:Q4.13"
+    "lin:Q4.13",
+    "tea:F1.1"
    ]
   },
   {
@@ -1089,7 +1587,9 @@
    "vicini": [],
    "tipo": "storia",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "tea:F2.3"
+   ]
   },
   {
    "id": "B1.9",
@@ -1435,14 +1935,15 @@
    "profondita": 0,
    "corrisponde": [],
    "richiede": [
-    "mus:C2.1"
+    "tea:A1.1"
    ],
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
    "prove": "",
    "sostiene": [
-    "cla:W2.2"
+    "cla:W2.2",
+    "tea:E2.9"
    ]
   },
   {
@@ -1877,7 +2378,9 @@
    "vicini": [],
    "tipo": "storia",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "tea:F2.10"
+   ]
   },
   {
    "id": "B2.20",
@@ -1992,6 +2495,1232 @@
    "richiede": [
     "sto:D1.6"
    ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.1",
+   "area": "B",
+   "titolo": "Francese: da Montaigne a Hugo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B2.4"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.2",
+   "area": "B",
+   "titolo": "Balzac, Flaubert, Zola",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B2.4"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.3",
+   "area": "B",
+   "titolo": "Camus, Sartre, Beauvoir, Duras",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B2.5"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "tea:F2.23"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.4",
+   "area": "B",
+   "titolo": "Inglese: Chaucer, Milton, Swift, Defoe",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.5",
+   "area": "B",
+   "titolo": "Dickens, Stevenson, Wilde",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B2.4"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.6",
+   "area": "B",
+   "titolo": "Yeats, Eliot, Auden, Heaney",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B2.10"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.7",
+   "area": "B",
+   "titolo": "Irlanda: da Swift a Joyce a Rooney",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.17"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B2.17"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.8",
+   "area": "B",
+   "titolo": "Stati Uniti: Poe, Melville, Twain",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B2.4"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.9",
+   "area": "B",
+   "titolo": "Hemingway, Faulkner, Steinbeck, Salinger",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B2.5"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.10",
+   "area": "B",
+   "titolo": "Beat generation",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B3.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B3.9"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.11",
+   "area": "B",
+   "titolo": "Baldwin, Hurston, Hughes",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.20"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B2.20"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.12",
+   "area": "B",
+   "titolo": "Tedesco: Schiller, Hölderlin, Heine",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B2.12"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.13",
+   "area": "B",
+   "titolo": "Mann, Hesse, Brecht, Rilke",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.16"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B2.16"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.14",
+   "area": "B",
+   "titolo": "Celan, Bachmann, Grass, Wolf",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B3.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B3.13"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.15",
+   "area": "B",
+   "titolo": "Russo: Puškin, Gogol', Turgenev",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B2.14"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.16",
+   "area": "B",
+   "titolo": "Bulgakov, Achmatova, Mandel'štam, Solženicyn",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B3.15"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B3.15"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.17",
+   "area": "B",
+   "titolo": "Spagnolo: Siglo de Oro, Lorca, Machado",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B2.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.18",
+   "area": "B",
+   "titolo": "Neruda, Cortázar, Vargas Llosa, Bolaño",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.18"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B2.18"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.19",
+   "area": "B",
+   "titolo": "Portoghese: Camões, Pessoa, Saramago, Lispector",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B2.5"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.20",
+   "area": "B",
+   "titolo": "Polacco, ceco, ungherese: Szymborska, Kundera, Kertész",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.16"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B2.16"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.21",
+   "area": "B",
+   "titolo": "Scandinavia: Andersen, Hamsun, Dinesen",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B2.4"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.22",
+   "area": "B",
+   "titolo": "Yiddish ed ebraico: Singer, Oz, Grossman",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.24"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B2.24"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.23",
+   "area": "B",
+   "titolo": "Turco e greco moderno: Pamuk, Hikmet, Kavafis",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.22"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B2.22"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.24",
+   "area": "B",
+   "titolo": "Giappone moderno: Sōseki, Kawabata, Mishima, Murakami",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.23"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B2.23"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.25",
+   "area": "B",
+   "titolo": "Cina moderna: Lu Xun, Mo Yan",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B2.9"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.26",
+   "area": "B",
+   "titolo": "India: Premchand, Narayan, Roy",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B2.7"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.27",
+   "area": "B",
+   "titolo": "Africa: Senghor, Ngũgĩ, Adichie",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.20"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B2.20"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.28",
+   "area": "B",
+   "titolo": "Caraibi: Césaire, Walcott",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.20"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B2.20"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.29",
+   "area": "B",
+   "titolo": "Australia, Canada: White, Munro, Atwood",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B2.8"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.1",
+   "area": "B",
+   "titolo": "Cavalcanti e Guinizzelli",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B1.11"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.2",
+   "area": "B",
+   "titolo": "Vita nova e Monarchia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.3",
+   "area": "B",
+   "titolo": "Inferno, Purgatorio, Paradiso",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "rel:A2.5"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.4",
+   "area": "B",
+   "titolo": "Canzoniere",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.5",
+   "area": "B",
+   "titolo": "Boiardo e l'Orlando innamorato",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.6",
+   "area": "B",
+   "titolo": "Orlando furioso",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B4.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B4.5"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.7",
+   "area": "B",
+   "titolo": "Principe",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.8",
+   "area": "B",
+   "titolo": "Gerusalemme liberata",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.9",
+   "area": "B",
+   "titolo": "Cortegiano e Galateo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.10",
+   "area": "B",
+   "titolo": "Gaspara Stampa, Vittoria Colonna: petrarchiste",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.11",
+   "area": "B",
+   "titolo": "Vico, Metastasio, Arcadia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B1.14"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.12",
+   "area": "B",
+   "titolo": "Promessi sposi",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B1.6"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.13",
+   "area": "B",
+   "titolo": "Canti e Operette morali",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B1.6"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.14",
+   "area": "B",
+   "titolo": "Collodi, De Amicis, Salgari",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B1.7"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.15",
+   "area": "B",
+   "titolo": "Scapigliatura",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B1.7"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.16",
+   "area": "B",
+   "titolo": "Saba, Quasimodo, Luzi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B1.8"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.17",
+   "area": "B",
+   "titolo": "Sciascia, Buzzati, Moravia",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B1.9"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.18",
+   "area": "B",
+   "titolo": "Primo Levi: Se questo è un uomo",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B1.9"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.19",
+   "area": "B",
+   "titolo": "Calvino: Città invisibili, Lezioni americane",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B1.9"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.20",
+   "area": "B",
+   "titolo": "Eco: Il nome della rosa",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.22"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B1.22"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.21",
+   "area": "B",
+   "titolo": "Rodari",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A4.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "A4.10"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.22",
+   "area": "B",
+   "titolo": "Ferrante, Camilleri, Ammaniti",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.22"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B1.22"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.23",
+   "area": "B",
+   "titolo": "Canzone d'autore come poesia?",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A2.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "A2.8"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "mus:I2.4",
+    "lin:Q4.13"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.24",
+   "area": "B",
+   "titolo": "Migranti che scrivono in italiano",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.22"
+   ],
+   "sblocca": [],
+   "file": "mappa-letteratura-B.md",
+   "prereq_espansi": [
+    "B1.22"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
    "agganci": [],
    "vicini": [],
    "tipo": "storia",

@@ -1,1089 +1,1166 @@
 {
- "_nota": "Elenco delle mappe del progetto. Chiave = nome della mappa (come nei file mappa-<nome>-X.md). 'codice' serve per citare un nodo da un'altra mappa (es. inf:A2.1.4). Le discipline con stato 'prevista' non hanno ancora una mappa: i nodi possono solo indicarle come aggancio.",
- "informatica": {
-  "codice": "inf",
-  "nome": "Informatica",
-  "stato": "attiva",
-  "versione": "0.8.0",
-  "cartella": ".",
-  "gruppi": [
-   {
-    "nome": "Fondamenti",
-    "aree": {
-     "A": "Matematica e logica",
-     "B": "Informazione",
-     "F": "Informatica teorica"
-    }
-   },
-   {
-    "nome": "Hardware e sistemi",
-    "aree": {
-     "C": "Fisica ed elettronica",
-     "D": "Architettura",
-     "I": "Sistemi operativi",
-     "R": "Robotica e IoT"
-    }
-   },
-   {
-    "nome": "Reti e sicurezza",
-    "aree": {
-     "J": "Reti",
-     "M": "Parallelo e cloud",
-     "N": "Sicurezza"
-    }
-   },
-   {
-    "nome": "Algoritmi e software",
-    "aree": {
-     "E": "Algoritmi e dati",
-     "G": "Linguaggi",
-     "H": "Ingegneria del software",
-     "K": "Web e app",
-     "L": "Basi di dati",
-     "V": "Sistemi informativi"
-    }
-   },
-   {
-    "nome": "IA, media e scienze",
-    "aree": {
-     "O": "Intelligenza artificiale",
-     "P": "Lingua e NLP",
-     "Q": "Grafica e interazione",
-     "S": "Scienze",
-     "T": "Quantistica"
-    }
-   },
-   {
-    "nome": "Società, etica, diritto",
-    "aree": {
-     "U": "Società, etica, diritto"
-    }
-   }
-  ]
- },
- "logica": {
-  "codice": "log",
-  "nome": "Logica",
-  "stato": "attiva",
-  "versione": "0.2.0",
-  "cartella": "logica",
-  "gruppi": [
-   {
-    "nome": "Argomentare",
-    "aree": {
-     "A": "Concetti di base",
-     "B": "Argomentazione",
-     "E": "Sillogistica"
-    }
-   },
-   {
-    "nome": "Logica classica",
-    "aree": {
-     "C": "Enunciati",
-     "D": "Predicati",
-     "F": "Dimostrazioni"
-    }
-   },
-   {
-    "nome": "Metalogica e fondamenti",
-    "aree": {
-     "G": "Teoria della prova",
-     "H": "Teoria dei modelli",
-     "I": "Calcolabilità e Gödel",
-     "J": "Insiemi",
-     "K": "Algebra e categorie"
-    }
-   },
-   {
-    "nome": "Logiche non classiche",
-    "aree": {
-     "L": "Modale",
-     "M": "Tempo, sapere, norme",
-     "N": "Costruttive, lineari",
-     "O": "Più valori",
-     "P": "Condizionali, incertezza"
-    }
-   },
-   {
-    "nome": "Logica e calcolo",
-    "aree": {
-     "Q": "Logica computazionale",
-     "R": "Lambda e tipi"
-    }
-   },
-   {
-    "nome": "Mente, lingua, culture",
-    "aree": {
-     "S": "Filosofia della logica",
-     "T": "Logica e lingua",
-     "U": "Psicologia del ragionare",
-     "V": "Tradizioni nel mondo",
-     "W": "Storia"
-    }
-   }
-  ]
- },
- "linguistica": {
-  "codice": "lin",
-  "nome": "Linguistica",
-  "stato": "attiva",
-  "versione": "0.2.0",
-  "cartella": "linguistica",
-  "gruppi": [
-   {
-    "nome": "Basi e metodo",
-    "aree": {
-     "A": "Linguaggio e segni",
-     "B": "Storia del pensiero",
-     "C": "Metodi e dati"
-    }
-   },
-   {
-    "nome": "Suoni, scritture, segni",
-    "aree": {
-     "D": "Fonetica",
-     "E": "Fonologia, prosodia",
-     "F": "Scrittura e lettura",
-     "G": "Lingue dei segni"
-    }
-   },
-   {
-    "nome": "Grammatica, senso, testo",
-    "aree": {
-     "H": "Morfologia",
-     "I": "Sintassi",
-     "J": "Lessico",
-     "K": "Semantica",
-     "L": "Pragmatica",
-     "M": "Testo e discorso"
-    }
-   },
-   {
-    "nome": "Lingue e tempo",
-    "aree": {
-     "N": "Linguistica storica",
-     "O": "Lingue del mondo",
-     "P": "Tipologia",
-     "Q": "Italiano e dialetti"
-    }
-   },
-   {
-    "nome": "Mente e società",
-    "aree": {
-     "R": "Mente e acquisizione",
-     "S": "Lingua e società",
-     "T": "Cultura e pensiero"
-    }
-   },
-   {
-    "nome": "Applicazioni e incroci",
-    "aree": {
-     "U": "Lingua e computer",
-     "V": "Applicata",
-     "W": "Incroci e questioni aperte"
-    }
-   }
-  ]
- },
- "classica": {
-  "codice": "cla",
-  "nome": "Greco e latino",
-  "stato": "attiva",
-  "versione": "0.2.0",
-  "cartella": "classica",
-  "gruppi": [
-   {
-    "nome": "Orientarsi e leggere",
-    "aree": {
-     "A": "Orientarsi",
-     "B": "Alfabeti e pronuncia",
-     "J": "Leggere e tradurre"
-    }
-   },
-   {
-    "nome": "Latino",
-    "aree": {
-     "C": "Latino: nomi",
-     "D": "Latino: verbo",
-     "E": "Latino: frase"
-    }
-   },
-   {
-    "nome": "Greco",
-    "aree": {
-     "F": "Greco: nomi",
-     "G": "Greco: verbo",
-     "H": "Greco: frase"
-    }
-   },
-   {
-    "nome": "Parole, storia, stile",
-    "aree": {
-     "I": "Parole",
-     "K": "Storia delle lingue",
-     "L": "Verso e retorica"
-    }
-   },
-   {
-    "nome": "Letterature",
-    "aree": {
-     "M": "Grecia arcaica",
-     "N": "Grecia classica",
-     "O": "Grecia dopo Alessandro",
-     "P": "Roma repubblicana",
-     "Q": "Età di Augusto",
-     "R": "Impero, tardoantico"
-    }
-   },
-   {
-    "nome": "Civiltà ed eredità",
-    "aree": {
-     "S": "Storia greca",
-     "T": "Storia romana",
-     "U": "Religione e mito",
-     "V": "Vita, saperi, arti",
-     "W": "Trasmissione e fortuna"
-    }
-   }
-  ]
- },
- "sanscrito": {
-  "codice": "san",
-  "nome": "Sanscrito e pali",
-  "stato": "attiva",
-  "versione": "0.2.0",
-  "cartella": "sanscrito",
-  "gruppi": [
-   {
-    "nome": "Orientarsi, suoni, scrittura",
-    "aree": {
-     "A": "Orientarsi",
-     "B": "Suoni e scritture"
-    }
-   },
-   {
-    "nome": "Sanscrito",
-    "aree": {
-     "C": "Sanscrito: nomi",
-     "D": "Sanscrito: verbo",
-     "E": "Composti e frase"
-    }
-   },
-   {
-    "nome": "Pali, storia, grammatici",
-    "aree": {
-     "F": "Pali",
-     "G": "Storia delle lingue",
-     "H": "Grammatica indiana"
-    }
-   },
-   {
-    "nome": "Letteratura sanscrita",
-    "aree": {
-     "I": "Veda e scienze",
-     "J": "Epica e racconti",
-     "K": "Poesia e teatro"
-    }
-   },
-   {
-    "nome": "Testi buddhisti e jaina",
-    "aree": {
-     "L": "Canone pali",
-     "M": "Testi in sanscrito"
-    }
-   },
-   {
-    "nome": "Parole, lettura, trasmissione",
-    "aree": {
-     "N": "Parole chiave",
-     "O": "Leggere e tradurre",
-     "P": "Voce e manoscritti",
-     "Q": "Testi e società",
-     "R": "Confronti"
-    }
-   }
-  ]
- },
- "sinotibetane": {
-  "codice": "sin",
-  "nome": "Lingue sinotibetane",
-  "stato": "attiva",
-  "versione": "0.2.0",
-  "cartella": "sinotibetane",
-  "gruppi": [
-   {
-    "nome": "Orientarsi e scrittura",
-    "aree": {
-     "A": "Orientarsi",
-     "B": "La famiglia",
-     "D": "Caratteri",
-     "E": "Tradizionali, semplificati"
-    }
-   },
-   {
-    "nome": "Cinese di oggi",
-    "aree": {
-     "C": "Suoni e toni",
-     "F": "Frase",
-     "G": "Aspetto, costruzioni",
-     "H": "Parole e usi",
-     "I": "Altre lingue cinesi"
-    }
-   },
-   {
-    "nome": "Cinese antico e classico",
-    "aree": {
-     "J": "Cinese antico",
-     "K": "Cinese classico",
-     "L": "Testi classici",
-     "M": "Letteratura"
-    }
-   },
-   {
-    "nome": "Tibetano",
-    "aree": {
-     "N": "Scrittura tibetana",
-     "O": "Tibetano classico",
-     "P": "Testi tibetani",
-     "Q": "Tibetano parlato"
-    }
-   },
-   {
-    "nome": "Parole, traduzione, libri",
-    "aree": {
-     "R": "Parole chiave",
-     "S": "Tradurre",
-     "T": "Libri e digitale"
-    }
-   },
-   {
-    "nome": "Società e confronti",
-    "aree": {
-     "U": "Lingua e società",
-     "V": "Confronti"
-    }
-   }
-  ]
- },
- "psicologia": {
-  "codice": "psi",
-  "nome": "Psicologia",
-  "stato": "attiva",
-  "versione": "0.3.0",
-  "cartella": "psicologia",
-  "gruppi": [
-   {
-    "nome": "Basi e metodo",
-    "aree": {
-     "A": "Storia e teorie",
-     "B": "Metodi di ricerca",
-     "C": "Statistica e misura"
-    }
-   },
-   {
-    "nome": "Cervello e processi di base",
-    "aree": {
-     "D": "Cervello",
-     "E": "Percezione e azione",
-     "F": "Attenzione, coscienza",
-     "G": "Apprendimento",
-     "H": "Memoria"
-    }
-   },
-   {
-    "nome": "Pensiero ed emozioni",
-    "aree": {
-     "I": "Pensiero e decisione",
-     "J": "Linguaggio",
-     "K": "Emozioni",
-     "L": "Motivazione"
-    }
-   },
-   {
-    "nome": "Persona e sviluppo",
-    "aree": {
-     "M": "Sviluppo",
-     "N": "Personalità",
-     "O": "Sé e relazioni"
-    }
-   },
-   {
-    "nome": "Società, scuola, lavoro",
-    "aree": {
-     "P": "Psicologia sociale",
-     "Q": "Cultura e ambiente",
-     "R": "Educazione",
-     "S": "Lavoro, sport, tecnologia"
-    }
-   },
-   {
-    "nome": "Salute e professione",
-    "aree": {
-     "T": "Salute e stress",
-     "U": "Psicopatologia",
-     "V": "Psicoterapia",
-     "W": "Professione e altri campi"
-    }
-   }
-  ]
- },
- "contemplativi": {
-  "codice": "con",
-  "nome": "Studi contemplativi",
-  "stato": "attiva",
-  "versione": "0.3.0",
-  "cartella": "contemplativi",
-  "gruppi": [
-   {
-    "nome": "Basi, ricerca, vita quotidiana",
-    "aree": {
-     "A": "Orientarsi",
-     "B": "Famiglie di pratiche",
-     "T": "Stati, esperienza, sé",
-     "U": "Scienza contemplativa",
-     "V": "Rischi, etica, società",
-     "W": "Pratica e vita"
-    }
-   },
-   {
-    "nome": "Vie dell'India",
-    "aree": {
-     "C": "Veda e yoga",
-     "D": "Tantra e bhakti",
-     "E": "Jainismo, Sikh, altre"
-    }
-   },
-   {
-    "nome": "Buddhismi",
-    "aree": {
-     "F": "Antico e Theravāda",
-     "G": "Mahāyāna",
-     "H": "Vajrayāna",
-     "I": "Asia orientale"
-    }
-   },
-   {
-    "nome": "Cina, Giappone, corpo",
-    "aree": {
-     "J": "Daoismo",
-     "K": "Confucianesimo, Shintō",
-     "L": "Arti del corpo"
-    }
-   },
-   {
-    "nome": "Mediterraneo e monoteismi",
-    "aree": {
-     "M": "Antichità greco-romana",
-     "N": "Ebraismo",
-     "O": "Cristianesimo orientale",
-     "P": "Cristianesimo occidentale",
-     "Q": "Islam e sufismo"
-    }
-   },
-   {
-    "nome": "Popoli e presente",
-    "aree": {
-     "R": "Popoli indigeni, Africa",
-     "S": "Moderno e secolare"
-    }
-   }
-  ]
- },
- "filosofia": {
-  "codice": "fil",
-  "nome": "Filosofia",
-  "stato": "attiva",
-  "versione": "0.2.0",
-  "cartella": "filosofia",
-  "gruppi": [
-   {
-    "nome": "Storia del pensiero occidentale",
-    "aree": {
-     "A": "Orientarsi",
-     "B": "Antica",
-     "C": "Medioevo, Rinascimento",
-     "D": "Moderna",
-     "E": "Ottocento",
-     "F": "Novecento e oggi"
-    }
-   },
-   {
-    "nome": "Pensiero nel mondo",
-    "aree": {
-     "G": "India",
-     "H": "Asia orientale",
-     "I": "Mondo islamico, ebraico",
-     "J": "Africa, Americhe, confronti"
-    }
-   },
-   {
-    "nome": "Essere, sapere, mente",
-    "aree": {
-     "K": "Metafisica",
-     "L": "Conoscenza",
-     "M": "Mente e coscienza"
-    }
-   },
-   {
-    "nome": "Linguaggio, logica, scienza",
-    "aree": {
-     "N": "Linguaggio",
-     "O": "Logica e matematica",
-     "P": "Scienza e natura"
-    }
-   },
-   {
-    "nome": "Agire e vivere insieme",
-    "aree": {
-     "Q": "Etica",
-     "R": "Etica applicata",
-     "S": "Tecnica, informazione",
-     "T": "Politica e diritto"
-    }
-   },
-   {
-    "nome": "Arte ed esistenza",
-    "aree": {
-     "U": "Arte e religione",
-     "V": "Vivere"
-    }
-   }
-  ]
- },
- "pedagogia": {
-  "codice": "ped",
-  "nome": "Pedagogia",
-  "stato": "attiva",
-  "versione": "0.2.0",
-  "cartella": "pedagogia",
-  "gruppi": [
-   {
-    "nome": "Idee e scuola",
-    "aree": {
-     "A": "Idee di educazione, scuola italiana"
-    }
-   },
-   {
-    "nome": "Storia dell'educazione",
-    "aree": {
-     "C": "Dall'antichità al Settecento",
-     "D": "Otto e Novecento",
-     "E": "Scuola italiana: una storia"
-    }
-   },
-   {
-    "nome": "Teorie",
-    "aree": {
-     "F": "Concetti e valori",
-     "G": "Teorie dell'apprendimento e dell'istruzione"
-    }
-   },
-   {
-    "nome": "Didattica generale",
-    "aree": {
-     "H": "Progettazione e curricolo",
-     "I": "Strategie didattiche",
-     "J": "Valutazione",
-     "K": "Tecnologie e media"
-    }
-   },
-   {
-    "nome": "Età ed esperienze",
-    "aree": {
-     "L": "Infanzia e primo ciclo",
-     "M": "Adolescenti e adulti",
-     "N": "Inclusione e differenze",
-     "O": "Educare fuori dalla scuola"
-    }
-   },
-   {
-    "nome": "Professione e sistemi",
-    "aree": {
-     "P": "Insegnanti",
-     "Q": "Sistemi e politiche",
-     "R": "Ricerca educativa"
-    }
-   },
-   {
-    "nome": "Didattiche delle discipline",
-    "aree": {
-     "S": "Lingue e letterature",
-     "T": "Matematica, scienze, informatica",
-     "U": "Storia, filosofia, arti, corpo"
-    }
-   },
-   {
-    "nome": "Grandi temi",
-    "aree": {
-     "V": "Cittadinanza, ambiente, valori",
-     "W": "Questioni aperte"
-    }
-   }
-  ]
- },
- "matematica": {
-  "codice": "mat",
-  "nome": "Matematica",
-  "stato": "attiva",
-  "supporto": true,
-  "famiglia": "scienze",
-  "versione": "0.2.0",
-  "cartella": "saperi/matematica",
-  "gruppi": [
-   {
-    "nome": "Geometria e spazio",
-    "aree": {
-     "A": "Geometria e spazio"
-    }
-   },
-   {
-    "nome": "Numeri e strutture",
-    "aree": {
-     "B": "Numeri e strutture"
-    }
-   },
-   {
-    "nome": "Misura, caso, modelli",
-    "aree": {
-     "C": "Misura, caso, modelli"
-    }
-   },
-   {
-    "nome": "Storia e idee",
-    "aree": {
-     "D": "Storia e idee della matematica"
-    }
-   }
-  ]
- },
- "fisica": {
-  "codice": "fis",
-  "nome": "Fisica e astronomia",
-  "stato": "attiva",
-  "supporto": true,
-  "famiglia": "scienze",
-  "versione": "0.2.0",
-  "cartella": "saperi/fisica",
-  "gruppi": [
-   {
-    "nome": "Moto ed energia",
-    "aree": {
-     "A": "Moto ed energia"
-    }
-   },
-   {
-    "nome": "Onde e luce",
-    "aree": {
-     "B": "Onde e luce"
-    }
-   },
-   {
-    "nome": "Materia e quanti",
-    "aree": {
-     "C": "Materia e quanti"
-    }
-   },
-   {
-    "nome": "Cielo e cosmo",
-    "aree": {
-     "D": "Cielo e cosmo"
-    }
-   }
-  ]
- },
- "chimica": {
-  "codice": "chi",
-  "nome": "Chimica",
-  "stato": "attiva",
-  "supporto": true,
-  "famiglia": "scienze",
-  "versione": "0.2.0",
-  "cartella": "saperi/chimica",
-  "gruppi": [
-   {
-    "nome": "Le sostanze",
-    "aree": {
-     "A": "Le sostanze"
-    }
-   },
-   {
-    "nome": "Le trasformazioni",
-    "aree": {
-     "B": "Le trasformazioni"
-    }
-   },
-   {
-    "nome": "Materiali e pericoli",
-    "aree": {
-     "C": "Materiali e pericoli"
-    }
-   }
-  ]
- },
- "biologia": {
-  "codice": "bio",
-  "nome": "Biologia",
-  "stato": "attiva",
-  "supporto": true,
-  "famiglia": "scienze",
-  "versione": "0.2.0",
-  "cartella": "saperi/biologia",
-  "gruppi": [
-   {
-    "nome": "Com'è fatto un vivente",
-    "aree": {
-     "A": "Com'è fatto un vivente"
-    }
-   },
-   {
-    "nome": "Evoluzione",
-    "aree": {
-     "B": "Evoluzione"
-    }
-   },
-   {
-    "nome": "Vivere insieme",
-    "aree": {
-     "C": "Vivere insieme"
-    }
-   }
-  ]
- },
- "medicina": {
-  "codice": "med",
-  "nome": "Medicina",
-  "stato": "attiva",
-  "supporto": true,
-  "famiglia": "scienze",
-  "versione": "0.2.0",
-  "cartella": "saperi/medicina",
-  "gruppi": [
-   {
-    "nome": "Il corpo",
-    "aree": {
-     "A": "Il corpo"
-    }
-   },
-   {
-    "nome": "Ragionare in medicina",
-    "aree": {
-     "B": "Ragionare in medicina"
-    }
-   },
-   {
-    "nome": "Malattie, cure, prevenzione",
-    "aree": {
-     "C": "Malattie, cure, prevenzione"
-    }
-   },
-   {
-    "nome": "Curare insieme",
-    "aree": {
-     "D": "Curare insieme"
-    }
-   },
-   {
-    "nome": "Malattie per apparato",
-    "aree": {
-     "E": "Malattie per apparato"
-    }
-   },
-   {
-    "nome": "Persone, popolazioni, scelte",
-    "aree": {
-     "F": "Età e popolazioni"
-    }
-   }
-  ]
- },
- "geografia": {
-  "codice": "geo",
-  "nome": "Geografia, Terra, clima",
-  "stato": "attiva",
-  "supporto": true,
-  "famiglia": "scienze",
-  "versione": "0.2.0",
-  "cartella": "saperi/geografia",
-  "gruppi": [
-   {
-    "nome": "La Terra che cambia",
-    "aree": {
-     "A": "La Terra che cambia"
-    }
-   },
-   {
-    "nome": "Luoghi e persone",
-    "aree": {
-     "B": "Luoghi e persone"
-    }
-   }
-  ]
- },
- "tecnica": {
-  "codice": "tec",
-  "nome": "Tecnica e vita pratica",
-  "stato": "attiva",
-  "supporto": true,
-  "famiglia": "scienze",
-  "versione": "0.2.0",
-  "cartella": "saperi/tecnica",
-  "gruppi": [
-   {
-    "nome": "Costruire e misurare",
-    "aree": {
-     "A": "Costruire e misurare"
-    }
-   },
-   {
-    "nome": "Vita pratica",
-    "aree": {
-     "B": "Vita pratica"
-    }
-   }
-  ]
- },
- "antropologia": {
-  "codice": "ant",
-  "nome": "Antropologia",
-  "stato": "attiva",
-  "supporto": true,
-  "famiglia": "societa",
-  "versione": "0.2.0",
-  "cartella": "saperi/antropologia",
-  "gruppi": [
-   {
-    "nome": "Guardare gli altri e sé stessi",
-    "aree": {
-     "A": "Guardare gli altri e sé stessi"
-    }
-   },
-   {
-    "nome": "Riti, simboli, credenze",
-    "aree": {
-     "B": "Riti, simboli, credenze"
-    }
-   },
-   {
-    "nome": "Società e corpi",
-    "aree": {
-     "C": "Società e corpi"
-    }
-   }
-  ]
- },
- "sociologia": {
-  "codice": "soc",
-  "nome": "Sociologia",
-  "stato": "attiva",
-  "supporto": true,
-  "famiglia": "societa",
-  "versione": "0.2.0",
-  "cartella": "saperi/sociologia",
-  "gruppi": [
-   {
-    "nome": "Vivere in società",
-    "aree": {
-     "A": "Vivere in società"
-    }
-   },
-   {
-    "nome": "Moderno e contemporaneo",
-    "aree": {
-     "B": "Moderno e contemporaneo"
-    }
-   }
-  ]
- },
- "economia": {
-  "codice": "eco",
-  "nome": "Economia",
-  "stato": "attiva",
-  "supporto": true,
-  "famiglia": "societa",
-  "versione": "0.2.0",
-  "cartella": "saperi/economia",
-  "gruppi": [
-   {
-    "nome": "Scegliere e scambiare",
-    "aree": {
-     "A": "Scegliere e scambiare"
-    }
-   },
-   {
-    "nome": "Economia e società",
-    "aree": {
-     "B": "Economia e società"
-    }
-   }
-  ]
- },
- "diritto": {
-  "codice": "dir",
-  "nome": "Diritto e politica",
-  "stato": "attiva",
-  "supporto": true,
-  "famiglia": "societa",
-  "versione": "0.2.0",
-  "cartella": "saperi/diritto",
-  "gruppi": [
-   {
-    "nome": "Stato e potere",
-    "aree": {
-     "A": "Stato e potere"
-    }
-   },
-   {
-    "nome": "Regole in pratica",
-    "aree": {
-     "B": "Regole in pratica"
-    }
-   },
-   {
-    "nome": "Rami del diritto",
-    "aree": {
-     "C": "Diritto privato",
-     "D": "Diritto pubblico e penale"
-    }
-   },
-   {
-    "nome": "Teoria e storia",
-    "aree": {
-     "E": "Teoria e storia"
-    }
-   }
-  ]
- },
- "storia": {
-  "codice": "sto",
-  "nome": "Storia",
-  "stato": "attiva",
-  "supporto": true,
-  "famiglia": "arti",
-  "versione": "0.2.0",
-  "cartella": "saperi/storia",
-  "gruppi": [
-   {
-    "nome": "Fare storia",
-    "aree": {
-     "A": "Fare storia"
-    }
-   },
-   {
-    "nome": "Antico e medievale fuori da Grecia e Roma",
-    "aree": {
-     "B": "Antico e medievale fuori da Grecia e Roma"
-    }
-   },
-   {
-    "nome": "Età moderna",
-    "aree": {
-     "C": "Età moderna"
-    }
-   },
-   {
-    "nome": "Novecento e oggi",
-    "aree": {
-     "D": "Novecento e oggi"
-    }
-   }
-  ]
- },
- "religioni": {
-  "codice": "rel",
-  "nome": "Religioni",
-  "stato": "attiva",
-  "supporto": true,
-  "famiglia": "arti",
-  "versione": "0.2.0",
-  "cartella": "saperi/religioni",
-  "gruppi": [
-   {
-    "nome": "Orientarsi",
-    "aree": {
-     "A": "Orientarsi"
-    }
-   },
-   {
-    "nome": "Le grandi tradizioni in breve",
-    "aree": {
-     "B": "Le grandi tradizioni in breve"
-    }
-   }
-  ]
- },
- "letteratura": {
-  "codice": "let",
-  "nome": "Letteratura",
-  "stato": "attiva",
-  "supporto": true,
-  "famiglia": "arti",
-  "versione": "0.2.0",
-  "cartella": "saperi/letteratura",
-  "gruppi": [
-   {
-    "nome": "Leggere",
-    "aree": {
-     "A": "Leggere"
-    }
-   },
-   {
-    "nome": "Autori e correnti",
-    "aree": {
-     "B": "Autori e correnti"
-    }
-   }
-  ]
- },
- "arte": {
-  "codice": "art",
-  "nome": "Arte e immagine",
-  "stato": "attiva",
-  "supporto": true,
-  "famiglia": "arti",
-  "versione": "0.2.0",
-  "cartella": "saperi/arte",
-  "gruppi": [
-   {
-    "nome": "Guardare",
-    "aree": {
-     "A": "Guardare"
-    }
-   },
-   {
-    "nome": "Storie dell'arte",
-    "aree": {
-     "B": "Storie dell'arte"
-    }
-   }
-  ]
- },
- "musica": {
-  "codice": "mus",
-  "nome": "Musica, danza, teatro",
-  "stato": "attiva",
-  "supporto": true,
-  "famiglia": "arti",
-  "versione": "0.2.0",
-  "cartella": "saperi/musica",
-  "gruppi": [
-   {
-    "nome": "Suoni",
-    "aree": {
-     "A": "Suoni"
-    }
-   },
-   {
-    "nome": "Musiche",
-    "aree": {
-     "B": "Musiche"
-    }
-   },
-   {
-    "nome": "Corpo in scena",
-    "aree": {
-     "C": "Corpo in scena"
-    }
-   }
-  ]
- }
+  "_nota": "Elenco delle mappe del progetto. Chiave = nome della mappa (come nei file mappa-<nome>-X.md). 'codice' serve per citare un nodo da un'altra mappa (es. inf:A2.1.4). Le discipline con stato 'prevista' non hanno ancora una mappa: i nodi possono solo indicarle come aggancio.",
+  "informatica": {
+    "codice": "inf",
+    "nome": "Informatica",
+    "stato": "attiva",
+    "versione": "0.9.0",
+    "cartella": ".",
+    "gruppi": [
+      {
+        "nome": "Fondamenti",
+        "aree": {
+          "A": "Matematica e logica",
+          "B": "Informazione",
+          "F": "Informatica teorica"
+        }
+      },
+      {
+        "nome": "Hardware e sistemi",
+        "aree": {
+          "C": "Fisica ed elettronica",
+          "D": "Architettura",
+          "I": "Sistemi operativi",
+          "R": "Robotica e IoT"
+        }
+      },
+      {
+        "nome": "Reti e sicurezza",
+        "aree": {
+          "J": "Reti",
+          "M": "Parallelo e cloud",
+          "N": "Sicurezza"
+        }
+      },
+      {
+        "nome": "Algoritmi e software",
+        "aree": {
+          "E": "Algoritmi e dati",
+          "G": "Linguaggi",
+          "H": "Ingegneria del software",
+          "K": "Web e app",
+          "L": "Basi di dati",
+          "V": "Sistemi informativi"
+        }
+      },
+      {
+        "nome": "IA, media e scienze",
+        "aree": {
+          "O": "Intelligenza artificiale",
+          "P": "Lingua e NLP",
+          "Q": "Grafica e interazione",
+          "S": "Scienze",
+          "T": "Quantistica"
+        }
+      },
+      {
+        "nome": "Società, etica, diritto",
+        "aree": {
+          "U": "Società, etica, diritto"
+        }
+      }
+    ]
+  },
+  "logica": {
+    "codice": "log",
+    "nome": "Logica",
+    "stato": "attiva",
+    "versione": "0.3.0",
+    "cartella": "logica",
+    "gruppi": [
+      {
+        "nome": "Argomentare",
+        "aree": {
+          "A": "Concetti di base",
+          "B": "Argomentazione",
+          "E": "Sillogistica"
+        }
+      },
+      {
+        "nome": "Logica classica",
+        "aree": {
+          "C": "Enunciati",
+          "D": "Predicati",
+          "F": "Dimostrazioni"
+        }
+      },
+      {
+        "nome": "Metalogica e fondamenti",
+        "aree": {
+          "G": "Teoria della prova",
+          "H": "Teoria dei modelli",
+          "I": "Calcolabilità e Gödel",
+          "J": "Insiemi",
+          "K": "Algebra e categorie"
+        }
+      },
+      {
+        "nome": "Logiche non classiche",
+        "aree": {
+          "L": "Modale",
+          "M": "Tempo, sapere, norme",
+          "N": "Costruttive, lineari",
+          "O": "Più valori",
+          "P": "Condizionali, incertezza"
+        }
+      },
+      {
+        "nome": "Logica e calcolo",
+        "aree": {
+          "Q": "Logica computazionale",
+          "R": "Lambda e tipi"
+        }
+      },
+      {
+        "nome": "Mente, lingua, culture",
+        "aree": {
+          "S": "Filosofia della logica",
+          "T": "Logica e lingua",
+          "U": "Psicologia del ragionare",
+          "V": "Tradizioni nel mondo",
+          "W": "Storia"
+        }
+      }
+    ]
+  },
+  "linguistica": {
+    "codice": "lin",
+    "nome": "Linguistica",
+    "stato": "attiva",
+    "versione": "0.3.0",
+    "cartella": "linguistica",
+    "gruppi": [
+      {
+        "nome": "Basi e metodo",
+        "aree": {
+          "A": "Linguaggio e segni",
+          "B": "Storia del pensiero",
+          "C": "Metodi e dati"
+        }
+      },
+      {
+        "nome": "Suoni, scritture, segni",
+        "aree": {
+          "D": "Fonetica",
+          "E": "Fonologia, prosodia",
+          "F": "Scrittura e lettura",
+          "G": "Lingue dei segni"
+        }
+      },
+      {
+        "nome": "Grammatica, senso, testo",
+        "aree": {
+          "H": "Morfologia",
+          "I": "Sintassi",
+          "J": "Lessico",
+          "K": "Semantica",
+          "L": "Pragmatica",
+          "M": "Testo e discorso"
+        }
+      },
+      {
+        "nome": "Lingue e tempo",
+        "aree": {
+          "N": "Linguistica storica",
+          "O": "Lingue del mondo",
+          "P": "Tipologia",
+          "Q": "Italiano e dialetti"
+        }
+      },
+      {
+        "nome": "Mente e società",
+        "aree": {
+          "R": "Mente e acquisizione",
+          "S": "Lingua e società",
+          "T": "Cultura e pensiero"
+        }
+      },
+      {
+        "nome": "Applicazioni e incroci",
+        "aree": {
+          "U": "Lingua e computer",
+          "V": "Applicata",
+          "W": "Incroci e questioni aperte"
+        }
+      }
+    ]
+  },
+  "classica": {
+    "codice": "cla",
+    "nome": "Greco e latino",
+    "stato": "attiva",
+    "versione": "0.3.0",
+    "cartella": "classica",
+    "gruppi": [
+      {
+        "nome": "Orientarsi e leggere",
+        "aree": {
+          "A": "Orientarsi",
+          "B": "Alfabeti e pronuncia",
+          "J": "Leggere e tradurre"
+        }
+      },
+      {
+        "nome": "Latino",
+        "aree": {
+          "C": "Latino: nomi",
+          "D": "Latino: verbo",
+          "E": "Latino: frase"
+        }
+      },
+      {
+        "nome": "Greco",
+        "aree": {
+          "F": "Greco: nomi",
+          "G": "Greco: verbo",
+          "H": "Greco: frase"
+        }
+      },
+      {
+        "nome": "Parole, storia, stile",
+        "aree": {
+          "I": "Parole",
+          "K": "Storia delle lingue",
+          "L": "Verso e retorica"
+        }
+      },
+      {
+        "nome": "Letterature",
+        "aree": {
+          "M": "Grecia arcaica",
+          "N": "Grecia classica",
+          "O": "Grecia dopo Alessandro",
+          "P": "Roma repubblicana",
+          "Q": "Età di Augusto",
+          "R": "Impero, tardoantico"
+        }
+      },
+      {
+        "nome": "Civiltà ed eredità",
+        "aree": {
+          "S": "Storia greca",
+          "T": "Storia romana",
+          "U": "Religione e mito",
+          "V": "Vita, saperi, arti",
+          "W": "Trasmissione e fortuna"
+        }
+      }
+    ]
+  },
+  "sanscrito": {
+    "codice": "san",
+    "nome": "Sanscrito e pali",
+    "stato": "attiva",
+    "versione": "0.3.0",
+    "cartella": "sanscrito",
+    "gruppi": [
+      {
+        "nome": "Orientarsi, suoni, scrittura",
+        "aree": {
+          "A": "Orientarsi",
+          "B": "Suoni e scritture"
+        }
+      },
+      {
+        "nome": "Sanscrito",
+        "aree": {
+          "C": "Sanscrito: nomi",
+          "D": "Sanscrito: verbo",
+          "E": "Composti e frase"
+        }
+      },
+      {
+        "nome": "Pali, storia, grammatici",
+        "aree": {
+          "F": "Pali",
+          "G": "Storia delle lingue",
+          "H": "Grammatica indiana"
+        }
+      },
+      {
+        "nome": "Letteratura sanscrita",
+        "aree": {
+          "I": "Veda e scienze",
+          "J": "Epica e racconti",
+          "K": "Poesia e teatro"
+        }
+      },
+      {
+        "nome": "Testi buddhisti e jaina",
+        "aree": {
+          "L": "Canone pali",
+          "M": "Testi in sanscrito"
+        }
+      },
+      {
+        "nome": "Parole, lettura, trasmissione",
+        "aree": {
+          "N": "Parole chiave",
+          "O": "Leggere e tradurre",
+          "P": "Voce e manoscritti",
+          "Q": "Testi e società",
+          "R": "Confronti"
+        }
+      }
+    ]
+  },
+  "sinotibetane": {
+    "codice": "sin",
+    "nome": "Lingue sinotibetane",
+    "stato": "attiva",
+    "versione": "0.3.0",
+    "cartella": "sinotibetane",
+    "gruppi": [
+      {
+        "nome": "Orientarsi e scrittura",
+        "aree": {
+          "A": "Orientarsi",
+          "B": "La famiglia",
+          "D": "Caratteri",
+          "E": "Tradizionali, semplificati"
+        }
+      },
+      {
+        "nome": "Cinese di oggi",
+        "aree": {
+          "C": "Suoni e toni",
+          "F": "Frase",
+          "G": "Aspetto, costruzioni",
+          "H": "Parole e usi",
+          "I": "Altre lingue cinesi"
+        }
+      },
+      {
+        "nome": "Cinese antico e classico",
+        "aree": {
+          "J": "Cinese antico",
+          "K": "Cinese classico",
+          "L": "Testi classici",
+          "M": "Letteratura"
+        }
+      },
+      {
+        "nome": "Tibetano",
+        "aree": {
+          "N": "Scrittura tibetana",
+          "O": "Tibetano classico",
+          "P": "Testi tibetani",
+          "Q": "Tibetano parlato"
+        }
+      },
+      {
+        "nome": "Parole, traduzione, libri",
+        "aree": {
+          "R": "Parole chiave",
+          "S": "Tradurre",
+          "T": "Libri e digitale"
+        }
+      },
+      {
+        "nome": "Società e confronti",
+        "aree": {
+          "U": "Lingua e società",
+          "V": "Confronti"
+        }
+      }
+    ]
+  },
+  "psicologia": {
+    "codice": "psi",
+    "nome": "Psicologia",
+    "stato": "attiva",
+    "versione": "0.4.0",
+    "cartella": "psicologia",
+    "gruppi": [
+      {
+        "nome": "Basi e metodo",
+        "aree": {
+          "A": "Storia e teorie",
+          "B": "Metodi di ricerca",
+          "C": "Statistica e misura"
+        }
+      },
+      {
+        "nome": "Cervello e processi di base",
+        "aree": {
+          "D": "Cervello",
+          "E": "Percezione e azione",
+          "F": "Attenzione, coscienza",
+          "G": "Apprendimento",
+          "H": "Memoria"
+        }
+      },
+      {
+        "nome": "Pensiero ed emozioni",
+        "aree": {
+          "I": "Pensiero e decisione",
+          "J": "Linguaggio",
+          "K": "Emozioni",
+          "L": "Motivazione"
+        }
+      },
+      {
+        "nome": "Persona e sviluppo",
+        "aree": {
+          "M": "Sviluppo",
+          "N": "Personalità",
+          "O": "Sé e relazioni"
+        }
+      },
+      {
+        "nome": "Società, scuola, lavoro",
+        "aree": {
+          "P": "Psicologia sociale",
+          "Q": "Cultura e ambiente",
+          "R": "Educazione",
+          "S": "Lavoro, sport, tecnologia"
+        }
+      },
+      {
+        "nome": "Salute e professione",
+        "aree": {
+          "T": "Salute e stress",
+          "U": "Psicopatologia",
+          "V": "Psicoterapia",
+          "W": "Professione e altri campi"
+        }
+      }
+    ]
+  },
+  "contemplativi": {
+    "codice": "con",
+    "nome": "Studi contemplativi",
+    "stato": "attiva",
+    "versione": "0.4.0",
+    "cartella": "contemplativi",
+    "gruppi": [
+      {
+        "nome": "Basi, ricerca, vita quotidiana",
+        "aree": {
+          "A": "Orientarsi",
+          "B": "Famiglie di pratiche",
+          "T": "Stati, esperienza, sé",
+          "U": "Scienza contemplativa",
+          "V": "Rischi, etica, società",
+          "W": "Pratica e vita"
+        }
+      },
+      {
+        "nome": "Vie dell'India",
+        "aree": {
+          "C": "Veda e yoga",
+          "D": "Tantra e bhakti",
+          "E": "Jainismo, Sikh, altre"
+        }
+      },
+      {
+        "nome": "Buddhismi",
+        "aree": {
+          "F": "Antico e Theravāda",
+          "G": "Mahāyāna",
+          "H": "Vajrayāna",
+          "I": "Asia orientale"
+        }
+      },
+      {
+        "nome": "Cina, Giappone, corpo",
+        "aree": {
+          "J": "Daoismo",
+          "K": "Confucianesimo, Shintō",
+          "L": "Arti del corpo"
+        }
+      },
+      {
+        "nome": "Mediterraneo e monoteismi",
+        "aree": {
+          "M": "Antichità greco-romana",
+          "N": "Ebraismo",
+          "O": "Cristianesimo orientale",
+          "P": "Cristianesimo occidentale",
+          "Q": "Islam e sufismo"
+        }
+      },
+      {
+        "nome": "Popoli e presente",
+        "aree": {
+          "R": "Popoli indigeni, Africa",
+          "S": "Moderno e secolare"
+        }
+      }
+    ]
+  },
+  "filosofia": {
+    "codice": "fil",
+    "nome": "Filosofia",
+    "stato": "attiva",
+    "versione": "0.2.0",
+    "cartella": "filosofia",
+    "gruppi": [
+      {
+        "nome": "Storia del pensiero occidentale",
+        "aree": {
+          "A": "Orientarsi",
+          "B": "Antica",
+          "C": "Medioevo, Rinascimento",
+          "D": "Moderna",
+          "E": "Ottocento",
+          "F": "Novecento e oggi"
+        }
+      },
+      {
+        "nome": "Pensiero nel mondo",
+        "aree": {
+          "G": "India",
+          "H": "Asia orientale",
+          "I": "Mondo islamico, ebraico",
+          "J": "Africa, Americhe, confronti"
+        }
+      },
+      {
+        "nome": "Essere, sapere, mente",
+        "aree": {
+          "K": "Metafisica",
+          "L": "Conoscenza",
+          "M": "Mente e coscienza"
+        }
+      },
+      {
+        "nome": "Linguaggio, logica, scienza",
+        "aree": {
+          "N": "Linguaggio",
+          "O": "Logica e matematica",
+          "P": "Scienza e natura"
+        }
+      },
+      {
+        "nome": "Agire e vivere insieme",
+        "aree": {
+          "Q": "Etica",
+          "R": "Etica applicata",
+          "S": "Tecnica, informazione",
+          "T": "Politica e diritto"
+        }
+      },
+      {
+        "nome": "Arte ed esistenza",
+        "aree": {
+          "U": "Arte e religione",
+          "V": "Vivere"
+        }
+      }
+    ]
+  },
+  "pedagogia": {
+    "codice": "ped",
+    "nome": "Pedagogia",
+    "stato": "attiva",
+    "versione": "0.2.0",
+    "cartella": "pedagogia",
+    "gruppi": [
+      {
+        "nome": "Idee e scuola",
+        "aree": {
+          "A": "Idee di educazione, scuola italiana"
+        }
+      },
+      {
+        "nome": "Storia dell'educazione",
+        "aree": {
+          "C": "Dall'antichità al Settecento",
+          "D": "Otto e Novecento",
+          "E": "Scuola italiana: una storia"
+        }
+      },
+      {
+        "nome": "Teorie",
+        "aree": {
+          "F": "Concetti e valori",
+          "G": "Teorie dell'apprendimento e dell'istruzione"
+        }
+      },
+      {
+        "nome": "Didattica generale",
+        "aree": {
+          "H": "Progettazione e curricolo",
+          "I": "Strategie didattiche",
+          "J": "Valutazione",
+          "K": "Tecnologie e media"
+        }
+      },
+      {
+        "nome": "Età ed esperienze",
+        "aree": {
+          "L": "Infanzia e primo ciclo",
+          "M": "Adolescenti e adulti",
+          "N": "Inclusione e differenze",
+          "O": "Educare fuori dalla scuola"
+        }
+      },
+      {
+        "nome": "Professione e sistemi",
+        "aree": {
+          "P": "Insegnanti",
+          "Q": "Sistemi e politiche",
+          "R": "Ricerca educativa"
+        }
+      },
+      {
+        "nome": "Didattiche delle discipline",
+        "aree": {
+          "S": "Lingue e letterature",
+          "T": "Matematica, scienze, informatica",
+          "U": "Storia, filosofia, arti, corpo"
+        }
+      },
+      {
+        "nome": "Grandi temi",
+        "aree": {
+          "V": "Cittadinanza, ambiente, valori",
+          "W": "Questioni aperte"
+        }
+      }
+    ]
+  },
+  "musica": {
+    "codice": "mus",
+    "nome": "Musica",
+    "stato": "attiva",
+    "versione": "0.3.0",
+    "cartella": "musica",
+    "gruppi": [
+      {
+        "nome": "Elementi e strumenti",
+        "aree": {
+          "A": "Elementi",
+          "D": "Strumenti e voce"
+        }
+      },
+      {
+        "nome": "Teoria e composizione",
+        "aree": {
+          "E": "Armonia, forma, composizione",
+          "L": "Suonare, comporre, ascoltare"
+        }
+      },
+      {
+        "nome": "Storia",
+        "aree": {
+          "B": "Tradizioni: uno sguardo",
+          "F": "Storia della musica europea",
+          "G": "Opera e teatro musicale"
+        }
+      },
+      {
+        "nome": "Popolari e del mondo",
+        "aree": {
+          "H": "Jazz, blues, musiche nere",
+          "I": "Rock, pop, canzone",
+          "J": "Elettronica e registrazione",
+          "K": "Musiche dei popoli"
+        }
+      },
+      {
+        "nome": "Suono, mente, società",
+        "aree": {
+          "M": "Suono, mente, società"
+        }
+      }
+    ]
+  },
+  "teatro": {
+    "codice": "tea",
+    "nome": "Teatro e danza",
+    "stato": "attiva",
+    "versione": "0.1.0",
+    "cartella": "teatro",
+    "gruppi": [
+      {
+        "nome": "Le basi",
+        "aree": {
+          "A": "Teatro: le basi",
+          "B": "Danza: le basi"
+        }
+      },
+      {
+        "nome": "Fare teatro",
+        "aree": {
+          "C": "Recitare",
+          "D": "Regia, scena, tecnica"
+        }
+      },
+      {
+        "nome": "Storia",
+        "aree": {
+          "E": "Storia del teatro: dalle origini al Seicento",
+          "F": "Storia del teatro: dal Settecento a oggi"
+        }
+      },
+      {
+        "nome": "Teatri del mondo",
+        "aree": {
+          "G": "Teatri del mondo"
+        }
+      },
+      {
+        "nome": "Danza",
+        "aree": {
+          "H": "Danza"
+        }
+      },
+      {
+        "nome": "Teatro e società",
+        "aree": {
+          "J": "Teatro, società, pensiero"
+        }
+      },
+      {
+        "nome": "Altri spettacoli",
+        "aree": {
+          "I": "Altri spettacoli"
+        }
+      }
+    ]
+  },
+  "matematica": {
+    "codice": "mat",
+    "nome": "Matematica",
+    "stato": "attiva",
+    "supporto": true,
+    "famiglia": "scienze",
+    "versione": "0.3.0",
+    "cartella": "saperi/matematica",
+    "gruppi": [
+      {
+        "nome": "Geometria e spazio",
+        "aree": {
+          "A": "Geometria e spazio"
+        }
+      },
+      {
+        "nome": "Numeri e strutture",
+        "aree": {
+          "B": "Numeri e strutture"
+        }
+      },
+      {
+        "nome": "Misura, caso, modelli",
+        "aree": {
+          "C": "Misura, caso, modelli"
+        }
+      },
+      {
+        "nome": "Storia e idee",
+        "aree": {
+          "D": "Storia e idee della matematica"
+        }
+      }
+    ]
+  },
+  "fisica": {
+    "codice": "fis",
+    "nome": "Fisica e astronomia",
+    "stato": "attiva",
+    "supporto": true,
+    "famiglia": "scienze",
+    "versione": "0.3.0",
+    "cartella": "saperi/fisica",
+    "gruppi": [
+      {
+        "nome": "Moto ed energia",
+        "aree": {
+          "A": "Moto ed energia"
+        }
+      },
+      {
+        "nome": "Onde e luce",
+        "aree": {
+          "B": "Onde e luce"
+        }
+      },
+      {
+        "nome": "Materia e quanti",
+        "aree": {
+          "C": "Materia e quanti"
+        }
+      },
+      {
+        "nome": "Cielo e cosmo",
+        "aree": {
+          "D": "Cielo e cosmo"
+        }
+      }
+    ]
+  },
+  "chimica": {
+    "codice": "chi",
+    "nome": "Chimica",
+    "stato": "attiva",
+    "supporto": true,
+    "famiglia": "scienze",
+    "versione": "0.3.0",
+    "cartella": "saperi/chimica",
+    "gruppi": [
+      {
+        "nome": "Le sostanze",
+        "aree": {
+          "A": "Le sostanze"
+        }
+      },
+      {
+        "nome": "Le trasformazioni",
+        "aree": {
+          "B": "Le trasformazioni"
+        }
+      },
+      {
+        "nome": "Materiali e pericoli",
+        "aree": {
+          "C": "Materiali e pericoli"
+        }
+      }
+    ]
+  },
+  "biologia": {
+    "codice": "bio",
+    "nome": "Biologia",
+    "stato": "attiva",
+    "supporto": true,
+    "famiglia": "scienze",
+    "versione": "0.3.0",
+    "cartella": "saperi/biologia",
+    "gruppi": [
+      {
+        "nome": "Com'è fatto un vivente",
+        "aree": {
+          "A": "Com'è fatto un vivente"
+        }
+      },
+      {
+        "nome": "Evoluzione",
+        "aree": {
+          "B": "Evoluzione"
+        }
+      },
+      {
+        "nome": "Vivere insieme",
+        "aree": {
+          "C": "Vivere insieme"
+        }
+      }
+    ]
+  },
+  "medicina": {
+    "codice": "med",
+    "nome": "Medicina",
+    "stato": "attiva",
+    "supporto": true,
+    "famiglia": "scienze",
+    "versione": "0.3.0",
+    "cartella": "saperi/medicina",
+    "gruppi": [
+      {
+        "nome": "Il corpo",
+        "aree": {
+          "A": "Il corpo"
+        }
+      },
+      {
+        "nome": "Ragionare in medicina",
+        "aree": {
+          "B": "Ragionare in medicina"
+        }
+      },
+      {
+        "nome": "Malattie, cure, prevenzione",
+        "aree": {
+          "C": "Malattie, cure, prevenzione"
+        }
+      },
+      {
+        "nome": "Curare insieme",
+        "aree": {
+          "D": "Curare insieme"
+        }
+      },
+      {
+        "nome": "Malattie per apparato",
+        "aree": {
+          "E": "Malattie per apparato"
+        }
+      },
+      {
+        "nome": "Persone, popolazioni, scelte",
+        "aree": {
+          "F": "Età e popolazioni"
+        }
+      }
+    ]
+  },
+  "geografia": {
+    "codice": "geo",
+    "nome": "Geografia, Terra, clima",
+    "stato": "attiva",
+    "supporto": true,
+    "famiglia": "scienze",
+    "versione": "0.3.0",
+    "cartella": "saperi/geografia",
+    "gruppi": [
+      {
+        "nome": "La Terra che cambia",
+        "aree": {
+          "A": "La Terra che cambia"
+        }
+      },
+      {
+        "nome": "Luoghi e persone",
+        "aree": {
+          "B": "Luoghi e persone"
+        }
+      }
+    ]
+  },
+  "tecnica": {
+    "codice": "tec",
+    "nome": "Tecnica e vita pratica",
+    "stato": "attiva",
+    "supporto": true,
+    "famiglia": "scienze",
+    "versione": "0.3.0",
+    "cartella": "saperi/tecnica",
+    "gruppi": [
+      {
+        "nome": "Costruire e misurare",
+        "aree": {
+          "A": "Costruire e misurare"
+        }
+      },
+      {
+        "nome": "Vita pratica",
+        "aree": {
+          "B": "Vita pratica"
+        }
+      },
+      {
+        "nome": "Fare con le mani",
+        "aree": {
+          "C": "Casa e vita quotidiana"
+        }
+      }
+    ]
+  },
+  "antropologia": {
+    "codice": "ant",
+    "nome": "Antropologia",
+    "stato": "attiva",
+    "supporto": true,
+    "famiglia": "societa",
+    "versione": "0.3.0",
+    "cartella": "saperi/antropologia",
+    "gruppi": [
+      {
+        "nome": "Guardare gli altri e sé stessi",
+        "aree": {
+          "A": "Guardare gli altri e sé stessi"
+        }
+      },
+      {
+        "nome": "Riti, simboli, credenze",
+        "aree": {
+          "B": "Riti, simboli, credenze"
+        }
+      },
+      {
+        "nome": "Società e corpi",
+        "aree": {
+          "C": "Società e corpi"
+        }
+      }
+    ]
+  },
+  "sociologia": {
+    "codice": "soc",
+    "nome": "Sociologia",
+    "stato": "attiva",
+    "supporto": true,
+    "famiglia": "societa",
+    "versione": "0.3.0",
+    "cartella": "saperi/sociologia",
+    "gruppi": [
+      {
+        "nome": "Vivere in società",
+        "aree": {
+          "A": "Vivere in società"
+        }
+      },
+      {
+        "nome": "Moderno e contemporaneo",
+        "aree": {
+          "B": "Moderno e contemporaneo"
+        }
+      }
+    ]
+  },
+  "economia": {
+    "codice": "eco",
+    "nome": "Economia",
+    "stato": "attiva",
+    "supporto": true,
+    "famiglia": "societa",
+    "versione": "0.3.0",
+    "cartella": "saperi/economia",
+    "gruppi": [
+      {
+        "nome": "Scegliere e scambiare",
+        "aree": {
+          "A": "Scegliere e scambiare"
+        }
+      },
+      {
+        "nome": "Economia e società",
+        "aree": {
+          "B": "Economia e società"
+        }
+      }
+    ]
+  },
+  "diritto": {
+    "codice": "dir",
+    "nome": "Diritto e politica",
+    "stato": "attiva",
+    "supporto": true,
+    "famiglia": "societa",
+    "versione": "0.3.0",
+    "cartella": "saperi/diritto",
+    "gruppi": [
+      {
+        "nome": "Stato e potere",
+        "aree": {
+          "A": "Stato e potere"
+        }
+      },
+      {
+        "nome": "Regole in pratica",
+        "aree": {
+          "B": "Regole in pratica"
+        }
+      },
+      {
+        "nome": "Rami del diritto",
+        "aree": {
+          "C": "Diritto privato",
+          "D": "Diritto pubblico e penale"
+        }
+      },
+      {
+        "nome": "Teoria e storia",
+        "aree": {
+          "E": "Teoria e storia"
+        }
+      }
+    ]
+  },
+  "storia": {
+    "codice": "sto",
+    "nome": "Storia",
+    "stato": "attiva",
+    "supporto": true,
+    "famiglia": "arti",
+    "versione": "0.3.0",
+    "cartella": "saperi/storia",
+    "gruppi": [
+      {
+        "nome": "Fare storia",
+        "aree": {
+          "A": "Fare storia"
+        }
+      },
+      {
+        "nome": "Antico e medievale fuori da Grecia e Roma",
+        "aree": {
+          "B": "Antico e medievale fuori da Grecia e Roma"
+        }
+      },
+      {
+        "nome": "Età moderna",
+        "aree": {
+          "C": "Età moderna"
+        }
+      },
+      {
+        "nome": "Novecento e oggi",
+        "aree": {
+          "D": "Novecento e oggi"
+        }
+      }
+    ]
+  },
+  "religioni": {
+    "codice": "rel",
+    "nome": "Religioni",
+    "stato": "attiva",
+    "supporto": true,
+    "famiglia": "arti",
+    "versione": "0.3.0",
+    "cartella": "saperi/religioni",
+    "gruppi": [
+      {
+        "nome": "Orientarsi",
+        "aree": {
+          "A": "Orientarsi"
+        }
+      },
+      {
+        "nome": "Le grandi tradizioni in breve",
+        "aree": {
+          "B": "Le grandi tradizioni in breve"
+        }
+      }
+    ]
+  },
+  "letteratura": {
+    "codice": "let",
+    "nome": "Letteratura",
+    "stato": "attiva",
+    "supporto": true,
+    "famiglia": "arti",
+    "versione": "0.3.0",
+    "cartella": "saperi/letteratura",
+    "gruppi": [
+      {
+        "nome": "Leggere",
+        "aree": {
+          "A": "Leggere"
+        }
+      },
+      {
+        "nome": "Autori e correnti",
+        "aree": {
+          "B": "Autori e correnti"
+        }
+      }
+    ]
+  },
+  "arte": {
+    "codice": "art",
+    "nome": "Arte e immagine",
+    "stato": "attiva",
+    "supporto": true,
+    "famiglia": "arti",
+    "versione": "0.3.0",
+    "cartella": "saperi/arte",
+    "gruppi": [
+      {
+        "nome": "Guardare",
+        "aree": {
+          "A": "Guardare"
+        }
+      },
+      {
+        "nome": "Storie dell'arte",
+        "aree": {
+          "B": "Storie dell'arte"
+        }
+      }
+    ]
+  }
 }

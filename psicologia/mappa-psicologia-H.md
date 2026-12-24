@@ -24,6 +24,9 @@
 - **H2.2** Quanto possiamo tenere a mente · [1–2] · ⟵ H1.2 · ▸ ricerca
 - **H2.3** Memoria di lavoro e ragionamento · [3] · ⟵ H2.1 · ≈ log:U3.5 · ⇄ con:U3.2 · ▸ ricerca
 - **H2.4** Allenare la memoria di lavoro: risultati · [3] · ⟵ H2.1 · ▸ ricerca · ⚖ ridimensionata
+- **H2.5** Buffer episodico e revisioni del modello · [3] · ⟵ H2.1 · ▸ ricerca
+- **H2.6** Differenze individuali e intelligenza fluida · [3] · ⟵ H2.3 · ▸ ricerca
+- **H2.7** Memoria di lavoro nei bambini · [2] · ⟵ H2.2 · ▸ ricerca
 
 ## H3 Dimenticare e sbagliare
 - **H3.1** Curva dell'oblio (Ebbinghaus) · [1] · ⟵ H1.1 · ▸ ricerca · ⚖ replicata

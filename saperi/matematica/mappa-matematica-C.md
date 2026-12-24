@@ -35,3 +35,34 @@
 - **C3.7** Equazioni differenziali: descrivere ciò che cambia · [3] · ⟵ C3.3 · ▸ teoria
 - **C3.8** Prede e predatori · [3] · ⟵ C3.7, bio:C1.4 · ▸ teoria
 - **C3.9** Analisi di Fourier: scomporre un segnale · [3] · ⟵ A1.13 · ⟶ inf:Q6.6 · ▸ teoria
+
+## C4 Analisi
+- **C4.1** Funzioni: leggere un grafico · [1–2] · ⟵ C3.1 · ⇄ inf:A6.1.1 · ▸ teoria
+- **C4.2** Limite: avvicinarsi senza arrivare · [2] · ⟵ B1.8 · ▸ teoria
+- **C4.3** Derivata: quanto in fretta cambia · [2] · ⟵ C4.2 · ▸ teoria
+- **C4.4** Integrale: sommare infinite strisce · [2–3] · ⟵ C4.2 · ▸ teoria
+- **C4.5** Serie: somme infinite che danno un numero · [2–3] · ⟵ C4.2 · ▸ teoria
+- **C4.6** Funzioni mostro: continue e mai lisce · [3–4] · ⟵ C4.3 · ▸ teoria
+- **C4.7** Funzioni di variabile complessa · [4] · ⟵ B1.11, C4.4 · ▸ teoria
+- **C4.8** Gradiente, divergenza, rotore · [3] · ⟵ C4.3, A4.1 · ▸ teoria
+- **C4.9** Teoremi di Green, Stokes, Gauss · [3–4] · ⟵ C4.8 · ▸ teoria
+- **C4.10** Equazioni del calore e delle onde · [3–4] · ⟵ C3.7 · ≈ inf:A6.4.5 · ▸ teoria
+- **C4.11** Calcolo delle variazioni: la brachistocrona · [3–4] · ⟵ C3.5, A2.8 · ▸ teoria
+- **C4.12** Analisi funzionale · [4] · ⟵ B2.10 · ▸ teoria
+- **C4.13** Distribuzioni: la delta di Dirac · [4] · ⟵ C4.12 · ▸ teoria
+- **C4.14** Disuguaglianze celebri · [3] · ⟵ C4.3 · ▸ teoria
+
+## C5 Probabilità, statistica, applicazioni
+- **C5.1** Campana di Gauss: perché è ovunque · [2] · ⟵ C2.5 · ▸ teoria
+- **C5.2** Distribuzioni a coda lunga e cigni neri · [2–3] · ⟵ C5.1 · ▸ teoria
+- **C5.3** Legge dei grandi numeri, spiegata · [2] · ⟵ C2.1 · ▸ teoria
+- **C5.4** Bayes con le figure · [2] · ⟵ C2.2 · ⇄ inf:A7.2.4 · ▸ teoria
+- **C5.5** Paradossi della probabilità: Bertrand, San Pietroburgo · [2–3] · ⟵ C2.6 · ▸ teoria
+- **C5.6** Processi di ramificazione, moto browniano · [3–4] · ⟵ C2.8 · ⇄ inf:A7.5.3 · ▸ teoria
+- **C5.7** Epidemie in equazioni: il modello SIR · [3] · ⟵ C3.8 · ≈ inf:S14.4 · ⇄ med:F2.3 · ▸ teoria
+- **C5.8** Matematica delle reti · [2–3] · ⟵ C3.2 · ⇄ soc:A1.11, inf:S14.3 · ▸ teoria
+- **C5.9** Matematica finanziaria · [2] · ⟵ C3.3 · ▸ teoria
+- **C5.10** Matematica delle carte geografiche · [2–3] · ⟵ A3.3 · ⇄ geo:B1.3 · ▸ teoria
+- **C5.11** Matematica nell'arte: Escher, Bach, islam · [1–2] · ⟵ A2.5 · ▸ teoria
+- **C5.12** Giochi matematici: Gardner, sudoku, Nim · [1–2] · ⟵ C1.1 · ⇄ inf:A9.4.3 · ▸ teoria
+- **C5.13** Dimostrazioni al computer: quattro colori, Lean · [3] · ⟵ C3.2 · ⇄ log:F6.3 · ▸ teoria

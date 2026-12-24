@@ -48,6 +48,16 @@
   .acceso .c:not(.su):not(.p):not(.d):not(.p2):not(.d2) { opacity:.28; }
   .c.fuoco { border:2px solid var(--qui); padding:14px 16px 14px 20px; } .c.fuoco b { font-size:18px; font-weight:650; line-height:1.2; } .c.fuoco:hover { box-shadow:none; }
   .c.aiuto { border-style:dashed; }
+  /* itinerario: le proposte restano in vista mentre il percorso scorre */
+  .itin .col { align-items:flex-start; } .itin .zona.qui .col { justify-content:flex-start; } .itin .zona.dopo { position:sticky; right:0; z-index:4; box-shadow:-6px 0 14px rgba(0,0,0,.08); }
+  .cw { position:relative; z-index:2; width:100%; } .cw > .c { height:100%; } .cw > .c b { padding-right:16px; }
+  .piu { position:absolute; z-index:3; right:3px; top:3px; min-width:24px; height:24px; border-radius:12px; text-align:center; font-size:15px; line-height:22px; color:var(--tx2); border:1px solid transparent; background:var(--carta); } .piu:hover { border-color:var(--qui); color:var(--tx); } .piu.dentro { background:var(--qui); color:var(--carta); font-size:12px; font-weight:650; padding:0 5px; }
+  .acceso .cw .piu { opacity:.35; } .c.partenza { border-color:var(--prima); border-width:2px; } .c.meta { border-color:var(--dopo); border-width:2px; } .c.fatto b { text-decoration:line-through; text-decoration-color:var(--muto); color:var(--tx2); }
+  #itin { margin:0; } #itin.su { border-color:var(--qui); } #itin b { display:inline-block; min-width:20px; text-align:center; background:var(--qui); color:var(--carta); border-radius:10px; font-size:12px; padding:1px 5px; margin-left:3px; }
+  #scheda .campo { width:100%; } #scheda select,#nomeit,#scheda textarea { width:100%; border:1px solid var(--bordo); border-radius:8px; background:var(--bg); padding:7px 10px; margin-bottom:8px; } #nomeit { font-size:18px; font-weight:650; } #scheda textarea { font-size:13.5px; resize:vertical; }
+  .msg { background:var(--bg); border-radius:8px; padding:8px 11px; font-size:13.5px; } .msg button,.sott { text-decoration:underline; text-underline-offset:3px; font-size:13.5px; margin-right:10px; } .scelta { background:var(--bg); border-radius:9px; padding:9px 12px; margin:10px 0; } .scelta .tasto { background:var(--carta); }
+  #passi { list-style:none; margin:0; padding:0; } #passi li { display:flex; gap:8px; align-items:flex-start; padding:7px 0 7px 9px; border-left:4px solid var(--k); margin-bottom:5px; } #passi li > div { flex:1; min-width:0; } #passi small { display:block; color:var(--tx2); font-size:12.5px; } #passi input { margin-top:4px; width:16px; height:16px; } #passi li.fatto > div > button { color:var(--tx2); text-decoration:line-through; } #passi summary { font-size:12.5px; color:var(--tx2); text-decoration:underline; text-underline-offset:3px; }
+  .muovi { display:flex; } .muovi button { width:24px; height:26px; text-align:center; border-radius:6px; color:var(--tx2); } .muovi button:hover { background:var(--bg); color:var(--tx); } .muovi button:disabled { opacity:.25; cursor:default; }
   .altri { font-size:13px; color:var(--tx2); text-decoration:underline; text-underline-offset:3px; padding:2px 4px; position:relative; z-index:2; }
   .vuoto { font-size:13.5px; color:var(--tx2); max-width:176px; }
   path.f { fill:none; stroke:var(--muto); } path.f.p { stroke:var(--prima); } path.f.d { stroke:var(--dopo); } path.f.aiuto { stroke-dasharray:5 5; } .acceso ~ #fili path.f:not(.p):not(.d), #fili.acceso path.f:not(.p):not(.d) { opacity:.12; }
@@ -69,12 +79,12 @@
   .legenda { margin-left:auto; color:var(--tx2); font-size:13px; display:flex; gap:14px; } .legenda svg { vertical-align:middle; margin-right:5px; }
   #avviso { padding:40px; } 
   @media (max-width:900px) {
-    #app { display:block; height:auto; } header { position:sticky; top:0; z-index:9; padding:8px 12px; } #via { flex-basis:100%; font-size:14px; flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none; } #via button { white-space:nowrap; flex:none; } .campo { flex:1 1 100%; }
+    #app { display:block; height:auto; } header { position:sticky; top:0; z-index:9; padding:8px 12px; } #via { flex-basis:100%; font-size:14px; flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none; } #via button { white-space:nowrap; flex:none; } header .campo { flex:1 1 0; } .itin .zona.dopo { position:static; box-shadow:none; }
     #piano { overflow:visible; } #tela { width:auto; display:block; } #fili { display:none; }
     .zona { padding:0 12px 18px; } .zona > h2 { position:static; margin:0 -12px 10px; padding:12px; } .zona.prima > h2 span::before { content:"↑ "; } .zona.dopo > h2 span::before { content:"↓ "; }
     .zona:not(.qui):not(:only-child) > h2 { width:auto; min-width:0; } .zona > h2 span { max-width:none; position:static; } #scheda { overflow-x:hidden; }
     .col { flex-direction:column; gap:0; align-items:stretch; } .strato,.zona.qui .strato { width:auto; flex-direction:row; flex-wrap:wrap; gap:8px; padding:8px 0; } .zona.qui .strato + .strato { border-top:0; } .zona.qui .strato + .strato::before { content:"↓"; flex:0 0 100%; text-align:center; color:var(--tx2); line-height:1; }
-    .strato > .passo { flex:0 0 100%; text-align:left; } .strato > .c { flex:1 1 calc(50% - 8px); width:auto; min-width:140px; } .strato > .c.fuoco { flex-basis:100%; } .vuoto { max-width:none; }
+    .strato > .passo { flex:0 0 100%; text-align:left; } .strato > .c { flex:1 1 calc(50% - 8px); width:auto; min-width:140px; } .strato > .c.fuoco { flex-basis:100%; } .strato > .cw { flex:1 1 calc(50% - 8px); width:auto; min-width:140px; } .vuoto { max-width:none; }
     #scheda { border:0; border-top:1px solid var(--bordo); } #frase { position:sticky; bottom:0; z-index:8; } .legenda { display:none; } #frase:empty { display:none; }
   }
   @media (prefers-reduced-motion:reduce) { * { transition:none !important; scroll-behavior:auto !important; } }
@@ -85,12 +95,14 @@
   <header>
     <nav id="via" aria-label="Dove sei"></nav>
     <div class="campo"><input id="cerca" type="search" autocomplete="off" placeholder="Cerca un argomento" aria-label="Cerca un argomento"><div class="menu" id="sug" role="listbox"></div></div>
+    <button id="itin" class="tasto" data-it="apri">Itinerario</button>
   </header>
   <main id="piano"><p id="avviso">Caricamento…</p></main>
   <aside id="scheda" aria-label="Scheda"></aside>
   <div id="frase" aria-live="polite"></div>
 </div>
 <script src="mappe.js"></script>
+<script src="itinerari.js"></script>
 <script src="cammino.js"></script>
 </body>
 </html>

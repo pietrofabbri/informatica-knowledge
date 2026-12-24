@@ -16,6 +16,30 @@ A2.5,A,Forma delle molecole,2,2,5,A2.1
 A2.6,A,"Forze tra molecole: perché bolle, perché attacca",2,2,6,A2.5
 A2.7,A,Cristalli e solidi amorfi,2,2,5,A2.1
 A2.8,A,"Colloidi, gel, schiume",2,2,6,A2.4
+A3.1,A,Idrogeno ed elio,1,1,3,A1.3
+A3.2,A,Metalli alcalini e alcalino-terrosi,1,2,3,A1.3
+A3.3,A,Alogeni,1,2,3,A1.3
+A3.4,A,Gas nobili,1,1,3,A1.3
+A3.5,A,Carbonio e silicio,1,2,3,A1.3
+A3.6,A,Azoto e fosforo,1,2,3,A1.3
+A3.7,A,Ossigeno e zolfo,1,2,3,A1.3
+A3.8,A,"Metalli di transizione: ferro, rame, zinco",1,2,3,A1.3
+A3.9,A,"Oro, argento, platino",1,1,3,A1.3
+A3.10,A,"Alluminio, stagno, piombo",1,2,3,A1.3
+A3.11,A,Mercurio,1,2,3,A1.3
+A3.12,A,Terre rare,2,2,3,A1.3
+A3.13,A,Uranio ed elementi artificiali,2,2,5,A1.3 A1.5
+A3.14,A,"Allotropi: diamante, grafite, ozono",1,2,4,A1.4
+A3.15,A,Elettronegatività e altre proprietà periodiche,2,2,5,A1.9
+A4.1,A,Dare nome ai composti,1,2,4,A1.4
+A4.2,A,"Ossidi, idrossidi, acidi",2,2,5,A4.1
+A4.3,A,Sali,1,2,5,A2.1
+A4.4,A,Complessi e chimica di coordinazione,3,4,5,A1.9
+A4.5,A,Silicati,2,3,6,A2.7
+A4.6,A,"Leghe: bronzo, ottone, acciaio",1,2,4,A3.8
+A4.7,A,Emulsioni e tensioattivi,1,2,6,A2.4
+A4.8,A,Osmosi e proprietà colligative,2,3,6,A2.3
+A4.9,A,Diagrammi di fase,2,3,7,A2.6
 B1.1,B,Nulla si crea: bilanciare una reazione,1,1,2,A1.2
 B1.2,B,Reazioni; acidi e basi,1,2,6,A2.1 A2.3 B1.1
 B1.3,B,"Ossidazione: ruggine, combustione, pile",1,2,7,B1.2
@@ -35,6 +59,30 @@ B2.6,B,Molecole destre e sinistre: la chiralità,2,3,7,B2.5 A2.5
 B2.7,B,DNA e proteine viste dalla chimica,2,2,7,B2.2
 B2.8,B,Cottura: reazione di Maillard e caramello,1,2,7,B2.2
 B2.9,B,Vitamine,1,1,7,B2.2
+B3.1,B,"Alcani, alcheni, alchini",2,2,6,B2.1
+B3.2,B,Composti aromatici: il benzene,2,3,7,B3.1
+B3.3,B,"Alcoli, fenoli, eteri",2,2,7,B2.5
+B3.4,B,Aldeidi e chetoni,2,3,7,B2.5
+B3.5,B,Acidi carbossilici ed esteri,2,2,7,B2.5
+B3.6,B,"Ammine, ammidi, alcaloidi",2,3,7,B2.5
+B3.7,B,Isomeri,2,2,6,B2.1
+B3.8,B,"Meccanismi: addizione, sostituzione, eliminazione",3,3,7,B3.1
+B3.9,B,Sintesi organica: costruire molecole,3,4,8,B3.8
+B3.10,B,Amminoacidi e legame peptidico,2,2,7,B2.2
+B3.11,B,"Terpeni, oli essenziali, resine",2,2,7,B2.4
+B3.12,B,Coloranti di sintesi: da Perkin in poi,2,2,5,C1.5
+B3.13,B,Saponi e detergenti,1,2,6,A2.4
+B3.14,B,Farmaci: dalla corteccia di salice all'aspirina,2,2,8,B3.5
+B4.1,B,Redox: numeri di ossidazione,2,2,8,B1.3
+B4.2,B,Principio di Le Châtelier,2,2,9,B1.7
+B4.3,B,Soluzioni tampone,2,3,8,B1.6
+B4.4,B,"Precipitare, titolare",2,2,8,B1.6
+B4.5,B,Fotochimica,2,3,8,B1.4
+B4.6,B,Reazioni a catena e radicali,2,3,9,B1.8
+B4.7,B,Energia di attivazione,2,2,8,B1.4
+B4.8,B,Polimerizzazione,2,2,7,C1.4
+B4.9,B,Corrosione e protezione dei metalli,1,2,8,B1.3
+B4.10,B,Chimica quantistica e calcolo delle molecole,4,4,5,A1.9
 C1.1,C,"Metalli, leghe, estrazione",1,2,8,B1.3
 C1.2,C,"Calce, cemento, malte",1,2,7,B1.2
 C1.3,C,Vetro e ceramica,1,2,5,A2.1
@@ -52,3 +100,23 @@ C2.4,C,Esplosioni e incendi: perché avvengono,1,2,8,B1.3
 C2.5,C,PFAS e sostanze che non si degradano,2,2,11,C2.3
 C2.6,C,"Seveso, Bhopal: incidenti che hanno cambiato le leggi",2,2,11,C2.3
 C2.7,C,Spettrometria e cromatografia: scoprire che cosa c'è,2,3,1,A1.1
+C3.1,C,"Distillare, filtrare, cristallizzare, estrarre",1,2,1,A1.1
+C3.2,C,Analisi qualitativa: saggi e fiamme,1,2,2,A1.2
+C3.3,C,"Spettroscopie: infrarosso, NMR, massa",3,3,2,C2.7
+C3.4,C,Diffrazione a raggi X: vedere gli atomi,3,3,6,A2.7
+C3.5,C,Sicurezza in laboratorio,1,1,1,C2.1
+C3.6,C,Chimica dell'atmosfera: ozono e CFC,2,2,11,C2.3
+C3.7,C,Chimica del suolo e delle acque,2,2,11,C2.3
+C3.8,C,Geochimica,2,3,12,C3.7
+C3.9,C,Chimica degli alimenti: additivi e conservanti,1,2,8,B2.8
+C3.10,C,Cosmetici: che cosa c'è dentro,1,2,7,A4.7
+C3.11,C,Batterie al litio,2,2,9,B1.9
+C3.12,C,"Chimici e chimiche: Boyle, Dalton, Pauling, Hodgkin",1,2,3,A1.8
+C3.13,C,Fuoco: che cosa brucia e perché si spegne,1,1,8,B1.3
+C3.14,C,"Pulizie di casa: candeggina, aceto, che cosa non mescolare",1,1,7,B1.2
+C3.15,C,"Inchiostri simpatici, cavolo rosso, bicarbonato: indicatori in casa",1,1,8,B1.6
+C3.16,C,Chimica della fotografia,2,2,9,B4.5
+C3.17,C,"Trattare l'acqua: filtri, cloro, dissalazione",1,2,6,A2.3
+C3.18,C,Chimica del vino e della birra,1,2,8,B2.3
+C3.19,C,"Riciclare: vetro, carta, plastica, metalli",2,2,9,C1.10
+C3.20,C,Biocarburanti,2,2,8,C1.7

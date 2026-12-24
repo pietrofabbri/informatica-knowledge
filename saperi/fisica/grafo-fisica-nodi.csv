@@ -30,6 +30,35 @@ A3.9,A,Potenza e rendimento,1,2,5,A3.1
 A3.10,A,Zero assoluto e basse temperature,2,2,9,A3.6
 A3.11,A,Transizioni di fase: perché tutto cambia di colpo,2,3,11,A3.5 A3.8
 A3.12,A,Boltzmann: dal caso alle leggi del calore,3,3,11,A3.8
+A4.1,A,Viscosità: miele e acqua,1,2,7,A2.10
+A4.2,A,Turbolenza e numero di Reynolds,2,3,8,A4.1 A2.12
+A4.3,A,Bernoulli e Venturi,2,2,8,A2.12
+A4.4,A,Tensione superficiale e capillarità,1,2,7,A2.10
+A4.5,A,Navier-Stokes: equazioni che sappiamo scrivere e non risolvere,3,4,9,A4.2
+A4.6,A,Calore specifico e calore latente,1,2,7,A3.3
+A4.7,A,Dilatazione termica,1,1,7,A3.3
+A4.8,A,"Cicli termodinamici: Carnot, Otto, frigorifero",2,3,10,A3.7
+A4.9,A,Entalpia ed energia libera,3,3,11,A3.8
+A4.10,A,Corpo nero e irraggiamento,2,3,8,A3.4
+A4.11,A,Plasma: il quarto stato,2,2,8,A3.5
+A4.12,A,Cristalli liquidi,2,2,8,A3.5
+A4.13,A,"Attrito, usura, lubrificazione",2,2,5,A2.4
+A5.1,A,"Tensione, deformazione, modulo di Young",2,3,5,A2.13
+A5.2,A,Momento d'inerzia e giroscopio,2,3,7,A2.11
+A5.3,A,Energia potenziale e cinetica: i conti,2,2,5,A3.1
+A5.4,A,Minima azione: Lagrange,3,4,6,A5.3
+A5.5,A,Hamilton e lo spazio delle fasi,4,4,7,A5.4
+A5.6,A,Noether: a ogni simmetria una quantità conservata,3,4,6,A3.2
+A5.7,A,Caos deterministico e pendolo doppio,2,3,5,B1.1
+A5.8,A,"Grandezze, dimensioni, unità del SI",1,2,1,A1.1
+A5.9,A,Costanti fondamentali,2,3,2,A5.8
+A5.10,A,"Misurare il tempo: meridiana, pendolo, quarzo",1,1,5,B1.1
+A5.11,A,Misurare lunghezze: dal regolo all'interferometro,1,2,2,A5.8
+A5.12,A,Misurare la temperatura: scale e termometri,1,1,7,A3.3
+A5.13,A,"Pianta, vela, aereo: forze in equilibrio",1,2,1,A1.4
+A5.14,A,"Fisica dello sport: palla, salto, bicicletta",2,2,8,A2.12
+A5.15,A,"Fisica in cucina: pentola a pressione, microonde, schiuma",1,2,8,A3.5
+A5.16,A,Meteorite in caduta e velocità limite,2,2,5,A2.4
 B1.1,B,Oscillazioni: molla e pendolo,1,2,4,A2.2
 B1.2,B,"Onde: frequenza, ampiezza, interferenza",1,2,5,B1.1
 B1.3,B,"Suono: velocità, intensità, decibel",1,1,6,B1.2
@@ -48,6 +77,33 @@ B2.7,B,"Polarizzazione, diffusione: perché il cielo è blu",2,2,7,B2.2
 B2.8,B,Laser,2,3,10,B2.6 C2.1
 B2.9,B,Spettro elettromagnetico: dalle radio ai raggi gamma,2,2,8,B2.6
 B2.10,B,Maxwell: quattro equazioni,3,3,8,B2.6
+B3.1,B,Carica elettrica e legge di Coulomb,1,2,4,A2.2
+B3.2,B,Conduttori e isolanti,1,1,5,B3.1
+B3.3,B,Corrente e tensione: elettroni in movimento,1,2,6,B3.2
+B3.4,B,Resistività: da che cosa dipende la resistenza,1,2,7,B3.3
+B3.5,B,Scossa elettrica: effetti sul corpo e sicurezza,1,1,7,B3.3
+B3.6,B,Condensatori e bobine,2,2,7,B3.3
+B3.7,B,Magneti e bussole,1,1,0,
+B3.8,B,Corrente che crea magnetismo: Ørsted e Ampère,2,2,7,B3.3 B3.7
+B3.9,B,"Induzione: Faraday, dinamo, trasformatore",2,2,8,B3.8
+B3.10,B,Corrente continua e alternata: Edison e Tesla,2,2,9,B3.9
+B3.11,B,Forza di Lorentz,2,3,8,B3.8
+B3.12,B,Fulmini ed elettricità statica,1,1,5,B3.1
+B3.13,B,"Semiconduttori, diodi, transistor",2,3,6,B3.2
+B3.14,B,Antenne e radio,2,2,9,B2.9
+B3.15,B,Perché alcuni materiali sono magnetici,2,3,8,B3.8
+B4.1,B,"Indice di rifrazione, fibre ottiche, miraggi",1,2,7,B2.2
+B4.2,B,Arcobaleno,1,1,7,B2.2
+B4.3,B,Diffrazione,2,2,6,B1.2
+B4.4,B,"Interferenza: bolle, film sottili, olografia",2,2,7,B4.3
+B4.5,B,Colore come lunghezza d'onda e colore come percezione,2,2,7,B2.2
+B4.6,B,"Occhio, occhiali, difetti della vista",1,2,8,B2.3
+B4.7,B,Potere risolutivo: quanto piccolo si può vedere,2,3,7,B4.3
+B4.8,B,Spettroscopia,2,3,9,B2.4
+B4.9,B,"Eco, riverbero, assorbimento",1,2,7,B1.3
+B4.10,B,Onda d'urto e bang sonico,2,2,7,B1.5
+B4.11,B,Sonar ed ecografia,1,2,8,B1.7
+B4.12,B,"Fotometria: lumen, lux, candela",2,2,1,B2.1
 C1.1,C,Atomi: dall'idea antica alla prova,1,2,7,A3.3
 C1.2,C,"Elettrone, nucleo, isotopi: la struttura dell'atomo",1,2,8,C1.1
 C1.3,C,Radioattività e decadimento,2,2,8,C1.1
@@ -66,6 +122,31 @@ C2.7,C,Gatto di Schrödinger: che cosa voleva dire,3,3,12,C2.3
 C2.8,C,Bosone di Higgs e acceleratori,3,3,12,C2.4
 C2.9,C,"""Quantistico"" fuori dalla fisica: usi impropri",2,2,11,C2.2
 C2.10,C,Che cosa manca: gravità quantistica,3,4,12,C2.4 D3.3
+C3.1,C,"Modelli dell'atomo: Thomson, Rutherford, Bohr",2,2,9,C1.2
+C3.2,C,Quantizzazione: Planck,2,3,9,A4.10
+C3.3,C,Onde di materia: de Broglie,2,3,10,C2.1
+C3.4,C,Equazione di Schrödinger,3,4,11,C3.3
+C3.5,C,Spin e principio di Pauli,3,3,11,C2.2
+C3.6,C,Effetto tunnel,3,3,12,C3.4
+C3.7,C,Bosoni e fermioni; condensato di Bose-Einstein,3,4,12,C3.5
+C3.8,C,Decoerenza,3,4,12,C2.3
+C3.9,C,"Decadimenti alfa, beta, gamma",2,2,9,C1.3
+C3.10,C,Energia di legame e curva dei nuclei,3,3,9,C1.2
+C3.11,C,Progetto Manhattan: scienza e responsabilità,2,2,10,C1.4
+C3.12,C,Fusione controllata: tokamak e laser,2,3,10,C1.4
+C3.13,C,"Rivelatori: camera a nebbia, Geiger, scintillatori",2,2,9,C1.3
+C4.1,C,"Quark, leptoni, tre famiglie",3,3,12,C2.4
+C4.2,C,Antimateria,3,3,13,C4.1
+C4.3,C,Neutrini,3,3,13,C4.1
+C4.4,C,Raggi cosmici,3,3,13,C4.1
+C4.5,C,Forza forte e gluoni,3,3,13,C4.1
+C4.6,C,Forza debole e violazione di parità,3,4,13,C4.1
+C4.7,C,Diagrammi di Feynman ed elettrodinamica quantistica,4,4,13,C4.1
+C4.8,C,Teoria quantistica dei campi: l'idea,4,4,14,C4.7
+C4.9,C,Simmetrie e loro rottura,3,4,7,A5.6
+C4.10,C,"Supersimmetria, stringhe, gravità a loop: ipotesi senza conferme",4,4,13,C2.10
+C4.11,C,Fisica al CERN: che cosa si fa a LHC,3,3,13,C2.8
+C4.12,C,"Solidi: bande, elettroni, isolanti topologici",4,4,7,B3.13
 D1.1,D,"Giorno, notte, orizzonte",1,1,0,
 D1.2,D,Costellazioni e punti di riferimento,1,1,1,D1.1
 D1.3,D,Il moto apparente del cielo; stagioni,1,1,1,D1.1
@@ -97,3 +178,35 @@ D3.3,D,La gravità come geometria,3,3,10,D3.2
 D3.4,D,Il tempo ha una direzione?,3,3,11,A3.8 D3.2
 D3.5,D,E = mc²: massa ed energia,2,3,10,D3.2
 D3.6,D,Orologi atomici e GPS,2,3,10,D3.2
+D4.1,D,"Sole: struttura, macchie, vento solare",1,2,6,D2.4
+D4.2,D,Mercurio e Venere,1,1,6,D2.4
+D4.3,D,Terra e Luna: come si è formata la Luna,1,2,6,D2.4
+D4.4,D,"Marte: acqua, sonde, ricerca di vita",1,2,6,D2.4
+D4.5,D,"Giove, Saturno e le loro lune",1,1,6,D2.4
+D4.6,D,Urano e Nettuno,1,1,6,D2.4
+D4.7,D,Plutone e i pianeti nani,1,1,6,D2.4
+D4.8,D,"Fascia di asteroidi, Kuiper, Oort",2,2,3,D1.9
+D4.9,D,Impatti: crateri e difesa planetaria,2,2,4,D4.8
+D4.10,D,Come nasce un sistema planetario,2,2,6,D2.4
+D4.11,D,Aurore e magnetosfera,1,2,7,D4.1 B3.7
+D4.12,D,Orbite di trasferimento: come si raggiunge Marte,2,3,7,D2.3
+D5.1,D,"Luminosità, magnitudine, colore",1,2,3,D1.7
+D5.2,D,Diagramma di Hertzsprung e Russell,2,3,4,D5.1
+D5.3,D,"Nane bianche, supernove, stelle di neutroni",2,3,11,D2.9
+D5.4,D,Pulsar: la scoperta di Jocelyn Bell,2,2,12,D5.3
+D5.5,D,Stelle doppie e ammassi,2,2,10,D2.6
+D5.6,D,Nebulose,2,2,10,D2.6
+D5.7,D,Via Lattea,2,2,10,D2.6
+D5.8,D,Tipi di galassie,2,2,11,D5.7
+D5.9,D,Quasar e nuclei attivi,3,3,12,D2.10
+D5.10,D,Redshift e legge di Hubble-Lemaître,2,3,10,D2.6
+D5.11,D,Radiazione cosmica di fondo,2,3,11,D2.7
+D5.12,D,Inflazione cosmica,3,4,12,D5.11
+D5.13,D,Destino dell'universo: scenari,2,3,11,D2.11
+D5.14,D,Struttura a grande scala,3,3,12,D5.8
+D5.15,D,Paradosso di Olbers: perché la notte è buia,2,2,11,D5.10
+D5.16,D,Paradosso di Fermi ed equazione di Drake,2,2,10,D2.8
+D5.17,D,"Zodiaco, eclittica, coordinate celesti",1,2,2,D1.2
+D5.18,D,"Calendari e cielo: solstizi, bisestili",1,2,2,D1.3
+D5.19,D,"Astronomia babilonese, maya, araba, cinese",2,2,3,D1.6
+D5.20,D,"Astronome: Ipazia, Leavitt, Payne, Rubin",2,2,10,D2.6

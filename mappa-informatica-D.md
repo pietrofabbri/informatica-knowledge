@@ -47,6 +47,7 @@
 - **D4.3** Architettura Harvard e Harvard modificata · [2] · ⟵ D4.2
 - **D4.4** Il collo di bottiglia di von Neumann · [2] · ⟵ D4.2
 - **D4.5** Macchine didattiche (Little Man Computer, CPU simulate a 8 bit) · [1–2] · ⟵ D4.2
+- **D4.6** Macchine a pila e a registri · [2–3] · ⟵ D4.2
 
 ## D5 La CPU
 - **D5.1** Registri: contatore di programma, registro istruzione, accumulatore, registri generali · [1–2] · ⟵ D4.2
@@ -107,6 +108,7 @@
 - **D11.3** Istruzioni vettoriali SIMD (SSE, AVX, NEON) · [3] · ⟵ D11.2, D6.2
 - **D11.4** GPU: migliaia di core semplici, modello SIMT · [3] · ⟵ D11.2, D11.1
 - **D11.5** Architetture NUMA e interconnessioni · [4] · ⟵ D11.1
+- **D11.6** Modelli di consistenza della memoria · [4] · ⟵ D8.8
 
 ## D12 Architetture specializzate
 - **D12.1** Processori per segnali digitali (DSP) · [3] · ⟵ D6.5, A6.5.5
@@ -120,3 +122,5 @@
 - **D13.2** Periferiche integrate: timer, GPIO, ADC, UART · [2] · ⟵ D13.1, C7.1, C11.7
 - **D13.3** Architetture per dispositivi mobili (core eterogenei) · [3] · ⟵ D13.1, D6.6
 - **D13.4** Consumi e modalità di risparmio energetico · [2–3] · ⟵ D13.1, C13.1
+- **D13.5** Interruzioni e timer in un microcontrollore · [2–3] · ⟵ D13.2
+- **D13.6** Programmare un microcontrollore: dal codice alla memoria flash · [2] · ⟵ D13.1

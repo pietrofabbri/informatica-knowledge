@@ -66,3 +66,25 @@
 - **A3.16** Convenzione sui diritti dell'infanzia · [1–2] · ⟵ A3.1 · ▸ teoria
 - **A3.17** Convenzione sui diritti delle persone con disabilità · [2] · ⟵ A3.1 · ⟶ psi:R3.1 · ▸ teoria
 - **A3.18** Genocidio, crimini contro l'umanità, crimini di guerra · [2] · ⟵ A3.4, A3.8 · ▸ teoria
+
+## A4 Politica: forme, istituzioni, mondo
+- **A4.1** Monarchia, repubblica, teocrazia, oligarchia · [1] · ⟵ A1.6 · ▸ teoria
+- **A4.2** Presidenzialismo e parlamentarismo · [1–2] · ⟵ A1.14 · ▸ teoria
+- **A4.3** Federalismo e Stati unitari · [1–2] · ⟵ A1.9 · ▸ teoria
+- **A4.4** Dittature e autoritarismi contemporanei · [2] · ⟵ A2.6 · ▸ teoria
+- **A4.5** Diritti civili, politici, sociali · [1–2] · ⟵ A1.2 · ▸ teoria
+- **A4.6** Anarchismo · [2] · ⟵ A1.6 · ⇄ fil:T1.1 · ▸ teoria
+- **A4.7** Comunismo, socialdemocrazia · [2] · ⟵ E3.2 · ▸ teoria
+- **A4.8** Nazionalismo e sovranismo · [2] · ⟵ E3.2 · ▸ teoria
+- **A4.9** Fascismi: definire un termine · [2] · ⟵ A2.6 · ▸ teoria
+- **A4.10** NATO, OCSE, OSCE · [1–2] · ⟵ A3.1 · ▸ teoria
+- **A4.11** Unione africana, ASEAN, Mercosur · [2] · ⟵ A3.1 · ▸ teoria
+- **A4.12** Sanzioni e diplomazia · [2] · ⟵ A3.7 · ▸ teoria
+- **A4.13** Armi nucleari: trattati e deterrenza · [2] · ⟵ A3.7 · ▸ teoria
+- **A4.14** Croce Rossa, Amnesty, Medici senza frontiere · [1] · ⟵ A3.1 · ▸ teoria
+- **A4.15** Dichiarazione universale del 1948 · [1] · ⟵ A3.1 · ▸ teoria
+- **A4.16** Tutela delle minoranze nel mondo · [2] · ⟵ A4.15 · ▸ teoria
+- **A4.17** Autodeterminazione e secessione · [2–3] · ⟵ A3.7 · ▸ teoria
+- **A4.18** Servizi segreti e segreto di Stato · [2] · ⟵ A1.7 · ▸ teoria
+- **A4.19** Forze di polizia ed esercito · [1–2] · ⟵ A1.7 · ▸ teoria
+- **A4.20** Città e governo locale · [1] · ⟵ A1.9 · ▸ teoria

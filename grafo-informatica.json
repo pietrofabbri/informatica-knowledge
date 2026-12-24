@@ -2,7 +2,7 @@
  "mappa": "informatica",
  "nome": "Informatica",
  "codice": "inf",
- "versione": "0.8.0",
+ "versione": "0.9.0",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -6220,6 +6220,98 @@
    "sostiene": []
   },
   {
+   "id": "A11.5",
+   "area": "A",
+   "titolo": "Test di primalità deterministico AKS",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "A11.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-A.md",
+   "prereq_espansi": [
+    "A11.1"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A11.6",
+   "area": "A",
+   "titolo": "Crivello quadratico e dei campi di numeri",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "A11.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-A.md",
+   "prereq_espansi": [
+    "A11.2"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A11.7",
+   "area": "A",
+   "titolo": "Algoritmi rho di Pollard",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "A11.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-A.md",
+   "prereq_espansi": [
+    "A11.2"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A11.8",
+   "area": "A",
+   "titolo": "Radici primitive e residui quadratici",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "A1.4.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-A.md",
+   "prereq_espansi": [
+    "A1.4.4"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "B1.1",
    "area": "B",
    "titolo": "Dato, informazione, conoscenza: differenze",
@@ -10730,6 +10822,75 @@
    "sostiene": []
   },
   {
+   "id": "C6.5",
+   "area": "C",
+   "titolo": "Guadagno, banda, rumore",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "C6.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-C.md",
+   "prereq_espansi": [
+    "C6.1"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C6.6",
+   "area": "C",
+   "titolo": "Alimentatori stabilizzati e regolatori",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "C3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-C.md",
+   "prereq_espansi": [
+    "C3.3"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C6.7",
+   "area": "C",
+   "titolo": "Amplificatori audio e per sensori",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "C6.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-C.md",
+   "prereq_espansi": [
+    "C6.2"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "C7.1",
    "area": "C",
    "titolo": "ADC: risoluzione e frequenza di conversione",
@@ -10796,6 +10957,29 @@
     "C7.1"
    ],
    "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C7.4",
+   "area": "C",
+   "titolo": "Modulazione sigma-delta",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "C7.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-C.md",
+   "prereq_espansi": [
+    "C7.2"
+   ],
+   "profondita": 14,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -11718,6 +11902,52 @@
    "sostiene": []
   },
   {
+   "id": "C13.6",
+   "area": "C",
+   "titolo": "Batterie dei dispositivi: cicli, degrado, ricarica",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C13.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-C.md",
+   "prereq_espansi": [
+    "C13.1"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C13.7",
+   "area": "C",
+   "titolo": "Consumi in standby e programmi di risparmio",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C13.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-C.md",
+   "prereq_espansi": [
+    "C13.1"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "C14.1",
    "area": "C",
    "titolo": "Onde elettromagnetiche: frequenza, lunghezza d'onda, spettro",
@@ -12208,6 +12438,67 @@
     "C17.1"
    ],
    "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C17.5",
+   "area": "C",
+   "titolo": "Curva a vasca: guasti all'inizio e alla fine",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "C17.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-C.md",
+   "prereq_espansi": [
+    "C17.1"
+   ],
+   "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C17.6",
+   "area": "C",
+   "titolo": "Diagnosi di un computer che non parte",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-informatica-C.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C17.7",
+   "area": "C",
+   "titolo": "Smaltire e riciclare i rifiuti elettronici",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-informatica-C.md",
+   "prereq_espansi": [],
+   "profondita": 0,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -13136,6 +13427,29 @@
    "titolo": "Macchine didattiche (Little Man Computer, CPU simulate a 8 bit)",
    "liv_min": 1,
    "liv_max": 2,
+   "prereq": [
+    "D4.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-D.md",
+   "prereq_espansi": [
+    "D4.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D4.6",
+   "area": "D",
+   "titolo": "Macchine a pila e a registri",
+   "liv_min": 2,
+   "liv_max": 3,
    "prereq": [
     "D4.2"
    ],
@@ -14264,6 +14578,29 @@
    "sostiene": []
   },
   {
+   "id": "D11.6",
+   "area": "D",
+   "titolo": "Modelli di consistenza della memoria",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "D8.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-D.md",
+   "prereq_espansi": [
+    "D8.8"
+   ],
+   "profondita": 15,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "D12.1",
    "area": "D",
    "titolo": "Processori per segnali digitali (DSP)",
@@ -14478,6 +14815,52 @@
     "D13.1"
    ],
    "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D13.5",
+   "area": "D",
+   "titolo": "Interruzioni e timer in un microcontrollore",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "D13.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-D.md",
+   "prereq_espansi": [
+    "D13.2"
+   ],
+   "profondita": 14,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D13.6",
+   "area": "D",
+   "titolo": "Programmare un microcontrollore: dal codice alla memoria flash",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D13.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-D.md",
+   "prereq_espansi": [
+    "D13.1"
+   ],
+   "profondita": 5,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -19799,6 +20182,25 @@
    "sostiene": []
   },
   {
+   "id": "F8.6",
+   "area": "F",
+   "titolo": "Sintassi astratta e regole di inferenza",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-informatica-F.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "F9.1",
    "area": "F",
    "titolo": "Specifica formale (Z, TLA+, Alloy)",
@@ -20075,6 +20477,77 @@
    "sostiene": []
   },
   {
+   "id": "F10.5",
+   "area": "F",
+   "titolo": "Numero Omega di Chaitin",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "F10.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-F.md",
+   "prereq_espansi": [
+    "F10.3"
+   ],
+   "profondita": 15,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F10.6",
+   "area": "F",
+   "titolo": "Sequenze casuali secondo Martin-Löf",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "F10.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-F.md",
+   "prereq_espansi": [
+    "F10.2"
+   ],
+   "profondita": 15,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "log:R3.7"
+   ],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F10.7",
+   "area": "F",
+   "titolo": "Compressione come misura di somiglianza",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "F10.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-F.md",
+   "prereq_espansi": [
+    "F10.1"
+   ],
+   "profondita": 14,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "F11.1",
    "area": "F",
    "titolo": "Funzioni unidirezionali e generatori pseudocasuali",
@@ -20304,6 +20777,75 @@
     "F12.1"
    ],
    "profondita": 16,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F12.5",
+   "area": "F",
+   "titolo": "Compromesso tra distorsione e varianza, in teoria",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "F12.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-F.md",
+   "prereq_espansi": [
+    "F12.1"
+   ],
+   "profondita": 16,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F12.6",
+   "area": "F",
+   "titolo": "Boosting: unire apprendenti deboli",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "F12.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-F.md",
+   "prereq_espansi": [
+    "F12.1"
+   ],
+   "profondita": 16,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F12.7",
+   "area": "F",
+   "titolo": "Perché le reti enormi generalizzano: un problema aperto",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "F12.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-F.md",
+   "prereq_espansi": [
+    "F12.2"
+   ],
+   "profondita": 17,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -25446,6 +25988,52 @@
    "sostiene": []
   },
   {
+   "id": "H1.5",
+   "area": "H",
+   "titolo": "Fallimenti celebri: Ariane 5, Therac-25, Mars Climate Orbiter",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "H1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-H.md",
+   "prereq_espansi": [
+    "H1.1"
+   ],
+   "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.6",
+   "area": "H",
+   "titolo": "Versioni e rilasci: numerazione semantica",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "H1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-H.md",
+   "prereq_espansi": [
+    "H1.2"
+   ],
+   "profondita": 14,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "H2.1",
    "area": "H",
    "titolo": "Modello a cascata",
@@ -27053,6 +27641,52 @@
    "sostiene": []
   },
   {
+   "id": "H10.5",
+   "area": "H",
+   "titolo": "Descrivere bene un compito a un agente di programmazione",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "H10.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-H.md",
+   "prereq_espansi": [
+    "H10.2"
+   ],
+   "profondita": 19,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H10.6",
+   "area": "H",
+   "titolo": "Dati, segreti e licenze quando si usa un assistente",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "H10.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-H.md",
+   "prereq_espansi": [
+    "H10.1"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "H11.1",
    "area": "H",
    "titolo": "Requisiti funzionali e non funzionali",
@@ -27786,6 +28420,75 @@
    "sostiene": []
   },
   {
+   "id": "H16.5",
+   "area": "H",
+   "titolo": "Stimare lo sforzo: punti funzione, storie, modelli",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "H16.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-H.md",
+   "prereq_espansi": [
+    "H16.1"
+   ],
+   "profondita": 15,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H16.6",
+   "area": "H",
+   "titolo": "Software libero e modelli d'impresa",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "H16.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-H.md",
+   "prereq_espansi": [
+    "H16.3"
+   ],
+   "profondita": 16,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H16.7",
+   "area": "H",
+   "titolo": "Abbonamenti, pubblicità, licenze: come guadagna un software",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "H16.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-H.md",
+   "prereq_espansi": [
+    "H16.3"
+   ],
+   "profondita": 16,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "H17.1",
    "area": "H",
    "titolo": "Requisiti di sicurezza e modellazione delle minacce",
@@ -27888,6 +28591,29 @@
     "H7.7"
    ],
    "profondita": 15,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H17.5",
+   "area": "H",
+   "titolo": "Cyber Resilience Act: obblighi per i prodotti digitali",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "H17.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-H.md",
+   "prereq_espansi": [
+    "H17.1"
+   ],
+   "profondita": 16,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -29581,6 +30307,75 @@
     "I2.3"
    ],
    "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I10.5",
+   "area": "I",
+   "titolo": "Partizioni e avvio di più sistemi operativi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "I10.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-I.md",
+   "prereq_espansi": [
+    "I10.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I10.6",
+   "area": "I",
+   "titolo": "Aggiornare il firmware senza rischi",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "I10.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-I.md",
+   "prereq_espansi": [
+    "I10.2"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I10.7",
+   "area": "I",
+   "titolo": "Modalità provvisoria e ripristino",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "I10.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-I.md",
+   "prereq_espansi": [
+    "I10.1"
+   ],
+   "profondita": 6,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -31927,7 +32722,9 @@
     "T9.1",
     "T9.2",
     "T9.3",
-    "T9.4"
+    "T9.4",
+    "T9.5",
+    "T9.6"
    ],
    "profondita": 19,
    "corrisponde": [],
@@ -31961,6 +32758,75 @@
     "T2.7"
    ],
    "profondita": 20,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J13.3",
+   "area": "J",
+   "titolo": "Memorie quantistiche",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "J13.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-J.md",
+   "prereq_espansi": [
+    "J13.2"
+   ],
+   "profondita": 21,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J13.4",
+   "area": "J",
+   "titolo": "Distribuire entanglement su lunga distanza",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "J13.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-J.md",
+   "prereq_espansi": [
+    "J13.2"
+   ],
+   "profondita": 21,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J13.5",
+   "area": "J",
+   "titolo": "Applicazioni oltre le chiavi: sensori e calcolo distribuito",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "J13.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-J.md",
+   "prereq_espansi": [
+    "J13.2"
+   ],
+   "profondita": 21,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -32057,6 +32923,75 @@
     "J8.1"
    ],
    "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J14.5",
+   "area": "J",
+   "titolo": "Domini nazionali e contese sui nomi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "J14.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-J.md",
+   "prereq_espansi": [
+    "J14.3"
+   ],
+   "profondita": 14,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J14.6",
+   "area": "J",
+   "titolo": "Chiusure e censura di Internet: come si misurano",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "J14.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-J.md",
+   "prereq_espansi": [
+    "J14.3"
+   ],
+   "profondita": 14,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J14.7",
+   "area": "J",
+   "titolo": "Internet frammentata: sovranità digitale",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "J14.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-J.md",
+   "prereq_espansi": [
+    "J14.6"
+   ],
+   "profondita": 15,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -41077,6 +42012,52 @@
    "sostiene": []
   },
   {
+   "id": "N12.5",
+   "area": "N",
+   "titolo": "Recuperare file cancellati",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "N12.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-N.md",
+   "prereq_espansi": [
+    "N12.2"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "N12.6",
+   "area": "N",
+   "titolo": "Riconoscere immagini e audio manipolati",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "N12.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-N.md",
+   "prereq_espansi": [
+    "N12.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "N13.1",
    "area": "N",
    "titolo": "Esempi avversari",
@@ -44010,6 +44991,75 @@
    "sostiene": []
   },
   {
+   "id": "O8.5",
+   "area": "O",
+   "titolo": "Strategie evolutive ed evoluzione differenziale",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "O8.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-O.md",
+   "prereq_espansi": [
+    "O8.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "O8.6",
+   "area": "O",
+   "titolo": "Ottimizzazione multiobiettivo e fronte di Pareto",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "O8.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-O.md",
+   "prereq_espansi": [
+    "O8.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "O8.7",
+   "area": "O",
+   "titolo": "Ricerca di novità e diversità",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "O8.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-O.md",
+   "prereq_espansi": [
+    "O8.2"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "O9.1",
    "area": "O",
    "titolo": "Perché servono le GPU per l'IA",
@@ -44214,6 +45264,52 @@
    "prereq_espansi": [
     "O10.1",
     "U4.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "O10.6",
+   "area": "O",
+   "titolo": "Rischi estremi dell'IA: posizioni a confronto",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "O10.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-O.md",
+   "prereq_espansi": [
+    "O10.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "O10.7",
+   "area": "O",
+   "titolo": "Compagni artificiali: attaccamento e tutele",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "O10.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-O.md",
+   "prereq_espansi": [
+    "O10.1"
    ],
    "profondita": 3,
    "corrisponde": [],
@@ -44554,6 +45650,52 @@
    "prereq_espansi": [
     "O13.2",
     "U4.8"
+   ],
+   "profondita": 19,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "O13.5",
+   "area": "O",
+   "titolo": "Misurare emozioni con segnali del corpo",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "O13.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-O.md",
+   "prereq_espansi": [
+    "O13.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "O13.6",
+   "area": "O",
+   "titolo": "Un volto dice davvero che cosa si prova?",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "O13.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-O.md",
+   "prereq_espansi": [
+    "O13.2"
    ],
    "profondita": 19,
    "corrisponde": [],
@@ -44940,6 +46082,52 @@
    "id": "P2.4",
    "area": "P",
    "titolo": "Grammatiche a dipendenze e grammatiche categoriali",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "P2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-P.md",
+   "prereq_espansi": [
+    "P2.2"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "P2.5",
+   "area": "P",
+   "titolo": "Grammatiche debolmente sensibili al contesto",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "P2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-P.md",
+   "prereq_espansi": [
+    "P2.3"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "P2.6",
+   "area": "P",
+   "titolo": "Grammatiche probabilistiche e banche di alberi",
    "liv_min": 3,
    "liv_max": 4,
    "prereq": [
@@ -48035,6 +49223,29 @@
    "sostiene": []
   },
   {
+   "id": "Q10.4",
+   "area": "Q",
+   "titolo": "Grafica che si adatta: densità, tema scuro, movimento ridotto",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "Q10.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-Q.md",
+   "prereq_espansi": [
+    "Q10.1"
+   ],
+   "profondita": 17,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "Q11.1",
    "area": "Q",
    "titolo": "Curve e superfici parametriche: spline e NURBS",
@@ -48265,6 +49476,29 @@
     "R10.7"
    ],
    "profondita": 17,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "Q12.5",
+   "area": "Q",
+   "titolo": "Tecnologia calma: chiedere poca attenzione",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "Q12.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-Q.md",
+   "prereq_espansi": [
+    "Q12.1"
+   ],
+   "profondita": 3,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -50154,6 +51388,75 @@
    "sostiene": []
   },
   {
+   "id": "R7.5",
+   "area": "R",
+   "titolo": "Esplorare e costruire mappe da soli",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "R7.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-R.md",
+   "prereq_espansi": [
+    "R7.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "R7.6",
+   "area": "R",
+   "titolo": "Imparare la manipolazione di oggetti",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "R7.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-R.md",
+   "prereq_espansi": [
+    "R7.3"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "R7.7",
+   "area": "R",
+   "titolo": "Sicurezza di politiche apprese",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "R7.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-R.md",
+   "prereq_espansi": [
+    "R7.2"
+   ],
+   "profondita": 19,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "R8.1",
    "area": "R",
    "titolo": "Robot collaborativi e sicurezza nell'interazione fisica",
@@ -50364,6 +51667,100 @@
    "prereq_espansi": [
     "R9.1",
     "U3.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "R9.5",
+   "area": "R",
+   "titolo": "Sensori di un'auto: telecamere, radar, lidar",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "R9.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-R.md",
+   "prereq_espansi": [
+    "R9.2"
+   ],
+   "profondita": 23,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "R9.6",
+   "area": "R",
+   "titolo": "Dilemmi del carrello e guida reale",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "R9.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-R.md",
+   "prereq_espansi": [
+    "R9.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [
+    "fil:Q2.9"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "R9.7",
+   "area": "R",
+   "titolo": "Droni in agricoltura, soccorso, rilievo",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "R9.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-R.md",
+   "prereq_espansi": [
+    "R9.3"
+   ],
+   "profondita": 14,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "R9.8",
+   "area": "R",
+   "titolo": "Navi e treni senza conducente",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "R9.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-R.md",
+   "prereq_espansi": [
+    "R9.1"
    ],
    "profondita": 3,
    "corrisponde": [],
@@ -50623,6 +52020,52 @@
    "sostiene": []
   },
   {
+   "id": "R11.4",
+   "area": "R",
+   "titolo": "Sistemi ibridi: tempo continuo ed eventi",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "R11.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-R.md",
+   "prereq_espansi": [
+    "R11.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "R11.5",
+   "area": "R",
+   "titolo": "Reti elettriche intelligenti",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "R11.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-R.md",
+   "prereq_espansi": [
+    "R11.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "R13.1",
    "area": "R",
    "titolo": "Wiener e la cibernetica: comunicazione e controllo",
@@ -50706,6 +52149,121 @@
     "R13.3"
    ],
    "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "R13.5",
+   "area": "R",
+   "titolo": "Varietà necessaria: Ashby",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "R13.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-R.md",
+   "prereq_espansi": [
+    "R13.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "R13.6",
+   "area": "R",
+   "titolo": "Conferenze Macy: dove nacque la cibernetica",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "R13.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-R.md",
+   "prereq_espansi": [
+    "R13.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "R13.7",
+   "area": "R",
+   "titolo": "Von Bertalanffy e la teoria generale dei sistemi",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "R13.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-R.md",
+   "prereq_espansi": [
+    "R13.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "R13.8",
+   "area": "R",
+   "titolo": "Dinamica dei sistemi: scorte, flussi, ritardi",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "R13.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-R.md",
+   "prereq_espansi": [
+    "R13.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "R13.9",
+   "area": "R",
+   "titolo": "Cybersyn: un'economia guidata dai calcolatori?",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "R13.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-R.md",
+   "prereq_espansi": [
+    "R13.1"
+   ],
+   "profondita": 3,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -51904,6 +53462,75 @@
    "sostiene": []
   },
   {
+   "id": "S4.5",
+   "area": "S",
+   "titolo": "Docking: prevedere come una molecola si lega",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "S4.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-S.md",
+   "prereq_espansi": [
+    "S4.2"
+   ],
+   "profondita": 15,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "S4.6",
+   "area": "S",
+   "titolo": "Pianificare una sintesi con l'IA",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "S4.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-S.md",
+   "prereq_espansi": [
+    "S4.4"
+   ],
+   "profondita": 19,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "S4.7",
+   "area": "S",
+   "titolo": "Laboratori automatici",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "S4.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-S.md",
+   "prereq_espansi": [
+    "S4.4"
+   ],
+   "profondita": 19,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "S5.1",
    "area": "S",
    "titolo": "Simulare sistemi fisici: moto, gravitazione, problema degli N corpi",
@@ -52578,6 +54205,75 @@
    "sostiene": []
   },
   {
+   "id": "S9.5",
+   "area": "S",
+   "titolo": "Dati di telefonia e mobilità",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "S9.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-S.md",
+   "prereq_espansi": [
+    "S9.1"
+   ],
+   "profondita": 14,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "S9.6",
+   "area": "S",
+   "titolo": "Modelli ad agenti in sociologia: Schelling",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "S9.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-S.md",
+   "prereq_espansi": [
+    "S9.1"
+   ],
+   "profondita": 14,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "S9.7",
+   "area": "S",
+   "titolo": "Sondaggi, tracce digitali e distorsioni",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "S9.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-S.md",
+   "prereq_espansi": [
+    "S9.2"
+   ],
+   "profondita": 16,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "S10.1",
    "area": "S",
    "titolo": "Patrimonio culturale digitale: digitalizzazione, musei, archivi",
@@ -52663,6 +54359,75 @@
     "Q6.6"
    ],
    "profondita": 20,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "S10.5",
+   "area": "S",
+   "titolo": "Leggere manoscritti con il riconoscimento automatico",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "S10.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-S.md",
+   "prereq_espansi": [
+    "S10.1"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "S10.6",
+   "area": "S",
+   "titolo": "Mappe storiche digitali",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "S10.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-S.md",
+   "prereq_espansi": [
+    "S10.1"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "S10.7",
+   "area": "S",
+   "titolo": "Conservare opere nate digitali",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "S10.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-S.md",
+   "prereq_espansi": [
+    "S10.1"
+   ],
+   "profondita": 11,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -52759,6 +54524,54 @@
     "S11.3"
    ],
    "profondita": 14,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "S11.5",
+   "area": "S",
+   "titolo": "Autoriproduzione: l'automa di von Neumann",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "S11.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-S.md",
+   "prereq_espansi": [
+    "S11.1"
+   ],
+   "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "mat:D2.10"
+   ],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "S11.6",
+   "area": "S",
+   "titolo": "Vita artificiale continua: Lenia",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "S11.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-S.md",
+   "prereq_espansi": [
+    "S11.2"
+   ],
+   "profondita": 13,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -53542,6 +55355,52 @@
    "sostiene": []
   },
   {
+   "id": "T1.5",
+   "area": "T",
+   "titolo": "Storia: Feynman, Deutsch, Shor",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "T1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-T.md",
+   "prereq_espansi": [
+    "T1.1"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "T1.6",
+   "area": "T",
+   "titolo": "Fraintendimenti sul calcolo quantistico",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "T1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-T.md",
+   "prereq_espansi": [
+    "T1.1"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "T2.1",
    "area": "T",
    "titolo": "Dal bit al qubit: la sovrapposizione (visione intuitiva)",
@@ -54174,6 +56033,75 @@
    "sostiene": []
   },
   {
+   "id": "T5.5",
+   "area": "T",
+   "titolo": "Oracoli: separare le classi contando le domande",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "T5.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-T.md",
+   "prereq_espansi": [
+    "T5.1"
+   ],
+   "profondita": 21,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "T5.6",
+   "area": "T",
+   "titolo": "QMA: la NP quantistica",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "T5.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-T.md",
+   "prereq_espansi": [
+    "T5.1"
+   ],
+   "profondita": 21,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "T5.7",
+   "area": "T",
+   "titolo": "Algoritmi classici ispirati a quelli quantistici",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "T5.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-T.md",
+   "prereq_espansi": [
+    "T5.2"
+   ],
+   "profondita": 22,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "T6.1",
    "area": "T",
    "titolo": "I requisiti di DiVincenzo",
@@ -54556,6 +56484,52 @@
    "sostiene": []
   },
   {
+   "id": "T8.5",
+   "area": "T",
+   "titolo": "Ridurre gli errori senza correggerli",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "T8.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-T.md",
+   "prereq_espansi": [
+    "T8.3"
+   ],
+   "profondita": 20,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "T8.6",
+   "area": "T",
+   "titolo": "Linguaggi e formati per circuiti: OpenQASM",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "T8.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-T.md",
+   "prereq_espansi": [
+    "T8.2"
+   ],
+   "profondita": 19,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "T9.1",
    "area": "T",
    "titolo": "Distribuzione quantistica delle chiavi: protocollo BB84",
@@ -54636,6 +56610,52 @@
    "id": "T9.4",
    "area": "T",
    "titolo": "Comunicazione quantistica via satellite; infrastruttura europea EuroQCI",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "T9.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-T.md",
+   "prereq_espansi": [
+    "T9.1"
+   ],
+   "profondita": 17,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "T9.5",
+   "area": "T",
+   "titolo": "Attacchi alle realizzazioni reali della distribuzione di chiavi",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "T9.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-T.md",
+   "prereq_espansi": [
+    "T9.1"
+   ],
+   "profondita": 17,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "T9.6",
+   "area": "T",
+   "titolo": "Generatori quantistici di numeri casuali",
    "liv_min": 4,
    "liv_max": 4,
    "prereq": [

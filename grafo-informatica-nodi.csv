@@ -225,6 +225,10 @@ A11.1,A,Test di primalità probabilistici (Miller-Rabin),3,4,10,A1.4.4 A7.2.3
 A11.2,A,Fattorizzazione di interi e sua difficoltà computazionale,4,4,8,A1.3.3 A1.4.3
 A11.3,A,Logaritmo discreto,4,4,8,A4.4.2 A1.4.3
 A11.4,A,Reticoli (lattice) e problemi difficili su reticolo,4,4,9,A5.2.1 A11.2
+A11.5,A,Test di primalità deterministico AKS,4,4,11,A11.1
+A11.6,A,Crivello quadratico e dei campi di numeri,4,4,9,A11.2
+A11.7,A,Algoritmi rho di Pollard,4,4,9,A11.2
+A11.8,A,Radici primitive e residui quadratici,3,4,8,A1.4.4
 B1.1,B,"Dato, informazione, conoscenza: differenze",1,1,0,
 B1.2,B,Segnale; grandezze analogiche e digitali,1,1,1,B1.1
 B1.3,B,Discretizzazione: campionare nel tempo e quantizzare i valori (idea intuitiva),1,1,3,B1.2 A1.1.3
@@ -411,9 +415,13 @@ C6.1,C,Amplificatore operazionale ideale,2,3,10,C1.7
 C6.2,C,"Configurazioni invertente, non invertente, comparatore",2,3,11,C6.1
 C6.3,C,Filtri passa-basso e passa-alto,3,3,11,C2.3 A6.5.1
 C6.4,C,Oscillatori e generatori di clock (quarzo),3,3,16,C2.4
+C6.5,C,"Guadagno, banda, rumore",2,3,11,C6.1
+C6.6,C,Alimentatori stabilizzati e regolatori,2,3,9,C3.3
+C6.7,C,Amplificatori audio e per sensori,3,3,12,C6.2
 C7.1,C,ADC: risoluzione e frequenza di conversione,2,2,12,B7.2 B7.3 C6.2
 C7.2,C,"Architetture di ADC (a rampa, ad approssimazioni successive, flash)",3,3,13,C7.1
 C7.3,C,"DAC; la PWM come conversione ""povera""",2,2,13,C7.1
+C7.4,C,Modulazione sigma-delta,4,4,14,C7.2
 C8.1,C,"Dal componente discreto al circuito integrato (Kilby, Noyce)",1,2,8,C4.1
 C8.2,C,"Wafer di silicio, camere bianche",2,2,9,C8.1 C3.2
 C8.3,C,"Fotolitografia (anche EUV), drogaggio, strati di metallizzazione",2,3,10,C8.2
@@ -451,6 +459,8 @@ C13.2,C,"Dissipazione termica: dissipatori, ventole, raffreddamento a liquido",1
 C13.3,C,Gestione dinamica di tensione e frequenza (DVFS),3,3,11,C5.5
 C13.4,C,Consumi dei data center; indicatore PUE,2,3,10,C13.1
 C13.5,C,Alimentatori e conversione AC/DC,2,2,9,C3.3 C1.8
+C13.6,C,"Batterie dei dispositivi: cicli, degrado, ricarica",1,2,10,C13.1
+C13.7,C,Consumi in standby e programmi di risparmio,1,2,10,C13.1
 C14.1,C,"Onde elettromagnetiche: frequenza, lunghezza d'onda, spettro",1,2,1,B7.1
 C14.2,C,"Cavi in rame (doppino, coassiale); attenuazione e disturbi",2,2,7,C14.1 C1.3
 C14.3,C,"Fibra ottica: riflessione totale, fibre monomodali e multimodali",2,2,2,C14.1
@@ -471,6 +481,9 @@ C17.1,C,"Guasti permanenti e transitori; tasso di guasto, MTBF",2,3,12,C1.3 A7.3
 C17.2,C,Invecchiamento ed elettromigrazione,4,4,13,C17.1 C8.3
 C17.3,C,Errori indotti da radiazione (soft error),3,3,13,C17.1 C10.2
 C17.4,C,"Ridondanza: TMR, memorie ECC, sostituzione a caldo",3,3,13,C17.1 B10.3.5
+C17.5,C,Curva a vasca: guasti all'inizio e alla fine,3,3,13,C17.1
+C17.6,C,Diagnosi di un computer che non parte,1,2,0,
+C17.7,C,Smaltire e riciclare i rifiuti elettronici,1,1,0,
 C18.1,C,Memristori e calcolo in memoria,4,4,14,C10.8 C9.4
 C18.2,C,Spintronica,4,4,11,C15.4 C10.8
 C18.3,C,Transistor a nanotubi e materiali bidimensionali (grafene),4,4,13,C4.3 C9.6
@@ -510,6 +523,7 @@ D4.2,D,"L'architettura di von Neumann: CPU, memoria, I/O, bus",1,1,3,D4.1
 D4.3,D,Architettura Harvard e Harvard modificata,2,2,4,D4.2
 D4.4,D,Il collo di bottiglia di von Neumann,2,2,4,D4.2
 D4.5,D,"Macchine didattiche (Little Man Computer, CPU simulate a 8 bit)",1,2,4,D4.2
+D4.6,D,Macchine a pila e a registri,2,3,4,D4.2
 D5.1,D,"Registri: contatore di programma, registro istruzione, accumulatore, registri generali",1,2,4,D4.2
 D5.2,D,"Il ciclo di fetch, decodifica ed esecuzione",1,1,5,D5.1
 D5.3,D,Unità di controllo cablata e microprogrammata,3,3,12,D5.2 D3.6
@@ -556,6 +570,7 @@ D11.2,D,"Tassonomia di Flynn (SISD, SIMD, MISD, MIMD)",2,3,4,D4.2
 D11.3,D,"Istruzioni vettoriali SIMD (SSE, AVX, NEON)",3,3,11,D11.2 D6.2
 D11.4,D,"GPU: migliaia di core semplici, modello SIMT",3,3,14,D11.2 D11.1
 D11.5,D,Architetture NUMA e interconnessioni,4,4,14,D11.1
+D11.6,D,Modelli di consistenza della memoria,4,4,15,D8.8
 D12.1,D,Processori per segnali digitali (DSP),3,3,17,D6.5 A6.5.5
 D12.2,D,"Acceleratori per l'IA: TPU, NPU, unità tensoriali",3,4,15,D11.4 A5.1.6
 D12.3,D,Architetture sistoliche e dataflow,4,4,16,D12.2
@@ -565,6 +580,8 @@ D13.1,D,"Microprocessore, microcontrollore, SoC: differenze",2,2,4,D4.2
 D13.2,D,"Periferiche integrate: timer, GPIO, ADC, UART",2,2,13,D13.1 C7.1 C11.7
 D13.3,D,Architetture per dispositivi mobili (core eterogenei),3,3,14,D13.1 D6.6
 D13.4,D,Consumi e modalità di risparmio energetico,2,3,10,D13.1 C13.1
+D13.5,D,Interruzioni e timer in un microcontrollore,2,3,14,D13.2
+D13.6,D,Programmare un microcontrollore: dal codice alla memoria flash,2,2,5,D13.1
 E1.1,E,"Problema, istanza, soluzione",1,1,0,
 E1.2,E,Scomporre un problema in sottoproblemi,1,1,1,E1.1
 E1.3,E,Riconoscere schemi ricorrenti,1,1,1,E1.1
@@ -784,6 +801,7 @@ F8.2,F,Semantica operazionale (a piccoli e a grandi passi),3,4,10,G1.1 F2.3 F6.2
 F8.3,F,Semantica denotazionale,4,4,9,G1.1 F2.3 A3.2.4
 F8.4,F,Semantica assiomatica: logica di Hoare,3,4,10,G1.1 F2.3 A2.3.6 E9.1
 F8.5,F,Precondizione più debole (Dijkstra),4,4,11,F8.4
+F8.6,F,Sintassi astratta e regole di inferenza,3,3,0,
 F9.1,F,"Specifica formale (Z, TLA+, Alloy)",3,4,18,A2.2.2 H11
 F9.2,F,"Model checking: sistemi a stati, proprietà temporali, esplosione degli stati",4,4,9,A2.6.4 F1.1
 F9.3,F,"Verifica deduttiva e dimostratori interattivi (Coq/Rocq, Lean, Isabelle)",4,4,14,F8.4 F7.7
@@ -795,6 +813,9 @@ F10.1,F,Complessità di Kolmogorov di una stringa,4,4,13,F3.3 A8.1.2
 F10.2,F,Incomprimibilità e casualità,4,4,14,F10.1
 F10.3,F,Non calcolabilità della complessità di Kolmogorov,4,4,14,F10.1 F4.2
 F10.4,F,Induzione di Solomonoff e principio MDL,4,4,15,F10.1 A8.4.3
+F10.5,F,Numero Omega di Chaitin,4,4,15,F10.3
+F10.6,F,Sequenze casuali secondo Martin-Löf,4,4,15,F10.2
+F10.7,F,Compressione come misura di somiglianza,4,4,14,F10.1
 F11.1,F,Funzioni unidirezionali e generatori pseudocasuali,4,4,13,F5.2 A7.2.5
 F11.2,F,Sicurezza dimostrabile e riduzioni crittografiche,4,4,14,F11.1
 F11.3,F,Prove interattive e prove a conoscenza zero,4,4,15,F11.1 F5.7
@@ -805,6 +826,9 @@ F12.1,F,Apprendimento PAC,4,4,15,A7.3.6 F5.1
 F12.2,F,Dimensione di Vapnik-Chervonenkis,4,4,16,F12.1
 F12.3,F,Apprendimento online e rimpianto,4,4,16,F12.1
 F12.4,F,"Teoremi ""no free lunch""",4,4,16,F12.1
+F12.5,F,"Compromesso tra distorsione e varianza, in teoria",4,4,16,F12.1
+F12.6,F,Boosting: unire apprendenti deboli,4,4,16,F12.1
+F12.7,F,Perché le reti enormi generalizzano: un problema aperto,4,4,17,F12.2
 F13.1,F,"Reti di Petri: posti, transizioni, marcature",3,3,6,A4.3.1
 F13.2,F,"Proprietà: raggiungibilità, vivezza, stallo",3,4,12,F13.1 I3.6
 F13.3,F,"Algebre di processi: CSP, CCS",4,4,11,F1.1 F8.2
@@ -1016,6 +1040,8 @@ H1.1,H,Programma e prodotto software; le qualità attese,2,2,12,G1.8
 H1.2,H,"Le fasi: requisiti, analisi, progettazione, realizzazione, verifica, rilascio, manutenzione",2,2,13,H1.1
 H1.3,H,"La ""crisi del software"" e la nascita dell'ingegneria del software",2,2,14,H1.2
 H1.4,H,Ruoli nel gruppo di sviluppo,2,2,14,H1.2
+H1.5,H,"Fallimenti celebri: Ariane 5, Therac-25, Mars Climate Orbiter",2,2,13,H1.1
+H1.6,H,Versioni e rilasci: numerazione semantica,2,2,14,H1.2
 H2.1,H,Modello a cascata,2,2,14,H1.2
 H2.2,H,Modelli iterativi e incrementali; prototipazione; modello a spirale,2,2,15,H2.1
 H2.3,H,Il manifesto agile e i suoi principi,2,2,16,H2.2
@@ -1084,6 +1110,8 @@ H10.1,H,Completamento del codice e assistenti conversazionali,2,2,8,G1.3
 H10.2,H,Agenti di programmazione,3,3,18,H10.1 O6.7
 H10.3,H,"Verificare il codice generato: test, revisione, sicurezza",2,3,16,H10.1 H6.2
 H10.4,H,"Effetti su apprendimento, produttività e professione",2,3,9,H10.1
+H10.5,H,Descrivere bene un compito a un agente di programmazione,3,3,19,H10.2
+H10.6,H,"Dati, segreti e licenze quando si usa un assistente",2,3,9,H10.1
 H11.1,H,Requisiti funzionali e non funzionali,2,2,14,H1.2
 H11.2,H,"Raccolta dei requisiti: interviste, osservazione, workshop",2,2,15,H11.1
 H11.3,H,Storie utente e criteri di accettazione,2,2,15,H11.1
@@ -1115,10 +1143,14 @@ H16.1,H,Costi del ciclo di vita del software,3,3,14,H1.2
 H16.2,H,"Costruire, comprare o riusare",3,3,15,H16.1
 H16.3,H,Valore del software e ritorno dell'investimento,3,3,15,H16.1
 H16.4,H,Economia del debito tecnico,3,4,21,H16.1 H13.5
+H16.5,H,"Stimare lo sforzo: punti funzione, storie, modelli",3,3,15,H16.1
+H16.6,H,Software libero e modelli d'impresa,3,3,16,H16.3
+H16.7,H,"Abbonamenti, pubblicità, licenze: come guadagna un software",3,3,16,H16.3
 H17.1,H,Requisiti di sicurezza e modellazione delle minacce,3,3,15,H11.1 N1
 H17.2,H,Linee guida per lo sviluppo sicuro (OWASP),3,3,18,H17.1 N6
 H17.3,H,"Test di sicurezza nel ciclo continuo (SAST, DAST)",3,4,19,H17.2 H7.3
 H17.4,H,Gestione delle vulnerabilità delle dipendenze,3,3,15,H7.7
+H17.5,H,Cyber Resilience Act: obblighi per i prodotti digitali,3,4,16,H17.1
 H18.1,H,"Lavorare in gruppo: ruoli, comunicazione, conflitti",2,2,15,H1.4
 H18.2,H,Comunicazione tecnica nel progetto,2,3,1,U11.1
 H18.3,H,Etica e responsabilità professionale,2,3,2,U9.4
@@ -1190,6 +1222,9 @@ I10.1,I,Il processo di avvio del computer,1,2,5,I1.1
 I10.2,I,Firmware BIOS e UEFI; avvio sicuro,2,3,10,I10.1 C10.3
 I10.3,I,Bootloader e caricamento del kernel,3,3,11,I10.2
 I10.4,I,Processo init e gestione dei servizi (systemd),3,3,12,I10.3 I2.3
+I10.5,I,Partizioni e avvio di più sistemi operativi,2,2,6,I10.1
+I10.6,I,Aggiornare il firmware senza rischi,2,3,11,I10.2
+I10.7,I,Modalità provvisoria e ripristino,1,2,6,I10.1
 I11.1,I,"Utenti, gruppi, privilegi (sudo, amministratore)",2,2,3,I5.4
 I11.2,I,Installare e aggiornare il sistema,1,2,2,I7.3
 I11.3,I,"Backup: strategia 3-2-1, backup incrementali e differenziali",1,2,2,I5.2
@@ -1289,10 +1324,16 @@ J12.4,J,Reti dei data center,4,4,16,J4.6 J5.5
 J12.5,J,Reti tolleranti al ritardo; reti interplanetarie,4,4,12,J6.3
 J13.1,J,Distribuzione quantistica delle chiavi in rete,4,4,19,T9
 J13.2,J,Ripetitori quantistici e Internet quantistica,4,4,20,J13.1 T2
+J13.3,J,Memorie quantistiche,4,4,21,J13.2
+J13.4,J,Distribuire entanglement su lunga distanza,4,4,21,J13.2
+J13.5,J,Applicazioni oltre le chiavi: sensori e calcolo distribuito,4,4,21,J13.2
 J14.1,J,"Enti di standardizzazione: IETF, IEEE, ITU, W3C, ISO",2,2,6,J3.1
 J14.2,J,Le RFC: come nasce un protocollo,2,3,7,J14.1
 J14.3,J,"Governance di Internet: ICANN, gestione di nomi e numeri",2,3,13,J14.1 J7.1
 J14.4,J,Neutralità della rete,2,2,6,J8.1
+J14.5,J,Domini nazionali e contese sui nomi,2,2,14,J14.3
+J14.6,J,Chiusure e censura di Internet: come si misurano,2,3,14,J14.3
+J14.7,J,Internet frammentata: sovranità digitale,3,3,15,J14.6
 K1.1,K,Internet e Web: la differenza,1,1,4,J2.1
 K1.2,K,"Browser, server web, pagine",1,1,5,K1.1
 K1.3,K,"L'URL: schema, dominio, percorso, parametri",1,1,6,K1.2
@@ -1665,6 +1706,8 @@ N12.1,N,Principi e catena di custodia,3,3,2,N1.3
 N12.2,N,Acquisizione e analisi di dischi e memorie,3,4,9,N12.1 I5.3
 N12.3,N,Analisi del traffico di rete e dei log,3,4,11,N12.1 J3.5
 N12.4,N,Analisi forense dei dispositivi mobili,4,4,10,N12.2
+N12.5,N,Recuperare file cancellati,3,3,10,N12.2
+N12.6,N,Riconoscere immagini e audio manipolati,3,3,3,N12.1
 N13.1,N,Esempi avversari,4,4,20,O5.2
 N13.2,N,Avvelenamento dei dati e backdoor,4,4,17,O4.3
 N13.3,N,Prompt injection e sicurezza degli agenti,3,3,18,O6.7
@@ -1785,6 +1828,9 @@ O8.1,O,"Algoritmi genetici: popolazione, selezione, incrocio, mutazione",2,3,6,A
 O8.2,O,Programmazione genetica ed evoluzione di strategie,3,4,7,O8.1
 O8.3,O,"Intelligenza di sciame: colonie di formiche, sciami di particelle",3,3,6,A9.3.1
 O8.4,O,Neuroevoluzione,4,4,14,O8.1 O5.1.3
+O8.5,O,Strategie evolutive ed evoluzione differenziale,3,4,7,O8.1
+O8.6,O,Ottimizzazione multiobiettivo e fronte di Pareto,3,4,7,O8.1
+O8.7,O,Ricerca di novità e diversità,4,4,8,O8.2
 O9.1,O,Perché servono le GPU per l'IA,3,3,18,D11.4 O5.1.6
 O9.2,O,Acceleratori dedicati,3,4,16,D12.2
 O9.3,O,Costi di addestramento e di inferenza; leggi di scala,3,4,17,O6.2
@@ -1794,6 +1840,8 @@ O10.1,O,Rischi e benefici dell'IA per la società,1,2,2,O1.6
 O10.3,O,Trasparenza e responsabilità dei sistemi di IA,2,3,10,O10.1 U3.3
 O10.4,O,L'AI Act in pratica: classificare un sistema,3,3,12,U4.8
 O10.5,O,"IA, lavoro, creatività, diritto d'autore",2,3,3,O10.1 U4.3
+O10.6,O,Rischi estremi dell'IA: posizioni a confronto,3,3,3,O10.1
+O10.7,O,Compagni artificiali: attaccamento e tutele,2,2,3,O10.1
 O11.2,O,Integrità accademica e uso trasparente,1,2,3,O6.4
 O11.3,O,Sistemi di tutoraggio intelligenti e apprendimento adattivo,3,3,4,O6.4 O4.1.2
 O11.4,O,Analisi dei dati di apprendimento (learning analytics),3,3,7,L9.4
@@ -1808,6 +1856,8 @@ O13.1,O,Modelli psicologici delle emozioni (categoriali e dimensionali),2,3,0,
 O13.2,O,"Riconoscere le emozioni da volto, voce, testo",3,4,18,O13.1 O5.2.1
 O13.3,O,Agenti conversazionali empatici,4,4,19,O13.2 O6.2
 O13.4,O,Questioni etiche e giuridiche del riconoscimento delle emozioni,3,3,19,O13.2 U4.8
+O13.5,O,Misurare emozioni con segnali del corpo,3,4,1,O13.1
+O13.6,O,Un volto dice davvero che cosa si prova?,3,3,19,O13.2
 O14.1,O,Benchmark e loro limiti,3,3,6,O4.3.3
 O14.2,O,Valutazione umana e preferenze,3,3,7,O14.1
 O14.3,O,Valutare i modelli linguistici; contaminazione dei dati di test,3,4,17,O14.1 O6.2
@@ -1825,6 +1875,8 @@ P2.1,P,"L'ambiguità delle lingue naturali: lessicale, sintattica, semantica",2,
 P2.2,P,Grammatiche formali applicate alle lingue,3,3,9,F2.3 P1.4
 P2.3,P,Le lingue naturali sono libere dal contesto? Dibattito e prove,4,4,11,P2.2 F2.8
 P2.4,P,Grammatiche a dipendenze e grammatiche categoriali,3,4,10,P2.2
+P2.5,P,Grammatiche debolmente sensibili al contesto,4,4,12,P2.3
+P2.6,P,Grammatiche probabilistiche e banche di alberi,3,4,10,P2.2
 P3.1,P,Il testo come sequenza di caratteri; problemi di codifica,2,2,10,B4.5
 P3.2,P,"Normalizzazione: maiuscole, punteggiatura, segni diacritici",2,2,11,P3.1
 P3.3,P,Suddivisione in parole e in frasi (tokenizzazione),2,2,12,P3.2
@@ -1952,6 +2004,7 @@ Q9.5,Q,Dashboard e visualizzazioni interattive,3,3,15,Q9.2 G2.2.13
 Q10.1,Q,Grafica vettoriale e raster nel browser,2,2,16,K12.2 K12.3
 Q10.2,Q,Rendering 3D nel browser,3,4,19,K12.4
 Q10.3,Q,Animazioni e interazioni grafiche nelle pagine,2,3,15,K3.9 K4.3
+Q10.4,Q,"Grafica che si adatta: densità, tema scuro, movimento ridotto",2,3,17,Q10.1
 Q11.1,Q,Curve e superfici parametriche: spline e NURBS,3,4,12,Q1.5 A10.2.2
 Q11.2,Q,Mesh e superfici di suddivisione,4,4,13,Q11.1 Q2.1
 Q11.3,Q,CAD: modellazione solida e parametrica,2,3,11,Q2.1
@@ -1961,6 +2014,7 @@ Q12.1,Q,Calcolo ubiquo e pervasivo: la visione di Weiser,2,2,2,Q8.1
 Q12.2,Q,Dispositivi indossabili,2,3,9,Q12.1 R1
 Q12.3,Q,Interfacce tangibili,3,3,11,Q12.1 R2
 Q12.4,Q,Ambienti intelligenti e sensibili al contesto,3,3,17,Q12.1 R10
+Q12.5,Q,Tecnologia calma: chiedere poca attenzione,2,3,3,Q12.1
 Q13.1,Q,"Strumenti di collaborazione: documenti condivisi, videoconferenza",1,1,0,
 Q13.2,Q,Comunità online e piattaforme sociali,2,2,1,Q13.1
 Q13.3,Q,"Crowdsourcing e scienza partecipata (Wikipedia, Zooniverse)",2,2,2,Q13.2
@@ -2038,6 +2092,9 @@ R7.1,R,"Architetture di controllo: reattive, deliberative, ibride",3,3,5,R6.3.1 
 R7.2,R,Apprendimento per rinforzo in robotica; dalla simulazione al reale,4,4,18,R7.1 O4.4.5
 R7.3,R,Apprendimento per imitazione,4,4,6,R7.1 O4.1.2
 R7.4,R,Modelli di fondazione per la robotica,4,4,19,R7.2 O6.2
+R7.5,R,Esplorare e costruire mappe da soli,4,4,6,R7.1
+R7.6,R,Imparare la manipolazione di oggetti,4,4,7,R7.3
+R7.7,R,Sicurezza di politiche apprese,4,4,19,R7.2
 R8.1,R,Robot collaborativi e sicurezza nell'interazione fisica,3,3,17,R6.2.2
 R8.2,R,Robot sociali e interazione uomo-robot,3,3,6,R7.1 Q8.3
 R8.3,R,Robot umanoidi e locomozione su gambe,4,4,19,R6.2.2 R4.9
@@ -2047,6 +2104,10 @@ R9.1,R,Livelli di automazione della guida,2,2,2,R6.1.1
 R9.2,R,"Architettura di un veicolo autonomo: percezione, previsione, pianificazione, controllo",4,4,22,R6.4.3 R6.5.2 R6.3.3
 R9.3,R,Droni: stabilizzazione e controllo del volo,3,4,13,R4.5 R1.4
 R9.4,R,Norme e questioni di responsabilità,2,3,3,R9.1 U3.4
+R9.5,R,"Sensori di un'auto: telecamere, radar, lidar",4,4,23,R9.2
+R9.6,R,Dilemmi del carrello e guida reale,2,3,4,R9.4
+R9.7,R,"Droni in agricoltura, soccorso, rilievo",3,3,14,R9.3
+R9.8,R,Navi e treni senza conducente,2,3,3,R9.1
 R10.1,R,L'Internet delle cose: dal sensore al cloud,2,2,4,R2.1 J2.1
 R10.2,R,"Connettività: Wi-Fi, Bluetooth Low Energy, LoRa",2,2,13,R10.1 J4.9
 R10.3,R,Protocolli IoT: MQTT,2,3,14,R10.2 J7.8
@@ -2057,10 +2118,17 @@ R10.7,R,Agricoltura di precisione e monitoraggio ambientale,2,3,16,R10.4
 R11.1,R,Sistemi cyber-fisici: definizione,3,3,5,R10.1 R4.1
 R11.2,R,Gemelli digitali,3,4,15,R11.1 S1.4
 R11.3,R,Sistemi critici per la sicurezza: requisiti e certificazione,4,4,10,R11.1 F9.2
+R11.4,R,Sistemi ibridi: tempo continuo ed eventi,4,4,6,R11.1
+R11.5,R,Reti elettriche intelligenti,3,3,6,R11.1
 R13.1,R,Wiener e la cibernetica: comunicazione e controllo,2,3,2,R4.1
 R13.2,R,La retroazione nei sistemi naturali e sociali,2,3,3,R13.1
 R13.3,R,Omeostasi e autoregolazione,3,3,4,R13.2
 R13.4,R,Cibernetica di secondo ordine e autopoiesi,4,4,5,R13.3
+R13.5,R,Varietà necessaria: Ashby,3,3,3,R13.1
+R13.6,R,Conferenze Macy: dove nacque la cibernetica,2,3,3,R13.1
+R13.7,R,Von Bertalanffy e la teoria generale dei sistemi,3,3,4,R13.2
+R13.8,R,"Dinamica dei sistemi: scorte, flussi, ritardi",3,3,4,R13.2
+R13.9,R,Cybersyn: un'economia guidata dai calcolatori?,2,3,3,R13.1
 S1.1,S,Modello e simulazione: perché simulare,1,2,2,E1.4
 S1.2,S,Simulazioni a tempo discreto e a eventi discreti,2,2,7,S1.1 E3.4
 S1.3,S,Metodi Monte Carlo,2,3,9,S1.1 A7.2.2 E7.5.2
@@ -2110,6 +2178,9 @@ S4.1,S,"Rappresentare le molecole (grafi, notazione SMILES)",3,3,6,A4.3.1
 S4.2,S,Dinamica molecolare,4,4,14,S4.1 A6.4.4
 S4.3,S,Chimica quantistica computazionale,4,4,13,S4.1 C15.5
 S4.4,S,Scoperta di farmaci e materiali con l'IA,4,4,18,S4.1 O5.5
+S4.5,S,Docking: prevedere come una molecola si lega,4,4,15,S4.2
+S4.6,S,Pianificare una sintesi con l'IA,4,4,19,S4.4
+S4.7,S,Laboratori automatici,4,4,19,S4.4
 S5.1,S,"Simulare sistemi fisici: moto, gravitazione, problema degli N corpi",2,3,8,S1.2
 S5.2,S,Analisi dei dati sperimentali in fisica,3,3,15,A7.4.1 L9.4
 S5.3,S,Astroinformatica: le grandi campagne di osservazione del cielo,3,4,16,S5.2 L8.5
@@ -2138,14 +2209,22 @@ S9.1,S,Analisi delle reti sociali: centralità e comunità,3,3,13,A4.3.2 E7.3.1
 S9.2,S,Analisi di social media e testi su larga scala,3,3,15,S9.1 P8.2
 S9.3,S,Diffusione delle informazioni e della disinformazione,3,4,14,S9.1 S14.3
 S9.4,S,Esperimenti online e questioni etiche,3,3,17,A7.4.5 U3.8
+S9.5,S,Dati di telefonia e mobilità,3,3,14,S9.1
+S9.6,S,Modelli ad agenti in sociologia: Schelling,3,3,14,S9.1
+S9.7,S,"Sondaggi, tracce digitali e distorsioni",3,3,16,S9.2
 S10.1,S,"Patrimonio culturale digitale: digitalizzazione, musei, archivi",1,2,10,B6.2
 S10.2,S,Analisi computazionale di testi letterari e storici,3,3,15,P10.4
 S10.3,S,Ricostruzioni 3D e archeologia digitale,3,3,12,Q11.3
 S10.4,S,"Musica, arte e storia dell'arte computazionali",3,3,20,Q6.6 Q5.4
+S10.5,S,Leggere manoscritti con il riconoscimento automatico,3,3,11,S10.1
+S10.6,S,Mappe storiche digitali,2,3,11,S10.1
+S10.7,S,Conservare opere nate digitali,2,3,11,S10.1
 S11.1,S,Automi cellulari elementari,2,2,12,E6.1.4 F1.1
 S11.2,S,Il Gioco della vita di Conway,1,2,12,E6.1.4
 S11.3,S,Emergenza e auto-organizzazione,2,3,13,S11.2
 S11.4,S,Evoluzione artificiale e creature virtuali,3,4,14,S11.3 O8.1
+S11.5,S,Autoriproduzione: l'automa di von Neumann,3,4,13,S11.1
+S11.6,S,Vita artificiale continua: Lenia,3,4,13,S11.2
 S12.1,S,"Sistemi di algebra computazionale (SymPy, Maxima)",2,3,13,A1.5.4 G1.15
 S12.2,S,"Algoritmi simbolici: semplificazione, derivazione, integrazione",3,4,14,S12.1 E6.4.8
 S12.3,S,Geometria dinamica (GeoGebra),1,1,0,
@@ -2178,6 +2257,8 @@ T1.1,T,Perché un computer quantistico: i limiti del calcolo classico e l'idea d
 T1.2,T,Richiamo: numeri e vettori complessi,4,4,12,A5.4.1 A5.4.2
 T1.3,T,Richiamo: probabilità e misura,3,3,10,A7.2.2 C15.3
 T1.4,T,I postulati della meccanica quantistica visti dall'informatica,4,4,13,C15.5 T1.2
+T1.5,T,"Storia: Feynman, Deutsch, Shor",2,2,11,T1.1
+T1.6,T,Fraintendimenti sul calcolo quantistico,2,2,11,T1.1
 T2.1,T,Dal bit al qubit: la sovrapposizione (visione intuitiva),2,2,11,B1.5 T1.1
 T2.2,T,Il qubit come vettore; notazione di Dirac,4,4,13,T2.1 T1.2
 T2.3,T,La sfera di Bloch,4,4,14,T2.2
@@ -2204,6 +2285,9 @@ T5.1,T,La classe BQP,4,4,20,T4.2 F5.2
 T5.2,T,Vantaggio quantistico: esperimenti e controversie,4,4,21,T5.1
 T5.3,T,Che cosa i computer quantistici sanno (e non sanno) fare: miti e realtà,2,3,12,T2.1
 T5.4,T,Calcolo ibrido quantistico-classico e integrazione con il supercalcolo,4,4,20,T4.7 M5.1
+T5.5,T,Oracoli: separare le classi contando le domande,4,4,21,T5.1
+T5.6,T,QMA: la NP quantistica,4,4,21,T5.1
+T5.7,T,Algoritmi classici ispirati a quelli quantistici,4,4,22,T5.2
 T6.1,T,I requisiti di DiVincenzo,4,4,18,T3.4
 T6.2,T,Qubit superconduttori,4,4,19,T6.1
 T6.3,T,Ioni intrappolati e atomi neutri,4,4,19,T6.1
@@ -2220,10 +2304,14 @@ T8.1,T,"Editor visuali e simulatori di circuiti (Quirk, IBM Quantum Composer)",2
 T8.2,T,Programmare con Qiskit o Cirq,4,4,18,T3.4 G2.2.10
 T8.3,T,Eseguire su hardware reale nel cloud,4,4,19,T8.2 T6.5
 T8.4,T,"Compilazione dei circuiti quantistici: mappatura sui qubit fisici, ottimizzazione",4,4,19,T8.2 T3.5
+T8.5,T,Ridurre gli errori senza correggerli,4,4,20,T8.3
+T8.6,T,Linguaggi e formati per circuiti: OpenQASM,4,4,19,T8.2
 T9.1,T,Distribuzione quantistica delle chiavi: protocollo BB84,4,4,16,T2.4 T2.7 N3.3.1
 T9.2,T,Protocolli basati sull'entanglement (E91),4,4,17,T9.1 T2.6
 T9.3,T,Reti quantistiche e ripetitori,4,4,18,T9.2 T3.6
 T9.4,T,Comunicazione quantistica via satellite; infrastruttura europea EuroQCI,4,4,17,T9.1
+T9.5,T,Attacchi alle realizzazioni reali della distribuzione di chiavi,4,4,17,T9.1
+T9.6,T,Generatori quantistici di numeri casuali,4,4,17,T9.1
 T10.1.1,T,L'esperimento di Adleman (1994),3,3,8,S2.2.1 A4.3.7
 T10.1.2,T,Memorizzare dati nel DNA,3,3,8,S2.2.1 B10.3.2
 T10.2.1,T,Reti neurali a impulsi,4,4,16,S3.2 O5.1.1

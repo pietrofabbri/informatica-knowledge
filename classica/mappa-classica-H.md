@@ -36,3 +36,6 @@
 - **H4.1** La prosa attica: Lisia, Senofonte, Platone · [2] · ⟵ H2.1 · ▸ descrizione
 - **H4.2** Il greco del Nuovo Testamento · [2] · ⟵ H4.1 · ▸ descrizione
 - **H4.3** Greco e linguistica moderna: aspetto, ordine, topic · [3–4] · ⟵ G1.3 · ▸ descrizione
+- **H4.4** Koinè dei papiri: lettere private · [2–3] · ⟵ H4.2 · ▸ descrizione
+- **H4.5** Atticismo: imitare una lingua vecchia di secoli · [3] · ⟵ H4.1 · ▸ descrizione
+- **H4.6** Erodoto e la prosa ionica · [2–3] · ⟵ H4.1 · ▸ descrizione

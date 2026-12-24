@@ -1,0 +1,379 @@
+id,area,titolo,liv_min,liv_max,profondita,prerequisiti_diretti
+A1.1,A,"Ascoltare: che cosa succede, quando, chi suona",1,1,0,
+A1.2,A,"Ritmo, metro, durata",1,1,1,A1.1
+A1.3,A,Poliritmi e tempi irregolari,2,2,2,A1.2
+A1.4,A,"Altezze, scale, intervalli",1,1,0,
+A1.5,A,Pitagora e il temperamento: accordare è un compromesso,2,2,1,A1.4
+A1.6,A,Timbro e strumenti,1,1,1,A1.1
+A1.7,A,Registri della voce cantata,1,2,2,A1.6
+A1.8,A,Leggere e scrivere la musica,1,1,2,A1.2 A1.4
+A1.9,A,"Melodia: frasi, respiri, ripetizioni",1,1,1,A1.4
+A1.10,A,"Canone, rondò, variazioni: la forma",1,2,2,A1.9
+A1.11,A,"Consonanza e dissonanza: orecchio, fisica, cultura",2,2,1,A1.4
+A1.12,A,"Dinamica, fraseggio, interpretazione",1,2,2,A1.9
+A1.13,A,Orecchio assoluto e relativo,2,2,1,A1.4
+A1.14,A,"Famiglie di strumenti: archi, fiati, percussioni, elettronici",1,1,2,A1.6
+A1.15,A,"Battute, accenti, sincope",1,1,2,A1.2
+A1.16,A,Scala maggiore e scala minore,1,1,1,A1.4
+A1.17,A,"Tonalità, alterazioni, circolo delle quinte",1,2,2,A1.16
+A1.18,A,"Scale pentatoniche, modali, esatonali",2,2,1,A1.4
+A1.19,A,"Agogica: rubato, accelerando, corona",1,2,2,A1.2
+A2.1,A,"Polifonia, armonia, tensione",2,2,3,A1.10 A2.2
+A2.2,A,Accordi e tonalità,1,2,1,A1.4
+A2.3,A,Bordone: un suono che resta,1,2,1,A1.4
+A2.4,A,Improvvisare dentro una regola,1,2,2,A1.2
+A2.5,A,"Studiare uno strumento: lentezza, ripetizione, ascolto",1,1,2,A1.6
+A2.6,A,Suonare insieme,1,1,2,A1.2
+A2.7,A,Contrappunto,2,3,4,A2.1
+A2.8,A,Progressioni di accordi,1,2,2,A2.2
+A2.9,A,Orchestrazione,2,3,4,A2.1 A1.14
+A2.10,A,Forma sonata,2,2,3,A1.10
+A2.11,A,Comporre: vincoli e invenzione,2,2,3,A2.4
+A2.12,A,"Direttore, orchestra, coro",1,1,3,A2.6
+A2.13,A,Cadenze: come si chiude una frase,1,2,2,A2.2
+A2.14,A,"Tessitura: melodia accompagnata, omofonia, eterofonia",2,2,4,A2.1
+A2.15,A,"Motivo, tema, sviluppo",1,2,2,A1.9
+B1.1,B,"Modi e canto monodico: gregoriano, salmodia",1,2,2,A1.9
+B1.2,B,"Bach, Mozart, Beethoven",2,2,4,A2.1
+B1.3,B,Opera: teatro cantato,2,2,4,A2.1
+B1.4,B,Dal cromatismo alla dodecafonia,2,2,4,A2.1
+B1.5,B,"Rumore, silenzio, musica sperimentale",1,2,2,A1.6
+B1.6,B,Cage: il silenzio come musica,2,2,5,B1.5 B1.4
+B1.7,B,Minimalismo e ripetizione,2,2,3,B1.5
+B1.8,B,"Ars nova, madrigale, Monteverdi",2,2,3,B1.1
+B1.9,B,Frescobaldi e la musica alla corte estense,2,2,4,B1.8
+B1.10,B,Vivaldi e il concerto,2,2,4,B1.8
+B1.11,B,"Romantici: Schubert, Chopin, Liszt, Brahms",2,2,5,B1.2
+B1.12,B,"Verdi, Puccini, Wagner",2,2,5,B1.3
+B1.13,B,"Debussy, Ravel, Stravinskij",2,2,5,B1.4
+B1.14,B,Musica elettronica: da Stockhausen ai sintetizzatori,2,2,3,B1.5
+B1.15,B,"Compositrici: Hildegard, Strozzi, Clara Schumann, Saariaho",2,2,5,B1.2
+B1.16,B,"Pärt, Górecki: musica e silenzio",2,2,4,B1.7
+B2.1,B,Musiche del mondo: ascoltare senza esotismo,1,2,1,A1.4
+B2.2,B,Rāga e tāla: musica dell'India,2,2,3,B2.1 A2.4
+B2.3,B,Maqām e musica dei sufi,2,2,2,B2.1
+B2.4,B,"Campane, gong, gamelan",1,2,2,B2.1 A1.6
+B2.5,B,"Spiritual, blues, jazz",1,2,3,A2.4
+B2.6,B,Ballate e musica da ballo irlandese,1,1,2,B2.1
+B2.7,B,Canti di lavoro e tradizione orale italiana,1,2,2,B2.1
+B2.8,B,"Canzone, rock, hip hop",1,1,2,A1.6
+B2.9,B,Registrare e produrre musica,1,2,2,A1.6
+B2.10,B,"Folk revival: Irlanda, Bretagna, Italia",1,2,3,B2.6
+B2.11,B,"Pizzica, tammurriata, saltarello",1,2,3,B2.7
+B2.12,B,Musiche dell'Africa occidentale,1,2,2,B2.1
+B2.13,B,"Musica cinese e giapponese: qin, koto, shakuhachi",2,2,2,B2.1
+B2.14,B,"Flamenco, fado, rebetiko",1,2,2,B2.1
+B2.15,B,"Samba, son, reggae",1,2,2,B2.1
+B2.16,B,Cantautori italiani,1,1,3,B2.8
+B2.17,B,Colonne sonore,1,1,3,B2.8
+B2.18,B,Etnomusicologia: studiare le musiche sul campo,2,2,2,B2.1
+B2.19,B,Industria musicale e streaming,1,2,3,B2.9
+D1.1,D,Hornbostel e Sachs: classificare per come nasce il suono,2,2,3,A1.14
+D1.2,D,"Archi: violino, viola, violoncello, contrabbasso",1,1,3,A1.14
+D1.3,D,"Corde pizzicate: chitarra, liuto, arpa",1,1,3,A1.14
+D1.4,D,"Legni: flauto, oboe, clarinetto, fagotto, sassofono",1,1,3,A1.14
+D1.5,D,"Ottoni: tromba, corno, trombone, tuba",1,1,3,A1.14
+D1.6,D,Percussioni intonate e non intonate,1,1,3,A1.14
+D1.7,D,"Pianoforte: martelli, pedali, repertorio",1,1,3,A1.14
+D1.8,D,Clavicembalo e clavicordo,1,2,4,D1.7
+D1.9,D,Organo,1,2,3,A1.14
+D1.10,D,"Fisarmonica, organetto, concertina",1,1,3,A1.14
+D1.11,D,Chitarra elettrica e basso,1,1,4,D1.3
+D1.12,D,Batteria,1,1,4,D1.6
+D1.13,D,"Cornamuse, ghironda, zampogna",1,2,3,A1.14
+D1.14,D,"Theremin, onde Martenot, organo Hammond",2,2,3,A1.14
+D1.15,D,Costruire strumenti: la liuteria,1,2,4,D1.2
+D1.16,D,Violino popolare e violino classico: due modi di suonarlo,1,2,4,D1.2
+D1.17,D,Orchestra: chi siede dove e perché,1,1,3,A2.13
+D1.18,D,Banda e fanfara,1,1,4,D1.5
+D1.19,D,"Armonica, ocarina, kazoo",1,1,3,A1.14
+D1.20,D,Campane e carillon,1,1,3,A1.14
+D1.21,D,"Handpan, campane tibetane, gong",1,1,3,A1.14
+D1.22,D,"Sarod, erhu, koto, shamisen, oud, saz",1,2,3,A1.14
+D2.1,D,"Estensione e registri: soprano, contralto, tenore, basso",1,1,3,A1.7
+D2.2,D,Belcanto e tecnica lirica,2,2,4,D2.1
+D2.3,D,"Vibrato, falsetto, voce mista",2,2,4,D2.1
+D2.4,D,Canto difonico: due suoni da una gola,2,2,4,D2.1
+D2.5,D,"Yodel, growl, scat: usare la voce in altri modi",1,2,4,D2.1
+D2.6,D,Voce al microfono: cantare senza proiettare,1,2,4,D2.1
+D2.7,D,"Coro: voci pari, miste, bianche",1,1,4,A2.12
+D2.8,D,Cantare a cappella,1,1,5,D2.7
+D2.9,D,Ninne nanne,1,1,0,
+D2.10,D,Castrati e controtenori,2,2,4,D2.1
+E1.1,E,Triadi e rivolti,1,2,2,A2.2
+E1.2,E,Accordi di settima e tensioni,2,2,3,E1.1
+E1.3,E,"Funzioni: tonica, sottodominante, dominante",2,2,3,E1.1
+E1.4,E,Condurre le voci,2,3,4,E1.3
+E1.5,E,Modulare: cambiare tonalità,2,2,4,E1.3
+E1.6,E,Cromatismo e accordi alterati,2,3,5,E1.5
+E1.7,E,Armonia modale,2,3,3,B1.1
+E1.8,E,Armonia jazz: sostituzioni e riarmonizzazioni,3,3,4,E1.2
+E1.9,E,Politonalità e atonalità,3,3,6,E1.6
+E1.10,E,Analisi schenkeriana,3,4,5,E1.4
+E2.1,E,Le cinque specie del contrappunto,2,3,5,A2.7
+E2.2,E,Imitazione e canone,2,2,3,A1.10
+E2.3,E,"Fuga: soggetto, risposta, stretto",2,3,4,E2.2
+E2.4,E,Basso continuo,2,3,3,E1.1
+E2.5,E,Leitmotiv,2,2,3,A2.15
+E2.6,E,Serie dodecafonica,3,3,7,E1.9
+E2.7,E,Serialismo integrale,3,4,8,E2.6
+E2.8,E,Musica aleatoria,2,3,6,B1.6
+E2.9,E,"Minimalismo: fase, addizione, processo",2,3,4,B1.7
+E2.10,E,Musica spettrale,3,4,2,A1.6
+E3.1,E,"Forma strofica, ritornello, bridge",1,1,3,A1.10
+E3.2,E,Suite di danze,2,2,3,A1.10
+E3.3,E,Concerto: solista e orchestra,1,2,3,A1.10
+E3.4,E,Sinfonia,2,2,4,A2.10
+E3.5,E,"Musica da camera: trio, quartetto, quintetto",2,2,4,A2.10
+E3.6,E,Sonata per pianoforte,2,2,4,A2.10
+E3.7,E,Lied e canzone da camera,2,2,4,E3.1
+E3.8,E,"Preludio, studio, notturno, rapsodia",2,2,4,D1.7
+E3.9,E,Poema sinfonico e musica a programma,2,2,5,E3.4
+E3.10,E,Ouverture e intermezzo,2,2,5,E3.4
+E3.11,E,Cantata e oratorio,2,2,5,B1.3
+E3.12,E,Messa in musica e requiem,2,2,3,B1.1
+E3.13,E,Inni nazionali,1,1,4,E3.1
+F1.1,F,Musica nella preistoria: flauti d'osso,1,1,0,
+F1.2,F,Musica in Mesopotamia ed Egitto: gli inni hurriti,2,2,1,F1.1
+F1.3,F,Musica greca e romana,2,2,2,F1.2
+F1.4,F,Guido d'Arezzo e il rigo,1,2,3,B1.1
+F1.5,F,"Trovatori, trovieri, Minnesänger",1,2,3,B1.1
+F1.6,F,Notre-Dame: nasce la polifonia,2,2,4,A2.1
+F1.7,F,Machaut e l'Ars nova,2,2,5,F1.6
+F1.8,F,"Fiamminghi: Dufay, Josquin",2,2,6,F1.7
+F1.9,F,Palestrina e la polifonia sacra,2,2,7,F1.8
+F1.10,F,"Musica a Ferrara: il Concerto delle dame, Gesualdo",2,2,4,B1.8
+F1.11,F,Gabrieli e la scuola veneziana,2,2,8,F1.9
+F1.12,F,Stampare musica: Petrucci,2,2,4,F1.4
+F1.13,F,Camerata de' Bardi e recitar cantando,2,2,4,B1.8
+F1.14,F,"Corelli, Scarlatti, Vivaldi",2,2,5,B1.10
+F1.15,F,"Lully, Couperin, Rameau",2,2,5,F1.13
+F1.16,F,Purcell e Händel,2,2,5,F1.13
+F1.17,F,Bach: vita e opere,2,2,5,B1.2
+F1.18,F,Il clavicembalo ben temperato,2,3,6,F1.17 A1.5
+F2.1,F,Stile galante e figli di Bach,2,2,6,F1.17
+F2.2,F,Haydn,2,2,5,B1.2
+F2.3,F,Mozart: vita e opere,2,2,5,B1.2
+F2.4,F,Beethoven: tre periodi,2,2,5,B1.2
+F2.5,F,"Rossini, Bellini, Donizetti",2,2,5,B1.3
+F2.6,F,"Schubert, Schumann, Mendelssohn",2,2,6,B1.11
+F2.7,F,Berlioz e l'orchestra romantica,2,2,7,F2.6
+F2.8,F,"Paganini, Liszt: il virtuoso",2,2,6,B1.11
+F2.9,F,Chopin,2,2,6,B1.11
+F2.10,F,Brahms e Bruckner,2,2,6,F2.4
+F2.11,F,Čajkovskij e i Cinque russi,2,2,6,B1.11
+F2.12,F,"Scuole nazionali: Smetana, Dvořák, Grieg, Sibelius",2,2,7,F2.11
+F2.13,F,Mahler e Strauss,2,3,7,F2.10
+F2.14,F,Satie,2,2,6,B1.13
+F3.1,F,"Schönberg, Berg, Webern",2,3,5,B1.4
+F3.2,F,"Bartók, Kodály: raccogliere e comporre",2,2,8,F2.12
+F3.3,F,"Prokof'ev, Šostakovič e il potere",2,2,7,F2.11
+F3.4,F,"Gershwin, Copland, Bernstein",2,2,6,B1.13
+F3.5,F,"Messiaen: tempo, uccelli, colori",2,3,6,B1.13
+F3.6,F,Varèse e Xenakis,3,3,3,B1.5
+F3.7,F,"Darmstadt: Boulez, Stockhausen, Nono",3,3,9,E2.7
+F3.8,F,"Berio, Maderna e lo studio di fonologia di Milano",3,3,10,F3.7
+F3.9,F,Ligeti,3,3,10,F3.7
+F3.10,F,"Reich, Glass, Riley",2,2,4,B1.7
+F3.11,F,Scelsi: dentro un suono solo,3,3,10,F3.7
+F3.12,F,"Compositrici del Novecento: Gubaidulina, Oliveros, Saariaho",2,3,6,B1.15
+F3.13,F,"Musica dei campi e dei regimi: Terezín, ""arte degenerata""",2,2,6,F3.1
+F3.14,F,Dove va la musica scritta oggi,2,3,5,F3.10
+F3.15,F,"Novecento italiano: Respighi, Casella, Dallapiccola",2,2,6,B1.12
+F3.16,F,"Ravel, Fauré e Poulenc",2,2,6,B1.13
+F3.17,F,Britten e la musica inglese,2,2,7,F3.4
+F3.18,F,"Pärt, Górecki, Tavener: semplicità sacra",2,2,5,F3.10
+F3.19,F,"Morricone, Rota, Williams: comporre per il cinema",1,1,4,B2.17
+F3.20,F,"Einaudi, Richter, Frahm: neoclassico contemporaneo",2,2,5,F3.10
+F3.21,F,"Grandi interpreti: Toscanini, Gould, Argerich, Abbado",2,2,6,F1.17
+G1.1,G,"Libretto, aria, recitativo, coro",2,2,5,B1.3
+G1.2,G,Orfeo di Monteverdi,2,2,5,F1.13
+G1.3,G,Opera seria e opera buffa,2,2,6,G1.2
+G1.4,G,Riforma di Gluck,2,2,7,G1.3
+G1.5,G,"Nozze di Figaro, Don Giovanni, Flauto magico",2,2,6,F2.3
+G1.6,G,Barbiere di Siviglia,2,2,6,F2.5
+G1.7,G,"Verdi: Nabucco, Traviata, Otello",2,2,6,B1.12
+G1.8,G,Wagner: l'opera d'arte totale,2,3,4,E2.5
+G1.9,G,Carmen e l'opéra-comique,2,2,6,G1.1
+G1.10,G,"Verismo: Mascagni, Leoncavallo",2,2,7,G1.7
+G1.11,G,"Puccini: Bohème, Tosca, Turandot",2,2,7,G1.7
+G1.12,G,"Opera nel Novecento: Berg, Janáček, Britten",3,3,6,F3.1
+G1.13,G,"Cantare l'opera: Callas, Caruso, Pavarotti",2,2,5,D2.2
+G1.14,G,"Teatri d'opera: Scala, Fenice, Comunale di Ferrara",2,2,6,G1.1
+G2.1,G,"Offenbach, Strauss, Gilbert e Sullivan",2,2,6,G1.1
+G2.2,G,Broadway: da Show Boat a West Side Story,2,2,7,G2.1
+G2.3,G,Brecht e Weill,2,2,7,G2.1
+G2.4,G,"Rock opera: Hair, Jesus Christ Superstar",2,2,8,G2.2
+G2.5,G,Commedia musicale italiana: Garinei e Giovannini,2,2,8,G2.2
+G2.6,G,"Musica per balletto: Čajkovskij, Stravinskij",2,2,7,F2.11
+G2.7,G,La sagra della primavera: lo scandalo del 1913,2,2,8,G2.6
+H1.1,H,Canti di lavoro e spiritual degli schiavi,1,2,4,B2.5
+H1.2,H,Blues del Delta e di Chicago,1,2,5,H1.1
+H1.3,H,Dodici battute e nota blu,1,2,6,H1.2
+H1.4,H,Gospel,1,1,5,H1.1
+H1.5,H,Rhythm and blues e soul,1,2,6,H1.2
+H1.6,H,Funk,2,2,7,H1.5
+H2.1,H,Ragtime e New Orleans,1,2,4,B2.5
+H2.2,H,"Swing e grandi orchestre: Ellington, Basie",1,2,5,H2.1
+H2.3,H,Louis Armstrong e l'assolo,1,2,5,H2.1
+H2.4,H,"Bebop: Parker, Gillespie, Monk",2,2,6,H2.2
+H2.5,H,"Billie Holiday, Ella Fitzgerald: la voce jazz",1,2,6,H2.2
+H2.6,H,Cool e hard bop,2,2,7,H2.4
+H2.7,H,Kind of Blue: il jazz modale,2,2,4,E1.7
+H2.8,H,Coltrane: A Love Supreme,2,3,5,H2.7
+H2.9,H,Free jazz,2,3,7,H2.4
+H2.10,H,Fusion,2,2,5,H2.7
+H2.11,H,"Improvvisare nel jazz: standard, giro, interplay",3,3,5,E1.8
+H2.12,H,"Jazz in Italia e in Europa: Django, Rava, Bollani",1,2,6,H2.2
+H2.13,H,"Bossa nova: Jobim, Gilberto",2,2,8,H2.6
+I1.1,I,"Country, folk e nascita del rock and roll",1,1,3,B2.8
+I1.2,I,"Elvis, Chuck Berry, Little Richard",1,1,4,I1.1
+I1.3,I,Beatles,1,1,5,I1.2
+I1.4,I,"Rolling Stones, Who, Hendrix",1,2,5,I1.2
+I1.5,I,Dylan e la canzone di protesta,1,2,4,I1.1
+I1.6,I,Psichedelia e controcultura,2,2,6,I1.3
+I1.7,I,"Progressive: Pink Floyd, King Crimson, PFM, Banco",2,2,7,I1.6
+I1.8,I,Hard rock e heavy metal,1,2,6,I1.4
+I1.9,I,Punk e post-punk,1,2,6,I1.4
+I1.10,I,New wave e synth-pop,1,2,7,I1.9
+I1.11,I,Grunge e rock alternativo,1,2,7,I1.9
+I1.12,I,"Rock in Italia: Area, CCCP, Litfiba",1,2,7,I1.9
+I2.1,I,Tin Pan Alley e la canzone americana,2,2,0,
+I2.2,I,Canzone napoletana,1,2,3,B2.7
+I2.3,I,Festival di Sanremo: la canzone italiana,1,1,4,B2.16
+I2.4,I,"De André, De Gregori, Battiato, Mina",1,1,4,B2.16
+I2.5,I,"Chanson: Piaf, Brel, Brassens",2,2,1,I2.1
+I2.6,I,Motown e la fabbrica dei successi,1,2,7,H1.5
+I2.7,I,Disco,1,1,8,I2.6
+I2.8,I,"Michael Jackson, Madonna, Prince",1,1,9,I2.7
+I2.9,I,Hip hop: Bronx 1973,2,2,8,H1.6
+I2.10,I,"Rap: metrica, rima, flow",2,2,9,I2.9
+I2.11,I,"Trap, drill e rap italiano",2,2,10,I2.10
+I2.12,I,K-pop e pop globale,1,1,10,I2.8
+I2.13,I,Come è fatta una canzone di successo,2,2,4,E3.1
+I2.14,I,Videoclip,1,2,10,I2.8
+J1.1,J,Musica concreta: Schaeffer e Henry,2,2,4,B1.14
+J1.2,J,"Sintetizzatori: Moog, Buchla, FM",2,2,5,J1.1
+J1.3,J,Kraftwerk e l'elettronica tedesca,2,2,6,J1.2
+J1.4,J,"House e techno: Chicago, Detroit",2,2,7,J1.3
+J1.5,J,"Drum and bass, dubstep, garage",2,2,8,J1.4
+J1.6,J,Ambient: Eno,2,2,6,J1.2
+J1.7,J,Campionare: arte e diritto,2,2,9,I2.9
+J1.8,J,"Musica con il computer: Csound, Max, live coding",2,3,6,J1.2
+J1.9,J,Generare musica con l'IA,2,2,7,J1.8
+J2.1,J,Dal fonografo al vinile,1,1,3,B2.9
+J2.2,J,"Nastro, multitraccia, George Martin",1,2,4,J2.1
+J2.3,J,Microfoni,2,2,3,B2.9
+J2.4,J,"Mixaggio: volumi, spazio, equalizzazione",2,2,4,J2.3
+J2.5,J,"Compressione, riverbero, effetti",2,2,5,J2.4
+J2.6,J,Mastering e guerra del volume,2,3,6,J2.5
+J2.7,J,MIDI e DAW: Ableton e gli altri,1,2,3,B2.9
+J2.8,J,"Sintesi sottrattiva, additiva, granulare",2,3,6,J1.2
+J2.9,J,"Musica dal vivo: impianto, monitor, fonico",2,2,4,J2.3
+J2.10,J,"Hi-fi e ascolto: cuffie, casse, stanza",1,2,4,J2.1
+K1.1,K,"Reel, jig, hornpipe: la musica irlandese da ballo",1,1,3,B2.6
+K1.2,K,"Fiddle, uilleann pipes, bodhrán, tin whistle",1,1,4,K1.1
+K1.3,K,"Musica bretone: fest-noz, bombarde",1,2,4,B2.10
+K1.4,K,Scozia: pibroch e ballate,1,2,4,B2.10
+K1.5,K,Klezmer,1,2,2,B2.1
+K1.6,K,Musica rom e tzigana,1,2,2,B2.1
+K1.7,K,Balcani: ritmi dispari e ottoni,2,2,3,A1.3
+K1.8,K,"Tenores, launeddas: Sardegna",1,2,3,B2.7
+K1.9,K,"Trallalero, stornelli, maggi",1,2,3,B2.7
+K1.10,K,Diego Carpitella e Alan Lomax in Italia,2,2,3,B2.18
+K1.11,K,Canto delle mondine e canzoniere politico,1,2,3,B2.7
+K1.12,K,"Musica araba: taqsīm, oud",2,2,3,B2.3
+K1.13,K,Musica turca e persiana,2,2,3,B2.3
+K1.14,K,Gnawa e musiche berbere,2,2,3,B2.3
+K1.15,K,"Irlanda oltre la danza: sean-nós, arpa, ballate",1,2,4,K1.1
+K1.16,K,"Bal folk in Italia: valzer musette, organetti del Nord",1,2,4,B2.10
+K1.17,K,Fado,1,2,2,B2.1
+K1.18,K,"Flamenco: compás, cante, chitarra",1,2,2,B2.1
+K1.19,K,"Musica scandinava: nyckelharpa, hardanger",1,2,2,B2.1
+K1.20,K,"Polifonie georgiane, corse, bulgare",1,2,2,B2.1
+K1.21,K,"Canti di Natale, di lavoro, di mare",1,1,2,B2.1
+K1.22,K,Rebetiko,1,2,2,B2.1
+K2.1,K,Musica indostana e carnatica,2,2,4,B2.2
+K2.2,K,"Sitar, tabla, vīṇā, tanpura",2,2,5,K2.1
+K2.3,K,"Improvvisare un rāga: ālāp, jor, jhālā",2,3,6,K2.2
+K2.4,K,Gharana e trasmissione orale,2,2,5,K2.1
+K2.5,K,Qawwali e Nusrat Fateh Ali Khan,2,2,3,B2.3
+K2.6,K,Bollywood: canzone e film,2,2,5,K2.1
+K2.7,K,Guqin e musica dei letterati,2,2,3,B2.13
+K2.8,K,Gagaku e musica di corte,2,2,3,B2.13
+K2.9,K,"Enka, min'yō, taiko",2,2,3,B2.13
+K2.10,K,Pansori coreano,2,2,3,B2.13
+K2.11,K,Gamelan: Giava e Bali,2,2,3,B2.4
+K2.12,K,Canto rituale tibetano,2,2,3,B2.4
+K2.13,K,Canto mongolo e tuvano,2,2,5,D2.4
+K2.14,K,Didgeridoo e canti aborigeni,1,2,2,B2.1
+K2.15,K,"Musiche della Polinesia: himene, haka, ukulele",1,2,2,B2.1
+K3.1,K,Poliritmia africana: come si intreccia,2,2,3,A1.3
+K3.2,K,"Griot, kora, balafon",1,2,3,B2.12
+K3.3,K,Mbira dello Zimbabwe,1,2,3,B2.12
+K3.4,K,Highlife e afrobeat: Fela Kuti,1,2,3,B2.12
+K3.5,K,"Musica sudafricana: isicathamiya, kwaito",1,2,3,B2.12
+K3.6,K,"Rumba, son, mambo, salsa",1,2,3,B2.15
+K3.7,K,"Reggae e dub: Marley, King Tubby",1,2,3,B2.15
+K3.8,K,"Samba, choro, tropicália",1,2,3,B2.15
+K3.9,K,Tango: da Gardel a Piazzolla,1,2,3,B2.14
+K3.10,K,"Cumbia, vallenato, merengue",1,2,3,B2.15
+K3.11,K,"Musica andina: siku, charango",1,2,2,B2.1
+K3.12,K,"Nueva canción: Violeta Parra, Víctor Jara",1,2,3,K3.11
+K3.13,K,"Mariachi, corrido, son jarocho",1,2,2,B2.1
+K3.14,K,Musiche dei nativi nordamericani,2,2,2,B2.1
+K3.15,K,Musica cajun e zydeco,1,2,2,B2.1
+L1.1,L,Leggere a prima vista,1,2,3,A1.8
+L1.2,L,Suonare a orecchio,1,1,2,A1.9
+L1.3,L,"Diteggiatura, postura, gesto",1,2,3,A2.5
+L1.4,L,Interpretazione storicamente informata,2,3,6,F1.17
+L1.5,L,Ansia da palcoscenico,1,2,3,A2.6
+L1.6,L,Imparare a memoria un brano,1,2,3,A2.5
+L1.7,L,Dirigere: gesto e prova,2,2,4,A2.12
+L1.8,L,Arrangiare un brano,2,2,5,A2.9
+L1.9,L,Scrivere una canzone,1,2,4,E3.1
+L1.10,L,Improvvisazione libera,2,2,3,A2.4
+L1.11,L,Paesaggio sonoro: Murray Schafer,1,2,3,B1.5
+L1.12,L,Ascolto profondo: Pauline Oliveros,2,2,4,L1.11
+L1.13,L,"Educare l'orecchio: intervalli, accordi, ritmi",1,2,1,A1.4
+M1.1,M,"Spettro, armonici, inviluppo",2,2,2,A1.6
+M1.2,M,Battimenti e consonanza,2,2,2,A1.11
+M1.3,M,"Temperamenti: pitagorico, mesotonico, equabile",2,3,2,A1.5
+M1.4,M,Acustica delle sale,2,2,3,M1.1
+M1.5,M,Percepire altezza e timbro,2,3,3,M1.1
+M1.6,M,Raggruppare i suoni: scene uditive,2,3,4,M1.5
+M1.7,M,Ritmo e corpo: perché si batte il piede,2,2,2,A1.2
+M1.8,M,Emozioni in musica: attesa e sorpresa,2,3,4,A2.1
+M1.9,M,Musica e cervello,2,3,4,M1.5
+M1.10,M,Amusia e tarli dell'orecchio,2,2,5,M1.9
+M1.11,M,Effetto Mozart: che cosa resta,2,2,5,M1.9
+M1.12,M,Origini della musica: ipotesi evolutive,3,3,1,F1.1
+M1.13,M,Universali musicali,2,3,3,B2.18
+M1.14,M,"Animali e musica: canto degli uccelli, pappagalli che ballano",2,2,3,M1.1
+M2.1,M,A che cosa serve la musica: funzioni sociali,2,2,3,B2.18
+M2.2,M,"Musica e identità: generazioni, sottoculture",2,2,4,M2.1
+M2.3,M,"Musica e politica: inni, protesta, propaganda",2,2,4,M2.1
+M2.4,M,Musica e guerra,2,2,5,M2.3
+M2.5,M,Adorno e la critica alla musica leggera,3,3,4,M2.1
+M2.6,M,Gusto musicale e classe sociale,2,3,5,M2.2
+M2.7,M,Donne nella musica: chi è stato dimenticato,2,2,6,B1.15
+M2.8,M,Appropriazione e scambio tra culture musicali,2,2,3,B2.18
+M2.9,M,"Diritto d'autore, SIAE, licenze",1,2,4,B2.19
+M2.10,M,"Case discografiche, etichette, concerti",1,2,4,B2.19
+M2.11,M,Streaming e algoritmi: chi guadagna,2,2,5,M2.10
+M2.12,M,Musicoterapia: che cosa è e che cosa dicono gli studi,2,2,5,M1.9
+M2.13,M,Musica nei film: diegetica e no,1,2,4,B2.17
+M2.14,M,Musica nei videogiochi,1,2,5,M2.13
+M2.15,M,Danza e musica: chi segue chi,1,2,2,A1.2
+M3.1,M,Musicologia storica e sistematica,2,3,3,B1.1
+M3.2,M,Analizzare un brano,2,2,3,A1.10
+M3.3,M,Che cosa esprime la musica? Hanslick e dopo,3,3,4,A2.1
+M3.4,M,"Autenticità, opera, esecuzione",2,3,7,L1.4
+M3.5,M,"Notazioni alternative: tabulature, grafiche",2,2,3,A1.8
+M3.6,M,Numeri e musica: da Pitagora a oggi,2,2,2,A1.5
+M3.7,M,Musica sacra nelle religioni,1,2,3,B1.1
+M3.8,M,Corale luterano,2,2,4,M3.7
+M3.9,M,Canto sinagogale e canto bizantino,2,2,3,B1.1
+M3.10,M,Mantra e kīrtan,2,2,4,B2.2
+M3.11,M,Musica e silenzio nella liturgia,2,2,3,B1.1
+M3.12,M,"Archivi, fonti, edizioni critiche",3,3,4,M3.1

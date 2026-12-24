@@ -21,6 +21,9 @@
 - **Q2.2** Odi: carpe diem, amicizia, misura · [2] · ⟵ Q2.1 · ⇄ fil:B4.3 · ▸ storia
 - **Q2.3** Epistole e Ars poetica · [2] · ⟵ Q2.2 · ▸ storia
 - **Q2.4** Leggere un'ode parola per parola · [2] · ⟵ Q2.2, L1.6 · ▸ storia
+- **Q2.5** Odi civili · [2] · ⟵ Q2.2 · ▸ storia
+- **Q2.6** Orazio e i lirici greci · [2–3] · ⟵ Q2.2 · ▸ storia
+- **Q2.7** Orazio tradotto e imitato · [2] · ⟵ Q2.4 · ▸ storia
 
 ## Q3 Elegia e Ovidio
 - **Q3.1** Tibullo, Properzio, Sulpicia · [2] · ⟵ Q1.1 · ▸ storia
@@ -35,3 +38,6 @@
 - **Q4.2** Leggende delle origini: come leggerle · [1–2] · ⟵ U1.6 · ▸ storia
 - **Q4.3** Annibale e le guerre puniche in Livio · [1–2] · ⟵ T1.7 · ▸ storia
 - **Q4.4** Vitruvio e la prosa tecnica · [2] · ⟵ Q4.1 · ▸ storia
+- **Q4.5** Coriolano, Lucrezia, Orazi e Curiazi · [1–2] · ⟵ Q4.2 · ▸ storia
+- **Q4.6** Lo stile di Livio · [2–3] · ⟵ Q4.1 · ▸ storia
+- **Q4.7** Ciò che manca: periochae e frammenti · [2–3] · ⟵ Q4.1 · ▸ storia

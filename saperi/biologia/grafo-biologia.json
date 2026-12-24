@@ -2,7 +2,7 @@
  "mappa": "biologia",
  "nome": "Biologia",
  "codice": "bio",
- "versione": "0.2.0",
+ "versione": "0.3.0",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -28,10 +28,17 @@
   "A1": "La cellula",
   "A2": "Ereditare",
   "A3": "Regni e relazioni",
+  "A4": "Microbi, alghe, funghi",
+  "A5": "Piante",
+  "A6": "Animali, gruppo per gruppo",
+  "A7": "Come funziona un animale",
+  "A8": "Molecole e laboratorio",
   "B1": "Come cambia la vita",
   "B2": "La nostra specie",
+  "B3": "Storia della vita",
   "C1": "Ecologia",
-  "C2": "Animali che si comportano"
+  "C2": "Animali che si comportano",
+  "C3": "Ambienti e ricerca sul campo"
  },
  "nodi": [
   {
@@ -996,6 +1003,2128 @@
    "sostiene": []
   },
   {
+   "id": "A4.1",
+   "area": "A",
+   "titolo": "Forma e vita dei batteri",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A3.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.2",
+   "area": "A",
+   "titolo": "Scambiarsi geni: coniugazione, plasmidi",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A4.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.3",
+   "area": "A",
+   "titolo": "Cianobatteri e grande ossidazione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "B1.11"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.4",
+   "area": "A",
+   "titolo": "Archei e ambienti estremi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A3.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "psi:W3.10"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.5",
+   "area": "A",
+   "titolo": "Protisti: amebe, ciliati, plasmodi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A3.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.6",
+   "area": "A",
+   "titolo": "Alghe",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A3.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.7",
+   "area": "A",
+   "titolo": "Funghi: micelio, spore, corpi fruttiferi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A3.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.8",
+   "area": "A",
+   "titolo": "Micorrize",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A4.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A4.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.9",
+   "area": "A",
+   "titolo": "Licheni",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A4.7",
+    "A4.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A4.6",
+    "A4.7"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.10",
+   "area": "A",
+   "titolo": "Virus: cicli e famiglie",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.15"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A1.15"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.11",
+   "area": "A",
+   "titolo": "Prioni e viroidi",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A4.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A4.10"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.1",
+   "area": "A",
+   "titolo": "Muschi e felci",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A3.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.2",
+   "area": "A",
+   "titolo": "Conifere e altre gimnosperme",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A5.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A5.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.3",
+   "area": "A",
+   "titolo": "Piante a fiore",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A3.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.4",
+   "area": "A",
+   "titolo": "Radice, fusto, foglia",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A3.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A3.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.5",
+   "area": "A",
+   "titolo": "Riproduzione delle piante: spore, polline, talee",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A3.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.6",
+   "area": "A",
+   "titolo": "Fotosintesi C3, C4, CAM",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.7",
+   "area": "A",
+   "titolo": "Tropismi e movimenti",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A3.11"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.8",
+   "area": "A",
+   "titolo": "Difese: spine, veleni, resine",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A3.11"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.9",
+   "area": "A",
+   "titolo": "Piante carnivore e parassite",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A3.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A3.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.10",
+   "area": "A",
+   "titolo": "Alberi: età, legno, foresta",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A5.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A5.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.11",
+   "area": "A",
+   "titolo": "Graminacee e cereali",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A5.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A5.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.12",
+   "area": "A",
+   "titolo": "Leguminose e fissazione dell'azoto",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A5.3",
+    "C1.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A5.3",
+    "C1.12"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.13",
+   "area": "A",
+   "titolo": "Piante medicinali e aromatiche",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A3.13"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "med:C3.2",
+    "ant:B3.10"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.14",
+   "area": "A",
+   "titolo": "Alberi da frutto",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A5.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A5.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.15",
+   "area": "A",
+   "titolo": "Solanacee: pomodoro, patata, tabacco",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A5.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A5.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.16",
+   "area": "A",
+   "titolo": "Rosacee, composite, orchidee: famiglie da riconoscere",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A5.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A5.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.17",
+   "area": "A",
+   "titolo": "Querce, faggi, pini, pioppi: alberi d'Italia",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A5.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A5.10"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.18",
+   "area": "A",
+   "titolo": "Piante acquatiche e palustri",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A5.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A5.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.19",
+   "area": "A",
+   "titolo": "Cactus e piante grasse",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A5.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A5.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.1",
+   "area": "A",
+   "titolo": "Spugne e meduse",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A3.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A3.8"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.2",
+   "area": "A",
+   "titolo": "Vermi: piatti, tondi, anellidi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A3.8"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.3",
+   "area": "A",
+   "titolo": "Molluschi: chiocciole, conchiglie, polpi",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A3.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A3.8"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.4",
+   "area": "A",
+   "titolo": "Artropodi: il corpo a segmenti",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A3.8"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.5",
+   "area": "A",
+   "titolo": "Insetti",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A6.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A6.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.6",
+   "area": "A",
+   "titolo": "Farfalle e metamorfosi",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A6.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A6.5"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.7",
+   "area": "A",
+   "titolo": "Ragni e scorpioni",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A6.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A6.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.8",
+   "area": "A",
+   "titolo": "Crostacei",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A6.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A6.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.9",
+   "area": "A",
+   "titolo": "Stelle e ricci di mare",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A3.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A3.8"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.10",
+   "area": "A",
+   "titolo": "Pesci: cartilaginei e ossei",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A3.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A3.9"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.11",
+   "area": "A",
+   "titolo": "Anfibi e loro declino",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A3.9"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.12",
+   "area": "A",
+   "titolo": "Rettili",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A3.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A3.9"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.13",
+   "area": "A",
+   "titolo": "Uccelli: piume, volo, canto",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A3.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A3.9"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.14",
+   "area": "A",
+   "titolo": "Mammiferi: monotremi, marsupiali, placentati",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A3.9"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.15",
+   "area": "A",
+   "titolo": "Balene e delfini",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A6.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A6.14"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.16",
+   "area": "A",
+   "titolo": "Carnivori ed erbivori",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A6.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A6.14"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.17",
+   "area": "A",
+   "titolo": "Pipistrelli e roditori",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A6.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A6.14"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.18",
+   "area": "A",
+   "titolo": "Elefanti",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A6.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A6.14"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.19",
+   "area": "A",
+   "titolo": "Piani corporei e simmetrie",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A3.8"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.20",
+   "area": "A",
+   "titolo": "Cani, gatti, volpi, lupi",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A6.16"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A6.16"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.21",
+   "area": "A",
+   "titolo": "Bovini, pecore, capre, cervi",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A6.16"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A6.16"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.22",
+   "area": "A",
+   "titolo": "Cavalli, asini, zebre",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A6.16"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A6.16"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.23",
+   "area": "A",
+   "titolo": "Maiali e cinghiali",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A6.16"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A6.16"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.24",
+   "area": "A",
+   "titolo": "Conigli e lepri",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A6.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A6.14"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.25",
+   "area": "A",
+   "titolo": "Orsi, foche, lontre",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A6.16"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A6.16"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.26",
+   "area": "A",
+   "titolo": "Polli, anatre, tacchini",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A6.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A6.13"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.27",
+   "area": "A",
+   "titolo": "Rapaci, corvi, passeri",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A6.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A6.13"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.28",
+   "area": "A",
+   "titolo": "Pinguini, struzzi: uccelli che non volano",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A6.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A6.13"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.29",
+   "area": "A",
+   "titolo": "Squali, tonni, anguille",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A6.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A6.10"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.30",
+   "area": "A",
+   "titolo": "Serpenti, tartarughe, coccodrilli, lucertole",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A6.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A6.12"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.31",
+   "area": "A",
+   "titolo": "Scimmie e lemuri",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A6.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A6.14"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "bio:B2.1"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A6.32",
+   "area": "A",
+   "titolo": "Api, vespe, coleotteri, zanzare",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A6.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A6.5"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A7.1",
+   "area": "A",
+   "titolo": "Scambi gassosi: branchie, trachee, polmoni",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A3.10"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A7.2",
+   "area": "A",
+   "titolo": "Circolazione aperta e chiusa",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A3.10"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A7.3",
+   "area": "A",
+   "titolo": "Digestione in animali diversi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A3.10"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A7.4",
+   "area": "A",
+   "titolo": "Regolare acqua e sali",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A1.8"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A7.5",
+   "area": "A",
+   "titolo": "Temperatura del corpo: endotermi ed ectotermi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A1.8"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A7.6",
+   "area": "A",
+   "titolo": "Muscoli e scheletri",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A3.10"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A7.7",
+   "area": "A",
+   "titolo": "Sensi degli altri: ecolocalizzazione, campo elettrico, ultravioletto",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A3.10"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "psi:E1.5"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A7.8",
+   "area": "A",
+   "titolo": "Sistemi nervosi: dalla rete al cervello",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A3.10"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "psi:D1.1"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A7.9",
+   "area": "A",
+   "titolo": "Riproduzione sessuata e asessuata",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A2.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A7.10",
+   "area": "A",
+   "titolo": "Letargo, torpore, sonno animale",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A7.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A7.5"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A7.11",
+   "area": "A",
+   "titolo": "Ritmi circadiani",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A1.8"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "med:A2.10"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A7.12",
+   "area": "A",
+   "titolo": "Invecchiare: perché gli organismi invecchiano",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A1.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A1.13"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A7.13",
+   "area": "A",
+   "titolo": "Rigenerare parti del corpo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A1.14"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A7.14",
+   "area": "A",
+   "titolo": "Biomeccanica: salto, volo, nuoto",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A7.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A7.6"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A8.1",
+   "area": "A",
+   "titolo": "Trascrizione e traduzione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A1.11"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:S2.1.2"
+   ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A8.2",
+   "area": "A",
+   "titolo": "Codice genetico",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A8.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A8.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:S2.2.2"
+   ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A8.3",
+   "area": "A",
+   "titolo": "Replicare il DNA",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A1.11"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A8.4",
+   "area": "A",
+   "titolo": "Regolare i geni: l'operone",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A8.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A8.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A8.5",
+   "area": "A",
+   "titolo": "Ripiegamento delle proteine e AlphaFold",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A1.11"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:S2.6.2"
+   ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A8.6",
+   "area": "A",
+   "titolo": "ATP, glicolisi, ciclo di Krebs",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A8.7",
+   "area": "A",
+   "titolo": "Citoscheletro e motori molecolari",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A1.10"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A8.8",
+   "area": "A",
+   "titolo": "Mitocondri e cloroplasti: ex batteri",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A1.10"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A8.9",
+   "area": "A",
+   "titolo": "Cancro come problema cellulare",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.7",
+    "A2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A1.7",
+    "A2.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A8.10",
+   "area": "A",
+   "titolo": "PCR",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A8.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A8.3"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A8.11",
+   "area": "A",
+   "titolo": "Sequenziare",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A8.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A8.10"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:S2.4.1"
+   ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A8.12",
+   "area": "A",
+   "titolo": "Clonare: Dolly e dopo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A1.14"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:R1.1"
+   ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A8.13",
+   "area": "A",
+   "titolo": "Biologia sintetica",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A2.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A2.11"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A8.14",
+   "area": "A",
+   "titolo": "Organismi modello: moscerino, lievito, topo, Arabidopsis",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A2.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A8.15",
+   "area": "A",
+   "titolo": "Colture, microscopi, elettroforesi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "B1.1",
    "area": "B",
    "titolo": "Prove dell'evoluzione",
@@ -1473,6 +3602,7 @@
     "lin:A5.8",
     "lin:E1.8",
     "lin:N3.12",
+    "mus:M1.12",
     "psi:D1.12"
    ]
   },
@@ -1653,6 +3783,376 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.1",
+   "area": "B",
+   "titolo": "Ediacara e i primi animali",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B1.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-B.md",
+   "prereq_espansi": [
+    "B1.13"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.2",
+   "area": "B",
+   "titolo": "Vita sulla terraferma",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-B.md",
+   "prereq_espansi": [
+    "B3.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.3",
+   "area": "B",
+   "titolo": "Tetrapodi: dal mare alla terra",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-B.md",
+   "prereq_espansi": [
+    "B3.2"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.4",
+   "area": "B",
+   "titolo": "Permiano: la più grande estinzione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-B.md",
+   "prereq_espansi": [
+    "B1.13"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.5",
+   "area": "B",
+   "titolo": "Rettili del Mesozoico",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-B.md",
+   "prereq_espansi": [
+    "B1.14"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.6",
+   "area": "B",
+   "titolo": "Asteroide di 66 milioni di anni fa",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-B.md",
+   "prereq_espansi": [
+    "B1.14"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.7",
+   "area": "B",
+   "titolo": "Ascesa dei mammiferi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B3.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-B.md",
+   "prereq_espansi": [
+    "B3.6"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.8",
+   "area": "B",
+   "titolo": "Megafauna e sue estinzioni",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B3.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-B.md",
+   "prereq_espansi": [
+    "B3.7"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.9",
+   "area": "B",
+   "titolo": "Fossili viventi: un'espressione da usare con cautela",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-B.md",
+   "prereq_espansi": [
+    "B1.8"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.10",
+   "area": "B",
+   "titolo": "Cladistica",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "B1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-B.md",
+   "prereq_espansi": [
+    "B1.8"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.11",
+   "area": "B",
+   "titolo": "Orologio molecolare",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "B1.8",
+    "A2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-B.md",
+   "prereq_espansi": [
+    "A2.4",
+    "B1.8"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.12",
+   "area": "B",
+   "titolo": "Selezione di gruppo, di parentela, a più livelli",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "B1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-B.md",
+   "prereq_espansi": [
+    "B1.9"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.13",
+   "area": "B",
+   "titolo": "Teoria neutrale",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "B1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-B.md",
+   "prereq_espansi": [
+    "B1.7"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.14",
+   "area": "B",
+   "titolo": "Sintesi estesa: il dibattito",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "B1.16"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-B.md",
+   "prereq_espansi": [
+    "B1.16"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.15",
+   "area": "B",
+   "titolo": "Lamarck: che cosa disse davvero",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-B.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.16",
+   "area": "B",
+   "titolo": "Australopiteci, Homo erectus",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-B.md",
+   "prereq_espansi": [
+    "B2.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
    "prove": "",
    "sostiene": []
   },
@@ -2027,7 +4527,8 @@
    "tipo": "teoria",
    "prove": "",
    "sostiene": [
-    "lin:A5.5"
+    "lin:A5.5",
+    "mus:M1.14"
    ]
   },
   {
@@ -2248,6 +4749,472 @@
    "sostiene": [
     "fil:R2.1"
    ]
+  },
+  {
+   "id": "C3.1",
+   "area": "C",
+   "titolo": "Foresta tropicale",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-C.md",
+   "prereq_espansi": [
+    "C1.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.2",
+   "area": "C",
+   "titolo": "Foresta temperata e taiga",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-C.md",
+   "prereq_espansi": [
+    "C1.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.3",
+   "area": "C",
+   "titolo": "Savana e prateria",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-C.md",
+   "prereq_espansi": [
+    "C1.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.4",
+   "area": "C",
+   "titolo": "Deserto",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-C.md",
+   "prereq_espansi": [
+    "C1.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.5",
+   "area": "C",
+   "titolo": "Tundra",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-C.md",
+   "prereq_espansi": [
+    "C1.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.6",
+   "area": "C",
+   "titolo": "Fiumi, laghi, paludi",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-C.md",
+   "prereq_espansi": [
+    "C1.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "geo:A3.1"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.7",
+   "area": "C",
+   "titolo": "Mangrovie e delta",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-C.md",
+   "prereq_espansi": [
+    "C1.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.8",
+   "area": "C",
+   "titolo": "Barriere coralline e sbiancamento",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-C.md",
+   "prereq_espansi": [
+    "C1.11"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.9",
+   "area": "C",
+   "titolo": "Sorgenti idrotermali",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-C.md",
+   "prereq_espansi": [
+    "C1.11"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.10",
+   "area": "C",
+   "titolo": "Isole: laboratori dell'evoluzione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-C.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.11",
+   "area": "C",
+   "titolo": "Specie chiave e cascate trofiche: i lupi di Yellowstone",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-C.md",
+   "prereq_espansi": [
+    "C1.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.12",
+   "area": "C",
+   "titolo": "Rewilding e restauro",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-C.md",
+   "prereq_espansi": [
+    "C1.6"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.13",
+   "area": "C",
+   "titolo": "Aree protette e corridoi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-C.md",
+   "prereq_espansi": [
+    "C1.6"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "psi:Q4.1"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.14",
+   "area": "C",
+   "titolo": "Servizi ecosistemici: contare la natura?",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-C.md",
+   "prereq_espansi": [
+    "C1.5"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "eco:A2.4"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.15",
+   "area": "C",
+   "titolo": "Flusso di energia e piramidi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-C.md",
+   "prereq_espansi": [
+    "C1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.16",
+   "area": "C",
+   "titolo": "Censire: transetti, trappole, DNA ambientale",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-C.md",
+   "prereq_espansi": [
+    "C1.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.17",
+   "area": "C",
+   "titolo": "Citizen science naturalistica",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C3.16"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-C.md",
+   "prereq_espansi": [
+    "C3.16"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.18",
+   "area": "C",
+   "titolo": "Ecologia urbana",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-C.md",
+   "prereq_espansi": [
+    "C1.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.19",
+   "area": "C",
+   "titolo": "Microplastiche e viventi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-C.md",
+   "prereq_espansi": [
+    "C1.11"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.20",
+   "area": "C",
+   "titolo": "Naturalisti: Linneo, Humboldt, Merian, Carson",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-biologia-C.md",
+   "prereq_espansi": [
+    "A3.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
   }
  ]
 }

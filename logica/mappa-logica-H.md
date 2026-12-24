@@ -57,11 +57,15 @@
 - **H6.2** Applicazioni alla teoria dei numeri (Pila-Wilkie, André-Oort) · [4] · ⟵ H6.1
 - **H6.3** Campi valutati, p-adici e principio di Ax-Kochen · [4] · ⟵ H2.4, H3.3
 - **H6.4** Logica continua per strutture metriche · [4] · ⟵ H2.4
+- **H6.5** Corpi reali chiusi ed eliminazione dei quantificatori · [4] · ⟵ H6.1
+- **H6.6** Insiemi definibili e geometria mansueta · [4] · ⟵ H6.1
 
 ## H7 Semantica dei giochi
 - **H7.1** Verità come strategia vincente (Hintikka) · [3–4] · ⟵ D3.3 · ◇ lin, fil
 - **H7.2** Giochi dialogici di Lorenzen · [4] · ⟵ H7.1, N1.2 · ◇ lin
 - **H7.3** Giochi infiniti e determinatezza · [4] · ⟵ H7.1, J7.4
+- **H7.4** Logica con dipendenze: Hintikka e Väänänen · [4] · ⟵ H7.1
+- **H7.5** Semantica dei giochi per i programmi · [4] · ⟵ H7.2
 
 ## H8 Modelli finiti e logiche astratte
 - **H8.1** Logiche astratte: che cosa conta come logica · [4] · ⟵ D5.4, D7.1

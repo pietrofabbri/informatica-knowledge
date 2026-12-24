@@ -27,6 +27,7 @@
 - **D3.1** Causativo · [2] · ⟵ D2.1 · ▸ descrizione
 - **D3.2** Desiderativo: voler fare · [2–3] · ⟵ D3.1 · ⇄ lin:H3.6 · ▸ descrizione
 - **D3.3** Intensivo e denominativo · [3] · ⟵ D3.2 · ▸ descrizione
+- **D3.4** Verbi composti con kṛ e bhū · [2–3] · ⟵ — · ▸ descrizione
 
 ## D4 Forme nominali
 - **D4.1** Participio passato in -ta · [1–2] · ⟵ D1.1 · ▸ descrizione

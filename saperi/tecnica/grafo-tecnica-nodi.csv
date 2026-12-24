@@ -30,6 +30,74 @@ A3.7,A,"Tipografia: caratteri, pagina, leggibilità",1,2,3,A3.3
 A3.8,A,"Biblioteche, archivi, cataloghi",1,1,3,A3.3
 A3.9,A,Tintura naturale e tessuti,1,2,1,A3.6
 A3.10,A,Legare un libro,1,1,3,A3.3
+A4.1,A,"Carbone, petrolio, gas",1,2,2,A1.2
+A4.2,A,Acqua: dighe e turbine,1,2,2,A1.2
+A4.3,A,Vento,1,1,2,A1.2
+A4.4,A,Sole: fotovoltaico e termico,1,2,2,A1.2
+A4.5,A,Geotermia e biomasse,1,2,2,A1.2
+A4.6,A,Rete elettrica: equilibrio a ogni istante,2,2,3,A1.10
+A4.7,A,"Accumulare energia: pompaggi, batterie, idrogeno",2,2,4,A4.6
+A4.8,A,Reattori nucleari: come funzionano,2,2,2,A1.2
+A4.9,A,Efficienza e consumi: leggere una bolletta,2,2,4,A4.6
+A4.10,A,Motore a scoppio e diesel,1,2,2,A1.2
+A4.11,A,Turbine e motori a reazione,2,2,3,A4.10
+A5.1,A,"Selce, osso, legno: i primi attrezzi",1,1,3,A1.11
+A5.2,A,"Ceramica: tornio, cottura, smalto",1,2,2,A1.7
+A5.3,A,"Fondere e forgiare: rame, bronzo, ferro",1,2,2,A1.7
+A5.4,A,"Acciaio: altoforno, Bessemer, forno elettrico",2,2,3,A5.3
+A5.5,A,"Vetro soffiato, float, temprato",1,2,2,A1.7
+A5.6,A,Gomma: Goodyear e vulcanizzazione,1,2,2,A1.7
+A5.7,A,Cuoio e concia,1,2,2,A1.7
+A5.8,A,"Compositi: vetroresina, fibra di carbonio",2,2,2,A1.7
+A5.9,A,"Saldare, incollare, avvitare",1,2,2,A1.7
+A5.10,A,Stampaggio e catena di montaggio,2,2,2,A1.7
+A5.11,A,Officina: tolleranze e misura,2,2,1,A1.6
+A5.12,A,"Fibre naturali: lana, lino, cotone, seta",1,1,1,A3.6
+A5.13,A,Fibre artificiali e sintetiche,1,2,2,A5.12
+A5.14,A,Telaio: da quello a pesi a Jacquard,1,2,1,A3.6
+A5.15,A,"Maglia, feltro, ricamo, merletto",1,1,1,A3.6
+A6.1,A,Ruota e carro,2,2,3,A1.8
+A6.2,A,"Barche, vele, timone",2,2,3,A1.8
+A6.3,A,"Navigare senza GPS: astrolabio, sestante, cronometro",2,2,4,A6.2
+A6.4,A,"Ferrovia: vapore, elettrico, alta velocità",2,2,3,A1.8
+A6.5,A,Automobile: come è fatta,2,2,3,A1.8
+A6.6,A,Bicicletta: storia ed equilibrio,2,2,3,A1.8
+A6.7,A,Mongolfiere e dirigibili,2,2,3,A1.8
+A6.8,A,Aeroplano: dai Wright al jet,2,2,3,A1.8
+A6.9,A,Elicotteri e droni,2,2,4,A6.8
+A6.10,A,Navi portacontainer,2,2,4,A6.2
+A6.11,A,Razzi e propulsione,2,2,3,A1.8
+A6.12,A,Satelliti e orbite utili,2,2,4,A6.11
+A6.13,A,Stazione spaziale e vita in orbita,2,2,5,A6.12
+A6.14,A,Ritorno alla Luna: Artemis,2,2,4,A6.11
+A6.15,A,"Strade, gallerie, canali",1,2,2,A2.6
+A6.16,A,Trasporto pubblico e mobilità urbana,2,2,3,A1.8
+A7.1,A,Telegrafo e Morse,1,1,3,A1.10
+A7.2,A,Telefono,1,1,4,A7.1
+A7.3,A,Radio: Marconi,1,2,5,A7.2
+A7.4,A,Televisione,1,2,6,A7.3
+A7.5,A,"Lampadina, LED, luce nelle case",1,1,3,A1.10
+A7.6,A,"Resistenze, condensatori, transistor: leggere uno schema",2,2,3,A1.10
+A7.7,A,Circuiti integrati: come si fabbrica un chip,2,3,4,A7.6
+A7.8,A,Sensori e attuatori,2,2,4,A7.6
+A7.9,A,Automazione industriale e PLC,2,3,5,A7.8
+A7.10,A,Robot: dai bracci agli umanoidi,2,2,6,A7.9
+A7.11,A,Fotografia: dalla lastra al sensore,2,2,1,A3.5
+A7.12,A,Elettrodomestici: come hanno cambiato la casa,2,2,1,A1.9
+A7.13,A,Tecnologia assistiva: ausili e accessibilità,2,2,4,A1.12
+A8.1,A,Che cos'è un'invenzione; che cos'è un'innovazione,1,2,3,A1.11
+A8.2,A,Brevetti e segreto,2,2,3,A1.11
+A8.3,A,Tecnica e lavoro: che cosa cambia con le macchine,1,2,2,A1.2
+A8.4,A,"Progettare: requisiti, prototipi, prove",1,2,1,A1.6
+A8.5,A,Sistemi complessi e affidabilità,2,3,2,A8.4
+A8.6,A,"Disastri tecnologici: Titanic, Challenger, Vajont",2,2,3,A8.5
+A8.7,A,Standard: perché le viti si avvitano,1,2,1,A1.5
+A8.8,A,Tecnologie appropriate e low-tech,2,2,4,A1.12
+A8.9,A,Leonardo e gli ingegneri del Rinascimento,1,2,3,A1.11
+A8.10,A,"Tecnica in Cina: polvere da sparo, bussola, stampa",1,2,3,A1.11
+A8.11,A,Tecnica nel mondo islamico: al-Jazarī,1,2,2,A1.3
+A8.12,A,Armi e storia: dalla spada al drone,2,2,3,A1.11
+A8.13,A,Obsolescenza e diritto alla riparazione,1,2,2,B2.2
 B1.1,B,"Suolo, acqua, compost",2,2,0,
 B1.2,B,Orto e stagioni,1,1,0,
 B1.3,B,Cucinare: trasformare e conservare il cibo,1,1,1,B1.4
@@ -52,3 +120,81 @@ B2.6,B,Falegnameria di base,1,1,1,B2.1
 B2.7,B,"Cucire, rammendare",1,1,1,B2.1
 B2.8,B,"Rifiuti: ridurre, riusare, riciclare",1,1,2,B2.2
 B2.9,B,Orientarsi e bivaccare,1,2,1,B2.4
+B3.1,B,"Aratro, rotazioni, irrigazione",1,2,0,
+B3.2,B,Rivoluzione verde: rese e costi,2,2,1,B3.1
+B3.3,B,"Allevare: bovini, ovini, suini, pollame",2,2,2,B1.8
+B3.4,B,Pesca e acquacoltura,2,2,2,B1.8
+B3.5,B,Apicoltura,2,2,2,B1.8
+B3.6,B,Selvicoltura,2,2,2,B1.8
+B3.7,B,Vite e vino,1,2,2,B1.3
+B3.8,B,Olivo e olio,1,1,2,B1.3
+B3.9,B,Birra e distillati,1,2,2,B1.3
+B3.10,B,Formaggi e latte fermentato,1,1,2,B1.3
+B3.11,B,"Riso, mais, patata: piante che cambiano la storia",1,2,4,B1.10
+B3.12,B,"Zucchero, caffè, tè, cacao",1,2,4,B1.10
+B3.13,B,Spezie,1,1,4,B1.10
+B3.14,B,"Pasta, polenta, pane: cucine regionali italiane",1,1,2,B1.3
+B3.15,B,"Cucine del mondo: indiana, cinese, giapponese, messicana, araba",1,1,2,B1.3
+B3.16,B,Tecniche di cottura,1,1,2,B1.3
+B3.17,B,Industria alimentare e cibi ultraprocessati,2,2,1,B1.4
+B3.18,B,Permacultura e agroforestazione,2,2,2,B1.8
+B3.19,B,Orti urbani e comunitari,1,1,1,B1.2
+B3.20,B,"Rose, bulbi, siepi: giardinaggio",1,1,2,B1.6
+B3.21,B,Compostare in casa,2,2,1,B1.1
+B3.22,B,"Conserve, fermentati, essiccati",1,2,1,B1.4
+C1.1,C,"Casa: capanna, casa a corte, palazzo, condominio",1,1,1,A2.2
+C1.2,C,"Cucina, bagno, camera: storia delle stanze",1,1,2,C1.1
+C1.3,C,"Mobili: letto, sedia, tavolo, armadio",1,1,2,C1.1
+C1.4,C,"Riscaldare e raffrescare: camino, stufa, radiatore",1,1,2,C1.1
+C1.5,C,"Lavarsi e lavare: sapone, lavatoio, lavatrice",1,1,2,C1.1
+C1.6,C,Bagno e servizi igienici: una storia,1,1,2,A2.5
+C1.7,C,"Fuoco, candela, lampada a olio",1,1,2,C1.1
+C1.8,C,"Tende, igloo, iurte, case mobili",1,1,2,C1.1
+C1.9,C,Piccole riparazioni in casa,1,1,1,B2.1
+C1.10,C,"Animali di casa: cane, gatto e gli altri",1,1,2,C1.1
+C2.1,C,"Abiti nella storia: tunica, toga, corsetto, jeans",1,1,1,A3.6
+C2.2,C,"Scarpe, cappelli, guanti, borse",1,1,2,C2.1
+C2.3,C,Biancheria e igiene,1,1,2,C2.1
+C2.4,C,Abiti da lavoro e uniformi,1,1,2,C2.1
+C2.5,C,"Capelli, barbe, parrucche",1,1,2,C2.1
+C2.6,C,Profumi e trucco: una storia,1,1,2,C2.1
+C2.7,C,Tagliare e cucire un capo: il cartamodello,1,2,2,B2.7
+C2.8,C,"Uncinetto, ferri, telaio a mano",1,1,1,A3.6
+C2.9,C,Maschere e costumi di festa,1,1,2,C2.1
+C3.1,C,Pasti della giornata nella storia,1,1,2,B1.3
+C3.2,C,"Pentole, forno, fornelli, microonde",1,1,2,B1.3
+C3.3,C,"Posate, piatti, bicchieri",1,1,3,C3.1
+C3.4,C,"Burro, panna, yogurt, gelato",1,1,2,B1.3
+C3.5,C,Carne e salumi,1,1,2,B1.3
+C3.6,C,Pesce e frutti di mare,1,1,2,B1.3
+C3.7,C,"Uova, farine, pasta fresca",1,1,2,B1.3
+C3.8,C,"Salse e condimenti: aceto, soia, senape",1,1,2,B1.3
+C3.9,C,"Dolci: torte, biscotti, cioccolato",1,1,2,B1.3
+C3.10,C,"Zuppe, stufati, insalate",1,1,2,B1.3
+C3.11,C,"Tofu, tempeh, seitan",1,1,4,B1.10
+C3.12,C,"Sale: conservare, commerciare, tassare",1,2,1,B1.4
+C3.13,C,"Ristoranti, osterie, cibo di strada, fast food",1,1,3,C3.1
+C3.14,C,"Succhi, bibite, acqua del rubinetto",1,1,3,C3.1
+C3.15,C,Pizza: storia di un piatto diventato mondiale,1,1,3,B1.9
+C4.1,C,"Martello, sega, lima, chiave: la cassetta degli attrezzi",1,1,1,B2.1
+C4.2,C,"Zappa, falce, aratro, trattore",2,2,1,B1.1
+C4.3,C,Coltelli e affilatura,1,1,2,A1.7
+C4.4,C,"Vite, chiodo, rivetto, dado",1,1,1,A1.1
+C4.5,C,Corde e nodi,1,1,2,B2.9
+C4.6,C,"Penna, matita, pennello, gomma",1,1,2,A3.2
+C4.7,C,Macchina da scrivere e fotocopiatrice,1,1,3,A3.3
+C4.8,C,Posta: dai corrieri al francobollo,1,1,2,B2.5
+C4.9,C,"Bilance, termometri, barometri, calibri",1,2,1,A1.5
+C4.10,C,Radar e sonar,2,2,3,A1.8
+C4.11,C,"Metropolitana, tram, funivia, ascensore",2,2,3,A1.8
+C4.12,C,"Porti, aeroporti, stazioni",2,2,3,A1.8
+C4.13,C,"Canoa, zattera, barca a remi",2,2,3,A1.8
+C4.14,C,"Carrozze, selle, finimenti: muoversi con gli animali",2,2,3,A1.8
+C4.15,C,"Armature, scudi, castelli",1,1,3,A1.11
+C5.1,C,"Giocattoli: bambola, trottola, aquilone, mattoncini",1,1,3,A1.11
+C5.2,C,Parco giochi e luna park,1,1,4,C5.1
+C5.3,C,"Rompicapi: tangram, puzzle, cubo di Rubik",1,1,4,C5.1
+C5.4,C,Collezionismo e modellismo,1,1,4,C5.1
+C5.5,C,"Zoo, acquari, orti botanici",1,1,4,C5.1
+C5.6,C,"Radioamatori, maker, fab lab",1,2,2,A1.7
+C5.7,C,Accessibilità della casa e della città,2,2,4,A1.12

@@ -26,3 +26,32 @@
 - **C2.8** Bosone di Higgs e acceleratori · [3] · ⟵ C2.4 · ▸ teoria
 - **C2.9** "Quantistico" fuori dalla fisica: usi impropri · [2] · ⟵ C2.2 · ⟶ inf:T5.3 · ▸ teoria
 - **C2.10** Che cosa manca: gravità quantistica · [3–4] · ⟵ C2.4, D3.3 · ▸ teoria
+
+## C3 Atomi e nuclei più a fondo
+- **C3.1** Modelli dell'atomo: Thomson, Rutherford, Bohr · [2] · ⟵ C1.2 · ▸ teoria
+- **C3.2** Quantizzazione: Planck · [2–3] · ⟵ A4.10 · ▸ teoria
+- **C3.3** Onde di materia: de Broglie · [2–3] · ⟵ C2.1 · ▸ teoria
+- **C3.4** Equazione di Schrödinger · [3–4] · ⟵ C3.3 · ⇄ inf:C15.5 · ▸ teoria
+- **C3.5** Spin e principio di Pauli · [3] · ⟵ C2.2 · ⇄ inf:C15.4 · ▸ teoria
+- **C3.6** Effetto tunnel · [3] · ⟵ C3.4 · ▸ teoria
+- **C3.7** Bosoni e fermioni; condensato di Bose-Einstein · [3–4] · ⟵ C3.5 · ▸ teoria
+- **C3.8** Decoerenza · [3–4] · ⟵ C2.3 · ▸ teoria
+- **C3.9** Decadimenti alfa, beta, gamma · [2] · ⟵ C1.3 · ▸ teoria
+- **C3.10** Energia di legame e curva dei nuclei · [3] · ⟵ C1.2 · ▸ teoria
+- **C3.11** Progetto Manhattan: scienza e responsabilità · [2] · ⟵ C1.4 · ⇄ fil:P2.5 · ▸ storia
+- **C3.12** Fusione controllata: tokamak e laser · [2–3] · ⟵ C1.4 · ▸ teoria
+- **C3.13** Rivelatori: camera a nebbia, Geiger, scintillatori · [2] · ⟵ C1.3 · ▸ teoria
+
+## C4 Particelle e campi
+- **C4.1** Quark, leptoni, tre famiglie · [3] · ⟵ C2.4 · ▸ teoria
+- **C4.2** Antimateria · [3] · ⟵ C4.1 · ▸ teoria
+- **C4.3** Neutrini · [3] · ⟵ C4.1 · ▸ teoria
+- **C4.4** Raggi cosmici · [3] · ⟵ C4.1 · ▸ teoria
+- **C4.5** Forza forte e gluoni · [3] · ⟵ C4.1 · ▸ teoria
+- **C4.6** Forza debole e violazione di parità · [3–4] · ⟵ C4.1 · ▸ teoria
+- **C4.7** Diagrammi di Feynman ed elettrodinamica quantistica · [4] · ⟵ C4.1 · ▸ teoria
+- **C4.8** Teoria quantistica dei campi: l'idea · [4] · ⟵ C4.7 · ▸ teoria
+- **C4.9** Simmetrie e loro rottura · [3–4] · ⟵ A5.6 · ▸ teoria
+- **C4.10** Supersimmetria, stringhe, gravità a loop: ipotesi senza conferme · [4] · ⟵ C2.10 · ▸ teoria
+- **C4.11** Fisica al CERN: che cosa si fa a LHC · [3] · ⟵ C2.8 · ▸ teoria
+- **C4.12** Solidi: bande, elettroni, isolanti topologici · [4] · ⟵ B3.13 · ⇄ inf:C3.1 · ▸ teoria

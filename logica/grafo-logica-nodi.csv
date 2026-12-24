@@ -117,6 +117,9 @@ B8.1,B,Reti di argomenti astratti: chi attacca chi (Dung),4,4,5,B1.8 J2.1
 B8.2,B,Estensioni: insiemi di argomenti difendibili,4,4,6,B8.1
 B8.3,B,Argomentazione strutturata (ASPIC+),4,4,8,B8.2 P2.1
 B8.4,B,Estrarre argomenti dai testi in modo automatico,4,4,6,B1.3
+B8.5,B,"Dialoghi tra agenti: persuadere, negoziare, indagare",4,4,6,B8.1
+B8.6,B,Argomenti con forze diverse: modelli graduati,4,4,6,B8.1
+B8.7,B,Argomentazione formale nel diritto e in medicina,4,4,9,B8.3
 C1.1,C,Enunciati semplici e composti,1,1,1,A1.2
 C1.2,C,Negazione,1,1,2,C1.1
 C1.3,C,Congiunzione,1,1,2,C1.1
@@ -332,6 +335,8 @@ F6.1,F,Dimostrazioni con molti casi: il teorema dei quattro colori,2,3,8,F2.4
 F6.2,F,Verificare una dimostrazione con un assistente,3,3,10,F1.5
 F6.3,F,Dimostrare giocando: Natural Number Game e altri ambienti per Lean,2,3,8,F3.1
 F6.4,F,Che cosa vuol dire capire una dimostrazione,3,3,8,F1.6
+F6.5,F,Fidarsi di una prova che nessuno ha letto,3,3,11,F6.2
+F6.6,F,Biblioteche di matematica formalizzata,3,4,11,F6.2
 G1.1,G,Le derivazioni come oggetti matematici,3,3,12,C5.9
 G1.2,G,Il programma di Hilbert,3,3,13,F1.8 G1.1
 G1.3,G,Prove di coerenza relativa,4,4,19,G1.1 D6.6
@@ -368,6 +373,8 @@ G6.1,G,Aritmetica del secondo ordine,4,4,18,D7.1 D6.3
 G6.2,G,Quali assiomi servono per un teorema: matematica inversa,4,4,19,G6.1
 G6.3,G,"I cinque sistemi principali: RCA₀, WKL₀, ACA₀, ATR₀, Π¹₁-CA₀",4,4,20,G6.2 I2.2
 G6.4,G,Fenomeni fuori dalla classificazione: Ramsey per le coppie,4,4,21,G6.3
+G6.5,G,Lemma di König debole e compattezza,4,4,20,G6.2
+G6.6,G,Predicativismo da Weyl a Feferman,4,4,19,G6.1
 G7.1,G,Il significato dei connettivi dato dalle regole,3,4,9,C5.4 A4.4
 G7.2,G,"Validità basata sulle prove (Dummett, Prawitz)",4,4,15,G7.1 G2.9
 G7.3,G,Identità tra prove: quando due prove sono la stessa,4,4,14,G2.5
@@ -414,9 +421,13 @@ H6.1,H,O-minimalità,4,4,23,H3.5
 H6.2,H,"Applicazioni alla teoria dei numeri (Pila-Wilkie, André-Oort)",4,4,24,H6.1
 H6.3,H,"Campi valutati, p-adici e principio di Ax-Kochen",4,4,22,H2.4 H3.3
 H6.4,H,Logica continua per strutture metriche,4,4,20,H2.4
+H6.5,H,Corpi reali chiusi ed eliminazione dei quantificatori,4,4,24,H6.1
+H6.6,H,Insiemi definibili e geometria mansueta,4,4,24,H6.1
 H7.1,H,Verità come strategia vincente (Hintikka),3,4,15,D3.3
 H7.2,H,Giochi dialogici di Lorenzen,4,4,16,H7.1 N1.2
 H7.3,H,Giochi infiniti e determinatezza,4,4,20,H7.1 J7.4
+H7.4,H,Logica con dipendenze: Hintikka e Väänänen,4,4,16,H7.1
+H7.5,H,Semantica dei giochi per i programmi,4,4,17,H7.2
 H8.1,H,Logiche astratte: che cosa conta come logica,4,4,19,D5.4 D7.1
 H8.2,H,Teoria dei modelli finiti: perché la compattezza fallisce,4,4,20,H1.8 D5.12
 H8.3,H,Teorema di Trakhtenbrot,4,4,21,H8.2 I3.2
@@ -600,6 +611,7 @@ L5.1,L,"Leggere □ come ""è dimostrabile""",4,4,23,I5.8 L3.2
 L5.2,L,La logica GL e il teorema di Solovay,4,4,24,L5.1 I5.10
 L5.3,L,Punti fissi modali,4,4,25,L5.2
 L5.4,L,Logiche della giustificazione,4,4,24,L5.1 M1.2
+L5.5,L,Dimostrabilità in teorie diverse,4,4,25,L5.2
 L6.1,L,Logiche descrittive e ontologie,4,4,8,L2.5
 L6.2,L,Logica ibrida: nominare i mondi,4,4,7,L2.1
 L6.3,L,μ-calcolo modale,4,4,11,L2.5 K1.6
@@ -651,6 +663,9 @@ M6.1,M,Logica delle domande (erotetica),3,3,2,A1.3
 M6.2,M,Logica inquisitiva,4,4,7,M6.1 L2.1
 M6.3,M,Fare buone domande: presupposti e tipi di risposta,1,2,2,A1.3
 M6.4,M,Il koan e la domanda senza risposta: usi non inferenziali del linguaggio,3,3,3,M6.3
+M6.5,M,"Sì o no, quale, perché: forme di domanda",3,3,3,M6.1
+M6.6,M,Venti domande e quantità d'informazione,3,3,3,M6.1
+M6.7,M,Presupposti nascosti nelle domande tendenziose,3,3,3,M6.3
 N1.1,N,Costruire o dimostrare per assurdo: due idee di esistenza,2,3,9,F2.6
 N1.2,N,L'intuizionismo di Brouwer,3,3,10,N1.1
 N1.3,N,Interpretazione BHK: una prova è una costruzione,3,3,11,N1.2
@@ -683,6 +698,8 @@ N4.7,N,Logica dei fasci di risorse (BI),4,4,18,N4.6
 N5.1,N,Negazione costruttiva di Nelson,4,4,13,N1.4
 N5.2,N,Logica bi-intuizionista e dualità prova-confutazione,4,4,14,N1.6
 N5.3,N,Bilateralismo: accettare e rifiutare,4,4,10,G7.1
+N5.4,N,Paraconsistenza costruttiva,4,4,14,N5.1
+N5.5,N,Falsificare come dual del verificare,4,4,15,N5.2
 O1.1,O,Più di due valori: perché,2,2,4,A6.3
 O1.2,O,Logiche a tre valori di Kleene e Łukasiewicz,3,3,5,O1.1 C3.3
 O1.3,O,Valori designati e conseguenza,3,3,6,O1.2
@@ -716,6 +733,8 @@ O5.1,O,Logica quantistica: la distributività in discussione,3,4,7,C4.2
 O5.2,O,"Perché ""non lo so"" non è un terzo valore di verità",3,3,7,O1.2 O2.6
 O5.3,O,"Quali proprietà deve avere una negazione? Classica, intuizionista, di De Morgan",3,4,13,O1.8 N1.4
 O5.4,O,Logiche transconsistenti senza transitività o riflessività,4,4,12,K4.1 S2.3
+O5.5,O,Logiche dell'insensato: Bochvar e Halldén,4,4,8,O5.2
+O5.6,O,Logiche senza contrazione,4,4,13,O5.4
 P1.1,P,Se nel linguaggio: indicativi e congiuntivi,2,3,3,C1.5
 P1.2,P,Test di Ramsey: supponi l'antecedente e guarda,3,3,4,P1.1
 P1.3,P,Controfattuali,2,3,4,P1.1
@@ -824,6 +843,9 @@ R3.1,R,Corrispondenza di Curry-Howard,3,4,14,R2.1 N1.3
 R3.2,R,"Prove come programmi, normalizzare come calcolare",4,4,15,R3.1 G2.5
 R3.3,R,Logica classica e operatori di controllo,4,4,16,R3.2
 R3.4,R,Prove senza rilevanza computazionale,4,4,16,R3.2
+R3.5,R,Quantificatori come tipi dipendenti,4,4,15,R3.1
+R3.6,R,Uguaglianza come tipo e cammini,4,4,15,R3.1
+R3.7,R,Una storia: da Curry a Martin-Löf,3,4,15,R3.1
 R4.1,R,Tipi dipendenti,4,4,15,R3.1
 R4.2,R,Teoria intuizionista dei tipi di Martin-Löf,4,4,16,R4.1
 R4.3,R,Tipo identità,4,4,17,R4.2
@@ -975,6 +997,9 @@ V2.13,V,"Vacuità e autoconfutazione: ""non ho nessuna tesi""",3,4,8,V2.9 S2.1
 V3.1,V,Anekāntavāda: molteplicità dei punti di vista,2,3,1,A1.2
 V3.2,V,Syādvāda e predicazione settuplice,3,4,5,V3.1 V2.7
 V3.3,V,"Letture formali: modali, polivalenti, discussive",4,4,12,V3.2 O3.5
+V3.4,V,Naya: sette punti di vista parziali,3,3,2,V3.1
+V3.5,V,Dibattere con buddhisti e naiyāyika,3,3,6,V3.2
+V3.6,V,Akalaṅka e Hemacandra,3,4,6,V3.2
 V4.1,V,"Moisti: nomi, somiglianze, argomentazione",3,3,2,A5.7
 V4.2,V,"Gongsun Long: ""un cavallo bianco non è un cavallo""",2,3,2,A5.1
 V4.3,V,Zhuangzi: dispute e punti di vista,3,3,3,V4.1

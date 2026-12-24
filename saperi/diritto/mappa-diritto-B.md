@@ -45,7 +45,7 @@
 - **B2.15** Testamento biologico e fine vita: legge 219/2017 e Corte costituzionale · [2–3] · ⟵ B2.1, A1.8 · ⟶ fil:V2.9 · ▸ pratica
 
 ## B3 Cultura e proprietà
-- **B3.1** Proprietà intellettuale: autore, marchio, brevetto · [1–2] · ⟵ B1.1, A1.5 · ⟶ con:V4.2, con:V6.3, inf:U4.3, lin:V4.5 · ▸ pratica
+- **B3.1** Proprietà intellettuale: autore, marchio, brevetto · [1–2] · ⟵ B1.1, A1.5 · ⟶ con:V4.2, con:V6.3, inf:U4.3, lin:V4.5, mus:J1.7, mus:M2.9 · ▸ pratica
 - **B3.2** Licenze aperte e pubblico dominio · [1–2] · ⟵ B3.1 · ⟶ inf:U4.3, inf:U4.5, ped:K1.8 · ▸ pratica
 - **B3.3** Diritti dei popoli, patrimonio culturale, restituzioni · [2] · ⟵ A3.1, ant:C1.8, ant:A2.7 · ⟶ cla:V3.11, con:V4.3, con:V6.3, lin:S5.5 · ▸ pratica
-- **B3.4** Appropriazione culturale: i termini del dibattito · [2–3] · ⟵ B3.3, ant:A1.4 · ⟶ con:V4.3 · ▸ pratica
+- **B3.4** Appropriazione culturale: i termini del dibattito · [2–3] · ⟵ B3.3, ant:A1.4 · ⟶ con:V4.3, mus:M2.8 · ▸ pratica

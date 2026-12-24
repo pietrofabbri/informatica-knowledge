@@ -2,7 +2,7 @@
  "mappa": "antropologia",
  "nome": "Antropologia",
  "codice": "ant",
- "versione": "0.2.0",
+ "versione": "0.3.0",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -31,8 +31,10 @@
   "B1": "Riti",
   "B2": "Scambi e simboli",
   "B3": "Cura, magia, trance",
+  "B4": "Feste, cibo, gioco",
   "C1": "Famiglie e ordini",
-  "C2": "Corpi e cose"
+  "C2": "Corpi e cose",
+  "C3": "Popoli e percorsi"
  },
  "nodi": [
   {
@@ -131,7 +133,9 @@
    "vicini": [],
    "tipo": "metodo",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "mus:B2.1"
+   ]
   },
   {
    "id": "A1.5",
@@ -331,6 +335,7 @@
     "con:A2.5",
     "con:A2.9",
     "lin:C1.4",
+    "mus:B2.18",
     "ped:R1.6",
     "psi:B3.6"
    ]
@@ -827,7 +832,10 @@
     "cla:U2.1",
     "con:T9.3",
     "lin:T4.2",
-    "psi:Q2.4"
+    "psi:Q2.4",
+    "tea:B1.4",
+    "tea:E1.1",
+    "tea:H3.3"
    ]
   },
   {
@@ -881,7 +889,8 @@
    "tipo": "teoria",
    "prove": "",
    "sostiene": [
-    "con:W3.10"
+    "con:W3.10",
+    "tea:J1.2"
    ]
   },
   {
@@ -1636,6 +1645,328 @@
    "sostiene": []
   },
   {
+   "id": "B4.1",
+   "area": "B",
+   "titolo": "Natale, Pasqua, solstizi: feste e origini",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-B.md",
+   "prereq_espansi": [
+    "B1.6"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.2",
+   "area": "B",
+   "titolo": "Capodanni del mondo",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-B.md",
+   "prereq_espansi": [
+    "B1.6"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.3",
+   "area": "B",
+   "titolo": "Giorno dei morti, Ognissanti, Halloween",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-B.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.4",
+   "area": "B",
+   "titolo": "Feste patronali e processioni",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-B.md",
+   "prereq_espansi": [
+    "B1.6"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.5",
+   "area": "B",
+   "titolo": "Matrimoni nel mondo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-B.md",
+   "prereq_espansi": [
+    "C1.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.6",
+   "area": "B",
+   "titolo": "Tavola: posate, mani, bacchette",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-B.md",
+   "prereq_espansi": [
+    "B1.8"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.7",
+   "area": "B",
+   "titolo": "Tè, caffè, vino: bere insieme",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-B.md",
+   "prereq_espansi": [
+    "B1.8"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.8",
+   "area": "B",
+   "titolo": "Pane nelle culture",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-B.md",
+   "prereq_espansi": [
+    "B1.8"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.9",
+   "area": "B",
+   "titolo": "Tabù alimentari",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-B.md",
+   "prereq_espansi": [
+    "B2.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.10",
+   "area": "B",
+   "titolo": "Giochi tradizionali dei bambini",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-B.md",
+   "prereq_espansi": [
+    "A1.7"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.11",
+   "area": "B",
+   "titolo": "Doni di nascita, di nozze, di Natale",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-B.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.12",
+   "area": "B",
+   "titolo": "Saluti, inchini, gesti",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-B.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.13",
+   "area": "B",
+   "titolo": "Folklore italiano: befane, janas, monacielli",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-B.md",
+   "prereq_espansi": [
+    "B2.8"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.14",
+   "area": "B",
+   "titolo": "Artigianato e trasmissione del saper fare",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-B.md",
+   "prereq_espansi": [
+    "C2.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "C1.1",
    "area": "C",
    "titolo": "Le parole per i parenti",
@@ -2227,6 +2558,487 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.1",
+   "area": "C",
+   "titolo": "Popoli artici: Inuit e Sami",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-C.md",
+   "prereq_espansi": [
+    "C1.8"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.2",
+   "area": "C",
+   "titolo": "Pigmei, San, Hadza",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-C.md",
+   "prereq_espansi": [
+    "C1.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.3",
+   "area": "C",
+   "titolo": "Masai, Tuareg, pastori del deserto",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-C.md",
+   "prereq_espansi": [
+    "C1.10"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.4",
+   "area": "C",
+   "titolo": "Yoruba, Igbo, Zulu",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-C.md",
+   "prereq_espansi": [
+    "C1.11"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.5",
+   "area": "C",
+   "titolo": "Amazzonia: Yanomami, Kayapó",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-C.md",
+   "prereq_espansi": [
+    "C1.8"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.6",
+   "area": "C",
+   "titolo": "Navajo, Lakota, Haudenosaunee",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-C.md",
+   "prereq_espansi": [
+    "C1.8"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.7",
+   "area": "C",
+   "titolo": "Quechua, Aymara, Mapuche",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-C.md",
+   "prereq_espansi": [
+    "C1.8"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:O4.8",
+    "con:R3.10"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.8",
+   "area": "C",
+   "titolo": "Aborigeni australiani e Tempo del sogno",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-C.md",
+   "prereq_espansi": [
+    "C1.8"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "art:B1.24",
+    "lin:O4.3"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.9",
+   "area": "C",
+   "titolo": "Maori e Polinesiani",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-C.md",
+   "prereq_espansi": [
+    "C1.8"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.10",
+   "area": "C",
+   "titolo": "Ainu e popoli della Siberia",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-C.md",
+   "prereq_espansi": [
+    "C1.8"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:R2.5"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.11",
+   "area": "C",
+   "titolo": "Rom, Sinti, Camminanti",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-C.md",
+   "prereq_espansi": [
+    "C1.10"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "ped:N2.4"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.12",
+   "area": "C",
+   "titolo": "Adivasi dell'India",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-C.md",
+   "prereq_espansi": [
+    "C1.8"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:E3.3"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.13",
+   "area": "C",
+   "titolo": "Curdi, Berberi, popoli senza Stato",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-C.md",
+   "prereq_espansi": [
+    "C1.11"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.14",
+   "area": "C",
+   "titolo": "Diaspore indiana, cinese, africana",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-C.md",
+   "prereq_espansi": [
+    "C1.13"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "sin:U1.5"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.15",
+   "area": "C",
+   "titolo": "Antropologia fisica e forense",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-C.md",
+   "prereq_espansi": [
+    "A3.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "bio:B2.2"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.16",
+   "area": "C",
+   "titolo": "Archeologia sperimentale",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-C.md",
+   "prereq_espansi": [
+    "A2.11"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.17",
+   "area": "C",
+   "titolo": "Antropologia economica",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-C.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "eco:A3.1"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.18",
+   "area": "C",
+   "titolo": "Antropologia delle emozioni",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-C.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "psi:K1.1",
+    "psi:K1.11"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.19",
+   "area": "C",
+   "titolo": "Antropologia visiva e dei sensi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-C.md",
+   "prereq_espansi": [
+    "A2.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.20",
+   "area": "C",
+   "titolo": "Graeber: debito, lavori inutili, inizi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-antropologia-C.md",
+   "prereq_espansi": [
+    "B2.10"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
    "prove": "",
    "sostiene": []
   }

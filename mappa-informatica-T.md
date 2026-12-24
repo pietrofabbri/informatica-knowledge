@@ -11,6 +11,8 @@
 - **T1.2** Richiamo: numeri e vettori complessi · [4] · ⟵ A5.4.1, A5.4.2
 - **T1.3** Richiamo: probabilità e misura · [3] · ⟵ A7.2.2, C15.3
 - **T1.4** I postulati della meccanica quantistica visti dall'informatica · [4] · ⟵ C15.5, T1.2
+- **T1.5** Storia: Feynman, Deutsch, Shor · [2] · ⟵ T1.1
+- **T1.6** Fraintendimenti sul calcolo quantistico · [2] · ⟵ T1.1
 
 ## T2 Il qubit
 - **T2.1** Dal bit al qubit: la sovrapposizione (visione intuitiva) · [2] · ⟵ B1.5, T1.1 · ⟶ log:O5.1
@@ -45,6 +47,9 @@
 - **T5.2** Vantaggio quantistico: esperimenti e controversie · [4] · ⟵ T5.1
 - **T5.3** Che cosa i computer quantistici sanno (e non sanno) fare: miti e realtà · [2–3] · ⟵ T2.1
 - **T5.4** Calcolo ibrido quantistico-classico e integrazione con il supercalcolo · [4] · ⟵ T4.7, M5.1 · (v1.2, aggiornamento 2026)
+- **T5.5** Oracoli: separare le classi contando le domande · [4] · ⟵ T5.1
+- **T5.6** QMA: la NP quantistica · [4] · ⟵ T5.1
+- **T5.7** Algoritmi classici ispirati a quelli quantistici · [4] · ⟵ T5.2
 
 ## T6 Hardware quantistico
 - **T6.1** I requisiti di DiVincenzo · [4] · ⟵ T3.4
@@ -67,12 +72,16 @@
 - **T8.2** Programmare con Qiskit o Cirq · [4] · ⟵ T3.4, G2.2.10
 - **T8.3** Eseguire su hardware reale nel cloud · [4] · ⟵ T8.2, T6.5
 - **T8.4** Compilazione dei circuiti quantistici: mappatura sui qubit fisici, ottimizzazione · [4] · ⟵ T8.2, T3.5 · (v1.2, aggiornamento 2026)
+- **T8.5** Ridurre gli errori senza correggerli · [4] · ⟵ T8.3
+- **T8.6** Linguaggi e formati per circuiti: OpenQASM · [4] · ⟵ T8.2
 
 ## T9 Comunicazione quantistica
 - **T9.1** Distribuzione quantistica delle chiavi: protocollo BB84 · [4] · ⟵ T2.4, T2.7, N3.3.1
 - **T9.2** Protocolli basati sull'entanglement (E91) · [4] · ⟵ T9.1, T2.6
 - **T9.3** Reti quantistiche e ripetitori · [4] · ⟵ T9.2, T3.6
 - **T9.4** Comunicazione quantistica via satellite; infrastruttura europea EuroQCI · [4] · ⟵ T9.1 · (v1.2, aggiornamento 2026)
+- **T9.5** Attacchi alle realizzazioni reali della distribuzione di chiavi · [4] · ⟵ T9.1
+- **T9.6** Generatori quantistici di numeri casuali · [4] · ⟵ T9.1
 
 ## T10 Paradigmi di calcolo non convenzionali
 

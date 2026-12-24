@@ -27,3 +27,5 @@
 - **P3.2** Sciogliere il sandhi in automatico · [3–4] · ⟵ P3.1, B3.5 · ⇄ inf:P3.7 · ▸ metodo
 - **P3.3** Datare testi e autori con la statistica · [3–4] · ⟵ P3.1 · ⇄ lin:M4.5, inf:P10.3 · ▸ metodo
 - **P3.4** Leggere manoscritti indiani con l'IA · [3] · ⟵ P2.3 · ⇄ inf:P10.5, cla:W1.8 · ▸ metodo
+- **P3.5** Dizionari e corpora in rete · [3] · ⟵ P3.1 · ⇄ sin:A3.3, lin:J3.8 · ▸ metodo
+- **P3.6** Traslitterare: IAST, ISO 15919, Harvard-Kyoto · [1–2] · ⟵ — · ▸ metodo

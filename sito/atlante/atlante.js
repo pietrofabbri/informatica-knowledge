@@ -15,7 +15,7 @@ const FERMO = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const SFONDO = '#13161c';
 
 // ---------- colori ----------
-const TINTE = ['#338ced', '#e76624', '#00a888', '#d28e05', '#e24d8b', '#0aac23', '#9887ef', '#eb6263', '#b08f63', '#d65cc6', '#86aecb', '#b9c258', '#cf9fd6']; // palette categoriale scura, in ordine fisso; dal settimo in poi solo per le discipline, che hanno sempre il nome accanto
+const TINTE = ['#338ced', '#e76624', '#00a888', '#d28e05', '#e24d8b', '#0aac23', '#9887ef', '#eb6263', '#b08f63', '#d65cc6', '#86aecb', '#b9c258', '#cf9fd6', '#2bb8d3', '#a3cc33']; // palette categoriale scura, in ordine fisso; dal settimo in poi solo per le discipline, che hanno sempre il nome accanto
 const PON = ['#2b313c', '#1757ac', '#338ced', '#84b9f3', '#ffffff'];              // quante discipline tocca: spento = nessuna, bianco = cinque o più
 const LIV = ['#cce3fd', '#84b9f3', '#338ced', '#1757ac'];                          // chiaro = accessibile, scuro = specialistico
 const PASSI = ['#cce3fd', '#9dc8f7', '#6aabf1', '#338ced', '#2370cd', '#1757ac'];
@@ -42,7 +42,7 @@ const livT = n => n.liv_min === n.liv_max ? n.liv_min : `${n.liv_min}–${n.liv_
 
 function prepara(d) {
   if (INS) {                                               // ogni disciplina ha sempre lo stesso colore, come nella ruota
-    const posto = { inf: 0, log: 1, con: 2, lin: 3, psi: 4, fil: 5, cla: 6, san: 7, sin: 8, ped: 9, scienze: 10, societa: 11, arti: 12 }, t = [...TINTE], o = [...TONO]; d.gruppi.forEach((g, i) => { const k = posto[g.supporto ? g.famiglia : g.codice]; TINTE[i] = t[k]; TONO[i] = o[k]; });
+    const posto = { inf: 0, log: 1, con: 2, lin: 3, psi: 4, fil: 5, cla: 6, san: 7, sin: 8, ped: 9, scienze: 10, societa: 11, arti: 12, mus: 13, tea: 14 }, t = [...TINTE], o = [...TONO]; d.gruppi.forEach((g, i) => { const k = posto[g.supporto ? g.famiglia : g.codice]; TINTE[i] = t[k]; TONO[i] = o[k]; });
   }
   N = d.nodi.slice().sort((a, b) => natsort(a.id, b.id));
   N.forEach((n, i) => { n.i = i; I[n.id] = n; n.dopo = []; n.ramo = ramoDi(n.id); n.liv = Math.max(1, Math.ceil((n.liv_min + n.liv_max) / 2 - .5)); });

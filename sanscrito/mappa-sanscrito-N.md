@@ -34,3 +34,5 @@
 - **N3.2** Parole yoga nella vita di oggi: che cosa è cambiato · [1–2] · ⟵ N1.5 · ▸ metodo
 - **N3.3** "Namaste", "mantra", "karma": usi comuni e fraintendimenti · [1] · ⟵ N1.8 · ▸ metodo
 - **N3.4** Nomi delle posizioni yoga: capirli dalle parole · [1] · ⟵ A1.7, E1.1 · ⟶ con:C5.5 · ▸ metodo
+- **N3.5** "Nirvana", "avatar", "pundit": parole che hanno viaggiato · [1] · ⟵ N3.3 · ▸ metodo
+- **N3.6** Falsi amici tra sanscrito e lingue indiane di oggi · [2–3] · ⟵ N3.3 · ⇄ lin:J2.9 · ▸ metodo

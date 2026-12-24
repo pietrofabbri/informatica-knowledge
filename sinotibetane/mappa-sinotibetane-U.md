@@ -18,6 +18,9 @@
 - **U2.1** La lingua nelle scuole del Tibet e dell'esilio · [2] · ⟵ A2.4 · ⇄ lin:S5.5 · ▸ storia
 - **U2.2** Lingua della religione e lingua di tutti i giorni · [2] · ⟵ Q1.5 · ⇄ lin:T4.1 · ▸ storia
 - **U2.3** Uno standard per il tibetano? · [2–3] · ⟵ Q2.1 · ⇄ lin:S2.5 · ▸ storia
+- **U2.4** Tibetano in rete e sui telefoni · [2] · ⟵ U2.3 · ▸ storia
+- **U2.5** Neologismi: come si dice computer · [2] · ⟵ U2.3 · ▸ storia
+- **U2.6** Dizionari: Jäschke, Das, Monlam · [2] · ⟵ U2.3 · ▸ storia
 
 ## U3 Studiare l'Asia dall'Europa
 - **U3.1** Missionari: Matteo Ricci, Michele Ruggieri · [1–2] · ⟵ A2.3 · ▸ storia

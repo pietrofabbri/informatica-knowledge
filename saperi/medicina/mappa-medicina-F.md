@@ -42,3 +42,19 @@
 - **F3.6** Animali nella ricerca · [2] · ⟵ B2.3 · ▸ teoria
 - **F3.7** Segreto, dati sanitari, genoma · [2] · ⟵ D1.5, dir:B2.4 · ▸ teoria
 - **F3.8** Medicalizzare la vita · [2–3] · ⟵ B1.8 · ⟶ psi:U1.1 · ▸ teoria
+
+## F4 Cibo, sostanze, vita quotidiana
+- **F4.1** Carboidrati, grassi, proteine, fibre · [1] · ⟵ A1.13 · ⇄ chi:B2.2 · ▸ descrizione
+- **F4.2** Vitamine e minerali · [1] · ⟵ F4.1 · ≈ chi:B2.9 · ▸ descrizione
+- **F4.3** Malnutrizione: per difetto e per eccesso · [1–2] · ⟵ F4.2 · ▸ descrizione
+- **F4.4** Diete vegetariane e vegane: che cosa controllare · [1–2] · ⟵ F4.2 · ⇄ tec:B1.5 · ▸ descrizione
+- **F4.5** Dieta mediterranea · [1–2] · ⟵ F4.1 · ▸ descrizione
+- **F4.6** Alcol: effetti e rischi · [1–2] · ⟵ C2.10 · ▸ descrizione
+- **F4.7** Tabacco e sigarette elettroniche · [1] · ⟵ C2.10 · ▸ descrizione
+- **F4.8** Caffeina · [1] · ⟵ C3.1 · ▸ descrizione
+- **F4.9** Oppioidi: cura e crisi · [2] · ⟵ C3.4 · ▸ descrizione
+- **F4.10** Cannabis, stimolanti, allucinogeni: effetti e rischi · [2] · ⟵ C3.4 · ⇄ psi:U5.1 · ▸ descrizione
+- **F4.11** Terapie assistite da psichedelici: a che punto è la ricerca · [2–3] · ⟵ F4.10 · ⇄ psi:V4.16 · ▸ descrizione
+- **F4.12** Sedentarietà e movimento · [1] · ⟵ A3.8 · ▸ descrizione
+- **F4.13** Igiene quotidiana · [1] · ⟵ C1.2 · ▸ descrizione
+- **F4.14** Medicina dello sport e doping · [2] · ⟵ A3.15 · ▸ descrizione

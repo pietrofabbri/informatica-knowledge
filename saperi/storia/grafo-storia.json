@@ -2,7 +2,7 @@
  "mappa": "storia",
  "nome": "Storia",
  "codice": "sto",
- "versione": "0.2.0",
+ "versione": "0.3.0",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -32,15 +32,22 @@
  ],
  "rami": {
   "A1": "Il mestiere dello storico",
+  "A2": "Strumenti dello storico",
   "B1": "Prime civiltà",
   "B2": "India e Asia centrale",
   "B3": "Asia orientale",
   "B4": "Medioevo tra Europa e Mediterraneo",
+  "B5": "Antico Oriente, Africa, Americhe",
+  "B6": "Europa medievale più da vicino",
   "C1": "Mondi che si incontrano",
   "C2": "Idee e poteri",
   "C3": "Ottocento",
+  "C4": "Età moderna: Stati e guerre",
+  "C5": "Ottocento nel mondo",
   "D1": "Guerre e totalitarismi",
-  "D2": "Un mondo diviso, un mondo nuovo"
+  "D2": "Un mondo diviso, un mondo nuovo",
+  "D3": "1900-1945 da vicino",
+  "D4": "Dal 1945 a oggi"
  },
  "nodi": [
   {
@@ -339,6 +346,288 @@
     "A1.5"
    ],
    "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.1",
+   "area": "A",
+   "titolo": "Archeologia: scavo, stratigrafia",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.2",
+   "area": "A",
+   "titolo": "Numismatica, epigrafia, paleografia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:W1.7"
+   ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.3",
+   "area": "A",
+   "titolo": "Diplomatica: è autentico?",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.4",
+   "area": "A",
+   "titolo": "Archivi italiani: come si cerca",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.5",
+   "area": "A",
+   "titolo": "Genealogia e araldica",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.6",
+   "area": "A",
+   "titolo": "Biografia",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.7",
+   "area": "A",
+   "titolo": "Storia militare",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-A.md",
+   "prereq_espansi": [
+    "A1.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "psi:W3.2"
+   ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.8",
+   "area": "A",
+   "titolo": "Storia economica e sociale",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-A.md",
+   "prereq_espansi": [
+    "A1.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.9",
+   "area": "A",
+   "titolo": "Storia delle mentalità e delle emozioni",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-A.md",
+   "prereq_espansi": [
+    "A1.10"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "psi:K1.11"
+   ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.10",
+   "area": "A",
+   "titolo": "Storia dal basso: Thompson, subaltern studies",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-A.md",
+   "prereq_espansi": [
+    "A1.10"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.11",
+   "area": "A",
+   "titolo": "Erodoto, Ibn Khaldūn, Sima Qian, Ranke: scrivere storia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A2.12",
+   "area": "A",
+   "titolo": "Scrivere una ricerca storica: domande e note",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -1500,7 +1789,8 @@
    "tipo": "storia",
    "prove": "",
    "sostiene": [
-    "let:B1.4"
+    "let:B1.4",
+    "tea:E2.1"
    ]
   },
   {
@@ -1522,6 +1812,1053 @@
    "richiede": [],
    "agganci": [],
    "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.1",
+   "area": "B",
+   "titolo": "Sumeri: Ur, Uruk, Lagash",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.2",
+   "area": "B",
+   "titolo": "Accad e Sargon",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B5.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B5.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.3",
+   "area": "B",
+   "titolo": "Hammurabi e Babilonia",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B1.9"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.4",
+   "area": "B",
+   "titolo": "Egitto: Antico, Medio, Nuovo Regno",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B1.10"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.5",
+   "area": "B",
+   "titolo": "Hatshepsut, Akhenaton, Ramses",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B5.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B5.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.6",
+   "area": "B",
+   "titolo": "Kush e Meroe",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B1.10"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.7",
+   "area": "B",
+   "titolo": "Micenei e crollo del 1200 a.C.",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:S1.4"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.8",
+   "area": "B",
+   "titolo": "Cartagine",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B1.11"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:T1.7"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.9",
+   "area": "B",
+   "titolo": "Ciro, Dario, Serse",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B1.8"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:S2.5"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.10",
+   "area": "B",
+   "titolo": "Etruschi e popoli italici",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:T1.1"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.11",
+   "area": "B",
+   "titolo": "Celti, Germani, Sciti",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B1.12"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.12",
+   "area": "B",
+   "titolo": "Axum ed Etiopia",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.13",
+   "area": "B",
+   "titolo": "Grande Zimbabwe, Swahili, Benin, Kongo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "C1.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.14",
+   "area": "B",
+   "titolo": "Bantu: una lunga migrazione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.15",
+   "area": "B",
+   "titolo": "Olmechi, Teotihuacan, Toltechi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "C1.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.16",
+   "area": "B",
+   "titolo": "Nazca, Moche, Tiwanaku",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "C1.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.17",
+   "area": "B",
+   "titolo": "Cahokia, Pueblo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "C1.10"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.18",
+   "area": "B",
+   "titolo": "Popolare il Pacifico",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "geo:B2.10"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.19",
+   "area": "B",
+   "titolo": "Kushana, Chola, Vijayanagara",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B2.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.20",
+   "area": "B",
+   "titolo": "Gengis Khan e la pace mongola",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B3.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B3.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.21",
+   "area": "B",
+   "titolo": "Tamerlano",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B5.20"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B5.20"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B5.22",
+   "area": "B",
+   "titolo": "Khmer, Champa, Majapahit",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B3.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B3.9"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B6.1",
+   "area": "B",
+   "titolo": "Regni romano-barbarici: Goti, Vandali, Visigoti",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B4.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B4.11"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B6.2",
+   "area": "B",
+   "titolo": "Giustiniano",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B4.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B4.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B6.3",
+   "area": "B",
+   "titolo": "Califfati: Omayyadi, Abbasidi, Fatimidi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B4.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B4.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B6.4",
+   "area": "B",
+   "titolo": "Inghilterra: Anglosassoni, 1066",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B4.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B4.12"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B6.5",
+   "area": "B",
+   "titolo": "Irlanda dei monaci",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B4.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B6.6",
+   "area": "B",
+   "titolo": "Ottoni e Sacro Romano Impero",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B4.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B4.13"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B6.7",
+   "area": "B",
+   "titolo": "Lotta per le investiture: Canossa",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B4.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B4.13"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B6.8",
+   "area": "B",
+   "titolo": "Federico II",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B4.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B4.13"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B6.9",
+   "area": "B",
+   "titolo": "Barbarossa e la Lega lombarda",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B4.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B4.14"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B6.10",
+   "area": "B",
+   "titolo": "Signorie e principati italiani",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B4.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B4.14"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B6.11",
+   "area": "B",
+   "titolo": "Venezia, Genova, Pisa, Amalfi",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B4.15"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B4.15"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B6.12",
+   "area": "B",
+   "titolo": "Reconquista",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B4.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B4.5"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B6.13",
+   "area": "B",
+   "titolo": "Guerra dei Cent'anni e Giovanna d'Arco",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B4.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B6.14",
+   "area": "B",
+   "titolo": "Lega anseatica",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B4.15"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B4.15"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B6.15",
+   "area": "B",
+   "titolo": "Rus' di Kiev e Novgorod",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B4.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B4.12"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B6.16",
+   "area": "B",
+   "titolo": "Polonia, Lituania, Ungheria",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B4.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B6.17",
+   "area": "B",
+   "titolo": "Balcani medievali: Serbia, Bulgaria",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B4.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B4.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B6.18",
+   "area": "B",
+   "titolo": "Caduta di Costantinopoli, 1453",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B4.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B4.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B6.19",
+   "area": "B",
+   "titolo": "Cavalieri, feudi, tornei",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B4.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B4.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B6.20",
+   "area": "B",
+   "titolo": "Artigiani, corporazioni, fiere",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B4.19"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B4.19"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B6.21",
+   "area": "B",
+   "titolo": "Donne nel Medioevo: Ildegarda, Eloisa, Christine de Pizan",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B4.19"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B4.19"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B6.22",
+   "area": "B",
+   "titolo": "Tecniche medievali: mulino, aratro, occhiali",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B4.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B4.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B6.23",
+   "area": "B",
+   "titolo": "Marco Polo e i viaggiatori",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B3.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-B.md",
+   "prereq_espansi": [
+    "B3.8"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "geo:B1.11"
+   ],
    "tipo": "storia",
    "prove": "",
    "sostiene": []
@@ -1653,7 +2990,8 @@
    "sostiene": [
     "con:P4.12",
     "con:R4.3",
-    "con:R4.5"
+    "con:R4.5",
+    "mus:B2.5"
    ]
   },
   {
@@ -2692,6 +4030,886 @@
    "sostiene": []
   },
   {
+   "id": "C4.1",
+   "area": "C",
+   "titolo": "Colombo, Vasco da Gama, Magellano",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C1.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.2",
+   "area": "C",
+   "titolo": "Carlo V e gli Asburgo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C2.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.3",
+   "area": "C",
+   "titolo": "Guerre d'Italia",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C2.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.4",
+   "area": "C",
+   "titolo": "Rinascimento: politica e corti",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B6.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "B6.10"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.5",
+   "area": "C",
+   "titolo": "Lutero e Calvino",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C2.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.6",
+   "area": "C",
+   "titolo": "Elisabetta I e l'Invincibile Armata",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C2.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.7",
+   "area": "C",
+   "titolo": "Luigi XIV e l'assolutismo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C2.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.8",
+   "area": "C",
+   "titolo": "Repubblica olandese",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C1.9"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.9",
+   "area": "C",
+   "titolo": "Prussia e Federico II",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C2.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.10",
+   "area": "C",
+   "titolo": "Spartizioni della Polonia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C2.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C2.14"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.11",
+   "area": "C",
+   "titolo": "Guerre di successione e dei Sette anni",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C2.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.12",
+   "area": "C",
+   "titolo": "Italia tra Spagna e Austria",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C4.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C4.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.13",
+   "area": "C",
+   "titolo": "Dispotismo illuminato: Maria Teresa, Giuseppe II, Beccaria",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C2.7"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.14",
+   "area": "C",
+   "titolo": "Encyclopédie",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C2.7"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.15",
+   "area": "C",
+   "titolo": "Safavidi e Persia moderna",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "B1.8"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.16",
+   "area": "C",
+   "titolo": "Isolamento e apertura del Giappone",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B3.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "B3.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.17",
+   "area": "C",
+   "titolo": "Pirati, corsari, marinai",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C1.9"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.18",
+   "area": "C",
+   "titolo": "Peste, carestie, vita breve: vivere nel Seicento",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C2.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C2.11"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.19",
+   "area": "C",
+   "titolo": "Infanzia, famiglia, casa in età moderna",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C2.16"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C2.16"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.20",
+   "area": "C",
+   "titolo": "Napoleone: ascesa, codice, caduta",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C2.9"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "dir:E2.6"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.1",
+   "area": "C",
+   "titolo": "Congresso di Vienna",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C3.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C3.12"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.2",
+   "area": "C",
+   "titolo": "Mazzini, Cavour, Garibaldi",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C3.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C3.13"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.3",
+   "area": "C",
+   "titolo": "Brigantaggio",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C3.15"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C3.15"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.4",
+   "area": "C",
+   "titolo": "Vittoria e l'impero britannico",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C3.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C3.5"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.5",
+   "area": "C",
+   "titolo": "Spartizione dell'Africa: Berlino 1884",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C3.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C3.5"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.6",
+   "area": "C",
+   "titolo": "Russia: servi della gleba, zar, populisti",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C2.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C2.14"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.7",
+   "area": "C",
+   "titolo": "Comune di Parigi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C3.19"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C3.19"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.8",
+   "area": "C",
+   "titolo": "Affare Dreyfus",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C3.3"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.9",
+   "area": "C",
+   "titolo": "Stati Uniti: frontiera, schiavitù, ricostruzione",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C3.16"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C3.16"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.10",
+   "area": "C",
+   "titolo": "Bolívar e San Martín",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C3.18"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C3.18"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.11",
+   "area": "C",
+   "titolo": "Australia e Nuova Zelanda coloniali",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C3.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C3.5"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.12",
+   "area": "C",
+   "titolo": "Carestia irlandese",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C3.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C3.4"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.13",
+   "area": "C",
+   "titolo": "Taiping e Boxer",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C3.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C3.9"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.14",
+   "area": "C",
+   "titolo": "Impero ottomano: riforme e crisi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C2.15"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C2.15"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.15",
+   "area": "C",
+   "titolo": "Positivismo ed esposizioni universali",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C3.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.16",
+   "area": "C",
+   "titolo": "Seconda rivoluzione industriale",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C3.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:V4.8"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.17",
+   "area": "C",
+   "titolo": "Medicina, città, igiene nell'Ottocento",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C3.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "med:B3.2"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.18",
+   "area": "C",
+   "titolo": "Belle Époque",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C5.16"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-C.md",
+   "prereq_espansi": [
+    "C5.16"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "D1.1",
    "area": "D",
    "titolo": "Prima guerra mondiale e dopoguerra",
@@ -3087,7 +5305,8 @@
    "tipo": "storia",
    "prove": "",
    "sostiene": [
-    "inf:U1.14"
+    "inf:U1.14",
+    "mus:B2.8"
    ]
   },
   {
@@ -3692,6 +5911,1120 @@
    "sostiene": [
     "geo:A3.6"
    ]
+  },
+  {
+   "id": "D3.1",
+   "area": "D",
+   "titolo": "Cause della Grande guerra",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D1.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.2",
+   "area": "D",
+   "titolo": "Trincee, Caporetto, Vittorio Veneto",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D1.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.3",
+   "area": "D",
+   "titolo": "Versailles e il nuovo ordine",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D1.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.4",
+   "area": "D",
+   "titolo": "Influenza spagnola",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D1.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.5",
+   "area": "D",
+   "titolo": "Biennio rosso",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D1.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.6",
+   "area": "D",
+   "titolo": "Marcia su Roma e regime fascista",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D1.4"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.7",
+   "area": "D",
+   "titolo": "Matteotti, Gramsci, antifascisti",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D3.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D3.6"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.8",
+   "area": "D",
+   "titolo": "Leggi razziali del 1938",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D3.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D3.6"
+   ],
+   "profondita": 11,
+   "corrisponde": [
+    "ped:E1.9"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.9",
+   "area": "D",
+   "titolo": "Hitler al potere, 1933",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D1.11"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.10",
+   "area": "D",
+   "titolo": "Lenin, Trockij, Stalin",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D1.2"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.11",
+   "area": "D",
+   "titolo": "Holodomor e gulag",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D3.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D3.10"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.12",
+   "area": "D",
+   "titolo": "Turchia di Atatürk",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D1.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.13",
+   "area": "D",
+   "titolo": "Giappone imperiale, Nanchino",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C3.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "C3.10"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.14",
+   "area": "D",
+   "titolo": "New Deal",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D1.3"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.15",
+   "area": "D",
+   "titolo": "Dall'invasione della Polonia a Stalingrado",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D1.8"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.16",
+   "area": "D",
+   "titolo": "Sbarco in Normandia e fine del nazismo",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D3.15"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D3.15"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.17",
+   "area": "D",
+   "titolo": "Guerra nel Pacifico, Hiroshima",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D1.8"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:R3.2"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.18",
+   "area": "D",
+   "titolo": "8 settembre 1943 e Repubblica di Salò",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D1.5"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.19",
+   "area": "D",
+   "titolo": "Collaborazionismi in Europa",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D1.7"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.20",
+   "area": "D",
+   "titolo": "Ferrara: la lunga notte del '43",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D3.18"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D3.18"
+   ],
+   "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D4.1",
+   "area": "D",
+   "titolo": "Yalta, ONU, piano Marshall",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D2.1"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D4.2",
+   "area": "D",
+   "titolo": "Guerra di Corea",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D2.1"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D4.3",
+   "area": "D",
+   "titolo": "Crisi di Cuba",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D2.1"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D4.4",
+   "area": "D",
+   "titolo": "Primavera di Praga, Ungheria 1956, Solidarność",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D2.1"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D4.5",
+   "area": "D",
+   "titolo": "Corsa allo spazio",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D2.1"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fis:D2.15"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D4.6",
+   "area": "D",
+   "titolo": "Conferenza di Bandung e non allineati",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D2.2"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D4.7",
+   "area": "D",
+   "titolo": "Algeria, Congo, Kenya: indipendenze",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D2.2"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D4.8",
+   "area": "D",
+   "titolo": "Nasser, Suez, panarabismo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D2.4"
+   ],
+   "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D4.9",
+   "area": "D",
+   "titolo": "Guerre del Golfo, Iraq, Siria",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D2.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D2.13"
+   ],
+   "profondita": 14,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D4.10",
+   "area": "D",
+   "titolo": "Afghanistan 1979-2021",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D2.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D2.13"
+   ],
+   "profondita": 14,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D4.11",
+   "area": "D",
+   "titolo": "Primavere arabe",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D2.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D2.13"
+   ],
+   "profondita": 14,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D4.12",
+   "area": "D",
+   "titolo": "India indipendente: Nehru e dopo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D2.3"
+   ],
+   "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D4.13",
+   "area": "D",
+   "titolo": "Deng e la Cina della crescita",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D2.6"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D4.14",
+   "area": "D",
+   "titolo": "Piazza Tiananmen",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D4.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D4.13"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D4.15",
+   "area": "D",
+   "titolo": "Giappone e Coree dopo il 1945",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D4.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D4.2"
+   ],
+   "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D4.16",
+   "area": "D",
+   "titolo": "Troubles in Irlanda del Nord",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D2.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D2.14"
+   ],
+   "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D4.17",
+   "area": "D",
+   "titolo": "Portogallo, Grecia, Spagna: fine delle dittature",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D2.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D2.14"
+   ],
+   "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D4.18",
+   "area": "D",
+   "titolo": "Stati Uniti: da Kennedy a oggi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D2.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D2.8"
+   ],
+   "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D4.19",
+   "area": "D",
+   "titolo": "Allende e il golpe in Cile",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D2.21"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D2.21"
+   ],
+   "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D4.20",
+   "area": "D",
+   "titolo": "Čornobyl' e la fine dell'URSS",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D2.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D2.12"
+   ],
+   "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D4.21",
+   "area": "D",
+   "titolo": "Ruanda 1994",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D1.9"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D4.22",
+   "area": "D",
+   "titolo": "Brexit e crisi europee",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D2.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D2.14"
+   ],
+   "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D4.23",
+   "area": "D",
+   "titolo": "Pandemia del 2020: una storia recente",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D2.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D2.13"
+   ],
+   "profondita": 14,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D4.24",
+   "area": "D",
+   "titolo": "Italia: referendum sul divorzio e sull'aborto",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D2.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D2.11"
+   ],
+   "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D4.25",
+   "area": "D",
+   "titolo": "Tangentopoli e seconda Repubblica",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D2.18"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D2.18"
+   ],
+   "profondita": 14,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D4.26",
+   "area": "D",
+   "titolo": "Movimenti LGBT+: da Stonewall a oggi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D2.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D2.8"
+   ],
+   "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D4.27",
+   "area": "D",
+   "titolo": "Migrazioni nel Mediterraneo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D2.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D2.13"
+   ],
+   "profondita": 14,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "soc:B3.1",
+    "lin:S4.5",
+    "psi:Q1.6"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D4.28",
+   "area": "D",
+   "titolo": "Storia della scienza e delle tecniche nel Novecento",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-storia-D.md",
+   "prereq_espansi": [
+    "D2.1"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
   }
  ]
 }

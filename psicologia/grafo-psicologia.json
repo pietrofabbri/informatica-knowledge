@@ -2,7 +2,7 @@
  "mappa": "psicologia",
  "nome": "Psicologia",
  "codice": "psi",
- "versione": "0.3.0",
+ "versione": "0.4.0",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -8657,6 +8657,75 @@
    "giudizio": "sostenuto"
   },
   {
+   "id": "H2.5",
+   "area": "H",
+   "titolo": "Buffer episodico e revisioni del modello",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "H2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-psicologia-H.md",
+   "prereq_espansi": [
+    "H2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "ricerca",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.6",
+   "area": "H",
+   "titolo": "Differenze individuali e intelligenza fluida",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "H2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-psicologia-H.md",
+   "prereq_espansi": [
+    "H2.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "ricerca",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.7",
+   "area": "H",
+   "titolo": "Memoria di lavoro nei bambini",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "H2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-psicologia-H.md",
+   "prereq_espansi": [
+    "H2.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "ricerca",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "H3.1",
    "area": "H",
    "titolo": "Curva dell'oblio (Ebbinghaus)",
@@ -12265,6 +12334,29 @@
     }
    ],
    "giudizio": "sostenuto"
+  },
+  {
+   "id": "K1.14",
+   "area": "K",
+   "titolo": "Umorismo: teorie e funzioni",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "K1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-psicologia-K.md",
+   "prereq_espansi": [
+    "K1.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "K2.1",

@@ -113,6 +113,7 @@ G3.1,G,"Perché, quindi, ma: connettivi in coppia",1,2,7,F1.2
 G3.2,G,Se: rúguǒ… jiù,1,2,8,G3.1
 G3.3,G,"Particelle finali: ne, ba, a",1,2,8,F1.6
 G3.4,G,Soggetti sottintesi: seguire il filo,2,2,8,G2.9
+G3.5,G,"Non solo, ma anche; più… più",2,2,8,G3.1
 H1.1,H,Parole di due sillabe,1,1,6,F1.1 D1.3
 H1.2,H,Dove finisce una parola? Non ci sono spazi,2,2,7,H1.1
 H1.3,H,Chengyu: quattro caratteri e una storia,1,2,7,H1.1
@@ -135,6 +136,8 @@ I2.1,I,La stessa frase in mandarino e in cantonese,1,2,5,I1.2
 I2.2,I,Scrivere il cantonese,2,2,6,I2.1
 I2.3,I,Una parola che ha fatto il giro del mondo: tè e cha,1,1,3,A1.6
 I2.4,I,Mescolare lingue a Hong Kong e Taiwan,2,2,4,I1.6
+I2.5,I,Mandarino e hokkien di Taiwan,2,2,6,I2.1
+I2.6,I,Leggere lo stesso testo in due pronunce,2,2,6,I2.1
 J1.1,J,Perché i caratteri nascondono i suoni antichi,2,2,7,D1.7 A1.5
 J1.2,J,Rime e dizionari di rime: il Qieyun,3,3,8,J1.1
 J1.3,J,Cinese medio: una pronuncia ricostruita,3,3,9,J1.2
@@ -190,6 +193,8 @@ M2.1,M,Racconti fantastici Tang; Pu Songling,1,2,5,A2.3
 M2.2,M,"I grandi romanzi: Tre regni, Viaggio in Occidente, Briganti",1,2,6,M2.1
 M2.3,M,Il sogno della camera rossa,2,2,7,M2.2
 M2.4,M,Teatro e opera,2,2,6,M2.1
+M2.5,M,Gialli del giudice Bao e del giudice Dee,1,2,7,M2.2
+M2.6,M,Il padiglione delle peonie,2,2,7,M2.4
 M3.1,M,Dal classico alla lingua parlata: il Quattro maggio,2,2,4,K1.1
 M3.2,M,Lu Xun,2,2,5,M3.1
 M3.3,M,"Eileen Chang, Shen Congwen",2,3,6,M3.2
@@ -246,6 +251,9 @@ Q1.5,Q,Dal parlato al classico: quanto aiutano a vicenda,2,2,6,Q1.1
 Q2.1,Q,"Amdo, Kham, Centro",2,2,6,Q1.1
 Q2.2,Q,"Dzongkha, ladakhi, sherpa, balti",2,2,7,Q2.1
 Q2.3,Q,Lingue piccole del Tibet e politiche,2,3,8,Q2.2
+Q2.4,Q,Lingue dei nomadi e lingue dei contadini,2,3,7,Q2.1
+Q2.5,Q,Sikkimese e tibetano di confine,2,3,8,Q2.2
+Q2.6,Q,Lingue dei segni in Tibet,3,3,9,Q2.3
 R1.1,R,Dào 道,1,2,4,D1.2
 R1.2,R,"Rén 仁, lǐ 禮, yì 義",1,2,5,R1.1
 R1.3,R,Xīn 心: cuore e mente,1,2,6,R1.2
@@ -301,6 +309,9 @@ U1.6,U,"Censura, giochi di parole, lingua politica",2,2,7,H1.6
 U2.1,U,La lingua nelle scuole del Tibet e dell'esilio,2,2,3,A2.4
 U2.2,U,Lingua della religione e lingua di tutti i giorni,2,2,7,Q1.5
 U2.3,U,Uno standard per il tibetano?,2,3,7,Q2.1
+U2.4,U,Tibetano in rete e sui telefoni,2,2,8,U2.3
+U2.5,U,Neologismi: come si dice computer,2,2,8,U2.3
+U2.6,U,"Dizionari: Jäschke, Das, Monlam",2,2,8,U2.3
 U3.1,U,"Missionari: Matteo Ricci, Michele Ruggieri",1,2,5,A2.3
 U3.2,U,Ippolito Desideri in Tibet,2,2,3,A2.4
 U3.3,U,"Il cinese immaginato: Leibniz, Hegel, Pound",3,3,7,D1.8
@@ -308,3 +319,5 @@ U3.4,U,Sinologia e tibetologia in Italia,2,3,6,U3.1 U3.2
 U3.5,U,Orientalismo e studio della Cina,3,3,8,U3.3
 V3.5,V,"Confrontare: latino flessivo, cinese isolante",1,2,6,F1.1
 V3.6,V,"Sanscrito, cinese, tibetano: un testo in tre lingue",3,3,7,P1.5 L2.5
+V3.7,V,"Classificatori: cinese, tibetano, giapponese",2,3,7,V3.5
+V3.8,V,"Scritture a confronto: alfabeti, sillabe, caratteri",1,2,0,

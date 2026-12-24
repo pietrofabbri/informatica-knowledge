@@ -27,6 +27,9 @@
 - **R3.2** Prove come programmi, normalizzare come calcolare · [4] · ⟵ R3.1, G2.5
 - **R3.3** Logica classica e operatori di controllo · [4] · ⟵ R3.2
 - **R3.4** Prove senza rilevanza computazionale · [4] · ⟵ R3.2
+- **R3.5** Quantificatori come tipi dipendenti · [4] · ⟵ R3.1 · ⇄ inf:F7.6
+- **R3.6** Uguaglianza come tipo e cammini · [4] · ⟵ R3.1 · ⇄ fil:K2.1
+- **R3.7** Una storia: da Curry a Martin-Löf · [3–4] · ⟵ R3.1
 
 ## R4 Teoria dei tipi dipendenti
 - **R4.1** Tipi dipendenti · [4] · ⟵ R3.1 · ≈ inf:F7.6

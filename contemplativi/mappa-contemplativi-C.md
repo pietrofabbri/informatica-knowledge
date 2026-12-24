@@ -38,6 +38,8 @@
 - **C3.3** Jñāna yoga: via della conoscenza · [2–3] · ⟵ C3.1 · ▸ dottrina
 - **C3.4** Bhakti yoga: via della devozione · [2] · ⟵ C3.1 · ▸ dottrina
 - **C3.5** Dhyāna nella Gītā · [2–3] · ⟵ C3.1 · ▸ dottrina
+- **C3.6** La Gītā commentata: Śaṅkara, Rāmānuja, Gandhi · [3] · ⟵ C3.1 · ▸ dottrina
+- **C3.7** Guṇa: tre qualità dell'agire · [2] · ⟵ C3.1 · ⇄ san:K4.7 · ▸ dottrina
 
 ## C4 Vedānta
 - **C4.1** I testi fondativi e i Brahmasūtra · [3] · ⟵ C1.4 · ▸ tradizione

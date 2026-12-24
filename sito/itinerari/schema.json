@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pietrofabbri.github.io/informatica-knowledge/itinerari/schema.json",
+  "title": "Itinerario nelle Mappe della conoscenza",
+  "description": "Un elenco ordinato di argomenti. Obbligatorio è solo «passi», e di ogni passo solo «id»: il resto si ricalcola dalla mappa.",
+  "type": "object",
+  "required": ["passi"],
+  "properties": {
+    "formato": { "const": "itinerario-mappe-della-conoscenza" },
+    "versione_formato": { "type": "string", "pattern": "^1\\." },
+    "nome": { "type": "string", "maxLength": 120 },
+    "descrizione": { "type": "string", "maxLength": 2000 },
+    "creato": { "type": "string", "format": "date-time" },
+    "modificato": { "type": "string", "format": "date-time" },
+    "origine": {
+      "type": "object",
+      "properties": { "indirizzo": { "type": "string", "format": "uri" }, "argomenti": { "type": "integer" }, "licenza": { "type": "string" } }
+    },
+    "conosciuti": { "type": "array", "description": "Argomenti che chi segue l'itinerario sa già, con tutto ciò che li precede.", "items": { "$ref": "#/$defs/riferimento" } },
+    "passi": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id"],
+        "properties": {
+          "numero": { "type": "integer", "minimum": 1 },
+          "id": { "$ref": "#/$defs/codice" },
+          "titolo": { "type": "string" },
+          "disciplina": { "type": "string" },
+          "area": { "type": "string" },
+          "difficolta": { "type": "array", "description": "Difficoltà minima e massima.", "items": { "type": "integer", "minimum": 1, "maximum": 4 }, "minItems": 2, "maxItems": 2 },
+          "ruolo": { "enum": ["partenza", "meta", "prerequisito", "collegamento", "scelta"] },
+          "per": { "$ref": "#/$defs/codice", "description": "La meta per cui questo passo è stato aggiunto." },
+          "gradino": { "type": "integer", "minimum": 1, "description": "Colonna del disegno: due passi con lo stesso gradino non dipendono l'uno dall'altro." },
+          "fatto": { "type": "boolean" },
+          "nota": { "type": "string", "maxLength": 4000 },
+          "indirizzo": { "type": "string", "format": "uri" }
+        }
+      }
+    },
+    "legami": {
+      "type": "array",
+      "items": { "type": "object", "required": ["da", "a", "tipo"], "properties": { "da": { "$ref": "#/$defs/codice" }, "a": { "$ref": "#/$defs/codice" }, "tipo": { "enum": ["serve", "aiuta", "vicino"] } } }
+    },
+    "prerequisiti_mancanti": {
+      "type": "array",
+      "items": { "type": "object", "required": ["id"], "properties": { "id": { "$ref": "#/$defs/codice" }, "titolo": { "type": "string" }, "per": { "type": "array", "items": { "$ref": "#/$defs/codice" } } } }
+    }
+  },
+  "$defs": {
+    "codice": { "type": "string", "pattern": "^[a-z]{3}:[A-W][0-9]+(\\.[0-9]+)*$", "examples": ["mus:K1.2"] },
+    "riferimento": { "type": "object", "required": ["id"], "properties": { "id": { "$ref": "#/$defs/codice" }, "titolo": { "type": "string" } } }
+  }
+}

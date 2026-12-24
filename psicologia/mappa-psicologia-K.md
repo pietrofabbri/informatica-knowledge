@@ -20,6 +20,7 @@
 - **K1.11** Cultura ed emozioni · [2] · ⟵ K1.1 · ▸ teoria
 - **K1.12** Emozioni negli animali · [2] · ⟵ K1.9 · ▸ teoria
 - **K1.13** Marcatori somatici · [3] · ⟵ K1.10 · ⇄ log:U4.1 · ▸ teoria · ⚖ discussa
+- **K1.14** Umorismo: teorie e funzioni · [2] · ⟵ K1.1 · ▸ teoria
 
 ## K2 Singole emozioni
 - **K2.1** Paura e ansia · [1] · ⟵ K1.9 · ⟶ con:T10.6 · ▸ ricerca

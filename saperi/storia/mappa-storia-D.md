@@ -23,7 +23,7 @@
 - **D1.15** Processo di Norimberga · [1–2] · ⟵ D1.8 · ⟶ dir:E2.9 · ▸ storia
 
 ## D2 Un mondo diviso, un mondo nuovo
-- **D2.1** Guerra fredda e società dei consumi · [1–2] · ⟵ D1.8 · ⟶ inf:U1.14 · ▸ storia
+- **D2.1** Guerra fredda e società dei consumi · [1–2] · ⟵ D1.8 · ⟶ inf:U1.14, mus:B2.8 · ▸ storia
 - **D2.2** Decolonizzazione: Gandhi, Africa, diritti · [1–2] · ⟵ C3.5, D1.8 · ⟶ con:S5.1, fil:G2.8, fil:J1.6, fil:J1.7 · ▸ storia
 - **D2.3** La spartizione di India e Pakistan · [2] · ⟵ D2.2 · ⟶ con:S5.1 · ▸ storia
 - **D2.4** Israele e Palestina: le tappe principali · [2] · ⟵ D2.2, D1.6 · ⟶ lin:N3.10 · ▸ storia
@@ -48,3 +48,55 @@
 - **D2.23** Guerra in Ucraina: antefatti dal 1991 · [2] · ⟵ D2.12 · ▸ storia
 - **D2.24** Femminismi: quattro ondate · [1–2] · ⟵ D2.8 · ▸ storia
 - **D2.25** Storia dell'ambiente · [2] · ⟵ D2.1 · ⟶ geo:A3.6 · ▸ storia
+
+## D3 1900-1945 da vicino
+- **D3.1** Cause della Grande guerra · [1–2] · ⟵ D1.1 · ▸ storia
+- **D3.2** Trincee, Caporetto, Vittorio Veneto · [1] · ⟵ D1.1 · ▸ storia
+- **D3.3** Versailles e il nuovo ordine · [1–2] · ⟵ D1.1 · ▸ storia
+- **D3.4** Influenza spagnola · [1] · ⟵ D1.1 · ▸ storia
+- **D3.5** Biennio rosso · [1–2] · ⟵ D1.1 · ▸ storia
+- **D3.6** Marcia su Roma e regime fascista · [1] · ⟵ D1.4 · ▸ storia
+- **D3.7** Matteotti, Gramsci, antifascisti · [1–2] · ⟵ D3.6 · ▸ storia
+- **D3.8** Leggi razziali del 1938 · [1] · ⟵ D3.6 · ≈ ped:E1.9 · ▸ storia
+- **D3.9** Hitler al potere, 1933 · [1] · ⟵ D1.11 · ▸ storia
+- **D3.10** Lenin, Trockij, Stalin · [1–2] · ⟵ D1.2 · ▸ storia
+- **D3.11** Holodomor e gulag · [2] · ⟵ D3.10 · ▸ storia
+- **D3.12** Turchia di Atatürk · [1–2] · ⟵ D1.1 · ▸ storia
+- **D3.13** Giappone imperiale, Nanchino · [2] · ⟵ C3.10 · ▸ storia
+- **D3.14** New Deal · [1–2] · ⟵ D1.3 · ▸ storia
+- **D3.15** Dall'invasione della Polonia a Stalingrado · [1–2] · ⟵ D1.8 · ▸ storia
+- **D3.16** Sbarco in Normandia e fine del nazismo · [1] · ⟵ D3.15 · ▸ storia
+- **D3.17** Guerra nel Pacifico, Hiroshima · [1–2] · ⟵ D1.8 · ⇄ fil:R3.2 · ▸ storia
+- **D3.18** 8 settembre 1943 e Repubblica di Salò · [1] · ⟵ D1.5 · ▸ storia
+- **D3.19** Collaborazionismi in Europa · [2] · ⟵ D1.7 · ▸ storia
+- **D3.20** Ferrara: la lunga notte del '43 · [1–2] · ⟵ D3.18 · ▸ storia
+
+## D4 Dal 1945 a oggi
+- **D4.1** Yalta, ONU, piano Marshall · [1–2] · ⟵ D2.1 · ▸ storia
+- **D4.2** Guerra di Corea · [1–2] · ⟵ D2.1 · ▸ storia
+- **D4.3** Crisi di Cuba · [1] · ⟵ D2.1 · ▸ storia
+- **D4.4** Primavera di Praga, Ungheria 1956, Solidarność · [1–2] · ⟵ D2.1 · ▸ storia
+- **D4.5** Corsa allo spazio · [1] · ⟵ D2.1 · ⇄ fis:D2.15 · ▸ storia
+- **D4.6** Conferenza di Bandung e non allineati · [2] · ⟵ D2.2 · ▸ storia
+- **D4.7** Algeria, Congo, Kenya: indipendenze · [1–2] · ⟵ D2.2 · ▸ storia
+- **D4.8** Nasser, Suez, panarabismo · [2] · ⟵ D2.4 · ▸ storia
+- **D4.9** Guerre del Golfo, Iraq, Siria · [1–2] · ⟵ D2.13 · ▸ storia
+- **D4.10** Afghanistan 1979-2021 · [1–2] · ⟵ D2.13 · ▸ storia
+- **D4.11** Primavere arabe · [1–2] · ⟵ D2.13 · ▸ storia
+- **D4.12** India indipendente: Nehru e dopo · [2] · ⟵ D2.3 · ▸ storia
+- **D4.13** Deng e la Cina della crescita · [2] · ⟵ D2.6 · ▸ storia
+- **D4.14** Piazza Tiananmen · [2] · ⟵ D4.13 · ▸ storia
+- **D4.15** Giappone e Coree dopo il 1945 · [1–2] · ⟵ D4.2 · ▸ storia
+- **D4.16** Troubles in Irlanda del Nord · [1–2] · ⟵ D2.14 · ▸ storia
+- **D4.17** Portogallo, Grecia, Spagna: fine delle dittature · [1–2] · ⟵ D2.14 · ▸ storia
+- **D4.18** Stati Uniti: da Kennedy a oggi · [1–2] · ⟵ D2.8 · ▸ storia
+- **D4.19** Allende e il golpe in Cile · [1–2] · ⟵ D2.21 · ▸ storia
+- **D4.20** Čornobyl' e la fine dell'URSS · [1–2] · ⟵ D2.12 · ▸ storia
+- **D4.21** Ruanda 1994 · [2] · ⟵ D1.9 · ▸ storia
+- **D4.22** Brexit e crisi europee · [1–2] · ⟵ D2.14 · ▸ storia
+- **D4.23** Pandemia del 2020: una storia recente · [1–2] · ⟵ D2.13 · ▸ storia
+- **D4.24** Italia: referendum sul divorzio e sull'aborto · [1–2] · ⟵ D2.11 · ▸ storia
+- **D4.25** Tangentopoli e seconda Repubblica · [1–2] · ⟵ D2.18 · ▸ storia
+- **D4.26** Movimenti LGBT+: da Stonewall a oggi · [1–2] · ⟵ D2.8 · ▸ storia
+- **D4.27** Migrazioni nel Mediterraneo · [1–2] · ⟵ D2.13 · ⇄ soc:B3.1, lin:S4.5, psi:Q1.6 · ▸ storia
+- **D4.28** Storia della scienza e delle tecniche nel Novecento · [2] · ⟵ D2.1 · ▸ storia

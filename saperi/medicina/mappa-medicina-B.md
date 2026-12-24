@@ -51,3 +51,25 @@
 - **B3.9** Medici sotto il nazismo ed eugenetica · [2] · ⟵ B3.3 · ▸ metodo
 - **B3.10** Donne in medicina: da Trotula a oggi · [1–2] · ⟵ B3.1 · ▸ metodo
 - **B3.11** Semmelweis: avere ragione e non essere ascoltati · [1–2] · ⟵ B3.2 · ▸ metodo
+
+## B4 Medicina: rami e protagonisti
+- **B4.1** Medicina interna, chirurgia, medicina generale · [1] · ⟵ D1.1 · ▸ descrizione
+- **B4.2** Cardiologia, pneumologia, gastroenterologia: chi cura che cosa · [1] · ⟵ B4.1 · ▸ descrizione
+- **B4.3** Neurologia e psichiatria: una frontiera mobile · [2] · ⟵ B4.1 · ▸ descrizione
+- **B4.4** Pediatria e geriatria · [1] · ⟵ B4.1 · ▸ descrizione
+- **B4.5** Ostetricia e ginecologia · [1] · ⟵ B4.1 · ▸ descrizione
+- **B4.6** Radiologia e medicina nucleare · [1–2] · ⟵ B4.1 · ▸ descrizione
+- **B4.7** Medicina legale · [2] · ⟵ B4.1 · ▸ descrizione
+- **B4.8** Medicina d'urgenza · [1–2] · ⟵ B4.1 · ▸ descrizione
+- **B4.9** Odontoiatria · [1] · ⟵ A1.20 · ▸ descrizione
+- **B4.10** Oculistica e otorino · [1] · ⟵ B4.1 · ▸ descrizione
+- **B4.11** Dermatologia · [1] · ⟵ B4.1 · ▸ descrizione
+- **B4.12** Fisioterapia, logopedia, terapia occupazionale · [1] · ⟵ B4.1 · ▸ descrizione
+- **B4.13** Infermieristica: Nightingale e dopo · [1–2] · ⟵ B4.1 · ▸ descrizione
+- **B4.14** Farmacia: dal mortaio al banco · [1] · ⟵ B4.1 · ▸ descrizione
+- **B4.15** Medicina veterinaria · [1–2] · ⟵ B4.1 · ▸ descrizione
+- **B4.16** Medicina dei viaggi e tropicale · [1–2] · ⟵ B4.1 · ▸ descrizione
+- **B4.17** Medicina antica indiana: Āyurveda, una storia · [2] · ⟵ B3.4 · ▸ descrizione
+- **B4.18** Medicina cinese: una storia · [2] · ⟵ B3.4 · ▸ descrizione
+- **B4.19** Medicina araba e monastica · [2] · ⟵ B3.4 · ▸ descrizione
+- **B4.20** Ospedali: da ospizi a cliniche · [1–2] · ⟵ B3.1 · ▸ descrizione

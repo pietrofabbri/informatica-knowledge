@@ -2,7 +2,7 @@
  "mappa": "linguistica",
  "nome": "Linguistica",
  "codice": "lin",
- "versione": "0.2.0",
+ "versione": "0.3.0",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -7011,6 +7011,75 @@
    "vicini": [
     "psi:J2.2"
    ],
+   "tipo": "ricerca",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G3.4",
+   "area": "G",
+   "titolo": "Lingua dei segni dei beduini Al-Sayyid",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "G3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-linguistica-G.md",
+   "prereq_espansi": [
+    "G3.2"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "ricerca",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G3.5",
+   "area": "G",
+   "titolo": "Pidgin e creoli come prova: Bickerton e critiche",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "G3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-linguistica-G.md",
+   "prereq_espansi": [
+    "G3.3"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "ricerca",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G3.6",
+   "area": "G",
+   "titolo": "Esperimenti: inventare una lingua in laboratorio",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "G3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-linguistica-G.md",
+   "prereq_espansi": [
+    "G3.3"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
    "tipo": "ricerca",
    "prove": "",
    "sostiene": []
@@ -23041,6 +23110,104 @@
    "sostiene": []
   },
   {
+   "id": "W3.9",
+   "area": "W",
+   "titolo": "Lingua e diritto: testi, perizie, interpreti",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-linguistica-W.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "W3.10",
+   "area": "W",
+   "titolo": "Lingua e medicina: capire ed essere capiti",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-linguistica-W.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "W3.11",
+   "area": "W",
+   "titolo": "Lingua e geografia: dialetti sulla carta",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-linguistica-W.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "W3.12",
+   "area": "W",
+   "titolo": "Lingua e intelligenza artificiale: che cosa cambia per la linguistica",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-linguistica-W.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "W3.13",
+   "area": "W",
+   "titolo": "Lingua e teatro: voce, turni, silenzi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-linguistica-W.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "psi:J4.9",
+    "tea:C2.3"
+   ],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "W4.3",
    "area": "W",
    "titolo": "Trovare e valutare fonti su una lingua",
@@ -23107,6 +23274,77 @@
    "richiede": [],
    "agganci": [],
    "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "W4.7",
+   "area": "W",
+   "titolo": "Lingue in pericolo: progetti e archivi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "W4.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-linguistica-W.md",
+   "prereq_espansi": [
+    "W4.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "W4.8",
+   "area": "W",
+   "titolo": "Associazioni, riviste, olimpiadi di linguistica",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "W4.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-linguistica-W.md",
+   "prereq_espansi": [
+    "W4.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "W4.9",
+   "area": "W",
+   "titolo": "Risultati che non si replicano in linguistica",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "W4.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-linguistica-W.md",
+   "prereq_espansi": [
+    "W4.6"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "psi:B4.5"
+   ],
    "tipo": "pratica",
    "prove": "",
    "sostiene": []

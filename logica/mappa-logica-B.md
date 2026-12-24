@@ -88,3 +88,6 @@
 - **B8.2** Estensioni: insiemi di argomenti difendibili · [4] · ⟵ B8.1
 - **B8.3** Argomentazione strutturata (ASPIC+) · [4] · ⟵ B8.2, P2.1
 - **B8.4** Estrarre argomenti dai testi in modo automatico · [4] · ⟵ B1.3
+- **B8.5** Dialoghi tra agenti: persuadere, negoziare, indagare · [4] · ⟵ B8.1
+- **B8.6** Argomenti con forze diverse: modelli graduati · [4] · ⟵ B8.1
+- **B8.7** Argomentazione formale nel diritto e in medicina · [4] · ⟵ B8.3

@@ -57,5 +57,54 @@
 - **B4.15** Repubbliche marinare e commercio · [1] · ⟵ B4.14 · ▸ storia
 - **B4.16** Mamelucchi, Selgiuchidi, Ottomani · [1–2] · ⟵ B4.3 · ▸ storia
 - **B4.17** Regni di Mali e Songhai · [1–2] · ⟵ B4.3 · ▸ storia
-- **B4.18** Estensi e Ferrara: una corte · [1–2] · ⟵ B4.14 · ⟶ let:B1.4 · ▸ storia
+- **B4.18** Estensi e Ferrara: una corte · [1–2] · ⟵ B4.14 · ⟶ let:B1.4, tea:E2.1 · ▸ storia
 - **B4.19** Vita quotidiana nel Medioevo · [1] · ⟵ B4.7 · ▸ storia
+
+## B5 Antico Oriente, Africa, Americhe
+- **B5.1** Sumeri: Ur, Uruk, Lagash · [1–2] · ⟵ B1.5 · ▸ storia
+- **B5.2** Accad e Sargon · [1–2] · ⟵ B5.1 · ▸ storia
+- **B5.3** Hammurabi e Babilonia · [1–2] · ⟵ B1.9 · ▸ storia
+- **B5.4** Egitto: Antico, Medio, Nuovo Regno · [1–2] · ⟵ B1.10 · ▸ storia
+- **B5.5** Hatshepsut, Akhenaton, Ramses · [1] · ⟵ B5.4 · ▸ storia
+- **B5.6** Kush e Meroe · [1–2] · ⟵ B1.10 · ▸ storia
+- **B5.7** Micenei e crollo del 1200 a.C. · [2] · ⟵ B1.4 · ⇄ cla:S1.4 · ▸ storia
+- **B5.8** Cartagine · [1–2] · ⟵ B1.11 · ⇄ cla:T1.7 · ▸ storia
+- **B5.9** Ciro, Dario, Serse · [1–2] · ⟵ B1.8 · ⇄ cla:S2.5 · ▸ storia
+- **B5.10** Etruschi e popoli italici · [1–2] · ⟵ B1.4 · ⇄ cla:T1.1 · ▸ storia
+- **B5.11** Celti, Germani, Sciti · [1–2] · ⟵ B1.12 · ▸ storia
+- **B5.12** Axum ed Etiopia · [1–2] · ⟵ B1.4 · ▸ storia
+- **B5.13** Grande Zimbabwe, Swahili, Benin, Kongo · [2] · ⟵ C1.4 · ▸ storia
+- **B5.14** Bantu: una lunga migrazione · [2] · ⟵ B1.4 · ▸ storia
+- **B5.15** Olmechi, Teotihuacan, Toltechi · [1–2] · ⟵ C1.3 · ▸ storia
+- **B5.16** Nazca, Moche, Tiwanaku · [1–2] · ⟵ C1.3 · ▸ storia
+- **B5.17** Cahokia, Pueblo · [1–2] · ⟵ C1.10 · ▸ storia
+- **B5.18** Popolare il Pacifico · [1–2] · ⟵ B1.1 · ⇄ geo:B2.10 · ▸ storia
+- **B5.19** Kushana, Chola, Vijayanagara · [2] · ⟵ B2.2 · ▸ storia
+- **B5.20** Gengis Khan e la pace mongola · [2] · ⟵ B3.7 · ▸ storia
+- **B5.21** Tamerlano · [2] · ⟵ B5.20 · ▸ storia
+- **B5.22** Khmer, Champa, Majapahit · [2] · ⟵ B3.9 · ▸ storia
+
+## B6 Europa medievale più da vicino
+- **B6.1** Regni romano-barbarici: Goti, Vandali, Visigoti · [1–2] · ⟵ B4.11 · ▸ storia
+- **B6.2** Giustiniano · [1–2] · ⟵ B4.2 · ▸ storia
+- **B6.3** Califfati: Omayyadi, Abbasidi, Fatimidi · [1–2] · ⟵ B4.3 · ▸ storia
+- **B6.4** Inghilterra: Anglosassoni, 1066 · [1–2] · ⟵ B4.12 · ▸ storia
+- **B6.5** Irlanda dei monaci · [1–2] · ⟵ B4.1 · ▸ storia
+- **B6.6** Ottoni e Sacro Romano Impero · [2] · ⟵ B4.13 · ▸ storia
+- **B6.7** Lotta per le investiture: Canossa · [1–2] · ⟵ B4.13 · ▸ storia
+- **B6.8** Federico II · [1–2] · ⟵ B4.13 · ▸ storia
+- **B6.9** Barbarossa e la Lega lombarda · [1–2] · ⟵ B4.14 · ▸ storia
+- **B6.10** Signorie e principati italiani · [1–2] · ⟵ B4.14 · ▸ storia
+- **B6.11** Venezia, Genova, Pisa, Amalfi · [1] · ⟵ B4.15 · ▸ storia
+- **B6.12** Reconquista · [2] · ⟵ B4.5 · ▸ storia
+- **B6.13** Guerra dei Cent'anni e Giovanna d'Arco · [1–2] · ⟵ B4.1 · ▸ storia
+- **B6.14** Lega anseatica · [2] · ⟵ B4.15 · ▸ storia
+- **B6.15** Rus' di Kiev e Novgorod · [2] · ⟵ B4.12 · ▸ storia
+- **B6.16** Polonia, Lituania, Ungheria · [2] · ⟵ B4.1 · ▸ storia
+- **B6.17** Balcani medievali: Serbia, Bulgaria · [2] · ⟵ B4.2 · ▸ storia
+- **B6.18** Caduta di Costantinopoli, 1453 · [1] · ⟵ B4.2 · ▸ storia
+- **B6.19** Cavalieri, feudi, tornei · [1] · ⟵ B4.7 · ▸ storia
+- **B6.20** Artigiani, corporazioni, fiere · [1–2] · ⟵ B4.19 · ▸ storia
+- **B6.21** Donne nel Medioevo: Ildegarda, Eloisa, Christine de Pizan · [1–2] · ⟵ B4.19 · ▸ storia
+- **B6.22** Tecniche medievali: mulino, aratro, occhiali · [1–2] · ⟵ B4.7 · ▸ storia
+- **B6.23** Marco Polo e i viaggiatori · [1] · ⟵ B3.8 · ⇄ geo:B1.11 · ▸ storia

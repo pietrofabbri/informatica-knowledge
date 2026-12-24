@@ -1,6 +1,6 @@
 # Mappa: Greco e latino. Documento madre
 
-**Versione:** 0.2.0 (solo conoscenza) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.3.0 (solo conoscenza) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge>, cartella `classica/`. **Progetto generale:** `../PROGETTO.md`.
 
 ## Che cos'è
@@ -9,7 +9,7 @@ Una mappa di lingua e cultura greca e latina: le due lingue, come leggerle e tra
 
 È un **grafo orientato aciclico delle propedeuticità**: ogni nodo è un argomento, ogni arco dice "per capire questo serve prima quello".
 
-**Stato:** 560 nodi, 584 archi di prerequisito, 80 rami, 23 aree in 6 gruppi. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**.
+**Stato:** 583 nodi, 607 archi di prerequisito, 80 rami, 23 aree in 6 gruppi. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**.
 
 ## Che cosa la mappa non è
 
@@ -32,8 +32,8 @@ Una mappa di lingua e cultura greca e latina: le due lingue, come leggerle e tra
 
 | Tipo | Significato | Nodi |
 |---|---|---|
-| `storia` | autori, opere, periodi, vicende | 272 |
-| `descrizione` | come è fatta una lingua | 153 |
+| `storia` | autori, opere, periodi, vicende | 288 |
+| `descrizione` | come è fatta una lingua | 160 |
 | `metodo` | come si studia, si legge, si lavora | 99 |
 | `pratica` | usi, tecniche, situazioni concrete | 2 |
 | `tradizione` | testi, riti e racconti di una tradizione | 21 |
@@ -58,9 +58,9 @@ Una mappa di lingua e cultura greca e latina: le due lingue, come leggerle e tra
 |---|---|
 | **Orientarsi e leggere** | [A](mappa-classica-A.md) Orientarsi nel mondo classico (23)<br>[B](mappa-classica-B.md) Scrivere e pronunciare (18)<br>[J](mappa-classica-J.md) Leggere e tradurre (26) |
 | **Latino** | [C](mappa-classica-C.md) Latino: nomi e parole che si declinano (27)<br>[D](mappa-classica-D.md) Latino: il verbo (18)<br>[E](mappa-classica-E.md) Latino: la frase (31) |
-| **Greco** | [F](mappa-classica-F.md) Greco: nomi e parole che si declinano (22)<br>[G](mappa-classica-G.md) Greco: il verbo (20)<br>[H](mappa-classica-H.md) Greco: la frase (23) |
+| **Greco** | [F](mappa-classica-F.md) Greco: nomi e parole che si declinano (24)<br>[G](mappa-classica-G.md) Greco: il verbo (22)<br>[H](mappa-classica-H.md) Greco: la frase (26) |
 | **Parole, storia, stile** | [I](mappa-classica-I.md) Parole (28)<br>[K](mappa-classica-K.md) Storia delle due lingue (20)<br>[L](mappa-classica-L.md) Verso, stile, persuasione (24) |
-| **Letterature** | [M](mappa-classica-M.md) Letteratura greca: l'arcaismo (26)<br>[N](mappa-classica-N.md) Letteratura greca: l'età classica (28)<br>[O](mappa-classica-O.md) Letteratura greca: ellenismo ed età imperiale (20)<br>[P](mappa-classica-P.md) Letteratura latina: dalle origini a Cesare (20)<br>[Q](mappa-classica-Q.md) Letteratura latina: l'età di Augusto (22)<br>[R](mappa-classica-R.md) Letteratura latina: dall'impero alla tarda antichità (27) |
+| **Letterature** | [M](mappa-classica-M.md) Letteratura greca: l'arcaismo (31)<br>[N](mappa-classica-N.md) Letteratura greca: l'età classica (33)<br>[O](mappa-classica-O.md) Letteratura greca: ellenismo ed età imperiale (20)<br>[P](mappa-classica-P.md) Letteratura latina: dalle origini a Cesare (20)<br>[Q](mappa-classica-Q.md) Letteratura latina: l'età di Augusto (28)<br>[R](mappa-classica-R.md) Letteratura latina: dall'impero alla tarda antichità (27) |
 | **Civiltà ed eredità** | [S](mappa-classica-S.md) Storia greca (23)<br>[T](mappa-classica-T.md) Storia romana (29)<br>[U](mappa-classica-U.md) Religione e mito (21)<br>[V](mappa-classica-V.md) Vita, saperi, arti (40)<br>[W](mappa-classica-W.md) Trasmissione e fortuna (24) |
 
 ## Alberatura
@@ -75,11 +75,11 @@ Una mappa di lingua e cultura greca e latina: le due lingue, come leggerle e tra
 
 **E Latino: la frase** (31 nodi): E1 Frase semplice; E2 Costrutti tipici; E3 Subordinate; E4 Periodo e varietà.
 
-**F Greco: nomi e parole che si declinano** (22 nodi): F1 Basi; F2 Declinazioni; F3 Aggettivi e pronomi; F4 Particelle e preposizioni.
+**F Greco: nomi e parole che si declinano** (24 nodi): F1 Basi; F2 Declinazioni; F3 Aggettivi e pronomi; F4 Particelle e preposizioni.
 
-**G Greco: il verbo** (20 nodi): G1 Impianto; G2 Tempi; G3 Forme nominali.
+**G Greco: il verbo** (22 nodi): G1 Impianto; G2 Tempi; G3 Forme nominali.
 
-**H Greco: la frase** (23 nodi): H1 Frase semplice; H2 Participio e infinito; H3 Subordinate e particella an; H4 Varietà e prosa.
+**H Greco: la frase** (26 nodi): H1 Frase semplice; H2 Participio e infinito; H3 Subordinate e particella an; H4 Varietà e prosa.
 
 **I Parole** (28 nodi): I1 Imparare il lessico; I2 Parole che spiegano un mondo; I3 Eredità nelle lingue moderne.
 
@@ -89,15 +89,15 @@ Una mappa di lingua e cultura greca e latina: le due lingue, come leggerle e tra
 
 **L Verso, stile, persuasione** (24 nodi): L1 Metrica; L2 Figure e stile; L3 Retorica.
 
-**M Letteratura greca: l'arcaismo** (26 nodi): M1 Omero; M2 Esiodo e la poesia didascalica; M3 Lirica; M4 Prime prose e favole.
+**M Letteratura greca: l'arcaismo** (31 nodi): M1 Omero; M2 Esiodo e la poesia didascalica; M3 Lirica; M4 Prime prose e favole.
 
-**N Letteratura greca: l'età classica** (28 nodi): N1 Tragedia; N2 Commedia; N3 Storiografia; N4 Oratoria; N5 Prosa filosofica.
+**N Letteratura greca: l'età classica** (33 nodi): N1 Tragedia; N2 Commedia; N3 Storiografia; N4 Oratoria; N5 Prosa filosofica.
 
 **O Letteratura greca: ellenismo ed età imperiale** (20 nodi): O1 Alessandria; O2 Prosa ellenistica e imperiale; O3 Incontri con l'ebraismo e il cristianesimo.
 
 **P Letteratura latina: dalle origini a Cesare** (20 nodi): P1 Origini e teatro; P2 Tarda repubblica; P3 Cicerone.
 
-**Q Letteratura latina: l'età di Augusto** (22 nodi): Q1 Virgilio; Q2 Orazio; Q3 Elegia e Ovidio; Q4 Livio.
+**Q Letteratura latina: l'età di Augusto** (28 nodi): Q1 Virgilio; Q2 Orazio; Q3 Elegia e Ovidio; Q4 Livio.
 
 **R Letteratura latina: dall'impero alla tarda antichità** (27 nodi): R1 Prima età imperiale; R2 Autori cristiani; R3 Ultimi antichi.
 
@@ -113,34 +113,35 @@ Una mappa di lingua e cultura greca e latina: le due lingue, come leggerle e tra
 
 ## Collegamenti con le altre mappe
 
-470 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
+492 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
 
 | Mappa | Serve o aiuta prima (⟵) | Si apre dopo (⟶) | Stesso tema (≈) | Tema vicino (⇄) |
 |---|---|---|---|---|
 | Linguistica | 12 | 6 | 23 | 55 |
-| Filosofia |  |  | 8 | 69 |
+| Filosofia |  |  | 9 | 69 |
 | Sanscrito e pali |  | 1 | 2 | 57 |
+| Storia | 16 |  |  | 6 |
+| Letteratura | 18 |  |  | 2 |
 | Studi contemplativi |  | 2 | 7 | 10 |
 | Informatica |  |  | 2 | 16 |
 | Lingue sinotibetane |  |  | 1 | 17 |
-| Letteratura | 18 |  |  |  |
-| Geografia, Terra, clima | 16 |  |  |  |
-| Storia | 16 |  |  |  |
-| Arte e immagine | 14 |  |  |  |
+| Geografia, Terra, clima | 16 |  |  | 1 |
+| Arte e immagine | 14 |  |  | 2 |
 | Antropologia | 14 |  |  |  |
 | Tecnica e vita pratica | 13 |  |  |  |
-| Religioni | 10 |  |  |  |
-| Diritto e politica | 10 |  |  |  |
-| Matematica | 9 |  |  |  |
+| Religioni | 10 |  | 1 |  |
+| Matematica | 9 |  | 1 | 1 |
+| Diritto e politica | 10 |  |  | 1 |
+| Teatro e danza | 4 |  | 1 | 4 |
 | Logica |  |  |  | 9 |
-| Medicina | 8 |  |  |  |
-| Musica, danza, teatro | 8 |  |  |  |
 | Chimica | 8 |  |  |  |
+| Medicina | 8 |  |  |  |
 | Pedagogia |  |  | 1 | 6 |
 | Fisica e astronomia | 6 |  |  |  |
 | Economia | 6 |  |  |  |
-| Psicologia |  |  | 1 | 4 |
+| Musica | 4 |  |  | 1 |
 | Biologia | 5 |  |  |  |
+| Psicologia |  |  | 1 | 4 |
 
 **Attenzione ai falsi amici.** "Aspetto" non è tempo (G1.3). "Tiranno", "classe", "virtù", "ozio", "persona" non vogliono dire ciò che dicono in italiano (I1.5, I2). "Religione" e "paganesimo" sono categorie nate dopo (U2.11). "Lirica" per un Greco era poesia cantata (M3.1).
 
@@ -176,6 +177,7 @@ Titoli, livelli e prerequisiti vengono in gran parte da conoscenza generale di C
 
 ## Registro modifiche
 
+- **v0.3.0 (24/12/2026)**: 23 nodi nuovi in coda ai rami che avevano pochi argomenti, scelti rileggendo ogni ramo con meno di sei nodi e scartando ciò che la mappa, o un'altra, aveva già. Codici esistenti invariati.
 - **v0.2.0 (24/12/2026)**: tolti i rami W4, W5, sette nodi di W3, B3.5 e L3.9 (26 nodi): programmi, laboratori, percorsi. Restano W3.3 e W3.4, che sono domande di ricerca. L'area W si chiama ora "Trasmissione e fortuna". Collegamenti che ora hanno un verso (`⟶`, aiuta a capire) verso altre mappe principali; livelli intesi come difficoltà. Codici tolti in `../id-ritirati.json`.
 - **v0.1.1 (24/12/2026)**: controllo dei contenuti: 3 archi di prerequisito in più (erano impliciti); 3 collegamenti passati da `≈` (stesso tema) a `⇄` (tema vicino). Nessun nodo aggiunto, tolto o rinumerato.
 - **v0.1.0 (24/12/2026)**: prima stesura: 23 aree, 586 nodi, 241 collegamenti con le altre mappe, una o più fonti per ciascuno dei 19 giudizi sulle prove.

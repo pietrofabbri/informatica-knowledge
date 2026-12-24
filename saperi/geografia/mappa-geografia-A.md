@@ -43,3 +43,50 @@
 - **A3.13** Come si sa che la causa siamo noi: attribuzione e IPCC · [2–3] · ⟵ A3.6 · ▸ teoria
 - **A3.14** Punti di non ritorno climatici · [2–3] · ⟵ A3.13 · ▸ teoria
 - **A3.15** Rischio idrogeologico: frane e alluvioni · [1–2] · ⟵ A3.1 · ▸ teoria
+
+## A4 Rocce, suoli, forme
+- **A4.1** Rocce magmatiche · [1–2] · ⟵ A1.3 · ▸ descrizione
+- **A4.2** Rocce sedimentarie · [1–2] · ⟵ A1.3 · ▸ descrizione
+- **A4.3** Rocce metamorfiche · [1–2] · ⟵ A1.3 · ▸ descrizione
+- **A4.4** Scala di Mohs: riconoscere un minerale · [1] · ⟵ A1.9 · ▸ descrizione
+- **A4.5** Gemme e metalli: giacimenti · [1–2] · ⟵ A1.9 · ▸ descrizione
+- **A4.6** Tipi di suolo e loro profilo · [1–2] · ⟵ A1.3 · ▸ descrizione
+- **A4.7** Pangea e supercontinenti · [1–2] · ⟵ A1.2 · ▸ descrizione
+- **A4.8** Dorsali, fosse, faglie, punti caldi · [2] · ⟵ A1.2 · ▸ descrizione
+- **A4.9** Magnitudo e intensità di un terremoto · [1–2] · ⟵ A1.6 · ▸ descrizione
+- **A4.10** Tsunami · [1–2] · ⟵ A4.9 · ▸ descrizione
+- **A4.11** Tipi di eruzione: Vesuvio, Etna, Campi Flegrei · [1–2] · ⟵ A1.6 · ▸ descrizione
+- **A4.12** Carsismo e grotte · [1–2] · ⟵ A4.2 · ▸ descrizione
+- **A4.13** Forme glaciali: valli a U, morene, fiordi · [1–2] · ⟵ A1.11 · ▸ descrizione
+- **A4.14** Deserti e dune · [1] · ⟵ A1.11 · ⇄ bio:C3.4 · ▸ descrizione
+- **A4.15** Coste: spiagge, falesie, lagune · [1] · ⟵ A1.11 · ▸ descrizione
+- **A4.16** Meandri, terrazzi, delta · [1–2] · ⟵ A1.11 · ▸ descrizione
+- **A4.17** Pianure, altopiani, bacini · [1] · ⟵ A1.11 · ▸ descrizione
+- **A4.18** Subsidenza: la pianura che scende · [2] · ⟵ A4.2 · ▸ descrizione
+- **A4.19** Campo magnetico terrestre e inversioni · [2–3] · ⟵ A1.1 · ▸ descrizione
+- **A4.20** Archeano, Proterozoico: la Terra giovane · [2] · ⟵ A1.13 · ▸ descrizione
+- **A4.21** Paleozoico, Mesozoico, Cenozoico · [2] · ⟵ A1.13 · ▸ descrizione
+- **A4.22** Cinque estinzioni di massa a confronto · [2] · ⟵ A1.7 · ▸ descrizione
+
+## A5 Aria e acqua
+- **A5.1** Strati dell'atmosfera · [1] · ⟵ A3.3 · ▸ descrizione
+- **A5.2** Pressione, venti, brezze · [1–2] · ⟵ A3.3 · ▸ descrizione
+- **A5.3** Circolazione globale e correnti a getto · [2] · ⟵ A5.2 · ▸ descrizione
+- **A5.4** Umidità, rugiada, nebbia · [1] · ⟵ A3.3 · ▸ descrizione
+- **A5.5** Pioggia, neve, grandine · [1] · ⟵ A5.4 · ▸ descrizione
+- **A5.6** Tipi di nube · [1] · ⟵ A3.10 · ▸ descrizione
+- **A5.7** Tornado e cicloni tropicali · [1–2] · ⟵ A3.10 · ▸ descrizione
+- **A5.8** Ondate di calore e siccità · [1–2] · ⟵ A3.3 · ▸ descrizione
+- **A5.9** Classificare i climi: Köppen · [1–2] · ⟵ B1.6 · ▸ descrizione
+- **A5.10** Albedo e bilancio energetico · [2] · ⟵ A3.5 · ▸ descrizione
+- **A5.11** Ciclo del carbonio e oceano che si acidifica · [2] · ⟵ A3.6 · ▸ descrizione
+- **A5.12** Circolazione termoalina e AMOC · [2–3] · ⟵ A3.2 · ▸ descrizione
+- **A5.13** Onde e maree · [1–2] · ⟵ A3.2 · ▸ descrizione
+- **A5.14** Fondali e pianure abissali · [1–2] · ⟵ A3.2 · ▸ descrizione
+- **A5.15** Ghiaccio marino, calotte, permafrost · [1–2] · ⟵ A3.12 · ▸ descrizione
+- **A5.16** Livello del mare · [1–2] · ⟵ A3.6 · ▸ descrizione
+- **A5.17** Bacini idrografici · [1] · ⟵ A3.1 · ▸ descrizione
+- **A5.18** Zone umide · [1] · ⟵ A3.1 · ▸ descrizione
+- **A5.19** Desertificazione · [1–2] · ⟵ A5.8 · ▸ descrizione
+- **A5.20** Qualità dell'aria e pianura padana · [1–2] · ⟵ A3.3 · ▸ descrizione
+- **A5.21** Accordi sul clima: da Rio a Parigi · [2] · ⟵ A3.8 · ⇄ dir:A3.1, dir:A3.15 · ▸ descrizione

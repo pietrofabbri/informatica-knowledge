@@ -64,3 +64,60 @@
 - **B3.12** Religioni precolombiane · [1–2] · ⟵ B3.4 · ▸ tradizione
 - **B3.13** Mitologia nordica e celtica · [1] · ⟵ B3.4 · ▸ tradizione
 - **B3.16** Testimoni di Geova, mormoni, avventisti · [2] · ⟵ B3.8 · ▸ tradizione
+
+## B4 Cristianesimi, ebraismi, islam: approfondire
+- **B4.1** Trinità e incarnazione · [2] · ⟵ B1.8 · ▸ tradizione
+- **B4.2** Grazia, peccato, salvezza · [2] · ⟵ B1.6 · ▸ tradizione
+- **B4.3** Sacramenti · [1] · ⟵ B1.6 · ▸ tradizione
+- **B4.4** Maria: culto e dogmi · [1–2] · ⟵ B1.19 · ▸ tradizione
+- **B4.5** Apostoli ed evangelisti · [1] · ⟵ B1.7 · ▸ tradizione
+- **B4.6** Papato e curia · [1–2] · ⟵ B1.9 · ⇄ sto:B4.13 · ▸ tradizione
+- **B4.7** Luterani, calvinisti, anglicani · [1–2] · ⟵ B1.9 · ▸ tradizione
+- **B4.8** Battisti, metodisti, quaccheri · [1–2] · ⟵ B4.7 · ▸ tradizione
+- **B4.9** Valdesi · [1–2] · ⟵ B1.9 · ▸ tradizione
+- **B4.10** Ortodossia: liturgia, icone, Athos · [1–2] · ⟵ B1.9 · ▸ tradizione
+- **B4.11** Ecumenismo · [2] · ⟵ B1.9 · ▸ tradizione
+- **B4.12** Teologia della liberazione · [2] · ⟵ B1.11 · ⇄ con:P5.11, fil:U2.13 · ▸ tradizione
+- **B4.13** Teologia femminista · [2–3] · ⟵ A1.18 · ▸ tradizione
+- **B4.14** Padri della Chiesa · [2] · ⟵ B1.8 · ⇄ con:O1.2 · ▸ tradizione
+- **B4.15** Apocrifi e Nag Hammadi · [2–3] · ⟵ B1.7 · ▸ tradizione
+- **B4.16** Manoscritti del Mar Morto · [2] · ⟵ B1.5 · ▸ tradizione
+- **B4.17** Pessach, Yom Kippur, Hanukkah · [1] · ⟵ B1.2 · ▸ tradizione
+- **B4.18** Messianismo · [2] · ⟵ B1.1 · ▸ tradizione
+- **B4.19** Chassidismo e Haskalah · [2] · ⟵ B1.22 · ▸ tradizione
+- **B4.20** Sionismo religioso e laico · [2] · ⟵ B1.22 · ▸ tradizione
+- **B4.21** Sciiti: duodecimani, ismailiti, zaiditi · [2] · ⟵ B1.12 · ▸ tradizione
+- **B4.22** Moschea, imam, comunità · [1] · ⟵ B1.12 · ▸ tradizione
+- **B4.23** Kalām: teologia islamica · [3] · ⟵ B1.23 · ≈ fil:I1.2 · ▸ tradizione
+- **B4.24** Riforma e pensiero islamico contemporaneo · [3] · ⟵ B4.23 · ⇄ fil:I1.13 · ▸ tradizione
+- **B4.25** Drusi, aleviti, yazidi · [2] · ⟵ B1.12 · ▸ tradizione
+
+## B5 Asia, antichi, altri mondi
+- **B5.1** Viṣṇu, Śiva, Devī: correnti hindu · [2] · ⟵ B2.2 · ▸ tradizione
+- **B5.2** Gaṇeśa, Hanumān, Kṛṣṇa · [1] · ⟵ B2.2 · ▸ tradizione
+- **B5.3** Tempio hindu e pūjā · [1] · ⟵ B2.1 · ▸ tradizione
+- **B5.4** Riformatori hindu: Rammohan Roy, Vivekananda · [2] · ⟵ B2.1 · ▸ tradizione
+- **B5.5** Avalokiteśvara, Tārā, Amitābha · [1–2] · ⟵ B2.8 · ▸ tradizione
+- **B5.6** Buddhismo e politica: Sri Lanka, Myanmar · [2] · ⟵ B2.7 · ▸ tradizione
+- **B5.7** Pantheon cinese e feste · [1–2] · ⟵ B3.1 · ▸ tradizione
+- **B5.8** Daoismo religioso · [2] · ⟵ B3.1 · ▸ tradizione
+- **B5.9** Kami, santuari, matsuri · [1] · ⟵ B3.3 · ▸ tradizione
+- **B5.10** Nuove religioni giapponesi · [2] · ⟵ B5.9 · ▸ tradizione
+- **B5.11** Osiride, Iside, Ra · [1] · ⟵ B3.11 · ▸ tradizione
+- **B5.12** Gilgamesh, Ištar, Marduk · [1] · ⟵ B3.11 · ▸ tradizione
+- **B5.13** Odino, Thor, Ragnarök · [1] · ⟵ B3.13 · ▸ tradizione
+- **B5.14** Druidi e dèi celtici · [1–2] · ⟵ B3.13 · ▸ tradizione
+- **B5.15** Miti slavi e baltici · [1–2] · ⟵ B3.4 · ▸ tradizione
+- **B5.16** Miti finnici: il Kalevala · [1–2] · ⟵ B3.4 · ▸ tradizione
+- **B5.17** Quetzalcóatl, Popol Vuh, Inti · [1–2] · ⟵ B3.12 · ▸ tradizione
+- **B5.18** Miti africani: Anansi, orisha · [2] · ⟵ B3.6 · ▸ tradizione
+- **B5.19** Miti dei nativi nordamericani · [2] · ⟵ B3.6 · ▸ tradizione
+- **B5.20** Miti polinesiani: Māui · [2] · ⟵ B3.6 · ▸ tradizione
+- **B5.21** Mandei e altre minoranze del Vicino Oriente · [2] · ⟵ B3.5 · ▸ tradizione
+- **B5.22** Gnosticismo · [2] · ⟵ B3.4 · ▸ tradizione
+- **B5.23** Ermetismo, alchimia, cabala cristiana · [2–3] · ⟵ B5.22 · ▸ tradizione
+- **B5.24** Rosacroce, massoneria, occultismo · [2] · ⟵ B5.23 · ⇄ con:S3.8 · ▸ tradizione
+- **B5.25** Satanismo: storia di un'accusa e di un movimento · [2] · ⟵ B3.8 · ▸ tradizione
+- **B5.26** UFO e credenze di oggi · [2] · ⟵ B3.9 · ▸ tradizione
+- **B5.27** Rastafari · [2] · ⟵ B3.8 · ▸ tradizione
+- **B5.28** Scientology e controversie · [2] · ⟵ B3.10 · ▸ tradizione

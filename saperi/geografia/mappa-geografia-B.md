@@ -47,3 +47,61 @@
 - **B3.12** Turismo: luoghi che cambiano · [1–2] · ⟵ B3.4 · ▸ teoria
 - **B3.13** Sviluppo e disuguaglianza tra paesi · [2] · ⟵ B3.1 · ⟶ eco:B1.2 · ▸ teoria
 - **B3.14** Aree interne e spopolamento · [1–2] · ⟵ B3.3, B2.8 · ▸ teoria
+
+## B4 Regioni del mondo più da vicino
+- **B4.1** Mediterraneo: isole e penisole · [1] · ⟵ B2.1 · ⇄ cla:A2.4 · ▸ descrizione
+- **B4.2** Alpi e Appennini · [1] · ⟵ B2.8 · ▸ descrizione
+- **B4.3** Fiumi e laghi d'Italia · [1] · ⟵ B2.8 · ▸ descrizione
+- **B4.4** Regioni italiane: nord, centro, sud, isole · [1] · ⟵ B2.8 · ▸ descrizione
+- **B4.5** Europa atlantica: Irlanda, Bretagna, Galizia · [1] · ⟵ B2.7 · ▸ descrizione
+- **B4.6** Europa centrale e danubiana · [1] · ⟵ B2.7 · ▸ descrizione
+- **B4.7** Scandinavia e Baltico · [1] · ⟵ B2.7 · ▸ descrizione
+- **B4.8** Balcani · [1–2] · ⟵ B2.7 · ⇄ tea:H2.7, sto:B6.17 · ▸ descrizione
+- **B4.9** Russia e steppe · [1–2] · ⟵ B2.7 · ⇄ sto:B1.12 · ▸ descrizione
+- **B4.10** Penisola arabica e Golfo · [1–2] · ⟵ B2.5 · ▸ descrizione
+- **B4.11** Iran, Afghanistan, Asia centrale · [1–2] · ⟵ B2.5 · ▸ descrizione
+- **B4.12** Pakistan, Bangladesh, Sri Lanka · [1–2] · ⟵ B2.3 · ▸ descrizione
+- **B4.13** Sud-est asiatico: penisola e arcipelaghi · [1–2] · ⟵ B1.5 · ⇄ sto:B3.9, con:K3.9 · ▸ descrizione
+- **B4.14** Giappone e Corea · [1] · ⟵ B1.5 · ⇄ sto:D4.15, sin:A2.5 · ▸ descrizione
+- **B4.15** Nordafrica e Sahara · [1] · ⟵ B2.6 · ▸ descrizione
+- **B4.16** Sahel e Africa occidentale · [1–2] · ⟵ B2.6 · ⇄ mus:B2.12, tea:G2.1 · ▸ descrizione
+- **B4.17** Africa orientale e Rift · [1–2] · ⟵ B2.6 · ▸ descrizione
+- **B4.18** Africa centrale: il bacino del Congo · [1–2] · ⟵ B2.6 · ▸ descrizione
+- **B4.19** Africa australe · [1–2] · ⟵ B2.6 · ▸ descrizione
+- **B4.20** Nord America: scudo, praterie, Rocciose · [1] · ⟵ B2.9 · ▸ descrizione
+- **B4.21** Messico, America centrale, Caraibi · [1] · ⟵ B2.9 · ▸ descrizione
+- **B4.22** Ande · [1] · ⟵ B2.9 · ▸ descrizione
+- **B4.23** Amazzonia · [1–2] · ⟵ B2.9 · ▸ descrizione
+- **B4.24** Australia e Nuova Zelanda · [1] · ⟵ B2.10 · ▸ descrizione
+- **B4.25** Melanesia, Micronesia, Polinesia · [1–2] · ⟵ B2.10 · ▸ descrizione
+- **B4.26** Stretti e canali: Suez, Panama, Hormuz, Malacca · [2] · ⟵ B3.10 · ▸ descrizione
+- **B4.27** Metropoli del mondo: Tokyo, Lagos, San Paolo, Delhi · [1–2] · ⟵ B3.4 · ▸ descrizione
+- **B4.28** Emilia-Romagna: tra Po, Appennino e Adriatico · [1] · ⟵ B2.12 · ▸ descrizione
+- **B4.29** Sicilia e Sardegna · [1] · ⟵ B4.4 · ▸ descrizione
+- **B4.30** Isole britanniche · [1] · ⟵ B4.5 · ▸ descrizione
+- **B4.31** Penisola iberica · [1] · ⟵ B2.7 · ▸ descrizione
+- **B4.32** Francia: mari, massicci, pianure · [1] · ⟵ B2.7 · ▸ descrizione
+- **B4.33** Germania e Paesi Bassi · [1] · ⟵ B2.7 · ▸ descrizione
+- **B4.34** Grecia, Cipro, Turchia · [1] · ⟵ B4.1 · ▸ descrizione
+- **B4.35** Caucaso · [1–2] · ⟵ B4.9 · ▸ descrizione
+- **B4.36** Vietnam, Thailandia, Birmania · [1] · ⟵ B4.13 · ▸ descrizione
+- **B4.37** Indonesia, Filippine, Malaysia · [1] · ⟵ B4.13 · ▸ descrizione
+- **B4.38** Etiopia, Kenya, Tanzania · [1] · ⟵ B4.17 · ▸ descrizione
+- **B4.39** Nigeria, Ghana, Senegal · [1] · ⟵ B4.16 · ▸ descrizione
+- **B4.40** Brasile · [1] · ⟵ B4.23 · ▸ descrizione
+- **B4.41** Argentina, Cile, Uruguay · [1] · ⟵ B4.22 · ▸ descrizione
+- **B4.42** Canada e Alaska · [1] · ⟵ B4.20 · ▸ descrizione
+
+## B5 Geografia umana
+- **B5.1** Città: funzioni, reti, gerarchie · [2] · ⟵ B3.4 · ▸ teoria
+- **B5.2** Quartieri informali · [1–2] · ⟵ B3.4 · ▸ teoria
+- **B5.3** Paesaggi agrari: terrazze, campi aperti, bonifiche · [1–2] · ⟵ B3.9 · ▸ teoria
+- **B5.4** Land grabbing · [2] · ⟵ B3.9 · ▸ teoria
+- **B5.5** Miniere e metalli critici · [2] · ⟵ B3.5 · ▸ teoria
+- **B5.6** Geografia della salute · [2] · ⟵ B3.13 · ⇄ med:F2.1 · ▸ teoria
+- **B5.7** Geografia culturale e senso del luogo · [2] · ⟵ B1.10 · ⇄ psi:Q4.4 · ▸ teoria
+- **B5.8** Geografie femministe e postcoloniali · [3] · ⟵ B1.4 · ▸ teoria
+- **B5.9** Telerilevamento · [2] · ⟵ B1.8 · ⇄ inf:S6.5 · ▸ teoria
+- **B5.10** Rotte dei migranti · [1–2] · ⟵ B3.1 · ▸ teoria
+- **B5.11** Diaspore · [1–2] · ⟵ B5.10 · ▸ teoria
+- **B5.12** Patrimonio UNESCO · [2] · ⟵ B1.10 · ▸ teoria

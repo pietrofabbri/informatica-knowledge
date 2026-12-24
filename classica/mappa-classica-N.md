@@ -37,9 +37,14 @@
 - **N4.2** Isocrate e la scuola · [2] · ⟵ N4.1 · ▸ storia
 - **N4.3** Demostene contro Filippo · [2] · ⟵ N4.2 · ▸ storia
 - **N4.4** Discorsi giudiziari come finestra sulla vita quotidiana · [2] · ⟵ N4.1 · ▸ storia
+- **N4.5** Antifonte e le prime accuse per omicidio · [2] · ⟵ N4.1 · ▸ storia
+- **N4.6** Eschine contro Demostene · [2] · ⟵ N4.3 · ▸ storia
+- **N4.7** Donne nei tribunali: Contro Neera · [2] · ⟵ N4.4 · ▸ storia
 
 ## N5 Prosa filosofica
 - **N5.1** Il dialogo come genere letterario · [2] · ⟵ N2.2 · ⇄ fil:B2.2 · ▸ storia
 - **N5.2** Platone scrittore: miti e immagini · [2] · ⟵ N5.1 · ⇄ fil:B2.5 · ▸ storia
 - **N5.3** Aristotele: trattati, appunti, stile · [2–3] · ⟵ N5.2 · ▸ storia
 - **N5.4** Il corpus ippocratico · [2] · ⟵ N3.1 · ⇄ fil:P3.9 · ▸ storia
+- **N5.5** Teofrasto: i Caratteri · [2] · ⟵ N5.3 · ▸ storia
+- **N5.6** Protrettico e diatriba: filosofia per tutti · [2–3] · ⟵ N5.1 · ▸ storia

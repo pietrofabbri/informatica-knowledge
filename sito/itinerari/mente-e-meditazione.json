@@ -1,0 +1,525 @@
+{
+  "formato": "itinerario-mappe-della-conoscenza",
+  "versione_formato": "1.0",
+  "nome": "Mente, attenzione, meditazione",
+  "descrizione": "Che cosa la psicologia sa dell'attenzione, come le pratiche contemplative la allenano, che cosa mostrano gli studi.",
+  "creato": "2026-12-24T18:00:00Z",
+  "modificato": "2026-12-24T18:00:00Z",
+  "origine": {
+    "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/",
+    "argomenti": 12619,
+    "licenza": "CC BY-SA 4.0"
+  },
+  "conosciuti": [],
+  "passi": [
+    {
+      "numero": 1,
+      "id": "psi:F1.1",
+      "titolo": "Che cos'è l'attenzione",
+      "disciplina": "Psicologia",
+      "area": "Attenzione, coscienza",
+      "difficolta": [
+        1,
+        1
+      ],
+      "ruolo": "partenza",
+      "gradino": 1,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#psi:F1.1"
+    },
+    {
+      "numero": 2,
+      "id": "psi:F1.7",
+      "titolo": "Attenzione sostenuta e vigilanza",
+      "disciplina": "Psicologia",
+      "area": "Attenzione, coscienza",
+      "difficolta": [
+        2,
+        2
+      ],
+      "ruolo": "meta",
+      "gradino": 2,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#psi:F1.7"
+    },
+    {
+      "numero": 3,
+      "id": "con:A1.1",
+      "titolo": "Contemplare, meditare, pregare, riflettere: parole vicine, non sinonimi",
+      "disciplina": "Studi contemplativi",
+      "area": "Orientarsi",
+      "difficolta": [
+        1,
+        1
+      ],
+      "ruolo": "prerequisito",
+      "per": "con:B1.1",
+      "gradino": 1,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#con:A1.1"
+    },
+    {
+      "numero": 4,
+      "id": "con:A1.2",
+      "titolo": "Attenzione e presenza: il minimo comune delle pratiche",
+      "disciplina": "Studi contemplativi",
+      "area": "Orientarsi",
+      "difficolta": [
+        1,
+        1
+      ],
+      "ruolo": "prerequisito",
+      "per": "con:B1.1",
+      "gradino": 2,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#con:A1.2"
+    },
+    {
+      "numero": 5,
+      "id": "con:B1.1",
+      "titolo": "Attenzione focalizzata e monitoraggio aperto",
+      "disciplina": "Studi contemplativi",
+      "area": "Famiglie di pratiche",
+      "difficolta": [
+        2,
+        2
+      ],
+      "ruolo": "meta",
+      "gradino": 3,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#con:B1.1"
+    },
+    {
+      "numero": 6,
+      "id": "con:B2.1",
+      "titolo": "Stare seduti in silenzio per pochi minuti",
+      "disciplina": "Studi contemplativi",
+      "area": "Famiglie di pratiche",
+      "difficolta": [
+        1,
+        1
+      ],
+      "ruolo": "prerequisito",
+      "per": "con:F3.4",
+      "gradino": 3,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#con:B2.1"
+    },
+    {
+      "numero": 7,
+      "id": "con:B2.2",
+      "titolo": "Attenzione al respiro naturale",
+      "disciplina": "Studi contemplativi",
+      "area": "Famiglie di pratiche",
+      "difficolta": [
+        1,
+        1
+      ],
+      "ruolo": "prerequisito",
+      "per": "con:F3.4",
+      "gradino": 4,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#con:B2.2"
+    },
+    {
+      "numero": 8,
+      "id": "con:B2.4",
+      "titolo": "Accorgersi della distrazione e tornare",
+      "disciplina": "Studi contemplativi",
+      "area": "Famiglie di pratiche",
+      "difficolta": [
+        1,
+        1
+      ],
+      "ruolo": "prerequisito",
+      "per": "con:F3.4",
+      "gradino": 5,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#con:B2.4"
+    },
+    {
+      "numero": 9,
+      "id": "con:B3.1",
+      "titolo": "Osservare sensazioni, emozioni, pensieri",
+      "disciplina": "Studi contemplativi",
+      "area": "Famiglie di pratiche",
+      "difficolta": [
+        1,
+        2
+      ],
+      "ruolo": "prerequisito",
+      "per": "con:F3.4",
+      "gradino": 6,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#con:B3.1"
+    },
+    {
+      "numero": 10,
+      "id": "con:A1.5",
+      "titolo": "Pratica, tecnica, disciplina, via, stile di vita",
+      "disciplina": "Studi contemplativi",
+      "area": "Orientarsi",
+      "difficolta": [
+        1,
+        2
+      ],
+      "ruolo": "prerequisito",
+      "per": "con:F3.4",
+      "gradino": 2,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#con:A1.5"
+    },
+    {
+      "numero": 11,
+      "id": "con:A1.6",
+      "titolo": "Tradizione, scuola, lignaggio, movimento: come si trasmette una pratica",
+      "disciplina": "Studi contemplativi",
+      "area": "Orientarsi",
+      "difficolta": [
+        1,
+        2
+      ],
+      "ruolo": "prerequisito",
+      "per": "con:F3.4",
+      "gradino": 3,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#con:A1.6"
+    },
+    {
+      "numero": 12,
+      "id": "con:F1.1",
+      "titolo": "Vita di Siddhattha Gotama: storia e leggenda",
+      "disciplina": "Studi contemplativi",
+      "area": "Antico e Theravāda",
+      "difficolta": [
+        1,
+        1
+      ],
+      "ruolo": "prerequisito",
+      "per": "con:F3.4",
+      "gradino": 4,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#con:F1.1"
+    },
+    {
+      "numero": 13,
+      "id": "con:F1.2",
+      "titolo": "La via di mezzo",
+      "disciplina": "Studi contemplativi",
+      "area": "Antico e Theravāda",
+      "difficolta": [
+        1,
+        2
+      ],
+      "ruolo": "prerequisito",
+      "per": "con:F3.4",
+      "gradino": 5,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#con:F1.2"
+    },
+    {
+      "numero": 14,
+      "id": "con:F1.3",
+      "titolo": "Le quattro nobili verità",
+      "disciplina": "Studi contemplativi",
+      "area": "Antico e Theravāda",
+      "difficolta": [
+        1,
+        2
+      ],
+      "ruolo": "prerequisito",
+      "per": "con:F3.4",
+      "gradino": 6,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#con:F1.3"
+    },
+    {
+      "numero": 15,
+      "id": "con:F1.4",
+      "titolo": "Il nobile ottuplice sentiero",
+      "disciplina": "Studi contemplativi",
+      "area": "Antico e Theravāda",
+      "difficolta": [
+        2,
+        2
+      ],
+      "ruolo": "prerequisito",
+      "per": "con:F3.4",
+      "gradino": 7,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#con:F1.4"
+    },
+    {
+      "numero": 16,
+      "id": "con:F3.1",
+      "titolo": "Satipaṭṭhāna: quattro fondamenti della presenza mentale",
+      "disciplina": "Studi contemplativi",
+      "area": "Antico e Theravāda",
+      "difficolta": [
+        2,
+        3
+      ],
+      "ruolo": "prerequisito",
+      "per": "con:F3.4",
+      "gradino": 8,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#con:F3.1"
+    },
+    {
+      "numero": 17,
+      "id": "con:F3.4",
+      "titolo": "Samatha e vipassanā",
+      "disciplina": "Studi contemplativi",
+      "area": "Antico e Theravāda",
+      "difficolta": [
+        2,
+        3
+      ],
+      "ruolo": "meta",
+      "gradino": 9,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#con:F3.4"
+    },
+    {
+      "numero": 18,
+      "id": "con:A4.1",
+      "titolo": "Racconto di un'esperienza e interpretazione dell'esperienza",
+      "disciplina": "Studi contemplativi",
+      "area": "Orientarsi",
+      "difficolta": [
+        1,
+        2
+      ],
+      "ruolo": "prerequisito",
+      "per": "con:U3.2",
+      "gradino": 3,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#con:A4.1"
+    },
+    {
+      "numero": 19,
+      "id": "con:A4.2",
+      "titolo": "Dottrina, istruzione pratica, testimonianza, risultato di ricerca",
+      "disciplina": "Studi contemplativi",
+      "area": "Orientarsi",
+      "difficolta": [
+        2,
+        2
+      ],
+      "ruolo": "prerequisito",
+      "per": "con:U3.2",
+      "gradino": 4,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#con:A4.2"
+    },
+    {
+      "numero": 20,
+      "id": "con:U1.1",
+      "titolo": "Che cosa misura uno studio sulla meditazione",
+      "disciplina": "Studi contemplativi",
+      "area": "Scienza contemplativa",
+      "difficolta": [
+        2,
+        3
+      ],
+      "ruolo": "prerequisito",
+      "per": "con:U3.2",
+      "gradino": 5,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#con:U1.1"
+    },
+    {
+      "numero": 21,
+      "id": "con:U1.2",
+      "titolo": "Gruppi di controllo passivi e attivi",
+      "disciplina": "Studi contemplativi",
+      "area": "Scienza contemplativa",
+      "difficolta": [
+        2,
+        3
+      ],
+      "ruolo": "prerequisito",
+      "per": "con:U3.2",
+      "gradino": 6,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#con:U1.2"
+    },
+    {
+      "numero": 22,
+      "id": "con:U3.1",
+      "titolo": "Meditazione e attenzione",
+      "disciplina": "Studi contemplativi",
+      "area": "Scienza contemplativa",
+      "difficolta": [
+        2,
+        3
+      ],
+      "ruolo": "prerequisito",
+      "per": "con:U3.2",
+      "gradino": 7,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#con:U3.1"
+    },
+    {
+      "numero": 23,
+      "id": "con:U3.2",
+      "titolo": "Meditazione e memoria di lavoro",
+      "disciplina": "Studi contemplativi",
+      "area": "Scienza contemplativa",
+      "difficolta": [
+        3,
+        3
+      ],
+      "ruolo": "meta",
+      "gradino": 8,
+      "fatto": false,
+      "nota": "",
+      "indirizzo": "https://pietrofabbri.github.io/informatica-knowledge/#con:U3.2"
+    }
+  ],
+  "legami": [
+    {
+      "da": "psi:F1.1",
+      "a": "psi:F1.7",
+      "tipo": "serve"
+    },
+    {
+      "da": "psi:F1.1",
+      "a": "con:A1.2",
+      "tipo": "vicino"
+    },
+    {
+      "da": "con:A1.1",
+      "a": "con:A1.2",
+      "tipo": "serve"
+    },
+    {
+      "da": "con:A1.2",
+      "a": "con:B1.1",
+      "tipo": "serve"
+    },
+    {
+      "da": "con:A1.2",
+      "a": "con:B2.1",
+      "tipo": "serve"
+    },
+    {
+      "da": "con:B2.1",
+      "a": "con:B2.2",
+      "tipo": "serve"
+    },
+    {
+      "da": "con:B2.2",
+      "a": "con:B2.4",
+      "tipo": "serve"
+    },
+    {
+      "da": "con:B2.4",
+      "a": "con:B3.1",
+      "tipo": "serve"
+    },
+    {
+      "da": "con:A1.1",
+      "a": "con:A1.5",
+      "tipo": "serve"
+    },
+    {
+      "da": "con:A1.5",
+      "a": "con:A1.6",
+      "tipo": "serve"
+    },
+    {
+      "da": "con:A1.6",
+      "a": "con:F1.1",
+      "tipo": "serve"
+    },
+    {
+      "da": "con:F1.1",
+      "a": "con:F1.2",
+      "tipo": "serve"
+    },
+    {
+      "da": "con:F1.2",
+      "a": "con:F1.3",
+      "tipo": "serve"
+    },
+    {
+      "da": "con:F1.3",
+      "a": "con:F1.4",
+      "tipo": "serve"
+    },
+    {
+      "da": "con:B3.1",
+      "a": "con:F3.1",
+      "tipo": "serve"
+    },
+    {
+      "da": "con:F1.4",
+      "a": "con:F3.1",
+      "tipo": "serve"
+    },
+    {
+      "da": "con:F3.1",
+      "a": "con:F3.4",
+      "tipo": "serve"
+    },
+    {
+      "da": "con:A1.2",
+      "a": "con:A4.1",
+      "tipo": "serve"
+    },
+    {
+      "da": "con:A4.1",
+      "a": "con:A4.2",
+      "tipo": "serve"
+    },
+    {
+      "da": "con:A4.2",
+      "a": "con:U1.1",
+      "tipo": "serve"
+    },
+    {
+      "da": "con:U1.1",
+      "a": "con:U1.2",
+      "tipo": "serve"
+    },
+    {
+      "da": "con:B2.4",
+      "a": "con:U3.1",
+      "tipo": "serve"
+    },
+    {
+      "da": "con:U1.2",
+      "a": "con:U3.1",
+      "tipo": "serve"
+    },
+    {
+      "da": "con:U3.1",
+      "a": "con:U3.2",
+      "tipo": "serve"
+    }
+  ],
+  "prerequisiti_mancanti": []
+}

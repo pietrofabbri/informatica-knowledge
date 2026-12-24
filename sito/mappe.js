@@ -6,8 +6,8 @@ window.Mappe = (() => {
   const nome = (new URLSearchParams(location.search).get('mappa') || 'informatica').replace(/[^a-z]/g, '');
   const INVERSO = { richiede: 'serve a', sostiene: 'sorretto da' };
   // un colore fisso per disciplina (fondo chiaro); gli stessi, con la versione scura, sono in insieme/index.html (--c-xxx) e in atlante.js (TINTE)
-  const COLORE = { inf: '#257de0', log: '#f47230', con: '#00b894', lin: '#f2a600', psi: '#ee7fac', fil: '#008a17', cla: '#6a4ce2', san: '#d0333a', sin: '#8a6a45', ped: '#b5179e' };
-  // i saperi di supporto (17 discipline piccole) hanno il colore della loro famiglia, volutamente smorzato, e sempre il nome accanto
+  const COLORE = { inf: '#257de0', log: '#f47230', con: '#00b894', lin: '#f2a600', psi: '#ee7fac', fil: '#008a17', cla: '#6a4ce2', san: '#d0333a', sin: '#8a6a45', ped: '#b5179e', mus: '#0092ad', tea: '#7ba300' };
+  // i saperi di supporto (16 discipline) hanno il colore della loro famiglia, volutamente smorzato, e sempre il nome accanto
   const FAMIGLIE = { scienze: ['Scienze e tecnica', '#4f7391'], societa: ['Società', '#7f8a2f'], arti: ['Storia, arti, religioni', '#a06aa8'] };
   let info = {}, ponti = {}, elenco = [], base = '';
   const url = (m, resto = '') => (m === 'informatica' ? '?' : `?mappa=${m}`) + resto;

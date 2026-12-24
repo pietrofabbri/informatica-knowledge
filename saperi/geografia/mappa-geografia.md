@@ -1,18 +1,18 @@
 # Mappa: Geografia, Terra, clima. Documento madre
 
-**Versione:** 0.2.0 (prima stesura, ampliata) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.3.0 (prima stesura, ampliata due volte) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Gruppo:** Scienze e tecnica · **Codice:** `geo` · **Regole comuni:** [`../README.md`](../README.md) · **Progetto:** `../../PROGETTO.md`
 
-**Ambito:** rocce e tempo profondo, clima, carte, regioni, popolazioni.
+**Ambito:** rocce, forme del terreno, tempo profondo, aria e acqua, clima, carte, regioni del mondo, geografia umana.
 
-**Stato:** 70 nodi in 2 aree, 72 archi di prerequisito; 28 nodi aggiunti nella versione 0.2.0. È una **prima stesura non ancora rivista da una persona**.
+**Stato:** 167 nodi in 2 aree, 169 archi di prerequisito; 97 nodi aggiunti nella versione 0.3.0. È una **prima stesura non ancora rivista da una persona**.
 
 Copre i temi principali della disciplina, non tutti: è meno fitta delle mappe principali.
 
 ## Alberatura
 
-- **[A](mappa-geografia-A.md) La Terra che cambia** (33 nodi): A1 Rocce e tempo; A2 Datare; A3 Aria, acqua, clima.
-- **[B](mappa-geografia-B.md) Luoghi e persone** (37 nodi): B1 Leggere lo spazio; B2 Regioni richiamate dalle altre mappe; B3 Popolazioni.
+- **[A](mappa-geografia-A.md) La Terra che cambia** (76 nodi): A1 Rocce e tempo; A2 Datare; A3 Aria, acqua, clima; A4 Rocce, suoli, forme; A5 Aria e acqua.
+- **[B](mappa-geografia-B.md) Luoghi e persone** (91 nodi): B1 Leggere lo spazio; B2 Regioni richiamate dalle altre mappe; B3 Popolazioni; B4 Regioni del mondo più da vicino; B5 Geografia umana.
 
 ## Legami
 
@@ -22,5 +22,6 @@ Copre i temi principali della disciplina, non tutti: è meno fitta delle mappe p
 
 ## Registro modifiche
 
+- **v0.3.0 (24/12/2026)**: 97 nodi nuovi, scelti confrontando la mappa con le liste di voci fondamentali di Wikipedia (livelli 3–5, dati del 15/10/2026) e scartando i doppioni. Codici esistenti invariati.
 - **v0.2.0 (24/12/2026)**: 28 nodi nuovi, in coda ai rami o in rami nuovi; tolti dalla lista dei candidati quelli che un'altra mappa aveva già. Codici esistenti invariati.
 - **v0.1.0 (24/12/2026)**: la disciplina ha una mappa propria; prima era un'area della mappa unica "Saperi di supporto" (corrispondenza dei codici in `../../id-ritirati.json`).

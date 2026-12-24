@@ -31,3 +31,5 @@
 - **G3.1** Infinito e infinito sostantivato · [1] · ⟵ G2.4 · ▸ descrizione
 - **G3.2** Participio: la forma preferita dal greco · [1] · ⟵ G3.1 · ▸ descrizione
 - **G3.3** Aggettivi verbali in -tos e -teos · [2] · ⟵ G3.2 · ▸ descrizione
+- **G3.4** Participio perfetto: stato raggiunto · [2–3] · ⟵ G3.2 · ▸ descrizione
+- **G3.5** Infinito con valore di comando · [2–3] · ⟵ G3.1 · ▸ descrizione

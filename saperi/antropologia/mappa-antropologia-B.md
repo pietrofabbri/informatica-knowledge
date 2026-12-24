@@ -7,9 +7,9 @@
 
 ## B1 Riti
 - **B1.1** Abitudine, cerimonia, rito: tre cose diverse · [1] · ⟵ A1.1 · ⟶ ped:I2.5 · ▸ teoria
-- **B1.2** Rito: che cosa fa un'azione ripetuta e condivisa · [1–2] · ⟵ B1.1 · ⟶ cla:U2.1, con:T9.3, lin:T4.2, psi:Q2.4 · ▸ teoria
+- **B1.2** Rito: che cosa fa un'azione ripetuta e condivisa · [1–2] · ⟵ B1.1 · ⟶ cla:U2.1, con:T9.3, lin:T4.2, psi:Q2.4, tea:B1.4, tea:E1.1, tea:H3.3 · ▸ teoria
 - **B1.3** Riti di passaggio: separarsi, stare sulla soglia, rientrare · [1–2] · ⟵ B1.2 · ⟶ con:B9.8, con:W3.10, fil:V2.6, ped:C1.1, psi:M3.1 · ▸ teoria
-- **B1.4** Soglia e comunità: Turner · [2–3] · ⟵ B1.3 · ⟶ con:W3.10 · ▸ teoria
+- **B1.4** Soglia e comunità: Turner · [2–3] · ⟵ B1.3 · ⟶ con:W3.10, tea:J1.2 · ▸ teoria
 - **B1.5** Morte e lutto: riti a confronto · [1–2] · ⟵ B1.3 · ⟶ cla:U2.10, con:H3.12, fil:V2.2, psi:M4.11 · ▸ teoria
 - **B1.6** Festa, carnevale, mondo alla rovescia · [1–2] · ⟵ B1.8 · ⟶ cla:U2.1 · ▸ teoria
 - **B1.7** Sacrificio: teorie a confronto · [2–3] · ⟵ B1.2, B2.1 · ⟶ cla:U2.1 · ▸ teoria
@@ -43,3 +43,19 @@
 - **B3.9** Antropologia medica: malattia vissuta, spiegata, trattata · [2] · ⟵ B3.1 · ▸ teoria
 - **B3.10** Guarire con le piante: etnobotanica · [2] · ⟵ B3.1 · ▸ teoria
 - **B3.11** Corpo, violenza strutturale, salute globale: Farmer · [2–3] · ⟵ B3.9 · ▸ teoria
+
+## B4 Feste, cibo, gioco
+- **B4.1** Natale, Pasqua, solstizi: feste e origini · [1] · ⟵ B1.6 · ▸ descrizione
+- **B4.2** Capodanni del mondo · [1] · ⟵ B1.6 · ▸ descrizione
+- **B4.3** Giorno dei morti, Ognissanti, Halloween · [1] · ⟵ B1.5 · ▸ descrizione
+- **B4.4** Feste patronali e processioni · [1] · ⟵ B1.6 · ▸ descrizione
+- **B4.5** Matrimoni nel mondo · [2] · ⟵ C1.3 · ▸ descrizione
+- **B4.6** Tavola: posate, mani, bacchette · [1] · ⟵ B1.8 · ▸ descrizione
+- **B4.7** Tè, caffè, vino: bere insieme · [1] · ⟵ B1.8 · ▸ descrizione
+- **B4.8** Pane nelle culture · [1] · ⟵ B1.8 · ▸ descrizione
+- **B4.9** Tabù alimentari · [2] · ⟵ B2.4 · ▸ descrizione
+- **B4.10** Giochi tradizionali dei bambini · [1] · ⟵ A1.7 · ▸ descrizione
+- **B4.11** Doni di nascita, di nozze, di Natale · [2] · ⟵ B2.1 · ▸ descrizione
+- **B4.12** Saluti, inchini, gesti · [1] · ⟵ A1.2 · ▸ descrizione
+- **B4.13** Folklore italiano: befane, janas, monacielli · [1] · ⟵ B2.8 · ▸ descrizione
+- **B4.14** Artigianato e trasmissione del saper fare · [1–2] · ⟵ C2.3 · ▸ descrizione

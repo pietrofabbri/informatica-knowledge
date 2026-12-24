@@ -1,6 +1,6 @@
 # Mappa della logica: documento madre
 
-**Versione:** 0.2.0 (solo conoscenza) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.3.0 (solo conoscenza) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge>, cartella `logica/`. **Progetto generale:** `../PROGETTO.md`.
 
 ## Che cos'è
@@ -9,7 +9,7 @@ Una mappa della logica come **grafo orientato aciclico delle propedeuticità**: 
 
 È la seconda mappa di un progetto che vuole collegare logica, informatica, linguistica, psicologia, studi contemplativi e alcuni temi di filosofia. La logica fa da cerniera: per questo ogni nodo può indicare con quali altre discipline va collegato.
 
-**Stato:** 1022 nodi, 1434 archi di prerequisito, 132 rami, 23 aree in 6 gruppi; 1018 collegamenti con le altre mappe. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**: livelli e prerequisiti vanno controllati area per area.
+**Stato:** 1047 nodi, 1459 archi di prerequisito, 132 rami, 23 aree in 6 gruppi; 1018 collegamenti con le altre mappe. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**: livelli e prerequisiti vanno controllati area per area.
 
 ## Formato di un nodo
 
@@ -27,18 +27,18 @@ Una mappa della logica come **grafo orientato aciclico delle propedeuticità**: 
 
 | Gruppo | Aree (numero di nodi) |
 |---|---|
-| **Argomentare** | [A](mappa-logica-A.md) Concetti di base (51)<br>[B](mappa-logica-B.md) Logica informale e argomentazione (67)<br>[E](mappa-logica-E.md) Sillogistica e logica dei termini (28) |
-| **Logica classica** | [C](mappa-logica-C.md) Logica proposizionale (72)<br>[D](mappa-logica-D.md) Logica dei predicati (69)<br>[F](mappa-logica-F.md) Dimostrazioni e metodo matematico (46) |
-| **Metalogica e fondamenti** | [G](mappa-logica-G.md) Teoria della dimostrazione (42)<br>[H](mappa-logica-H.md) Teoria dei modelli (51)<br>[I](mappa-logica-I.md) Calcolabilità e incompletezza (50)<br>[J](mappa-logica-J.md) Teoria degli insiemi (62)<br>[K](mappa-logica-K.md) Algebra e categorie della logica (30) |
-| **Logiche non classiche** | [L](mappa-logica-L.md) Logica modale (38)<br>[M](mappa-logica-M.md) Tempo, conoscenza, norme, azione (46)<br>[N](mappa-logica-N.md) Logiche costruttive e sottostrutturali (32)<br>[O](mappa-logica-O.md) Logiche a più valori e della contraddizione (33)<br>[P](mappa-logica-P.md) Condizionali, incertezza, ragionamento rivedibile (42) |
-| **Logica e calcolo** | [Q](mappa-logica-Q.md) Logica computazionale (50)<br>[R](mappa-logica-R.md) Lambda calcolo e tipi (23) |
-| **Mente, lingua, culture** | [S](mappa-logica-S.md) Filosofia della logica (50)<br>[T](mappa-logica-T.md) Logica e linguaggio naturale (31)<br>[U](mappa-logica-U.md) Psicologia del ragionamento (40)<br>[V](mappa-logica-V.md) Tradizioni logiche nel mondo (40)<br>[W](mappa-logica-W.md) Storia (29) |
+| **Argomentare** | [A](mappa-logica-A.md) Concetti di base (51)<br>[B](mappa-logica-B.md) Logica informale e argomentazione (70)<br>[E](mappa-logica-E.md) Sillogistica e logica dei termini (28) |
+| **Logica classica** | [C](mappa-logica-C.md) Logica proposizionale (72)<br>[D](mappa-logica-D.md) Logica dei predicati (69)<br>[F](mappa-logica-F.md) Dimostrazioni e metodo matematico (48) |
+| **Metalogica e fondamenti** | [G](mappa-logica-G.md) Teoria della dimostrazione (44)<br>[H](mappa-logica-H.md) Teoria dei modelli (55)<br>[I](mappa-logica-I.md) Calcolabilità e incompletezza (50)<br>[J](mappa-logica-J.md) Teoria degli insiemi (62)<br>[K](mappa-logica-K.md) Algebra e categorie della logica (30) |
+| **Logiche non classiche** | [L](mappa-logica-L.md) Logica modale (39)<br>[M](mappa-logica-M.md) Tempo, conoscenza, norme, azione (49)<br>[N](mappa-logica-N.md) Logiche costruttive e sottostrutturali (34)<br>[O](mappa-logica-O.md) Logiche a più valori e della contraddizione (35)<br>[P](mappa-logica-P.md) Condizionali, incertezza, ragionamento rivedibile (42) |
+| **Logica e calcolo** | [Q](mappa-logica-Q.md) Logica computazionale (50)<br>[R](mappa-logica-R.md) Lambda calcolo e tipi (26) |
+| **Mente, lingua, culture** | [S](mappa-logica-S.md) Filosofia della logica (50)<br>[T](mappa-logica-T.md) Logica e linguaggio naturale (31)<br>[U](mappa-logica-U.md) Psicologia del ragionamento (40)<br>[V](mappa-logica-V.md) Tradizioni logiche nel mondo (43)<br>[W](mappa-logica-W.md) Storia (29) |
 
 ## Alberatura
 
 **A Concetti di base** (51 nodi): A1 Ragionamenti e argomenti; A2 Validità e verità; A3 Tipi di inferenza; A4 Linguaggio e metalinguaggio; A5 Concetti e definizioni; A6 Principi logici generali.
 
-**B Logica informale e argomentazione** (67 nodi): B1 Analizzare un argomento; B2 Schemi argomentativi; B3 Fallacie formali; B4 Fallacie informali; B5 Dialogo e discussione critica; B6 Retorica e persuasione; B7 Pensiero critico; B8 Argomentazione formale e computazionale.
+**B Logica informale e argomentazione** (70 nodi): B1 Analizzare un argomento; B2 Schemi argomentativi; B3 Fallacie formali; B4 Fallacie informali; B5 Dialogo e discussione critica; B6 Retorica e persuasione; B7 Pensiero critico; B8 Argomentazione formale e computazionale.
 
 **C Logica proposizionale** (72 nodi): C1 Linguaggio proposizionale; C2 Tradurre dal linguaggio naturale; C3 Semantica; C4 Equivalenze e forme normali; C5 Deduzione naturale; C6 Altri sistemi di prova; C7 Metateoria proposizionale; C8 Applicazioni e giochi.
 
@@ -46,11 +46,11 @@ Una mappa della logica come **grafo orientato aciclico delle propedeuticità**: 
 
 **E Sillogistica e logica dei termini** (28 nodi): E1 Enunciati categorici; E2 Inferenze immediate; E3 Il sillogismo; E4 Oltre la sillogistica classica.
 
-**F Dimostrazioni e metodo matematico** (46 nodi): F1 Che cosa è una dimostrazione; F2 Tecniche di base; F3 Induzione; F4 Strumenti del dimostrare; F5 Trovare dimostrazioni; F6 Dimostrazioni e calcolatore.
+**F Dimostrazioni e metodo matematico** (48 nodi): F1 Che cosa è una dimostrazione; F2 Tecniche di base; F3 Induzione; F4 Strumenti del dimostrare; F5 Trovare dimostrazioni; F6 Dimostrazioni e calcolatore.
 
-**G Teoria della dimostrazione** (42 nodi): G1 Le prove come oggetti; G2 Eliminazione del taglio e normalizzazione; G3 Analisi ordinale; G4 Interpretazioni e contenuto computazionale; G5 Complessità delle prove; G6 Matematica inversa e predicatività; G7 Semantica basata sulle prove.
+**G Teoria della dimostrazione** (44 nodi): G1 Le prove come oggetti; G2 Eliminazione del taglio e normalizzazione; G3 Analisi ordinale; G4 Interpretazioni e contenuto computazionale; G5 Complessità delle prove; G6 Matematica inversa e predicatività; G7 Semantica basata sulle prove.
 
-**H Teoria dei modelli** (51 nodi): H1 Strutture e mappe; H2 Usare la compattezza; H3 Teorie complete ed eliminazione dei quantificatori; H4 Tipi e modelli speciali; H5 Stabilità e classificazione; H6 Strutture ordinate e applicazioni; H7 Semantica dei giochi; H8 Modelli finiti e logiche astratte.
+**H Teoria dei modelli** (55 nodi): H1 Strutture e mappe; H2 Usare la compattezza; H3 Teorie complete ed eliminazione dei quantificatori; H4 Tipi e modelli speciali; H5 Stabilità e classificazione; H6 Strutture ordinate e applicazioni; H7 Semantica dei giochi; H8 Modelli finiti e logiche astratte.
 
 **I Calcolabilità e incompletezza** (50 nodi): I1 L'idea di algoritmo; I2 Insiemi decidibili e semidecidibili; I3 Indecidibilità; I4 Gradi e gerarchie; I5 I teoremi di incompletezza; I6 Logica e complessità.
 
@@ -58,19 +58,19 @@ Una mappa della logica come **grafo orientato aciclico delle propedeuticità**: 
 
 **K Algebra e categorie della logica** (30 nodi): K1 Algebre di Boole; K2 Algebre per altre logiche; K3 Logica categoriale; K4 Logica universale.
 
-**L Logica modale** (38 nodi): L1 Necessità e possibilità; L2 Semantica dei mondi possibili; L3 Sistemi modali; L4 Logica modale quantificata; L5 Logica della dimostrabilità; L6 Logiche modali in informatica.
+**L Logica modale** (39 nodi): L1 Necessità e possibilità; L2 Semantica dei mondi possibili; L3 Sistemi modali; L4 Logica modale quantificata; L5 Logica della dimostrabilità; L6 Logiche modali in informatica.
 
-**M Tempo, conoscenza, norme, azione** (46 nodi): M1 Logica epistemica e doxastica; M2 Revisione delle credenze; M3 Logica temporale; M4 Logica deontica; M5 Azione, scelta, interazione; M6 Domande e interazione linguistica.
+**M Tempo, conoscenza, norme, azione** (49 nodi): M1 Logica epistemica e doxastica; M2 Revisione delle credenze; M3 Logica temporale; M4 Logica deontica; M5 Azione, scelta, interazione; M6 Domande e interazione linguistica.
 
-**N Logiche costruttive e sottostrutturali** (32 nodi): N1 Logica intuizionista; N2 Matematica costruttiva; N3 Logica della rilevanza; N4 Logiche sottostrutturali; N5 Logica dualista e costruttività forte.
+**N Logiche costruttive e sottostrutturali** (34 nodi): N1 Logica intuizionista; N2 Matematica costruttiva; N3 Logica della rilevanza; N4 Logiche sottostrutturali; N5 Logica dualista e costruttività forte.
 
-**O Logiche a più valori e della contraddizione** (33 nodi): O1 Logiche polivalenti; O2 Logica fuzzy; O3 Logiche paraconsistenti; O4 Vaghezza; O5 Altre logiche devianti.
+**O Logiche a più valori e della contraddizione** (35 nodi): O1 Logiche polivalenti; O2 Logica fuzzy; O3 Logiche paraconsistenti; O4 Vaghezza; O5 Altre logiche devianti.
 
 **P Condizionali, incertezza, ragionamento rivedibile** (42 nodi): P1 Condizionali; P2 Logica non monotona; P3 Induzione e conferma; P4 Probabilità come logica; P5 Causalità e spiegazione.
 
 **Q Logica computazionale** (50 nodi): Q1 Soddisfacibilità; Q2 Dimostrazione automatica; Q3 Programmazione logica; Q4 Verifica di sistemi; Q5 Assistenti alla dimostrazione; Q6 Logica e intelligenza artificiale.
 
-**R Lambda calcolo e tipi** (23 nodi): R1 Lambda calcolo; R2 Tipi semplici; R3 Proposizioni come tipi; R4 Teoria dei tipi dipendenti.
+**R Lambda calcolo e tipi** (26 nodi): R1 Lambda calcolo; R2 Tipi semplici; R3 Proposizioni come tipi; R4 Teoria dei tipi dipendenti.
 
 **S Filosofia della logica** (50 nodi): S1 Che cosa è la logica; S2 Verità e paradossi; S3 Pluralismo e rivalità; S4 Significato e riferimento; S5 Filosofia della matematica; S6 Logica e metafisica.
 
@@ -78,30 +78,30 @@ Una mappa della logica come **grafo orientato aciclico delle propedeuticità**: 
 
 **U Psicologia del ragionamento** (40 nodi): U1 Compiti e fenomeni; U2 Teorie; U3 Sviluppo e cervello; U4 Emozioni, metacognizione, pratiche.
 
-**V Tradizioni logiche nel mondo** (40 nodi): V1 India classica; V2 Logica buddhista; V3 Logica jainista; V4 Cina e Asia orientale; V5 Mondo islamico; V6 Altre prospettive.
+**V Tradizioni logiche nel mondo** (43 nodi): V1 India classica; V2 Logica buddhista; V3 Logica jainista; V4 Cina e Asia orientale; V5 Mondo islamico; V6 Altre prospettive.
 
 **W Storia** (29 nodi): W1 Dall'antichità al Medioevo; W2 Dall'età moderna a Frege; W3 Il Novecento.
 
 ## Agganci alle altre discipline
 
-1018 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
+1030 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
 
 | Mappa | Serve o aiuta prima (⟵) | Si apre dopo (⟶) | Stesso tema (≈) | Tema vicino (⇄) |
 |---|---|---|---|---|
-| Filosofia |  | 4 | 122 | 148 |
-| Informatica | 7 | 1 | 160 | 51 |
-| Linguistica |  | 9 | 65 | 104 |
+| Filosofia |  | 4 | 122 | 149 |
+| Informatica | 7 | 1 | 160 | 54 |
+| Linguistica |  | 9 | 66 | 104 |
 | Psicologia | 16 | 13 | 45 | 92 |
 | Studi contemplativi |  |  | 32 | 95 |
-| Matematica | 26 |  |  |  |
+| Matematica | 26 |  | 1 | 6 |
 | Greco e latino |  |  |  | 9 |
-| Sanscrito e pali |  |  | 1 | 5 |
 | Lingue sinotibetane |  |  | 1 | 5 |
+| Sanscrito e pali |  |  | 1 | 5 |
 | Pedagogia |  |  |  | 3 |
-| Diritto e politica | 1 |  |  |  |
 | Fisica e astronomia | 1 |  |  |  |
-| Storia | 1 |  |  |  |
+| Diritto e politica | 1 |  |  |  |
 | Religioni | 1 |  |  |  |
+| Storia | 1 |  |  |  |
 
 ### Nodi agganciati agli studi contemplativi
 
@@ -389,6 +389,7 @@ Argomentazione (B), psicologia del ragionamento (U), tradizioni nel mondo (V) e 
 
 ## Registro modifiche
 
+- **v0.3.0 (24/12/2026)**: 25 nodi nuovi in coda ai rami che avevano pochi argomenti, scelti rileggendo ogni ramo con meno di sei nodi e scartando ciò che la mappa, o un'altra, aveva già. Codici esistenti invariati.
 - **v0.2.0 (24/12/2026)**: tolto il ramo W4 "Insegnare la logica" (12 nodi): il progetto raccoglie conoscenze, non modi di insegnarle; la didattica della logica come campo di studio è in `ped:U2.4`, `ped:T1.8`. F6.3 ha un titolo nuovo. Collegamenti che ora hanno un verso (`⟶`, aiuta a capire) verso altre mappe principali; livelli intesi come difficoltà. Codici tolti in `../id-ritirati.json`.
 - **v0.1.5 (24/12/2026)**: controllo dei contenuti: 4 archi di prerequisito in più (erano impliciti); 59 collegamenti passati da `≈` (stesso tema) a `⇄` (tema vicino); 3 collegamenti nuovi o con destinazione corretta. Nessun nodo aggiunto, tolto o rinumerato.
 - **v0.1.4 (24/12/2026)**: 278 collegamenti con la nuova mappa della filosofia; tolti gli agganci `◇ fil` ora sostituiti. Nodi, livelli e prerequisiti invariati.

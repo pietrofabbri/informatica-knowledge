@@ -41,3 +41,39 @@
 - **D3.4** Il tempo ha una direzione? · [3] · ⟵ A3.8, D3.2 · ⟶ fil:P3.3 · ▸ teoria
 - **D3.5** E = mc²: massa ed energia · [2–3] · ⟵ D3.2 · ▸ teoria
 - **D3.6** Orologi atomici e GPS · [2–3] · ⟵ D3.2 · ▸ teoria
+
+## D4 Sistema solare
+- **D4.1** Sole: struttura, macchie, vento solare · [1–2] · ⟵ D2.4 · ▸ descrizione
+- **D4.2** Mercurio e Venere · [1] · ⟵ D2.4 · ▸ descrizione
+- **D4.3** Terra e Luna: come si è formata la Luna · [1–2] · ⟵ D2.4 · ▸ descrizione
+- **D4.4** Marte: acqua, sonde, ricerca di vita · [1–2] · ⟵ D2.4 · ▸ descrizione
+- **D4.5** Giove, Saturno e le loro lune · [1] · ⟵ D2.4 · ▸ descrizione
+- **D4.6** Urano e Nettuno · [1] · ⟵ D2.4 · ▸ descrizione
+- **D4.7** Plutone e i pianeti nani · [1] · ⟵ D2.4 · ▸ descrizione
+- **D4.8** Fascia di asteroidi, Kuiper, Oort · [2] · ⟵ D1.9 · ▸ descrizione
+- **D4.9** Impatti: crateri e difesa planetaria · [2] · ⟵ D4.8 · ▸ descrizione
+- **D4.10** Come nasce un sistema planetario · [2] · ⟵ D2.4 · ▸ descrizione
+- **D4.11** Aurore e magnetosfera · [1–2] · ⟵ D4.1, B3.7 · ▸ descrizione
+- **D4.12** Orbite di trasferimento: come si raggiunge Marte · [2–3] · ⟵ D2.3 · ▸ descrizione
+
+## D5 Stelle, galassie, universo
+- **D5.1** Luminosità, magnitudine, colore · [1–2] · ⟵ D1.7 · ▸ teoria
+- **D5.2** Diagramma di Hertzsprung e Russell · [2–3] · ⟵ D5.1 · ▸ teoria
+- **D5.3** Nane bianche, supernove, stelle di neutroni · [2–3] · ⟵ D2.9 · ▸ teoria
+- **D5.4** Pulsar: la scoperta di Jocelyn Bell · [2] · ⟵ D5.3 · ▸ teoria
+- **D5.5** Stelle doppie e ammassi · [2] · ⟵ D2.6 · ▸ teoria
+- **D5.6** Nebulose · [2] · ⟵ D2.6 · ▸ teoria
+- **D5.7** Via Lattea · [2] · ⟵ D2.6 · ▸ teoria
+- **D5.8** Tipi di galassie · [2] · ⟵ D5.7 · ▸ teoria
+- **D5.9** Quasar e nuclei attivi · [3] · ⟵ D2.10 · ▸ teoria
+- **D5.10** Redshift e legge di Hubble-Lemaître · [2–3] · ⟵ D2.6 · ▸ teoria
+- **D5.11** Radiazione cosmica di fondo · [2–3] · ⟵ D2.7 · ▸ teoria
+- **D5.12** Inflazione cosmica · [3–4] · ⟵ D5.11 · ▸ teoria
+- **D5.13** Destino dell'universo: scenari · [2–3] · ⟵ D2.11 · ▸ teoria
+- **D5.14** Struttura a grande scala · [3] · ⟵ D5.8 · ▸ teoria
+- **D5.15** Paradosso di Olbers: perché la notte è buia · [2] · ⟵ D5.10 · ▸ teoria
+- **D5.16** Paradosso di Fermi ed equazione di Drake · [2] · ⟵ D2.8 · ▸ teoria
+- **D5.17** Zodiaco, eclittica, coordinate celesti · [1–2] · ⟵ D1.2 · ▸ teoria
+- **D5.18** Calendari e cielo: solstizi, bisestili · [1–2] · ⟵ D1.3 · ⇄ rel:A1.7 · ▸ teoria
+- **D5.19** Astronomia babilonese, maya, araba, cinese · [2] · ⟵ D1.6 · ▸ storia
+- **D5.20** Astronome: Ipazia, Leavitt, Payne, Rubin · [2] · ⟵ D2.6 · ▸ storia

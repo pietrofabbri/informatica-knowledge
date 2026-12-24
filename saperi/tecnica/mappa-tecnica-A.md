@@ -41,3 +41,81 @@
 - **A3.8** Biblioteche, archivi, cataloghi · [1] · ⟵ A3.3 · ▸ pratica
 - **A3.9** Tintura naturale e tessuti · [1–2] · ⟵ A3.6, chi:C1.5 · ▸ pratica
 - **A3.10** Legare un libro · [1] · ⟵ A3.3 · ▸ pratica
+
+## A4 Energia
+- **A4.1** Carbone, petrolio, gas · [1–2] · ⟵ A1.2 · ▸ descrizione
+- **A4.2** Acqua: dighe e turbine · [1–2] · ⟵ A1.2 · ▸ descrizione
+- **A4.3** Vento · [1] · ⟵ A1.2 · ▸ descrizione
+- **A4.4** Sole: fotovoltaico e termico · [1–2] · ⟵ A1.2 · ▸ descrizione
+- **A4.5** Geotermia e biomasse · [1–2] · ⟵ A1.2 · ▸ descrizione
+- **A4.6** Rete elettrica: equilibrio a ogni istante · [2] · ⟵ A1.10 · ▸ descrizione
+- **A4.7** Accumulare energia: pompaggi, batterie, idrogeno · [2] · ⟵ A4.6 · ⇄ chi:B1.9 · ▸ descrizione
+- **A4.8** Reattori nucleari: come funzionano · [2] · ⟵ A1.2 · ▸ descrizione
+- **A4.9** Efficienza e consumi: leggere una bolletta · [2] · ⟵ A4.6 · ▸ descrizione
+- **A4.10** Motore a scoppio e diesel · [1–2] · ⟵ A1.2 · ▸ descrizione
+- **A4.11** Turbine e motori a reazione · [2] · ⟵ A4.10 · ▸ descrizione
+
+## A5 Materiali e lavorazioni
+- **A5.1** Selce, osso, legno: i primi attrezzi · [1] · ⟵ A1.11 · ▸ descrizione
+- **A5.2** Ceramica: tornio, cottura, smalto · [1–2] · ⟵ A1.7 · ▸ descrizione
+- **A5.3** Fondere e forgiare: rame, bronzo, ferro · [1–2] · ⟵ A1.7 · ▸ descrizione
+- **A5.4** Acciaio: altoforno, Bessemer, forno elettrico · [2] · ⟵ A5.3 · ▸ descrizione
+- **A5.5** Vetro soffiato, float, temprato · [1–2] · ⟵ A1.7 · ▸ descrizione
+- **A5.6** Gomma: Goodyear e vulcanizzazione · [1–2] · ⟵ A1.7 · ▸ descrizione
+- **A5.7** Cuoio e concia · [1–2] · ⟵ A1.7 · ▸ descrizione
+- **A5.8** Compositi: vetroresina, fibra di carbonio · [2] · ⟵ A1.7 · ▸ descrizione
+- **A5.9** Saldare, incollare, avvitare · [1–2] · ⟵ A1.7 · ▸ descrizione
+- **A5.10** Stampaggio e catena di montaggio · [2] · ⟵ A1.7 · ▸ descrizione
+- **A5.11** Officina: tolleranze e misura · [2] · ⟵ A1.6 · ▸ descrizione
+- **A5.12** Fibre naturali: lana, lino, cotone, seta · [1] · ⟵ A3.6 · ▸ descrizione
+- **A5.13** Fibre artificiali e sintetiche · [1–2] · ⟵ A5.12 · ▸ descrizione
+- **A5.14** Telaio: da quello a pesi a Jacquard · [1–2] · ⟵ A3.6 · ⇄ inf:U1.4 · ▸ descrizione
+- **A5.15** Maglia, feltro, ricamo, merletto · [1] · ⟵ A3.6 · ▸ descrizione
+
+## A6 Trasporti e spazio
+- **A6.1** Ruota e carro · [2] · ⟵ A1.8 · ▸ storia
+- **A6.2** Barche, vele, timone · [2] · ⟵ A1.8 · ▸ storia
+- **A6.3** Navigare senza GPS: astrolabio, sestante, cronometro · [2] · ⟵ A6.2 · ⇄ fis:D1.2, mat:A1.10 · ▸ storia
+- **A6.4** Ferrovia: vapore, elettrico, alta velocità · [2] · ⟵ A1.8 · ▸ storia
+- **A6.5** Automobile: come è fatta · [2] · ⟵ A1.8 · ▸ storia
+- **A6.6** Bicicletta: storia ed equilibrio · [2] · ⟵ A1.8 · ▸ storia
+- **A6.7** Mongolfiere e dirigibili · [2] · ⟵ A1.8 · ▸ storia
+- **A6.8** Aeroplano: dai Wright al jet · [2] · ⟵ A1.8 · ▸ storia
+- **A6.9** Elicotteri e droni · [2] · ⟵ A6.8 · ▸ storia
+- **A6.10** Navi portacontainer · [2] · ⟵ A6.2 · ▸ storia
+- **A6.11** Razzi e propulsione · [2] · ⟵ A1.8 · ▸ storia
+- **A6.12** Satelliti e orbite utili · [2] · ⟵ A6.11 · ▸ storia
+- **A6.13** Stazione spaziale e vita in orbita · [2] · ⟵ A6.12 · ▸ storia
+- **A6.14** Ritorno alla Luna: Artemis · [2] · ⟵ A6.11 · ▸ storia
+- **A6.15** Strade, gallerie, canali · [1–2] · ⟵ A2.6 · ▸ storia
+- **A6.16** Trasporto pubblico e mobilità urbana · [2] · ⟵ A1.8 · ▸ storia
+
+## A7 Elettronica e comunicazione
+- **A7.1** Telegrafo e Morse · [1] · ⟵ A1.10 · ▸ storia
+- **A7.2** Telefono · [1] · ⟵ A7.1 · ▸ storia
+- **A7.3** Radio: Marconi · [1–2] · ⟵ A7.2 · ▸ storia
+- **A7.4** Televisione · [1–2] · ⟵ A7.3 · ▸ storia
+- **A7.5** Lampadina, LED, luce nelle case · [1] · ⟵ A1.10 · ▸ storia
+- **A7.6** Resistenze, condensatori, transistor: leggere uno schema · [2] · ⟵ A1.10 · ⇄ inf:C4.1 · ▸ storia
+- **A7.7** Circuiti integrati: come si fabbrica un chip · [2–3] · ⟵ A7.6 · ⇄ inf:C8.3 · ▸ storia
+- **A7.8** Sensori e attuatori · [2] · ⟵ A7.6 · ⇄ inf:R5.4, inf:R1.1 · ▸ storia
+- **A7.9** Automazione industriale e PLC · [2–3] · ⟵ A7.8 · ⇄ inf:R5.1 · ▸ storia
+- **A7.10** Robot: dai bracci agli umanoidi · [2] · ⟵ A7.9 · ⇄ inf:R6.1.1 · ▸ storia
+- **A7.11** Fotografia: dalla lastra al sensore · [2] · ⟵ A3.5 · ▸ storia
+- **A7.12** Elettrodomestici: come hanno cambiato la casa · [2] · ⟵ A1.9 · ▸ storia
+- **A7.13** Tecnologia assistiva: ausili e accessibilità · [2] · ⟵ A1.12 · ⇄ inf:U8.3, ped:N1.16 · ▸ storia
+
+## A8 Pensare la tecnica
+- **A8.1** Che cos'è un'invenzione; che cos'è un'innovazione · [1–2] · ⟵ A1.11 · ▸ teoria
+- **A8.2** Brevetti e segreto · [2] · ⟵ A1.11 · ≈ inf:U4.6 · ⇄ dir:B3.1 · ▸ teoria
+- **A8.3** Tecnica e lavoro: che cosa cambia con le macchine · [1–2] · ⟵ A1.2 · ▸ teoria
+- **A8.4** Progettare: requisiti, prototipi, prove · [1–2] · ⟵ A1.6 · ▸ teoria
+- **A8.5** Sistemi complessi e affidabilità · [2–3] · ⟵ A8.4 · ▸ teoria
+- **A8.6** Disastri tecnologici: Titanic, Challenger, Vajont · [2] · ⟵ A8.5 · ⇄ psi:S1.9 · ▸ teoria
+- **A8.7** Standard: perché le viti si avvitano · [1–2] · ⟵ A1.5 · ▸ teoria
+- **A8.8** Tecnologie appropriate e low-tech · [2] · ⟵ A1.12 · ▸ teoria
+- **A8.9** Leonardo e gli ingegneri del Rinascimento · [1–2] · ⟵ A1.11 · ▸ teoria
+- **A8.10** Tecnica in Cina: polvere da sparo, bussola, stampa · [1–2] · ⟵ A1.11 · ▸ teoria
+- **A8.11** Tecnica nel mondo islamico: al-Jazarī · [1–2] · ⟵ A1.3 · ▸ teoria
+- **A8.12** Armi e storia: dalla spada al drone · [2] · ⟵ A1.11 · ▸ teoria
+- **A8.13** Obsolescenza e diritto alla riparazione · [1–2] · ⟵ B2.2 · ▸ teoria

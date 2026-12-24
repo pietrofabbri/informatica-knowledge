@@ -38,3 +38,4 @@
 - **B4.2** Pronunce del pali nei paesi theravāda · [2] · ⟵ B2.5 · ▸ pratica
 - **B4.3** Recitare un verso: pause, lunghezze, respiro · [1–2] · ⟵ B1.8 · ⇄ lin:E3.7 · ▸ pratica
 - **B4.4** Oṃ: suono, segno, usi · [1–2] · ⟵ B1.6 · ≈ con:C1.5 · ▸ pratica
+- **B4.5** Aspirate e retroflesse: esercizio per chi parla italiano · [2] · ⟵ B4.1 · ▸ pratica

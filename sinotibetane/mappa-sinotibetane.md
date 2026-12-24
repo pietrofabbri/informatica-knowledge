@@ -1,6 +1,6 @@
 # Mappa: Lingue sinotibetane. Documento madre
 
-**Versione:** 0.2.0 (solo conoscenza) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.3.0 (solo conoscenza) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge>, cartella `sinotibetane/`. **Progetto generale:** `../PROGETTO.md`.
 
 ## Che cos'è
@@ -11,7 +11,7 @@ Una mappa delle lingue sinotibetane più studiate: cinese antico e classico, man
 
 È un **grafo orientato aciclico delle propedeuticità**: ogni nodo è un argomento, ogni arco dice "per capire questo serve prima quello".
 
-**Stato:** 309 nodi, 322 archi di prerequisito, 47 rami, 22 aree in 6 gruppi. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**.
+**Stato:** 322 nodi, 334 archi di prerequisito, 47 rami, 22 aree in 6 gruppi. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**.
 
 ## Che cosa la mappa non è
 
@@ -34,12 +34,12 @@ Una mappa delle lingue sinotibetane più studiate: cinese antico e classico, man
 
 | Tipo | Significato | Nodi |
 |---|---|---|
-| `descrizione` | come è fatta una lingua | 158 |
-| `storia` | autori, opere, periodi, vicende | 56 |
+| `descrizione` | come è fatta una lingua | 164 |
+| `storia` | autori, opere, periodi, vicende | 61 |
 | `metodo` | come si studia, si legge, si lavora | 39 |
 | `teoria` | concetti, tecniche e saperi, con le loro critiche | 37 |
 | `tradizione` | testi, riti e racconti di una tradizione | 17 |
-| `pratica` | usi, tecniche, situazioni concrete | 2 |
+| `pratica` | usi, tecniche, situazioni concrete | 4 |
 
 **⚖ Stato delle prove**, solo sui 5 nodi che riguardano un'affermazione controllabile con dati. Dove manca non significa "certo": significa che il nodo è un tema.
 
@@ -54,11 +54,11 @@ Una mappa delle lingue sinotibetane più studiate: cinese antico e classico, man
 | Gruppo | Aree (numero di nodi) |
 |---|---|
 | **Orientarsi e scrittura** | [A](mappa-sinotibetane-A.md) Orientarsi (18)<br>[B](mappa-sinotibetane-B.md) La famiglia sinotibetana (13)<br>[D](mappa-sinotibetane-D.md) I caratteri: come sono fatti (16)<br>[E](mappa-sinotibetane-E.md) Storia dei caratteri, tradizionali e semplificati (19) |
-| **Cinese di oggi** | [C](mappa-sinotibetane-C.md) Mandarino: i suoni (15)<br>[F](mappa-sinotibetane-F.md) Mandarino: la frase (13)<br>[G](mappa-sinotibetane-G.md) Mandarino: verbo, aspetto, frasi complesse (20)<br>[H](mappa-sinotibetane-H.md) Mandarino: parole e usi (12)<br>[I](mappa-sinotibetane-I.md) Le altre lingue cinesi (10) |
-| **Cinese antico e classico** | [J](mappa-sinotibetane-J.md) Cinese antico: i suoni perduti (13)<br>[K](mappa-sinotibetane-K.md) Cinese classico: la grammatica (16)<br>[L](mappa-sinotibetane-L.md) Leggere i testi classici (15)<br>[M](mappa-sinotibetane-M.md) Letteratura cinese (17) |
-| **Tibetano** | [N](mappa-sinotibetane-N.md) Tibetano: scrittura e suoni (12)<br>[O](mappa-sinotibetane-O.md) Tibetano classico: la grammatica (16)<br>[P](mappa-sinotibetane-P.md) Tibetano: testi (14)<br>[Q](mappa-sinotibetane-Q.md) Tibetano parlato e lingue vicine (8) |
+| **Cinese di oggi** | [C](mappa-sinotibetane-C.md) Mandarino: i suoni (15)<br>[F](mappa-sinotibetane-F.md) Mandarino: la frase (13)<br>[G](mappa-sinotibetane-G.md) Mandarino: verbo, aspetto, frasi complesse (21)<br>[H](mappa-sinotibetane-H.md) Mandarino: parole e usi (12)<br>[I](mappa-sinotibetane-I.md) Le altre lingue cinesi (12) |
+| **Cinese antico e classico** | [J](mappa-sinotibetane-J.md) Cinese antico: i suoni perduti (13)<br>[K](mappa-sinotibetane-K.md) Cinese classico: la grammatica (16)<br>[L](mappa-sinotibetane-L.md) Leggere i testi classici (15)<br>[M](mappa-sinotibetane-M.md) Letteratura cinese (19) |
+| **Tibetano** | [N](mappa-sinotibetane-N.md) Tibetano: scrittura e suoni (12)<br>[O](mappa-sinotibetane-O.md) Tibetano classico: la grammatica (16)<br>[P](mappa-sinotibetane-P.md) Tibetano: testi (14)<br>[Q](mappa-sinotibetane-Q.md) Tibetano parlato e lingue vicine (11) |
 | **Parole, traduzione, libri** | [R](mappa-sinotibetane-R.md) Parole chiave (18)<br>[S](mappa-sinotibetane-S.md) Tradurre (12)<br>[T](mappa-sinotibetane-T.md) Trasmissione e digitale (16) |
-| **Società e confronti** | [U](mappa-sinotibetane-U.md) Lingua e società (14)<br>[V](mappa-sinotibetane-V.md) Confronti (2) |
+| **Società e confronti** | [U](mappa-sinotibetane-U.md) Lingua e società (17)<br>[V](mappa-sinotibetane-V.md) Confronti (4) |
 
 ## Alberatura
 
@@ -74,11 +74,11 @@ Una mappa delle lingue sinotibetane più studiate: cinese antico e classico, man
 
 **F Mandarino: la frase** (13 nodi): F1 Fondamenti; F2 Gruppo nominale.
 
-**G Mandarino: verbo, aspetto, frasi complesse** (20 nodi): G1 Aspetto; G2 Costruzioni; G3 Collegare le frasi.
+**G Mandarino: verbo, aspetto, frasi complesse** (21 nodi): G1 Aspetto; G2 Costruzioni; G3 Collegare le frasi.
 
 **H Mandarino: parole e usi** (12 nodi): H1 Lessico; H2 Conversazione e registri.
 
-**I Le altre lingue cinesi** (10 nodi): I1 Panorama; I2 Confronti.
+**I Le altre lingue cinesi** (12 nodi): I1 Panorama; I2 Confronti.
 
 **J Cinese antico: i suoni perduti** (13 nodi): J1 Ricostruire; J2 Cinese antico.
 
@@ -86,7 +86,7 @@ Una mappa delle lingue sinotibetane più studiate: cinese antico e classico, man
 
 **L Leggere i testi classici** (15 nodi): L1 Prosa; L2 Commenti e testi buddhisti.
 
-**M Letteratura cinese** (17 nodi): M1 Poesia; M2 Prosa, romanzo, teatro; M3 Novecento e oggi.
+**M Letteratura cinese** (19 nodi): M1 Poesia; M2 Prosa, romanzo, teatro; M3 Novecento e oggi.
 
 **N Tibetano: scrittura e suoni** (12 nodi): N1 Scrittura; N2 Pronuncia.
 
@@ -94,7 +94,7 @@ Una mappa delle lingue sinotibetane più studiate: cinese antico e classico, man
 
 **P Tibetano: testi** (14 nodi): P1 Tradurre dal sanscrito; P2 Letteratura tibetana.
 
-**Q Tibetano parlato e lingue vicine** (8 nodi): Q1 Parlare oggi; Q2 Varietà.
+**Q Tibetano parlato e lingue vicine** (11 nodi): Q1 Parlare oggi; Q2 Varietà.
 
 **R Parole chiave** (18 nodi): R1 Cinese; R2 Tibetano.
 
@@ -102,33 +102,35 @@ Una mappa delle lingue sinotibetane più studiate: cinese antico e classico, man
 
 **T Trasmissione e digitale** (16 nodi): T1 Libri; T2 Informatica.
 
-**U Lingua e società** (14 nodi): U1 Cina e mondo sinofono; U2 Tibetano; U3 Studiare l'Asia dall'Europa.
+**U Lingua e società** (17 nodi): U1 Cina e mondo sinofono; U2 Tibetano; U3 Studiare l'Asia dall'Europa.
 
-**V Confronti** (2 nodi): V3 Confronti.
+**V Confronti** (4 nodi): V3 Confronti.
 
 ## Collegamenti con le altre mappe
 
-260 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
+264 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
 
 | Mappa | Serve o aiuta prima (⟵) | Si apre dopo (⟶) | Stesso tema (≈) | Tema vicino (⇄) |
 |---|---|---|---|---|
 | Linguistica | 13 |  | 16 | 68 |
 | Studi contemplativi |  | 11 | 9 | 20 |
-| Sanscrito e pali | 5 |  | 4 | 22 |
+| Sanscrito e pali | 5 |  | 4 | 23 |
 | Greco e latino |  |  | 1 | 17 |
-| Informatica |  |  | 2 | 14 |
 | Storia | 16 |  |  |  |
+| Informatica |  |  | 2 | 14 |
 | Filosofia |  | 2 | 3 | 9 |
 | Logica |  |  | 1 | 5 |
+| Geografia, Terra, clima | 3 |  |  | 1 |
 | Letteratura | 4 |  |  |  |
-| Geografia, Terra, clima | 3 |  |  |  |
-| Musica, danza, teatro | 3 |  |  |  |
-| Tecnica e vita pratica | 3 |  |  |  |
+| Teatro e danza | 2 |  |  | 1 |
 | Religioni | 3 |  |  |  |
+| Tecnica e vita pratica | 3 |  |  |  |
 | Arte e immagine | 2 |  |  |  |
 | Psicologia |  |  |  | 2 |
-| Medicina | 1 |  |  |  |
 | Pedagogia |  |  |  | 1 |
+| Musica | 1 |  |  |  |
+| Antropologia |  |  |  | 1 |
+| Medicina | 1 |  |  |  |
 
 **Attenzione ai falsi amici.** Un carattere non è una parola (H1.1) e quasi mai un disegno (D1.8). "Radicale" in cinese è la chiave per cercare nel dizionario, non la radice di una parola (D1.2). "Antico" e "classico" non sono sinonimi (A1.5). "Dialetto" traduce male fangyan (A1.6). La particella le non è un passato (G1.1, G1.2).
 
@@ -163,6 +165,7 @@ Titoli, livelli e prerequisiti vengono in gran parte da conoscenza generale di C
 
 ## Registro modifiche
 
+- **v0.3.0 (24/12/2026)**: 13 nodi nuovi in coda ai rami che avevano pochi argomenti, scelti rileggendo ogni ramo con meno di sei nodi e scartando ciò che la mappa, o un'altra, aveva già. Codici esistenti invariati.
 - **v0.2.0 (24/12/2026)**: tolti i rami V1, V2 e quattro percorsi di V3 (21 nodi). L'area V si chiama ora "Confronti". Collegamenti che ora hanno un verso (`⟶`, aiuta a capire) verso altre mappe principali; livelli intesi come difficoltà. Codici tolti in `../id-ritirati.json`.
 - **v0.1.1 (24/12/2026)**: controllo dei contenuti: 4 archi di prerequisito in più (erano impliciti); 1 collegamento nuovo o con destinazione corretta; nota sull'esame HSK 3.0 aggiornata. Nessun nodo aggiunto, tolto o rinumerato.
 - **v0.1.0 (24/12/2026)**: prima stesura: 22 aree, 330 nodi, 239 collegamenti con le altre mappe, una o più fonti per ciascuno dei 5 giudizi sulle prove.

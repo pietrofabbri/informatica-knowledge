@@ -5,6 +5,7 @@ Uso:  python3 valida-mappa.py mappa-informatica-?.md [--esporta]
       python3 valida-mappa.py --ponti      (scrive ponti.json: collegamenti tra tutte le mappe attive)
       python3 valida-mappa.py --insieme    (scrive grafo-insieme.json: tutte le mappe attive in un solo grafo, ID con il codice)
       python3 valida-mappa.py --elenco     (nome e cartella delle mappe attive)
+      python3 valida-mappa.py --itinerario file.json ...  (controlla itinerari esportati dalla pagina: codici, ordine, prerequisiti mancanti)
 Versione, gruppi e nomi brevi delle aree di ogni mappa stanno in mappe.json, accanto a questo script.
 Controlli: ID duplicati, prerequisiti inesistenti, riferimenti "sblocca" inesistenti,
 cicli, radici, archi verso aree non dettagliate, inversioni di livello
@@ -40,8 +41,8 @@ def leggi_ponti(nome):
                                [f'{a}:{b}' for a, b in re.findall(EST, campo('⇄'))], campo('▸').strip(), campo('⚖').strip(),
                                [f'{a}:{b}' for a, b in re.findall(EST, campo('⟶'))])
     return out
-def controlla_insieme(tutte):
-    """Grafo di tutte le mappe: prerequisiti interni ed esterni più i legami 'sostiene'. Restituisce i problemi trovati."""
+def prerequisiti(tutte):
+    """Prerequisiti dentro ogni mappa, con il codice davanti ('inf:A2.1'), e livelli (minimo, massimo). Quelli verso altre mappe sono in leggi_ponti."""
     pre, liv = {}, {}
     for k, nodi in tutte.items():
         c = MAPPE[k]['codice']
@@ -55,7 +56,10 @@ def controlla_insieme(tutte):
     for x in pre:
         p = x
         while '.' in p: p = p.rsplit('.', 1)[0]; figli.setdefault(p, []).append(x)
-    pre = {x: [n for p in l for n in ([p] if p in pre else figli.get(p, []))] for x, l in pre.items()}; guai = []
+    return {x: [n for p in l for n in ([p] if p in pre else figli.get(p, []))] for x, l in pre.items()}, liv
+def controlla_insieme(tutte):
+    """Grafo di tutte le mappe: prerequisiti interni ed esterni più i legami 'sostiene'. Restituisce i problemi trovati."""
+    pre, liv = prerequisiti(tutte); guai = []
     for k, nodi in tutte.items():
         c = MAPPE[k]['codice']
         for i, v in nodi.items():
@@ -100,6 +104,25 @@ if '--ponti' in sys.argv:
     json.dump({'mappe': MAPPE, 'ponti': ponti, 'ritirati': rit}, open('ponti.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     guai = controlla_insieme(tutte); [print('PROBLEMA', g) for g in guai]
     print(f'ponti.json: {len(ponti)} collegamenti tra mappe; cicli e livelli tra mappe: ' + ('da correggere' if guai else 'nessun problema')); sys.exit(1 if guai else 0)
+if '--itinerario' in sys.argv:
+    # Controlla itinerari esportati dalla pagina (formato in sito/itinerari/README.md): codici, ordine, prerequisiti mancanti.
+    tutte = {k: leggi_ponti(k) for k, v in MAPPE.items() if v['stato'] == 'attiva'}; pre, _ = prerequisiti(tutte); male = 0
+    for k, nodi in tutte.items():
+        for i, v in nodi.items(): pre[f"{MAPPE[k]['codice']}:{i}"] += v[2]
+    rit = {a: b for a, b in json.load(open(RITIRATI, encoding='utf-8')).items() if a[0] != '_'} if os.path.exists(RITIRATI) else {}
+    for f in sys.argv[sys.argv.index('--itinerario') + 1:]:
+        j = json.load(open(f, encoding='utf-8')); err, note = [], []; P = [p if isinstance(p, dict) else {'id': p} for p in (j['passi'] if isinstance(j, dict) else j)]
+        ids = [p['id'] for p in P]; vivi = [x for x in ids if x in pre]
+        err += [f'{x}: codice ritirato, ora è {rit[x]}' if rit.get(x) else f'{x}: non esiste nella mappa' for x in ids if x not in pre] + [f'{x}: ripetuto' for x in sorted({x for x in ids if ids.count(x) > 1})]
+        noti, coda = set(), [c['id'] if isinstance(c, dict) else c for c in (j.get('conosciuti', []) if isinstance(j, dict) else [])] + [a for p in P if p.get('ruolo') == 'partenza' for a in pre.get(p['id'], [])]
+        for x in coda:                               # chi parte da un punto ha già ciò che viene prima
+            if x not in noti: noti.add(x); coda += pre.get(x, [])
+        for n, x in enumerate(vivi):
+            for a in dict.fromkeys(pre[x]):
+                if a in vivi[n + 1:]: err.append(f'ordine: {a} serve a {x} ma viene dopo')
+                elif a not in vivi and a not in noti: note.append(f'manca {a}, che serve a {x}')
+        print(f"{f}: {len(ids)} passi, {'da correggere' if err else 'in ordine'}{f', {len(note)} prerequisiti mancanti' if note else ''}"); [print('  PROBLEMA', e) for e in err]; [print('  nota:', e) for e in note]; male += bool(err)
+    sys.exit(1 if male else 0)
 if '--insieme' in sys.argv:
     # Unisce i grafi già esportati nella cartella corrente. Gruppi = discipline; ogni ID prende davanti il codice della mappa (inf:A2.1.4).
     nodi, rami, gruppi = [], {}, []

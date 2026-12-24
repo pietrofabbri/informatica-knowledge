@@ -29,8 +29,10 @@
 - **L3.2** Come un commento spiega una parola · [3] · ⟵ L3.1 · ▸ storia
 - **L3.3** Mahāvaṃsa: cronaca e potere · [3] · ⟵ L3.2 · ⇄ cla:N3.6 · ▸ storia
 - **L3.4** Raccolte per la recitazione: paritta · [2] · ⟵ L2.8 · ⇄ con:B5.1 · ▸ storia
+- **L3.5** Subcommentari e tradizione birmana · [3] · ⟵ L3.1 · ▸ storia
 
 ## L4 Confronti
 - **L4.1** Un discorso, più versioni: pali, sanscrito, cinese · [3] · ⟵ L2.5 · ⇄ fil:A3.6 · ▸ metodo
 - **L4.2** Dhammapada, Udānavarga, Dharmapada in gāndhārī · [3] · ⟵ L4.1 · ▸ metodo
 - **L4.3** Che cosa risale al Buddha? Criteri e limiti · [3] · ⟵ L4.1 · ⇄ con:A2.6, cla:M1.5 · ▸ metodo
+- **L4.4** Agama cinesi e Nikāya pali · [3] · ⟵ L4.1 · ▸ metodo

@@ -21,6 +21,8 @@
 - **P2.2** Grammatiche formali applicate alle lingue · [3] · ⟵ F2.3, P1.4
 - **P2.3** Le lingue naturali sono libere dal contesto? Dibattito e prove · [4] · ⟵ P2.2, F2.8
 - **P2.4** Grammatiche a dipendenze e grammatiche categoriali · [3–4] · ⟵ P2.2
+- **P2.5** Grammatiche debolmente sensibili al contesto · [4] · ⟵ P2.3
+- **P2.6** Grammatiche probabilistiche e banche di alberi · [3–4] · ⟵ P2.2
 
 ## P3 Elaborazione del testo
 - **P3.1** Il testo come sequenza di caratteri; problemi di codifica · [2] · ⟵ B4.5

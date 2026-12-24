@@ -1,19 +1,19 @@
 # Mappa: Chimica. Documento madre
 
-**Versione:** 0.2.0 (prima stesura, ampliata) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.3.0 (prima stesura, ampliata due volte) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Gruppo:** Scienze e tecnica · **Codice:** `chi` · **Regole comuni:** [`../README.md`](../README.md) · **Progetto:** `../../PROGETTO.md`
 
-**Ambito:** sostanze, legami, reazioni, molecole della vita, materiali e tossici.
+**Ambito:** sostanze, elementi, legami, reazioni, composti inorganici e organici, molecole della vita, laboratorio, materiali e tossici.
 
-**Stato:** 53 nodi in 3 aree, 58 archi di prerequisito; 26 nodi aggiunti nella versione 0.2.0. È una **prima stesura non ancora rivista da una persona**.
+**Stato:** 121 nodi in 3 aree, 127 archi di prerequisito; 68 nodi aggiunti nella versione 0.3.0. È una **prima stesura non ancora rivista da una persona**.
 
 Copre i temi principali della disciplina, non tutti: è meno fitta delle mappe principali.
 
 ## Alberatura
 
-- **[A](mappa-chimica-A.md) Le sostanze** (17 nodi): A1 Dal miscuglio all'atomo; A2 Legami e proprietà.
-- **[B](mappa-chimica-B.md) Le trasformazioni** (19 nodi): B1 Reazioni; B2 Chimica della vita.
-- **[C](mappa-chimica-C.md) Materiali e pericoli** (17 nodi): C1 Materiali; C2 Pericoli.
+- **[A](mappa-chimica-A.md) Le sostanze** (41 nodi): A1 Dal miscuglio all'atomo; A2 Legami e proprietà; A3 Elementi uno per uno; A4 Composti inorganici.
+- **[B](mappa-chimica-B.md) Le trasformazioni** (43 nodi): B1 Reazioni; B2 Chimica della vita; B3 Chimica organica; B4 Reazioni più a fondo.
+- **[C](mappa-chimica-C.md) Materiali e pericoli** (37 nodi): C1 Materiali; C2 Pericoli; C3 Laboratorio e mestieri.
 
 ## Legami
 
@@ -23,5 +23,6 @@ Copre i temi principali della disciplina, non tutti: è meno fitta delle mappe p
 
 ## Registro modifiche
 
+- **v0.3.0 (24/12/2026)**: 68 nodi nuovi, scelti confrontando la mappa con le liste di voci fondamentali di Wikipedia (livelli 3–5, dati del 15/10/2026) e scartando i doppioni. Codici esistenti invariati.
 - **v0.2.0 (24/12/2026)**: 26 nodi nuovi, in coda ai rami o in rami nuovi; tolti dalla lista dei candidati quelli che un'altra mappa aveva già. Codici esistenti invariati.
 - **v0.1.0 (24/12/2026)**: la disciplina ha una mappa propria; prima era un'area della mappa unica "Saperi di supporto" (corrispondenza dei codici in `../../id-ritirati.json`).

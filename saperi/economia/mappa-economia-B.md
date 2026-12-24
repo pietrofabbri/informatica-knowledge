@@ -33,5 +33,29 @@
 - **B2.7** Keynes · [2] · ⟵ B2.6, B1.5 · ▸ teoria
 - **B2.8** Hayek, Friedman e il neoliberismo · [2–3] · ⟵ B2.7 · ▸ teoria
 - **B2.9** Economia femminista · [2–3] · ⟵ A1.4 · ⟶ fil:T3.2 · ▸ teoria
-- **B2.10** Economia della cultura e dell'arte · [2] · ⟵ A1.10 · ▸ teoria
+- **B2.10** Economia della cultura e dell'arte · [2] · ⟵ A1.10 · ⟶ tea:J1.9 · ▸ teoria
 - **B2.11** Sviluppo umano: Sen · [2] · ⟵ B1.3 · ⟶ ped:F2.13 · ▸ teoria
+
+## B3 Economia mondiale e di settore
+- **B3.1** Fondo monetario, Banca mondiale, OMC · [2] · ⟵ B1.10 · ⇄ dir:A3.1 · ▸ descrizione
+- **B3.2** G7, G20, BRICS · [2] · ⟵ B3.1 · ▸ descrizione
+- **B3.3** Dollaro, euro, yuan: valute e cambi · [2] · ⟵ A3.2 · ▸ descrizione
+- **B3.4** Bretton Woods e la sua fine · [2] · ⟵ B3.3 · ▸ descrizione
+- **B3.5** Borse: come funzionano · [2] · ⟵ A3.9 · ▸ descrizione
+- **B3.6** Derivati e crisi del 2008 · [3] · ⟵ B3.5 · ▸ descrizione
+- **B3.7** Criptovalute · [2] · ⟵ A3.2 · ⇄ inf:U5.7 · ▸ descrizione
+- **B3.8** Inflazione e iperinflazione: Weimar, Zimbabwe · [1–2] · ⟵ A3.2 · ▸ descrizione
+- **B3.9** Paradisi fiscali · [2] · ⟵ A2.12 · ▸ descrizione
+- **B3.10** Economia del lavoro · [2] · ⟵ A1.12 · ▸ descrizione
+- **B3.11** Economia sommersa e criminale · [2] · ⟵ A2.12 · ▸ descrizione
+- **B3.12** Economia dell'energia · [2] · ⟵ B1.13 · ▸ descrizione
+- **B3.13** Economia della salute · [2–3] · ⟵ A2.7 · ▸ descrizione
+- **B3.14** Economia agraria · [2] · ⟵ A1.5 · ▸ descrizione
+- **B3.15** Economia della casa e delle città · [2] · ⟵ A1.5 · ⇄ soc:B3.5 · ▸ descrizione
+- **B3.16** Economia dell'ambiente: quanto vale un bosco · [2] · ⟵ A2.4 · ▸ descrizione
+- **B3.17** Economia della conoscenza e dell'attenzione · [2] · ⟵ A2.2 · ▸ descrizione
+- **B3.18** Aiuti allo sviluppo · [2] · ⟵ B1.9 · ▸ descrizione
+- **B3.19** Marx economista: valore, plusvalore, crisi · [2–3] · ⟵ B2.6 · ▸ descrizione
+- **B3.20** Polanyi, Sraffa, scuola istituzionalista · [3] · ⟵ B2.6 · ▸ descrizione
+- **B3.21** Econometria · [3–4] · ⟵ A1.6 · ⇄ inf:A7.1.5 · ▸ descrizione
+- **B3.22** Tigri asiatiche e Cina: due vie allo sviluppo · [2] · ⟵ B1.9 · ▸ descrizione

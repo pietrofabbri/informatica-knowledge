@@ -19,3 +19,5 @@
 - **I2.2** Scrivere il cantonese · [2] · ⟵ I2.1 · ▸ descrizione
 - **I2.3** Una parola che ha fatto il giro del mondo: tè e cha · [1] · ⟵ A1.6 · ⇄ lin:J4.3 · ▸ descrizione
 - **I2.4** Mescolare lingue a Hong Kong e Taiwan · [2] · ⟵ I1.6 · ⇄ lin:S4.3 · ▸ descrizione
+- **I2.5** Mandarino e hokkien di Taiwan · [2] · ⟵ I2.1 · ▸ descrizione
+- **I2.6** Leggere lo stesso testo in due pronunce · [2] · ⟵ I2.1 · ▸ descrizione

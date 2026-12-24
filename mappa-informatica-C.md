@@ -52,11 +52,15 @@
 - **C6.2** Configurazioni invertente, non invertente, comparatore · [2–3] · ⟵ C6.1
 - **C6.3** Filtri passa-basso e passa-alto · [3] · ⟵ C2.3, A6.5.1
 - **C6.4** Oscillatori e generatori di clock (quarzo) · [3] · ⟵ C2.4 · ⟶ D5
+- **C6.5** Guadagno, banda, rumore · [2–3] · ⟵ C6.1
+- **C6.6** Alimentatori stabilizzati e regolatori · [2–3] · ⟵ C3.3
+- **C6.7** Amplificatori audio e per sensori · [3] · ⟵ C6.2
 
 ## C7 Conversione analogico-digitale e digitale-analogico
 - **C7.1** ADC: risoluzione e frequenza di conversione · [2] · ⟵ B7.2, B7.3, C6.2
 - **C7.2** Architetture di ADC (a rampa, ad approssimazioni successive, flash) · [3] · ⟵ C7.1
 - **C7.3** DAC; la PWM come conversione "povera" · [2] · ⟵ C7.1 · ⟶ R2
+- **C7.4** Modulazione sigma-delta · [4] · ⟵ C7.2
 
 ## C8 Circuiti integrati e fabbricazione
 - **C8.1** Dal componente discreto al circuito integrato (Kilby, Noyce) · [1–2] · ⟵ C4.1
@@ -106,6 +110,8 @@
 - **C13.3** Gestione dinamica di tensione e frequenza (DVFS) · [3] · ⟵ C5.5
 - **C13.4** Consumi dei data center; indicatore PUE · [2–3] · ⟵ C13.1 · ⟶ M8, U6
 - **C13.5** Alimentatori e conversione AC/DC · [2] · ⟵ C3.3, C1.8
+- **C13.6** Batterie dei dispositivi: cicli, degrado, ricarica · [1–2] · ⟵ C13.1
+- **C13.7** Consumi in standby e programmi di risparmio · [1–2] · ⟵ C13.1
 
 ## C14 Mezzi di trasmissione fisica
 - **C14.1** Onde elettromagnetiche: frequenza, lunghezza d'onda, spettro · [1–2] · ⟵ B7.1
@@ -134,6 +140,9 @@
 - **C17.2** Invecchiamento ed elettromigrazione · [4] · ⟵ C17.1, C8.3
 - **C17.3** Errori indotti da radiazione (soft error) · [3] · ⟵ C17.1, C10.2
 - **C17.4** Ridondanza: TMR, memorie ECC, sostituzione a caldo · [3] · ⟵ C17.1, B10.3.5
+- **C17.5** Curva a vasca: guasti all'inizio e alla fine · [3] · ⟵ C17.1
+- **C17.6** Diagnosi di un computer che non parte · [1–2] · ⟵ —
+- **C17.7** Smaltire e riciclare i rifiuti elettronici · [1] · ⟵ —
 
 ## C18 Tecnologie emergenti di dispositivo
 - **C18.1** Memristori e calcolo in memoria · [4] · ⟵ C10.8, C9.4

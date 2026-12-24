@@ -29,6 +29,10 @@
 - **E2.10** Leucemie e linfomi · [2–3] · ⟵ A1.12, C2.4 · ▸ clinica
 - **E2.11** Emofilia e coagulazione · [2–3] · ⟵ A1.12, C2.13 · ▸ clinica
 - **E2.12** Endometriosi e ovaio policistico · [2] · ⟵ A1.19, A2.2 · ▸ clinica
+- **E2.13** Calcoli renali e della colecisti · [2] · ⟵ A1.14 · ▸ clinica
+- **E2.14** Appendicite ed ernie · [1] · ⟵ A1.13 · ▸ clinica
+- **E2.15** Stitichezza e diarrea · [1] · ⟵ A1.13 · ▸ clinica
+- **E2.16** Gotta · [2] · ⟵ A1.14 · ▸ clinica
 
 ## E3 Nervi, ossa, pelle, sensi
 - **E3.1** Epilessia · [2] · ⟵ A2.11 · ▸ clinica
@@ -43,3 +47,10 @@
 - **E3.10** Melanoma e sole · [2] · ⟵ A2.6, C2.4 · ▸ clinica
 - **E3.11** Cataratta, glaucoma, maculopatia · [2] · ⟵ A3.2 · ▸ clinica
 - **E3.12** Vertigini e acufeni · [2] · ⟵ A3.4 · ▸ clinica
+- **E3.13** Scoliosi · [1–2] · ⟵ A1.6 · ▸ clinica
+- **E3.14** Tunnel carpale e tendiniti · [1–2] · ⟵ A1.5 · ▸ clinica
+- **E3.15** Paralisi cerebrale e spina bifida · [2] · ⟵ A2.11 · ▸ clinica
+- **E3.16** Neuropatie · [2] · ⟵ A2.11 · ▸ clinica
+- **E3.17** Verruche, orticaria, eczemi · [1] · ⟵ A2.6 · ▸ clinica
+- **E3.18** Carie e gengive · [1] · ⟵ A1.20 · ▸ clinica
+- **E3.19** Congiuntivite e otite · [1] · ⟵ A3.2 · ▸ clinica

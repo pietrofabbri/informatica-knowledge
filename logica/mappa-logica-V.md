@@ -34,6 +34,9 @@
 - **V3.1** Anekāntavāda: molteplicità dei punti di vista · [2–3] · ⟵ A1.2
 - **V3.2** Syādvāda e predicazione settuplice · [3–4] · ⟵ V3.1, V2.7
 - **V3.3** Letture formali: modali, polivalenti, discussive · [4] · ⟵ V3.2, O3.5
+- **V3.4** Naya: sette punti di vista parziali · [3] · ⟵ V3.1
+- **V3.5** Dibattere con buddhisti e naiyāyika · [3] · ⟵ V3.2
+- **V3.6** Akalaṅka e Hemacandra · [3–4] · ⟵ V3.2
 
 ## V4 Cina e Asia orientale
 - **V4.1** Moisti: nomi, somiglianze, argomentazione · [3] · ⟵ A5.7

@@ -23,6 +23,35 @@ A2.8,A,Mosaico e vetrata,1,1,4,A2.3
 A2.9,A,Disegnare dal vero,1,1,3,A1.3
 A2.10,A,"Arte e legge: tutela, furti, restituzioni",2,2,3,A2.6
 A2.11,A,Arte digitale e generata dall'IA,2,2,4,A2.4
+A3.1,A,Ritratto e autoritratto,1,1,2,A1.2
+A3.2,A,Paesaggio,1,1,2,A1.2
+A3.3,A,Natura morta,1,1,2,A1.2
+A3.4,A,Nudo e figura umana,1,2,2,A1.2
+A3.5,A,Pittura di storia e di genere,1,2,2,A1.2
+A3.6,A,"Arte sacra cristiana: Annunciazioni, Crocifissioni",1,1,4,A1.9
+A3.7,A,Mitologia nell'arte,1,1,4,A1.9
+A3.8,A,Arte e potere,2,2,3,A1.13
+A3.9,A,Arte e scienza,1,2,2,A1.2
+A3.10,A,Outsider art,2,2,3,A1.12
+A3.11,A,"Estetica del brutto, del kitsch, del camp",2,2,3,A1.12
+A3.12,A,"Storia dell'arte: Vasari, Winckelmann, Longhi",2,2,3,A1.12
+A3.13,A,"Biennali, gallerie, aste",2,2,3,A1.13
+A3.14,A,"Grandi musei: Louvre, Uffizi, Prado, British",1,1,3,A2.6
+A3.15,A,"Patrimonio di Ferrara: castello, mura, Diamanti",1,1,3,A2.6
+A4.1,A,Ceramica e porcellana,1,1,4,A2.3
+A4.2,A,Oreficeria e gioielli,1,2,4,A2.3
+A4.3,A,"Arazzo, tappeto, tessuto",1,2,3,A2.1
+A4.4,A,Mobili e intarsio,1,2,3,A2.1
+A4.5,A,Vetro di Murano,1,1,5,A2.8
+A4.6,A,Miniatura,1,2,3,A2.1
+A4.7,A,Collage e assemblaggio,1,1,3,A2.1
+A4.8,A,Illustrazione,1,1,4,A2.9
+A4.9,A,"Grafica: manifesto, marchio, libro",1,2,4,A2.4
+A4.10,A,"Origami, kirigami",1,1,3,A2.1
+A4.11,A,"Ikebana, bonsai",1,2,3,B1.9
+A4.12,A,Kintsugi e wabi-sabi,1,2,3,B1.9
+A4.13,A,Decorare: motivi e ornamento,1,2,3,A1.3
+A4.14,A,"Installazione, video arte, net art",2,2,5,A2.11
 B1.1,B,Immagini nelle grotte,1,1,0,
 B1.2,B,"Arte antica: egizi, greci, romani",1,1,2,A1.2 B1.1
 B1.3,B,Arte sacra: a che cosa servivano le immagini,1,2,3,A1.8
@@ -81,3 +110,67 @@ B3.13,B,"Urbanistica: piani, utopie, partecipazione",2,2,3,B3.6
 B3.14,B,Moda come linguaggio,1,2,5,B3.9
 B3.15,B,Moda sostenibile e fabbrica dei vestiti,1,2,6,B3.14
 B3.16,B,Architettura sostenibile,2,2,3,B3.6
+B4.1,B,"Arte minoica, micenea, etrusca",1,2,3,B1.2
+B4.2,B,Arte paleocristiana e longobarda,1,2,5,B1.5
+B4.3,B,"Manierismo: Pontormo, Parmigianino, El Greco",1,2,7,B1.15
+B4.4,B,"Rococò: Tiepolo, Watteau, Fragonard",1,2,7,B1.7
+B4.5,B,"Canova, David, Ingres",1,2,8,B2.9
+B4.6,B,Goya,1,2,8,B2.9
+B4.7,B,"Friedrich, Turner, Constable",1,2,8,B2.9
+B4.8,B,Preraffaelliti e Arts and Crafts,1,2,8,B2.9
+B4.9,B,"Courbet, Manet",1,2,4,B2.1
+B4.10,B,Macchiaioli,1,2,4,B2.1
+B4.11,B,"Monet, Renoir, Degas, Morisot",1,1,4,B2.1
+B4.12,B,"Boldini, Previati e Ferrara",1,2,4,B2.1
+B4.13,B,"Seurat, Toulouse-Lautrec",1,2,5,B2.10
+B4.14,B,"Simbolismo e Art Nouveau: Klimt, Mucha, Gaudí",1,2,5,B2.10
+B4.15,B,Matisse e i Fauves,1,2,5,B2.10
+B4.16,B,Picasso,2,2,6,B2.3
+B4.17,B,Boccioni e Balla,2,2,6,B2.3
+B4.18,B,"Dalí, Magritte, Miró",2,2,6,B2.3
+B4.19,B,"Klee, Mondrian, Malevič",2,2,6,B2.7
+B4.20,B,Costruttivismo e realismo socialista,2,2,5,B2.2
+B4.21,B,Art déco,1,2,4,B3.8
+B4.22,B,"Modigliani, Morandi",2,2,7,B2.12
+B4.23,B,Kahlo e Rivera,1,1,7,B2.6
+B4.24,B,"Artemisia Gentileschi, Sofonisba Anguissola",1,2,7,B2.6
+B4.25,B,"Giacometti, Moore, Brancusi",2,2,6,B2.11
+B4.26,B,"Burri, Fontana, Manzoni",2,2,8,B2.15
+B4.27,B,Bacon e Freud,2,2,6,B2.11
+B4.28,B,"Warhol, Lichtenstein, Haring, Basquiat",2,2,8,B2.14
+B4.29,B,"Land art: Smithson, Christo",2,2,7,B2.8
+B4.30,B,"Arte cinese: Song, letterati, porcellane",1,2,3,B1.9
+B4.31,B,Arte persiana e mughal,2,2,6,B1.21
+B4.32,B,Arte di Oceania,2,2,2,B1.24
+B4.33,B,Bronzi del Benin,2,2,5,B1.11
+B5.1,B,"Piramidi, ziggurat",1,1,3,B3.6
+B5.2,B,"Partenone, Pantheon, Colosseo",1,1,3,B3.6
+B5.3,B,"Cattedrali gotiche: Chartres, Colonia, Milano",1,1,5,B1.5
+B5.4,B,"Brunelleschi, Alberti, Palladio",1,2,3,B3.6
+B5.5,B,Biagio Rossetti e l'Addizione Erculea,2,2,4,B3.13
+B5.6,B,Bernini e Borromini,1,2,8,B1.18
+B5.7,B,"Taj Mahal, Alhambra, Santa Sofia",1,1,4,B3.7
+B5.8,B,"Angkor, Borobudur, Ajanta",1,1,4,B3.7
+B5.9,B,"Pagode, case da tè, città proibita",1,1,4,B3.7
+B5.10,B,Grattacieli,1,2,4,B3.8
+B5.11,B,"Brutalismo, postmoderno, decostruttivismo",2,2,5,B3.12
+B5.12,B,Architettura vernacolare,1,2,3,B3.6
+B5.13,B,"Giardini: italiano, francese, inglese, islamico, zen",1,1,3,B3.6
+B5.14,B,"Lumière, Méliès, Griffith, Ejzenštejn",1,2,5,B3.4
+B5.15,B,Chaplin e Keaton,1,1,6,B5.14
+B5.16,B,"Neorealismo: Rossellini, De Sica",1,1,5,B3.4
+B5.17,B,"Antonioni, Visconti, Pasolini",1,2,6,B5.16
+B5.18,B,Nouvelle vague,1,2,6,B3.10
+B5.19,B,"Hollywood: studi, generi, star",1,1,4,B3.3
+B5.20,B,"Western, noir, commedia all'italiana",1,1,5,B5.19
+B5.21,B,"Bergman, Tarkovskij, Dreyer",2,2,6,B3.10
+B5.22,B,"Cinema giapponese: Ozu, Mizoguchi",1,2,6,B3.10
+B5.23,B,"Cinema indiano, iraniano, africano",1,2,4,B3.3
+B5.24,B,"Cinema delle donne: Varda, Campion, Wertmüller",1,2,4,B3.3
+B5.25,B,Fantascienza e horror al cinema,1,1,4,B3.3
+B5.26,B,"Animazione: Disney, Miyazaki, stop motion",1,1,5,B3.4
+B5.27,B,"Sceneggiatura, regia, fotografia, montaggio: chi fa che cosa",1,2,4,B3.3
+B5.28,B,Serie tv,1,1,4,B3.3
+B5.29,B,"Cartier-Bresson, Capa, Lange, Arbus",1,2,3,B3.1
+B5.30,B,"Fotografia italiana: Ghirri, Giacomelli, Letizia Battaglia",1,2,3,B3.1
+B5.31,B,Videogioco come arte,1,2,4,B3.3

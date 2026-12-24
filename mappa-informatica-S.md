@@ -78,6 +78,9 @@
 - **S4.2** Dinamica molecolare · [4] · ⟵ S4.1, A6.4.4
 - **S4.3** Chimica quantistica computazionale · [4] · ⟵ S4.1, C15.5
 - **S4.4** Scoperta di farmaci e materiali con l'IA · [4] · ⟵ S4.1, O5.5
+- **S4.5** Docking: prevedere come una molecola si lega · [4] · ⟵ S4.2
+- **S4.6** Pianificare una sintesi con l'IA · [4] · ⟵ S4.4
+- **S4.7** Laboratori automatici · [4] · ⟵ S4.4
 
 ## S5 Fisica computazionale e astroinformatica
 - **S5.1** Simulare sistemi fisici: moto, gravitazione, problema degli N corpi · [2–3] · ⟵ S1.2
@@ -116,18 +119,26 @@
 - **S9.2** Analisi di social media e testi su larga scala · [3] · ⟵ S9.1, P8.2
 - **S9.3** Diffusione delle informazioni e della disinformazione · [3–4] · ⟵ S9.1, S14.3
 - **S9.4** Esperimenti online e questioni etiche · [3] · ⟵ A7.4.5, U3.8
+- **S9.5** Dati di telefonia e mobilità · [3] · ⟵ S9.1
+- **S9.6** Modelli ad agenti in sociologia: Schelling · [3] · ⟵ S9.1
+- **S9.7** Sondaggi, tracce digitali e distorsioni · [3] · ⟵ S9.2
 
 ## S10 Informatica per le discipline umanistiche
 - **S10.1** Patrimonio culturale digitale: digitalizzazione, musei, archivi · [1–2] · ⟵ B6.2
 - **S10.2** Analisi computazionale di testi letterari e storici · [3] · ⟵ P10.4
 - **S10.3** Ricostruzioni 3D e archeologia digitale · [3] · ⟵ Q11.3
 - **S10.4** Musica, arte e storia dell'arte computazionali · [3] · ⟵ Q6.6, Q5.4
+- **S10.5** Leggere manoscritti con il riconoscimento automatico · [3] · ⟵ S10.1
+- **S10.6** Mappe storiche digitali · [2–3] · ⟵ S10.1
+- **S10.7** Conservare opere nate digitali · [2–3] · ⟵ S10.1
 
 ## S11 Vita artificiale e automi cellulari
 - **S11.1** Automi cellulari elementari · [2] · ⟵ E6.1.4, F1.1
 - **S11.2** Il Gioco della vita di Conway · [1–2] · ⟵ E6.1.4
 - **S11.3** Emergenza e auto-organizzazione · [2–3] · ⟵ S11.2
 - **S11.4** Evoluzione artificiale e creature virtuali · [3–4] · ⟵ S11.3, O8.1
+- **S11.5** Autoriproduzione: l'automa di von Neumann · [3–4] · ⟵ S11.1 · ⇄ mat:D2.10
+- **S11.6** Vita artificiale continua: Lenia · [3–4] · ⟵ S11.2
 
 ## S12 Calcolo simbolico e software matematico
 - **S12.1** Sistemi di algebra computazionale (SymPy, Maxima) · [2–3] · ⟵ A1.5.4, G1.15

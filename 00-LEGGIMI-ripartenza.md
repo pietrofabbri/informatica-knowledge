@@ -1,7 +1,7 @@
 # Knowledge tree dell'informatica: pacchetto di ripartenza
 
-**Data del pacchetto:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude) · **Versione della mappa:** 0.8.0
-**Il repository contiene più mappe.** Questo file riguarda soprattutto l'informatica; il progetto generale è in `PROGETTO.md`, la mappa della logica in `logica/mappa-logica.md`, quella degli studi contemplativi in `contemplativi/mappa-contemplativi.md`, quella della psicologia in `psicologia/mappa-psicologia.md`, quella della linguistica in `linguistica/mappa-linguistica.md`, quella della filosofia in `filosofia/mappa-filosofia.md`, quella di pedagogia in `pedagogia/mappa-pedagogia.md`, quella di saperi di supporto in `supporto/mappa-supporto.md`, quella di lingue sinotibetane in `sinotibetane/mappa-sinotibetane.md`, quella di sanscrito e pali in `sanscrito/mappa-sanscrito.md`, quella di greco e latino in `classica/mappa-classica.md`.
+**Data del pacchetto:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude) · **Versione della mappa:** 0.9.0
+**Il repository contiene più mappe.** Questo file riguarda soprattutto l'informatica; il progetto generale è in `PROGETTO.md`, la mappa della logica in `logica/mappa-logica.md`, quella degli studi contemplativi in `contemplativi/mappa-contemplativi.md`, quella della psicologia in `psicologia/mappa-psicologia.md`, quella della linguistica in `linguistica/mappa-linguistica.md`, quella della filosofia in `filosofia/mappa-filosofia.md`, quella di teatro e danza in `teatro/mappa-teatro.md`, quella di musica in `musica/mappa-musica.md`, quella di pedagogia in `pedagogia/mappa-pedagogia.md`, quella di saperi di supporto in `supporto/mappa-supporto.md`, quella di lingue sinotibetane in `sinotibetane/mappa-sinotibetane.md`, quella di sanscrito e pali in `sanscrito/mappa-sanscrito.md`, quella di greco e latino in `classica/mappa-classica.md`.
 **Mappa interattiva:** <https://pietrofabbri.github.io/informatica-knowledge/> (rigenerata a ogni push) · **Licenze:** contenuti CC BY-SA 4.0, codice MIT
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge> (copia di riferimento; ogni versione è un commit)
 
@@ -13,7 +13,7 @@ Questo file serve a riprendere il lavoro in una nuova conversazione, con qualsia
 
 È una mappa completa dell'informatica e delle sue intersezioni con altre discipline, organizzata come **grafo orientato aciclico (DAG) delle propedeuticità**: ogni nodo è un argomento, ogni arco dice "per capire questo serve prima quello".
 
-**Il progetto costruisce solo conoscenza** (richiesta dell'autore, 24/12/2026): che cosa c'è da sapere e in quale ordine. Lezioni, attività, percorsi e strumenti per insegnare non ne fanno parte e non vanno aggiunti.
+**Il progetto costruisce solo conoscenza** (richiesta dell'autore, 24/12/2026): che cosa c'è da sapere e in quale ordine. Lezioni, attività e strumenti per insegnare non ne fanno parte e non vanno aggiunti.
 
 ## 2. Contenuto del repository
 
@@ -29,15 +29,18 @@ Questo file serve a riprendere il lavoro in una nuova conversazione, con qualsia
 | `classica/` | mappa Greco e latino: documento madre, 23 file di area, fonti dei giudizi sulle prove, grafo esportato |
 | `sanscrito/` | mappa Sanscrito e pali: documento madre, 18 file di area, fonti dei giudizi sulle prove, grafo esportato |
 | `sinotibetane/` | mappa Lingue sinotibetane: documento madre, 22 file di area, fonti dei giudizi sulle prove, grafo esportato |
-| `saperi/` | saperi di supporto: 16 mappe, una cartella per disciplina (documento madre, file di area, grafo esportato); regole e indice in `saperi/README.md` |
+| `saperi/` | saperi di supporto: 15 mappe, una cartella per disciplina (documento madre, file di area, grafo esportato); regole e indice in `saperi/README.md` |
 | `id-ritirati.json` | codici non più in uso e quelli che ne prendono il posto |
 | `pedagogia/` | mappa Pedagogia: documento madre, 23 file di area, fonti dei giudizi sulle prove, grafo esportato |
+| `musica/` | mappa Musica: documento madre, 12 file di area, fonti dei giudizi sulle prove, grafo esportato |
+| `teatro/` | mappa Teatro e danza: documento madre, 10 file di area, fonti dei giudizi sulle prove, grafo esportato |
 | `sito/insieme/` | ruota dei collegamenti, non più in primo piano (<https://pietrofabbri.github.io/informatica-knowledge/insieme/>): ruota delle discipline e temi comuni (`insieme.js`, `temi.js`). Vedi §6-ter |
 | `ponti.json` | collegamenti tra le mappe (generato con `--ponti`) |
 | `sito/mappe.js` | parte comune alle tre pagine: scelta della mappa (`?mappa=logica`), ponti, tipi di contenuto |
 | `README.md` | presentazione breve per la pagina GitHub |
 | `LICENSE`, `LICENSE-codice` | testi delle licenze: CC BY-SA 4.0 per i contenuti, MIT per il codice |
 | `sito/index.html`, `sito/cammino.js` | **pagina principale**: che cosa viene prima, che cosa si apre dopo, a ogni scala. Legge `grafo-insieme.json` e `ponti.json`. Vedi §6-quater |
+| `sito/itinerari.js`, `sito/itinerari/` | itinerari: il modello (calcolo, importazione, esportazione) e, nella cartella, formato JSON, schema, tre esempi. Vedi §6-quinquies |
 | `sito/strati/index.html` | la vecchia mappa 2D di una disciplina (strati, matrice, rete, percorso), non più in primo piano |
 | `sito/atlante/index.html`, `sito/atlante/atlante.js` | **Atlante 3D** (<https://pietrofabbri.github.io/informatica-knowledge/atlante/>): pagina separata che dipende solo da `grafo-informatica.json`; three.js 0.188.0 da jsDelivr. Vedi §6-bis |
 | `.github/workflows/pubblica-mappa.yml` | GitHub Action: valida, rigenera il grafo e pubblica il visualizzatore su GitHub Pages |
@@ -54,29 +57,29 @@ Questo file serve a riprendere il lavoro in una nuova conversazione, con qualsia
 
 | ID | Area | Nodi |
 |---|---|---|
-| A | Fondamenti matematici e logici | 226 |
+| A | Fondamenti matematici e logici | 230 |
 | B | Informazione e rappresentazione | 151 |
-| C | Fisica, elettronica e tecnologia dell'hardware (legge di Moore inclusa) | 100 |
-| D | Architettura degli elaboratori | 89 |
+| C | Fisica, elettronica e tecnologia dell'hardware (legge di Moore inclusa) | 109 |
+| D | Architettura degli elaboratori | 93 |
 | E | Algoritmi e strutture dati | 159 |
-| F | Informatica teorica | 93 |
+| F | Informatica teorica | 100 |
 | G | Linguaggi e paradigmi di programmazione | 195 |
-| H | Ingegneria del software | 112 |
-| I | Sistemi operativi e software di sistema | 81 |
-| J | Reti e telecomunicazioni | 88 |
+| H | Ingegneria del software | 120 |
+| I | Sistemi operativi e software di sistema | 84 |
+| J | Reti e telecomunicazioni | 94 |
 | K | Web e sviluppo di applicazioni | 88 |
 | L | Dati e basi di dati | 126 |
 | M | Calcolo parallelo, distribuito, HPC, cloud | 61 |
-| N | Sicurezza informatica e crittografia | 111 |
-| O | Intelligenza artificiale | 134 |
-| P | Linguistica computazionale ed elaborazione del linguaggio naturale | 66 |
-| Q | Grafica, multimedia, visione, interazione | 97 |
-| R | Robotica, automazione, embedded, IoT | 85 |
-| S | Informatica applicata alle scienze (bioinformatica e informatica genetica incluse) | 113 |
-| T | Calcolo quantistico e paradigmi non convenzionali | 59 |
+| N | Sicurezza informatica e crittografia | 113 |
+| O | Intelligenza artificiale | 141 |
+| P | Linguistica computazionale ed elaborazione del linguaggio naturale | 68 |
+| Q | Grafica, multimedia, visione, interazione | 99 |
+| R | Robotica, automazione, embedded, IoT | 99 |
+| S | Informatica applicata alle scienze (bioinformatica e informatica genetica incluse) | 124 |
+| T | Calcolo quantistico e paradigmi non convenzionali | 68 |
 | U | Storia, società, etica, diritto, economia | 106 |
 | V | Sistemi informativi e informatica gestionale | 48 |
-| | **Totale** | **2388** |
+| | **Totale** | **2476** |
 
 ## 4. Formato di un nodo (sintesi; il dettaglio è in `mappa-informatica-A.md`)
 
@@ -93,11 +96,11 @@ Questo file serve a riprendere il lavoro in una nuova conversazione, con qualsia
 ## 5. Stato attuale (verificato il 24/12/2026)
 
 Esito di `python3 valida-mappa.py mappa-informatica-?.md`:
-- 2388 nodi, 3808 archi di prerequisito (espansi);
+- 2476 nodi, 3895 archi di prerequisito (espansi);
 - nessun duplicato, nessun prerequisito inesistente, nessun riferimento "sblocca" rotto;
 - **nessun ciclo**;
 - nessuna inversione di livello (nessun nodo ha un livello più basso di un suo prerequisito);
-- catena di prerequisiti più lunga: 23 passi; 40 nodi radice.
+- catena di prerequisiti più lunga: 23 passi; 43 nodi radice.
 
 **Copertura.** L'alberatura è stata confrontata con cinque tassonomie: ACM CCS 2012, ACM/IEEE/AAAI CS2023, SWEBOK v4, categorie arXiv cs.\*, proposta CINI per la scuola. Ogni loro voce ha almeno un nodo corrispondente; le tabelle sono nel documento madre, §Verifica di copertura. Copertura non significa completezza assoluta: le frontiere (IA, linguaggio, sicurezza, quantistica, norme) vanno ricontrollate ogni 3–4 mesi; la v0.6 ha fatto il primo di questi controlli (vedi documento madre, §Aggiornamento v0.6, con le fonti).
 
@@ -176,6 +179,18 @@ Due viste dello stesso grafo unito, che la Action genera con `valida-mappa.py --
 - **Colori:** variabili in cima a `index.html`; i colori delle discipline sono in `mappe.js` (`COLORE`), `insieme/index.html` (`--c-xxx`) e `atlante.js` (`TINTE`, `posto`): una mappa principale nuova va aggiunta in tutti e tre.
 - **Prove fatte:** tutte le 1.500 unità e un argomento ogni nove aperti senza errori; tastiera, tocco, telefono (390 px), tema scuro, tasto indietro.
 
+## 6-quinquies. Itinerari: come sono fatti
+
+Un itinerario è un elenco ordinato di argomenti, costruito nella pagina principale (`#itinerario`). Uso, formato e schema: `sito/itinerari/README.md`.
+
+- **Modello e disegno separati.** `sito/itinerari.js` non tocca la pagina: riceve i grafi `PRE`, `DOPO`, `VIC` da `cammino.js` e restituisce passi, mancanze, proposte. Si prova anche con Node, senza browser.
+- **Regola sul punto di partenza:** chi parte da un argomento è considerato in possesso dei suoi prerequisiti; lo stesso vale per ciò che dichiara «lo so già» (`conosciuti`).
+- **Ordine:** `ordina()` rispetta i prerequisiti e, dove è libera, mantiene l'ordine scelto dalla persona. Dopo uno spostamento a mano l'ordine non viene corretto da solo: la pagina avvisa.
+- **Strada per collegamenti:** cammino di costo minimo dai passi già scelti alla meta; in avanti 2, tra vicini 3, all'indietro 6.
+- **Dati:** `localStorage`, chiave `mappe-itinerari`; un solo passo di annullamento; i codici ritirati passano al successore quando si importa un file.
+- **Controllo:** `python3 valida-mappa.py --itinerario file.json`.
+- **Prove fatte:** 400 itinerari casuali (ordine, completezza, esportazione e reimportazione identiche, indirizzo); nel browser costruzione, spostamento, note, file, testo incollato, file rotto, telefono, tema scuro.
+
 ## 7. Storia del progetto (sintesi)
 
 | Versione | Data | Cosa |
@@ -200,6 +215,7 @@ Due viste dello stesso grafo unito, che la Action genera con `valida-mappa.py --
 | 0.7.6 | 24/12/2026 | Controllo dei contenuti di tutte le mappe: 172 collegamenti passati da `≈` a `⇄`, 9 aggiunti o corretti, 54 prerequisiti aggiunti, titoli e riferimenti di legge corretti, 303 fonti riviste (302 confermate da Crossref, nessuna ritirata; `10.1609/aimag.v6i1.466` non controllabile lì). Atlante 3D: nuova forma Orbita, legami riconoscibili e cliccabili, striscia dei pari grado, tastiera; corretta la Torre con tutte le discipline, che non si disegnava. Nessun nodo aggiunto, tolto o rinumerato. |
 | 0.7.7 | 24/12/2026 | Uniti sei quasi doppioni dell'informatica (2441 nodi); la mappa unica dei saperi di supporto (297 nodi) diventa 17 piccole mappe con le loro propedeuticità (839 nodi, di cui 542 nuovi); integrato il branch `cantiere/kit-medie` con la prima lezione pronta; codici ritirati e vecchi link gestiti da `id-ritirati.json`; il validatore controlla livelli, utilità, kit e codici ritirati tra tutte le mappe. |
 | 0.8.0 | 24/12/2026 | Solo conoscenza: tolti il kit di lezioni e 237 argomenti su come insegnare (96 con un erede nella pedagogia). **Pedagogia** mappa principale (532 nodi, 17 giudizi sulle prove con fonte). Saperi di supporto da 801 a 1550 nodi (medicina 220, diritto 161), con norme controllate sul web. 327 collegamenti tra mappe principali ora hanno un verso. Livelli intesi come difficoltà. Pagina principale nuova, "prima e dopo", al posto delle molte viste (§6-quater). In tutto 10610 nodi, 4978 collegamenti. |
+| 0.9.0 | 24/12/2026 | **Itinerari** nella pagina principale, esportabili in JSON (formato, schema, controllo). **Musica** diventa mappa principale (378 nodi) e nasce **Teatro e danza** (257 nodi). Contenuti ampliati in due giri: prima il confronto con le voci fondamentali di Wikipedia, poi i rami con meno di sei argomenti; da 10610 a 12619 nodi, collegamenti tra mappe da 4978 a 5314. Saperi di supporto: 2735 nodi in 15 mappe. Mappe principali: 12. |
 
 Il videogioco "I 5 duchi" è un progetto separato che usa questa mappa. **Non fa parte di questo pacchetto.**
 
@@ -213,6 +229,6 @@ Il videogioco "I 5 duchi" è un progetto separato che usa questa mappa. **Non fa
 ## 9. Istruzioni per l'AI che riprende il lavoro
 
 - Lavora sui file `.md`, che sono la fonte di verità, e convalida sempre con lo script prima di consegnare.
-- Il progetto raccoglie solo conoscenza: non aggiungere lezioni, attività, percorsi (PROGETTO.md, regola 0).
+- Il progetto raccoglie solo conoscenza: non aggiungere lezioni o attività (PROGETTO.md, regola 0).
 - Non rinumerare gli ID esistenti e non cancellare nodi senza una richiesta esplicita.
 - La documentazione deve restare rigorosa, completa e portabile, cioè leggibile da un'altra AI senza contesto. Ogni modifica va registrata nel registro modifiche del documento madre.

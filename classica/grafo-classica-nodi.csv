@@ -138,6 +138,8 @@ F4.1,F,"Preposizioni con uno, due, tre casi",1,1,16,F2.2
 F4.2,F,Men e de: pensare per coppie,1,1,17,F4.1
 F4.3,F,"Gar, oun, ara, ge: le particelle come segnali del discorso",2,2,18,F4.2
 F4.4,F,Le due negazioni: ou e me,1,2,18,F4.2
+F4.5,F,Preverbi: come una preposizione cambia un verbo,2,2,17,F4.1
+F4.6,F,An: la particella del possibile,2,3,19,F4.3
 G1.1,G,Verbi in -o e verbi in -mi,1,1,13,F1.1 D1.1
 G1.2,G,"L'aspetto: durata, evento, risultato",1,1,14,G1.1
 G1.3,G,Aspetto e tempo: una differenza da non perdere,1,2,15,G1.2
@@ -158,6 +160,8 @@ G2.10,G,"Verbi politematici: vedere, dire, portare",1,2,20,G2.5
 G3.1,G,Infinito e infinito sostantivato,1,1,19,G2.4
 G3.2,G,Participio: la forma preferita dal greco,1,1,20,G3.1
 G3.3,G,Aggettivi verbali in -tos e -teos,2,2,21,G3.2
+G3.4,G,Participio perfetto: stato raggiunto,2,3,21,G3.2
+G3.5,G,Infinito con valore di comando,2,3,20,G3.1
 H1.1,H,Soggetto neutro plurale e verbo singolare,1,1,17,G2.1 F2.2
 H1.2,H,Frase nominale,1,1,18,H1.1
 H1.3,H,"Usi del genitivo: partitivo, paragone, argomento",1,2,18,H1.1
@@ -181,6 +185,9 @@ H3.10,H,"Costruire lo stesso pensiero in greco, latino, italiano",2,2,18,H3.5 E3
 H4.1,H,"La prosa attica: Lisia, Senofonte, Platone",2,2,22,H2.1
 H4.2,H,Il greco del Nuovo Testamento,2,2,23,H4.1
 H4.3,H,"Greco e linguistica moderna: aspetto, ordine, topic",3,4,16,G1.3
+H4.4,H,Koinè dei papiri: lettere private,2,3,24,H4.2
+H4.5,H,Atticismo: imitare una lingua vecchia di secoli,3,3,23,H4.1
+H4.6,H,Erodoto e la prosa ionica,2,3,23,H4.1
 I1.1,I,Le parole più frequenti: perché cominciare da lì,1,1,14,C2.1 D2.1
 I1.2,I,Famiglie di parole e radici comuni,1,1,15,I1.1
 I1.3,I,Prefissi e suffissi latini e greci,1,1,16,I1.2
@@ -293,6 +300,9 @@ M2.1,M,Teogonia: l'origine degli dèi,1,2,5,M1.8
 M2.2,M,"Opere e giorni: lavoro, giustizia",2,2,6,M2.1
 M2.3,M,Inni omerici,2,2,6,M2.1
 M2.4,M,Il mito delle età,2,2,7,M2.2
+M2.5,M,Pandora e Prometeo,2,2,7,M2.2
+M2.6,M,Arato e la poesia delle stelle,2,3,7,M2.2
+M2.7,M,Esiodo e il Vicino Oriente,2,3,6,M2.1
 M3.1,M,"Che cosa vuol dire ""lirica"" per un Greco",2,2,6,M1.4
 M3.2,M,"Giambo: Archiloco, Ipponatte",2,2,7,M3.1
 M3.3,M,"Elegia: Tirteo, Solone, Mimnermo",2,2,8,M3.2
@@ -305,6 +315,8 @@ M3.9,M,Io poetico e persona reale,3,3,8,M3.4
 M4.1,M,Esopo e la favola,1,1,5,M1.2
 M4.2,M,Logografi: Ecateo,2,2,6,M4.1
 M4.3,M,Sapienti e frammenti dei primi filosofi,2,2,7,M4.2
+M4.4,M,Eraclito: scrivere per enigmi,2,3,8,M4.3
+M4.5,M,Fedro e Babrio: la favola in versi,1,2,6,M4.1
 N1.1,N,Teatro e città: le Dionisie,1,2,9,M1.2 S2.4
 N1.2,N,Struttura di una tragedia; il coro,1,2,10,N1.1
 N1.3,N,"Eschilo: Persiani, Orestea",2,2,11,N1.2
@@ -329,10 +341,15 @@ N4.1,N,Tribunali ateniesi e logografi: Lisia,2,2,3,L3.1
 N4.2,N,Isocrate e la scuola,2,2,4,N4.1
 N4.3,N,Demostene contro Filippo,2,2,5,N4.2
 N4.4,N,Discorsi giudiziari come finestra sulla vita quotidiana,2,2,4,N4.1
+N4.5,N,Antifonte e le prime accuse per omicidio,2,2,4,N4.1
+N4.6,N,Eschine contro Demostene,2,2,6,N4.3
+N4.7,N,Donne nei tribunali: Contro Neera,2,2,5,N4.4
 N5.1,N,Il dialogo come genere letterario,2,2,12,N2.2
 N5.2,N,Platone scrittore: miti e immagini,2,2,13,N5.1
 N5.3,N,"Aristotele: trattati, appunti, stile",2,3,14,N5.2
 N5.4,N,Il corpus ippocratico,2,2,11,N3.1
+N5.5,N,Teofrasto: i Caratteri,2,2,15,N5.3
+N5.6,N,Protrettico e diatriba: filosofia per tutti,2,3,13,N5.1
 O1.1,O,La Biblioteca e il Museo,1,2,14,S3.2
 O1.2,O,Callimaco: brevità e dottrina,2,2,15,O1.1
 O1.3,O,Apollonio Rodio: Argonautiche,2,2,16,O1.2
@@ -385,6 +402,9 @@ Q2.1,Q,Satire ed Epodi,2,2,15,Q1.1
 Q2.2,Q,"Odi: carpe diem, amicizia, misura",2,2,16,Q2.1
 Q2.3,Q,Epistole e Ars poetica,2,2,17,Q2.2
 Q2.4,Q,Leggere un'ode parola per parola,2,2,17,Q2.2 L1.6
+Q2.5,Q,Odi civili,2,2,17,Q2.2
+Q2.6,Q,Orazio e i lirici greci,2,3,17,Q2.2
+Q2.7,Q,Orazio tradotto e imitato,2,2,18,Q2.4
 Q3.1,Q,"Tibullo, Properzio, Sulpicia",2,2,15,Q1.1
 Q3.2,Q,Amori e Arte di amare,2,2,16,Q3.1
 Q3.3,Q,Metamorfosi,1,2,10,U1.5
@@ -395,6 +415,9 @@ Q4.1,Q,Storia di Roma come esempio morale,2,2,15,Q1.1
 Q4.2,Q,Leggende delle origini: come leggerle,1,2,10,U1.6
 Q4.3,Q,Annibale e le guerre puniche in Livio,1,2,9,T1.7
 Q4.4,Q,Vitruvio e la prosa tecnica,2,2,16,Q4.1
+Q4.5,Q,"Coriolano, Lucrezia, Orazi e Curiazi",1,2,11,Q4.2
+Q4.6,Q,Lo stile di Livio,2,3,16,Q4.1
+Q4.7,Q,Ciò che manca: periochae e frammenti,2,3,16,Q4.1
 R1.1,R,Scrivere sotto un principe,2,2,15,Q1.7 T3.2
 R1.2,R,"Seneca filosofo: tempo, ira, lettere",1,2,15,T3.2
 R1.3,R,Seneca tragico,2,2,16,R1.2

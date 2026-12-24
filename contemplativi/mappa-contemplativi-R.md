@@ -72,3 +72,4 @@
 - **R7.2** Zurvanismo e mitologia iranica · [4] · ⟵ R7.1 · ▸ tradizione
 - **R7.3** Mesopotamia: lamento, preghiera, sogno · [3] · ⟵ A3.9 · ▸ tradizione
 - **R7.4** Religioni anatoliche e cananee · [4] · ⟵ A3.9 · ▸ tradizione
+- **R7.5** Inni a Inanna: Enheduanna · [3] · ⟵ R7.3 · ▸ tradizione

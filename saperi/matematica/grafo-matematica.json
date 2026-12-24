@@ -2,7 +2,7 @@
  "mappa": "matematica",
  "nome": "Matematica",
  "codice": "mat",
- "versione": "0.2.0",
+ "versione": "0.3.0",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -34,12 +34,17 @@
   "A1": "Figure e misure",
   "A2": "Coordinate e trasformazioni",
   "A3": "Spazi più astratti",
+  "A4": "Forme, spazi, struttura",
   "B1": "I numeri e la loro storia",
   "B2": "Strutture algebriche",
+  "B3": "Numeri e algebra più a fondo",
   "C1": "Contare e misurare",
   "C2": "Il caso",
   "C3": "Modelli",
-  "D1": "Persone e svolte"
+  "C4": "Analisi",
+  "C5": "Probabilità, statistica, applicazioni",
+  "D1": "Persone e svolte",
+  "D2": "Idee e persone"
  },
  "nodi": [
   {
@@ -1085,6 +1090,316 @@
    "sostiene": []
   },
   {
+   "id": "A4.1",
+   "area": "A",
+   "titolo": "Vettori nella geometria: somma, prodotto, piani",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A2.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:A5.1.2",
+    "inf:A5.1.4"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.2",
+   "area": "A",
+   "titolo": "Coordinate polari, cilindriche, sferiche",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A2.1",
+    "A1.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A1.13",
+    "A2.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.3",
+   "area": "A",
+   "titolo": "Trigonometria sferica",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A3.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.4",
+   "area": "A",
+   "titolo": "Area e volume come integrali",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A1.11"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:A6.3.1"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.5",
+   "area": "A",
+   "titolo": "Omotopia e omologia: contare buchi con l'algebra",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "A3.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A3.9"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.6",
+   "area": "A",
+   "titolo": "Nodi e invarianti",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "A3.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A3.8"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.7",
+   "area": "A",
+   "titolo": "Geometria algebrica: curve come equazioni",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "A2.9",
+    "B2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A2.9",
+    "B2.4"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.8",
+   "area": "A",
+   "titolo": "Spazi di Riemann",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "A3.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A3.12"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.9",
+   "area": "A",
+   "titolo": "Teorema di Gauss-Bonnet",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "A4.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A4.8"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.10",
+   "area": "A",
+   "titolo": "Impacchettare sfere: da Keplero a Vjazovs'ka",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A1.11"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "log:Q5.4"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.11",
+   "area": "A",
+   "titolo": "Tassellazioni di Penrose e \"einstein\"",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A2.5"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.12",
+   "area": "A",
+   "titolo": "Origami e matematica",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A1.14"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.13",
+   "area": "A",
+   "titolo": "Sviluppi piani dei solidi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-A.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "B1.1",
    "area": "B",
    "titolo": "Contare: tacche, dita, basi diverse da dieci",
@@ -1152,6 +1467,7 @@
    "tipo": "teoria",
    "prove": "",
    "sostiene": [
+    "mus:A1.5",
     "ped:C2.10"
    ]
   },
@@ -1811,6 +2127,362 @@
    "sostiene": []
   },
   {
+   "id": "B3.1",
+   "area": "B",
+   "titolo": "Criteri di divisibilità spiegati",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-B.md",
+   "prereq_espansi": [
+    "B1.9"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.2",
+   "area": "B",
+   "titolo": "Numeri perfetti, figurati, amicabili",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-B.md",
+   "prereq_espansi": [
+    "B1.9"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:E7.5.6"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.3",
+   "area": "B",
+   "titolo": "Teorema dei numeri primi",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "B1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-B.md",
+   "prereq_espansi": [
+    "B1.9"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.4",
+   "area": "B",
+   "titolo": "Equazioni diofantee",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "B2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-B.md",
+   "prereq_espansi": [
+    "B2.6"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.5",
+   "area": "B",
+   "titolo": "Reciprocità quadratica",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "B1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-B.md",
+   "prereq_espansi": [
+    "B1.9"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.6",
+   "area": "B",
+   "titolo": "Partizioni",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "B1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-B.md",
+   "prereq_espansi": [
+    "B1.9"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "log:J2.2"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.7",
+   "area": "B",
+   "titolo": "Quaternioni e ottetti",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "B1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-B.md",
+   "prereq_espansi": [
+    "B1.11"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.8",
+   "area": "B",
+   "titolo": "Gruppi di permutazioni e cubo di Rubik",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-B.md",
+   "prereq_espansi": [
+    "B2.2"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.9",
+   "area": "B",
+   "titolo": "Sottogruppi, quozienti, omomorfismi",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "B2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-B.md",
+   "prereq_espansi": [
+    "B2.2"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.10",
+   "area": "B",
+   "titolo": "Gruppi semplici: una classificazione lunga diecimila pagine",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "B3.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-B.md",
+   "prereq_espansi": [
+    "B3.9"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.11",
+   "area": "B",
+   "titolo": "Rappresentare gruppi con matrici",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "B3.9",
+    "B2.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-B.md",
+   "prereq_espansi": [
+    "B2.8",
+    "B3.9"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.12",
+   "area": "B",
+   "titolo": "Gruppi di Lie",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "B3.9",
+    "A3.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-B.md",
+   "prereq_espansi": [
+    "A3.6",
+    "B3.9"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.13",
+   "area": "B",
+   "titolo": "Moduli e algebra omologica",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "B2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-B.md",
+   "prereq_espansi": [
+    "B2.4"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.14",
+   "area": "B",
+   "titolo": "Programma di Langlands: un'idea",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "B2.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-B.md",
+   "prereq_espansi": [
+    "B2.13"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.15",
+   "area": "B",
+   "titolo": "Cardinali, ordinali, ipotesi del continuo",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "B1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-B.md",
+   "prereq_espansi": [
+    "B1.7"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "log:J4.5",
+    "log:J3.8"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "C1.1",
    "area": "C",
    "titolo": "Combinatoria e giochi con le parole",
@@ -2428,6 +3100,654 @@
    ]
   },
   {
+   "id": "C4.1",
+   "area": "C",
+   "titolo": "Funzioni: leggere un grafico",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "C3.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:A6.1.1"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.2",
+   "area": "C",
+   "titolo": "Limite: avvicinarsi senza arrivare",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "B1.8"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.3",
+   "area": "C",
+   "titolo": "Derivata: quanto in fretta cambia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C4.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "C4.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.4",
+   "area": "C",
+   "titolo": "Integrale: sommare infinite strisce",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "C4.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "C4.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.5",
+   "area": "C",
+   "titolo": "Serie: somme infinite che danno un numero",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "C4.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "C4.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.6",
+   "area": "C",
+   "titolo": "Funzioni mostro: continue e mai lisce",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "C4.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "C4.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.7",
+   "area": "C",
+   "titolo": "Funzioni di variabile complessa",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "B1.11",
+    "C4.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "B1.11",
+    "C4.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.8",
+   "area": "C",
+   "titolo": "Gradiente, divergenza, rotore",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "C4.3",
+    "A4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "A4.1",
+    "C4.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.9",
+   "area": "C",
+   "titolo": "Teoremi di Green, Stokes, Gauss",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "C4.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "C4.8"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.10",
+   "area": "C",
+   "titolo": "Equazioni del calore e delle onde",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "C3.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "C3.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [
+    "inf:A6.4.5"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.11",
+   "area": "C",
+   "titolo": "Calcolo delle variazioni: la brachistocrona",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "C3.5",
+    "A2.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "A2.8",
+    "C3.5"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.12",
+   "area": "C",
+   "titolo": "Analisi funzionale",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "B2.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "B2.10"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.13",
+   "area": "C",
+   "titolo": "Distribuzioni: la delta di Dirac",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "C4.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "C4.12"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.14",
+   "area": "C",
+   "titolo": "Disuguaglianze celebri",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "C4.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "C4.3"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.1",
+   "area": "C",
+   "titolo": "Campana di Gauss: perché è ovunque",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "C2.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.2",
+   "area": "C",
+   "titolo": "Distribuzioni a coda lunga e cigni neri",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "C5.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "C5.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.3",
+   "area": "C",
+   "titolo": "Legge dei grandi numeri, spiegata",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "C2.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.4",
+   "area": "C",
+   "titolo": "Bayes con le figure",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "C2.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:A7.2.4"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.5",
+   "area": "C",
+   "titolo": "Paradossi della probabilità: Bertrand, San Pietroburgo",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "C2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "C2.6"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.6",
+   "area": "C",
+   "titolo": "Processi di ramificazione, moto browniano",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "C2.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "C2.8"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:A7.5.3"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.7",
+   "area": "C",
+   "titolo": "Epidemie in equazioni: il modello SIR",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "C3.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "C3.8"
+   ],
+   "profondita": 5,
+   "corrisponde": [
+    "inf:S14.4"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "med:F2.3"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.8",
+   "area": "C",
+   "titolo": "Matematica delle reti",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "C3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "C3.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "soc:A1.11",
+    "inf:S14.3"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.9",
+   "area": "C",
+   "titolo": "Matematica finanziaria",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "C3.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.10",
+   "area": "C",
+   "titolo": "Matematica delle carte geografiche",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "A3.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "geo:B1.3"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.11",
+   "area": "C",
+   "titolo": "Matematica nell'arte: Escher, Bach, islam",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "A2.5"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.12",
+   "area": "C",
+   "titolo": "Giochi matematici: Gardner, sudoku, Nim",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "C1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:A9.4.3"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C5.13",
+   "area": "C",
+   "titolo": "Dimostrazioni al computer: quattro colori, Lean",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "C3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-C.md",
+   "prereq_espansi": [
+    "C3.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "log:F6.3"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "D1.1",
    "area": "D",
    "titolo": "Matematica in Mesopotamia ed Egitto",
@@ -2676,6 +3996,363 @@
     "A3.1"
    ],
    "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.1",
+   "area": "D",
+   "titolo": "Notazione: come nascono +, =, x",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-D.md",
+   "prereq_espansi": [
+    "D1.4"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.2",
+   "area": "D",
+   "titolo": "Archimede ed Eratostene",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-D.md",
+   "prereq_espansi": [
+    "A1.9"
+   ],
+   "profondita": 4,
+   "corrisponde": [
+    "cla:V4.2"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.3",
+   "area": "D",
+   "titolo": "Euclide: gli Elementi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-D.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:V4.1"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.4",
+   "area": "D",
+   "titolo": "Viète, Descartes, Fermat",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-D.md",
+   "prereq_espansi": [
+    "D2.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:D1.1"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.5",
+   "area": "D",
+   "titolo": "I Bernoulli e Lagrange",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-D.md",
+   "prereq_espansi": [
+    "D1.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.6",
+   "area": "D",
+   "titolo": "Cauchy, Weierstrass: il rigore",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "D2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-D.md",
+   "prereq_espansi": [
+    "D2.5"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.7",
+   "area": "D",
+   "titolo": "Cantor: quanti infiniti",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-D.md",
+   "prereq_espansi": [
+    "B1.7"
+   ],
+   "profondita": 2,
+   "corrisponde": [
+    "log:W3.1"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.8",
+   "area": "D",
+   "titolo": "Poincaré e Hilbert",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "D2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-D.md",
+   "prereq_espansi": [
+    "D2.6"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "log:W3.1"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.9",
+   "area": "D",
+   "titolo": "Bourbaki, Grothendieck",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "D2.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-D.md",
+   "prereq_espansi": [
+    "D2.8"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.10",
+   "area": "D",
+   "titolo": "Turing, von Neumann, Shannon",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-D.md",
+   "prereq_espansi": [
+    "D2.7"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.11",
+   "area": "D",
+   "titolo": "Ipazia, Agnesi, Germain, Lovelace",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-D.md",
+   "prereq_espansi": [
+    "D1.8"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.12",
+   "area": "D",
+   "titolo": "Scuola italiana: Peano, Volterra, Enriques, de Finetti",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "D2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-D.md",
+   "prereq_espansi": [
+    "D2.7"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.13",
+   "area": "D",
+   "titolo": "Medaglia Fields e premio Abel",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-D.md",
+   "prereq_espansi": [
+    "D1.10"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.14",
+   "area": "D",
+   "titolo": "Etnomatematica",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-D.md",
+   "prereq_espansi": [
+    "B1.14"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "ant:B2.9"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.15",
+   "area": "D",
+   "titolo": "Errori celebri e dimostrazioni sbagliate",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-matematica-D.md",
+   "prereq_espansi": [
+    "D1.11"
+   ],
+   "profondita": 4,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],

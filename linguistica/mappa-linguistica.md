@@ -1,13 +1,13 @@
 # Mappa della linguistica: documento madre
 
-**Versione:** 0.2.0 (solo conoscenza) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.3.0 (solo conoscenza) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge>, cartella `linguistica/`. **Progetto generale:** `../PROGETTO.md`.
 
 ## Che cos'è
 
 Una mappa della linguistica come **grafo orientato aciclico delle propedeuticità**: ogni nodo è un argomento, ogni arco dice "per capire questo serve prima quello". Va dai suoni ai testi, dalle lingue del mondo all'italiano, dalla mente alla società, fino alle macchine.
 
-**Stato:** 894 nodi, 987 archi di prerequisito, 96 rami, 23 aree in 6 gruppi. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**.
+**Stato:** 905 nodi, 993 archi di prerequisito, 96 rami, 23 aree in 6 gruppi. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**.
 
 ## Che cosa la mappa non è
 
@@ -32,10 +32,10 @@ Una mappa della linguistica come **grafo orientato aciclico delle propedeuticit�
 | `metodo` | come si studia, si misura, si lavora, si insegna | 84 |
 | `storia` | come è nata la disciplina | 98 |
 | `teoria` | modelli e concetti, con le loro critiche | 325 |
-| `ricerca` | risultati e dibattiti | 210 |
+| `ricerca` | risultati e dibattiti | 213 |
 | `descrizione` | come è fatta una lingua o un gruppo di lingue | 85 |
 | `tradizione` | oralità e lingua del sacro | 17 |
-| `pratica` | interventi e tecniche | 75 |
+| `pratica` | interventi e tecniche | 83 |
 
 **⚖ Stato delle prove.** Presente solo su 64 nodi, quelli che riguardano un effetto o una convinzione precisa. Dove manca non significa "certo": significa che il nodo è un tema, non un'affermazione.
 
@@ -55,11 +55,11 @@ Una mappa della linguistica come **grafo orientato aciclico delle propedeuticit�
 | Gruppo | Aree (numero di nodi) |
 |---|---|
 | **Basi e metodo** | [A](mappa-linguistica-A.md) Orientarsi: linguaggio, lingue, segni (53)<br>[B](mappa-linguistica-B.md) Storia del pensiero linguistico (46)<br>[C](mappa-linguistica-C.md) Metodi e dati (42) |
-| **Suoni, scritture, segni** | [D](mappa-linguistica-D.md) Fonetica (32)<br>[E](mappa-linguistica-E.md) Fonologia e prosodia (35)<br>[F](mappa-linguistica-F.md) Scrittura (41)<br>[G](mappa-linguistica-G.md) Lingue dei segni e gesti (27) |
+| **Suoni, scritture, segni** | [D](mappa-linguistica-D.md) Fonetica (32)<br>[E](mappa-linguistica-E.md) Fonologia e prosodia (35)<br>[F](mappa-linguistica-F.md) Scrittura (41)<br>[G](mappa-linguistica-G.md) Lingue dei segni e gesti (30) |
 | **Grammatica, senso, testo** | [H](mappa-linguistica-H.md) Morfologia (37)<br>[I](mappa-linguistica-I.md) Sintassi (49)<br>[J](mappa-linguistica-J.md) Lessico (49)<br>[K](mappa-linguistica-K.md) Semantica (43)<br>[L](mappa-linguistica-L.md) Pragmatica (34)<br>[M](mappa-linguistica-M.md) Testo, discorso, stile (49) |
 | **Lingue e tempo** | [N](mappa-linguistica-N.md) Linguistica storica (35)<br>[O](mappa-linguistica-O.md) Le lingue del mondo (50)<br>[P](mappa-linguistica-P.md) Tipologia e universali (24)<br>[Q](mappa-linguistica-Q.md) Italiano e lingue d'Italia (43) |
 | **Mente e società** | [R](mappa-linguistica-R.md) Mente, cervello, acquisizione (45)<br>[S](mappa-linguistica-S.md) Lingua e società (39)<br>[T](mappa-linguistica-T.md) Lingua, cultura, pensiero (38) |
-| **Applicazioni e incroci** | [U](mappa-linguistica-U.md) Matematica, informatica e lingua (33)<br>[V](mappa-linguistica-V.md) Linguistica applicata (44)<br>[W](mappa-linguistica-W.md) Incroci e questioni aperte (6) |
+| **Applicazioni e incroci** | [U](mappa-linguistica-U.md) Matematica, informatica e lingua (33)<br>[V](mappa-linguistica-V.md) Linguistica applicata (44)<br>[W](mappa-linguistica-W.md) Incroci e questioni aperte (14) |
 
 ## Alberatura
 
@@ -75,7 +75,7 @@ Una mappa della linguistica come **grafo orientato aciclico delle propedeuticit�
 
 **F Scrittura** (41 nodi): F1 Che cos'è la scrittura; F2 Storia della scrittura; F3 Ortografia; F4 Leggere.
 
-**G Lingue dei segni e gesti** (27 nodi): G1 Lingue a tutti gli effetti; G2 Storia e società; G3 Lingue che nascono; G4 Gesti di chi parla.
+**G Lingue dei segni e gesti** (30 nodi): G1 Lingue a tutti gli effetti; G2 Storia e società; G3 Lingue che nascono; G4 Gesti di chi parla.
 
 **H Morfologia** (37 nodi): H1 Dentro la parola; H2 Flessione; H3 Formare parole nuove; H4 Tipi e teorie.
 
@@ -107,35 +107,36 @@ Una mappa della linguistica come **grafo orientato aciclico delle propedeuticit�
 
 **V Linguistica applicata** (44 nodi): V1 Imparare una lingua: che cosa si sa; V2 Tradurre; V3 Lingua chiara e professioni; V4 Lingua e legge; V5 Altre applicazioni.
 
-**W Incroci e questioni aperte** (6 nodi): W3 Incroci con altri saperi; W4 Fonti e domande aperte.
+**W Incroci e questioni aperte** (14 nodi): W3 Incroci con altri saperi; W4 Fonti e domande aperte.
 
 ## Collegamenti con le altre discipline
 
-1020 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
+1036 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
 
 | Mappa | Serve o aiuta prima (⟵) | Si apre dopo (⟶) | Stesso tema (≈) | Tema vicino (⇄) |
 |---|---|---|---|---|
 | Studi contemplativi |  | 10 | 42 | 128 |
-| Logica | 9 |  | 65 | 104 |
+| Logica | 9 |  | 66 | 104 |
 | Informatica |  | 21 | 57 | 31 |
-| Psicologia |  | 10 | 43 | 52 |
+| Psicologia |  | 10 | 43 | 54 |
 | Lingue sinotibetane |  | 13 | 16 | 68 |
 | Greco e latino | 6 | 12 | 23 | 55 |
-| Sanscrito e pali |  | 6 | 14 | 49 |
+| Sanscrito e pali |  | 6 | 14 | 51 |
 | Filosofia |  | 7 | 22 | 35 |
-| Letteratura | 20 |  |  |  |
+| Letteratura | 20 |  |  | 1 |
+| Storia | 13 |  |  | 1 |
 | Pedagogia |  | 3 | 3 | 7 |
-| Musica, danza, teatro | 13 |  |  |  |
-| Storia | 13 |  |  |  |
+| Antropologia | 11 |  |  | 2 |
 | Medicina | 12 |  |  |  |
 | Biologia | 11 |  |  |  |
-| Antropologia | 11 |  |  |  |
+| Musica | 9 |  |  | 1 |
+| Teatro e danza | 4 |  |  | 5 |
 | Diritto e politica | 9 |  |  |  |
-| Sociologia | 7 |  |  |  |
+| Sociologia | 7 |  |  | 1 |
 | Geografia, Terra, clima | 6 |  |  |  |
 | Fisica e astronomia | 2 |  |  |  |
-| Matematica | 2 |  |  |  |
 | Religioni | 2 |  |  |  |
+| Matematica | 2 |  |  |  |
 | Arte e immagine | 1 |  |  |  |
 
 Le altre mappe avevano 394 nodi in attesa della linguistica: 388 ora puntano a un nodo preciso. Ne restano 6, in cui il legame con la lingua è troppo indiretto per un collegamento onesto: `log` H7.1, H7.2, I5.7, T4.4, W2.6 e `con` S4.2.
@@ -175,6 +176,7 @@ Titoli, livelli e prerequisiti vengono in gran parte da conoscenza generale di C
 
 ## Registro modifiche
 
+- **v0.3.0 (24/12/2026)**: 11 nodi nuovi in coda ai rami che avevano pochi argomenti, scelti rileggendo ogni ramo con meno di sei nodi e scartando ciò che la mappa, o un'altra, aveva già. Codici esistenti invariati.
 - **v0.2.0 (24/12/2026)**: tolti i rami W1, W2, i percorsi W3.1–W3.5, W4.1, W4.2, W4.5 e i nodi V1.9, V1.10 (31 nodi): quelli su come si insegna una lingua hanno un erede nella mappa della pedagogia (area S). L'area W si chiama ora "Incroci e questioni aperte". Collegamenti che ora hanno un verso (`⟶`, aiuta a capire) verso altre mappe principali; livelli intesi come difficoltà. Codici tolti in `../id-ritirati.json`.
 - **v0.1.2 (24/12/2026)**: controllo dei contenuti: 7 archi di prerequisito in più (erano impliciti); 64 collegamenti passati da `≈` (stesso tema) a `⇄` (tema vicino); 1 collegamento nuovo o con destinazione corretta; nota aggiornata su Shcherbakova 2023 (rettifica pubblicata, avviso di preoccupazione tolto). Nessun nodo aggiunto, tolto o rinumerato.
 - **v0.1.1 (24/12/2026)**: 64 collegamenti con la nuova mappa della filosofia; tolti gli agganci `◇ fil` ora sostituiti. Nodi, livelli e prerequisiti invariati.

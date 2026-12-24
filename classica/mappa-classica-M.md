@@ -23,6 +23,9 @@
 - **M2.2** Opere e giorni: lavoro, giustizia · [2] · ⟵ M2.1 · ▸ storia
 - **M2.3** Inni omerici · [2] · ⟵ M2.1 · ▸ storia
 - **M2.4** Il mito delle età · [2] · ⟵ M2.2 · ▸ storia
+- **M2.5** Pandora e Prometeo · [2] · ⟵ M2.2 · ▸ storia
+- **M2.6** Arato e la poesia delle stelle · [2–3] · ⟵ M2.2 · ▸ storia
+- **M2.7** Esiodo e il Vicino Oriente · [2–3] · ⟵ M2.1 · ▸ storia
 
 ## M3 Lirica
 - **M3.1** Che cosa vuol dire "lirica" per un Greco · [2] · ⟵ M1.4 · ▸ storia
@@ -39,3 +42,5 @@
 - **M4.1** Esopo e la favola · [1] · ⟵ M1.2 · ▸ storia
 - **M4.2** Logografi: Ecateo · [2] · ⟵ M4.1 · ▸ storia
 - **M4.3** Sapienti e frammenti dei primi filosofi · [2] · ⟵ M4.2 · ⇄ fil:B1.2 · ▸ storia
+- **M4.4** Eraclito: scrivere per enigmi · [2–3] · ⟵ M4.3 · ≈ fil:B1.4 · ▸ storia
+- **M4.5** Fedro e Babrio: la favola in versi · [1–2] · ⟵ M4.1 · ▸ storia

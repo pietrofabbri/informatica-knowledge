@@ -11,6 +11,8 @@
 - **H1.2** Le fasi: requisiti, analisi, progettazione, realizzazione, verifica, rilascio, manutenzione · [2] · ⟵ H1.1
 - **H1.3** La "crisi del software" e la nascita dell'ingegneria del software · [2] · ⟵ H1.2
 - **H1.4** Ruoli nel gruppo di sviluppo · [2] · ⟵ H1.2
+- **H1.5** Fallimenti celebri: Ariane 5, Therac-25, Mars Climate Orbiter · [2] · ⟵ H1.1
+- **H1.6** Versioni e rilasci: numerazione semantica · [2] · ⟵ H1.2
 
 ## H2 Modelli di processo
 - **H2.1** Modello a cascata · [2] · ⟵ H1.2
@@ -97,6 +99,8 @@
 - **H10.2** Agenti di programmazione · [3] · ⟵ H10.1, O6.7
 - **H10.3** Verificare il codice generato: test, revisione, sicurezza · [2–3] · ⟵ H10.1, H6.2
 - **H10.4** Effetti su apprendimento, produttività e professione · [2–3] · ⟵ H10.1
+- **H10.5** Descrivere bene un compito a un agente di programmazione · [3] · ⟵ H10.2
+- **H10.6** Dati, segreti e licenze quando si usa un assistente · [2–3] · ⟵ H10.1
 
 ## H11 Ingegneria dei requisiti
 - **H11.1** Requisiti funzionali e non funzionali · [2] · ⟵ H1.2
@@ -140,12 +144,16 @@
 - **H16.2** Costruire, comprare o riusare · [3] · ⟵ H16.1
 - **H16.3** Valore del software e ritorno dell'investimento · [3] · ⟵ H16.1
 - **H16.4** Economia del debito tecnico · [3–4] · ⟵ H16.1, H13.5
+- **H16.5** Stimare lo sforzo: punti funzione, storie, modelli · [3] · ⟵ H16.1
+- **H16.6** Software libero e modelli d'impresa · [3] · ⟵ H16.3
+- **H16.7** Abbonamenti, pubblicità, licenze: come guadagna un software · [3] · ⟵ H16.3
 
 ## H17 Sicurezza nel ciclo di vita del software
 - **H17.1** Requisiti di sicurezza e modellazione delle minacce · [3] · ⟵ H11.1, N1
 - **H17.2** Linee guida per lo sviluppo sicuro (OWASP) · [3] · ⟵ H17.1, N6
 - **H17.3** Test di sicurezza nel ciclo continuo (SAST, DAST) · [3–4] · ⟵ H17.2, H7.3
 - **H17.4** Gestione delle vulnerabilità delle dipendenze · [3] · ⟵ H7.7
+- **H17.5** Cyber Resilience Act: obblighi per i prodotti digitali · [3–4] · ⟵ H17.1
 
 ## H18 Pratica professionale
 - **H18.1** Lavorare in gruppo: ruoli, comunicazione, conflitti · [2] · ⟵ H1.4

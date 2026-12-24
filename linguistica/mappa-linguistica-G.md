@@ -32,6 +32,9 @@
 - **G3.1** Segni domestici: bambini sordi senza modello · [2–3] · ⟵ G1.3, A5.8 · ▸ ricerca
 - **G3.2** Nicaragua: una lingua nata in una scuola · [2] · ⟵ G3.1 · ▸ ricerca
 - **G3.3** Che cosa ci dicono sull'origine della grammatica · [3] · ⟵ G3.2 · ⇄ psi:J2.2 · ▸ ricerca
+- **G3.4** Lingua dei segni dei beduini Al-Sayyid · [2] · ⟵ G3.2 · ▸ ricerca
+- **G3.5** Pidgin e creoli come prova: Bickerton e critiche · [3] · ⟵ G3.3 · ▸ ricerca
+- **G3.6** Esperimenti: inventare una lingua in laboratorio · [3] · ⟵ G3.3 · ▸ ricerca
 
 ## G4 Gesti di chi parla
 - **G4.1** Gesti che accompagnano la parola · [1–2] · ⟵ A4.4 · ▸ ricerca

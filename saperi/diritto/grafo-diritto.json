@@ -2,7 +2,7 @@
  "mappa": "diritto",
  "nome": "Diritto e politica",
  "codice": "dir",
- "versione": "0.2.0",
+ "versione": "0.3.0",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -35,6 +35,7 @@
   "A1": "Costituzione",
   "A2": "Democrazia e consenso",
   "A3": "Oltre lo Stato",
+  "A4": "Politica: forme, istituzioni, mondo",
   "B1": "Fonti e processo",
   "B2": "Persone, scuola, professioni",
   "B3": "Cultura e proprietà",
@@ -42,6 +43,7 @@
   "C2": "Cose, obbligazioni, imprese",
   "D1": "Pubblica amministrazione, tributi, territorio",
   "D2": "Diritto penale",
+  "D3": "Reati e tutele",
   "E1": "Pensare il diritto",
   "E2": "Storia del diritto",
   "E3": "Scienza politica"
@@ -1403,6 +1405,468 @@
    "sostiene": []
   },
   {
+   "id": "A4.1",
+   "area": "A",
+   "titolo": "Monarchia, repubblica, teocrazia, oligarchia",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.2",
+   "area": "A",
+   "titolo": "Presidenzialismo e parlamentarismo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A1.14"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.3",
+   "area": "A",
+   "titolo": "Federalismo e Stati unitari",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A1.9"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.4",
+   "area": "A",
+   "titolo": "Dittature e autoritarismi contemporanei",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A2.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.5",
+   "area": "A",
+   "titolo": "Diritti civili, politici, sociali",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.6",
+   "area": "A",
+   "titolo": "Anarchismo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:T1.1"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.7",
+   "area": "A",
+   "titolo": "Comunismo, socialdemocrazia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "E3.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.8",
+   "area": "A",
+   "titolo": "Nazionalismo e sovranismo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "E3.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.9",
+   "area": "A",
+   "titolo": "Fascismi: definire un termine",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A2.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.10",
+   "area": "A",
+   "titolo": "NATO, OCSE, OSCE",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A3.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.11",
+   "area": "A",
+   "titolo": "Unione africana, ASEAN, Mercosur",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A3.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.12",
+   "area": "A",
+   "titolo": "Sanzioni e diplomazia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A3.7"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.13",
+   "area": "A",
+   "titolo": "Armi nucleari: trattati e deterrenza",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A3.7"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.14",
+   "area": "A",
+   "titolo": "Croce Rossa, Amnesty, Medici senza frontiere",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A3.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.15",
+   "area": "A",
+   "titolo": "Dichiarazione universale del 1948",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A3.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.16",
+   "area": "A",
+   "titolo": "Tutela delle minoranze nel mondo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A4.15"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A4.15"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.17",
+   "area": "A",
+   "titolo": "Autodeterminazione e secessione",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A3.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A3.7"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.18",
+   "area": "A",
+   "titolo": "Servizi segreti e segreto di Stato",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A1.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.19",
+   "area": "A",
+   "titolo": "Forze di polizia ed esercito",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A1.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.20",
+   "area": "A",
+   "titolo": "Città e governo locale",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-A.md",
+   "prereq_espansi": [
+    "A1.9"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "B1.1",
    "area": "B",
    "titolo": "Fonti del diritto: dalla legge al contratto",
@@ -2305,7 +2769,9 @@
     "con:V4.2",
     "con:V6.3",
     "inf:U4.3",
-    "lin:V4.5"
+    "lin:V4.5",
+    "mus:J1.7",
+    "mus:M2.9"
    ]
   },
   {
@@ -2390,7 +2856,8 @@
    "tipo": "pratica",
    "prove": "",
    "sostiene": [
-    "con:V4.3"
+    "con:V4.3",
+    "mus:M2.8"
    ]
   },
   {
@@ -3347,6 +3814,432 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.1",
+   "area": "D",
+   "titolo": "Furto, rapina, truffa",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-D.md",
+   "prereq_espansi": [
+    "D2.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.2",
+   "area": "D",
+   "titolo": "Omicidio e lesioni: gradi di responsabilità",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-D.md",
+   "prereq_espansi": [
+    "D2.5"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.3",
+   "area": "D",
+   "titolo": "Violenza sessuale: consenso e legge",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-D.md",
+   "prereq_espansi": [
+    "D2.5"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.4",
+   "area": "D",
+   "titolo": "Molestie, stalking, revenge porn",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-D.md",
+   "prereq_espansi": [
+    "D2.5"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.5",
+   "area": "D",
+   "titolo": "Tratta e sfruttamento",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-D.md",
+   "prereq_espansi": [
+    "D2.5"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.6",
+   "area": "D",
+   "titolo": "Riciclaggio e reati finanziari",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "D2.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-D.md",
+   "prereq_espansi": [
+    "D2.8"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.7",
+   "area": "D",
+   "titolo": "Reati informatici",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-D.md",
+   "prereq_espansi": [
+    "D2.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:N1.1"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.8",
+   "area": "D",
+   "titolo": "Reati ambientali ed ecomafie",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-D.md",
+   "prereq_espansi": [
+    "D1.8"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.9",
+   "area": "D",
+   "titolo": "Crimini d'odio",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-D.md",
+   "prereq_espansi": [
+    "D2.10"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.10",
+   "area": "D",
+   "titolo": "Indagini: polizia giudiziaria, intercettazioni",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-D.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.11",
+   "area": "D",
+   "titolo": "Giuria popolare e Corte d'assise",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-D.md",
+   "prereq_espansi": [
+    "B1.14"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.12",
+   "area": "D",
+   "titolo": "Vittime: diritti e sostegno",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-D.md",
+   "prereq_espansi": [
+    "B1.10"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "psi:W2.7"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.13",
+   "area": "D",
+   "titolo": "Abolire il carcere? Il dibattito",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "D2.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-D.md",
+   "prereq_espansi": [
+    "D2.12"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.14",
+   "area": "D",
+   "titolo": "Diritto sanitario",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-D.md",
+   "prereq_espansi": [
+    "D1.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "med:D1.5"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.15",
+   "area": "D",
+   "titolo": "Diritto dell'informatica e delle piattaforme",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B2.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-D.md",
+   "prereq_espansi": [
+    "B2.14"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:U4.1"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.16",
+   "area": "D",
+   "titolo": "Diritto degli animali",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.18"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-D.md",
+   "prereq_espansi": [
+    "A1.18"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "med:F3.6"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.17",
+   "area": "D",
+   "titolo": "Diritto romano: eredità",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-D.md",
+   "prereq_espansi": [
+    "E2.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:V2.1"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.18",
+   "area": "D",
+   "titolo": "Diritto cinese, indiano, africano: altre tradizioni",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "B1.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-D.md",
+   "prereq_espansi": [
+    "B1.12"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
    "prove": "",
    "sostiene": []
   },

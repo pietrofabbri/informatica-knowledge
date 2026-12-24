@@ -18,8 +18,12 @@
 - **M2.1** Dal sanscrito al cinese: squadre di traduttori · [3] · ⟵ M1.2 · ≈ con:G4.6 · ▸ storia
 - **M2.2** Dal sanscrito al tibetano: un vocabolario ufficiale · [3] · ⟵ M2.1 · ▸ storia
 - **M2.3** Testi perduti in sanscrito, conservati altrove · [3] · ⟵ M2.2 · ⇄ cla:W1.9 · ▸ storia
+- **M2.4** Traduzioni in uiguro, khotanese, mongolo · [3] · ⟵ M2.3 · ▸ storia
 
 ## M3 Testi jaina
 - **M3.1** Il canone in ardhamāgadhī · [3] · ⟵ G2.1 · ▸ tradizione
 - **M3.2** Tattvārthasūtra · [3] · ⟵ M3.1 · ⇄ con:E1.1 · ▸ tradizione
 - **M3.3** Hemacandra: grammatica, poesia, yoga · [3] · ⟵ M3.2 · ⇄ con:E1.12 · ▸ tradizione
+- **M3.4** Ācārāṅga: la nonviolenza più antica · [3] · ⟵ M3.1 · ▸ tradizione
+- **M3.5** Racconti jaina: una letteratura di mercanti · [3] · ⟵ M3.1 · ▸ tradizione
+- **M3.6** Digambara e Śvetāmbara: due canoni · [3] · ⟵ M3.1 · ≈ con:E1.9 · ▸ tradizione

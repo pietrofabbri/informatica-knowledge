@@ -2,7 +2,7 @@
  "mappa": "sanscrito",
  "nome": "Sanscrito e pali",
  "codice": "san",
- "versione": "0.2.0",
+ "versione": "0.3.0",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -1153,6 +1153,29 @@
    "sostiene": []
   },
   {
+   "id": "B4.5",
+   "area": "B",
+   "titolo": "Aspirate e retroflesse: esercizio per chi parla italiano",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-B.md",
+   "prereq_espansi": [
+    "B4.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "C1.1",
    "area": "C",
    "titolo": "Radice, tema, desinenza",
@@ -1966,6 +1989,25 @@
     "D3.2"
    ],
    "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.4",
+   "area": "D",
+   "titolo": "Verbi composti con kṛ e bhū",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-sanscrito-D.md",
+   "prereq_espansi": [],
+   "profondita": 0,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -5263,6 +5305,98 @@
    "sostiene": []
   },
   {
+   "id": "K4.5",
+   "area": "K",
+   "titolo": "Bhāmaha e Daṇḍin: che cosa fa bella una frase",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "K4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-K.md",
+   "prereq_espansi": [
+    "K4.1"
+   ],
+   "profondita": 14,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K4.6",
+   "area": "K",
+   "titolo": "Abhinavagupta: gustare un'emozione",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "K4.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-K.md",
+   "prereq_espansi": [
+    "K4.2"
+   ],
+   "profondita": 15,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K4.7",
+   "area": "K",
+   "titolo": "Rīti e guṇa: stili e qualità",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "K4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-K.md",
+   "prereq_espansi": [
+    "K4.1"
+   ],
+   "profondita": 14,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "K4.8",
+   "area": "K",
+   "titolo": "Vakrokti: dire in modo obliquo",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "K4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-K.md",
+   "prereq_espansi": [
+    "K4.1"
+   ],
+   "profondita": 14,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "L1.1",
    "area": "L",
    "titolo": "Tre canestri: Tipiṭaka",
@@ -5705,6 +5839,29 @@
    "sostiene": []
   },
   {
+   "id": "L3.5",
+   "area": "L",
+   "titolo": "Subcommentari e tradizione birmana",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "L3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-L.md",
+   "prereq_espansi": [
+    "L3.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "L4.1",
    "area": "L",
    "titolo": "Un discorso, più versioni: pali, sanscrito, cinese",
@@ -5774,6 +5931,29 @@
     "con:A2.6",
     "cla:M1.5"
    ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "L4.4",
+   "area": "L",
+   "titolo": "Agama cinesi e Nikāya pali",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "L4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-L.md",
+   "prereq_espansi": [
+    "L4.1"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
    "tipo": "metodo",
    "prove": "",
    "sostiene": []
@@ -6003,6 +6183,29 @@
    "sostiene": []
   },
   {
+   "id": "M2.4",
+   "area": "M",
+   "titolo": "Traduzioni in uiguro, khotanese, mongolo",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "M2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-M.md",
+   "prereq_espansi": [
+    "M2.3"
+   ],
+   "profondita": 14,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "M3.1",
    "area": "M",
    "titolo": "Il canone in ardhamāgadhī",
@@ -6071,6 +6274,77 @@
    "vicini": [
     "con:E1.12"
    ],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M3.4",
+   "area": "M",
+   "titolo": "Ācārāṅga: la nonviolenza più antica",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "M3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-M.md",
+   "prereq_espansi": [
+    "M3.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M3.5",
+   "area": "M",
+   "titolo": "Racconti jaina: una letteratura di mercanti",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "M3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-M.md",
+   "prereq_espansi": [
+    "M3.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M3.6",
+   "area": "M",
+   "titolo": "Digambara e Śvetāmbara: due canoni",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "M3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-M.md",
+   "prereq_espansi": [
+    "M3.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [
+    "con:E1.9"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
    "tipo": "tradizione",
    "prove": "",
    "sostiene": []
@@ -6643,6 +6917,54 @@
    "sostiene": [
     "con:C5.5"
    ]
+  },
+  {
+   "id": "N3.5",
+   "area": "N",
+   "titolo": "\"Nirvana\", \"avatar\", \"pundit\": parole che hanno viaggiato",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "N3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-N.md",
+   "prereq_espansi": [
+    "N3.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "N3.6",
+   "area": "N",
+   "titolo": "Falsi amici tra sanscrito e lingue indiane di oggi",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "N3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-N.md",
+   "prereq_espansi": [
+    "N3.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:J2.9"
+   ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O1.1",
@@ -7392,6 +7714,51 @@
    "sostiene": []
   },
   {
+   "id": "P3.5",
+   "area": "P",
+   "titolo": "Dizionari e corpora in rete",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "P3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-P.md",
+   "prereq_espansi": [
+    "P3.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "sin:A3.3",
+    "lin:J3.8"
+   ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "P3.6",
+   "area": "P",
+   "titolo": "Traslitterare: IAST, ISO 15919, Harvard-Kyoto",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-sanscrito-P.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "Q1.1",
    "area": "Q",
    "titolo": "Casta, genere, accesso ai Veda",
@@ -7489,6 +7856,52 @@
    "vicini": [
     "con:G4.7"
    ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "Q1.5",
+   "area": "Q",
+   "titolo": "Paṇḍit e studiosi europei: una collaborazione diseguale",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "Q1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-Q.md",
+   "prereq_espansi": [
+    "Q1.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "Q1.6",
+   "area": "Q",
+   "titolo": "Sanscrito dalit e controstorie",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "Q1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sanscrito-Q.md",
+   "prereq_espansi": [
+    "Q1.2"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
    "tipo": "storia",
    "prove": "",
    "sostiene": []

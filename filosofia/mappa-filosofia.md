@@ -110,34 +110,35 @@ Una mappa della filosofia come **grafo orientato aciclico delle propedeuticità*
 
 ## Collegamenti con le altre discipline
 
-1124 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
+1148 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
 
 | Mappa | Serve o aiuta prima (⟵) | Si apre dopo (⟶) | Stesso tema (≈) | Tema vicino (⇄) |
 |---|---|---|---|---|
 | Studi contemplativi |  | 43 | 163 | 124 |
-| Logica | 4 |  | 122 | 148 |
+| Logica | 4 |  | 122 | 149 |
 | Psicologia | 2 |  | 45 | 76 |
-| Greco e latino |  |  | 8 | 69 |
+| Greco e latino |  |  | 9 | 69 |
 | Linguistica | 7 |  | 22 | 35 |
-| Storia | 30 |  |  |  |
+| Storia | 30 |  |  | 1 |
 | Sanscrito e pali | 2 |  | 8 | 19 |
 | Pedagogia |  | 8 | 1 | 15 |
 | Antropologia | 21 |  |  |  |
-| Diritto e politica | 17 | 1 |  |  |
-| Informatica |  |  | 15 | 2 |
-| Sociologia | 16 |  |  |  |
-| Fisica e astronomia | 15 |  |  |  |
+| Sociologia | 16 |  | 1 | 3 |
+| Religioni | 14 |  | 1 | 4 |
+| Diritto e politica | 17 | 1 |  | 1 |
+| Informatica |  |  | 16 | 2 |
+| Fisica e astronomia | 15 |  |  | 1 |
+| Biologia | 13 |  |  | 1 |
 | Lingue sinotibetane | 2 |  | 3 | 9 |
-| Religioni | 14 |  |  |  |
-| Biologia | 13 |  |  |  |
-| Arte e immagine | 11 |  |  |  |
-| Medicina | 9 | 1 |  |  |
+| Arte e immagine | 11 |  |  | 2 |
 | Economia | 10 |  |  |  |
+| Medicina | 9 | 1 |  |  |
 | Letteratura | 6 |  |  |  |
-| Matematica | 3 |  |  |  |
+| Musica | 1 |  |  | 4 |
+| Matematica | 3 |  |  | 1 |
 | Geografia, Terra, clima | 2 |  |  |  |
 | Tecnica e vita pratica | 2 |  |  |  |
-| Musica, danza, teatro | 1 |  |  |  |
+| Teatro e danza |  |  |  | 1 |
 
 Dei 797 nodi in attesa, 788 ora puntano a un argomento preciso. Ne restano 9, troppo tecnici o troppo interni a una tradizione per un collegamento onesto: `log` H7.1, O5.4 e `con` A1.6, C2.10, C5.8, F4.5, G1.8, H3.6, H3.7.
 

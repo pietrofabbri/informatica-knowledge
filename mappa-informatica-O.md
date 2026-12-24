@@ -153,6 +153,9 @@
 - **O8.2** Programmazione genetica ed evoluzione di strategie · [3–4] · ⟵ O8.1
 - **O8.3** Intelligenza di sciame: colonie di formiche, sciami di particelle · [3] · ⟵ A9.3.1
 - **O8.4** Neuroevoluzione · [4] · ⟵ O8.1, O5.1.3
+- **O8.5** Strategie evolutive ed evoluzione differenziale · [3–4] · ⟵ O8.1
+- **O8.6** Ottimizzazione multiobiettivo e fronte di Pareto · [3–4] · ⟵ O8.1
+- **O8.7** Ricerca di novità e diversità · [4] · ⟵ O8.2
 
 ## O9 Hardware, costi ed energia dell'IA
 - **O9.1** Perché servono le GPU per l'IA · [3] · ⟵ D11.4, O5.1.6
@@ -166,6 +169,8 @@
 - **O10.3** Trasparenza e responsabilità dei sistemi di IA · [2–3] · ⟵ O10.1, U3.3
 - **O10.4** L'AI Act in pratica: classificare un sistema · [3] · ⟵ U4.8
 - **O10.5** IA, lavoro, creatività, diritto d'autore · [2–3] · ⟵ O10.1, U4.3
+- **O10.6** Rischi estremi dell'IA: posizioni a confronto · [3] · ⟵ O10.1
+- **O10.7** Compagni artificiali: attaccamento e tutele · [2] · ⟵ O10.1
 
 ## O11 IA, apprendimento, conoscenza
 - **O11.2** Integrità accademica e uso trasparente · [1–2] · ⟵ O6.4 · ⟶ ped:J2.13
@@ -186,6 +191,8 @@
 - **O13.2** Riconoscere le emozioni da volto, voce, testo · [3–4] · ⟵ O13.1, O5.2.1
 - **O13.3** Agenti conversazionali empatici · [4] · ⟵ O13.2, O6.2
 - **O13.4** Questioni etiche e giuridiche del riconoscimento delle emozioni · [3] · ⟵ O13.2, U4.8
+- **O13.5** Misurare emozioni con segnali del corpo · [3–4] · ⟵ O13.1
+- **O13.6** Un volto dice davvero che cosa si prova? · [3] · ⟵ O13.2
 
 ## O14 Valutazione dell'IA
 - **O14.1** Benchmark e loro limiti · [3] · ⟵ O4.3.3

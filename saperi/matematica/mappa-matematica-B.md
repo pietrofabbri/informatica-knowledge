@@ -8,7 +8,7 @@
 ## B1 I numeri e la loro storia
 - **B1.1** Contare: tacche, dita, basi diverse da dieci · [1] · ⟵ — · ▸ teoria
 - **B1.2** Zero come numero e come cifra · [1] · ⟵ inf:B2.1.1, B1.1 · ⟶ inf:B2.1.7, lin:P2.8, san:I2.8 · ▸ teoria
-- **B1.3** Frazioni e proporzioni nella vita di ogni giorno · [1] · ⟵ inf:A1.1.3 · ⟶ ped:C2.10 · ▸ teoria
+- **B1.3** Frazioni e proporzioni nella vita di ogni giorno · [1] · ⟵ inf:A1.1.3 · ⟶ mus:A1.5, ped:C2.10 · ▸ teoria
 - **B1.4** Percentuali: aumenti, sconti, trappole · [1] · ⟵ B1.3 · ▸ teoria
 - **B1.5** La scoperta degli irrazionali · [1–2] · ⟵ A1.6, inf:A1.1.4 · ▸ teoria
 - **B1.6** Induzione e numeri naturali: l'idea · [1–2] · ⟵ inf:A1.1.1 · ⟶ log:F3.1, log:J4.1, psi:M2.15 · ▸ teoria
@@ -37,3 +37,20 @@
 - **B2.12** Galois: perché la quinta non ha formula · [3–4] · ⟵ B2.2, B2.5 · ▸ teoria
 - **B2.13** Teorema di Fermat: tre secoli per una dimostrazione · [3] · ⟵ B2.6 · ▸ teoria
 - **B2.14** Teoria delle categorie: l'idea di freccia · [3–4] · ⟵ B2.4, A3.7 · ▸ teoria
+
+## B3 Numeri e algebra più a fondo
+- **B3.1** Criteri di divisibilità spiegati · [2] · ⟵ B1.9 · ▸ teoria
+- **B3.2** Numeri perfetti, figurati, amicabili · [2] · ⟵ B1.9 · ⇄ inf:E7.5.6 · ▸ teoria
+- **B3.3** Teorema dei numeri primi · [3] · ⟵ B1.9 · ▸ teoria
+- **B3.4** Equazioni diofantee · [3] · ⟵ B2.6 · ▸ teoria
+- **B3.5** Reciprocità quadratica · [4] · ⟵ B1.9 · ▸ teoria
+- **B3.6** Partizioni · [3] · ⟵ B1.9 · ⇄ log:J2.2 · ▸ teoria
+- **B3.7** Quaternioni e ottetti · [3] · ⟵ B1.11 · ▸ teoria
+- **B3.8** Gruppi di permutazioni e cubo di Rubik · [2–3] · ⟵ B2.2 · ▸ teoria
+- **B3.9** Sottogruppi, quozienti, omomorfismi · [3] · ⟵ B2.2 · ▸ teoria
+- **B3.10** Gruppi semplici: una classificazione lunga diecimila pagine · [4] · ⟵ B3.9 · ▸ teoria
+- **B3.11** Rappresentare gruppi con matrici · [4] · ⟵ B3.9, B2.8 · ▸ teoria
+- **B3.12** Gruppi di Lie · [4] · ⟵ B3.9, A3.6 · ▸ teoria
+- **B3.13** Moduli e algebra omologica · [4] · ⟵ B2.4 · ▸ teoria
+- **B3.14** Programma di Langlands: un'idea · [4] · ⟵ B2.13 · ▸ teoria
+- **B3.15** Cardinali, ordinali, ipotesi del continuo · [3] · ⟵ B1.7 · ⇄ log:J4.5, log:J3.8 · ▸ teoria

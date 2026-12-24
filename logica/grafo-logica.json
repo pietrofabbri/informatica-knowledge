@@ -2,7 +2,7 @@
  "mappa": "logica",
  "nome": "Logica",
  "codice": "log",
- "versione": "0.2.0",
+ "versione": "0.3.0",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -3006,6 +3006,75 @@
     "B1.3"
    ],
    "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B8.5",
+   "area": "B",
+   "titolo": "Dialoghi tra agenti: persuadere, negoziare, indagare",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "B8.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-logica-B.md",
+   "prereq_espansi": [
+    "B8.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B8.6",
+   "area": "B",
+   "titolo": "Argomenti con forze diverse: modelli graduati",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "B8.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-logica-B.md",
+   "prereq_espansi": [
+    "B8.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B8.7",
+   "area": "B",
+   "titolo": "Argomentazione formale nel diritto e in medicina",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "B8.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-logica-B.md",
+   "prereq_espansi": [
+    "B8.3"
+   ],
+   "profondita": 9,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -8344,6 +8413,52 @@
    "sostiene": []
   },
   {
+   "id": "F6.5",
+   "area": "F",
+   "titolo": "Fidarsi di una prova che nessuno ha letto",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "F6.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-logica-F.md",
+   "prereq_espansi": [
+    "F6.2"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F6.6",
+   "area": "F",
+   "titolo": "Biblioteche di matematica formalizzata",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "F6.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-logica-F.md",
+   "prereq_espansi": [
+    "F6.2"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "G1.1",
    "area": "G",
    "titolo": "Le derivazioni come oggetti matematici",
@@ -9199,6 +9314,52 @@
     "G6.3"
    ],
    "profondita": 21,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G6.5",
+   "area": "G",
+   "titolo": "Lemma di König debole e compattezza",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "G6.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-logica-G.md",
+   "prereq_espansi": [
+    "G6.2"
+   ],
+   "profondita": 20,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G6.6",
+   "area": "G",
+   "titolo": "Predicativismo da Weyl a Feferman",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "G6.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-logica-G.md",
+   "prereq_espansi": [
+    "G6.1"
+   ],
+   "profondita": 19,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -10302,6 +10463,52 @@
    "sostiene": []
   },
   {
+   "id": "H6.5",
+   "area": "H",
+   "titolo": "Corpi reali chiusi ed eliminazione dei quantificatori",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "H6.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-logica-H.md",
+   "prereq_espansi": [
+    "H6.1"
+   ],
+   "profondita": 24,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H6.6",
+   "area": "H",
+   "titolo": "Insiemi definibili e geometria mansueta",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "H6.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-logica-H.md",
+   "prereq_espansi": [
+    "H6.1"
+   ],
+   "profondita": 24,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "H7.1",
    "area": "H",
    "titolo": "Verità come strategia vincente (Hintikka)",
@@ -10371,6 +10578,52 @@
     "J7.4"
    ],
    "profondita": 20,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H7.4",
+   "area": "H",
+   "titolo": "Logica con dipendenze: Hintikka e Väänänen",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "H7.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-logica-H.md",
+   "prereq_espansi": [
+    "H7.1"
+   ],
+   "profondita": 16,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H7.5",
+   "area": "H",
+   "titolo": "Semantica dei giochi per i programmi",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "H7.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-logica-H.md",
+   "prereq_espansi": [
+    "H7.2"
+   ],
+   "profondita": 17,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -14860,6 +15113,29 @@
    "sostiene": []
   },
   {
+   "id": "L5.5",
+   "area": "L",
+   "titolo": "Dimostrabilità in teorie diverse",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "L5.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-logica-L.md",
+   "prereq_espansi": [
+    "L5.2"
+   ],
+   "profondita": 25,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "L6.1",
    "area": "L",
    "titolo": "Logiche descrittive e ontologie",
@@ -16077,6 +16353,79 @@
    "sostiene": []
   },
   {
+   "id": "M6.5",
+   "area": "M",
+   "titolo": "Sì o no, quale, perché: forme di domanda",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "M6.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-logica-M.md",
+   "prereq_espansi": [
+    "M6.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M6.6",
+   "area": "M",
+   "titolo": "Venti domande e quantità d'informazione",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "M6.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-logica-M.md",
+   "prereq_espansi": [
+    "M6.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:A8.1.1"
+   ],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M6.7",
+   "area": "M",
+   "titolo": "Presupposti nascosti nelle domande tendenziose",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "M6.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-logica-M.md",
+   "prereq_espansi": [
+    "M6.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [
+    "lin:L2.10"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "N1.1",
    "area": "N",
    "titolo": "Costruire o dimostrare per assurdo: due idee di esistenza",
@@ -16839,6 +17188,52 @@
    "agganci": [
     "con"
    ],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "N5.4",
+   "area": "N",
+   "titolo": "Paraconsistenza costruttiva",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "N5.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-logica-N.md",
+   "prereq_espansi": [
+    "N5.1"
+   ],
+   "profondita": 14,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "N5.5",
+   "area": "N",
+   "titolo": "Falsificare come dual del verificare",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "N5.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-logica-N.md",
+   "prereq_espansi": [
+    "N5.2"
+   ],
+   "profondita": 15,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": "",
@@ -17637,6 +18032,52 @@
    "agganci": [
     "fil"
    ],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "O5.5",
+   "area": "O",
+   "titolo": "Logiche dell'insensato: Bochvar e Halldén",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "O5.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-logica-O.md",
+   "prereq_espansi": [
+    "O5.2"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "O5.6",
+   "area": "O",
+   "titolo": "Logiche senza contrazione",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "O5.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-logica-O.md",
+   "prereq_espansi": [
+    "O5.4"
+   ],
+   "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
    "vicini": [],
    "tipo": "",
    "prove": "",
@@ -20308,6 +20749,79 @@
     "R3.2"
    ],
    "profondita": 16,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "R3.5",
+   "area": "R",
+   "titolo": "Quantificatori come tipi dipendenti",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "R3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-logica-R.md",
+   "prereq_espansi": [
+    "R3.1"
+   ],
+   "profondita": 15,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:F7.6"
+   ],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "R3.6",
+   "area": "R",
+   "titolo": "Uguaglianza come tipo e cammini",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "R3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-logica-R.md",
+   "prereq_espansi": [
+    "R3.1"
+   ],
+   "profondita": 15,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:K2.1"
+   ],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "R3.7",
+   "area": "R",
+   "titolo": "Una storia: da Curry a Martin-Löf",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "R3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-logica-R.md",
+   "prereq_espansi": [
+    "R3.1"
+   ],
+   "profondita": 15,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -23931,6 +24445,75 @@
     "V3.2"
    ],
    "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "V3.4",
+   "area": "V",
+   "titolo": "Naya: sette punti di vista parziali",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "V3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-logica-V.md",
+   "prereq_espansi": [
+    "V3.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "V3.5",
+   "area": "V",
+   "titolo": "Dibattere con buddhisti e naiyāyika",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "V3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-logica-V.md",
+   "prereq_espansi": [
+    "V3.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "V3.6",
+   "area": "V",
+   "titolo": "Akalaṅka e Hemacandra",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "V3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-logica-V.md",
+   "prereq_espansi": [
+    "V3.2"
+   ],
+   "profondita": 6,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],

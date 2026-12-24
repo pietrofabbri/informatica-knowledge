@@ -12,6 +12,18 @@ A1.10,A,"Annales, microstoria, storia di genere",2,3,3,A1.5
 A1.11,A,Storia digitale: archivi e grandi quantità di testi,2,2,1,A1.1
 A1.12,A,Può esistere una storia oggettiva?,2,3,2,A1.2
 A1.13,A,Controfattuali: e se...?,2,2,3,A1.5
+A2.1,A,"Archeologia: scavo, stratigrafia",1,2,1,A1.1
+A2.2,A,"Numismatica, epigrafia, paleografia",2,2,1,A1.1
+A2.3,A,Diplomatica: è autentico?,2,3,2,A1.2
+A2.4,A,Archivi italiani: come si cerca,1,2,1,A1.1
+A2.5,A,Genealogia e araldica,1,2,1,A1.1
+A2.6,A,Biografia,1,2,2,A1.2
+A2.7,A,Storia militare,2,2,3,A1.5
+A2.8,A,Storia economica e sociale,2,2,3,A1.5
+A2.9,A,Storia delle mentalità e delle emozioni,2,3,4,A1.10
+A2.10,A,"Storia dal basso: Thompson, subaltern studies",2,3,4,A1.10
+A2.11,A,"Erodoto, Ibn Khaldūn, Sima Qian, Ranke: scrivere storia",2,2,2,A1.2
+A2.12,A,Scrivere una ricerca storica: domande e note,1,2,2,A1.2
 B1.1,B,Cacciatori e raccoglitori; arte delle grotte,1,1,0,
 B1.2,B,"Agricoltura, villaggi, prime città",1,1,1,B1.1
 B1.3,B,Perché passare all'agricoltura? Costi e vantaggi,1,2,2,B1.2
@@ -59,6 +71,51 @@ B4.16,B,"Mamelucchi, Selgiuchidi, Ottomani",1,2,5,B4.3
 B4.17,B,Regni di Mali e Songhai,1,2,5,B4.3
 B4.18,B,Estensi e Ferrara: una corte,1,2,4,B4.14
 B4.19,B,Vita quotidiana nel Medioevo,1,1,4,B4.7
+B5.1,B,"Sumeri: Ur, Uruk, Lagash",1,2,3,B1.5
+B5.2,B,Accad e Sargon,1,2,4,B5.1
+B5.3,B,Hammurabi e Babilonia,1,2,4,B1.9
+B5.4,B,"Egitto: Antico, Medio, Nuovo Regno",1,2,4,B1.10
+B5.5,B,"Hatshepsut, Akhenaton, Ramses",1,1,5,B5.4
+B5.6,B,Kush e Meroe,1,2,4,B1.10
+B5.7,B,Micenei e crollo del 1200 a.C.,2,2,3,B1.4
+B5.8,B,Cartagine,1,2,4,B1.11
+B5.9,B,"Ciro, Dario, Serse",1,2,4,B1.8
+B5.10,B,Etruschi e popoli italici,1,2,3,B1.4
+B5.11,B,"Celti, Germani, Sciti",1,2,4,B1.12
+B5.12,B,Axum ed Etiopia,1,2,3,B1.4
+B5.13,B,"Grande Zimbabwe, Swahili, Benin, Kongo",2,2,4,C1.4
+B5.14,B,Bantu: una lunga migrazione,2,2,3,B1.4
+B5.15,B,"Olmechi, Teotihuacan, Toltechi",1,2,3,C1.3
+B5.16,B,"Nazca, Moche, Tiwanaku",1,2,3,C1.3
+B5.17,B,"Cahokia, Pueblo",1,2,4,C1.10
+B5.18,B,Popolare il Pacifico,1,2,1,B1.1
+B5.19,B,"Kushana, Chola, Vijayanagara",2,2,4,B2.2
+B5.20,B,Gengis Khan e la pace mongola,2,2,4,B3.7
+B5.21,B,Tamerlano,2,2,5,B5.20
+B5.22,B,"Khmer, Champa, Majapahit",2,2,6,B3.9
+B6.1,B,"Regni romano-barbarici: Goti, Vandali, Visigoti",1,2,4,B4.11
+B6.2,B,Giustiniano,1,2,4,B4.2
+B6.3,B,"Califfati: Omayyadi, Abbasidi, Fatimidi",1,2,5,B4.3
+B6.4,B,"Inghilterra: Anglosassoni, 1066",1,2,4,B4.12
+B6.5,B,Irlanda dei monaci,1,2,3,B4.1
+B6.6,B,Ottoni e Sacro Romano Impero,2,2,4,B4.13
+B6.7,B,Lotta per le investiture: Canossa,1,2,4,B4.13
+B6.8,B,Federico II,1,2,4,B4.13
+B6.9,B,Barbarossa e la Lega lombarda,1,2,4,B4.14
+B6.10,B,Signorie e principati italiani,1,2,4,B4.14
+B6.11,B,"Venezia, Genova, Pisa, Amalfi",1,1,5,B4.15
+B6.12,B,Reconquista,2,2,6,B4.5
+B6.13,B,Guerra dei Cent'anni e Giovanna d'Arco,1,2,3,B4.1
+B6.14,B,Lega anseatica,2,2,5,B4.15
+B6.15,B,Rus' di Kiev e Novgorod,2,2,4,B4.12
+B6.16,B,"Polonia, Lituania, Ungheria",2,2,3,B4.1
+B6.17,B,"Balcani medievali: Serbia, Bulgaria",2,2,4,B4.2
+B6.18,B,"Caduta di Costantinopoli, 1453",1,1,4,B4.2
+B6.19,B,"Cavalieri, feudi, tornei",1,1,4,B4.7
+B6.20,B,"Artigiani, corporazioni, fiere",1,2,5,B4.19
+B6.21,B,"Donne nel Medioevo: Ildegarda, Eloisa, Christine de Pizan",1,2,5,B4.19
+B6.22,B,"Tecniche medievali: mulino, aratro, occhiali",1,2,4,B4.7
+B6.23,B,Marco Polo e i viaggiatori,1,1,5,B3.8
 C1.1,C,Navigare gli oceani: tecniche e motivi,1,1,3,B4.1
 C1.2,C,Conquista delle Americhe,1,2,4,C1.1 C1.3
 C1.3,C,"Aztechi, Maya, Inca prima del 1492",1,1,2,B1.2
@@ -106,6 +163,44 @@ C3.17,C,Unificazione tedesca,1,2,7,C3.3
 C3.18,C,Indipendenze latinoamericane,2,2,8,C2.10
 C3.19,C,Movimento operaio e Internazionali,2,2,8,C3.2
 C3.20,C,Suffragette,1,1,8,C3.2
+C4.1,C,"Colombo, Vasco da Gama, Magellano",1,1,4,C1.1
+C4.2,C,Carlo V e gli Asburgo,1,2,4,C2.4
+C4.3,C,Guerre d'Italia,1,2,4,C2.4
+C4.4,C,Rinascimento: politica e corti,1,2,5,B6.10
+C4.5,C,Lutero e Calvino,1,2,5,C2.2
+C4.6,C,Elisabetta I e l'Invincibile Armata,1,2,4,C2.4
+C4.7,C,Luigi XIV e l'assolutismo,1,2,4,C2.4
+C4.8,C,Repubblica olandese,2,2,7,C1.9
+C4.9,C,Prussia e Federico II,1,2,4,C2.4
+C4.10,C,Spartizioni della Polonia,2,2,5,C2.14
+C4.11,C,Guerre di successione e dei Sette anni,2,2,4,C2.4
+C4.12,C,Italia tra Spagna e Austria,2,2,5,C4.3
+C4.13,C,"Dispotismo illuminato: Maria Teresa, Giuseppe II, Beccaria",2,2,6,C2.7
+C4.14,C,Encyclopédie,1,2,6,C2.7
+C4.15,C,Safavidi e Persia moderna,2,2,4,B1.8
+C4.16,C,Isolamento e apertura del Giappone,1,2,4,B3.4
+C4.17,C,"Pirati, corsari, marinai",2,2,7,C1.9
+C4.18,C,"Peste, carestie, vita breve: vivere nel Seicento",2,2,7,C2.11
+C4.19,C,"Infanzia, famiglia, casa in età moderna",2,2,5,C2.16
+C4.20,C,"Napoleone: ascesa, codice, caduta",1,2,7,C2.9
+C5.1,C,Congresso di Vienna,1,2,8,C3.12
+C5.2,C,"Mazzini, Cavour, Garibaldi",1,1,9,C3.13
+C5.3,C,Brigantaggio,1,2,8,C3.15
+C5.4,C,Vittoria e l'impero britannico,1,2,8,C3.5
+C5.5,C,Spartizione dell'Africa: Berlino 1884,1,2,8,C3.5
+C5.6,C,"Russia: servi della gleba, zar, populisti",2,2,5,C2.14
+C5.7,C,Comune di Parigi,2,2,9,C3.19
+C5.8,C,Affare Dreyfus,1,2,7,C3.3
+C5.9,C,"Stati Uniti: frontiera, schiavitù, ricostruzione",1,2,8,C3.16
+C5.10,C,Bolívar e San Martín,2,2,9,C3.18
+C5.11,C,Australia e Nuova Zelanda coloniali,1,2,8,C3.5
+C5.12,C,Carestia irlandese,1,2,8,C3.4
+C5.13,C,Taiping e Boxer,2,2,9,C3.9
+C5.14,C,Impero ottomano: riforme e crisi,2,2,5,C2.15
+C5.15,C,Positivismo ed esposizioni universali,1,2,7,C3.1
+C5.16,C,Seconda rivoluzione industriale,1,2,7,C3.1
+C5.17,C,"Medicina, città, igiene nell'Ottocento",1,2,7,C3.1
+C5.18,C,Belle Époque,1,1,8,C5.16
 D1.1,D,Prima guerra mondiale e dopoguerra,1,1,7,C3.3
 D1.2,D,Rivoluzione russa,1,1,8,D1.1
 D1.3,D,Crisi del 1929 e dopoguerra,1,1,8,D1.1
@@ -146,3 +241,51 @@ D2.22,D,Rivoluzione iraniana,2,2,12,D2.1
 D2.23,D,Guerra in Ucraina: antefatti dal 1991,2,2,13,D2.12
 D2.24,D,Femminismi: quattro ondate,1,2,13,D2.8
 D2.25,D,Storia dell'ambiente,2,2,12,D2.1
+D3.1,D,Cause della Grande guerra,1,2,8,D1.1
+D3.2,D,"Trincee, Caporetto, Vittorio Veneto",1,1,8,D1.1
+D3.3,D,Versailles e il nuovo ordine,1,2,8,D1.1
+D3.4,D,Influenza spagnola,1,1,8,D1.1
+D3.5,D,Biennio rosso,1,2,8,D1.1
+D3.6,D,Marcia su Roma e regime fascista,1,1,10,D1.4
+D3.7,D,"Matteotti, Gramsci, antifascisti",1,2,11,D3.6
+D3.8,D,Leggi razziali del 1938,1,1,11,D3.6
+D3.9,D,"Hitler al potere, 1933",1,1,9,D1.11
+D3.10,D,"Lenin, Trockij, Stalin",1,2,9,D1.2
+D3.11,D,Holodomor e gulag,2,2,10,D3.10
+D3.12,D,Turchia di Atatürk,1,2,8,D1.1
+D3.13,D,"Giappone imperiale, Nanchino",2,2,9,C3.10
+D3.14,D,New Deal,1,2,9,D1.3
+D3.15,D,Dall'invasione della Polonia a Stalingrado,1,2,11,D1.8
+D3.16,D,Sbarco in Normandia e fine del nazismo,1,1,12,D3.15
+D3.17,D,"Guerra nel Pacifico, Hiroshima",1,2,11,D1.8
+D3.18,D,8 settembre 1943 e Repubblica di Salò,1,1,12,D1.5
+D3.19,D,Collaborazionismi in Europa,2,2,12,D1.7
+D3.20,D,Ferrara: la lunga notte del '43,1,2,13,D3.18
+D4.1,D,"Yalta, ONU, piano Marshall",1,2,12,D2.1
+D4.2,D,Guerra di Corea,1,2,12,D2.1
+D4.3,D,Crisi di Cuba,1,1,12,D2.1
+D4.4,D,"Primavera di Praga, Ungheria 1956, Solidarność",1,2,12,D2.1
+D4.5,D,Corsa allo spazio,1,1,12,D2.1
+D4.6,D,Conferenza di Bandung e non allineati,2,2,12,D2.2
+D4.7,D,"Algeria, Congo, Kenya: indipendenze",1,2,12,D2.2
+D4.8,D,"Nasser, Suez, panarabismo",2,2,13,D2.4
+D4.9,D,"Guerre del Golfo, Iraq, Siria",1,2,14,D2.13
+D4.10,D,Afghanistan 1979-2021,1,2,14,D2.13
+D4.11,D,Primavere arabe,1,2,14,D2.13
+D4.12,D,India indipendente: Nehru e dopo,2,2,13,D2.3
+D4.13,D,Deng e la Cina della crescita,2,2,10,D2.6
+D4.14,D,Piazza Tiananmen,2,2,11,D4.13
+D4.15,D,Giappone e Coree dopo il 1945,1,2,13,D4.2
+D4.16,D,Troubles in Irlanda del Nord,1,2,13,D2.14
+D4.17,D,"Portogallo, Grecia, Spagna: fine delle dittature",1,2,13,D2.14
+D4.18,D,Stati Uniti: da Kennedy a oggi,1,2,13,D2.8
+D4.19,D,Allende e il golpe in Cile,1,2,13,D2.21
+D4.20,D,Čornobyl' e la fine dell'URSS,1,2,13,D2.12
+D4.21,D,Ruanda 1994,2,2,12,D1.9
+D4.22,D,Brexit e crisi europee,1,2,13,D2.14
+D4.23,D,Pandemia del 2020: una storia recente,1,2,14,D2.13
+D4.24,D,Italia: referendum sul divorzio e sull'aborto,1,2,13,D2.11
+D4.25,D,Tangentopoli e seconda Repubblica,1,2,14,D2.18
+D4.26,D,Movimenti LGBT+: da Stonewall a oggi,1,2,13,D2.8
+D4.27,D,Migrazioni nel Mediterraneo,1,2,14,D2.13
+D4.28,D,Storia della scienza e delle tecniche nel Novecento,2,2,12,D2.1

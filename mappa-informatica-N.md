@@ -136,6 +136,8 @@
 - **N12.2** Acquisizione e analisi di dischi e memorie · [3–4] · ⟵ N12.1, I5.3
 - **N12.3** Analisi del traffico di rete e dei log · [3–4] · ⟵ N12.1, J3.5
 - **N12.4** Analisi forense dei dispositivi mobili · [4] · ⟵ N12.2
+- **N12.5** Recuperare file cancellati · [3] · ⟵ N12.2
+- **N12.6** Riconoscere immagini e audio manipolati · [3] · ⟵ N12.1
 
 ## N13 Sicurezza dell'IA
 - **N13.1** Esempi avversari · [4] · ⟵ O5.2

@@ -39,6 +39,97 @@ A3.10,A,"Come respirano, si nutrono, si muovono gli animali",1,2,4,A3.9
 A3.11,A,"Fisiologia delle piante: linfa, luce, ormoni",2,2,4,A3.5 A1.6
 A3.12,A,Le piante comunicano? Prove e metafore,2,3,5,A3.11
 A3.13,A,Erbari e riconoscimento delle piante,1,1,4,A3.6
+A4.1,A,Forma e vita dei batteri,1,2,4,A3.3
+A4.2,A,"Scambiarsi geni: coniugazione, plasmidi",2,3,5,A4.1
+A4.3,A,Cianobatteri e grande ossidazione,2,2,9,B1.11
+A4.4,A,Archei e ambienti estremi,2,2,4,A3.7
+A4.5,A,"Protisti: amebe, ciliati, plasmodi",2,2,4,A3.7
+A4.6,A,Alghe,2,2,4,A3.7
+A4.7,A,"Funghi: micelio, spore, corpi fruttiferi",1,2,3,A3.2
+A4.8,A,Micorrize,2,2,4,A4.7
+A4.9,A,Licheni,2,2,5,A4.7 A4.6
+A4.10,A,Virus: cicli e famiglie,2,2,5,A1.15
+A4.11,A,Prioni e viroidi,3,3,6,A4.10
+A5.1,A,Muschi e felci,1,2,3,A3.5
+A5.2,A,Conifere e altre gimnosperme,1,2,4,A5.1
+A5.3,A,Piante a fiore,1,2,4,A3.6
+A5.4,A,"Radice, fusto, foglia",1,1,3,A3.5
+A5.5,A,"Riproduzione delle piante: spore, polline, talee",1,2,4,A3.6
+A5.6,A,"Fotosintesi C3, C4, CAM",3,3,4,A1.6
+A5.7,A,Tropismi e movimenti,2,2,5,A3.11
+A5.8,A,"Difese: spine, veleni, resine",2,2,5,A3.11
+A5.9,A,Piante carnivore e parassite,1,1,3,A3.5
+A5.10,A,"Alberi: età, legno, foresta",1,2,4,A5.4
+A5.11,A,Graminacee e cereali,1,2,5,A5.3
+A5.12,A,Leguminose e fissazione dell'azoto,2,2,7,A5.3 C1.12
+A5.13,A,Piante medicinali e aromatiche,1,2,5,A3.13
+A5.14,A,Alberi da frutto,1,1,5,A5.3
+A5.15,A,"Solanacee: pomodoro, patata, tabacco",1,2,5,A5.3
+A5.16,A,"Rosacee, composite, orchidee: famiglie da riconoscere",1,2,5,A5.3
+A5.17,A,"Querce, faggi, pini, pioppi: alberi d'Italia",1,1,5,A5.10
+A5.18,A,Piante acquatiche e palustri,1,1,5,A5.3
+A5.19,A,Cactus e piante grasse,1,1,5,A5.3
+A6.1,A,Spugne e meduse,1,1,4,A3.8
+A6.2,A,"Vermi: piatti, tondi, anellidi",1,2,4,A3.8
+A6.3,A,"Molluschi: chiocciole, conchiglie, polpi",1,1,4,A3.8
+A6.4,A,Artropodi: il corpo a segmenti,1,2,4,A3.8
+A6.5,A,Insetti,1,1,5,A6.4
+A6.6,A,Farfalle e metamorfosi,1,1,6,A6.5
+A6.7,A,Ragni e scorpioni,1,1,5,A6.4
+A6.8,A,Crostacei,1,1,5,A6.4
+A6.9,A,Stelle e ricci di mare,1,1,4,A3.8
+A6.10,A,Pesci: cartilaginei e ossei,1,1,4,A3.9
+A6.11,A,Anfibi e loro declino,1,2,4,A3.9
+A6.12,A,Rettili,1,1,4,A3.9
+A6.13,A,"Uccelli: piume, volo, canto",1,1,4,A3.9
+A6.14,A,"Mammiferi: monotremi, marsupiali, placentati",1,2,4,A3.9
+A6.15,A,Balene e delfini,1,1,5,A6.14
+A6.16,A,Carnivori ed erbivori,1,1,5,A6.14
+A6.17,A,Pipistrelli e roditori,1,1,5,A6.14
+A6.18,A,Elefanti,1,1,5,A6.14
+A6.19,A,Piani corporei e simmetrie,2,2,4,A3.8
+A6.20,A,"Cani, gatti, volpi, lupi",1,1,6,A6.16
+A6.21,A,"Bovini, pecore, capre, cervi",1,1,6,A6.16
+A6.22,A,"Cavalli, asini, zebre",1,1,6,A6.16
+A6.23,A,Maiali e cinghiali,1,1,6,A6.16
+A6.24,A,Conigli e lepri,1,1,5,A6.14
+A6.25,A,"Orsi, foche, lontre",1,1,6,A6.16
+A6.26,A,"Polli, anatre, tacchini",1,1,5,A6.13
+A6.27,A,"Rapaci, corvi, passeri",1,1,5,A6.13
+A6.28,A,"Pinguini, struzzi: uccelli che non volano",1,1,5,A6.13
+A6.29,A,"Squali, tonni, anguille",1,1,5,A6.10
+A6.30,A,"Serpenti, tartarughe, coccodrilli, lucertole",1,1,5,A6.12
+A6.31,A,Scimmie e lemuri,1,1,5,A6.14
+A6.32,A,"Api, vespe, coleotteri, zanzare",1,1,6,A6.5
+A7.1,A,"Scambi gassosi: branchie, trachee, polmoni",1,2,5,A3.10
+A7.2,A,Circolazione aperta e chiusa,2,2,5,A3.10
+A7.3,A,Digestione in animali diversi,2,2,5,A3.10
+A7.4,A,Regolare acqua e sali,2,2,4,A1.8
+A7.5,A,Temperatura del corpo: endotermi ed ectotermi,2,2,4,A1.8
+A7.6,A,Muscoli e scheletri,1,2,5,A3.10
+A7.7,A,"Sensi degli altri: ecolocalizzazione, campo elettrico, ultravioletto",1,2,5,A3.10
+A7.8,A,Sistemi nervosi: dalla rete al cervello,2,2,5,A3.10
+A7.9,A,Riproduzione sessuata e asessuata,1,2,4,A2.2
+A7.10,A,"Letargo, torpore, sonno animale",2,2,5,A7.5
+A7.11,A,Ritmi circadiani,2,2,4,A1.8
+A7.12,A,Invecchiare: perché gli organismi invecchiano,2,3,4,A1.13
+A7.13,A,Rigenerare parti del corpo,2,2,4,A1.14
+A7.14,A,"Biomeccanica: salto, volo, nuoto",2,3,6,A7.6
+A8.1,A,Trascrizione e traduzione,2,2,6,A1.11
+A8.2,A,Codice genetico,2,2,7,A8.1
+A8.3,A,Replicare il DNA,2,3,6,A1.11
+A8.4,A,Regolare i geni: l'operone,3,3,7,A8.1
+A8.5,A,Ripiegamento delle proteine e AlphaFold,3,3,6,A1.11
+A8.6,A,"ATP, glicolisi, ciclo di Krebs",3,3,4,A1.6
+A8.7,A,Citoscheletro e motori molecolari,3,3,3,A1.10
+A8.8,A,Mitocondri e cloroplasti: ex batteri,2,2,3,A1.10
+A8.9,A,Cancro come problema cellulare,2,2,6,A1.7 A2.4
+A8.10,A,PCR,2,2,7,A8.3
+A8.11,A,Sequenziare,2,3,8,A8.10
+A8.12,A,Clonare: Dolly e dopo,2,2,4,A1.14
+A8.13,A,Biologia sintetica,3,3,7,A2.11
+A8.14,A,"Organismi modello: moscerino, lievito, topo, Arabidopsis",2,2,5,A2.3
+A8.15,A,"Colture, microscopi, elettroforesi",2,2,1,A1.2
 B1.1,B,Prove dell'evoluzione,1,1,4,B1.2
 B1.2,B,Darwin e Wallace: come nacque l'idea,1,1,3,A3.1
 B1.3,B,"""Il più forte"" e altri fraintendimenti",1,2,6,B1.4
@@ -65,6 +156,22 @@ B2.6,B,Camminare su due piedi,1,2,6,B2.2
 B2.7,B,Cervello grande: perché e a che prezzo,2,2,6,B2.2
 B2.8,B,Fuoco e cottura nell'evoluzione umana,2,2,6,B2.2
 B2.9,B,"Siamo ancora in evoluzione? Latte, altitudine, malattie",2,2,6,B1.4 B2.2
+B3.1,B,Ediacara e i primi animali,2,3,6,B1.13
+B3.2,B,Vita sulla terraferma,2,2,7,B3.1
+B3.3,B,Tetrapodi: dal mare alla terra,2,2,8,B3.2
+B3.4,B,Permiano: la più grande estinzione,2,2,6,B1.13
+B3.5,B,Rettili del Mesozoico,1,2,6,B1.14
+B3.6,B,Asteroide di 66 milioni di anni fa,1,2,6,B1.14
+B3.7,B,Ascesa dei mammiferi,2,2,7,B3.6
+B3.8,B,Megafauna e sue estinzioni,2,2,8,B3.7
+B3.9,B,Fossili viventi: un'espressione da usare con cautela,2,2,8,B1.8
+B3.10,B,Cladistica,3,3,8,B1.8
+B3.11,B,Orologio molecolare,3,3,8,B1.8 A2.4
+B3.12,B,"Selezione di gruppo, di parentela, a più livelli",3,3,9,B1.9
+B3.13,B,Teoria neutrale,3,4,8,B1.7
+B3.14,B,Sintesi estesa: il dibattito,4,4,7,B1.16
+B3.15,B,Lamarck: che cosa disse davvero,2,2,4,B1.2
+B3.16,B,"Australopiteci, Homo erectus",2,2,6,B2.2
 C1.1,C,"Produttori, consumatori, decompositori",2,2,4,A1.6
 C1.2,C,Ecosistemi e reti alimentari,1,1,2,A1.3
 C1.3,C,Cicli dell'acqua e del carbonio,2,2,5,C1.2 C1.1
@@ -89,3 +196,23 @@ C2.9,C,Migrazioni e orientamento,2,2,6,C2.1
 C2.10,C,"Api, formiche, termiti: società senza capo",2,2,8,C2.4
 C2.11,C,"Intelligenza di corvi, polpi, delfini",2,2,9,C2.7
 C2.12,C,Benessere animale e allevamento,2,2,8,C2.5 C2.6
+C3.1,C,Foresta tropicale,1,1,3,C1.2
+C3.2,C,Foresta temperata e taiga,1,1,3,C1.2
+C3.3,C,Savana e prateria,1,1,3,C1.2
+C3.4,C,Deserto,1,1,3,C1.2
+C3.5,C,Tundra,1,1,3,C1.2
+C3.6,C,"Fiumi, laghi, paludi",1,1,3,C1.2
+C3.7,C,Mangrovie e delta,1,2,3,C1.2
+C3.8,C,Barriere coralline e sbiancamento,1,2,4,C1.11
+C3.9,C,Sorgenti idrotermali,2,2,4,C1.11
+C3.10,C,Isole: laboratori dell'evoluzione,2,2,7,B1.5
+C3.11,C,Specie chiave e cascate trofiche: i lupi di Yellowstone,2,2,3,C1.2
+C3.12,C,Rewilding e restauro,2,2,5,C1.6
+C3.13,C,Aree protette e corridoi,1,2,5,C1.6
+C3.14,C,Servizi ecosistemici: contare la natura?,2,2,4,C1.5
+C3.15,C,Flusso di energia e piramidi,2,2,5,C1.1
+C3.16,C,"Censire: transetti, trappole, DNA ambientale",2,2,4,C1.4
+C3.17,C,Citizen science naturalistica,2,2,5,C3.16
+C3.18,C,Ecologia urbana,1,2,3,C1.2
+C3.19,C,Microplastiche e viventi,2,2,4,C1.11
+C3.20,C,"Naturalisti: Linneo, Humboldt, Merian, Carson",1,2,3,A3.1

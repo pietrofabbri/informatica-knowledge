@@ -52,3 +52,18 @@
 - **A3.10** Classificare le superfici · [3] · ⟵ A3.8, A3.7 · ▸ teoria
 - **A3.11** Congettura di Poincaré e Perel'man · [3–4] · ⟵ A3.9 · ▸ teoria
 - **A3.12** Geometria differenziale: curve e superfici · [3] · ⟵ A3.6 · ▸ teoria
+
+## A4 Forme, spazi, struttura
+- **A4.1** Vettori nella geometria: somma, prodotto, piani · [2] · ⟵ A2.2 · ⇄ inf:A5.1.2, inf:A5.1.4 · ▸ teoria
+- **A4.2** Coordinate polari, cilindriche, sferiche · [2–3] · ⟵ A2.1, A1.13 · ▸ teoria
+- **A4.3** Trigonometria sferica · [3] · ⟵ A3.3 · ▸ teoria
+- **A4.4** Area e volume come integrali · [2–3] · ⟵ A1.11 · ⇄ inf:A6.3.1 · ▸ teoria
+- **A4.5** Omotopia e omologia: contare buchi con l'algebra · [4] · ⟵ A3.9 · ▸ teoria
+- **A4.6** Nodi e invarianti · [3–4] · ⟵ A3.8 · ▸ teoria
+- **A4.7** Geometria algebrica: curve come equazioni · [4] · ⟵ A2.9, B2.4 · ▸ teoria
+- **A4.8** Spazi di Riemann · [4] · ⟵ A3.12 · ▸ teoria
+- **A4.9** Teorema di Gauss-Bonnet · [4] · ⟵ A4.8 · ▸ teoria
+- **A4.10** Impacchettare sfere: da Keplero a Vjazovs'ka · [3] · ⟵ A1.11 · ⇄ log:Q5.4 · ▸ teoria
+- **A4.11** Tassellazioni di Penrose e "einstein" · [2–3] · ⟵ A2.5 · ▸ teoria
+- **A4.12** Origami e matematica · [2] · ⟵ A1.14 · ▸ teoria
+- **A4.13** Sviluppi piani dei solidi · [1–2] · ⟵ A1.6 · ▸ teoria

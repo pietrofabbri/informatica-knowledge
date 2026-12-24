@@ -1,6 +1,6 @@
 # Mappa: Sanscrito e pali. Documento madre
 
-**Versione:** 0.2.0 (solo conoscenza) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.3.0 (solo conoscenza) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge>, cartella `sanscrito/`. **Progetto generale:** `../PROGETTO.md`.
 
 ## Che cos'è
@@ -9,7 +9,7 @@ Una mappa di sanscrito e pali: le due lingue, la grammatica indiana, le letterat
 
 È un **grafo orientato aciclico delle propedeuticità**: ogni nodo è un argomento, ogni arco dice "per capire questo serve prima quello".
 
-**Stato:** 312 nodi, 326 archi di prerequisito, 51 rami, 18 aree in 6 gruppi. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**.
+**Stato:** 330 nodi, 342 archi di prerequisito, 51 rami, 18 aree in 6 gruppi. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**.
 
 ## Che cosa la mappa non è
 
@@ -32,12 +32,12 @@ Una mappa di sanscrito e pali: le due lingue, la grammatica indiana, le letterat
 
 | Tipo | Significato | Nodi |
 |---|---|---|
-| `descrizione` | come è fatta una lingua | 106 |
-| `metodo` | come si studia, si legge, si lavora | 62 |
-| `storia` | autori, opere, periodi, vicende | 62 |
-| `tradizione` | testi, riti e racconti di una tradizione | 50 |
-| `teoria` | concetti, tecniche e saperi, con le loro critiche | 28 |
-| `pratica` | usi, tecniche, situazioni concrete | 4 |
+| `descrizione` | come è fatta una lingua | 107 |
+| `metodo` | come si studia, si legge, si lavora | 67 |
+| `storia` | autori, opere, periodi, vicende | 66 |
+| `tradizione` | testi, riti e racconti di una tradizione | 53 |
+| `teoria` | concetti, tecniche e saperi, con le loro critiche | 32 |
+| `pratica` | usi, tecniche, situazioni concrete | 5 |
 
 **⚖ Stato delle prove**, solo sui 6 nodi che riguardano un'affermazione controllabile con dati. Dove manca non significa "certo": significa che il nodo è un tema.
 
@@ -53,22 +53,22 @@ Una mappa di sanscrito e pali: le due lingue, la grammatica indiana, le letterat
 
 | Gruppo | Aree (numero di nodi) |
 |---|---|
-| **Orientarsi, suoni, scrittura** | [A](mappa-sanscrito-A.md) Orientarsi (18)<br>[B](mappa-sanscrito-B.md) Suoni e scritture (25) |
-| **Sanscrito** | [C](mappa-sanscrito-C.md) Sanscrito: nomi (18)<br>[D](mappa-sanscrito-D.md) Sanscrito: verbo (22)<br>[E](mappa-sanscrito-E.md) Sanscrito: composti e frase (21) |
+| **Orientarsi, suoni, scrittura** | [A](mappa-sanscrito-A.md) Orientarsi (18)<br>[B](mappa-sanscrito-B.md) Suoni e scritture (26) |
+| **Sanscrito** | [C](mappa-sanscrito-C.md) Sanscrito: nomi (18)<br>[D](mappa-sanscrito-D.md) Sanscrito: verbo (23)<br>[E](mappa-sanscrito-E.md) Sanscrito: composti e frase (21) |
 | **Pali, storia, grammatici** | [F](mappa-sanscrito-F.md) Pali: la lingua (20)<br>[G](mappa-sanscrito-G.md) Storia delle lingue (18)<br>[H](mappa-sanscrito-H.md) La grammatica come scienza (15) |
-| **Letteratura sanscrita** | [I](mappa-sanscrito-I.md) Veda e scienze (16)<br>[J](mappa-sanscrito-J.md) Epica e racconti (13)<br>[K](mappa-sanscrito-K.md) Poesia, teatro, estetica (24) |
-| **Testi buddhisti e jaina** | [L](mappa-sanscrito-L.md) Il canone pali (21)<br>[M](mappa-sanscrito-M.md) Sanscrito buddhista e jaina (12) |
-| **Parole, lettura, trasmissione** | [N](mappa-sanscrito-N.md) Parole da capire bene (23)<br>[O](mappa-sanscrito-O.md) Leggere e tradurre (13)<br>[P](mappa-sanscrito-P.md) Come i testi sono arrivati (16)<br>[Q](mappa-sanscrito-Q.md) Testi e società (11)<br>[R](mappa-sanscrito-R.md) Confronti (6) |
+| **Letteratura sanscrita** | [I](mappa-sanscrito-I.md) Veda e scienze (16)<br>[J](mappa-sanscrito-J.md) Epica e racconti (13)<br>[K](mappa-sanscrito-K.md) Poesia, teatro, estetica (28) |
+| **Testi buddhisti e jaina** | [L](mappa-sanscrito-L.md) Il canone pali (23)<br>[M](mappa-sanscrito-M.md) Sanscrito buddhista e jaina (16) |
+| **Parole, lettura, trasmissione** | [N](mappa-sanscrito-N.md) Parole da capire bene (25)<br>[O](mappa-sanscrito-O.md) Leggere e tradurre (13)<br>[P](mappa-sanscrito-P.md) Come i testi sono arrivati (18)<br>[Q](mappa-sanscrito-Q.md) Testi e società (13)<br>[R](mappa-sanscrito-R.md) Confronti (6) |
 
 ## Alberatura
 
 **A Orientarsi** (18 nodi): A1 Che cosa sono sanscrito e pali; A2 Tempo e spazio; A3 Strumenti.
 
-**B Suoni e scritture** (25 nodi): B1 I suoni; B2 Scrivere; B3 Sandhi: quando i suoni si incontrano; B4 Pronuncia e recitazione.
+**B Suoni e scritture** (26 nodi): B1 I suoni; B2 Scrivere; B3 Sandhi: quando i suoni si incontrano; B4 Pronuncia e recitazione.
 
 **C Sanscrito: nomi** (18 nodi): C1 Sistema del nome; C2 Declinazioni; C3 Aggettivi, pronomi, numeri.
 
-**D Sanscrito: verbo** (22 nodi): D1 Dalla radice alla forma; D2 Tempi e modi; D3 Formazioni derivate; D4 Forme nominali.
+**D Sanscrito: verbo** (23 nodi): D1 Dalla radice alla forma; D2 Tempi e modi; D3 Formazioni derivate; D4 Forme nominali.
 
 **E Sanscrito: composti e frase** (21 nodi): E1 Composti; E2 Frase; E3 Stili.
 
@@ -82,48 +82,49 @@ Una mappa di sanscrito e pali: le due lingue, la grammatica indiana, le letterat
 
 **J Epica e racconti** (13 nodi): J1 I due poemi; J2 Purāṇa e raccolte.
 
-**K Poesia, teatro, estetica** (24 nodi): K1 Metrica; K2 Kāvya; K3 Teatro; K4 Teoria della poesia.
+**K Poesia, teatro, estetica** (28 nodi): K1 Metrica; K2 Kāvya; K3 Teatro; K4 Teoria della poesia.
 
-**L Il canone pali** (21 nodi): L1 Com'è fatto; L2 Libri da conoscere; L3 Commenti e cronache; L4 Confronti.
+**L Il canone pali** (23 nodi): L1 Com'è fatto; L2 Libri da conoscere; L3 Commenti e cronache; L4 Confronti.
 
-**M Sanscrito buddhista e jaina** (12 nodi): M1 Testi buddhisti in sanscrito; M2 Tradurre un'intera tradizione; M3 Testi jaina.
+**M Sanscrito buddhista e jaina** (16 nodi): M1 Testi buddhisti in sanscrito; M2 Tradurre un'intera tradizione; M3 Testi jaina.
 
-**N Parole da capire bene** (23 nodi): N1 Parole condivise; N2 Parole della mente; N3 Etimologie e usi.
+**N Parole da capire bene** (25 nodi): N1 Parole condivise; N2 Parole della mente; N3 Etimologie e usi.
 
 **O Leggere e tradurre** (13 nodi): O1 Metodo; O2 Tradurre.
 
-**P Come i testi sono arrivati** (16 nodi): P1 A voce; P2 Scritti; P3 In digitale.
+**P Come i testi sono arrivati** (18 nodi): P1 A voce; P2 Scritti; P3 In digitale.
 
-**Q Testi e società** (11 nodi): Q1 Chi poteva studiare; Q2 L'incontro con l'Europa.
+**Q Testi e società** (13 nodi): Q1 Chi poteva studiare; Q2 L'incontro con l'Europa.
 
 **R Confronti** (6 nodi): R1 Confronti.
 
 ## Collegamenti con le altre mappe
 
-311 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
+319 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
 
 | Mappa | Serve o aiuta prima (⟵) | Si apre dopo (⟶) | Stesso tema (≈) | Tema vicino (⇄) |
 |---|---|---|---|---|
-| Linguistica | 6 |  | 14 | 49 |
+| Linguistica | 6 |  | 14 | 51 |
+| Studi contemplativi |  | 14 | 20 | 26 |
 | Greco e latino | 1 |  | 2 | 57 |
-| Studi contemplativi |  | 14 | 19 | 25 |
-| Lingue sinotibetane |  | 5 | 4 | 22 |
+| Lingue sinotibetane |  | 5 | 4 | 23 |
 | Filosofia |  | 2 | 8 | 19 |
 | Informatica |  |  |  | 13 |
 | Storia | 12 |  |  |  |
-| Logica |  |  | 1 | 5 |
+| Teatro e danza | 3 |  |  | 3 |
 | Religioni | 6 |  |  |  |
-| Musica, danza, teatro | 4 |  |  |  |
+| Logica |  |  | 1 | 5 |
 | Matematica | 4 |  |  |  |
 | Geografia, Terra, clima | 3 |  |  |  |
 | Antropologia | 3 |  |  |  |
 | Letteratura | 3 |  |  |  |
-| Medicina | 2 |  |  |  |
 | Fisica e astronomia | 2 |  |  |  |
 | Biologia | 2 |  |  |  |
+| Medicina | 2 |  |  |  |
 | Tecnica e vita pratica | 2 |  |  |  |
-| Psicologia |  |  |  | 1 |
+| Musica | 1 |  |  |  |
 | Chimica | 1 |  |  |  |
+| Psicologia |  |  |  | 1 |
 
 **Attenzione ai falsi amici.** "Karma" non è destino (N1.2). "Nirvāṇa" non è un paradiso (N1.3). "Mantra" non vuol dire slogan (N3.3). Lo stesso termine cambia senso tra sanscrito e pali e tra una scuola e l'altra: sati e smṛti, saṃskāra e saṅkhāra (N2).
 
@@ -161,6 +162,7 @@ Titoli, livelli e prerequisiti vengono in gran parte da conoscenza generale di C
 
 ## Registro modifiche
 
+- **v0.3.0 (24/12/2026)**: 18 nodi nuovi in coda ai rami che avevano pochi argomenti, scelti rileggendo ogni ramo con meno di sei nodi e scartando ciò che la mappa, o un'altra, aveva già. Codici esistenti invariati.
 - **v0.2.0 (24/12/2026)**: tolti i rami R2, R3 e i nodi F1.6, K1.7 (16 nodi): laboratori, percorsi, prove da fare. L'area R si chiama ora "Confronti". Collegamenti che ora hanno un verso (`⟶`, aiuta a capire) verso altre mappe principali; livelli intesi come difficoltà. Codici tolti in `../id-ritirati.json`.
 - **v0.1.1 (24/12/2026)**: controllo dei contenuti: 1 arco di prerequisito in più (era implicito); 6 collegamenti passati da `≈` (stesso tema) a `⇄` (tema vicino); 1 collegamento nuovo o con destinazione corretta. Nessun nodo aggiunto, tolto o rinumerato.
 - **v0.1.0 (24/12/2026)**: prima stesura: 18 aree, 328 nodi, 244 collegamenti con le altre mappe, una o più fonti per ciascuno dei 6 giudizi sulle prove.

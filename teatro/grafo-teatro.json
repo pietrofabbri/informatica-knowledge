@@ -1,0 +1,6093 @@
+{
+ "mappa": "teatro",
+ "nome": "Teatro e danza",
+ "codice": "tea",
+ "versione": "0.1.0",
+ "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
+ "gruppi": [
+  {
+   "nome": "Le basi",
+   "aree": {
+    "A": "Teatro: le basi",
+    "B": "Danza: le basi"
+   }
+  },
+  {
+   "nome": "Fare teatro",
+   "aree": {
+    "C": "Recitare",
+    "D": "Regia, scena, tecnica"
+   }
+  },
+  {
+   "nome": "Storia",
+   "aree": {
+    "E": "Storia del teatro: dalle origini al Seicento",
+    "F": "Storia del teatro: dal Settecento a oggi"
+   }
+  },
+  {
+   "nome": "Teatri del mondo",
+   "aree": {
+    "G": "Teatri del mondo"
+   }
+  },
+  {
+   "nome": "Danza",
+   "aree": {
+    "H": "Danza"
+   }
+  },
+  {
+   "nome": "Teatro e società",
+   "aree": {
+    "J": "Teatro, società, pensiero"
+   }
+  },
+  {
+   "nome": "Altri spettacoli",
+   "aree": {
+    "I": "Altri spettacoli"
+   }
+  }
+ ],
+ "rami": {
+  "A1": "Teatro",
+  "B1": "Danza",
+  "C1": "L'attore",
+  "C2": "Voce e corpo in scena",
+  "C3": "Improvvisazione",
+  "D1": "Regia e drammaturgia",
+  "D2": "Mestieri della scena",
+  "D3": "Luoghi",
+  "E1": "Antichità e Medioevo",
+  "E2": "Rinascimento e Barocco",
+  "F1": "Sette e Ottocento",
+  "F2": "Novecento",
+  "F3": "Oggi",
+  "G1": "Asia",
+  "G2": "Africa, Americhe, altri mondi",
+  "H1": "Balletto e danza moderna",
+  "H2": "Danze popolari e sociali",
+  "H3": "Danza, corpo, sapere",
+  "I1": "Circo, figura, varietà",
+  "J1": "Studiare il teatro"
+ },
+ "nodi": [
+  {
+   "id": "A1.1",
+   "area": "A",
+   "titolo": "Teatro: testo, attore, spazio, pubblico",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-teatro-A.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "cla:N1.7",
+    "con:L4.3",
+    "ped:U3.5",
+    "san:K3.1",
+    "sin:M2.4"
+   ]
+  },
+  {
+   "id": "A1.2",
+   "area": "A",
+   "titolo": "Spazio scenico: dal cerchio alla scatola",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "cla:N1.7"
+   ]
+  },
+  {
+   "id": "A1.3",
+   "area": "A",
+   "titolo": "Diventare un altro: Stanislavskij, Brecht, Grotowski",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "con:L4.3"
+   ]
+  },
+  {
+   "id": "A1.4",
+   "area": "A",
+   "titolo": "Voce in scena: respiro, dizione, intenzione",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "lin:V2.7",
+    "lin:V5.1",
+    "lin:V5.2"
+   ]
+  },
+  {
+   "id": "A1.5",
+   "area": "A",
+   "titolo": "Maschera, clown, commedia dell'arte",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "cla:N1.7"
+   ]
+  },
+  {
+   "id": "A1.6",
+   "area": "A",
+   "titolo": "Nō, kathakali, opera di Pechino",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "san:K3.1",
+    "sin:M2.4"
+   ]
+  },
+  {
+   "id": "A1.7",
+   "area": "A",
+   "titolo": "Improvvisazione teatrale: dire sì",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "psi:I5.5"
+   ]
+  },
+  {
+   "id": "A1.8",
+   "area": "A",
+   "titolo": "Teatro dell'oppresso",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [
+    "ped:A1.7"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.9",
+   "area": "A",
+   "titolo": "Tragedia, commedia, dramma: una storia",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "cla:N1.1"
+   ]
+  },
+  {
+   "id": "A1.10",
+   "area": "A",
+   "titolo": "Artaud, Brook, Living Theatre",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-A.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.11",
+   "area": "A",
+   "titolo": "Drammaturgia: costruire una scena",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.12",
+   "area": "A",
+   "titolo": "Luci, scene, costumi",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.13",
+   "area": "A",
+   "titolo": "Doppiaggio e lettura ad alta voce",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-A.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "lin:V2.7"
+   ]
+  },
+  {
+   "id": "A1.14",
+   "area": "A",
+   "titolo": "Marionette e burattini",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.15",
+   "area": "A",
+   "titolo": "Teatro di narrazione: Fo, Paolini, Curino",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.16",
+   "area": "A",
+   "titolo": "Pubblico: chi guarda, come, perché",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.17",
+   "area": "A",
+   "titolo": "Prove: come nasce uno spettacolo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.18",
+   "area": "A",
+   "titolo": "Monologo, dialogo, a parte",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-A.md",
+   "prereq_espansi": [
+    "A1.11"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A1.19",
+   "area": "A",
+   "titolo": "Quarta parete",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-A.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.1",
+   "area": "B",
+   "titolo": "Danza: peso, spazio, tempo",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-teatro-B.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [
+    "mus:A1.2"
+   ],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "con:B6.8",
+    "con:L4.2",
+    "con:L4.7",
+    "psi:S4.9"
+   ]
+  },
+  {
+   "id": "B1.2",
+   "area": "B",
+   "titolo": "Laban: descrivere un movimento",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-B.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "psi:S4.9"
+   ]
+  },
+  {
+   "id": "B1.3",
+   "area": "B",
+   "titolo": "Balletto e danza moderna: Duncan, Graham",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-B.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "psi:S4.9"
+   ]
+  },
+  {
+   "id": "B1.4",
+   "area": "B",
+   "titolo": "Danze sacre e danze popolari",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-B.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "con:L4.10"
+   ]
+  },
+  {
+   "id": "B1.5",
+   "area": "B",
+   "titolo": "Ballare in coppia: guidare, seguire",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-B.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "con:L4.7",
+    "con:L7.8"
+   ]
+  },
+  {
+   "id": "B1.6",
+   "area": "B",
+   "titolo": "Tango: abbraccio, ascolto, improvvisazione",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-B.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "con:L7.8"
+   ]
+  },
+  {
+   "id": "B1.7",
+   "area": "B",
+   "titolo": "Contact improvisation",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-B.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "con:L4.7"
+   ]
+  },
+  {
+   "id": "B1.8",
+   "area": "B",
+   "titolo": "Danza classica indiana",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-B.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": [
+    "san:K3.1"
+   ]
+  },
+  {
+   "id": "B1.9",
+   "area": "B",
+   "titolo": "Hip hop e danze urbane",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-B.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.10",
+   "area": "B",
+   "titolo": "Teatrodanza: Pina Bausch",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-B.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.11",
+   "area": "B",
+   "titolo": "Butoh",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-B.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.12",
+   "area": "B",
+   "titolo": "Coreografia: comporre il movimento",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-B.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.13",
+   "area": "B",
+   "titolo": "Improvvisare danzando",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-B.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B1.14",
+   "area": "B",
+   "titolo": "Notare la danza: da Feuillet alla Labanotation",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-B.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.1",
+   "area": "C",
+   "titolo": "Che cosa fa un attore? Immedesimazione e distanza",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-C.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.2",
+   "area": "C",
+   "titolo": "Paradosso dell'attore: Diderot",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-C.md",
+   "prereq_espansi": [
+    "C1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.3",
+   "area": "C",
+   "titolo": "Stanislavskij: azioni fisiche e circostanze date",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-C.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.4",
+   "area": "C",
+   "titolo": "Actors Studio: Strasberg, Adler, Meisner",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-C.md",
+   "prereq_espansi": [
+    "C1.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.5",
+   "area": "C",
+   "titolo": "Mejerchol'd e la biomeccanica",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "C1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-C.md",
+   "prereq_espansi": [
+    "C1.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.6",
+   "area": "C",
+   "titolo": "Michail Čechov: gesto psicologico",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "C1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-C.md",
+   "prereq_espansi": [
+    "C1.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.7",
+   "area": "C",
+   "titolo": "Brecht: straniamento",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-C.md",
+   "prereq_espansi": [
+    "A1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.8",
+   "area": "C",
+   "titolo": "Grotowski: teatro povero",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-C.md",
+   "prereq_espansi": [
+    "A1.10"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.9",
+   "area": "C",
+   "titolo": "Barba e l'antropologia teatrale",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "C1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-C.md",
+   "prereq_espansi": [
+    "C1.8"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.10",
+   "area": "C",
+   "titolo": "Lecoq: corpo, maschera, clown",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-C.md",
+   "prereq_espansi": [
+    "A1.5"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.11",
+   "area": "C",
+   "titolo": "Viewpoints: Overlie, Bogart",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "C1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-C.md",
+   "prereq_espansi": [
+    "C1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C1.12",
+   "area": "C",
+   "titolo": "Presenza scenica: che cosa la rende",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-C.md",
+   "prereq_espansi": [
+    "C1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:S6.5"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.1",
+   "area": "C",
+   "titolo": "Respirare e sostenere la voce",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-C.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:V5.1",
+    "lin:D1.2"
+   ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.2",
+   "area": "C",
+   "titolo": "Dizione: accenti, vocali aperte e chiuse",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-C.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.3",
+   "area": "C",
+   "titolo": "Intenzioni, sottotesto, pause",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-C.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.4",
+   "area": "C",
+   "titolo": "Dire un verso",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-C.md",
+   "prereq_espansi": [
+    "C2.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.5",
+   "area": "C",
+   "titolo": "Linklater, Fitzmaurice, Roy Hart: metodi per la voce",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-C.md",
+   "prereq_espansi": [
+    "C2.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.6",
+   "area": "C",
+   "titolo": "Mimo e pantomima: Decroux, Marceau",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-C.md",
+   "prereq_espansi": [
+    "A1.5"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.7",
+   "area": "C",
+   "titolo": "Maschera neutra",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-C.md",
+   "prereq_espansi": [
+    "C1.10"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.8",
+   "area": "C",
+   "titolo": "Combattimento scenico",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-C.md",
+   "prereq_espansi": [
+    "C2.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C2.9",
+   "area": "C",
+   "titolo": "Tecnica Alexander e Feldenkrais per chi sta in scena",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-C.md",
+   "prereq_espansi": [
+    "C2.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:L5.1",
+    "con:L5.2"
+   ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.1",
+   "area": "C",
+   "titolo": "Viola Spolin e i giochi teatrali",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-C.md",
+   "prereq_espansi": [
+    "A1.7"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.2",
+   "area": "C",
+   "titolo": "Keith Johnstone: status, accettare, rilanciare",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-C.md",
+   "prereq_espansi": [
+    "A1.7"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.3",
+   "area": "C",
+   "titolo": "Match d'improvvisazione",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-C.md",
+   "prereq_espansi": [
+    "C3.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.4",
+   "area": "C",
+   "titolo": "Long form: Harold e Del Close",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-C.md",
+   "prereq_espansi": [
+    "C3.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.5",
+   "area": "C",
+   "titolo": "Playback theatre",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-C.md",
+   "prereq_espansi": [
+    "A1.7"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.6",
+   "area": "C",
+   "titolo": "Teatro-forum e teatro invisibile",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-C.md",
+   "prereq_espansi": [
+    "A1.8"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.7",
+   "area": "C",
+   "titolo": "Psicodramma: Moreno",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-C.md",
+   "prereq_espansi": [
+    "A1.7"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "psi:V4.11"
+   ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.1",
+   "area": "D",
+   "titolo": "Nasce il regista: Meiningen, Antoine",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-D.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.2",
+   "area": "D",
+   "titolo": "Appia e Craig: scena come visione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-D.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.3",
+   "area": "D",
+   "titolo": "Struttura di un dramma: atti, scene, conflitto",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-D.md",
+   "prereq_espansi": [
+    "A1.11"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.4",
+   "area": "D",
+   "titolo": "Unità di tempo, luogo, azione",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-D.md",
+   "prereq_espansi": [
+    "D1.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.5",
+   "area": "D",
+   "titolo": "Drammaturgia dell'attore, della scena, dello spettatore",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "D1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-D.md",
+   "prereq_espansi": [
+    "D1.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.6",
+   "area": "D",
+   "titolo": "Adattare un testo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-D.md",
+   "prereq_espansi": [
+    "D1.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.7",
+   "area": "D",
+   "titolo": "Tradurre per il teatro",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-D.md",
+   "prereq_espansi": [
+    "D1.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:V2.2"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.8",
+   "area": "D",
+   "titolo": "Drammaturgia postdrammatica: Lehmann",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "D1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-D.md",
+   "prereq_espansi": [
+    "D1.5"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.9",
+   "area": "D",
+   "titolo": "Provare: tavolino, piedi, filata, generale",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.17"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-D.md",
+   "prereq_espansi": [
+    "A1.17"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D1.10",
+   "area": "D",
+   "titolo": "Aristotele: la Poetica e il teatro",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-D.md",
+   "prereq_espansi": [
+    "D1.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:B3.8"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.1",
+   "area": "D",
+   "titolo": "Scenografia",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-D.md",
+   "prereq_espansi": [
+    "A1.12"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.2",
+   "area": "D",
+   "titolo": "Luci: colore, angolo, atmosfera",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-D.md",
+   "prereq_espansi": [
+    "A1.12"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.3",
+   "area": "D",
+   "titolo": "Costume",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-D.md",
+   "prereq_espansi": [
+    "A1.12"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "tec:C2.1"
+   ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.4",
+   "area": "D",
+   "titolo": "Trucco e parrucco",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-D.md",
+   "prereq_espansi": [
+    "A1.12"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.5",
+   "area": "D",
+   "titolo": "Suono e musica di scena",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-D.md",
+   "prereq_espansi": [
+    "A1.12"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "mus:J2.9"
+   ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.6",
+   "area": "D",
+   "titolo": "Macchineria: argani, quinte, botole",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-D.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.7",
+   "area": "D",
+   "titolo": "Direttore di scena, attrezzista, macchinista",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-D.md",
+   "prereq_espansi": [
+    "D2.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.8",
+   "area": "D",
+   "titolo": "Sicurezza in teatro",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-D.md",
+   "prereq_espansi": [
+    "D2.7"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:C1.10"
+   ],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D2.9",
+   "area": "D",
+   "titolo": "Video e tecnologie in scena",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-D.md",
+   "prereq_espansi": [
+    "D2.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "metodo",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.1",
+   "area": "D",
+   "titolo": "Teatro greco e teatro romano: come sono fatti",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-D.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:V3.1"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.2",
+   "area": "D",
+   "titolo": "Globe e corrales",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-D.md",
+   "prereq_espansi": [
+    "D3.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.3",
+   "area": "D",
+   "titolo": "Teatro all'italiana",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-D.md",
+   "prereq_espansi": [
+    "D3.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.4",
+   "area": "D",
+   "titolo": "Teatro Olimpico, Farnese, Comunale di Ferrara",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-D.md",
+   "prereq_espansi": [
+    "D3.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.5",
+   "area": "D",
+   "titolo": "Bayreuth: il buio in sala",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-D.md",
+   "prereq_espansi": [
+    "D3.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.6",
+   "area": "D",
+   "titolo": "Spazi non teatrali: strade, fabbriche, carceri",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-D.md",
+   "prereq_espansi": [
+    "A1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.7",
+   "area": "D",
+   "titolo": "Teatri di Ferrara e della via Emilia",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D3.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-D.md",
+   "prereq_espansi": [
+    "D3.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.8",
+   "area": "D",
+   "titolo": "Teatro nell'antica Asia: palcoscenici del nō e del kathakali",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-D.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.9",
+   "area": "D",
+   "titolo": "Palcoscenico, graticcio, golfo mistico: le parole del teatro",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-D.md",
+   "prereq_espansi": [
+    "D3.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D3.10",
+   "area": "D",
+   "titolo": "Biglietteria, maschere, foyer: andare a teatro",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.16"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-D.md",
+   "prereq_espansi": [
+    "A1.16"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.1",
+   "area": "E",
+   "titolo": "Rito e teatro: un'origine discussa",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-E.md",
+   "prereq_espansi": [
+    "A1.9"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.2",
+   "area": "E",
+   "titolo": "Eschilo, Sofocle, Euripide",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-E.md",
+   "prereq_espansi": [
+    "A1.9"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:N1.1"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.3",
+   "area": "E",
+   "titolo": "Aristofane e Menandro",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "E1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-E.md",
+   "prereq_espansi": [
+    "E1.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:N2.1"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.4",
+   "area": "E",
+   "titolo": "Coro, attore, maschera in Grecia",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "E1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-E.md",
+   "prereq_espansi": [
+    "E1.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.5",
+   "area": "E",
+   "titolo": "Plauto, Terenzio, Seneca",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "E1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-E.md",
+   "prereq_espansi": [
+    "E1.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "cla:P1.3"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.6",
+   "area": "E",
+   "titolo": "Mimi, pantomimi, giochi a Roma",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "E1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-E.md",
+   "prereq_espansi": [
+    "E1.5"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.7",
+   "area": "E",
+   "titolo": "Sacre rappresentazioni e misteri",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-E.md",
+   "prereq_espansi": [
+    "E1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E1.8",
+   "area": "E",
+   "titolo": "Giullari e feste dei folli",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-E.md",
+   "prereq_espansi": [
+    "E1.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.1",
+   "area": "E",
+   "titolo": "Teatro alla corte estense: Ariosto e la commedia",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "E1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-E.md",
+   "prereq_espansi": [
+    "E1.5"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.2",
+   "area": "E",
+   "titolo": "Mandragola",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "E2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-E.md",
+   "prereq_espansi": [
+    "E2.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.3",
+   "area": "E",
+   "titolo": "Aminta e la favola pastorale",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-E.md",
+   "prereq_espansi": [
+    "E2.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.4",
+   "area": "E",
+   "titolo": "Ruzante",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-E.md",
+   "prereq_espansi": [
+    "E2.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.5",
+   "area": "E",
+   "titolo": "Commedia dell'arte: canovacci e lazzi",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-E.md",
+   "prereq_espansi": [
+    "A1.5"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.6",
+   "area": "E",
+   "titolo": "Arlecchino, Pantalone, Dottore, Colombina",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "E2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-E.md",
+   "prereq_espansi": [
+    "E2.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.7",
+   "area": "E",
+   "titolo": "Isabella Andreini e le prime attrici",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "E2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-E.md",
+   "prereq_espansi": [
+    "E2.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.8",
+   "area": "E",
+   "titolo": "Teatro elisabettiano: Marlowe e i teatri di Londra",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-E.md",
+   "prereq_espansi": [
+    "A1.9"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.9",
+   "area": "E",
+   "titolo": "Shakespeare: tragedie",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "E2.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-E.md",
+   "prereq_espansi": [
+    "E2.8"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.10",
+   "area": "E",
+   "titolo": "Shakespeare: commedie, drammi storici, romanzeschi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "E2.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-E.md",
+   "prereq_espansi": [
+    "E2.8"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.11",
+   "area": "E",
+   "titolo": "Lope de Vega, Calderón: La vita è sogno",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-E.md",
+   "prereq_espansi": [
+    "A1.9"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.12",
+   "area": "E",
+   "titolo": "Corneille e Racine",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-E.md",
+   "prereq_espansi": [
+    "D1.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.13",
+   "area": "E",
+   "titolo": "Molière",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "E2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-E.md",
+   "prereq_espansi": [
+    "E2.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E2.14",
+   "area": "E",
+   "titolo": "Intermezzi, macchine, feste barocche",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-E.md",
+   "prereq_espansi": [
+    "D2.6"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.1",
+   "area": "F",
+   "titolo": "Goldoni: dalla maschera al carattere",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "E2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "E2.6"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.2",
+   "area": "F",
+   "titolo": "Gozzi e le fiabe teatrali",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "F1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.3",
+   "area": "F",
+   "titolo": "Alfieri tragico",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "D1.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.4",
+   "area": "F",
+   "titolo": "Lessing, Goethe, Schiller",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "D1.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.5",
+   "area": "F",
+   "titolo": "Dramma romantico: Hugo, Manzoni",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "F1.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.6",
+   "area": "F",
+   "titolo": "Grande attore: Duse, Salvini, Bernhardt",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "A1.9"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.7",
+   "area": "F",
+   "titolo": "Melodramma, vaudeville, pièce bien faite",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "F1.5"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.8",
+   "area": "F",
+   "titolo": "Naturalismo e verismo in scena",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "F1.7"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.9",
+   "area": "F",
+   "titolo": "Ibsen: Casa di bambola",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "F1.8"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.10",
+   "area": "F",
+   "titolo": "Strindberg",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "F1.9"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.11",
+   "area": "F",
+   "titolo": "Čechov: Il giardino dei ciliegi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "F1.9"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F1.12",
+   "area": "F",
+   "titolo": "Wilde e Shaw",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "F1.7"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.1",
+   "area": "F",
+   "titolo": "Ubu re: Jarry",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "F1.7"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.2",
+   "area": "F",
+   "titolo": "Futuristi e dadaisti in scena",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "F2.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.3",
+   "area": "F",
+   "titolo": "Pirandello: Sei personaggi, Enrico IV",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.18"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "A1.18"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.4",
+   "area": "F",
+   "titolo": "Artaud: teatro della crudeltà",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "A1.10"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.5",
+   "area": "F",
+   "titolo": "Brecht: Madre Coraggio, Galileo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "C1.7"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "sto:D1.11"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.6",
+   "area": "F",
+   "titolo": "García Lorca",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "F1.5"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.7",
+   "area": "F",
+   "titolo": "O'Neill, Miller, Williams",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "F1.9"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.8",
+   "area": "F",
+   "titolo": "Eduardo De Filippo",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "F1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "F1.6"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.9",
+   "area": "F",
+   "titolo": "Totò, Petrolini, varietà e avanspettacolo",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "F1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "F1.6"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.10",
+   "area": "F",
+   "titolo": "Beckett: Aspettando Godot",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "F2.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.11",
+   "area": "F",
+   "titolo": "Ionesco, Genet, Pinter",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F2.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "F2.10"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.12",
+   "area": "F",
+   "titolo": "Piccolo Teatro: Strehler e Grassi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "D1.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.13",
+   "area": "F",
+   "titolo": "Living Theatre, Bread and Puppet",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "F2.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.14",
+   "area": "F",
+   "titolo": "Kantor",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "F2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "F2.4"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.15",
+   "area": "F",
+   "titolo": "Peter Brook: lo spazio vuoto",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "A1.10"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.16",
+   "area": "F",
+   "titolo": "Ronconi, Bene, Leo de Berardinis",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "F2.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "F2.12"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.17",
+   "area": "F",
+   "titolo": "Dario Fo e Franca Rame",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "E2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "E2.5"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.18",
+   "area": "F",
+   "titolo": "Mnouchkine e il Théâtre du Soleil",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F2.15"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "F2.15"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.19",
+   "area": "F",
+   "titolo": "O'Casey, Synge, l'Abbey Theatre",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "F1.7"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.20",
+   "area": "F",
+   "titolo": "Strehler, Ronconi, Castri: la regia critica",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F2.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "F2.12"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.21",
+   "area": "F",
+   "titolo": "Copeau e il ritorno alla scena nuda",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "A1.10"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.22",
+   "area": "F",
+   "titolo": "Meno di trenta minuti: atti unici e sketch",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "F2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "F2.9"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.23",
+   "area": "F",
+   "titolo": "Sartre e Camus a teatro",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F2.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "F2.10"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.24",
+   "area": "F",
+   "titolo": "Dürrenmatt e Weiss",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "F2.5"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F2.25",
+   "area": "F",
+   "titolo": "Vaudeville, music-hall, Café Chantant",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "F2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "F2.9"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.1",
+   "area": "F",
+   "titolo": "Teatro di ricerca italiano: Raffaello Sanzio, Valdoca, Motus",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "F2.16"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "F2.16"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.2",
+   "area": "F",
+   "titolo": "Wilson, Lepage: teatro di immagini",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "D2.9"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.3",
+   "area": "F",
+   "titolo": "Sarah Kane e la nuova drammaturgia",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "F2.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "F2.11"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.4",
+   "area": "F",
+   "titolo": "Teatro documentario",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.15"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "A1.15"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.5",
+   "area": "F",
+   "titolo": "Narrazione: Paolini, Celestini, Baliani",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.15"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "A1.15"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.6",
+   "area": "F",
+   "titolo": "Teatro e disabilità, carcere, comunità",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "A1.8"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.7",
+   "area": "F",
+   "titolo": "Teatro immersivo e site-specific",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D3.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "D3.6"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.8",
+   "area": "F",
+   "titolo": "Festival: Avignone, Edimburgo, Santarcangelo",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.9",
+   "area": "F",
+   "titolo": "Stand-up comedy",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.17"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "A1.17"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.10",
+   "area": "F",
+   "titolo": "Teatro per l'infanzia",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F3.11",
+   "area": "F",
+   "titolo": "Teatro e intelligenza artificiale",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "D2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-F.md",
+   "prereq_espansi": [
+    "D2.9"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.1",
+   "area": "G",
+   "titolo": "Nāṭyaśāstra: rasa e teatro",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-G.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "san:K3.1",
+    "san:K4.2"
+   ],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.2",
+   "area": "G",
+   "titolo": "Kūṭiyāṭṭam e kathakali",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-G.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "san:K3.5"
+   ],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.3",
+   "area": "G",
+   "titolo": "Rāmlīlā e teatri popolari indiani",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "G1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-G.md",
+   "prereq_espansi": [
+    "G1.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.4",
+   "area": "G",
+   "titolo": "Nō: Zeami e il fiore",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-G.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.5",
+   "area": "G",
+   "titolo": "Kyōgen",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "G1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-G.md",
+   "prereq_espansi": [
+    "G1.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.6",
+   "area": "G",
+   "titolo": "Kabuki",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-G.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.7",
+   "area": "G",
+   "titolo": "Bunraku",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-G.md",
+   "prereq_espansi": [
+    "A1.14"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.8",
+   "area": "G",
+   "titolo": "Opera di Pechino e kunqu",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-G.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "sin:M2.4"
+   ],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.9",
+   "area": "G",
+   "titolo": "Teatro d'ombre: wayang, Karagöz",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-G.md",
+   "prereq_espansi": [
+    "A1.14"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.10",
+   "area": "G",
+   "titolo": "Topeng e danze balinesi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-G.md",
+   "prereq_espansi": [
+    "A1.5"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.11",
+   "area": "G",
+   "titolo": "Taʿziyeh persiano",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-G.md",
+   "prereq_espansi": [
+    "A1.6"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.12",
+   "area": "G",
+   "titolo": "Hijikata e Ōno: il butoh",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-G.md",
+   "prereq_espansi": [
+    "B1.11"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G1.13",
+   "area": "G",
+   "titolo": "Suzuki Tadashi: allenare l'attore",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "G1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-G.md",
+   "prereq_espansi": [
+    "G1.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G2.1",
+   "area": "G",
+   "titolo": "Maschere e danze in Africa occidentale",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-G.md",
+   "prereq_espansi": [
+    "A1.5"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G2.2",
+   "area": "G",
+   "titolo": "Soyinka e il teatro africano contemporaneo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "G2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-G.md",
+   "prereq_espansi": [
+    "G2.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G2.3",
+   "area": "G",
+   "titolo": "Boal: teatro dell'oppresso in Brasile",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-G.md",
+   "prereq_espansi": [
+    "A1.8"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "ped:D3.1"
+   ],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G2.4",
+   "area": "G",
+   "titolo": "Teatro campesino e chicano",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-G.md",
+   "prereq_espansi": [
+    "A1.8"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G2.5",
+   "area": "G",
+   "titolo": "Teatro yiddish",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-G.md",
+   "prereq_espansi": [
+    "F1.7"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G2.6",
+   "area": "G",
+   "titolo": "Teatro indigeno e decoloniale",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "G2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-G.md",
+   "prereq_espansi": [
+    "G2.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.1",
+   "area": "H",
+   "titolo": "Danze di corte e nascita del balletto",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.2",
+   "area": "H",
+   "titolo": "Posizioni e passi: la tecnica accademica",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "H1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "H1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.3",
+   "area": "H",
+   "titolo": "Balletto romantico: Giselle",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "H1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "H1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.4",
+   "area": "H",
+   "titolo": "Petipa e Čajkovskij: Il lago dei cigni",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "H1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "H1.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.5",
+   "area": "H",
+   "titolo": "Ballets Russes: Djagilev, Nižinskij",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "H1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "H1.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.6",
+   "area": "H",
+   "titolo": "Balanchine e il balletto astratto",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "H1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "H1.5"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.7",
+   "area": "H",
+   "titolo": "Fuller, Duncan, St. Denis",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.8",
+   "area": "H",
+   "titolo": "Martha Graham: contrazione e rilascio",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "H1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "H1.7"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.9",
+   "area": "H",
+   "titolo": "Mary Wigman e la danza espressionista",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "H1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "H1.7"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "psi:S4.9"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.10",
+   "area": "H",
+   "titolo": "Limón e Humphrey: caduta e recupero",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "H1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "H1.7"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.11",
+   "area": "H",
+   "titolo": "Merce Cunningham: caso e movimento",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "H1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "H1.8"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.12",
+   "area": "H",
+   "titolo": "Judson Church e danza postmoderna",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "H1.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "H1.11"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.13",
+   "area": "H",
+   "titolo": "Release, Gaga, floorwork: tecniche contemporanee",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "H1.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "H1.12"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.14",
+   "area": "H",
+   "titolo": "Pina Bausch: Café Müller, Kontakthof",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "B1.10"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.15",
+   "area": "H",
+   "titolo": "Danza contemporanea in Italia e in Europa",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "H1.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "H1.13"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H1.16",
+   "area": "H",
+   "titolo": "Danza jazz e Broadway: Fosse, Ailey",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "H1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "H1.7"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.1",
+   "area": "H",
+   "titolo": "Danze in cerchio e in catena",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.2",
+   "area": "H",
+   "titolo": "Valzer, polka, mazurca",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.3",
+   "area": "H",
+   "titolo": "Contraddanza e quadriglia",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.4",
+   "area": "H",
+   "titolo": "Danze irlandesi: set, step, céilí",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "mus:K1.1"
+   ],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.5",
+   "area": "H",
+   "titolo": "Balfolk: bourrée, scottish, an dro",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.6",
+   "area": "H",
+   "titolo": "Danze del Sud Italia: pizzica, tammurriata, tarantella",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 2,
+   "corrisponde": [
+    "ant:B3.5"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.7",
+   "area": "H",
+   "titolo": "Danze balcaniche e greche",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "H2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "H2.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.8",
+   "area": "H",
+   "titolo": "Flamenco",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.9",
+   "area": "H",
+   "titolo": "Tango: storia, milonga, ruoli",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "B1.6"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.10",
+   "area": "H",
+   "titolo": "Tango: passi, ocho, giro, musicalità",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "H2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "H2.9"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.11",
+   "area": "H",
+   "titolo": "Swing: lindy hop, charleston, blues",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.12",
+   "area": "H",
+   "titolo": "Salsa, bachata, rumba",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.13",
+   "area": "H",
+   "titolo": "Capoeira",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:L3.8"
+   ],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.14",
+   "area": "H",
+   "titolo": "Danza del ventre",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.15",
+   "area": "H",
+   "titolo": "Breaking, popping, locking, voguing",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "B1.9"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.16",
+   "area": "H",
+   "titolo": "Balli sportivi e da sala",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "H2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "H2.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.17",
+   "area": "H",
+   "titolo": "Vogue, club, rave: ballare insieme oggi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "H2.15"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "H2.15"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.18",
+   "area": "H",
+   "titolo": "Danze delle Alpi e dell'Appennino: courenta, trescone, furlana",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "H2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "H2.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.19",
+   "area": "H",
+   "titolo": "Polska e danze scandinave",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "H2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "H2.2"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.20",
+   "area": "H",
+   "titolo": "Danze africane e afrobrasiliane",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.21",
+   "area": "H",
+   "titolo": "Danze polinesiane: hula, haka",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.22",
+   "area": "H",
+   "titolo": "Danze di corte e di festa in Asia orientale",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.23",
+   "area": "H",
+   "titolo": "Tip tap",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "H2.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "H2.11"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.24",
+   "area": "H",
+   "titolo": "Milonghe, codici, abbracci: la cultura del tango",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "H2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "H2.9"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H2.25",
+   "area": "H",
+   "titolo": "Danze caucasiche, turche, persiane",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "tradizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H3.1",
+   "area": "H",
+   "titolo": "Bharatanatyam, odissi, kathak",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "B1.8"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H3.2",
+   "area": "H",
+   "titolo": "Danze sufi: il sema",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:Q4.4"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H3.3",
+   "area": "H",
+   "titolo": "Danza e rito",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "B1.4"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H3.4",
+   "area": "H",
+   "titolo": "Anatomia per chi danza",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H3.5",
+   "area": "H",
+   "titolo": "Infortuni di chi danza",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "H3.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "H3.4"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H3.6",
+   "area": "H",
+   "titolo": "Danzaterapia e danzamovimentoterapia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "psi:S4.9"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H3.7",
+   "area": "H",
+   "titolo": "Danza e disabilità",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "H3.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "H3.6"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H3.8",
+   "area": "H",
+   "titolo": "Filosofia della danza",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H3.9",
+   "area": "H",
+   "titolo": "Danza sullo schermo",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-H.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I1.1",
+   "area": "I",
+   "titolo": "Circo tradizionale: storia",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-I.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I1.2",
+   "area": "I",
+   "titolo": "Nouveau cirque",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "I1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-I.md",
+   "prereq_espansi": [
+    "I1.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I1.3",
+   "area": "I",
+   "titolo": "Giocoleria, equilibrismo, acrobatica",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "I1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-I.md",
+   "prereq_espansi": [
+    "I1.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I1.4",
+   "area": "I",
+   "titolo": "Clown: bianco e augusto",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-I.md",
+   "prereq_espansi": [
+    "A1.5"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I1.5",
+   "area": "I",
+   "titolo": "Clownterapia: che cosa si sa",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "I1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-I.md",
+   "prereq_espansi": [
+    "I1.4"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I1.6",
+   "area": "I",
+   "titolo": "Teatro di figura: burattini, marionette, pupi",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.14"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-I.md",
+   "prereq_espansi": [
+    "A1.14"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I1.7",
+   "area": "I",
+   "titolo": "Teatro d'oggetti",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "I1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-I.md",
+   "prereq_espansi": [
+    "I1.6"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I1.8",
+   "area": "I",
+   "titolo": "Cabaret e varietà",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "F2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-I.md",
+   "prereq_espansi": [
+    "F2.9"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I1.9",
+   "area": "I",
+   "titolo": "Burlesque, drag, performance queer",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "I1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-I.md",
+   "prereq_espansi": [
+    "I1.8"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I1.10",
+   "area": "I",
+   "titolo": "Illusionismo e magia da scena",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-I.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I1.11",
+   "area": "I",
+   "titolo": "Arte di strada",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-I.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I1.12",
+   "area": "I",
+   "titolo": "Poetry slam e parola in scena",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "C2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-I.md",
+   "prereq_espansi": [
+    "C2.3"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I1.13",
+   "area": "I",
+   "titolo": "Cinema e teatro: due modi di recitare",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-I.md",
+   "prereq_espansi": [
+    "C1.1"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I1.14",
+   "area": "I",
+   "titolo": "Doppiaggio: il mestiere",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-I.md",
+   "prereq_espansi": [
+    "A1.13"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "lin:V2.7"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I1.15",
+   "area": "I",
+   "titolo": "Audiolibri, radiodramma, podcast",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A1.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-I.md",
+   "prereq_espansi": [
+    "A1.13"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I1.16",
+   "area": "I",
+   "titolo": "Gioco di ruolo e larp come forme teatrali",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-I.md",
+   "prereq_espansi": [
+    "A1.7"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "ped:I1.11"
+   ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J1.1",
+   "area": "J",
+   "titolo": "Teatrologia: storia, semiotica, performance studies",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-J.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "con:S6.5"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J1.2",
+   "area": "J",
+   "titolo": "Turner e Schechner: dal rito al teatro",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "J1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-J.md",
+   "prereq_espansi": [
+    "J1.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J1.3",
+   "area": "J",
+   "titolo": "Goffman: la vita come rappresentazione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "J1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-J.md",
+   "prereq_espansi": [
+    "J1.1"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J1.4",
+   "area": "J",
+   "titolo": "Catarsi dopo Aristotele",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-J.md",
+   "prereq_espansi": [
+    "D1.10"
+   ],
+   "profondita": 4,
+   "corrisponde": [
+    "cla:N1.6"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J1.5",
+   "area": "J",
+   "titolo": "Comico, tragico, grottesco",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-J.md",
+   "prereq_espansi": [
+    "A1.9"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J1.6",
+   "area": "J",
+   "titolo": "Censura e teatro",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-J.md",
+   "prereq_espansi": [
+    "A1.9"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J1.7",
+   "area": "J",
+   "titolo": "Teatro e politica: agit-prop, teatro civile",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-J.md",
+   "prereq_espansi": [
+    "A1.8"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "sto:D1.4"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J1.8",
+   "area": "J",
+   "titolo": "Attrici, attori, status sociale",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "E2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-J.md",
+   "prereq_espansi": [
+    "E2.7"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J1.9",
+   "area": "J",
+   "titolo": "Chi paga il teatro: impresari, stabili, fondi pubblici",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F2.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-J.md",
+   "prereq_espansi": [
+    "F2.12"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J1.10",
+   "area": "J",
+   "titolo": "Critica teatrale",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A1.16"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-J.md",
+   "prereq_espansi": [
+    "A1.16"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J1.11",
+   "area": "J",
+   "titolo": "Documentare uno spettacolo che finisce",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "J1.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-J.md",
+   "prereq_espansi": [
+    "J1.10"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "J1.12",
+   "area": "J",
+   "titolo": "Teatroterapia: che cosa si sa",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C3.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-teatro-J.md",
+   "prereq_espansi": [
+    "C3.7"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "psi:V4.11"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  }
+ ]
+}

@@ -63,3 +63,5 @@
 - **F6.2** Verificare una dimostrazione con un assistente · [3] · ⟵ F1.5 · ≈ inf:F9.3
 - **F6.3** Dimostrare giocando: Natural Number Game e altri ambienti per Lean · [2–3] · ⟵ F3.1 · ≈ inf:S12.5
 - **F6.4** Che cosa vuol dire capire una dimostrazione · [3] · ⟵ F1.6
+- **F6.5** Fidarsi di una prova che nessuno ha letto · [3] · ⟵ F6.2
+- **F6.6** Biblioteche di matematica formalizzata · [3–4] · ⟵ F6.2

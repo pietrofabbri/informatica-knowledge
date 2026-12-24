@@ -2,7 +2,7 @@
  "mappa": "fisica",
  "nome": "Fisica e astronomia",
  "codice": "fis",
- "versione": "0.2.0",
+ "versione": "0.3.0",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -34,13 +34,21 @@
   "A1": "Descrivere il moto",
   "A2": "Forze",
   "A3": "Energia e calore",
+  "A4": "Fluidi, calore, materia",
+  "A5": "Meccanica più a fondo",
   "B1": "Oscillare",
   "B2": "Luce",
+  "B3": "Elettricità e magnetismo",
+  "B4": "Ottica e acustica",
   "C1": "Dentro la materia",
   "C2": "Oltre l'intuizione",
+  "C3": "Atomi e nuclei più a fondo",
+  "C4": "Particelle e campi",
   "D1": "Guardare il cielo",
   "D2": "Dalla Terra al cosmo",
-  "D3": "Spazio e tempo"
+  "D3": "Spazio e tempo",
+  "D4": "Sistema solare",
+  "D5": "Stelle, galassie, universo"
  },
  "nodi": [
   {
@@ -799,6 +807,677 @@
    "sostiene": []
   },
   {
+   "id": "A4.1",
+   "area": "A",
+   "titolo": "Viscosità: miele e acqua",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A2.10"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.2",
+   "area": "A",
+   "titolo": "Turbolenza e numero di Reynolds",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A4.1",
+    "A2.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A2.12",
+    "A4.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.3",
+   "area": "A",
+   "titolo": "Bernoulli e Venturi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A2.12"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.4",
+   "area": "A",
+   "titolo": "Tensione superficiale e capillarità",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A2.10"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.5",
+   "area": "A",
+   "titolo": "Navier-Stokes: equazioni che sappiamo scrivere e non risolvere",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "A4.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A4.2"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.6",
+   "area": "A",
+   "titolo": "Calore specifico e calore latente",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A3.3"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.7",
+   "area": "A",
+   "titolo": "Dilatazione termica",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A3.3"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.8",
+   "area": "A",
+   "titolo": "Cicli termodinamici: Carnot, Otto, frigorifero",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A3.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A3.7"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.9",
+   "area": "A",
+   "titolo": "Entalpia ed energia libera",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "A3.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A3.8"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.10",
+   "area": "A",
+   "titolo": "Corpo nero e irraggiamento",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A3.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A3.4"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.11",
+   "area": "A",
+   "titolo": "Plasma: il quarto stato",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A3.5"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.12",
+   "area": "A",
+   "titolo": "Cristalli liquidi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A3.5"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A4.13",
+   "area": "A",
+   "titolo": "Attrito, usura, lubrificazione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A2.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.1",
+   "area": "A",
+   "titolo": "Tensione, deformazione, modulo di Young",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A2.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A2.13"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.2",
+   "area": "A",
+   "titolo": "Momento d'inerzia e giroscopio",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A2.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A2.11"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.3",
+   "area": "A",
+   "titolo": "Energia potenziale e cinetica: i conti",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A3.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.4",
+   "area": "A",
+   "titolo": "Minima azione: Lagrange",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "A5.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A5.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.5",
+   "area": "A",
+   "titolo": "Hamilton e lo spazio delle fasi",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "A5.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A5.4"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.6",
+   "area": "A",
+   "titolo": "Noether: a ogni simmetria una quantità conservata",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "A3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A3.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.7",
+   "area": "A",
+   "titolo": "Caos deterministico e pendolo doppio",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:S14.2"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.8",
+   "area": "A",
+   "titolo": "Grandezze, dimensioni, unità del SI",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A1.1"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.9",
+   "area": "A",
+   "titolo": "Costanti fondamentali",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A5.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A5.8"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.10",
+   "area": "A",
+   "titolo": "Misurare il tempo: meridiana, pendolo, quarzo",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B1.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "B1.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.11",
+   "area": "A",
+   "titolo": "Misurare lunghezze: dal regolo all'interferometro",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A5.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A5.8"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.12",
+   "area": "A",
+   "titolo": "Misurare la temperatura: scale e termometri",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "A3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A3.3"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.13",
+   "area": "A",
+   "titolo": "Pianta, vela, aereo: forze in equilibrio",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A1.4"
+   ],
+   "profondita": 1,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.14",
+   "area": "A",
+   "titolo": "Fisica dello sport: palla, salto, bicicletta",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.12"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A2.12"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.15",
+   "area": "A",
+   "titolo": "Fisica in cucina: pentola a pressione, microonde, schiuma",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A3.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A3.5"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "A5.16",
+   "area": "A",
+   "titolo": "Meteorite in caduta e velocità limite",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "A2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-A.md",
+   "prereq_espansi": [
+    "A2.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "B1.1",
    "area": "B",
    "titolo": "Oscillazioni: molla e pendolo",
@@ -896,7 +1575,10 @@
    "sostiene": [
     "con:B5.9",
     "inf:S5.6",
-    "lin:D3.2"
+    "lin:D3.2",
+    "mus:A1.11",
+    "mus:A1.4",
+    "mus:A1.6"
    ]
   },
   {
@@ -1228,6 +1910,642 @@
     "B2.6"
    ],
    "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.1",
+   "area": "B",
+   "titolo": "Carica elettrica e legge di Coulomb",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "A2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-B.md",
+   "prereq_espansi": [
+    "A2.2"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.2",
+   "area": "B",
+   "titolo": "Conduttori e isolanti",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-B.md",
+   "prereq_espansi": [
+    "B3.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [
+    "inf:C1.2"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:C3.1"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.3",
+   "area": "B",
+   "titolo": "Corrente e tensione: elettroni in movimento",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-B.md",
+   "prereq_espansi": [
+    "B3.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [
+    "inf:C1.3"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.4",
+   "area": "B",
+   "titolo": "Resistività: da che cosa dipende la resistenza",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-B.md",
+   "prereq_espansi": [
+    "B3.3"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.5",
+   "area": "B",
+   "titolo": "Scossa elettrica: effetti sul corpo e sicurezza",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-B.md",
+   "prereq_espansi": [
+    "B3.3"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.6",
+   "area": "B",
+   "titolo": "Condensatori e bobine",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-B.md",
+   "prereq_espansi": [
+    "B3.3"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:C2.2"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.7",
+   "area": "B",
+   "titolo": "Magneti e bussole",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-fisica-B.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.8",
+   "area": "B",
+   "titolo": "Corrente che crea magnetismo: Ørsted e Ampère",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B3.3",
+    "B3.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-B.md",
+   "prereq_espansi": [
+    "B3.3",
+    "B3.7"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.9",
+   "area": "B",
+   "titolo": "Induzione: Faraday, dinamo, trasformatore",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B3.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-B.md",
+   "prereq_espansi": [
+    "B3.8"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.10",
+   "area": "B",
+   "titolo": "Corrente continua e alternata: Edison e Tesla",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B3.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-B.md",
+   "prereq_espansi": [
+    "B3.9"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:C1.8"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.11",
+   "area": "B",
+   "titolo": "Forza di Lorentz",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B3.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-B.md",
+   "prereq_espansi": [
+    "B3.8"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.12",
+   "area": "B",
+   "titolo": "Fulmini ed elettricità statica",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-B.md",
+   "prereq_espansi": [
+    "B3.1"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.13",
+   "area": "B",
+   "titolo": "Semiconduttori, diodi, transistor",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-B.md",
+   "prereq_espansi": [
+    "B3.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:C3.3",
+    "inf:C4.1"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.14",
+   "area": "B",
+   "titolo": "Antenne e radio",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-B.md",
+   "prereq_espansi": [
+    "B2.9"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B3.15",
+   "area": "B",
+   "titolo": "Perché alcuni materiali sono magnetici",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B3.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-B.md",
+   "prereq_espansi": [
+    "B3.8"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.1",
+   "area": "B",
+   "titolo": "Indice di rifrazione, fibre ottiche, miraggi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-B.md",
+   "prereq_espansi": [
+    "B2.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.2",
+   "area": "B",
+   "titolo": "Arcobaleno",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "B2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-B.md",
+   "prereq_espansi": [
+    "B2.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.3",
+   "area": "B",
+   "titolo": "Diffrazione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-B.md",
+   "prereq_espansi": [
+    "B1.2"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.4",
+   "area": "B",
+   "titolo": "Interferenza: bolle, film sottili, olografia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B4.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-B.md",
+   "prereq_espansi": [
+    "B4.3"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.5",
+   "area": "B",
+   "titolo": "Colore come lunghezza d'onda e colore come percezione",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-B.md",
+   "prereq_espansi": [
+    "B2.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "psi:E2.2"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.6",
+   "area": "B",
+   "titolo": "Occhio, occhiali, difetti della vista",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-B.md",
+   "prereq_espansi": [
+    "B2.3"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "med:A3.3"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.7",
+   "area": "B",
+   "titolo": "Potere risolutivo: quanto piccolo si può vedere",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B4.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-B.md",
+   "prereq_espansi": [
+    "B4.3"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.8",
+   "area": "B",
+   "titolo": "Spettroscopia",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "B2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-B.md",
+   "prereq_espansi": [
+    "B2.4"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.9",
+   "area": "B",
+   "titolo": "Eco, riverbero, assorbimento",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-B.md",
+   "prereq_espansi": [
+    "B1.3"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.10",
+   "area": "B",
+   "titolo": "Onda d'urto e bang sonico",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B1.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-B.md",
+   "prereq_espansi": [
+    "B1.5"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.11",
+   "area": "B",
+   "titolo": "Sonar ed ecografia",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "B1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-B.md",
+   "prereq_espansi": [
+    "B1.7"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "B4.12",
+   "area": "B",
+   "titolo": "Fotometria: lumen, lux, candela",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-B.md",
+   "prereq_espansi": [
+    "B2.1"
+   ],
+   "profondita": 1,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -1681,6 +2999,589 @@
    "richiede": [],
    "agganci": [],
    "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.1",
+   "area": "C",
+   "titolo": "Modelli dell'atomo: Thomson, Rutherford, Bohr",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-C.md",
+   "prereq_espansi": [
+    "C1.2"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.2",
+   "area": "C",
+   "titolo": "Quantizzazione: Planck",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A4.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-C.md",
+   "prereq_espansi": [
+    "A4.10"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.3",
+   "area": "C",
+   "titolo": "Onde di materia: de Broglie",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "C2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-C.md",
+   "prereq_espansi": [
+    "C2.1"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.4",
+   "area": "C",
+   "titolo": "Equazione di Schrödinger",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "C3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-C.md",
+   "prereq_espansi": [
+    "C3.3"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:C15.5"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.5",
+   "area": "C",
+   "titolo": "Spin e principio di Pauli",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "C2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-C.md",
+   "prereq_espansi": [
+    "C2.2"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:C15.4"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.6",
+   "area": "C",
+   "titolo": "Effetto tunnel",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "C3.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-C.md",
+   "prereq_espansi": [
+    "C3.4"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.7",
+   "area": "C",
+   "titolo": "Bosoni e fermioni; condensato di Bose-Einstein",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "C3.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-C.md",
+   "prereq_espansi": [
+    "C3.5"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.8",
+   "area": "C",
+   "titolo": "Decoerenza",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "C2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-C.md",
+   "prereq_espansi": [
+    "C2.3"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.9",
+   "area": "C",
+   "titolo": "Decadimenti alfa, beta, gamma",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-C.md",
+   "prereq_espansi": [
+    "C1.3"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.10",
+   "area": "C",
+   "titolo": "Energia di legame e curva dei nuclei",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "C1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-C.md",
+   "prereq_espansi": [
+    "C1.2"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.11",
+   "area": "C",
+   "titolo": "Progetto Manhattan: scienza e responsabilità",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-C.md",
+   "prereq_espansi": [
+    "C1.4"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "fil:P2.5"
+   ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.12",
+   "area": "C",
+   "titolo": "Fusione controllata: tokamak e laser",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "C1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-C.md",
+   "prereq_espansi": [
+    "C1.4"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C3.13",
+   "area": "C",
+   "titolo": "Rivelatori: camera a nebbia, Geiger, scintillatori",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "C1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-C.md",
+   "prereq_espansi": [
+    "C1.3"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.1",
+   "area": "C",
+   "titolo": "Quark, leptoni, tre famiglie",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "C2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-C.md",
+   "prereq_espansi": [
+    "C2.4"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.2",
+   "area": "C",
+   "titolo": "Antimateria",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "C4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-C.md",
+   "prereq_espansi": [
+    "C4.1"
+   ],
+   "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.3",
+   "area": "C",
+   "titolo": "Neutrini",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "C4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-C.md",
+   "prereq_espansi": [
+    "C4.1"
+   ],
+   "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.4",
+   "area": "C",
+   "titolo": "Raggi cosmici",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "C4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-C.md",
+   "prereq_espansi": [
+    "C4.1"
+   ],
+   "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.5",
+   "area": "C",
+   "titolo": "Forza forte e gluoni",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "C4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-C.md",
+   "prereq_espansi": [
+    "C4.1"
+   ],
+   "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.6",
+   "area": "C",
+   "titolo": "Forza debole e violazione di parità",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "C4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-C.md",
+   "prereq_espansi": [
+    "C4.1"
+   ],
+   "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.7",
+   "area": "C",
+   "titolo": "Diagrammi di Feynman ed elettrodinamica quantistica",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "C4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-C.md",
+   "prereq_espansi": [
+    "C4.1"
+   ],
+   "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.8",
+   "area": "C",
+   "titolo": "Teoria quantistica dei campi: l'idea",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "C4.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-C.md",
+   "prereq_espansi": [
+    "C4.7"
+   ],
+   "profondita": 14,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.9",
+   "area": "C",
+   "titolo": "Simmetrie e loro rottura",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "A5.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-C.md",
+   "prereq_espansi": [
+    "A5.6"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.10",
+   "area": "C",
+   "titolo": "Supersimmetria, stringhe, gravità a loop: ipotesi senza conferme",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "C2.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-C.md",
+   "prereq_espansi": [
+    "C2.10"
+   ],
+   "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.11",
+   "area": "C",
+   "titolo": "Fisica al CERN: che cosa si fa a LHC",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "C2.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-C.md",
+   "prereq_espansi": [
+    "C2.8"
+   ],
+   "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "C4.12",
+   "area": "C",
+   "titolo": "Solidi: bande, elettroni, isolanti topologici",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "B3.13"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-C.md",
+   "prereq_espansi": [
+    "B3.13"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "inf:C3.1"
+   ],
    "tipo": "teoria",
    "prove": "",
    "sostiene": []
@@ -2460,6 +4361,746 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D4.1",
+   "area": "D",
+   "titolo": "Sole: struttura, macchie, vento solare",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D2.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D4.2",
+   "area": "D",
+   "titolo": "Mercurio e Venere",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D2.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D4.3",
+   "area": "D",
+   "titolo": "Terra e Luna: come si è formata la Luna",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D2.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D4.4",
+   "area": "D",
+   "titolo": "Marte: acqua, sonde, ricerca di vita",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D2.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D4.5",
+   "area": "D",
+   "titolo": "Giove, Saturno e le loro lune",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D2.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D4.6",
+   "area": "D",
+   "titolo": "Urano e Nettuno",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D2.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D4.7",
+   "area": "D",
+   "titolo": "Plutone e i pianeti nani",
+   "liv_min": 1,
+   "liv_max": 1,
+   "prereq": [
+    "D2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D2.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D4.8",
+   "area": "D",
+   "titolo": "Fascia di asteroidi, Kuiper, Oort",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D1.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D1.9"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D4.9",
+   "area": "D",
+   "titolo": "Impatti: crateri e difesa planetaria",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D4.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D4.8"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D4.10",
+   "area": "D",
+   "titolo": "Come nasce un sistema planetario",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D2.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D4.11",
+   "area": "D",
+   "titolo": "Aurore e magnetosfera",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D4.1",
+    "B3.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "B3.7",
+    "D4.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D4.12",
+   "area": "D",
+   "titolo": "Orbite di trasferimento: come si raggiunge Marte",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "D2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D2.3"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D5.1",
+   "area": "D",
+   "titolo": "Luminosità, magnitudine, colore",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D1.7"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D5.2",
+   "area": "D",
+   "titolo": "Diagramma di Hertzsprung e Russell",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "D5.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D5.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D5.3",
+   "area": "D",
+   "titolo": "Nane bianche, supernove, stelle di neutroni",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "D2.9"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D2.9"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D5.4",
+   "area": "D",
+   "titolo": "Pulsar: la scoperta di Jocelyn Bell",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D5.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D5.3"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D5.5",
+   "area": "D",
+   "titolo": "Stelle doppie e ammassi",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D2.6"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D5.6",
+   "area": "D",
+   "titolo": "Nebulose",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D2.6"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D5.7",
+   "area": "D",
+   "titolo": "Via Lattea",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D2.6"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D5.8",
+   "area": "D",
+   "titolo": "Tipi di galassie",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D5.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D5.7"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D5.9",
+   "area": "D",
+   "titolo": "Quasar e nuclei attivi",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "D2.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D2.10"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D5.10",
+   "area": "D",
+   "titolo": "Redshift e legge di Hubble-Lemaître",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "D2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D2.6"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D5.11",
+   "area": "D",
+   "titolo": "Radiazione cosmica di fondo",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "D2.7"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D2.7"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D5.12",
+   "area": "D",
+   "titolo": "Inflazione cosmica",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "D5.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D5.11"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D5.13",
+   "area": "D",
+   "titolo": "Destino dell'universo: scenari",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "D2.11"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D2.11"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D5.14",
+   "area": "D",
+   "titolo": "Struttura a grande scala",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "D5.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D5.8"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D5.15",
+   "area": "D",
+   "titolo": "Paradosso di Olbers: perché la notte è buia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D5.10"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D5.10"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D5.16",
+   "area": "D",
+   "titolo": "Paradosso di Fermi ed equazione di Drake",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D2.8"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D5.17",
+   "area": "D",
+   "titolo": "Zodiaco, eclittica, coordinate celesti",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D1.2"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D5.18",
+   "area": "D",
+   "titolo": "Calendari e cielo: solstizi, bisestili",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "D1.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D1.3"
+   ],
+   "profondita": 2,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [
+    "rel:A1.7"
+   ],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D5.19",
+   "area": "D",
+   "titolo": "Astronomia babilonese, maya, araba, cinese",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D1.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D1.6"
+   ],
+   "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "D5.20",
+   "area": "D",
+   "titolo": "Astronome: Ipazia, Leavitt, Payne, Rubin",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-fisica-D.md",
+   "prereq_espansi": [
+    "D2.6"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
    "prove": "",
    "sostiene": []
   }

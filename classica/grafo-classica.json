@@ -2,7 +2,7 @@
  "mappa": "classica",
  "nome": "Greco e latino",
  "codice": "cla",
- "versione": "0.2.0",
+ "versione": "0.3.0",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -3425,6 +3425,52 @@
    "sostiene": []
   },
   {
+   "id": "F4.5",
+   "area": "F",
+   "titolo": "Preverbi: come una preposizione cambia un verbo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "F4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-classica-F.md",
+   "prereq_espansi": [
+    "F4.1"
+   ],
+   "profondita": 17,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "F4.6",
+   "area": "F",
+   "titolo": "An: la particella del possibile",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "F4.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-classica-F.md",
+   "prereq_espansi": [
+    "F4.3"
+   ],
+   "profondita": 19,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "G1.1",
    "area": "G",
    "titolo": "Verbi in -o e verbi in -mi",
@@ -3893,6 +3939,52 @@
     "G3.2"
    ],
    "profondita": 21,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G3.4",
+   "area": "G",
+   "titolo": "Participio perfetto: stato raggiunto",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "G3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-classica-G.md",
+   "prereq_espansi": [
+    "G3.2"
+   ],
+   "profondita": 21,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "G3.5",
+   "area": "G",
+   "titolo": "Infinito con valore di comando",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "G3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-classica-G.md",
+   "prereq_espansi": [
+    "G3.1"
+   ],
+   "profondita": 20,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -4432,6 +4524,75 @@
     "G1.3"
    ],
    "profondita": 16,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H4.4",
+   "area": "H",
+   "titolo": "Koinè dei papiri: lettere private",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "H4.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-classica-H.md",
+   "prereq_espansi": [
+    "H4.2"
+   ],
+   "profondita": 24,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H4.5",
+   "area": "H",
+   "titolo": "Atticismo: imitare una lingua vecchia di secoli",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "H4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-classica-H.md",
+   "prereq_espansi": [
+    "H4.1"
+   ],
+   "profondita": 23,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "H4.6",
+   "area": "H",
+   "titolo": "Erodoto e la prosa ionica",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "H4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-classica-H.md",
+   "prereq_espansi": [
+    "H4.1"
+   ],
+   "profondita": 23,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -7162,6 +7323,75 @@
    "sostiene": []
   },
   {
+   "id": "M2.5",
+   "area": "M",
+   "titolo": "Pandora e Prometeo",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "M2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-classica-M.md",
+   "prereq_espansi": [
+    "M2.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M2.6",
+   "area": "M",
+   "titolo": "Arato e la poesia delle stelle",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "M2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-classica-M.md",
+   "prereq_espansi": [
+    "M2.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M2.7",
+   "area": "M",
+   "titolo": "Esiodo e il Vicino Oriente",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "M2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-classica-M.md",
+   "prereq_espansi": [
+    "M2.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "M3.1",
    "area": "M",
    "titolo": "Che cosa vuol dire \"lirica\" per un Greco",
@@ -7437,6 +7667,54 @@
    "vicini": [
     "fil:B1.2"
    ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M4.4",
+   "area": "M",
+   "titolo": "Eraclito: scrivere per enigmi",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "M4.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-classica-M.md",
+   "prereq_espansi": [
+    "M4.3"
+   ],
+   "profondita": 8,
+   "corrisponde": [
+    "fil:B1.4"
+   ],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M4.5",
+   "area": "M",
+   "titolo": "Fedro e Babrio: la favola in versi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "M4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-classica-M.md",
+   "prereq_espansi": [
+    "M4.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
    "tipo": "storia",
    "prove": "",
    "sostiene": []
@@ -8017,6 +8295,75 @@
    "sostiene": []
   },
   {
+   "id": "N4.5",
+   "area": "N",
+   "titolo": "Antifonte e le prime accuse per omicidio",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "N4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-classica-N.md",
+   "prereq_espansi": [
+    "N4.1"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "N4.6",
+   "area": "N",
+   "titolo": "Eschine contro Demostene",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "N4.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-classica-N.md",
+   "prereq_espansi": [
+    "N4.3"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "N4.7",
+   "area": "N",
+   "titolo": "Donne nei tribunali: Contro Neera",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "N4.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-classica-N.md",
+   "prereq_espansi": [
+    "N4.4"
+   ],
+   "profondita": 5,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "N5.1",
    "area": "N",
    "titolo": "Il dialogo come genere letterario",
@@ -8110,6 +8457,52 @@
    "vicini": [
     "fil:P3.9"
    ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "N5.5",
+   "area": "N",
+   "titolo": "Teofrasto: i Caratteri",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "N5.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-classica-N.md",
+   "prereq_espansi": [
+    "N5.3"
+   ],
+   "profondita": 15,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "N5.6",
+   "area": "N",
+   "titolo": "Protrettico e diatriba: filosofia per tutti",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "N5.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-classica-N.md",
+   "prereq_espansi": [
+    "N5.1"
+   ],
+   "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
    "tipo": "storia",
    "prove": "",
    "sostiene": []
@@ -9347,6 +9740,75 @@
    "sostiene": []
   },
   {
+   "id": "Q2.5",
+   "area": "Q",
+   "titolo": "Odi civili",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "Q2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-classica-Q.md",
+   "prereq_espansi": [
+    "Q2.2"
+   ],
+   "profondita": 17,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "Q2.6",
+   "area": "Q",
+   "titolo": "Orazio e i lirici greci",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "Q2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-classica-Q.md",
+   "prereq_espansi": [
+    "Q2.2"
+   ],
+   "profondita": 17,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "Q2.7",
+   "area": "Q",
+   "titolo": "Orazio tradotto e imitato",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "Q2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-classica-Q.md",
+   "prereq_espansi": [
+    "Q2.4"
+   ],
+   "profondita": 18,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "Q3.1",
    "area": "Q",
    "titolo": "Tibullo, Properzio, Sulpicia",
@@ -9561,6 +10023,75 @@
    "titolo": "Vitruvio e la prosa tecnica",
    "liv_min": 2,
    "liv_max": 2,
+   "prereq": [
+    "Q4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-classica-Q.md",
+   "prereq_espansi": [
+    "Q4.1"
+   ],
+   "profondita": 16,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "Q4.5",
+   "area": "Q",
+   "titolo": "Coriolano, Lucrezia, Orazi e Curiazi",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "Q4.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-classica-Q.md",
+   "prereq_espansi": [
+    "Q4.2"
+   ],
+   "profondita": 11,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "Q4.6",
+   "area": "Q",
+   "titolo": "Lo stile di Livio",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "Q4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-classica-Q.md",
+   "prereq_espansi": [
+    "Q4.1"
+   ],
+   "profondita": 16,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "Q4.7",
+   "area": "Q",
+   "titolo": "Ciò che manca: periochae e frammenti",
+   "liv_min": 2,
+   "liv_max": 3,
    "prereq": [
     "Q4.1"
    ],

@@ -53,6 +53,8 @@
 - **G6.2** Quali assiomi servono per un teorema: matematica inversa · [4] · ⟵ G6.1
 - **G6.3** I cinque sistemi principali: RCA₀, WKL₀, ACA₀, ATR₀, Π¹₁-CA₀ · [4] · ⟵ G6.2, I2.2
 - **G6.4** Fenomeni fuori dalla classificazione: Ramsey per le coppie · [4] · ⟵ G6.3
+- **G6.5** Lemma di König debole e compattezza · [4] · ⟵ G6.2
+- **G6.6** Predicativismo da Weyl a Feferman · [4] · ⟵ G6.1
 
 ## G7 Semantica basata sulle prove
 - **G7.1** Il significato dei connettivi dato dalle regole · [3–4] · ⟵ C5.4, A4.4

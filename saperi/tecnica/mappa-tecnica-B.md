@@ -30,3 +30,27 @@
 - **B2.7** Cucire, rammendare · [1] · ⟵ B2.1 · ▸ pratica
 - **B2.8** Rifiuti: ridurre, riusare, riciclare · [1] · ⟵ B2.2 · ⟶ inf:U6.4 · ▸ pratica
 - **B2.9** Orientarsi e bivaccare · [1–2] · ⟵ B2.4, geo:B1.2 · ▸ pratica
+
+## B3 Agricoltura e cibo
+- **B3.1** Aratro, rotazioni, irrigazione · [1–2] · ⟵ — · ▸ descrizione
+- **B3.2** Rivoluzione verde: rese e costi · [2] · ⟵ B3.1 · ▸ descrizione
+- **B3.3** Allevare: bovini, ovini, suini, pollame · [2] · ⟵ B1.8 · ▸ descrizione
+- **B3.4** Pesca e acquacoltura · [2] · ⟵ B1.8 · ▸ descrizione
+- **B3.5** Apicoltura · [2] · ⟵ B1.8 · ▸ descrizione
+- **B3.6** Selvicoltura · [2] · ⟵ B1.8 · ▸ descrizione
+- **B3.7** Vite e vino · [1–2] · ⟵ B1.3 · ▸ descrizione
+- **B3.8** Olivo e olio · [1] · ⟵ B1.3 · ▸ descrizione
+- **B3.9** Birra e distillati · [1–2] · ⟵ B1.3 · ▸ descrizione
+- **B3.10** Formaggi e latte fermentato · [1] · ⟵ B1.3 · ⇄ chi:B2.3 · ▸ descrizione
+- **B3.11** Riso, mais, patata: piante che cambiano la storia · [1–2] · ⟵ B1.10 · ▸ descrizione
+- **B3.12** Zucchero, caffè, tè, cacao · [1–2] · ⟵ B1.10 · ▸ descrizione
+- **B3.13** Spezie · [1] · ⟵ B1.10 · ▸ descrizione
+- **B3.14** Pasta, polenta, pane: cucine regionali italiane · [1] · ⟵ B1.3 · ▸ descrizione
+- **B3.15** Cucine del mondo: indiana, cinese, giapponese, messicana, araba · [1] · ⟵ B1.3 · ▸ descrizione
+- **B3.16** Tecniche di cottura · [1] · ⟵ B1.3 · ▸ descrizione
+- **B3.17** Industria alimentare e cibi ultraprocessati · [2] · ⟵ B1.4 · ⇄ med:F2.1 · ▸ descrizione
+- **B3.18** Permacultura e agroforestazione · [2] · ⟵ B1.8 · ▸ descrizione
+- **B3.19** Orti urbani e comunitari · [1] · ⟵ B1.2 · ▸ descrizione
+- **B3.20** Rose, bulbi, siepi: giardinaggio · [1] · ⟵ B1.6 · ▸ descrizione
+- **B3.21** Compostare in casa · [2] · ⟵ B1.1 · ▸ descrizione
+- **B3.22** Conserve, fermentati, essiccati · [1–2] · ⟵ B1.4 · ▸ descrizione

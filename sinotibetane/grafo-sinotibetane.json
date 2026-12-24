@@ -2,7 +2,7 @@
  "mappa": "sinotibetane",
  "nome": "Lingue sinotibetane",
  "codice": "sin",
- "versione": "0.2.0",
+ "versione": "0.3.0",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -2922,6 +2922,29 @@
    "sostiene": []
   },
   {
+   "id": "G3.5",
+   "area": "G",
+   "titolo": "Non solo, ma anche; più… più",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "G3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-G.md",
+   "prereq_espansi": [
+    "G3.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "H1.1",
    "area": "H",
    "titolo": "Parole di due sillabe",
@@ -3443,6 +3466,52 @@
    "vicini": [
     "lin:S4.3"
    ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I2.5",
+   "area": "I",
+   "titolo": "Mandarino e hokkien di Taiwan",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "I2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-I.md",
+   "prereq_espansi": [
+    "I2.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "I2.6",
+   "area": "I",
+   "titolo": "Leggere lo stesso testo in due pronunce",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "I2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-I.md",
+   "prereq_espansi": [
+    "I2.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
    "sostiene": []
@@ -4777,6 +4846,52 @@
    "vicini": [
     "cla:N1.7"
    ],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M2.5",
+   "area": "M",
+   "titolo": "Gialli del giudice Bao e del giudice Dee",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [
+    "M2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-M.md",
+   "prereq_espansi": [
+    "M2.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M2.6",
+   "area": "M",
+   "titolo": "Il padiglione delle peonie",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "M2.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-M.md",
+   "prereq_espansi": [
+    "M2.4"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
    "tipo": "storia",
    "prove": "",
    "sostiene": []
@@ -6123,6 +6238,75 @@
    "vicini": [
     "lin:S5.5"
    ],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "Q2.4",
+   "area": "Q",
+   "titolo": "Lingue dei nomadi e lingue dei contadini",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "Q2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-Q.md",
+   "prereq_espansi": [
+    "Q2.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "Q2.5",
+   "area": "Q",
+   "titolo": "Sikkimese e tibetano di confine",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "Q2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-Q.md",
+   "prereq_espansi": [
+    "Q2.2"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "descrizione",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "Q2.6",
+   "area": "Q",
+   "titolo": "Lingue dei segni in Tibet",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "Q2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-Q.md",
+   "prereq_espansi": [
+    "Q2.3"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
    "sostiene": []
@@ -7520,6 +7704,75 @@
    "sostiene": []
   },
   {
+   "id": "U2.4",
+   "area": "U",
+   "titolo": "Tibetano in rete e sui telefoni",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "U2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-U.md",
+   "prereq_espansi": [
+    "U2.3"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "U2.5",
+   "area": "U",
+   "titolo": "Neologismi: come si dice computer",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "U2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-U.md",
+   "prereq_espansi": [
+    "U2.3"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "U2.6",
+   "area": "U",
+   "titolo": "Dizionari: Jäschke, Das, Monlam",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "U2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-U.md",
+   "prereq_espansi": [
+    "U2.3"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "storia",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "U3.1",
    "area": "U",
    "titolo": "Missionari: Matteo Ricci, Michele Ruggieri",
@@ -7696,6 +7949,48 @@
    "vicini": [
     "san:L4.1"
    ],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "V3.7",
+   "area": "V",
+   "titolo": "Classificatori: cinese, tibetano, giapponese",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "V3.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-V.md",
+   "prereq_espansi": [
+    "V3.5"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "V3.8",
+   "area": "V",
+   "titolo": "Scritture a confronto: alfabeti, sillabe, caratteri",
+   "liv_min": 1,
+   "liv_max": 2,
+   "prereq": [],
+   "sblocca": [],
+   "file": "mappa-sinotibetane-V.md",
+   "prereq_espansi": [],
+   "profondita": 0,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
    "tipo": "pratica",
    "prove": "",
    "sostiene": []

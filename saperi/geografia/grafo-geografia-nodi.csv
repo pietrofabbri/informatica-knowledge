@@ -32,6 +32,49 @@ A3.12,A,Ghiacciai che si ritirano,1,2,6,A3.6
 A3.13,A,Come si sa che la causa siamo noi: attribuzione e IPCC,2,3,6,A3.6
 A3.14,A,Punti di non ritorno climatici,2,3,7,A3.13
 A3.15,A,Rischio idrogeologico: frane e alluvioni,1,2,1,A3.1
+A4.1,A,Rocce magmatiche,1,2,1,A1.3
+A4.2,A,Rocce sedimentarie,1,2,1,A1.3
+A4.3,A,Rocce metamorfiche,1,2,1,A1.3
+A4.4,A,Scala di Mohs: riconoscere un minerale,1,1,2,A1.9
+A4.5,A,Gemme e metalli: giacimenti,1,2,2,A1.9
+A4.6,A,Tipi di suolo e loro profilo,1,2,1,A1.3
+A4.7,A,Pangea e supercontinenti,1,2,2,A1.2
+A4.8,A,"Dorsali, fosse, faglie, punti caldi",2,2,2,A1.2
+A4.9,A,Magnitudo e intensità di un terremoto,1,2,3,A1.6
+A4.10,A,Tsunami,1,2,4,A4.9
+A4.11,A,"Tipi di eruzione: Vesuvio, Etna, Campi Flegrei",1,2,3,A1.6
+A4.12,A,Carsismo e grotte,1,2,2,A4.2
+A4.13,A,"Forme glaciali: valli a U, morene, fiordi",1,2,2,A1.11
+A4.14,A,Deserti e dune,1,1,2,A1.11
+A4.15,A,"Coste: spiagge, falesie, lagune",1,1,2,A1.11
+A4.16,A,"Meandri, terrazzi, delta",1,2,2,A1.11
+A4.17,A,"Pianure, altopiani, bacini",1,1,2,A1.11
+A4.18,A,Subsidenza: la pianura che scende,2,2,2,A4.2
+A4.19,A,Campo magnetico terrestre e inversioni,2,3,1,A1.1
+A4.20,A,"Archeano, Proterozoico: la Terra giovane",2,2,4,A1.13
+A4.21,A,"Paleozoico, Mesozoico, Cenozoico",2,2,4,A1.13
+A4.22,A,Cinque estinzioni di massa a confronto,2,2,1,A1.7
+A5.1,A,Strati dell'atmosfera,1,1,2,A3.3
+A5.2,A,"Pressione, venti, brezze",1,2,2,A3.3
+A5.3,A,Circolazione globale e correnti a getto,2,2,3,A5.2
+A5.4,A,"Umidità, rugiada, nebbia",1,1,2,A3.3
+A5.5,A,"Pioggia, neve, grandine",1,1,3,A5.4
+A5.6,A,Tipi di nube,1,1,3,A3.10
+A5.7,A,Tornado e cicloni tropicali,1,2,3,A3.10
+A5.8,A,Ondate di calore e siccità,1,2,2,A3.3
+A5.9,A,Classificare i climi: Köppen,1,2,4,B1.6
+A5.10,A,Albedo e bilancio energetico,2,2,3,A3.5
+A5.11,A,Ciclo del carbonio e oceano che si acidifica,2,2,6,A3.6
+A5.12,A,Circolazione termoalina e AMOC,2,3,1,A3.2
+A5.13,A,Onde e maree,1,2,1,A3.2
+A5.14,A,Fondali e pianure abissali,1,2,1,A3.2
+A5.15,A,"Ghiaccio marino, calotte, permafrost",1,2,7,A3.12
+A5.16,A,Livello del mare,1,2,6,A3.6
+A5.17,A,Bacini idrografici,1,1,1,A3.1
+A5.18,A,Zone umide,1,1,1,A3.1
+A5.19,A,Desertificazione,1,2,3,A5.8
+A5.20,A,Qualità dell'aria e pianura padana,1,2,2,A3.3
+A5.21,A,Accordi sul clima: da Rio a Parigi,2,2,7,A3.8
 B1.1,B,"Orientarsi: punti cardinali, bussola, sole",1,1,0,
 B1.2,B,"Leggere una carta: scala, simboli, orientamento",1,1,1,B1.1
 B1.3,B,Ogni carta deforma: le proiezioni,1,2,2,B1.2
@@ -69,3 +112,57 @@ B3.11,B,Geopolitica: spazio e potere,2,3,4,B3.8
 B3.12,B,Turismo: luoghi che cambiano,1,2,6,B3.4
 B3.13,B,Sviluppo e disuguaglianza tra paesi,2,2,4,B3.1
 B3.14,B,Aree interne e spopolamento,1,2,5,B3.3 B2.8
+B4.1,B,Mediterraneo: isole e penisole,1,1,4,B2.1
+B4.2,B,Alpi e Appennini,1,1,4,B2.8
+B4.3,B,Fiumi e laghi d'Italia,1,1,4,B2.8
+B4.4,B,"Regioni italiane: nord, centro, sud, isole",1,1,4,B2.8
+B4.5,B,"Europa atlantica: Irlanda, Bretagna, Galizia",1,1,4,B2.7
+B4.6,B,Europa centrale e danubiana,1,1,4,B2.7
+B4.7,B,Scandinavia e Baltico,1,1,4,B2.7
+B4.8,B,Balcani,1,2,4,B2.7
+B4.9,B,Russia e steppe,1,2,4,B2.7
+B4.10,B,Penisola arabica e Golfo,1,2,4,B2.5
+B4.11,B,"Iran, Afghanistan, Asia centrale",1,2,4,B2.5
+B4.12,B,"Pakistan, Bangladesh, Sri Lanka",1,2,4,B2.3
+B4.13,B,Sud-est asiatico: penisola e arcipelaghi,1,2,3,B1.5
+B4.14,B,Giappone e Corea,1,1,3,B1.5
+B4.15,B,Nordafrica e Sahara,1,1,4,B2.6
+B4.16,B,Sahel e Africa occidentale,1,2,4,B2.6
+B4.17,B,Africa orientale e Rift,1,2,4,B2.6
+B4.18,B,Africa centrale: il bacino del Congo,1,2,4,B2.6
+B4.19,B,Africa australe,1,2,4,B2.6
+B4.20,B,"Nord America: scudo, praterie, Rocciose",1,1,4,B2.9
+B4.21,B,"Messico, America centrale, Caraibi",1,1,4,B2.9
+B4.22,B,Ande,1,1,4,B2.9
+B4.23,B,Amazzonia,1,2,4,B2.9
+B4.24,B,Australia e Nuova Zelanda,1,1,4,B2.10
+B4.25,B,"Melanesia, Micronesia, Polinesia",1,2,4,B2.10
+B4.26,B,"Stretti e canali: Suez, Panama, Hormuz, Malacca",2,2,5,B3.10
+B4.27,B,"Metropoli del mondo: Tokyo, Lagos, San Paolo, Delhi",1,2,6,B3.4
+B4.28,B,"Emilia-Romagna: tra Po, Appennino e Adriatico",1,1,5,B2.12
+B4.29,B,Sicilia e Sardegna,1,1,5,B4.4
+B4.30,B,Isole britanniche,1,1,5,B4.5
+B4.31,B,Penisola iberica,1,1,4,B2.7
+B4.32,B,"Francia: mari, massicci, pianure",1,1,4,B2.7
+B4.33,B,Germania e Paesi Bassi,1,1,4,B2.7
+B4.34,B,"Grecia, Cipro, Turchia",1,1,5,B4.1
+B4.35,B,Caucaso,1,2,5,B4.9
+B4.36,B,"Vietnam, Thailandia, Birmania",1,1,4,B4.13
+B4.37,B,"Indonesia, Filippine, Malaysia",1,1,4,B4.13
+B4.38,B,"Etiopia, Kenya, Tanzania",1,1,5,B4.17
+B4.39,B,"Nigeria, Ghana, Senegal",1,1,5,B4.16
+B4.40,B,Brasile,1,1,5,B4.23
+B4.41,B,"Argentina, Cile, Uruguay",1,1,5,B4.22
+B4.42,B,Canada e Alaska,1,1,5,B4.20
+B5.1,B,"Città: funzioni, reti, gerarchie",2,2,6,B3.4
+B5.2,B,Quartieri informali,1,2,6,B3.4
+B5.3,B,"Paesaggi agrari: terrazze, campi aperti, bonifiche",1,2,5,B3.9
+B5.4,B,Land grabbing,2,2,5,B3.9
+B5.5,B,Miniere e metalli critici,2,2,4,B3.5
+B5.6,B,Geografia della salute,2,2,5,B3.13
+B5.7,B,Geografia culturale e senso del luogo,2,2,5,B1.10
+B5.8,B,Geografie femministe e postcoloniali,3,3,4,B1.4
+B5.9,B,Telerilevamento,2,2,3,B1.8
+B5.10,B,Rotte dei migranti,1,2,4,B3.1
+B5.11,B,Diaspore,1,2,5,B5.10
+B5.12,B,Patrimonio UNESCO,2,2,5,B1.10

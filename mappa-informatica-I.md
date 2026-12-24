@@ -91,6 +91,9 @@
 - **I10.2** Firmware BIOS e UEFI; avvio sicuro · [2–3] · ⟵ I10.1, C10.3
 - **I10.3** Bootloader e caricamento del kernel · [3] · ⟵ I10.2
 - **I10.4** Processo init e gestione dei servizi (systemd) · [3] · ⟵ I10.3, I2.3
+- **I10.5** Partizioni e avvio di più sistemi operativi · [2] · ⟵ I10.1
+- **I10.6** Aggiornare il firmware senza rischi · [2–3] · ⟵ I10.2
+- **I10.7** Modalità provvisoria e ripristino · [1–2] · ⟵ I10.1
 
 ## I11 Amministrazione di sistema
 - **I11.1** Utenti, gruppi, privilegi (sudo, amministratore) · [2] · ⟵ I5.4

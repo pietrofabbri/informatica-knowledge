@@ -42,6 +42,7 @@ B4.1,B,Pronunce regionali del sanscrito,2,2,5,B1.7
 B4.2,B,Pronunce del pali nei paesi theravāda,2,2,7,B2.5
 B4.3,B,"Recitare un verso: pause, lunghezze, respiro",1,2,5,B1.8
 B4.4,B,"Oṃ: suono, segno, usi",1,2,7,B1.6
+B4.5,B,Aspirate e retroflesse: esercizio per chi parla italiano,2,2,6,B4.1
 C1.1,C,"Radice, tema, desinenza",1,1,5,B1.4
 C1.2,C,Tre generi e tre numeri: il duale,1,1,6,C1.1
 C1.3,C,Otto casi e che cosa dicono,1,1,7,C1.2
@@ -76,6 +77,7 @@ D2.8,D,Congiuntivo e ingiuntivo vedici,3,4,12,D2.6
 D3.1,D,Causativo,2,2,9,D2.1
 D3.2,D,Desiderativo: voler fare,2,3,10,D3.1
 D3.3,D,Intensivo e denominativo,3,3,11,D3.2
+D3.4,D,Verbi composti con kṛ e bhū,2,3,0,
 D4.1,D,Participio passato in -ta,1,2,7,D1.1
 D4.2,D,Participio presente,2,2,8,D4.1
 D4.3,D,"Assolutivo in -tvā e -ya: ""dopo aver fatto""",1,2,8,D4.1
@@ -209,6 +211,10 @@ K4.1,K,"Figure: upamā, rūpaka",2,3,13,K2.1
 K4.2,K,Rasa,2,3,14,K3.1
 K4.3,K,Dhvani: ciò che il verso fa risuonare,3,3,15,K4.2
 K4.4,K,Il lettore dal cuore simile (sahṛdaya),3,3,16,K4.3
+K4.5,K,Bhāmaha e Daṇḍin: che cosa fa bella una frase,3,3,14,K4.1
+K4.6,K,Abhinavagupta: gustare un'emozione,3,4,15,K4.2
+K4.7,K,Rīti e guṇa: stili e qualità,3,3,14,K4.1
+K4.8,K,Vakrokti: dire in modo obliquo,3,4,14,K4.1
 L1.1,L,Tre canestri: Tipiṭaka,1,1,4,A2.4
 L1.2,L,Vinaya: regole con la loro storia,2,2,5,L1.1
 L1.3,L,Cinque raccolte di discorsi,1,2,5,L1.1
@@ -227,9 +233,11 @@ L3.1,L,Buddhaghosa e i commentatori,2,3,6,L1.3
 L3.2,L,Come un commento spiega una parola,3,3,7,L3.1
 L3.3,L,Mahāvaṃsa: cronaca e potere,3,3,8,L3.2
 L3.4,L,Raccolte per la recitazione: paritta,2,2,8,L2.8
+L3.5,L,Subcommentari e tradizione birmana,3,3,7,L3.1
 L4.1,L,"Un discorso, più versioni: pali, sanscrito, cinese",3,3,8,L2.5
 L4.2,L,"Dhammapada, Udānavarga, Dharmapada in gāndhārī",3,3,9,L4.1
 L4.3,L,Che cosa risale al Buddha? Criteri e limiti,3,3,9,L4.1
+L4.4,L,Agama cinesi e Nikāya pali,3,3,9,L4.1
 M1.1,M,Perché i buddhisti passano al sanscrito,3,3,9,G2.5
 M1.2,M,Sūtra della Perfezione della saggezza,3,3,10,M1.1
 M1.3,M,Sūtra del Cuore: leggere le parole,1,2,2,A1.3
@@ -239,9 +247,13 @@ M1.6,M,Trattati di logica buddhista,4,4,11,M1.4
 M2.1,M,Dal sanscrito al cinese: squadre di traduttori,3,3,11,M1.2
 M2.2,M,Dal sanscrito al tibetano: un vocabolario ufficiale,3,3,12,M2.1
 M2.3,M,"Testi perduti in sanscrito, conservati altrove",3,3,13,M2.2
+M2.4,M,"Traduzioni in uiguro, khotanese, mongolo",3,3,14,M2.3
 M3.1,M,Il canone in ardhamāgadhī,3,3,7,G2.1
 M3.2,M,Tattvārthasūtra,3,3,8,M3.1
 M3.3,M,"Hemacandra: grammatica, poesia, yoga",3,3,9,M3.2
+M3.4,M,Ācārāṅga: la nonviolenza più antica,3,3,8,M3.1
+M3.5,M,Racconti jaina: una letteratura di mercanti,3,3,8,M3.1
+M3.6,M,Digambara e Śvetāmbara: due canoni,3,3,8,M3.1
 N1.1,N,Dharma / dhamma,1,2,7,F1.2
 N1.2,N,Karman / kamma,1,2,8,N1.1
 N1.3,N,"Saṃsāra, mokṣa, nirvāṇa / nibbāna",2,2,9,N1.2
@@ -265,6 +277,8 @@ N3.1,N,Etimologie tradizionali: spiegare senza essere storici,3,3,6,H2.2
 N3.2,N,Parole yoga nella vita di oggi: che cosa è cambiato,1,2,2,N1.5
 N3.3,N,"""Namaste"", ""mantra"", ""karma"": usi comuni e fraintendimenti",1,1,2,N1.8
 N3.4,N,Nomi delle posizioni yoga: capirli dalle parole,1,1,10,A1.7 E1.1
+N3.5,N,"""Nirvana"", ""avatar"", ""pundit"": parole che hanno viaggiato",1,1,3,N3.3
+N3.6,N,Falsi amici tra sanscrito e lingue indiane di oggi,2,3,3,N3.3
 O1.1,O,"Sciogliere, analizzare, capire: tre passaggi",2,2,12,B3.5 E1.5
 O1.2,O,"Trovare il verbo, o capire che non c'è",1,2,11,E2.1
 O1.3,O,Leggere con un commento tradizionale,3,3,16,E3.3
@@ -294,10 +308,14 @@ P3.1,P,Testi analizzati: sandhi sciolto e parole etichettate,3,3,4,A3.4
 P3.2,P,Sciogliere il sandhi in automatico,3,4,9,P3.1 B3.5
 P3.3,P,Datare testi e autori con la statistica,3,4,5,P3.1
 P3.4,P,Leggere manoscritti indiani con l'IA,3,3,5,P2.3
+P3.5,P,Dizionari e corpora in rete,3,3,5,P3.1
+P3.6,P,"Traslitterare: IAST, ISO 15919, Harvard-Kyoto",1,2,0,
 Q1.1,Q,"Casta, genere, accesso ai Veda",2,2,3,I1.1
 Q1.2,Q,"Voci critiche: Buddha, bhakti, Ambedkar",2,2,4,Q1.1
 Q1.3,Q,Studiose e maestre di sanscrito tra Otto e Novecento,2,3,4,Q1.1
 Q1.4,Q,Scuole tradizionali e università,2,2,4,Q1.1
+Q1.5,Q,Paṇḍit e studiosi europei: una collaborazione diseguale,2,2,5,Q1.4
+Q1.6,Q,Sanscrito dalit e controstorie,2,3,5,Q1.2
 Q2.1,Q,"Missionari, mercanti, funzionari",2,2,4,G1.2
 Q2.2,Q,"Schlegel, Bopp, Max Müller: nasce l'indologia",2,3,5,Q2.1
 Q2.3,Q,Pali Text Society: i Rhys Davids,2,2,6,Q2.2

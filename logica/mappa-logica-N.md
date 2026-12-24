@@ -47,3 +47,5 @@
 - **N5.1** Negazione costruttiva di Nelson · [4] · ⟵ N1.4
 - **N5.2** Logica bi-intuizionista e dualità prova-confutazione · [4] · ⟵ N1.6
 - **N5.3** Bilateralismo: accettare e rifiutare · [4] · ⟵ G7.1 · ◇ con
+- **N5.4** Paraconsistenza costruttiva · [4] · ⟵ N5.1
+- **N5.5** Falsificare come dual del verificare · [4] · ⟵ N5.2

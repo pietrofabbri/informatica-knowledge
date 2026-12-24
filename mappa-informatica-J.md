@@ -115,9 +115,15 @@
 ## J13 Reti quantistiche
 - **J13.1** Distribuzione quantistica delle chiavi in rete · [4] · ⟵ T9
 - **J13.2** Ripetitori quantistici e Internet quantistica · [4] · ⟵ J13.1, T2
+- **J13.3** Memorie quantistiche · [4] · ⟵ J13.2
+- **J13.4** Distribuire entanglement su lunga distanza · [4] · ⟵ J13.2
+- **J13.5** Applicazioni oltre le chiavi: sensori e calcolo distribuito · [4] · ⟵ J13.2
 
 ## J14 Standard e governance di Internet
 - **J14.1** Enti di standardizzazione: IETF, IEEE, ITU, W3C, ISO · [2] · ⟵ J3.1
 - **J14.2** Le RFC: come nasce un protocollo · [2–3] · ⟵ J14.1
 - **J14.3** Governance di Internet: ICANN, gestione di nomi e numeri · [2–3] · ⟵ J14.1, J7.1
 - **J14.4** Neutralità della rete · [2] · ⟵ J8.1 · ⟶ U4
+- **J14.5** Domini nazionali e contese sui nomi · [2] · ⟵ J14.3
+- **J14.6** Chiusure e censura di Internet: come si misurano · [2–3] · ⟵ J14.3
+- **J14.7** Internet frammentata: sovranità digitale · [3] · ⟵ J14.6
