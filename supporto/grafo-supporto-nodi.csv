@@ -1,0 +1,298 @@
+id,area,titolo,liv_min,liv_max,profondita,prerequisiti_diretti
+A1.1,A,"Geometria euclidea: punti, rette, angoli, triangoli",1,1,0,
+A1.2,A,"Cerchio, sfera, longitudine e latitudine",1,1,1,A1.1
+A1.3,A,"Similitudine, proporzioni, rapporto aureo",1,1,1,A1.1
+A1.4,A,Postulato delle parallele e geometrie curve,2,3,1,A1.1
+A1.5,A,Simmetrie e trasformazioni,1,2,1,A1.1
+A1.6,A,Prospettiva: proiettare lo spazio su un piano,1,2,2,A1.3
+A1.7,A,Distanza e spazi metrici,3,3,1,A1.1
+A1.8,A,"Topologia: aperti, continuità, compattezza",3,3,2,A1.7
+A2.1,A,Induzione e numeri naturali: l'idea,1,2,0,
+A2.2,A,"Anelli, ideali, polinomi",3,3,0,
+A2.3,A,Numeri algebrici e trascendenti; equazioni diofantee,3,3,1,A2.2
+A2.4,A,Numeri p-adici,4,4,2,A2.3 A1.7
+A2.5,A,Presentare un gruppo con generatori e relazioni,3,3,0,
+A2.6,A,Spazi vettoriali con prodotto scalare di dimensione infinita,3,4,2,A1.7
+A3.1,A,Misura e probabilità: perché non tutto si può misurare,3,3,0,
+A3.2,A,Infinitesimi: dall'idea antica all'analisi,2,3,0,
+A3.3,A,Zero come numero e come cifra,1,1,0,
+A3.4,A,Combinatoria e giochi con le parole,1,2,0,
+A3.5,A,Rischio e frequenze naturali,1,2,0,
+A3.6,A,Modelli matematici: che cosa si trascura,2,2,0,
+B1.1,B,Forze e moto,1,1,0,
+B1.2,B,"Leve, equilibrio, baricentro",1,1,1,B1.1
+B1.3,B,Lavoro ed energia,1,1,1,B1.1
+B1.4,B,Calore e temperatura,1,1,2,B1.3
+B1.5,B,Entropia: perché il disordine cresce,2,3,3,B1.4
+B1.6,B,"Onde: frequenza, ampiezza, interferenza",1,2,1,B1.1
+B1.7,B,Risonanza e suoni armonici,1,2,2,B1.6
+B1.8,B,"Luce: riflessione, rifrazione, colori",1,2,2,B1.6
+B1.9,B,"Pressione, liquidi, galleggiamento",1,1,1,B1.1
+B1.10,B,Atomi: dall'idea antica alla prova,1,2,3,B1.4
+B2.1,B,Il moto apparente del cielo; stagioni,1,1,2,A1.2
+B2.2,B,"Dal sistema geocentrico a Copernico, Galileo, Newton",1,2,3,B2.1 B1.1
+B2.3,B,Gravità e orbite,2,2,4,B2.2
+B2.4,B,Relatività: tempo e spazio dipendono da chi misura,2,3,5,B2.3 A1.4
+B2.5,B,Che cosa cambia con la fisica quantistica,2,3,4,B1.6 B1.10
+B2.6,B,"Stelle, galassie, espansione dell'universo",2,2,5,B2.3 B1.8
+B2.7,B,Radioattività e decadimento,2,2,4,B1.10
+C1.1,C,"Atomi, legami, molecole",1,1,4,B1.10
+C1.2,C,Reazioni; acidi e basi,1,2,5,C1.1
+C1.3,C,"Calce, cemento, malte",1,2,6,C1.2
+C1.4,C,"Metalli, leghe, estrazione",1,2,5,C1.1
+C1.5,C,Pigmenti e coloranti,1,2,5,C1.1 B1.8
+C1.6,C,"Gas che si respirano: ossigeno, anidride carbonica, idrocarburi",1,2,5,C1.1
+C1.7,C,"Isotopi: atomi uguali, pesi diversi",2,2,5,C1.1
+C1.8,C,Piombo e altre sostanze tossiche,1,2,6,C1.4
+C2.1,C,"Strati, rocce, fossili",1,1,5,C1.1
+C2.2,C,Tempo profondo: miliardi di anni,1,1,6,C2.1
+C2.3,C,Radiocarbonio e altri metodi per datare,2,2,6,B2.7 C1.7
+C2.4,C,Vulcani e terremoti,1,1,6,C2.1
+C2.5,C,"Archivi naturali: ghiacci, anelli degli alberi, pollini",2,2,7,C2.3
+C2.6,C,"Atmosfera, tempo, clima",1,1,3,B1.4
+C2.7,C,Cambiamento climatico: cause ed effetti,1,2,5,C2.6 L1.8
+D1.1,D,Cellula e organismi,1,1,5,C1.1
+D1.2,D,Che cosa mantiene in vita: ricambio e omeostasi,1,2,6,D1.1
+D1.3,D,Ereditarietà: da Mendel ai geni,1,2,6,D1.1
+D1.4,D,"Batteri, virus, parassiti",1,1,6,D1.1
+D1.5,D,Ecosistemi e reti alimentari,1,1,6,D1.1
+D1.6,D,Biodiversità ed estinzioni,1,2,7,D1.5
+D1.7,D,"Piante: crescere, seminare, curare",1,1,6,D1.1
+D2.1,D,Prove dell'evoluzione,1,1,7,D1.1 C2.2
+D2.2,D,"Selezione naturale, deriva, adattamento",1,2,8,D2.1
+D2.3,D,Genetica di popolazione,2,3,9,D2.2 D1.3
+D2.4,D,Alberi della vita: parentela e antenati comuni,2,2,8,D2.1
+D2.5,D,"Da dove veniamo: ominini, Homo sapiens, migrazioni",1,2,8,D2.1
+D2.6,D,DNA antico: che cosa può dire e che cosa no,2,3,10,D2.3
+D2.7,D,Perché le razze umane non esistono in biologia,1,2,7,D1.3
+D2.8,D,Cooperare tra parenti e tra estranei,2,3,9,D2.2
+D3.1,D,Etologia: osservare senza umanizzare,1,2,8,D2.1
+D3.2,D,Dolore negli altri animali: quali indizi,2,3,9,D3.1
+D3.3,D,Addomesticamento,1,2,9,D2.2
+E1.1,E,Organi e apparati: uno sguardo d'insieme,1,1,7,D1.2
+E1.2,E,"Respirazione: polmoni, diaframma, scambio di gas",1,1,8,E1.1 B1.9 C1.6
+E1.3,E,"Cuore, sangue, pressione",1,1,8,E1.1
+E1.4,E,"Ossa, muscoli, articolazioni",1,1,8,E1.1
+E1.5,E,"Colonna, bacino, anche: perché sedersi a terra può far male",1,2,9,E1.4
+E1.6,E,Digestione e nutrizione,1,1,8,E1.1 C1.2
+E1.7,E,Ormoni,1,2,8,E1.1
+E1.8,E,Difese immunitarie e infiammazione,2,2,8,E1.1
+E1.9,E,Gravidanza e nascita,1,2,8,E1.1
+E1.10,E,"Pelle, tatto, temperatura",1,1,8,E1.1
+E2.1,E,Occhio: dalla luce al segnale,1,1,8,E1.1 B1.8
+E2.2,E,Orecchio e vestibolo,1,2,8,E1.1 B1.6
+E2.3,E,"Laringe, bocca, lingua: come si fa una voce",1,2,9,E1.2
+E2.4,E,Dolore: dal tessuto al cervello,2,2,8,E1.1
+E2.5,E,Sonno: che cosa accade nel corpo,1,2,8,E1.1
+E3.1,E,"Allenarsi: carico, recupero, gradualità",1,2,9,E1.4
+E3.2,E,"Infortuni: prevenire, fermarsi, chiedere aiuto",1,2,10,E3.1
+E3.3,E,"Equilibrio, cadute, invecchiamento",2,2,9,E2.2
+F1.1,F,"Segni, sintomi, diagnosi",1,2,8,E1.1
+F1.2,F,"Malattia, disturbo, disagio: tre parole diverse",2,2,9,F1.1
+F1.3,F,Come si prova che una cura funziona: le fasi degli studi,2,2,9,F1.1
+F1.4,F,"Esami: sensibilità, specificità, falsi positivi",2,2,9,F1.1 A3.5
+F1.5,F,Rischio relativo e assoluto; numero da trattare,2,3,10,F1.3 A3.5
+F1.6,F,Linee guida e medicina basata su prove,2,2,10,F1.3
+F1.7,F,"Storia della medicina in breve: umori, germi, ospedali",1,2,9,F1.1
+F2.1,F,Infezioni e contagio,1,1,7,D1.4
+F2.2,F,Vaccini,2,2,9,F2.1 E1.8
+F2.3,F,Epidemiologia: contare la malattia in una popolazione,2,2,8,F2.1
+F2.4,F,Malattie croniche,1,2,8,E1.1
+F2.5,F,"Tumori: che cosa sono, come si curano",2,2,6,D1.1
+F2.6,F,"Farmaci: dose, effetti, interazioni",1,2,5,C1.1
+F2.7,F,Dose e veleno: tossicologia di base,2,2,7,F2.6 C1.8
+F2.8,F,Anestesia e livelli di vigilanza,2,3,6,F2.6
+F2.9,F,Demenze: cause e cure disponibili,2,2,9,F1.1
+F2.10,F,Ictus e lesioni cerebrali,2,2,9,F1.1 E1.3
+F2.11,F,"Sordità: tipi, ausili, impianto cocleare",2,2,9,E2.2
+F2.12,F,Cure palliative e terapia del dolore,2,2,9,E2.4
+F3.1,F,"Chi fa che cosa: medico, infermiere, psicologo, fisioterapista",1,1,9,F1.1
+F3.2,F,Servizio sanitario nazionale: come funziona,1,2,10,F3.1
+F3.3,F,"Primo soccorso: allertare, proteggere, non improvvisare",1,1,10,F3.1
+F3.4,F,Determinanti sociali della salute,2,2,9,F2.3 H1.5
+F3.5,F,Relazione di cura e decisioni condivise,1,2,10,F3.1
+G1.1,G,"Che cosa vuol dire ""cultura""",1,1,0,
+G1.2,G,Etnocentrismo e relativismo culturale,1,2,1,G1.1
+G1.3,G,"Fare etnografia: stare, osservare, scrivere",2,2,1,G1.1
+G1.4,G,Dentro e fuori: emico ed etico,2,3,2,G1.3
+G1.5,G,Natura e cultura: un confine che si sposta,2,2,1,G1.1
+G1.6,G,Quando l'antropologia serviva alle colonie,1,2,8,G1.2 K2.7
+G1.7,G,Descrizione densa: interpretare un gesto (Geertz),2,3,2,G1.3
+G2.1,G,Rito: che cosa fa un'azione ripetuta e condivisa,1,2,1,G1.1
+G2.2,G,"Riti di passaggio: separarsi, stare sulla soglia, rientrare",1,2,2,G2.1
+G2.3,G,Dono e reciprocità (Mauss),2,2,1,G1.1
+G2.4,G,Malattia e cura nelle diverse culture,2,2,10,G1.1 F1.2
+G2.5,G,"Magia, stregoneria, spiegazione della sfortuna",2,2,2,G2.1
+G2.6,G,Possessione e trance: guardarle nel loro contesto,2,3,2,G2.1
+G2.7,G,Sciamano: storia di una categoria,2,3,3,G2.6
+G2.8,G,Puro e impuro; tabù (Douglas),2,3,2,G2.1
+G2.9,G,Mito in antropologia: Lévi-Strauss e dopo,2,3,2,G2.1
+G2.10,G,"Ernesto De Martino: Sud e magia, crisi della presenza",2,3,11,G2.4
+G2.11,G,Morte e lutto: riti a confronto,1,2,3,G2.2
+G3.1,G,"Parentela: chi è ""famiglia""",1,2,1,G1.1
+G3.2,G,"Bande, tribù, stati: come ci si organizza",1,2,2,G3.1
+G3.3,G,"Tecniche del corpo: camminare, sedersi, respirare si impara",1,2,1,G1.1
+G3.4,G,Genere nelle società umane,1,2,2,G3.1
+G3.5,G,Casta in India: norme e vite reali,2,3,2,G3.1
+G3.6,G,"Popoli indigeni oggi: diritti, terra, voce",1,2,9,G1.6
+G3.7,G,Cultura materiale: leggere un oggetto,1,2,1,G1.1
+G3.8,G,"Cibo, digiuno, tavola",1,1,7,G2.1 R2.2
+H1.1,H,"Norme, ruoli, istituzioni",1,2,0,
+H1.2,H,Socializzazione,1,2,1,H1.1
+H1.3,H,Fatto sociale ed effervescenza: Durkheim,2,2,1,H1.1
+H1.4,H,"Weber: comprendere l'azione; carisma, tradizione, legge",2,2,1,H1.1
+H1.5,H,"Classi, disuguaglianza, mobilità",1,2,1,H1.1
+H1.6,H,"Capitale culturale, habitus: Bourdieu",2,3,2,H1.5
+H1.7,H,"Devianza, etichette, stigma: Goffman",1,2,1,H1.1
+H2.1,H,"Modernità, città, individuo",1,2,1,H1.1
+H2.2,H,Secolarizzazione e nuovi modi di credere,2,2,2,H1.4
+H2.3,H,Movimenti sociali,2,2,1,H1.1
+H2.4,H,Mezzi di comunicazione e opinione pubblica,1,2,1,H1.1
+H2.5,H,"Migrazioni: perché si parte, come ci si inserisce",1,2,5,H1.5 L1.4
+H2.6,H,Come si diffondono idee e mode,2,2,1,H1.1
+H2.7,H,"Sorveglianza e controllo sociale: Foucault, Goffman",2,3,2,H1.7
+H2.8,H,"Lavoro che cambia: fabbrica, uffici, piattaforme",1,2,7,H1.5 K2.5
+H2.9,H,Beni di consumo e benessere come merce,2,2,11,H2.1 K3.8
+I1.1,I,"Scarsità, scelta, costo opportunità",1,1,0,
+I1.2,I,"Domanda, offerta, prezzo",1,2,1,I1.1
+I1.3,I,Incentivi,1,2,1,I1.1
+I1.4,I,"Moneta, credito, inflazione",1,2,2,I1.2
+I1.5,I,"Beni comuni, beni pubblici, esternalità",1,2,2,I1.3
+I1.6,I,Capitale umano e rendimento della scuola,2,3,2,I1.3
+I2.1,I,Misurare ricchezza e disuguaglianza,1,2,2,I1.2
+I2.2,I,"Capitalismo, socialismo, economie miste",2,2,3,I1.4
+I2.3,I,Rischio e assicurazione,1,2,1,I1.1 A3.5
+I2.4,I,"Economie antiche: tributi, schiavi, scambi",1,2,2,I1.2
+I2.5,I,Costi ed effetti di un servizio pubblico,2,3,3,I1.5
+J1.1,J,Costituzione italiana: principi e diritti,1,1,0,
+J1.2,J,Che cos'è uno Stato; forme di governo,1,1,1,J1.1
+J1.3,J,Divisione dei poteri e controlli,1,2,2,J1.2
+J1.4,J,"Elezioni, partiti, rappresentanza",1,1,2,J1.2
+J1.5,J,Totalitarismi: come funzionavano,1,2,2,J1.2
+J1.6,J,Laicità: modelli a confronto,2,2,1,J1.1
+J1.7,J,Organizzazioni internazionali e diritti umani,1,2,2,J1.2
+J1.8,J,Propaganda e consenso,1,2,3,J1.4
+J2.1,J,Fonti del diritto: dalla legge al contratto,1,2,3,J1.3
+J2.2,J,"Civile, penale, amministrativo",1,2,4,J2.1
+J2.3,J,Come si svolge un processo; prove e testimoni,2,2,5,J2.2
+J2.4,J,Imputabilità,2,3,6,J2.3
+J2.5,J,"Minori: tutela, consenso, segnalazione",1,2,4,J2.1
+J2.6,J,Responsabilità civile e assicurazione di chi insegna,2,2,5,J2.2
+J2.7,J,"Diritti dei popoli, patrimonio culturale, restituzioni",2,2,10,J1.7 G3.6
+J2.8,J,"Proprietà intellettuale: autore, marchio, brevetto",1,2,4,J2.1
+J2.9,J,Professioni regolamentate e titoli,1,2,4,J2.1
+J2.10,J,"Associazioni, volontariato, terzo settore",1,2,4,J2.1
+K1.1,K,"Agricoltura, villaggi, prime città",1,1,10,D2.5 D3.3
+K1.2,K,"Bronzo, ferro, scambi lontani",1,1,11,K1.1 C1.4
+K1.3,K,Mesopotamia ed Egitto,1,1,11,K1.1
+K1.4,K,"Persiani, Parti, Sasanidi",1,2,12,K1.3
+K1.5,K,"India: valle dell'Indo, regni vedici, Maurya, Gupta",1,2,11,K1.1
+K1.6,K,India dal sultanato ai Moghul,2,2,12,K1.5
+K1.7,K,"Cina: Stati combattenti, Qin, Han, Tang, Song",1,2,11,K1.1
+K1.8,K,Vie della seta,1,2,13,K1.4 K1.7
+K1.9,K,Nascita ed espansione dell'islam,1,1,13,K1.4
+K1.10,K,"Medioevo europeo: monasteri, città, università",1,1,0,
+K1.11,K,Impero tibetano e Mongoli,2,2,12,K1.7
+K1.12,K,Tratta atlantica e schiavitù moderna,1,2,2,K1.13
+K1.13,K,Conquista delle Americhe,1,2,1,K1.10
+K2.1,K,Stampa e circolazione delle idee,1,1,1,K1.10
+K2.2,K,Riforma e Controriforma,1,2,2,K2.1
+K2.3,K,Rivoluzione scientifica,1,2,4,K2.1 B2.2
+K2.4,K,Illuminismo e rivoluzioni,1,2,5,K2.3
+K2.5,K,Rivoluzione industriale,1,1,6,K2.4
+K2.6,K,Nazioni e nazionalismi; l'Unità d'Italia,1,2,6,K2.4
+K2.7,K,Colonialismo e imperialismo,1,2,7,K2.5
+K2.8,K,La Compagnia delle Indie e il dominio britannico,2,2,8,K2.7
+K2.9,K,Cina tra guerre dell'oppio e repubblica,2,2,8,K2.7
+K3.1,K,Prima guerra mondiale e dopoguerra,1,1,7,K2.6
+K3.2,K,"Fascismo, nazismo, stalinismo",1,1,8,K3.1 J1.5
+K3.3,K,Shoah,1,1,9,K3.2
+K3.4,K,Seconda guerra mondiale e bomba atomica,1,1,9,K3.2
+K3.5,K,"Decolonizzazione: Gandhi, Africa, diritti",1,2,10,K2.7 K3.4
+K3.6,K,Cina di Mao e dopo; Rivoluzione culturale,2,2,9,K2.9
+K3.7,K,"Tibet, 1950-1959, e l'esilio",2,2,10,K3.6
+K3.8,K,Guerra fredda e società dei consumi,1,2,10,K3.4
+K3.9,K,Diritti civili e femminismi,1,2,11,K3.5
+K3.10,K,Dal Sessantotto alla cultura del benessere,2,2,11,K3.8
+K3.11,K,"Italia repubblicana: scuola, lavoro, riforme",1,2,9,K3.2
+L1.1,L,"Leggere una carta: scala, simboli, orientamento",1,1,2,A1.2
+L1.2,L,Continenti e grandi regioni,1,1,3,L1.1
+L1.3,L,Climi e ambienti,1,1,4,L1.2 C2.6
+L1.4,L,"Popolazione: nascere, invecchiare, spostarsi",1,2,4,L1.2
+L1.5,L,Città e periferie,1,2,5,L1.4
+L1.6,L,Himalaya e altopiano tibetano,1,1,4,L1.2
+L1.7,L,Mediterraneo: incroci di popoli,1,1,4,L1.2
+L1.8,L,"Risorse, energia, materie prime",1,2,4,L1.2
+M1.1,M,"Leggere un'opera: soggetto, forma, contesto",1,1,0,
+M1.2,M,"Colore, luce, contrasto",1,1,9,M1.1 E2.1
+M1.3,M,Composizione e prospettiva,1,2,3,M1.1 A1.6
+M1.4,M,"Icona, simbolo, allegoria",1,2,1,M1.1
+M1.5,M,Materiali e tecniche; restauro,1,2,6,M1.1 C1.5
+M2.1,M,Arte sacra: a che cosa servivano le immagini,1,2,2,M1.4
+M2.2,M,Rinascimento e idea di artista,1,2,4,M1.3
+M2.3,M,Dal realismo all'astrazione,2,2,10,M1.2
+M2.4,M,"Arte che è gesto, luogo, tempo",2,3,11,M2.3
+M2.5,M,"Fotografia: scegliere, inquadrare, credere",1,2,1,M1.1
+M2.6,M,"Cinema: inquadratura, montaggio, durata",1,2,2,M2.5
+M2.7,M,"Architettura: spazio, luce, percorso",1,2,1,M1.1
+M2.8,M,Pittura e giardini in Asia orientale,1,2,1,M1.1
+M2.9,M,"Musei: scegliere, mostrare, raccontare",1,2,1,M1.1
+N1.1,N,"Ritmo, metro, durata",1,1,0,
+N1.2,N,"Altezze, scale, intervalli",1,1,3,B1.7
+N1.3,N,Timbro e strumenti,1,1,3,B1.7
+N1.4,N,Leggere e scrivere la musica,1,1,4,N1.1 N1.2
+N1.5,N,"Modi e canto monodico: gregoriano, salmodia",1,2,4,N1.2
+N1.6,N,"Polifonia, armonia, tensione",2,2,4,N1.2
+N1.7,N,Improvvisare dentro una regola,1,2,1,N1.1
+N1.8,N,"Rumore, silenzio, musica sperimentale",1,2,4,N1.3
+N1.9,N,Musiche del mondo: ascoltare senza esotismo,1,2,4,N1.2
+N2.1,N,"Danza: peso, spazio, tempo",1,1,1,N1.1
+N2.2,N,"Ballare in coppia: guidare, seguire",1,2,2,N2.1
+N2.3,N,"Teatro: testo, attore, spazio, pubblico",1,1,0,
+N2.4,N,"Voce in scena: respiro, dizione, intenzione",1,2,10,N2.3 E2.3
+O1.1,O,"Narratore, trama, punto di vista",1,1,0,
+O1.2,O,"Generi: epica, lirica, romanzo, teatro",1,1,1,O1.1
+O1.3,O,"Poesia: verso, immagine, suono",1,1,2,O1.2
+O1.4,O,Fiaba e racconto popolare,1,1,1,O1.1
+O2.1,O,Dante: il viaggio della Commedia,1,2,3,O1.3
+O2.2,O,"Petrarca, Boccaccio, umanisti",1,2,4,O2.1
+O2.3,O,"Manzoni, Leopardi",1,2,2,O1.2
+O2.4,O,Romanticismo,2,2,2,O1.2
+O2.5,O,"Novecento: coscienza, frammento, silenzio",2,2,1,O1.1
+O2.6,O,Tradurre letteratura: esempi italiani,2,2,3,O1.3
+P1.1,P,Studiare le religioni senza doverci credere,1,1,0,
+P1.2,P,"Testi sacri, canoni, interpreti",1,2,1,P1.1
+P1.3,P,"Calendari lunari, solari, liturgici",1,1,3,P1.1 B2.1
+P1.4,P,Statistiche: chi crede in che cosa,1,2,1,P1.1
+P2.1,P,"Ebraismo: patto, Torah, sinagoga",1,1,1,P1.1
+P2.2,P,Bibbia: come è composta,1,2,2,P2.1
+P2.3,P,"Cristianesimo: Gesù, chiese, sacramenti",1,1,2,P2.1
+P2.4,P,Concili ed eresie; Oriente e Occidente,2,2,3,P2.3
+P2.5,P,"Islam: cinque pilastri, Corano, sunniti e sciiti",1,1,1,P1.1
+P2.6,P,"Hinduismi: molte vie, pochi dogmi",1,1,1,P1.1
+P2.7,P,"Buddhismi: Buddha, insegnamento, comunità",1,1,1,P1.1
+P2.8,P,"Confucianesimo, daoismo, religione popolare",1,1,1,P1.1
+P2.9,P,Politeismi antichi,1,1,1,P1.1
+P2.10,P,Religioni nate in età moderna,2,2,1,P1.1
+Q1.1,Q,A che cosa serve la scuola,1,2,1,J1.1
+Q1.2,Q,"Attivismo: Dewey, Montessori, Freinet",2,2,2,Q1.1
+Q1.3,Q,"Don Milani, Freire: parola e uguaglianza",2,2,2,Q1.1
+Q1.4,Q,"Curricolo, competenze, Indicazioni nazionali",2,3,2,Q1.1
+Q1.5,Q,Come è organizzata la scuola italiana,1,2,10,K3.11
+Q1.6,Q,Inclusione: dalle classi speciali alla scuola di tutti,2,2,2,Q1.1
+Q2.1,Q,"Obiettivi, attività, verifica: tenerli insieme",2,2,3,Q1.4
+Q2.2,Q,Valutare: a che serve un voto,2,2,4,Q2.1
+Q2.3,Q,Educazione civica: temi e metodo,1,2,1,J1.1
+Q2.4,Q,"Lezione, laboratorio, discussione",2,2,4,Q2.1
+Q2.5,Q,Unire materie diverse senza forzature,2,2,4,Q2.1
+R1.1,R,Macchine semplici e ingranaggi,1,1,2,B1.2
+R1.2,R,Orologi e misura del tempo,1,1,3,R1.1 B2.1
+R1.3,R,"Arco, volta, cupola: perché stanno in piedi",1,2,7,B1.2 C1.3
+R1.4,R,"Acquedotti, tubi, pompe",1,2,2,B1.9
+R1.5,R,"Carta, inchiostro, libro",1,1,5,C1.1
+R1.6,R,"Lenti, microscopi, raggi X e tomografia",2,2,3,B1.8
+R1.7,R,"Conservare carte, pellicole, dati",1,2,6,R1.5
+R2.1,R,Orto e stagioni,1,1,7,D1.7 L1.3 D1.5
+R2.2,R,Cucinare: trasformare e conservare il cibo,1,1,6,C1.2
+R2.3,R,"Lavorare con le mani: attrezzi, sicurezza, cura",1,1,0,
+R2.4,R,"Preparare un'escursione: meteo, percorso, soccorso",1,1,4,C2.6 L1.1

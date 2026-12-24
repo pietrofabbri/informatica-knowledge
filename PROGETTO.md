@@ -1,11 +1,11 @@
 # Progetto: mappe della conoscenza collegate
 
-**Data:** 22/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 Questo file spiega il disegno generale. Per riprendere il lavoro in pratica: `00-LEGGIMI-ripartenza.md`.
 
 ## Obiettivo
 
-Collegare informatica, logica, linguistica, greco e latino, sanscrito e pali, lingue sinotibetane, psicologia, studi contemplativi, filosofia con mappe dello stesso formato: grafi delle propedeuticità, un argomento per nodo. Ogni disciplina ha la propria mappa; i collegamenti tra discipline sono espliciti e controllati da uno script.
+Collegare informatica, logica, linguistica, greco e latino, sanscrito e pali, lingue sinotibetane, psicologia, studi contemplativi, filosofia, saperi di supporto con mappe dello stesso formato: grafi delle propedeuticità, un argomento per nodo. Ogni disciplina ha la propria mappa; i collegamenti tra discipline sono espliciti e controllati da uno script.
 
 ## Stato
 
@@ -20,8 +20,9 @@ Collegare informatica, logica, linguistica, greco e latino, sanscrito e pali, li
 | Psicologia | `psi` | attiva, v0.2.2, 1075 nodi, da rivedere | `psicologia/`, `psicologia/mappa-psicologia.md` |
 | Studi contemplativi | `con` | attiva, v0.2.3, 1333 nodi, da rivedere | `contemplativi/`, `contemplativi/mappa-contemplativi.md` |
 | Filosofia | `fil` | attiva, v0.1.0, 712 nodi, da rivedere | `filosofia/`, `filosofia/mappa-filosofia.md` |
+| Saperi di supporto | `sup` | attiva, v0.1.0, 297 nodi, da rivedere | `supporto/`, `supporto/mappa-supporto.md` |
 
-**Collegamenti già fatti:** 3286 (studi contemplativi – psicologia 468; studi contemplativi – filosofia 341; filosofia – logica 278; informatica – logica 219; studi contemplativi – linguistica 186; linguistica – logica 184; logica – psicologia 170; studi contemplativi – logica 135; filosofia – psicologia 123; informatica – linguistica 111; linguistica – psicologia 109; linguistica – lingue sinotibetane 101; greco e latino – linguistica 100; informatica – psicologia 92; greco e latino – filosofia 81; linguistica – sanscrito e pali 71; studi contemplativi – informatica 65; filosofia – linguistica 64; greco e latino – sanscrito e pali 61; studi contemplativi – sanscrito e pali 60; studi contemplativi – lingue sinotibetane 43; sanscrito e pali – lingue sinotibetane 33; filosofia – sanscrito e pali 30; greco e latino – informatica 23; greco e latino – studi contemplativi 20; greco e latino – lingue sinotibetane 20; informatica – lingue sinotibetane 19; filosofia – informatica 17; informatica – sanscrito e pali 15; filosofia – lingue sinotibetane 15; greco e latino – logica 11; greco e latino – psicologia 6; logica – sanscrito e pali 6; logica – lingue sinotibetane 6; psicologia – lingue sinotibetane 2; psicologia – sanscrito e pali 1). Si vedono nella mappa complessiva: <https://pietrofabbri.github.io/informatica-knowledge/insieme/>.
+**Collegamenti già fatti:** 4238 (studi contemplativi – psicologia 468; studi contemplativi – filosofia 341; filosofia – logica 278; studi contemplativi – saperi di supporto 256; informatica – logica 219; studi contemplativi – linguistica 186; linguistica – logica 184; psicologia – saperi di supporto 178; logica – psicologia 170; studi contemplativi – logica 135; filosofia – saperi di supporto 129; greco e latino – saperi di supporto 125; filosofia – psicologia 123; informatica – linguistica 111; linguistica – psicologia 109; linguistica – lingue sinotibetane 101; greco e latino – linguistica 100; informatica – psicologia 92; informatica – saperi di supporto 92; linguistica – saperi di supporto 85; greco e latino – filosofia 81; linguistica – sanscrito e pali 71; studi contemplativi – informatica 65; filosofia – linguistica 64; greco e latino – sanscrito e pali 61; studi contemplativi – sanscrito e pali 60; studi contemplativi – lingue sinotibetane 43; sanscrito e pali – lingue sinotibetane 33; filosofia – sanscrito e pali 30; sanscrito e pali – saperi di supporto 30; logica – saperi di supporto 29; lingue sinotibetane – saperi di supporto 28; greco e latino – informatica 23; greco e latino – studi contemplativi 20; greco e latino – lingue sinotibetane 20; informatica – lingue sinotibetane 19; filosofia – informatica 17; informatica – sanscrito e pali 15; filosofia – lingue sinotibetane 15; greco e latino – logica 11; greco e latino – psicologia 6; logica – sanscrito e pali 6; logica – lingue sinotibetane 6; psicologia – lingue sinotibetane 2; psicologia – sanscrito e pali 1). Si vedono nella mappa complessiva: <https://pietrofabbri.github.io/informatica-knowledge/insieme/>.
 
 ## Perché si parte dalla logica
 
@@ -31,7 +32,8 @@ Collegare informatica, logica, linguistica, greco e latino, sanscrito e pali, li
 
 | Segno | Significato | Esempio |
 |---|---|---|
-| `⟵ inf:F4.2` | prerequisito in un'altra mappa: entra nel ragionamento sulle propedeuticità | (nessuno per ora: la logica è autosufficiente) |
+| `⟵ inf:F4.2` | prerequisito in un'altra mappa: entra nel ragionamento sulle propedeuticità | `sup:E2.4` dolore, dal tessuto al cervello ⟵ `psi:D1.3` sistema nervoso (per ora solo la mappa di supporto usa questo segno) |
+| `⟶ psi:E3.1` | solo in `supporto/`: aiuta a capire quel nodo. È un sostegno, non un obbligo: non entra tra i prerequisiti dell'altra mappa e non ne cambia i livelli | `sup:B1.6` onde ⟶ `psi:E3.1` udito |
 | `≈ inf:A2.1.4` | stesso tema | `log:C3.3` ≈ `inf:A2.1.4` (tavole di verità) |
 | `⇄ log:O3.3` | tema vicino: utile da confrontare, ma non la stessa cosa | `con:G2.4` tetralemma ⇄ `log:O3.3` logica a quattro valori |
 | `◇ con` | aggancio a una disciplina che non ha ancora una mappa, o ancora da precisare | `con:T2.6` assorbimento e tratti individuali |
@@ -39,6 +41,12 @@ Collegare informatica, logica, linguistica, greco e latino, sanscrito e pali, li
 Un collegamento si scrive una volta sola, nella mappa nata dopo; le pagine lo mostrano da entrambe le parti. Le 219 corrispondenze tra logica e informatica sono nate prima del segno `⇄`: alcune andranno riclassificate.
 
 Quando nasce una mappa nuova, i suoi agganci `◇` si sostituiscono uno alla volta con `≈` o `⟵` verso nodi precisi.
+
+## Saperi di supporto
+
+Le discipline senza una mappa propria (matematica oltre quella già in informatica, fisica, chimica, biologia, medicina, antropologia, sociologia, economia, diritto, storia, geografia, arti, letteratura, religioni, pedagogia, tecnica) stanno insieme in `supporto/`. Un nodo entra solo se aiuta a capire almeno un nodo di un'altra mappa, o se è prerequisito di uno che lo fa: il validatore rifiuta gli altri. In `mappe.json` la mappa ha `"supporto": true`.
+
+Se una di queste discipline cresce, diventa una mappa vera; i nodi di supporto restano, con lo stesso ID, e si collegano alla mappa nuova.
 
 ## Regole
 
@@ -66,5 +74,6 @@ Quando nasce una mappa nuova, i suoi agganci `◇` si sostituiscono uno alla vol
 6. Rivedere greco e latino (C–H e J, poi le letterature).
 7. Rivedere sanscrito e pali (B–F) con chi conosce le lingue.
 8. Rivedere le lingue sinotibetane (C–G, N–O, poi J–K) con chi le conosce.
+9. Rivedere i saperi di supporto: prima corpo, medicina e diritto (E, F, J).
 
 Tutte le discipline previste all'inizio hanno una mappa. Il lavoro che resta è soprattutto di revisione umana.

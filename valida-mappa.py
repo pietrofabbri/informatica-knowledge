@@ -14,6 +14,9 @@ Codice di uscita: 0 se non ci sono problemi, 1 se ci sono duplicati, riferimenti
 Con --esporta scrive (nella cartella corrente) grafo-<mappa>.json e grafo-<mappa>-archi.csv / -nodi.csv.
 Formato riga: - **ID** Titolo · [livello] · ⟵ prerequisiti · ⟶ sblocca · ≈ nodi corrispondenti in altre mappe · ⇄ temi vicini in altre mappe · ◇ discipline da collegare · ▸ tipo di contenuto · ⚖ stato delle prove
 Prerequisiti in altre mappe si scrivono con il codice: ⟵ A1.2, inf:F4.2
+Nella mappa di supporto (in mappe.json ha "supporto": true) ⟶ psi:D1.3 vuol dire "aiuta a capire quel nodo". Lì ogni nodo deve
+servire, direttamente o tramite un nodo che dipende da lui, ad almeno un nodo di un'altra mappa.
+--ponti controlla anche il grafo intero: nessun ciclo tra mappe, nessun sapere di supporto più difficile del nodo che sostiene.
 Un riferimento a un nodo intermedio (es. A5.3) vale come "tutti i suoi figli"."""
 import re, sys, json, csv, os, glob
 QUI = os.path.dirname(os.path.abspath(__file__))
@@ -23,7 +26,7 @@ PROVE = ('replicata', 'discussa', 'ridimensionata', 'smentita in parte', 'non co
 CODICI = {v['codice']: k for k, v in MAPPE.items()}
 EST = r'\b([a-z]{3}):([A-W]\d+(?:\.\d+)*)'
 def leggi_ponti(nome):
-    """id -> (titolo, [corrispondenze 'inf:A2.1'], [prerequisiti esterni], [agganci], [temi vicini], tipo, prove) per una mappa attiva"""
+    """id -> (titolo, [corrispondenze 'inf:A2.1'], [prerequisiti esterni], [agganci], [temi vicini], tipo, prove, [nodi di altre mappe che aiuta a capire]) per una mappa attiva"""
     out = {}
     for f in sorted(glob.glob(os.path.join(QUI, MAPPE[nome]['cartella'], f'mappa-{nome}-?.md'))):
         for line in open(f, encoding='utf-8'):
@@ -32,19 +35,54 @@ def leggi_ponti(nome):
             r = m.group(2); campo = lambda c: (re.search(c + ' ([^·]*)', r) or [None, ''])[1]
             out[m.group(1)] = (r.split(' · ')[0].strip(), [f'{a}:{b}' for a, b in re.findall(EST, campo('≈'))],
                                [f'{a}:{b}' for a, b in re.findall(EST, campo('⟵'))], [x.strip() for x in campo('◇').split(',') if x.strip()],
-                               [f'{a}:{b}' for a, b in re.findall(EST, campo('⇄'))], campo('▸').strip(), campo('⚖').strip())
+                               [f'{a}:{b}' for a, b in re.findall(EST, campo('⇄'))], campo('▸').strip(), campo('⚖').strip(),
+                               [f'{a}:{b}' for a, b in re.findall(EST, campo('⟶'))])
     return out
+def controlla_insieme(tutte):
+    """Grafo di tutte le mappe: prerequisiti interni ed esterni più i legami 'sostiene'. Restituisce i problemi trovati."""
+    pre, liv = {}, {}
+    for k, nodi in tutte.items():
+        c = MAPPE[k]['codice']
+        for f in sorted(glob.glob(os.path.join(QUI, MAPPE[k]['cartella'], f'mappa-{k}-?.md'))):
+            for line in open(f, encoding='utf-8'):
+                m = re.match(r'- \*\*([A-W][\d.]+)\*\* (.*)', line)
+                if not m: continue
+                x, r = f'{c}:{m.group(1)}', m.group(2); l = re.search(r'\[(\d)(?:–(\d))?\]', r); liv[x] = (int(l.group(1)), int(l.group(2) or l.group(1)))
+                q = re.search(r'⟵ ([^·]*)', r); pre[x] = [f'{c}:{p}' for p in re.findall(r'(?<![a-z]:)\b([A-W]\d+(?:\.\d+)*)', q.group(1))] if q else []
+    figli = {}                                       # un riferimento a un nodo intermedio vale come tutti i suoi figli
+    for x in pre:
+        p = x
+        while '.' in p: p = p.rsplit('.', 1)[0]; figli.setdefault(p, []).append(x)
+    pre = {x: [n for p in l for n in ([p] if p in pre else figli.get(p, []))] for x, l in pre.items()}; guai = []
+    for k, nodi in tutte.items():
+        c = MAPPE[k]['codice']
+        for i, v in nodi.items():
+            pre[f'{c}:{i}'] += v[2]
+            for x in v[7]:
+                pre[x].append(f'{c}:{i}')
+                if liv[f'{c}:{i}'][0] > liv[x][1]: guai.append(f'livello: {c}:{i} {liv[c + ":" + i]} sostiene {x} {liv[x]}')
+    grado = {x: 0 for x in pre}; dopo = {}
+    for x, l in pre.items():
+        for p in set(l): grado[x] += 1; dopo.setdefault(p, []).append(x)
+    coda = [x for x, g in grado.items() if not g]
+    for x in coda:
+        for y in dopo.get(x, []):
+            grado[y] -= 1
+            if not grado[y]: coda.append(y)
+    if len(coda) < len(pre): guai.append('ciclo tra mappe che coinvolge: ' + ', '.join(sorted(set(pre) - set(coda))[:12]))
+    return guai
 if '--elenco' in sys.argv:
     [print(k, v['cartella']) for k, v in MAPPE.items() if v['stato'] == 'attiva']; sys.exit(0)
 if '--ponti' in sys.argv:
     tutte = {k: leggi_ponti(k) for k, v in MAPPE.items() if v['stato'] == 'attiva'}; ponti = []
     for k, nodi in tutte.items():
-        for i, (t, pari, pre, _, vicini, _, _) in nodi.items():
-            for tipo, l in (('corrisponde', pari), ('richiede', pre), ('vicino', vicini)):
+        for i, (t, pari, pre, _, vicini, _, _, serve) in nodi.items():
+            for tipo, l in (('corrisponde', pari), ('richiede', pre), ('vicino', vicini), ('sostiene', serve)):
                 for x in l:
                     c, j = x.split(':'); ponti.append({'da': f"{MAPPE[k]['codice']}:{i}", 'titolo_da': t, 'a': x, 'titolo_a': tutte[CODICI[c]][j][0], 'tipo': tipo})
     json.dump({'mappe': MAPPE, 'ponti': ponti}, open('ponti.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-    print(f'ponti.json: {len(ponti)} collegamenti tra mappe'); sys.exit(0)
+    guai = controlla_insieme(tutte); [print('PROBLEMA', g) for g in guai]
+    print(f'ponti.json: {len(ponti)} collegamenti tra mappe; cicli e livelli tra mappe: ' + ('da correggere' if guai else 'nessun problema')); sys.exit(1 if guai else 0)
 if '--insieme' in sys.argv:
     # Unisce i grafi già esportati nella cartella corrente. Gruppi = discipline; ogni ID prende davanti il codice della mappa (inf:A2.1.4).
     nodi, rami, gruppi = [], {}, []
@@ -90,10 +128,10 @@ if fonti is not None:
     con_prove = {n for n, x in estern.items() if x[6]}
     tipi_errati += [(n, 'stato delle prove senza fonte, o fonte senza stato') for n in sorted(con_prove ^ set(fonti))]
     tipi_errati += [(n, 'fonte incompleta') for n, v in fonti.items() if not v['fonti'] or not all(x.get('doi', '').startswith('10.') and x.get('esito') and x.get('lettura') in ('intero', 'riassunto', 'estratto', 'scheda', 'dati') for x in v['fonti'])]
-for n, (_, pari, pre, ganci, vicini, tipo, prove) in estern.items():
+for n, (_, pari, pre, ganci, vicini, tipo, prove, serve) in estern.items():
     if tipo and tipo not in TIPI: tipi_errati.append((n, tipo))
     if prove and prove not in PROVE: tipi_errati.append((n, prove))
-    for x in pari + pre + vicini:
+    for x in pari + pre + vicini + serve:
         c, j = x.split(':'); nome = CODICI.get(c)
         if not nome or MAPPE[nome]['stato'] != 'attiva' or j not in cache.setdefault(nome, leggi_ponti(nome)): ponti_rotti.append((n, x))
     ponti_rotti += [(n, g) for g in ganci if g not in CODICI]
@@ -111,6 +149,14 @@ def dfs(u, path):
     depth[u] = best; state[u] = 2
 for n in g:
     if not state.get(n): dfs(n, [])
+inutili = []
+if CFG.get('supporto') and not cycles:              # mappa di supporto: ogni nodo deve servire a qualcosa, direttamente o tramite chi dipende da lui
+    utili = [n for n in nodes if estern[n][7]]; visti = set(utili)
+    for n in utili:
+        for q in g[n]:
+            if q not in visti: visti.add(q); utili.append(q)
+    inutili = sorted(set(nodes) - visti)
+    print(f"Nodi di supporto che non servono a nessun'altra mappa: {inutili or 'nessuno'}")
 inv = [(n, q) for n in g for q in g[n] if nodes[n]['liv_min'] and nodes[q]['liv_min'] and nodes[n]['liv_min'] < nodes[q]['liv_min']]
 print(f"File: {len(files)}  Nodi: {len(nodes)}  Archi di prerequisito (espansi): {sum(len(v) for v in g.values())}")
 senza_titolo = sorted({re.match(r'[A-W]\d+', n).group() for n in nodes} - set(rami))
@@ -118,7 +164,7 @@ print(f"Rami: {len(rami)}  Rami senza titolo: {senza_titolo or 'nessuno'}")
 print(f"Duplicati: {dup or 'nessuno'}")
 print(f"Prerequisiti inesistenti: {missing or 'nessuno'}")
 print(f"Riferimenti 'sblocca' inesistenti: {bad_out or 'nessuno'}")
-print(f"Ponti verso altre mappe: {sum(len(e[1]) + len(e[2]) + len(e[4]) for e in estern.values())}  rotti: {ponti_rotti or 'nessuno'}")
+print(f"Ponti verso altre mappe: {sum(len(e[1]) + len(e[2]) + len(e[4]) + len(e[7]) for e in estern.values())}  rotti: {ponti_rotti or 'nessuno'}")
 print(f"Tipi di contenuto o stati delle prove non previsti: {tipi_errati or 'nessuno'}")
 print(f"Cicli: {cycles or 'nessuno'}")
 print(f"Radici ({sum(1 for d in nodes.values() if not d['prereq'])}):", [n for n, d in nodes.items() if not d['prereq']])
@@ -129,7 +175,7 @@ for a in sorted(areas):
     k = [n for n in nodes if n[0] == a]
     print(f"  Area {a}: {len(k)} nodi")
 if export:
-    for n in nodes: nodes[n]['prereq_espansi'] = g[n]; nodes[n]['profondita'] = depth[n]; nodes[n]['corrisponde'], nodes[n]['richiede'], nodes[n]['agganci'], nodes[n]['vicini'], nodes[n]['tipo'], nodes[n]['prove'] = estern[n][1:]
+    for n in nodes: nodes[n]['prereq_espansi'] = g[n]; nodes[n]['profondita'] = depth[n]; nodes[n]['corrisponde'], nodes[n]['richiede'], nodes[n]['agganci'], nodes[n]['vicini'], nodes[n]['tipo'], nodes[n]['prove'], nodes[n]['sostiene'] = estern[n][1:]
     for n, v in (fonti or {}).items(): nodes[n]['fonti'], nodes[n]['giudizio'] = v['fonti'], v['giudizio']
     json.dump({'mappa': MAPPA, 'nome': CFG['nome'], 'codice': CFG['codice'], 'versione': CFG['versione'], 'formato': 'nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi',
                'gruppi': CFG['gruppi'], 'rami': rami, 'nodi': list(nodes.values())}, open(f'grafo-{MAPPA}.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
@@ -144,6 +190,6 @@ if export:
 if inv and '--dettagli' in sys.argv:
     for n, q in inv: print(f"  {n} [{nodes[n]['liv_min']}] ⟵ {q} [{nodes[q]['liv_min']}]")
 # Esito: codice di uscita 1 se c'è qualcosa da correggere (lo usa la GitHub Action per fermare la pubblicazione)
-if dup or missing or bad_out or cycles or inv or ponti_rotti or tipi_errati or senza_titolo:
+if dup or missing or bad_out or cycles or inv or ponti_rotti or tipi_errati or senza_titolo or inutili:
     print("ESITO: ci sono problemi da correggere"); sys.exit(1)
 print("ESITO: nessun problema")

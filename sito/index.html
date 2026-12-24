@@ -85,7 +85,7 @@
     <input type="search" id="cerca" placeholder="Parola o codice, es. E3.1" autocomplete="off">
     <ul id="risultati"></ul>
 
-    <div id="boxPonte" hidden><h2>Evidenzia i ponti verso</h2><select id="ponte" aria-label="Disciplina da evidenziare"></select></div>
+    <div id="boxPonte" hidden><h2>Evidenzia i ponti verso</h2><select id="ponte" aria-label="Disciplina da evidenziare"></select><div id="legPonti" class="sub" style="margin-top:6px" hidden></div></div>
 
     <h2>Evidenzia per livello</h2>
     <div class="livelli" id="livelli"></div>
@@ -157,7 +157,7 @@ let G, dopo = null, tipX = 0, tipY = 0;
 
 Mappe.carica('').then(dati => {
   preparaGruppi(dati); Mappe.scelta($('#scelta'), 'insieme/'); $('#l3d').href = 'atlante/' + Mappe.url(Mappe.nome);
-  const op = Mappe.opzioni(dati.nodi); if (op) { $('#boxPonte').hidden = false; $('#ponte').innerHTML = op; $('#ponte').onchange = e => { ponte = e.target.value; ridisegna(); }; }
+  const op = Mappe.opzioni(dati.nodi); if (op) { $('#boxPonte').hidden = false; $('#ponte').innerHTML = op; $('#ponte').onchange = e => { ponte = e.target.value; legendaPonti(); ridisegna(); }; dati.nodi.forEach(n => anelli[n.id] = [...Mappe.discipline(n)].filter(c => Mappe.COLORE[c]).sort()); }
   dati.nodi.forEach(n => { N[n.id] = n; dip[n.id] = []; });
   dati.nodi.forEach(n => n.prereq_espansi.forEach(p => { dip[p].push(n.id); archi.push({ source: p, target: n.id }); }));
   const memo = {};
@@ -206,8 +206,20 @@ function costruisciFiltri() {
   $('#livelli').innerHTML = [1,2,3,4].map(l => `<label><input type="checkbox" data-l="${l}" checked> ${l}</label>`).join('');
   $('#livelli').addEventListener('change', e => { const l = +e.target.dataset.l; e.target.checked ? livOn.add(l) : livOn.delete(l); ridisegna(); });
 }
+// anelli: un arco colorato per ogni disciplina a cui l'argomento è collegato
+const anelli = {};
+function legendaPonti() {
+  const c = ponte === '*' ? [...new Set(Object.values(anelli).flat())] : ponte ? [ponte] : [];
+  $('#legPonti').hidden = !c.length;
+  $('#legPonti').innerHTML = (ponte === '*' ? 'Un arco per ogni disciplina collegata. Più archi, più discipline.' : 'Un anello sugli argomenti collegati.') + ' Il punto al centro è grigio: qui i colori indicano solo le discipline.<br>' + c.map(x => `<span style="white-space:nowrap;margin-right:9px"><span class="pallino" style="background:${Mappe.COLORE[x]}"></span> ${esc(Mappe.diCodice(x))}</span>`).join(' ');
+}
+function anello(n, ctx, r) {
+  const c = ponte === '*' ? anelli[n.id] : [ponte], w = 2 * Math.PI / c.length, g = c.length > 1 ? .22 : 0;
+  ctx.lineWidth = 1.7;
+  c.forEach((x, i) => { ctx.strokeStyle = Mappe.COLORE[x]; ctx.beginPath(); ctx.arc(n.x, n.y, r + 1.7, i * w - Math.PI / 2 + g / 2, (i + 1) * w - Math.PI / 2 - g / 2); ctx.stroke(); });
+}
 function passaFiltri(n) {
-  if (!areeOn.has(n.area) || (ponte && !Mappe.discipline(n).has(ponte))) return false;
+  if (!areeOn.has(n.area) || (ponte && !(anelli[n.id].length && (ponte === '*' || anelli[n.id].includes(ponte))))) return false;
   for (let l = n.liv_min || 1; l <= (n.liv_max || n.liv_min || 4); l++) if (livOn.has(l)) return true;
   return false;
 }
@@ -289,6 +301,7 @@ function disegnaNodo(n, ctx, scala) {
     if (evid && !ruolo) col = GRIGIO;
     else if (!evid && !filtrato) col = GRIGIO;
     else if (ruolo === 'discendente') alfa = 0.4;
+    if (ponte && col !== GRIGIO) col = '#a3a8b1';   // con gli anelli accesi il punto è grigio: i colori indicano solo le discipline
   }
   if (n.id === scelto) r = Math.max(r, 5) + 1.5;
   ctx.globalAlpha = alfa;
@@ -296,6 +309,7 @@ function disegnaNodo(n, ctx, scala) {
   if (col !== GRIGIO) { ctx.lineWidth = 0.6; ctx.strokeStyle = '#ffffff'; ctx.stroke(); } // anello di superficie tra marchi vicini
   ctx.globalAlpha = 1;
   if (n.id === scelto) { ctx.lineWidth = 1.6; ctx.strokeStyle = '#191919'; ctx.beginPath(); ctx.arc(n.x, n.y, r + 1.8, 0, 2 * Math.PI); ctx.stroke(); }
+  if (ponte && filtrato && (vista === 'percorso' || !evid || ruolo) && anelli[n.id].length) anello(n, ctx, r);
   if (vista === 'percorso') {
     const fs = 10; ctx.font = `${n.id === scelto ? 'bold ' : ''}${fs}px system-ui, sans-serif`;
     ctx.textAlign = 'center'; ctx.textBaseline = 'top'; ctx.fillStyle = '#191919';

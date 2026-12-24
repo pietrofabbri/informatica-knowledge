@@ -6,9 +6,9 @@
 <title>Mappa complessiva: tutte le discipline</title>
 <style>
   :root { color-scheme:light dark; --bg:#f7f6f2; --pan:#fff; --pan2:#eef1f5; --line:#dedbd2; --tx:#191919; --tx2:#5f6168; --acc:#1b64be; --corda:#8b8f99;
-    --c-inf:#257de0; --c-log:#f47230; --c-con:#00b894; --c-lin:#f2a600; --c-psi:#ee7fac; --c-fil:#008a17; --c-cla:#6a4ce2; --c-san:#d0333a; --c-sin:#8a6a45; }
+    --c-inf:#257de0; --c-log:#f47230; --c-con:#00b894; --c-lin:#f2a600; --c-psi:#ee7fac; --c-fil:#008a17; --c-cla:#6a4ce2; --c-san:#d0333a; --c-sin:#8a6a45; --c-sup:#3f4a5a; }
   @media (prefers-color-scheme:dark) { :root { --bg:#13161c; --pan:#1b1f27; --pan2:#252a34; --line:#343a46; --tx:#eef0f3; --tx2:#a9b0bc; --acc:#6aabf1; --corda:#7c8494;
-    --c-inf:#338ced; --c-log:#e76624; --c-con:#00a888; --c-lin:#d28e05; --c-psi:#e24d8b; --c-fil:#0aac23; --c-cla:#9887ef; --c-san:#eb6263; --c-sin:#b08f63; } }
+    --c-inf:#338ced; --c-log:#e76624; --c-con:#00a888; --c-lin:#d28e05; --c-psi:#e24d8b; --c-fil:#0aac23; --c-cla:#9887ef; --c-san:#eb6263; --c-sin:#b08f63; --c-sup:#c3cad6; } }
   * { box-sizing:border-box; }
   html,body { margin:0; height:100%; background:var(--bg); color:var(--tx); font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
   #app { display:grid; grid-template-columns:minmax(0,1fr) 420px; height:100vh; height:100dvh; }
@@ -41,19 +41,26 @@
   .arco { cursor:pointer; } .spento { opacity:.16; } .corda { fill:none; pointer-events:none; } .presa { fill:none; stroke:transparent; cursor:pointer; }
   text { fill:var(--tx); font-size:11.5px; } text.d { font-size:15px; font-weight:650; } text { cursor:pointer; } text.k { fill:var(--tx2); }
   #tip { position:fixed; z-index:9; display:none; pointer-events:none; max-width:290px; background:var(--pan2); border:1px solid var(--line); border-radius:7px; padding:7px 10px; font-size:13px; } #tip small { display:block; color:var(--tx2); font-size:12px; }
+  .tema { cursor:pointer; } text.alone { paint-order:stroke; stroke:var(--bg); stroke-width:4px; stroke-linejoin:round; }
+  .bt[aria-pressed="true"] { border-color:var(--acc); background:var(--pan2); font-weight:600; } .tm { font-weight:600; font-size:13px; display:block; } .tm:hover { text-decoration:underline; }
+  #viste { position:absolute; left:16px; top:12px; z-index:2; display:flex; gap:6px; } #viste .bt { background:var(--pan); }
   #come { position:absolute; left:16px; bottom:14px; max-width:330px; font-size:13px; } #come summary { cursor:pointer; font-weight:600; } #come p { margin:5px 0 0; color:var(--tx2); }
   th:first-child { white-space:nowrap; }
-  @media (max-width:900px) { table { font-size:12px; } th,td { padding-right:5px; } thead th { font-size:11px; } #app { grid-template-columns:1fr; grid-template-rows:100vw auto; height:auto; } #pan { border:0; border-top:1px solid var(--line); overflow:visible; } #come { display:none; } text { font-size:9px; } text.d { font-size:12px; } }
+  @media (max-width:900px) { #app main { padding-top:0; } #viste { left:8px; top:8px; } table { font-size:12px; } th,td { padding-right:5px; } thead th { font-size:11px; } #app { grid-template-columns:1fr; grid-template-rows:calc(100vw + 30px) auto; height:auto; } #pan { border:0; border-top:1px solid var(--line); overflow:visible; } #come { display:none; } text { font-size:9px; } text.d { font-size:12px; } }
 </style>
 </head>
 <body>
 <div id="app">
-  <main aria-label="Ruota delle discipline">
+  <main aria-label="Grafico delle discipline">
+    <div id="viste" role="group" aria-label="Che cosa mostrare"><button class="bt" data-vista="tutto">Collegamenti</button><button class="bt" data-vista="temi">Temi comuni</button></div>
     <svg id="ruota" role="img" aria-label="Collegamenti tra le aree delle discipline. Gli stessi dati sono nell'elenco a fianco."></svg>
     <details id="come"><summary>Come si legge</summary>
-      <p>Ogni settore è un'area: più è largo, più argomenti contiene. Le linee sono i collegamenti tra discipline: più spesse, più numerosi.</p>
+      <div id="comeR">      <p>Ogni settore è un'area: più è largo, più argomenti contiene. Le linee sono i collegamenti tra discipline: più spesse, più numerosi.</p>
       <p>Un settore vuoto, se c'è, è una disciplina ancora senza mappa; le linee tratteggiate indicano quanti argomenti aspettano di essere collegati.</p>
-      <p>Un clic su un'area la apre nei suoi rami.</p></details>
+      <p>Un clic su un'area la apre nei suoi rami.</p></div>
+      <div id="comeT" hidden><p>Ogni cerchio è un tema presente in più discipline. Gli spicchi hanno il colore delle discipline che unisce.</p>
+      <p>Più è vicino al centro, più discipline unisce. È spostato verso quelle a cui è legato di più.</p>
+      <p>Un clic su una disciplina, sul bordo, tiene accesi solo i suoi temi.</p></div></details>
   </main>
   <section id="pan">
     <h1>Mappa complessiva</h1>
@@ -73,5 +80,6 @@
 <script>if (!/mappa=/.test(location.search)) history.replaceState(null, '', location.pathname + '?mappa=insieme' + location.hash);</script>
 <script src="../mappe.js"></script>
 <script src="insieme.js"></script>
+<script src="temi.js"></script>
 </body>
 </html>

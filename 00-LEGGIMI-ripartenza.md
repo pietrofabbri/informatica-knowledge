@@ -1,7 +1,7 @@
 # Knowledge tree dell'informatica: pacchetto di ripartenza
 
 **Data del pacchetto:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude) · **Versione della mappa:** 0.7.5
-**Il repository contiene più mappe.** Questo file riguarda soprattutto l'informatica; il progetto generale è in `PROGETTO.md`, la mappa della logica in `logica/mappa-logica.md`, quella degli studi contemplativi in `contemplativi/mappa-contemplativi.md`, quella della psicologia in `psicologia/mappa-psicologia.md`, quella della linguistica in `linguistica/mappa-linguistica.md`, quella della filosofia in `filosofia/mappa-filosofia.md`, quella di lingue sinotibetane in `sinotibetane/mappa-sinotibetane.md`, quella di sanscrito e pali in `sanscrito/mappa-sanscrito.md`, quella di greco e latino in `classica/mappa-classica.md`.
+**Il repository contiene più mappe.** Questo file riguarda soprattutto l'informatica; il progetto generale è in `PROGETTO.md`, la mappa della logica in `logica/mappa-logica.md`, quella degli studi contemplativi in `contemplativi/mappa-contemplativi.md`, quella della psicologia in `psicologia/mappa-psicologia.md`, quella della linguistica in `linguistica/mappa-linguistica.md`, quella della filosofia in `filosofia/mappa-filosofia.md`, quella di saperi di supporto in `supporto/mappa-supporto.md`, quella di lingue sinotibetane in `sinotibetane/mappa-sinotibetane.md`, quella di sanscrito e pali in `sanscrito/mappa-sanscrito.md`, quella di greco e latino in `classica/mappa-classica.md`.
 **Mappa interattiva:** <https://pietrofabbri.github.io/informatica-knowledge/> (rigenerata a ogni push) · **Licenze:** contenuti CC BY-SA 4.0, codice MIT
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge> (copia di riferimento; ogni versione è un commit)
 
@@ -32,7 +32,8 @@ Usi previsti:
 | `classica/` | mappa Greco e latino: documento madre, 23 file di area, fonti dei giudizi sulle prove, grafo esportato |
 | `sanscrito/` | mappa Sanscrito e pali: documento madre, 18 file di area, fonti dei giudizi sulle prove, grafo esportato |
 | `sinotibetane/` | mappa Lingue sinotibetane: documento madre, 22 file di area, fonti dei giudizi sulle prove, grafo esportato |
-| `sito/insieme/` | **mappa complessiva** (<https://pietrofabbri.github.io/informatica-knowledge/insieme/>): ruota delle discipline. Vedi §6-ter |
+| `supporto/` | mappa Saperi di supporto: argomenti di discipline senza mappa propria, solo quelli che servono alle altre; documento madre, 18 file di area, grafo esportato |
+| `sito/insieme/` | **mappa complessiva** (<https://pietrofabbri.github.io/informatica-knowledge/insieme/>): ruota delle discipline e temi comuni (`insieme.js`, `temi.js`). Vedi §6-ter |
 | `ponti.json` | collegamenti tra le mappe (generato con `--ponti`) |
 | `sito/mappe.js` | parte comune alle tre pagine: scelta della mappa (`?mappa=logica`), ponti, tipi di contenuto |
 | `README.md` | presentazione breve per la pagina GitHub |
@@ -109,7 +110,7 @@ Esito di `python3 valida-mappa.py mappa-informatica-?.md`:
    - `--esporta` rigenera JSON e CSV.
 3. Correggere finché il validatore non segnala più problemi: niente cicli, niente riferimenti rotti, zero inversioni.
 4. Aggiornare il registro modifiche del documento madre, i conteggi (documento madre e §3 di questo file), la `versione` in `mappe.json` e la versione/data nell'intestazione dei file di area toccati.
-5. Rigenerare le esportazioni con `--esporta` (per le altre mappe dalla loro cartella, per esempio `logica/`: `python3 ../valida-mappa.py mappa-logica-?.md --esporta`) e i ponti con `--ponti`, ed eseguire un commit per versione sul repository. Il push su `main` avvia la GitHub Action, che rivalida tutto e aggiorna la mappa interattiva; se il validatore esce con codice 1 la pubblicazione si ferma.
+5. Rigenerare le esportazioni con `--esporta` (per le altre mappe dalla loro cartella, per esempio `logica/`: `python3 ../valida-mappa.py mappa-logica-?.md --esporta`) e i ponti con `--ponti` (che controlla anche cicli e livelli tra una mappa e l'altra), ed eseguire un commit per versione sul repository. Il push su `main` avvia la GitHub Action, che rivalida tutto e aggiorna la mappa interattiva; se il validatore esce con codice 1 la pubblicazione si ferma.
 
 **Criteri adottati nel lavoro fatto finora:**
 - quando un riferimento generico a un gruppo (es. `F4`) crea cicli o inversioni di livello, lo si restringe al nodo specifico (es. `F4.2`);
@@ -127,7 +128,7 @@ Due filoni sugli stessi dati: la mappa 2D (`sito/index.html`) e l'Atlante 3D (`s
 | **Clessidra** | Che cosa serve prima e che cosa si apre dopo un argomento? | orizzontale = passi prima (sinistra) e dopo (destra); larghezza del disco = argomenti a quel passo |
 
 - **Gerarchia:** gruppo › area › ramo › argomento. Il clic scende di un gradino, il doppio clic seleziona l'argomento, Esc risale. I gruppi e i nomi brevi delle aree sono in `mappe.json`, usato anche dalla mappa 2D: una nuova area va aggiunta solo lì.
-- **Colore:** gruppo e livello, solo livello, passi dalla base oppure argomenti sbloccati. Con un argomento scelto il colore cambia significato: blu = prima, arancio = dopo, più chiaro = più vicino. Palette categoriale verificata per il daltonismo tra colori adiacenti; l'area è sempre indicata anche da posizione ed etichetta.
+- **Colore:** gruppo e livello, solo livello, passi dalla base argomenti sbloccati oppure discipline collegate. Con un argomento scelto il colore cambia significato: blu = prima, arancio = dopo, più chiaro = più vicino. Palette categoriale verificata per il daltonismo tra colori adiacenti; l'area è sempre indicata anche da posizione ed etichetta.
 - **Crescita:** il cursore mostra gli argomenti raggiungibili entro N passi dalla base; filtri per livello.
 - **Link diretti:** `atlante/#forma/ID`, per esempio `atlante/#clessidra/E5.2`, `atlante/#citta/E`, `atlante/#torre/g3` (gruppi da g0 a g5).
 - **Aggiungere una forma:** scrivere una funzione che riempie `F[nome] = {p, s}` (posizione e scala di ogni nodo) e `centri[nome]`, più una voce in `FORME` e in `DIR`.
@@ -137,9 +138,15 @@ Due filoni sugli stessi dati: la mappa 2D (`sito/index.html`) e l'Atlante 3D (`s
 
 Due viste dello stesso grafo unito, che la Action genera con `valida-mappa.py --insieme` (`grafo-insieme.json`; ogni ID ha davanti il codice della mappa, per esempio `con:G2.4`). Il file non è conservato nel repository.
 
-- **Ruota** (`sito/insieme/`): settori = aree, larghi in proporzione alla radice del numero di argomenti; corde = collegamenti tra discipline diverse, spesse in base al numero; settori vuoti e linee tratteggiate = discipline ancora senza mappa e agganci `◇`. Un clic su un'area la apre nei suoi rami, un clic su una corda elenca i collegamenti. I prerequisiti interni a una disciplina non sono disegnati.
+- **Ruota** (`sito/insieme/`, pulsante "Collegamenti"): settori = aree, larghi in proporzione alla radice del numero di argomenti; corde = collegamenti tra discipline diverse, spesse in base al numero; settori vuoti e linee tratteggiate = discipline ancora senza mappa e agganci `◇`. Un clic su un'area la apre nei suoi rami, un clic su una corda elenca i collegamenti. I prerequisiti interni a una disciplina non sono disegnati.
 - **Strada tra due argomenti:** il cammino più breve che usa prerequisiti (nei due versi) e collegamenti. È uno strumento per scoprire connessioni, non un ordine di studio.
-- **Argomenti cerniera:** nodi collegati direttamente, o tramite i nodi a loro collegati, al maggior numero di discipline.
+- **Temi comuni** (`insieme/#temi`, file `temi.js`): mette in evidenza ciò che unisce le discipline.
+  - *Tema* = argomenti di mappe diverse legati, anche a catena, da `≈`; oppure un argomento solo che ha collegamenti con altre mappe.
+  - *Codifica:* spicchi = discipline toccate; distanza dal centro = quante sono (fasce con il numero scritto); direzione = verso le discipline con più collegamenti. La posizione esatta dentro la fascia è aggiustata per non sovrapporre i cerchi, quindi è indicativa.
+  - *Conteggio:* contano le discipline con una mappa propria. I saperi di supporto si vedono (spicchio grigio scuro) ma non fanno numero.
+  - *Uso:* si parte da almeno 4 discipline; i pulsanti cambiano la soglia; un clic su una disciplina accende solo i suoi temi; un clic su un tema elenca gli argomenti, disciplina per disciplina.
+- **Nelle altre pagine:** nella mappa 2D "Evidenzia i ponti verso › Tutte le discipline" disegna attorno a ogni argomento un anello con un arco per disciplina collegata; nell'Atlante il colore "Discipline collegate" va dal grigio (nessuna) al bianco (cinque o più; per le bolle conta la media dei loro argomenti).
+- **Colori delle discipline:** fissi, scritti in tre punti da tenere uguali: `sito/mappe.js` (`COLORE`), `sito/insieme/index.html` (`--c-xxx`, chiaro e scuro), `sito/atlante/atlante.js` (`TINTE` e `posto`). Dieci tinte non si distinguono tutte solo a occhio: accanto c'è sempre il nome.
 - **Atlante 3D** (`atlante/?mappa=insieme`): i gruppi diventano le discipline; i collegamenti tra discipline sono gialli. La distanza *tra* discipline è imposta per tenerle riconoscibili; ha significato solo quella tra aree della stessa disciplina, con i limiti già detti.
 - **Divide et impera (solo Atlante con tutte le discipline).** Il numero di oggetti disegnati non dipende da quanti argomenti contiene il progetto, ma da quanto si sta guardando:
   - *disegno:* ogni ramo è un "grano" (una bolla o un palazzo) che riassume i suoi argomenti; i singoli argomenti compaiono solo nell'area aperta, più quelli legati alla selezione. Regola nella funzione `mostra()`; alla scheda grafica arrivano solo gli oggetti visibili (`scrivi()`, `posto`);
@@ -147,7 +154,7 @@ Due viste dello stesso grafo unito, che la Action genera con `valida-mappa.py --
   - *calcolo su richiesta:* ogni forma si calcola la prima volta che si apre (`FAI`).
   - *Misure* (Chrome senza scheda grafica, 1500×900, vista Galassia iniziale): da 2,46 milioni di triangoli e 465 ms per fotogramma con 4529 argomenti a 0,39 milioni e 144 ms con 4814. Sono misure relative: su un computer con scheda grafica i tempi assoluti sono diversi e non sono stati provati.
   - *Dati:* si scaricano ancora tutti insieme (circa 170 KB compressi). Dividerli per disciplina converrà quando supereranno circa 1 MB compresso.
-- **Link diretti:** `insieme/#con:G`, `insieme/#con:G2`, `insieme/#log/inf`, `insieme/#via/con:G2.4/inf:O4.1.2`.
+- **Link diretti:** `insieme/#con:G`, `insieme/#con:G2`, `insieme/#log/inf`, `insieme/#via/con:G2.4/inf:O4.1.2`, `insieme/#temi`, `insieme/#temi/cla`, `insieme/#temi/log:V2.8`.
 
 ## 7. Storia del progetto (sintesi)
 
@@ -169,6 +176,7 @@ Due viste dello stesso grafo unito, che la Action genera con `valida-mappa.py --
 | 0.7.5 | 24/12/2026 | Nasce la mappa della filosofia (712 nodi), ultima disciplina prevista; 823 collegamenti nuovi, 788 dei 797 agganci in attesa risolti; nuovo segno `⚖ sondaggio` (opinioni dei filosofi, non prove) |
 | 0.7.5 | 24/12/2026 | Nascono due mappe di lingue e culture: Greco e latino (586 nodi) e Sanscrito e pali (328 nodi), con 485 collegamenti nuovi e 25 giudizi sulle prove con fonte. Informatica invariata. |
 | 0.7.5 | 24/12/2026 | Nasce la mappa delle lingue sinotibetane: cinese antico e classico, caratteri tradizionali e semplificati, mandarino, tibetano (330 nodi, 5 giudizi sulle prove con fonte). Informatica invariata. |
+| 0.7.5 | 24/12/2026 | Nascono i saperi di supporto (297 nodi di 18 discipline, 936 legami di sostegno, nuovo segno `⟶ codice:ID`); il validatore controlla cicli e livelli anche tra mappe; vista "Temi comuni", anelli per disciplina nella mappa 2D e colore "Discipline collegate" nell'Atlante. Le altre mappe sono invariate. |
 
 Il videogioco "I 5 duchi" è un progetto separato che usa questa mappa. **Non fa parte di questo pacchetto.**
 

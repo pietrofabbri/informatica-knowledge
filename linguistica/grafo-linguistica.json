@@ -179,7 +179,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A1.2",
@@ -201,7 +202,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A1.3",
@@ -227,7 +229,8 @@
     "log:A4.4"
    ],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A1.4",
@@ -251,7 +254,8 @@
     "psi:J2.5"
    ],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A1.5",
@@ -273,7 +277,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A1.6",
@@ -295,7 +300,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A1.7",
@@ -317,7 +323,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A1.8",
@@ -342,7 +349,8 @@
     "psi:A1.7"
    ],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A1.9",
@@ -366,7 +374,8 @@
     "psi:J2.2"
    ],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A1.10",
@@ -390,7 +399,8 @@
     "inf:P1.7"
    ],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A2.1",
@@ -412,7 +422,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A2.2",
@@ -434,7 +445,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A2.3",
@@ -457,6 +469,7 @@
    "vicini": [],
    "tipo": "ricerca",
    "prove": "smentita in parte",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Regier",
@@ -498,7 +511,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A2.5",
@@ -520,7 +534,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A2.6",
@@ -545,6 +560,7 @@
    ],
    "tipo": "ricerca",
    "prove": "non confermata",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Wood",
@@ -588,6 +604,7 @@
    "vicini": [],
    "tipo": "ricerca",
    "prove": "ridimensionata",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Mehl",
@@ -632,7 +649,8 @@
     "log:A4.5"
    ],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A2.9",
@@ -655,6 +673,7 @@
    "vicini": [],
    "tipo": "ricerca",
    "prove": "discussa",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Bentz",
@@ -688,7 +707,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A3.1",
@@ -713,7 +733,8 @@
     "log:S4.1"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A3.2",
@@ -737,7 +758,8 @@
     "log:B6.6"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A3.3",
@@ -761,7 +783,8 @@
     "log:V4.1"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A3.4",
@@ -785,7 +808,8 @@
     "con:I2.3"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A3.5",
@@ -808,6 +832,7 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "replicata",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Ćwiek",
@@ -841,7 +866,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A3.7",
@@ -863,7 +889,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A3.8",
@@ -887,7 +914,8 @@
     "log:V2.6"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A3.9",
@@ -911,7 +939,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A3.10",
@@ -938,7 +967,8 @@
     "log:S2.2"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A3.11",
@@ -962,7 +992,8 @@
     "log:B6.6"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A3.12",
@@ -984,7 +1015,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A4.1",
@@ -1008,7 +1040,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A4.2",
@@ -1032,7 +1065,8 @@
     "psi:J4.1"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A4.3",
@@ -1054,7 +1088,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A4.4",
@@ -1078,7 +1113,8 @@
     "psi:J4.2"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A4.5",
@@ -1102,7 +1138,8 @@
     "con:B10.4"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A4.6",
@@ -1124,7 +1161,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A4.7",
@@ -1146,7 +1184,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A4.8",
@@ -1173,7 +1212,8 @@
     "con:I4.3"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A4.9",
@@ -1198,7 +1238,8 @@
     "con:V8.6"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A5.1",
@@ -1222,7 +1263,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A5.2",
@@ -1246,7 +1288,8 @@
     "log:T1.2"
    ],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A5.3",
@@ -1270,7 +1313,8 @@
     "log:C1.9"
    ],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A5.4",
@@ -1292,7 +1336,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A5.5",
@@ -1316,7 +1361,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A5.6",
@@ -1339,6 +1385,7 @@
    "vicini": [],
    "tipo": "ricerca",
    "prove": "ridimensionata",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Terrace",
@@ -1382,6 +1429,7 @@
    "vicini": [],
    "tipo": "ricerca",
    "prove": "discussa",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Berthet",
@@ -1417,7 +1465,8 @@
     "con:R1.2"
    ],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A5.9",
@@ -1440,6 +1489,7 @@
    "vicini": [],
    "tipo": "ricerca",
    "prove": "smentita in parte",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Boë",
@@ -1483,6 +1533,7 @@
    "vicini": [],
    "tipo": "ricerca",
    "prove": "smentita in parte",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Atkinson",
@@ -1518,7 +1569,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A5.12",
@@ -1540,7 +1592,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B1.1",
@@ -1562,7 +1615,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B1.2",
@@ -1587,7 +1641,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B1.3",
@@ -1612,7 +1667,8 @@
     "con:C1.5"
    ],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B1.4",
@@ -1636,7 +1692,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B1.5",
@@ -1660,7 +1717,8 @@
     "log:E1.1"
    ],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B1.6",
@@ -1682,7 +1740,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B1.7",
@@ -1704,7 +1763,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B1.8",
@@ -1728,7 +1788,8 @@
     "con:Q1.2"
    ],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B1.9",
@@ -1752,7 +1813,8 @@
     "con:N1.3"
    ],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B1.10",
@@ -1779,7 +1841,8 @@
     "con:J1.10"
    ],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B1.11",
@@ -1803,7 +1866,8 @@
     "con:D4.1"
    ],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B1.12",
@@ -1827,7 +1891,8 @@
     "log:V1.6"
    ],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B2.1",
@@ -1851,7 +1916,8 @@
     "con:N2.2"
    ],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B2.2",
@@ -1875,7 +1941,8 @@
     "log:W1.6"
    ],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B2.3",
@@ -1897,7 +1964,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B2.4",
@@ -1919,7 +1987,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B2.5",
@@ -1943,7 +2012,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B2.6",
@@ -1967,7 +2037,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B2.7",
@@ -1991,7 +2062,8 @@
     "con:A6.5"
    ],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B2.8",
@@ -2013,7 +2085,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B2.9",
@@ -2037,7 +2110,8 @@
     "psi:J1.11"
    ],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B2.10",
@@ -2059,7 +2133,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B2.11",
@@ -2081,7 +2156,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B2.12",
@@ -2103,7 +2179,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B3.1",
@@ -2125,7 +2202,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B3.2",
@@ -2147,7 +2225,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B3.3",
@@ -2169,7 +2248,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B3.4",
@@ -2191,7 +2271,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B3.5",
@@ -2215,7 +2296,8 @@
     "con:R3.2"
    ],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B3.6",
@@ -2237,7 +2319,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B3.7",
@@ -2259,7 +2342,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B3.8",
@@ -2283,7 +2367,8 @@
     "con:T1.7"
    ],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B3.9",
@@ -2305,7 +2390,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B3.10",
@@ -2329,7 +2415,8 @@
     "psi:V3.8"
    ],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B4.1",
@@ -2353,7 +2440,8 @@
     "psi:J2.2"
    ],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B4.2",
@@ -2377,7 +2465,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B4.3",
@@ -2399,7 +2488,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B4.4",
@@ -2421,7 +2511,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B4.5",
@@ -2447,7 +2538,8 @@
     "con:A6.13"
    ],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B4.6",
@@ -2469,7 +2561,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B4.7",
@@ -2491,7 +2584,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B4.8",
@@ -2515,7 +2609,8 @@
     "psi:I1.1"
    ],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B4.9",
@@ -2539,7 +2634,8 @@
     "psi:J2.2"
    ],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B4.10",
@@ -2563,7 +2659,8 @@
     "inf:P8.7"
    ],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B4.11",
@@ -2587,7 +2684,8 @@
     "inf:P4.1"
    ],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "B4.12",
@@ -2614,6 +2712,7 @@
    ],
    "tipo": "storia",
    "prove": "discussa",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Futrell",
@@ -2647,7 +2746,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "C1.2",
@@ -2669,7 +2769,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "C1.3",
@@ -2691,7 +2792,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "C1.4",
@@ -2713,7 +2815,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "C1.5",
@@ -2735,7 +2838,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "C1.6",
@@ -2759,7 +2863,8 @@
     "psi:B3.5"
    ],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "C1.7",
@@ -2783,7 +2888,8 @@
     "con:U8.3"
    ],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "C1.8",
@@ -2805,7 +2911,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "C1.9",
@@ -2829,7 +2936,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "C1.10",
@@ -2853,7 +2961,8 @@
     "con:W4.5"
    ],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "C1.11",
@@ -2877,7 +2986,8 @@
     "con:R3.11"
    ],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "C1.12",
@@ -2899,7 +3009,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "C2.1",
@@ -2923,7 +3034,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "C2.2",
@@ -2947,7 +3059,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "C2.3",
@@ -2971,7 +3084,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "C2.4",
@@ -2995,7 +3109,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "C2.5",
@@ -3019,7 +3134,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "C2.6",
@@ -3044,7 +3160,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "C2.7",
@@ -3068,7 +3185,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "C2.8",
@@ -3092,7 +3210,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "C2.9",
@@ -3116,7 +3235,8 @@
     "inf:P4.5"
    ],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "C2.10",
@@ -3138,7 +3258,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "C2.11",
@@ -3160,7 +3281,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "C2.12",
@@ -3182,7 +3304,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "C3.1",
@@ -3204,7 +3327,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "C3.2",
@@ -3228,7 +3352,8 @@
     "psi:C1.1"
    ],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "C3.3",
@@ -3250,7 +3375,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "C3.4",
@@ -3274,7 +3400,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "C3.5",
@@ -3298,7 +3425,8 @@
     "psi:J1.5"
    ],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "C3.6",
@@ -3322,7 +3450,8 @@
     "psi:J1.10"
    ],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "C3.7",
@@ -3346,7 +3475,8 @@
     "inf:P5.5"
    ],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "C3.8",
@@ -3368,7 +3498,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "C3.9",
@@ -3392,7 +3523,8 @@
     "psi:B4.5"
    ],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "C3.10",
@@ -3414,7 +3546,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "C4.1",
@@ -3438,7 +3571,8 @@
     "log:W4.2"
    ],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "C4.2",
@@ -3460,7 +3594,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "C4.3",
@@ -3482,7 +3617,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "C4.4",
@@ -3504,7 +3640,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "C4.5",
@@ -3526,7 +3663,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "C4.6",
@@ -3548,7 +3686,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "C4.7",
@@ -3570,7 +3709,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "C4.8",
@@ -3592,7 +3732,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "D1.1",
@@ -3614,7 +3755,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "D1.2",
@@ -3638,7 +3780,8 @@
     "con:B5.2"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "D1.3",
@@ -3662,7 +3805,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "D1.4",
@@ -3684,7 +3828,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "D1.5",
@@ -3708,7 +3853,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "D1.6",
@@ -3730,7 +3876,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "D1.7",
@@ -3752,7 +3899,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "D1.8",
@@ -3774,7 +3922,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "D1.9",
@@ -3798,7 +3947,8 @@
     "con:R5.6"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "D1.10",
@@ -3820,7 +3970,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "D2.1",
@@ -3842,7 +3993,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "D2.2",
@@ -3866,7 +4018,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "D2.3",
@@ -3888,7 +4041,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "D2.4",
@@ -3910,7 +4064,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "D2.5",
@@ -3932,7 +4087,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "D2.6",
@@ -3956,7 +4112,8 @@
     "con:W4.1"
    ],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "D3.1",
@@ -3980,7 +4137,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "D3.2",
@@ -4004,7 +4162,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "D3.3",
@@ -4028,7 +4187,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "D3.4",
@@ -4050,7 +4210,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "D3.5",
@@ -4074,7 +4235,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "D3.6",
@@ -4096,7 +4258,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "D3.7",
@@ -4120,7 +4283,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "D3.8",
@@ -4148,7 +4312,8 @@
     "inf:P9.6"
    ],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "D4.1",
@@ -4172,7 +4337,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "D4.2",
@@ -4195,6 +4361,7 @@
    "vicini": [],
    "tipo": "ricerca",
    "prove": "smentita in parte",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "McMurray",
@@ -4229,6 +4396,7 @@
    "vicini": [],
    "tipo": "ricerca",
    "prove": "replicata",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Alsius",
@@ -4263,6 +4431,7 @@
    "vicini": [],
    "tipo": "ricerca",
    "prove": "discussa",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Galantucci",
@@ -4298,7 +4467,8 @@
     "psi:J2.3"
    ],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "D4.6",
@@ -4320,7 +4490,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "D4.7",
@@ -4344,7 +4515,8 @@
     "psi:J2.5"
    ],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "D4.8",
@@ -4366,7 +4538,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "E1.1",
@@ -4392,7 +4565,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "E1.2",
@@ -4414,7 +4588,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "E1.3",
@@ -4436,7 +4611,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "E1.4",
@@ -4458,7 +4634,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "E1.5",
@@ -4480,7 +4657,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "E1.6",
@@ -4502,7 +4680,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "E1.7",
@@ -4524,7 +4703,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "E1.8",
@@ -4547,6 +4727,7 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "non confermata",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Atkinson",
@@ -4599,6 +4780,7 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "discussa",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Everett",
@@ -4633,6 +4815,7 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "discussa",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Blasi",
@@ -4666,7 +4849,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "E2.2",
@@ -4688,7 +4872,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "E2.3",
@@ -4710,7 +4895,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "E2.4",
@@ -4732,7 +4918,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "E2.5",
@@ -4754,7 +4941,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "E2.6",
@@ -4776,7 +4964,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "E2.7",
@@ -4798,7 +4987,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "E2.8",
@@ -4820,7 +5010,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "E2.9",
@@ -4844,7 +5035,8 @@
     "psi:I1.2"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "E3.1",
@@ -4866,7 +5058,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "E3.2",
@@ -4888,7 +5081,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "E3.3",
@@ -4910,7 +5104,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "E3.4",
@@ -4934,7 +5129,8 @@
     "con:C1.1"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "E3.5",
@@ -4957,6 +5153,7 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "discussa",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Ramus",
@@ -4998,7 +5195,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "E3.7",
@@ -5022,7 +5220,8 @@
     "con:P2.16"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "E4.1",
@@ -5046,7 +5245,8 @@
     "log:A1.3"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "E4.2",
@@ -5068,7 +5268,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "E4.3",
@@ -5090,7 +5291,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "E4.4",
@@ -5112,7 +5314,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "E4.5",
@@ -5136,7 +5339,8 @@
     "con:B10.4"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "E4.6",
@@ -5159,6 +5363,7 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "discussa",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Dediu",
@@ -5203,7 +5408,8 @@
     "con:R4.4"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "E4.8",
@@ -5227,7 +5433,8 @@
     "con:B5.2"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "E4.9",
@@ -5251,7 +5458,8 @@
     "psi:K1.11"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "F1.1",
@@ -5273,7 +5481,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "F1.2",
@@ -5297,7 +5506,8 @@
     "inf:P3.1"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "F1.3",
@@ -5319,7 +5529,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "F1.4",
@@ -5343,7 +5554,8 @@
     "con:G4.6"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "F1.5",
@@ -5365,7 +5577,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "F1.6",
@@ -5389,7 +5602,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "F1.7",
@@ -5414,7 +5628,8 @@
     "con:N2.11"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "F1.8",
@@ -5439,7 +5654,8 @@
     "con:I2.4"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "F1.9",
@@ -5463,7 +5679,8 @@
     "inf:P3.2"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "F1.10",
@@ -5487,7 +5704,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "F2.1",
@@ -5511,7 +5729,8 @@
     "con:R7.3"
    ],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "F2.2",
@@ -5533,7 +5752,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "F2.3",
@@ -5555,7 +5775,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "F2.4",
@@ -5577,7 +5798,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "F2.5",
@@ -5601,7 +5823,8 @@
     "con:R3.8"
    ],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "F2.6",
@@ -5625,7 +5848,8 @@
     "con:O3.6"
    ],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "F2.7",
@@ -5647,7 +5871,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "F2.8",
@@ -5671,7 +5896,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "F2.9",
@@ -5693,7 +5919,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "F2.10",
@@ -5717,7 +5944,8 @@
     "inf:P10.5"
    ],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "F2.11",
@@ -5742,7 +5970,8 @@
     "con:B5.8"
    ],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "F3.1",
@@ -5768,7 +5997,8 @@
     "psi:J3.1"
    ],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "F3.2",
@@ -5790,7 +6020,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "F3.3",
@@ -5812,7 +6043,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "F3.4",
@@ -5834,7 +6066,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "F3.5",
@@ -5856,7 +6089,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "F3.6",
@@ -5880,7 +6114,8 @@
     "inf:P3.2"
    ],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "F3.7",
@@ -5904,7 +6139,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "F3.8",
@@ -5928,7 +6164,8 @@
     "psi:J4.8"
    ],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "F3.9",
@@ -5950,7 +6187,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "F4.1",
@@ -5974,7 +6212,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "F4.2",
@@ -5998,7 +6237,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "F4.3",
@@ -6020,7 +6260,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "F4.4",
@@ -6043,6 +6284,7 @@
    "vicini": [],
    "tipo": "ricerca",
    "prove": "smentita in parte",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Rayner",
@@ -6077,6 +6319,7 @@
    "vicini": [],
    "tipo": "ricerca",
    "prove": "smentita",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Rayner",
@@ -6113,6 +6356,7 @@
    ],
    "tipo": "ricerca",
    "prove": "non confermata",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Kuster",
@@ -6148,7 +6392,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "F4.8",
@@ -6173,7 +6418,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "F4.9",
@@ -6197,7 +6443,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "F4.10",
@@ -6225,7 +6472,8 @@
     "con:P1.5"
    ],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "F4.11",
@@ -6247,7 +6495,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "G1.1",
@@ -6271,7 +6520,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "G1.2",
@@ -6293,7 +6543,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "G1.3",
@@ -6317,7 +6568,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "G1.4",
@@ -6339,7 +6591,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "G1.5",
@@ -6361,7 +6614,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "G1.6",
@@ -6383,7 +6637,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "G1.7",
@@ -6407,7 +6662,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "G1.8",
@@ -6429,7 +6685,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "G1.9",
@@ -6451,7 +6708,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "G1.10",
@@ -6473,7 +6731,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "G1.11",
@@ -6495,7 +6754,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "G2.1",
@@ -6517,7 +6777,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "G2.2",
@@ -6539,7 +6800,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "G2.3",
@@ -6561,7 +6823,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "G2.4",
@@ -6583,7 +6846,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "G2.5",
@@ -6605,7 +6869,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "G2.6",
@@ -6627,7 +6892,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "G2.7",
@@ -6649,7 +6915,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "G3.1",
@@ -6673,7 +6940,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "G3.2",
@@ -6695,7 +6963,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "G3.3",
@@ -6719,7 +6988,8 @@
     "psi:J2.2"
    ],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "G4.1",
@@ -6741,7 +7011,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "G4.2",
@@ -6763,7 +7034,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "G4.3",
@@ -6785,7 +7057,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "G4.4",
@@ -6809,7 +7082,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "G4.5",
@@ -6833,7 +7107,8 @@
     "psi:I1.8"
    ],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "G4.6",
@@ -6857,7 +7132,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "H1.1",
@@ -6881,7 +7157,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "H1.2",
@@ -6905,7 +7182,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "H1.3",
@@ -6927,7 +7205,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "H1.4",
@@ -6949,7 +7228,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "H1.5",
@@ -6974,7 +7254,8 @@
     "log:S1.4"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "H1.6",
@@ -6998,7 +7279,8 @@
     "inf:P3.7"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "H1.7",
@@ -7022,7 +7304,8 @@
     "psi:J1.4"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "H1.8",
@@ -7044,7 +7327,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "H2.1",
@@ -7068,7 +7352,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "H2.2",
@@ -7090,7 +7375,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "H2.3",
@@ -7112,7 +7398,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "H2.4",
@@ -7134,7 +7421,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "H2.5",
@@ -7156,7 +7444,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "H2.6",
@@ -7180,7 +7469,8 @@
     "log:T2.2"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "H2.7",
@@ -7202,7 +7492,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "H2.8",
@@ -7226,7 +7517,8 @@
     "con:T1.1"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "H2.9",
@@ -7248,7 +7540,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "H2.10",
@@ -7270,7 +7563,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "H2.11",
@@ -7292,7 +7586,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "H2.12",
@@ -7316,7 +7611,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "H3.1",
@@ -7338,7 +7634,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "H3.2",
@@ -7360,7 +7657,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "H3.3",
@@ -7382,7 +7680,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "H3.4",
@@ -7404,7 +7703,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "H3.5",
@@ -7426,7 +7726,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "H3.6",
@@ -7448,7 +7749,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "H3.7",
@@ -7470,7 +7772,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "H3.8",
@@ -7492,7 +7795,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "H3.9",
@@ -7514,7 +7818,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "H3.10",
@@ -7536,7 +7841,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "H4.1",
@@ -7558,7 +7864,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "H4.2",
@@ -7582,7 +7889,8 @@
     "con:Q1.6"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "H4.3",
@@ -7606,7 +7914,8 @@
     "con:R3.8"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "H4.4",
@@ -7628,7 +7937,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "H4.5",
@@ -7650,7 +7960,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "H4.6",
@@ -7672,7 +7983,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "H4.7",
@@ -7694,7 +8006,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I1.1",
@@ -7718,7 +8031,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I1.2",
@@ -7740,7 +8054,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I1.3",
@@ -7765,7 +8080,8 @@
     "log:D1.2"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I1.4",
@@ -7787,7 +8103,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I1.5",
@@ -7811,7 +8128,8 @@
     "log:D1.3"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I1.6",
@@ -7833,7 +8151,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I1.7",
@@ -7855,7 +8174,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I1.8",
@@ -7877,7 +8197,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I1.9",
@@ -7901,7 +8222,8 @@
     "log:E4.4"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I2.1",
@@ -7927,7 +8249,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I2.2",
@@ -7949,7 +8272,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I2.3",
@@ -7974,7 +8298,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I2.4",
@@ -7999,7 +8324,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I2.5",
@@ -8026,7 +8352,8 @@
     "log:B4.10"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I2.6",
@@ -8048,7 +8375,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I2.7",
@@ -8071,6 +8399,7 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "replicata",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Futrell",
@@ -8105,7 +8434,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I2.9",
@@ -8127,7 +8457,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I3.1",
@@ -8149,7 +8480,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I3.2",
@@ -8175,7 +8507,8 @@
     "log:M6.1"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I3.3",
@@ -8200,7 +8533,8 @@
     "log:C1.4"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I3.4",
@@ -8222,7 +8556,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I3.5",
@@ -8246,7 +8581,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I3.6",
@@ -8274,7 +8610,8 @@
     "log:P1.4"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I3.7",
@@ -8298,7 +8635,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I3.8",
@@ -8324,7 +8662,8 @@
     "log:C1.2"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I3.9",
@@ -8346,7 +8685,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I3.10",
@@ -8373,7 +8713,8 @@
     "log:C2.5"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I4.1",
@@ -8395,7 +8736,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I4.2",
@@ -8417,7 +8759,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I4.3",
@@ -8439,7 +8782,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I4.4",
@@ -8463,7 +8807,8 @@
     "log:T2.4"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I4.5",
@@ -8485,7 +8830,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I4.6",
@@ -8509,7 +8855,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I4.7",
@@ -8531,7 +8878,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I4.8",
@@ -8555,7 +8903,8 @@
     "log:T2.7"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I4.9",
@@ -8577,7 +8926,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I5.1",
@@ -8599,7 +8949,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I5.2",
@@ -8625,7 +8976,8 @@
     "inf:P2.2"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I5.3",
@@ -8650,6 +9002,7 @@
    ],
    "tipo": "teoria",
    "prove": "discussa",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Yang",
@@ -8692,7 +9045,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I5.5",
@@ -8714,7 +9068,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I5.6",
@@ -8741,7 +9096,8 @@
     "log:N4.2"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I5.7",
@@ -8763,7 +9119,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I5.8",
@@ -8787,7 +9144,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I5.9",
@@ -8809,7 +9167,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I5.10",
@@ -8831,7 +9190,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I5.11",
@@ -8855,7 +9215,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "I5.12",
@@ -8880,6 +9241,7 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "discussa",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Everett",
@@ -8921,7 +9283,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "J1.2",
@@ -8945,7 +9308,8 @@
     "psi:J1.4"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "J1.3",
@@ -8969,7 +9333,8 @@
     "inf:P8.7"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "J1.4",
@@ -8991,7 +9356,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "J1.5",
@@ -9013,7 +9379,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "J1.6",
@@ -9035,7 +9402,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "J1.7",
@@ -9057,7 +9425,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "J1.8",
@@ -9081,7 +9450,8 @@
     "log:B4.7"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "J1.9",
@@ -9105,7 +9475,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "J1.10",
@@ -9127,7 +9498,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "J1.11",
@@ -9151,7 +9523,8 @@
     "log:S4.2"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "J1.12",
@@ -9178,6 +9551,7 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "replicata",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Piantadosi",
@@ -9212,6 +9586,7 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "replicata",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Piantadosi",
@@ -9254,7 +9629,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "J2.2",
@@ -9278,7 +9654,8 @@
     "log:C1.2"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "J2.3",
@@ -9302,7 +9679,8 @@
     "log:A5.1"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "J2.4",
@@ -9326,7 +9704,8 @@
     "log:J5.12"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "J2.5",
@@ -9351,7 +9730,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "J2.6",
@@ -9373,7 +9753,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "J2.7",
@@ -9397,7 +9778,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "J2.8",
@@ -9419,7 +9801,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "J2.9",
@@ -9441,7 +9824,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "J3.1",
@@ -9463,7 +9847,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "J3.2",
@@ -9485,7 +9870,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "J3.3",
@@ -9511,7 +9897,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "J3.4",
@@ -9535,7 +9922,8 @@
     "log:A5.1"
    ],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "J3.5",
@@ -9557,7 +9945,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "J3.6",
@@ -9579,7 +9968,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "J3.7",
@@ -9603,7 +9993,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "J3.8",
@@ -9625,7 +10016,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "J4.1",
@@ -9649,7 +10041,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "J4.2",
@@ -9671,7 +10064,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "J4.3",
@@ -9693,7 +10087,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "J4.4",
@@ -9715,7 +10110,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "J4.5",
@@ -9737,7 +10133,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "J4.6",
@@ -9759,7 +10156,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "J4.7",
@@ -9783,7 +10181,8 @@
     "con:R1.2"
    ],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "J4.8",
@@ -9811,7 +10210,8 @@
     "con:A1.3"
    ],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "J4.9",
@@ -9842,7 +10242,8 @@
     "con:T10.8"
    ],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "J4.10",
@@ -9866,7 +10267,8 @@
     "con:R6.2"
    ],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "J4.11",
@@ -9891,6 +10293,7 @@
    ],
    "tipo": "storia",
    "prove": "discussa",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Jackson",
@@ -9924,7 +10327,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "J5.2",
@@ -9946,7 +10350,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "J5.3",
@@ -9968,7 +10373,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "J5.4",
@@ -9990,7 +10396,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "J5.5",
@@ -10012,7 +10419,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "J5.6",
@@ -10034,7 +10442,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "J5.7",
@@ -10061,7 +10470,8 @@
     "con:N2.2"
    ],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "J5.8",
@@ -10085,7 +10495,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "K1.1",
@@ -10107,7 +10518,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "K1.2",
@@ -10131,7 +10543,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "K1.3",
@@ -10153,7 +10566,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "K1.4",
@@ -10180,7 +10594,8 @@
     "log:D3.2"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "K1.5",
@@ -10206,7 +10621,8 @@
     "log:C3.10"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "K1.6",
@@ -10230,7 +10646,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "K1.7",
@@ -10254,7 +10671,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "K1.8",
@@ -10278,7 +10696,8 @@
     "log:V4.5"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "K1.9",
@@ -10304,7 +10723,8 @@
     "log:G7.1"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "K1.10",
@@ -10328,7 +10748,8 @@
     "psi:I1.8"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "K2.1",
@@ -10354,7 +10775,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "K2.2",
@@ -10376,7 +10798,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "K2.3",
@@ -10401,7 +10824,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "K2.4",
@@ -10429,7 +10853,8 @@
     "log:A5.9"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "K2.5",
@@ -10454,7 +10879,8 @@
     "log:O4.2"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "K2.6",
@@ -10478,7 +10904,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "K2.7",
@@ -10502,7 +10929,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "K2.8",
@@ -10524,7 +10952,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "K2.9",
@@ -10551,7 +10980,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "K2.10",
@@ -10578,7 +11008,8 @@
     "psi:P1.4"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "K2.11",
@@ -10604,7 +11035,8 @@
     "log:D7.5"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "K3.1",
@@ -10630,7 +11062,8 @@
     "inf:P1.5"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "K3.2",
@@ -10659,7 +11092,8 @@
     "log:D2.6"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "K3.3",
@@ -10686,7 +11120,8 @@
     "log:D7.9"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "K3.4",
@@ -10714,7 +11149,8 @@
     "log:E4.5"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "K3.5",
@@ -10738,7 +11174,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "K3.6",
@@ -10768,7 +11205,8 @@
     "log:M3.6"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "K3.7",
@@ -10796,7 +11234,8 @@
     "log:M5.8"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "K3.8",
@@ -10823,7 +11262,8 @@
     "log:L4.3"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "K3.9",
@@ -10847,7 +11287,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "K3.10",
@@ -10875,7 +11316,8 @@
     "log:B4.12"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "K3.11",
@@ -10901,7 +11343,8 @@
     "log:E4.6"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "K3.12",
@@ -10926,7 +11369,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "K4.1",
@@ -10951,7 +11395,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "K4.2",
@@ -10977,7 +11422,8 @@
     "con:A7.9"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "K4.3",
@@ -10999,7 +11445,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "K4.4",
@@ -11024,6 +11471,7 @@
    ],
    "tipo": "teoria",
    "prove": "discussa",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Thibodeau",
@@ -11068,7 +11516,8 @@
     "psi:I1.8"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "K4.6",
@@ -11090,7 +11539,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "K4.7",
@@ -11114,7 +11564,8 @@
     "con:U7.5"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "K4.8",
@@ -11138,7 +11589,8 @@
     "con:O1.5"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "K4.9",
@@ -11160,7 +11612,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "K4.10",
@@ -11184,7 +11637,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "L1.1",
@@ -11209,7 +11663,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "L1.2",
@@ -11231,7 +11686,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "L1.3",
@@ -11256,7 +11712,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "L1.4",
@@ -11280,7 +11737,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "L1.5",
@@ -11304,7 +11762,8 @@
     "con:B5.1"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "L1.6",
@@ -11326,7 +11785,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "L1.7",
@@ -11348,7 +11808,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "L1.8",
@@ -11374,7 +11835,8 @@
     "log:A1.2"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "L2.1",
@@ -11398,7 +11860,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "L2.2",
@@ -11423,7 +11886,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "L2.3",
@@ -11449,7 +11913,8 @@
     "log:K4.6"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "L2.4",
@@ -11473,7 +11938,8 @@
     "log:C2.2"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "L2.5",
@@ -11498,7 +11964,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "L2.6",
@@ -11522,7 +11989,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "L2.7",
@@ -11546,7 +12014,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "L2.8",
@@ -11570,7 +12039,8 @@
     "log:N3.1"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "L2.9",
@@ -11594,7 +12064,8 @@
     "psi:J1.8"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "L2.10",
@@ -11618,7 +12089,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "L2.11",
@@ -11646,7 +12118,8 @@
     "con:G4.3"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "L2.12",
@@ -11675,7 +12148,8 @@
     "con:B1.3"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "L3.1",
@@ -11697,7 +12171,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "L3.2",
@@ -11721,7 +12196,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "L3.3",
@@ -11743,7 +12219,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "L3.4",
@@ -11765,7 +12242,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "L3.5",
@@ -11787,7 +12265,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "L3.6",
@@ -11811,7 +12290,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "L3.7",
@@ -11833,7 +12313,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "L4.1",
@@ -11860,7 +12341,8 @@
     "log:D1.5"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "L4.2",
@@ -11882,7 +12364,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "L4.3",
@@ -11904,7 +12387,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "L4.4",
@@ -11928,7 +12412,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "L4.5",
@@ -11952,7 +12437,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "L4.6",
@@ -11980,7 +12466,8 @@
     "log:C2.4"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "L4.7",
@@ -12005,7 +12492,8 @@
     "log:B5.1"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M1.1",
@@ -12029,7 +12517,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M1.2",
@@ -12051,7 +12540,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M1.3",
@@ -12075,7 +12565,8 @@
     "psi:J1.6"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M1.4",
@@ -12099,7 +12590,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M1.5",
@@ -12123,7 +12615,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M1.6",
@@ -12145,7 +12638,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M1.7",
@@ -12167,7 +12661,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M1.8",
@@ -12189,7 +12684,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M1.9",
@@ -12215,7 +12711,8 @@
     "inf:P8.4"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M1.10",
@@ -12242,7 +12739,8 @@
     "log:A1.7"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M1.11",
@@ -12264,7 +12762,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M1.12",
@@ -12290,7 +12789,8 @@
     "psi:V4.9"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M1.13",
@@ -12314,7 +12814,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M2.1",
@@ -12336,7 +12837,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M2.2",
@@ -12360,7 +12862,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M2.3",
@@ -12383,6 +12886,7 @@
    "vicini": [],
    "tipo": "ricerca",
    "prove": "replicata",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Stivers",
@@ -12416,7 +12920,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M2.5",
@@ -12439,6 +12944,7 @@
    "vicini": [],
    "tipo": "ricerca",
    "prove": "replicata",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Dingemanse",
@@ -12482,7 +12988,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M2.7",
@@ -12504,7 +13011,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M2.8",
@@ -12529,7 +13037,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M2.9",
@@ -12555,7 +13064,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M2.10",
@@ -12577,7 +13087,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M2.11",
@@ -12602,7 +13113,8 @@
     "inf:P9.4"
    ],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M2.12",
@@ -12632,7 +13144,8 @@
     "con:H3.5"
    ],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M3.1",
@@ -12657,7 +13170,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M3.2",
@@ -12679,7 +13193,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M3.3",
@@ -12703,7 +13218,8 @@
     "log:B6.1"
    ],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M3.4",
@@ -12727,7 +13243,8 @@
     "con:V8.6"
    ],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M3.5",
@@ -12749,7 +13266,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M3.6",
@@ -12773,7 +13291,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M3.7",
@@ -12799,7 +13318,8 @@
     "psi:P1.4"
    ],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M3.8",
@@ -12823,7 +13343,8 @@
     "inf:P8.2"
    ],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M3.9",
@@ -12847,7 +13368,8 @@
     "log:F5.6"
    ],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M4.1",
@@ -12872,7 +13394,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M4.2",
@@ -12894,7 +13417,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M4.3",
@@ -12916,7 +13440,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M4.4",
@@ -12938,7 +13463,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M4.5",
@@ -12964,7 +13490,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M4.6",
@@ -12986,7 +13513,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M4.7",
@@ -13010,7 +13538,8 @@
     "con:D4.1"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M4.8",
@@ -13039,7 +13568,8 @@
     "con:M1.3"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M4.9",
@@ -13073,7 +13603,8 @@
     "con:O3.6"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M4.10",
@@ -13095,7 +13626,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M4.11",
@@ -13123,7 +13655,8 @@
     "con:S4.1"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M4.12",
@@ -13150,7 +13683,8 @@
     "psi:W4.5"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M4.13",
@@ -13174,7 +13708,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M4.14",
@@ -13200,7 +13735,8 @@
     "con:D4.6"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "M4.15",
@@ -13224,7 +13760,8 @@
     "log:W2.8"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "N1.1",
@@ -13246,7 +13783,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "N1.2",
@@ -13268,7 +13806,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "N1.3",
@@ -13292,7 +13831,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "N1.4",
@@ -13314,7 +13854,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "N1.5",
@@ -13336,7 +13877,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "N1.6",
@@ -13358,7 +13900,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "N1.7",
@@ -13380,7 +13923,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "N1.8",
@@ -13404,7 +13948,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "N1.9",
@@ -13426,7 +13971,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "N1.10",
@@ -13448,7 +13994,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "N1.11",
@@ -13473,6 +14020,7 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "discussa",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Pagel",
@@ -13508,7 +14056,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "N2.2",
@@ -13532,7 +14081,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "N2.3",
@@ -13554,7 +14104,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "N2.4",
@@ -13576,7 +14127,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "N2.5",
@@ -13598,7 +14150,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "N2.6",
@@ -13621,6 +14174,7 @@
    "vicini": [],
    "tipo": "metodo",
    "prove": "smentita",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Bergsland",
@@ -13655,7 +14209,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "N2.8",
@@ -13678,6 +14233,7 @@
    "vicini": [],
    "tipo": "metodo",
    "prove": "non confermata",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Pagel",
@@ -13720,7 +14276,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "N2.10",
@@ -13744,7 +14301,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "N2.11",
@@ -13768,7 +14326,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "N2.12",
@@ -13790,7 +14349,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "N3.1",
@@ -13812,7 +14372,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "N3.2",
@@ -13837,6 +14398,7 @@
    "vicini": [],
    "tipo": "storia",
    "prove": "discussa",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Haak",
@@ -13889,7 +14451,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "N3.4",
@@ -13911,7 +14474,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "N3.5",
@@ -13933,7 +14497,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "N3.6",
@@ -13955,7 +14520,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "N3.7",
@@ -13977,7 +14543,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "N3.8",
@@ -14001,7 +14568,8 @@
     "con:F2.1"
    ],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "N3.9",
@@ -14023,7 +14591,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "N3.10",
@@ -14045,7 +14614,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "N3.11",
@@ -14069,7 +14639,8 @@
     "con:J1.2"
    ],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "N3.12",
@@ -14091,7 +14662,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O1.1",
@@ -14113,7 +14685,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O1.2",
@@ -14135,7 +14708,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O1.3",
@@ -14157,7 +14731,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O1.4",
@@ -14180,6 +14755,7 @@
    "vicini": [],
    "tipo": "descrizione",
    "prove": "discussa",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Gorenflo",
@@ -14224,7 +14800,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O1.6",
@@ -14246,7 +14823,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O1.7",
@@ -14268,7 +14846,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O1.8",
@@ -14290,7 +14869,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O2.1",
@@ -14312,7 +14892,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O2.2",
@@ -14334,7 +14915,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O2.3",
@@ -14356,7 +14938,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O2.4",
@@ -14380,7 +14963,8 @@
     "con:O3.6"
    ],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O2.5",
@@ -14405,7 +14989,8 @@
     "con:Q3.1"
    ],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O2.6",
@@ -14429,7 +15014,8 @@
     "con:R2.3"
    ],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O2.7",
@@ -14451,7 +15037,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O2.8",
@@ -14473,7 +15060,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O2.9",
@@ -14496,6 +15084,7 @@
    "vicini": [],
    "tipo": "descrizione",
    "prove": "discussa",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Robbeets",
@@ -14539,7 +15128,8 @@
     "con:G4.6"
    ],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O2.11",
@@ -14563,7 +15153,8 @@
     "con:I4.3"
    ],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O2.12",
@@ -14587,7 +15178,8 @@
     "con:D4.1"
    ],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O2.13",
@@ -14609,7 +15201,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O2.14",
@@ -14631,7 +15224,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O2.15",
@@ -14655,7 +15249,8 @@
     "con:R1.2"
    ],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O3.1",
@@ -14679,7 +15274,8 @@
     "con:N1.3"
    ],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O3.2",
@@ -14701,7 +15297,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O3.3",
@@ -14723,7 +15320,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O3.4",
@@ -14747,7 +15345,8 @@
     "con:R4.4"
    ],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O3.5",
@@ -14769,7 +15368,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O3.6",
@@ -14793,7 +15393,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O3.7",
@@ -14815,7 +15416,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O3.8",
@@ -14839,7 +15441,8 @@
     "con:R7.3"
    ],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O4.1",
@@ -14863,7 +15466,8 @@
     "con:R6.4"
    ],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O4.2",
@@ -14885,7 +15489,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O4.3",
@@ -14911,7 +15516,8 @@
     "con:R6.3"
    ],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O4.4",
@@ -14933,7 +15539,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O4.5",
@@ -14957,7 +15564,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O4.6",
@@ -14979,7 +15587,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O4.7",
@@ -15003,7 +15612,8 @@
     "con:R3.8"
    ],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O4.8",
@@ -15027,7 +15637,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O4.9",
@@ -15049,7 +15660,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O4.10",
@@ -15071,7 +15683,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O5.1",
@@ -15093,7 +15706,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O5.2",
@@ -15115,7 +15729,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O5.3",
@@ -15137,7 +15752,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O5.4",
@@ -15161,7 +15777,8 @@
     "con:R4.10"
    ],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O5.5",
@@ -15183,7 +15800,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O5.6",
@@ -15207,7 +15825,8 @@
     "log:T4.3"
    ],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O5.7",
@@ -15229,7 +15848,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O5.8",
@@ -15253,7 +15873,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "O5.9",
@@ -15275,7 +15896,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "P1.1",
@@ -15301,7 +15923,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "P1.2",
@@ -15323,7 +15946,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "P1.3",
@@ -15345,7 +15969,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "P1.4",
@@ -15369,7 +15994,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "P1.5",
@@ -15391,7 +16017,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "P1.6",
@@ -15415,7 +16042,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "P2.1",
@@ -15439,7 +16067,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "P2.2",
@@ -15463,7 +16092,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "P2.3",
@@ -15487,7 +16117,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "P2.4",
@@ -15509,7 +16140,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "P2.5",
@@ -15533,7 +16165,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "P2.6",
@@ -15557,7 +16190,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "P2.7",
@@ -15579,7 +16213,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "P2.8",
@@ -15603,7 +16238,8 @@
     "inf:B1.1"
    ],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "P2.9",
@@ -15625,7 +16261,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "P2.10",
@@ -15650,6 +16287,7 @@
    ],
    "tipo": "descrizione",
    "prove": "discussa",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Kay",
@@ -15698,7 +16336,8 @@
     "log:O5.3"
    ],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "P3.1",
@@ -15720,7 +16359,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "P3.2",
@@ -15745,6 +16385,7 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "ridimensionata",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Verkerk",
@@ -15789,6 +16430,7 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "discussa",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Evans",
@@ -15822,7 +16464,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "P3.5",
@@ -15848,7 +16491,8 @@
     "inf:A8.1.2"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "P3.6",
@@ -15873,6 +16517,7 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "discussa",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Lupyan",
@@ -15929,7 +16574,8 @@
     "log:T3.4"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "Q1.1",
@@ -15951,7 +16597,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "Q1.2",
@@ -15973,7 +16620,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "Q1.3",
@@ -15997,7 +16645,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "Q1.4",
@@ -16019,7 +16668,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "Q1.5",
@@ -16041,7 +16691,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "Q1.6",
@@ -16063,7 +16714,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "Q1.7",
@@ -16085,7 +16737,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "Q1.8",
@@ -16107,7 +16760,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "Q1.9",
@@ -16129,7 +16783,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "Q1.10",
@@ -16151,7 +16806,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "Q1.11",
@@ -16173,7 +16829,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "storia",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "Q2.1",
@@ -16195,7 +16852,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "Q2.2",
@@ -16217,7 +16875,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "Q2.3",
@@ -16239,7 +16898,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "Q2.4",
@@ -16261,7 +16921,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "Q2.5",
@@ -16283,7 +16944,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "Q2.6",
@@ -16305,7 +16967,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "Q2.7",
@@ -16329,7 +16992,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "Q2.8",
@@ -16351,7 +17015,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "Q2.9",
@@ -16375,7 +17040,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "Q2.10",
@@ -16397,7 +17063,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "Q3.1",
@@ -16419,7 +17086,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "Q3.2",
@@ -16441,7 +17109,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "Q3.3",
@@ -16463,7 +17132,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "Q3.4",
@@ -16485,7 +17155,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "Q3.5",
@@ -16507,7 +17178,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "Q3.6",
@@ -16529,7 +17201,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "Q3.7",
@@ -16553,7 +17226,8 @@
     "psi:R3.8"
    ],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "Q3.8",
@@ -16575,7 +17249,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "Q4.1",
@@ -16599,7 +17274,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "Q4.2",
@@ -16621,7 +17297,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "Q4.3",
@@ -16643,7 +17320,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "Q4.4",
@@ -16665,7 +17343,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "Q4.5",
@@ -16687,7 +17366,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "Q4.6",
@@ -16709,7 +17389,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "Q4.7",
@@ -16733,7 +17414,8 @@
     "con:R5.6"
    ],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "Q4.8",
@@ -16755,7 +17437,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "Q4.9",
@@ -16777,7 +17460,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "Q4.10",
@@ -16799,7 +17483,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "Q4.11",
@@ -16821,7 +17506,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "Q4.12",
@@ -16843,7 +17529,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "Q4.13",
@@ -16865,7 +17552,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "Q4.14",
@@ -16889,7 +17577,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "descrizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "R1.1",
@@ -16913,7 +17602,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "R1.2",
@@ -16937,7 +17627,8 @@
     "psi:J1.3"
    ],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "R1.3",
@@ -16962,6 +17653,7 @@
    "vicini": [],
    "tipo": "ricerca",
    "prove": "replicata",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Saffran",
@@ -17004,7 +17696,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "R1.5",
@@ -17026,7 +17719,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "R1.6",
@@ -17048,7 +17742,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "R1.7",
@@ -17075,7 +17770,8 @@
     "log:U1.12"
    ],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "R1.8",
@@ -17100,6 +17796,7 @@
    "vicini": [],
    "tipo": "ricerca",
    "prove": "replicata",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Byers-Heinlein",
@@ -17134,6 +17831,7 @@
    "vicini": [],
    "tipo": "ricerca",
    "prove": "discussa",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Sperry",
@@ -17180,7 +17878,8 @@
     "psi:A4.4"
    ],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "R1.11",
@@ -17202,7 +17901,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "R1.12",
@@ -17226,7 +17926,8 @@
     "psi:J1.13"
    ],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "R1.13",
@@ -17251,6 +17952,7 @@
    "vicini": [],
    "tipo": "ricerca",
    "prove": "discussa",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Hartshorne",
@@ -17296,7 +17998,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "R2.2",
@@ -17320,7 +18023,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "R2.3",
@@ -17342,7 +18046,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "R2.4",
@@ -17367,6 +18072,7 @@
    ],
    "tipo": "ricerca",
    "prove": "replicata",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Shain",
@@ -17403,6 +18109,7 @@
    "vicini": [],
    "tipo": "ricerca",
    "prove": "non confermata",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "DeLong",
@@ -17446,6 +18153,7 @@
    "vicini": [],
    "tipo": "ricerca",
    "prove": "replicata",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Mahowald",
@@ -17489,7 +18197,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "R2.8",
@@ -17513,7 +18222,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "R2.9",
@@ -17540,7 +18250,8 @@
     "con:B3.2"
    ],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "R2.10",
@@ -17562,7 +18273,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "R3.1",
@@ -17586,7 +18298,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "R3.2",
@@ -17609,6 +18322,7 @@
    "vicini": [],
    "tipo": "ricerca",
    "prove": "smentita in parte",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Gajardo-Vidal",
@@ -17653,7 +18367,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "R3.4",
@@ -17677,7 +18392,8 @@
     "psi:J1.10"
    ],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "R3.5",
@@ -17703,7 +18419,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "R3.6",
@@ -17725,7 +18442,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "R3.7",
@@ -17747,7 +18465,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "R4.1",
@@ -17769,7 +18488,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "R4.2",
@@ -17791,7 +18511,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "R4.3",
@@ -17816,6 +18537,7 @@
    ],
    "tipo": "ricerca",
    "prove": "smentita in parte",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Byers-Heinlein",
@@ -17852,6 +18574,7 @@
    ],
    "tipo": "ricerca",
    "prove": "discussa",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Mukadam",
@@ -17894,7 +18617,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "R4.6",
@@ -17919,6 +18643,7 @@
    ],
    "tipo": "ricerca",
    "prove": "discussa",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Circi",
@@ -17952,7 +18677,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "R4.8",
@@ -17974,7 +18700,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "R5.1",
@@ -17998,7 +18725,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "R5.2",
@@ -18022,7 +18750,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "R5.3",
@@ -18046,7 +18775,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "R5.4",
@@ -18068,7 +18798,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "R5.5",
@@ -18090,7 +18821,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "R5.6",
@@ -18114,7 +18846,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "R5.7",
@@ -18136,7 +18869,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "S1.1",
@@ -18158,7 +18892,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "S1.2",
@@ -18180,7 +18915,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "S1.3",
@@ -18202,7 +18938,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "S1.4",
@@ -18224,7 +18961,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "S1.5",
@@ -18246,7 +18984,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "S1.6",
@@ -18268,7 +19007,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "S1.7",
@@ -18292,7 +19032,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "S1.8",
@@ -18314,7 +19055,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "S1.9",
@@ -18336,7 +19078,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "S1.10",
@@ -18360,7 +19103,8 @@
     "psi:J4.10"
    ],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "S2.1",
@@ -18384,7 +19128,8 @@
     "psi:P1.4"
    ],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "S2.2",
@@ -18406,7 +19151,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "S2.3",
@@ -18429,6 +19175,7 @@
    "vicini": [],
    "tipo": "ricerca",
    "prove": "discussa",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Lev-Ari",
@@ -18470,7 +19217,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "S2.5",
@@ -18492,7 +19240,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "S2.6",
@@ -18514,7 +19263,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "S2.7",
@@ -18536,7 +19286,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "S2.8",
@@ -18558,7 +19309,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "S3.1",
@@ -18580,7 +19332,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "S3.2",
@@ -18603,6 +19356,7 @@
    "vicini": [],
    "tipo": "ricerca",
    "prove": "replicata",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Glim",
@@ -18645,7 +19399,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "S3.4",
@@ -18669,7 +19424,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "S3.5",
@@ -18691,7 +19447,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "S3.6",
@@ -18715,7 +19472,8 @@
     "log:B6.3"
    ],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "S4.1",
@@ -18737,7 +19495,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "S4.2",
@@ -18759,7 +19518,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "S4.3",
@@ -18783,7 +19543,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "S4.4",
@@ -18805,7 +19566,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "S4.5",
@@ -18829,7 +19591,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "S4.6",
@@ -18851,7 +19614,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "S4.7",
@@ -18873,7 +19637,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "S5.1",
@@ -18895,7 +19660,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "S5.2",
@@ -18917,7 +19683,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "S5.3",
@@ -18939,7 +19706,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "S5.4",
@@ -18963,7 +19731,8 @@
     "con:R6.4"
    ],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "S5.5",
@@ -18985,7 +19754,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "S5.6",
@@ -19007,7 +19777,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "S5.7",
@@ -19031,7 +19802,8 @@
     "con:R1.2"
    ],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "S5.8",
@@ -19055,7 +19827,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "T1.1",
@@ -19082,6 +19855,7 @@
    ],
    "tipo": "ricerca",
    "prove": "discussa",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Regier",
@@ -19119,6 +19893,7 @@
    "vicini": [],
    "tipo": "ricerca",
    "prove": "discussa",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Winawer",
@@ -19163,6 +19938,7 @@
    "vicini": [],
    "tipo": "ricerca",
    "prove": "non confermata",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Chen",
@@ -19206,6 +19982,7 @@
    "vicini": [],
    "tipo": "ricerca",
    "prove": "discussa",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Li",
@@ -19251,6 +20028,7 @@
    "vicini": [],
    "tipo": "ricerca",
    "prove": "ridimensionata",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Samuel",
@@ -19287,6 +20065,7 @@
    "vicini": [],
    "tipo": "ricerca",
    "prove": "discussa",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Roberts",
@@ -19320,7 +20099,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "T1.8",
@@ -19342,7 +20122,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "T1.9",
@@ -19368,7 +20149,8 @@
     "con:G3.8"
    ],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "T2.1",
@@ -19390,7 +20172,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "T2.2",
@@ -19412,7 +20195,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "T2.3",
@@ -19434,7 +20218,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "T2.4",
@@ -19456,7 +20241,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "T2.5",
@@ -19480,7 +20266,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "T2.6",
@@ -19502,7 +20289,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "T2.7",
@@ -19526,7 +20314,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "T3.1",
@@ -19552,7 +20341,8 @@
     "con:F2.1"
    ],
    "tipo": "tradizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "T3.2",
@@ -19574,7 +20364,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "T3.3",
@@ -19596,7 +20387,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "T3.4",
@@ -19624,7 +20416,8 @@
     "con:P4.12"
    ],
    "tipo": "tradizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "T3.5",
@@ -19650,7 +20443,8 @@
     "con:R4.10"
    ],
    "tipo": "tradizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "T3.6",
@@ -19674,7 +20468,8 @@
     "con:F2.6"
    ],
    "tipo": "tradizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "T4.1",
@@ -19696,7 +20491,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "T4.2",
@@ -19718,7 +20514,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "T4.3",
@@ -19742,7 +20539,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "T4.4",
@@ -19771,7 +20569,8 @@
     "con:E2.3"
    ],
    "tipo": "tradizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "T4.5",
@@ -19798,7 +20597,8 @@
     "con:I2.3"
    ],
    "tipo": "tradizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "T4.6",
@@ -19823,7 +20623,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "T4.7",
@@ -19847,7 +20648,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "T4.8",
@@ -19874,7 +20676,8 @@
     "con:N1.3"
    ],
    "tipo": "tradizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "T4.9",
@@ -19900,7 +20703,8 @@
     "con:P2.16"
    ],
    "tipo": "tradizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "T4.10",
@@ -19926,7 +20730,8 @@
     "con:Q2.4"
    ],
    "tipo": "tradizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "T4.11",
@@ -19950,7 +20755,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "tradizione",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "T5.1",
@@ -19974,7 +20780,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "T5.2",
@@ -19996,7 +20803,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "T5.3",
@@ -20023,7 +20831,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "T5.4",
@@ -20049,7 +20858,8 @@
     "con:V7.3"
    ],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "T5.5",
@@ -20073,7 +20883,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "U1.1",
@@ -20097,7 +20908,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "U1.2",
@@ -20121,7 +20933,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "U1.3",
@@ -20145,7 +20958,8 @@
     "inf:P2.3"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "U1.4",
@@ -20169,7 +20983,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "U1.5",
@@ -20193,7 +21008,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "U1.6",
@@ -20223,7 +21039,8 @@
     "log:A2.5"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "U1.7",
@@ -20251,7 +21068,8 @@
     "log:L6.1"
    ],
    "tipo": "teoria",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "U2.1",
@@ -20273,7 +21091,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "U2.2",
@@ -20297,7 +21116,8 @@
     "inf:A8.1.2"
    ],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "U2.3",
@@ -20323,7 +21143,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "U2.4",
@@ -20350,7 +21171,8 @@
     "inf:P5.4"
    ],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "U2.5",
@@ -20374,7 +21196,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "U2.6",
@@ -20398,7 +21221,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "U3.1",
@@ -20422,7 +21246,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "U3.2",
@@ -20450,7 +21275,8 @@
     "inf:P3.2"
    ],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "U3.3",
@@ -20475,7 +21301,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "U3.4",
@@ -20499,7 +21326,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "U3.5",
@@ -20523,7 +21351,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "U3.6",
@@ -20548,7 +21377,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "U3.7",
@@ -20573,7 +21403,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "U3.8",
@@ -20599,7 +21430,8 @@
     "inf:P7.1"
    ],
    "tipo": "metodo",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "U4.1",
@@ -20623,7 +21455,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "U4.2",
@@ -20652,6 +21485,7 @@
    ],
    "tipo": "ricerca",
    "prove": "discussa",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Dentella",
@@ -20698,7 +21532,8 @@
     "log:Q6.4"
    ],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "U4.4",
@@ -20720,7 +21555,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "U4.5",
@@ -20744,7 +21580,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "U4.6",
@@ -20768,7 +21605,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "U4.7",
@@ -20793,6 +21631,7 @@
    ],
    "tipo": "ricerca",
    "prove": "discussa",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Liang",
@@ -20835,7 +21674,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "U4.9",
@@ -20859,7 +21699,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "U4.10",
@@ -20883,7 +21724,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "U4.11",
@@ -20911,7 +21753,8 @@
     "log:B8.4"
    ],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "U4.12",
@@ -20935,7 +21778,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "ricerca",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "V1.1",
@@ -20959,7 +21803,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "V1.2",
@@ -20981,7 +21826,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "V1.3",
@@ -21004,6 +21850,7 @@
    "vicini": [],
    "tipo": "pratica",
    "prove": "replicata",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Goo",
@@ -21037,6 +21884,7 @@
    "vicini": [],
    "tipo": "pratica",
    "prove": "replicata",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Li",
@@ -21071,7 +21919,8 @@
     "psi:G3.2"
    ],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "V1.6",
@@ -21094,6 +21943,7 @@
    "vicini": [],
    "tipo": "pratica",
    "prove": "replicata",
+   "sostiene": [],
    "fonti": [
     {
      "autore": "Hamada",
@@ -21135,7 +21985,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "V1.8",
@@ -21157,7 +22008,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "V1.9",
@@ -21179,7 +22031,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "V1.10",
@@ -21201,7 +22054,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "V1.11",
@@ -21225,7 +22079,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "V1.12",
@@ -21247,7 +22102,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "V1.13",
@@ -21273,7 +22129,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "V1.14",
@@ -21297,7 +22154,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "V1.15",
@@ -21321,7 +22179,8 @@
     "psi:R1.10"
    ],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "V2.1",
@@ -21343,7 +22202,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "V2.2",
@@ -21365,7 +22225,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "V2.3",
@@ -21391,7 +22252,8 @@
     "con:Q3.6"
    ],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "V2.4",
@@ -21419,7 +22281,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "V2.5",
@@ -21446,7 +22309,8 @@
     "con:G1.8"
    ],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "V2.6",
@@ -21468,7 +22332,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "V2.7",
@@ -21490,7 +22355,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "V2.8",
@@ -21517,7 +22383,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "V2.9",
@@ -21541,7 +22408,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "V2.10",
@@ -21565,7 +22433,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "V2.11",
@@ -21587,7 +22456,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "V2.12",
@@ -21611,7 +22481,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "V3.1",
@@ -21635,7 +22506,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "V3.2",
@@ -21659,7 +22531,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "V3.3",
@@ -21681,7 +22554,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "V3.4",
@@ -21703,7 +22577,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "V3.5",
@@ -21725,7 +22600,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "V3.6",
@@ -21747,7 +22623,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "V3.7",
@@ -21771,7 +22648,8 @@
     "inf:P8.6"
    ],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "V4.1",
@@ -21793,7 +22671,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "V4.2",
@@ -21819,7 +22698,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "V4.3",
@@ -21845,7 +22725,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "V4.4",
@@ -21867,7 +22748,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "V4.5",
@@ -21889,7 +22771,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "V4.6",
@@ -21913,7 +22796,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "V5.1",
@@ -21935,7 +22819,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "V5.2",
@@ -21957,7 +22842,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "V5.3",
@@ -21981,7 +22867,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "V5.4",
@@ -22003,7 +22890,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "V5.5",
@@ -22027,7 +22915,8 @@
     "inf:Q8.7"
    ],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "V5.6",
@@ -22049,7 +22938,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "W1.1",
@@ -22071,7 +22961,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "W1.2",
@@ -22095,7 +22986,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "W1.3",
@@ -22119,7 +23011,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "W1.4",
@@ -22143,7 +23036,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "W1.5",
@@ -22167,7 +23061,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "W1.6",
@@ -22189,7 +23084,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "W1.7",
@@ -22211,7 +23107,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "W1.8",
@@ -22233,7 +23130,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "W2.1",
@@ -22255,7 +23153,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "W2.2",
@@ -22277,7 +23176,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "W2.3",
@@ -22299,7 +23199,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "W2.4",
@@ -22323,7 +23224,8 @@
     "inf:P4.2"
    ],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "W2.5",
@@ -22345,7 +23247,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "W2.6",
@@ -22367,7 +23270,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "W2.7",
@@ -22391,7 +23295,8 @@
     "log:B1.1"
    ],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "W2.8",
@@ -22413,7 +23318,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "W2.9",
@@ -22435,7 +23341,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "W2.10",
@@ -22457,7 +23364,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "W2.11",
@@ -22479,7 +23387,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "W3.1",
@@ -22505,7 +23414,8 @@
     "log:W4.2"
    ],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "W3.2",
@@ -22529,7 +23439,8 @@
     "inf:P1.8"
    ],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "W3.3",
@@ -22553,7 +23464,8 @@
     "psi:J1.1"
    ],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "W3.4",
@@ -22579,7 +23491,8 @@
     "con:A7.8"
    ],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "W3.5",
@@ -22601,7 +23514,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "W3.6",
@@ -22625,7 +23539,8 @@
     "con:B5.2"
    ],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "W3.7",
@@ -22647,7 +23562,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "W3.8",
@@ -22669,7 +23585,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "W4.1",
@@ -22691,7 +23608,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "W4.2",
@@ -22713,7 +23631,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "W4.3",
@@ -22737,7 +23656,8 @@
     "inf:W1.1"
    ],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "W4.4",
@@ -22759,7 +23679,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "W4.5",
@@ -22781,7 +23702,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "W4.6",
@@ -22803,7 +23725,8 @@
    "agganci": [],
    "vicini": [],
    "tipo": "pratica",
-   "prove": ""
+   "prove": "",
+   "sostiene": []
   }
  ]
 }

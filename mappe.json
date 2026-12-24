@@ -551,5 +551,63 @@
     }
    }
   ]
+ },
+ "supporto": {
+  "codice": "sup",
+  "nome": "Saperi di supporto",
+  "stato": "attiva",
+  "versione": "0.1.0",
+  "cartella": "supporto",
+  "supporto": true,
+  "gruppi": [
+   {
+    "nome": "Numeri, materia, Terra",
+    "aree": {
+     "A": "Matematica",
+     "B": "Fisica e cielo",
+     "C": "Chimica, Terra, clima"
+    }
+   },
+   {
+    "nome": "Vita e corpo",
+    "aree": {
+     "D": "Biologia",
+     "E": "Corpo umano",
+     "F": "Medicina"
+    }
+   },
+   {
+    "nome": "Società",
+    "aree": {
+     "G": "Antropologia",
+     "H": "Sociologia",
+     "I": "Economia",
+     "J": "Diritto e politica"
+    }
+   },
+   {
+    "nome": "Tempo e luoghi",
+    "aree": {
+     "K": "Storia",
+     "L": "Geografia"
+    }
+   },
+   {
+    "nome": "Arti, lettere, religioni",
+    "aree": {
+     "M": "Arte e immagine",
+     "N": "Musica, danza, teatro",
+     "O": "Letteratura",
+     "P": "Religioni"
+    }
+   },
+   {
+    "nome": "Scuola e vita pratica",
+    "aree": {
+     "Q": "Scuola e pedagogia",
+     "R": "Tecnica e vita pratica"
+    }
+   }
+  ]
  }
 }

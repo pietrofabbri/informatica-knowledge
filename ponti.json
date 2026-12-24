@@ -551,6 +551,64 @@
      }
     }
    ]
+  },
+  "supporto": {
+   "codice": "sup",
+   "nome": "Saperi di supporto",
+   "stato": "attiva",
+   "versione": "0.1.0",
+   "cartella": "supporto",
+   "supporto": true,
+   "gruppi": [
+    {
+     "nome": "Numeri, materia, Terra",
+     "aree": {
+      "A": "Matematica",
+      "B": "Fisica e cielo",
+      "C": "Chimica, Terra, clima"
+     }
+    },
+    {
+     "nome": "Vita e corpo",
+     "aree": {
+      "D": "Biologia",
+      "E": "Corpo umano",
+      "F": "Medicina"
+     }
+    },
+    {
+     "nome": "Società",
+     "aree": {
+      "G": "Antropologia",
+      "H": "Sociologia",
+      "I": "Economia",
+      "J": "Diritto e politica"
+     }
+    },
+    {
+     "nome": "Tempo e luoghi",
+     "aree": {
+      "K": "Storia",
+      "L": "Geografia"
+     }
+    },
+    {
+     "nome": "Arti, lettere, religioni",
+     "aree": {
+      "M": "Arte e immagine",
+      "N": "Musica, danza, teatro",
+      "O": "Letteratura",
+      "P": "Religioni"
+     }
+    },
+    {
+     "nome": "Scuola e vita pratica",
+     "aree": {
+      "Q": "Scuola e pedagogia",
+      "R": "Tecnica e vita pratica"
+     }
+    }
+   ]
   }
  },
  "ponti": [
@@ -23555,6 +23613,6670 @@
    "a": "log:W3.13",
    "titolo_a": "La logica in Italia nel Novecento",
    "tipo": "vicino"
+  },
+  {
+   "da": "sup:A1.1",
+   "titolo_da": "Geometria euclidea: punti, rette, angoli, triangoli",
+   "a": "cla:V3.1",
+   "titolo_a": "Ordini, tempio, teatro",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A1.1",
+   "titolo_da": "Geometria euclidea: punti, rette, angoli, triangoli",
+   "a": "cla:V4.1",
+   "titolo_a": "Euclide e la dimostrazione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A1.1",
+   "titolo_da": "Geometria euclidea: punti, rette, angoli, triangoli",
+   "a": "cla:V4.3",
+   "titolo_a": "Eratostene misura la Terra",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A1.1",
+   "titolo_da": "Geometria euclidea: punti, rette, angoli, triangoli",
+   "a": "inf:Q1.8",
+   "titolo_a": "Poligoni e stelle con la tartaruga: angoli esterni",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A1.1",
+   "titolo_da": "Geometria euclidea: punti, rette, angoli, triangoli",
+   "a": "inf:S12.3",
+   "titolo_a": "Geometria dinamica (GeoGebra)",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A1.1",
+   "titolo_da": "Geometria euclidea: punti, rette, angoli, triangoli",
+   "a": "log:F1.8",
+   "titolo_a": "Il metodo assiomatico, da Euclide a Hilbert",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A1.2",
+   "titolo_da": "Cerchio, sfera, longitudine e latitudine",
+   "a": "cla:V4.3",
+   "titolo_a": "Eratostene misura la Terra",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A1.2",
+   "titolo_da": "Cerchio, sfera, longitudine e latitudine",
+   "a": "cla:V4.4",
+   "titolo_a": "Astronomia: sfere, epicicli, Aristarco",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A1.2",
+   "titolo_da": "Cerchio, sfera, longitudine e latitudine",
+   "a": "con:R6.6",
+   "titolo_a": "Navigazione polinesiana come attenzione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A1.2",
+   "titolo_da": "Cerchio, sfera, longitudine e latitudine",
+   "a": "inf:S6.1",
+   "titolo_a": "Dati geografici: coordinate e proiezioni cartografiche",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A1.3",
+   "titolo_da": "Similitudine, proporzioni, rapporto aureo",
+   "a": "cla:V3.1",
+   "titolo_a": "Ordini, tempio, teatro",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A1.3",
+   "titolo_da": "Similitudine, proporzioni, rapporto aureo",
+   "a": "con:S8.1",
+   "titolo_a": "Spazi che invitano alla quiete: luce, soglia, proporzione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A1.3",
+   "titolo_da": "Similitudine, proporzioni, rapporto aureo",
+   "a": "inf:A4.2.5",
+   "titolo_a": "La successione di Fibonacci e il rapporto aureo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A1.3",
+   "titolo_da": "Similitudine, proporzioni, rapporto aureo",
+   "a": "inf:Q2.3",
+   "titolo_a": "Telecamera e proiezione prospettica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A1.4",
+   "titolo_da": "Postulato delle parallele e geometrie curve",
+   "a": "fil:K3.10",
+   "titolo_a": "Spazio: contenitore o relazioni?",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A1.4",
+   "titolo_da": "Postulato delle parallele e geometrie curve",
+   "a": "log:F1.9",
+   "titolo_a": "Geometrie non euclidee: assiomi diversi, mondi coerenti",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A1.5",
+   "titolo_da": "Simmetrie e trasformazioni",
+   "a": "con:B11.6",
+   "titolo_a": "Frattali, simmetrie, ritmi: forme che trattengono lo sguardo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A1.5",
+   "titolo_da": "Simmetrie e trasformazioni",
+   "a": "inf:Q1.4",
+   "titolo_a": "Trasformazioni 2D: traslazione, rotazione, scala",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A1.5",
+   "titolo_da": "Simmetrie e trasformazioni",
+   "a": "log:H1.7",
+   "titolo_a": "Automorfismi e indefinibilità",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A1.6",
+   "titolo_da": "Prospettiva: proiettare lo spazio su un piano",
+   "a": "inf:Q2.3",
+   "titolo_a": "Telecamera e proiezione prospettica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A1.6",
+   "titolo_da": "Prospettiva: proiettare lo spazio su un piano",
+   "a": "psi:E2.4",
+   "titolo_a": "Profondità e distanza",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A1.7",
+   "titolo_da": "Distanza e spazi metrici",
+   "a": "log:H6.4",
+   "titolo_a": "Logica continua per strutture metriche",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A1.7",
+   "titolo_da": "Distanza e spazi metrici",
+   "a": "log:J8.1",
+   "titolo_a": "Spazi polacchi e insiemi boreliani",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A1.8",
+   "titolo_da": "Topologia: aperti, continuità, compattezza",
+   "a": "log:H4.1",
+   "titolo_a": "Tipi e spazi di tipi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A1.8",
+   "titolo_da": "Topologia: aperti, continuità, compattezza",
+   "a": "log:J8.1",
+   "titolo_a": "Spazi polacchi e insiemi boreliani",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A1.8",
+   "titolo_da": "Topologia: aperti, continuità, compattezza",
+   "a": "log:K1.5",
+   "titolo_a": "Teorema di rappresentazione di Stone",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A1.8",
+   "titolo_da": "Topologia: aperti, continuità, compattezza",
+   "a": "log:K3.5",
+   "titolo_a": "Topos e logica interna",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A1.8",
+   "titolo_da": "Topologia: aperti, continuità, compattezza",
+   "a": "log:L6.5",
+   "titolo_a": "Logiche spaziali e topologiche",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A1.8",
+   "titolo_da": "Topologia: aperti, continuità, compattezza",
+   "a": "log:N1.7",
+   "titolo_a": "Semantica topologica e di Beth",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A2.1",
+   "titolo_da": "Induzione e numeri naturali: l'idea",
+   "a": "inf:A1.1.1",
+   "titolo_a": "Numeri naturali: successore, operazioni, ordinamento",
+   "tipo": "richiede"
+  },
+  {
+   "da": "sup:A2.1",
+   "titolo_da": "Induzione e numeri naturali: l'idea",
+   "a": "log:F3.1",
+   "titolo_a": "Principio di induzione sui naturali",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A2.1",
+   "titolo_da": "Induzione e numeri naturali: l'idea",
+   "a": "log:J4.1",
+   "titolo_a": "Buoni ordini",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A2.1",
+   "titolo_da": "Induzione e numeri naturali: l'idea",
+   "a": "psi:M2.15",
+   "titolo_a": "Numeri: come nasce il contare",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A2.2",
+   "titolo_da": "Anelli, ideali, polinomi",
+   "a": "inf:A4.4.3",
+   "titolo_a": "Anelli e campi; ℤₚ",
+   "tipo": "richiede"
+  },
+  {
+   "da": "sup:A2.2",
+   "titolo_da": "Anelli, ideali, polinomi",
+   "a": "log:H3.4",
+   "titolo_a": "Campi algebricamente chiusi e principio di Lefschetz",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A2.2",
+   "titolo_da": "Anelli, ideali, polinomi",
+   "a": "log:H6.3",
+   "titolo_a": "Campi valutati, p-adici e principio di Ax-Kochen",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A2.2",
+   "titolo_da": "Anelli, ideali, polinomi",
+   "a": "log:K1.4",
+   "titolo_a": "Filtri, ideali, ultrafiltri",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A2.3",
+   "titolo_da": "Numeri algebrici e trascendenti; equazioni diofantee",
+   "a": "log:H6.2",
+   "titolo_a": "Applicazioni alla teoria dei numeri (Pila-Wilkie, André-Oort)",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A2.3",
+   "titolo_da": "Numeri algebrici e trascendenti; equazioni diofantee",
+   "a": "log:I3.5",
+   "titolo_a": "Decimo problema di Hilbert (teorema MRDP)",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A2.4",
+   "titolo_da": "Numeri p-adici",
+   "a": "log:H6.3",
+   "titolo_a": "Campi valutati, p-adici e principio di Ax-Kochen",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A2.5",
+   "titolo_da": "Presentare un gruppo con generatori e relazioni",
+   "a": "inf:A4.4.2",
+   "titolo_a": "Gruppi, gruppi ciclici",
+   "tipo": "richiede"
+  },
+  {
+   "da": "sup:A2.5",
+   "titolo_da": "Presentare un gruppo con generatori e relazioni",
+   "a": "log:I3.4",
+   "titolo_a": "Problema della parola per i gruppi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A2.6",
+   "titolo_da": "Spazi vettoriali con prodotto scalare di dimensione infinita",
+   "a": "inf:A5.2.1",
+   "titolo_a": "Spazio vettoriale, indipendenza lineare, base, dimensione",
+   "tipo": "richiede"
+  },
+  {
+   "da": "sup:A2.6",
+   "titolo_da": "Spazi vettoriali con prodotto scalare di dimensione infinita",
+   "a": "inf:C15.5",
+   "titolo_a": "Postulati della meccanica quantistica (formalismo)",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A2.6",
+   "titolo_da": "Spazi vettoriali con prodotto scalare di dimensione infinita",
+   "a": "log:K2.5",
+   "titolo_a": "Reticoli ortomodulari e logica quantistica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A2.6",
+   "titolo_da": "Spazi vettoriali con prodotto scalare di dimensione infinita",
+   "a": "log:O5.1",
+   "titolo_a": "Logica quantistica: la distributività in discussione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A3.1",
+   "titolo_da": "Misura e probabilità: perché non tutto si può misurare",
+   "a": "inf:A7.2.2",
+   "titolo_a": "Definizioni di probabilità (classica, frequentista, soggettiva); assiomi",
+   "tipo": "richiede"
+  },
+  {
+   "da": "sup:A3.1",
+   "titolo_da": "Misura e probabilità: perché non tutto si può misurare",
+   "a": "log:I4.6",
+   "titolo_a": "Casualità algoritmica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A3.1",
+   "titolo_da": "Misura e probabilità: perché non tutto si può misurare",
+   "a": "log:J5.7",
+   "titolo_a": "Conseguenze sorprendenti: Banach-Tarski",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A3.1",
+   "titolo_da": "Misura e probabilità: perché non tutto si può misurare",
+   "a": "log:J8.3",
+   "titolo_a": "Proprietà di regolarità",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A3.2",
+   "titolo_da": "Infinitesimi: dall'idea antica all'analisi",
+   "a": "inf:A6.1.3",
+   "titolo_a": "Limiti e comportamento asintotico",
+   "tipo": "richiede"
+  },
+  {
+   "da": "sup:A3.2",
+   "titolo_da": "Infinitesimi: dall'idea antica all'analisi",
+   "a": "cla:V4.2",
+   "titolo_a": "Archimede",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A3.2",
+   "titolo_da": "Infinitesimi: dall'idea antica all'analisi",
+   "a": "fil:B1.6",
+   "titolo_a": "Zenone: moto e molteplicità messi alla prova",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A3.2",
+   "titolo_da": "Infinitesimi: dall'idea antica all'analisi",
+   "a": "log:H2.5",
+   "titolo_a": "Analisi non standard di Robinson",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A3.3",
+   "titolo_da": "Zero come numero e come cifra",
+   "a": "inf:B2.1.1",
+   "titolo_a": "Sistemi additivi (numeri romani) e posizionali; la base",
+   "tipo": "richiede"
+  },
+  {
+   "da": "sup:A3.3",
+   "titolo_da": "Zero come numero e come cifra",
+   "a": "inf:B2.1.7",
+   "titolo_a": "Sistemi di numerazione di altre culture: babilonese (base 60), maya (base 20)",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A3.3",
+   "titolo_da": "Zero come numero e come cifra",
+   "a": "lin:P2.8",
+   "titolo_a": "Sistemi numerali: basi 10, 20, 60 e altre",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A3.3",
+   "titolo_da": "Zero come numero e come cifra",
+   "a": "san:I2.8",
+   "titolo_a": "Lo zero e il manoscritto di Bakhshali",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A3.4",
+   "titolo_da": "Combinatoria e giochi con le parole",
+   "a": "inf:A4.1.1",
+   "titolo_a": "Principi della somma e del prodotto; configurazioni possibili con n bit (2ⁿ)",
+   "tipo": "richiede"
+  },
+  {
+   "da": "sup:A3.4",
+   "titolo_da": "Combinatoria e giochi con le parole",
+   "a": "con:N2.11",
+   "titolo_a": "Abraham Abulafia: combinare le lettere",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A3.4",
+   "titolo_da": "Combinatoria e giochi con le parole",
+   "a": "lin:T4.6",
+   "titolo_a": "Combinare lettere: cabbala e altre pratiche",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A3.4",
+   "titolo_da": "Combinatoria e giochi con le parole",
+   "a": "san:K1.6",
+   "titolo_a": "Contare gli schemi: Piṅgala e la combinatoria",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A3.5",
+   "titolo_da": "Rischio e frequenze naturali",
+   "a": "inf:A7.1.2",
+   "titolo_a": "Distribuzioni di frequenza; tabelle e grafici",
+   "tipo": "richiede"
+  },
+  {
+   "da": "sup:A3.5",
+   "titolo_da": "Rischio e frequenze naturali",
+   "a": "psi:I3.15",
+   "titolo_a": "Vaghezza e probabilità: capire i numeri del rischio",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A3.5",
+   "titolo_da": "Rischio e frequenze naturali",
+   "a": "psi:I3.5",
+   "titolo_a": "Trascurare la frequenza di base",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A3.5",
+   "titolo_da": "Rischio e frequenze naturali",
+   "a": "psi:T1.10",
+   "titolo_a": "Dubbi sui vaccini",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A3.6",
+   "titolo_da": "Modelli matematici: che cosa si trascura",
+   "a": "inf:A6.4.1",
+   "titolo_a": "Modelli dinamici elementari: crescita e decadimento",
+   "tipo": "richiede"
+  },
+  {
+   "da": "sup:A3.6",
+   "titolo_da": "Modelli matematici: che cosa si trascura",
+   "a": "fil:P1.7",
+   "titolo_a": "Modelli e idealizzazioni: il falso che aiuta",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A3.6",
+   "titolo_da": "Modelli matematici: che cosa si trascura",
+   "a": "inf:S1.1",
+   "titolo_a": "Modello e simulazione: perché simulare",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:A3.6",
+   "titolo_da": "Modelli matematici: che cosa si trascura",
+   "a": "psi:W3.6",
+   "titolo_a": "Psicologia matematica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B1.1",
+   "titolo_da": "Forze e moto",
+   "a": "inf:C1.1",
+   "titolo_a": "Grandezze fisiche, unità SI, prefissi (milli, micro, nano)",
+   "tipo": "richiede"
+  },
+  {
+   "da": "sup:B1.1",
+   "titolo_da": "Forze e moto",
+   "a": "inf:Q3.3",
+   "titolo_a": "Collisioni e fisica semplice",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B1.1",
+   "titolo_da": "Forze e moto",
+   "a": "inf:R6.2.1",
+   "titolo_a": "Forze, coppie, inerzia",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B1.1",
+   "titolo_da": "Forze e moto",
+   "a": "inf:S5.1",
+   "titolo_a": "Simulare sistemi fisici: moto, gravitazione, problema degli N corpi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B1.2",
+   "titolo_da": "Leve, equilibrio, baricentro",
+   "a": "cla:V4.2",
+   "titolo_a": "Archimede",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B1.2",
+   "titolo_da": "Leve, equilibrio, baricentro",
+   "a": "con:L6.1",
+   "titolo_a": "Colonna, bacino, appoggi: stare seduti senza dolore",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B1.2",
+   "titolo_da": "Leve, equilibrio, baricentro",
+   "a": "con:L6.7",
+   "titolo_a": "Equilibrio, vista, vestibolo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B1.3",
+   "titolo_da": "Lavoro ed energia",
+   "a": "inf:C1.5",
+   "titolo_a": "Potenza ed energia elettrica; effetto Joule",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B1.3",
+   "titolo_da": "Lavoro ed energia",
+   "a": "inf:C13.1",
+   "titolo_a": "Consumo di un dispositivo: potenza, energia, capacità delle batterie (mAh, Wh)",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B1.3",
+   "titolo_da": "Lavoro ed energia",
+   "a": "inf:M8.1",
+   "titolo_a": "Consumo energetico del calcolo: misure e stime",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B1.4",
+   "titolo_da": "Calore e temperatura",
+   "a": "inf:C13.2",
+   "titolo_a": "Dissipazione termica: dissipatori, ventole, raffreddamento a liquido",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B1.4",
+   "titolo_da": "Calore e temperatura",
+   "a": "inf:S6.6",
+   "titolo_a": "Modelli climatici",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B1.5",
+   "titolo_da": "Entropia: perché il disordine cresce",
+   "a": "inf:A7.2.2",
+   "titolo_a": "Definizioni di probabilità (classica, frequentista, soggettiva); assiomi",
+   "tipo": "richiede"
+  },
+  {
+   "da": "sup:B1.5",
+   "titolo_da": "Entropia: perché il disordine cresce",
+   "a": "fil:P3.3",
+   "titolo_a": "Freccia del tempo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B1.5",
+   "titolo_da": "Entropia: perché il disordine cresce",
+   "a": "inf:A8.1.2",
+   "titolo_a": "Entropia di una sorgente",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B1.6",
+   "titolo_da": "Onde: frequenza, ampiezza, interferenza",
+   "a": "inf:B7.1",
+   "titolo_a": "Il suono: onda, frequenza, ampiezza, campo udibile",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B1.6",
+   "titolo_da": "Onde: frequenza, ampiezza, interferenza",
+   "a": "inf:C14.1",
+   "titolo_a": "Onde elettromagnetiche: frequenza, lunghezza d'onda, spettro",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B1.6",
+   "titolo_da": "Onde: frequenza, ampiezza, interferenza",
+   "a": "lin:D3.1",
+   "titolo_a": "Frequenza, ampiezza, durata nel parlato",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B1.6",
+   "titolo_da": "Onde: frequenza, ampiezza, interferenza",
+   "a": "psi:E3.1",
+   "titolo_a": "Udito e localizzazione dei suoni",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B1.7",
+   "titolo_da": "Risonanza e suoni armonici",
+   "a": "con:B5.9",
+   "titolo_a": "Suono, risonanza e musica rituale",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B1.7",
+   "titolo_da": "Risonanza e suoni armonici",
+   "a": "inf:S5.6",
+   "titolo_a": "La risonanza: dall'altalena ai ponti",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B1.7",
+   "titolo_da": "Risonanza e suoni armonici",
+   "a": "lin:D3.2",
+   "titolo_a": "Armoniche e formanti",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B1.8",
+   "titolo_da": "Luce: riflessione, rifrazione, colori",
+   "a": "inf:B5.1.1",
+   "titolo_a": "Luce, spettro visibile, percezione del colore (i coni)",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B1.8",
+   "titolo_da": "Luce: riflessione, rifrazione, colori",
+   "a": "inf:C14.3",
+   "titolo_a": "Fibra ottica: riflessione totale, fibre monomodali e multimodali",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B1.8",
+   "titolo_da": "Luce: riflessione, rifrazione, colori",
+   "a": "inf:Q2.8",
+   "titolo_a": "Ray tracing e path tracing",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B1.8",
+   "titolo_da": "Luce: riflessione, rifrazione, colori",
+   "a": "psi:E2.2",
+   "titolo_a": "Colore",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B1.9",
+   "titolo_da": "Pressione, liquidi, galleggiamento",
+   "a": "cla:V4.2",
+   "titolo_a": "Archimede",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B1.10",
+   "titolo_da": "Atomi: dall'idea antica alla prova",
+   "a": "cla:P2.2",
+   "titolo_a": "Lucrezio: la fisica in versi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B1.10",
+   "titolo_da": "Atomi: dall'idea antica alla prova",
+   "a": "fil:B1.8",
+   "titolo_a": "Democrito: atomi e vuoto",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B2.1",
+   "titolo_da": "Il moto apparente del cielo; stagioni",
+   "a": "cla:A2.2",
+   "titolo_a": "Contare gli anni: olimpiadi, consoli, fondazione di Roma",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B2.1",
+   "titolo_da": "Il moto apparente del cielo; stagioni",
+   "a": "cla:V4.4",
+   "titolo_a": "Astronomia: sfere, epicicli, Aristarco",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B2.1",
+   "titolo_da": "Il moto apparente del cielo; stagioni",
+   "a": "con:S7.4",
+   "titolo_a": "Notte, buio, stelle",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B2.1",
+   "titolo_da": "Il moto apparente del cielo; stagioni",
+   "a": "san:I2.9",
+   "titolo_a": "Astronomia e calendario",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B2.2",
+   "titolo_da": "Dal sistema geocentrico a Copernico, Galileo, Newton",
+   "a": "cla:W5.2",
+   "titolo_a": "Classici e scienze: leggere Lucrezio e Galileo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B2.2",
+   "titolo_da": "Dal sistema geocentrico a Copernico, Galileo, Newton",
+   "a": "fil:D1.1",
+   "titolo_a": "Bacone e Galileo: un nuovo modo di sapere",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B2.2",
+   "titolo_da": "Dal sistema geocentrico a Copernico, Galileo, Newton",
+   "a": "fil:P1.11",
+   "titolo_a": "Rivoluzioni e paradigmi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B2.3",
+   "titolo_da": "Gravità e orbite",
+   "a": "inf:S5.1",
+   "titolo_a": "Simulare sistemi fisici: moto, gravitazione, problema degli N corpi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B2.4",
+   "titolo_da": "Relatività: tempo e spazio dipendono da chi misura",
+   "a": "fil:K3.10",
+   "titolo_a": "Spazio: contenitore o relazioni?",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B2.4",
+   "titolo_da": "Relatività: tempo e spazio dipendono da chi misura",
+   "a": "fil:K3.6",
+   "titolo_a": "Il tempo scorre?",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B2.4",
+   "titolo_da": "Relatività: tempo e spazio dipendono da chi misura",
+   "a": "fil:K3.7",
+   "titolo_a": "Esistono passato e futuro?",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B2.4",
+   "titolo_da": "Relatività: tempo e spazio dipendono da chi misura",
+   "a": "fil:K3.9",
+   "titolo_a": "Viaggi nel tempo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B2.5",
+   "titolo_da": "Che cosa cambia con la fisica quantistica",
+   "a": "fil:P3.1",
+   "titolo_a": "Meccanica quantistica: che cosa dice del mondo?",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B2.5",
+   "titolo_da": "Che cosa cambia con la fisica quantistica",
+   "a": "inf:C15.1",
+   "titolo_a": "Quantizzazione dell'energia; il fotone",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B2.5",
+   "titolo_da": "Che cosa cambia con la fisica quantistica",
+   "a": "inf:T1.1",
+   "titolo_a": "Perché un computer quantistico: i limiti del calcolo classico e l'idea di Feynman",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B2.5",
+   "titolo_da": "Che cosa cambia con la fisica quantistica",
+   "a": "log:O5.1",
+   "titolo_a": "Logica quantistica: la distributività in discussione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B2.6",
+   "titolo_da": "Stelle, galassie, espansione dell'universo",
+   "a": "con:B11.8",
+   "titolo_a": "Contemplare tempi lunghi: geologia, evoluzione, cosmo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B2.6",
+   "titolo_da": "Stelle, galassie, espansione dell'universo",
+   "a": "fil:P3.2",
+   "titolo_a": "Cosmologia e regolazione fine",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B2.6",
+   "titolo_da": "Stelle, galassie, espansione dell'universo",
+   "a": "inf:S5.3",
+   "titolo_a": "Astroinformatica: le grandi campagne di osservazione del cielo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:B2.7",
+   "titolo_da": "Radioattività e decadimento",
+   "a": "inf:A6.4.1",
+   "titolo_a": "Modelli dinamici elementari: crescita e decadimento",
+   "tipo": "richiede"
+  },
+  {
+   "da": "sup:B2.7",
+   "titolo_da": "Radioattività e decadimento",
+   "a": "inf:C17.3",
+   "titolo_a": "Errori indotti da radiazione (soft error)",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:C1.1",
+   "titolo_da": "Atomi, legami, molecole",
+   "a": "inf:S4.1",
+   "titolo_a": "Rappresentare le molecole (grafi, notazione SMILES)",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:C1.3",
+   "titolo_da": "Calce, cemento, malte",
+   "a": "cla:V3.6",
+   "titolo_a": "Il calcestruzzo romano si ripara da solo?",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:C1.4",
+   "titolo_da": "Metalli, leghe, estrazione",
+   "a": "cla:V1.9",
+   "titolo_a": "Lavoro, monete, commercio",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:C1.4",
+   "titolo_da": "Metalli, leghe, estrazione",
+   "a": "inf:U6.3",
+   "titolo_a": "Materie prime critiche e condizioni di estrazione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:C1.5",
+   "titolo_da": "Pigmenti e coloranti",
+   "a": "cla:V3.3",
+   "titolo_a": "Statue bianche? Il colore perduto",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:C1.6",
+   "titolo_da": "Gas che si respirano: ossigeno, anidride carbonica, idrocarburi",
+   "a": "cla:U2.4",
+   "titolo_a": "La Pizia respirava vapori?",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:C1.6",
+   "titolo_da": "Gas che si respirano: ossigeno, anidride carbonica, idrocarburi",
+   "a": "con:L6.5",
+   "titolo_a": "Iperventilazione e apnea: che cosa succede",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:C1.7",
+   "titolo_da": "Isotopi: atomi uguali, pesi diversi",
+   "a": "cla:V1.7",
+   "titolo_a": "Gladiatori: che cosa mangiavano",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:C1.8",
+   "titolo_da": "Piombo e altre sostanze tossiche",
+   "a": "cla:T4.2",
+   "titolo_a": "Il piombo fece cadere Roma?",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:C1.8",
+   "titolo_da": "Piombo e altre sostanze tossiche",
+   "a": "psi:D1.13",
+   "titolo_a": "Sostanze tossiche nell'ambiente e sviluppo del cervello",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:C2.1",
+   "titolo_da": "Strati, rocce, fossili",
+   "a": "cla:V3.10",
+   "titolo_a": "Come si scava: strati, contesto, datazione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:C2.2",
+   "titolo_da": "Tempo profondo: miliardi di anni",
+   "a": "con:B11.8",
+   "titolo_a": "Contemplare tempi lunghi: geologia, evoluzione, cosmo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:C2.3",
+   "titolo_da": "Radiocarbonio e altri metodi per datare",
+   "a": "cla:S1.3",
+   "titolo_a": "L'eruzione di Thera: quando?",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:C2.3",
+   "titolo_da": "Radiocarbonio e altri metodi per datare",
+   "a": "cla:V3.10",
+   "titolo_a": "Come si scava: strati, contesto, datazione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:C2.3",
+   "titolo_da": "Radiocarbonio e altri metodi per datare",
+   "a": "lin:N2.12",
+   "titolo_a": "Lingua, archeologia, genetica: incrociare le prove",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:C2.3",
+   "titolo_da": "Radiocarbonio e altri metodi per datare",
+   "a": "san:I2.8",
+   "titolo_a": "Lo zero e il manoscritto di Bakhshali",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:C2.4",
+   "titolo_da": "Vulcani e terremoti",
+   "a": "cla:R1.10",
+   "titolo_a": "Plinio il Giovane: Vesuvio, cristiani, ville",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:C2.4",
+   "titolo_da": "Vulcani e terremoti",
+   "a": "cla:S1.3",
+   "titolo_a": "L'eruzione di Thera: quando?",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:C2.4",
+   "titolo_da": "Vulcani e terremoti",
+   "a": "cla:U2.4",
+   "titolo_a": "La Pizia respirava vapori?",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:C2.4",
+   "titolo_da": "Vulcani e terremoti",
+   "a": "cla:V3.8",
+   "titolo_a": "Pompei ed Ercolano",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:C2.5",
+   "titolo_da": "Archivi naturali: ghiacci, anelli degli alberi, pollini",
+   "a": "cla:S1.4",
+   "titolo_a": "Il crollo del 1200: molte cause",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:C2.5",
+   "titolo_da": "Archivi naturali: ghiacci, anelli degli alberi, pollini",
+   "a": "cla:T4.3",
+   "titolo_a": "La peste di Giustiniano: quanto contò?",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:C2.5",
+   "titolo_da": "Archivi naturali: ghiacci, anelli degli alberi, pollini",
+   "a": "cla:T4.5",
+   "titolo_a": "Clima e malattie nella storia antica: prudenza",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:C2.6",
+   "titolo_da": "Atmosfera, tempo, clima",
+   "a": "inf:S6.6",
+   "titolo_a": "Modelli climatici",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:C2.7",
+   "titolo_da": "Cambiamento climatico: cause ed effetti",
+   "a": "con:S7.8",
+   "titolo_a": "Lutto ecologico e ansia climatica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:C2.7",
+   "titolo_da": "Cambiamento climatico: cause ed effetti",
+   "a": "fil:R2.5",
+   "titolo_a": "Clima e giustizia tra generazioni",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:C2.7",
+   "titolo_da": "Cambiamento climatico: cause ed effetti",
+   "a": "inf:U6.1",
+   "titolo_a": "Impronta ambientale del digitale: produzione, uso, fine vita",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:C2.7",
+   "titolo_da": "Cambiamento climatico: cause ed effetti",
+   "a": "psi:Q4.6",
+   "titolo_a": "Ansia climatica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:C2.7",
+   "titolo_da": "Cambiamento climatico: cause ed effetti",
+   "a": "psi:Q4.7",
+   "titolo_a": "Perché rimandiamo il problema del clima",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D1.1",
+   "titolo_da": "Cellula e organismi",
+   "a": "fil:P3.4",
+   "titolo_a": "Che cos'è la vita?",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D1.1",
+   "titolo_da": "Cellula e organismi",
+   "a": "inf:S2.1.1",
+   "titolo_a": "Cellula, DNA, RNA, proteine",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D1.2",
+   "titolo_da": "Che cosa mantiene in vita: ricambio e omeostasi",
+   "a": "fil:P3.4",
+   "titolo_a": "Che cos'è la vita?",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D1.2",
+   "titolo_da": "Che cosa mantiene in vita: ricambio e omeostasi",
+   "a": "inf:R13.3",
+   "titolo_a": "Omeostasi e autoregolazione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D1.2",
+   "titolo_da": "Che cosa mantiene in vita: ricambio e omeostasi",
+   "a": "psi:L1.2",
+   "titolo_a": "Pulsioni e omeostasi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D1.3",
+   "titolo_da": "Ereditarietà: da Mendel ai geni",
+   "a": "inf:S2.1.3",
+   "titolo_a": "Geni, genoma, mutazioni",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D1.3",
+   "titolo_da": "Ereditarietà: da Mendel ai geni",
+   "a": "psi:D1.10",
+   "titolo_a": "Geni, ambiente, epigenetica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D1.4",
+   "titolo_da": "Batteri, virus, parassiti",
+   "a": "cla:S2.10",
+   "titolo_a": "La peste di Atene: quale malattia?",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D1.4",
+   "titolo_da": "Batteri, virus, parassiti",
+   "a": "psi:D5.8",
+   "titolo_a": "Asse intestino-cervello: promesse e prove",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D1.5",
+   "titolo_da": "Ecosistemi e reti alimentari",
+   "a": "con:S7.9",
+   "titolo_a": "Ecologia contemplativa come campo di studi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D1.5",
+   "titolo_da": "Ecosistemi e reti alimentari",
+   "a": "fil:R2.3",
+   "titolo_a": "La natura ha valore in sé?",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D1.5",
+   "titolo_da": "Ecosistemi e reti alimentari",
+   "a": "lin:O1.4",
+   "titolo_a": "Diversità linguistica e diversità biologica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D1.6",
+   "titolo_da": "Biodiversità ed estinzioni",
+   "a": "con:S7.8",
+   "titolo_a": "Lutto ecologico e ansia climatica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D1.6",
+   "titolo_da": "Biodiversità ed estinzioni",
+   "a": "fil:R2.4",
+   "titolo_a": "Ecologia profonda e altre etiche ambientali",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D1.6",
+   "titolo_da": "Biodiversità ed estinzioni",
+   "a": "lin:O1.4",
+   "titolo_a": "Diversità linguistica e diversità biologica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D1.7",
+   "titolo_da": "Piante: crescere, seminare, curare",
+   "a": "con:S7.7",
+   "titolo_a": "Giardino e orto come pratica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D1.7",
+   "titolo_da": "Piante: crescere, seminare, curare",
+   "a": "lin:T2.6",
+   "titolo_a": "Saperi nelle parole: piante, animali, luoghi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D2.1",
+   "titolo_da": "Prove dell'evoluzione",
+   "a": "fil:E2.4",
+   "titolo_a": "Darwin e la filosofia",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D2.1",
+   "titolo_da": "Prove dell'evoluzione",
+   "a": "psi:A2.8",
+   "titolo_a": "Darwin e la psicologia comparata",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D2.2",
+   "titolo_da": "Selezione naturale, deriva, adattamento",
+   "a": "fil:P3.5",
+   "titolo_a": "Selezione naturale: di che cosa? Funzioni e adattamenti",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D2.2",
+   "titolo_da": "Selezione naturale, deriva, adattamento",
+   "a": "fil:Q1.6",
+   "titolo_a": "Evoluzione e morale",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D2.2",
+   "titolo_da": "Selezione naturale, deriva, adattamento",
+   "a": "inf:O8.1",
+   "titolo_a": "Algoritmi genetici: popolazione, selezione, incrocio, mutazione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D2.2",
+   "titolo_da": "Selezione naturale, deriva, adattamento",
+   "a": "psi:A4.7",
+   "titolo_a": "Psicologia evoluzionistica: ipotesi e critiche",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D2.3",
+   "titolo_da": "Genetica di popolazione",
+   "a": "psi:D1.11",
+   "titolo_a": "Genetica del comportamento: ereditabilità e fraintendimenti",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D2.4",
+   "titolo_da": "Alberi della vita: parentela e antenati comuni",
+   "a": "inf:S2.5.1",
+   "titolo_a": "Alberi filogenetici",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D2.4",
+   "titolo_da": "Alberi della vita: parentela e antenati comuni",
+   "a": "lin:C3.8",
+   "titolo_a": "Alberi filogenetici applicati alle lingue",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D2.4",
+   "titolo_da": "Alberi della vita: parentela e antenati comuni",
+   "a": "lin:N2.7",
+   "titolo_a": "Metodi filogenetici: alberi e date con la statistica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D2.5",
+   "titolo_da": "Da dove veniamo: ominini, Homo sapiens, migrazioni",
+   "a": "lin:A5.8",
+   "titolo_a": "Origini del linguaggio: ipotesi e indizi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D2.5",
+   "titolo_da": "Da dove veniamo: ominini, Homo sapiens, migrazioni",
+   "a": "lin:E1.8",
+   "titolo_a": "La diversità dei fonemi racconta l'uscita dall'Africa?",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D2.5",
+   "titolo_da": "Da dove veniamo: ominini, Homo sapiens, migrazioni",
+   "a": "lin:N3.12",
+   "titolo_a": "L'espansione delle lingue bantu e austronesiane",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D2.5",
+   "titolo_da": "Da dove veniamo: ominini, Homo sapiens, migrazioni",
+   "a": "psi:D1.12",
+   "titolo_a": "Evoluzione del cervello",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D2.6",
+   "titolo_da": "DNA antico: che cosa può dire e che cosa no",
+   "a": "cla:S1.6",
+   "titolo_a": "Da dove venivano Minoici e Micenei? Che cosa dice il DNA",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D2.6",
+   "titolo_da": "DNA antico: che cosa può dire e che cosa no",
+   "a": "cla:T1.3",
+   "titolo_a": "Gli Etruschi venivano dall'Asia Minore?",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D2.6",
+   "titolo_da": "DNA antico: che cosa può dire e che cosa no",
+   "a": "cla:T3.5",
+   "titolo_a": "Una città di migranti: che cosa dice il DNA",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D2.6",
+   "titolo_da": "DNA antico: che cosa può dire e che cosa no",
+   "a": "lin:N2.12",
+   "titolo_a": "Lingua, archeologia, genetica: incrociare le prove",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D2.6",
+   "titolo_da": "DNA antico: che cosa può dire e che cosa no",
+   "a": "san:G1.4",
+   "titolo_a": "Arrivo delle lingue indoarie: lingua e DNA",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D2.7",
+   "titolo_da": "Perché le razze umane non esistono in biologia",
+   "a": "cla:W2.6",
+   "titolo_a": "Classici, colonialismo, razza",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D2.7",
+   "titolo_da": "Perché le razze umane non esistono in biologia",
+   "a": "fil:T3.3",
+   "titolo_a": "Razza: un concetto senza basi biologiche, con effetti reali",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D2.7",
+   "titolo_da": "Perché le razze umane non esistono in biologia",
+   "a": "psi:N2.8",
+   "titolo_a": "Differenze tra gruppi: errori e abusi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D2.7",
+   "titolo_da": "Perché le razze umane non esistono in biologia",
+   "a": "san:Q2.4",
+   "titolo_a": "Il mito ariano: come un termine linguistico diventa razzismo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D2.8",
+   "titolo_da": "Cooperare tra parenti e tra estranei",
+   "a": "fil:Q3.1",
+   "titolo_a": "Egoismo, altruismo, empatia",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D2.8",
+   "titolo_da": "Cooperare tra parenti e tra estranei",
+   "a": "psi:P3.14",
+   "titolo_a": "Cooperare e fidarsi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D2.8",
+   "titolo_da": "Cooperare tra parenti e tra estranei",
+   "a": "psi:P5.2",
+   "titolo_a": "Altruismo: esiste quello puro?",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D3.1",
+   "titolo_da": "Etologia: osservare senza umanizzare",
+   "a": "psi:B2.7",
+   "titolo_a": "Osservazione naturalistica e sistematica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D3.1",
+   "titolo_da": "Etologia: osservare senza umanizzare",
+   "a": "psi:K1.12",
+   "titolo_a": "Emozioni negli animali",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D3.1",
+   "titolo_da": "Etologia: osservare senza umanizzare",
+   "a": "psi:S3.10",
+   "titolo_a": "Antropomorfismo: vedere menti nelle cose",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D3.1",
+   "titolo_da": "Etologia: osservare senza umanizzare",
+   "a": "psi:W3.8",
+   "titolo_a": "Psicologia comparata ed etologia",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D3.2",
+   "titolo_da": "Dolore negli altri animali: quali indizi",
+   "a": "fil:M4.1",
+   "titolo_a": "Gli animali pensano e sentono?",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D3.2",
+   "titolo_da": "Dolore negli altri animali: quali indizi",
+   "a": "fil:R2.1",
+   "titolo_a": "Che cosa dobbiamo agli animali?",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D3.2",
+   "titolo_da": "Dolore negli altri animali: quali indizi",
+   "a": "psi:F4.11",
+   "titolo_a": "Coscienza negli animali",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:D3.3",
+   "titolo_da": "Addomesticamento",
+   "a": "psi:O3.11",
+   "titolo_a": "Relazioni con animali",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E1.1",
+   "titolo_da": "Organi e apparati: uno sguardo d'insieme",
+   "a": "cla:V4.6",
+   "titolo_a": "Medicina: Ippocrate e Galeno",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E1.1",
+   "titolo_da": "Organi e apparati: uno sguardo d'insieme",
+   "a": "psi:T1.1",
+   "titolo_a": "Salute: più che assenza di malattia",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E1.2",
+   "titolo_da": "Respirazione: polmoni, diaframma, scambio di gas",
+   "a": "con:B6.4",
+   "titolo_a": "Regolazione volontaria del respiro",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E1.2",
+   "titolo_da": "Respirazione: polmoni, diaframma, scambio di gas",
+   "a": "con:L6.3",
+   "titolo_a": "Diaframma e meccanica del respiro",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E1.2",
+   "titolo_da": "Respirazione: polmoni, diaframma, scambio di gas",
+   "a": "con:L6.5",
+   "titolo_a": "Iperventilazione e apnea: che cosa succede",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E1.2",
+   "titolo_da": "Respirazione: polmoni, diaframma, scambio di gas",
+   "a": "lin:D1.2",
+   "titolo_a": "Respiro, voce, risonanza",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E1.2",
+   "titolo_da": "Respirazione: polmoni, diaframma, scambio di gas",
+   "a": "psi:T2.7",
+   "titolo_a": "Respiro e calma",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E1.3",
+   "titolo_da": "Cuore, sangue, pressione",
+   "a": "con:L6.4",
+   "titolo_a": "Respiro, battito e sistema nervoso autonomo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E1.3",
+   "titolo_da": "Cuore, sangue, pressione",
+   "a": "con:U6.4",
+   "titolo_a": "Variabilità cardiaca: che cosa indica davvero",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E1.3",
+   "titolo_da": "Cuore, sangue, pressione",
+   "a": "psi:C3.6",
+   "titolo_a": "Misure fisiologiche: cuore, pelle, respiro",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E1.3",
+   "titolo_da": "Cuore, sangue, pressione",
+   "a": "psi:T3.13",
+   "titolo_a": "Cuore e psicologia: stress, depressione, riabilitazione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E1.4",
+   "titolo_da": "Ossa, muscoli, articolazioni",
+   "a": "con:B6.1",
+   "titolo_a": "Postura: stabilità e agio",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E1.4",
+   "titolo_da": "Ossa, muscoli, articolazioni",
+   "a": "con:L1.5",
+   "titolo_a": "Principi: radicamento, rilassamento, continuità",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E1.4",
+   "titolo_da": "Ossa, muscoli, articolazioni",
+   "a": "con:L6.1",
+   "titolo_a": "Colonna, bacino, appoggi: stare seduti senza dolore",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E1.4",
+   "titolo_da": "Ossa, muscoli, articolazioni",
+   "a": "con:L6.6",
+   "titolo_a": "Tono muscolare, rilascio, tremore",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E1.4",
+   "titolo_da": "Ossa, muscoli, articolazioni",
+   "a": "psi:E5.1",
+   "titolo_a": "Controllo motorio",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E1.5",
+   "titolo_da": "Colonna, bacino, anche: perché sedersi a terra può far male",
+   "a": "con:C2.6",
+   "titolo_a": "Āsana nel testo classico: la seduta",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E1.5",
+   "titolo_da": "Colonna, bacino, anche: perché sedersi a terra può far male",
+   "a": "con:C5.5",
+   "titolo_a": "Āsana non sedute: quando e perché nascono",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E1.5",
+   "titolo_da": "Colonna, bacino, anche: perché sedersi a terra può far male",
+   "a": "con:L6.2",
+   "titolo_a": "Seduta a terra, su sedia, in piedi, distesi: pro e contro",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E1.5",
+   "titolo_da": "Colonna, bacino, anche: perché sedersi a terra può far male",
+   "a": "con:L6.8",
+   "titolo_a": "Dolori da pratica: prevenire e quando fermarsi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E1.6",
+   "titolo_da": "Digestione e nutrizione",
+   "a": "con:B6.5",
+   "titolo_a": "Digiuno e sobrietà come pratiche",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E1.6",
+   "titolo_da": "Digestione e nutrizione",
+   "a": "psi:D5.8",
+   "titolo_a": "Asse intestino-cervello: promesse e prove",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E1.6",
+   "titolo_da": "Digestione e nutrizione",
+   "a": "psi:L3.1",
+   "titolo_a": "Fame e alimentazione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E1.6",
+   "titolo_da": "Digestione e nutrizione",
+   "a": "psi:T1.6",
+   "titolo_a": "Alimentazione e rapporto con il cibo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E1.7",
+   "titolo_da": "Ormoni",
+   "a": "con:U6.1",
+   "titolo_a": "Cortisolo e asse dello stress: misure difficili",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E1.7",
+   "titolo_da": "Ormoni",
+   "a": "psi:D1.5",
+   "titolo_a": "Ormoni e comportamento",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E1.7",
+   "titolo_da": "Ormoni",
+   "a": "psi:D5.2",
+   "titolo_a": "Stress: asse ipotalamo-ipofisi-surrene",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E1.7",
+   "titolo_da": "Ormoni",
+   "a": "psi:M3.1",
+   "titolo_a": "Pubertà e corpo che cambia",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E1.8",
+   "titolo_da": "Difese immunitarie e infiammazione",
+   "a": "con:U6.2",
+   "titolo_a": "Infiammazione e sistema immunitario",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E1.8",
+   "titolo_da": "Difese immunitarie e infiammazione",
+   "a": "psi:T3.14",
+   "titolo_a": "Stress e sistema immunitario",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E1.9",
+   "titolo_da": "Gravidanza e nascita",
+   "a": "con:U10.6",
+   "titolo_a": "Gravidanza e parto",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E1.9",
+   "titolo_da": "Gravidanza e nascita",
+   "a": "psi:M2.1",
+   "titolo_a": "Prima della nascita",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E1.9",
+   "titolo_da": "Gravidanza e nascita",
+   "a": "psi:T3.6",
+   "titolo_a": "Gravidanza, nascita, depressione dopo il parto",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E1.10",
+   "titolo_da": "Pelle, tatto, temperatura",
+   "a": "con:B2.5",
+   "titolo_a": "Scansione del corpo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E1.10",
+   "titolo_da": "Pelle, tatto, temperatura",
+   "a": "psi:E3.3",
+   "titolo_a": "Tatto e contatto",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E2.1",
+   "titolo_da": "Occhio: dalla luce al segnale",
+   "a": "inf:B5.1.1",
+   "titolo_a": "Luce, spettro visibile, percezione del colore (i coni)",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E2.1",
+   "titolo_da": "Occhio: dalla luce al segnale",
+   "a": "psi:E2.1",
+   "titolo_a": "Dall'occhio alla corteccia",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E2.2",
+   "titolo_da": "Orecchio e vestibolo",
+   "a": "con:L6.7",
+   "titolo_a": "Equilibrio, vista, vestibolo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E2.2",
+   "titolo_da": "Orecchio e vestibolo",
+   "a": "lin:D4.7",
+   "titolo_a": "Orecchio e udito: soglie, sordità, ausili",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E2.2",
+   "titolo_da": "Orecchio e vestibolo",
+   "a": "psi:E3.1",
+   "titolo_a": "Udito e localizzazione dei suoni",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E2.2",
+   "titolo_da": "Orecchio e vestibolo",
+   "a": "psi:E3.6",
+   "titolo_a": "Equilibrio e propriocezione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E2.3",
+   "titolo_da": "Laringe, bocca, lingua: come si fa una voce",
+   "a": "lin:A5.9",
+   "titolo_a": "La laringe bassa e la nascita della parola",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E2.3",
+   "titolo_da": "Laringe, bocca, lingua: come si fa una voce",
+   "a": "lin:D1.1",
+   "titolo_a": "L'apparato fonatorio",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E2.3",
+   "titolo_da": "Laringe, bocca, lingua: come si fa una voce",
+   "a": "lin:V5.1",
+   "titolo_a": "Voce e dizione: usare bene la propria voce",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E2.3",
+   "titolo_da": "Laringe, bocca, lingua: come si fa una voce",
+   "a": "san:B1.3",
+   "titolo_a": "Cinque luoghi di articolazione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E2.3",
+   "titolo_da": "Laringe, bocca, lingua: come si fa una voce",
+   "a": "sin:C1.3",
+   "titolo_a": "Aspirate e non aspirate: b/p, d/t, g/k",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E2.4",
+   "titolo_da": "Dolore: dal tessuto al cervello",
+   "a": "psi:D1.3",
+   "titolo_a": "Il sistema nervoso centrale e periferico",
+   "tipo": "richiede"
+  },
+  {
+   "da": "sup:E2.4",
+   "titolo_da": "Dolore: dal tessuto al cervello",
+   "a": "con:T5.3",
+   "titolo_a": "Dolore fisico e sofferenza",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E2.4",
+   "titolo_da": "Dolore: dal tessuto al cervello",
+   "a": "con:U4.2",
+   "titolo_a": "Dolore cronico",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E2.4",
+   "titolo_da": "Dolore: dal tessuto al cervello",
+   "a": "con:U6.5",
+   "titolo_a": "Dolore, aspettativa, oppioidi endogeni",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E2.4",
+   "titolo_da": "Dolore: dal tessuto al cervello",
+   "a": "psi:E3.5",
+   "titolo_a": "Dolore: sensazione, significato, contesto",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E2.4",
+   "titolo_da": "Dolore: dal tessuto al cervello",
+   "a": "psi:T3.2",
+   "titolo_a": "Dolore cronico",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E2.5",
+   "titolo_da": "Sonno: che cosa accade nel corpo",
+   "a": "con:T8.1",
+   "titolo_a": "Addormentarsi: che cosa accade all'attenzione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E2.5",
+   "titolo_da": "Sonno: che cosa accade nel corpo",
+   "a": "con:U4.5",
+   "titolo_a": "Insonnia",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E2.5",
+   "titolo_da": "Sonno: che cosa accade nel corpo",
+   "a": "psi:D3.2",
+   "titolo_a": "Fasi del sonno",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E3.1",
+   "titolo_da": "Allenarsi: carico, recupero, gradualità",
+   "a": "con:B7.1",
+   "titolo_a": "Regolarità, durata, gradualità",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E3.1",
+   "titolo_da": "Allenarsi: carico, recupero, gradualità",
+   "a": "con:L7.1",
+   "titolo_a": "Correre con attenzione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E3.1",
+   "titolo_da": "Allenarsi: carico, recupero, gradualità",
+   "a": "psi:S4.1",
+   "titolo_a": "Psicologia dello sport",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E3.1",
+   "titolo_da": "Allenarsi: carico, recupero, gradualità",
+   "a": "psi:T1.7",
+   "titolo_a": "Attività fisica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E3.2",
+   "titolo_da": "Infortuni: prevenire, fermarsi, chiedere aiuto",
+   "a": "con:L6.8",
+   "titolo_a": "Dolori da pratica: prevenire e quando fermarsi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E3.2",
+   "titolo_da": "Infortuni: prevenire, fermarsi, chiedere aiuto",
+   "a": "con:V1.6",
+   "titolo_a": "Quando fermarsi e a chi chiedere aiuto",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E3.2",
+   "titolo_da": "Infortuni: prevenire, fermarsi, chiedere aiuto",
+   "a": "con:W5.9",
+   "titolo_a": "Scienze motorie: respiro e movimento",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E3.3",
+   "titolo_da": "Equilibrio, cadute, invecchiamento",
+   "a": "con:L1.5",
+   "titolo_a": "Principi: radicamento, rilassamento, continuità",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:E3.3",
+   "titolo_da": "Equilibrio, cadute, invecchiamento",
+   "a": "con:U4.7",
+   "titolo_a": "Tai chi e qigong: equilibrio, cadute, dolore",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F1.1",
+   "titolo_da": "Segni, sintomi, diagnosi",
+   "a": "cla:V4.6",
+   "titolo_a": "Medicina: Ippocrate e Galeno",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F1.1",
+   "titolo_da": "Segni, sintomi, diagnosi",
+   "a": "con:T4.8",
+   "titolo_a": "Emergenza spirituale e psicosi: diagnosi differenziale",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F1.1",
+   "titolo_da": "Segni, sintomi, diagnosi",
+   "a": "psi:U1.1",
+   "titolo_a": "Che cosa si intende per disturbo mentale",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F1.2",
+   "titolo_da": "Malattia, disturbo, disagio: tre parole diverse",
+   "a": "fil:P3.9",
+   "titolo_a": "La salute e la malattia: concetti e valori",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F1.2",
+   "titolo_da": "Malattia, disturbo, disagio: tre parole diverse",
+   "a": "lin:S3.5",
+   "titolo_a": "Parlare di disabilità, origine, malattia",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F1.2",
+   "titolo_da": "Malattia, disturbo, disagio: tre parole diverse",
+   "a": "psi:U1.15",
+   "titolo_a": "\"Un disagio per tutto\": medicalizzare la vita",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F1.3",
+   "titolo_da": "Come si prova che una cura funziona: le fasi degli studi",
+   "a": "psi:B2.2",
+   "titolo_a": "Gruppi di controllo, placebo, cecità",
+   "tipo": "richiede"
+  },
+  {
+   "da": "sup:F1.3",
+   "titolo_da": "Come si prova che una cura funziona: le fasi degli studi",
+   "a": "con:U1.1",
+   "titolo_a": "Che cosa misura uno studio sulla meditazione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F1.3",
+   "titolo_da": "Come si prova che una cura funziona: le fasi degli studi",
+   "a": "con:U4.8",
+   "titolo_a": "La meditazione non sostituisce le cure",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F1.3",
+   "titolo_da": "Come si prova che una cura funziona: le fasi degli studi",
+   "a": "psi:V1.5",
+   "titolo_a": "Come si valuta una psicoterapia",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F1.3",
+   "titolo_da": "Come si prova che una cura funziona: le fasi degli studi",
+   "a": "psi:V1.6",
+   "titolo_a": "Trattamenti con prove di efficacia",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F1.4",
+   "titolo_da": "Esami: sensibilità, specificità, falsi positivi",
+   "a": "inf:S7.3",
+   "titolo_a": "Diagnosi assistita dall'IA",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F1.4",
+   "titolo_da": "Esami: sensibilità, specificità, falsi positivi",
+   "a": "psi:C2.3",
+   "titolo_a": "Validità: tipi e prove",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F1.4",
+   "titolo_da": "Esami: sensibilità, specificità, falsi positivi",
+   "a": "psi:I3.5",
+   "titolo_a": "Trascurare la frequenza di base",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F1.5",
+   "titolo_da": "Rischio relativo e assoluto; numero da trattare",
+   "a": "con:U4.1",
+   "titolo_a": "Ansia e depressione: effetti medi e limiti",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F1.5",
+   "titolo_da": "Rischio relativo e assoluto; numero da trattare",
+   "a": "psi:B4.11",
+   "titolo_a": "Come leggere una notizia di psicologia sui giornali",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F1.5",
+   "titolo_da": "Rischio relativo e assoluto; numero da trattare",
+   "a": "psi:I3.15",
+   "titolo_a": "Vaghezza e probabilità: capire i numeri del rischio",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F1.6",
+   "titolo_da": "Linee guida e medicina basata su prove",
+   "a": "con:U10.1",
+   "titolo_a": "Chi può proporre che cosa: pratica, sostegno, terapia",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F1.6",
+   "titolo_da": "Linee guida e medicina basata su prove",
+   "a": "psi:R1.14",
+   "titolo_a": "Che cosa vuol dire \"basato su prove\" a scuola",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F1.6",
+   "titolo_da": "Linee guida e medicina basata su prove",
+   "a": "psi:V1.6",
+   "titolo_a": "Trattamenti con prove di efficacia",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F1.7",
+   "titolo_da": "Storia della medicina in breve: umori, germi, ospedali",
+   "a": "cla:N5.4",
+   "titolo_a": "Il corpus ippocratico",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F1.7",
+   "titolo_da": "Storia della medicina in breve: umori, germi, ospedali",
+   "a": "psi:U1.2",
+   "titolo_a": "Storia della follia e delle istituzioni",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F1.7",
+   "titolo_da": "Storia della medicina in breve: umori, germi, ospedali",
+   "a": "san:I2.6",
+   "titolo_a": "Āyurveda: Caraka e Suśruta come testi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F2.1",
+   "titolo_da": "Infezioni e contagio",
+   "a": "cla:S2.10",
+   "titolo_a": "La peste di Atene: quale malattia?",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F2.1",
+   "titolo_da": "Infezioni e contagio",
+   "a": "cla:T4.3",
+   "titolo_a": "La peste di Giustiniano: quanto contò?",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F2.1",
+   "titolo_da": "Infezioni e contagio",
+   "a": "inf:S14.4",
+   "titolo_a": "Modelli epidemici (SIR)",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F2.2",
+   "titolo_da": "Vaccini",
+   "a": "psi:T1.10",
+   "titolo_a": "Dubbi sui vaccini",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F2.3",
+   "titolo_da": "Epidemiologia: contare la malattia in una popolazione",
+   "a": "inf:A7.1.2",
+   "titolo_a": "Distribuzioni di frequenza; tabelle e grafici",
+   "tipo": "richiede"
+  },
+  {
+   "da": "sup:F2.3",
+   "titolo_da": "Epidemiologia: contare la malattia in una popolazione",
+   "a": "con:V1.3",
+   "titolo_a": "Effetti avversi: tipi, frequenza, incertezze",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F2.3",
+   "titolo_da": "Epidemiologia: contare la malattia in una popolazione",
+   "a": "inf:S7.6",
+   "titolo_a": "Epidemiologia computazionale",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F2.3",
+   "titolo_da": "Epidemiologia: contare la malattia in una popolazione",
+   "a": "psi:U1.11",
+   "titolo_a": "Epidemiologia dei disturbi mentali",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F2.4",
+   "titolo_da": "Malattie croniche",
+   "a": "con:U10.2",
+   "titolo_a": "Oncologia e malattie croniche",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F2.4",
+   "titolo_da": "Malattie croniche",
+   "a": "con:V7.7",
+   "titolo_a": "Malattia cronica, fatica, dolore: pratiche brevi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F2.4",
+   "titolo_da": "Malattie croniche",
+   "a": "psi:T3.1",
+   "titolo_a": "Vivere con una malattia cronica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F2.5",
+   "titolo_da": "Tumori: che cosa sono, come si curano",
+   "a": "con:U10.2",
+   "titolo_a": "Oncologia e malattie croniche",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F2.5",
+   "titolo_da": "Tumori: che cosa sono, come si curano",
+   "a": "psi:T3.3",
+   "titolo_a": "Psico-oncologia",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F2.6",
+   "titolo_da": "Farmaci: dose, effetti, interazioni",
+   "a": "con:V1.2",
+   "titolo_a": "Controindicazioni, limiti, buon senso",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F2.6",
+   "titolo_da": "Farmaci: dose, effetti, interazioni",
+   "a": "psi:D5.6",
+   "titolo_a": "Psicofarmacologia: principi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F2.6",
+   "titolo_da": "Farmaci: dose, effetti, interazioni",
+   "a": "psi:T1.4",
+   "titolo_a": "Aderenza alle cure",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F2.6",
+   "titolo_da": "Farmaci: dose, effetti, interazioni",
+   "a": "psi:V1.10",
+   "titolo_a": "Farmaci e psicoterapia",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F2.7",
+   "titolo_da": "Dose e veleno: tossicologia di base",
+   "a": "cla:T4.2",
+   "titolo_a": "Il piombo fece cadere Roma?",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F2.7",
+   "titolo_da": "Dose e veleno: tossicologia di base",
+   "a": "fil:R1.9",
+   "titolo_a": "Riduzione del danno",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F2.7",
+   "titolo_da": "Dose e veleno: tossicologia di base",
+   "a": "psi:D5.7",
+   "titolo_a": "Sostanze psicoattive: effetti e rischi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F2.8",
+   "titolo_da": "Anestesia e livelli di vigilanza",
+   "a": "fil:M4.10",
+   "titolo_a": "Coscienza dopo un danno grave",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F2.8",
+   "titolo_da": "Anestesia e livelli di vigilanza",
+   "a": "psi:F4.1",
+   "titolo_a": "Livelli e contenuti della coscienza",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F2.8",
+   "titolo_da": "Anestesia e livelli di vigilanza",
+   "a": "psi:F4.10",
+   "titolo_a": "Disturbi di coscienza: coma, stato vegetativo, minima coscienza",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F2.9",
+   "titolo_da": "Demenze: cause e cure disponibili",
+   "a": "con:U10.5",
+   "titolo_a": "Demenze e chi assiste",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F2.9",
+   "titolo_da": "Demenze: cause e cure disponibili",
+   "a": "lin:R4.4",
+   "titolo_a": "Bilinguismo e demenza",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F2.9",
+   "titolo_da": "Demenze: cause e cure disponibili",
+   "a": "psi:D4.8",
+   "titolo_a": "Demenze: tipi e segni",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F2.10",
+   "titolo_da": "Ictus e lesioni cerebrali",
+   "a": "lin:R3.3",
+   "titolo_a": "Afasie: che cosa si perde, che cosa resta",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F2.10",
+   "titolo_da": "Ictus e lesioni cerebrali",
+   "a": "psi:D2.1",
+   "titolo_a": "Lesioni e casi celebri: Broca, Gage, H.M.",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F2.10",
+   "titolo_da": "Ictus e lesioni cerebrali",
+   "a": "psi:D4.9",
+   "titolo_a": "Trauma cranico e ictus",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F2.11",
+   "titolo_da": "Sordità: tipi, ausili, impianto cocleare",
+   "a": "lin:D4.7",
+   "titolo_a": "Orecchio e udito: soglie, sordità, ausili",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F2.11",
+   "titolo_da": "Sordità: tipi, ausili, impianto cocleare",
+   "a": "lin:G2.6",
+   "titolo_a": "Sordità, impianto cocleare, educazione bilingue",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F2.11",
+   "titolo_da": "Sordità: tipi, ausili, impianto cocleare",
+   "a": "psi:E3.11",
+   "titolo_a": "Disabilità visive e uditive: percezione e adattamento",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F2.12",
+   "titolo_da": "Cure palliative e terapia del dolore",
+   "a": "con:U4.9",
+   "titolo_a": "Meditazione e cure palliative",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F2.12",
+   "titolo_da": "Cure palliative e terapia del dolore",
+   "a": "con:W7.6",
+   "titolo_a": "Fine vita: presenza e accompagnamento",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F2.12",
+   "titolo_da": "Cure palliative e terapia del dolore",
+   "a": "fil:R1.4",
+   "titolo_a": "Fine vita: accompagnare, sospendere, aiutare a morire",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F2.12",
+   "titolo_da": "Cure palliative e terapia del dolore",
+   "a": "psi:T3.5",
+   "titolo_a": "Cure palliative",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F3.1",
+   "titolo_da": "Chi fa che cosa: medico, infermiere, psicologo, fisioterapista",
+   "a": "con:V5.4",
+   "titolo_a": "Professioni sanitarie e insegnamento di pratiche: i confini",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F3.1",
+   "titolo_da": "Chi fa che cosa: medico, infermiere, psicologo, fisioterapista",
+   "a": "psi:A1.3",
+   "titolo_a": "Psicologo, psicoterapeuta, psichiatra, counselor: chi fa che cosa",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F3.1",
+   "titolo_da": "Chi fa che cosa: medico, infermiere, psicologo, fisioterapista",
+   "a": "psi:W1.8",
+   "titolo_a": "Lavorare con altri: medici, educatori, insegnanti",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F3.2",
+   "titolo_da": "Servizio sanitario nazionale: come funziona",
+   "a": "con:U10.8",
+   "titolo_a": "Costi e benefici per un servizio pubblico",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F3.2",
+   "titolo_da": "Servizio sanitario nazionale: come funziona",
+   "a": "psi:U1.16",
+   "titolo_a": "Dove si cura: ambulatorio, ospedale, comunità, domicilio",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F3.2",
+   "titolo_da": "Servizio sanitario nazionale: come funziona",
+   "a": "psi:U1.3",
+   "titolo_a": "Legge Basaglia (1978) e servizi di salute mentale",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F3.2",
+   "titolo_da": "Servizio sanitario nazionale: come funziona",
+   "a": "psi:W1.9",
+   "titolo_a": "Psicologi nel servizio pubblico",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F3.3",
+   "titolo_da": "Primo soccorso: allertare, proteggere, non improvvisare",
+   "a": "con:S7.5",
+   "titolo_a": "Stare da soli nella natura: esperienza guidata e sicurezza",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F3.3",
+   "titolo_da": "Primo soccorso: allertare, proteggere, non improvvisare",
+   "a": "con:V1.6",
+   "titolo_a": "Quando fermarsi e a chi chiedere aiuto",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F3.3",
+   "titolo_da": "Primo soccorso: allertare, proteggere, non improvvisare",
+   "a": "psi:Q3.7",
+   "titolo_a": "Emergenze e catastrofi: primo soccorso psicologico",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F3.4",
+   "titolo_da": "Determinanti sociali della salute",
+   "a": "con:V8.7",
+   "titolo_a": "Benessere individuale e cause sociali del disagio",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F3.4",
+   "titolo_da": "Determinanti sociali della salute",
+   "a": "fil:T3.5",
+   "titolo_a": "Classe, privilegio, tempo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F3.4",
+   "titolo_da": "Determinanti sociali della salute",
+   "a": "psi:Q3.6",
+   "titolo_a": "Disuguaglianze e salute mentale",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F3.5",
+   "titolo_da": "Relazione di cura e decisioni condivise",
+   "a": "con:T9.7",
+   "titolo_a": "Presenza di chi cura, insegna, ascolta",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F3.5",
+   "titolo_da": "Relazione di cura e decisioni condivise",
+   "a": "fil:R1.2",
+   "titolo_a": "Consenso informato",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F3.5",
+   "titolo_da": "Relazione di cura e decisioni condivise",
+   "a": "lin:V3.3",
+   "titolo_a": "Lingua della medicina e consenso informato",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:F3.5",
+   "titolo_da": "Relazione di cura e decisioni condivise",
+   "a": "psi:T1.8",
+   "titolo_a": "Comunicare in medicina",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G1.1",
+   "titolo_da": "Che cosa vuol dire \"cultura\"",
+   "a": "fil:J3.3",
+   "titolo_a": "Relativismo culturale: versione descrittiva e normativa",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G1.1",
+   "titolo_da": "Che cosa vuol dire \"cultura\"",
+   "a": "lin:T2.1",
+   "titolo_a": "Antropologia linguistica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G1.1",
+   "titolo_da": "Che cosa vuol dire \"cultura\"",
+   "a": "lin:T2.7",
+   "titolo_a": "Comunicazione tra culture",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G1.1",
+   "titolo_da": "Che cosa vuol dire \"cultura\"",
+   "a": "psi:Q1.1",
+   "titolo_a": "Mente e cultura",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G1.2",
+   "titolo_da": "Etnocentrismo e relativismo culturale",
+   "a": "cla:N3.2",
+   "titolo_a": "Lo sguardo di Erodoto sugli altri",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G1.2",
+   "titolo_da": "Etnocentrismo e relativismo culturale",
+   "a": "con:R1.1",
+   "titolo_a": "Parlare di tradizioni altrui: consenso, proprietà, limiti",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G1.2",
+   "titolo_da": "Etnocentrismo e relativismo culturale",
+   "a": "fil:J3.3",
+   "titolo_a": "Relativismo culturale: versione descrittiva e normativa",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G1.2",
+   "titolo_da": "Etnocentrismo e relativismo culturale",
+   "a": "fil:Q1.4",
+   "titolo_a": "Relativismo morale",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G1.3",
+   "titolo_da": "Fare etnografia: stare, osservare, scrivere",
+   "a": "con:A2.5",
+   "titolo_a": "Antropologia delle pratiche contemplative",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G1.3",
+   "titolo_da": "Fare etnografia: stare, osservare, scrivere",
+   "a": "con:A2.9",
+   "titolo_a": "Etnografia: studiare le pratiche dal vivo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G1.3",
+   "titolo_da": "Fare etnografia: stare, osservare, scrivere",
+   "a": "lin:C1.4",
+   "titolo_a": "Lavoro sul campo: lavorare con chi parla la lingua",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G1.3",
+   "titolo_da": "Fare etnografia: stare, osservare, scrivere",
+   "a": "psi:B3.6",
+   "titolo_a": "Etnografia e osservazione partecipante",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G1.4",
+   "titolo_da": "Dentro e fuori: emico ed etico",
+   "a": "con:A3.5",
+   "titolo_a": "Punto di vista interno ed esterno (emico ed etico)",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G1.4",
+   "titolo_da": "Dentro e fuori: emico ed etico",
+   "a": "lin:P1.3",
+   "titolo_a": "Concetti per confrontare: comparativi o descrittivi?",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G1.4",
+   "titolo_da": "Dentro e fuori: emico ed etico",
+   "a": "psi:Q1.8",
+   "titolo_a": "Psicologie indigene",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G1.5",
+   "titolo_da": "Natura e cultura: un confine che si sposta",
+   "a": "fil:F3.4",
+   "titolo_a": "Strutturalismo: Lévi-Strauss, Lacan, Barthes",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G1.5",
+   "titolo_da": "Natura e cultura: un confine che si sposta",
+   "a": "fil:T3.1",
+   "titolo_a": "Genere: natura, società, esperienza",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G1.5",
+   "titolo_da": "Natura e cultura: un confine che si sposta",
+   "a": "psi:A5.1",
+   "titolo_a": "Natura e cultura: una falsa alternativa",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G1.6",
+   "titolo_da": "Quando l'antropologia serviva alle colonie",
+   "a": "cla:W2.6",
+   "titolo_a": "Classici, colonialismo, razza",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G1.6",
+   "titolo_da": "Quando l'antropologia serviva alle colonie",
+   "a": "con:R1.5",
+   "titolo_a": "Colonialismo e pratiche vietate",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G1.6",
+   "titolo_da": "Quando l'antropologia serviva alle colonie",
+   "a": "fil:J3.2",
+   "titolo_a": "Orientalismo: l'altro come specchio",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G1.6",
+   "titolo_da": "Quando l'antropologia serviva alle colonie",
+   "a": "lin:C1.11",
+   "titolo_a": "Etica: a chi appartengono i dati di una lingua",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G1.7",
+   "titolo_da": "Descrizione densa: interpretare un gesto (Geertz)",
+   "a": "con:A2.5",
+   "titolo_a": "Antropologia delle pratiche contemplative",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G1.7",
+   "titolo_da": "Descrizione densa: interpretare un gesto (Geertz)",
+   "a": "fil:P3.7",
+   "titolo_a": "Scienze umane: spiegare, comprendere, criticare",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G2.1",
+   "titolo_da": "Rito: che cosa fa un'azione ripetuta e condivisa",
+   "a": "cla:U2.1",
+   "titolo_a": "Una religione di gesti: sacrificio, preghiera, voto",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G2.1",
+   "titolo_da": "Rito: che cosa fa un'azione ripetuta e condivisa",
+   "a": "con:T9.3",
+   "titolo_a": "Esperienze collettive: cori, stadi, piazze, riti",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G2.1",
+   "titolo_da": "Rito: che cosa fa un'azione ripetuta e condivisa",
+   "a": "lin:T4.2",
+   "titolo_a": "Lingua del rito e lingua di tutti i giorni",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G2.1",
+   "titolo_da": "Rito: che cosa fa un'azione ripetuta e condivisa",
+   "a": "psi:Q2.4",
+   "titolo_a": "Riti",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G2.2",
+   "titolo_da": "Riti di passaggio: separarsi, stare sulla soglia, rientrare",
+   "a": "con:B9.8",
+   "titolo_a": "Soglie della vita: nascite, partenze, morti",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G2.2",
+   "titolo_da": "Riti di passaggio: separarsi, stare sulla soglia, rientrare",
+   "a": "con:W3.10",
+   "titolo_a": "Pratica, lutto, malattia, passaggi di vita",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G2.2",
+   "titolo_da": "Riti di passaggio: separarsi, stare sulla soglia, rientrare",
+   "a": "fil:V2.6",
+   "titolo_a": "Situazioni-limite e soglie",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G2.2",
+   "titolo_da": "Riti di passaggio: separarsi, stare sulla soglia, rientrare",
+   "a": "psi:M3.1",
+   "titolo_a": "Pubertà e corpo che cambia",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G2.3",
+   "titolo_da": "Dono e reciprocità (Mauss)",
+   "a": "cla:I2.4",
+   "titolo_a": "Xenos, hospes, hostis: straniero e ospite",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G2.3",
+   "titolo_da": "Dono e reciprocità (Mauss)",
+   "a": "cla:M1.7",
+   "titolo_a": "La società omerica: dono, onore, vergogna",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G2.3",
+   "titolo_da": "Dono e reciprocità (Mauss)",
+   "a": "con:R3.10",
+   "titolo_a": "Ande: Pachamama e reciprocità",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G2.3",
+   "titolo_da": "Dono e reciprocità (Mauss)",
+   "a": "fil:J2.2",
+   "titolo_a": "Relazione, terra, reciprocità",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G2.4",
+   "titolo_da": "Malattia e cura nelle diverse culture",
+   "a": "con:R4.2",
+   "titolo_a": "San: danza di guarigione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G2.4",
+   "titolo_da": "Malattia e cura nelle diverse culture",
+   "a": "con:R5.2",
+   "titolo_a": "Tarantismo pugliese ed Ernesto De Martino",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G2.4",
+   "titolo_da": "Malattia e cura nelle diverse culture",
+   "a": "psi:Q1.7",
+   "titolo_a": "Etnopsichiatria e sindromi culturali",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G2.4",
+   "titolo_da": "Malattia e cura nelle diverse culture",
+   "a": "psi:V1.13",
+   "titolo_a": "Adattare la terapia alla cultura",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G2.5",
+   "titolo_da": "Magia, stregoneria, spiegazione della sfortuna",
+   "a": "cla:U2.9",
+   "titolo_a": "Magia, tavolette di maledizione, amuleti",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G2.5",
+   "titolo_da": "Magia, stregoneria, spiegazione della sfortuna",
+   "a": "con:R4.5",
+   "titolo_a": "Vodun e Vodou: oltre gli stereotipi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G2.5",
+   "titolo_da": "Magia, stregoneria, spiegazione della sfortuna",
+   "a": "con:R4.8",
+   "titolo_a": "Zulu, Xhosa e sangoma",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G2.5",
+   "titolo_da": "Magia, stregoneria, spiegazione della sfortuna",
+   "a": "psi:I6.8",
+   "titolo_a": "Superstizione e pensiero magico",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G2.6",
+   "titolo_da": "Possessione e trance: guardarle nel loro contesto",
+   "a": "con:L4.10",
+   "titolo_a": "Danza e trance nel Mediterraneo: tarantismo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G2.6",
+   "titolo_da": "Possessione e trance: guardarle nel loro contesto",
+   "a": "con:R4.9",
+   "titolo_a": "Zār e bori: possessione e cura",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G2.6",
+   "titolo_da": "Possessione e trance: guardarle nel loro contesto",
+   "a": "con:T4.1",
+   "titolo_a": "Estasi, enstasi, trance: distinzioni",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G2.6",
+   "titolo_da": "Possessione e trance: guardarle nel loro contesto",
+   "a": "psi:F5.3",
+   "titolo_a": "Trance e possessione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G2.7",
+   "titolo_da": "Sciamano: storia di una categoria",
+   "a": "con:K3.1",
+   "titolo_a": "Sciamanesimo coreano (musok)",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G2.7",
+   "titolo_da": "Sciamano: storia di una categoria",
+   "a": "con:R1.2",
+   "titolo_a": "Sciamanesimo: una parola siberiana diventata universale",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G2.7",
+   "titolo_da": "Sciamano: storia di una categoria",
+   "a": "con:R2.1",
+   "titolo_a": "Tradizioni evenki, jakute, buriate",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G2.8",
+   "titolo_da": "Puro e impuro; tabù (Douglas)",
+   "a": "con:K2.1",
+   "titolo_a": "Shintō: kami, purezza, luoghi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G2.8",
+   "titolo_da": "Puro e impuro; tabù (Douglas)",
+   "a": "lin:T2.5",
+   "titolo_a": "Parole per i parenti, il rispetto, l'evitamento",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G2.8",
+   "titolo_da": "Puro e impuro; tabù (Douglas)",
+   "a": "psi:K2.5",
+   "titolo_a": "Disgusto",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G2.8",
+   "titolo_da": "Puro e impuro; tabù (Douglas)",
+   "a": "san:Q1.1",
+   "titolo_a": "Casta, genere, accesso ai Veda",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G2.9",
+   "titolo_da": "Mito in antropologia: Lévi-Strauss e dopo",
+   "a": "cla:U1.8",
+   "titolo_a": "Interpretare i miti: allegoria, rito, struttura, psicoanalisi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G2.9",
+   "titolo_da": "Mito in antropologia: Lévi-Strauss e dopo",
+   "a": "con:R6.2",
+   "titolo_a": "Il Tempo del Sogno: una traduzione problematica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G2.9",
+   "titolo_da": "Mito in antropologia: Lévi-Strauss e dopo",
+   "a": "fil:F3.4",
+   "titolo_a": "Strutturalismo: Lévi-Strauss, Lacan, Barthes",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G2.10",
+   "titolo_da": "Ernesto De Martino: Sud e magia, crisi della presenza",
+   "a": "con:L4.10",
+   "titolo_a": "Danza e trance nel Mediterraneo: tarantismo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G2.10",
+   "titolo_da": "Ernesto De Martino: Sud e magia, crisi della presenza",
+   "a": "con:R5.2",
+   "titolo_a": "Tarantismo pugliese ed Ernesto De Martino",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G2.10",
+   "titolo_da": "Ernesto De Martino: Sud e magia, crisi della presenza",
+   "a": "con:R5.6",
+   "titolo_a": "Canto a tenore, polifonie, lamenti funebri",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G2.11",
+   "titolo_da": "Morte e lutto: riti a confronto",
+   "a": "cla:U2.10",
+   "titolo_a": "Morte e aldilà",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G2.11",
+   "titolo_da": "Morte e lutto: riti a confronto",
+   "a": "con:H3.12",
+   "titolo_a": "Bardo e preparazione alla morte",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G2.11",
+   "titolo_da": "Morte e lutto: riti a confronto",
+   "a": "fil:V2.2",
+   "titolo_a": "Lutto e memoria dei morti",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G2.11",
+   "titolo_da": "Morte e lutto: riti a confronto",
+   "a": "psi:M4.11",
+   "titolo_a": "Lutto: modelli attuali",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G3.1",
+   "titolo_da": "Parentela: chi è \"famiglia\"",
+   "a": "lin:P2.9",
+   "titolo_a": "Termini di parentela",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G3.1",
+   "titolo_da": "Parentela: chi è \"famiglia\"",
+   "a": "lin:T2.5",
+   "titolo_a": "Parole per i parenti, il rispetto, l'evitamento",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G3.1",
+   "titolo_da": "Parentela: chi è \"famiglia\"",
+   "a": "psi:M5.6",
+   "titolo_a": "Famiglie diverse, sviluppo dei figli",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G3.2",
+   "titolo_da": "Bande, tribù, stati: come ci si organizza",
+   "a": "cla:S2.1",
+   "titolo_a": "Nascita della polis",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G3.2",
+   "titolo_da": "Bande, tribù, stati: come ci si organizza",
+   "a": "con:R3.3",
+   "titolo_a": "Haudenosaunee: discorso del ringraziamento",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G3.3",
+   "titolo_da": "Tecniche del corpo: camminare, sedersi, respirare si impara",
+   "a": "con:B6.1",
+   "titolo_a": "Postura: stabilità e agio",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G3.3",
+   "titolo_da": "Tecniche del corpo: camminare, sedersi, respirare si impara",
+   "a": "con:L7.9",
+   "titolo_a": "Abilità, automatismo, presenza",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G3.3",
+   "titolo_da": "Tecniche del corpo: camminare, sedersi, respirare si impara",
+   "a": "con:W5.9",
+   "titolo_a": "Scienze motorie: respiro e movimento",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G3.3",
+   "titolo_da": "Tecniche del corpo: camminare, sedersi, respirare si impara",
+   "a": "psi:A4.6",
+   "titolo_a": "Mente incarnata, situata, estesa, enattiva",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G3.4",
+   "titolo_da": "Genere nelle società umane",
+   "a": "fil:T3.1",
+   "titolo_a": "Genere: natura, società, esperienza",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G3.4",
+   "titolo_da": "Genere nelle società umane",
+   "a": "psi:N3.9",
+   "titolo_a": "Ruoli di genere: come si imparano, come cambiano",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G3.4",
+   "titolo_da": "Genere nelle società umane",
+   "a": "psi:O2.2",
+   "titolo_a": "Identità di genere: concetti e ricerca",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G3.5",
+   "titolo_da": "Casta in India: norme e vite reali",
+   "a": "con:E3.6",
+   "titolo_a": "Ambedkar e il Navayāna",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G3.5",
+   "titolo_da": "Casta in India: norme e vite reali",
+   "a": "fil:G2.8",
+   "titolo_a": "Gandhi e Ambedkar: due idee di giustizia",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G3.5",
+   "titolo_da": "Casta in India: norme e vite reali",
+   "a": "san:I2.3",
+   "titolo_a": "Dharmaśāstra: norme, non fotografie della società",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G3.5",
+   "titolo_da": "Casta in India: norme e vite reali",
+   "a": "san:Q1.1",
+   "titolo_a": "Casta, genere, accesso ai Veda",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G3.6",
+   "titolo_da": "Popoli indigeni oggi: diritti, terra, voce",
+   "a": "con:R1.4",
+   "titolo_a": "Conoscenze riservate: ciò che questa mappa non descrive",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G3.6",
+   "titolo_da": "Popoli indigeni oggi: diritti, terra, voce",
+   "a": "fil:J2.2",
+   "titolo_a": "Relazione, terra, reciprocità",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G3.6",
+   "titolo_da": "Popoli indigeni oggi: diritti, terra, voce",
+   "a": "lin:S5.4",
+   "titolo_a": "Rivitalizzare una lingua: māori, hawaiano, gallese",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G3.7",
+   "titolo_da": "Cultura materiale: leggere un oggetto",
+   "a": "cla:V3.10",
+   "titolo_a": "Come si scava: strati, contesto, datazione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G3.8",
+   "titolo_da": "Cibo, digiuno, tavola",
+   "a": "cla:V1.1",
+   "titolo_a": "Casa, cibo, vestiti",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G3.8",
+   "titolo_da": "Cibo, digiuno, tavola",
+   "a": "con:B6.5",
+   "titolo_a": "Digiuno e sobrietà come pratiche",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G3.8",
+   "titolo_da": "Cibo, digiuno, tavola",
+   "a": "con:Q1.4",
+   "titolo_a": "Ramadan e i'tikāf: digiuno e ritiro",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:G3.8",
+   "titolo_da": "Cibo, digiuno, tavola",
+   "a": "psi:T1.6",
+   "titolo_a": "Alimentazione e rapporto con il cibo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H1.1",
+   "titolo_da": "Norme, ruoli, istituzioni",
+   "a": "fil:K1.11",
+   "titolo_a": "Oggetti sociali: denaro, confini, università",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H1.1",
+   "titolo_da": "Norme, ruoli, istituzioni",
+   "a": "psi:P1.4",
+   "titolo_a": "Stereotipi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H1.1",
+   "titolo_da": "Norme, ruoli, istituzioni",
+   "a": "psi:P3.1",
+   "titolo_a": "Norme sociali",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H1.2",
+   "titolo_da": "Socializzazione",
+   "a": "lin:T2.4",
+   "titolo_a": "Socializzazione linguistica: imparare a parlare diventando membri",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H1.2",
+   "titolo_da": "Socializzazione",
+   "a": "psi:N3.9",
+   "titolo_a": "Ruoli di genere: come si imparano, come cambiano",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H1.2",
+   "titolo_da": "Socializzazione",
+   "a": "psi:Q1.1",
+   "titolo_a": "Mente e cultura",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H1.3",
+   "titolo_da": "Fatto sociale ed effervescenza: Durkheim",
+   "a": "con:T9.4",
+   "titolo_a": "Effervescenza collettiva (Durkheim) e fusione di gruppo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H1.3",
+   "titolo_da": "Fatto sociale ed effervescenza: Durkheim",
+   "a": "fil:P3.8",
+   "titolo_a": "Individuo o società: che cosa viene prima?",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H1.3",
+   "titolo_da": "Fatto sociale ed effervescenza: Durkheim",
+   "a": "psi:P3.11",
+   "titolo_a": "Effervescenza collettiva e fusione d'identità",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H1.4",
+   "titolo_da": "Weber: comprendere l'azione; carisma, tradizione, legge",
+   "a": "con:V3.1",
+   "titolo_a": "Autorità del maestro: funzioni e pericoli",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H1.4",
+   "titolo_da": "Weber: comprendere l'azione; carisma, tradizione, legge",
+   "a": "fil:E2.6",
+   "titolo_a": "Dilthey: spiegare e comprendere",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H1.4",
+   "titolo_da": "Weber: comprendere l'azione; carisma, tradizione, legge",
+   "a": "psi:P3.10",
+   "titolo_a": "Leadership",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H1.5",
+   "titolo_da": "Classi, disuguaglianza, mobilità",
+   "a": "con:V7.5",
+   "titolo_a": "Classe sociale e tempo per contemplare",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H1.5",
+   "titolo_da": "Classi, disuguaglianza, mobilità",
+   "a": "fil:T3.5",
+   "titolo_a": "Classe, privilegio, tempo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H1.5",
+   "titolo_da": "Classi, disuguaglianza, mobilità",
+   "a": "lin:S1.4",
+   "titolo_a": "Classe sociale e prestigio",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H1.5",
+   "titolo_da": "Classi, disuguaglianza, mobilità",
+   "a": "psi:N2.7",
+   "titolo_a": "Geni, ambiente, povertà",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H1.6",
+   "titolo_da": "Capitale culturale, habitus: Bourdieu",
+   "a": "cla:W3.8",
+   "titolo_a": "Insegnare il latino a pochi o a tutti? Il dibattito sociale",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H1.6",
+   "titolo_da": "Capitale culturale, habitus: Bourdieu",
+   "a": "lin:S1.5",
+   "titolo_a": "Prestigio nascosto e solidarietà",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H1.6",
+   "titolo_da": "Capitale culturale, habitus: Bourdieu",
+   "a": "psi:R2.8",
+   "titolo_a": "Dispersione scolastica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H1.7",
+   "titolo_da": "Devianza, etichette, stigma: Goffman",
+   "a": "psi:O1.7",
+   "titolo_a": "Presentarsi agli altri",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H1.7",
+   "titolo_da": "Devianza, etichette, stigma: Goffman",
+   "a": "psi:O2.8",
+   "titolo_a": "Stigma e identità",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H1.7",
+   "titolo_da": "Devianza, etichette, stigma: Goffman",
+   "a": "psi:U1.4",
+   "titolo_a": "Stigma",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H1.7",
+   "titolo_da": "Devianza, etichette, stigma: Goffman",
+   "a": "psi:W2.14",
+   "titolo_a": "Prevenire il crimine",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H2.1",
+   "titolo_da": "Modernità, città, individuo",
+   "a": "con:V8.2",
+   "titolo_a": "Accelerazione e risonanza (Hartmut Rosa)",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H2.1",
+   "titolo_da": "Modernità, città, individuo",
+   "a": "fil:S1.4",
+   "titolo_a": "Accelerazione e risonanza",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H2.1",
+   "titolo_da": "Modernità, città, individuo",
+   "a": "lin:S4.7",
+   "titolo_a": "Paesaggio linguistico: leggere le scritte di una città",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H2.1",
+   "titolo_da": "Modernità, città, individuo",
+   "a": "psi:Q3.9",
+   "titolo_a": "Quartieri, periferie, servizi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H2.2",
+   "titolo_da": "Secolarizzazione e nuovi modi di credere",
+   "a": "con:A1.7",
+   "titolo_a": "Religione, spiritualità, secolare: confini mobili",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H2.2",
+   "titolo_da": "Secolarizzazione e nuovi modi di credere",
+   "a": "con:V3.7",
+   "titolo_a": "\"Setta\" e \"nuovo movimento religioso\": parole e ricerca",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H2.2",
+   "titolo_da": "Secolarizzazione e nuovi modi di credere",
+   "a": "fil:U2.10",
+   "titolo_a": "Secolarizzazione e spiritualità senza religione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H2.2",
+   "titolo_da": "Secolarizzazione e nuovi modi di credere",
+   "a": "psi:Q2.5",
+   "titolo_a": "Spiritualità senza religione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H2.3",
+   "titolo_da": "Movimenti sociali",
+   "a": "con:S5.4",
+   "titolo_a": "Attivismo contemplativo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H2.3",
+   "titolo_da": "Movimenti sociali",
+   "a": "fil:T1.7",
+   "titolo_a": "Disobbedienza civile",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H2.3",
+   "titolo_da": "Movimenti sociali",
+   "a": "fil:T3.2",
+   "titolo_a": "Femminismi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H2.4",
+   "titolo_da": "Mezzi di comunicazione e opinione pubblica",
+   "a": "con:V8.6",
+   "titolo_a": "Mezzi di comunicazione e immagine della meditazione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H2.4",
+   "titolo_da": "Mezzi di comunicazione e opinione pubblica",
+   "a": "inf:U7.3",
+   "titolo_a": "Valutare le fonti; disinformazione e misinformazione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H2.4",
+   "titolo_da": "Mezzi di comunicazione e opinione pubblica",
+   "a": "lin:M3.4",
+   "titolo_a": "Lingua dei giornali e dei titoli",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H2.4",
+   "titolo_da": "Mezzi di comunicazione e opinione pubblica",
+   "a": "psi:W3.4",
+   "titolo_a": "Psicologia dei media",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H2.5",
+   "titolo_da": "Migrazioni: perché si parte, come ci si inserisce",
+   "a": "fil:T1.10",
+   "titolo_a": "Popolo, nazione, cittadinanza, migrazioni",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H2.5",
+   "titolo_da": "Migrazioni: perché si parte, come ci si inserisce",
+   "a": "lin:S4.5",
+   "titolo_a": "Lingue delle migrazioni",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H2.5",
+   "titolo_da": "Migrazioni: perché si parte, come ci si inserisce",
+   "a": "psi:Q1.6",
+   "titolo_a": "Psicologia delle migrazioni",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H2.5",
+   "titolo_da": "Migrazioni: perché si parte, come ci si inserisce",
+   "a": "psi:R3.8",
+   "titolo_a": "Studenti con background migratorio",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H2.6",
+   "titolo_da": "Come si diffondono idee e mode",
+   "a": "con:V8.5",
+   "titolo_a": "Come si diffonde una pratica: mode, reti, istituzioni",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H2.6",
+   "titolo_da": "Come si diffondono idee e mode",
+   "a": "inf:S9.3",
+   "titolo_a": "Diffusione delle informazioni e della disinformazione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H2.6",
+   "titolo_da": "Come si diffondono idee e mode",
+   "a": "lin:N1.9",
+   "titolo_a": "Come si diffonde un'innovazione: la curva a S",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H2.7",
+   "titolo_da": "Sorveglianza e controllo sociale: Foucault, Goffman",
+   "a": "fil:F3.5",
+   "titolo_a": "Foucault: sapere, potere, cura di sé",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H2.7",
+   "titolo_da": "Sorveglianza e controllo sociale: Foucault, Goffman",
+   "a": "inf:U3.5",
+   "titolo_a": "Sorveglianza e \"capitalismo della sorveglianza\"",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H2.7",
+   "titolo_da": "Sorveglianza e controllo sociale: Foucault, Goffman",
+   "a": "psi:U1.2",
+   "titolo_a": "Storia della follia e delle istituzioni",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H2.8",
+   "titolo_da": "Lavoro che cambia: fabbrica, uffici, piattaforme",
+   "a": "fil:S1.3",
+   "titolo_a": "Lavoro, automazione, tempo liberato",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H2.8",
+   "titolo_da": "Lavoro che cambia: fabbrica, uffici, piattaforme",
+   "a": "inf:U5.5",
+   "titolo_a": "Automazione e lavoro; competenze richieste",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H2.8",
+   "titolo_da": "Lavoro che cambia: fabbrica, uffici, piattaforme",
+   "a": "psi:M4.4",
+   "titolo_a": "Lavoro e transizioni",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H2.8",
+   "titolo_da": "Lavoro che cambia: fabbrica, uffici, piattaforme",
+   "a": "psi:S1.1",
+   "titolo_a": "Psicologia del lavoro: di che si occupa",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H2.9",
+   "titolo_da": "Beni di consumo e benessere come merce",
+   "a": "con:S1.9",
+   "titolo_a": "McMindfulness: la critica di Purser",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H2.9",
+   "titolo_da": "Beni di consumo e benessere come merce",
+   "a": "con:V4.1",
+   "titolo_a": "Il mercato del benessere",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H2.9",
+   "titolo_da": "Beni di consumo e benessere come merce",
+   "a": "fil:F3.1",
+   "titolo_a": "Scuola di Francoforte: ragione strumentale, industria culturale",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:H2.9",
+   "titolo_da": "Beni di consumo e benessere come merce",
+   "a": "psi:S2.1",
+   "titolo_a": "Comportamento del consumatore",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:I1.1",
+   "titolo_da": "Scarsità, scelta, costo opportunità",
+   "a": "psi:I4.1",
+   "titolo_a": "Utilità attesa",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:I1.1",
+   "titolo_da": "Scarsità, scelta, costo opportunità",
+   "a": "psi:I4.4",
+   "titolo_a": "Costi sommersi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:I1.2",
+   "titolo_da": "Domanda, offerta, prezzo",
+   "a": "cla:V1.9",
+   "titolo_a": "Lavoro, monete, commercio",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:I1.2",
+   "titolo_da": "Domanda, offerta, prezzo",
+   "a": "fil:R3.7",
+   "titolo_a": "Il mercato può vendere tutto?",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:I1.2",
+   "titolo_da": "Domanda, offerta, prezzo",
+   "a": "inf:S8.5",
+   "titolo_a": "Economia computazionale e simulazione dei mercati",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:I1.2",
+   "titolo_da": "Domanda, offerta, prezzo",
+   "a": "psi:S2.3",
+   "titolo_a": "Prezzi e percezione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:I1.3",
+   "titolo_da": "Incentivi",
+   "a": "psi:I4.10",
+   "titolo_a": "Spinte gentili (nudge): effetti ed etica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:I1.3",
+   "titolo_da": "Incentivi",
+   "a": "psi:L1.6",
+   "titolo_a": "Quando il premio toglie la voglia",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:I1.4",
+   "titolo_da": "Moneta, credito, inflazione",
+   "a": "cla:V1.9",
+   "titolo_a": "Lavoro, monete, commercio",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:I1.4",
+   "titolo_da": "Moneta, credito, inflazione",
+   "a": "fil:K1.11",
+   "titolo_a": "Oggetti sociali: denaro, confini, università",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:I1.4",
+   "titolo_da": "Moneta, credito, inflazione",
+   "a": "inf:U5.7",
+   "titolo_a": "Criptovalute: aspetti economici",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:I1.5",
+   "titolo_da": "Beni comuni, beni pubblici, esternalità",
+   "a": "con:V8.3",
+   "titolo_a": "Attenzione come bene comune",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:I1.5",
+   "titolo_da": "Beni comuni, beni pubblici, esternalità",
+   "a": "fil:R2.5",
+   "titolo_a": "Clima e giustizia tra generazioni",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:I1.5",
+   "titolo_da": "Beni comuni, beni pubblici, esternalità",
+   "a": "inf:U6.1",
+   "titolo_a": "Impronta ambientale del digitale: produzione, uso, fine vita",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:I1.5",
+   "titolo_da": "Beni comuni, beni pubblici, esternalità",
+   "a": "psi:P3.14",
+   "titolo_a": "Cooperare e fidarsi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:I1.6",
+   "titolo_da": "Capitale umano e rendimento della scuola",
+   "a": "psi:R2.8",
+   "titolo_a": "Dispersione scolastica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:I2.1",
+   "titolo_da": "Misurare ricchezza e disuguaglianza",
+   "a": "fil:T1.3",
+   "titolo_a": "Uguaglianza: di che cosa?",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:I2.1",
+   "titolo_da": "Misurare ricchezza e disuguaglianza",
+   "a": "psi:K4.2",
+   "titolo_a": "Benessere soggettivo e soldi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:I2.1",
+   "titolo_da": "Misurare ricchezza e disuguaglianza",
+   "a": "psi:Q3.6",
+   "titolo_a": "Disuguaglianze e salute mentale",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:I2.2",
+   "titolo_da": "Capitalismo, socialismo, economie miste",
+   "a": "fil:E1.7",
+   "titolo_a": "Marx: lavoro, alienazione, storia",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:I2.2",
+   "titolo_da": "Capitalismo, socialismo, economie miste",
+   "a": "fil:R3.4",
+   "titolo_a": "Etica degli affari e del lavoro",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:I2.2",
+   "titolo_da": "Capitalismo, socialismo, economie miste",
+   "a": "fil:T1.5",
+   "titolo_a": "Proprietà, mercato, socialismo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:I2.3",
+   "titolo_da": "Rischio e assicurazione",
+   "a": "con:V5.5",
+   "titolo_a": "Assicurazione e responsabilità",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:I2.3",
+   "titolo_da": "Rischio e assicurazione",
+   "a": "inf:S8.2",
+   "titolo_a": "Modelli finanziari e simulazione del rischio",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:I2.3",
+   "titolo_da": "Rischio e assicurazione",
+   "a": "psi:I4.2",
+   "titolo_a": "Teoria del prospetto e avversione alle perdite",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:I2.4",
+   "titolo_da": "Economie antiche: tributi, schiavi, scambi",
+   "a": "cla:S2.2",
+   "titolo_a": "Colonizzazione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:I2.4",
+   "titolo_da": "Economie antiche: tributi, schiavi, scambi",
+   "a": "cla:T3.3",
+   "titolo_a": "Amministrare un impero: province, strade, tasse",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:I2.4",
+   "titolo_da": "Economie antiche: tributi, schiavi, scambi",
+   "a": "cla:V1.4",
+   "titolo_a": "Schiavitù",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:I2.5",
+   "titolo_da": "Costi ed effetti di un servizio pubblico",
+   "a": "con:U10.8",
+   "titolo_a": "Costi e benefici per un servizio pubblico",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:I2.5",
+   "titolo_da": "Costi ed effetti di un servizio pubblico",
+   "a": "psi:S2.6",
+   "titolo_a": "Politiche pubbliche basate sul comportamento",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J1.1",
+   "titolo_da": "Costituzione italiana: principi e diritti",
+   "a": "cla:W5.3",
+   "titolo_a": "Classici, diritto, cittadinanza",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J1.1",
+   "titolo_da": "Costituzione italiana: principi e diritti",
+   "a": "con:V4.5",
+   "titolo_a": "Stato laico e pratiche contemplative nella scuola pubblica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J1.1",
+   "titolo_da": "Costituzione italiana: principi e diritti",
+   "a": "fil:W2.4",
+   "titolo_a": "Costituzione e velo di ignoranza",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J1.1",
+   "titolo_da": "Costituzione italiana: principi e diritti",
+   "a": "fil:W3.8",
+   "titolo_a": "Filosofia, diritto, cittadinanza",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J1.2",
+   "titolo_da": "Che cos'è uno Stato; forme di governo",
+   "a": "cla:S2.6",
+   "titolo_a": "Democrazia ateniese: come funzionava",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J1.2",
+   "titolo_da": "Che cos'è uno Stato; forme di governo",
+   "a": "cla:T1.4",
+   "titolo_a": "Repubblica: magistrati, senato, assemblee",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J1.2",
+   "titolo_da": "Che cos'è uno Stato; forme di governo",
+   "a": "fil:R3.2",
+   "titolo_a": "Guerra e pace: guerra giusta, pacifismo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J1.2",
+   "titolo_da": "Che cos'è uno Stato; forme di governo",
+   "a": "fil:T1.1",
+   "titolo_a": "Perché obbedire allo Stato?",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J1.3",
+   "titolo_da": "Divisione dei poteri e controlli",
+   "a": "cla:W2.4",
+   "titolo_a": "Classici e costituzioni: Stati Uniti, Francia",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J1.3",
+   "titolo_da": "Divisione dei poteri e controlli",
+   "a": "fil:D2.3",
+   "titolo_a": "Montesquieu e Voltaire: leggi, tolleranza",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J1.4",
+   "titolo_da": "Elezioni, partiti, rappresentanza",
+   "a": "fil:T1.6",
+   "titolo_a": "Democrazia: perché vale",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J1.4",
+   "titolo_da": "Elezioni, partiti, rappresentanza",
+   "a": "inf:U7.9",
+   "titolo_a": "Partecipazione civica digitale",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J1.4",
+   "titolo_da": "Elezioni, partiti, rappresentanza",
+   "a": "psi:P4.9",
+   "titolo_a": "Polarizzazione politica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J1.5",
+   "titolo_da": "Totalitarismi: come funzionavano",
+   "a": "cla:W2.5",
+   "titolo_a": "Fascismo e romanità",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J1.5",
+   "titolo_da": "Totalitarismi: come funzionavano",
+   "a": "fil:T1.11",
+   "titolo_a": "Potere, violenza, totalitarismo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J1.5",
+   "titolo_da": "Totalitarismi: come funzionavano",
+   "a": "lin:Q1.8",
+   "titolo_a": "Fascismo e lingua",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J1.5",
+   "titolo_da": "Totalitarismi: come funzionavano",
+   "a": "psi:P4.5",
+   "titolo_a": "Autoritarismo e dominanza sociale",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J1.6",
+   "titolo_da": "Laicità: modelli a confronto",
+   "a": "con:V4.5",
+   "titolo_a": "Stato laico e pratiche contemplative nella scuola pubblica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J1.6",
+   "titolo_da": "Laicità: modelli a confronto",
+   "a": "con:V4.6",
+   "titolo_a": "Libertà religiosa e minoranze",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J1.6",
+   "titolo_da": "Laicità: modelli a confronto",
+   "a": "fil:T2.5",
+   "titolo_a": "Laicità e libertà religiosa",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J1.7",
+   "titolo_da": "Organizzazioni internazionali e diritti umani",
+   "a": "fil:T2.4",
+   "titolo_a": "Diritti umani: fondamento e critiche",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J1.8",
+   "titolo_da": "Propaganda e consenso",
+   "a": "cla:V3.7",
+   "titolo_a": "Ritratto e propaganda",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J1.8",
+   "titolo_da": "Propaganda e consenso",
+   "a": "lin:M3.3",
+   "titolo_a": "Lingua della politica e della propaganda",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J1.8",
+   "titolo_da": "Propaganda e consenso",
+   "a": "psi:P2.7",
+   "titolo_a": "Propaganda e disinformazione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J2.1",
+   "titolo_da": "Fonti del diritto: dalla legge al contratto",
+   "a": "fil:T2.2",
+   "titolo_a": "Norma, diritto, dovere, potere",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J2.1",
+   "titolo_da": "Fonti del diritto: dalla legge al contratto",
+   "a": "inf:U4.1",
+   "titolo_a": "Protezione dei dati personali: GDPR, principi, basi giuridiche, diritti dell'interessato",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J2.1",
+   "titolo_da": "Fonti del diritto: dalla legge al contratto",
+   "a": "lin:V3.2",
+   "titolo_a": "Linguaggio giuridico e leggi leggibili",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J2.2",
+   "titolo_da": "Civile, penale, amministrativo",
+   "a": "cla:V2.2",
+   "titolo_a": "Diritto romano: persone, cose, azioni",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J2.2",
+   "titolo_da": "Civile, penale, amministrativo",
+   "a": "fil:R3.1",
+   "titolo_a": "Pena, pena di morte, carcere",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J2.2",
+   "titolo_da": "Civile, penale, amministrativo",
+   "a": "inf:U4.7",
+   "titolo_a": "Reati informatici (accesso abusivo, frode informatica, danneggiamento)",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J2.2",
+   "titolo_da": "Civile, penale, amministrativo",
+   "a": "psi:W2.1",
+   "titolo_a": "Psicologia e diritto",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J2.3",
+   "titolo_da": "Come si svolge un processo; prove e testimoni",
+   "a": "cla:N4.1",
+   "titolo_a": "Tribunali ateniesi e logografi: Lisia",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J2.3",
+   "titolo_da": "Come si svolge un processo; prove e testimoni",
+   "a": "lin:V4.1",
+   "titolo_a": "Linguistica forense",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J2.3",
+   "titolo_da": "Come si svolge un processo; prove e testimoni",
+   "a": "psi:H3.5",
+   "titolo_a": "Testimoni oculari",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J2.3",
+   "titolo_da": "Come si svolge un processo; prove e testimoni",
+   "a": "psi:W2.2",
+   "titolo_a": "Interrogare un testimone",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J2.4",
+   "titolo_da": "Imputabilità",
+   "a": "fil:T2.7",
+   "titolo_a": "Responsabilità penale e malattia mentale",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J2.4",
+   "titolo_da": "Imputabilità",
+   "a": "psi:W2.4",
+   "titolo_a": "Capacità di intendere e di volere",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J2.5",
+   "titolo_da": "Minori: tutela, consenso, segnalazione",
+   "a": "con:V1.9",
+   "titolo_a": "Pratica con minori: criteri",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J2.5",
+   "titolo_da": "Minori: tutela, consenso, segnalazione",
+   "a": "fil:R1.12",
+   "titolo_a": "Interventi educativi e consenso dei bambini",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J2.5",
+   "titolo_da": "Minori: tutela, consenso, segnalazione",
+   "a": "inf:U4.2",
+   "titolo_a": "Privacy a scuola e tutela dei minori online",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J2.5",
+   "titolo_da": "Minori: tutela, consenso, segnalazione",
+   "a": "psi:U6.9",
+   "titolo_a": "Maltrattamento: segnali e obblighi di chi se ne accorge",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J2.5",
+   "titolo_da": "Minori: tutela, consenso, segnalazione",
+   "a": "psi:W1.7",
+   "titolo_a": "Consenso, minori, genitori separati",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J2.6",
+   "titolo_da": "Responsabilità civile e assicurazione di chi insegna",
+   "a": "con:V5.5",
+   "titolo_a": "Assicurazione e responsabilità",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J2.6",
+   "titolo_da": "Responsabilità civile e assicurazione di chi insegna",
+   "a": "con:V5.8",
+   "titolo_a": "Insegnare in un'associazione, in palestra, a scuola",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J2.6",
+   "titolo_da": "Responsabilità civile e assicurazione di chi insegna",
+   "a": "con:W5.10",
+   "titolo_a": "Laboratori tecnici: attenzione, sicurezza, cura del gesto",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J2.7",
+   "titolo_da": "Diritti dei popoli, patrimonio culturale, restituzioni",
+   "a": "cla:V3.11",
+   "titolo_a": "Musei, restituzioni, traffico illecito",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J2.7",
+   "titolo_da": "Diritti dei popoli, patrimonio culturale, restituzioni",
+   "a": "con:V4.3",
+   "titolo_a": "Appropriazione culturale: argomenti e controargomenti",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J2.7",
+   "titolo_da": "Diritti dei popoli, patrimonio culturale, restituzioni",
+   "a": "con:V6.3",
+   "titolo_a": "Brevettare o registrare pratiche tradizionali",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J2.7",
+   "titolo_da": "Diritti dei popoli, patrimonio culturale, restituzioni",
+   "a": "lin:S5.5",
+   "titolo_a": "Diritti linguistici",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J2.8",
+   "titolo_da": "Proprietà intellettuale: autore, marchio, brevetto",
+   "a": "con:V4.2",
+   "titolo_a": "Yoga e meditazione come prodotti",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J2.8",
+   "titolo_da": "Proprietà intellettuale: autore, marchio, brevetto",
+   "a": "con:V6.3",
+   "titolo_a": "Brevettare o registrare pratiche tradizionali",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J2.8",
+   "titolo_da": "Proprietà intellettuale: autore, marchio, brevetto",
+   "a": "inf:U4.3",
+   "titolo_a": "Diritto d'autore e opere digitali",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J2.8",
+   "titolo_da": "Proprietà intellettuale: autore, marchio, brevetto",
+   "a": "lin:V4.5",
+   "titolo_a": "Plagio e somiglianza tra testi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J2.9",
+   "titolo_da": "Professioni regolamentate e titoli",
+   "a": "con:V5.3",
+   "titolo_a": "Titoli, certificati, attestati: che cosa garantiscono",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J2.9",
+   "titolo_da": "Professioni regolamentate e titoli",
+   "a": "con:V5.4",
+   "titolo_a": "Professioni sanitarie e insegnamento di pratiche: i confini",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J2.9",
+   "titolo_da": "Professioni regolamentate e titoli",
+   "a": "psi:W1.3",
+   "titolo_a": "Albo e Ordine",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J2.10",
+   "titolo_da": "Associazioni, volontariato, terzo settore",
+   "a": "con:V5.8",
+   "titolo_a": "Insegnare in un'associazione, in palestra, a scuola",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:J2.10",
+   "titolo_da": "Associazioni, volontariato, terzo settore",
+   "a": "psi:Q3.10",
+   "titolo_a": "Sostegno da non professionisti: volontari, pari, comunità religiose",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K1.1",
+   "titolo_da": "Agricoltura, villaggi, prime città",
+   "a": "cla:S1.1",
+   "titolo_a": "Cicladi e Creta minoica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K1.2",
+   "titolo_da": "Bronzo, ferro, scambi lontani",
+   "a": "cla:A2.1",
+   "titolo_a": "Linea del tempo: dall'età del bronzo al 529",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K1.2",
+   "titolo_da": "Bronzo, ferro, scambi lontani",
+   "a": "cla:S1.2",
+   "titolo_a": "Micene e i palazzi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K1.2",
+   "titolo_da": "Bronzo, ferro, scambi lontani",
+   "a": "sin:E1.2",
+   "titolo_a": "Iscrizioni su bronzo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K1.3",
+   "titolo_da": "Mesopotamia ed Egitto",
+   "a": "con:M4.7",
+   "titolo_a": "Tradizioni egizie: rito e contemplazione del cuore",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K1.3",
+   "titolo_da": "Mesopotamia ed Egitto",
+   "a": "con:R7.3",
+   "titolo_a": "Mesopotamia: lamento, preghiera, sogno",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K1.3",
+   "titolo_da": "Mesopotamia ed Egitto",
+   "a": "lin:F2.8",
+   "titolo_a": "Champollion, Ventris: grandi decifrazioni",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K1.3",
+   "titolo_da": "Mesopotamia ed Egitto",
+   "a": "lin:O3.8",
+   "titolo_a": "Sumero e altre lingue antiche del Vicino Oriente",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K1.4",
+   "titolo_da": "Persiani, Parti, Sasanidi",
+   "a": "cla:N3.1",
+   "titolo_a": "Erodoto: indagare e raccontare",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K1.4",
+   "titolo_da": "Persiani, Parti, Sasanidi",
+   "a": "cla:S2.5",
+   "titolo_a": "Guerre persiane",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K1.4",
+   "titolo_da": "Persiani, Parti, Sasanidi",
+   "a": "con:R7.1",
+   "titolo_a": "Zoroastrismo: pensieri, parole, azioni",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K1.4",
+   "titolo_da": "Persiani, Parti, Sasanidi",
+   "a": "san:G1.3",
+   "titolo_a": "Iranico e indiano: Avesta e Veda",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K1.5",
+   "titolo_da": "India: valle dell'Indo, regni vedici, Maurya, Gupta",
+   "a": "con:C1.1",
+   "titolo_a": "Veda: inni, rito, veggenti (ṛṣi)",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K1.5",
+   "titolo_da": "India: valle dell'Indo, regni vedici, Maurya, Gupta",
+   "a": "san:A2.1",
+   "titolo_a": "Linea del tempo: dai Veda ai sultanati",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K1.5",
+   "titolo_da": "India: valle dell'Indo, regni vedici, Maurya, Gupta",
+   "a": "san:G1.5",
+   "titolo_a": "Scrittura e lingua dell'Indo: che cosa non sappiamo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K1.5",
+   "titolo_da": "India: valle dell'Indo, regni vedici, Maurya, Gupta",
+   "a": "san:P2.4",
+   "titolo_a": "Iscrizioni: Aśoka, Rudradāman, re che scrivono in sanscrito",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K1.6",
+   "titolo_da": "India dal sultanato ai Moghul",
+   "a": "con:E3.2",
+   "titolo_a": "Sincretismi indo-islamici",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K1.6",
+   "titolo_da": "India dal sultanato ai Moghul",
+   "a": "con:Q5.3",
+   "titolo_a": "Chishtiyya",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K1.6",
+   "titolo_da": "India dal sultanato ai Moghul",
+   "a": "san:G3.4",
+   "titolo_a": "Sanscrito, persiano e traduzioni alla corte moghul",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K1.7",
+   "titolo_da": "Cina: Stati combattenti, Qin, Han, Tang, Song",
+   "a": "fil:H1.1",
+   "titolo_a": "Cento scuole: come vivere e governare",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K1.7",
+   "titolo_da": "Cina: Stati combattenti, Qin, Han, Tang, Song",
+   "a": "sin:A2.3",
+   "titolo_a": "Dinastie: un aiuto per datare i testi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K1.7",
+   "titolo_da": "Cina: Stati combattenti, Qin, Han, Tang, Song",
+   "a": "sin:E1.3",
+   "titolo_a": "La scrittura del sigillo e l'unificazione di Qin",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K1.7",
+   "titolo_da": "Cina: Stati combattenti, Qin, Han, Tang, Song",
+   "a": "sin:M1.3",
+   "titolo_a": "Poesia Tang: Li Bai, Du Fu, Wang Wei",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K1.8",
+   "titolo_da": "Vie della seta",
+   "a": "cla:S3.3",
+   "titolo_a": "Greci e altri: incontri in Egitto, Siria, India",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K1.8",
+   "titolo_da": "Vie della seta",
+   "a": "con:G4.5",
+   "titolo_a": "Diffusione lungo la Via della seta",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K1.8",
+   "titolo_da": "Vie della seta",
+   "a": "san:P2.5",
+   "titolo_a": "Manoscritti gandhārici e il deserto del Taklamakan",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K1.8",
+   "titolo_da": "Vie della seta",
+   "a": "sin:T1.3",
+   "titolo_a": "Dunhuang: una biblioteca murata",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K1.9",
+   "titolo_da": "Nascita ed espansione dell'islam",
+   "a": "cla:T4.4",
+   "titolo_a": "Bisanzio: Romani che parlano greco",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K1.9",
+   "titolo_da": "Nascita ed espansione dell'islam",
+   "a": "con:Q1.2",
+   "titolo_a": "Recitazione del Corano",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K1.9",
+   "titolo_da": "Nascita ed espansione dell'islam",
+   "a": "con:Q1.7",
+   "titolo_a": "Asceti dei primi secoli: Ḥasan al-Baṣrī",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K1.9",
+   "titolo_da": "Nascita ed espansione dell'islam",
+   "a": "fil:I1.1",
+   "titolo_a": "La traduzione dei Greci: Baghdad",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K1.10",
+   "titolo_da": "Medioevo europeo: monasteri, città, università",
+   "a": "cla:W1.10",
+   "titolo_a": "Monasteri, Carolingi, umanisti",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K1.10",
+   "titolo_da": "Medioevo europeo: monasteri, città, università",
+   "a": "con:P1.3",
+   "titolo_a": "Benedetto: preghiera, lavoro, stabilità",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K1.10",
+   "titolo_da": "Medioevo europeo: monasteri, città, università",
+   "a": "con:P1.7",
+   "titolo_a": "Cluniacensi, Cistercensi, Bernardo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K1.10",
+   "titolo_da": "Medioevo europeo: monasteri, città, università",
+   "a": "fil:C2.1",
+   "titolo_a": "Scuole, università, dispute",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K1.11",
+   "titolo_da": "Impero tibetano e Mongoli",
+   "a": "con:H2.13",
+   "titolo_a": "Buddhismo mongolo, buriato, tuvano, calmucco",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K1.11",
+   "titolo_da": "Impero tibetano e Mongoli",
+   "a": "sin:A2.4",
+   "titolo_a": "Il Tibet: impero, monasteri, esilio",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K1.11",
+   "titolo_da": "Impero tibetano e Mongoli",
+   "a": "sin:P2.1",
+   "titolo_a": "Manoscritti di Dunhuang e iscrizioni",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K1.12",
+   "titolo_da": "Tratta atlantica e schiavitù moderna",
+   "a": "con:P4.12",
+   "titolo_a": "Spirituals e silenzio nelle chiese afroamericane",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K1.12",
+   "titolo_da": "Tratta atlantica e schiavitù moderna",
+   "a": "con:R4.3",
+   "titolo_a": "Candomblé, Umbanda",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K1.12",
+   "titolo_da": "Tratta atlantica e schiavitù moderna",
+   "a": "con:R4.5",
+   "titolo_a": "Vodun e Vodou: oltre gli stereotipi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K1.13",
+   "titolo_da": "Conquista delle Americhe",
+   "a": "con:R1.5",
+   "titolo_a": "Colonialismo e pratiche vietate",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K1.13",
+   "titolo_da": "Conquista delle Americhe",
+   "a": "con:R3.8",
+   "titolo_a": "Nahua: fiore e canto",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K1.13",
+   "titolo_da": "Conquista delle Americhe",
+   "a": "fil:J2.1",
+   "titolo_a": "Pensiero nahua: verità, fiore, canto",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K1.13",
+   "titolo_da": "Conquista delle Americhe",
+   "a": "fil:J2.4",
+   "titolo_a": "Sor Juana Inés de la Cruz",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K2.1",
+   "titolo_da": "Stampa e circolazione delle idee",
+   "a": "cla:W1.1",
+   "titolo_a": "Rotolo, codice, stampa",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K2.1",
+   "titolo_da": "Stampa e circolazione delle idee",
+   "a": "lin:B2.4",
+   "titolo_a": "Il Rinascimento: le grammatiche dei volgari",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K2.2",
+   "titolo_da": "Riforma e Controriforma",
+   "a": "con:P3.1",
+   "titolo_a": "Ignazio di Loyola: Esercizi spirituali",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K2.2",
+   "titolo_da": "Riforma e Controriforma",
+   "a": "con:P4.1",
+   "titolo_a": "Lutero: oratio, meditatio, tentatio",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K2.2",
+   "titolo_da": "Riforma e Controriforma",
+   "a": "con:P4.7",
+   "titolo_a": "Anabattisti e Gelassenheit",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K2.2",
+   "titolo_da": "Riforma e Controriforma",
+   "a": "fil:C3.5",
+   "titolo_a": "Erasmo, Moro, utopie",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K2.3",
+   "titolo_da": "Rivoluzione scientifica",
+   "a": "fil:D1.1",
+   "titolo_a": "Bacone e Galileo: un nuovo modo di sapere",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K2.4",
+   "titolo_da": "Illuminismo e rivoluzioni",
+   "a": "cla:W2.4",
+   "titolo_a": "Classici e costituzioni: Stati Uniti, Francia",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K2.4",
+   "titolo_da": "Illuminismo e rivoluzioni",
+   "a": "fil:D2.4",
+   "titolo_a": "Rousseau: natura, disuguaglianza, volontà generale",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K2.4",
+   "titolo_da": "Illuminismo e rivoluzioni",
+   "a": "fil:D2.7",
+   "titolo_a": "Che cos'è l'Illuminismo?",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K2.4",
+   "titolo_da": "Illuminismo e rivoluzioni",
+   "a": "fil:T2.4",
+   "titolo_a": "Diritti umani: fondamento e critiche",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K2.5",
+   "titolo_da": "Rivoluzione industriale",
+   "a": "cla:V4.8",
+   "titolo_a": "Perché non ci fu una rivoluzione industriale antica?",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K2.5",
+   "titolo_da": "Rivoluzione industriale",
+   "a": "fil:E1.7",
+   "titolo_a": "Marx: lavoro, alienazione, storia",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K2.5",
+   "titolo_da": "Rivoluzione industriale",
+   "a": "inf:U1.4",
+   "titolo_a": "Il telaio Jacquard e le schede perforate",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K2.6",
+   "titolo_da": "Nazioni e nazionalismi; l'Unità d'Italia",
+   "a": "fil:T1.10",
+   "titolo_a": "Popolo, nazione, cittadinanza, migrazioni",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K2.6",
+   "titolo_da": "Nazioni e nazionalismi; l'Unità d'Italia",
+   "a": "lin:B2.9",
+   "titolo_a": "Humboldt: ogni lingua una visione del mondo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K2.6",
+   "titolo_da": "Nazioni e nazionalismi; l'Unità d'Italia",
+   "a": "lin:Q1.7",
+   "titolo_a": "Dopo l'Unità: scuola, emigrazione, esercito",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K2.6",
+   "titolo_da": "Nazioni e nazionalismi; l'Unità d'Italia",
+   "a": "lin:S5.1",
+   "titolo_a": "Lingue ufficiali e politiche linguistiche",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K2.7",
+   "titolo_da": "Colonialismo e imperialismo",
+   "a": "con:R1.5",
+   "titolo_a": "Colonialismo e pratiche vietate",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K2.7",
+   "titolo_da": "Colonialismo e imperialismo",
+   "a": "fil:J3.2",
+   "titolo_a": "Orientalismo: l'altro come specchio",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K2.7",
+   "titolo_da": "Colonialismo e imperialismo",
+   "a": "lin:S5.7",
+   "titolo_a": "Colonialismo e lingue",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K2.7",
+   "titolo_da": "Colonialismo e imperialismo",
+   "a": "san:Q2.1",
+   "titolo_a": "Missionari, mercanti, funzionari",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K2.8",
+   "titolo_da": "La Compagnia delle Indie e il dominio britannico",
+   "a": "con:A3.8",
+   "titolo_a": "Il Protestant Buddhism e altre reinvenzioni moderne",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K2.8",
+   "titolo_da": "La Compagnia delle Indie e il dominio britannico",
+   "a": "lin:B2.8",
+   "titolo_a": "William Jones e la scoperta della parentela indoeuropea",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K2.8",
+   "titolo_da": "La Compagnia delle Indie e il dominio britannico",
+   "a": "san:G1.2",
+   "titolo_a": "William Jones e la scoperta della parentela",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K2.8",
+   "titolo_da": "La Compagnia delle Indie e il dominio britannico",
+   "a": "san:Q2.1",
+   "titolo_a": "Missionari, mercanti, funzionari",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K2.9",
+   "titolo_da": "Cina tra guerre dell'oppio e repubblica",
+   "a": "con:J2.9",
+   "titolo_a": "Daoismo contemporaneo in Cina e fuori",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K2.9",
+   "titolo_da": "Cina tra guerre dell'oppio e repubblica",
+   "a": "con:L2.1",
+   "titolo_a": "Che cos'è il qigong: un nome moderno per pratiche antiche",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K2.9",
+   "titolo_da": "Cina tra guerre dell'oppio e repubblica",
+   "a": "sin:M3.1",
+   "titolo_a": "Dal classico alla lingua parlata: il Quattro maggio",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K3.1",
+   "titolo_da": "Prima guerra mondiale e dopoguerra",
+   "a": "psi:U2.7",
+   "titolo_a": "Disturbo post-traumatico da stress",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K3.2",
+   "titolo_da": "Fascismo, nazismo, stalinismo",
+   "a": "cla:W2.5",
+   "titolo_a": "Fascismo e romanità",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K3.2",
+   "titolo_da": "Fascismo, nazismo, stalinismo",
+   "a": "fil:F1.12",
+   "titolo_a": "Hannah Arendt: pensare, agire, banalità del male",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K3.2",
+   "titolo_da": "Fascismo, nazismo, stalinismo",
+   "a": "lin:Q1.8",
+   "titolo_a": "Fascismo e lingua",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K3.3",
+   "titolo_da": "Shoah",
+   "a": "con:N4.6",
+   "titolo_a": "Kalonymus Shapira: meditazione nel ghetto",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K3.3",
+   "titolo_da": "Shoah",
+   "a": "fil:F3.1",
+   "titolo_a": "Scuola di Francoforte: ragione strumentale, industria culturale",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K3.3",
+   "titolo_da": "Shoah",
+   "a": "fil:I2.8",
+   "titolo_a": "Pensare dopo Auschwitz",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K3.3",
+   "titolo_da": "Shoah",
+   "a": "psi:P4.10",
+   "titolo_a": "Genocidi: spiegazioni psicologiche e limiti",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K3.4",
+   "titolo_da": "Seconda guerra mondiale e bomba atomica",
+   "a": "con:V9.7",
+   "titolo_a": "Si può contemplare in tempo di guerra?",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K3.4",
+   "titolo_da": "Seconda guerra mondiale e bomba atomica",
+   "a": "fil:F3.11",
+   "titolo_a": "Hans Jonas: responsabilità verso il futuro",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K3.4",
+   "titolo_da": "Seconda guerra mondiale e bomba atomica",
+   "a": "inf:U1.9",
+   "titolo_a": "La seconda guerra mondiale: Enigma, Bletchley Park, Colossus, Zuse",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K3.5",
+   "titolo_da": "Decolonizzazione: Gandhi, Africa, diritti",
+   "a": "con:S5.1",
+   "titolo_a": "Gandhi: satyāgraha e disciplina interiore",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K3.5",
+   "titolo_da": "Decolonizzazione: Gandhi, Africa, diritti",
+   "a": "fil:G2.8",
+   "titolo_a": "Gandhi e Ambedkar: due idee di giustizia",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K3.5",
+   "titolo_da": "Decolonizzazione: Gandhi, Africa, diritti",
+   "a": "fil:J1.6",
+   "titolo_a": "Wiredu, Oruka, Hountondji: decolonizzare i concetti",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K3.5",
+   "titolo_da": "Decolonizzazione: Gandhi, Africa, diritti",
+   "a": "fil:J1.7",
+   "titolo_a": "Mariama Bâ, Oyěwùmí: genere e concetti importati",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K3.6",
+   "titolo_da": "Cina di Mao e dopo; Rivoluzione culturale",
+   "a": "con:L2.8",
+   "titolo_a": "Febbre del qigong in Cina",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K3.6",
+   "titolo_da": "Cina di Mao e dopo; Rivoluzione culturale",
+   "a": "fil:H1.10",
+   "titolo_a": "Nuovo confucianesimo e Cina contemporanea",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K3.6",
+   "titolo_da": "Cina di Mao e dopo; Rivoluzione culturale",
+   "a": "sin:E2.2",
+   "titolo_a": "Perché semplificare: alfabetizzazione e politica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K3.6",
+   "titolo_da": "Cina di Mao e dopo; Rivoluzione culturale",
+   "a": "sin:U1.1",
+   "titolo_a": "Una lingua comune per tutti: promuovere il mandarino",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K3.7",
+   "titolo_da": "Tibet, 1950-1959, e l'esilio",
+   "a": "con:H2.11",
+   "titolo_a": "Dalai Lama e buddhismo tibetano in esilio",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K3.7",
+   "titolo_da": "Tibet, 1950-1959, e l'esilio",
+   "a": "sin:A2.4",
+   "titolo_a": "Il Tibet: impero, monasteri, esilio",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K3.7",
+   "titolo_da": "Tibet, 1950-1959, e l'esilio",
+   "a": "sin:T1.6",
+   "titolo_a": "Biblioteche disperse e salvate",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K3.7",
+   "titolo_da": "Tibet, 1950-1959, e l'esilio",
+   "a": "sin:U2.1",
+   "titolo_a": "La lingua nelle scuole del Tibet e dell'esilio",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K3.8",
+   "titolo_da": "Guerra fredda e società dei consumi",
+   "a": "inf:U1.14",
+   "titolo_a": "Nascita di Internet (ARPANET, TCP/IP) e del Web (Berners-Lee, CERN, 1989–91)",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K3.9",
+   "titolo_da": "Diritti civili e femminismi",
+   "a": "con:S5.2",
+   "titolo_a": "Martin Luther King e la preparazione interiore",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K3.9",
+   "titolo_da": "Diritti civili e femminismi",
+   "a": "fil:F3.9",
+   "titolo_a": "Pensiero femminista: Irigaray, Butler, hooks",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K3.9",
+   "titolo_da": "Diritti civili e femminismi",
+   "a": "fil:T3.2",
+   "titolo_a": "Femminismi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K3.9",
+   "titolo_da": "Diritti civili e femminismi",
+   "a": "psi:W2.12",
+   "titolo_a": "Psicologia e diritti civili",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K3.10",
+   "titolo_da": "Dal Sessantotto alla cultura del benessere",
+   "a": "con:S2.5",
+   "titolo_a": "Maslow e le esperienze di picco",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K3.10",
+   "titolo_da": "Dal Sessantotto alla cultura del benessere",
+   "a": "con:S3.5",
+   "titolo_a": "New Age: genealogia",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K3.10",
+   "titolo_da": "Dal Sessantotto alla cultura del benessere",
+   "a": "con:V8.5",
+   "titolo_a": "Come si diffonde una pratica: mode, reti, istituzioni",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K3.10",
+   "titolo_da": "Dal Sessantotto alla cultura del benessere",
+   "a": "psi:A3.10",
+   "titolo_a": "Psicologia umanistica: Maslow, Rogers",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K3.11",
+   "titolo_da": "Italia repubblicana: scuola, lavoro, riforme",
+   "a": "lin:Q1.9",
+   "titolo_a": "Radio, televisione, cinema: l'italiano di tutti",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:K3.11",
+   "titolo_da": "Italia repubblicana: scuola, lavoro, riforme",
+   "a": "psi:U1.3",
+   "titolo_a": "Legge Basaglia (1978) e servizi di salute mentale",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:L1.1",
+   "titolo_da": "Leggere una carta: scala, simboli, orientamento",
+   "a": "cla:A2.7",
+   "titolo_a": "Leggere una carta storica; atlanti in rete (Pleiades)",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:L1.1",
+   "titolo_da": "Leggere una carta: scala, simboli, orientamento",
+   "a": "inf:S6.1",
+   "titolo_a": "Dati geografici: coordinate e proiezioni cartografiche",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:L1.1",
+   "titolo_da": "Leggere una carta: scala, simboli, orientamento",
+   "a": "lin:P1.4",
+   "titolo_a": "WALS e Grambank: leggere una mappa tipologica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:L1.1",
+   "titolo_da": "Leggere una carta: scala, simboli, orientamento",
+   "a": "psi:E4.4",
+   "titolo_a": "Percezione dello spazio e orientamento",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:L1.2",
+   "titolo_da": "Continenti e grandi regioni",
+   "a": "cla:A2.4",
+   "titolo_a": "Il Mediterraneo: mare, isole, rotte",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:L1.2",
+   "titolo_da": "Continenti e grandi regioni",
+   "a": "lin:O1.6",
+   "titolo_a": "Macroaree e aree linguistiche",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:L1.2",
+   "titolo_da": "Continenti e grandi regioni",
+   "a": "san:A2.2",
+   "titolo_a": "Regioni: Panjab, valle del Gange, Dekkan, Sri Lanka",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:L1.2",
+   "titolo_da": "Continenti e grandi regioni",
+   "a": "sin:A2.2",
+   "titolo_a": "Dove si parlano: pianure, altopiano, Himalaya, diaspora",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:L1.3",
+   "titolo_da": "Climi e ambienti",
+   "a": "con:B7.5",
+   "titolo_a": "Natura come luogo di contemplazione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:L1.3",
+   "titolo_da": "Climi e ambienti",
+   "a": "lin:E1.9",
+   "titolo_a": "Clima, altitudine e suoni delle lingue",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:L1.3",
+   "titolo_da": "Climi e ambienti",
+   "a": "san:A2.2",
+   "titolo_a": "Regioni: Panjab, valle del Gange, Dekkan, Sri Lanka",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:L1.4",
+   "titolo_da": "Popolazione: nascere, invecchiare, spostarsi",
+   "a": "lin:S5.3",
+   "titolo_a": "Quante lingue spariranno?",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:L1.4",
+   "titolo_da": "Popolazione: nascere, invecchiare, spostarsi",
+   "a": "psi:M4.1",
+   "titolo_a": "Diventare adulti oggi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:L1.5",
+   "titolo_da": "Città e periferie",
+   "a": "con:S7.10",
+   "titolo_a": "Verde urbano e accesso alla quiete",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:L1.5",
+   "titolo_da": "Città e periferie",
+   "a": "psi:Q3.9",
+   "titolo_a": "Quartieri, periferie, servizi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:L1.5",
+   "titolo_da": "Città e periferie",
+   "a": "psi:Q4.10",
+   "titolo_a": "Partecipare al progetto di quartieri e città",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:L1.6",
+   "titolo_da": "Himalaya e altopiano tibetano",
+   "a": "con:H2.12",
+   "titolo_a": "Buddhismo in Bhutan, Sikkim, Ladakh",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:L1.6",
+   "titolo_da": "Himalaya e altopiano tibetano",
+   "a": "sin:A2.2",
+   "titolo_a": "Dove si parlano: pianure, altopiano, Himalaya, diaspora",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:L1.6",
+   "titolo_da": "Himalaya e altopiano tibetano",
+   "a": "sin:Q2.1",
+   "titolo_a": "Amdo, Kham, Centro",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:L1.7",
+   "titolo_da": "Mediterraneo: incroci di popoli",
+   "a": "cla:A2.4",
+   "titolo_a": "Il Mediterraneo: mare, isole, rotte",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:L1.7",
+   "titolo_da": "Mediterraneo: incroci di popoli",
+   "a": "cla:K1.6",
+   "titolo_a": "Greco e lingue vicine: ebraico, egiziano, latino",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:L1.7",
+   "titolo_da": "Mediterraneo: incroci di popoli",
+   "a": "con:L4.10",
+   "titolo_a": "Danza e trance nel Mediterraneo: tarantismo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:L1.8",
+   "titolo_da": "Risorse, energia, materie prime",
+   "a": "inf:U5.6",
+   "titolo_a": "Geopolitica dei semiconduttori e delle reti",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:L1.8",
+   "titolo_da": "Risorse, energia, materie prime",
+   "a": "inf:U6.3",
+   "titolo_a": "Materie prime critiche e condizioni di estrazione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:M1.1",
+   "titolo_da": "Leggere un'opera: soggetto, forma, contesto",
+   "a": "cla:V3.4",
+   "titolo_a": "Ceramica dipinta: leggere le immagini",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:M1.1",
+   "titolo_da": "Leggere un'opera: soggetto, forma, contesto",
+   "a": "con:S4.4",
+   "titolo_a": "Osservazione contemplativa di un'opera",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:M1.1",
+   "titolo_da": "Leggere un'opera: soggetto, forma, contesto",
+   "a": "con:S6.1",
+   "titolo_a": "Che cosa rende contemplativa un'opera",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:M1.1",
+   "titolo_da": "Leggere un'opera: soggetto, forma, contesto",
+   "a": "fil:U1.3",
+   "titolo_a": "Che cosa succede davanti a un'opera",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:M1.1",
+   "titolo_da": "Leggere un'opera: soggetto, forma, contesto",
+   "a": "psi:S4.5",
+   "titolo_a": "Psicologia dell'arte",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:M1.2",
+   "titolo_da": "Colore, luce, contrasto",
+   "a": "con:S4.6",
+   "titolo_a": "Arte astratta e spiritualità: Kandinskij, Rothko, Agnes Martin",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:M1.2",
+   "titolo_da": "Colore, luce, contrasto",
+   "a": "inf:Q8.6",
+   "titolo_a": "Principi di design visivo: gerarchia, allineamento, colore",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:M1.2",
+   "titolo_da": "Colore, luce, contrasto",
+   "a": "psi:E2.2",
+   "titolo_a": "Colore",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:M1.3",
+   "titolo_da": "Composizione e prospettiva",
+   "a": "con:S8.1",
+   "titolo_a": "Spazi che invitano alla quiete: luce, soglia, proporzione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:M1.3",
+   "titolo_da": "Composizione e prospettiva",
+   "a": "psi:E2.4",
+   "titolo_a": "Profondità e distanza",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:M1.4",
+   "titolo_da": "Icona, simbolo, allegoria",
+   "a": "cla:U1.8",
+   "titolo_a": "Interpretare i miti: allegoria, rito, struttura, psicoanalisi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:M1.4",
+   "titolo_da": "Icona, simbolo, allegoria",
+   "a": "con:B5.6",
+   "titolo_a": "Contemplare icone, mandala, diagrammi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:M1.4",
+   "titolo_da": "Icona, simbolo, allegoria",
+   "a": "con:O2.10",
+   "titolo_a": "Icone: teologia dello sguardo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:M1.4",
+   "titolo_da": "Icona, simbolo, allegoria",
+   "a": "lin:A3.2",
+   "titolo_a": "Icona, indice, simbolo (Peirce)",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:M1.5",
+   "titolo_da": "Materiali e tecniche; restauro",
+   "a": "cla:V3.3",
+   "titolo_a": "Statue bianche? Il colore perduto",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:M1.5",
+   "titolo_da": "Materiali e tecniche; restauro",
+   "a": "con:S6.6",
+   "titolo_a": "Scultura, vuoto, materia",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:M1.5",
+   "titolo_da": "Materiali e tecniche; restauro",
+   "a": "fil:U1.8",
+   "titolo_a": "Copie, riproduzioni, falsi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:M2.1",
+   "titolo_da": "Arte sacra: a che cosa servivano le immagini",
+   "a": "cla:V3.2",
+   "titolo_a": "Scultura greca",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:M2.1",
+   "titolo_da": "Arte sacra: a che cosa servivano le immagini",
+   "a": "con:D1.3",
+   "titolo_a": "Yantra e maṇḍala",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:M2.1",
+   "titolo_da": "Arte sacra: a che cosa servivano le immagini",
+   "a": "con:O2.10",
+   "titolo_a": "Icone: teologia dello sguardo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:M2.1",
+   "titolo_da": "Arte sacra: a che cosa servivano le immagini",
+   "a": "fil:U1.11",
+   "titolo_a": "Mostrare il sacro: musei, contesti, sguardi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:M2.2",
+   "titolo_da": "Rinascimento e idea di artista",
+   "a": "cla:W2.2",
+   "titolo_a": "Rinascimento e riscoperta del greco",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:M2.2",
+   "titolo_da": "Rinascimento e idea di artista",
+   "a": "fil:C3.1",
+   "titolo_a": "Umanesimo: dignità e possibilità dell'uomo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:M2.3",
+   "titolo_da": "Dal realismo all'astrazione",
+   "a": "con:S4.6",
+   "titolo_a": "Arte astratta e spiritualità: Kandinskij, Rothko, Agnes Martin",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:M2.3",
+   "titolo_da": "Dal realismo all'astrazione",
+   "a": "con:S6.4",
+   "titolo_a": "Installazioni di luce e di spazio",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:M2.3",
+   "titolo_da": "Dal realismo all'astrazione",
+   "a": "fil:U1.5",
+   "titolo_a": "Forma, espressione, imitazione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:M2.4",
+   "titolo_da": "Arte che è gesto, luogo, tempo",
+   "a": "con:S6.4",
+   "titolo_a": "Installazioni di luce e di spazio",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:M2.4",
+   "titolo_da": "Arte che è gesto, luogo, tempo",
+   "a": "con:S6.5",
+   "titolo_a": "Teatro, performance, durata",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:M2.4",
+   "titolo_da": "Arte che è gesto, luogo, tempo",
+   "a": "inf:Q14.5",
+   "titolo_a": "Installazioni interattive e arte digitale",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:M2.5",
+   "titolo_da": "Fotografia: scegliere, inquadrare, credere",
+   "a": "con:S4.8",
+   "titolo_a": "Fotografia contemplativa",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:M2.5",
+   "titolo_da": "Fotografia: scegliere, inquadrare, credere",
+   "a": "con:W5.6",
+   "titolo_a": "Storia: contemplare un documento, una fotografia",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:M2.5",
+   "titolo_da": "Fotografia: scegliere, inquadrare, credere",
+   "a": "inf:U7.5",
+   "titolo_a": "Deepfake e contenuti generati dall'IA",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:M2.6",
+   "titolo_da": "Cinema: inquadratura, montaggio, durata",
+   "a": "cla:W2.7",
+   "titolo_a": "Teatro, cinema, fumetti, videogiochi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:M2.6",
+   "titolo_da": "Cinema: inquadratura, montaggio, durata",
+   "a": "con:S4.10",
+   "titolo_a": "Cinema lento: Tarkovskij, Ozu, Bresson",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:M2.6",
+   "titolo_da": "Cinema: inquadratura, montaggio, durata",
+   "a": "psi:S4.10",
+   "titolo_a": "Cinema, letteratura, immedesimazione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:M2.7",
+   "titolo_da": "Architettura: spazio, luce, percorso",
+   "a": "cla:V3.5",
+   "titolo_a": "Architettura romana: arco, volta, cupola",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:M2.7",
+   "titolo_da": "Architettura: spazio, luce, percorso",
+   "a": "con:B7.6",
+   "titolo_a": "Spazi: chiostri, giardini, sale, celle",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:M2.7",
+   "titolo_da": "Architettura: spazio, luce, percorso",
+   "a": "con:S8.1",
+   "titolo_a": "Spazi che invitano alla quiete: luce, soglia, proporzione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:M2.7",
+   "titolo_da": "Architettura: spazio, luce, percorso",
+   "a": "psi:Q4.8",
+   "titolo_a": "Architettura e mente",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:M2.8",
+   "titolo_da": "Pittura e giardini in Asia orientale",
+   "a": "con:I4.2",
+   "titolo_a": "Calligrafia e pittura a inchiostro",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:M2.8",
+   "titolo_da": "Pittura e giardini in Asia orientale",
+   "a": "con:I4.4",
+   "titolo_a": "Giardini secchi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:M2.8",
+   "titolo_da": "Pittura e giardini in Asia orientale",
+   "a": "sin:E1.6",
+   "titolo_a": "Calligrafia: tecnica, respiro, stile",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:M2.9",
+   "titolo_da": "Musei: scegliere, mostrare, raccontare",
+   "a": "cla:V3.11",
+   "titolo_a": "Musei, restituzioni, traffico illecito",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:M2.9",
+   "titolo_da": "Musei: scegliere, mostrare, raccontare",
+   "a": "con:S6.10",
+   "titolo_a": "Mostrare il sacro in un museo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:M2.9",
+   "titolo_da": "Musei: scegliere, mostrare, raccontare",
+   "a": "fil:U1.11",
+   "titolo_a": "Mostrare il sacro: musei, contesti, sguardi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:N1.1",
+   "titolo_da": "Ritmo, metro, durata",
+   "a": "cla:L1.8",
+   "titolo_a": "Leggere ad alta voce: ritmo e accento",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:N1.1",
+   "titolo_da": "Ritmo, metro, durata",
+   "a": "con:R4.12",
+   "titolo_a": "Ritmo, canto, comunità: contemplare insieme",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:N1.1",
+   "titolo_da": "Ritmo, metro, durata",
+   "a": "inf:Q6.6",
+   "titolo_a": "Analisi dell'audio: spettro, altezza, ritmo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:N1.1",
+   "titolo_da": "Ritmo, metro, durata",
+   "a": "lin:E3.7",
+   "titolo_a": "Ritmo della poesia e ritmo della lingua",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:N1.1",
+   "titolo_da": "Ritmo, metro, durata",
+   "a": "psi:E3.2",
+   "titolo_a": "Percezione della musica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:N1.2",
+   "titolo_da": "Altezze, scale, intervalli",
+   "a": "cla:V4.9",
+   "titolo_a": "Musica antica: teoria e frammenti",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:N1.2",
+   "titolo_da": "Altezze, scale, intervalli",
+   "a": "fil:B1.3",
+   "titolo_a": "Pitagorici: numero, armonia, forma di vita",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:N1.2",
+   "titolo_da": "Altezze, scale, intervalli",
+   "a": "inf:B7.7",
+   "titolo_a": "MIDI: rappresentazione simbolica della musica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:N1.2",
+   "titolo_da": "Altezze, scale, intervalli",
+   "a": "lin:E4.2",
+   "titolo_a": "Toni: quando l'altezza cambia la parola",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:N1.3",
+   "titolo_da": "Timbro e strumenti",
+   "a": "con:B5.9",
+   "titolo_a": "Suono, risonanza e musica rituale",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:N1.3",
+   "titolo_da": "Timbro e strumenti",
+   "a": "con:I4.6",
+   "titolo_a": "Shakuhachi e soffio",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:N1.3",
+   "titolo_da": "Timbro e strumenti",
+   "a": "inf:Q6.2",
+   "titolo_a": "Sintesi del suono: oscillatori, inviluppi, sintesi sottrattiva",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:N1.4",
+   "titolo_da": "Leggere e scrivere la musica",
+   "a": "con:L7.7",
+   "titolo_a": "Suonare uno strumento: ripetizione e ascolto",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:N1.4",
+   "titolo_da": "Leggere e scrivere la musica",
+   "a": "inf:B7.7",
+   "titolo_a": "MIDI: rappresentazione simbolica della musica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:N1.4",
+   "titolo_da": "Leggere e scrivere la musica",
+   "a": "psi:S4.8",
+   "titolo_a": "Studiare musica rende più intelligenti?",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:N1.5",
+   "titolo_da": "Modi e canto monodico: gregoriano, salmodia",
+   "a": "con:B5.2",
+   "titolo_a": "Canto e salmodia",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:N1.5",
+   "titolo_da": "Modi e canto monodico: gregoriano, salmodia",
+   "a": "con:N1.5",
+   "titolo_a": "Salmi e canto",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:N1.5",
+   "titolo_da": "Modi e canto monodico: gregoriano, salmodia",
+   "a": "con:P1.11",
+   "titolo_a": "Canto gregoriano",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:N1.5",
+   "titolo_da": "Modi e canto monodico: gregoriano, salmodia",
+   "a": "lin:T4.4",
+   "titolo_a": "Salmodia e recitazione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:N1.6",
+   "titolo_da": "Polifonia, armonia, tensione",
+   "a": "con:R5.6",
+   "titolo_a": "Canto a tenore, polifonie, lamenti funebri",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:N1.6",
+   "titolo_da": "Polifonia, armonia, tensione",
+   "a": "psi:E3.2",
+   "titolo_a": "Percezione della musica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:N1.7",
+   "titolo_da": "Improvvisare dentro una regola",
+   "a": "con:Q4.4",
+   "titolo_a": "Samāʿ: ascolto, musica, movimento",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:N1.7",
+   "titolo_da": "Improvvisare dentro una regola",
+   "a": "lin:T3.2",
+   "titolo_a": "Formule e improvvisazione: Parry, Lord",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:N1.7",
+   "titolo_da": "Improvvisare dentro una regola",
+   "a": "psi:I5.5",
+   "titolo_a": "Creatività: persona, processo, prodotto, contesto",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:N1.8",
+   "titolo_da": "Rumore, silenzio, musica sperimentale",
+   "a": "con:B8.6",
+   "titolo_a": "Suoni del luogo: ascoltare un paesaggio sonoro",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:N1.8",
+   "titolo_da": "Rumore, silenzio, musica sperimentale",
+   "a": "con:S4.5",
+   "titolo_a": "Musica e silenzio: Cage, Oliveros, Pärt",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:N1.8",
+   "titolo_da": "Rumore, silenzio, musica sperimentale",
+   "a": "con:S6.3",
+   "titolo_a": "Musica minimale, ambient, drone",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:N1.9",
+   "titolo_da": "Musiche del mondo: ascoltare senza esotismo",
+   "a": "con:Q4.4",
+   "titolo_a": "Samāʿ: ascolto, musica, movimento",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:N1.9",
+   "titolo_da": "Musiche del mondo: ascoltare senza esotismo",
+   "a": "con:R5.6",
+   "titolo_a": "Canto a tenore, polifonie, lamenti funebri",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:N1.9",
+   "titolo_da": "Musiche del mondo: ascoltare senza esotismo",
+   "a": "lin:T3.4",
+   "titolo_a": "Canto e parola: lamenti, joik, canti di lavoro",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:N2.1",
+   "titolo_da": "Danza: peso, spazio, tempo",
+   "a": "con:B6.8",
+   "titolo_a": "Danza e movimento estatico",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:N2.1",
+   "titolo_da": "Danza: peso, spazio, tempo",
+   "a": "con:L4.2",
+   "titolo_a": "Danze classiche indiane come offerta",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:N2.1",
+   "titolo_da": "Danza: peso, spazio, tempo",
+   "a": "con:L4.7",
+   "titolo_a": "Contact improvisation",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:N2.1",
+   "titolo_da": "Danza: peso, spazio, tempo",
+   "a": "psi:S4.9",
+   "titolo_a": "Danza e movimento espressivo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:N2.2",
+   "titolo_da": "Ballare in coppia: guidare, seguire",
+   "a": "con:L4.7",
+   "titolo_a": "Contact improvisation",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:N2.2",
+   "titolo_da": "Ballare in coppia: guidare, seguire",
+   "a": "con:L7.8",
+   "titolo_a": "Ballare in coppia: ascolto attraverso il contatto",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:N2.3",
+   "titolo_da": "Teatro: testo, attore, spazio, pubblico",
+   "a": "cla:N1.7",
+   "titolo_a": "Attori, maschere, macchine, musica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:N2.3",
+   "titolo_da": "Teatro: testo, attore, spazio, pubblico",
+   "a": "con:L4.3",
+   "titolo_a": "Nō e gesto essenziale",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:N2.3",
+   "titolo_da": "Teatro: testo, attore, spazio, pubblico",
+   "a": "san:K3.1",
+   "titolo_a": "Il Nāṭyaśāstra",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:N2.3",
+   "titolo_da": "Teatro: testo, attore, spazio, pubblico",
+   "a": "sin:M2.4",
+   "titolo_a": "Teatro e opera",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:N2.4",
+   "titolo_da": "Voce in scena: respiro, dizione, intenzione",
+   "a": "lin:V2.7",
+   "titolo_a": "Sottotitoli, doppiaggio, audiodescrizione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:N2.4",
+   "titolo_da": "Voce in scena: respiro, dizione, intenzione",
+   "a": "lin:V5.1",
+   "titolo_a": "Voce e dizione: usare bene la propria voce",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:N2.4",
+   "titolo_da": "Voce in scena: respiro, dizione, intenzione",
+   "a": "lin:V5.2",
+   "titolo_a": "Leggere ad alta voce",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:O1.1",
+   "titolo_da": "Narratore, trama, punto di vista",
+   "a": "cla:M1.2",
+   "titolo_a": "Odissea: ritorno, racconti, riconoscimenti",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:O1.1",
+   "titolo_da": "Narratore, trama, punto di vista",
+   "a": "lin:M1.12",
+   "titolo_a": "Raccontare: struttura delle storie orali (Labov)",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:O1.1",
+   "titolo_da": "Narratore, trama, punto di vista",
+   "a": "lin:M4.10",
+   "titolo_a": "Punto di vista e discorso indiretto libero",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:O1.1",
+   "titolo_da": "Narratore, trama, punto di vista",
+   "a": "psi:S4.10",
+   "titolo_a": "Cinema, letteratura, immedesimazione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:O1.2",
+   "titolo_da": "Generi: epica, lirica, romanzo, teatro",
+   "a": "cla:M3.1",
+   "titolo_a": "Che cosa vuol dire \"lirica\" per un Greco",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:O1.2",
+   "titolo_da": "Generi: epica, lirica, romanzo, teatro",
+   "a": "cla:N1.1",
+   "titolo_a": "Teatro e città: le Dionisie",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:O1.2",
+   "titolo_da": "Generi: epica, lirica, romanzo, teatro",
+   "a": "lin:M1.7",
+   "titolo_a": "Generi testuali",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:O1.2",
+   "titolo_da": "Generi: epica, lirica, romanzo, teatro",
+   "a": "san:J1.1",
+   "titolo_a": "Mahābhārata: trama e cornici",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:O1.2",
+   "titolo_da": "Generi: epica, lirica, romanzo, teatro",
+   "a": "sin:M2.2",
+   "titolo_a": "I grandi romanzi: Tre regni, Viaggio in Occidente, Briganti",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:O1.3",
+   "titolo_da": "Poesia: verso, immagine, suono",
+   "a": "cla:L1.9",
+   "titolo_a": "Metrica barbara: gli antichi in italiano",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:O1.3",
+   "titolo_da": "Poesia: verso, immagine, suono",
+   "a": "con:S4.7",
+   "titolo_a": "Poesia e attenzione: Dickinson, Rilke, Pozzi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:O1.3",
+   "titolo_da": "Poesia: verso, immagine, suono",
+   "a": "lin:M4.7",
+   "titolo_a": "Versi, rime, metrica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:O1.3",
+   "titolo_da": "Poesia: verso, immagine, suono",
+   "a": "sin:M1.4",
+   "titolo_a": "Regole del verso: toni, rima, parallelismo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:O1.4",
+   "titolo_da": "Fiaba e racconto popolare",
+   "a": "cla:M4.1",
+   "titolo_a": "Esopo e la favola",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:O1.4",
+   "titolo_da": "Fiaba e racconto popolare",
+   "a": "lin:T3.3",
+   "titolo_a": "Epica, fiaba, mito",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:O1.4",
+   "titolo_da": "Fiaba e racconto popolare",
+   "a": "san:J2.4",
+   "titolo_a": "Pañcatantra: favole per principi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:O2.1",
+   "titolo_da": "Dante: il viaggio della Commedia",
+   "a": "cla:Q1.8",
+   "titolo_a": "Virgilio nel Medioevo; Virgilio in Dante",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:O2.1",
+   "titolo_da": "Dante: il viaggio della Commedia",
+   "a": "cla:W2.1",
+   "titolo_a": "Classici nel Medioevo e in Dante",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:O2.1",
+   "titolo_da": "Dante: il viaggio della Commedia",
+   "a": "lin:Q1.2",
+   "titolo_a": "Dante, Petrarca, Boccaccio: il fiorentino modello",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:O2.2",
+   "titolo_da": "Petrarca, Boccaccio, umanisti",
+   "a": "cla:W1.10",
+   "titolo_a": "Monasteri, Carolingi, umanisti",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:O2.2",
+   "titolo_da": "Petrarca, Boccaccio, umanisti",
+   "a": "fil:C3.1",
+   "titolo_a": "Umanesimo: dignità e possibilità dell'uomo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:O2.2",
+   "titolo_da": "Petrarca, Boccaccio, umanisti",
+   "a": "lin:Q1.2",
+   "titolo_a": "Dante, Petrarca, Boccaccio: il fiorentino modello",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:O2.3",
+   "titolo_da": "Manzoni, Leopardi",
+   "a": "cla:J2.6",
+   "titolo_a": "Traduttori celebri: Livio Andronico, Monti, Quasimodo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:O2.3",
+   "titolo_da": "Manzoni, Leopardi",
+   "a": "cla:W2.3",
+   "titolo_a": "Winckelmann e il neoclassicismo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:O2.3",
+   "titolo_da": "Manzoni, Leopardi",
+   "a": "lin:Q1.6",
+   "titolo_a": "Manzoni e l'unità linguistica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:O2.4",
+   "titolo_da": "Romanticismo",
+   "a": "con:S4.2",
+   "titolo_a": "Romanticismo e sublime",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:O2.4",
+   "titolo_da": "Romanticismo",
+   "a": "fil:U1.4",
+   "titolo_a": "Sublime, brutto, comico, inquietante",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:O2.4",
+   "titolo_da": "Romanticismo",
+   "a": "lin:B2.9",
+   "titolo_a": "Humboldt: ogni lingua una visione del mondo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:O2.5",
+   "titolo_da": "Novecento: coscienza, frammento, silenzio",
+   "a": "con:S6.7",
+   "titolo_a": "Romanzo e saggio: attenzione nella prosa",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:O2.5",
+   "titolo_da": "Novecento: coscienza, frammento, silenzio",
+   "a": "fil:V1.5",
+   "titolo_a": "Autenticità",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:O2.5",
+   "titolo_da": "Novecento: coscienza, frammento, silenzio",
+   "a": "lin:M4.12",
+   "titolo_a": "Romanzo e prosa che descrive la mente",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:O2.6",
+   "titolo_da": "Tradurre letteratura: esempi italiani",
+   "a": "cla:J2.6",
+   "titolo_a": "Traduttori celebri: Livio Andronico, Monti, Quasimodo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:O2.6",
+   "titolo_da": "Tradurre letteratura: esempi italiani",
+   "a": "lin:V2.3",
+   "titolo_a": "Che cosa si perde: suono, doppi sensi, cultura",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:O2.6",
+   "titolo_da": "Tradurre letteratura: esempi italiani",
+   "a": "sin:S1.2",
+   "titolo_a": "Una quartina, molte traduzioni",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P1.1",
+   "titolo_da": "Studiare le religioni senza doverci credere",
+   "a": "con:A2.4",
+   "titolo_a": "Storia delle religioni e contemplazione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P1.1",
+   "titolo_da": "Studiare le religioni senza doverci credere",
+   "a": "con:A3.6",
+   "titolo_a": "Agnosticismo metodologico: descrivere una dottrina senza affermarla né negarla",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P1.1",
+   "titolo_da": "Studiare le religioni senza doverci credere",
+   "a": "con:W2.4",
+   "titolo_a": "Studiare le tradizioni senza proselitismo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P1.1",
+   "titolo_da": "Studiare le religioni senza doverci credere",
+   "a": "fil:U2.1",
+   "titolo_a": "Filosofia della religione: ragionare su Dio senza catechismo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P1.2",
+   "titolo_da": "Testi sacri, canoni, interpreti",
+   "a": "con:A3.9",
+   "titolo_a": "Fonti: testi normativi e pratica reale non coincidono",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P1.2",
+   "titolo_da": "Testi sacri, canoni, interpreti",
+   "a": "lin:T4.8",
+   "titolo_a": "Leggere testi sacri: lettera, allegoria, commento",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P1.2",
+   "titolo_da": "Testi sacri, canoni, interpreti",
+   "a": "san:L1.5",
+   "titolo_a": "Che cosa vuol dire \"canone\" qui",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P1.2",
+   "titolo_da": "Testi sacri, canoni, interpreti",
+   "a": "sin:P1.3",
+   "titolo_a": "Kangyur e Tengyur",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P1.3",
+   "titolo_da": "Calendari lunari, solari, liturgici",
+   "a": "cla:A2.3",
+   "titolo_a": "Come nasce l'era cristiana",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P1.3",
+   "titolo_da": "Calendari lunari, solari, liturgici",
+   "a": "cla:Q3.4",
+   "titolo_a": "Fasti: il calendario raccontato",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P1.3",
+   "titolo_da": "Calendari lunari, solari, liturgici",
+   "a": "con:B7.7",
+   "titolo_a": "Calendari, feste, ore del giorno",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P1.4",
+   "titolo_da": "Statistiche: chi crede in che cosa",
+   "a": "con:V4.11",
+   "titolo_a": "Chi medita? Diffusione e dati demografici",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P1.4",
+   "titolo_da": "Statistiche: chi crede in che cosa",
+   "a": "psi:Q2.5",
+   "titolo_a": "Spiritualità senza religione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P2.1",
+   "titolo_da": "Ebraismo: patto, Torah, sinagoga",
+   "a": "cla:T3.6",
+   "titolo_a": "Ebrei e Roma: guerre e diaspora",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P2.1",
+   "titolo_da": "Ebraismo: patto, Torah, sinagoga",
+   "a": "con:N1.1",
+   "titolo_a": "Preghiera ebraica: Shemà e Amidà",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P2.1",
+   "titolo_da": "Ebraismo: patto, Torah, sinagoga",
+   "a": "con:N1.2",
+   "titolo_a": "Shabbat: smettere come pratica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P2.1",
+   "titolo_da": "Ebraismo: patto, Torah, sinagoga",
+   "a": "fil:I2.1",
+   "titolo_a": "Interpretare la Legge: argomenti e regole",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P2.2",
+   "titolo_da": "Bibbia: come è composta",
+   "a": "cla:O3.1",
+   "titolo_a": "La Settanta: la Bibbia in greco",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P2.2",
+   "titolo_da": "Bibbia: come è composta",
+   "a": "con:N1.6",
+   "titolo_a": "Profezia e visione nella Bibbia ebraica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P2.2",
+   "titolo_da": "Bibbia: come è composta",
+   "a": "con:P1.5",
+   "titolo_a": "Lectio divina: i quattro gradini",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P2.2",
+   "titolo_da": "Bibbia: come è composta",
+   "a": "fil:I2.2",
+   "titolo_a": "Filone di Alessandria: Mosè e Platone",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P2.3",
+   "titolo_da": "Cristianesimo: Gesù, chiese, sacramenti",
+   "a": "cla:O3.3",
+   "titolo_a": "Nuovo Testamento come testo greco",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P2.3",
+   "titolo_da": "Cristianesimo: Gesù, chiese, sacramenti",
+   "a": "cla:T3.7",
+   "titolo_a": "Cristiani: tolleranza, persecuzioni, potere",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P2.3",
+   "titolo_da": "Cristianesimo: Gesù, chiese, sacramenti",
+   "a": "con:O1.1",
+   "titolo_a": "Preghiera nel Nuovo Testamento",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P2.3",
+   "titolo_da": "Cristianesimo: Gesù, chiese, sacramenti",
+   "a": "con:P1.4",
+   "titolo_a": "Liturgia delle ore",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P2.3",
+   "titolo_da": "Cristianesimo: Gesù, chiese, sacramenti",
+   "a": "fil:C1.1",
+   "titolo_a": "Fede e ragione: il problema",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P2.4",
+   "titolo_da": "Concili ed eresie; Oriente e Occidente",
+   "a": "con:O2.16",
+   "titolo_a": "Chiesa ortodossa contemporanea: Sofronio, Bloom",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P2.4",
+   "titolo_da": "Concili ed eresie; Oriente e Occidente",
+   "a": "con:O2.2",
+   "titolo_a": "Massimo il Confessore",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P2.4",
+   "titolo_da": "Concili ed eresie; Oriente e Occidente",
+   "a": "con:O3.3",
+   "titolo_a": "Monachesimo copto",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P2.4",
+   "titolo_da": "Concili ed eresie; Oriente e Occidente",
+   "a": "fil:C1.5",
+   "titolo_a": "Massimo il Confessore e Gregorio Palamas",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P2.5",
+   "titolo_da": "Islam: cinque pilastri, Corano, sunniti e sciiti",
+   "a": "con:Q1.1",
+   "titolo_a": "Preghiera rituale (salāt) come disciplina del corpo e dell'attenzione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P2.5",
+   "titolo_da": "Islam: cinque pilastri, Corano, sunniti e sciiti",
+   "a": "con:Q1.2",
+   "titolo_a": "Recitazione del Corano",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P2.5",
+   "titolo_da": "Islam: cinque pilastri, Corano, sunniti e sciiti",
+   "a": "con:Q6.1",
+   "titolo_a": "Contemplazione nello sciismo: ʿirfān",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P2.5",
+   "titolo_da": "Islam: cinque pilastri, Corano, sunniti e sciiti",
+   "a": "fil:I1.2",
+   "titolo_a": "Kalām: teologia che argomenta",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P2.6",
+   "titolo_da": "Hinduismi: molte vie, pochi dogmi",
+   "a": "con:C1.1",
+   "titolo_a": "Veda: inni, rito, veggenti (ṛṣi)",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P2.6",
+   "titolo_da": "Hinduismi: molte vie, pochi dogmi",
+   "a": "con:C3.4",
+   "titolo_a": "Bhakti yoga: via della devozione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P2.6",
+   "titolo_da": "Hinduismi: molte vie, pochi dogmi",
+   "a": "con:D3.1",
+   "titolo_a": "La Dea: potere e conoscenza",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P2.6",
+   "titolo_da": "Hinduismi: molte vie, pochi dogmi",
+   "a": "san:I1.1",
+   "titolo_a": "I quattro Veda",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P2.7",
+   "titolo_da": "Buddhismi: Buddha, insegnamento, comunità",
+   "a": "con:F1.1",
+   "titolo_a": "Vita di Siddhattha Gotama: storia e leggenda",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P2.7",
+   "titolo_da": "Buddhismi: Buddha, insegnamento, comunità",
+   "a": "fil:G3.1",
+   "titolo_a": "Quattro verità: una diagnosi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P2.7",
+   "titolo_da": "Buddhismi: Buddha, insegnamento, comunità",
+   "a": "san:L1.1",
+   "titolo_a": "Tre canestri: Tipiṭaka",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P2.7",
+   "titolo_da": "Buddhismi: Buddha, insegnamento, comunità",
+   "a": "sin:L2.3",
+   "titolo_a": "Cinese buddhista: una lingua a parte",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P2.8",
+   "titolo_da": "Confucianesimo, daoismo, religione popolare",
+   "a": "con:J1.2",
+   "titolo_a": "Laozi e il Daodejing",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P2.8",
+   "titolo_da": "Confucianesimo, daoismo, religione popolare",
+   "a": "con:K1.1",
+   "titolo_a": "Coltivazione di sé nei Dialoghi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P2.8",
+   "titolo_da": "Confucianesimo, daoismo, religione popolare",
+   "a": "con:K3.7",
+   "titolo_a": "Religione popolare cinese",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P2.8",
+   "titolo_da": "Confucianesimo, daoismo, religione popolare",
+   "a": "fil:H1.1",
+   "titolo_a": "Cento scuole: come vivere e governare",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P2.9",
+   "titolo_da": "Politeismi antichi",
+   "a": "cla:U1.2",
+   "titolo_a": "Gli dèi dell'Olimpo e gli dèi romani",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P2.9",
+   "titolo_da": "Politeismi antichi",
+   "a": "cla:U2.11",
+   "titolo_a": "\"Religione\" e \"paganesimo\": categorie da maneggiare con cura",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P2.9",
+   "titolo_da": "Politeismi antichi",
+   "a": "con:M4.2",
+   "titolo_a": "Culti di Dioniso, Iside, Mitra",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P2.9",
+   "titolo_da": "Politeismi antichi",
+   "a": "con:R7.4",
+   "titolo_a": "Religioni anatoliche e cananee",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P2.10",
+   "titolo_da": "Religioni nate in età moderna",
+   "a": "con:K2.4",
+   "titolo_a": "Religioni nuove: Tenrikyō, Ōmoto",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P2.10",
+   "titolo_da": "Religioni nate in età moderna",
+   "a": "con:P4.11",
+   "titolo_a": "Pentecostalismo: preghiera e glossolalia",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P2.10",
+   "titolo_da": "Religioni nate in età moderna",
+   "a": "con:Q6.6",
+   "titolo_a": "Fede bahá'í: preghiera e meditazione in una religione autonoma",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:P2.10",
+   "titolo_da": "Religioni nate in età moderna",
+   "a": "con:V3.7",
+   "titolo_a": "\"Setta\" e \"nuovo movimento religioso\": parole e ricerca",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:Q1.1",
+   "titolo_da": "A che cosa serve la scuola",
+   "a": "fil:W1.1",
+   "titolo_a": "Storia della filosofia o problemi? Due modi di insegnarla",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:Q1.1",
+   "titolo_da": "A che cosa serve la scuola",
+   "a": "lin:W1.1",
+   "titolo_a": "Riflettere sulla lingua: dall'uso alla regola",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:Q1.1",
+   "titolo_da": "A che cosa serve la scuola",
+   "a": "psi:R1.1",
+   "titolo_a": "Psicologia dell'educazione: di che si occupa",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:Q1.2",
+   "titolo_da": "Attivismo: Dewey, Montessori, Freinet",
+   "a": "con:W1.3",
+   "titolo_a": "Attenzione come tema educativo: Weil, James, Montessori",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:Q1.2",
+   "titolo_da": "Attivismo: Dewey, Montessori, Freinet",
+   "a": "fil:W1.11",
+   "titolo_a": "Filosofia dell'educazione: Dewey, Montessori, Freire, don Milani",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:Q1.2",
+   "titolo_da": "Attivismo: Dewey, Montessori, Freinet",
+   "a": "psi:R1.4",
+   "titolo_a": "Istruzione diretta e scoperta guidata",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:Q1.3",
+   "titolo_da": "Don Milani, Freire: parola e uguaglianza",
+   "a": "cla:W3.8",
+   "titolo_a": "Insegnare il latino a pochi o a tutti? Il dibattito sociale",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:Q1.3",
+   "titolo_da": "Don Milani, Freire: parola e uguaglianza",
+   "a": "fil:W1.11",
+   "titolo_a": "Filosofia dell'educazione: Dewey, Montessori, Freire, don Milani",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:Q1.4",
+   "titolo_da": "Curricolo, competenze, Indicazioni nazionali",
+   "a": "cla:W3.1",
+   "titolo_a": "Che cosa chiede la scuola italiana: programmi e novità",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:Q1.4",
+   "titolo_da": "Curricolo, competenze, Indicazioni nazionali",
+   "a": "fil:W1.8",
+   "titolo_a": "Indicazioni nazionali per la filosofia nei licei",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:Q1.4",
+   "titolo_da": "Curricolo, competenze, Indicazioni nazionali",
+   "a": "inf:W5.1",
+   "titolo_a": "Indicazioni nazionali e linee guida italiane per l'informatica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:Q1.4",
+   "titolo_da": "Curricolo, competenze, Indicazioni nazionali",
+   "a": "psi:W4.1",
+   "titolo_a": "Psicologia nel liceo delle scienze umane",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:Q1.5",
+   "titolo_da": "Come è organizzata la scuola italiana",
+   "a": "con:W6.3",
+   "titolo_a": "Informare famiglie e consiglio di classe",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:Q1.5",
+   "titolo_da": "Come è organizzata la scuola italiana",
+   "a": "fil:W3.9",
+   "titolo_a": "Studiare filosofia in Italia e dopo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:Q1.5",
+   "titolo_da": "Come è organizzata la scuola italiana",
+   "a": "psi:R2.13",
+   "titolo_a": "Dirigere una scuola: organizzazione e clima",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:Q1.5",
+   "titolo_da": "Come è organizzata la scuola italiana",
+   "a": "sin:V1.4",
+   "titolo_a": "Cinese a scuola in Italia",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:Q1.6",
+   "titolo_da": "Inclusione: dalle classi speciali alla scuola di tutti",
+   "a": "cla:W3.7",
+   "titolo_a": "Greco e latino per chi ha disturbi dell'apprendimento",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:Q1.6",
+   "titolo_da": "Inclusione: dalle classi speciali alla scuola di tutti",
+   "a": "fil:R1.11",
+   "titolo_a": "Neurodiversità e disabilità: differenza o mancanza?",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:Q1.6",
+   "titolo_da": "Inclusione: dalle classi speciali alla scuola di tutti",
+   "a": "psi:R3.1",
+   "titolo_a": "Inclusione: principi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:Q1.6",
+   "titolo_da": "Inclusione: dalle classi speciali alla scuola di tutti",
+   "a": "psi:R3.11",
+   "titolo_a": "Piano educativo e lavoro di rete",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:Q2.1",
+   "titolo_da": "Obiettivi, attività, verifica: tenerli insieme",
+   "a": "cla:W3.5",
+   "titolo_a": "Valutare: versione, comprensione, analisi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:Q2.1",
+   "titolo_da": "Obiettivi, attività, verifica: tenerli insieme",
+   "a": "con:W6.2",
+   "titolo_a": "Unità di quattro settimane: struttura possibile",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:Q2.1",
+   "titolo_da": "Obiettivi, attività, verifica: tenerli insieme",
+   "a": "inf:W6.1",
+   "titolo_a": "Valutare progetti di programmazione: rubriche",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:Q2.2",
+   "titolo_da": "Valutare: a che serve un voto",
+   "a": "con:W1.8",
+   "titolo_a": "Valutare senza giudicare l'interiorità",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:Q2.2",
+   "titolo_da": "Valutare: a che serve un voto",
+   "a": "inf:W6.1",
+   "titolo_a": "Valutare progetti di programmazione: rubriche",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:Q2.2",
+   "titolo_da": "Valutare: a che serve un voto",
+   "a": "psi:R1.6",
+   "titolo_a": "Valutare per apprendere",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:Q2.3",
+   "titolo_da": "Educazione civica: temi e metodo",
+   "a": "con:W5.11",
+   "titolo_a": "Educazione civica: attenzione, dissenso, ascolto",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:Q2.3",
+   "titolo_da": "Educazione civica: temi e metodo",
+   "a": "fil:W3.8",
+   "titolo_a": "Filosofia, diritto, cittadinanza",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:Q2.3",
+   "titolo_da": "Educazione civica: temi e metodo",
+   "a": "inf:U7.1",
+   "titolo_a": "Identità digitale e reputazione online",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:Q2.3",
+   "titolo_da": "Educazione civica: temi e metodo",
+   "a": "psi:W4.7",
+   "titolo_a": "Psicologia per l'educazione civica digitale",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:Q2.4",
+   "titolo_da": "Lezione, laboratorio, discussione",
+   "a": "fil:W1.5",
+   "titolo_a": "Dibattito regolamentato",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:Q2.4",
+   "titolo_da": "Lezione, laboratorio, discussione",
+   "a": "lin:W1.3",
+   "titolo_a": "Educazione linguistica democratica: le Dieci tesi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:Q2.4",
+   "titolo_da": "Lezione, laboratorio, discussione",
+   "a": "log:W4.1",
+   "titolo_a": "Logica nei curricoli italiani: matematica, filosofia, informatica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:Q2.4",
+   "titolo_da": "Lezione, laboratorio, discussione",
+   "a": "psi:R1.8",
+   "titolo_a": "Apprendimento cooperativo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:Q2.5",
+   "titolo_da": "Unire materie diverse senza forzature",
+   "a": "con:W2.8",
+   "titolo_a": "Percorso tra logica, mente e tradizioni",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:Q2.5",
+   "titolo_da": "Unire materie diverse senza forzature",
+   "a": "fil:W3.1",
+   "titolo_a": "Filosofia e logica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:Q2.5",
+   "titolo_da": "Unire materie diverse senza forzature",
+   "a": "log:W4.12",
+   "titolo_a": "Percorsi interdisciplinari: logica, lingua, mente, pratiche contemplative",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:R1.1",
+   "titolo_da": "Macchine semplici e ingranaggi",
+   "a": "cla:V4.2",
+   "titolo_a": "Archimede",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:R1.1",
+   "titolo_da": "Macchine semplici e ingranaggi",
+   "a": "cla:V4.5",
+   "titolo_a": "Il meccanismo di Antikythera",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:R1.1",
+   "titolo_da": "Macchine semplici e ingranaggi",
+   "a": "inf:R1.7",
+   "titolo_a": "Motori in corrente continua, passo-passo, servomotori",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:R1.1",
+   "titolo_da": "Macchine semplici e ingranaggi",
+   "a": "inf:U1.3",
+   "titolo_a": "Calcolatrici meccaniche: Schickard, Pascal, Leibniz",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:R1.2",
+   "titolo_da": "Orologi e misura del tempo",
+   "a": "cla:A2.2",
+   "titolo_a": "Contare gli anni: olimpiadi, consoli, fondazione di Roma",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:R1.2",
+   "titolo_da": "Orologi e misura del tempo",
+   "a": "inf:C6.4",
+   "titolo_a": "Oscillatori e generatori di clock (quarzo)",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:R1.2",
+   "titolo_da": "Orologi e misura del tempo",
+   "a": "psi:E4.5",
+   "titolo_a": "Percezione del tempo",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:R1.3",
+   "titolo_da": "Arco, volta, cupola: perché stanno in piedi",
+   "a": "cla:V3.5",
+   "titolo_a": "Architettura romana: arco, volta, cupola",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:R1.3",
+   "titolo_da": "Arco, volta, cupola: perché stanno in piedi",
+   "a": "cla:V3.6",
+   "titolo_a": "Il calcestruzzo romano si ripara da solo?",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:R1.3",
+   "titolo_da": "Arco, volta, cupola: perché stanno in piedi",
+   "a": "con:S8.2",
+   "titolo_a": "Architetture contemplative del Novecento",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:R1.4",
+   "titolo_da": "Acquedotti, tubi, pompe",
+   "a": "cla:T4.2",
+   "titolo_a": "Il piombo fece cadere Roma?",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:R1.4",
+   "titolo_da": "Acquedotti, tubi, pompe",
+   "a": "cla:V4.7",
+   "titolo_a": "Tecnologia romana: acquedotti, mulini, strade",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:R1.5",
+   "titolo_da": "Carta, inchiostro, libro",
+   "a": "cla:W1.1",
+   "titolo_a": "Rotolo, codice, stampa",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:R1.5",
+   "titolo_da": "Carta, inchiostro, libro",
+   "a": "san:P2.1",
+   "titolo_a": "Foglie di palma e corteccia di betulla",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:R1.5",
+   "titolo_da": "Carta, inchiostro, libro",
+   "a": "sin:E1.8",
+   "titolo_a": "Pennello, bambù, seta, carta",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:R1.5",
+   "titolo_da": "Carta, inchiostro, libro",
+   "a": "sin:T1.2",
+   "titolo_a": "Stampa con matrici di legno; caratteri mobili",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:R1.6",
+   "titolo_da": "Lenti, microscopi, raggi X e tomografia",
+   "a": "cla:W1.3",
+   "titolo_a": "Leggere un rotolo chiuso",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:R1.6",
+   "titolo_da": "Lenti, microscopi, raggi X e tomografia",
+   "a": "fil:P2.1",
+   "titolo_a": "Le teorie scientifiche sono vere?",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:R1.6",
+   "titolo_da": "Lenti, microscopi, raggi X e tomografia",
+   "a": "inf:S7.2",
+   "titolo_a": "Immagini mediche: formato DICOM ed elaborazione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:R1.6",
+   "titolo_da": "Lenti, microscopi, raggi X e tomografia",
+   "a": "psi:D2.3",
+   "titolo_a": "Risonanza magnetica funzionale: che cosa mostra",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:R1.7",
+   "titolo_da": "Conservare carte, pellicole, dati",
+   "a": "inf:C10.7",
+   "titolo_a": "Nastri magnetici e archiviazione a lungo termine",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:R1.7",
+   "titolo_da": "Conservare carte, pellicole, dati",
+   "a": "san:P2.3",
+   "titolo_a": "Copisti e biblioteche: Nepal, Kashmir, Kerala, Sri Lanka",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:R1.7",
+   "titolo_da": "Conservare carte, pellicole, dati",
+   "a": "sin:T1.6",
+   "titolo_a": "Biblioteche disperse e salvate",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:R2.1",
+   "titolo_da": "Orto e stagioni",
+   "a": "con:L7.5",
+   "titolo_a": "Lavori ripetitivi delle mani: maglia, falegnameria, orto",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:R2.1",
+   "titolo_da": "Orto e stagioni",
+   "a": "con:S7.7",
+   "titolo_a": "Giardino e orto come pratica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:R2.2",
+   "titolo_da": "Cucinare: trasformare e conservare il cibo",
+   "a": "con:I4.8",
+   "titolo_a": "Cucina del tempio",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:R2.2",
+   "titolo_da": "Cucinare: trasformare e conservare il cibo",
+   "a": "con:L7.6",
+   "titolo_a": "Cucinare e mangiare con attenzione",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:R2.3",
+   "titolo_da": "Lavorare con le mani: attrezzi, sicurezza, cura",
+   "a": "con:B6.7",
+   "titolo_a": "Lavoro manuale come pratica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:R2.3",
+   "titolo_da": "Lavorare con le mani: attrezzi, sicurezza, cura",
+   "a": "con:L7.5",
+   "titolo_a": "Lavori ripetitivi delle mani: maglia, falegnameria, orto",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:R2.3",
+   "titolo_da": "Lavorare con le mani: attrezzi, sicurezza, cura",
+   "a": "con:W5.10",
+   "titolo_a": "Laboratori tecnici: attenzione, sicurezza, cura del gesto",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:R2.3",
+   "titolo_da": "Lavorare con le mani: attrezzi, sicurezza, cura",
+   "a": "fil:S1.2",
+   "titolo_a": "Strumenti che ci cambiano: mediazione, abitudine",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:R2.4",
+   "titolo_da": "Preparare un'escursione: meteo, percorso, soccorso",
+   "a": "con:B6.9",
+   "titolo_a": "Pellegrinaggio e cammino",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:R2.4",
+   "titolo_da": "Preparare un'escursione: meteo, percorso, soccorso",
+   "a": "con:L7.2",
+   "titolo_a": "Camminare in città e in montagna",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "sup:R2.4",
+   "titolo_da": "Preparare un'escursione: meteo, percorso, soccorso",
+   "a": "con:S7.5",
+   "titolo_a": "Stare da soli nella natura: esperienza guidata e sicurezza",
+   "tipo": "sostiene"
   }
  ]
 }

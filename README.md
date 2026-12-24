@@ -1,8 +1,10 @@
-# Mappe della conoscenza: informatica, logica, linguistica, greco e latino, sanscrito e pali, lingue sinotibetane, psicologia, studi contemplativi, filosofia
+# Mappe della conoscenza: informatica, logica, linguistica, greco e latino, sanscrito e pali, lingue sinotibetane, psicologia, studi contemplativi, filosofia, saperi di supporto
 
-Un progetto per collegare informatica, logica, linguistica, greco e latino, sanscrito e pali, lingue sinotibetane, psicologia, studi contemplativi, filosofia. Il disegno generale è in [`PROGETTO.md`](PROGETTO.md).
+Un progetto per collegare informatica, logica, linguistica, greco e latino, sanscrito e pali, lingue sinotibetane, psicologia, studi contemplativi, filosofia, saperi di supporto. Il disegno generale è in [`PROGETTO.md`](PROGETTO.md).
 
-**[Mappa complessiva](https://pietrofabbri.github.io/informatica-knowledge/insieme/)**: tutte le discipline e i collegamenti tra loro (8768 argomenti, 3286 collegamenti). La stessa cosa **[in 3D](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=insieme)**.
+**[Mappa complessiva](https://pietrofabbri.github.io/informatica-knowledge/insieme/)**: tutte le discipline e i collegamenti tra loro (9065 argomenti, 4238 collegamenti). La stessa cosa **[in 3D](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=insieme)**.
+
+**[Temi comuni](https://pietrofabbri.github.io/informatica-knowledge/insieme/#temi)**: gli argomenti che uniscono più discipline. Più un tema è vicino al centro, più discipline unisce.
 
 | Mappa | Argomenti | Mappa 2D | Atlante 3D | Documento madre |
 |---|---|---|---|---|
@@ -15,6 +17,9 @@ Un progetto per collegare informatica, logica, linguistica, greco e latino, sans
 | **Psicologia** v0.2.2 (prima stesura, [fonti](psicologia/fonti-prove.md)) | 1075 | [apri](https://pietrofabbri.github.io/informatica-knowledge/?mappa=psicologia) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=psicologia) | [`psicologia/mappa-psicologia.md`](psicologia/mappa-psicologia.md) |
 | **Studi contemplativi** v0.2.3 (prima stesura) | 1333 | [apri](https://pietrofabbri.github.io/informatica-knowledge/?mappa=contemplativi) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=contemplativi) | [`contemplativi/mappa-contemplativi.md`](contemplativi/mappa-contemplativi.md) |
 | **Filosofia** v0.1.0 (prima stesura, [fonti](filosofia/fonti-prove.md)) | 712 | [apri](https://pietrofabbri.github.io/informatica-knowledge/?mappa=filosofia) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=filosofia) | [`filosofia/mappa-filosofia.md`](filosofia/mappa-filosofia.md) |
+| **Saperi di supporto** v0.1.0 (prima stesura) | 297 | [apri](https://pietrofabbri.github.io/informatica-knowledge/?mappa=supporto) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=supporto) | [`supporto/mappa-supporto.md`](supporto/mappa-supporto.md) |
+
+I **saperi di supporto** (matematica, fisica, biologia, medicina, antropologia, storia, diritto, arti e altro) non sono una mappa di quelle discipline: contengono solo ciò che aiuta a capire le altre nove.
 
 Il resto di questa pagina descrive la mappa dell'informatica; le altre usano lo stesso formato.
 
@@ -73,6 +78,7 @@ python3 valida-mappa.py filosofia/mappa-filosofia-?.md
 python3 valida-mappa.py classica/mappa-classica-?.md
 python3 valida-mappa.py sanscrito/mappa-sanscrito-?.md
 python3 valida-mappa.py sinotibetane/mappa-sinotibetane-?.md
+python3 valida-mappa.py supporto/mappa-supporto-?.md
 python3 valida-mappa.py --ponti                             # collegamenti tra le mappe
 python3 valida-mappa.py --insieme                           # un grafo solo, dai grafi esportati nella cartella corrente
 ```

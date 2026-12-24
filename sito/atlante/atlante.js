@@ -15,7 +15,8 @@ const FERMO = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const SFONDO = '#13161c';
 
 // ---------- colori ----------
-const TINTE = ['#338ced', '#e76624', '#00a888', '#d28e05', '#e24d8b', '#0aac23', '#9887ef', '#eb6263', '#b08f63']; // palette categoriale scura, in ordine fisso; dal settimo in poi solo per le discipline, che hanno sempre il nome accanto
+const TINTE = ['#338ced', '#e76624', '#00a888', '#d28e05', '#e24d8b', '#0aac23', '#9887ef', '#eb6263', '#b08f63', '#c3cad6']; // palette categoriale scura, in ordine fisso; dal settimo in poi solo per le discipline, che hanno sempre il nome accanto
+const PON = ['#2b313c', '#1757ac', '#338ced', '#84b9f3', '#ffffff'];              // quante discipline tocca: spento = nessuna, bianco = cinque o più
 const LIV = ['#cce3fd', '#84b9f3', '#338ced', '#1757ac'];                          // chiaro = accessibile, scuro = specialistico
 const PASSI = ['#cce3fd', '#9dc8f7', '#6aabf1', '#338ced', '#2370cd', '#1757ac'];
 const SBL = ['#1757ac', '#2370cd', '#338ced', '#6aabf1', '#9dc8f7', '#cce3fd'];
@@ -41,7 +42,7 @@ const livT = n => n.liv_min === n.liv_max ? n.liv_min : `${n.liv_min}–${n.liv_
 
 function prepara(d) {
   if (INS) {                                               // ogni disciplina ha sempre lo stesso colore, come nella ruota
-    const posto = { inf: 0, log: 1, con: 2, lin: 3, psi: 4, fil: 5, cla: 6, san: 7, sin: 8 }, t = [...TINTE], o = [...TONO]; d.gruppi.forEach((g, i) => { TINTE[i] = t[posto[g.codice]]; TONO[i] = o[posto[g.codice]]; });
+    const posto = { inf: 0, log: 1, con: 2, lin: 3, psi: 4, fil: 5, cla: 6, san: 7, sin: 8, sup: 9 }, t = [...TINTE], o = [...TONO]; d.gruppi.forEach((g, i) => { TINTE[i] = t[posto[g.codice]]; TONO[i] = o[posto[g.codice]]; });
   }
   N = d.nodi.slice().sort((a, b) => natsort(a.id, b.id));
   N.forEach((n, i) => { n.i = i; I[n.id] = n; n.dopo = []; n.ramo = ramoDi(n.id); n.liv = Math.max(1, Math.ceil((n.liv_min + n.liv_max) / 2 - .5)); });
@@ -309,15 +310,17 @@ function disegnaFlussi() {
   });
 }
 
+// discipline a cui un argomento è collegato; per una bolla (un ramo intero) la media dei suoi argomenti
+const nDisc = n => n.nd ??= n.grano ? n.grano.nodi.reduce((s, x) => s + nDisc(x), 0) / n.grano.nodi.length : Mappe.discipline(n).size;
 function coloreNodo(n) {
   if (fuoco.t === 'nodo') {
     if (n === fuoco.n) return C('#ffffff'); const d = ruoli.get(n); if (n.grano) return C(TINTE[AR[n.area].gi]).lerp(C(SFONDO), .8); if (d === undefined) return n.pon.includes(fuoco.n) ? C(GIALLO[1]) : C('#262b35');
     const diretto = d < 0 ? fuoco.n.prima.includes(n) : fuoco.n.dopo.includes(n), r = d < 0 ? PRIMA : DOPO; return diretto ? C(r[0]) : rampa(r.slice(1), (Math.abs(d) - 1) / 9);
   }
-  const g = AR[n.area].gi, c = colore === 'gruppo' ? TONO[g][n.liv - 1].clone() : colore === 'livello' ? C(LIV[n.liv - 1]) : colore === 'passi' ? rampa(PASSI, n.profondita / maxP) : rampa(SBL, Math.log1p(n.sbl) / Math.log1p(maxS));
-  const q = n.grano && ponte ? n.grano.nodi.filter(x => Mappe.discipline(x).has(ponte)).length / n.grano.nodi.length : 0;   // grano acceso in proporzione
+  const g = AR[n.area].gi, c = colore === 'gruppo' ? TONO[g][n.liv - 1].clone() : colore === 'livello' ? C(LIV[n.liv - 1]) : colore === 'passi' ? rampa(PASSI, n.profondita / maxP) : colore === 'ponti' ? rampa(PON, nDisc(n) / (n.grano ? 2 : 5)) : rampa(SBL, Math.log1p(n.sbl) / Math.log1p(maxS));
+  const q = n.grano && ponte ? n.grano.nodi.filter(x => Mappe.tocca(x, ponte)).length / n.grano.nodi.length : 0;   // grano acceso in proporzione
   if (q) return inFuoco(n) ? c.lerp(C(SFONDO), .7 * (1 - Math.min(1, q * 2))) : c.lerp(C(SFONDO), .84);
-  return inFuoco(n) && (!ponte || !n.grano && Mappe.discipline(n).has(ponte)) ? c : c.lerp(C(SFONDO), .84);
+  return inFuoco(n) && (!ponte || !n.grano && Mappe.tocca(n, ponte)) ? c : c.lerp(C(SFONDO), .84);
 }
 function verso(durata = 1100) {
   const f = F[forma], z = V(1e-4, 1e-4, 1e-4); da = cur.p.length ? { p: cur.p.map(v => v.clone()), s: cur.s.map(v => v.clone()), c: cur.c.map(v => v.clone()) } : null;
@@ -447,7 +450,7 @@ function vai(f, nuova) {
 // se non c'è un argomento scelto, la clessidra parte dal più "centrale": molti prerequisiti e molti sviluppi
 function esempio(f) { const v = fuoco; fuoco = f; const q = N.filter(inFuoco); fuoco = v; return q.map(n => [n, catena(n, 'prima').size * n.sbl]).sort((a, b) => b[1] - a[1])[0][0]; }
 function aggiorna() { verso(380); disegnaFlussi(); testoPasso(); }
-function testoPasso() { const k = N.filter(n => visibile(n) && inFuoco(n) && (!ponte || fuoco.t === 'nodo' || Mappe.discipline(n).has(ponte))).length; $('#passoT').textContent = `${passo === maxP ? 'Tutti i passi' : `Fino a ${passo} passi dalla base`}: ${k.toLocaleString('it')} argomenti`; }
+function testoPasso() { const k = N.filter(n => visibile(n) && inFuoco(n) && (!ponte || fuoco.t === 'nodo' || Mappe.tocca(n, ponte))).length; $('#passoT').textContent = `${passo === maxP ? 'Tutti i passi' : `Fino a ${passo} passi dalla base`}: ${k.toLocaleString('it')} argomenti`; }
 
 const FORME = {
   galassia: ['Galassia', 'Quali aree sono vicine tra loro', [['Distanza', 'Le aree che dipendono molto l\'una dall\'altra tendono a stare vicine. È un\'indicazione di massima: per il confronto guarda lo spessore degli archi. Dentro ogni sfera, un grappolo è un ramo.' + (INS ? ' Tra una disciplina e l\'altra la distanza non ha significato: contano gli archi gialli.' : '')], ['Grandezza', 'Quanti argomenti sblocca, anche indirettamente.']]],
@@ -465,8 +468,8 @@ function legenda() {
   let h = `<b>${f[1]}</b><dl>${grani ? `<dt>${forma === 'citta' ? 'Palazzi' : 'Bolle'}</dt><dd>${GR1}</dd>` : ''}${f[2].filter(([a]) => !(grani && a === 'Grandezza')).map(([a, b]) => `<dt>${a}</dt><dd>${b}</dd>`).join('')}<dt>Colore</dt></dl>`;
   if (nodo) h += `<dd style="margin:0;color:var(--tx2)">Più è chiaro, meno passi lo separano dall'argomento scelto (in bianco).${INS ? ` <span style="color:${GIALLO[1]}">Giallo</span>: collegamenti con un\'altra disciplina.` : ''}</dd>${sc([...PRIMA].reverse().concat('#ffffff', DOPO), 'viene prima', 'viene dopo')}`;
   else {
-    h += `<select id="col" aria-label="Che cosa indica il colore">${[['gruppo', INS ? 'Disciplina e livello' : 'Gruppo di aree e livello'], ['livello', 'Solo il livello'], ['passi', 'Passi dalla base'], ['sblocca', 'Argomenti sbloccati']].map(([k, t]) => `<option value="${k}" ${k === colore ? 'selected' : ''}>${t}</option>`).join('')}</select>`;
-    h += colore === 'gruppo' ? `<div class="gr">${GR.map((g, i) => `<span><i class="pt" style="background:${TINTE[i]}"></i>${esc(g.nome)}</span>`).join('')}</div>${sc(TONO[0].map(c => '#' + c.getHexString()), 'livello 1', 'livello 4')}` : colore === 'livello' ? sc(LIV, '1 biennio', '4 specialistico') : colore === 'passi' ? sc(PASSI, 'base', maxP + ' passi') : sc(SBL, 'nessuno', maxS.toLocaleString('it'));
+    h += `<select id="col" aria-label="Che cosa indica il colore">${[['gruppo', INS ? 'Disciplina e livello' : 'Gruppo di aree e livello'], ['livello', 'Solo il livello'], ['passi', 'Passi dalla base'], ['sblocca', 'Argomenti sbloccati'], ['ponti', 'Discipline collegate']].map(([k, t]) => `<option value="${k}" ${k === colore ? 'selected' : ''}>${t}</option>`).join('')}</select>`;
+    h += colore === 'gruppo' ? `<div class="gr">${GR.map((g, i) => `<span><i class="pt" style="background:${TINTE[i]}"></i>${esc(g.nome)}</span>`).join('')}</div>${sc(TONO[0].map(c => '#' + c.getHexString()), 'livello 1', 'livello 4')}` : colore === 'livello' ? sc(LIV, '1 biennio', '4 specialistico') : colore === 'passi' ? sc(PASSI, 'base', maxP + ' passi') : colore === 'ponti' ? sc(PON, 'nessuna', grani ? 'in media 2 per argomento' : '5 o più') : sc(SBL, 'nessuno', maxS.toLocaleString('it'));
     if (fuoco.t !== 'tutto' || forma === 'galassia') h += `<dl><dt>Archi</dt><dd>${fuoco.t === 'tutto' ? 'I flussi più forti tra aree: più spesso, più legami. Vanno dal capo scuro (prerequisito) a quello chiaro.' : '<span style="color:var(--prima)">Blu</span>: ciò che serve prima. <span style="color:var(--dopo)">Arancio</span>: ciò che si apre dopo. Più spesso, più legami.'}${INS ? ` <span style="color:${GIALLO[1]}">Giallo</span>: collegamenti con un\'altra disciplina.` : ''}</dd></dl>`;
   }
   const op = nodo ? '' : Mappe.opzioni(N, ponte); if (op) h += `<dl><dt>Evidenzia i ponti verso</dt></dl><select id="ponte" aria-label="Disciplina da evidenziare">${op}</select>`;
