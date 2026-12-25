@@ -1,6 +1,6 @@
 # Mappa della psicologia: documento madre
 
-**Versione:** 0.4.1 (solo conoscenza) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.5.0 (solo conoscenza) · **Data:** 25/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge>, cartella `psicologia/`. **Progetto generale:** `../PROGETTO.md`.
 
 ## Che cos'è
@@ -174,6 +174,7 @@ Le fonti dei giudizi `⚖` sono in [`fonti-prove.md`](fonti-prove.md). Qui sotto
 
 ## Registro modifiche
 
+- **v0.5.0 (25/12/2026)**: ogni argomento ha una spiegazione breve, in `spiegazioni-psicologia-X.md` (1067 su 1067); per 749 è indicata una fonte. Regole e limiti: [`PROGETTO.md`](../PROGETTO.md), «Spiegazioni». Nodi, codici e livelli invariati.
 - **v0.4.1 (24/12/2026)**: controllo dei legami con le altre mappe; cambiati: 23 (tolti, spostati o ridimensionati da `≈` e `⟶` a `⇄`); tolti i prerequisiti già compresi in un altro. Nodi e codici invariati. Elenco: [`controlli/legami-2026-12-24.md`](../controlli/legami-2026-12-24.md).
 - **v0.4.0 (24/12/2026)**: 4 nodi nuovi in coda ai rami che avevano pochi argomenti, scelti rileggendo ogni ramo con meno di sei nodi e scartando ciò che la mappa, o un'altra, aveva già. Codici esistenti invariati.
 - **v0.3.0 (24/12/2026)**: tolto il ramo W4 "Insegnare la psicologia" (12 nodi). L'area R resta: è psicologia dell'educazione, cioè conoscenza su come si impara a scuola. Collegamenti che ora hanno un verso (`⟶`, aiuta a capire) verso altre mappe principali; livelli intesi come difficoltà. Codici tolti in `../id-ritirati.json`.

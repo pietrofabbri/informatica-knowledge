@@ -11,13 +11,13 @@ Collegare informatica, logica, linguistica, greco e latino, sanscrito e pali, li
 
 | Disciplina | Codice | Stato | Dove |
 |---|---|---|---|
-| Informatica | `inf` | attiva, v0.11.0, 2476 nodi | cartella principale, `mappa-informatica.md` |
+| Informatica | `inf` | attiva, v0.12.0, 2476 nodi | cartella principale, `mappa-informatica.md` |
 | Logica | `log` | attiva, v0.4.0, 1047 nodi, da rivedere | `logica/`, `logica/mappa-logica.md` |
 | Linguistica | `lin` | attiva, v0.3.1, 905 nodi, da rivedere | `linguistica/`, `linguistica/mappa-linguistica.md` |
 | Greco e latino | `cla` | attiva, v0.3.2, 583 nodi, da rivedere | `classica/`, `classica/mappa-classica.md` |
 | Sanscrito e pali | `san` | attiva, v0.3.2, 330 nodi, da rivedere | `sanscrito/`, `sanscrito/mappa-sanscrito.md` |
 | Lingue sinotibetane | `sin` | attiva, v0.3.2, 322 nodi, da rivedere | `sinotibetane/`, `sinotibetane/mappa-sinotibetane.md` |
-| Psicologia | `psi` | attiva, v0.4.1, 1067 nodi, da rivedere | `psicologia/`, `psicologia/mappa-psicologia.md` |
+| Psicologia | `psi` | attiva, v0.5.0, 1067 nodi, da rivedere | `psicologia/`, `psicologia/mappa-psicologia.md` |
 | Studi contemplativi | `con` | attiva, v0.4.1, 1303 nodi, da rivedere | `contemplativi/`, `contemplativi/mappa-contemplativi.md` |
 | Filosofia | `fil` | attiva, v0.4.0, 621 nodi, da rivedere | `filosofia/`, `filosofia/mappa-filosofia.md` |
 | Etica | `eti` | attiva, v0.1.0, 320 nodi, da rivedere | `etica/`, `etica/mappa-etica.md` |
@@ -58,7 +58,7 @@ Un nodo entra se aiuta a capire qualcosa in un'altra mappa o se è un tema che c
 
 ## Spiegazioni
 
-Ogni argomento può avere una spiegazione: due o tre frasi, un esempio, parole comuni. Dice di che cosa si tratta a chi non lo sa; non sostituisce lo studio. Fatte finora: `logica/` 1047 su 1047, `filosofia/` 621 su 621, `etica/` 320 su 320. Totale 1988 su 13433.
+Ogni argomento può avere una spiegazione: due o tre frasi, un esempio, parole comuni. Dice di che cosa si tratta a chi non lo sa; non sostituisce lo studio. Fatte finora: `logica/` 1047 su 1047, `psicologia/` 1067 su 1067, `filosofia/` 621 su 621, `etica/` 320 su 320. Totale 3055 su 13433.
 
 - **Dove:** `<cartella>/spiegazioni-<nome>-<area>.md`, accanto alla mappa. Una riga per argomento: `- **C1.5** *Titolo* — testo · 📖 chiave1, chiave2`.
 - **Fonti:** le chiavi rimandano a `fonti.json`, nella cartella principale: titolo, autore, indirizzo, lingua e **che cosa è stato controllato** (`controllo`). `s:nome` è la voce omonima della Stanford Encyclopedia of Philosophy.
@@ -67,7 +67,7 @@ Ogni argomento può avere una spiegazione: due o tre frasi, un esempio, parole c
 - **Temi controversi:** le posizioni una accanto all'altra, senza una preferita.
 - **Controllo:** il validatore ferma la pubblicazione se il codice non esiste, il titolo è diverso da quello della mappa, una spiegazione è doppia o una chiave manca in `fonti.json`. Se si cambia un titolo nella mappa va cambiato anche qui.
 - **Sito:** `--esporta` scrive `spiegazioni-<nome>.json`, che la pagina scarica solo quando si apre un argomento di quella disciplina.
-- **Ordine consigliato per proseguire:** psicologia, informatica, pedagogia, poi le altre; per ognuna cercare prima un'opera di riferimento libera e affidabile.
+- **Ordine consigliato per proseguire:** informatica, pedagogia, poi le altre; per ognuna cercare prima un'opera di riferimento libera e affidabile.
 
 ## Codici ritirati
 

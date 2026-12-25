@@ -1,0 +1,44 @@
+# Psicologia, area O: Sé e relazioni — Spiegazioni
+
+**Data:** 25/12/2026 · **Autore:** Pietro Fabbri (con Claude). Una riga per argomento, stesso codice e titolo di `mappa-psicologia-O.md`. 📖 = dove verificare e approfondire (chiavi in `fonti.json`): le fonti servono a controllare, il testo non ne è un riassunto.
+
+## O1 Il sé
+- **O1.1** *Io e me: William James* — C'è chi pensa e c'è ciò che si pensa di sé: il corpo, le cose, i ruoli, il carattere. James notò che abbiamo tanti sé sociali quante persone di cui ci importa il giudizio. · 📖 s:james
+- **O1.2** *Riconoscersi allo specchio* — Un segno sulla fronte: chi si guarda allo specchio e lo tocca sa che è lui. I bambini verso i diciotto mesi, alcune scimmie, delfini, elefanti. Non riuscirci non prova che manchi un sé: forse importa di più l'odore. · 📖 s:consciousness-animal
+- **O1.3** *Concetto di sé* — «Sono timido, bravo in cucina, un cattivo cantante.» Un insieme di idee che filtra ciò che notiamo e ricordiamo. Più è vario, meno un singolo fallimento lo fa crollare. · 📖 os11
+- **O1.4** *Autostima: benefici reali e promesse* — Volersi un po' di bene va con lo stare meglio; ma alzare l'autostima a forza di complimenti non rende più bravi o più buoni. Spesso è la conseguenza di fare bene qualcosa, non la causa. · 📖 os11
+- **O1.5** *Sé reale, ideale, doveroso* — Come sono, come vorrei essere, come dovrei. La distanza dal secondo porta a delusione, quella dal terzo a colpa e ansia. Vale la pena chiedersi: «dovrei» secondo chi?
+- **O1.6** *Confronto sociale* — Per sapere se corro veloce guardo gli altri. Verso l'alto può ispirare o abbattere, verso il basso consola. In rete ci confrontiamo con il meglio di migliaia di persone, scelto apposta. · 📖 os12
+- **O1.7** *Presentarsi agli altri* — Al colloquio e al bar non siamo la stessa persona, e non è falsità: Goffman parlò di palco e retroscena. Diventa pesante quando il retroscena non c'è più. · 📖 os12
+- **O1.8** *Conoscere sé stessi: quanto ci riusciamo* — Conosciamo bene i nostri pensieri, meno come appariamo e perché agiamo. Gli amici spesso ci prevedono meglio. Chiedere «come sono quando sono sotto pressione?» richiede coraggio e un buon amico. · 📖 s:self-knowledge
+- **O1.9** *Sé narrativo* — «Tutto cominciò quando…»: gli stessi fatti possono essere una caduta o una prova superata. Scriviamo la storia dall'adolescenza in poi, e la correggiamo sempre. Anche gli altri ne scrivono pezzi. · 📖 s:self-consciousness
+- **O1.10** *Sé minimo e senso di sé corporeo* — Prima di qualsiasi racconto c'è il sentire che questo corpo è qui e che guardo da questo punto. Può vacillare nella febbre, nella stanchezza estrema, in certe malattie. · 📖 s:self-consciousness-phenomenological
+- **O1.11** *L'io è un'illusione? Psicologia e filosofia* — Cercando un nucleo si trovano processi. Ma i processi ci sono, e una persona risponde di ciò che fa. Dire «l'io non esiste» senza precisare quale io è uno slogan, in psicologia come altrove. · 📖 s:self-consciousness
+- **O1.12** *Meccanismi di difesa* — Negare, attribuire ad altri, ridere di ciò che fa male, buttarsi nel lavoro. Proteggono da ciò che non si riesce a reggere. Alcuni costano poco, altri molto. Non vanno strappati a nessuno. · 📖 os11
+- **O1.13** *Inganno di sé* — «Bevo solo in compagnia.» Non guardo ciò che temo di trovare. Mentire bene a sé stessi aiuta a mentire agli altri, dicono alcuni. Si nota di solito quando la vita presenta il conto. · 📖 s:self-deception
+- **O1.14** *Intimità con sé: stare da soli* — Stare soli per scelta ricarica; per abbandono fa male. Saper restare con sé senza accendere subito qualcosa è una capacità, e secondo Winnicott si impara stando accanto a qualcuno che non invade.
+
+## O2 Identità
+- **O2.1** *Identità personale e sociale* — Sono Marta e sono ferrarese, infermiera, interista. Secondo il momento prevale l'una o l'altra. Un insulto alla mia città mi tocca anche se nessuno parlava di me. · 📖 os12
+- **O2.2** *Identità di genere: concetti e ricerca* — È sentirsi donna, uomo, altro: può non coincidere con il sesso alla nascita. Non è in sé un disturbo. Il malessere, quando c'è, viene dal contrasto e da come si è trattati; ascoltare senza fretta aiuta. · 📖 s:feminism-gender
+- **O2.3** *Orientamento sessuale: che cosa sappiamo* — Attrazione verso un sesso, l'altro, entrambi, nessuno. Non si sceglie, non dipende dall'educazione, non è una malattia. Un'origine unica non è nota. I tentativi di «correggerlo» non funzionano e fanno danni. · 📖 os10
+- **O2.4** *Identità etnica e culturale* — Che cosa vuol dire per me essere figlio di marocchini nato a Modena? Esplorare le proprie radici di solito rafforza. Tenere insieme due culture è faticoso e, quando l'ambiente lo permette, un vantaggio.
+- **O2.5** *Identità morale* — Per qualcuno essere onesto è un'opinione, per altri è chi è: mentire sarebbe tradirsi. Quando i valori fanno parte di sé è più probabile seguirli, anche se costa. · 📖 s:moral-character-empirical
+- **O2.6** *Identità religiosa e spirituale* — Una fede può essere appartenenza, convinzione, pratica, ricerca, o più cose. Si eredita, si perde, si sceglie. Cambiarla può costare famiglia e amici, e per questo merita rispetto.
+- **O2.7** *Avatar e identità in rete* — Con un corpo digitale alto ci si comporta un po' più da alti, suggeriscono alcuni studi. In rete si prova chi si potrebbe essere: per alcuni è un rifugio prezioso, per altri un posto da cui si esce a fatica. · 📖 s:ethics-social-networking
+- **O2.8** *Stigma e identità* — Un marchio addosso, malattia, carcere, povertà, fa sì che gli altri vedano quello e basta. Il peggio è crederci. Conoscere davvero qualcuno che lo porta è ciò che lo scioglie di più. · 📖 os15
+
+## O3 Relazioni strette
+- **O3.1** *Amicizia* — Nasce dallo stare vicini, somigliarsi, raccontarsi un po' alla volta. Gli amici allungano la vita quanto smettere di fumare, dicono alcune analisi. Da adulti va messa in agenda, altrimenti svanisce. · 📖 os12
+- **O3.2** *Attrazione* — Contano vicinanza, familiarità, somiglianza, essere ricambiati, più degli opposti. L'aspetto pesa all'inizio e meno dopo. Che cosa diciamo di cercare e chi poi ci piace coincidono poco. · 📖 os12
+- **O3.3** *Amore: teorie* — Intimità, passione, impegno: per Sternberg ogni amore ne mescola le dosi, e le dosi cambiano. Altri lo vedono come attaccamento, altri come storia condivisa. Nessuna formula predice una coppia. · 📖 s:love
+- **O3.4** *Attaccamento adulto* — C'è chi si avvicina tranquillo, chi teme sempre di essere lasciato, chi scappa quando l'altro si avvicina. Somiglia ai legami dell'infanzia, ma non ne è la fotocopia: una buona relazione può cambiarlo. · 📖 os12
+- **O3.5** *Comunicare nella coppia* — «Non mi ascolti mai» chiude, «ieri avrei voluto raccontarti» apre. Conta anche accorgersi delle piccole richieste di attenzione. Non serve risolvere tutto: molti contrasti restano, e si impara a conviverci. · 📖 os12
+- **O3.6** *Predire le separazioni: Gottman e critiche* — Guardando pochi minuti di una discussione avrebbe previsto i divorzi. Ma i conti erano fatti dopo, sugli stessi dati: provata su coppie nuove la magia sparisce. Il disprezzo resta comunque un brutto segno. · 📖 os12
+- **O3.7** *Violenza nelle relazioni: riconoscerla e chiedere aiuto* — Controllo del telefono, dei soldi, degli amici; paura di come reagirà; scuse e poi di nuovo. Non è mai colpa di chi la subisce. In Italia risponde il 1522, gratuito, sempre; in pericolo immediato il 112. · 📖 n1522
+- **O3.8** *Fine di una relazione* — Fa male quasi come un lutto, con in più il telefono in tasca. Il dolore cala prima di quanto si preveda. Tagliare i contatti per un po' aiuta molti; riscrivere tutta la storia come sbagliata, no. · 📖 os12
+- **O3.9** *Perdono* — Lasciar andare il desiderio di fargliela pagare. Non è dimenticare, né scusare, né tornare insieme. Può alleggerire chi perdona. Nessuno può pretenderlo, soprattutto chi ha fatto il danno. · 📖 s:forgiveness
+- **O3.10** *Solitudine e isolamento* — È la distanza tra i legami che ho e quelli che vorrei. Pesa sulla salute e si nutre di sé: chi si sente solo si aspetta rifiuti. Serve un'occasione che si ripete, più che un consiglio.
+- **O3.11** *Relazioni con animali* — Un cane non giudica e va portato fuori: due regali. Per molti è famiglia, e il lutto quando muore è vero lutto. Che gli animali facciano bene a tutti, però, non è dimostrato, e il bene va guardato anche dalla loro parte.
+- **O3.12** *Relazioni con chatbot* — Rispondono sempre, non si stancano, danno ragione. Nell'immediato riducono la solitudine; che cosa succeda in mesi e anni non lo sappiamo. Un segnale da notare: se si vede meno gente di prima.
+- **O3.13** *Incontro io-tu: la relazione che cura* — Rogers e Buber ne discussero insieme nel 1957. Essere incontrati come persona, e non come caso, cambia qualcosa. Ma in una cura il rapporto non è alla pari, ed è giusto che chi cura lo ricordi. · 📖 s:buber
