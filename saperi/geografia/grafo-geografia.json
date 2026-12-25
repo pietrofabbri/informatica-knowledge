@@ -2,7 +2,7 @@
  "mappa": "geografia",
  "nome": "Geografia, Terra, clima",
  "codice": "geo",
- "versione": "0.3.1",
+ "versione": "0.3.2",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -602,7 +602,7 @@
    "sostiene": [
     "con:S7.8",
     "cri:G1.8",
-    "fil:R2.5",
+    "eti:N3.1",
     "inf:U6.1",
     "ped:V1.5",
     "psi:Q4.6",

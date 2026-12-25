@@ -24,6 +24,6 @@
 - **R2.1** Lama, rinpoche, tulku · [1–2] · ⟵ A1.7 · ⟶ con:H1.8 · ▸ descrizione
 - **R2.2** Sem, rigpa, yeshe: parole per la mente · [2–3] · ⟵ R2.1 · ⇄ con:H3.7 · ▸ descrizione
 - **R2.3** Gom: abituarsi · [2] · ⟵ R2.1 · ⇄ con:A1.3, san:N2.5 · ▸ descrizione
-- **R2.4** Nyingje: la parola tradotta con compassione · [2] · ⟵ R2.3 · ⇄ fil:Q3.2, con:T5.4 · ▸ descrizione
+- **R2.4** Nyingje: la parola tradotta con compassione · [2] · ⟵ R2.3 · ⇄ eti:G1.2, con:T5.4 · ▸ descrizione
 - **R2.5** Tongpanyi: vacuità · [2–3] · ⟵ R2.2 · ≈ con:G2.2, san:N2.10 · ▸ descrizione
 - **R2.6** Tendrel: connessione, buon segno · [2–3] · ⟵ R2.1 · ⇄ con:F1.7 · ▸ descrizione

@@ -2,7 +2,7 @@
  "mappa": "biologia",
  "nome": "Biologia",
  "codice": "bio",
- "versione": "0.3.1",
+ "versione": "0.3.2",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -3045,7 +3045,7 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "fil:R1.1"
+    "eti:L1.1"
    ],
    "tipo": "metodo",
    "prove": "",
@@ -3194,7 +3194,7 @@
    "tipo": "teoria",
    "prove": "",
    "sostiene": [
-    "fil:Q1.6"
+    "eti:B2.6"
    ]
   },
   {
@@ -3220,7 +3220,7 @@
    "prove": "",
    "sostiene": [
     "fil:P3.5",
-    "fil:Q1.6",
+    "eti:B2.6",
     "inf:O8.1",
     "psi:A4.7"
    ]
@@ -3351,7 +3351,7 @@
    "tipo": "teoria",
    "prove": "",
    "sostiene": [
-    "fil:Q3.1",
+    "eti:G1.1",
     "psi:P3.14",
     "psi:P5.2"
    ]
@@ -4197,7 +4197,7 @@
    "prove": "",
    "sostiene": [
     "con:S7.9",
-    "fil:R2.3",
+    "eti:N2.1",
     "lin:O1.4"
    ]
   },
@@ -4278,7 +4278,7 @@
    "prove": "",
    "sostiene": [
     "con:S7.8",
-    "fil:R2.4",
+    "eti:N2.2",
     "lin:O1.4"
    ]
   },
@@ -4597,7 +4597,7 @@
    "prove": "",
    "sostiene": [
     "fil:M4.1",
-    "fil:R2.1",
+    "eti:N1.1",
     "psi:F4.11"
    ]
   },
@@ -4742,7 +4742,7 @@
    "tipo": "teoria",
    "prove": "",
    "sostiene": [
-    "fil:R2.1"
+    "eti:N1.1"
    ]
   },
   {

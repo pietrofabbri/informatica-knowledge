@@ -19,7 +19,7 @@
 
 ## V2 Persona
 - **V2.1** Educazione morale: valori insegnati, chiariti, discussi · [2] · ⟵ F1.9 · ⇄ psi:M2.14 · ▸ teoria
-- **V2.2** Educazione del carattere · [2–3] · ⟵ V2.1 · ⇄ fil:Q2.3 · ▸ teoria
+- **V2.2** Educazione del carattere · [2–3] · ⟵ V2.1 · ⇄ eti:E1.1 · ▸ teoria
 - **V2.3** Competenze socio-emotive: un campo e i suoi critici · [2–3] · ⟵ V2.1 · ⇄ psi:R2.10 · ▸ teoria
 - **V2.4** Educazione alla salute · [1–2] · ⟵ A1.11 · ▸ teoria
 - **V2.5** Educazione affettiva e sessuale: modelli europei · [2] · ⟵ V2.4 · ⇄ psi:R2.9 · ▸ teoria

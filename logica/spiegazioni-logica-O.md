@@ -1,0 +1,48 @@
+# Logica, area O: Più valori — Spiegazioni
+
+**Data:** 25/12/2026 · **Autore:** Pietro Fabbri (con Claude). Una riga per argomento, stesso codice e titolo di `mappa-logica-O.md`. 📖 = dove verificare e approfondire (chiavi in `fonti.json`): le fonti servono a controllare, il testo non ne è un riassunto.
+
+## O1 Logiche polivalenti
+- **O1.1** *Più di due valori: perché* — «Domani pioverà», «è alto», «questa frase è falsa»: per ragioni diverse qualcuno ha pensato che vero e falso non bastino. Prima domanda da fare sempre: il terzo valore che cosa vuol dire? · 📖 s:logic-manyvalued
+- **O1.2** *Logiche a tre valori di Kleene e Łukasiewicz* — Per Łukasiewicz il terzo valore è «possibile», per Kleene «non ancora determinato». Le tavole differiscono in un punto: «se A allora A» con A indeterminato è vero per il primo, indeterminato per il secondo. · 📖 s:logic-manyvalued
+- **O1.3** *Valori designati e conseguenza* — Con più valori bisogna dire quali contano come «abbastanza veri»: sono i designati. Un argomento è valido se da premesse designate si arriva sempre a conclusioni designate. Cambiando la scelta cambia la logica. · 📖 s:logic-manyvalued
+- **O1.4** *Logica di Łukasiewicz a infiniti valori* — I valori sono tutti i numeri tra 0 e 1. «Non A» vale uno meno A; «se A allora B» vale uno, se B non è meno vero di A. Con questa semplice regola si ottiene una teoria sorprendentemente ricca. · 📖 s:logic-manyvalued
+- **O1.5** *Matrici logiche* — Una tavola con più valori, le operazioni e l'indicazione dei designati: una matrice. Quasi ogni logica proposizionale si può descrivere così, a volte servono infiniti valori o più matrici insieme. · 📖 s:logic-algebraic-propositional
+- **O1.6** *Tesi di Suszko: i valori sono sempre due?* — Roman Suszko osservò che, alla fine, ogni logica ordina i valori in due mucchi: designati e no. I molti valori sarebbero un modo di calcolare, non una moltiplicazione della verità. Molti non sono d'accordo. · 📖 s:truth-values
+- **O1.7** *Il NULL di SQL come terzo valore* — In una tabella NULL segna un dato mancante, e ogni confronto con NULL dà «sconosciuto». Per questo «età = 18 oppure età diversa da 18» può non trovare tutti: sorpresa frequente per chi impara SQL. · 📖 s:logic-manyvalued
+- **O1.8** *Riempire o lasciare vuoti: gap e glut* — Un enunciato potrebbe non essere né vero né falso (vuoto) oppure entrambe le cose (eccesso). Davanti al mentitore i due rimedi sono speculari: chi non dice nulla, chi dice troppo. · 📖 s:truth-values
+
+## O2 Logica fuzzy
+- **O2.1** *Gradi di verità* — Con un metro e ottanta si è alti? In parte: diciamo 0,7. La logica fuzzy lascia che gli enunciati siano più o meno veri, e studia come si combinano i gradi. · 📖 s:logic-fuzzy
+- **O2.2** *Insiemi sfumati* — Un insieme sfumato assegna a ogni cosa un grado di appartenenza: 25 gradi sono «caldo» al 60 per cento. Li introdusse Lotfi Zadeh nel 1965, pensando a come decidono le persone. · 📖 s:logic-fuzzy
+- **O2.3** *T-norme e implicazioni residuate* — Come vale «A e B» se A vale 0,6 e B 0,7? Il minimo, il prodotto, o un'altra regola: ogni scelta ragionevole si chiama t-norma, e determina anche il suo «se… allora». · 📖 s:logic-fuzzy
+- **O2.4** *Logica BL di Hájek; Gödel e prodotto* — Petr Hájek nel 1998 descrisse ciò che hanno in comune tutte le logiche nate da t-norme continue. Quelle di Łukasiewicz, di Gödel e del prodotto sono i tre casi fondamentali: le altre si montano con pezzi di questi. · 📖 s:logic-fuzzy
+- **O2.5** *Controllo fuzzy* — «Se è un po' caldo rallenta poco; se è molto caldo rallenta molto.» Poche regole così regolano lavatrici e la metropolitana di Sendai, senza un modello matematico preciso del sistema. · 📖 s:logic-fuzzy
+- **O2.6** *Grado di verità e probabilità: due cose diverse* — Un bicchiere è mezzo pieno: vero a metà, ma nessuna incertezza. Un dado darà 6: una probabilità su sei, ma la frase sarà del tutto vera o del tutto falsa. Il primo è un grado, la seconda un'attesa. · 📖 s:logic-fuzzy
+
+## O3 Logiche paraconsistenti
+- **O3.1** *Convivere con le contraddizioni senza che tutto segua* — In un archivio due fogli danno date di nascita diverse: non per questo ne segue che la Luna sia quadrata. Una logica paraconsistente contiene il danno, senza pretendere che la contraddizione sia vera. · 📖 s:logic-paraconsistent
+- **O3.2** *Logica del paradosso (LP)* — In LP un enunciato può essere vero, falso o entrambi, e basta essere almeno vero per valere. Le leggi logiche restano tutte, ma cade il sillogismo disgiuntivo. Graham Priest la propose nel 1979. · 📖 s:logic-paraconsistent
+- **O3.3** *Logica a quattro valori di Belnap e Dunn: vero, falso, entrambi, nessuno* — Un computer che riceve notizie da più fonti può sentirsi dire sì, no, sì e no, o niente. Nuel Belnap nel 1977 propose di farlo ragionare con questi quattro casi. · 📖 s:logic-paraconsistent
+- **O3.4** *Logiche dell'incoerenza formale (da Costa)* — Newton da Costa introduce nel linguaggio un segno per «qui le cose sono coerenti». Dove vale si ragiona in modo classico, altrove con prudenza. È la scuola brasiliana. · 📖 s:logic-paraconsistent
+- **O3.5** *Logiche discussive (Jaśkowski)* — In una discussione uno sostiene A, un altro non A: entrambe sono state dette, ma nessuno ha detto «A e non A». Jaśkowski nel 1948 modellò questo, permettendo di non unire ciò che viene da persone diverse. · 📖 s:logic-paraconsistent
+- **O3.6** *Dialeteismo: esistono contraddizioni vere?* — «Questa frase è falsa» sarebbe, per i dialeteisti, vera e falsa insieme. La tesi è minoritaria e difesa con cura: sostenerla non significa accettare qualunque contraddizione. · 📖 s:dialetheism
+- **O3.7** *Ragionare con basi di dati incoerenti* — Si può rispondere a una domanda tenendo solo ciò che resta vero in ogni modo minimo di riparare la base di dati. Così due indirizzi diversi per Rossi non rovinano le risposte su Bianchi. · 📖 s:logic-paraconsistent
+- **O3.8** *Matematica incoerente* — Teorie matematiche che contengono contraddizioni ma non crollano, per esempio aritmetiche finite dove un grande numero è uguale al suo successore, o descrizioni di figure impossibili come quelle di Escher. · 📖 s:mathematics-inconsistent
+
+## O4 Vaghezza
+- **O4.1** *Il paradosso del mucchio* — Un granello non è un mucchio; aggiungerne uno non trasforma un non mucchio in mucchio; quindi non ci sono mucchi. Tutte le premesse sembrano vere, il ragionamento valido, la conclusione falsa: qualcosa va ceduto. · 📖 s:sorites-paradox
+- **O4.2** *Supervalutazionismo* — «Calvo» si può precisare in molti modi. È vero ciò che resta vero con tutte le precisazioni. Allora «è calvo o non è calvo» è vero anche per chi è a metà, benché nessuna delle due parti lo sia. · 📖 s:vagueness
+- **O4.3** *Vaghezza come ignoranza (epistemicismo)* — Per Timothy Williamson c'è un numero esatto di capelli che separa i calvi dagli altri: semplicemente non possiamo saperlo. Si salva la logica classica, ma molti trovano incredibile quel confine nascosto. · 📖 s:vagueness
+- **O4.4** *Vaghezza con i gradi di verità* — A ogni granello la verità di «è un mucchio» cresce di un soffio. Ogni passo del ragionamento perde pochissimo, tutti insieme moltissimo. Resta da spiegare perché proprio quel numero preciso di verità. · 📖 s:logic-fuzzy
+- **O4.5** *Vaghezza di ordine superiore* — Se tra i calvi e i non calvi c'è una zona incerta, dove comincia la zona incerta? Anche questo confine è vago, e così via. È la prova più dura per ogni teoria della vaghezza. · 📖 s:vagueness
+- **O4.6** *Contestualismo sulla vaghezza* — Che cosa conti come alto cambia mentre parliamo: tra due casi vicini tendiamo a trattarli allo stesso modo, e il confine scappa sempre altrove rispetto a dove guardiamo. · 📖 s:vagueness
+- **O4.7** *Confini del sé e delle cose: il sorite nelle scuole buddhiste* — Togli un asse a un carro, poi una ruota: quando smette di essere un carro? Testi buddhisti usano domande simili per dire che «carro», e anche «io», sono nomi comodi dati a un insieme di parti. · 📖 s:mind-indian-buddhism
+
+## O5 Altre logiche devianti
+- **O5.1** *Logica quantistica: la distributività in discussione* — In meccanica quantistica «ha questa posizione e (questa velocità o quella)» può non equivalere a distribuire l'«e». Hilary Putnam ne concluse che la logica è rivedibile per via empirica; in seguito cambiò idea. · 📖 s:qt-quantlog
+- **O5.2** *Perché "non lo so" non è un terzo valore di verità* — «Non lo so» riguarda me, non l'enunciato. Se lancio una moneta e non guardo, «testa o croce» è certo, anche se di ciascuna non so nulla. Un terzo valore calcolato pezzo per pezzo perderebbe questa certezza. · 📖 s:truth-values
+- **O5.3** *Quali proprietà deve avere una negazione? Classica, intuizionista, di De Morgan* — Che da «non non A» segua A? Che A e «non A» insieme portino a tutto? Ogni logica risponde a modo suo. Ci si chiede quale nocciolo minimo renda una operazione degna del nome di negazione. · 📖 s:negation
+- **O5.4** *Logiche transconsistenti senza transitività o riflessività* — Si può perfino rinunciare a ciò che sembra intoccabile: che A segua da A, o che le conseguenze si possano incatenare. Così si tengono tutte le regole classiche insieme a un predicato di verità, senza paradosso. · 📖 s:logic-substructural
+- **O5.5** *Logiche dell'insensato: Bochvar e Halldén* — Se una parte di un enunciato è priva di senso lo è tutto, come un macchinario con un pezzo rotto. Bochvar lo propose nel 1938 per i paradossi, Halldén nel 1949 per le frasi insensate. · 📖 s:logic-manyvalued
+- **O5.6** *Logiche senza contrazione* — Il paradosso di Curry usa due volte la stessa ipotesi. Se le ipotesi si possono usare una volta sola il ragionamento si blocca, e si può tenere una verità senza restrizioni. · 📖 s:curry-paradox

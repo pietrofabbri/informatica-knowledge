@@ -66,7 +66,7 @@
 - **D3.14** New Deal · [1–2] · ⟵ D1.3 · ▸ storia
 - **D3.15** Dall'invasione della Polonia a Stalingrado · [1–2] · ⟵ D1.8 · ▸ storia
 - **D3.16** Sbarco in Normandia e fine del nazismo · [1] · ⟵ D3.15 · ▸ storia
-- **D3.17** Guerra nel Pacifico, Hiroshima · [1–2] · ⟵ D1.8 · ⇄ fil:R3.2 · ▸ storia
+- **D3.17** Guerra nel Pacifico, Hiroshima · [1–2] · ⟵ D1.8 · ⇄ eti:P2.1 · ▸ storia
 - **D3.18** 8 settembre 1943 e Repubblica di Salò · [1] · ⟵ D1.5 · ▸ storia
 - **D3.19** Collaborazionismi in Europa · [2] · ⟵ D1.7 · ▸ storia
 - **D3.20** Ferrara: la lunga notte del '43 · [1–2] · ⟵ D3.18 · ▸ storia

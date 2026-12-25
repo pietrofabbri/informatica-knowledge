@@ -1,7 +1,7 @@
 # Knowledge tree dell'informatica: pacchetto di ripartenza
 
-**Data del pacchetto:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude) · **Versione della mappa:** 0.9.2
-**Il repository contiene più mappe.** Questo file riguarda soprattutto l'informatica; il progetto generale è in `PROGETTO.md`, la mappa della logica in `logica/mappa-logica.md`, quella degli studi contemplativi in `contemplativi/mappa-contemplativi.md`, quella della psicologia in `psicologia/mappa-psicologia.md`, quella della linguistica in `linguistica/mappa-linguistica.md`, quella della filosofia in `filosofia/mappa-filosofia.md`, quella di fonti e spirito critico in `critica/mappa-critica.md`, quella di archivi e biblioteche in `archivi/mappa-archivi.md`, quella di teatro e danza in `teatro/mappa-teatro.md`, quella di musica in `musica/mappa-musica.md`, quella di pedagogia in `pedagogia/mappa-pedagogia.md`, quella di saperi di supporto in `supporto/mappa-supporto.md`, quella di lingue sinotibetane in `sinotibetane/mappa-sinotibetane.md`, quella di sanscrito e pali in `sanscrito/mappa-sanscrito.md`, quella di greco e latino in `classica/mappa-classica.md`.
+**Data del pacchetto:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude) · **Versione della mappa:** 0.10.0
+**Il repository contiene più mappe.** Questo file riguarda soprattutto l'informatica; il progetto generale è in `PROGETTO.md`, la mappa della logica in `logica/mappa-logica.md`, quella degli studi contemplativi in `contemplativi/mappa-contemplativi.md`, quella della psicologia in `psicologia/mappa-psicologia.md`, quella della linguistica in `linguistica/mappa-linguistica.md`, quella della filosofia in `filosofia/mappa-filosofia.md`, quella di etica in `etica/mappa-etica.md`, quella di fonti e spirito critico in `critica/mappa-critica.md`, quella di archivi e biblioteche in `archivi/mappa-archivi.md`, quella di teatro e danza in `teatro/mappa-teatro.md`, quella di musica in `musica/mappa-musica.md`, quella di pedagogia in `pedagogia/mappa-pedagogia.md`, quella di saperi di supporto in `supporto/mappa-supporto.md`, quella di lingue sinotibetane in `sinotibetane/mappa-sinotibetane.md`, quella di sanscrito e pali in `sanscrito/mappa-sanscrito.md`, quella di greco e latino in `classica/mappa-classica.md`.
 **Mappa interattiva:** <https://pietrofabbri.github.io/informatica-knowledge/> (rigenerata a ogni push) · **Licenze:** contenuti CC BY-SA 4.0, codice MIT
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge> (copia di riferimento; ogni versione è un commit)
 
@@ -37,6 +37,8 @@ Questo file serve a riprendere il lavoro in una nuova conversazione, con qualsia
 | `archivi/` | mappa Archivi e biblioteche: documento madre, 8 file di area, grafo esportato |
 | `critica/` | mappa Fonti e spirito critico: documento madre, 13 file di area, fonti dei giudizi sulle prove, grafo esportato |
 | `controlli/` | riletture dei contenuti: criteri, limiti, elenco delle correzioni |
+| `fonti.json`, `*/spiegazioni-*.md` | spiegazioni degli argomenti e loro bibliografia. Regole in `PROGETTO.md`, «Spiegazioni»; le legge `Mappe.spiega()` in `sito/mappe.js` |
+| `etica/` | mappa Etica: documento madre, 18 file di area, fonti dei giudizi sulle prove, grafo esportato |
 | `sito/insieme/` | ruota dei collegamenti, non più in primo piano (<https://pietrofabbri.github.io/informatica-knowledge/insieme/>): ruota delle discipline e temi comuni (`insieme.js`, `temi.js`). Vedi §6-ter |
 | `ponti.json` | collegamenti tra le mappe (generato con `--ponti`) |
 | `sito/mappe.js` | parte comune alle tre pagine: scelta della mappa (`?mappa=logica`), ponti, tipi di contenuto |
@@ -228,6 +230,7 @@ Un itinerario è un elenco ordinato di argomenti, costruito nella pagina princip
 | 0.9.0 | 24/12/2026 | **Itinerari** nella pagina principale, esportabili in JSON (formato, schema, controllo). **Musica** diventa mappa principale (378 nodi) e nasce **Teatro e danza** (257 nodi). Contenuti ampliati in due giri: prima il confronto con le voci fondamentali di Wikipedia, poi i rami con meno di sei argomenti; da 10610 a 12619 nodi, collegamenti tra mappe da 4978 a 5314. Saperi di supporto: 2735 nodi in 15 mappe. Mappe principali: 12. |
 | 0.9.1 | 24/12/2026 | Due mappe principali nuove, su richiesta dell'autore: **Archivi e biblioteche** (`abi`, 250 nodi) e **Fonti e spirito critico** (`cri`, 307 nodi, 16 affermazioni con lo stato delle prove). Da 12619 a 13176 nodi; collegamenti tra mappe da 5314 a 5554. Mappe principali: 14. Teatro e danza passa a sei gruppi. Il controllo degli itinerari salta lo schema invece di fermarsi. |
 | 0.9.2 | 24/12/2026 | Riletti tutti i 5554 legami tra discipline: 128 coppie cambiate, ora 5520 (`controlli/`); tolti 84 prerequisiti già compresi in un altro. Pagina principale: frecce a colori con meno incroci, passi numerati, quanti ne servono e quanti ne apre. Tutte le pagine adattate al telefono. |
+| 0.10.0 | 25/12/2026 | Nasce la mappa **Etica** (`eti`, 320 nodi, 63 dalla filosofia). **Spiegazioni**: una per argomento, con fonti in `fonti.json`, per etica e logica (1367 argomenti); le pagine le mostrano nel pannello, sul telefono in cima. Totale 13433 nodi, 5796 collegamenti. Mappe principali: 15. |
 
 Il videogioco "I 5 duchi" è un progetto separato che usa questa mappa. **Non fa parte di questo pacchetto.**
 

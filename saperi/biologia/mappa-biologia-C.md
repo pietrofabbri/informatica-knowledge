@@ -7,10 +7,10 @@
 
 ## C1 Ecologia
 - **C1.1** Produttori, consumatori, decompositori · [2] · ⟵ A1.6 · ▸ teoria
-- **C1.2** Ecosistemi e reti alimentari · [1] · ⟵ A1.3 · ⟶ con:S7.9, fil:R2.3, lin:O1.4 · ▸ teoria
+- **C1.2** Ecosistemi e reti alimentari · [1] · ⟵ A1.3 · ⟶ con:S7.9, eti:N2.1, lin:O1.4 · ▸ teoria
 - **C1.3** Cicli dell'acqua e del carbonio · [2] · ⟵ C1.2, C1.1 · ▸ teoria
 - **C1.4** Popolazioni: crescita e limiti · [2] · ⟵ C1.2, mat:C3.3 · ⟶ inf:S14.4 · ▸ teoria
-- **C1.5** Biodiversità ed estinzioni · [1–2] · ⟵ C1.2, geo:A1.7 · ⟶ con:S7.8, fil:R2.4, lin:O1.4 · ▸ teoria
+- **C1.5** Biodiversità ed estinzioni · [1–2] · ⟵ C1.2, geo:A1.7 · ⟶ con:S7.8, eti:N2.2, lin:O1.4 · ▸ teoria
 - **C1.6** Proteggere specie e luoghi · [1–2] · ⟵ C1.5 · ⟶ con:S7.8 · ▸ teoria
 - **C1.7** Nicchia, competizione, simbiosi · [2] · ⟵ C1.2 · ▸ teoria
 - **C1.8** Successione: come ricresce un bosco · [1–2] · ⟵ C1.2 · ▸ teoria
@@ -25,13 +25,13 @@
 - **C2.3** Come comunicano gli animali · [1–2] · ⟵ C2.2 · ⟶ lin:A5.5, mus:M1.14 · ▸ teoria
 - **C2.4** Vivere in gruppo: gerarchie, cure, alleanze · [2] · ⟵ C2.2 · ▸ teoria
 - **C2.5** Addomesticamento · [1–2] · ⟵ B1.4 · ⟶ psi:O3.11 · ▸ teoria
-- **C2.6** Dolore negli altri animali: quali indizi · [2–3] · ⟵ C2.2 · ⟶ fil:M4.1, fil:R2.1, psi:F4.11 · ▸ teoria
+- **C2.6** Dolore negli altri animali: quali indizi · [2–3] · ⟵ C2.2 · ⟶ fil:M4.1, eti:N1.1, psi:F4.11 · ▸ teoria
 - **C2.7** Tradizioni e strumenti negli animali · [2] · ⟵ C2.4 · ▸ teoria
 - **C2.8** Lorenz, Tinbergen, von Frisch · [1–2] · ⟵ C2.1 · ▸ teoria
 - **C2.9** Migrazioni e orientamento · [2] · ⟵ C2.1 · ▸ teoria
 - **C2.10** Api, formiche, termiti: società senza capo · [2] · ⟵ C2.4 · ⟶ inf:O8.3 · ▸ teoria
 - **C2.11** Intelligenza di corvi, polpi, delfini · [2] · ⟵ C2.7 · ▸ teoria
-- **C2.12** Benessere animale e allevamento · [2] · ⟵ C2.5, C2.6 · ⟶ fil:R2.1 · ▸ teoria
+- **C2.12** Benessere animale e allevamento · [2] · ⟵ C2.5, C2.6 · ⟶ eti:N1.1 · ▸ teoria
 
 ## C3 Ambienti e ricerca sul campo
 - **C3.1** Foresta tropicale · [1] · ⟵ C1.2 · ▸ descrizione

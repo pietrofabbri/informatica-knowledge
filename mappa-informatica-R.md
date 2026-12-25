@@ -109,7 +109,7 @@
 - **R9.3** Droni: stabilizzazione e controllo del volo · [3–4] · ⟵ R4.5, R1.4
 - **R9.4** Norme e questioni di responsabilità · [2–3] · ⟵ R9.1, U3.4
 - **R9.5** Sensori di un'auto: telecamere, radar, lidar · [4] · ⟵ R9.2
-- **R9.6** Dilemmi del carrello e guida reale · [2–3] · ⟵ R9.4 · ≈ fil:Q2.9
+- **R9.6** Dilemmi del carrello e guida reale · [2–3] · ⟵ R9.4 · ≈ eti:F3.1
 - **R9.7** Droni in agricoltura, soccorso, rilievo · [3] · ⟵ R9.3
 - **R9.8** Navi e treni senza conducente · [2–3] · ⟵ R9.1
 

@@ -40,4 +40,4 @@
 - **T3.8** Ideologia e critica · [2–3] · ⟵ F3.1 · ▸ teoria
 - **T3.9** Medicalizzare, adattare, produrre: critica del benessere · [2] · ⟵ T3.8 · ⟶ con:S1.9 · ⇄ con:S1.8, psi:K4.4, con:V8.7, con:V6.5 · ▸ teoria
 - **T3.10** Memoria, colpa collettiva, riparazione · [2] · ⟵ T3.7 · ▸ teoria
-- **T3.11** Valori che cambiano tra persone e società · [2] · ⟵ Q1.4 · ⇄ psi:N3.2 · ▸ teoria
+- **T3.11** Valori che cambiano tra persone e società · [2] · ⟵ — · ⇄ psi:N3.2 · ▸ teoria

@@ -2,7 +2,7 @@
  "mappa": "medicina",
  "nome": "Medicina",
  "codice": "med",
- "versione": "0.3.1",
+ "versione": "0.3.2",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -4072,7 +4072,7 @@
    "prove": "",
    "sostiene": [
     "cla:T4.2",
-    "fil:R1.9",
+    "eti:L4.1",
     "psi:D5.7"
    ]
   },
@@ -4155,7 +4155,7 @@
    "sostiene": [
     "con:U4.9",
     "con:W7.6",
-    "fil:R1.4",
+    "eti:L3.1",
     "psi:T3.5"
    ]
   },
@@ -5270,7 +5270,7 @@
    "prove": "",
    "sostiene": [
     "con:T9.7",
-    "fil:R1.2",
+    "eti:L1.2",
     "lin:V3.3",
     "psi:T1.8"
    ]
@@ -7244,7 +7244,7 @@
    "profondita": 0,
    "corrisponde": [],
    "richiede": [
-    "fil:R1.1"
+    "eti:L1.1"
    ],
    "agganci": [],
    "vicini": [],

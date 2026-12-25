@@ -2,7 +2,7 @@
  "mappa": "pedagogia",
  "nome": "Pedagogia",
  "codice": "ped",
- "versione": "0.2.1",
+ "versione": "0.2.2",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -528,7 +528,7 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "fil:R1.11",
+    "eti:L4.2",
     "psi:R3.1",
     "psi:R3.11"
    ],
@@ -9074,7 +9074,7 @@
    ],
    "profondita": 2,
    "corrisponde": [
-    "fil:R3.6"
+    "eti:Q2.1"
    ],
    "richiede": [],
    "agganci": [],
@@ -12343,7 +12343,7 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "fil:Q2.3"
+    "eti:E1.1"
    ],
    "tipo": "teoria",
    "prove": "",

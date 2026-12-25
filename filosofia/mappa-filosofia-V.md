@@ -26,7 +26,7 @@
 - **V2.6** Situazioni-limite e soglie · [2] · ⟵ F1.5 · ⇄ con:B9.8 · ▸ teoria
 - **V2.7** Impermanenza: consolazione o minaccia? · [2] · ⟵ G3.2, V2.1 · ▸ teoria
 - **V2.8** Tempo vissuto · [2] · ⟵ F1.1 · ⇄ psi:E4.5 · ▸ teoria
-- **V2.9** Una fine liberamente scelta? Dottrine antiche e cautele di oggi · [3] · ⟵ R1.4 · ▸ teoria
+- **V2.9** Una fine liberamente scelta? Dottrine antiche e cautele di oggi · [3] · ⟵ — · ▸ teoria
 
 ## V3 La filosofia come pratica
 - **V3.1** Esercizi spirituali: la tesi di Hadot · [1–2] · ⟵ B4.1 · ⟶ con:A5.1 · ▸ pratica

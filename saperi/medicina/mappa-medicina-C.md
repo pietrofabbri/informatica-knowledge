@@ -44,10 +44,10 @@
 ## C3 Curare
 - **C3.1** Farmaci: dose, effetti, interazioni · [1–2] · ⟵ C1.3 · ⟶ con:V1.2, psi:D5.6, psi:T1.4, psi:V1.10 · ▸ clinica
 - **C3.2** Integratori ed erbe: "naturale" non vuol dire sicuro · [1–2] · ⟵ C3.1 · ⟶ con:V1.2 · ▸ clinica
-- **C3.3** Dose e veleno: tossicologia di base · [2] · ⟵ C3.1, chi:C2.2 · ⟶ cla:T4.2, fil:R1.9, psi:D5.7 · ▸ clinica
+- **C3.3** Dose e veleno: tossicologia di base · [2] · ⟵ C3.1, chi:C2.2 · ⟶ cla:T4.2, eti:L4.1, psi:D5.7 · ▸ clinica
 - **C3.4** Dipendenza, tolleranza, astinenza: tre parole diverse · [2] · ⟵ C3.1, psi:D5.1 · ⟶ ped:V2.6, psi:D5.7 · ▸ clinica
 - **C3.5** Anestesia e livelli di vigilanza · [2–3] · ⟵ C3.1 · ⟶ fil:M4.10, psi:F4.1, psi:F4.10 · ▸ clinica
-- **C3.6** Cure palliative e terapia del dolore · [2] · ⟵ A3.7 · ⟶ con:U4.9, con:W7.6, fil:R1.4, psi:T3.5 · ▸ clinica
+- **C3.6** Cure palliative e terapia del dolore · [2] · ⟵ A3.7 · ⟶ con:U4.9, con:W7.6, eti:L3.1, psi:T3.5 · ▸ clinica
 - **C3.7** Chirurgia, trapianti, protesi · [2] · ⟵ C3.5, A2.3 · ⟶ psi:T3.11 · ▸ clinica
 - **C3.8** Riabilitazione: recuperare funzioni · [2] · ⟵ A3.8, C2.6 · ⟶ psi:D4.10 · ▸ clinica
 - **C3.9** Il viaggio di un farmaco nel corpo: assorbire, distribuire, eliminare · [2–3] · ⟵ C3.1 · ▸ clinica

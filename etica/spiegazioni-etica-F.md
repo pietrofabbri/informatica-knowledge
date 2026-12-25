@@ -1,0 +1,24 @@
+# Etica, area F: Contratto, confronti, dilemmi — Spiegazioni
+
+**Data:** 25/12/2026 · **Autore:** Pietro Fabbri (con Claude). Una riga per argomento, stesso codice e titolo di `mappa-etica-F.md`. 📖 = dove verificare e approfondire (chiavi in `fonti.json`): le fonti servono a controllare, il testo non ne è un riassunto.
+
+## F1 Morale come accordo
+- **F1.1** *Morale come patto conveniente: da Hobbes a Gauthier* — Senza regole vivremmo peggio tutti: conviene limitarsi a vicenda. La morale sarebbe l'insieme di vincoli che persone razionali accetterebbero per interesse. Il punto debole è chi non ha nulla da offrire in cambio, come neonati e animali. · 📖 s:contractarianism
+- **F1.2** *Contrattualismo: regole che nessuno può rifiutare* — Per Thomas Scanlon un'azione è sbagliata se vietata da principi che nessuno potrebbe ragionevolmente rifiutare. Conta poterci giustificare davanti a ciascuno, uno per uno: così un piccolo fastidio di milioni non può schiacciare una sola persona. · 📖 s:contractualism
+- **F1.3** *Il velo d'ignoranza* — Scegli le regole della società senza sapere se nascerai ricco o povero, sano o malato. Rawls pensa che così sceglieremmo libertà uguali e disuguaglianze utili a chi sta peggio. È un esercizio che si può provare con qualunque regola. · 📖 s:original-position
+- **F1.4** *Etica del discorso: norme che tutti gli interessati accetterebbero* — Per Habermas e Apel una norma vale se può essere accettata da tutti gli interessati in una discussione libera, senza inganni né pressioni. È un ideale: serve a misurare quanto le nostre discussioni reali se ne allontanano. · 📖 s:habermas
+- **F1.5** *Reciprocità e giochi: perché cooperare* — Nel dilemma del prigioniero ognuno, badando a sé, finisce peggio che collaborando. Se però ci si incontra più volte, ricambiare favori e torti può rendere la cooperazione stabile. Spiega come la morale possa reggersi, non se sia vera. · 📖 s:game-ethics
+
+## F2 Teorie a confronto
+- **F2.1** *Tre teorie a confronto* — Davanti a una bugia pietosa una teoria guarda agli effetti, una alla regola, una a che persona rivela. Spesso danno la stessa risposta con ragioni diverse; i casi in cui si separano servono a capire che cosa ciascuna mette al primo posto. · 📖 s:moral-theory
+- **F2.2** *Che cosa si chiede a una teoria morale* — Che dica che cosa è giusto, che spieghi perché, che si accordi con i giudizi più saldi, che si possa usare. Nessuna teoria soddisfa in pieno tutte le richieste, e c'è chi dubita che in etica servano teorie. · 📖 s:moral-theory
+- **F2.3** *Contro la teoria: Williams, MacIntyre, Anscombe* — Williams accusò le teorie di appiattire la vita morale; Anscombe di usare un «dovere» senza più il legislatore divino che gli dava senso; MacIntyre di raccogliere frammenti di tradizioni perdute. Il loro bersaglio: l'etica come algoritmo. · 📖 s:williams-bernard
+- **F2.4** *Teorie miste e convergenze* — Derek Parfit sostenne che kantiani, contrattualisti e consequenzialisti delle regole scalino la stessa montagna da lati diversi. Molti studiosi restano scettici, ma la convergenza su tanti casi pratici è un fatto. · 📖 s:moral-theory
+
+## F3 Dilemmi
+- **F3.1** *Il carrello ferroviario* — Un carrello travolgerà cinque persone; puoi deviarlo dove ne ucciderà una. Philippa Foot lo inventò nel 1967. La maggior parte devia. Il caso serve a isolare la differenza tra uccidere e lasciar morire, non a insegnare a guidare treni. · 📖 s:doing-allowing
+- **F3.2** *Spingere l'uomo dal ponte* — Ora l'unico modo di fermare il carrello è spingere giù un uomo robusto. I numeri sono gli stessi, ma quasi tutti rifiutano. Tra le spiegazioni: qui la persona è usata come mezzo; oppure ci frena il contatto fisico. · 📖 s:double-effect
+- **F3.3** *Dilemmi morali: tragedie senza via d'uscita* — Agamennone, Sophie: qualunque cosa si scelga si fa qualcosa di terribile. Per alcuni un vero dilemma non esiste, c'è sempre un'opzione migliore. Per altri il rimorso che resta, anche avendo scelto il meno peggio, dice che qualcosa era dovuto. · 📖 s:moral-dilemmas
+- **F3.4** *Sporcarsi le mani* — Chi governa a volte sembra dover mentire o fare un torto per evitare il peggio. Michael Walzer sostiene che possa essere la cosa giusta e insieme una colpa da portare: diffidiamo di chi lo fa senza provare nulla. · 📖 s:dirty-hands
+- **F3.5** *La bomba a orologeria e la tortura* — Se torturare uno potesse salvare migliaia? L'esempio suppone certezze che nella realtà mancano: che sia lui, che sappia, che dica il vero. Il diritto internazionale vieta la tortura senza eccezioni, anche perché le eccezioni si allargano. · 📖 s:torture
+- **F3.6** *Chi studia etica si comporta meglio?* — Eric Schwitzgebel e altri hanno confrontato i professori di etica con i colleghi su voto, risposte alle e-mail, donazioni: in media nessuna differenza chiara. Forse studiare affina il ragionamento, non il comportamento; oppure serve altro oltre ai libri. · 📖 s:moral-psych-emp

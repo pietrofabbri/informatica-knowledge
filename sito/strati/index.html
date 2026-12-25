@@ -56,6 +56,7 @@
   .scelta { margin:4px 0 8px; font-size:14px; } .scelta a { color:var(--accent); } .scelta > * { margin-right:12px; }
   #ponte { width:100%; font:inherit; font-size:14px; padding:6px 8px; border:1px solid var(--line); border-radius:6px; background:#fff; color:var(--text); }
   #dettaglio h3 { font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:var(--text-2); margin:20px 0 8px; font-weight:600; }
+  .spiega .testo { font-size:14.5px; line-height:1.5; margin:6px 0 10px; } .appr { font-size:13px; color:var(--text-2); } .appr ul { margin:3px 0 0; padding-left:16px; } .appr li { margin:3px 0; }
   .ponte { font-size:13px; margin:4px 0; line-height:1.4; } .ponte a { color:var(--accent); } .ponte span { color:var(--text-2); }
   footer { font-size:12px; color:var(--text-2); margin-top:24px; line-height:1.5; }
   footer a { color:var(--accent); }
@@ -563,6 +564,7 @@ function dettaglio(k) {
       <div class="cifra"><b>${nDisc[k]}</b><span>argomenti che sblocca</span></div>
     </div>
     <div class="riga-btn"><button class="attivo" id="b-percorso">Vedi il percorso</button><button id="b-copia">Copia l'elenco</button><button id="b-chiudi">Chiudi</button></div>
+    <div class="spiega" id="spiega" hidden></div>
     <h2>Prerequisiti diretti (${n.prereq_espansi.length})</h2>
     <ul class="elenco">${n.prereq_espansi.map(voce).join('') || '<li style="cursor:default">Nessuno: è un punto di partenza.</li>'}</ul>
     <h2>Sblocca direttamente (${dip[k].length})</h2>
@@ -571,7 +573,7 @@ function dettaglio(k) {
     ${aree.length ? `<h2>Da quali aree vengono i prerequisiti</h2>${barre(aree)}` : ''}
     <h2>Percorso completo in ordine di studio (${anc.length})</h2>
     <ol class="elenco">${anc.map(voce).join('')}</ol>`;
-  collega($('#dettaglio'));
+  collega($('#dettaglio')); Mappe.spiega($('#spiega'), Mappe.nome, k);
   $('#b-percorso').onclick = () => mostra('percorso');
   $('#b-chiudi').onclick = deseleziona;
   $('#b-copia').onclick = () => {

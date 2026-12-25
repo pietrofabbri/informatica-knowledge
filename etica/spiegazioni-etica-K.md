@@ -1,0 +1,24 @@
+# Etica, area K: Etiche dei popoli e delle religioni — Spiegazioni
+
+**Data:** 25/12/2026 · **Autore:** Pietro Fabbri (con Claude). Una riga per argomento, stesso codice e titolo di `mappa-etica-K.md`. 📖 = dove verificare e approfondire (chiavi in `fonti.json`): le fonti servono a controllare, il testo non ne è un riassunto.
+
+## K1 Asia
+- **K1.1** *Confucio: umanità, riti, modelli* — La virtù centrale è ren, umanità verso gli altri, che si impara dentro i ruoli: figlio, amico, governante. I riti educano i sentimenti. Chi governa trascina con l'esempio, come il vento piega l'erba. · 📖 s:confucius
+- **K1.2** *Mencio e Xunzi: la natura umana è buona?* — Chiunque, vedendo un bambino che sta per cadere in un pozzo, prova allarme: per Mencio è il germoglio della bontà. Per Xunzi le inclinazioni portano al conflitto e la bontà è opera di educazione. · 📖 s:ethics-chinese
+- **K1.3** *Moisti: cura imparziale* — Mozi, nel V secolo a.C., critica guerre di conquista e lussi e chiede di prendersi cura di tutti senza preferenze. Valuta le pratiche dagli effetti sul bene comune: per questo è spesso accostato, con cautela, al consequenzialismo. · 📖 s:mohism
+- **K1.4** *Etica taoista: non forzare* — Le regole morali compaiono quando si è perso il modo spontaneo di vivere bene. Il wu wei, agire senza forzare, somiglia a quello di chi nuota assecondando la corrente. C'è chi vi legge una critica al potere, chi un'arte di vivere. · 📖 s:laozi
+- **K1.5** *Dharma: doveri secondo la posizione e doveri comuni* — Nei testi dell'induismo ci sono doveri legati a ceto e stadio di vita e doveri di tutti, come non nuocere e dire il vero. Nella Bhagavadgītā Arjuna li sente scontrarsi. I doveri di casta sono stati contestati dall'interno, fino ad Ambedkar. · 📖 s:ethics-indian-buddhism
+- **K1.6** *Ahiṃsā: non nuocere* — Centrale nel jainismo, dove i monaci spazzano il suolo per non calpestare insetti, è condivisa da hinduismo e buddhismo. Riguarda anche parole e pensieri. Gandhi ne fece un metodo di lotta. · 📖 s:ethics-indian-buddhism
+- **K1.7** *Etica buddhista: intenzione, precetti, compassione* — Conta l'intenzione da cui nasce l'atto: avidità, odio e confusione portano sofferenza. I cinque precetti sono impegni di allenamento. Gli studiosi discutono se somigli di più a un'etica delle virtù o delle conseguenze. · 📖 s:ethics-indian-buddhism
+
+## K2 Tradizioni abramitiche
+- **K2.1** *Etica ebraica: comandamenti, giustizia, discussione* — La Legge non è solo limite ma risposta a un'alleanza, e si interpreta discutendo: il Talmud conserva anche i pareri di minoranza. Salvare una vita ha la precedenza su quasi ogni precetto. Riparare il mondo è un'immagine ripresa in tempi moderni. · 📖 s:religion-morality
+- **K2.2** *Etica cristiana: amore del prossimo e coscienza* — Il comandamento dell'amore si estende ai nemici, e nella parabola il prossimo è lo straniero che si ferma ad aiutare. Le tradizioni danno pesi diversi a Scrittura, legge naturale, coscienza individuale. · 📖 s:religion-morality
+- **K2.3** *Etica islamica: intenzione, giustizia, misericordia* — Un detto molto citato del Profeta afferma che le azioni valgono per le intenzioni. Gli atti si dispongono da obbligatorio a vietato, con gradi intermedi. Filosofi come Miskawayh unirono Aristotele alla formazione del carattere.
+
+## K3 Africa, Americhe, mondo
+- **K3.1** *Ubuntu: persona attraverso altre persone* — In varie lingue dell'Africa australe si dice che una persona è tale grazie alle altre. È una virtù, umanità, e un'idea di comunità. Desmond Tutu la richiamò nel percorso di riconciliazione del Sudafrica. L'uso come slogan ne semplifica la ricchezza. · 📖 s:african-ethics
+- **K3.2** *Buen vivir: vivere bene con la terra* — Dalle culture andine, sumak kawsay indica una vita piena in equilibrio con comunità e natura. È entrato nelle costituzioni di Ecuador e Bolivia. Si discute quanto quelle norme siano state rispettate. · 📖 s:african-ethics
+- **K3.3** *Le sette generazioni e altre etiche indigene della terra* — Attribuita alla tradizione haudenosaunee, l'idea è di pesare gli effetti delle decisioni fino alla settima generazione. In molte culture indigene fiumi e animali sono parenti verso cui si hanno doveri, non risorse. · 📖 s:ethics-environmental
+- **K3.4** *Esiste un'etica comune a tutti i popoli?* — Aiutare i parenti, ricambiare, dividere con equità, rispettare la proprietà: uno studio su 60 società li trova quasi ovunque apprezzati, con pesi diversi. Un nucleo comune di valori non basta a decidere i casi in cui quei valori si scontrano. · 📖 s:moral-relativism
+- **K3.5** *Confrontare etiche lontane senza tradirle* — Tradurre dharma con «dovere» o ren con «benevolenza» aiuta e inganna. Un buon confronto parte dalle domande a cui quei concetti rispondevano, segnala ciò che non coincide e lascia che anche le nostre categorie vengano messe in discussione. · 📖 s:comparphil-chiwes

@@ -101,7 +101,8 @@ if '--ponti' in sys.argv:
                 for x in l:
                     c, j = x.split(':'); ponti.append({'da': f"{MAPPE[k]['codice']}:{i}", 'titolo_da': t, 'a': x, 'titolo_a': tutte[CODICI[c]][j][0], 'tipo': tipo})
     rit = {a: b for a, b in json.load(open(RITIRATI, encoding='utf-8')).items() if a[0] != '_'} if os.path.exists(RITIRATI) else {}
-    json.dump({'mappe': MAPPE, 'ponti': ponti, 'ritirati': rit}, open('ponti.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    con_sp = {k for k, v in MAPPE.items() if glob.glob(os.path.join(QUI, v['cartella'], f'spiegazioni-{k}-?.md'))}
+    json.dump({'mappe': {k: {**v, **({'spiegazioni': True} if k in con_sp else {})} for k, v in MAPPE.items()}, 'ponti': ponti, 'ritirati': rit}, open('ponti.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     guai = controlla_insieme(tutte); [print('PROBLEMA', g) for g in guai]
     print(f'ponti.json: {len(ponti)} collegamenti tra mappe; cicli e livelli tra mappe: ' + ('da correggere' if guai else 'nessun problema')); sys.exit(1 if guai else 0)
 if '--itinerario' in sys.argv:
@@ -131,7 +132,7 @@ if '--insieme' in sys.argv:
     for k, v in MAPPE.items():
         if v['stato'] != 'attiva': continue
         d = json.load(open(f'grafo-{k}.json', encoding='utf-8')); c = d['codice'] + ':'
-        gruppi.append({'nome': v['nome'], 'codice': v['codice'], 'mappa': k, **({'supporto': True, 'famiglia': v['famiglia']} if v.get('supporto') else {}), 'aree': {c + a: t for g in v['gruppi'] for a, t in g['aree'].items()},
+        gruppi.append({'nome': v['nome'], 'codice': v['codice'], 'mappa': k, **({'spiegazioni': len(json.load(open(f'spiegazioni-{k}.json', encoding='utf-8'))['spiegazioni'])} if os.path.exists(f'spiegazioni-{k}.json') else {}), **({'supporto': True, 'famiglia': v['famiglia']} if v.get('supporto') else {}), 'aree': {c + a: t for g in v['gruppi'] for a, t in g['aree'].items()},
                        'gruppi': [{'nome': g['nome'], 'aree': [c + a for a in g['aree']]} for g in v['gruppi']]})
         rami.update({c + r: t for r, t in d['rami'].items()})
         for n in d['nodi']:
@@ -177,6 +178,20 @@ for n, (_, pari, pre, ganci, vicini, tipo, prove, serve) in estern.items():
         c, j = x.split(':'); nome = CODICI.get(c)
         if not nome or MAPPE[nome]['stato'] != 'attiva' or j not in cache.setdefault(nome, leggi_ponti(nome)): ponti_rotti.append((n, x))
     ponti_rotti += [(n, g) for g in ganci if g not in CODICI]
+# Spiegazioni (facoltative): spiegazioni-<mappa>-<area>.md, righe "- **ID** *Titolo* — testo · 📖 chiavi di fonti.json". Codice e titolo devono essere quelli della mappa.
+spiega, sp_errate = {}, []
+BIBLIO = {k: v for k, v in json.load(open(os.path.join(QUI, 'fonti.json'), encoding='utf-8')).items() if k[0] != '_'} if os.path.exists(os.path.join(QUI, 'fonti.json')) else {}
+for f in sorted(glob.glob(os.path.join(QUI, CFG['cartella'], f'spiegazioni-{MAPPA}-?.md'))):
+    for line in open(f, encoding='utf-8'):
+        if not line.startswith('- **'): continue
+        m = re.match(r'- \*\*([A-W][\d.]+)\*\* \*(.+?)\* — (.+?)(?: · 📖 (.+))?$', line.rstrip())
+        if not m: sp_errate.append(('riga non leggibile', line[:40])); continue
+        i, t, testo, fo = m.groups(); fo = [x.strip() for x in fo.split(',')] if fo else []
+        if i not in nodes: sp_errate.append((i, 'argomento inesistente')); continue
+        if t != nodes[i]['titolo']: sp_errate.append((i, 'titolo diverso dalla mappa'))
+        if i in spiega: sp_errate.append((i, 'spiegato due volte'))
+        sp_errate += [(i, f'fonte {x} non in fonti.json') for x in fo if x not in BIBLIO]
+        spiega[i] = {'testo': testo, 'fonti': fo}
 missing = [(n, p) for n, d in nodes.items() for p in d['prereq'] if p[0] in areas and not expand(p)]
 bad_out = [(n, p) for n, d in nodes.items() for p in d['sblocca'] if p[0] in areas and not expand(p)]
 external = sorted({(n, p) for n, d in nodes.items() for p in d['prereq'] if p[0] not in areas})
@@ -200,6 +215,7 @@ print(f"Prerequisiti inesistenti: {missing or 'nessuno'}")
 print(f"Riferimenti 'sblocca' inesistenti: {bad_out or 'nessuno'}")
 print(f"Ponti verso altre mappe: {sum(len(e[1]) + len(e[2]) + len(e[4]) + len(e[7]) for e in estern.values())}  rotti: {ponti_rotti or 'nessuno'}")
 print(f"Tipi di contenuto o stati delle prove non previsti: {tipi_errati or 'nessuno'}")
+print(f"Spiegazioni: {len(spiega)} su {len(nodes)}, con una fonte {sum(1 for v in spiega.values() if v['fonti'])}; errori: {sp_errate or 'nessuno'}")
 print(f"Cicli: {cycles or 'nessuno'}")
 print(f"Radici ({sum(1 for d in nodes.values() if not d['prereq'])}):", [n for n, d in nodes.items() if not d['prereq']])
 print(f"Archi verso aree non dettagliate ({len(external)}):", external)
@@ -213,6 +229,7 @@ if export:
     for n, v in (fonti or {}).items(): nodes[n]['fonti'], nodes[n]['giudizio'] = v['fonti'], v['giudizio']
     json.dump({'mappa': MAPPA, 'nome': CFG['nome'], 'codice': CFG['codice'], 'versione': CFG['versione'], 'formato': 'nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi',
                'gruppi': CFG['gruppi'], 'rami': rami, 'nodi': list(nodes.values())}, open(f'grafo-{MAPPA}.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    if spiega: json.dump({'mappa': MAPPA, 'codice': CFG['codice'], 'spiegazioni': spiega, 'fonti': {k: BIBLIO[k] for k in sorted({x for v in spiega.values() for x in v['fonti']}) if k in BIBLIO}}, open(f'spiegazioni-{MAPPA}.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     with open(f'grafo-{MAPPA}-nodi.csv', 'w', newline='', encoding='utf-8') as fh:
         w = csv.writer(fh); w.writerow(['id', 'area', 'titolo', 'liv_min', 'liv_max', 'profondita', 'prerequisiti_diretti'])
         for d in nodes.values(): w.writerow([d['id'], d['area'], d['titolo'], d['liv_min'], d['liv_max'], d['profondita'], ' '.join(d['prereq'])])
@@ -224,6 +241,6 @@ if export:
 if inv and '--dettagli' in sys.argv:
     for n, q in inv: print(f"  {n} [{nodes[n]['liv_min']}] ⟵ {q} [{nodes[q]['liv_min']}]")
 # Esito: codice di uscita 1 se c'è qualcosa da correggere (lo usa la GitHub Action per fermare la pubblicazione)
-if dup or missing or bad_out or cycles or inv or ponti_rotti or tipi_errati or senza_titolo:
+if dup or missing or bad_out or cycles or inv or ponti_rotti or tipi_errati or senza_titolo or sp_errate:
     print("ESITO: ci sono problemi da correggere"); sys.exit(1)
 print("ESITO: nessun problema")

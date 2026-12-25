@@ -2,7 +2,7 @@
  "mappa": "sinotibetane",
  "nome": "Lingue sinotibetane",
  "codice": "sin",
- "versione": "0.3.1",
+ "versione": "0.3.2",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -6717,7 +6717,7 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "fil:Q3.2",
+    "eti:G1.2",
     "con:T5.4"
    ],
    "tipo": "descrizione",

@@ -81,7 +81,7 @@
 
 ## B5 Pace, conflitto, cambiamento
 - **B5.1** Conflitto: tipi e dinamiche · [2] · ⟵ A2.4 · ▸ teoria
-- **B5.2** Costruire la pace: mediazione, riconciliazione · [2] · ⟵ B5.1 · ⇄ fil:R3.3 · ▸ teoria
+- **B5.2** Costruire la pace: mediazione, riconciliazione · [2] · ⟵ B5.1 · ⇄ eti:P2.3 · ▸ teoria
 - **B5.3** Violenza strutturale e culturale: Galtung · [2] · ⟵ B5.1 · ▸ teoria
 - **B5.4** Terrorismo · [2] · ⟵ B5.1 · ▸ teoria
 - **B5.5** Rivoluzioni: perché avvengono · [2] · ⟵ B1.5 · ▸ teoria

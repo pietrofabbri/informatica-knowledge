@@ -29,7 +29,7 @@
 ## N3 Parlare è agire
 - **N3.1** Atti linguistici · [2] · ⟵ N1.1 · ≈ log:T2.5, lin:L1.4 · ▸ teoria
 - **N3.2** Implicature e massime (Grice) · [2–3] · ⟵ N3.1 · ≈ lin:L2.1 · ▸ teoria
-- **N3.3** Mentire, promettere, giurare: etica della parola · [1–2] · ⟵ A1.1 · ▸ teoria
+- **N3.3** Mentire, promettere, giurare: etica della parola · [1–2] · ⟵ A1.1 · ⟶ eti:H1.1 · ▸ teoria
 - **N3.4** Insulti, propaganda, silenziamento · [2–3] · ⟵ N3.1 · ⇄ lin:M3.2 · ▸ teoria
 - **N3.5** Linguaggio e potere: chi decide le parole · [2] · ⟵ N3.1 · ⇄ lin:S2.7 · ▸ teoria
 - **N3.6** Soggetto ed enunciazione · [3] · ⟵ N3.1 · ≈ lin:B3.8 · ⇄ lin:I1.9 · ▸ teoria

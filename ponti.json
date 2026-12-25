@@ -4,7 +4,7 @@
    "codice": "inf",
    "nome": "Informatica",
    "stato": "attiva",
-   "versione": "0.9.2",
+   "versione": "0.10.0",
    "cartella": ".",
    "gruppi": [
     {
@@ -65,7 +65,7 @@
    "codice": "log",
    "nome": "Logica",
    "stato": "attiva",
-   "versione": "0.3.1",
+   "versione": "0.4.0",
    "cartella": "logica",
    "gruppi": [
     {
@@ -121,7 +121,8 @@
       "W": "Storia"
      }
     }
-   ]
+   ],
+   "spiegazioni": true
   },
   "linguistica": {
    "codice": "lin",
@@ -189,7 +190,7 @@
    "codice": "cla",
    "nome": "Greco e latino",
    "stato": "attiva",
-   "versione": "0.3.1",
+   "versione": "0.3.2",
    "cartella": "classica",
    "gruppi": [
     {
@@ -251,7 +252,7 @@
    "codice": "san",
    "nome": "Sanscrito e pali",
    "stato": "attiva",
-   "versione": "0.3.1",
+   "versione": "0.3.2",
    "cartella": "sanscrito",
    "gruppi": [
     {
@@ -308,7 +309,7 @@
    "codice": "sin",
    "nome": "Lingue sinotibetane",
    "stato": "attiva",
-   "versione": "0.3.1",
+   "versione": "0.3.2",
    "cartella": "sinotibetane",
    "gruppi": [
     {
@@ -493,7 +494,7 @@
    "codice": "fil",
    "nome": "Filosofia",
    "stato": "attiva",
-   "versione": "0.2.1",
+   "versione": "0.3.0",
    "cartella": "filosofia",
    "gruppi": [
     {
@@ -535,8 +536,6 @@
     {
      "nome": "Agire e vivere insieme",
      "aree": {
-      "Q": "Etica",
-      "R": "Etica applicata",
       "S": "Tecnica, informazione",
       "T": "Politica e diritto"
      }
@@ -550,11 +549,69 @@
     }
    ]
   },
+  "etica": {
+   "codice": "eti",
+   "nome": "Etica",
+   "stato": "attiva",
+   "versione": "0.1.0",
+   "cartella": "etica",
+   "gruppi": [
+    {
+     "nome": "Le domande",
+     "aree": {
+      "A": "Orientarsi",
+      "B": "Da dove viene il bene"
+     }
+    },
+    {
+     "nome": "Le teorie",
+     "aree": {
+      "C": "Conseguenze",
+      "D": "Doveri e principi",
+      "E": "Virtù e cura",
+      "F": "Contratto, confronti, dilemmi"
+     }
+    },
+    {
+     "nome": "La vita morale",
+     "aree": {
+      "G": "Emozioni, coscienza, responsabilità",
+      "H": "Le relazioni",
+      "I": "Vivere bene"
+     }
+    },
+    {
+     "nome": "Storia e culture",
+     "aree": {
+      "J": "Storia dell'etica occidentale",
+      "K": "Etiche dei popoli e delle religioni"
+     }
+    },
+    {
+     "nome": "Corpo, vita, natura",
+     "aree": {
+      "L": "Nascere, curarsi, morire",
+      "M": "Ricerca e biotecnologie",
+      "N": "Animali, ambiente, clima"
+     }
+    },
+    {
+     "nome": "Società e tecnica",
+     "aree": {
+      "O": "Giustizia e diritti",
+      "P": "Pena, guerra, disobbedienza",
+      "Q": "Lavoro, denaro, professioni",
+      "R": "Tecnica, dati, intelligenza artificiale"
+     }
+    }
+   ],
+   "spiegazioni": true
+  },
   "pedagogia": {
    "codice": "ped",
    "nome": "Pedagogia",
    "stato": "attiva",
-   "versione": "0.2.1",
+   "versione": "0.2.2",
    "cartella": "pedagogia",
    "gruppi": [
     {
@@ -920,7 +977,7 @@
    "stato": "attiva",
    "supporto": true,
    "famiglia": "scienze",
-   "versione": "0.3.1",
+   "versione": "0.3.2",
    "cartella": "saperi/biologia",
    "gruppi": [
     {
@@ -949,7 +1006,7 @@
    "stato": "attiva",
    "supporto": true,
    "famiglia": "scienze",
-   "versione": "0.3.1",
+   "versione": "0.3.2",
    "cartella": "saperi/medicina",
    "gruppi": [
     {
@@ -996,7 +1053,7 @@
    "stato": "attiva",
    "supporto": true,
    "famiglia": "scienze",
-   "versione": "0.3.1",
+   "versione": "0.3.2",
    "cartella": "saperi/geografia",
    "gruppi": [
     {
@@ -1048,7 +1105,7 @@
    "stato": "attiva",
    "supporto": true,
    "famiglia": "societa",
-   "versione": "0.3.1",
+   "versione": "0.3.2",
    "cartella": "saperi/antropologia",
    "gruppi": [
     {
@@ -1077,7 +1134,7 @@
    "stato": "attiva",
    "supporto": true,
    "famiglia": "societa",
-   "versione": "0.3.1",
+   "versione": "0.3.2",
    "cartella": "saperi/sociologia",
    "gruppi": [
     {
@@ -1100,7 +1157,7 @@
    "stato": "attiva",
    "supporto": true,
    "famiglia": "societa",
-   "versione": "0.3.1",
+   "versione": "0.3.2",
    "cartella": "saperi/economia",
    "gruppi": [
     {
@@ -1123,7 +1180,7 @@
    "stato": "attiva",
    "supporto": true,
    "famiglia": "societa",
-   "versione": "0.3.1",
+   "versione": "0.3.2",
    "cartella": "saperi/diritto",
    "gruppi": [
     {
@@ -1159,7 +1216,7 @@
    "stato": "attiva",
    "supporto": true,
    "famiglia": "arti",
-   "versione": "0.3.1",
+   "versione": "0.3.2",
    "cartella": "saperi/storia",
    "gruppi": [
     {
@@ -1360,7 +1417,7 @@
   {
    "da": "inf:R9.6",
    "titolo_da": "Dilemmi del carrello e guida reale",
-   "a": "fil:Q2.9",
+   "a": "eti:F3.1",
    "titolo_a": "Il carrello ferroviario",
    "tipo": "corrisponde"
   },
@@ -8157,7 +8214,7 @@
   {
    "da": "cla:M1.10",
    "titolo_da": "Priamo e Achille: una lettura della compassione",
-   "a": "fil:Q3.1",
+   "a": "eti:G1.1",
    "titolo_a": "Egoismo, altruismo, empatia",
    "tipo": "vicino"
   },
@@ -8185,7 +8242,7 @@
   {
    "da": "cla:N1.4",
    "titolo_da": "Sofocle: Antigone, Edipo re",
-   "a": "fil:Q2.11",
+   "a": "eti:F3.3",
    "titolo_a": "Dilemmi morali: tragedie senza via d'uscita",
    "tipo": "vicino"
   },
@@ -8241,7 +8298,7 @@
   {
    "da": "cla:N3.4",
    "titolo_da": "I discorsi in Tucidide; il dialogo dei Melii",
-   "a": "fil:R3.2",
+   "a": "eti:P2.1",
    "titolo_a": "Guerra e pace: guerra giusta, pacifismo",
    "tipo": "vicino"
   },
@@ -9669,7 +9726,7 @@
   {
    "da": "san:J1.7",
    "titolo_da": "Guerra e dubbio morale: Yudhiṣṭhira, Karṇa, Gāndhārī",
-   "a": "fil:Q2.11",
+   "a": "eti:F3.3",
    "titolo_a": "Dilemmi morali: tragedie senza via d'uscita",
    "tipo": "vicino"
   },
@@ -11615,7 +11672,7 @@
   {
    "da": "sin:R2.4",
    "titolo_da": "Nyingje: la parola tradotta con compassione",
-   "a": "fil:Q3.2",
+   "a": "eti:G1.2",
    "titolo_a": "Compassione: emozione, motivo o virtù?",
    "tipo": "vicino"
   },
@@ -18347,6 +18404,13 @@
    "tipo": "vicino"
   },
   {
+   "da": "fil:A2.1",
+   "titolo_da": "Fare distinzioni",
+   "a": "eti:B1.1",
+   "titolo_a": "Fatti e valori: dall'è al deve",
+   "tipo": "sostiene"
+  },
+  {
    "da": "fil:A2.2",
    "titolo_da": "Chiarire un concetto: esempi, casi limite, controesempi",
    "a": "log:A5.1",
@@ -18443,6 +18507,20 @@
    "a": "log:B4.15",
    "titolo_a": "Limiti delle liste di fallacie; la fallacia della fallacia",
    "tipo": "vicino"
+  },
+  {
+   "da": "fil:A2.7",
+   "titolo_da": "Esperimenti mentali: a che cosa servono, quando ingannano",
+   "a": "eti:F3.1",
+   "titolo_a": "Il carrello ferroviario",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "fil:A2.8",
+   "titolo_da": "Intuizioni: prove o pregiudizi?",
+   "a": "eti:B4.1",
+   "titolo_a": "Intuizioni morali e ragionamento",
+   "tipo": "sostiene"
   },
   {
    "da": "fil:A2.9",
@@ -18695,6 +18773,13 @@
    "a": "log:W1.2",
    "titolo_a": "Aristotele e l'Organon",
    "tipo": "vicino"
+  },
+  {
+   "da": "fil:B3.5",
+   "titolo_da": "Virtù, giusto mezzo, saggezza pratica",
+   "a": "eti:E1.1",
+   "titolo_a": "Virtù e carattere",
+   "tipo": "sostiene"
   },
   {
    "da": "fil:B3.6",
@@ -19124,11 +19209,25 @@
    "tipo": "vicino"
   },
   {
+   "da": "fil:D2.9",
+   "titolo_da": "Beccaria: pene e tortura",
+   "a": "eti:P1.1",
+   "titolo_a": "Pena, pena di morte, carcere",
+   "tipo": "sostiene"
+  },
+  {
    "da": "fil:D3.1",
    "titolo_da": "Che cosa posso sapere: la svolta copernicana",
    "a": "log:W2.3",
    "titolo_a": "Kant: logica generale e trascendentale",
    "tipo": "vicino"
+  },
+  {
+   "da": "fil:D3.4",
+   "titolo_da": "Che cosa devo fare: dovere e autonomia",
+   "a": "eti:D1.6",
+   "titolo_a": "Doveri e principi: Kant oggi",
+   "tipo": "sostiene"
   },
   {
    "da": "fil:D3.5",
@@ -19163,6 +19262,13 @@
    "titolo_da": "Nietzsche: morte di Dio, volontà di potenza, lentezza",
    "a": "con:A6.7",
    "titolo_a": "Nietzsche: contro e a favore della lentezza",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "fil:E2.4",
+   "titolo_da": "Darwin e la filosofia",
+   "a": "eti:B2.6",
+   "titolo_a": "Evoluzione e morale",
    "tipo": "sostiene"
   },
   {
@@ -19283,6 +19389,13 @@
    "a": "psi:P4.10",
    "titolo_a": "Genocidi: spiegazioni psicologiche e limiti",
    "tipo": "vicino"
+  },
+  {
+   "da": "fil:F1.12",
+   "titolo_da": "Hannah Arendt: pensare, agire, banalità del male",
+   "a": "eti:G2.6",
+   "titolo_a": "Male: spiegarlo senza giustificarlo",
+   "tipo": "sostiene"
   },
   {
    "da": "fil:F1.13",
@@ -21651,6 +21764,13 @@
    "tipo": "corrisponde"
   },
   {
+   "da": "fil:M4.1",
+   "titolo_da": "Gli animali pensano e sentono?",
+   "a": "eti:N1.1",
+   "titolo_a": "Che cosa dobbiamo agli animali?",
+   "tipo": "sostiene"
+  },
+  {
    "da": "fil:M4.2",
    "titolo_da": "Una macchina può pensare? Il test di Turing",
    "a": "inf:O1.3",
@@ -21943,6 +22063,13 @@
    "a": "lin:L2.1",
    "titolo_a": "Principio di cooperazione e massime (Grice)",
    "tipo": "corrisponde"
+  },
+  {
+   "da": "fil:N3.3",
+   "titolo_da": "Mentire, promettere, giurare: etica della parola",
+   "a": "eti:H1.1",
+   "titolo_a": "Sincerità, lealtà, promesse",
+   "tipo": "sostiene"
   },
   {
    "da": "fil:N3.4",
@@ -22834,433 +22961,6 @@
    "tipo": "corrisponde"
   },
   {
-   "da": "fil:Q1.1",
-   "titolo_da": "Fatti e valori: dall'è al deve",
-   "a": "log:B7.6",
-   "titolo_a": "Argomenti morali: dal fatto al valore (il problema è-deve)",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "fil:Q1.2",
-   "titolo_da": "I giudizi morali possono essere veri?",
-   "a": "log:M4.5",
-   "titolo_a": "Norme e verità: il dilemma di Jørgensen",
-   "tipo": "vicino"
-  },
-  {
-   "da": "fil:Q1.7",
-   "titolo_da": "Intuizioni morali e ragionamento",
-   "a": "psi:P5.8",
-   "titolo_a": "Fondamenti morali",
-   "tipo": "vicino"
-  },
-  {
-   "da": "fil:Q1.7",
-   "titolo_da": "Intuizioni morali e ragionamento",
-   "a": "psi:P5.7",
-   "titolo_a": "Giudizio morale e intuizioni",
-   "tipo": "vicino"
-  },
-  {
-   "da": "fil:Q1.8",
-   "titolo_da": "Sviluppo morale: che cosa vuol dire maturare",
-   "a": "psi:M2.14",
-   "titolo_a": "Sviluppo morale: Piaget, Kohlberg, Gilligan",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "fil:Q1.9",
-   "titolo_da": "Ragion pratica: dai fini ai mezzi",
-   "a": "log:M5.5",
-   "titolo_a": "Ragionamento pratico: dai fini ai mezzi",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "fil:Q1.9",
-   "titolo_da": "Ragion pratica: dai fini ai mezzi",
-   "a": "log:M5.6",
-   "titolo_a": "Logica delle preferenze",
-   "tipo": "vicino"
-  },
-  {
-   "da": "fil:Q1.9",
-   "titolo_da": "Ragion pratica: dai fini ai mezzi",
-   "a": "psi:I4.1",
-   "titolo_a": "Utilità attesa",
-   "tipo": "vicino"
-  },
-  {
-   "da": "fil:Q2.3",
-   "titolo_da": "Virtù e carattere",
-   "a": "con:A5.5",
-   "titolo_a": "Meditare rende migliori? Contemplazione e virtù",
-   "tipo": "vicino"
-  },
-  {
-   "da": "fil:Q2.3",
-   "titolo_da": "Virtù e carattere",
-   "a": "con:V2.2",
-   "titolo_a": "Precetti e virtù a confronto",
-   "tipo": "vicino"
-  },
-  {
-   "da": "fil:Q2.8",
-   "titolo_da": "Dovere implica potere?",
-   "a": "log:M4.4",
-   "titolo_a": "Paradossi: Ross, Chisholm, il buon samaritano",
-   "tipo": "vicino"
-  },
-  {
-   "da": "fil:Q2.9",
-   "titolo_da": "Il carrello ferroviario",
-   "a": "psi:I4.11",
-   "titolo_a": "Dilemmi morali",
-   "tipo": "vicino"
-  },
-  {
-   "da": "fil:Q2.11",
-   "titolo_da": "Dilemmi morali: tragedie senza via d'uscita",
-   "a": "log:M4.6",
-   "titolo_a": "Conflitti di norme e dilemmi morali",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "fil:Q2.12",
-   "titolo_da": "Obbligatorio, permesso, vietato, eroico",
-   "a": "log:M4.1",
-   "titolo_a": "Obbligatorio, permesso, vietato",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "fil:Q3.1",
-   "titolo_da": "Egoismo, altruismo, empatia",
-   "a": "psi:P5.2",
-   "titolo_a": "Altruismo: esiste quello puro?",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "fil:Q3.2",
-   "titolo_da": "Compassione: emozione, motivo o virtù?",
-   "a": "con:T5.4",
-   "titolo_a": "Compassione: affetto, motivazione, virtù",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "fil:Q3.2",
-   "titolo_da": "Compassione: emozione, motivo o virtù?",
-   "a": "con:V9.3",
-   "titolo_a": "Male e compassione",
-   "tipo": "vicino"
-  },
-  {
-   "da": "fil:Q3.3",
-   "titolo_da": "Colpa, rimorso, vergogna",
-   "a": "con:T5.5",
-   "titolo_a": "Rimpianto, colpa, pentimento",
-   "tipo": "vicino"
-  },
-  {
-   "da": "fil:Q3.4",
-   "titolo_da": "Perdono",
-   "a": "con:B4.4",
-   "titolo_a": "Perdono",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "fil:Q3.4",
-   "titolo_da": "Perdono",
-   "a": "psi:O3.9",
-   "titolo_a": "Perdono",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "fil:Q3.8",
-   "titolo_da": "Integrità e identità morale",
-   "a": "psi:O2.5",
-   "titolo_a": "Identità morale",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "fil:Q3.10",
-   "titolo_da": "Elevazione morale e modelli da ammirare",
-   "a": "con:T10.4",
-   "titolo_a": "Commozione ed elevazione morale",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "fil:Q3.10",
-   "titolo_da": "Elevazione morale e modelli da ammirare",
-   "a": "psi:L3.9",
-   "titolo_a": "Trascendere sé stessi",
-   "tipo": "vicino"
-  },
-  {
-   "da": "fil:Q3.11",
-   "titolo_da": "Etica prima, durante o dopo una pratica interiore?",
-   "a": "con:V2.1",
-   "titolo_a": "Etica prima, durante o dopo la meditazione?",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "fil:Q3.11",
-   "titolo_da": "Etica prima, durante o dopo una pratica interiore?",
-   "a": "con:C2.5",
-   "titolo_a": "Yama e niyama: le basi etiche",
-   "tipo": "vicino"
-  },
-  {
-   "da": "fil:Q3.11",
-   "titolo_da": "Etica prima, durante o dopo una pratica interiore?",
-   "a": "con:F1.12",
-   "titolo_a": "I cinque precetti",
-   "tipo": "vicino"
-  },
-  {
-   "da": "fil:Q3.11",
-   "titolo_da": "Etica prima, durante o dopo una pratica interiore?",
-   "a": "con:S1.10",
-   "titolo_a": "La mindfulness senza etica è la stessa cosa?",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "fil:Q3.11",
-   "titolo_da": "Etica prima, durante o dopo una pratica interiore?",
-   "a": "con:W9.5",
-   "titolo_a": "Può esistere una contemplazione senza valori?",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "fil:Q3.12",
-   "titolo_da": "Male: spiegarlo senza giustificarlo",
-   "a": "psi:P4.4",
-   "titolo_a": "Deumanizzazione",
-   "tipo": "vicino"
-  },
-  {
-   "da": "fil:R1.1",
-   "titolo_da": "Bioetica: autonomia, beneficenza, giustizia",
-   "a": "psi:W1.4",
-   "titolo_a": "Codice deontologico",
-   "tipo": "vicino"
-  },
-  {
-   "da": "fil:R1.2",
-   "titolo_da": "Consenso informato",
-   "a": "con:V5.7",
-   "titolo_a": "Consenso informato per una pratica",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "fil:R1.4",
-   "titolo_da": "Fine vita: accompagnare, sospendere, aiutare a morire",
-   "a": "psi:M4.10",
-   "titolo_a": "Morire: accompagnamento e fasi discusse",
-   "tipo": "vicino"
-  },
-  {
-   "da": "fil:R1.4",
-   "titolo_da": "Fine vita: accompagnare, sospendere, aiutare a morire",
-   "a": "con:E1.11",
-   "titolo_a": "Sallekhanā: il voto di fine vita, dibattito etico e giuridico",
-   "tipo": "vicino"
-  },
-  {
-   "da": "fil:R1.4",
-   "titolo_da": "Fine vita: accompagnare, sospendere, aiutare a morire",
-   "a": "con:W7.6",
-   "titolo_a": "Fine vita: presenza e accompagnamento",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "fil:R1.5",
-   "titolo_da": "Donazione, trapianti, risorse scarse",
-   "a": "psi:T3.11",
-   "titolo_a": "Donazione, trapianti, decisioni difficili",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "fil:R1.7",
-   "titolo_da": "Potenziare corpo e mente",
-   "a": "con:V6.6",
-   "titolo_a": "Potenziare la mente: chi decide che cosa è meglio",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "fil:R1.8",
-   "titolo_da": "Segreto professionale e dovere di proteggere",
-   "a": "psi:W1.5",
-   "titolo_a": "Segreto professionale e sue eccezioni",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "fil:R1.9",
-   "titolo_da": "Riduzione del danno",
-   "a": "psi:U5.4",
-   "titolo_a": "Riduzione del danno",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "fil:R1.10",
-   "titolo_da": "Eugenetica: storia e avvertimenti",
-   "a": "psi:N2.12",
-   "titolo_a": "Storia nera dei test: eugenetica",
-   "tipo": "vicino"
-  },
-  {
-   "da": "fil:R1.11",
-   "titolo_da": "Neurodiversità e disabilità: differenza o mancanza?",
-   "a": "psi:N3.5",
-   "titolo_a": "Neurodiversità: un cambio di prospettiva",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "fil:R1.11",
-   "titolo_da": "Neurodiversità e disabilità: differenza o mancanza?",
-   "a": "psi:R3.1",
-   "titolo_a": "Inclusione: principi",
-   "tipo": "vicino"
-  },
-  {
-   "da": "fil:R1.12",
-   "titolo_da": "Interventi educativi e consenso dei bambini",
-   "a": "psi:V2.13",
-   "titolo_a": "Analisi del comportamento applicata: usi e critiche",
-   "tipo": "vicino"
-  },
-  {
-   "da": "fil:R2.1",
-   "titolo_da": "Che cosa dobbiamo agli animali?",
-   "a": "psi:B5.6",
-   "titolo_a": "Ricerca con animali: argomenti e limiti",
-   "tipo": "vicino"
-  },
-  {
-   "da": "fil:R2.4",
-   "titolo_da": "Ecologia profonda e altre etiche ambientali",
-   "a": "con:S4.3",
-   "titolo_a": "Ecologia profonda e spiritualità della terra",
-   "tipo": "vicino"
-  },
-  {
-   "da": "fil:R2.4",
-   "titolo_da": "Ecologia profonda e altre etiche ambientali",
-   "a": "con:S7.9",
-   "titolo_a": "Ecologia contemplativa come campo di studi",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "fil:R2.6",
-   "titolo_da": "Animali e attenzione reciproca",
-   "a": "con:S7.6",
-   "titolo_a": "Animali e attenzione reciproca",
-   "tipo": "corrisponde"
-  },
-  {
-   "da": "fil:R2.6",
-   "titolo_da": "Animali e attenzione reciproca",
-   "a": "con:U6.7",
-   "titolo_a": "Comportamenti simili in altri animali? Quiete, attenzione, lutto",
-   "tipo": "vicino"
-  },
-  {
-   "da": "fil:R3.1",
-   "titolo_da": "Pena, pena di morte, carcere",
-   "a": "con:V4.10",
-   "titolo_a": "Meditazione e yoga in carcere",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "fil:R3.2",
-   "titolo_da": "Guerra e pace: guerra giusta, pacifismo",
-   "a": "psi:W3.2",
-   "titolo_a": "Psicologia militare e della pace",
-   "tipo": "vicino"
-  },
-  {
-   "da": "fil:R3.2",
-   "titolo_da": "Guerra e pace: guerra giusta, pacifismo",
-   "a": "con:V9.7",
-   "titolo_a": "Si può contemplare in tempo di guerra?",
-   "tipo": "vicino"
-  },
-  {
-   "da": "fil:R3.2",
-   "titolo_da": "Guerra e pace: guerra giusta, pacifismo",
-   "a": "con:V2.6",
-   "titolo_a": "Violenza legittimata con argomenti contemplativi",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "fil:R3.3",
-   "titolo_da": "Nonviolenza",
-   "a": "con:S5.2",
-   "titolo_a": "Martin Luther King e la preparazione interiore",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "fil:R3.3",
-   "titolo_da": "Nonviolenza",
-   "a": "con:S5.3",
-   "titolo_a": "Capitini e Dolci: nonviolenza in Italia",
-   "tipo": "sostiene"
-  },
-  {
-   "da": "fil:R3.4",
-   "titolo_da": "Etica degli affari e del lavoro",
-   "a": "con:W8.8",
-   "titolo_a": "Quando il problema è l'organizzazione e non chi lavora",
-   "tipo": "vicino"
-  },
-  {
-   "da": "fil:R3.6",
-   "titolo_da": "Etica dell'insegnamento",
-   "a": "ped:J1.1",
-   "titolo_a": "Valutare, misurare, giudicare",
-   "tipo": "vicino"
-  },
-  {
-   "da": "fil:R3.6",
-   "titolo_da": "Etica dell'insegnamento",
-   "a": "ped:V2.7",
-   "titolo_a": "Pedagogia contemplativa: attenzione e interiorità",
-   "tipo": "vicino"
-  },
-  {
-   "da": "fil:R3.7",
-   "titolo_da": "Il mercato può vendere tutto?",
-   "a": "con:V6.3",
-   "titolo_a": "Brevettare o registrare pratiche tradizionali",
-   "tipo": "vicino"
-  },
-  {
-   "da": "fil:R3.7",
-   "titolo_da": "Il mercato può vendere tutto?",
-   "a": "con:V4.1",
-   "titolo_a": "Il mercato del benessere",
-   "tipo": "vicino"
-  },
-  {
-   "da": "fil:R3.8",
-   "titolo_da": "Autorità, fiducia, abuso",
-   "a": "con:V3.1",
-   "titolo_a": "Autorità del maestro: funzioni e pericoli",
-   "tipo": "vicino"
-  },
-  {
-   "da": "fil:R3.8",
-   "titolo_da": "Autorità, fiducia, abuso",
-   "a": "con:V3.2",
-   "titolo_a": "Abusi nei gruppi spirituali: schemi ricorrenti",
-   "tipo": "vicino"
-  },
-  {
-   "da": "fil:R3.8",
-   "titolo_da": "Autorità, fiducia, abuso",
-   "a": "con:V3.5",
-   "titolo_a": "Codici etici e responsabilità",
-   "tipo": "vicino"
-  },
-  {
    "da": "fil:S1.1",
    "titolo_da": "La tecnica è neutrale?",
    "a": "inf:U3.1",
@@ -23933,6 +23633,2295 @@
    "tipo": "corrisponde"
   },
   {
+   "da": "eti:A2.1",
+   "titolo_da": "Etica e diritto: legale non vuol dire giusto",
+   "a": "fil:T2.1",
+   "titolo_a": "Che cos'è una legge? Diritto e morale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:A2.2",
+   "titolo_da": "Etica e costume: buone maniere, usanze, tabù",
+   "a": "ant:A1.5",
+   "titolo_a": "Relativismo culturale e relativismo morale non sono la stessa cosa",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:A2.4",
+   "titolo_da": "Il dilemma di Eutifrone: bene perché voluto o voluto perché bene?",
+   "a": "cla:N5.2",
+   "titolo_a": "Platone scrittore: miti e immagini",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:A2.6",
+   "titolo_da": "Etica professionale e codici deontologici",
+   "a": "psi:W1.5",
+   "titolo_a": "Segreto professionale e sue eccezioni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:A2.6",
+   "titolo_da": "Etica professionale e codici deontologici",
+   "a": "abi:H2.4",
+   "titolo_a": "Codice etico ICA degli archivisti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:A3.3",
+   "titolo_da": "Diritti e doveri: due facce, non sempre",
+   "a": "fil:T2.2",
+   "titolo_a": "Norma, diritto, dovere, potere",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:A3.4",
+   "titolo_da": "Dignità: che cosa si intende",
+   "a": "fil:C3.1",
+   "titolo_a": "Umanesimo: dignità e possibilità dell'uomo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:A4.1",
+   "titolo_da": "Dare ragioni invece che opinioni",
+   "a": "cri:A1.1",
+   "titolo_a": "Spirito critico: chiedersi «come lo sai?»",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:A4.2",
+   "titolo_da": "La regola d'oro e i suoi limiti",
+   "a": "ped:V2.1",
+   "titolo_a": "Educazione morale: valori insegnati, chiariti, discussi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:A4.4",
+   "titolo_da": "Esperimenti mentali morali",
+   "a": "fil:A2.7",
+   "titolo_a": "Esperimenti mentali: a che cosa servono, quando ingannano",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:A4.5",
+   "titolo_da": "Equilibrio riflessivo: aggiustare principi e giudizi",
+   "a": "fil:F3.8",
+   "titolo_a": "Rawls, Nozick, Nussbaum: la giustizia torna al centro",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:A4.6",
+   "titolo_da": "Fatti che servono prima di giudicare",
+   "a": "cri:A1.1",
+   "titolo_a": "Spirito critico: chiedersi «come lo sai?»",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:A4.8",
+   "titolo_da": "Errori frequenti: natura, tradizione, maggioranza",
+   "a": "log:B4.6",
+   "titolo_a": "Appello alla maggioranza, alla tradizione, all'ignoranza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:A4.9",
+   "titolo_da": "Moralismo e indignazione",
+   "a": "cri:G1.5",
+   "titolo_a": "Panico morale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:B1.1",
+   "titolo_da": "Fatti e valori: dall'è al deve",
+   "a": "log:B7.6",
+   "titolo_a": "Argomenti morali: dal fatto al valore (il problema è-deve)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:B1.1",
+   "titolo_da": "Fatti e valori: dall'è al deve",
+   "a": "fil:P2.8",
+   "titolo_a": "Etica della ricerca",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "eti:B1.1",
+   "titolo_da": "Fatti e valori: dall'è al deve",
+   "a": "fil:S3.1",
+   "titolo_a": "Allineare un'IA ai valori: quali, di chi?",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "eti:B1.2",
+   "titolo_da": "I giudizi morali possono essere veri?",
+   "a": "log:M4.5",
+   "titolo_a": "Norme e verità: il dilemma di Jørgensen",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:B1.7",
+   "titolo_da": "Espressivismo e il problema di Frege-Geach",
+   "a": "log:C5.2",
+   "titolo_a": "Modus ponens e modus tollens",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:B2.1",
+   "titolo_da": "Relativismo morale",
+   "a": "fil:T3.11",
+   "titolo_a": "Valori che cambiano tra persone e società",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "eti:B2.2",
+   "titolo_da": "Culture diverse, morali diverse? Che cosa cambia davvero",
+   "a": "psi:P5.8",
+   "titolo_a": "Fondamenti morali",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:B2.2",
+   "titolo_da": "Culture diverse, morali diverse? Che cosa cambia davvero",
+   "a": "ant:A1.5",
+   "titolo_a": "Relativismo culturale e relativismo morale non sono la stessa cosa",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:B2.2",
+   "titolo_da": "Culture diverse, morali diverse? Che cosa cambia davvero",
+   "a": "fil:T3.11",
+   "titolo_a": "Valori che cambiano tra persone e società",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:B2.3",
+   "titolo_da": "Tolleranza: segue dal relativismo?",
+   "a": "fil:T1.8",
+   "titolo_a": "Tolleranza e paradosso della tolleranza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:B2.4",
+   "titolo_da": "Che cosa prova un disaccordo morale",
+   "a": "log:B5.8",
+   "titolo_a": "Disaccordo profondo e disaccordo tra pari",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:B2.5",
+   "titolo_da": "Il progresso morale esiste?",
+   "a": "sto:C1.6",
+   "titolo_a": "Abolire la schiavitù: chi lottò e come",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:B2.6",
+   "titolo_da": "Evoluzione e morale",
+   "a": "bio:B1.4",
+   "titolo_a": "Selezione naturale, deriva, adattamento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:B2.6",
+   "titolo_da": "Evoluzione e morale",
+   "a": "bio:B1.9",
+   "titolo_a": "Cooperare tra parenti e tra estranei",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:B3.2",
+   "titolo_da": "Ragion pratica: dai fini ai mezzi",
+   "a": "log:M5.5",
+   "titolo_a": "Ragionamento pratico: dai fini ai mezzi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:B3.2",
+   "titolo_da": "Ragion pratica: dai fini ai mezzi",
+   "a": "log:M5.6",
+   "titolo_a": "Logica delle preferenze",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:B3.2",
+   "titolo_da": "Ragion pratica: dai fini ai mezzi",
+   "a": "psi:I4.1",
+   "titolo_a": "Utilità attesa",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:B3.6",
+   "titolo_da": "Principi categorici e ipotetici",
+   "a": "fil:D3.4",
+   "titolo_a": "Che cosa devo fare: dovere e autonomia",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:B4.1",
+   "titolo_da": "Intuizioni morali e ragionamento",
+   "a": "psi:P5.8",
+   "titolo_a": "Fondamenti morali",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:B4.1",
+   "titolo_da": "Intuizioni morali e ragionamento",
+   "a": "psi:P5.7",
+   "titolo_a": "Giudizio morale e intuizioni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:B4.2",
+   "titolo_da": "Sviluppo morale: che cosa vuol dire maturare",
+   "a": "psi:M2.14",
+   "titolo_a": "Sviluppo morale: Piaget, Kohlberg, Gilligan",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:B4.3",
+   "titolo_da": "Esperti di morale: si può delegare un giudizio?",
+   "a": "cri:K1.1",
+   "titolo_a": "Riconoscere un esperto: di che cosa, secondo chi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:B4.5",
+   "titolo_da": "Conoscenza morale ed emozioni",
+   "a": "psi:P5.7",
+   "titolo_a": "Giudizio morale e intuizioni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:C1.1",
+   "titolo_da": "Conseguenze: massimizzare il bene",
+   "a": "inf:U10.1",
+   "titolo_a": "Etica consequenzialista",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:C1.3",
+   "titolo_da": "Mill: qualità dei piaceri e libertà",
+   "a": "fil:E2.2",
+   "titolo_a": "Mill: utilità, libertà, induzione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:C1.4",
+   "titolo_da": "Che cosa massimizzare: piacere, preferenze, benessere",
+   "a": "psi:K4.1",
+   "titolo_a": "Felicità: piacere e significato",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:C1.4",
+   "titolo_da": "Che cosa massimizzare: piacere, preferenze, benessere",
+   "a": "fil:V1.1",
+   "titolo_a": "Che cosa vuol dire stare bene",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:C1.5",
+   "titolo_da": "La macchina dell'esperienza (Nozick)",
+   "a": "fil:V1.2",
+   "titolo_a": "Felicità, piacere, fioritura",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:C3.1",
+   "titolo_da": "Sacrificare uno per molti",
+   "a": "psi:I4.11",
+   "titolo_a": "Dilemmi morali",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:D1.1",
+   "titolo_da": "La volontà buona e il dovere",
+   "a": "fil:D3.4",
+   "titolo_a": "Che cosa devo fare: dovere e autonomia",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:D1.5",
+   "titolo_da": "Mentire all'assassino alla porta",
+   "a": "fil:N3.3",
+   "titolo_a": "Mentire, promettere, giurare: etica della parola",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:D1.6",
+   "titolo_da": "Doveri e principi: Kant oggi",
+   "a": "inf:U10.2",
+   "titolo_a": "Etica deontologica",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:D1.6",
+   "titolo_da": "Doveri e principi: Kant oggi",
+   "a": "fil:S3.8",
+   "titolo_a": "Spinte gentili, manipolazione, autonomia",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "eti:D1.7",
+   "titolo_da": "Kant dopo le critiche: Hegel, Schopenhauer, i pregiudizi di Kant",
+   "a": "fil:E1.2",
+   "titolo_a": "Hegel: dialettica, spirito, storia",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:D1.7",
+   "titolo_da": "Kant dopo le critiche: Hegel, Schopenhauer, i pregiudizi di Kant",
+   "a": "fil:E1.4",
+   "titolo_a": "Schopenhauer: volontà, compassione, arte",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:D2.7",
+   "titolo_da": "Diritti come limiti: ciò che non si può fare a nessuno",
+   "a": "fil:T2.4",
+   "titolo_a": "Diritti umani: fondamento e critiche",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:D2.8",
+   "titolo_da": "Legge naturale: il bene scritto nella natura umana",
+   "a": "fil:T2.1",
+   "titolo_a": "Che cos'è una legge? Diritto e morale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:D3.1",
+   "titolo_da": "Obbligatorio, permesso, vietato, eroico",
+   "a": "log:M4.1",
+   "titolo_a": "Obbligatorio, permesso, vietato",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:D3.2",
+   "titolo_da": "Dovere implica potere?",
+   "a": "log:M4.4",
+   "titolo_a": "Paradossi: Ross, Chisholm, il buon samaritano",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:D3.4",
+   "titolo_da": "Doveri speciali: figli, amici, concittadini",
+   "a": "dir:C1.5",
+   "titolo_a": "Filiazione e responsabilità genitoriale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:E1.1",
+   "titolo_da": "Virtù e carattere",
+   "a": "inf:U10.3",
+   "titolo_a": "Etica delle virtù ed etica della cura",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:E1.1",
+   "titolo_da": "Virtù e carattere",
+   "a": "con:A5.5",
+   "titolo_a": "Meditare rende migliori? Contemplazione e virtù",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:E1.1",
+   "titolo_da": "Virtù e carattere",
+   "a": "con:V2.2",
+   "titolo_a": "Precetti e virtù a confronto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:E1.2",
+   "titolo_da": "Il giusto mezzo: né troppo né troppo poco",
+   "a": "fil:B3.5",
+   "titolo_a": "Virtù, giusto mezzo, saggezza pratica",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:E1.3",
+   "titolo_da": "Saggezza pratica: vedere che cosa conta qui",
+   "a": "fil:B3.5",
+   "titolo_a": "Virtù, giusto mezzo, saggezza pratica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:E1.4",
+   "titolo_da": "Diventare virtuosi: abitudine, esempio, pratica",
+   "a": "ped:C1.9",
+   "titolo_a": "Aristotele: abitudine, virtù, educazione pubblica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:E1.6",
+   "titolo_da": "Vizi: avarizia, invidia, crudeltà",
+   "a": "con:O1.3",
+   "titolo_a": "Evagrio Pontico: pensieri e quiete",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:E1.7",
+   "titolo_da": "Umiltà e modestia",
+   "a": "fil:L1.11",
+   "titolo_a": "Virtù e vizi di chi conosce: umiltà, coraggio, pigrizia",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:E1.8",
+   "titolo_da": "Carattere o situazione? La sfida della psicologia",
+   "a": "psi:A5.3",
+   "titolo_a": "Persona o situazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:E1.8",
+   "titolo_da": "Carattere o situazione? La sfida della psicologia",
+   "a": "psi:N1.10",
+   "titolo_a": "Il dibattito persona-situazione (Mischel)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:E2.2",
+   "titolo_da": "Accorgersi, farsi carico, prestare cura, ricevere cura",
+   "a": "soc:A3.4",
+   "titolo_a": "Genere e lavoro di cura",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:E2.3",
+   "titolo_da": "Voce della cura e voce della giustizia",
+   "a": "psi:M2.14",
+   "titolo_a": "Sviluppo morale: Piaget, Kohlberg, Gilligan",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:E2.5",
+   "titolo_da": "Critiche: cura, sacrificio, sfruttamento",
+   "a": "soc:A3.4",
+   "titolo_a": "Genere e lavoro di cura",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:E3.1",
+   "titolo_da": "Chi parla quando si dice «l'uomo»?",
+   "a": "fil:T3.2",
+   "titolo_a": "Femminismi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:E3.2",
+   "titolo_da": "Oppressione e privilegio come problemi morali",
+   "a": "fil:T3.5",
+   "titolo_a": "Classe, privilegio, tempo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:E3.2",
+   "titolo_da": "Oppressione e privilegio come problemi morali",
+   "a": "fil:T3.6",
+   "titolo_a": "Intrecci di disuguaglianze",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:F1.1",
+   "titolo_da": "Morale come patto conveniente: da Hobbes a Gauthier",
+   "a": "fil:D2.1",
+   "titolo_a": "Hobbes: il patto e la paura",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:F1.3",
+   "titolo_da": "Il velo d'ignoranza",
+   "a": "fil:T1.4",
+   "titolo_a": "Il velo di ignoranza",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:F1.5",
+   "titolo_da": "Reciprocità e giochi: perché cooperare",
+   "a": "inf:A9.4.2",
+   "titolo_a": "Giochi in forma normale; dilemma del prigioniero; equilibrio di Nash",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:F1.5",
+   "titolo_da": "Reciprocità e giochi: perché cooperare",
+   "a": "bio:B1.9",
+   "titolo_a": "Cooperare tra parenti e tra estranei",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:F1.5",
+   "titolo_da": "Reciprocità e giochi: perché cooperare",
+   "a": "psi:P3.14",
+   "titolo_a": "Cooperare e fidarsi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:F3.1",
+   "titolo_da": "Il carrello ferroviario",
+   "a": "psi:I4.11",
+   "titolo_a": "Dilemmi morali",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:F3.1",
+   "titolo_da": "Il carrello ferroviario",
+   "a": "fil:S3.4",
+   "titolo_a": "Auto autonome: che cosa preferisce la gente e che cosa è giusto",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "eti:F3.3",
+   "titolo_da": "Dilemmi morali: tragedie senza via d'uscita",
+   "a": "log:M4.6",
+   "titolo_a": "Conflitti di norme e dilemmi morali",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:F3.4",
+   "titolo_da": "Sporcarsi le mani",
+   "a": "fil:C3.4",
+   "titolo_a": "Machiavelli: il potere com'è",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:F3.5",
+   "titolo_da": "La bomba a orologeria e la tortura",
+   "a": "dir:A3.6",
+   "titolo_a": "Pena di morte, tortura: divieti e realtà",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:F3.5",
+   "titolo_da": "La bomba a orologeria e la tortura",
+   "a": "fil:D2.9",
+   "titolo_a": "Beccaria: pene e tortura",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:G1.1",
+   "titolo_da": "Egoismo, altruismo, empatia",
+   "a": "psi:P5.2",
+   "titolo_a": "Altruismo: esiste quello puro?",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:G1.2",
+   "titolo_da": "Compassione: emozione, motivo o virtù?",
+   "a": "con:T5.4",
+   "titolo_a": "Compassione: affetto, motivazione, virtù",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:G1.2",
+   "titolo_da": "Compassione: emozione, motivo o virtù?",
+   "a": "con:V9.3",
+   "titolo_a": "Male e compassione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:G1.3",
+   "titolo_da": "Limiti dell'empatia",
+   "a": "psi:P1.12",
+   "titolo_a": "Prendere la prospettiva altrui",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:G1.4",
+   "titolo_da": "Colpa, rimorso, vergogna",
+   "a": "con:T5.5",
+   "titolo_a": "Rimpianto, colpa, pentimento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:G1.5",
+   "titolo_da": "Risentimento, indignazione, gratitudine",
+   "a": "psi:P5.9",
+   "titolo_a": "Giustizia e reciprocità",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:G1.6",
+   "titolo_da": "Debolezza della volontà: so che è meglio, ma non lo faccio",
+   "a": "psi:F2.3",
+   "titolo_a": "Autocontrollo e gratificazione differita",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:G1.7",
+   "titolo_da": "Elevazione morale e modelli da ammirare",
+   "a": "con:T10.4",
+   "titolo_a": "Commozione ed elevazione morale",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:G1.7",
+   "titolo_da": "Elevazione morale e modelli da ammirare",
+   "a": "psi:L3.9",
+   "titolo_a": "Trascendere sé stessi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:G2.2",
+   "titolo_da": "Integrità e identità morale",
+   "a": "psi:O2.5",
+   "titolo_a": "Identità morale",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:G2.3",
+   "titolo_da": "Autoinganno e razionalizzazioni",
+   "a": "psi:P2.2",
+   "titolo_a": "Dissonanza cognitiva",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:G2.3",
+   "titolo_da": "Autoinganno e razionalizzazioni",
+   "a": "psi:I3.14",
+   "titolo_a": "Ragionamento motivato",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:G2.4",
+   "titolo_da": "Coraggio civile e obbedienza",
+   "a": "psi:P3.3",
+   "titolo_a": "Obbedienza: Milgram e riletture",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:G2.5",
+   "titolo_da": "La banalità del male (Arendt)",
+   "a": "fil:F1.12",
+   "titolo_a": "Hannah Arendt: pensare, agire, banalità del male",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:G2.6",
+   "titolo_da": "Male: spiegarlo senza giustificarlo",
+   "a": "psi:P4.4",
+   "titolo_a": "Deumanizzazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:G3.1",
+   "titolo_da": "Quando siamo responsabili",
+   "a": "fil:K4.4",
+   "titolo_a": "Responsabilità senza libertà?",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:G3.1",
+   "titolo_da": "Quando siamo responsabili",
+   "a": "dir:D3.2",
+   "titolo_a": "Omicidio e lesioni: gradi di responsabilità",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:G3.4",
+   "titolo_da": "Responsabilità collettiva",
+   "a": "dir:C2.4",
+   "titolo_a": "Responsabilità extracontrattuale: chi rompe paga",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:G3.5",
+   "titolo_da": "Colpe del passato: rispondere per ciò che fecero altri",
+   "a": "fil:T3.10",
+   "titolo_a": "Memoria, colpa collettiva, riparazione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:G3.6",
+   "titolo_da": "Complicità: contribuire senza volerlo",
+   "a": "eco:B1.8",
+   "titolo_a": "Globalizzazione: catene di produzione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:H1.2",
+   "titolo_da": "Che cos'è mentire",
+   "a": "fil:N3.3",
+   "titolo_a": "Mentire, promettere, giurare: etica della parola",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:H1.2",
+   "titolo_da": "Che cos'è mentire",
+   "a": "lin:T4.11",
+   "titolo_a": "Etica della parola",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:H1.6",
+   "titolo_da": "Manipolare: tra persuadere e costringere",
+   "a": "fil:S3.8",
+   "titolo_a": "Spinte gentili, manipolazione, autonomia",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:H1.6",
+   "titolo_da": "Manipolare: tra persuadere e costringere",
+   "a": "inf:Q8.10",
+   "titolo_a": "Design persuasivo e dark pattern",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:H2.2",
+   "titolo_da": "Amicizia",
+   "a": "fil:V1.8",
+   "titolo_a": "Amicizia e amore",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:H2.2",
+   "titolo_da": "Amicizia",
+   "a": "psi:O3.1",
+   "titolo_a": "Amicizia",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:H2.3",
+   "titolo_da": "Amore e rispetto della libertà dell'altro",
+   "a": "fil:V1.8",
+   "titolo_a": "Amicizia e amore",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:H2.3",
+   "titolo_da": "Amore e rispetto della libertà dell'altro",
+   "a": "psi:O3.3",
+   "titolo_a": "Amore: teorie",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:H2.4",
+   "titolo_da": "Che cosa devono i genitori ai figli, e i figli ai genitori",
+   "a": "dir:C1.5",
+   "titolo_a": "Filiazione e responsabilità genitoriale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:H2.6",
+   "titolo_da": "Etica del sesso: consenso e rispetto",
+   "a": "psi:L3.2",
+   "titolo_a": "Sessualità",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:H2.7",
+   "titolo_da": "Fiducia: esporsi agli altri",
+   "a": "cri:K1.7",
+   "titolo_a": "Fiducia perduta e fiducia meritata",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:H3.1",
+   "titolo_da": "Perdono",
+   "a": "con:B4.4",
+   "titolo_a": "Perdono",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:H3.1",
+   "titolo_da": "Perdono",
+   "a": "psi:O3.9",
+   "titolo_a": "Perdono",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:H3.2",
+   "titolo_da": "Scusarsi davvero",
+   "a": "psi:O3.9",
+   "titolo_a": "Perdono",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:H3.3",
+   "titolo_da": "Riparare",
+   "a": "fil:T2.6",
+   "titolo_a": "Giustizia riparativa e mediazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:H3.3",
+   "titolo_da": "Riparare",
+   "a": "psi:W2.9",
+   "titolo_a": "Giustizia riparativa",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:H3.4",
+   "titolo_da": "Vendetta",
+   "a": "cla:N1.3",
+   "titolo_a": "Eschilo: Persiani, Orestea",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:I1.1",
+   "titolo_da": "Che cosa rende buona una vita",
+   "a": "fil:V1.1",
+   "titolo_a": "Che cosa vuol dire stare bene",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:I1.1",
+   "titolo_da": "Che cosa rende buona una vita",
+   "a": "fil:V1.2",
+   "titolo_a": "Felicità, piacere, fioritura",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:I1.2",
+   "titolo_da": "Felicità e moralità: possono scontrarsi?",
+   "a": "psi:K4.1",
+   "titolo_a": "Felicità: piacere e significato",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:I1.3",
+   "titolo_da": "Senso della vita e valore morale",
+   "a": "fil:V1.3",
+   "titolo_a": "La vita ha un senso?",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:I1.6",
+   "titolo_da": "Capacità: che cosa una persona può davvero fare ed essere",
+   "a": "eco:B2.11",
+   "titolo_a": "Sviluppo umano: Sen",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:I2.1",
+   "titolo_da": "Esercizi antichi: esame serale, distinguere ciò che dipende da noi",
+   "a": "fil:V3.2",
+   "titolo_a": "Esame serale, distanza, parola franca",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:I2.1",
+   "titolo_da": "Esercizi antichi: esame serale, distinguere ciò che dipende da noi",
+   "a": "con:M2.2",
+   "titolo_a": "Esame di coscienza in Seneca",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:I2.1",
+   "titolo_da": "Esercizi antichi: esame serale, distinguere ciò che dipende da noi",
+   "a": "con:M2.4",
+   "titolo_a": "Epitteto: rappresentazioni e assenso",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:I2.2",
+   "titolo_da": "Etica prima, durante o dopo una pratica interiore?",
+   "a": "con:V2.1",
+   "titolo_a": "Etica prima, durante o dopo la meditazione?",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:I2.2",
+   "titolo_da": "Etica prima, durante o dopo una pratica interiore?",
+   "a": "con:C2.5",
+   "titolo_a": "Yama e niyama: le basi etiche",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:I2.2",
+   "titolo_da": "Etica prima, durante o dopo una pratica interiore?",
+   "a": "con:F1.12",
+   "titolo_a": "I cinque precetti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:I2.2",
+   "titolo_da": "Etica prima, durante o dopo una pratica interiore?",
+   "a": "con:S1.10",
+   "titolo_a": "La mindfulness senza etica è la stessa cosa?",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "eti:I2.2",
+   "titolo_da": "Etica prima, durante o dopo una pratica interiore?",
+   "a": "con:W9.5",
+   "titolo_a": "Può esistere una contemplazione senza valori?",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "eti:I2.3",
+   "titolo_da": "Attenzione come atto morale: Weil e Murdoch",
+   "a": "con:N5.4",
+   "titolo_a": "Simone Weil: attenzione e attesa",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:I2.3",
+   "titolo_da": "Attenzione come atto morale: Weil e Murdoch",
+   "a": "fil:F1.11",
+   "titolo_a": "Simone Weil: attenzione, forza, radici",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:I2.4",
+   "titolo_da": "Consumi, sobrietà, stile di vita",
+   "a": "tec:B2.2",
+   "titolo_a": "Riparare invece di buttare",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:J1.1",
+   "titolo_da": "Socrate: una vita senza esame",
+   "a": "fil:B2.1",
+   "titolo_a": "Socrate: sapere di non sapere",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:J1.3",
+   "titolo_da": "Aristotele: la felicità come attività",
+   "a": "fil:B3.5",
+   "titolo_a": "Virtù, giusto mezzo, saggezza pratica",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:J1.4",
+   "titolo_da": "Epicuro: piacere misurato",
+   "a": "fil:B4.3",
+   "titolo_a": "Epicuro: piacere, paura, morte",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:J1.5",
+   "titolo_da": "Stoici: solo la virtù è un bene",
+   "a": "fil:B4.4",
+   "titolo_a": "Stoici: ragione del mondo e assenso",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:J1.6",
+   "titolo_da": "Cinici: vivere secondo natura contro le convenzioni",
+   "a": "fil:B4.2",
+   "titolo_a": "Cinici: vivere secondo natura, dire tutto",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:J2.1",
+   "titolo_da": "Agostino: ordine dell'amore",
+   "a": "fil:C1.3",
+   "titolo_a": "Agostino: interiorità, tempo, volontà",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:J2.2",
+   "titolo_da": "Tommaso d'Aquino: virtù e legge",
+   "a": "fil:C2.6",
+   "titolo_a": "Tommaso d'Aquino: essere, ragione, legge",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:J2.3",
+   "titolo_da": "Machiavelli: la politica ha una sua morale?",
+   "a": "fil:C3.4",
+   "titolo_a": "Machiavelli: il potere com'è",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:J2.4",
+   "titolo_da": "Montaigne: contro la crudeltà e la presunzione",
+   "a": "fil:C3.6",
+   "titolo_a": "Montaigne: saggiare sé stessi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:J2.5",
+   "titolo_da": "Spinoza: capire gli affetti",
+   "a": "fil:D1.6",
+   "titolo_a": "Spinoza: una sola sostanza, conoscere come gioia",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:J3.1",
+   "titolo_da": "Hobbes: pace e paura",
+   "a": "fil:D2.1",
+   "titolo_a": "Hobbes: il patto e la paura",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:J3.2",
+   "titolo_da": "Hutcheson, Hume, Smith: il senso morale",
+   "a": "fil:D2.6",
+   "titolo_a": "Smith e Hume: simpatia e morale",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:J3.3",
+   "titolo_da": "Rousseau: naturalmente buoni?",
+   "a": "fil:D2.4",
+   "titolo_a": "Rousseau: natura, disuguaglianza, volontà generale",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:J3.4",
+   "titolo_da": "Nietzsche: da dove vengono i nostri valori?",
+   "a": "fil:E1.8",
+   "titolo_a": "Nietzsche: morte di Dio, volontà di potenza, lentezza",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:J3.5",
+   "titolo_da": "Mary Wollstonecraft e i diritti delle donne",
+   "a": "fil:D2.8",
+   "titolo_a": "Wollstonecraft: ragione e diritti delle donne",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:J4.1",
+   "titolo_da": "Esistenzialismo: condannati a scegliere",
+   "a": "fil:F1.6",
+   "titolo_a": "Sartre: libertà e malafede",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:J4.1",
+   "titolo_da": "Esistenzialismo: condannati a scegliere",
+   "a": "fil:F1.7",
+   "titolo_a": "De Beauvoir: diventare donna",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:J4.2",
+   "titolo_da": "Levinas: il volto dell'altro",
+   "a": "fil:F1.15",
+   "titolo_a": "Levinas: il volto dell'altro",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:J4.3",
+   "titolo_da": "Moore, Ross, Ayer, Hare: l'etica analitica",
+   "a": "fil:F2.1",
+   "titolo_a": "Frege e Russell: nasce la filosofia analitica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:J4.5",
+   "titolo_da": "Hans Jonas e il principio responsabilità",
+   "a": "fil:F3.11",
+   "titolo_a": "Hans Jonas: responsabilità verso il futuro",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:K1.1",
+   "titolo_da": "Confucio: umanità, riti, modelli",
+   "a": "fil:H1.2",
+   "titolo_a": "Confucio: umanità, rito, reciprocità",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:K1.2",
+   "titolo_da": "Mencio e Xunzi: la natura umana è buona?",
+   "a": "fil:H1.3",
+   "titolo_a": "Mencio e Xunzi: la natura umana è buona?",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:K1.3",
+   "titolo_da": "Moisti: cura imparziale",
+   "a": "fil:H1.4",
+   "titolo_a": "Mozi: cura imparziale e criteri per giudicare",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:K1.4",
+   "titolo_da": "Etica taoista: non forzare",
+   "a": "fil:H2.2",
+   "titolo_a": "Agire senza forzare; spontaneità",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:K1.5",
+   "titolo_da": "Dharma: doveri secondo la posizione e doveri comuni",
+   "a": "san:N1.1",
+   "titolo_a": "Dharma / dhamma",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:K1.5",
+   "titolo_da": "Dharma: doveri secondo la posizione e doveri comuni",
+   "a": "san:J1.7",
+   "titolo_a": "Guerra e dubbio morale: Yudhiṣṭhira, Karṇa, Gāndhārī",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:K1.5",
+   "titolo_da": "Dharma: doveri secondo la posizione e doveri comuni",
+   "a": "fil:G1.7",
+   "titolo_a": "Bhagavadgītā: agire senza attaccarsi al frutto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:K1.6",
+   "titolo_da": "Ahiṃsā: non nuocere",
+   "a": "con:E1.2",
+   "titolo_a": "Non violenza (ahiṃsā) come disciplina totale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:K1.6",
+   "titolo_da": "Ahiṃsā: non nuocere",
+   "a": "con:C2.5",
+   "titolo_a": "Yama e niyama: le basi etiche",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:K1.7",
+   "titolo_da": "Etica buddhista: intenzione, precetti, compassione",
+   "a": "con:V2.2",
+   "titolo_a": "Precetti e virtù a confronto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:K2.1",
+   "titolo_da": "Etica ebraica: comandamenti, giustizia, discussione",
+   "a": "rel:B1.1",
+   "titolo_a": "Ebraismo: patto, Torah, sinagoga",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:K2.2",
+   "titolo_da": "Etica cristiana: amore del prossimo e coscienza",
+   "a": "rel:B1.6",
+   "titolo_a": "Cristianesimo: Gesù, chiese, sacramenti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:K2.3",
+   "titolo_da": "Etica islamica: intenzione, giustizia, misericordia",
+   "a": "rel:B1.12",
+   "titolo_a": "Islam: cinque pilastri, Corano, sunniti e sciiti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:K2.3",
+   "titolo_da": "Etica islamica: intenzione, giustizia, misericordia",
+   "a": "rel:B4.23",
+   "titolo_a": "Kalām: teologia islamica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:K3.1",
+   "titolo_da": "Ubuntu: persona attraverso altre persone",
+   "a": "fil:J1.2",
+   "titolo_a": "Ubuntu: persona attraverso le persone",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:K3.1",
+   "titolo_da": "Ubuntu: persona attraverso altre persone",
+   "a": "con:R4.1",
+   "titolo_a": "Ubuntu: persona attraverso le persone",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:K3.2",
+   "titolo_da": "Buen vivir: vivere bene con la terra",
+   "a": "fil:J2.6",
+   "titolo_a": "Buen vivir: vivere bene con altri viventi",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:K3.3",
+   "titolo_da": "Le sette generazioni e altre etiche indigene della terra",
+   "a": "con:R3.3",
+   "titolo_a": "Haudenosaunee: discorso del ringraziamento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:K3.3",
+   "titolo_da": "Le sette generazioni e altre etiche indigene della terra",
+   "a": "ant:C1.8",
+   "titolo_a": "Popoli indigeni oggi: diritti, terra, voce",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:K3.4",
+   "titolo_da": "Esiste un'etica comune a tutti i popoli?",
+   "a": "psi:P5.8",
+   "titolo_a": "Fondamenti morali",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:K3.5",
+   "titolo_da": "Confrontare etiche lontane senza tradirle",
+   "a": "log:V6.3",
+   "titolo_a": "Fare storia comparata senza forzature: anacronismo e carità",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:K3.5",
+   "titolo_da": "Confrontare etiche lontane senza tradirle",
+   "a": "fil:J3.1",
+   "titolo_a": "Filosofia comparata: rischi e guadagni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:L1.1",
+   "titolo_da": "Bioetica: autonomia, beneficenza, giustizia",
+   "a": "psi:W1.4",
+   "titolo_a": "Codice deontologico",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:L1.2",
+   "titolo_da": "Consenso informato",
+   "a": "con:V5.7",
+   "titolo_a": "Consenso informato per una pratica",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "eti:L1.3",
+   "titolo_da": "Paternalismo: decidere per il bene dell'altro",
+   "a": "fil:S3.8",
+   "titolo_a": "Spinte gentili, manipolazione, autonomia",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:L1.4",
+   "titolo_da": "Segreto professionale e dovere di proteggere",
+   "a": "psi:W1.5",
+   "titolo_a": "Segreto professionale e sue eccezioni",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:L1.5",
+   "titolo_da": "Capacità di decidere: demenza, disturbi mentali, urgenza",
+   "a": "psi:D4.8",
+   "titolo_a": "Demenze: tipi e segni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:L1.5",
+   "titolo_da": "Capacità di decidere: demenza, disturbi mentali, urgenza",
+   "a": "dir:B2.15",
+   "titolo_a": "Testamento biologico e fine vita: legge 219/2017 e Corte costituzionale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:L2.1",
+   "titolo_da": "Aborto: gli argomenti",
+   "a": "sto:D4.24",
+   "titolo_a": "Italia: referendum sul divorzio e sull'aborto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:L2.2",
+   "titolo_da": "Quando comincia a contare una vita?",
+   "a": "fil:K5.7",
+   "titolo_a": "Persona: concetto metafisico, morale, giuridico",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:L2.6",
+   "titolo_da": "Scegliere i figli: test genetici e disabilità",
+   "a": "med:B1.13",
+   "titolo_a": "Test genetici: portatori, predisposizione, diagnosi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:L2.7",
+   "titolo_da": "Il problema della non identità",
+   "a": "fil:K5.1",
+   "titolo_a": "Che cosa mi rende la stessa persona nel tempo?",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:L3.1",
+   "titolo_da": "Fine vita: accompagnare, sospendere, aiutare a morire",
+   "a": "psi:M4.10",
+   "titolo_a": "Morire: accompagnamento e fasi discusse",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:L3.1",
+   "titolo_da": "Fine vita: accompagnare, sospendere, aiutare a morire",
+   "a": "con:E1.11",
+   "titolo_a": "Sallekhanā: il voto di fine vita, dibattito etico e giuridico",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:L3.1",
+   "titolo_da": "Fine vita: accompagnare, sospendere, aiutare a morire",
+   "a": "med:F3.3",
+   "titolo_a": "Suicidio assistito ed eutanasia: definizioni e leggi nel mondo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:L3.1",
+   "titolo_da": "Fine vita: accompagnare, sospendere, aiutare a morire",
+   "a": "con:W7.6",
+   "titolo_a": "Fine vita: presenza e accompagnamento",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "eti:L3.1",
+   "titolo_da": "Fine vita: accompagnare, sospendere, aiutare a morire",
+   "a": "fil:V2.9",
+   "titolo_a": "Una fine liberamente scelta? Dottrine antiche e cautele di oggi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "eti:L3.2",
+   "titolo_da": "Accanimento e proporzionalità delle cure",
+   "a": "med:F3.2",
+   "titolo_a": "Accanimento, sospensione delle cure, sedazione palliativa",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:L3.3",
+   "titolo_da": "Disposizioni anticipate: decidere ora per allora",
+   "a": "med:F3.1",
+   "titolo_a": "Disposizioni anticipate di trattamento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:L3.3",
+   "titolo_da": "Disposizioni anticipate: decidere ora per allora",
+   "a": "dir:B2.15",
+   "titolo_a": "Testamento biologico e fine vita: legge 219/2017 e Corte costituzionale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:L3.4",
+   "titolo_da": "Donazione, trapianti, risorse scarse",
+   "a": "psi:T3.11",
+   "titolo_a": "Donazione, trapianti, decisioni difficili",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:L3.5",
+   "titolo_da": "Scegliere chi curare in emergenza",
+   "a": "med:F3.4",
+   "titolo_a": "Chi curare prima: triage e risorse scarse",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:L3.7",
+   "titolo_da": "Vaccini, quarantene, salute di tutti",
+   "a": "med:C1.4",
+   "titolo_a": "Vaccini",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:L3.7",
+   "titolo_da": "Vaccini, quarantene, salute di tutti",
+   "a": "med:C1.5",
+   "titolo_a": "Proteggere anche chi non può vaccinarsi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:L4.1",
+   "titolo_da": "Riduzione del danno",
+   "a": "psi:U5.4",
+   "titolo_a": "Riduzione del danno",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:L4.2",
+   "titolo_da": "Neurodiversità e disabilità: differenza o mancanza?",
+   "a": "psi:N3.5",
+   "titolo_a": "Neurodiversità: un cambio di prospettiva",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:L4.2",
+   "titolo_da": "Neurodiversità e disabilità: differenza o mancanza?",
+   "a": "psi:R3.1",
+   "titolo_a": "Inclusione: principi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:L4.3",
+   "titolo_da": "Interventi educativi e consenso dei bambini",
+   "a": "psi:V2.13",
+   "titolo_a": "Analisi del comportamento applicata: usi e critiche",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:M1.1",
+   "titolo_da": "Norimberga, Helsinki, Belmont: come sono nate le regole",
+   "a": "med:F3.5",
+   "titolo_a": "Sperimentare su persone: comitati etici",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:M1.2",
+   "titolo_da": "Tuskegee e altri abusi",
+   "a": "psi:B5.3",
+   "titolo_a": "Milgram, Zimbardo, Piccolo Albert: che cosa oggi non si farebbe",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:M1.3",
+   "titolo_da": "Sorteggiare i malati: quando è lecito",
+   "a": "med:B2.2",
+   "titolo_a": "Gruppo di controllo, sorteggio, cieco",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:M1.5",
+   "titolo_da": "Onestà nella ricerca: dati inventati, plagio, autori fantasma",
+   "a": "fil:P2.8",
+   "titolo_a": "Etica della ricerca",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:M1.5",
+   "titolo_da": "Onestà nella ricerca: dati inventati, plagio, autori fantasma",
+   "a": "cri:I2.13",
+   "titolo_a": "Conflitti di interesse e finanziatori",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:M1.6",
+   "titolo_da": "Conoscenze pericolose e doppio uso",
+   "a": "fis:C3.11",
+   "titolo_a": "Progetto Manhattan: scienza e responsabilità",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:M2.1",
+   "titolo_da": "Modificare il genoma umano",
+   "a": "bio:A2.11",
+   "titolo_a": "Editing del genoma",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:M2.1",
+   "titolo_da": "Modificare il genoma umano",
+   "a": "inf:S2.8.2",
+   "titolo_a": "Editing genetico (CRISPR) e questioni etiche",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:M2.2",
+   "titolo_da": "Potenziare corpo e mente",
+   "a": "con:V6.6",
+   "titolo_a": "Potenziare la mente: chi decide che cosa è meglio",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:M2.3",
+   "titolo_da": "Eugenetica: storia e avvertimenti",
+   "a": "psi:N2.12",
+   "titolo_a": "Storia nera dei test: eugenetica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:M2.3",
+   "titolo_da": "Eugenetica: storia e avvertimenti",
+   "a": "sto:D3.8",
+   "titolo_a": "Leggi razziali del 1938",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:M2.4",
+   "titolo_da": "Clonare",
+   "a": "bio:A8.12",
+   "titolo_a": "Clonare: Dolly e dopo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:M2.5",
+   "titolo_da": "Cellule staminali e organoidi",
+   "a": "bio:A1.14",
+   "titolo_a": "Cellule staminali e differenziamento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:M2.6",
+   "titolo_da": "Organismi modificati e agricoltura",
+   "a": "bio:A2.11",
+   "titolo_a": "Editing del genoma",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:M2.7",
+   "titolo_da": "Dati genetici: di chi sono?",
+   "a": "inf:S2.6.3",
+   "titolo_a": "Genomica personale e medicina di precisione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:M2.7",
+   "titolo_da": "Dati genetici: di chi sono?",
+   "a": "inf:U4.1",
+   "titolo_a": "Protezione dei dati personali: GDPR, principi, basi giuridiche, diritti dell'interessato",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:M3.1",
+   "titolo_da": "Neurotecnologie e privacy della mente",
+   "a": "inf:S3.5",
+   "titolo_a": "Interfacce cervello-computer",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:M3.2",
+   "titolo_da": "Droghe, psichedelici, stati alterati: domande etiche",
+   "a": "con:T4.4",
+   "titolo_a": "Sostanze psichedeliche e contemplazione: ricerca e cautele",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:M3.2",
+   "titolo_da": "Droghe, psichedelici, stati alterati: domande etiche",
+   "a": "psi:F5.4",
+   "titolo_a": "Sostanze psichedeliche nella ricerca clinica",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:N1.1",
+   "titolo_da": "Che cosa dobbiamo agli animali?",
+   "a": "psi:B5.6",
+   "titolo_a": "Ricerca con animali: argomenti e limiti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:N1.2",
+   "titolo_da": "Chi sente? Dai mammiferi agli insetti",
+   "a": "psi:F4.11",
+   "titolo_a": "Coscienza negli animali",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:N1.3",
+   "titolo_da": "Mangiare animali",
+   "a": "tec:B1.5",
+   "titolo_a": "Mangiare senza carne: equilibrio e varietà",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:N1.4",
+   "titolo_da": "Esperimenti sugli animali",
+   "a": "psi:B5.6",
+   "titolo_a": "Ricerca con animali: argomenti e limiti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:N1.4",
+   "titolo_da": "Esperimenti sugli animali",
+   "a": "med:F3.6",
+   "titolo_a": "Animali nella ricerca",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:N1.5",
+   "titolo_da": "Animali da compagnia, zoo, animali selvatici",
+   "a": "tec:C1.10",
+   "titolo_a": "Animali di casa: cane, gatto e gli altri",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:N1.6",
+   "titolo_da": "Animali e attenzione reciproca",
+   "a": "con:S7.6",
+   "titolo_a": "Animali e attenzione reciproca",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:N1.6",
+   "titolo_da": "Animali e attenzione reciproca",
+   "a": "con:U6.7",
+   "titolo_a": "Comportamenti simili in altri animali? Quiete, attenzione, lutto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:N1.7",
+   "titolo_da": "Diritti legali per animali e fiumi",
+   "a": "dir:D3.16",
+   "titolo_a": "Diritto degli animali",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:N1.7",
+   "titolo_da": "Diritti legali per animali e fiumi",
+   "a": "dir:A1.18",
+   "titolo_a": "Ambiente e animali negli articoli 9 e 41 (2022)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:N2.2",
+   "titolo_da": "Ecologia profonda e altre etiche ambientali",
+   "a": "con:S4.3",
+   "titolo_a": "Ecologia profonda e spiritualità della terra",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:N2.2",
+   "titolo_da": "Ecologia profonda e altre etiche ambientali",
+   "a": "con:S7.9",
+   "titolo_a": "Ecologia contemplativa come campo di studi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "eti:N2.3",
+   "titolo_da": "Vite singole o specie ed ecosistemi?",
+   "a": "bio:C1.10",
+   "titolo_a": "Specie invasive",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:N2.3",
+   "titolo_da": "Vite singole o specie ed ecosistemi?",
+   "a": "bio:C1.5",
+   "titolo_a": "Biodiversità ed estinzioni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:N2.4",
+   "titolo_da": "Principio di precauzione",
+   "a": "fil:S1.5",
+   "titolo_a": "Rischio, precauzione, progresso",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:N3.1",
+   "titolo_da": "Clima e giustizia tra generazioni",
+   "a": "geo:A3.6",
+   "titolo_a": "Cambiamento climatico: cause ed effetti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:N3.1",
+   "titolo_da": "Clima e giustizia tra generazioni",
+   "a": "geo:A5.21",
+   "titolo_a": "Accordi sul clima: da Rio a Parigi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:N3.2",
+   "titolo_da": "Che cosa dobbiamo a chi non è ancora nato?",
+   "a": "fil:F3.11",
+   "titolo_a": "Hans Jonas: responsabilità verso il futuro",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:N3.3",
+   "titolo_da": "Quanto vale il futuro: scontare i danni lontani",
+   "a": "eco:A3.3",
+   "titolo_a": "Interesse semplice e composto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:N3.4",
+   "titolo_da": "Rischi per l'intera umanità",
+   "a": "fil:S1.5",
+   "titolo_a": "Rischio, precauzione, progresso",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:N3.5",
+   "titolo_da": "Fare figli in un mondo che si scalda",
+   "a": "geo:B3.1",
+   "titolo_a": "Popolazione: nascere, invecchiare, spostarsi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:O1.1",
+   "titolo_da": "Dare a ciascuno il suo: ma che cosa è suo?",
+   "a": "fil:T1.3",
+   "titolo_a": "Uguaglianza: di che cosa?",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:O1.2",
+   "titolo_da": "Uguaglianza: di che cosa?",
+   "a": "fil:T1.3",
+   "titolo_a": "Uguaglianza: di che cosa?",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:O1.3",
+   "titolo_da": "Rawls: libertà e principio di differenza",
+   "a": "fil:F3.8",
+   "titolo_a": "Rawls, Nozick, Nussbaum: la giustizia torna al centro",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:O1.5",
+   "titolo_da": "Merito e fortuna",
+   "a": "soc:A3.1",
+   "titolo_a": "Classi, disuguaglianza, mobilità",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:O1.6",
+   "titolo_da": "Pari opportunità e azioni positive",
+   "a": "dir:A1.4",
+   "titolo_a": "Uguaglianza formale e sostanziale (articolo 3)",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:O1.7",
+   "titolo_da": "Discriminare: che cosa c'è di sbagliato",
+   "a": "psi:P1.5",
+   "titolo_a": "Pregiudizio e discriminazione",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:O1.7",
+   "titolo_da": "Discriminare: che cosa c'è di sbagliato",
+   "a": "dir:B2.12",
+   "titolo_a": "Discriminazione: divieti e tutele",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:O2.1",
+   "titolo_da": "Diritti umani: su che cosa poggiano",
+   "a": "fil:T2.4",
+   "titolo_a": "Diritti umani: fondamento e critiche",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:O2.2",
+   "titolo_da": "Diritti contro lo Stato, diritti a qualcosa",
+   "a": "dir:A4.5",
+   "titolo_a": "Diritti civili, politici, sociali",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:O2.3",
+   "titolo_da": "Libertà di parola e parole che feriscono",
+   "a": "dir:A1.5",
+   "titolo_a": "Libertà di pensiero e i suoi limiti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:O2.3",
+   "titolo_da": "Libertà di parola e parole che feriscono",
+   "a": "cri:M2.1",
+   "titolo_a": "Libertà di parola: ragioni e limiti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:O2.4",
+   "titolo_da": "Privacy: perché avere qualcosa di non visto",
+   "a": "inf:U4.1",
+   "titolo_a": "Protezione dei dati personali: GDPR, principi, basi giuridiche, diritti dell'interessato",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:O2.5",
+   "titolo_da": "Riconoscimento: non solo distribuire",
+   "a": "fil:T3.7",
+   "titolo_a": "Riconoscimento e rispetto",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:O3.2",
+   "titolo_da": "Giustizia globale: abbiamo doveri oltre i confini?",
+   "a": "eco:B3.18",
+   "titolo_a": "Aiuti allo sviluppo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:O3.3",
+   "titolo_da": "Migrazioni e frontiere",
+   "a": "fil:T1.10",
+   "titolo_a": "Popolo, nazione, cittadinanza, migrazioni",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:O3.3",
+   "titolo_da": "Migrazioni e frontiere",
+   "a": "dir:A3.5",
+   "titolo_a": "Asilo e protezione internazionale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:O3.4",
+   "titolo_da": "Colonialismo: torti ed eredità",
+   "a": "sto:C3.5",
+   "titolo_a": "Colonialismo e imperialismo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:O3.4",
+   "titolo_da": "Colonialismo: torti ed eredità",
+   "a": "sto:C3.6",
+   "titolo_a": "Violenze coloniali: Congo, Libia, Etiopia",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:P1.1",
+   "titolo_da": "Pena, pena di morte, carcere",
+   "a": "dir:B1.9",
+   "titolo_a": "A che cosa serve la pena",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:P1.1",
+   "titolo_da": "Pena, pena di morte, carcere",
+   "a": "dir:A3.6",
+   "titolo_a": "Pena di morte, tortura: divieti e realtà",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:P1.1",
+   "titolo_da": "Pena, pena di morte, carcere",
+   "a": "con:V4.10",
+   "titolo_a": "Meditazione e yoga in carcere",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "eti:P1.2",
+   "titolo_da": "Retribuzione o prevenzione",
+   "a": "fil:D2.9",
+   "titolo_a": "Beccaria: pene e tortura",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:P1.2",
+   "titolo_da": "Retribuzione o prevenzione",
+   "a": "dir:B1.9",
+   "titolo_a": "A che cosa serve la pena",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:P1.3",
+   "titolo_da": "Carcere: che cosa è lecito togliere",
+   "a": "dir:D2.12",
+   "titolo_a": "Carcere: diritti, sovraffollamento, misure alternative",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:P1.3",
+   "titolo_da": "Carcere: che cosa è lecito togliere",
+   "a": "dir:D3.13",
+   "titolo_a": "Abolire il carcere? Il dibattito",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:P1.4",
+   "titolo_da": "Giustizia dopo dittature e guerre",
+   "a": "sto:D2.20",
+   "titolo_a": "Apartheid e Mandela",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:P2.1",
+   "titolo_da": "Guerra e pace: guerra giusta, pacifismo",
+   "a": "psi:W3.2",
+   "titolo_a": "Psicologia militare e della pace",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:P2.1",
+   "titolo_da": "Guerra e pace: guerra giusta, pacifismo",
+   "a": "con:V9.7",
+   "titolo_a": "Si può contemplare in tempo di guerra?",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:P2.1",
+   "titolo_da": "Guerra e pace: guerra giusta, pacifismo",
+   "a": "sto:D2.5",
+   "titolo_a": "Guerra del Vietnam e movimenti per la pace",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:P2.1",
+   "titolo_da": "Guerra e pace: guerra giusta, pacifismo",
+   "a": "con:V2.6",
+   "titolo_a": "Violenza legittimata con argomenti contemplativi",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "eti:P2.2",
+   "titolo_da": "Civili, soldati, ordini ingiusti",
+   "a": "dir:A3.18",
+   "titolo_a": "Genocidio, crimini contro l'umanità, crimini di guerra",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:P2.2",
+   "titolo_da": "Civili, soldati, ordini ingiusti",
+   "a": "sto:D1.15",
+   "titolo_a": "Processo di Norimberga",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:P2.3",
+   "titolo_da": "Nonviolenza",
+   "a": "sto:D2.2",
+   "titolo_a": "Decolonizzazione: Gandhi, Africa, diritti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:P2.3",
+   "titolo_da": "Nonviolenza",
+   "a": "sto:D2.8",
+   "titolo_a": "Diritti civili e femminismi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:P2.3",
+   "titolo_da": "Nonviolenza",
+   "a": "con:S5.2",
+   "titolo_a": "Martin Luther King e la preparazione interiore",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "eti:P2.3",
+   "titolo_da": "Nonviolenza",
+   "a": "con:S5.3",
+   "titolo_a": "Capitini e Dolci: nonviolenza in Italia",
+   "tipo": "sostiene"
+  },
+  {
+   "da": "eti:P2.4",
+   "titolo_da": "Terrorismo",
+   "a": "sto:D2.13",
+   "titolo_a": "Dopo il 2001: terrorismo, guerre, reti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:P2.5",
+   "titolo_da": "Intervenire per fermare un massacro",
+   "a": "sto:D4.21",
+   "titolo_a": "Ruanda 1994",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:P3.1",
+   "titolo_da": "Perché obbedire alle leggi?",
+   "a": "fil:T1.1",
+   "titolo_a": "Perché obbedire allo Stato?",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:P3.2",
+   "titolo_da": "Disobbedienza civile",
+   "a": "fil:T1.7",
+   "titolo_a": "Disobbedienza civile",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:P3.3",
+   "titolo_da": "Denunciare dall'interno: whistleblowing",
+   "a": "cri:B1.17",
+   "titolo_a": "Fonti anonime e confidenziali",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:P3.4",
+   "titolo_da": "Autorità, fiducia, abuso",
+   "a": "con:V3.1",
+   "titolo_a": "Autorità del maestro: funzioni e pericoli",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:P3.4",
+   "titolo_da": "Autorità, fiducia, abuso",
+   "a": "con:V3.2",
+   "titolo_a": "Abusi nei gruppi spirituali: schemi ricorrenti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:P3.4",
+   "titolo_da": "Autorità, fiducia, abuso",
+   "a": "con:V3.5",
+   "titolo_a": "Codici etici e responsabilità",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:Q1.1",
+   "titolo_da": "Etica degli affari e del lavoro",
+   "a": "con:W8.8",
+   "titolo_a": "Quando il problema è l'organizzazione e non chi lavora",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:Q1.1",
+   "titolo_da": "Etica degli affari e del lavoro",
+   "a": "eco:A4.11",
+   "titolo_a": "Responsabilità sociale e criteri ESG",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:Q1.2",
+   "titolo_da": "Il mercato può vendere tutto?",
+   "a": "con:V6.3",
+   "titolo_a": "Brevettare o registrare pratiche tradizionali",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:Q1.2",
+   "titolo_da": "Il mercato può vendere tutto?",
+   "a": "con:V4.1",
+   "titolo_a": "Il mercato del benessere",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:Q1.2",
+   "titolo_da": "Il mercato può vendere tutto?",
+   "a": "eco:A1.9",
+   "titolo_a": "Equilibrio di mercato e interventi sui prezzi",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:Q1.3",
+   "titolo_da": "Sfruttamento: quando uno scambio è ingiusto",
+   "a": "dir:D3.5",
+   "titolo_a": "Tratta e sfruttamento",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:Q1.4",
+   "titolo_da": "Salario giusto, lavoro dignitoso",
+   "a": "dir:C2.9",
+   "titolo_a": "Diritto del lavoro: Statuto dei lavoratori e dopo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:Q1.4",
+   "titolo_da": "Salario giusto, lavoro dignitoso",
+   "a": "dir:C2.10",
+   "titolo_a": "Contratti collettivi e sindacati",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:Q1.5",
+   "titolo_da": "Ricchezza estrema: un problema in sé?",
+   "a": "eco:B1.2",
+   "titolo_a": "Misurare ricchezza e disuguaglianza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:Q1.6",
+   "titolo_da": "Pubblicità e bisogni creati",
+   "a": "eco:A4.4",
+   "titolo_a": "Marketing: mercato, prodotto, prezzo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:Q2.1",
+   "titolo_da": "Etica dell'insegnamento",
+   "a": "ped:V2.7",
+   "titolo_a": "Pedagogia contemplativa: attenzione e interiorità",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:Q2.2",
+   "titolo_da": "Etica del giornalismo",
+   "a": "cri:M1.1",
+   "titolo_a": "Che cosa fa di un fatto una notizia",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:Q2.3",
+   "titolo_da": "Etica dell'ingegneria e della tecnica",
+   "a": "inf:H18.3",
+   "titolo_a": "Etica e responsabilità professionale",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:Q2.4",
+   "titolo_da": "Etica della politica: mezzi, promesse, conflitti di interesse",
+   "a": "dir:A2.3",
+   "titolo_a": "Gruppi di interesse e trasparenza",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:Q2.5",
+   "titolo_da": "Etica dell'arte: opere, autori, provocazione",
+   "a": "fil:U1.7",
+   "titolo_a": "Arte e morale: separare l'opera dall'autore?",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:Q2.6",
+   "titolo_da": "Etica dello sport",
+   "a": "soc:B4.28",
+   "titolo_a": "Doping, denaro, scommesse nello sport",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:Q2.6",
+   "titolo_da": "Etica dello sport",
+   "a": "med:F4.14",
+   "titolo_a": "Medicina dello sport e doping",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:R1.1",
+   "titolo_da": "La tecnica è neutrale?",
+   "a": "fil:S1.1",
+   "titolo_a": "La tecnica è neutrale?",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:R1.1",
+   "titolo_da": "La tecnica è neutrale?",
+   "a": "inf:U3.1",
+   "titolo_a": "Tecnologia e valori: la tecnologia non è neutrale",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:R1.2",
+   "titolo_da": "Progettare con valori: privacy, accessibilità, sicurezza",
+   "a": "inf:K11.6",
+   "titolo_a": "Progettazione orientata alla privacy",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:R1.2",
+   "titolo_da": "Progettare con valori: privacy, accessibilità, sicurezza",
+   "a": "inf:Q8.7",
+   "titolo_a": "Accessibilità e progettazione inclusiva",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:R1.3",
+   "titolo_da": "Piattaforme, attenzione, dipendenza",
+   "a": "inf:Q8.10",
+   "titolo_a": "Design persuasivo e dark pattern",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:R1.3",
+   "titolo_da": "Piattaforme, attenzione, dipendenza",
+   "a": "inf:U7.6",
+   "titolo_a": "Benessere digitale, uso problematico, design persuasivo",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:R1.4",
+   "titolo_da": "Sorveglianza: sicurezza contro libertà?",
+   "a": "inf:U3.5",
+   "titolo_a": "Sorveglianza e \"capitalismo della sorveglianza\"",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:R2.1",
+   "titolo_da": "Principi per l'IA: tanti elenchi, quali garanzie?",
+   "a": "inf:U3.6",
+   "titolo_a": "Principi e linee guida per un'IA etica (UE, UNESCO, OCSE)",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:R2.2",
+   "titolo_da": "Algoritmi equi: quale equità?",
+   "a": "inf:U3.2",
+   "titolo_a": "Bias, discriminazione ed equità algoritmica",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:R2.2",
+   "titolo_da": "Algoritmi equi: quale equità?",
+   "a": "fil:S3.2",
+   "titolo_a": "Discriminazione algoritmica ed equità",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:R2.3",
+   "titolo_da": "Chi risponde quando decide una macchina?",
+   "a": "fil:S3.3",
+   "titolo_a": "Chi risponde degli errori di una macchina?",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:R2.3",
+   "titolo_da": "Chi risponde quando decide una macchina?",
+   "a": "inf:U3.4",
+   "titolo_a": "Responsabilità: chi risponde degli errori di un sistema automatico",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:R2.4",
+   "titolo_da": "Spiegare una decisione automatica",
+   "a": "fil:S3.5",
+   "titolo_a": "Trasparenza e spiegazione",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:R2.5",
+   "titolo_da": "Allineare le macchine ai valori umani",
+   "a": "fil:S3.1",
+   "titolo_a": "Allineare un'IA ai valori: quali, di chi?",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:R2.5",
+   "titolo_da": "Allineare le macchine ai valori umani",
+   "a": "inf:O7.4",
+   "titolo_a": "Allineamento ai valori umani",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:R2.6",
+   "titolo_da": "Macchine come compagni, medici, consiglieri",
+   "a": "fil:S3.10",
+   "titolo_a": "IA e consigli morali: meglio di un esperto?",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:R2.7",
+   "titolo_da": "Una macchina può meritare rispetto morale?",
+   "a": "fil:S3.7",
+   "titolo_a": "Diritti ai robot? Statuto morale delle macchine",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:R2.8",
+   "titolo_da": "Lavoro, arte e saperi usati per addestrare",
+   "a": "inf:O10.5",
+   "titolo_a": "IA, lavoro, creatività, diritto d'autore",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:R3.1",
+   "titolo_da": "Etica della conoscenza: è sbagliato credere senza prove?",
+   "a": "cri:A1.1",
+   "titolo_a": "Spirito critico: chiedersi «come lo sai?»",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:R3.2",
+   "titolo_da": "Condividere senza verificare",
+   "a": "cri:G1.11",
+   "titolo_a": "Il falso corre più del vero: una ricerca e la sua rilettura",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:R3.2",
+   "titolo_da": "Condividere senza verificare",
+   "a": "cri:F1.1",
+   "titolo_a": "Fermarsi prima di condividere",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:R3.3",
+   "titolo_da": "Riconoscimento facciale e città osservate",
+   "a": "inf:Q5.6",
+   "titolo_a": "Riconoscimento facciale e questioni etiche",
+   "tipo": "corrisponde"
+  },
+  {
+   "da": "eti:R3.4",
+   "titolo_da": "Eredità digitale e voce dei morti",
+   "a": "inf:U4.16",
+   "titolo_a": "Contenuti sintetici: obblighi di trasparenza, etichettatura, deepfake illeciti",
+   "tipo": "vicino"
+  },
+  {
+   "da": "eti:R3.4",
+   "titolo_da": "Eredità digitale e voce dei morti",
+   "a": "psi:K2.13",
+   "titolo_a": "Lutto",
+   "tipo": "vicino"
+  },
+  {
    "da": "ped:A1.2",
    "titolo_da": "A che cosa serve la scuola",
    "a": "psi:R1.1",
@@ -23970,7 +25959,7 @@
   {
    "da": "ped:A2.6",
    "titolo_da": "Inclusione: dalle classi speciali alla scuola di tutti",
-   "a": "fil:R1.11",
+   "a": "eti:L4.2",
    "titolo_a": "Neurodiversità e disabilità: differenza o mancanza?",
    "tipo": "vicino"
   },
@@ -24404,7 +26393,7 @@
   {
    "da": "ped:P1.14",
    "titolo_da": "Etica professionale di chi insegna",
-   "a": "fil:R3.6",
+   "a": "eti:Q2.1",
    "titolo_a": "Etica dell'insegnamento",
    "tipo": "corrisponde"
   },
@@ -24607,7 +26596,7 @@
   {
    "da": "ped:V2.2",
    "titolo_da": "Educazione del carattere",
-   "a": "fil:Q2.3",
+   "a": "eti:E1.1",
    "titolo_a": "Virtù e carattere",
    "tipo": "vicino"
   },
@@ -29192,7 +31181,7 @@
   {
    "da": "bio:A8.12",
    "titolo_da": "Clonare: Dolly e dopo",
-   "a": "fil:R1.1",
+   "a": "eti:L1.1",
    "titolo_a": "Bioetica: autonomia, beneficenza, giustizia",
    "tipo": "vicino"
   },
@@ -29227,7 +31216,7 @@
   {
    "da": "bio:B1.3",
    "titolo_da": "\"Il più forte\" e altri fraintendimenti",
-   "a": "fil:Q1.6",
+   "a": "eti:B2.6",
    "titolo_a": "Evoluzione e morale",
    "tipo": "sostiene"
   },
@@ -29241,7 +31230,7 @@
   {
    "da": "bio:B1.4",
    "titolo_da": "Selezione naturale, deriva, adattamento",
-   "a": "fil:Q1.6",
+   "a": "eti:B2.6",
    "titolo_a": "Evoluzione e morale",
    "tipo": "sostiene"
   },
@@ -29297,7 +31286,7 @@
   {
    "da": "bio:B1.9",
    "titolo_da": "Cooperare tra parenti e tra estranei",
-   "a": "fil:Q3.1",
+   "a": "eti:G1.1",
    "titolo_a": "Egoismo, altruismo, empatia",
    "tipo": "sostiene"
   },
@@ -29458,7 +31447,7 @@
   {
    "da": "bio:C1.2",
    "titolo_da": "Ecosistemi e reti alimentari",
-   "a": "fil:R2.3",
+   "a": "eti:N2.1",
    "titolo_a": "La natura ha valore in sé?",
    "tipo": "sostiene"
   },
@@ -29500,7 +31489,7 @@
   {
    "da": "bio:C1.5",
    "titolo_da": "Biodiversità ed estinzioni",
-   "a": "fil:R2.4",
+   "a": "eti:N2.2",
    "titolo_a": "Ecologia profonda e altre etiche ambientali",
    "tipo": "sostiene"
   },
@@ -29591,7 +31580,7 @@
   {
    "da": "bio:C2.6",
    "titolo_da": "Dolore negli altri animali: quali indizi",
-   "a": "fil:R2.1",
+   "a": "eti:N1.1",
    "titolo_a": "Che cosa dobbiamo agli animali?",
    "tipo": "sostiene"
   },
@@ -29612,7 +31601,7 @@
   {
    "da": "bio:C2.12",
    "titolo_da": "Benessere animale e allevamento",
-   "a": "fil:R2.1",
+   "a": "eti:N1.1",
    "titolo_a": "Che cosa dobbiamo agli animali?",
    "tipo": "sostiene"
   },
@@ -30865,7 +32854,7 @@
   {
    "da": "med:C3.3",
    "titolo_da": "Dose e veleno: tossicologia di base",
-   "a": "fil:R1.9",
+   "a": "eti:L4.1",
    "titolo_a": "Riduzione del danno",
    "tipo": "sostiene"
   },
@@ -30935,7 +32924,7 @@
   {
    "da": "med:C3.6",
    "titolo_da": "Cure palliative e terapia del dolore",
-   "a": "fil:R1.4",
+   "a": "eti:L3.1",
    "titolo_a": "Fine vita: accompagnare, sospendere, aiutare a morire",
    "tipo": "sostiene"
   },
@@ -31082,7 +33071,7 @@
   {
    "da": "med:D1.6",
    "titolo_da": "Relazione di cura e decisioni condivise",
-   "a": "fil:R1.2",
+   "a": "eti:L1.2",
    "titolo_a": "Consenso informato",
    "tipo": "sostiene"
   },
@@ -31306,7 +33295,7 @@
   {
    "da": "med:F3.4",
    "titolo_da": "Chi curare prima: triage e risorse scarse",
-   "a": "fil:R1.1",
+   "a": "eti:L1.1",
    "titolo_a": "Bioetica: autonomia, beneficenza, giustizia",
    "tipo": "richiede"
   },
@@ -31537,7 +33526,7 @@
   {
    "da": "geo:A3.6",
    "titolo_da": "Cambiamento climatico: cause ed effetti",
-   "a": "fil:R2.5",
+   "a": "eti:N3.1",
    "titolo_a": "Clima e giustizia tra generazioni",
    "tipo": "sostiene"
   },
@@ -32741,7 +34730,7 @@
   {
    "da": "ant:A1.3",
    "titolo_da": "Etnocentrismo e relativismo culturale",
-   "a": "fil:Q1.4",
+   "a": "eti:B2.1",
    "titolo_a": "Relativismo morale",
    "tipo": "sostiene"
   },
@@ -32755,7 +34744,7 @@
   {
    "da": "ant:A1.5",
    "titolo_da": "Relativismo culturale e relativismo morale non sono la stessa cosa",
-   "a": "fil:Q1.4",
+   "a": "eti:B2.1",
    "titolo_a": "Relativismo morale",
    "tipo": "sostiene"
   },
@@ -34659,7 +36648,7 @@
   {
    "da": "soc:B5.2",
    "titolo_da": "Costruire la pace: mediazione, riconciliazione",
-   "a": "fil:R3.3",
+   "a": "eti:P2.3",
    "titolo_a": "Nonviolenza",
    "tipo": "vicino"
   },
@@ -34722,7 +36711,7 @@
   {
    "da": "eco:A1.5",
    "titolo_da": "Domanda, offerta, prezzo",
-   "a": "fil:R3.7",
+   "a": "eti:Q1.2",
    "titolo_a": "Il mercato può vendere tutto?",
    "tipo": "sostiene"
   },
@@ -34792,7 +36781,7 @@
   {
    "da": "eco:A2.4",
    "titolo_da": "Beni comuni, beni pubblici, esternalità",
-   "a": "fil:R2.5",
+   "a": "eti:N3.1",
    "titolo_a": "Clima e giustizia tra generazioni",
    "tipo": "sostiene"
   },
@@ -35072,7 +37061,7 @@
   {
    "da": "eco:B1.6",
    "titolo_da": "Capitalismo, socialismo, economie miste",
-   "a": "fil:R3.4",
+   "a": "eti:Q1.1",
    "titolo_a": "Etica degli affari e del lavoro",
    "tipo": "sostiene"
   },
@@ -35303,7 +37292,7 @@
   {
    "da": "dir:A1.6",
    "titolo_da": "Che cos'è uno Stato; forme di governo",
-   "a": "fil:R3.2",
+   "a": "eti:P2.1",
    "titolo_a": "Guerra e pace: guerra giusta, pacifismo",
    "tipo": "sostiene"
   },
@@ -35541,14 +37530,14 @@
   {
    "da": "dir:A3.4",
    "titolo_da": "Diritto nei conflitti armati",
-   "a": "fil:R3.2",
+   "a": "eti:P2.1",
    "titolo_a": "Guerra e pace: guerra giusta, pacifismo",
    "tipo": "sostiene"
   },
   {
    "da": "dir:A3.6",
    "titolo_da": "Pena di morte, tortura: divieti e realtà",
-   "a": "fil:R3.1",
+   "a": "eti:P1.1",
    "titolo_a": "Pena, pena di morte, carcere",
    "tipo": "sostiene"
   },
@@ -35625,7 +37614,7 @@
   {
    "da": "dir:B1.4",
    "titolo_da": "Civile, penale, amministrativo",
-   "a": "fil:R3.1",
+   "a": "eti:P1.1",
    "titolo_a": "Pena, pena di morte, carcere",
    "tipo": "sostiene"
   },
@@ -35709,7 +37698,7 @@
   {
    "da": "dir:B1.9",
    "titolo_da": "A che cosa serve la pena",
-   "a": "fil:R3.1",
+   "a": "eti:P1.1",
    "titolo_a": "Pena, pena di morte, carcere",
    "tipo": "sostiene"
   },
@@ -35765,7 +37754,7 @@
   {
    "da": "dir:B2.2",
    "titolo_da": "Minori: tutela, consenso, segnalazione",
-   "a": "fil:R1.12",
+   "a": "eti:L4.3",
    "titolo_a": "Interventi educativi e consenso dei bambini",
    "tipo": "sostiene"
   },
@@ -37599,7 +39588,7 @@
   {
    "da": "sto:D3.17",
    "titolo_da": "Guerra nel Pacifico, Hiroshima",
-   "a": "fil:R3.2",
+   "a": "eti:P2.1",
    "titolo_a": "Guerra e pace: guerra giusta, pacifismo",
    "tipo": "vicino"
   },
@@ -40486,6 +42475,69 @@
   "mus:C2.12": "tea:A1.12",
   "mus:C2.13": "tea:A1.13",
   "mus:C2.14": "tea:A1.14",
-  "mus:C2.15": "tea:A1.15"
+  "mus:C2.15": "tea:A1.15",
+  "fil:Q1.1": "eti:B1.1",
+  "fil:Q1.2": "eti:B1.2",
+  "fil:Q1.3": "eti:B1.3",
+  "fil:Q1.4": "eti:B2.1",
+  "fil:Q1.6": "eti:B2.6",
+  "fil:Q1.5": "eti:B3.1",
+  "fil:Q1.9": "eti:B3.2",
+  "fil:Q1.10": "eti:B3.5",
+  "fil:Q1.7": "eti:B4.1",
+  "fil:Q1.8": "eti:B4.2",
+  "fil:Q2.1": "eti:C1.1",
+  "fil:Q2.2": "eti:D1.6",
+  "fil:Q2.13": "eti:D2.4",
+  "fil:Q2.14": "eti:D2.5",
+  "fil:Q2.7": "eti:D2.6",
+  "fil:Q2.12": "eti:D3.1",
+  "fil:Q2.8": "eti:D3.2",
+  "fil:Q2.3": "eti:E1.1",
+  "fil:Q2.5": "eti:E2.1",
+  "fil:Q2.6": "eti:F1.2",
+  "fil:Q2.4": "eti:F2.1",
+  "fil:Q2.9": "eti:F3.1",
+  "fil:Q2.10": "eti:F3.2",
+  "fil:Q2.11": "eti:F3.3",
+  "fil:Q2.15": "eti:F3.6",
+  "fil:Q3.1": "eti:G1.1",
+  "fil:Q3.2": "eti:G1.2",
+  "fil:Q3.3": "eti:G1.4",
+  "fil:Q3.10": "eti:G1.7",
+  "fil:Q3.8": "eti:G2.2",
+  "fil:Q3.9": "eti:G2.4",
+  "fil:Q3.12": "eti:G2.6",
+  "fil:Q3.6": "eti:G3.2",
+  "fil:Q3.5": "eti:H1.1",
+  "fil:Q3.7": "eti:H2.1",
+  "fil:Q3.4": "eti:H3.1",
+  "fil:Q3.11": "eti:I2.2",
+  "fil:R1.1": "eti:L1.1",
+  "fil:R1.2": "eti:L1.2",
+  "fil:R1.8": "eti:L1.4",
+  "fil:R1.3": "eti:L2.1",
+  "fil:R1.4": "eti:L3.1",
+  "fil:R1.5": "eti:L3.4",
+  "fil:R1.9": "eti:L4.1",
+  "fil:R1.11": "eti:L4.2",
+  "fil:R1.12": "eti:L4.3",
+  "fil:R1.6": "eti:M2.1",
+  "fil:R1.7": "eti:M2.2",
+  "fil:R1.10": "eti:M2.3",
+  "fil:R2.1": "eti:N1.1",
+  "fil:R2.2": "eti:N1.3",
+  "fil:R2.6": "eti:N1.6",
+  "fil:R2.3": "eti:N2.1",
+  "fil:R2.4": "eti:N2.2",
+  "fil:R2.5": "eti:N3.1",
+  "fil:R3.5": "eti:O3.1",
+  "fil:R3.1": "eti:P1.1",
+  "fil:R3.2": "eti:P2.1",
+  "fil:R3.3": "eti:P2.3",
+  "fil:R3.8": "eti:P3.4",
+  "fil:R3.4": "eti:Q1.1",
+  "fil:R3.7": "eti:Q1.2",
+  "fil:R3.6": "eti:Q2.1"
  }
 }

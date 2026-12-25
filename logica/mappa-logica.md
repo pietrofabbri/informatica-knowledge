@@ -1,6 +1,6 @@
 # Mappa della logica: documento madre
 
-**Versione:** 0.3.1 (solo conoscenza) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.4.0 (solo conoscenza) · **Data:** 25/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge>, cartella `logica/`. **Progetto generale:** `../PROGETTO.md`.
 
 ## Che cos'è
@@ -9,7 +9,7 @@ Una mappa della logica come **grafo orientato aciclico delle propedeuticità**: 
 
 È la seconda mappa di un progetto che vuole collegare logica, informatica, linguistica, psicologia, studi contemplativi e alcuni temi di filosofia. La logica fa da cerniera: per questo ogni nodo può indicare con quali altre discipline va collegato.
 
-**Stato:** 1047 nodi, 1457 archi di prerequisito, 132 rami, 23 aree in 6 gruppi; 1038 collegamenti con le altre mappe. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**: livelli e prerequisiti vanno controllati area per area.
+**Stato:** 1047 nodi, 1457 archi di prerequisito, 132 rami, 23 aree in 6 gruppi; 1042 collegamenti con le altre mappe. Nessun ciclo, nessun riferimento rotto, nessuna inversione di livello. È una **prima stesura non ancora rivista da una persona**: livelli e prerequisiti vanno controllati area per area.
 
 ## Formato di un nodo
 
@@ -84,26 +84,27 @@ Una mappa della logica come **grafo orientato aciclico delle propedeuticità**: 
 
 ## Agganci alle altre discipline
 
-1038 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
+1042 collegamenti, contati il 25/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
 
 | Mappa | Serve o aiuta prima (⟵) | Si apre dopo (⟶) | Stesso tema (≈) | Tema vicino (⇄) |
 |---|---|---|---|---|
-| Filosofia |  | 4 | 122 | 148 |
+| Filosofia |  | 4 | 118 | 145 |
 | Informatica | 7 |  | 160 | 56 |
 | Linguistica |  | 8 | 62 | 108 |
 | Psicologia | 16 | 11 | 44 | 93 |
 | Studi contemplativi |  |  | 30 | 95 |
 | Matematica | 26 |  |  | 6 |
 | Fonti e spirito critico |  |  | 11 | 2 |
+| Etica |  |  | 4 | 7 |
 | Greco e latino |  |  |  | 9 |
-| Sanscrito e pali |  |  | 1 | 5 |
 | Lingue sinotibetane |  |  | 1 | 5 |
+| Sanscrito e pali |  |  | 1 | 5 |
 | Pedagogia |  |  |  | 3 |
-| Diritto e politica | 1 |  |  |  |
-| Archivi e biblioteche |  |  |  | 1 |
 | Religioni | 1 |  |  |  |
 | Storia | 1 |  |  |  |
 | Fisica e astronomia | 1 |  |  |  |
+| Diritto e politica | 1 |  |  |  |
+| Archivi e biblioteche |  |  |  | 1 |
 
 ### Nodi agganciati agli studi contemplativi
 
@@ -391,6 +392,7 @@ Argomentazione (B), psicologia del ragionamento (U), tradizioni nel mondo (V) e 
 
 ## Registro modifiche
 
+- **v0.4.0 (25/12/2026)**: ogni argomento ha una spiegazione breve, in `spiegazioni-logica-X.md` (1047 su 1047); per 1036 è indicata una fonte. Regole e limiti: [`PROGETTO.md`](../PROGETTO.md), «Spiegazioni». Nodi, codici e livelli invariati; aggiornati i legami con l'etica, che ora è una mappa propria.
 - **v0.3.1 (24/12/2026)**: controllo dei legami con le altre mappe; cambiati: 22 (tolti, spostati o ridimensionati da `≈` e `⟶` a `⇄`); tolti i prerequisiti già compresi in un altro. Nodi e codici invariati. Elenco: [`controlli/legami-2026-12-24.md`](../controlli/legami-2026-12-24.md).
 - **v0.3.0 (24/12/2026)**: 25 nodi nuovi in coda ai rami che avevano pochi argomenti, scelti rileggendo ogni ramo con meno di sei nodi e scartando ciò che la mappa, o un'altra, aveva già. Codici esistenti invariati.
 - **v0.2.0 (24/12/2026)**: tolto il ramo W4 "Insegnare la logica" (12 nodi): il progetto raccoglie conoscenze, non modi di insegnarle; la didattica della logica come campo di studio è in `ped:U2.4`, `ped:T1.8`. F6.3 ha un titolo nuovo. Collegamenti che ora hanno un verso (`⟶`, aiuta a capire) verso altre mappe principali; livelli intesi come difficoltà. Codici tolti in `../id-ritirati.json`.

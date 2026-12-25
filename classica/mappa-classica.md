@@ -1,6 +1,6 @@
 # Mappa: Greco e latino. Documento madre
 
-**Versione:** 0.3.1 (solo conoscenza) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.3.2 (solo conoscenza) · **Data:** 25/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge>, cartella `classica/`. **Progetto generale:** `../PROGETTO.md`.
 
 ## Che cos'è
@@ -113,18 +113,18 @@ Una mappa di lingua e cultura greca e latina: le due lingue, come leggerle e tra
 
 ## Collegamenti con le altre mappe
 
-500 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
+502 collegamenti, contati il 25/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
 
 | Mappa | Serve o aiuta prima (⟵) | Si apre dopo (⟶) | Stesso tema (≈) | Tema vicino (⇄) |
 |---|---|---|---|---|
 | Linguistica | 12 | 6 | 21 | 57 |
-| Filosofia |  |  | 9 | 69 |
+| Filosofia |  |  | 9 | 66 |
 | Sanscrito e pali |  | 1 | 1 | 58 |
 | Storia | 15 |  |  | 7 |
 | Letteratura | 15 |  | 1 | 3 |
 | Studi contemplativi |  | 2 | 7 | 10 |
-| Informatica |  |  | 2 | 16 |
 | Lingue sinotibetane |  |  |  | 18 |
+| Informatica |  |  | 2 | 16 |
 | Geografia, Terra, clima | 16 |  |  | 1 |
 | Arte e immagine | 14 |  |  | 2 |
 | Antropologia | 14 |  |  |  |
@@ -134,14 +134,15 @@ Una mappa di lingua e cultura greca e latina: le due lingue, come leggerle e tra
 | Religioni | 10 |  |  | 1 |
 | Logica |  |  |  | 9 |
 | Teatro e danza | 4 |  | 1 | 4 |
-| Chimica | 8 |  |  |  |
 | Medicina | 8 |  |  |  |
+| Chimica | 8 |  |  |  |
 | Pedagogia |  |  | 1 | 6 |
-| Economia | 6 |  |  |  |
 | Fisica e astronomia | 6 |  |  |  |
-| Biologia | 5 |  |  |  |
+| Economia | 6 |  |  |  |
 | Musica | 4 |  |  | 1 |
+| Biologia | 5 |  |  |  |
 | Archivi e biblioteche |  |  |  | 5 |
+| Etica |  |  |  | 5 |
 | Psicologia |  |  | 1 | 4 |
 | Fonti e spirito critico |  |  | 1 | 3 |
 
@@ -179,6 +180,7 @@ Titoli, livelli e prerequisiti vengono in gran parte da conoscenza generale di C
 
 ## Registro modifiche
 
+- **v0.3.2 (25/12/2026)**: i legami con l'etica puntano alla nuova mappa `etica/`. Nodi e codici invariati.
 - **v0.3.1 (24/12/2026)**: controllo dei legami con le altre mappe; cambiati: 9 (tolti, spostati o ridimensionati da `≈` e `⟶` a `⇄`); tolti i prerequisiti già compresi in un altro. Nodi e codici invariati. Elenco: [`controlli/legami-2026-12-24.md`](../controlli/legami-2026-12-24.md).
 - **v0.3.0 (24/12/2026)**: 23 nodi nuovi in coda ai rami che avevano pochi argomenti, scelti rileggendo ogni ramo con meno di sei nodi e scartando ciò che la mappa, o un'altra, aveva già. Codici esistenti invariati.
 - **v0.2.0 (24/12/2026)**: tolti i rami W4, W5, sette nodi di W3, B3.5 e L3.9 (26 nodi): programmi, laboratori, percorsi. Restano W3.3 e W3.4, che sono domande di ricerca. L'area W si chiama ora "Trasmissione e fortuna". Collegamenti che ora hanno un verso (`⟶`, aiuta a capire) verso altre mappe principali; livelli intesi come difficoltà. Codici tolti in `../id-ritirati.json`.

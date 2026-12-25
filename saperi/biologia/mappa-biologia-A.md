@@ -147,7 +147,7 @@
 - **A8.9** Cancro come problema cellulare · [2] · ⟵ A2.4 · ▸ metodo
 - **A8.10** PCR · [2] · ⟵ A8.3 · ▸ metodo
 - **A8.11** Sequenziare · [2–3] · ⟵ A8.10 · ⇄ inf:S2.4.1 · ▸ metodo
-- **A8.12** Clonare: Dolly e dopo · [2] · ⟵ A1.14 · ⇄ fil:R1.1 · ▸ metodo
+- **A8.12** Clonare: Dolly e dopo · [2] · ⟵ A1.14 · ⇄ eti:L1.1 · ▸ metodo
 - **A8.13** Biologia sintetica · [3] · ⟵ A2.11 · ▸ metodo
 - **A8.14** Organismi modello: moscerino, lievito, topo, Arabidopsis · [2] · ⟵ A2.3 · ▸ metodo
 - **A8.15** Colture, microscopi, elettroforesi · [2] · ⟵ A1.2 · ▸ metodo

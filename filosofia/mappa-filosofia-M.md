@@ -47,7 +47,7 @@
 - **M3.11** Desiderio · [2] · ⟵ M3.1 · ⇄ con:T5.2 · ▸ teoria
 
 ## M4 Altre menti
-- **M4.1** Gli animali pensano e sentono? · [1–2] · ⟵ L2.5 · ≈ psi:F4.11 · ▸ teoria
+- **M4.1** Gli animali pensano e sentono? · [1–2] · ⟵ L2.5 · ⟶ eti:N1.1 · ≈ psi:F4.11 · ▸ teoria
 - **M4.2** Una macchina può pensare? Il test di Turing · [1–2] · ⟵ M4.1, M1.1 · ≈ inf:O1.3, inf:U2.3 · ▸ teoria
 - **M4.3** La stanza cinese · [2] · ⟵ M4.2 · ≈ inf:U2.3 · ⇄ lin:U4.3 · ▸ teoria · ⚖ sondaggio
 - **M4.4** Coscienza artificiale: come porre la domanda · [2–3] · ⟵ M4.2, M2.1 · ≈ psi:F4.12, con:V6.7 · ▸ teoria

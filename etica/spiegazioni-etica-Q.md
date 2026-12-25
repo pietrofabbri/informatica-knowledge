@@ -1,0 +1,19 @@
+# Etica, area Q: Lavoro, denaro, professioni — Spiegazioni
+
+**Data:** 25/12/2026 · **Autore:** Pietro Fabbri (con Claude). Una riga per argomento, stesso codice e titolo di `mappa-etica-Q.md`. 📖 = dove verificare e approfondire (chiavi in `fonti.json`): le fonti servono a controllare, il testo non ne è un riassunto.
+
+## Q1 Economia
+- **Q1.1** *Etica degli affari e del lavoro* — Un'impresa deve solo fare profitto rispettando le regole, come sosteneva Milton Friedman, o rispondere anche a lavoratori, clienti e territorio? Dietro la formula ci sono scelte concrete: licenziare, dichiarare un difetto, pagare le tasse dove si guadagna. · 📖 s:ethics-business
+- **Q1.2** *Il mercato può vendere tutto?* — Se tutto è in vendita, chi ha meno resta senza, e certe cose cambiano natura: un voto comprato non è più un voto. Sandel e Debra Satz indicano i casi in cui il mercato danneggia le persone o la loro uguaglianza. · 📖 s:markets
+- **Q1.3** *Sfruttamento: quando uno scambio è ingiusto* — Chi ha sete nel deserto pagherebbe qualsiasi cifra per l'acqua. Lo scambio conviene a entrambi, eppure uno approfitta dell'altro. Si discute se sia peggio sfruttare qualcuno o lasciarlo senza aiuto. · 📖 s:exploitation
+- **Q1.4** *Salario giusto, lavoro dignitoso* — Quanto vale il lavoro di un'infermiera rispetto a quello di un dirigente? Mercato, bisogno, contributo, responsabilità danno cifre diverse. La dignità riguarda anche tempi, sicurezza e possibilità di dire di no. · 📖 s:economic-justice
+- **Q1.5** *Ricchezza estrema: un problema in sé?* — Per alcuni conta solo che nessuno sia povero; per altri le grandi fortune comprano influenza politica e indeboliscono la democrazia. Ingrid Robeyns propone di pensare a un limite massimo, non solo a un minimo. · 📖 s:egalitarianism
+- **Q1.6** *Pubblicità e bisogni creati* — Informare è lecito, mentire no; in mezzo ci sono immagini che promettono felicità e giovinezza. I bambini, che non riconoscono l'intenzione di vendere, sono il caso più chiaro in cui serve protezione. · 📖 s:ethics-manipulation
+
+## Q2 Professioni
+- **Q2.1** *Etica dell'insegnamento* — Chi insegna valuta, sceglie che cosa dire, conosce fragilità. Deve essere giusto con tutti e attento a ciascuno, e non usare la cattedra per conquistare seguaci. Le domande difficili sono quotidiane: a chi dedicare il tempo che manca?
+- **Q2.2** *Etica del giornalismo* — Verificare, separare fatti e opinioni, rispettare chi è coinvolto in un dolore. L'interesse pubblico può giustificare di pubblicare ciò che qualcuno vorrebbe nascosto; la curiosità del pubblico no. · 📖 s:ethics-internet-research
+- **Q2.3** *Etica dell'ingegneria e della tecnica* — Nel 1986 alcuni ingegneri sconsigliarono il lancio del Challenger e non furono ascoltati. Chi progetta deve mettere al primo posto la sicurezza delle persone, anche contro il committente, e dire con chiarezza ciò che non sa. · 📖 s:technology
+- **Q2.4** *Etica della politica: mezzi, promesse, conflitti di interesse* — Max Weber distinse chi agisce per convinzione, incurante degli esiti, da chi risponde delle conseguenze. Un politico serio ha bisogno di entrambe. Il conflitto di interessi è un problema anche se non si commette nulla: basta che la fiducia sia compromessa. · 📖 s:dirty-hands
+- **Q2.5** *Etica dell'arte: opere, autori, provocazione* — Un'opera che celebra la crudeltà è per questo meno bella? E possiamo ammirare il film di un autore colpevole? Separare tutto è comodo, confondere tutto è cieco: conviene chiedersi se il difetto morale entra nell'opera.
+- **Q2.6** *Etica dello sport* — Il doping viola una regola, ma perché quella regola è giusta? Salute, equità, senso della gara. Il fallo tattico e la vittoria per un errore dell'arbitro mostrano che si può rispettare il regolamento e non lo spirito del gioco. · 📖 s:sport

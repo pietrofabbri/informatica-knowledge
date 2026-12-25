@@ -8,9 +8,9 @@
 ## A1 Cultura
 - **A1.1** Che cosa vuol dire "cultura" · [1] · ⟵ — · ⟶ fil:J3.3, lin:T2.1, lin:T2.7, psi:Q1.1 · ▸ metodo
 - **A1.2** Ciò che sembra naturale e invece si impara · [1] · ⟵ A1.1 · ▸ metodo
-- **A1.3** Etnocentrismo e relativismo culturale · [1–2] · ⟵ A1.1 · ⟶ cla:N3.2, con:R1.1, fil:J3.3, fil:Q1.4 · ▸ metodo
+- **A1.3** Etnocentrismo e relativismo culturale · [1–2] · ⟵ A1.1 · ⟶ cla:N3.2, con:R1.1, fil:J3.3, eti:B2.1 · ▸ metodo
 - **A1.4** Esotismo: ammirare senza capire · [1–2] · ⟵ A1.3 · ⟶ mus:B2.1 · ▸ metodo
-- **A1.5** Relativismo culturale e relativismo morale non sono la stessa cosa · [2] · ⟵ A1.3 · ⟶ fil:Q1.4 · ▸ metodo
+- **A1.5** Relativismo culturale e relativismo morale non sono la stessa cosa · [2] · ⟵ A1.3 · ⟶ eti:B2.1 · ▸ metodo
 - **A1.6** Natura e cultura: un confine che si sposta · [2] · ⟵ bio:C2.7, A1.2 · ⟶ fil:F3.4, fil:T3.1, psi:A5.1 · ▸ metodo
 - **A1.7** Contatto, prestito, mescolanza · [1–2] · ⟵ A1.1 · ⟶ lin:S4.1 · ▸ metodo
 - **A1.8** Tabù dell'incesto, universali umani: esistono? · [2–3] · ⟵ A1.2 · ▸ metodo

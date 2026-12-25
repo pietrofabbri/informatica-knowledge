@@ -11,7 +11,7 @@
 - **A1.3** Come nacque la Costituzione · [1] · ⟵ sto:D1.4 · ▸ teoria
 - **A1.4** Uguaglianza formale e sostanziale (articolo 3) · [1–2] · ⟵ A1.2 · ⟶ ped:Q2.1 · ▸ teoria
 - **A1.5** Libertà di pensiero e i suoi limiti · [1–2] · ⟵ A1.2 · ⟶ cri:M2.1 · ▸ teoria
-- **A1.6** Che cos'è uno Stato; forme di governo · [1] · ⟵ A1.2, sto:C2.4 · ⟶ cla:S2.6, cla:T1.4, fil:R3.2, fil:T1.1 · ▸ teoria
+- **A1.6** Che cos'è uno Stato; forme di governo · [1] · ⟵ A1.2, sto:C2.4 · ⟶ cla:S2.6, cla:T1.4, eti:P2.1, fil:T1.1 · ▸ teoria
 - **A1.7** Divisione dei poteri e controlli · [1–2] · ⟵ A1.6, sto:C2.8 · ⟶ cla:W2.4, fil:D2.3 · ▸ teoria
 - **A1.8** Corte costituzionale · [2] · ⟵ A1.7 · ▸ teoria
 - **A1.9** Comuni, regioni, Stato: chi fa che cosa · [1] · ⟵ A1.6 · ▸ teoria
@@ -51,9 +51,9 @@
 - **A3.1** Organizzazioni internazionali e diritti umani · [1–2] · ⟵ A1.6 · ⟶ fil:T2.4, ped:F1.15, ped:Q1.9, ped:V1.3 · ▸ teoria
 - **A3.2** Unione europea: istituzioni e leggi · [1–2] · ⟵ A1.6 · ⟶ ped:Q1.10 · ▸ teoria
 - **A3.3** Nazioni Unite: che cosa possono e che cosa no · [1–2] · ⟵ A3.1 · ▸ teoria
-- **A3.4** Diritto nei conflitti armati · [2] · ⟵ A3.3 · ⟶ fil:R3.2 · ▸ teoria
+- **A3.4** Diritto nei conflitti armati · [2] · ⟵ A3.3 · ⟶ eti:P2.1 · ▸ teoria
 - **A3.5** Asilo e protezione internazionale · [2] · ⟵ A3.1 · ▸ teoria
-- **A3.6** Pena di morte, tortura: divieti e realtà · [1–2] · ⟵ A3.1 · ⟶ fil:R3.1 · ▸ teoria
+- **A3.6** Pena di morte, tortura: divieti e realtà · [1–2] · ⟵ A3.1 · ⟶ eti:P1.1 · ▸ teoria
 - **A3.7** Trattati e consuetudine: come nasce il diritto internazionale · [2] · ⟵ A3.1 · ▸ teoria
 - **A3.8** Corte internazionale di giustizia e Corte penale internazionale · [2] · ⟵ A3.7 · ▸ teoria
 - **A3.9** Consiglio d'Europa e Corte di Strasburgo · [2] · ⟵ A3.1 · ▸ teoria

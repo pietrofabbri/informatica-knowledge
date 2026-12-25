@@ -99,7 +99,7 @@
       const dice = !F ? ['Le discipline', stretto() ? 'dall\'alto in basso: prima quelle che servono a molte, poi quelle che si appoggiano ad altre' : 'da quelle che servono a molte (a sinistra) a quelle che si appoggiano ad altre (a destra)'] : [esc(nomeSolo(F)), S.length > 1 ? `dentro, ${stretto() ? 'dall\'alto in basso' : 'da sinistra a destra'}: ciò che viene prima e ciò che viene dopo` : 'argomenti senza un ordine obbligato'];
       h = (r.prima.length ? zona('prima', 'Serve prima', 'viene da fuori', strato(elenco(r.prima, 9, 'p'))) : '') + zona('qui', dice[0], dice[1], S.map((l, i) => strato(l.map(x => carta(x)).join(''), nota(i))).join('')) + (r.dopo.length ? zona('dopo', 'Si apre dopo', 'porta fuori', strato(elenco(r.dopo, 9, 'd'))) : '');
     }
-    piano.innerHTML = `<div id="tela" ${F === IT ? 'class="itin"' : ''}>${h}<svg id="fili" aria-hidden="true"></svg></div>`; briciole(); scheda(); frase(); segni(); misura(); fili();
+    piano.innerHTML = `<div id="tela" ${F === IT ? 'class="itin"' : ''}>${inCima() ? `<div class="cima"><h2>${esc(N[F].titolo)}</h2><div class="spiega" id="spiega" hidden></div></div>` : ''}${h}<svg id="fili" aria-hidden="true"></svg></div>`; briciole(); scheda(); frase(); segni(); misura(); fili();
     if (F === IT) { document.title = 'Itinerario: ' + I.it().nome; return; } const q = piano.querySelector('.fuoco') || piano.querySelector('.zona.qui'); if (!stretto() && q) { const t = $('#tela'); if (t.scrollWidth > piano.clientWidth) piano.scrollLeft = N[F] && !tutto ? q.getBoundingClientRect().left - piano.getBoundingClientRect().left + piano.scrollLeft - piano.clientWidth / 2 + q.offsetWidth / 2 : tutto ? t.scrollWidth : 0; }
     document.title = (F ? nomeSolo(F) + ': prima e dopo' : 'Mappe della conoscenza: che cosa viene prima, che cosa si apre dopo');
   }
@@ -170,6 +170,8 @@
     const n = nomeSolo(x), pz = []; peso(P, a => W[a + '>' + x]); peso(D, b => W[x + '>' + b]); if (P.length) pz.push(`<span class="p">prima serve</span> ${lista(P)}`); if (D.length) pz.push(`<span class="d">dopo si apre</span> ${lista(D)}`);
     $('#frase').innerHTML = `<span><b>${esc(n)}</b>: ${pz.join('; ') || 'nessun legame con ciò che si vede qui'}.</span>` + (stretto() ? `<button class="tasto pieno" data-vai="${x}">Apri</button>` : '');
   }
+  // sul telefono la spiegazione sta in cima, prima di ciò che serve; sullo schermo largo sta nel pannello a destra
+  const inCima = () => stretto() && N[F] && !tutto && DISC[cod(F)].spiegazioni;
   const riga = (x, n, k) => `<button class="riga" data-vai="${x}" style="--k:${COL(cod(x))}"><i></i><span>${esc(nomeSolo(x))}</span>${n ? `<em>${n}</em>` : ''}</button>`;
   const motivi = (k, x, n) => `<details data-k="${k}"><summary class="riga" style="--k:${COL(cod(x))}"><i></i><span>${esc(nomeSolo(x))}</span><em>${plur(n, 'legame', 'legami')}</em></summary><div class="el"></div></details>`;
   function scheda() {
@@ -183,7 +185,7 @@
       <p class="n">Testi, dati e codice: <a href="https://github.com/pietrofabbri/informatica-knowledge">repository</a>. Autore: Pietro Fabbri. Contenuti con licenza <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.it">CC BY-SA 4.0</a>; prima stesura fatta con l'IA, da rivedere.</p>`;
     else if (N[F]) {
       const n = N[F], P = chiusura(F, PRE), D = chiusura(F, DOPO), radice = !P.size;
-      h = `<p class="n">${esc(DISC[cod(F)].nome)}, ${F.slice(4)}</p><h1>${esc(n.titolo)}</h1><p>${liv(n)} <span class="n">difficoltà ${n.liv_min}${n.liv_max > n.liv_min ? '–' + n.liv_max : ''} su 4</span></p>
+      h = `<p class="n">${esc(DISC[cod(F)].nome)}, ${F.slice(4)}</p><h1>${esc(n.titolo)}</h1><p>${liv(n)} <span class="n">difficoltà ${n.liv_min}${n.liv_max > n.liv_min ? '–' + n.liv_max : ''} su 4</span></p>${DISC[cod(F)].spiegazioni && !inCima() ? '<div class="spiega" id="spiega" hidden></div>' : ''}
         <p>${radice ? 'Non richiede altro.' : `Richiede in tutto <b>${plur(P.size, 'argomento', 'argomenti')}</b>.`} ${D.size ? `Ne apre, direttamente o più avanti, <b>${it(D.size)}</b>.` : ''}</p>
         ${radice ? '' : `<button class="tasto pieno" data-tutto="${tutto ? 0 : 1}">${tutto ? 'Torna ai passi vicini' : 'Tutto il percorso dalle basi'}</button>`}`;
       const k = I.posto(F), nu = I.it().passi.length, man = k < 0 && nu ? I.mancanti(F).length : 0;
@@ -200,7 +202,7 @@
       h = `<p class="n">${su(F).slice(0, -1).map(nomeSolo).map(esc).join(', ')}</p><h1>${esc(nomeSolo(F))}</h1><p class="n">${plur(quanti[F] || 0, 'argomento', 'argomenti')}</p>`
         + (pr.length ? `<h3 class="p">Serve prima</h3>${pr.slice(0, 14).map(([k, x, n]) => motivi(k, x, n)).join('')}` : '<h3 class="p">Serve prima</h3><p class="n">Niente da fuori: si può cominciare da qui.</p>') + (dp.length ? `<h3 class="d">Si apre dopo</h3>${dp.slice(0, 14).map(([k, x, n]) => motivi(k, x, n)).join('')}` : '') + `<h3>Argomenti su cui poggiano più cose</h3>${basi.map(n => riga(n.id, DOPO[n.id]?.size)).join('')}`;
     }
-    s.innerHTML = h; s.scrollTop = 0;
+    s.innerHTML = h; s.scrollTop = 0; if (N[F]) Mappe.spiega($('#spiega'), DISC[cod(F)].mappa, F.slice(4));
     s.querySelectorAll('details[data-k]').forEach(e => e.ontoggle = () => { const q = e.querySelector('.el'); if (q.innerHTML) return; const l = MOTIVI[e.dataset.k], x = e.dataset.k.replace('>*', '').replace('*>', ''); q.innerHTML = l.slice(0, 12).map(([a, b, k]) => `<p><button data-vai="${a}">${esc(N[a].titolo)}</button> <span class="n">${k === 's' ? 'serve per' : 'aiuta a capire'}</span> <button data-vai="${b}">${esc(N[b].titolo)}</button></p>`).join('') + (l.length > 12 ? `<p class="n">e altri ${l.length - 12}</p>` : '') + `<p><button data-vai="${x}">Vai a ${esc(nomeSolo(x))}</button></p>`; });
   }
   // ---------- itinerario: il disegno e il pannello per costruirlo

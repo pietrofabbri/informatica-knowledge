@@ -19,14 +19,14 @@
 - **A1.10** Donne nella storia della filosofia · [1–2] · ⟵ A1.5 · ⇄ log:W3.11 · ▸ metodo
 
 ## A2 Strumenti del pensare
-- **A2.1** Fare distinzioni · [1] · ⟵ A1.1 · ▸ metodo
+- **A2.1** Fare distinzioni · [1] · ⟵ A1.1 · ⟶ eti:B1.1 · ▸ metodo
 - **A2.2** Chiarire un concetto: esempi, casi limite, controesempi · [1] · ⟵ A2.1 · ⇄ log:A5.1, log:F5.4 · ▸ metodo
 - **A2.3** Definire: che cosa si chiede a una definizione · [1–2] · ⟵ A2.2 · ⟶ con:A1.4 · ≈ log:A5.2, log:A5.3 · ⇄ log:A5.5, lin:J3.4 · ▸ metodo
 - **A2.4** Ragioni, obiezioni, repliche: come cammina un dibattito · [1] · ⟵ A2.1 · ⇄ log:A1.6, log:B1.7 · ▸ metodo
 - **A2.5** Regresso, circolo, assunzione: il trilemma di chi giustifica · [2] · ⟵ A2.4 · ≈ log:B2.9 · ⇄ log:B4.5 · ▸ metodo
 - **A2.6** Leggere con carità e con severità · [1–2] · ⟵ A2.4 · ≈ log:B1.4, con:A4.6 · ⇄ log:B4.15 · ▸ metodo
-- **A2.7** Esperimenti mentali: a che cosa servono, quando ingannano · [1–2] · ⟵ A2.2 · ▸ metodo
-- **A2.8** Intuizioni: prove o pregiudizi? · [2–3] · ⟵ A2.7 · ▸ metodo · ⚖ discussa
+- **A2.7** Esperimenti mentali: a che cosa servono, quando ingannano · [1–2] · ⟵ A2.2 · ⟶ eti:F3.1 · ▸ metodo
+- **A2.8** Intuizioni: prove o pregiudizi? · [2–3] · ⟵ A2.7 · ⟶ eti:B4.1 · ▸ metodo · ⚖ discussa
 - **A2.9** Analisi concettuale e ingegneria concettuale · [3] · ⟵ A2.2 · ⇄ psi:A5.6 · ▸ metodo · ⚖ sondaggio
 - **A2.10** Filosofia sperimentale: chiedere alla gente · [2–3] · ⟵ A2.8 · ▸ metodo · ⚖ replicata
 - **A2.11** Fenomenologia come metodo: descrivere ciò che appare · [2–3] · ⟵ A2.2 · ≈ con:S2.10 · ⇄ psi:B3.4 · ▸ metodo

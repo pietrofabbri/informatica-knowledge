@@ -19,7 +19,7 @@
 - **P1.11** Carriera e retribuzione legata al merito · [2–3] · ⟵ P1.5 · ▸ ricerca · ⚖ discussa
 - **P1.12** Femminilizzazione dell'insegnamento · [2] · ⟵ E1.4 · ▸ ricerca
 - **P1.13** Autorità dell'insegnante oggi · [2] · ⟵ F1.3 · ▸ ricerca
-- **P1.14** Etica professionale di chi insegna · [2] · ⟵ P1.1 · ≈ fil:R3.6 · ▸ ricerca
+- **P1.14** Etica professionale di chi insegna · [2] · ⟵ P1.1 · ≈ eti:Q2.1 · ▸ ricerca
 - **P1.15** Neutralità, imparzialità, impegno: posizioni a confronto · [2–3] · ⟵ F1.9, P1.14 · ▸ ricerca
 - **P1.16** Chi si è, quando si insegna: Parker Palmer · [2] · ⟵ P1.1 · ⇄ con:W1.4 · ▸ ricerca
 - **P1.17** Fatica e burnout di chi insegna · [2] · ⟵ P1.1 · ▸ ricerca

@@ -4,7 +4,7 @@
 
 ## Che cosa sono
 
-15 mappe, **una per disciplina**, nate per dare alle 14 mappe principali (informatica, logica, linguistica, greco e latino, sanscrito e pali, lingue sinotibetane, psicologia, studi contemplativi, filosofia, pedagogia, musica, teatro e danza, archivi e biblioteche, fonti e spirito critico) le conoscenze di contorno di cui hanno bisogno, e poi ampliate fino a coprire i temi principali di ciascuna.
+15 mappe, **una per disciplina**, nate per dare alle 15 mappe principali (informatica, logica, linguistica, greco e latino, sanscrito e pali, lingue sinotibetane, psicologia, studi contemplativi, filosofia, etica, pedagogia, musica, teatro e danza, archivi e biblioteche, fonti e spirito critico) le conoscenze di contorno di cui hanno bisogno, e poi ampliate fino a coprire i temi principali di ciascuna.
 
 In tutto 2735 nodi. I collegamenti che aiutano a capire un argomento di una mappa principale sono 1379; i prerequisiti presi da un'altra mappa sono 254. È una **prima stesura non ancora rivista da una persona**. La pedagogia, che stava qui, è diventata una mappa principale (`../pedagogia/`); lo stesso è successo alla musica (`../musica/`) e a teatro e danza (`../teatro/`).
 

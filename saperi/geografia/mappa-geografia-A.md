@@ -33,7 +33,7 @@
 - **A3.3** Atmosfera, tempo, clima · [1] · ⟵ A3.2 · ⟶ inf:S6.6 · ▸ teoria
 - **A3.4** Monsoni · [1–2] · ⟵ A3.3 · ▸ teoria
 - **A3.5** Effetto serra · [1] · ⟵ A3.3, chi:B1.5 · ▸ teoria
-- **A3.6** Cambiamento climatico: cause ed effetti · [1–2] · ⟵ A3.5, B3.6 · ⟶ con:S7.8, cri:G1.8, fil:R2.5, inf:U6.1, ped:V1.5, psi:Q4.6, psi:Q4.7 · ▸ teoria
+- **A3.6** Cambiamento climatico: cause ed effetti · [1–2] · ⟵ A3.5, B3.6 · ⟶ con:S7.8, cri:G1.8, eti:N3.1, inf:U6.1, ped:V1.5, psi:Q4.6, psi:Q4.7 · ▸ teoria
 - **A3.7** Climi del passato: glaciazioni e oscillazioni · [2] · ⟵ A2.5, A3.3, bio:C1.3 · ⟶ cla:T4.5 · ▸ teoria
 - **A3.8** Ridurre le emissioni, adattarsi agli effetti · [1–2] · ⟵ A3.6 · ⟶ psi:Q4.7 · ▸ teoria
 - **A3.9** Prevedere il tempo: modelli e limiti · [2] · ⟵ A3.3 · ▸ teoria

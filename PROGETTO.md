@@ -1,33 +1,34 @@
 # Progetto: mappe della conoscenza collegate
 
-**Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Data:** 25/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 Questo file spiega il disegno generale. Per riprendere il lavoro in pratica: `00-LEGGIMI-ripartenza.md`.
 
 ## Obiettivo
 
-Collegare informatica, logica, linguistica, greco e latino, sanscrito e pali, lingue sinotibetane, psicologia, studi contemplativi, filosofia, pedagogia, musica, teatro e danza, archivi e biblioteche, fonti e spirito critico con mappe dello stesso formato: grafi delle propedeuticità, un argomento per nodo. Ogni disciplina ha la propria mappa; i collegamenti tra discipline sono espliciti e controllati da uno script.
+Collegare informatica, logica, linguistica, greco e latino, sanscrito e pali, lingue sinotibetane, psicologia, studi contemplativi, filosofia, etica, pedagogia, musica, teatro e danza, archivi e biblioteche, fonti e spirito critico con mappe dello stesso formato: grafi delle propedeuticità, un argomento per nodo. Ogni disciplina ha la propria mappa; i collegamenti tra discipline sono espliciti e controllati da uno script.
 
 ## Stato
 
 | Disciplina | Codice | Stato | Dove |
 |---|---|---|---|
-| Informatica | `inf` | attiva, v0.9.2, 2476 nodi | cartella principale, `mappa-informatica.md` |
-| Logica | `log` | attiva, v0.3.1, 1047 nodi, da rivedere | `logica/`, `logica/mappa-logica.md` |
+| Informatica | `inf` | attiva, v0.10.0, 2476 nodi | cartella principale, `mappa-informatica.md` |
+| Logica | `log` | attiva, v0.4.0, 1047 nodi, da rivedere | `logica/`, `logica/mappa-logica.md` |
 | Linguistica | `lin` | attiva, v0.3.1, 905 nodi, da rivedere | `linguistica/`, `linguistica/mappa-linguistica.md` |
-| Greco e latino | `cla` | attiva, v0.3.1, 583 nodi, da rivedere | `classica/`, `classica/mappa-classica.md` |
-| Sanscrito e pali | `san` | attiva, v0.3.1, 330 nodi, da rivedere | `sanscrito/`, `sanscrito/mappa-sanscrito.md` |
-| Lingue sinotibetane | `sin` | attiva, v0.3.1, 322 nodi, da rivedere | `sinotibetane/`, `sinotibetane/mappa-sinotibetane.md` |
+| Greco e latino | `cla` | attiva, v0.3.2, 583 nodi, da rivedere | `classica/`, `classica/mappa-classica.md` |
+| Sanscrito e pali | `san` | attiva, v0.3.2, 330 nodi, da rivedere | `sanscrito/`, `sanscrito/mappa-sanscrito.md` |
+| Lingue sinotibetane | `sin` | attiva, v0.3.2, 322 nodi, da rivedere | `sinotibetane/`, `sinotibetane/mappa-sinotibetane.md` |
 | Psicologia | `psi` | attiva, v0.4.1, 1067 nodi, da rivedere | `psicologia/`, `psicologia/mappa-psicologia.md` |
 | Studi contemplativi | `con` | attiva, v0.4.1, 1303 nodi, da rivedere | `contemplativi/`, `contemplativi/mappa-contemplativi.md` |
-| Filosofia | `fil` | attiva, v0.2.1, 684 nodi, da rivedere | `filosofia/`, `filosofia/mappa-filosofia.md` |
-| Pedagogia | `ped` | attiva, v0.2.1, 532 nodi, da rivedere | `pedagogia/`, `pedagogia/mappa-pedagogia.md` |
+| Filosofia | `fil` | attiva, v0.3.0, 621 nodi, da rivedere | `filosofia/`, `filosofia/mappa-filosofia.md` |
+| Etica | `eti` | attiva, v0.1.0, 320 nodi, da rivedere | `etica/`, `etica/mappa-etica.md` |
+| Pedagogia | `ped` | attiva, v0.2.2, 532 nodi, da rivedere | `pedagogia/`, `pedagogia/mappa-pedagogia.md` |
 | Musica | `mus` | attiva, v0.3.1, 378 nodi, da rivedere | `musica/`, `musica/mappa-musica.md` |
 | Teatro e danza | `tea` | attiva, v0.1.2, 257 nodi, da rivedere | `teatro/`, `teatro/mappa-teatro.md` |
 | Archivi e biblioteche | `abi` | attiva, v0.1.1, 250 nodi, da rivedere | `archivi/`, `archivi/mappa-archivi.md` |
 | Fonti e spirito critico | `cri` | attiva, v0.1.1, 307 nodi, da rivedere | `critica/`, `critica/mappa-critica.md` |
 | 15 saperi di supporto | `mat`, `fis`, `chi`, `bio`, `med`, `geo`, `tec`, `ant`, `soc`, `eco`, `dir`, `sto`, `rel`, `let`, `art` | attivi, 2735 nodi, da rivedere | `saperi/`, indice e regole in `saperi/README.md` |
 
-**Collegamenti già fatti:** 5520 (studi contemplativi – psicologia 449; studi contemplativi – filosofia 330; filosofia – logica 274; informatica – logica 223; studi contemplativi – linguistica 180; linguistica – logica 178; logica – psicologia 164; studi contemplativi – logica 125; filosofia – psicologia 123; informatica – linguistica 108; linguistica – psicologia 107; linguistica – lingue sinotibetane 97; greco e latino – linguistica 96; informatica – psicologia 88; pedagogia – psicologia 88; greco e latino – filosofia 78; linguistica – sanscrito e pali 71; filosofia – linguistica 64; studi contemplativi – informatica 62; greco e latino – sanscrito e pali 60; studi contemplativi – sanscrito e pali 60; studi contemplativi – lingue sinotibetane 40; sanscrito e pali – lingue sinotibetane 32; studi contemplativi – musica 31; filosofia – sanscrito e pali 27; archivi e biblioteche – informatica 26; fonti e spirito critico – filosofia 26; fonti e spirito critico – informatica 26; filosofia – pedagogia 24; fonti e spirito critico – psicologia 22; greco e latino – studi contemplativi 19; filosofia – informatica 18; greco e latino – informatica 18; greco e latino – lingue sinotibetane 18; musica – teatro e danza 18; informatica – pedagogia 16; informatica – lingue sinotibetane 16; studi contemplativi – teatro e danza 16; musica – psicologia 15; filosofia – lingue sinotibetane 14; informatica – musica 14; archivi e biblioteche – fonti e spirito critico 14; informatica – sanscrito e pali 13; fonti e spirito critico – logica 13; linguistica – pedagogia 12; linguistica – musica 10; linguistica – teatro e danza 9; greco e latino – logica 9; greco e latino – teatro e danza 9; psicologia – teatro e danza 8; studi contemplativi – pedagogia 7; greco e latino – pedagogia 7; archivi e biblioteche – linguistica 7; logica – sanscrito e pali 6; logica – lingue sinotibetane 6; sanscrito e pali – teatro e danza 6; fonti e spirito critico – linguistica 6; greco e latino – psicologia 5; greco e latino – musica 5; archivi e biblioteche – greco e latino 5; filosofia – musica 4; pedagogia – teatro e danza 4; greco e latino – fonti e spirito critico 4; studi contemplativi – fonti e spirito critico 4; logica – pedagogia 3; lingue sinotibetane – teatro e danza 3; archivi e biblioteche – filosofia 3; fonti e spirito critico – pedagogia 3; psicologia – lingue sinotibetane 2; archivi e biblioteche – lingue sinotibetane 2; psicologia – sanscrito e pali 1; pedagogia – lingue sinotibetane 1; musica – pedagogia 1; musica – lingue sinotibetane 1; musica – sanscrito e pali 1; filosofia – teatro e danza 1; informatica – teatro e danza 1; archivi e biblioteche – pedagogia 1; archivi e biblioteche – psicologia 1; archivi e biblioteche – musica 1; archivi e biblioteche – teatro e danza 1; archivi e biblioteche – logica 1; archivi e biblioteche – sanscrito e pali 1; fonti e spirito critico – sanscrito e pali 1; fonti e spirito critico – lingue sinotibetane 1; tra saperi di supporto e mappe principali 1571; tra un sapere di supporto e l'altro 284). Si vedono nella mappa complessiva: <https://pietrofabbri.github.io/informatica-knowledge/insieme/>.
+**Collegamenti già fatti:** 5796 (studi contemplativi – psicologia 449; studi contemplativi – filosofia 299; filosofia – logica 267; informatica – logica 223; studi contemplativi – linguistica 180; linguistica – logica 178; logica – psicologia 164; studi contemplativi – logica 125; informatica – linguistica 108; etica – filosofia 108; linguistica – psicologia 107; filosofia – psicologia 102; linguistica – lingue sinotibetane 97; greco e latino – linguistica 96; informatica – psicologia 88; pedagogia – psicologia 88; greco e latino – filosofia 75; linguistica – sanscrito e pali 71; filosofia – linguistica 64; studi contemplativi – informatica 62; greco e latino – sanscrito e pali 60; studi contemplativi – sanscrito e pali 60; etica – psicologia 50; studi contemplativi – etica 41; studi contemplativi – lingue sinotibetane 40; sanscrito e pali – lingue sinotibetane 32; studi contemplativi – musica 31; filosofia – sanscrito e pali 26; archivi e biblioteche – informatica 26; fonti e spirito critico – filosofia 26; fonti e spirito critico – informatica 26; etica – informatica 25; fonti e spirito critico – psicologia 22; greco e latino – studi contemplativi 19; filosofia – pedagogia 19; greco e latino – informatica 18; greco e latino – lingue sinotibetane 18; musica – teatro e danza 18; filosofia – informatica 17; informatica – pedagogia 16; informatica – lingue sinotibetane 16; studi contemplativi – teatro e danza 16; musica – psicologia 15; informatica – musica 14; archivi e biblioteche – fonti e spirito critico 14; informatica – sanscrito e pali 13; filosofia – lingue sinotibetane 13; fonti e spirito critico – logica 13; linguistica – pedagogia 12; fonti e spirito critico – etica 12; etica – logica 11; linguistica – musica 10; linguistica – teatro e danza 9; greco e latino – logica 9; greco e latino – teatro e danza 9; psicologia – teatro e danza 8; studi contemplativi – pedagogia 7; greco e latino – pedagogia 7; archivi e biblioteche – linguistica 7; logica – sanscrito e pali 6; logica – lingue sinotibetane 6; etica – pedagogia 6; sanscrito e pali – teatro e danza 6; fonti e spirito critico – linguistica 6; greco e latino – psicologia 5; greco e latino – etica 5; greco e latino – musica 5; archivi e biblioteche – greco e latino 5; filosofia – musica 4; pedagogia – teatro e danza 4; greco e latino – fonti e spirito critico 4; studi contemplativi – fonti e spirito critico 4; etica – sanscrito e pali 3; logica – pedagogia 3; lingue sinotibetane – teatro e danza 3; archivi e biblioteche – filosofia 3; fonti e spirito critico – pedagogia 3; psicologia – lingue sinotibetane 2; archivi e biblioteche – lingue sinotibetane 2; psicologia – sanscrito e pali 1; etica – lingue sinotibetane 1; archivi e biblioteche – etica 1; etica – linguistica 1; pedagogia – lingue sinotibetane 1; musica – pedagogia 1; musica – lingue sinotibetane 1; musica – sanscrito e pali 1; filosofia – teatro e danza 1; informatica – teatro e danza 1; archivi e biblioteche – pedagogia 1; archivi e biblioteche – psicologia 1; archivi e biblioteche – musica 1; archivi e biblioteche – teatro e danza 1; archivi e biblioteche – logica 1; archivi e biblioteche – sanscrito e pali 1; fonti e spirito critico – sanscrito e pali 1; fonti e spirito critico – lingue sinotibetane 1; tra saperi di supporto e mappe principali 1653; tra un sapere di supporto e l'altro 284). Si vedono nella mappa complessiva: <https://pietrofabbri.github.io/informatica-knowledge/insieme/>.
 
 ## Perché si parte dalla logica
 
@@ -53,7 +54,20 @@ Quando nasce una mappa nuova, i suoi agganci `◇` si sostituiscono uno alla vol
 
 Le discipline che servono alle altre ma non sono tra le principali hanno **una mappa ciascuna**, in `saperi/<nome>/`: matematica, fisica, chimica, biologia, medicina, geografia, tecnica; antropologia, sociologia, economia, diritto; storia, religioni, letteratura, arte. Regole, indice e numeri sono in [`saperi/README.md`](saperi/README.md).
 
-Un nodo entra se aiuta a capire qualcosa in un'altra mappa o se è un tema che chi conosce la disciplina si aspetta di trovare. In `mappe.json` queste mappe hanno `"supporto": true` e una `"famiglia"`, che decide il colore. Se una cresce fino a valere per sé, basta toglierle quel segno e darle un colore proprio: è successo alla pedagogia, alla musica e, nata da un'area della musica, a teatro e danza.
+Un nodo entra se aiuta a capire qualcosa in un'altra mappa o se è un tema che chi conosce la disciplina si aspetta di trovare. In `mappe.json` queste mappe hanno `"supporto": true` e una `"famiglia"`, che decide il colore. Se una cresce fino a valere per sé, basta toglierle quel segno e darle un colore proprio: è successo alla pedagogia, alla musica e, nata da un'area della musica, a teatro e danza. Anche l'etica è nata così, da due aree della filosofia.
+
+## Spiegazioni
+
+Ogni argomento può avere una spiegazione: due o tre frasi, un esempio, parole comuni. Dice di che cosa si tratta a chi non lo sa; non sostituisce lo studio. Fatte finora: `logica/` 1047 su 1047, `etica/` 320 su 320. Totale 1367 su 13433.
+
+- **Dove:** `<cartella>/spiegazioni-<nome>-<area>.md`, accanto alla mappa. Una riga per argomento: `- **C1.5** *Titolo* — testo · 📖 chiave1, chiave2`.
+- **Fonti:** le chiavi rimandano a `fonti.json`, nella cartella principale: titolo, autore, indirizzo, lingua e **che cosa è stato controllato** (`controllo`). `s:nome` è la voce omonima della Stanford Encyclopedia of Philosophy.
+- **Che cosa garantisce la fonte:** che esista e tratti quel tema. Il testo viene da conoscenza generale di Claude e **non** è un riassunto della fonte, che non è stata riletta. Chi rivede parte da lì.
+- **Quando manca una fonte:** si lascia vuoto. Meglio nessuna fonte che una che non c'entra.
+- **Temi controversi:** le posizioni una accanto all'altra, senza una preferita.
+- **Controllo:** il validatore ferma la pubblicazione se il codice non esiste, il titolo è diverso da quello della mappa, una spiegazione è doppia o una chiave manca in `fonti.json`. Se si cambia un titolo nella mappa va cambiato anche qui.
+- **Sito:** `--esporta` scrive `spiegazioni-<nome>.json`, che la pagina scarica solo quando si apre un argomento di quella disciplina.
+- **Ordine consigliato per proseguire:** filosofia, psicologia, informatica, pedagogia, poi le altre; per ognuna cercare prima un'opera di riferimento libera e affidabile.
 
 ## Codici ritirati
 
@@ -82,7 +96,7 @@ Quando due argomenti si uniscono o una mappa si divide, il vecchio codice va in 
 2. Rivedere gli studi contemplativi (C e L, poi A, B, V, W).
 3. Rivedere la psicologia (B, F, G, H, I, K, R) e rafforzare le fonti più deboli elencate in `psicologia/fonti-prove.md`.
 4. Rivedere la linguistica (A, H, I, J, M, Q, W).
-5. Rivedere la filosofia (A–F, Q, W; poi G–J con chi conosce quelle tradizioni).
+5. Rivedere la filosofia (A–F; poi G–J con chi conosce quelle tradizioni).
 6. Rivedere greco e latino (C–H e J, poi le letterature).
 7. Rivedere sanscrito e pali (B–F) con chi conosce le lingue.
 8. Rivedere le lingue sinotibetane (C–G, N–O, poi J–K) con chi le conosce.
@@ -90,5 +104,7 @@ Quando due argomenti si uniscono o una mappa si divide, il vecchio codice va in 
 10. Rivedere la pedagogia (C–G, poi H–J).
 11. Rivedere musica e teatro: gli elementi (`mus:A`, `mus:E`), poi le storie.
 12. Rivedere archivi e fonti: prima `cri:F`, `cri:G` e `cri:K2`, che invecchiano in fretta, poi `abi:B`–`abi:E` con un archivista e un bibliotecario.
+13. Rivedere l'etica: prima L, N, O, P, dove le posizioni sono più divise, poi K con chi conosce quelle tradizioni.
+14. Rileggere le spiegazioni della logica con le voci indicate a fianco, cominciando da G–K, le più tecniche.
 
 Tutte le discipline previste all'inizio hanno una mappa. Il lavoro che resta è soprattutto di revisione umana.

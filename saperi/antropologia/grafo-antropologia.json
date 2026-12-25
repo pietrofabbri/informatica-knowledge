@@ -2,7 +2,7 @@
  "mappa": "antropologia",
  "nome": "Antropologia",
  "codice": "ant",
- "versione": "0.3.1",
+ "versione": "0.3.2",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -109,7 +109,7 @@
     "cla:N3.2",
     "con:R1.1",
     "fil:J3.3",
-    "fil:Q1.4"
+    "eti:B2.1"
    ]
   },
   {
@@ -159,7 +159,7 @@
    "tipo": "metodo",
    "prove": "",
    "sostiene": [
-    "fil:Q1.4"
+    "eti:B2.1"
    ]
   },
   {

@@ -2,7 +2,7 @@
  "mappa": "informatica",
  "nome": "Informatica",
  "codice": "inf",
- "versione": "0.9.2",
+ "versione": "0.10.0",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -51620,7 +51620,7 @@
    ],
    "profondita": 4,
    "corrisponde": [
-    "fil:Q2.9"
+    "eti:F3.1"
    ],
    "richiede": [],
    "agganci": [],

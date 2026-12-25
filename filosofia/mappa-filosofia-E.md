@@ -20,7 +20,7 @@
 - **E2.1** Comte e il positivismo · [2] · ⟵ D2.7 · ▸ storia
 - **E2.2** Mill: utilità, libertà, induzione · [2] · ⟵ E2.1 · ▸ storia
 - **E2.3** Harriet Taylor Mill e i diritti delle donne · [2] · ⟵ E2.2 · ▸ storia
-- **E2.4** Darwin e la filosofia · [2] · ⟵ E2.1 · ▸ storia
+- **E2.4** Darwin e la filosofia · [2] · ⟵ E2.1 · ⟶ eti:B2.6 · ▸ storia
 - **E2.5** Humboldt: lingua e visione del mondo · [3] · ⟵ D3.1 · ≈ lin:B2.9 · ▸ storia
 - **E2.6** Dilthey: spiegare e comprendere · [2–3] · ⟵ E2.1 · ≈ psi:A5.4 · ▸ storia
 - **E2.7** Emerson e Thoreau: trascendentalismo · [2] · ⟵ D3.5 · ≈ con:S4.1 · ▸ storia

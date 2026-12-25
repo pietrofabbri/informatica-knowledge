@@ -2,7 +2,7 @@
  "mappa": "economia",
  "nome": "Economia",
  "codice": "eco",
- "versione": "0.3.1",
+ "versione": "0.3.2",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -144,7 +144,7 @@
    "prove": "",
    "sostiene": [
     "cla:V1.9",
-    "fil:R3.7",
+    "eti:Q1.2",
     "inf:S8.5",
     "psi:S2.3"
    ]
@@ -436,7 +436,7 @@
    "prove": "",
    "sostiene": [
     "con:V8.3",
-    "fil:R2.5",
+    "eti:N3.1",
     "inf:U6.1",
     "psi:P3.14"
    ]
@@ -1487,7 +1487,7 @@
    "prove": "",
    "sostiene": [
     "fil:E1.7",
-    "fil:R3.4",
+    "eti:Q1.1",
     "fil:T1.5"
    ]
   },

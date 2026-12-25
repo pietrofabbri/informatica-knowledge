@@ -11,7 +11,7 @@
 - **D1.3** Pronto soccorso, medico di base, guardia medica: dove andare · [1] · ⟵ D1.2 · ⟶ psi:U1.16 · ▸ pratica
 - **D1.4** Primo soccorso: allertare, proteggere, non improvvisare · [1] · ⟵ D1.1 · ⟶ con:S7.5, con:V1.6, psi:Q3.7 · ▸ pratica
 - **D1.5** Consenso informato: capire prima di firmare · [1–2] · ⟵ D1.1 · ▸ pratica
-- **D1.6** Relazione di cura e decisioni condivise · [1–2] · ⟵ D1.5 · ⟶ con:T9.7, fil:R1.2, lin:V3.3, psi:T1.8 · ▸ pratica
+- **D1.6** Relazione di cura e decisioni condivise · [1–2] · ⟵ D1.5 · ⟶ con:T9.7, eti:L1.2, lin:V3.3, psi:T1.8 · ▸ pratica
 - **D1.7** Parlare chiaro con chi sta male · [1] · ⟵ D1.5 · ⟶ lin:V3.3 · ▸ pratica
 - **D1.8** Determinanti sociali della salute · [2] · ⟵ C1.6, soc:A3.1 · ⟶ con:V8.7, fil:T3.5, ped:V2.4, psi:Q3.6 · ▸ pratica
 - **D1.9** Salute nel mondo: chi vive a lungo e chi no · [2] · ⟵ D1.8, geo:B3.1 · ⟶ psi:Q3.6 · ▸ pratica

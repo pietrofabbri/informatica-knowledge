@@ -37,7 +37,7 @@
 - **F3.1** Disposizioni anticipate di trattamento · [2] · ⟵ D1.5, dir:B2.1 · ⟶ fil:V2.9 · ▸ teoria
 - **F3.2** Accanimento, sospensione delle cure, sedazione palliativa · [2] · ⟵ F3.1, C3.6 · ▸ teoria
 - **F3.3** Suicidio assistito ed eutanasia: definizioni e leggi nel mondo · [2–3] · ⟵ F3.2 · ⟶ fil:V2.9 · ▸ teoria
-- **F3.4** Chi curare prima: triage e risorse scarse · [2–3] · ⟵ fil:R1.1 · ▸ teoria
+- **F3.4** Chi curare prima: triage e risorse scarse · [2–3] · ⟵ eti:L1.1 · ▸ teoria
 - **F3.5** Sperimentare su persone: comitati etici · [2] · ⟵ B3.3 · ⟶ psi:B5.4 · ▸ teoria
 - **F3.6** Animali nella ricerca · [2] · ⟵ B2.3 · ▸ teoria
 - **F3.7** Segreto, dati sanitari, genoma · [2] · ⟵ D1.5, dir:B2.4 · ▸ teoria

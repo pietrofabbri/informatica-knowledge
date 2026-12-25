@@ -18,7 +18,7 @@
 - **F1.9** Merleau-Ponty: il corpo che percepisce · [3] · ⟵ F1.2 · ▸ storia
 - **F1.10** Gadamer e Ricoeur: interpretare sé e i testi · [3] · ⟵ F1.4 · ▸ storia
 - **F1.11** Simone Weil: attenzione, forza, radici · [2] · ⟵ E1.7 · ≈ con:N5.4 · ▸ storia
-- **F1.12** Hannah Arendt: pensare, agire, banalità del male · [2] · ⟵ B3.7 · ≈ con:A6.10 · ⇄ psi:P4.10 · ▸ storia
+- **F1.12** Hannah Arendt: pensare, agire, banalità del male · [2] · ⟵ B3.7 · ⟶ eti:G2.6 · ≈ con:A6.10 · ⇄ psi:P4.10 · ▸ storia
 - **F1.13** María Zambrano: ragione poetica · [3] · ⟵ F1.4 · ≈ con:A6.11 · ▸ storia
 - **F1.14** Buber: io e tu · [2] · ⟵ F1.5 · ≈ con:N4.8, psi:O3.13 · ▸ storia
 - **F1.15** Levinas: il volto dell'altro · [3] · ⟵ F1.2 · ▸ storia

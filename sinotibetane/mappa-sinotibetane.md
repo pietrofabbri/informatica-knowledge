@@ -1,6 +1,6 @@
 # Mappa: Lingue sinotibetane. Documento madre
 
-**Versione:** 0.3.1 (solo conoscenza) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.3.2 (solo conoscenza) · **Data:** 25/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge>, cartella `sinotibetane/`. **Progetto generale:** `../PROGETTO.md`.
 
 ## Che cos'è
@@ -108,7 +108,7 @@ Una mappa delle lingue sinotibetane più studiate: cinese antico e classico, man
 
 ## Collegamenti con le altre mappe
 
-267 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
+267 collegamenti, contati il 25/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
 
 | Mappa | Serve o aiuta prima (⟵) | Si apre dopo (⟶) | Stesso tema (≈) | Tema vicino (⇄) |
 |---|---|---|---|---|
@@ -116,22 +116,23 @@ Una mappa delle lingue sinotibetane più studiate: cinese antico e classico, man
 | Studi contemplativi |  | 11 | 8 | 21 |
 | Sanscrito e pali | 5 |  | 4 | 23 |
 | Greco e latino |  |  |  | 18 |
-| Informatica |  |  | 2 | 14 |
 | Storia | 15 |  |  | 1 |
-| Filosofia |  | 2 | 3 | 9 |
+| Informatica |  |  | 2 | 14 |
+| Filosofia |  | 2 | 3 | 8 |
 | Logica |  |  | 1 | 5 |
 | Letteratura | 4 |  |  |  |
 | Geografia, Terra, clima | 3 |  |  | 1 |
 | Tecnica e vita pratica | 3 |  |  |  |
-| Teatro e danza | 2 |  |  | 1 |
 | Religioni | 3 |  |  |  |
+| Teatro e danza | 2 |  |  | 1 |
 | Archivi e biblioteche |  |  |  | 2 |
-| Psicologia |  |  |  | 2 |
 | Arte e immagine | 2 |  |  |  |
+| Psicologia |  |  |  | 2 |
 | Fonti e spirito critico |  |  |  | 1 |
-| Pedagogia |  |  |  | 1 |
-| Musica | 1 |  |  |  |
 | Antropologia |  |  |  | 1 |
+| Musica | 1 |  |  |  |
+| Etica |  |  |  | 1 |
+| Pedagogia |  |  |  | 1 |
 | Medicina | 1 |  |  |  |
 
 **Attenzione ai falsi amici.** Un carattere non è una parola (H1.1) e quasi mai un disegno (D1.8). "Radicale" in cinese è la chiave per cercare nel dizionario, non la radice di una parola (D1.2). "Antico" e "classico" non sono sinonimi (A1.5). "Dialetto" traduce male fangyan (A1.6). La particella le non è un passato (G1.1, G1.2).
@@ -167,6 +168,7 @@ Titoli, livelli e prerequisiti vengono in gran parte da conoscenza generale di C
 
 ## Registro modifiche
 
+- **v0.3.2 (25/12/2026)**: i legami con l'etica puntano alla nuova mappa `etica/`. Nodi e codici invariati.
 - **v0.3.1 (24/12/2026)**: controllo dei legami con le altre mappe; cambiati: 5 (tolti, spostati o ridimensionati da `≈` e `⟶` a `⇄`); tolti i prerequisiti già compresi in un altro. Nodi e codici invariati. Elenco: [`controlli/legami-2026-12-24.md`](../controlli/legami-2026-12-24.md).
 - **v0.3.0 (24/12/2026)**: 13 nodi nuovi in coda ai rami che avevano pochi argomenti, scelti rileggendo ogni ramo con meno di sei nodi e scartando ciò che la mappa, o un'altra, aveva già. Codici esistenti invariati.
 - **v0.2.0 (24/12/2026)**: tolti i rami V1, V2 e quattro percorsi di V3 (21 nodi). L'area V si chiama ora "Confronti". Collegamenti che ora hanno un verso (`⟶`, aiuta a capire) verso altre mappe principali; livelli intesi come difficoltà. Codici tolti in `../id-ritirati.json`.

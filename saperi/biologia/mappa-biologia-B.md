@@ -8,13 +8,13 @@
 ## B1 Come cambia la vita
 - **B1.1** Prove dell'evoluzione · [1] · ⟵ geo:A1.5, B1.2, geo:A1.8 · ⟶ fil:E2.4, psi:A2.8 · ▸ teoria
 - **B1.2** Darwin e Wallace: come nacque l'idea · [1] · ⟵ A3.1 · ▸ teoria
-- **B1.3** "Il più forte" e altri fraintendimenti · [1–2] · ⟵ B1.4 · ⟶ fil:Q1.6 · ▸ teoria
-- **B1.4** Selezione naturale, deriva, adattamento · [1–2] · ⟵ B1.1 · ⟶ fil:P3.5, fil:Q1.6, inf:O8.1, psi:A4.7 · ▸ teoria
+- **B1.3** "Il più forte" e altri fraintendimenti · [1–2] · ⟵ B1.4 · ⟶ eti:B2.6 · ▸ teoria
+- **B1.4** Selezione naturale, deriva, adattamento · [1–2] · ⟵ B1.1 · ⟶ fil:P3.5, eti:B2.6, inf:O8.1, psi:A4.7 · ▸ teoria
 - **B1.5** Come nasce una specie · [2] · ⟵ B1.4 · ▸ teoria
 - **B1.6** Selezione sessuale · [2] · ⟵ B1.4 · ⟶ psi:A4.7 · ▸ teoria
 - **B1.7** Genetica di popolazione · [2–3] · ⟵ B1.4, A2.5 · ⟶ psi:D1.11 · ▸ teoria
 - **B1.8** Alberi della vita: parentela e antenati comuni · [2] · ⟵ B1.5 · ⟶ inf:S2.5.1, lin:C3.8, lin:N2.7 · ▸ teoria
-- **B1.9** Cooperare tra parenti e tra estranei · [2–3] · ⟵ B1.10, C2.4 · ⟶ fil:Q3.1, psi:P3.14, psi:P5.2 · ▸ teoria
+- **B1.9** Cooperare tra parenti e tra estranei · [2–3] · ⟵ B1.10, C2.4 · ⟶ eti:G1.1, psi:P3.14, psi:P5.2 · ▸ teoria
 - **B1.10** Evolvere insieme: ospiti, parassiti, geni e cultura · [2–3] · ⟵ B1.4 · ▸ teoria
 - **B1.11** Origine della vita: ipotesi · [2–3] · ⟵ B1.8, chi:B2.7 · ▸ teoria
 - **B1.12** Grandi transizioni: dalla cellula alla società · [3] · ⟵ B1.8 · ▸ teoria

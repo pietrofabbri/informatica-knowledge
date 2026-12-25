@@ -10,7 +10,7 @@
 - **A1.2** Scarsità, scelta, costo opportunità · [1] · ⟵ A1.1 · ⟶ psi:I4.1, psi:I4.4 · ▸ teoria
 - **A1.3** Ragionare al margine: un'unità in più · [2] · ⟵ A1.2 · ⟶ inf:U5.4 · ▸ teoria
 - **A1.4** Lavoro che nessuno paga · [1–2] · ⟵ A1.2 · ▸ teoria
-- **A1.5** Domanda, offerta, prezzo · [1–2] · ⟵ A1.2 · ⟶ cla:V1.9, fil:R3.7, inf:S8.5, psi:S2.3 · ▸ teoria
+- **A1.5** Domanda, offerta, prezzo · [1–2] · ⟵ A1.2 · ⟶ cla:V1.9, eti:Q1.2, inf:S8.5, psi:S2.3 · ▸ teoria
 - **A1.6** Quanto cambia la domanda se cambia il prezzo · [2] · ⟵ A1.5 · ⟶ psi:S2.3 · ▸ teoria
 - **A1.7** Concorrenza, monopolio, piattaforme · [2] · ⟵ A1.5 · ⟶ inf:V5.1 · ▸ teoria
 - **A1.8** Perché conviene scambiare: vantaggi comparati · [2] · ⟵ A1.5 · ▸ teoria
@@ -24,7 +24,7 @@
 - **A2.1** Incentivi · [1–2] · ⟵ A1.2 · ⟶ psi:I4.10, psi:L1.6 · ▸ teoria
 - **A2.2** Informazione asimmetrica: chi sa di più · [2–3] · ⟵ A2.1 · ▸ teoria
 - **A2.3** Spinte gentili: aiutare o manipolare? · [2] · ⟵ A2.2 · ⟶ psi:I4.10 · ▸ teoria
-- **A2.4** Beni comuni, beni pubblici, esternalità · [1–2] · ⟵ A2.1 · ⟶ con:V8.3, fil:R2.5, inf:U6.1, psi:P3.14 · ▸ teoria
+- **A2.4** Beni comuni, beni pubblici, esternalità · [1–2] · ⟵ A2.1 · ⟶ con:V8.3, eti:N3.1, inf:U6.1, psi:P3.14 · ▸ teoria
 - **A2.5** Ostrom: governare insieme un bene comune · [2] · ⟵ A2.4 · ⟶ con:V8.3 · ▸ teoria
 - **A2.6** A che cosa servono le tasse · [1] · ⟵ A2.4 · ▸ teoria
 - **A2.7** Costi ed effetti di un servizio pubblico · [2–3] · ⟵ A2.6 · ⟶ con:U10.8, ped:Q2.5, psi:S2.6 · ▸ teoria

@@ -25,7 +25,7 @@
 - **A2.3** Chi decide a scuola: collegio, consiglio, famiglie · [2] · ⟵ A2.2, A2.1 · ▸ teoria
 - **A2.4** Curricolo, competenze, Indicazioni nazionali · [2–3] · ⟵ A1.2 · ⇄ S3.4, Q3.2, T3.8, U1.7 · ▸ teoria
 - **A2.5** Competenza: una parola discussa · [2–3] · ⟵ A2.4 · ⇄ Q3.2 · ▸ teoria
-- **A2.6** Inclusione: dalle classi speciali alla scuola di tutti · [2] · ⟵ A1.2 · ⇄ S3.4, fil:R1.11, psi:R3.1, psi:R3.11 · ▸ teoria
+- **A2.6** Inclusione: dalle classi speciali alla scuola di tutti · [2] · ⟵ A1.2 · ⇄ S3.4, eti:L4.2, psi:R3.1, psi:R3.11 · ▸ teoria
 - **A2.7** Piani personalizzati: a che cosa servono · [2] · ⟵ A2.6 · ⇄ psi:R3.11 · ▸ teoria
 - **A2.8** Progettare per tutti fin dall'inizio · [2–3] · ⟵ A2.6, H2.5 · ⇄ psi:R3.1 · ▸ teoria
 - **A2.9** Chi lascia la scuola · [2] · ⟵ A2.2 · ⇄ psi:R2.8 · ▸ teoria

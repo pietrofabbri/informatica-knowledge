@@ -1,6 +1,6 @@
 # Mappa della pedagogia: documento madre
 
-**Versione:** 0.2.1 (prima stesura) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.2.2 (prima stesura) · **Data:** 25/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Codice:** `ped` · **Repository:** <https://github.com/pietrofabbri/informatica-knowledge>, cartella `pedagogia/`. **Progetto generale:** `../PROGETTO.md`.
 
 ## Che cos'è
@@ -113,6 +113,7 @@ Politiche e sistemi scolastici (Q) e professione docente (P) attraversano più s
 
 ## Registro modifiche
 
+- **v0.2.2 (25/12/2026)**: i legami con l'etica puntano alla nuova mappa `etica/`. Nodi e codici invariati.
 - **v0.2.1 (24/12/2026)**: controllo dei legami con le altre mappe; cambiati: 7 (tolti, spostati o ridimensionati da `≈` e `⟶` a `⇄`); tolti i prerequisiti già compresi in un altro. Nodi e codici invariati. Elenco: [`controlli/legami-2026-12-24.md`](../controlli/legami-2026-12-24.md).
 - **v0.2.0 (24/12/2026)**: da sapere di supporto (38 nodi) a mappa principale, su richiesta dell'autore: 532 nodi, 17 giudizi sulle prove con fonte. Raccoglie, come conoscenza, le didattiche tolte dalle altre mappe.
 - **v0.1.0 (24/12/2026)**: piccola mappa di supporto, due aree.

@@ -11,7 +11,7 @@
 - **B1.3** Povertà assoluta e relativa · [2] · ⟵ B1.2 · ⟶ fil:T1.3, ped:O1.9 · ▸ teoria
 - **B1.4** Reddito e felicità: che cosa dicono i dati · [2] · ⟵ B1.2 · ⟶ psi:K4.2, psi:S2.2 · ▸ teoria
 - **B1.5** Crisi economiche: 1929, 2008 · [2] · ⟵ A3.4 · ⟶ inf:S8.2 · ▸ teoria
-- **B1.6** Capitalismo, socialismo, economie miste · [2] · ⟵ A3.2 · ⟶ fil:E1.7, fil:R3.4, fil:T1.5 · ▸ teoria
+- **B1.6** Capitalismo, socialismo, economie miste · [2] · ⟵ A3.2 · ⟶ fil:E1.7, eti:Q1.1, fil:T1.5 · ▸ teoria
 - **B1.7** Stato sociale: nascita e modelli · [2] · ⟵ B1.6 · ⟶ psi:Q3.6 · ▸ teoria
 - **B1.8** Globalizzazione: catene di produzione · [2] · ⟵ A1.8, geo:B3.5 · ⟶ inf:U5.6 · ▸ teoria
 - **B1.9** Crescita: perché alcuni paesi sono ricchi · [2–3] · ⟵ B1.1 · ▸ teoria

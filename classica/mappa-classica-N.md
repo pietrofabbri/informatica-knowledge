@@ -10,7 +10,7 @@
 - **N1.1** Teatro e città: le Dionisie · [1–2] · ⟵ M1.2, S2.4 · ▸ storia
 - **N1.2** Struttura di una tragedia; il coro · [1–2] · ⟵ N1.1 · ▸ storia
 - **N1.3** Eschilo: Persiani, Orestea · [2] · ⟵ N1.2 · ▸ storia
-- **N1.4** Sofocle: Antigone, Edipo re · [2] · ⟵ N1.3 · ⇄ fil:Q2.11 · ▸ storia
+- **N1.4** Sofocle: Antigone, Edipo re · [2] · ⟵ N1.3 · ⇄ eti:F3.3 · ▸ storia
 - **N1.5** Euripide: Medea, Troiane, Baccanti · [2] · ⟵ N1.4 · ▸ storia
 - **N1.6** Catarsi: che cosa voleva dire Aristotele · [2–3] · ⟵ N1.2 · ≈ fil:B3.8 · ▸ storia
 - **N1.7** Attori, maschere, macchine, musica · [2] · ⟵ N1.1 · ▸ storia
@@ -28,7 +28,7 @@
 - **N3.1** Erodoto: indagare e raccontare · [1–2] · ⟵ M1.1, S2.5 · ▸ storia
 - **N3.2** Lo sguardo di Erodoto sugli altri · [2] · ⟵ N3.1 · ⇄ fil:J3.2 · ▸ storia
 - **N3.3** Tucidide: cause, potere, natura umana · [2] · ⟵ N3.1 · ⇄ fil:P3.11 · ▸ storia
-- **N3.4** I discorsi in Tucidide; il dialogo dei Melii · [2] · ⟵ N3.3 · ⇄ fil:R3.2 · ▸ storia
+- **N3.4** I discorsi in Tucidide; il dialogo dei Melii · [2] · ⟵ N3.3 · ⇄ eti:P2.1 · ▸ storia
 - **N3.5** Senofonte · [2] · ⟵ N3.4 · ▸ storia
 - **N3.6** Come lavora uno storico antico: fonti, verità, stile · [2–3] · ⟵ N3.3 · ⇄ fil:P3.11 · ▸ storia
 

@@ -2,7 +2,7 @@
  "mappa": "sanscrito",
  "nome": "Sanscrito e pali",
  "codice": "san",
- "versione": "0.3.1",
+ "versione": "0.3.2",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -4568,7 +4568,7 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "fil:Q2.11"
+    "eti:F3.3"
    ],
    "tipo": "storia",
    "prove": "",

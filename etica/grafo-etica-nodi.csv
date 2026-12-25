@@ -1,0 +1,321 @@
+id,area,titolo,liv_min,liv_max,profondita,prerequisiti_diretti
+A1.1,A,Che cosa fa chi si occupa di etica,1,1,0,
+A1.2,A,"Etica e morale: due parole, un confine mobile",1,1,1,A1.1
+A1.3,A,"Descrivere, prescrivere, analizzare: i tre livelli",1,2,1,A1.1
+A1.4,A,Etica applicata: dai principi ai casi,1,2,2,A1.3
+A1.5,A,Domande morali e domande di gusto,1,1,1,A1.1
+A2.1,A,Etica e diritto: legale non vuol dire giusto,1,1,1,A1.1
+A2.2,A,"Etica e costume: buone maniere, usanze, tabù",1,1,1,A1.1
+A2.3,A,Etica e religione: serve Dio per essere buoni?,1,2,1,A1.1
+A2.4,A,Il dilemma di Eutifrone: bene perché voluto o voluto perché bene?,2,2,2,A2.3
+A2.5,A,Etica e interesse: conviene essere onesti?,1,2,1,A1.1
+A2.6,A,Etica professionale e codici deontologici,1,2,2,A2.1
+A3.1,A,"Bene, giusto, dovere: tre parole, tre domande",1,2,1,A1.1
+A3.2,A,Valore in sé e valore come mezzo,1,2,2,A3.1
+A3.3,A,"Diritti e doveri: due facce, non sempre",1,2,2,A3.1
+A3.4,A,Dignità: che cosa si intende,1,2,2,A3.1
+A3.5,A,Autonomia: decidere per sé,1,2,2,A3.1
+A3.6,A,"Rispetto: per le persone, per le opinioni",1,2,3,A3.4
+A3.7,A,"Parole che descrivono e giudicano insieme: crudele, leale, vile",2,3,2,A3.1
+A3.8,A,Beni che non si possono misurare con lo stesso metro,2,3,3,A3.2
+A4.1,A,Dare ragioni invece che opinioni,1,1,2,A1.5
+A4.2,A,La regola d'oro e i suoi limiti,1,1,3,A4.1
+A4.3,A,"Coerenza: casi simili, giudizi simili",1,2,3,A4.1
+A4.4,A,Esperimenti mentali morali,1,2,3,A4.1
+A4.5,A,Equilibrio riflessivo: aggiustare principi e giudizi,2,3,4,A4.3
+A4.6,A,Fatti che servono prima di giudicare,1,2,3,A4.1
+A4.7,A,Decidere quando non si sa quale teoria sia giusta,3,3,5,A4.5
+A4.8,A,"Errori frequenti: natura, tradizione, maggioranza",1,2,3,A4.1
+A4.9,A,Moralismo e indignazione,2,2,3,A4.1
+B1.1,B,Fatti e valori: dall'è al deve,1,2,2,A1.3
+B1.2,B,I giudizi morali possono essere veri?,2,3,3,B1.1
+B1.3,B,"Realismo, costruttivismo, espressivismo, errore",3,3,4,B1.2
+B1.4,B,Naturalismo morale: il bene come fatto del mondo,3,3,5,B1.3
+B1.5,B,La domanda aperta di Moore,3,3,6,B1.4
+B1.6,B,L'argomento della stranezza: Mackie e l'errore,3,3,5,B1.3
+B1.7,B,Espressivismo e il problema di Frege-Geach,4,4,5,B1.3
+B1.8,B,Fatti morali e fatti naturali: la sopravvenienza,3,4,5,B1.3
+B2.1,B,Relativismo morale,1,2,3,B1.1
+B2.2,B,"Culture diverse, morali diverse? Che cosa cambia davvero",2,2,4,B2.1
+B2.3,B,Tolleranza: segue dal relativismo?,2,2,4,B2.1
+B2.4,B,Che cosa prova un disaccordo morale,2,3,4,B2.1
+B2.5,B,Il progresso morale esiste?,2,2,4,B2.1
+B2.6,B,Evoluzione e morale,2,2,3,B1.1
+B3.1,B,Perché essere morali?,1,2,3,B1.1
+B3.2,B,Ragion pratica: dai fini ai mezzi,2,3,4,B3.1
+B3.3,B,Sapere che è giusto basta a muoverci?,3,3,4,B3.1
+B3.4,B,Ragioni interne ed esterne (Williams),3,3,5,B3.3
+B3.5,B,"Che cosa hanno in comune ragioni, doveri, valori",4,4,5,B1.3
+B3.6,B,Principi categorici e ipotetici,2,2,4,B3.1
+B4.1,B,Intuizioni morali e ragionamento,2,2,3,B1.1
+B4.2,B,Sviluppo morale: che cosa vuol dire maturare,2,2,3,B1.1
+B4.3,B,Esperti di morale: si può delegare un giudizio?,2,3,4,B4.1
+B4.4,B,Scetticismo morale,3,3,4,B4.1
+B4.5,B,Conoscenza morale ed emozioni,2,3,4,B4.1
+C1.1,C,Conseguenze: massimizzare il bene,1,2,3,B1.1
+C1.2,C,Bentham: contare piaceri e dolori,1,2,4,C1.1
+C1.3,C,Mill: qualità dei piaceri e libertà,2,2,5,C1.2
+C1.4,C,"Che cosa massimizzare: piacere, preferenze, benessere",2,2,4,C1.1
+C1.5,C,La macchina dell'esperienza (Nozick),2,2,5,C1.4
+C1.6,C,Utilitarismo prima e dopo Bentham,2,3,5,C1.2
+C2.1,C,Atti o regole: due modi di guardare alle conseguenze,2,2,4,C1.1
+C2.2,C,Conseguenze attese e conseguenze reali,2,2,4,C1.1
+C2.3,C,Fare abbastanza invece del massimo,2,3,4,C1.1
+C2.4,C,Dare priorità a chi sta peggio,2,3,5,C1.4
+C2.5,C,Popolazioni future e conclusione ripugnante,3,3,5,C1.4
+C3.1,C,Sacrificare uno per molti,1,2,4,C1.1
+C3.2,C,Chiede troppo?,2,2,5,C3.1
+C3.3,C,L'integrità di chi agisce (Williams),2,3,5,C3.1
+C3.4,C,Il mostro dell'utilità e la distribuzione,2,3,5,C3.1
+C3.5,C,Si possono prevedere e confrontare gli effetti?,2,2,5,C3.1
+C3.6,C,Altruismo efficace: usi e critiche,2,2,4,C1.1
+D1.1,D,La volontà buona e il dovere,2,2,5,B3.6
+D1.2,D,Universalizzare: e se lo facessero tutti?,2,2,6,D1.1
+D1.3,D,"Le persone come fini, mai solo come mezzi",2,2,6,D1.1
+D1.4,D,Doveri perfetti e imperfetti,2,2,7,D1.2
+D1.5,D,Mentire all'assassino alla porta,2,2,7,D1.2
+D1.6,D,Doveri e principi: Kant oggi,2,2,6,D1.1
+D1.7,D,"Kant dopo le critiche: Hegel, Schopenhauer, i pregiudizi di Kant",3,3,7,D1.6
+D2.1,D,Ross: doveri che valgono fino a prova contraria,2,3,7,D1.6
+D2.2,D,Pluralismo dei valori,2,3,8,D2.1
+D2.3,D,Fare e lasciar accadere,2,2,7,D1.6
+D2.4,D,Intenzioni ed effetti collaterali,2,2,8,D2.3
+D2.5,D,La gente giudica più intenzionali gli effetti dannosi?,2,3,9,D2.4
+D2.6,D,Principi o casi? Generalismo e particolarismo,3,3,8,D2.1
+D2.7,D,Diritti come limiti: ciò che non si può fare a nessuno,2,2,7,D1.3
+D2.8,D,Legge naturale: il bene scritto nella natura umana,2,3,7,D1.6
+D3.1,D,"Obbligatorio, permesso, vietato, eroico",2,2,7,D1.6
+D3.2,D,Dovere implica potere?,2,3,7,D1.6
+D3.3,D,Doveri verso sé stessi,2,2,8,D1.4
+D3.4,D,"Doveri speciali: figli, amici, concittadini",2,2,7,D1.6
+D3.5,D,Obiezione di coscienza,2,2,7,D1.6
+E1.1,E,Virtù e carattere,2,2,3,B1.1
+E1.2,E,Il giusto mezzo: né troppo né troppo poco,2,2,4,E1.1
+E1.3,E,Saggezza pratica: vedere che cosa conta qui,2,2,5,E1.2
+E1.4,E,"Diventare virtuosi: abitudine, esempio, pratica",2,2,5,E1.2
+E1.5,E,Unità delle virtù: si può essere coraggiosi e malvagi?,2,3,6,E1.3
+E1.6,E,"Vizi: avarizia, invidia, crudeltà",2,2,5,E1.2
+E1.7,E,Umiltà e modestia,2,2,5,E1.2
+E1.8,E,Carattere o situazione? La sfida della psicologia,2,3,4,E1.1
+E1.9,E,Obiezioni: le virtù dicono che cosa fare?,2,3,4,E1.1
+E2.1,E,Cura: l'etica delle relazioni,2,2,4,E1.1
+E2.2,E,"Accorgersi, farsi carico, prestare cura, ricevere cura",2,2,5,E2.1
+E2.3,E,Voce della cura e voce della giustizia,2,2,5,E2.1
+E2.4,E,Dipendenza e vulnerabilità,2,2,5,E2.1
+E2.5,E,"Critiche: cura, sacrificio, sfruttamento",2,2,6,E2.2
+E3.1,E,Chi parla quando si dice «l'uomo»?,2,2,5,E2.1
+E3.2,E,Oppressione e privilegio come problemi morali,2,2,6,E3.1
+E3.3,E,Autonomia nelle relazioni,2,3,3,A3.5
+F1.1,F,Morale come patto conveniente: da Hobbes a Gauthier,2,2,4,B3.1
+F1.2,F,Contrattualismo: regole che nessuno può rifiutare,3,3,5,F1.1
+F1.3,F,Il velo d'ignoranza,2,2,5,F1.1
+F1.4,F,Etica del discorso: norme che tutti gli interessati accetterebbero,3,3,6,F1.2
+F1.5,F,Reciprocità e giochi: perché cooperare,2,2,5,F1.1
+F2.1,F,Tre teorie a confronto,2,2,7,C1.1 D1.6 E1.1
+F2.2,F,Che cosa si chiede a una teoria morale,2,3,8,F2.1
+F2.3,F,"Contro la teoria: Williams, MacIntyre, Anscombe",3,3,9,F2.2
+F2.4,F,Teorie miste e convergenze,3,4,8,F2.1
+F3.1,F,Il carrello ferroviario,1,1,4,C1.1
+F3.2,F,Spingere l'uomo dal ponte,1,2,5,F3.1
+F3.3,F,Dilemmi morali: tragedie senza via d'uscita,2,2,8,F2.1
+F3.4,F,Sporcarsi le mani,2,2,9,F3.3
+F3.5,F,La bomba a orologeria e la tortura,2,2,10,F3.4
+F3.6,F,Chi studia etica si comporta meglio?,2,2,8,F2.1
+G1.1,G,"Egoismo, altruismo, empatia",1,2,4,B3.1
+G1.2,G,"Compassione: emozione, motivo o virtù?",2,2,5,G1.1
+G1.3,G,Limiti dell'empatia,2,2,6,G1.2
+G1.4,G,"Colpa, rimorso, vergogna",2,2,5,G1.1
+G1.5,G,"Risentimento, indignazione, gratitudine",2,2,6,G1.4
+G1.6,G,"Debolezza della volontà: so che è meglio, ma non lo faccio",3,3,5,B3.3
+G1.7,G,Elevazione morale e modelli da ammirare,2,2,5,G1.1
+G2.1,G,Che cosa si intende per coscienza morale,2,2,4,B4.1
+G2.2,G,Integrità e identità morale,2,2,5,G2.1
+G2.3,G,Autoinganno e razionalizzazioni,2,2,5,G2.1
+G2.4,G,Coraggio civile e obbedienza,2,2,5,G2.1
+G2.5,G,La banalità del male (Arendt),2,2,6,G2.4
+G2.6,G,Male: spiegarlo senza giustificarlo,2,2,7,G2.5
+G3.1,G,Quando siamo responsabili,1,2,3,B1.1
+G3.2,G,Fortuna morale,2,2,4,G3.1
+G3.3,G,Ignoranza: quando scusa e quando no,2,2,4,G3.1
+G3.4,G,Responsabilità collettiva,2,3,4,G3.1
+G3.5,G,Colpe del passato: rispondere per ciò che fecero altri,2,3,5,G3.4
+G3.6,G,Complicità: contribuire senza volerlo,2,3,5,G3.4
+G3.7,G,Biasimo e punizione: a che servono,2,2,4,G3.1
+H1.1,H,"Sincerità, lealtà, promesse",1,1,3,A4.1
+H1.2,H,Che cos'è mentire,1,2,4,H1.1
+H1.3,H,Bugie pietose,1,1,5,H1.2
+H1.4,H,Segreti e confidenze,1,2,4,H1.1
+H1.5,H,Ipocrisia: predicare bene,2,2,5,H1.2
+H1.6,H,Manipolare: tra persuadere e costringere,2,2,5,H1.2
+H2.1,H,"Parzialità: amici, famiglia, estranei",2,2,7,D1.6
+H2.2,H,Amicizia,2,2,8,H2.1
+H2.3,H,Amore e rispetto della libertà dell'altro,2,2,9,H2.2
+H2.4,H,"Che cosa devono i genitori ai figli, e i figli ai genitori",2,2,8,D3.4
+H2.5,H,Diritti dei bambini,2,2,9,H2.4
+H2.6,H,Etica del sesso: consenso e rispetto,2,2,10,H2.3
+H2.7,H,Fiducia: esporsi agli altri,2,2,4,H1.1
+H3.1,H,Perdono,2,2,6,G1.4
+H3.2,H,Scusarsi davvero,2,2,7,H3.1
+H3.3,H,Riparare,2,2,8,H3.2
+H3.4,H,Vendetta,2,2,7,H3.1
+H3.5,H,Imperdonabile?,2,3,7,H3.1
+I1.1,I,Che cosa rende buona una vita,1,2,3,A3.2
+I1.2,I,Felicità e moralità: possono scontrarsi?,2,2,4,I1.1
+I1.3,I,Senso della vita e valore morale,2,2,4,I1.1
+I1.4,I,Santi morali: essere troppo buoni?,2,3,5,I1.2
+I1.5,I,Perfezionismo: sviluppare le proprie capacità,2,3,4,I1.1
+I1.6,I,Capacità: che cosa una persona può davvero fare ed essere,2,2,4,I1.1
+I2.1,I,"Esercizi antichi: esame serale, distinguere ciò che dipende da noi",2,2,6,E1.4
+I2.2,I,"Etica prima, durante o dopo una pratica interiore?",2,2,6,E1.4
+I2.3,I,Attenzione come atto morale: Weil e Murdoch,2,3,5,E2.1
+I2.4,I,"Consumi, sobrietà, stile di vita",2,2,6,G3.6
+J1.1,J,Socrate: una vita senza esame,1,2,1,A1.1
+J1.2,J,Platone: giustizia come armonia,2,2,2,J1.1
+J1.3,J,Aristotele: la felicità come attività,2,2,3,J1.2
+J1.4,J,Epicuro: piacere misurato,1,2,2,J1.1
+J1.5,J,Stoici: solo la virtù è un bene,2,2,2,J1.1
+J1.6,J,Cinici: vivere secondo natura contro le convenzioni,1,2,2,J1.1
+J2.1,J,Agostino: ordine dell'amore,2,2,3,J1.2
+J2.2,J,Tommaso d'Aquino: virtù e legge,2,3,4,J1.3
+J2.3,J,Machiavelli: la politica ha una sua morale?,2,2,4,J1.3
+J2.4,J,Montaigne: contro la crudeltà e la presunzione,2,2,5,J2.3
+J2.5,J,Spinoza: capire gli affetti,3,3,3,J1.5
+J3.1,J,Hobbes: pace e paura,2,2,5,J2.3
+J3.2,J,"Hutcheson, Hume, Smith: il senso morale",2,2,6,J3.1
+J3.3,J,Rousseau: naturalmente buoni?,2,2,6,J3.1
+J3.4,J,Nietzsche: da dove vengono i nostri valori?,2,3,6,D1.1
+J3.5,J,Mary Wollstonecraft e i diritti delle donne,2,2,7,J3.3
+J4.1,J,Esistenzialismo: condannati a scegliere,2,2,7,J3.4
+J4.2,J,Levinas: il volto dell'altro,3,3,8,J4.1
+J4.3,J,"Moore, Ross, Ayer, Hare: l'etica analitica",3,3,7,B1.5
+J4.4,J,"Ritorno alla pratica: Singer, Thomson, Foot",3,3,8,J4.3
+J4.5,J,Hans Jonas e il principio responsabilità,2,2,7,D1.6
+K1.1,K,"Confucio: umanità, riti, modelli",2,2,4,E1.1
+K1.2,K,Mencio e Xunzi: la natura umana è buona?,2,2,5,K1.1
+K1.3,K,Moisti: cura imparziale,2,2,5,K1.1
+K1.4,K,Etica taoista: non forzare,2,2,5,K1.1
+K1.5,K,Dharma: doveri secondo la posizione e doveri comuni,2,2,4,E1.1
+K1.6,K,Ahiṃsā: non nuocere,2,2,5,K1.5
+K1.7,K,"Etica buddhista: intenzione, precetti, compassione",2,2,6,K1.6
+K2.1,K,"Etica ebraica: comandamenti, giustizia, discussione",2,2,2,A2.3
+K2.2,K,Etica cristiana: amore del prossimo e coscienza,1,2,2,A2.3
+K2.3,K,"Etica islamica: intenzione, giustizia, misericordia",2,2,2,A2.3
+K3.1,K,Ubuntu: persona attraverso altre persone,1,2,1,A1.1
+K3.2,K,Buen vivir: vivere bene con la terra,2,2,2,K3.1
+K3.3,K,Le sette generazioni e altre etiche indigene della terra,2,2,3,K3.2
+K3.4,K,Esiste un'etica comune a tutti i popoli?,2,2,5,B2.2
+K3.5,K,Confrontare etiche lontane senza tradirle,2,3,7,K1.7
+L1.1,L,"Bioetica: autonomia, beneficenza, giustizia",2,2,8,F2.1
+L1.2,L,Consenso informato,1,2,3,A3.5
+L1.3,L,Paternalismo: decidere per il bene dell'altro,2,2,4,L1.2
+L1.4,L,Segreto professionale e dovere di proteggere,2,2,4,L1.2
+L1.5,L,"Capacità di decidere: demenza, disturbi mentali, urgenza",2,3,4,L1.2
+L1.6,L,Dire la verità al malato,2,2,4,L1.2
+L2.1,L,Aborto: gli argomenti,2,2,9,L1.1
+L2.2,L,Quando comincia a contare una vita?,2,2,10,L2.1
+L2.3,L,Il violinista di Thomson,2,2,10,L2.1
+L2.4,L,Fecondazione assistita ed embrioni,2,2,11,L2.2
+L2.5,L,Gravidanza per altri,2,2,12,L2.4
+L2.6,L,Scegliere i figli: test genetici e disabilità,2,3,11,L2.2
+L2.7,L,Il problema della non identità,3,3,12,L2.6
+L3.1,L,"Fine vita: accompagnare, sospendere, aiutare a morire",2,2,4,L1.2
+L3.2,L,Accanimento e proporzionalità delle cure,2,2,5,L3.1
+L3.3,L,Disposizioni anticipate: decidere ora per allora,2,2,5,L3.1
+L3.4,L,"Donazione, trapianti, risorse scarse",2,2,9,L1.1
+L3.5,L,Scegliere chi curare in emergenza,2,2,10,L3.4
+L3.6,L,Vendere un rene,2,2,10,L3.4
+L3.7,L,"Vaccini, quarantene, salute di tutti",2,2,9,L1.1
+L4.1,L,Riduzione del danno,2,2,4,C1.1
+L4.2,L,Neurodiversità e disabilità: differenza o mancanza?,2,2,9,L1.1
+L4.3,L,Interventi educativi e consenso dei bambini,2,3,4,L1.2
+L4.4,L,"Contenzione, ricoveri, cure senza consenso",2,3,5,L1.5
+M1.1,M,"Norimberga, Helsinki, Belmont: come sono nate le regole",1,2,4,L1.2
+M1.2,M,Tuskegee e altri abusi,1,2,5,M1.1
+M1.3,M,Sorteggiare i malati: quando è lecito,2,3,5,M1.1
+M1.4,M,Ricerca nei paesi poveri,2,3,6,M1.3
+M1.5,M,"Onestà nella ricerca: dati inventati, plagio, autori fantasma",1,2,5,M1.1
+M1.6,M,Conoscenze pericolose e doppio uso,2,3,6,M1.5
+M2.1,M,Modificare il genoma umano,2,2,9,L1.1
+M2.2,M,Potenziare corpo e mente,2,2,10,M2.1
+M2.3,M,Eugenetica: storia e avvertimenti,2,2,10,M2.1
+M2.4,M,Clonare,2,2,10,M2.1
+M2.5,M,Cellule staminali e organoidi,2,3,11,L2.2
+M2.6,M,Organismi modificati e agricoltura,2,2,10,M2.1
+M2.7,M,Dati genetici: di chi sono?,2,2,10,M2.1
+M3.1,M,Neurotecnologie e privacy della mente,2,3,11,M2.2
+M3.2,M,"Droghe, psichedelici, stati alterati: domande etiche",2,2,11,M2.2
+N1.1,N,Che cosa dobbiamo agli animali?,1,2,3,B1.1
+N1.2,N,Chi sente? Dai mammiferi agli insetti,2,2,4,N1.1
+N1.3,N,Mangiare animali,1,2,4,N1.1
+N1.4,N,Esperimenti sugli animali,2,2,4,N1.1
+N1.5,N,"Animali da compagnia, zoo, animali selvatici",1,2,4,N1.1
+N1.6,N,Animali e attenzione reciproca,2,2,4,N1.1
+N1.7,N,Diritti legali per animali e fiumi,2,3,4,N1.1
+N2.1,N,La natura ha valore in sé?,1,2,3,B1.1
+N2.2,N,Ecologia profonda e altre etiche ambientali,2,2,4,N2.1
+N2.3,N,Vite singole o specie ed ecosistemi?,2,3,5,N2.2
+N2.4,N,Principio di precauzione,2,2,4,N2.1
+N2.5,N,Restaurare la natura,2,2,4,N2.1
+N3.1,N,Clima e giustizia tra generazioni,1,2,4,N2.1
+N3.2,N,Che cosa dobbiamo a chi non è ancora nato?,2,2,5,N3.1
+N3.3,N,Quanto vale il futuro: scontare i danni lontani,3,3,6,N3.2
+N3.4,N,Rischi per l'intera umanità,2,3,6,N3.2
+N3.5,N,Fare figli in un mondo che si scalda,2,2,5,N3.1
+O1.1,O,Dare a ciascuno il suo: ma che cosa è suo?,1,2,2,A3.1
+O1.2,O,Uguaglianza: di che cosa?,2,2,3,O1.1
+O1.3,O,Rawls: libertà e principio di differenza,2,2,6,F1.3
+O1.4,O,Nozick: conta come si è ottenuto,2,2,7,O1.3
+O1.5,O,Merito e fortuna,2,2,3,O1.1
+O1.6,O,Pari opportunità e azioni positive,2,2,4,O1.2
+O1.7,O,Discriminare: che cosa c'è di sbagliato,2,2,4,O1.2
+O2.1,O,Diritti umani: su che cosa poggiano,2,2,3,A3.3
+O2.2,O,"Diritti contro lo Stato, diritti a qualcosa",2,2,4,O2.1
+O2.3,O,Libertà di parola e parole che feriscono,2,2,4,O2.1
+O2.4,O,Privacy: perché avere qualcosa di non visto,2,2,4,O2.1
+O2.5,O,Riconoscimento: non solo distribuire,2,3,4,O1.2
+O3.1,O,Aiutare chi è lontano: quanto dobbiamo dare?,1,2,4,C1.1
+O3.2,O,Giustizia globale: abbiamo doveri oltre i confini?,2,2,5,O3.1
+O3.3,O,Migrazioni e frontiere,2,2,6,O3.2
+O3.4,O,Colonialismo: torti ed eredità,2,2,6,G3.5
+P1.1,P,"Pena, pena di morte, carcere",2,2,3,O1.1
+P1.2,P,Retribuzione o prevenzione,2,2,4,P1.1
+P1.3,P,Carcere: che cosa è lecito togliere,2,2,4,P1.1
+P1.4,P,Giustizia dopo dittature e guerre,2,3,5,P1.2
+P2.1,P,"Guerra e pace: guerra giusta, pacifismo",1,2,3,O1.1
+P2.2,P,"Civili, soldati, ordini ingiusti",2,2,4,P2.1
+P2.3,P,Nonviolenza,1,2,4,P2.1
+P2.4,P,Terrorismo,2,2,4,P2.1
+P2.5,P,Intervenire per fermare un massacro,2,3,4,P2.1
+P2.6,P,Armi autonome,2,2,5,P2.2
+P3.1,P,Perché obbedire alle leggi?,2,2,3,O1.1
+P3.2,P,Disobbedienza civile,2,2,4,P3.1
+P3.3,P,Denunciare dall'interno: whistleblowing,2,2,4,P3.1
+P3.4,P,"Autorità, fiducia, abuso",2,2,5,H2.7
+Q1.1,Q,Etica degli affari e del lavoro,2,2,8,F2.1
+Q1.2,Q,Il mercato può vendere tutto?,2,2,9,Q1.1
+Q1.3,Q,Sfruttamento: quando uno scambio è ingiusto,2,3,10,Q1.2
+Q1.4,Q,"Salario giusto, lavoro dignitoso",2,2,3,O1.1
+Q1.5,Q,Ricchezza estrema: un problema in sé?,2,2,4,O1.2
+Q1.6,Q,Pubblicità e bisogni creati,2,2,6,H1.6
+Q2.1,Q,Etica dell'insegnamento,1,2,3,A2.6
+Q2.2,Q,Etica del giornalismo,2,2,3,A2.6
+Q2.3,Q,Etica dell'ingegneria e della tecnica,2,2,3,A2.6
+Q2.4,Q,"Etica della politica: mezzi, promesse, conflitti di interesse",2,2,10,F3.4
+Q2.5,Q,"Etica dell'arte: opere, autori, provocazione",2,2,3,A3.7
+Q2.6,Q,Etica dello sport,1,2,4,A4.3
+R1.1,R,La tecnica è neutrale?,1,2,3,A1.4
+R1.2,R,"Progettare con valori: privacy, accessibilità, sicurezza",2,2,4,R1.1
+R1.3,R,"Piattaforme, attenzione, dipendenza",2,2,6,H1.6
+R1.4,R,Sorveglianza: sicurezza contro libertà?,2,2,5,O2.4
+R2.1,R,"Principi per l'IA: tanti elenchi, quali garanzie?",2,2,3,A1.4
+R2.2,R,Algoritmi equi: quale equità?,2,3,4,R2.1
+R2.3,R,Chi risponde quando decide una macchina?,2,2,4,R2.1
+R2.4,R,Spiegare una decisione automatica,2,2,4,R2.1
+R2.5,R,Allineare le macchine ai valori umani,2,3,4,R2.1
+R2.6,R,"Macchine come compagni, medici, consiglieri",2,2,4,R2.1
+R2.7,R,Una macchina può meritare rispetto morale?,2,3,11,L2.2
+R2.8,R,"Lavoro, arte e saperi usati per addestrare",2,2,4,R2.1
+R3.1,R,Etica della conoscenza: è sbagliato credere senza prove?,2,2,4,A4.6
+R3.2,R,Condividere senza verificare,2,2,5,R3.1
+R3.3,R,Riconoscimento facciale e città osservate,2,2,6,R1.4
+R3.4,R,Eredità digitale e voce dei morti,2,2,5,R3.1

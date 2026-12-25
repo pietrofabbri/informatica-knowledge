@@ -1,6 +1,6 @@
 # Mappa: Antropologia. Documento madre
 
-**Versione:** 0.3.1 (prima stesura, ampliata due volte) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.3.2 (prima stesura, ampliata due volte) · **Data:** 25/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Gruppo:** Società · **Codice:** `ant` · **Regole comuni:** [`../README.md`](../README.md) · **Progetto:** `../../PROGETTO.md`
 
 **Ambito:** cultura, etnografia, scuole di pensiero, riti, feste, parentela, cura, popoli, tecniche del corpo.
@@ -23,6 +23,7 @@ Copre i temi principali della disciplina, non tutti: è meno fitta delle mappe p
 
 ## Registro modifiche
 
+- **v0.3.2 (25/12/2026)**: i legami con l'etica puntano alla nuova mappa `etica/`. Nodi e codici invariati.
 - **v0.3.1 (24/12/2026)**: controllo dei legami con le altre mappe; cambiati: 2 (tolti, spostati o ridimensionati da `≈` e `⟶` a `⇄`); tolti i prerequisiti già compresi in un altro. Nodi e codici invariati. Elenco: [`controlli/legami-2026-12-24.md`](../../controlli/legami-2026-12-24.md).
 - **v0.3.0 (24/12/2026)**: 34 nodi nuovi, scelti confrontando la mappa con le liste di voci fondamentali di Wikipedia (livelli 3–5, dati del 15/10/2026) e scartando i doppioni. Codici esistenti invariati.
 - **v0.2.0 (24/12/2026)**: 33 nodi nuovi, in coda ai rami o in rami nuovi; tolti dalla lista dei candidati quelli che un'altra mappa aveva già. Codici esistenti invariati.

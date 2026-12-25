@@ -6,7 +6,7 @@ window.Mappe = (() => {
   const nome = (new URLSearchParams(location.search).get('mappa') || 'informatica').replace(/[^a-z]/g, '');
   const INVERSO = { richiede: 'serve a', sostiene: 'sorretto da' };
   // un colore fisso per disciplina (fondo chiaro); gli stessi, con la versione scura, sono in insieme/index.html (--c-xxx) e in atlante.js (TINTE)
-  const COLORE = { inf: '#257de0', log: '#f47230', con: '#00b894', lin: '#f2a600', psi: '#ee7fac', fil: '#008a17', cla: '#6a4ce2', san: '#d0333a', sin: '#8a6a45', ped: '#b5179e', mus: '#0092ad', tea: '#7ba300', abi: '#a14e30', cri: '#3f4fa8' };
+  const COLORE = { inf: '#257de0', log: '#f47230', con: '#00b894', lin: '#f2a600', psi: '#ee7fac', fil: '#008a17', cla: '#6a4ce2', san: '#d0333a', sin: '#8a6a45', ped: '#b5179e', mus: '#0092ad', tea: '#7ba300', abi: '#a14e30', cri: '#3f4fa8', eti: '#0a4d4a' };
   // i saperi di supporto (16 discipline) hanno il colore della loro famiglia, volutamente smorzato, e sempre il nome accanto
   const FAMIGLIE = { scienze: ['Scienze e tecnica', '#4f7391'], societa: ['Società', '#7f8a2f'], arti: ['Storia, arti, religioni', '#a06aa8'] };
   let info = {}, ponti = {}, elenco = [], base = '';
@@ -39,6 +39,17 @@ window.Mappe = (() => {
   const LETTURA = { intero: 'letto per intero', riassunto: 'letto il riassunto', estratto: 'letta parte del riassunto', scheda: 'non letto, solo la scheda', dati: 'letti i dati pubblicati' };
   const fonti = n => (n.fonti || []).map(x => `<p class="ponte">${/^10\.[^\s"<>]+$/.test(x.doi) ? `<a href="https://doi.org/${encodeURI(x.doi)}" target="_blank" rel="noopener">${esc(x.autore)} ${esc(String(x.anno))}</a>` : esc(x.autore)}: ${esc(x.esito)}. <span>(${LETTURA[x.lettura] || ''}${x.avviso ? '; ' + esc(x.avviso) : ''})</span></p>`).join('') + (n.giudizio === 'parziale' ? '<p class="ponte"><span>Queste fonti sostengono il giudizio solo in parte.</span></p>' : '');
   const PROVE = { sondaggio: 'non è una prova: come si dividono i filosofi su questa domanda', replicata: 'effetto ritrovato più volte', discussa: 'risultati contrastanti o interpretazione aperta', ridimensionata: 'effetto più piccolo o più limitato di quanto si racconta', 'smentita in parte': 'la versione popolare è sbagliata, resta un nucleo valido', 'non confermata': 'le verifiche non lo hanno ritrovato, o mancano prove adeguate', smentita: 'convinzione diffusa, contraddetta dalle prove' };
+  // spiegazioni degli argomenti: un file per disciplina, scaricato solo quando serve (e una volta sola)
+  const SPIEGA = {};
+  const spiegazioni = m => info[m] && !info[m].spiegazioni ? null : SPIEGA[m] ??= fetch(`${base}spiegazioni-${m}.json`).then(r => r.ok ? r.json() : null).catch(() => { delete SPIEGA[m]; return null; });
+  const via = u => /^https:\/\/[^\s"<>]+$/.test(u) ? u : '#';
+  function testoSpiega(j, id) {
+    const v = j?.spiegazioni[id]; if (!v) return '';
+    const f = v.fonti.map(k => j.fonti[k]).filter(Boolean).map(x => `<li><a href="${esc(via(x.url))}" target="_blank" rel="noopener">${esc((x.autore ? x.autore + ', ' : '') + x.titolo)}</a>, ${esc(x.dove)}${x.anno ? ' ' + esc(x.anno) : ''}${x.lingua === 'en' ? ' <span>(in inglese)</span>' : ''}</li>`).join('');
+    return `<p class="testo">${esc(v.testo)}</p>` + (f ? `<div class="appr"><span>Per verificare e approfondire</span><ul>${f}</ul></div>` : '');
+  }
+  // riempie un riquadro del pannello, se nel frattempo non è stato aperto altro
+  async function spiega(el, m, id) { if (!el) return; const h = testoSpiega(await spiegazioni(m), id); if (el.isConnected) { el.innerHTML = h; el.hidden = !h; } }
   // codici delle discipline a cui un nodo è collegato: ponti già fatti e agganci previsti
   const discipline = n => new Set([...(ponti[n.id] || []).map(p => p.codice), ...(n.agganci || [])]);
   const tocca = (n, c) => c === '*' ? discipline(n).size > 0 : discipline(n).has(c);   // '*' = una qualunque
@@ -59,5 +70,5 @@ window.Mappe = (() => {
     const tipo = n.tipo ? `<p class="ponte"><span>Tipo di contenuto:</span> ${TIPI[n.tipo] || esc(n.tipo)}</p>` : '', prove = n.prove ? `<p class="ponte"><span>${n.prove === 'sondaggio' ? 'Che cosa ne pensano i filosofi' : 'Stato delle prove'}:</span> <b>${esc(n.prove)}</b>: ${PROVE[n.prove] || ''}</p>${fonti(n)}` : '';
     return tipo + prove + (p.length || a.length ? '<h3>Ponti con altre discipline</h3>' : '') + p.map(x => `<p class="ponte"><i style="display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;background:${COLORE[x.codice]};box-shadow:0 0 0 1px rgba(255,255,255,.35)"></i><a href="${url(x.mappa, '#' + hash(x.id))}">${esc(diCodice(x.codice))} ${x.id.replace(/^[a-z]{3}:/, '')}</a> ${esc(x.titolo)} <span>${fr[x.tipo]}</span></p>`).join('') + (a.length ? `<p class="ponte"><span>Ancora da collegare:</span> ${esc(a.join(', ').toLowerCase())}</p>` : '');
   }
-  return { TIPI, PROVE, fonti, FAMIGLIE, get ponti() { return elenco; }, get info() { return info; }, esc, nome, carica, scelta, opzioni, blocco, discipline, tocca, COLORE, url, diCodice };
+  return { spiega, TIPI, PROVE, fonti, FAMIGLIE, get ponti() { return elenco; }, get info() { return info; }, esc, nome, carica, scelta, opzioni, blocco, discipline, tocca, COLORE, url, diCodice };
 })();

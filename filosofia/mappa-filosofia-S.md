@@ -24,13 +24,13 @@
 - **S2.7** La macchina dell'esperienza · [1] · ⟵ A2.7 · ▸ teoria · ⚖ sondaggio
 
 ## S3 Etica dell'intelligenza artificiale
-- **S3.1** Allineare un'IA ai valori: quali, di chi? · [1–2] · ⟵ Q1.1, M4.5 · ≈ inf:O7.4 · ▸ teoria
+- **S3.1** Allineare un'IA ai valori: quali, di chi? · [1–2] · ⟵ M4.5 · ≈ inf:O7.4 · ▸ teoria
 - **S3.2** Discriminazione algoritmica ed equità · [2] · ⟵ S3.1 · ≈ inf:U3.2 · ⇄ psi:C2.11 · ▸ teoria
 - **S3.3** Chi risponde degli errori di una macchina? · [1–2] · ⟵ S1.1 · ≈ inf:U3.4 · ▸ teoria
-- **S3.4** Auto autonome: che cosa preferisce la gente e che cosa è giusto · [1–2] · ⟵ Q2.9, S3.1 · ▸ teoria · ⚖ discussa
+- **S3.4** Auto autonome: che cosa preferisce la gente e che cosa è giusto · [1–2] · ⟵ S3.1 · ▸ teoria · ⚖ discussa
 - **S3.5** Trasparenza e spiegazione · [2] · ⟵ S3.2 · ▸ teoria
 - **S3.6** Una macchina può creare? · [1–2] · ⟵ M4.5 · ≈ inf:Q14.4 · ▸ teoria
 - **S3.7** Diritti ai robot? Statuto morale delle macchine · [2] · ⟵ M4.4 · ▸ teoria
-- **S3.8** Spinte gentili, manipolazione, autonomia · [2] · ⟵ Q2.2 · ≈ psi:I4.10 · ⇄ psi:S2.6 · ▸ teoria
+- **S3.8** Spinte gentili, manipolazione, autonomia · [2] · ⟵ — · ≈ psi:I4.10 · ⇄ psi:S2.6 · ▸ teoria
 - **S3.9** Affidare il pensiero alle macchine: che cosa si perde · [1–2] · ⟵ L4.2 · ▸ teoria
 - **S3.10** IA e consigli morali: meglio di un esperto? · [2–3] · ⟵ S3.9 · ▸ teoria · ⚖ discussa

@@ -15,7 +15,7 @@ const FERMO = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const SFONDO = '#13161c';
 
 // ---------- colori ----------
-const TINTE = ['#338ced', '#e76624', '#00a888', '#d28e05', '#e24d8b', '#0aac23', '#9887ef', '#eb6263', '#b08f63', '#d65cc6', '#86aecb', '#b9c258', '#cf9fd6', '#2bb8d3', '#a3cc33', '#e09a7a', '#aab6ff']; // palette categoriale scura, in ordine fisso; dal settimo in poi solo per le discipline, che hanno sempre il nome accanto
+const TINTE = ['#338ced', '#e76624', '#00a888', '#d28e05', '#e24d8b', '#0aac23', '#9887ef', '#eb6263', '#b08f63', '#d65cc6', '#86aecb', '#b9c258', '#cf9fd6', '#2bb8d3', '#a3cc33', '#e09a7a', '#aab6ff', '#79f2e2']; // palette categoriale scura, in ordine fisso; dal settimo in poi solo per le discipline, che hanno sempre il nome accanto
 const PON = ['#2b313c', '#1757ac', '#338ced', '#84b9f3', '#ffffff'];              // quante discipline tocca: spento = nessuna, bianco = cinque o più
 const LIV = ['#cce3fd', '#84b9f3', '#338ced', '#1757ac'];                          // chiaro = accessibile, scuro = specialistico
 const PASSI = ['#cce3fd', '#9dc8f7', '#6aabf1', '#338ced', '#2370cd', '#1757ac'];
@@ -42,7 +42,7 @@ const livT = n => n.liv_min === n.liv_max ? n.liv_min : `${n.liv_min}–${n.liv_
 
 function prepara(d) {
   if (INS) {                                               // ogni disciplina ha sempre lo stesso colore, come nella ruota
-    const posto = { inf: 0, log: 1, con: 2, lin: 3, psi: 4, fil: 5, cla: 6, san: 7, sin: 8, ped: 9, scienze: 10, societa: 11, arti: 12, mus: 13, tea: 14, abi: 15, cri: 16 }, t = [...TINTE], o = [...TONO]; d.gruppi.forEach((g, i) => { const k = posto[g.supporto ? g.famiglia : g.codice]; TINTE[i] = t[k]; TONO[i] = o[k]; });
+    const posto = { inf: 0, log: 1, con: 2, lin: 3, psi: 4, fil: 5, cla: 6, san: 7, sin: 8, ped: 9, scienze: 10, societa: 11, arti: 12, mus: 13, tea: 14, abi: 15, cri: 16, eti: 17 }, t = [...TINTE], o = [...TONO]; d.gruppi.forEach((g, i) => { const k = posto[g.supporto ? g.famiglia : g.codice]; TINTE[i] = t[k]; TONO[i] = o[k]; });
   }
   N = d.nodi.slice().sort((a, b) => natsort(a.id, b.id));
   N.forEach((n, i) => { n.i = i; I[n.id] = n; n.dopo = []; n.ramo = ramoDi(n.id); n.liv = Math.max(1, Math.ceil((n.liv_min + n.liv_max) / 2 - .5)); });
@@ -706,6 +706,7 @@ function pannello() {
   } else {
     const n = fuoco.n, pr = [...ruoli].filter(e => e[1] < 0).map(e => e[0]).sort((a, b) => a.profondita - b.profondita || natsort(a.id, b.id));
     h = `<h2>${esc(n.titolo)}</h2><p class="nota">${n.id} · livello ${livT(n)}</p><div class="cifre"><div><b>${pr.length}</b><span>prerequisiti in tutto</span></div><div><b>${n.profondita}</b><span>passi dalla base</span></div><div><b>${n.sbl}</b><span>argomenti che sblocca</span></div></div>
+      <div class="spiega" id="spiega" hidden></div>
       <div class="azioni">${forma === 'clessidra' ? '' : '<button class="bt on" id="aCle">Apri nella clessidra</button>'}<button class="bt" id="aCop">Copia l'ordine di studio</button></div>
       <h3 style="color:var(--prima)">Serve subito prima (${n.prima.length})</h3>${n.prima.map(x => rigaN(x, PRIMA[1])).join('') || '<p class="nota">Niente: è un punto di partenza.</p>'}
       <h3 style="color:var(--dopo)">Si apre subito dopo (${n.dopo.length})</h3>${n.dopo.map(x => rigaN(x, DOPO[1])).join('') || '<p class="nota">Nessun argomento lo richiede direttamente.</p>'}
@@ -713,7 +714,7 @@ function pannello() {
       ${pr.length ? `<h3>Ordine di studio completo (${pr.length})</h3>${pr.map(x => rigaN(x)).join('')}` : ''}`;
     setTimeout(() => { if ($('#aCle')) $('#aCle').onclick = () => vai(fuoco, 'clessidra'); if ($('#aCop')) $('#aCop').onclick = async e => { const b = e.currentTarget; try { await navigator.clipboard.writeText([...pr, n].map(x => `${x.id}\t${x.titolo}\t${livT(x)}`).join('\n')); b.textContent = 'Copiato'; } catch { b.textContent = 'Copia non consentita dal browser'; } setTimeout(() => b.textContent = "Copia l'ordine di studio", 1800); }; });
   }
-  $('#corpo').innerHTML = h; $('#corpo').scrollTop = 0; if ($('#aTogli')) $('#aTogli').onclick = () => scegliCurva(null);
+  $('#corpo').innerHTML = h; $('#corpo').scrollTop = 0; if (fuoco.t === 'nodo') { const x = fuoco.n.id; Mappe.spiega($('#spiega'), INS ? GR.find(g => x.startsWith(g.codice + ':'))?.mappa || Object.entries(Mappe.info).find(([, m]) => m.codice === x.slice(0, 3))?.[0] : Mappe.nome, INS ? x.slice(4) : x); } if ($('#aTogli')) $('#aTogli').onclick = () => scegliCurva(null);
 }
 $('#pan').addEventListener('click', e => { const l = e.target.closest('[data-l]'), b = e.target.closest('[data-z]'); if (l) { const v = voceL[+l.dataset.l]; scegliCurva(curve.find(c => c.b === v.b && c.tipo === v.tipo) || v); } else if (b) vai(dest[+b.dataset.z]); });
 $('#pan').addEventListener('pointerover', e => { const h = e.target.closest('[data-h]'); if (!legSel) accendi(h ? h.dataset.h : null); }); $('#pan').addEventListener('pointerleave', () => accendi(null));

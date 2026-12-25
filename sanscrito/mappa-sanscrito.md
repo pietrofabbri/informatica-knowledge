@@ -1,6 +1,6 @@
 # Mappa: Sanscrito e pali. Documento madre
 
-**Versione:** 0.3.1 (solo conoscenza) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.3.2 (solo conoscenza) · **Data:** 25/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge>, cartella `sanscrito/`. **Progetto generale:** `../PROGETTO.md`.
 
 ## Che cos'è
@@ -100,7 +100,7 @@ Una mappa di sanscrito e pali: le due lingue, la grammatica indiana, le letterat
 
 ## Collegamenti con le altre mappe
 
-319 collegamenti, contati il 24/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
+321 collegamenti, contati il 25/12/2026. Il verso conta: la prima colonna dice da quali mappe arriva ciò che serve o aiuta a capire, la seconda verso quali mappe si va.
 
 | Mappa | Serve o aiuta prima (⟵) | Si apre dopo (⟶) | Stesso tema (≈) | Tema vicino (⇄) |
 |---|---|---|---|---|
@@ -108,24 +108,25 @@ Una mappa di sanscrito e pali: le due lingue, la grammatica indiana, le letterat
 | Greco e latino | 1 |  | 1 | 58 |
 | Studi contemplativi |  | 14 | 20 | 26 |
 | Lingue sinotibetane |  | 5 | 4 | 23 |
-| Filosofia |  | 2 | 8 | 17 |
+| Filosofia |  | 2 | 8 | 16 |
 | Informatica |  |  |  | 13 |
 | Storia | 12 |  |  |  |
 | Logica |  |  | 1 | 5 |
-| Teatro e danza | 3 |  |  | 3 |
 | Religioni | 6 |  |  |  |
+| Teatro e danza | 3 |  |  | 3 |
 | Matematica | 4 |  |  |  |
-| Letteratura | 2 |  |  | 1 |
 | Antropologia | 3 |  |  |  |
+| Letteratura | 2 |  |  | 1 |
+| Etica |  |  |  | 3 |
 | Geografia, Terra, clima | 3 |  |  |  |
+| Fisica e astronomia | 2 |  |  |  |
+| Tecnica e vita pratica | 2 |  |  |  |
 | Biologia | 2 |  |  |  |
 | Medicina | 2 |  |  |  |
-| Tecnica e vita pratica | 2 |  |  |  |
-| Fisica e astronomia | 2 |  |  |  |
-| Chimica | 1 |  |  |  |
 | Fonti e spirito critico |  |  | 1 |  |
 | Musica | 1 |  |  |  |
 | Archivi e biblioteche |  |  |  | 1 |
+| Chimica | 1 |  |  |  |
 | Psicologia |  |  |  | 1 |
 
 **Attenzione ai falsi amici.** "Karma" non è destino (N1.2). "Nirvāṇa" non è un paradiso (N1.3). "Mantra" non vuol dire slogan (N3.3). Lo stesso termine cambia senso tra sanscrito e pali e tra una scuola e l'altra: sati e smṛti, saṃskāra e saṅkhāra (N2).
@@ -164,6 +165,7 @@ Titoli, livelli e prerequisiti vengono in gran parte da conoscenza generale di C
 
 ## Registro modifiche
 
+- **v0.3.2 (25/12/2026)**: i legami con l'etica puntano alla nuova mappa `etica/`. Nodi e codici invariati.
 - **v0.3.1 (24/12/2026)**: controllo dei legami con le altre mappe; cambiati: 5 (tolti, spostati o ridimensionati da `≈` e `⟶` a `⇄`); tolti i prerequisiti già compresi in un altro. Nodi e codici invariati. Elenco: [`controlli/legami-2026-12-24.md`](../controlli/legami-2026-12-24.md).
 - **v0.3.0 (24/12/2026)**: 18 nodi nuovi in coda ai rami che avevano pochi argomenti, scelti rileggendo ogni ramo con meno di sei nodi e scartando ciò che la mappa, o un'altra, aveva già. Codici esistenti invariati.
 - **v0.2.0 (24/12/2026)**: tolti i rami R2, R3 e i nodi F1.6, K1.7 (16 nodi): laboratori, percorsi, prove da fare. L'area R si chiama ora "Confronti". Collegamenti che ora hanno un verso (`⟶`, aiuta a capire) verso altre mappe principali; livelli intesi come difficoltà. Codici tolti in `../id-ritirati.json`.

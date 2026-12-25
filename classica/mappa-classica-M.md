@@ -16,7 +16,7 @@
 - **M1.7** La società omerica: dono, onore, vergogna · [2] · ⟵ M1.2 · ▸ storia
 - **M1.8** Dèi e uomini in Omero · [1–2] · ⟵ M1.1 · ▸ storia
 - **M1.9** Troia: scavi e leggenda · [1–2] · ⟵ M1.1 · ▸ storia
-- **M1.10** Priamo e Achille: una lettura della compassione · [1–2] · ⟵ M1.1 · ⇄ fil:Q3.1 · ▸ storia
+- **M1.10** Priamo e Achille: una lettura della compassione · [1–2] · ⟵ M1.1 · ⇄ eti:G1.1 · ▸ storia
 
 ## M2 Esiodo e la poesia didascalica
 - **M2.1** Teogonia: l'origine degli dèi · [1–2] · ⟵ M1.8 · ▸ storia

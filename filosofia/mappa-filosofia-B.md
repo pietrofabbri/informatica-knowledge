@@ -33,7 +33,7 @@
 - **B3.2** Quattro cause; potenza e atto · [2] · ⟵ B3.1 · ▸ storia
 - **B3.3** L'anima come forma del corpo · [2–3] · ⟵ B3.2 · ⇄ psi:A2.1 · ▸ storia
 - **B3.4** Conoscere le cause: scienza e dimostrazione · [2–3] · ⟵ B3.2 · ≈ log:E4.7 · ⇄ log:E4.3, log:W1.2 · ▸ storia
-- **B3.5** Virtù, giusto mezzo, saggezza pratica · [2] · ⟵ B3.1 · ▸ storia
+- **B3.5** Virtù, giusto mezzo, saggezza pratica · [2] · ⟵ B3.1 · ⟶ eti:E1.1 · ▸ storia
 - **B3.6** La vita contemplativa come vita migliore · [2] · ⟵ B3.5 · ≈ con:M1.6 · ⇄ con:A6.1 · ▸ storia
 - **B3.7** L'uomo animale politico · [2] · ⟵ B3.5 · ▸ storia
 - **B3.8** Poetica: imitare, commuovere, purificare · [2] · ⟵ B3.1 · ▸ storia
