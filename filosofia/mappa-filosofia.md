@@ -1,6 +1,6 @@
 # Mappa della filosofia: documento madre
 
-**Versione:** 0.3.0 (senza l'etica, che ha una mappa propria) · **Data:** 25/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.4.0 (senza l'etica, che ha una mappa propria) · **Data:** 25/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge>, cartella `filosofia/`. **Progetto generale:** `../PROGETTO.md`.
 
 ## Che cos'è
@@ -178,6 +178,7 @@ Titoli, livelli e prerequisiti vengono in gran parte da conoscenza generale di C
 
 ## Registro modifiche
 
+- **v0.4.0 (25/12/2026)**: ogni argomento ha una spiegazione breve, in `spiegazioni-filosofia-X.md` (621 su 621); per 557 è indicata una fonte. Regole e limiti: [`PROGETTO.md`](../PROGETTO.md), «Spiegazioni». Nodi, codici e livelli invariati.
 - **v0.3.0 (25/12/2026)**: le aree Q (Etica) e R (Etica applicata), 63 argomenti, sono passate alla nuova mappa [`etica/`](../etica/mappa-etica.md) con i loro legami e le loro fonti. I vecchi codici portano ai nuovi (`id-ritirati.json`). Le lettere Q e R non si riusano. L'etica dell'intelligenza artificiale dal lato filosofico resta in S3.
 - **v0.2.1 (24/12/2026)**: controllo dei legami con le altre mappe; cambiati: 13 (tolti, spostati o ridimensionati da `≈` e `⟶` a `⇄`); tolti i prerequisiti già compresi in un altro. Nodi e codici invariati. Elenco: [`controlli/legami-2026-12-24.md`](../controlli/legami-2026-12-24.md).
 - **v0.2.0 (24/12/2026)**: tolta l'area W "Insegnare filosofia" (28 nodi). La filosofia dell'educazione e la filosofia con i bambini sono nella mappa della pedagogia, con la loro fonte sulle prove. Collegamenti che ora hanno un verso (`⟶`, aiuta a capire) verso altre mappe principali; livelli intesi come difficoltà. Codici tolti in `../id-ritirati.json`.

@@ -1,0 +1,31 @@
+# Filosofia, area H: Asia orientale — Spiegazioni
+
+**Data:** 25/12/2026 · **Autore:** Pietro Fabbri (con Claude). Una riga per argomento, stesso codice e titolo di `mappa-filosofia-H.md`. 📖 = dove verificare e approfondire (chiavi in `fonti.json`): le fonti servono a controllare, il testo non ne è un riassunto.
+
+## H1 Cina: confuciani e moisti
+- **H1.1** *Cento scuole: come vivere e governare* — Tra VI e III secolo a.C. gli Stati si combattono e i maestri viaggiano offrendo consigli. La domanda comune non è che cosa esista, ma quale sia la via per l'ordine e per una vita buona. · 📖 s:chinese-metaphysics
+- **H1.2** *Confucio: umanità, rito, reciprocità* — Umanità è saper sentire l'altro a partire da sé; i riti danno forma a rispetto e affetto, dal saluto al lutto. «Ciò che non vuoi per te, non farlo agli altri.» Si diventa così, con l'esercizio. · 📖 s:confucius
+- **H1.3** *Mencio e Xunzi: la natura umana è buona?* — Chiunque veda un bambino cadere in un pozzo sussulta: per Mencio in noi ci sono germogli di bontà. Per Xunzi le inclinazioni portano al conflitto, e serve educazione, come il legno storto alla pressa. · 📖 s:mencius
+- **H1.4** *Mozi: cura imparziale e criteri per giudicare* — Amare solo i propri cari genera guerre: bisogna curarsi di tutti allo stesso modo. Una dottrina si giudica da precedenti, esperienza della gente, effetti utili. Mozi condanna sprechi, riti costosi, conquiste. · 📖 s:mohism
+- **H1.5** *Rettificare i nomi; il cavallo bianco* — Se chi è chiamato principe non agisce da principe, le parole perdono presa e lo Stato si disfa. Altri giocano con i nomi fino a sostenere che un cavallo bianco non è un cavallo: era una riflessione sui concetti. · 📖 s:school-names
+- **H1.6** *Han Feizi: legge e potere* — Non contare sulla bontà: servono leggi chiare, premi, pene, e un sovrano che non lasci capire che cosa pensa. Nel III secolo a.C. il primo impero applicò idee simili. · 📖 s:chinese-legalism
+- **H1.7** *Zhu Xi: principio e investigazione delle cose* — Nel XII secolo Zhu Xi vede in ogni cosa un principio che la rende ciò che è, e un'energia che le dà corpo. Studiando le cose una dopo l'altra si arriva a cogliere l'insieme. I suoi commenti formarono i funzionari per secoli. · 📖 s:zhu-xi
+- **H1.8** *Wang Yangming: conoscere e agire sono uno* — Chi dice di sapere che cos'è la pietà filiale e non la pratica, non lo sa. La conoscenza morale è già in noi e si compie agendo. Si racconta che Wang fissò dei bambù per giorni cercandone il principio, e si ammalò. · 📖 s:wang-yangming
+- **H1.9** *Corea e Giappone confuciani: Yi Hwang, Yi I* — In Corea, nel Cinquecento, Yi Hwang e Yi I discutono se le emozioni buone nascano dal principio o dall'energia: una disputa finissima che dura secoli. In Giappone il confucianesimo si intreccia con l'etica dei samurai. · 📖 s:korean-confucianism
+- **H1.10** *Nuovo confucianesimo e Cina contemporanea* — Dal Novecento alcuni pensatori mettono in dialogo Confucio con Kant e la democrazia. Oggi il richiamo a Confucio in Cina è anche politico: distinguere filosofia e uso ufficiale non è semplice.
+
+## H2 Cina: daoismo e buddhismo
+- **H2.1** *Laozi: il dao che si può dire* — «Il dao che si può dire non è il dao costante», comincia il libro attribuito a Laozi. Le immagini sono l'acqua, la valle, il neonato: il debole che vince il forte. Che Laozi sia esistito è incerto. · 📖 s:laozi
+- **H2.2** *Agire senza forzare; spontaneità* — L'acqua non spinge eppure scava. Wuwei non è pigrizia ma agire senza forzare, come chi conosce così bene un mestiere da non pensarci. In politica è governare il meno possibile. · 📖 s:laozi
+- **H2.3** *Zhuangzi: farfalle, punti di vista, il cuoco Ding* — Ho sognato di essere una farfalla, o la farfalla sogna me? Il cuoco Ding taglia il bue seguendo i vuoti, e il coltello non si consuma. Zhuangzi scioglie le certezze ridendo. · 📖 s:zhuangzi
+- **H2.4** *Yin e yang, cinque fasi: pensare per relazioni* — Ombra e luce della stessa collina: non due sostanze ma due fasi che si trasformano. Con legno, fuoco, terra, metallo, acqua si ordinarono corpo, stagioni, musica. È uno schema per pensare relazioni, non una fisica. · 📖 s:chinese-metaphysics
+- **H2.5** *Huayan: la rete di Indra* — Una rete infinita con un gioiello a ogni nodo, e in ognuno si riflettono tutti gli altri. Per la scuola Huayan ogni cosa contiene e dipende dal tutto, senza perdere la propria posizione. · 📖 s:buddhism-huayan
+- **H2.6** *Tiantai: tremila mondi in un pensiero* — In un solo istante di mente sono presenti tutti i mondi, dagli inferi al risveglio. Per Zhiyi, nel VI secolo, vuoto, provvisorio e centro sono la stessa verità vista in tre modi. · 📖 s:buddhism-tiantai
+
+## H3 Giappone
+- **H3.1** *Shinran: affidarsi* — Chi crede di salvarsi con i propri meriti si fida ancora di sé. Per Shinran, nel Duecento, basta affidarsi al voto del Buddha Amida: il malvagio, che sa di non farcela, è più vicino del buono. · 📖 s:japanese-pure-land
+- **H3.2** *Dōgen: pratica e risveglio, essere-tempo* — Non ci si siede per diventare Buddha: sedersi è già risveglio in atto. E il tempo non è un contenitore: ogni essere è tempo. Dōgen scrive nel Duecento in un giapponese che piega la grammatica al pensiero. · 📖 s:japanese-zen
+- **H3.3** *Kōan e pensiero* — «Qual era il tuo volto prima che nascessero i tuoi genitori?» La mente cerca una risposta e si inceppa. Per alcuni il kōan sta oltre la logica; per altri va letto con la letteratura e i commenti da cui nasce. · 📖 s:japanese-zen
+- **H3.4** *Scuola di Kyoto: Nishida, Nishitani, Watsuji* — Nishida cerca un'esperienza prima della divisione tra soggetto e oggetto; Nishitani attraversa il nichilismo; Watsuji pensa la persona come relazione, a partire dal clima e dal «tra». Dialogano con l'Europa e con lo Zen. · 📖 s:kyoto-school
+- **H3.5** *Zen e guerra: filosofi davanti alla politica* — Negli anni Trenta e Quaranta monaci e filosofi appoggiarono la guerra, o tacquero, usando parole come vuoto e non sé. Quanto fossero convinti si discute. Il risveglio, se c'è, non rende immuni dalla propaganda. · 📖 s:kyoto-school
+- **H3.6** *Impermanenza e bellezza: wabi, sabi, ma* — Una tazza riparata, la patina del tempo, l'intervallo tra due suoni. Non sono teorie antichissime e immobili: molte sistemazioni sono moderne, nate anche per spiegare il Giappone agli stranieri. · 📖 s:japanese-aesthetics

@@ -1,6 +1,6 @@
 # Knowledge tree dell'informatica: pacchetto di ripartenza
 
-**Data del pacchetto:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude) · **Versione della mappa:** 0.10.0
+**Data del pacchetto:** 25/12/2026 · **Autore:** Pietro Fabbri (con Claude) · **Versione della mappa:** 0.11.0
 **Il repository contiene più mappe.** Questo file riguarda soprattutto l'informatica; il progetto generale è in `PROGETTO.md`, la mappa della logica in `logica/mappa-logica.md`, quella degli studi contemplativi in `contemplativi/mappa-contemplativi.md`, quella della psicologia in `psicologia/mappa-psicologia.md`, quella della linguistica in `linguistica/mappa-linguistica.md`, quella della filosofia in `filosofia/mappa-filosofia.md`, quella di etica in `etica/mappa-etica.md`, quella di fonti e spirito critico in `critica/mappa-critica.md`, quella di archivi e biblioteche in `archivi/mappa-archivi.md`, quella di teatro e danza in `teatro/mappa-teatro.md`, quella di musica in `musica/mappa-musica.md`, quella di pedagogia in `pedagogia/mappa-pedagogia.md`, quella di saperi di supporto in `supporto/mappa-supporto.md`, quella di lingue sinotibetane in `sinotibetane/mappa-sinotibetane.md`, quella di sanscrito e pali in `sanscrito/mappa-sanscrito.md`, quella di greco e latino in `classica/mappa-classica.md`.
 **Mappa interattiva:** <https://pietrofabbri.github.io/informatica-knowledge/> (rigenerata a ogni push) · **Licenze:** contenuti CC BY-SA 4.0, codice MIT
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge> (copia di riferimento; ogni versione è un commit)
@@ -231,6 +231,7 @@ Un itinerario è un elenco ordinato di argomenti, costruito nella pagina princip
 | 0.9.1 | 24/12/2026 | Due mappe principali nuove, su richiesta dell'autore: **Archivi e biblioteche** (`abi`, 250 nodi) e **Fonti e spirito critico** (`cri`, 307 nodi, 16 affermazioni con lo stato delle prove). Da 12619 a 13176 nodi; collegamenti tra mappe da 5314 a 5554. Mappe principali: 14. Teatro e danza passa a sei gruppi. Il controllo degli itinerari salta lo schema invece di fermarsi. |
 | 0.9.2 | 24/12/2026 | Riletti tutti i 5554 legami tra discipline: 128 coppie cambiate, ora 5520 (`controlli/`); tolti 84 prerequisiti già compresi in un altro. Pagina principale: frecce a colori con meno incroci, passi numerati, quanti ne servono e quanti ne apre. Tutte le pagine adattate al telefono. |
 | 0.10.0 | 25/12/2026 | Nasce la mappa **Etica** (`eti`, 320 nodi, 63 dalla filosofia). **Spiegazioni**: una per argomento, con fonti in `fonti.json`, per etica e logica (1367 argomenti); le pagine le mostrano nel pannello, sul telefono in cima. Totale 13433 nodi, 5796 collegamenti. Mappe principali: 15. |
+| 0.11.0 | 25/12/2026 | **Spiegazioni della filosofia**: una per ciascuno dei 621 argomenti. Spiegati 1988 argomenti su 13433. |
 
 Il videogioco "I 5 duchi" è un progetto separato che usa questa mappa. **Non fa parte di questo pacchetto.**
 
