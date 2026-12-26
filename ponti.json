@@ -4,7 +4,7 @@
    "codice": "inf",
    "nome": "Informatica",
    "stato": "attiva",
-   "versione": "0.16.0",
+   "versione": "0.17.0",
    "cartella": ".",
    "gruppi": [
     {
@@ -129,7 +129,7 @@
    "codice": "lin",
    "nome": "Linguistica",
    "stato": "attiva",
-   "versione": "0.3.1",
+   "versione": "0.4.0",
    "cartella": "linguistica",
    "gruppi": [
     {
@@ -185,7 +185,8 @@
       "W": "Incroci e questioni aperte"
      }
     }
-   ]
+   ],
+   "spiegazioni": true
   },
   "classica": {
    "codice": "cla",
@@ -614,7 +615,7 @@
    "codice": "ped",
    "nome": "Pedagogia",
    "stato": "attiva",
-   "versione": "0.2.2",
+   "versione": "0.3.0",
    "cartella": "pedagogia",
    "gruppi": [
     {
@@ -679,7 +680,8 @@
       "W": "Questioni aperte"
      }
     }
-   ]
+   ],
+   "spiegazioni": true
   },
   "musica": {
    "codice": "mus",
@@ -731,7 +733,7 @@
    "codice": "tea",
    "nome": "Teatro e danza",
    "stato": "attiva",
-   "versione": "0.1.2",
+   "versione": "0.2.0",
    "cartella": "teatro",
    "gruppi": [
     {
@@ -774,13 +776,14 @@
       "J": "Teatro, società, pensiero"
      }
     }
-   ]
+   ],
+   "spiegazioni": true
   },
   "archivi": {
    "codice": "abi",
    "nome": "Archivi e biblioteche",
    "stato": "attiva",
-   "versione": "0.1.1",
+   "versione": "0.2.0",
    "cartella": "archivi",
    "gruppi": [
     {
@@ -821,7 +824,8 @@
       "H": "Accesso, regole, professioni"
      }
     }
-   ]
+   ],
+   "spiegazioni": true
   },
   "critica": {
    "codice": "cri",

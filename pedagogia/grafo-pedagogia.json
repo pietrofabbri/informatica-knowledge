@@ -2,7 +2,7 @@
  "mappa": "pedagogia",
  "nome": "Pedagogia",
  "codice": "ped",
- "versione": "0.2.2",
+ "versione": "0.3.0",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -127,7 +127,7 @@
    "liv_max": 1,
    "prereq": [],
    "sblocca": [],
-   "file": "mappa-pedagogia-A.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-A.md",
    "prereq_espansi": [],
    "profondita": 0,
    "corrisponde": [],
@@ -148,7 +148,7 @@
     "A1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-A.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-A.md",
    "prereq_espansi": [
     "A1.1"
    ],
@@ -173,7 +173,7 @@
     "A1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-A.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-A.md",
    "prereq_espansi": [
     "A1.2"
    ],
@@ -196,7 +196,7 @@
     "A1.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-A.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-A.md",
    "prereq_espansi": [
     "A1.3"
    ],
@@ -222,7 +222,7 @@
     "A1.4"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-A.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-A.md",
    "prereq_espansi": [
     "A1.4"
    ],
@@ -245,7 +245,7 @@
     "A1.4"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-A.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-A.md",
    "prereq_espansi": [
     "A1.4"
    ],
@@ -270,7 +270,7 @@
     "A1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-A.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-A.md",
    "prereq_espansi": [
     "A1.2"
    ],
@@ -293,7 +293,7 @@
     "A1.4"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-A.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-A.md",
    "prereq_espansi": [
     "A1.4"
    ],
@@ -316,7 +316,7 @@
     "A1.7"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-A.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-A.md",
    "prereq_espansi": [
     "A1.7"
    ],
@@ -339,7 +339,7 @@
     "A1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-A.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-A.md",
    "prereq_espansi": [
     "A1.1"
    ],
@@ -362,7 +362,7 @@
     "A1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-A.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-A.md",
    "prereq_espansi": [
     "A1.1"
    ],
@@ -385,7 +385,7 @@
     "A1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-A.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-A.md",
    "prereq_espansi": [
     "A1.2"
    ],
@@ -406,7 +406,7 @@
    "liv_max": 2,
    "prereq": [],
    "sblocca": [],
-   "file": "mappa-pedagogia-A.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-A.md",
    "prereq_espansi": [],
    "profondita": 0,
    "corrisponde": [],
@@ -425,7 +425,7 @@
    "liv_max": 2,
    "prereq": [],
    "sblocca": [],
-   "file": "mappa-pedagogia-A.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-A.md",
    "prereq_espansi": [],
    "profondita": 0,
    "corrisponde": [],
@@ -449,7 +449,7 @@
     "A2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-A.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-A.md",
    "prereq_espansi": [
     "A2.1",
     "A2.2"
@@ -473,7 +473,7 @@
     "A1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-A.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-A.md",
    "prereq_espansi": [
     "A1.2"
    ],
@@ -496,7 +496,7 @@
     "A2.4"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-A.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-A.md",
    "prereq_espansi": [
     "A2.4"
    ],
@@ -519,7 +519,7 @@
     "A1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-A.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-A.md",
    "prereq_espansi": [
     "A1.2"
    ],
@@ -546,7 +546,7 @@
     "A2.6"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-A.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-A.md",
    "prereq_espansi": [
     "A2.6"
    ],
@@ -572,7 +572,7 @@
     "H2.5"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-A.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-A.md",
    "prereq_espansi": [
     "A2.6",
     "H2.5"
@@ -598,7 +598,7 @@
     "A2.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-A.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-A.md",
    "prereq_espansi": [
     "A2.2"
    ],
@@ -623,7 +623,7 @@
     "A2.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-A.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-A.md",
    "prereq_espansi": [
     "A2.2"
    ],
@@ -646,7 +646,7 @@
     "A1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-C.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-C.md",
    "prereq_espansi": [
     "A1.1"
    ],
@@ -669,7 +669,7 @@
     "C1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-C.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-C.md",
    "prereq_espansi": [
     "C1.1"
    ],
@@ -692,7 +692,7 @@
     "C1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-C.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-C.md",
    "prereq_espansi": [
     "C1.1"
    ],
@@ -717,7 +717,7 @@
     "C1.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-C.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-C.md",
    "prereq_espansi": [
     "C1.3"
    ],
@@ -742,7 +742,7 @@
     "C1.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-C.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-C.md",
    "prereq_espansi": [
     "C1.3"
    ],
@@ -765,7 +765,7 @@
     "C1.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-C.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-C.md",
    "prereq_espansi": [
     "C1.3"
    ],
@@ -790,7 +790,7 @@
     "C1.6"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-C.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-C.md",
    "prereq_espansi": [
     "C1.6"
    ],
@@ -815,7 +815,7 @@
     "C1.5"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-C.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-C.md",
    "prereq_espansi": [
     "C1.5"
    ],
@@ -838,7 +838,7 @@
     "C1.7"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-C.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-C.md",
    "prereq_espansi": [
     "C1.7"
    ],
@@ -863,7 +863,7 @@
     "C1.4"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-C.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-C.md",
    "prereq_espansi": [
     "C1.4"
    ],
@@ -888,7 +888,7 @@
     "C1.10"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-C.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-C.md",
    "prereq_espansi": [
     "C1.10"
    ],
@@ -913,7 +913,7 @@
     "C1.11"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-C.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-C.md",
    "prereq_espansi": [
     "C1.11"
    ],
@@ -936,7 +936,7 @@
     "C1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-C.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-C.md",
    "prereq_espansi": [
     "C1.1"
    ],
@@ -959,7 +959,7 @@
     "C1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-C.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-C.md",
    "prereq_espansi": [
     "C1.1"
    ],
@@ -982,7 +982,7 @@
     "C1.7"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-C.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-C.md",
    "prereq_espansi": [
     "C1.7"
    ],
@@ -1008,7 +1008,7 @@
     "C1.11"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-C.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-C.md",
    "prereq_espansi": [
     "C1.11"
    ],
@@ -1031,7 +1031,7 @@
     "C2.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-C.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-C.md",
    "prereq_espansi": [
     "C2.2"
    ],
@@ -1054,7 +1054,7 @@
     "C2.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-C.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-C.md",
    "prereq_espansi": [
     "C2.2"
    ],
@@ -1079,7 +1079,7 @@
     "C1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-C.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-C.md",
    "prereq_espansi": [
     "C1.1"
    ],
@@ -1102,7 +1102,7 @@
     "C2.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-C.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-C.md",
    "prereq_espansi": [
     "C2.3"
    ],
@@ -1125,7 +1125,7 @@
     "C2.6"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-C.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-C.md",
    "prereq_espansi": [
     "C2.6"
    ],
@@ -1150,7 +1150,7 @@
     "C1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-C.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-C.md",
    "prereq_espansi": [
     "C1.1"
    ],
@@ -1173,7 +1173,7 @@
     "C2.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-C.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-C.md",
    "prereq_espansi": [
     "C2.2"
    ],
@@ -1196,7 +1196,7 @@
     "C2.8"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-C.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-C.md",
    "prereq_espansi": [
     "C2.8"
    ],
@@ -1219,7 +1219,7 @@
     "C2.6"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-C.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-C.md",
    "prereq_espansi": [
     "C2.6"
    ],
@@ -1244,7 +1244,7 @@
     "C3.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-C.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-C.md",
    "prereq_espansi": [
     "C3.1"
    ],
@@ -1269,7 +1269,7 @@
     "C3.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-C.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-C.md",
    "prereq_espansi": [
     "C3.1"
    ],
@@ -1292,7 +1292,7 @@
     "C3.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-C.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-C.md",
    "prereq_espansi": [
     "C3.1"
    ],
@@ -1315,7 +1315,7 @@
     "C3.4"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-C.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-C.md",
    "prereq_espansi": [
     "C3.4"
    ],
@@ -1339,7 +1339,7 @@
     "C3.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-C.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-C.md",
    "prereq_espansi": [
     "A1.3",
     "C3.3"
@@ -1363,7 +1363,7 @@
     "C3.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-C.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-C.md",
    "prereq_espansi": [
     "C3.2"
    ],
@@ -1386,7 +1386,7 @@
     "C3.7"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-C.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-C.md",
    "prereq_espansi": [
     "C3.7"
    ],
@@ -1410,7 +1410,7 @@
     "C3.8"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-C.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-C.md",
    "prereq_espansi": [
     "A1.3",
     "C3.8"
@@ -1434,7 +1434,7 @@
     "C3.9"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-C.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-C.md",
    "prereq_espansi": [
     "C3.9"
    ],
@@ -1457,7 +1457,7 @@
     "C3.8"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-C.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-C.md",
    "prereq_espansi": [
     "C3.8"
    ],
@@ -1480,7 +1480,7 @@
     "C3.9"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-C.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-C.md",
    "prereq_espansi": [
     "C3.9"
    ],
@@ -1503,7 +1503,7 @@
     "C3.6"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-C.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-C.md",
    "prereq_espansi": [
     "C3.6"
    ],
@@ -1526,7 +1526,7 @@
     "C3.4"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-C.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-C.md",
    "prereq_espansi": [
     "C3.4"
    ],
@@ -1549,7 +1549,7 @@
     "C3.9"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-D.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-D.md",
    "prereq_espansi": [
     "C3.9"
    ],
@@ -1572,7 +1572,7 @@
     "D1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-D.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-D.md",
    "prereq_espansi": [
     "D1.1"
    ],
@@ -1595,7 +1595,7 @@
     "C3.12"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-D.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-D.md",
    "prereq_espansi": [
     "C3.12"
    ],
@@ -1618,7 +1618,7 @@
     "C3.12"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-D.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-D.md",
    "prereq_espansi": [
     "C3.12"
    ],
@@ -1641,7 +1641,7 @@
     "C3.11"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-D.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-D.md",
    "prereq_espansi": [
     "C3.11"
    ],
@@ -1664,7 +1664,7 @@
     "C3.8"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-D.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-D.md",
    "prereq_espansi": [
     "C3.8"
    ],
@@ -1687,7 +1687,7 @@
     "D1.6"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-D.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-D.md",
    "prereq_espansi": [
     "D1.6"
    ],
@@ -1710,7 +1710,7 @@
     "D1.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-D.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-D.md",
    "prereq_espansi": [
     "D1.3"
    ],
@@ -1733,7 +1733,7 @@
     "D1.8"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-D.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-D.md",
    "prereq_espansi": [
     "D1.8"
    ],
@@ -1756,7 +1756,7 @@
     "C3.9"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-D.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-D.md",
    "prereq_espansi": [
     "C3.9"
    ],
@@ -1779,7 +1779,7 @@
     "C3.5"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-D.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-D.md",
    "prereq_espansi": [
     "C3.5"
    ],
@@ -1802,7 +1802,7 @@
     "C3.11"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-D.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-D.md",
    "prereq_espansi": [
     "C3.11"
    ],
@@ -1825,7 +1825,7 @@
     "C3.10"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-D.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-D.md",
    "prereq_espansi": [
     "C3.10"
    ],
@@ -1848,7 +1848,7 @@
     "A1.4"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-D.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-D.md",
    "prereq_espansi": [
     "A1.4"
    ],
@@ -1871,7 +1871,7 @@
     "D2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-D.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-D.md",
    "prereq_espansi": [
     "D2.1"
    ],
@@ -1894,7 +1894,7 @@
     "D2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-D.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-D.md",
    "prereq_espansi": [
     "D2.1"
    ],
@@ -1917,7 +1917,7 @@
     "D2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-D.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-D.md",
    "prereq_espansi": [
     "D2.1"
    ],
@@ -1940,7 +1940,7 @@
     "A1.5"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-D.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-D.md",
    "prereq_espansi": [
     "A1.5"
    ],
@@ -1963,7 +1963,7 @@
     "D2.5"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-D.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-D.md",
    "prereq_espansi": [
     "D2.5"
    ],
@@ -1986,7 +1986,7 @@
     "D2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-D.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-D.md",
    "prereq_espansi": [
     "D2.1"
    ],
@@ -2009,7 +2009,7 @@
     "D2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-D.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-D.md",
    "prereq_espansi": [
     "D2.1"
    ],
@@ -2033,7 +2033,7 @@
     "D1.7"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-D.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-D.md",
    "prereq_espansi": [
     "A1.6",
     "D1.7"
@@ -2057,7 +2057,7 @@
     "D1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-D.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-D.md",
    "prereq_espansi": [
     "D1.2"
    ],
@@ -2080,7 +2080,7 @@
     "D2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-D.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-D.md",
    "prereq_espansi": [
     "D2.1"
    ],
@@ -2103,7 +2103,7 @@
     "D1.9"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-D.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-D.md",
    "prereq_espansi": [
     "D1.9"
    ],
@@ -2126,7 +2126,7 @@
     "D2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-D.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-D.md",
    "prereq_espansi": [
     "D2.1"
    ],
@@ -2149,7 +2149,7 @@
     "D2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-D.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-D.md",
    "prereq_espansi": [
     "D2.1"
    ],
@@ -2172,7 +2172,7 @@
     "D2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-D.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-D.md",
    "prereq_espansi": [
     "D2.1"
    ],
@@ -2195,7 +2195,7 @@
     "D2.5"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-D.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-D.md",
    "prereq_espansi": [
     "D2.5"
    ],
@@ -2218,7 +2218,7 @@
     "A1.7"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-D.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-D.md",
    "prereq_espansi": [
     "A1.7"
    ],
@@ -2241,7 +2241,7 @@
     "A1.7"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-D.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-D.md",
    "prereq_espansi": [
     "A1.7"
    ],
@@ -2264,7 +2264,7 @@
     "A1.8"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-D.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-D.md",
    "prereq_espansi": [
     "A1.8"
    ],
@@ -2287,7 +2287,7 @@
     "D3.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-D.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-D.md",
    "prereq_espansi": [
     "D3.3"
    ],
@@ -2310,7 +2310,7 @@
     "D3.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-D.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-D.md",
    "prereq_espansi": [
     "D3.3"
    ],
@@ -2333,7 +2333,7 @@
     "C1.6"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-D.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-D.md",
    "prereq_espansi": [
     "C1.6"
    ],
@@ -2356,7 +2356,7 @@
     "D3.6"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-D.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-D.md",
    "prereq_espansi": [
     "D3.6"
    ],
@@ -2379,7 +2379,7 @@
     "D1.12"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-D.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-D.md",
    "prereq_espansi": [
     "D1.12"
    ],
@@ -2402,7 +2402,7 @@
     "A1.8"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-D.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-D.md",
    "prereq_espansi": [
     "A1.8"
    ],
@@ -2425,7 +2425,7 @@
     "D3.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-D.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-D.md",
    "prereq_espansi": [
     "D3.2"
    ],
@@ -2448,7 +2448,7 @@
     "D2.16"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-D.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-D.md",
    "prereq_espansi": [
     "D2.16"
    ],
@@ -2471,7 +2471,7 @@
     "A1.9"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-D.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-D.md",
    "prereq_espansi": [
     "A1.9"
    ],
@@ -2494,7 +2494,7 @@
     "D3.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-D.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-D.md",
    "prereq_espansi": [
     "D3.1"
    ],
@@ -2517,7 +2517,7 @@
     "C3.11"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-E.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-E.md",
    "prereq_espansi": [
     "C3.11"
    ],
@@ -2541,7 +2541,7 @@
     "E1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-E.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-E.md",
    "prereq_espansi": [
     "A2.1",
     "E1.1"
@@ -2565,7 +2565,7 @@
     "E1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-E.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-E.md",
    "prereq_espansi": [
     "E1.2"
    ],
@@ -2588,7 +2588,7 @@
     "E1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-E.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-E.md",
    "prereq_espansi": [
     "E1.2"
    ],
@@ -2611,7 +2611,7 @@
     "E1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-E.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-E.md",
    "prereq_espansi": [
     "E1.2"
    ],
@@ -2634,7 +2634,7 @@
     "E1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-E.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-E.md",
    "prereq_espansi": [
     "E1.2"
    ],
@@ -2657,7 +2657,7 @@
     "E1.6"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-E.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-E.md",
    "prereq_espansi": [
     "E1.6"
    ],
@@ -2680,7 +2680,7 @@
     "E1.7"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-E.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-E.md",
    "prereq_espansi": [
     "E1.7"
    ],
@@ -2703,7 +2703,7 @@
     "E1.8"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-E.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-E.md",
    "prereq_espansi": [
     "E1.8"
    ],
@@ -2726,7 +2726,7 @@
     "E1.7"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-E.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-E.md",
    "prereq_espansi": [
     "E1.7"
    ],
@@ -2749,7 +2749,7 @@
     "A1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-E.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-E.md",
    "prereq_espansi": [
     "A1.2"
    ],
@@ -2772,7 +2772,7 @@
     "E1.7"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-E.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-E.md",
    "prereq_espansi": [
     "E1.7"
    ],
@@ -2795,7 +2795,7 @@
     "E2.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-E.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-E.md",
    "prereq_espansi": [
     "E2.2"
    ],
@@ -2818,7 +2818,7 @@
     "E2.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-E.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-E.md",
    "prereq_espansi": [
     "E2.3"
    ],
@@ -2841,7 +2841,7 @@
     "E2.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-E.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-E.md",
    "prereq_espansi": [
     "E2.3"
    ],
@@ -2864,7 +2864,7 @@
     "E2.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-E.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-E.md",
    "prereq_espansi": [
     "E2.3"
    ],
@@ -2887,7 +2887,7 @@
     "E2.6"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-E.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-E.md",
    "prereq_espansi": [
     "E2.6"
    ],
@@ -2911,7 +2911,7 @@
     "A2.6"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-E.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-E.md",
    "prereq_espansi": [
     "A2.6",
     "E2.3"
@@ -2935,7 +2935,7 @@
     "E2.8"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-E.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-E.md",
    "prereq_espansi": [
     "E2.8"
    ],
@@ -2958,7 +2958,7 @@
     "E2.9"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-E.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-E.md",
    "prereq_espansi": [
     "E2.9"
    ],
@@ -2981,7 +2981,7 @@
     "E2.10"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-E.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-E.md",
    "prereq_espansi": [
     "E2.10"
    ],
@@ -3004,7 +3004,7 @@
     "E2.11"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-E.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-E.md",
    "prereq_espansi": [
     "E2.11"
    ],
@@ -3027,7 +3027,7 @@
     "E2.11"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-E.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-E.md",
    "prereq_espansi": [
     "E2.11"
    ],
@@ -3050,7 +3050,7 @@
     "A1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-F.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-F.md",
    "prereq_espansi": [
     "A1.1"
    ],
@@ -3073,7 +3073,7 @@
     "D1.4"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-F.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-F.md",
    "prereq_espansi": [
     "D1.4"
    ],
@@ -3096,7 +3096,7 @@
     "A1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-F.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-F.md",
    "prereq_espansi": [
     "A1.1"
    ],
@@ -3119,7 +3119,7 @@
     "A1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-F.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-F.md",
    "prereq_espansi": [
     "A1.2"
    ],
@@ -3142,7 +3142,7 @@
     "F1.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-F.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-F.md",
    "prereq_espansi": [
     "F1.3"
    ],
@@ -3167,7 +3167,7 @@
     "F1.5"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-F.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-F.md",
    "prereq_espansi": [
     "F1.5"
    ],
@@ -3190,7 +3190,7 @@
     "A1.5"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-F.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-F.md",
    "prereq_espansi": [
     "A1.5"
    ],
@@ -3213,7 +3213,7 @@
     "F1.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-F.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-F.md",
    "prereq_espansi": [
     "F1.3"
    ],
@@ -3236,7 +3236,7 @@
     "F1.8"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-F.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-F.md",
    "prereq_espansi": [
     "F1.8"
    ],
@@ -3260,7 +3260,7 @@
     "D1.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-F.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-F.md",
    "prereq_espansi": [
     "D1.3",
     "F1.5"
@@ -3284,7 +3284,7 @@
     "F1.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-F.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-F.md",
    "prereq_espansi": [
     "F1.3"
    ],
@@ -3307,7 +3307,7 @@
     "A1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-F.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-F.md",
    "prereq_espansi": [
     "A1.1"
    ],
@@ -3330,7 +3330,7 @@
     "F1.4"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-F.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-F.md",
    "prereq_espansi": [
     "F1.4"
    ],
@@ -3353,7 +3353,7 @@
     "F1.4"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-F.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-F.md",
    "prereq_espansi": [
     "F1.4"
    ],
@@ -3376,7 +3376,7 @@
     "A1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-F.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-F.md",
    "prereq_espansi": [
     "A1.2"
    ],
@@ -3399,7 +3399,7 @@
     "A1.5"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-F.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-F.md",
    "prereq_espansi": [
     "A1.5"
    ],
@@ -3422,7 +3422,7 @@
     "E1.7"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-F.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-F.md",
    "prereq_espansi": [
     "E1.7"
    ],
@@ -3445,7 +3445,7 @@
     "D2.16"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-F.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-F.md",
    "prereq_espansi": [
     "D2.16"
    ],
@@ -3468,7 +3468,7 @@
     "D1.9"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-F.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-F.md",
    "prereq_espansi": [
     "D1.9"
    ],
@@ -3491,7 +3491,7 @@
     "F2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-F.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-F.md",
    "prereq_espansi": [
     "F2.1"
    ],
@@ -3514,7 +3514,7 @@
     "F1.5"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-F.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-F.md",
    "prereq_espansi": [
     "F1.5"
    ],
@@ -3537,7 +3537,7 @@
     "F2.6"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-F.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-F.md",
    "prereq_espansi": [
     "F2.6"
    ],
@@ -3560,7 +3560,7 @@
     "D3.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-F.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-F.md",
    "prereq_espansi": [
     "D3.1"
    ],
@@ -3583,7 +3583,7 @@
     "F1.5"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-F.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-F.md",
    "prereq_espansi": [
     "F1.5"
    ],
@@ -3606,7 +3606,7 @@
     "A1.12"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-F.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-F.md",
    "prereq_espansi": [
     "A1.12"
    ],
@@ -3629,7 +3629,7 @@
     "A1.12"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-F.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-F.md",
    "prereq_espansi": [
     "A1.12"
    ],
@@ -3653,7 +3653,7 @@
     "F2.11"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-F.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-F.md",
    "prereq_espansi": [
     "F2.11",
     "F2.6"
@@ -3677,7 +3677,7 @@
     "F1.14"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-F.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-F.md",
    "prereq_espansi": [
     "F1.14"
    ],
@@ -3700,7 +3700,7 @@
     "F1.4"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-F.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-F.md",
    "prereq_espansi": [
     "F1.4"
    ],
@@ -3723,7 +3723,7 @@
     "F1.14"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-F.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-F.md",
    "prereq_espansi": [
     "F1.14"
    ],
@@ -3746,7 +3746,7 @@
     "F2.11"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-F.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-F.md",
    "prereq_espansi": [
     "F2.11"
    ],
@@ -3769,7 +3769,7 @@
     "C3.7"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-F.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-F.md",
    "prereq_espansi": [
     "C3.7"
    ],
@@ -3792,7 +3792,7 @@
     "A1.10"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-F.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-F.md",
    "prereq_espansi": [
     "A1.10"
    ],
@@ -3815,7 +3815,7 @@
     "A1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-G.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-G.md",
    "prereq_espansi": [
     "A1.1"
    ],
@@ -3838,7 +3838,7 @@
     "G1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-G.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-G.md",
    "prereq_espansi": [
     "G1.1"
    ],
@@ -3861,7 +3861,7 @@
     "G1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-G.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-G.md",
    "prereq_espansi": [
     "G1.1"
    ],
@@ -3886,7 +3886,7 @@
     "G1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-G.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-G.md",
    "prereq_espansi": [
     "G1.1"
    ],
@@ -3911,7 +3911,7 @@
     "G1.4"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-G.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-G.md",
    "prereq_espansi": [
     "G1.4"
    ],
@@ -3937,7 +3937,7 @@
     "D3.11"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-G.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-G.md",
    "prereq_espansi": [
     "D3.11",
     "G1.5"
@@ -3961,7 +3961,7 @@
     "G1.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-G.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-G.md",
    "prereq_espansi": [
     "G1.3"
    ],
@@ -3984,7 +3984,7 @@
     "G1.4"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-G.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-G.md",
    "prereq_espansi": [
     "G1.4"
    ],
@@ -4007,7 +4007,7 @@
     "G1.5"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-G.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-G.md",
    "prereq_espansi": [
     "G1.5"
    ],
@@ -4030,7 +4030,7 @@
     "G1.9"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-G.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-G.md",
    "prereq_espansi": [
     "G1.9"
    ],
@@ -4053,7 +4053,7 @@
     "G1.5"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-G.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-G.md",
    "prereq_espansi": [
     "G1.5"
    ],
@@ -4076,7 +4076,7 @@
     "F1.7"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-G.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-G.md",
    "prereq_espansi": [
     "F1.7"
    ],
@@ -4099,7 +4099,7 @@
     "F1.7"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-G.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-G.md",
    "prereq_espansi": [
     "F1.7"
    ],
@@ -4122,7 +4122,7 @@
     "G1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-G.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-G.md",
    "prereq_espansi": [
     "G1.1"
    ],
@@ -4145,7 +4145,7 @@
     "G1.9"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-G.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-G.md",
    "prereq_espansi": [
     "G1.9"
    ],
@@ -4168,7 +4168,7 @@
     "G1.4"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-G.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-G.md",
    "prereq_espansi": [
     "G1.4"
    ],
@@ -4189,7 +4189,7 @@
    "liv_max": 3,
    "prereq": [],
    "sblocca": [],
-   "file": "mappa-pedagogia-G.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-G.md",
    "prereq_espansi": [],
    "profondita": 0,
    "corrisponde": [],
@@ -4212,7 +4212,7 @@
     "G2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-G.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-G.md",
    "prereq_espansi": [
     "G2.1"
    ],
@@ -4235,7 +4235,7 @@
     "G1.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-G.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-G.md",
    "prereq_espansi": [
     "G1.3"
    ],
@@ -4258,7 +4258,7 @@
     "G1.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-G.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-G.md",
    "prereq_espansi": [
     "G1.3"
    ],
@@ -4279,7 +4279,7 @@
    "liv_max": 3,
    "prereq": [],
    "sblocca": [],
-   "file": "mappa-pedagogia-G.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-G.md",
    "prereq_espansi": [],
    "profondita": 0,
    "corrisponde": [],
@@ -4313,7 +4313,7 @@
     "G2.5"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-G.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-G.md",
    "prereq_espansi": [
     "G2.5"
    ],
@@ -4353,7 +4353,7 @@
    "liv_max": 3,
    "prereq": [],
    "sblocca": [],
-   "file": "mappa-pedagogia-G.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-G.md",
    "prereq_espansi": [],
    "profondita": 0,
    "corrisponde": [],
@@ -4376,7 +4376,7 @@
     "G1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-G.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-G.md",
    "prereq_espansi": [
     "G1.1"
    ],
@@ -4399,7 +4399,7 @@
     "G1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-G.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-G.md",
    "prereq_espansi": [
     "G1.1"
    ],
@@ -4420,7 +4420,7 @@
    "liv_max": 2,
    "prereq": [],
    "sblocca": [],
-   "file": "mappa-pedagogia-G.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-G.md",
    "prereq_espansi": [],
    "profondita": 0,
    "corrisponde": [],
@@ -4443,7 +4443,7 @@
     "A1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-H.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-H.md",
    "prereq_espansi": [
     "A1.1"
    ],
@@ -4466,7 +4466,7 @@
     "H1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-H.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-H.md",
    "prereq_espansi": [
     "H1.1"
    ],
@@ -4489,7 +4489,7 @@
     "H1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-H.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-H.md",
    "prereq_espansi": [
     "H1.2"
    ],
@@ -4512,7 +4512,7 @@
     "H1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-H.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-H.md",
    "prereq_espansi": [
     "H1.2"
    ],
@@ -4535,7 +4535,7 @@
     "H1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-H.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-H.md",
    "prereq_espansi": [
     "H1.2"
    ],
@@ -4558,7 +4558,7 @@
     "H1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-H.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-H.md",
    "prereq_espansi": [
     "H1.1"
    ],
@@ -4582,7 +4582,7 @@
     "F1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-H.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-H.md",
    "prereq_espansi": [
     "F1.2",
     "H1.6"
@@ -4606,7 +4606,7 @@
     "H1.4"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-H.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-H.md",
    "prereq_espansi": [
     "H1.4"
    ],
@@ -4629,7 +4629,7 @@
     "A2.4"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-H.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-H.md",
    "prereq_espansi": [
     "A2.4"
    ],
@@ -4652,7 +4652,7 @@
     "H2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-H.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-H.md",
    "prereq_espansi": [
     "H2.1"
    ],
@@ -4675,7 +4675,7 @@
     "H2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-H.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-H.md",
    "prereq_espansi": [
     "H2.1"
    ],
@@ -4698,7 +4698,7 @@
     "H2.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-H.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-H.md",
    "prereq_espansi": [
     "H2.3"
    ],
@@ -4721,7 +4721,7 @@
     "H2.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-H.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-H.md",
    "prereq_espansi": [
     "H2.2"
    ],
@@ -4744,7 +4744,7 @@
     "H2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-H.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-H.md",
    "prereq_espansi": [
     "H2.1"
    ],
@@ -4767,7 +4767,7 @@
     "A2.5"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-H.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-H.md",
    "prereq_espansi": [
     "A2.5"
    ],
@@ -4792,7 +4792,7 @@
     "H2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-H.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-H.md",
    "prereq_espansi": [
     "H2.1"
    ],
@@ -4815,7 +4815,7 @@
     "H2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-H.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-H.md",
    "prereq_espansi": [
     "H2.1"
    ],
@@ -4840,7 +4840,7 @@
     "H2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-H.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-H.md",
    "prereq_espansi": [
     "H2.1"
    ],
@@ -4863,7 +4863,7 @@
     "H2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-H.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-H.md",
    "prereq_espansi": [
     "H2.1"
    ],
@@ -4886,7 +4886,7 @@
     "H2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-H.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-H.md",
    "prereq_espansi": [
     "H2.1"
    ],
@@ -4909,7 +4909,7 @@
     "H1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-H.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-H.md",
    "prereq_espansi": [
     "H1.1"
    ],
@@ -4932,7 +4932,7 @@
     "H3.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-H.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-H.md",
    "prereq_espansi": [
     "H3.1"
    ],
@@ -4955,7 +4955,7 @@
     "H3.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-H.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-H.md",
    "prereq_espansi": [
     "H3.1"
    ],
@@ -4978,7 +4978,7 @@
     "H3.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-H.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-H.md",
    "prereq_espansi": [
     "H3.1"
    ],
@@ -5001,7 +5001,7 @@
     "H3.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-H.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-H.md",
    "prereq_espansi": [
     "H3.1"
    ],
@@ -5024,7 +5024,7 @@
     "H3.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-H.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-H.md",
    "prereq_espansi": [
     "H3.1"
    ],
@@ -5059,7 +5059,7 @@
     "H3.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-H.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-H.md",
    "prereq_espansi": [
     "H3.1"
    ],
@@ -5082,7 +5082,7 @@
     "H3.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-H.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-H.md",
    "prereq_espansi": [
     "H3.1"
    ],
@@ -5105,7 +5105,7 @@
     "H1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-I.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-I.md",
    "prereq_espansi": [
     "H1.1"
    ],
@@ -5131,7 +5131,7 @@
     "C2.7"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-I.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-I.md",
    "prereq_espansi": [
     "C2.7",
     "I1.1"
@@ -5156,7 +5156,7 @@
     "C1.6"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-I.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-I.md",
    "prereq_espansi": [
     "C1.6",
     "I1.1"
@@ -5180,7 +5180,7 @@
     "I1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-I.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-I.md",
    "prereq_espansi": [
     "I1.1"
    ],
@@ -5205,7 +5205,7 @@
     "I1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-I.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-I.md",
    "prereq_espansi": [
     "I1.1"
    ],
@@ -5228,7 +5228,7 @@
     "I1.5"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-I.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-I.md",
    "prereq_espansi": [
     "I1.5"
    ],
@@ -5264,7 +5264,7 @@
     "G1.4"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-I.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-I.md",
    "prereq_espansi": [
     "G1.4",
     "I1.1"
@@ -5288,7 +5288,7 @@
     "D2.5"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-I.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-I.md",
    "prereq_espansi": [
     "D2.5"
    ],
@@ -5311,7 +5311,7 @@
     "I1.7"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-I.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-I.md",
    "prereq_espansi": [
     "I1.7"
    ],
@@ -5336,7 +5336,7 @@
     "I1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-I.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-I.md",
    "prereq_espansi": [
     "I1.1"
    ],
@@ -5361,7 +5361,7 @@
     "I1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-I.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-I.md",
    "prereq_espansi": [
     "I1.1"
    ],
@@ -5384,7 +5384,7 @@
     "I1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-I.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-I.md",
    "prereq_espansi": [
     "I1.1"
    ],
@@ -5409,7 +5409,7 @@
     "I1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-I.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-I.md",
    "prereq_espansi": [
     "I1.2"
    ],
@@ -5443,7 +5443,7 @@
     "I1.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-I.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-I.md",
    "prereq_espansi": [
     "I1.3"
    ],
@@ -5469,7 +5469,7 @@
     "D2.4"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-I.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-I.md",
    "prereq_espansi": [
     "D2.4",
     "I1.1"
@@ -5493,7 +5493,7 @@
     "I1.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-I.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-I.md",
    "prereq_espansi": [
     "I1.3"
    ],
@@ -5516,7 +5516,7 @@
     "I1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-I.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-I.md",
    "prereq_espansi": [
     "I1.1"
    ],
@@ -5539,7 +5539,7 @@
     "I1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-I.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-I.md",
    "prereq_espansi": [
     "I1.1"
    ],
@@ -5564,7 +5564,7 @@
     "F1.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-I.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-I.md",
    "prereq_espansi": [
     "F1.3"
    ],
@@ -5590,7 +5590,7 @@
     "I1.5"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-I.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-I.md",
    "prereq_espansi": [
     "I1.5"
    ],
@@ -5613,7 +5613,7 @@
     "I1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-I.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-I.md",
    "prereq_espansi": [
     "I1.1"
    ],
@@ -5638,7 +5638,7 @@
     "I1.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-I.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-I.md",
    "prereq_espansi": [
     "I1.3"
    ],
@@ -5661,7 +5661,7 @@
     "I2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-I.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-I.md",
    "prereq_espansi": [
     "I2.1"
    ],
@@ -5684,7 +5684,7 @@
     "F1.11"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-I.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-I.md",
    "prereq_espansi": [
     "F1.11"
    ],
@@ -5707,7 +5707,7 @@
     "I2.5"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-I.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-I.md",
    "prereq_espansi": [
     "I2.5"
    ],
@@ -5733,7 +5733,7 @@
     "J1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-I.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-I.md",
    "prereq_espansi": [
     "J1.1"
    ],
@@ -5767,7 +5767,7 @@
     "H1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-J.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-J.md",
    "prereq_espansi": [
     "H1.1"
    ],
@@ -5790,7 +5790,7 @@
     "J1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-J.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-J.md",
    "prereq_espansi": [
     "J1.1"
    ],
@@ -5815,7 +5815,7 @@
     "J1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-J.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-J.md",
    "prereq_espansi": [
     "J1.2"
    ],
@@ -5838,7 +5838,7 @@
     "J1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-J.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-J.md",
    "prereq_espansi": [
     "J1.1"
    ],
@@ -5863,7 +5863,7 @@
     "J1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-J.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-J.md",
    "prereq_espansi": [
     "J1.1"
    ],
@@ -5886,7 +5886,7 @@
     "J1.5"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-J.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-J.md",
    "prereq_espansi": [
     "J1.5"
    ],
@@ -5909,7 +5909,7 @@
     "J1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-J.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-J.md",
    "prereq_espansi": [
     "J1.1"
    ],
@@ -5932,7 +5932,7 @@
     "J1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-J.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-J.md",
    "prereq_espansi": [
     "J1.2"
    ],
@@ -5955,7 +5955,7 @@
     "J1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-J.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-J.md",
    "prereq_espansi": [
     "J1.2"
    ],
@@ -5978,7 +5978,7 @@
     "J1.7"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-J.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-J.md",
    "prereq_espansi": [
     "J1.7"
    ],
@@ -6001,7 +6001,7 @@
     "J1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-J.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-J.md",
    "prereq_espansi": [
     "J1.2"
    ],
@@ -6038,7 +6038,7 @@
     "J1.4"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-J.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-J.md",
    "prereq_espansi": [
     "J1.4"
    ],
@@ -6061,7 +6061,7 @@
     "J1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-J.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-J.md",
    "prereq_espansi": [
     "J1.1"
    ],
@@ -6084,7 +6084,7 @@
     "J1.7"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-J.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-J.md",
    "prereq_espansi": [
     "J1.7"
    ],
@@ -6107,7 +6107,7 @@
     "J1.8"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-J.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-J.md",
    "prereq_espansi": [
     "J1.8"
    ],
@@ -6130,7 +6130,7 @@
     "J1.4"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-J.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-J.md",
    "prereq_espansi": [
     "J1.4"
    ],
@@ -6155,7 +6155,7 @@
     "J1.4"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-J.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-J.md",
    "prereq_espansi": [
     "J1.4"
    ],
@@ -6178,7 +6178,7 @@
     "J2.6"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-J.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-J.md",
    "prereq_espansi": [
     "J2.6"
    ],
@@ -6203,7 +6203,7 @@
     "J2.5"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-J.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-J.md",
    "prereq_espansi": [
     "J2.5"
    ],
@@ -6226,7 +6226,7 @@
     "J2.5"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-J.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-J.md",
    "prereq_espansi": [
     "J2.5"
    ],
@@ -6249,7 +6249,7 @@
     "J1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-J.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-J.md",
    "prereq_espansi": [
     "J1.2"
    ],
@@ -6272,7 +6272,7 @@
     "J2.10"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-J.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-J.md",
    "prereq_espansi": [
     "J2.10"
    ],
@@ -6295,7 +6295,7 @@
     "J1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-J.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-J.md",
    "prereq_espansi": [
     "J1.1"
    ],
@@ -6318,7 +6318,7 @@
     "J2.12"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-J.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-J.md",
    "prereq_espansi": [
     "J2.12"
    ],
@@ -6341,7 +6341,7 @@
     "H1.5"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-K.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-K.md",
    "prereq_espansi": [
     "H1.5"
    ],
@@ -6364,7 +6364,7 @@
     "G1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-K.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-K.md",
    "prereq_espansi": [
     "G1.2"
    ],
@@ -6387,7 +6387,7 @@
     "D3.8"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-K.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-K.md",
    "prereq_espansi": [
     "D3.8"
    ],
@@ -6410,7 +6410,7 @@
     "K1.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-K.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-K.md",
    "prereq_espansi": [
     "K1.3"
    ],
@@ -6433,7 +6433,7 @@
     "H1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-K.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-K.md",
    "prereq_espansi": [
     "H1.2"
    ],
@@ -6456,7 +6456,7 @@
     "K1.5"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-K.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-K.md",
    "prereq_espansi": [
     "K1.5"
    ],
@@ -6479,7 +6479,7 @@
     "K1.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-K.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-K.md",
    "prereq_espansi": [
     "K1.3"
    ],
@@ -6502,7 +6502,7 @@
     "K1.7"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-K.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-K.md",
    "prereq_espansi": [
     "K1.7"
    ],
@@ -6525,7 +6525,7 @@
     "K1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-K.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-K.md",
    "prereq_espansi": [
     "K1.2"
    ],
@@ -6548,7 +6548,7 @@
     "K1.7"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-K.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-K.md",
    "prereq_espansi": [
     "K1.7"
    ],
@@ -6571,7 +6571,7 @@
     "K1.5"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-K.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-K.md",
    "prereq_espansi": [
     "K1.5"
    ],
@@ -6596,7 +6596,7 @@
     "K1.6"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-K.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-K.md",
    "prereq_espansi": [
     "K1.6"
    ],
@@ -6640,7 +6640,7 @@
     "K1.9"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-K.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-K.md",
    "prereq_espansi": [
     "K1.9"
    ],
@@ -6663,7 +6663,7 @@
     "K1.13"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-K.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-K.md",
    "prereq_espansi": [
     "K1.13"
    ],
@@ -6686,7 +6686,7 @@
     "K1.7"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-K.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-K.md",
    "prereq_espansi": [
     "K1.7"
    ],
@@ -6711,7 +6711,7 @@
     "K1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-K.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-K.md",
    "prereq_espansi": [
     "K1.1"
    ],
@@ -6734,7 +6734,7 @@
     "K2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-K.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-K.md",
    "prereq_espansi": [
     "K2.1"
    ],
@@ -6757,7 +6757,7 @@
     "K2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-K.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-K.md",
    "prereq_espansi": [
     "K2.1"
    ],
@@ -6780,7 +6780,7 @@
     "K2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-K.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-K.md",
    "prereq_espansi": [
     "K2.1"
    ],
@@ -6805,7 +6805,7 @@
     "K2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-K.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-K.md",
    "prereq_espansi": [
     "K2.1"
    ],
@@ -6828,7 +6828,7 @@
     "K2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-K.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-K.md",
    "prereq_espansi": [
     "K2.1"
    ],
@@ -6851,7 +6851,7 @@
     "C3.13"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-L.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-L.md",
    "prereq_espansi": [
     "C3.13"
    ],
@@ -6874,7 +6874,7 @@
     "E2.4"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-L.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-L.md",
    "prereq_espansi": [
     "E2.4"
    ],
@@ -6897,7 +6897,7 @@
     "E2.4"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-L.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-L.md",
    "prereq_espansi": [
     "E2.4"
    ],
@@ -6920,7 +6920,7 @@
     "L1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-L.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-L.md",
    "prereq_espansi": [
     "L1.2"
    ],
@@ -6945,7 +6945,7 @@
     "D1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-L.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-L.md",
    "prereq_espansi": [
     "D1.2"
    ],
@@ -6968,7 +6968,7 @@
     "D3.5"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-L.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-L.md",
    "prereq_espansi": [
     "D3.5"
    ],
@@ -6991,7 +6991,7 @@
     "D3.5"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-L.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-L.md",
    "prereq_espansi": [
     "D3.5"
    ],
@@ -7014,7 +7014,7 @@
     "L1.4"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-L.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-L.md",
    "prereq_espansi": [
     "L1.4"
    ],
@@ -7038,7 +7038,7 @@
     "H3.5"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-L.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-L.md",
    "prereq_espansi": [
     "H3.5",
     "L1.5"
@@ -7062,7 +7062,7 @@
     "L1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-L.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-L.md",
    "prereq_espansi": [
     "L1.2"
    ],
@@ -7097,7 +7097,7 @@
     "L1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-L.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-L.md",
    "prereq_espansi": [
     "L1.1"
    ],
@@ -7120,7 +7120,7 @@
     "D2.9"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-L.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-L.md",
    "prereq_espansi": [
     "D2.9"
    ],
@@ -7155,7 +7155,7 @@
     "A2.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-L.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-L.md",
    "prereq_espansi": [
     "A2.2"
    ],
@@ -7178,7 +7178,7 @@
     "E2.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-L.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-L.md",
    "prereq_espansi": [
     "E2.3"
    ],
@@ -7201,7 +7201,7 @@
     "L2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-L.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-L.md",
    "prereq_espansi": [
     "L2.1"
    ],
@@ -7224,7 +7224,7 @@
     "E1.5"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-L.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-L.md",
    "prereq_espansi": [
     "E1.5"
    ],
@@ -7247,7 +7247,7 @@
     "L2.4"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-L.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-L.md",
    "prereq_espansi": [
     "L2.4"
    ],
@@ -7270,7 +7270,7 @@
     "L2.4"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-L.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-L.md",
    "prereq_espansi": [
     "L2.4"
    ],
@@ -7293,7 +7293,7 @@
     "L2.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-M.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-M.md",
    "prereq_espansi": [
     "L2.2"
    ],
@@ -7316,7 +7316,7 @@
     "M1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-M.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-M.md",
    "prereq_espansi": [
     "M1.1"
    ],
@@ -7339,7 +7339,7 @@
     "M1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-M.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-M.md",
    "prereq_espansi": [
     "M1.2"
    ],
@@ -7362,7 +7362,7 @@
     "M1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-M.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-M.md",
    "prereq_espansi": [
     "M1.2"
    ],
@@ -7385,7 +7385,7 @@
     "M1.4"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-M.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-M.md",
    "prereq_espansi": [
     "M1.4"
    ],
@@ -7408,7 +7408,7 @@
     "E2.6"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-M.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-M.md",
    "prereq_espansi": [
     "E2.6"
    ],
@@ -7431,7 +7431,7 @@
     "M1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-M.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-M.md",
    "prereq_espansi": [
     "M1.1"
    ],
@@ -7456,7 +7456,7 @@
     "M1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-M.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-M.md",
    "prereq_espansi": [
     "M1.1"
    ],
@@ -7481,7 +7481,7 @@
     "A1.11"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-M.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-M.md",
    "prereq_espansi": [
     "A1.11"
    ],
@@ -7504,7 +7504,7 @@
     "M2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-M.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-M.md",
    "prereq_espansi": [
     "M2.1"
    ],
@@ -7528,7 +7528,7 @@
     "D3.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-M.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-M.md",
    "prereq_espansi": [
     "D3.1",
     "M2.1"
@@ -7552,7 +7552,7 @@
     "M2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-M.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-M.md",
    "prereq_espansi": [
     "M2.1"
    ],
@@ -7575,7 +7575,7 @@
     "M2.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-M.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-M.md",
    "prereq_espansi": [
     "M2.3"
    ],
@@ -7598,7 +7598,7 @@
     "G1.9"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-M.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-M.md",
    "prereq_espansi": [
     "G1.9"
    ],
@@ -7621,7 +7621,7 @@
     "M2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-M.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-M.md",
    "prereq_espansi": [
     "M2.1"
    ],
@@ -7646,7 +7646,7 @@
     "M2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-M.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-M.md",
    "prereq_espansi": [
     "M2.1"
    ],
@@ -7669,7 +7669,7 @@
     "C2.6"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-M.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-M.md",
    "prereq_espansi": [
     "C2.6"
    ],
@@ -7692,7 +7692,7 @@
     "M2.9"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-M.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-M.md",
    "prereq_espansi": [
     "M2.9"
    ],
@@ -7715,7 +7715,7 @@
     "D3.12"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-M.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-M.md",
    "prereq_espansi": [
     "D3.12"
    ],
@@ -7738,7 +7738,7 @@
     "D1.7"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-N.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-N.md",
    "prereq_espansi": [
     "D1.7"
    ],
@@ -7761,7 +7761,7 @@
     "A2.6"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-N.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-N.md",
    "prereq_espansi": [
     "A2.6"
    ],
@@ -7786,7 +7786,7 @@
     "N1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-N.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-N.md",
    "prereq_espansi": [
     "N1.2"
    ],
@@ -7809,7 +7809,7 @@
     "N1.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-N.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-N.md",
    "prereq_espansi": [
     "N1.3"
    ],
@@ -7832,7 +7832,7 @@
     "E2.8"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-N.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-N.md",
    "prereq_espansi": [
     "E2.8"
    ],
@@ -7855,7 +7855,7 @@
     "N1.5"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-N.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-N.md",
    "prereq_espansi": [
     "N1.5"
    ],
@@ -7898,7 +7898,7 @@
     "N1.5"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-N.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-N.md",
    "prereq_espansi": [
     "N1.5"
    ],
@@ -7922,7 +7922,7 @@
     "N1.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-N.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-N.md",
    "prereq_espansi": [
     "A2.7",
     "N1.3"
@@ -7946,7 +7946,7 @@
     "N1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-N.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-N.md",
    "prereq_espansi": [
     "N1.2"
    ],
@@ -7969,7 +7969,7 @@
     "N1.9"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-N.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-N.md",
    "prereq_espansi": [
     "N1.9"
    ],
@@ -7994,7 +7994,7 @@
     "N1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-N.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-N.md",
    "prereq_espansi": [
     "N1.1"
    ],
@@ -8017,7 +8017,7 @@
     "N1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-N.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-N.md",
    "prereq_espansi": [
     "N1.1"
    ],
@@ -8040,7 +8040,7 @@
     "N1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-N.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-N.md",
    "prereq_espansi": [
     "N1.1"
    ],
@@ -8065,7 +8065,7 @@
     "N1.9"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-N.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-N.md",
    "prereq_espansi": [
     "N1.9"
    ],
@@ -8091,7 +8091,7 @@
     "A2.8"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-N.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-N.md",
    "prereq_espansi": [
     "A2.8",
     "N1.4"
@@ -8117,7 +8117,7 @@
     "N1.15"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-N.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-N.md",
    "prereq_espansi": [
     "N1.15"
    ],
@@ -8140,7 +8140,7 @@
     "A1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-N.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-N.md",
    "prereq_espansi": [
     "A1.1"
    ],
@@ -8163,7 +8163,7 @@
     "N2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-N.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-N.md",
    "prereq_espansi": [
     "N2.1"
    ],
@@ -8186,7 +8186,7 @@
     "N2.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-N.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-N.md",
    "prereq_espansi": [
     "N2.2"
    ],
@@ -8209,7 +8209,7 @@
     "N2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-N.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-N.md",
    "prereq_espansi": [
     "N2.1"
    ],
@@ -8232,7 +8232,7 @@
     "N2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-N.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-N.md",
    "prereq_espansi": [
     "N2.1"
    ],
@@ -8256,7 +8256,7 @@
     "C3.14"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-N.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-N.md",
    "prereq_espansi": [
     "C3.14",
     "N2.1"
@@ -8280,7 +8280,7 @@
     "D1.13"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-N.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-N.md",
    "prereq_espansi": [
     "D1.13"
    ],
@@ -8305,7 +8305,7 @@
     "N2.7"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-N.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-N.md",
    "prereq_espansi": [
     "N2.7"
    ],
@@ -8340,7 +8340,7 @@
     "N2.7"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-N.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-N.md",
    "prereq_espansi": [
     "N2.7"
    ],
@@ -8363,7 +8363,7 @@
     "D3.13"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-N.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-N.md",
    "prereq_espansi": [
     "D3.13"
    ],
@@ -8386,7 +8386,7 @@
     "A1.11"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-O.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-O.md",
    "prereq_espansi": [
     "A1.11"
    ],
@@ -8409,7 +8409,7 @@
     "O1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-O.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-O.md",
    "prereq_espansi": [
     "O1.1"
    ],
@@ -8432,7 +8432,7 @@
     "F1.11"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-O.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-O.md",
    "prereq_espansi": [
     "F1.11"
    ],
@@ -8455,7 +8455,7 @@
     "O1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-O.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-O.md",
    "prereq_espansi": [
     "O1.1"
    ],
@@ -8480,7 +8480,7 @@
     "A1.11"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-O.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-O.md",
    "prereq_espansi": [
     "A1.11"
    ],
@@ -8503,7 +8503,7 @@
     "O1.5"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-O.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-O.md",
    "prereq_espansi": [
     "O1.5"
    ],
@@ -8526,7 +8526,7 @@
     "O1.5"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-O.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-O.md",
    "prereq_espansi": [
     "O1.5"
    ],
@@ -8549,7 +8549,7 @@
     "O1.5"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-O.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-O.md",
    "prereq_espansi": [
     "O1.5"
    ],
@@ -8572,7 +8572,7 @@
     "O1.5"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-O.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-O.md",
    "prereq_espansi": [
     "O1.5"
    ],
@@ -8595,7 +8595,7 @@
     "O1.9"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-O.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-O.md",
    "prereq_espansi": [
     "O1.9"
    ],
@@ -8618,7 +8618,7 @@
     "A1.11"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-O.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-O.md",
    "prereq_espansi": [
     "A1.11"
    ],
@@ -8641,7 +8641,7 @@
     "A1.11"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-O.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-O.md",
    "prereq_espansi": [
     "A1.11"
    ],
@@ -8666,7 +8666,7 @@
     "A1.11"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-O.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-O.md",
    "prereq_espansi": [
     "A1.11"
    ],
@@ -8689,7 +8689,7 @@
     "O1.5"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-O.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-O.md",
    "prereq_espansi": [
     "O1.5"
    ],
@@ -8712,7 +8712,7 @@
     "O1.5"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-O.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-O.md",
    "prereq_espansi": [
     "O1.5"
    ],
@@ -8735,7 +8735,7 @@
     "D3.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-O.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-O.md",
    "prereq_espansi": [
     "D3.1"
    ],
@@ -8758,7 +8758,7 @@
     "A1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-P.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-P.md",
    "prereq_espansi": [
     "A1.1"
    ],
@@ -8781,7 +8781,7 @@
     "H1.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-P.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-P.md",
    "prereq_espansi": [
     "H1.3"
    ],
@@ -8804,7 +8804,7 @@
     "P1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-P.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-P.md",
    "prereq_espansi": [
     "P1.2"
    ],
@@ -8827,7 +8827,7 @@
     "M2.6"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-P.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-P.md",
    "prereq_espansi": [
     "M2.6"
    ],
@@ -8850,7 +8850,7 @@
     "P1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-P.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-P.md",
    "prereq_espansi": [
     "P1.1"
    ],
@@ -8873,7 +8873,7 @@
     "P1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-P.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-P.md",
    "prereq_espansi": [
     "P1.1"
    ],
@@ -8896,7 +8896,7 @@
     "P1.6"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-P.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-P.md",
    "prereq_espansi": [
     "P1.6"
    ],
@@ -8919,7 +8919,7 @@
     "P1.6"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-P.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-P.md",
    "prereq_espansi": [
     "P1.6"
    ],
@@ -8942,7 +8942,7 @@
     "P1.4"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-P.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-P.md",
    "prereq_espansi": [
     "P1.4"
    ],
@@ -8965,7 +8965,7 @@
     "P1.9"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-P.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-P.md",
    "prereq_espansi": [
     "P1.9"
    ],
@@ -8988,7 +8988,7 @@
     "P1.5"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-P.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-P.md",
    "prereq_espansi": [
     "P1.5"
    ],
@@ -9022,7 +9022,7 @@
     "E1.4"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-P.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-P.md",
    "prereq_espansi": [
     "E1.4"
    ],
@@ -9045,7 +9045,7 @@
     "F1.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-P.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-P.md",
    "prereq_espansi": [
     "F1.3"
    ],
@@ -9068,7 +9068,7 @@
     "P1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-P.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-P.md",
    "prereq_espansi": [
     "P1.1"
    ],
@@ -9094,7 +9094,7 @@
     "P1.14"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-P.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-P.md",
    "prereq_espansi": [
     "F1.9",
     "P1.14"
@@ -9118,7 +9118,7 @@
     "P1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-P.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-P.md",
    "prereq_espansi": [
     "P1.1"
    ],
@@ -9143,7 +9143,7 @@
     "P1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-P.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-P.md",
    "prereq_espansi": [
     "P1.1"
    ],
@@ -9166,7 +9166,7 @@
     "P1.10"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-P.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-P.md",
    "prereq_espansi": [
     "P1.10"
    ],
@@ -9191,7 +9191,7 @@
     "A1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-Q.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-Q.md",
    "prereq_espansi": [
     "A1.2"
    ],
@@ -9214,7 +9214,7 @@
     "Q1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-Q.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-Q.md",
    "prereq_espansi": [
     "Q1.1"
    ],
@@ -9238,7 +9238,7 @@
     "J2.6"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-Q.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-Q.md",
    "prereq_espansi": [
     "J2.6",
     "Q1.1"
@@ -9263,7 +9263,7 @@
     "J2.6"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-Q.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-Q.md",
    "prereq_espansi": [
     "J2.6",
     "Q1.1"
@@ -9287,7 +9287,7 @@
     "Q1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-Q.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-Q.md",
    "prereq_espansi": [
     "Q1.1"
    ],
@@ -9310,7 +9310,7 @@
     "Q1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-Q.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-Q.md",
    "prereq_espansi": [
     "Q1.1"
    ],
@@ -9333,7 +9333,7 @@
     "Q1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-Q.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-Q.md",
    "prereq_espansi": [
     "Q1.1"
    ],
@@ -9356,7 +9356,7 @@
     "Q1.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-Q.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-Q.md",
    "prereq_espansi": [
     "Q1.3"
    ],
@@ -9379,7 +9379,7 @@
     "Q1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-Q.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-Q.md",
    "prereq_espansi": [
     "Q1.1"
    ],
@@ -9402,7 +9402,7 @@
     "Q1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-Q.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-Q.md",
    "prereq_espansi": [
     "Q1.1"
    ],
@@ -9425,7 +9425,7 @@
     "F1.14"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-Q.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-Q.md",
    "prereq_espansi": [
     "F1.14"
    ],
@@ -9448,7 +9448,7 @@
     "Q2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-Q.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-Q.md",
    "prereq_espansi": [
     "Q2.1"
    ],
@@ -9471,7 +9471,7 @@
     "Q2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-Q.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-Q.md",
    "prereq_espansi": [
     "Q2.1"
    ],
@@ -9494,7 +9494,7 @@
     "Q2.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-Q.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-Q.md",
    "prereq_espansi": [
     "Q2.3"
    ],
@@ -9528,7 +9528,7 @@
     "Q2.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-Q.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-Q.md",
    "prereq_espansi": [
     "Q2.2"
    ],
@@ -9571,7 +9571,7 @@
     "Q2.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-Q.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-Q.md",
    "prereq_espansi": [
     "Q2.3"
    ],
@@ -9595,7 +9595,7 @@
     "J2.5"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-Q.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-Q.md",
    "prereq_espansi": [
     "J2.5",
     "Q2.3"
@@ -9619,7 +9619,7 @@
     "A2.9"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-Q.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-Q.md",
    "prereq_espansi": [
     "A2.9"
    ],
@@ -9644,7 +9644,7 @@
     "E2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-Q.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-Q.md",
    "prereq_espansi": [
     "E2.1"
    ],
@@ -9667,7 +9667,7 @@
     "Q2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-Q.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-Q.md",
    "prereq_espansi": [
     "Q2.1"
    ],
@@ -9690,7 +9690,7 @@
     "E2.12"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-Q.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-Q.md",
    "prereq_espansi": [
     "E2.12"
    ],
@@ -9725,7 +9725,7 @@
     "Q2.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-Q.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-Q.md",
    "prereq_espansi": [
     "Q2.3"
    ],
@@ -9748,7 +9748,7 @@
     "Q2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-Q.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-Q.md",
    "prereq_espansi": [
     "Q2.1"
    ],
@@ -9771,7 +9771,7 @@
     "A2.4"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-Q.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-Q.md",
    "prereq_espansi": [
     "A2.4"
    ],
@@ -9794,7 +9794,7 @@
     "A2.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-Q.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-Q.md",
    "prereq_espansi": [
     "A2.2"
    ],
@@ -9817,7 +9817,7 @@
     "A2.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-Q.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-Q.md",
    "prereq_espansi": [
     "A2.3"
    ],
@@ -9840,7 +9840,7 @@
     "A2.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-Q.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-Q.md",
    "prereq_espansi": [
     "A2.3"
    ],
@@ -9863,7 +9863,7 @@
     "A2.4"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-Q.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-Q.md",
    "prereq_espansi": [
     "A2.4"
    ],
@@ -9888,7 +9888,7 @@
     "A2.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-Q.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-Q.md",
    "prereq_espansi": [
     "A2.2"
    ],
@@ -9912,7 +9912,7 @@
     "J2.10"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-Q.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-Q.md",
    "prereq_espansi": [
     "E1.7",
     "J2.10"
@@ -9936,7 +9936,7 @@
     "A2.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-Q.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-Q.md",
    "prereq_espansi": [
     "A2.3"
    ],
@@ -9959,7 +9959,7 @@
     "E2.6"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-Q.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-Q.md",
    "prereq_espansi": [
     "E2.6"
    ],
@@ -9982,7 +9982,7 @@
     "D1.8"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-R.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-R.md",
    "prereq_espansi": [
     "D1.8"
    ],
@@ -10005,7 +10005,7 @@
     "R1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-R.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-R.md",
    "prereq_espansi": [
     "R1.1"
    ],
@@ -10028,7 +10028,7 @@
     "R1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-R.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-R.md",
    "prereq_espansi": [
     "R1.2"
    ],
@@ -10051,7 +10051,7 @@
     "R1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-R.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-R.md",
    "prereq_espansi": [
     "R1.2"
    ],
@@ -10076,7 +10076,7 @@
     "R1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-R.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-R.md",
    "prereq_espansi": [
     "R1.2"
    ],
@@ -10099,7 +10099,7 @@
     "R1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-R.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-R.md",
    "prereq_espansi": [
     "R1.2"
    ],
@@ -10122,7 +10122,7 @@
     "R1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-R.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-R.md",
    "prereq_espansi": [
     "R1.2"
    ],
@@ -10145,7 +10145,7 @@
     "R1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-R.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-R.md",
    "prereq_espansi": [
     "R1.2"
    ],
@@ -10168,7 +10168,7 @@
     "R1.8"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-R.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-R.md",
    "prereq_espansi": [
     "R1.8"
    ],
@@ -10191,7 +10191,7 @@
     "R1.4"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-R.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-R.md",
    "prereq_espansi": [
     "R1.4"
    ],
@@ -10216,7 +10216,7 @@
     "R1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-R.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-R.md",
    "prereq_espansi": [
     "R1.2"
    ],
@@ -10239,7 +10239,7 @@
     "R1.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-R.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-R.md",
    "prereq_espansi": [
     "R1.3"
    ],
@@ -10262,7 +10262,7 @@
     "R2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-R.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-R.md",
    "prereq_espansi": [
     "R2.1"
    ],
@@ -10285,7 +10285,7 @@
     "R2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-R.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-R.md",
    "prereq_espansi": [
     "R2.1"
    ],
@@ -10310,7 +10310,7 @@
     "R2.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-R.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-R.md",
    "prereq_espansi": [
     "R2.3"
    ],
@@ -10333,7 +10333,7 @@
     "R2.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-R.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-R.md",
    "prereq_espansi": [
     "R2.3"
    ],
@@ -10356,7 +10356,7 @@
     "R2.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-R.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-R.md",
    "prereq_espansi": [
     "R2.3"
    ],
@@ -10381,7 +10381,7 @@
     "R2.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-R.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-R.md",
    "prereq_espansi": [
     "R2.3"
    ],
@@ -10404,7 +10404,7 @@
     "G2.10"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-R.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-R.md",
    "prereq_espansi": [
     "G2.10"
    ],
@@ -10427,7 +10427,7 @@
     "R2.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-R.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-R.md",
    "prereq_espansi": [
     "R2.3"
    ],
@@ -10450,7 +10450,7 @@
     "H1.6"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-S.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-S.md",
    "prereq_espansi": [
     "H1.6"
    ],
@@ -10473,7 +10473,7 @@
     "S1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-S.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-S.md",
    "prereq_espansi": [
     "S1.1"
    ],
@@ -10497,7 +10497,7 @@
     "G2.7"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-S.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-S.md",
    "prereq_espansi": [
     "G2.7",
     "S1.1"
@@ -10521,7 +10521,7 @@
     "S1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-S.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-S.md",
    "prereq_espansi": [
     "S1.1"
    ],
@@ -10544,7 +10544,7 @@
     "S1.4"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-S.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-S.md",
    "prereq_espansi": [
     "S1.4"
    ],
@@ -10567,7 +10567,7 @@
     "S1.5"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-S.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-S.md",
    "prereq_espansi": [
     "S1.5"
    ],
@@ -10592,7 +10592,7 @@
     "D3.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-S.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-S.md",
    "prereq_espansi": [
     "D3.3"
    ],
@@ -10615,7 +10615,7 @@
     "S1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-S.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-S.md",
    "prereq_espansi": [
     "S1.1"
    ],
@@ -10638,7 +10638,7 @@
     "S1.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-S.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-S.md",
    "prereq_espansi": [
     "S1.3"
    ],
@@ -10661,7 +10661,7 @@
     "S1.4"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-S.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-S.md",
    "prereq_espansi": [
     "S1.4"
    ],
@@ -10684,7 +10684,7 @@
     "H1.6"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-S.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-S.md",
    "prereq_espansi": [
     "H1.6"
    ],
@@ -10711,7 +10711,7 @@
     "S2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-S.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-S.md",
    "prereq_espansi": [
     "S2.1"
    ],
@@ -10734,7 +10734,7 @@
     "S2.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-S.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-S.md",
    "prereq_espansi": [
     "S2.2"
    ],
@@ -10759,7 +10759,7 @@
     "S2.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-S.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-S.md",
    "prereq_espansi": [
     "S2.3"
    ],
@@ -10782,7 +10782,7 @@
     "S2.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-S.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-S.md",
    "prereq_espansi": [
     "S2.3"
    ],
@@ -10805,7 +10805,7 @@
     "S2.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-S.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-S.md",
    "prereq_espansi": [
     "S2.3"
    ],
@@ -10830,7 +10830,7 @@
     "S2.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-S.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-S.md",
    "prereq_espansi": [
     "S2.3"
    ],
@@ -10855,7 +10855,7 @@
     "H1.6"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-S.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-S.md",
    "prereq_espansi": [
     "H1.6"
    ],
@@ -10878,7 +10878,7 @@
     "S3.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-S.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-S.md",
    "prereq_espansi": [
     "S3.1"
    ],
@@ -10901,7 +10901,7 @@
     "S3.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-S.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-S.md",
    "prereq_espansi": [
     "S3.2"
    ],
@@ -10924,7 +10924,7 @@
     "S2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-S.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-S.md",
    "prereq_espansi": [
     "S2.1"
    ],
@@ -10949,7 +10949,7 @@
     "S3.4"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-S.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-S.md",
    "prereq_espansi": [
     "S3.4"
    ],
@@ -10973,7 +10973,7 @@
     "E2.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-S.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-S.md",
    "prereq_espansi": [
     "E2.3",
     "S3.4"
@@ -10997,7 +10997,7 @@
     "H1.4"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-T.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-T.md",
    "prereq_espansi": [
     "H1.4"
    ],
@@ -11020,7 +11020,7 @@
     "H1.6"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-T.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-T.md",
    "prereq_espansi": [
     "H1.6"
    ],
@@ -11043,7 +11043,7 @@
     "H1.6"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-T.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-T.md",
    "prereq_espansi": [
     "H1.6"
    ],
@@ -11066,7 +11066,7 @@
     "H1.6"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-T.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-T.md",
    "prereq_espansi": [
     "H1.6"
    ],
@@ -11089,7 +11089,7 @@
     "T1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-T.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-T.md",
    "prereq_espansi": [
     "T1.2"
    ],
@@ -11112,7 +11112,7 @@
     "T1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-T.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-T.md",
    "prereq_espansi": [
     "T1.2"
    ],
@@ -11137,7 +11137,7 @@
     "T1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-T.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-T.md",
    "prereq_espansi": [
     "T1.2"
    ],
@@ -11160,7 +11160,7 @@
     "T1.6"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-T.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-T.md",
    "prereq_espansi": [
     "T1.6"
    ],
@@ -11185,7 +11185,7 @@
     "T1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-T.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-T.md",
    "prereq_espansi": [
     "T1.1"
    ],
@@ -11208,7 +11208,7 @@
     "T1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-T.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-T.md",
    "prereq_espansi": [
     "T1.2"
    ],
@@ -11231,7 +11231,7 @@
     "H1.6"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-T.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-T.md",
    "prereq_espansi": [
     "H1.6"
    ],
@@ -11256,7 +11256,7 @@
     "T2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-T.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-T.md",
    "prereq_espansi": [
     "T2.1"
    ],
@@ -11279,7 +11279,7 @@
     "I1.9"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-T.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-T.md",
    "prereq_espansi": [
     "I1.9"
    ],
@@ -11302,7 +11302,7 @@
     "T2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-T.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-T.md",
    "prereq_espansi": [
     "T2.1"
    ],
@@ -11327,7 +11327,7 @@
     "T2.4"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-T.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-T.md",
    "prereq_espansi": [
     "T2.4"
    ],
@@ -11350,7 +11350,7 @@
     "H2.9"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-T.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-T.md",
    "prereq_espansi": [
     "H2.9"
    ],
@@ -11373,7 +11373,7 @@
     "H1.6"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-T.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-T.md",
    "prereq_espansi": [
     "H1.6"
    ],
@@ -11398,7 +11398,7 @@
     "T3.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-T.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-T.md",
    "prereq_espansi": [
     "T3.1"
    ],
@@ -11423,7 +11423,7 @@
     "T3.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-T.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-T.md",
    "prereq_espansi": [
     "T3.1"
    ],
@@ -11446,7 +11446,7 @@
     "T3.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-T.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-T.md",
    "prereq_espansi": [
     "T3.1"
    ],
@@ -11469,7 +11469,7 @@
     "T3.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-T.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-T.md",
    "prereq_espansi": [
     "T3.1"
    ],
@@ -11492,7 +11492,7 @@
     "T3.5"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-T.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-T.md",
    "prereq_espansi": [
     "T3.5"
    ],
@@ -11515,7 +11515,7 @@
     "T3.5"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-T.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-T.md",
    "prereq_espansi": [
     "T3.5"
    ],
@@ -11539,7 +11539,7 @@
     "Q1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-T.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-T.md",
    "prereq_espansi": [
     "Q1.1",
     "T3.1"
@@ -11563,7 +11563,7 @@
     "T3.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-T.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-T.md",
    "prereq_espansi": [
     "T3.1"
    ],
@@ -11587,7 +11587,7 @@
     "K1.13"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-T.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-T.md",
    "prereq_espansi": [
     "K1.13",
     "T3.7"
@@ -11613,7 +11613,7 @@
     "H1.6"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-U.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-U.md",
    "prereq_espansi": [
     "H1.6"
    ],
@@ -11636,7 +11636,7 @@
     "U1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-U.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-U.md",
    "prereq_espansi": [
     "U1.1"
    ],
@@ -11659,7 +11659,7 @@
     "U1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-U.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-U.md",
    "prereq_espansi": [
     "U1.2"
    ],
@@ -11682,7 +11682,7 @@
     "U1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-U.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-U.md",
    "prereq_espansi": [
     "U1.1"
    ],
@@ -11705,7 +11705,7 @@
     "U1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-U.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-U.md",
    "prereq_espansi": [
     "U1.1"
    ],
@@ -11728,7 +11728,7 @@
     "H1.6"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-U.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-U.md",
    "prereq_espansi": [
     "H1.6"
    ],
@@ -11751,7 +11751,7 @@
     "H1.6"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-U.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-U.md",
    "prereq_espansi": [
     "H1.6"
    ],
@@ -11774,7 +11774,7 @@
     "H1.6"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-U.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-U.md",
    "prereq_espansi": [
     "H1.6"
    ],
@@ -11799,7 +11799,7 @@
     "U2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-U.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-U.md",
    "prereq_espansi": [
     "U2.1"
    ],
@@ -11822,7 +11822,7 @@
     "U2.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-U.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-U.md",
    "prereq_espansi": [
     "U2.2"
    ],
@@ -11864,7 +11864,7 @@
     "U2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-U.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-U.md",
    "prereq_espansi": [
     "U2.1"
    ],
@@ -11889,7 +11889,7 @@
     "H1.6"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-U.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-U.md",
    "prereq_espansi": [
     "H1.6"
    ],
@@ -11912,7 +11912,7 @@
     "H1.6"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-U.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-U.md",
    "prereq_espansi": [
     "H1.6"
    ],
@@ -11935,7 +11935,7 @@
     "U3.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-U.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-U.md",
    "prereq_espansi": [
     "U3.1"
    ],
@@ -11958,7 +11958,7 @@
     "H1.6"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-U.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-U.md",
    "prereq_espansi": [
     "H1.6"
    ],
@@ -11981,7 +11981,7 @@
     "U3.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-U.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-U.md",
    "prereq_espansi": [
     "U3.3"
    ],
@@ -12006,7 +12006,7 @@
     "U3.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-U.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-U.md",
    "prereq_espansi": [
     "U3.1"
    ],
@@ -12029,7 +12029,7 @@
     "H1.6"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-U.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-U.md",
    "prereq_espansi": [
     "H1.6"
    ],
@@ -12052,7 +12052,7 @@
     "I1.15"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-U.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-U.md",
    "prereq_espansi": [
     "I1.15"
    ],
@@ -12075,7 +12075,7 @@
     "F1.4"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-V.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-V.md",
    "prereq_espansi": [
     "F1.4"
    ],
@@ -12098,7 +12098,7 @@
     "A1.5"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-V.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-V.md",
    "prereq_espansi": [
     "A1.5"
    ],
@@ -12121,7 +12121,7 @@
     "V1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-V.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-V.md",
    "prereq_espansi": [
     "V1.1"
    ],
@@ -12144,7 +12144,7 @@
     "D3.7"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-V.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-V.md",
    "prereq_espansi": [
     "D3.7"
    ],
@@ -12169,7 +12169,7 @@
     "H3.5"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-V.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-V.md",
    "prereq_espansi": [
     "H3.5"
    ],
@@ -12192,7 +12192,7 @@
     "V1.5"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-V.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-V.md",
    "prereq_espansi": [
     "V1.5"
    ],
@@ -12215,7 +12215,7 @@
     "V1.6"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-V.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-V.md",
    "prereq_espansi": [
     "V1.6"
    ],
@@ -12238,7 +12238,7 @@
     "F1.9"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-V.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-V.md",
    "prereq_espansi": [
     "F1.9"
    ],
@@ -12263,7 +12263,7 @@
     "V1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-V.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-V.md",
    "prereq_espansi": [
     "V1.1"
    ],
@@ -12286,7 +12286,7 @@
     "V1.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-V.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-V.md",
    "prereq_espansi": [
     "V1.1"
    ],
@@ -12309,7 +12309,7 @@
     "F1.9"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-V.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-V.md",
    "prereq_espansi": [
     "F1.9"
    ],
@@ -12334,7 +12334,7 @@
     "V2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-V.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-V.md",
    "prereq_espansi": [
     "V2.1"
    ],
@@ -12359,7 +12359,7 @@
     "V2.1"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-V.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-V.md",
    "prereq_espansi": [
     "V2.1"
    ],
@@ -12384,7 +12384,7 @@
     "A1.11"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-V.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-V.md",
    "prereq_espansi": [
     "A1.11"
    ],
@@ -12407,7 +12407,7 @@
     "V2.4"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-V.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-V.md",
    "prereq_espansi": [
     "V2.4"
    ],
@@ -12432,7 +12432,7 @@
     "V2.4"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-V.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-V.md",
    "prereq_espansi": [
     "V2.4"
    ],
@@ -12455,7 +12455,7 @@
     "F1.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-V.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-V.md",
    "prereq_espansi": [
     "F1.2"
    ],
@@ -12480,7 +12480,7 @@
     "V2.7"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-V.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-V.md",
    "prereq_espansi": [
     "V2.7"
    ],
@@ -12505,7 +12505,7 @@
     "V2.4"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-V.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-V.md",
    "prereq_espansi": [
     "V2.4"
    ],
@@ -12530,7 +12530,7 @@
     "L1.9"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-V.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-V.md",
    "prereq_espansi": [
     "L1.9"
    ],
@@ -12554,7 +12554,7 @@
     "H2.10"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-W.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-W.md",
    "prereq_espansi": [
     "A2.5",
     "H2.10"
@@ -12579,7 +12579,7 @@
     "G2.6"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-W.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-W.md",
    "prereq_espansi": [
     "D2.16",
     "G2.6"
@@ -12604,7 +12604,7 @@
     "K1.10"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-W.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-W.md",
    "prereq_espansi": [
     "G2.9",
     "K1.10"
@@ -12629,7 +12629,7 @@
     "K1.7"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-W.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-W.md",
    "prereq_espansi": [
     "K1.7",
     "Q1.5"
@@ -12653,7 +12653,7 @@
     "F1.14"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-W.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-W.md",
    "prereq_espansi": [
     "F1.14"
    ],
@@ -12676,7 +12676,7 @@
     "J1.10"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-W.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-W.md",
    "prereq_espansi": [
     "J1.10"
    ],
@@ -12699,7 +12699,7 @@
     "Q1.4"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-W.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-W.md",
    "prereq_espansi": [
     "Q1.4"
    ],
@@ -12722,7 +12722,7 @@
     "K1.13"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-W.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-W.md",
    "prereq_espansi": [
     "K1.13"
    ],
@@ -12745,7 +12745,7 @@
     "N2.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-W.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-W.md",
    "prereq_espansi": [
     "N2.3"
    ],
@@ -12768,7 +12768,7 @@
     "A2.2"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-W.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-W.md",
    "prereq_espansi": [
     "A2.2"
    ],
@@ -12791,7 +12791,7 @@
     "Q1.9"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-W.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-W.md",
    "prereq_espansi": [
     "Q1.9"
    ],
@@ -12814,7 +12814,7 @@
     "R2.3"
    ],
    "sblocca": [],
-   "file": "mappa-pedagogia-W.md",
+   "file": "/home/claude/informatica-knowledge/pedagogia/mappa-pedagogia-W.md",
    "prereq_espansi": [
     "R2.3"
    ],

@@ -1,11 +1,11 @@
 # Knowledge tree dell'informatica: pacchetto di ripartenza
 
-**Data del pacchetto:** 26/12/2026 · **Autore:** Pietro Fabbri (con Claude) · **Versione della mappa:** 0.16.0
-**Il repository contiene più mappe.** Questo file riguarda soprattutto l'informatica; il progetto generale è in `PROGETTO.md`, la mappa della logica in `logica/mappa-logica.md`, quella degli studi contemplativi in `contemplativi/mappa-contemplativi.md`, quella della psicologia in `psicologia/mappa-psicologia.md`, quella della linguistica in `linguistica/mappa-linguistica.md`, quella della filosofia in `filosofia/mappa-filosofia.md`, quella di etica in `etica/mappa-etica.md`, quella di fonti e spirito critico in `critica/mappa-critica.md`, quella di archivi e biblioteche in `archivi/mappa-archivi.md`, quella di teatro e danza in `teatro/mappa-teatro.md`, quella di musica in `musica/mappa-musica.md`, quella di pedagogia in `pedagogia/mappa-pedagogia.md`, quella di saperi di supporto in `supporto/mappa-supporto.md`, quella di lingue sinotibetane in `sinotibetane/mappa-sinotibetane.md`, quella di sanscrito e pali in `sanscrito/mappa-sanscrito.md`, quella di greco e latino in `classica/mappa-classica.md`.
+**Data del pacchetto:** 26/12/2026 · **Autore:** Pietro Fabbri (con Claude) · **Versione della mappa:** 0.17.0
+**Il repository contiene più mappe.** Questo file riguarda soprattutto l'informatica; il progetto generale è in `PROGETTO.md`, la mappa della logica in `logica/mappa-logica.md`, quella degli studi contemplativi in `contemplativi/mappa-contemplativi.md`, quella della psicologia in `psicologia/mappa-psicologia.md`, quella della linguistica in `linguistica/mappa-linguistica.md`, quella della filosofia in `filosofia/mappa-filosofia.md`, quella di etica in `etica/mappa-etica.md`, quella di fonti e spirito critico in `critica/mappa-critica.md`, quella di archivi e biblioteche in `archivi/mappa-archivi.md`, quella di teatro e danza in `teatro/mappa-teatro.md`, quella di musica in `musica/mappa-musica.md`, quella di pedagogia in `pedagogia/mappa-pedagogia.md`, quelle dei saperi di supporto in `saperi/`, quella di lingue sinotibetane in `sinotibetane/mappa-sinotibetane.md`, quella di sanscrito e pali in `sanscrito/mappa-sanscrito.md`, quella di greco e latino in `classica/mappa-classica.md`.
 **Mappa interattiva:** <https://pietrofabbri.github.io/informatica-knowledge/> (rigenerata a ogni push) · **Licenze:** contenuti CC BY-SA 4.0, codice MIT
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge> (copia di riferimento; ogni versione è un commit)
 
-Questo file serve a riprendere il lavoro in una nuova conversazione, con qualsiasi AI, senza il contesto della chat in cui il progetto è nato. **Va letto per primo.**
+Questo file serve a riprendere il lavoro in una nuova conversazione, con qualsiasi AI, senza il contesto della chat in cui il progetto è nato. **Va letto per primo.** Subito dopo: `CONTRIBUIRE.md` (come si lavora, stile delle spiegazioni, strumenti) e `LAVORI.md` (chi sta facendo che cosa, che cosa è in coda).
 
 ---
 
@@ -19,6 +19,10 @@ Questo file serve a riprendere il lavoro in una nuova conversazione, con qualsia
 
 | File | Contenuto |
 |---|---|
+| `CONTRIBUIRE.md` | **come continuare**: accesso, giro di lavoro, stile delle spiegazioni, temi delicati, fonti, strumenti |
+| `LAVORI.md` | lavori prenotati e coda, con le condizioni per dirli finiti |
+| `AGENTS.md`, `CLAUDE.md` | istruzioni brevi che molte AI leggono da sole all'apertura del repository |
+| `strumenti/` | `progetto.py` (stato, testi, fonti, versioni, pubblicazione), `prova-pagine.py` (prove nel browser), `modifica_mappe.py` (cambiare le mappe da uno script) |
 | `PROGETTO.md` | obiettivo generale, discipline, tipi di collegamento, come aggiungere una mappa |
 | `mappe.json` | elenco delle mappe: codice, versione, cartella, gruppi, nomi brevi delle aree |
 | `logica/` | mappa della logica: documento madre, 23 file di area, grafo esportato |
@@ -98,7 +102,7 @@ Questo file serve a riprendere il lavoro in una nuova conversazione, con qualsia
 - **⟶** è facoltativo e indica gli sbocchi più significativi in altre aree.
 - I nodi aggiunti nella v0.5 come approfondimenti hanno in coda la dicitura `(v1.1, approfondimento)`; quelli aggiunti nella v0.6 la dicitura `(v1.2, aggiornamento 2026)`.
 
-## 5. Stato attuale (verificato il 24/12/2026)
+## 5. Stato attuale (verificato il 26/12/2026)
 
 Esito di `python3 valida-mappa.py mappa-informatica-?.md`:
 - 2476 nodi, 3842 archi di prerequisito (espansi);
@@ -117,7 +121,7 @@ Esito di `python3 valida-mappa.py mappa-informatica-?.md`:
    - `--esporta` rigenera JSON e CSV.
 3. Correggere finché il validatore non segnala più problemi: niente cicli, niente riferimenti rotti, zero inversioni.
 4. Aggiornare il registro modifiche del documento madre, i conteggi (documento madre e §3 di questo file), la `versione` in `mappe.json` e la versione/data nell'intestazione dei file di area toccati.
-5. Rigenerare le esportazioni con `--esporta` (per le altre mappe dalla loro cartella, per esempio `logica/`: `python3 ../valida-mappa.py mappa-logica-?.md --esporta`) e i ponti con `--ponti` (che controlla anche cicli e livelli tra una mappa e l'altra), ed eseguire un commit per versione sul repository. Il push su `main` avvia la GitHub Action, che rivalida tutto e aggiorna la mappa interattiva; se il validatore esce con codice 1 la pubblicazione si ferma.
+5. In breve: `python3 strumenti/progetto.py rigenera`, poi `pubblica`. Per esteso: rigenerare le esportazioni con `--esporta` (per le altre mappe dalla loro cartella, per esempio `logica/`: `python3 ../valida-mappa.py mappa-logica-?.md --esporta`) e i ponti con `--ponti` (che controlla anche cicli e livelli tra una mappa e l'altra), ed eseguire un commit per versione sul repository. Il push su `main` avvia la GitHub Action, che rivalida tutto e aggiorna la mappa interattiva; se il validatore esce con codice 1 la pubblicazione si ferma.
 
 **Criteri adottati nel lavoro fatto finora:**
 - quando un riferimento generico a un gruppo (es. `F4`) crea cicli o inversioni di livello, lo si restringe al nodo specifico (es. `F4.2`);
@@ -182,9 +186,6 @@ Due viste dello stesso grafo unito, che la Action genera con `valida-mappa.py --
 - **Ordine dentro le colonne:** `pettina()` mette ogni carta all'altezza di quelle a cui è legata e tiene la disposizione con meno incroci tra colonne vicine. L'ordine verticale non ha altro significato.
 - **Numeri sulle carte:** `←2 5→` = quanti argomenti servono subito prima e quanti se ne aprono subito dopo, contando tutta la mappa e solo i prerequisiti pieni.
 - **Colonne numerate:** "passo" tra argomenti (esatto), "fascia" tra aree e discipline (verso prevalente).
-- **Ordine dentro le colonne:** `pettina()` mette ogni carta all'altezza di quelle a cui è legata e tiene la disposizione con meno incroci tra colonne vicine. L'ordine verticale non ha altro significato.
-- **Numeri sulle carte:** `←2 5→` = quanti argomenti servono subito prima e quanti se ne aprono subito dopo, contando tutta la mappa e solo i prerequisiti pieni.
-- **Colonne numerate:** "passo" tra argomenti (esatto), "fascia" tra aree e discipline (verso prevalente).
 - **Fili nascosti:** tra pezzi grandi a riposo si disegna solo il legame più forte in arrivo su ciascuno, più uno in uscita per chi resterebbe senza; gli altri compaiono passandoci sopra. La riga in basso lo dice.
 - **Indirizzi:** `#inf:E3.1`, `#inf:E`, `#inf`, `#inf:E3.1/tutto`. Restano validi `?mappa=logica#A2.5`, `#E3.1` (informatica) e i codici ritirati.
 - **Colori:** variabili in cima a `index.html`; i colori delle discipline sono in `mappe.js` (`COLORE`), `insieme/index.html` (`--c-xxx`) e `atlante.js` (`TINTE`, `posto`): una mappa principale nuova va aggiunta in tutti e tre.
@@ -237,18 +238,20 @@ Un itinerario è un elenco ordinato di argomenti, costruito nella pagina princip
 | 0.14.0 | 26/12/2026 | **Spiegazioni dell'informatica, seconda parte**: aree E–G (algoritmi e strutture dati, informatica teorica, linguaggi), 454 argomenti; fonti: manuali liberi e documentazione ufficiale. Spiegati 4092 argomenti su 13433. |
 | 0.15.0 | 26/12/2026 | **Spiegazioni dell'informatica, terza parte**: aree H–K (ingegneria del software, sistemi operativi, reti, web), 386 argomenti; fonti: manuali liberi, documentazione ufficiale, un comunicato della Commissione europea. Spiegati 4478 argomenti su 13433. |
 | 0.16.0 | 26/12/2026 | **Spiegazioni dell'informatica, quarta parte**: aree L–N (dati, calcolo parallelo e distribuito, sicurezza), 300 argomenti; fonti: manuali liberi, OWASP, TOP500; i fatti legati a leggi e notizie recenti sono stati controllati alla data. Spiegati 4778 argomenti su 13433. |
+| 0.17.0 | 26/12/2026 | **Spiegazioni di informatica (O–V), linguistica, pedagogia, archivi e biblioteche, teatro e danza**: 2697 argomenti, scritti da un'altra sessione sul ramo `cantiere/spiegazioni` e uniti qui; per informatica H–N tenuti i testi già pubblicati, con 89 fonti in più. Nel repository anche gli strumenti di lavoro (`strumenti/`), la guida per continuare (`CONTRIBUIRE.md`) e il registro dei lavori (`LAVORI.md`). Spiegati 7475 argomenti su 13433. |
 
 Il videogioco "I 5 duchi" è un progetto separato che usa questa mappa. **Non fa parte di questo pacchetto.**
 
-## 8. Prossimi passi possibili
+## 8. Prossimi passi
 
-1. **Revisione umana per area**: formulazioni, livelli, prerequisiti. Si può partire da B, D, E, G, I, J, K, L.
-2. **Versi mancanti tra discipline**: circa 2.000 collegamenti `⇄` non dicono quale argomento viene prima; dove un verso c'è, trasformarli in `⟶`.
-3. **Profondità più uniforme**: alcune aree (M, T, V) sono meno dettagliate delle altre.
-4. **Verifica periodica**: aree O, P, N, T, U ogni 3–4 mesi; medicina e diritto ogni anno; copertura con le tassonomie ogni estate.
+La coda, con le condizioni per dire finito ogni lavoro, è in `LAVORI.md`. Restano fuori dalla coda, perché non finiscono mai o chiedono persone:
+
+1. **Revisione umana per area**: formulazioni, livelli, prerequisiti, spiegazioni. L'ordine proposto è in `PROGETTO.md`; nell'informatica si può partire da B, D, E, G, I, J, K, L.
+2. **Verifica periodica**: aree O, P, N, T, U ogni 3–4 mesi; medicina e diritto ogni anno; copertura con le tassonomie ogni estate.
 
 ## 9. Istruzioni per l'AI che riprende il lavoro
 
+- Leggi `CONTRIBUIRE.md` e prenotati in `LAVORI.md` prima di cominciare.
 - Lavora sui file `.md`, che sono la fonte di verità, e convalida sempre con lo script prima di consegnare.
 - Il progetto raccoglie solo conoscenza: non aggiungere lezioni o attività (PROGETTO.md, regola 0).
 - Non rinumerare gli ID esistenti e non cancellare nodi senza una richiesta esplicita.

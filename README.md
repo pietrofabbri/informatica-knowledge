@@ -8,9 +8,9 @@ Un progetto per collegare informatica, logica, linguistica, greco e latino, sans
 
 | Mappa | Argomenti | Prima e dopo | Atlante 3D | Documento madre |
 |---|---|---|---|---|
-| **Informatica** v0.16.0 | 2476 | [apri](https://pietrofabbri.github.io/informatica-knowledge/) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/) | [`mappa-informatica.md`](mappa-informatica.md) |
+| **Informatica** v0.17.0 | 2476 | [apri](https://pietrofabbri.github.io/informatica-knowledge/) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/) | [`mappa-informatica.md`](mappa-informatica.md) |
 | **Logica** v0.4.0 (prima stesura) | 1047 | [apri](https://pietrofabbri.github.io/informatica-knowledge/?mappa=logica) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=logica) | [`logica/mappa-logica.md`](logica/mappa-logica.md) |
-| **Linguistica** v0.3.1 (prima stesura, [fonti](linguistica/fonti-prove.md)) | 905 | [apri](https://pietrofabbri.github.io/informatica-knowledge/?mappa=linguistica) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=linguistica) | [`linguistica/mappa-linguistica.md`](linguistica/mappa-linguistica.md) |
+| **Linguistica** v0.4.0 (prima stesura, [fonti](linguistica/fonti-prove.md)) | 905 | [apri](https://pietrofabbri.github.io/informatica-knowledge/?mappa=linguistica) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=linguistica) | [`linguistica/mappa-linguistica.md`](linguistica/mappa-linguistica.md) |
 | **Greco e latino** v0.3.2 (prima stesura, [fonti](classica/fonti-prove.md)) | 583 | [apri](https://pietrofabbri.github.io/informatica-knowledge/?mappa=classica) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=classica) | [`classica/mappa-classica.md`](classica/mappa-classica.md) |
 | **Sanscrito e pali** v0.3.2 (prima stesura, [fonti](sanscrito/fonti-prove.md)) | 330 | [apri](https://pietrofabbri.github.io/informatica-knowledge/?mappa=sanscrito) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=sanscrito) | [`sanscrito/mappa-sanscrito.md`](sanscrito/mappa-sanscrito.md) |
 | **Lingue sinotibetane** v0.3.2 (prima stesura, [fonti](sinotibetane/fonti-prove.md)) | 322 | [apri](https://pietrofabbri.github.io/informatica-knowledge/?mappa=sinotibetane) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=sinotibetane) | [`sinotibetane/mappa-sinotibetane.md`](sinotibetane/mappa-sinotibetane.md) |
@@ -18,10 +18,10 @@ Un progetto per collegare informatica, logica, linguistica, greco e latino, sans
 | **Studi contemplativi** v0.4.1 (prima stesura) | 1303 | [apri](https://pietrofabbri.github.io/informatica-knowledge/?mappa=contemplativi) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=contemplativi) | [`contemplativi/mappa-contemplativi.md`](contemplativi/mappa-contemplativi.md) |
 | **Filosofia** v0.4.0 (prima stesura, [fonti](filosofia/fonti-prove.md)) | 621 | [apri](https://pietrofabbri.github.io/informatica-knowledge/?mappa=filosofia) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=filosofia) | [`filosofia/mappa-filosofia.md`](filosofia/mappa-filosofia.md) |
 | **Etica** v0.1.0 (prima stesura, [fonti](etica/fonti-prove.md)) | 320 | [apri](https://pietrofabbri.github.io/informatica-knowledge/?mappa=etica) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=etica) | [`etica/mappa-etica.md`](etica/mappa-etica.md) |
-| **Pedagogia** v0.2.2 (prima stesura, [fonti](pedagogia/fonti-prove.md)) | 532 | [apri](https://pietrofabbri.github.io/informatica-knowledge/?mappa=pedagogia) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=pedagogia) | [`pedagogia/mappa-pedagogia.md`](pedagogia/mappa-pedagogia.md) |
+| **Pedagogia** v0.3.0 (prima stesura, [fonti](pedagogia/fonti-prove.md)) | 532 | [apri](https://pietrofabbri.github.io/informatica-knowledge/?mappa=pedagogia) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=pedagogia) | [`pedagogia/mappa-pedagogia.md`](pedagogia/mappa-pedagogia.md) |
 | **Musica** v0.3.1 (prima stesura) | 378 | [apri](https://pietrofabbri.github.io/informatica-knowledge/?mappa=musica) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=musica) | [`musica/mappa-musica.md`](musica/mappa-musica.md) |
-| **Teatro e danza** v0.1.2 (prima stesura) | 257 | [apri](https://pietrofabbri.github.io/informatica-knowledge/?mappa=teatro) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=teatro) | [`teatro/mappa-teatro.md`](teatro/mappa-teatro.md) |
-| **Archivi e biblioteche** v0.1.1 (prima stesura) | 250 | [apri](https://pietrofabbri.github.io/informatica-knowledge/?mappa=archivi) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=archivi) | [`archivi/mappa-archivi.md`](archivi/mappa-archivi.md) |
+| **Teatro e danza** v0.2.0 (prima stesura) | 257 | [apri](https://pietrofabbri.github.io/informatica-knowledge/?mappa=teatro) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=teatro) | [`teatro/mappa-teatro.md`](teatro/mappa-teatro.md) |
+| **Archivi e biblioteche** v0.2.0 (prima stesura) | 250 | [apri](https://pietrofabbri.github.io/informatica-knowledge/?mappa=archivi) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=archivi) | [`archivi/mappa-archivi.md`](archivi/mappa-archivi.md) |
 | **Fonti e spirito critico** v0.1.1 (prima stesura, [fonti](critica/fonti-prove.md)) | 307 | [apri](https://pietrofabbri.github.io/informatica-knowledge/?mappa=critica) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=critica) | [`critica/mappa-critica.md`](critica/mappa-critica.md) |
 
 **[Saperi di supporto](saperi/README.md)** (2735 argomenti): 15 piccole mappe, una per disciplina.
@@ -42,11 +42,11 @@ Una mappa completa dell'informatica e delle sue intersezioni con altre disciplin
 
 **Solo conoscenza.** Il progetto dice che cosa c'è da sapere e in quale ordine; non contiene lezioni o attività per insegnarlo.
 
-**Versione 0.16.0 (26/12/2026)** · 22 aree · 2476 nodi · 3842 archi · nessun ciclo · nessuna inversione di livello.
+**Versione 0.17.0 (26/12/2026)** · 22 aree · 2476 nodi · 3842 archi · nessun ciclo · nessuna inversione di livello.
 
 **Mappa interattiva:** <https://pietrofabbri.github.io/informatica-knowledge/>. Una sola regola a ogni scala: **a sinistra ciò che serve prima, al centro dove sei, a destra ciò che si apre dopo**. Si parte dalle discipline, un clic apre un'area, poi un ramo, poi un argomento; passando su un riquadro si accendono in blu ciò che gli serve e in arancione ciò che apre. Per ogni argomento c'è anche tutto il percorso dalle basi. Un argomento si può linkare: <https://pietrofabbri.github.io/informatica-knowledge/#inf:E5.2> (i vecchi indirizzi funzionano ancora). In più c'è l'[Atlante 3D](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=insieme).
 
-**Spiegazioni:** 4778 argomenti su 13433 hanno una spiegazione breve con un esempio e, quasi sempre, una fonte per verificare. Discipline complete: logica (1047), psicologia (1067), filosofia (621), etica (320). In corso: informatica (1723 su 2476). Come sono fatte e che cosa è stato controllato: [`PROGETTO.md`](PROGETTO.md#spiegazioni).
+**Spiegazioni:** 7475 argomenti su 13433 hanno una spiegazione breve con un esempio; 6242 indicano anche dove verificare. Mappe complete: informatica (2476), logica (1047), linguistica (905), psicologia (1067), filosofia (621), etica (320), pedagogia (532), teatro e danza (257), archivi e biblioteche (250). Come sono fatte e che cosa è stato controllato: [`PROGETTO.md`](PROGETTO.md#spiegazioni).
 
 **Itinerari:** <https://pietrofabbri.github.io/informatica-knowledge/#itinerario>. Si parte da un argomento, si sceglie una meta, e la mappa mette in fila ciò che serve in mezzo, con tutte le basi oppure seguendo i collegamenti tra discipline. L'itinerario si riordina, si annota, si esporta e si riapre in JSON, si condivide con un indirizzo. Formato, schema ed esempi: [`sito/itinerari/`](sito/itinerari/README.md).
 
@@ -67,8 +67,9 @@ Con tutte le discipline insieme, le mappe principali stanno al centro e i saperi
 ## Da dove cominciare
 
 1. [`00-LEGGIMI-ripartenza.md`](00-LEGGIMI-ripartenza.md): guida per riprendere il lavoro, anche con un'altra AI e senza contesto.
-2. [`mappa-informatica.md`](mappa-informatica.md): documento madre con scopo, alberatura delle 23 aree, verifica di copertura con cinque tassonomie (ACM CCS 2012, CS2023, SWEBOK v4, arXiv cs, proposta CINI) e registro modifiche.
-3. `mappa-informatica-A.md` … `mappa-informatica-V.md`: un file per area, un nodo per riga. Il formato è descritto in `mappa-informatica-A.md`, §Convenzioni.
+2. [`mappa-informatica.md`](mappa-informatica.md): documento madre con scopo, alberatura delle 22 aree, verifica di copertura con cinque tassonomie (ACM CCS 2012, CS2023, SWEBOK v4, arXiv cs, proposta CINI) e registro modifiche.
+3. [`CONTRIBUIRE.md`](CONTRIBUIRE.md) e [`LAVORI.md`](LAVORI.md): come si lavora, con quali strumenti, che cosa è in corso e che cosa è in coda.
+4. `mappa-informatica-A.md` … `mappa-informatica-V.md`: un file per area, un nodo per riga. Il formato è descritto in `mappa-informatica-A.md`, §Convenzioni.
 
 ## Formato di un nodo
 
@@ -117,9 +118,9 @@ I file `.md` sono la fonte di verità. `grafo-informatica.json` e i due CSV (nod
 ## Licenze
 
 - **Contenuti della mappa** (file `.md` e grafo esportato): [Creative Commons Attribuzione – Condividi allo stesso modo 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.it), testo in [`LICENSE`](LICENSE). Si possono riusare e modificare, anche a fini commerciali, citando l'autore e rilasciando le opere derivate con la stessa licenza.
-- **Codice** (`valida-mappa.py`, `sito/`, workflow): licenza MIT, testo in [`LICENSE-codice`](LICENSE-codice).
+- **Codice** (`valida-mappa.py`, `strumenti/`, `sito/`, workflow): licenza MIT, testo in [`LICENSE-codice`](LICENSE-codice).
 
-Citazione suggerita: *Pietro Fabbri, Mappa dell'informatica: grafo delle propedeuticità, v0.16.0, 2026, https://github.com/pietrofabbri/informatica-knowledge, CC BY-SA 4.0.*
+Citazione suggerita: *Pietro Fabbri, Mappa dell'informatica: grafo delle propedeuticità, v0.17.0, 2026, https://github.com/pietrofabbri/informatica-knowledge, CC BY-SA 4.0.*
 
 ## Autore
 

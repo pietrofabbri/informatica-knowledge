@@ -1,6 +1,6 @@
 # Mappa: Teatro e danza. Documento madre
 
-**Versione:** 0.1.2 (prima stesura) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.2.0 (prima stesura) · **Data:** 26/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Codice:** `tea` · **Repository:** <https://github.com/pietrofabbri/informatica-knowledge>, cartella `teatro/`. **Progetto generale:** `../PROGETTO.md`.
 
 ## Che cos'è
@@ -65,6 +65,7 @@ Confronto con la sezione arti dello spettacolo delle voci fondamentali di Wikipe
 
 ## Registro modifiche
 
+- **v0.2.0 (26/12/2026)**: **Spiegazioni di informatica (O–V), linguistica, pedagogia, archivi e biblioteche, teatro e danza**: 2697 argomenti, scritti da un'altra sessione sul ramo `cantiere/spiegazioni` e uniti qui; per informatica H–N tenuti i testi già pubblicati, con 89 fonti in più. Nel repository anche gli strumenti di lavoro (`strumenti/`), la guida per continuare (`CONTRIBUIRE.md`) e il registro dei lavori (`LAVORI.md`). Spiegati 7475 argomenti su 13433.
 - **v0.1.2 (24/12/2026)**: controllo dei legami con le altre mappe; cambiati: 1 (tolti, spostati o ridimensionati da `≈` e `⟶` a `⇄`); tolti i prerequisiti già compresi in un altro. Nodi e codici invariati. Elenco: [`controlli/legami-2026-12-24.md`](../controlli/legami-2026-12-24.md).
 - **v0.1.1 (24/12/2026)**: i gruppi diventano sei, il massimo previsto: «Altri spettacoli» si unisce a «Teatro e società». Nodi e codici invariati.
 - **v0.1.0 (24/12/2026)**: nasce la mappa, su richiesta dell'autore. Le aree A e B vengono dalla vecchia area C della musica; il resto è nuovo (212 nodi).

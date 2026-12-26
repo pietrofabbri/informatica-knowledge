@@ -1,6 +1,6 @@
 # Mappa: Archivi e biblioteche. Documento madre
 
-**Versione:** 0.1.1 (prima stesura) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.2.0 (prima stesura) · **Data:** 26/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Codice:** `abi` · **Repository:** <https://github.com/pietrofabbri/informatica-knowledge>, cartella `archivi/`. **Progetto generale:** `../PROGETTO.md`.
 
 ## Che cos'è
@@ -62,5 +62,6 @@ Confronto con ciò che di solito compone un corso di base delle due discipline: 
 
 ## Registro modifiche
 
+- **v0.2.0 (26/12/2026)**: **Spiegazioni di informatica (O–V), linguistica, pedagogia, archivi e biblioteche, teatro e danza**: 2697 argomenti, scritti da un'altra sessione sul ramo `cantiere/spiegazioni` e uniti qui; per informatica H–N tenuti i testi già pubblicati, con 89 fonti in più. Nel repository anche gli strumenti di lavoro (`strumenti/`), la guida per continuare (`CONTRIBUIRE.md`) e il registro dei lavori (`LAVORI.md`). Spiegati 7475 argomenti su 13433.
 - **v0.1.1 (24/12/2026)**: controllo dei legami con le altre mappe; cambiati: 4 (tolti, spostati o ridimensionati da `≈` e `⟶` a `⇄`); tolti i prerequisiti già compresi in un altro. Nodi e codici invariati. Elenco: [`controlli/legami-2026-12-24.md`](../controlli/legami-2026-12-24.md).
 - **v0.1.0 (24/12/2026)**: nasce la mappa, su richiesta dell'autore (250 nodi).

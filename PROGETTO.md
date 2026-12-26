@@ -11,9 +11,9 @@ Collegare informatica, logica, linguistica, greco e latino, sanscrito e pali, li
 
 | Disciplina | Codice | Stato | Dove |
 |---|---|---|---|
-| Informatica | `inf` | attiva, v0.16.0, 2476 nodi | cartella principale, `mappa-informatica.md` |
+| Informatica | `inf` | attiva, v0.17.0, 2476 nodi | cartella principale, `mappa-informatica.md` |
 | Logica | `log` | attiva, v0.4.0, 1047 nodi, da rivedere | `logica/`, `logica/mappa-logica.md` |
-| Linguistica | `lin` | attiva, v0.3.1, 905 nodi, da rivedere | `linguistica/`, `linguistica/mappa-linguistica.md` |
+| Linguistica | `lin` | attiva, v0.4.0, 905 nodi, da rivedere | `linguistica/`, `linguistica/mappa-linguistica.md` |
 | Greco e latino | `cla` | attiva, v0.3.2, 583 nodi, da rivedere | `classica/`, `classica/mappa-classica.md` |
 | Sanscrito e pali | `san` | attiva, v0.3.2, 330 nodi, da rivedere | `sanscrito/`, `sanscrito/mappa-sanscrito.md` |
 | Lingue sinotibetane | `sin` | attiva, v0.3.2, 322 nodi, da rivedere | `sinotibetane/`, `sinotibetane/mappa-sinotibetane.md` |
@@ -21,10 +21,10 @@ Collegare informatica, logica, linguistica, greco e latino, sanscrito e pali, li
 | Studi contemplativi | `con` | attiva, v0.4.1, 1303 nodi, da rivedere | `contemplativi/`, `contemplativi/mappa-contemplativi.md` |
 | Filosofia | `fil` | attiva, v0.4.0, 621 nodi, da rivedere | `filosofia/`, `filosofia/mappa-filosofia.md` |
 | Etica | `eti` | attiva, v0.1.0, 320 nodi, da rivedere | `etica/`, `etica/mappa-etica.md` |
-| Pedagogia | `ped` | attiva, v0.2.2, 532 nodi, da rivedere | `pedagogia/`, `pedagogia/mappa-pedagogia.md` |
+| Pedagogia | `ped` | attiva, v0.3.0, 532 nodi, da rivedere | `pedagogia/`, `pedagogia/mappa-pedagogia.md` |
 | Musica | `mus` | attiva, v0.3.1, 378 nodi, da rivedere | `musica/`, `musica/mappa-musica.md` |
-| Teatro e danza | `tea` | attiva, v0.1.2, 257 nodi, da rivedere | `teatro/`, `teatro/mappa-teatro.md` |
-| Archivi e biblioteche | `abi` | attiva, v0.1.1, 250 nodi, da rivedere | `archivi/`, `archivi/mappa-archivi.md` |
+| Teatro e danza | `tea` | attiva, v0.2.0, 257 nodi, da rivedere | `teatro/`, `teatro/mappa-teatro.md` |
+| Archivi e biblioteche | `abi` | attiva, v0.2.0, 250 nodi, da rivedere | `archivi/`, `archivi/mappa-archivi.md` |
 | Fonti e spirito critico | `cri` | attiva, v0.1.1, 307 nodi, da rivedere | `critica/`, `critica/mappa-critica.md` |
 | 15 saperi di supporto | `mat`, `fis`, `chi`, `bio`, `med`, `geo`, `tec`, `ant`, `soc`, `eco`, `dir`, `sto`, `rel`, `let`, `art` | attivi, 2735 nodi, da rivedere | `saperi/`, indice e regole in `saperi/README.md` |
 
@@ -58,16 +58,16 @@ Un nodo entra se aiuta a capire qualcosa in un'altra mappa o se è un tema che c
 
 ## Spiegazioni
 
-Ogni argomento può avere una spiegazione: due o tre frasi, un esempio, parole comuni. Dice di che cosa si tratta a chi non lo sa; non sostituisce lo studio. Fatte finora: `informatica` 1723 su 2476, `logica/` 1047 su 1047, `psicologia/` 1067 su 1067, `filosofia/` 621 su 621, `etica/` 320 su 320. Totale 4778 su 13433.
+Ogni argomento può avere una spiegazione: due o tre frasi, un esempio, parole comuni. Dice di che cosa si tratta a chi non lo sa; non sostituisce lo studio. Fatte finora: `informatica` 2476 su 2476, `logica/` 1047 su 1047, `linguistica/` 905 su 905, `psicologia/` 1067 su 1067, `filosofia/` 621 su 621, `etica/` 320 su 320, `pedagogia/` 532 su 532, `teatro/` 257 su 257, `archivi/` 250 su 250. Totale 7475 su 13433.
 
 - **Dove:** `<cartella>/spiegazioni-<nome>-<area>.md`, accanto alla mappa. Una riga per argomento: `- **C1.5** *Titolo* — testo · 📖 chiave1, chiave2`. Nel testo `_` e `*` si scrivono con la barra rovesciata davanti (`\_`, `\*`); il validatore la toglie. Una disciplina si può fare un'area alla volta, purché l'area sia intera.
-- **Fonti:** le chiavi rimandano a `fonti.json`, nella cartella principale: titolo, autore, indirizzo, lingua e **che cosa è stato controllato** (`controllo`). `s:nome` è la voce omonima della Stanford Encyclopedia of Philosophy.
+- **Fonti:** le chiavi rimandano a `fonti.json`, nella cartella principale: titolo, autore, indirizzo, lingua e **che cosa è stato controllato** (`controllo`). `s:nome` è la voce omonima della Stanford Encyclopedia of Philosophy, `ei:nome` una voce della Enciclopedia dell'Italiano Treccani, `tr:nome` una voce della Treccani in rete.
 - **Che cosa garantisce la fonte:** che esista e tratti quel tema. Il testo viene da conoscenza generale di Claude e **non** è un riassunto della fonte, che non è stata riletta. Chi rivede parte da lì.
 - **Quando manca una fonte:** si lascia vuoto. Meglio nessuna fonte che una che non c'entra.
 - **Temi controversi:** le posizioni una accanto all'altra, senza una preferita.
 - **Controllo:** il validatore ferma la pubblicazione se il codice non esiste, il titolo è diverso da quello della mappa, una spiegazione è doppia o una chiave manca in `fonti.json`. Se si cambia un titolo nella mappa va cambiato anche qui.
 - **Sito:** `--esporta` scrive `spiegazioni-<nome>.json`, che la pagina scarica solo quando si apre un argomento di quella disciplina.
-- **Ordine consigliato per proseguire:** informatica, pedagogia, poi le altre; per ognuna cercare prima un'opera di riferimento libera e affidabile.
+- **Come si scrivono e in che ordine si prosegue:** [`CONTRIBUIRE.md`](CONTRIBUIRE.md) e [`LAVORI.md`](LAVORI.md).
 
 ## Codici ritirati
 
@@ -105,6 +105,6 @@ Quando due argomenti si uniscono o una mappa si divide, il vecchio codice va in 
 11. Rivedere musica e teatro: gli elementi (`mus:A`, `mus:E`), poi le storie.
 12. Rivedere archivi e fonti: prima `cri:F`, `cri:G` e `cri:K2`, che invecchiano in fretta, poi `abi:B`–`abi:E` con un archivista e un bibliotecario.
 13. Rivedere l'etica: prima L, N, O, P, dove le posizioni sono più divise, poi K con chi conosce quelle tradizioni.
-14. Rileggere le spiegazioni della logica con le voci indicate a fianco, cominciando da G–K, le più tecniche.
+14. Rileggere le spiegazioni con le fonti indicate a fianco: prima gli argomenti da cui ne dipendono di più, poi logica G–K, le più tecniche.
 
 Tutte le discipline previste all'inizio hanno una mappa. Il lavoro che resta è soprattutto di revisione umana.

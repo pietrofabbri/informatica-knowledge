@@ -56,13 +56,13 @@
 - **I6.2** *Driver di dispositivo* — Un traduttore tra il sistema e quel preciso apparecchio. Lo scrive di solito chi lo produce, gira nella zona dove si può tutto, e per questo è una causa classica di blocchi. Stampante muta dopo un aggiornamento? Guardare lì. · 📖 ostep
 - **I6.3** *Buffering, caching, spooling* — Un secchio tra chi versa e chi beve a velocità diverse; una copia vicina di ciò che si riuserà; una fila di documenti per la stampante. Tre motivi diversi per tenere qualcosa da parte. Staccare la chiavetta senza avvisare perde il secchio. · 📖 ostep
 - **I6.4** *Scheduling del disco* — La testina è un ascensore: servire in ordine di richiesta la fa correre su e giù, conviene andare in una direzione e poi nell'altra. Con i dischi a stato solido non c'è niente che si muove, e il problema quasi scompare. · 📖 ostep
-- **I6.5** *Plug and play e gestione dell'energia* — Lo colleghi, dice chi è, il sistema cerca il traduttore giusto. Un tempo si spostavano ponticelli. E ciò che non si usa si addormenta: uno schermo spento fa durare la batteria più di ogni trucco.
+- **I6.5** *Plug and play e gestione dell'energia* — Lo colleghi, dice chi è, il sistema cerca il traduttore giusto. Un tempo si spostavano ponticelli. E ciò che non si usa si addormenta: uno schermo spento fa durare la batteria più di ogni trucco. · 📖 ostep
 
 ## I7 Interfacce utente del sistema
 - **I7.1** *La riga di comando: shell, comandi di base, navigazione fra cartelle* — Si scrive invece di cliccare: dove sono, che cosa c'è qui, vai là. Ripida il primo giorno, poi più veloce, e soprattutto si può ripetere, salvare, spiegare a un altro copiando una riga. Leggere due volte prima di cancellare. · 📖 ostep, div
 - **I7.2** *Interfacce grafiche: finestre, desktop, metafore* — Scrivania, cestino, cartelle: oggetti di un ufficio che molti ragazzi non hanno mai visto. Nati in un laboratorio Xerox negli anni Settanta. Una metafora aiuta all'inizio e poi va dimenticata: nessun cestino vero contiene lettere all'infinito.
 - **I7.3** *Uso consapevole del sistema: impostazioni, aggiornamenti, account* — Gli aggiornamenti chiudono buchi già noti a chi vuole entrare: rimandarli sei mesi è lasciare la chiave nella toppa. Un account senza poteri per tutti i giorni. E sapere dove si guarda quali programmi partono da soli.
-- **I7.4** *Gestire i processi da utente (gestione attività, top, kill)* — La ventola urla: chi è? Un elenco mostra chi usa processore e memoria. Chiudere con garbo dà tempo di salvare, a forza no. Un nome sconosciuto non è per forza un virus: prima si cerca, poi si agisce.
+- **I7.4** *Gestire i processi da utente (gestione attività, top, kill)* — La ventola urla: chi è? Un elenco mostra chi usa processore e memoria. Chiudere con garbo dà tempo di salvare, a forza no. Un nome sconosciuto non è per forza un virus: prima si cerca, poi si agisce. · 📖 ostep
 - **I7.5** *Gestori di pacchetti e installazione del software* — «Installa questo», e lui porta anche ciò che serve, controlla che sia autentico, aggiorna tutto insieme. Meglio che cercare in rete un file con otto pulsanti Download, sette dei quali finti.
 
 ## I8 Famiglie di sistemi operativi
@@ -72,7 +72,7 @@
 - **I8.4** *Sistemi mobili (Android, iOS); permessi delle app* — Ogni app chiusa nella sua stanza, che bussa per avere foto, microfono, posizione. Una torcia che chiede i contatti è sospetta. Il primo usa Linux sotto, il secondo un parente di macOS. Le autorizzazioni si possono togliere anche dopo.
 - **I8.5** *Sistemi operativi real-time (FreeRTOS, Zephyr)* — Non il più veloce, il più puntuale: garantisce che il motore riceva il comando entro il tempo stabilito, ogni volta. Sta in pochi kilobyte, dentro lavatrici, droni, strumenti medici. Spesso è libero e si può leggere tutto.
 - **I8.6** *Sistemi embedded e firmware* — Il programma che sta dentro la cosa: termostato, freno, tastiera. Nessuno lo vede finché funziona. Molti non si aggiornano mai, e restano in casa collegati alla rete con le falle di dieci anni prima.
-- **I8.7** *Sistemi operativi distribuiti e per il cloud* — Migliaia di macchine trattate come un solo computer: dove gira il lavoro non ti riguarda. Se una muore si riparte altrove. Il vecchio sogno di un sistema unico si è realizzato per un'altra strada, con strati sopra Linux.
+- **I8.7** *Sistemi operativi distribuiti e per il cloud* — Migliaia di macchine trattate come un solo computer: dove gira il lavoro non ti riguarda. Se una muore si riparte altrove. Il vecchio sogno di un sistema unico si è realizzato per un'altra strada, con strati sopra Linux. · 📖 oc12
 
 ## I9 Virtualizzazione e container
 - **I9.1** *La virtualizzazione: concetto e vantaggi* — Un computer finto dentro uno vero, che non sa di esserlo. Se ne tengono tanti su una macchina, si fotografano, si copiano, si buttano. Per provare qualcosa di rischioso è perfetto: si rompe, si torna alla foto. · 📖 ostep, oc12
@@ -80,7 +80,7 @@
 - **I9.3** *Container: isolamento con namespace e cgroup* — Nessun computer finto: lo stesso nocciolo, ma ogni gruppo di processi vede solo la sua parte e ha un tetto a quanto consuma. Come uffici con pareti di cartongesso. Leggeri, partono in un attimo, separano un po' meno. · 📖 oc12
 - **I9.4** *Docker: immagini, Dockerfile, registri* — Una lista di istruzioni, «parti da qui, copia questo, avvia così», produce un'immagine; avviandola nasce il container. Se lo butti, quello che ci hai scritto dentro sparisce, a meno di averlo messo in un volume. Non mettere password nell'immagine. · 📖 oc12
 - **I9.5** *Orchestrazione di container (Kubernetes)* — Cento scatole su venti macchine: tu dichiari «ne voglio cinque sempre vive», e lui guarda, confronta, rimedia. Molto potente e molto complicato. Per un sito con mille visitatori al giorno è una portaerei in uno stagno. · 📖 oc12
-- **I9.6** *Emulazione e sandbox* — L'emulatore imita un'altra macchina istruzione per istruzione: ecco un gioco del 1985 nel browser. La sandbox è un recinto dove far correre qualcosa di cui non ci si fida. Il primo serve a conservare, il secondo a stare tranquilli.
+- **I9.6** *Emulazione e sandbox* — L'emulatore imita un'altra macchina istruzione per istruzione: ecco un gioco del 1985 nel browser. La sandbox è un recinto dove far correre qualcosa di cui non ci si fida. Il primo serve a conservare, il secondo a stare tranquilli. · 📖 ostep
 
 ## I10 Avvio e firmware
 - **I10.1** *Il processo di avvio del computer* — Si preme, un piccolo programma controlla che ci siano i pezzi, cerca da dove partire, carica il nocciolo, che sveglia tutto il resto. Ognuno solleva il successivo, come tirarsi su per i lacci: da qui «boot». · 📖 div

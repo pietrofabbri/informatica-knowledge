@@ -1,0 +1,66 @@
+# Lavori in corso e in coda
+
+Serve a non fare due volte la stessa cosa. **Chi comincia prenota qui, e pubblica la prenotazione prima di scrivere.** Chi finisce toglie la riga. Come si lavora: [`CONTRIBUIRE.md`](CONTRIBUIRE.md).
+
+## In corso
+
+| Che cosa | Chi | Da quando | Dove (ramo) |
+|---|---|---|---|
+| Spiegazioni di Musica (`mus`) | Claude, sessione di Pietro | 26/12/2026 | `main` |
+
+Una prenotazione ferma da più di tre giorni, senza commit, si considera libera: la si può prendere cambiando nome e data.
+
+## Coda
+
+### 1. Spiegazioni di tutti gli argomenti
+
+<!-- conteggio --> **7475 su 13433** argomenti spiegati, ne restano **5958** (26/12/2026).
+
+Ordine: le mappe principali che mancano, poi i saperi di supporto.
+
+- [x] informatica, logica, linguistica, psicologia, filosofia, etica, pedagogia, teatro e danza, archivi e biblioteche
+- [ ] musica
+- [ ] fonti e spirito critico
+- [ ] greco e latino
+- [ ] sanscrito e pali
+- [ ] lingue sinotibetane
+- [ ] studi contemplativi
+- [ ] matematica, fisica, chimica, biologia, medicina, geografia, tecnica
+- [ ] antropologia, sociologia, economia, diritto
+- [ ] storia, religioni, letteratura, arte
+
+### 2. Verso dei collegamenti tra discipline — [#1](https://github.com/pietrofabbri/informatica-knowledge/issues/1)
+
+2610 collegamenti sono `⇄`: dicono che due temi sono vicini, non quale conviene conoscere prima (conteggio del 26/12/2026).
+
+- **Che cosa fare:** leggere le coppie una per una. Se il primo argomento è più facile **e** serve davvero al secondo, il segno diventa `⟶`. Se servono a vicenda, o sono solo da confrontare, resta `⇄`. I criteri già usati sono in `controlli/legami-2026-12-24.md`.
+- **Attenzione:** mai un verso scelto per riempire. Nessun ciclo tra mappe.
+- **È finito quando:** ogni coppia è stata letta, l'elenco dei cambiamenti è in `controlli/` e il validatore non trova problemi.
+
+### 3. Profondità più uniforme — [#2](https://github.com/pietrofabbri/informatica-knowledge/issues/2)
+
+Nell'informatica M (calcolo distribuito, 61 argomenti), T (quantistica, 68) e V (sistemi informativi, 48) sono le meno dettagliate.
+
+- **Che cosa fare:** confrontarle con tassonomie e manuali aggiornati, aggiungere ciò che manca in coda ai rami, con prerequisiti e spiegazione. Poi lo stesso controllo sui rami con meno di sei argomenti delle altre mappe.
+- **Attenzione:** si aggiunge ciò che manca davvero, non per pareggiare i numeri.
+- **È finito quando:** il confronto è scritto in `controlli/`, voce per voce, con ciò che è stato escluso e perché.
+
+### 4. Ricerca dentro le spiegazioni — [#3](https://github.com/pietrofabbri/informatica-knowledge/issues/3)
+
+La ricerca guarda solo titoli e codici.
+
+- **Che cosa fare:** cercare anche nel testo, mostrando la frase trovata. I titoli vengono prima. Accenti e maiuscole non contano.
+- **Attenzione:** le spiegazioni pesano. L'indice si scarica solo quando si cerca, non all'apertura; va misurato su telefono.
+- **È finito quando:** «frigorifero» trova gli argomenti che lo usano come esempio, su computer e telefono, senza rallentare l'apertura della pagina.
+
+### 5. Archivio permanente con DOI — [#4](https://github.com/pietrofabbri/informatica-knowledge/issues/4)
+
+Per citare una versione precisa e conservarla anche se il repository sparisse.
+
+- **Che cosa fare:** aggiungere `CITATION.cff`, pubblicare una *release* su GitHub, archiviarla su Zenodo e mettere il DOI nel README.
+- **Serve l'autore:** il collegamento tra GitHub e Zenodo si fa con il suo account.
+- **È finito quando:** il DOI porta all'archivio e il README dice come citare.
+
+## Non in coda
+
+Idee discusse il 26/12/2026 e lasciate da parte per ora: segno di revisione su ogni spiegazione, pulsante «Segnala un errore», «lo so già» in tutta la mappa. La revisione umana e gli aggiornamenti periodici restano nel piano generale: `PROGETTO.md`, «Ordine proposto», e `00-LEGGIMI-ripartenza.md`, §8.
