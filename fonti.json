@@ -3410,6 +3410,24 @@
   "lingua": "it",
   "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
  },
+ "epi": {
+  "titolo": "EpiCentro: l'epidemiologia per la sanità pubblica",
+  "autore": "Istituto superiore di sanità",
+  "dove": "epicentro.iss.it",
+  "url": "https://www.epicentro.iss.it/",
+  "tipo": "sito istituzionale",
+  "lingua": "it",
+  "controllo": "trovata con una ricerca il 26/12/2026: il sito esiste e tratta il tema; pagine non rilette una per una"
+ },
+ "epi-scr": {
+  "titolo": "Screening oncologici",
+  "autore": "Istituto superiore di sanità, EpiCentro",
+  "dove": "epicentro.iss.it",
+  "url": "https://www.epicentro.iss.it/screening/",
+  "tipo": "pagina istituzionale",
+  "lingua": "it",
+  "controllo": "letta in estratto il 26/12/2026: conferma le fasce di età dei tre programmi"
+ },
  "ercolano": {
   "titolo": "We read an entire scroll, without ever opening it",
   "autore": "Vesuvius Challenge",
@@ -3872,6 +3890,15 @@
   "lingua": "en",
   "controllo": "riassunto letto il 23/12/2026 (fonti-prove di linguistica); testo non letto per intero"
  },
+ "hcp-psilo": {
+  "titolo": "FDA Accepts COMP360 Psilocybin NDA for Treatment-Resistant Depression",
+  "autore": "HCPLive",
+  "dove": "hcplive.com",
+  "url": "https://www.hcplive.com/view/fda-accepts-comp360-psilocybin-nda-treatment-resistant-depression",
+  "tipo": "notizia",
+  "lingua": "en",
+  "controllo": "letta in estratto il 26/12/2026: conferma che la domanda è in esame"
+ },
  "head-salford": {
   "titolo": "The impact of classroom design on pupils' learning",
   "autore": "Barrett e altri",
@@ -4074,6 +4101,24 @@
   "lingua": "en",
   "controllo": "pagina trovata il 26/12/2026; testo non riletto"
  },
+ "irc-bls": {
+  "titolo": "Linee guida ERC 2025, capitolo 4: Basic Life Support (adulto)",
+  "autore": "European Resuscitation Council, trad. Italian Resuscitation Council",
+  "dove": "ircouncil.it",
+  "url": "https://www.ircouncil.it/wp-content/uploads/2026/02/CAPITOLO_4-BLS-ADULTO.pdf",
+  "tipo": "linee guida",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026 e letta in sintesi automatica: conferma riconoscimento, chiamata, compressioni e defibrillatore"
+ },
+ "irc-ps": {
+  "titolo": "Linee guida 2025 sul primo soccorso: panoramica",
+  "autore": "F. Palmisano, A. Boccuzzi, Italian Resuscitation Council",
+  "dove": "ircouncil.it",
+  "url": "https://www.ircouncil.it/wp-content/uploads/2026/03/PrimoSoccorso__Palmisano.pdf",
+  "tipo": "presentazione delle linee guida",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026 e letta in sintesi automatica: conferma emorragie, anafilassi, colpo di calore, ictus, dolore toracico, vipera, ipoglicemia, commozione"
+ },
  "isbilen-2022": {
   "titolo": "Statistical Learning of Language: A Meta-Analysis Into 25 Years of Research",
   "autore": "Isbilen",
@@ -4091,6 +4136,15 @@
   "tipo": "articolo",
   "lingua": "en",
   "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
+ },
+ "iss": {
+  "titolo": "ISSalute: la salute dalla A alla Z",
+  "autore": "Istituto superiore di sanità",
+  "dove": "issalute.it",
+  "url": "https://www.issalute.it/",
+  "tipo": "sito istituzionale",
+  "lingua": "it",
+  "controllo": "trovata con una ricerca il 26/12/2026: il sito esiste e ha voci per singola malattia; le voci non sono state rilette una per una"
  },
  "istat-disabilita-2026": {
   "titolo": "L'inclusione scolastica degli alunni con disabilità, anno scolastico 2024-2025",
@@ -5130,6 +5184,15 @@
   "lingua": "en",
   "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
  },
+ "nea-116117": {
+  "titolo": "116117, il numero europeo delle cure non urgenti: in Italia dopo 20 anni continua a «non rispondere»",
+  "autore": "Quotidiano Sanità",
+  "dove": "quotidianosanita.it",
+  "url": "https://www.quotidianosanita.it/?p=150041",
+  "tipo": "notizia",
+  "lingua": "it",
+  "controllo": "letta in estratto il 26/12/2026: conferma che il numero non è attivo in tutte le Regioni"
+ },
  "netsys": {
   "titolo": "Computer Networks: A Systems Approach",
   "autore": "Peterson, Davie",
@@ -5358,6 +5421,24 @@
   "tipo": "documento",
   "lingua": "it",
   "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
+ },
+ "oms": {
+  "titolo": "Fact sheets (schede informative)",
+  "autore": "Organizzazione mondiale della sanità",
+  "dove": "who.int",
+  "url": "https://www.who.int/vietnam/news/fact-sheets",
+  "tipo": "sito istituzionale",
+  "lingua": "en",
+  "controllo": "trovata con una ricerca il 26/12/2026: l'elenco delle schede esiste; schede non rilette una per una"
+ },
+ "oms-pabs": {
+  "titolo": "WHO Member States agree to extend negotiations on key annex to the Pandemic Agreement",
+  "autore": "Organizzazione mondiale della sanità",
+  "dove": "who.int",
+  "url": "https://www.who.int/news/item/28-03-2026-who-member-states-agree-to-extend-negotiations-on-key-annex-to-the-pandemic-agreement",
+  "tipo": "comunicato",
+  "lingua": "en",
+  "controllo": "letta in estratto il 26/12/2026: conferma l'adozione nel 2025 e l'allegato ancora in trattativa"
  },
  "oms-punizioni": {
   "titolo": "Ending corporal punishment of children",

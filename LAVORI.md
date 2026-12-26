@@ -6,7 +6,7 @@ Serve a non fare due volte la stessa cosa. **Chi comincia prenota qui, e pubblic
 
 | Che cosa | Chi | Da quando | Dove (ramo) |
 |---|---|---|---|
-| Spiegazioni di Medicina (`med`) | Claude, sessione di Pietro | 26/12/2026 | `main` |
+| Spiegazioni di Geografia (`geo`) e Tecnica (`tec`) | Claude, sessione di Pietro | 26/12/2026 | `main` |
 
 Il 26/12/2026 un'altra sessione ha riletto le spiegazioni di informatica (O–U), linguistica, pedagogia e teatro e ha tolto 59 finali a effetto (ramo `cantiere/spiegazioni`, unito). **Una sessione ancora aperta su quel ramo scelga un lavoro diverso da quello prenotato qui sopra.**
 
@@ -16,7 +16,7 @@ Una prenotazione ferma da più di tre giorni, senza commit, si considera libera:
 
 ### 1. Spiegazioni di tutti gli argomenti
 
-<!-- conteggio --> **11424 su 13433** argomenti spiegati, ne restano **2009** (26/12/2026).
+<!-- conteggio --> **11735 su 13433** argomenti spiegati, ne restano **1698** (26/12/2026).
 
 Ordine: le mappe principali che mancano, poi i saperi di supporto.
 
@@ -27,7 +27,8 @@ Ordine: le mappe principali che mancano, poi i saperi di supporto.
 - [x] lingue sinotibetane
 - [x] studi contemplativi
 - [x] matematica, fisica, chimica, biologia
-- [ ] medicina, geografia, tecnica
+- [x] medicina (v0.25.0). Da ricontrollare: C5.1, C5.5 e C5.8 sul capitolo 12 delle linee guida ERC 2025, non aperto per un limite d'uso; F3.3, F2.10 e F4.11 cambiano in fretta (situazione al 26/12/2026)
+- [ ] geografia, tecnica
 - [ ] antropologia, sociologia, economia, diritto
 - [ ] storia, religioni, letteratura, arte
 

@@ -86,6 +86,7 @@ L'autore ha approvato tono e lunghezza il 25/12/2026. Chi continua li mantiene.
 | Studi contemplativi | Stanford Encyclopedia, Pluralism Project (Harvard), schede NCCIH, Access to Insight, SuttaCentral; per gli effetti, rassegne e studi trovati su PubMed (letti i riassunti, non gli articoli interi) |
 | Matematica e fisica | Manuali liberi OpenStax (Precalculus, Calculus, Statistics, University Physics, Astronomy), Judson (algebra), MacTutor (storia), Stanford Encyclopedia |
 | Chimica e biologia | Manuali liberi OpenStax (Chemistry, Biology, Anatomy and Physiology), Stanford Encyclopedia per i temi discussi |
+| Medicina | ISSalute ed EpiCentro (Istituto superiore di sanità), OMS, linee guida ERC 2025 in italiano per il primo soccorso, OpenStax, Stanford Encyclopedia per i temi discussi |
 | Ancora da fare | per le mappe umanistiche partire da Treccani; per scienze e medicina da OpenStax, OMS, Istituto superiore di sanità, manuale MSD |
 
 ## Riprendere da un'altra chat o da un altro account

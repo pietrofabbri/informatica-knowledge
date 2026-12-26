@@ -1,6 +1,6 @@
 # Mappa: Medicina. Documento madre
 
-**Versione:** 0.3.2 (prima stesura, ampliata due volte) · **Data:** 25/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.4.0 (prima stesura, ampliata due volte) · **Data:** 26/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Gruppo:** Scienze e tecnica · **Codice:** `med` · **Regole comuni:** [`../README.md`](../README.md) · **Progetto:** `../../PROGETTO.md`
 
 **Ambito:** corpo, ragionamento medico, malattie per tipo e per apparato, cure, età della vita, salute pubblica, scelte difficili. Serve per orientarsi, non per curarsi o fare diagnosi: per quello c'è il medico.
@@ -30,6 +30,7 @@ Copre i temi principali della disciplina, non tutti: è meno fitta delle mappe p
 
 ## Registro modifiche
 
+- **v0.4.0 (26/12/2026)**: **Spiegazioni di medicina** (311), con fonti dell'Istituto superiore di sanità, dell'OMS e delle linee guida ERC 2025; le pagine sono state controllate per esistenza e tema, non rilette tutte
 - **v0.3.2 (25/12/2026)**: i legami con l'etica puntano alla nuova mappa `etica/`. Nodi e codici invariati.
 - **v0.3.1 (24/12/2026)**: controllo dei legami con le altre mappe; cambiati: 10 (tolti, spostati o ridimensionati da `≈` e `⟶` a `⇄`); tolti i prerequisiti già compresi in un altro. Nodi e codici invariati. Elenco: [`controlli/legami-2026-12-24.md`](../../controlli/legami-2026-12-24.md).
 - **v0.3.0 (24/12/2026)**: 91 nodi nuovi, scelti confrontando la mappa con le liste di voci fondamentali di Wikipedia (livelli 3–5, dati del 15/10/2026) e scartando i doppioni. Codici esistenti invariati.
