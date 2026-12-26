@@ -77,6 +77,8 @@ L'autore ha approvato tono e lunghezza il 25/12/2026. Chi continua li mantiene.
 | Psicologia | OpenStax *Psychology*, lavori con DOI |
 | Linguistica | Enciclopedia dell'Italiano (`ei:`), Treccani (`tr:`), lavori con DOI |
 | Pedagogia, teatro, archivi | Treccani (`tr:`), documenti ufficiali (Ministero, UNESCO, OCSE), siti degli enti |
+| Musica | *Open Music Theory*, *Understanding Music*, *Resonances* (manuali liberi), *Sensing Sound and Music*, liste UNESCO |
+| Fonti e spirito critico | *Choosing and Using Sources*, *Verification Handbook*, *Dove sono le prove?*, *Debunking Handbook*, Stanford Encyclopedia, lavori con DOI |
 | Ancora da fare | per le mappe umanistiche partire da Treccani; per scienze e medicina da OpenStax, OMS, Istituto superiore di sanità, manuale MSD |
 
 ## Gli strumenti
