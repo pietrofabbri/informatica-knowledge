@@ -8,6 +8,8 @@ Serve a non fare due volte la stessa cosa. **Chi comincia prenota qui, e pubblic
 |---|---|---|---|
 | Spiegazioni di Sanscrito e pali (`san`), poi Lingue sinotibetane (`sin`) | Claude, sessione di Pietro | 26/12/2026 | `main` |
 
+Il 26/12/2026 un'altra sessione ha riletto le spiegazioni di informatica (O–U), linguistica, pedagogia e teatro e ha tolto 59 finali a effetto (ramo `cantiere/spiegazioni`, unito). **Una sessione ancora aperta su quel ramo scelga un lavoro diverso da quello prenotato qui sopra.**
+
 Una prenotazione ferma da più di tre giorni, senza commit, si considera libera: la si può prendere cambiando nome e data.
 
 ## Coda

@@ -41,7 +41,8 @@ L'autore ha approvato tono e lunghezza il 25/12/2026. Chi continua li mantiene.
 
 **Che cosa evitare.**
 - «X è una disciplina che…», «In questo argomento…», «È importante notare».
-- Lo stesso avvio per molte righe di seguito, e la battuta finale in tutte: qualche volta funziona, sempre stanca.
+- Lo stesso avvio per molte righe di seguito.
+- La battuta finale. Se l'ultima frase non aggiunge un fatto, si toglie: una spiegazione può finire e basta.
 - Superlativi, entusiasmo, consigli su come insegnare (`PROGETTO.md`, regola 0).
 - Numeri, date e attribuzioni di cui non si è sicuri: si controllano o si tolgono.
 
