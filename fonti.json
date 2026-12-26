@@ -14124,5 +14124,1301 @@
   "tipo": "studio",
   "lingua": "en",
   "controllo": "riassunto letto il 23/12/2026 (fonti-prove di linguistica); testo non letto per intero"
+ },
+ "ling-istat": {
+  "titolo": "L'uso della lingua italiana, dei dialetti e delle lingue straniere. Anno 2024",
+  "autore": "Istat",
+  "dove": "istat.it, gennaio 2026",
+  "url": "https://www.istat.it/wp-content/uploads/2026/01/REPORT_lingue-e-dialetti-def.pdf",
+  "tipo": "rapporto",
+  "lingua": "it",
+  "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
+ },
+ "ling-impossibili": {
+  "titolo": "Mission: Impossible Language Models",
+  "autore": "Julie Kallini e altri",
+  "dove": "ACL 2024",
+  "url": "https://aclanthology.org/2024.acl-long.787",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
+ },
+ "ling-babylm": {
+  "titolo": "Findings of the BabyLM Challenge: Sample-Efficient Pretraining on Developmentally Plausible Corpora",
+  "autore": "Alex Warstadt e altri",
+  "dove": "arxiv.org",
+  "url": "https://arxiv.org/abs/2504.08165v1",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
+ },
+ "ling-fedorenko": {
+  "titolo": "Language is primarily a tool for communication rather than thought",
+  "autore": "Evelina Fedorenko, Steven Piantadosi, Edward Gibson",
+  "dove": "Nature, 2024",
+  "url": "https://mcgovern.mit.edu/wp-content/uploads/2024/08/s41586-024-07522-w.pdf",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
+ },
+ "ling-bromham": {
+  "titolo": "Global predictors of language endangerment and the future of linguistic diversity",
+  "autore": "Lindell Bromham e altri",
+  "dove": "Nature Ecology & Evolution, 2022",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8825282",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
+ },
+ "ling-qcer": {
+  "titolo": "Common European Framework of Reference for Languages: Companion volume",
+  "autore": "Consiglio d'Europa",
+  "dove": "coe.int",
+  "url": "https://www.coe.int/en/web/education/-/common-european-framework-of-reference-for-languages-learning-teaching-assessment-companion-volume",
+  "tipo": "documento",
+  "lingua": "en",
+  "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
+ },
+ "ling-kobak": {
+  "titolo": "Delving into LLM-assisted writing in biomedical publications through excess vocabulary",
+  "autore": "Dmitry Kobak e altri",
+  "dove": "Science Advances, 2025",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12219543/",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
+ },
+ "ling-482": {
+  "titolo": "Legge 15 dicembre 1999, n. 482, Norme in materia di tutela delle minoranze linguistiche storiche",
+  "autore": "Repubblica Italiana",
+  "dove": "normattiva.it",
+  "url": "https://www.normattiva.it/eli/id/1999/12/20/099G0557/ORIGINAL",
+  "tipo": "legge",
+  "lingua": "it",
+  "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
+ },
+ "ling-facile": {
+  "titolo": "Linee guida europee per rendere l'informazione facile da leggere e da capire per tutti",
+  "autore": "Inclusion Europe, Anffas",
+  "dove": "copia presso moodle2.units.it",
+  "url": "https://moodle2.units.it/pluginfile.php/369425/mod_resource/content/1/lineeguidaEasytoRead.pdf",
+  "tipo": "linee guida",
+  "lingua": "it",
+  "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
+ },
+ "ei:volgari-medievali": {
+  "titolo": "Volgari medievali",
+  "autore": "Enciclopedia dell'Italiano",
+  "dove": "treccani.it, Enciclopedia dell'Italiano, 2011",
+  "url": "https://www.treccani.it/enciclopedia/volgari-medievali_(Enciclopedia-dell'Italiano)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "ei:dante": {
+  "titolo": "Dante",
+  "autore": "Enciclopedia dell'Italiano",
+  "dove": "treccani.it, Enciclopedia dell'Italiano, 2010",
+  "url": "https://www.treccani.it/enciclopedia/dante_(Enciclopedia-dell'Italiano)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "ei:francesco-petrarca": {
+  "titolo": "Petrarca, Francesco",
+  "autore": "Enciclopedia dell'Italiano",
+  "dove": "treccani.it, Enciclopedia dell'Italiano, 2011",
+  "url": "https://www.treccani.it/enciclopedia/francesco-petrarca_(Enciclopedia-dell'Italiano)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "ei:giovanni-boccaccio": {
+  "titolo": "Boccaccio, Giovanni",
+  "autore": "Enciclopedia dell'Italiano",
+  "dove": "treccani.it, Enciclopedia dell'Italiano, 2010",
+  "url": "https://www.treccani.it/enciclopedia/giovanni-boccaccio_(Enciclopedia-dell'Italiano)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:lauda": {
+  "titolo": "Lauda",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/lauda/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "ei:pietro-bembo": {
+  "titolo": "Bembo, Pietro",
+  "autore": "Enciclopedia dell'Italiano",
+  "dove": "treccani.it, Enciclopedia dell'Italiano, 2010",
+  "url": "https://www.treccani.it/enciclopedia/pietro-bembo_(Enciclopedia-dell'Italiano)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:baldassarre-castiglione": {
+  "titolo": "Castiglióne, Baldassarre",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/baldassarre-castiglione/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:gian-giorgio-trissino": {
+  "titolo": "Trìssino, Gian Giorgio",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/gian-giorgio-trissino/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "ei:alessandro-manzoni": {
+  "titolo": "Manzoni, Alessandro",
+  "autore": "Enciclopedia dell'Italiano",
+  "dove": "treccani.it, Enciclopedia dell'Italiano, 2011",
+  "url": "https://www.treccani.it/enciclopedia/alessandro-manzoni_(Enciclopedia-dell'Italiano)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "ei:lingua-del-fascismo": {
+  "titolo": "fascismo, lingua del",
+  "autore": "Enciclopedia dell'Italiano",
+  "dove": "treccani.it, Enciclopedia dell'Italiano, 2010",
+  "url": "https://www.treccani.it/enciclopedia/lingua-del-fascismo_(Enciclopedia-dell'Italiano)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "ei:forestierismi": {
+  "titolo": "Forestierismi",
+  "autore": "Enciclopedia dell'Italiano",
+  "dove": "treccani.it, Enciclopedia dell'Italiano, 2010",
+  "url": "https://www.treccani.it/enciclopedia/forestierismi_(Enciclopedia-dell'Italiano)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "ei:televisione-e-lingua": {
+  "titolo": "Televisione e lingua",
+  "autore": "Enciclopedia dell'Italiano",
+  "dove": "treccani.it, Enciclopedia dell'Italiano, 2011",
+  "url": "https://www.treccani.it/enciclopedia/televisione-e-lingua_(Enciclopedia-dell'Italiano)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "ei:radio-e-lingua": {
+  "titolo": "Radio e lingua",
+  "autore": "Enciclopedia dell'Italiano",
+  "dove": "treccani.it, Enciclopedia dell'Italiano, 2011",
+  "url": "https://www.treccani.it/enciclopedia/radio-e-lingua_(Enciclopedia-dell'Italiano)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "ei:cinema-e-lingua": {
+  "titolo": "Cinema e lingua",
+  "autore": "Enciclopedia dell'Italiano",
+  "dove": "treccani.it, Enciclopedia dell'Italiano, 2010",
+  "url": "https://www.treccani.it/enciclopedia/cinema-e-lingua_(Enciclopedia-dell'Italiano)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "ei:pier-paolo-pasolini": {
+  "titolo": "Pasolini, Pier Paolo",
+  "autore": "Enciclopedia dell'Italiano",
+  "dove": "treccani.it, Enciclopedia dell'Italiano, 2011",
+  "url": "https://www.treccani.it/enciclopedia/pier-paolo-pasolini_(Enciclopedia-dell'Italiano)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:pier-paolo-pasolini": {
+  "titolo": "Pasolini, Pier Paolo",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/pier-paolo-pasolini/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "ei:lingua-di-internet": {
+  "titolo": "Internet, lingua di",
+  "autore": "Enciclopedia dell'Italiano",
+  "dove": "treccani.it, Enciclopedia dell'Italiano, 2010",
+  "url": "https://www.treccani.it/enciclopedia/lingua-di-internet_(Enciclopedia-dell'Italiano)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "ei:posta-elettronica-lingua-della": {
+  "titolo": "posta elettronica, lingua della",
+  "autore": "Enciclopedia dell'Italiano",
+  "dove": "treccani.it, Enciclopedia dell'Italiano, 2011",
+  "url": "https://www.treccani.it/enciclopedia/posta-elettronica-lingua-della_(Enciclopedia-dell'Italiano)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "ei:italiano-regionale": {
+  "titolo": "Italiano regionale",
+  "autore": "Enciclopedia dell'Italiano",
+  "dove": "treccani.it, Enciclopedia dell'Italiano, 2010",
+  "url": "https://www.treccani.it/enciclopedia/italiano-regionale_(Enciclopedia-dell'Italiano)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "ei:passato-remoto": {
+  "titolo": "Passato remoto",
+  "autore": "Enciclopedia dell'Italiano",
+  "dove": "treccani.it, Enciclopedia dell'Italiano, 2011",
+  "url": "https://www.treccani.it/enciclopedia/passato-remoto_(Enciclopedia-dell'Italiano)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "ei:preposizioni": {
+  "titolo": "Preposizioni",
+  "autore": "Enciclopedia dell'Italiano",
+  "dove": "treccani.it, Enciclopedia dell'Italiano, 2011",
+  "url": "https://www.treccani.it/enciclopedia/preposizioni_(Enciclopedia-dell'Italiano)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "ei:italiano-standard": {
+  "titolo": "Italiano standard",
+  "autore": "Enciclopedia dell'Italiano",
+  "dove": "treccani.it, Enciclopedia dell'Italiano, 2010",
+  "url": "https://www.treccani.it/enciclopedia/italiano-standard_(Enciclopedia-dell'Italiano)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "ei:lingua-d-oggi": {
+  "titolo": "Lingua d'oggi",
+  "autore": "Enciclopedia dell'Italiano",
+  "dove": "treccani.it, Enciclopedia dell'Italiano, 2010",
+  "url": "https://www.treccani.it/enciclopedia/lingua-d-oggi_(Enciclopedia-dell'Italiano)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "ei:regionalismi": {
+  "titolo": "Regionalismi",
+  "autore": "Enciclopedia dell'Italiano",
+  "dove": "treccani.it, Enciclopedia dell'Italiano, 2011",
+  "url": "https://www.treccani.it/enciclopedia/regionalismi_(Enciclopedia-dell'Italiano)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "ei:italiano-popolare": {
+  "titolo": "Italiano popolare",
+  "autore": "Enciclopedia dell'Italiano",
+  "dove": "treccani.it, Enciclopedia dell'Italiano, 2010",
+  "url": "https://www.treccani.it/enciclopedia/italiano-popolare_(Enciclopedia-dell'Italiano)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "ei:linguaggio-giovanile": {
+  "titolo": "giovanile, linguaggio",
+  "autore": "Enciclopedia dell'Italiano",
+  "dove": "treccani.it, Enciclopedia dell'Italiano, 2010",
+  "url": "https://www.treccani.it/enciclopedia/linguaggio-giovanile_(Enciclopedia-dell'Italiano)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "ei:acquisizione-dell-italiano-come-l2": {
+  "titolo": "Acquisizione dell'italiano come l2",
+  "autore": "Enciclopedia dell'Italiano",
+  "dove": "treccani.it, Enciclopedia dell'Italiano, 2010",
+  "url": "https://www.treccani.it/enciclopedia/acquisizione-dell-italiano-come-l2_(Enciclopedia-dell'Italiano)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:dialetto": {
+  "titolo": "Dialetto",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/dialetto/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "ei:isoglossa": {
+  "titolo": "Isoglossa",
+  "autore": "Enciclopedia dell'Italiano",
+  "dove": "treccani.it, Enciclopedia dell'Italiano, 2010",
+  "url": "https://www.treccani.it/enciclopedia/isoglossa_(Enciclopedia-dell'Italiano)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:gerhard-rohlfs": {
+  "titolo": "Rohlfs, Gerhard",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/gerhard-rohlfs/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "ei:dialetti-emiliano-romagnoli": {
+  "titolo": "emiliano-romagnoli, dialetti",
+  "autore": "Enciclopedia dell'Italiano",
+  "dove": "treccani.it, Enciclopedia dell'Italiano, 2010",
+  "url": "https://www.treccani.it/enciclopedia/dialetti-emiliano-romagnoli_(Enciclopedia-dell'Italiano)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:emiliano": {
+  "titolo": "Emiliano",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/emiliano/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "ei:dialetti-veneti": {
+  "titolo": "veneti, dialetti",
+  "autore": "Enciclopedia dell'Italiano",
+  "dove": "treccani.it, Enciclopedia dell'Italiano, 2011",
+  "url": "https://www.treccani.it/enciclopedia/dialetti-veneti_(Enciclopedia-dell'Italiano)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:veneto": {
+  "titolo": "Veneto",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/veneto/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "ei:dialetti-toscani": {
+  "titolo": "toscani, dialetti",
+  "autore": "Enciclopedia dell'Italiano",
+  "dove": "treccani.it, Enciclopedia dell'Italiano, 2011",
+  "url": "https://www.treccani.it/enciclopedia/dialetti-toscani_(Enciclopedia-dell'Italiano)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "ei:gorgia-toscana": {
+  "titolo": "Gorgia toscana",
+  "autore": "Enciclopedia dell'Italiano",
+  "dove": "treccani.it, Enciclopedia dell'Italiano, 2010",
+  "url": "https://www.treccani.it/enciclopedia/gorgia-toscana_(Enciclopedia-dell'Italiano)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "ei:dialetti-meridionali": {
+  "titolo": "meridionali, dialetti",
+  "autore": "Enciclopedia dell'Italiano",
+  "dove": "treccani.it, Enciclopedia dell'Italiano, 2011",
+  "url": "https://www.treccani.it/enciclopedia/dialetti-meridionali_(Enciclopedia-dell'Italiano)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "ei:siciliani-calabresi-e-salentini-dialetti": {
+  "titolo": "siciliani, calabresi e salentini, dialetti",
+  "autore": "Enciclopedia dell'Italiano",
+  "dove": "treccani.it, Enciclopedia dell'Italiano, 2011",
+  "url": "https://www.treccani.it/enciclopedia/siciliani-calabresi-e-salentini-dialetti_(Enciclopedia-dell'Italiano)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "ei:metafonia": {
+  "titolo": "Metafonia",
+  "autore": "Enciclopedia dell'Italiano",
+  "dove": "treccani.it, Enciclopedia dell'Italiano, 2011",
+  "url": "https://www.treccani.it/enciclopedia/metafonia_(Enciclopedia-dell'Italiano)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:sardo": {
+  "titolo": "Sardo",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/sardo/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:friulano": {
+  "titolo": "Friulano",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/friulano/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:ladino": {
+  "titolo": "Ladino",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/ladino/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "ei:comunita-albanese": {
+  "titolo": "albanese, comunita",
+  "autore": "Enciclopedia dell'Italiano",
+  "dove": "treccani.it, Enciclopedia dell'Italiano, 2010",
+  "url": "https://www.treccani.it/enciclopedia/comunita-albanese_(Enciclopedia-dell'Italiano)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:walser": {
+  "titolo": "Walser",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/walser/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:cimbri": {
+  "titolo": "Cimbri",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/cimbri/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "ei:teatro-e-lingua": {
+  "titolo": "Teatro e lingua",
+  "autore": "Enciclopedia dell'Italiano",
+  "dove": "treccani.it, Enciclopedia dell'Italiano, 2011",
+  "url": "https://www.treccani.it/enciclopedia/teatro-e-lingua_(Enciclopedia-dell'Italiano)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "saffran-1996": {
+  "titolo": "Statistical learning by 8-month-old infants",
+  "autore": "Saffran",
+  "dove": "doi.org, 1996",
+  "url": "https://doi.org/10.1126/science.274.5294.1926",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "riassunto letto il 23/12/2026 (fonti-prove di linguistica); testo non letto per intero"
+ },
+ "isbilen-2022": {
+  "titolo": "Statistical Learning of Language: A Meta-Analysis Into 25 Years of Research",
+  "autore": "Isbilen",
+  "dove": "doi.org, 2022",
+  "url": "https://doi.org/10.1111/cogs.13198",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "riassunto letto il 23/12/2026 (fonti-prove di linguistica); testo non letto per intero"
+ },
+ "ei:baby-talk": {
+  "titolo": "Baby talk",
+  "autore": "Enciclopedia dell'Italiano",
+  "dove": "treccani.it, Enciclopedia dell'Italiano, 2010",
+  "url": "https://www.treccani.it/enciclopedia/baby-talk_(Enciclopedia-dell'Italiano)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "byers-heinlein-2021": {
+  "titolo": "A multi-lab study of bilingual infants: Exploring the preference for infant-directed speech",
+  "autore": "Byers-Heinlein",
+  "dove": "doi.org, 2021",
+  "url": "https://doi.org/10.1177/2515245920974622",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "riassunto letto il 23/12/2026 (fonti-prove di linguistica); testo non letto per intero"
+ },
+ "sperry-2019": {
+  "titolo": "Reexamining the Verbal Environments of Children From Different Socioeconomic Backgrounds",
+  "autore": "Sperry",
+  "dove": "doi.org, 2019",
+  "url": "https://doi.org/10.1111/cdev.13072",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "riassunto letto il 23/12/2026 (fonti-prove di linguistica); testo non letto per intero"
+ },
+ "golinkoff-2019": {
+  "titolo": "Language Matters: Denying the Existence of the 30-Million-Word Gap Has Serious Consequences",
+  "autore": "Golinkoff",
+  "dove": "doi.org, 2019",
+  "url": "https://doi.org/10.1111/cdev.13128",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "riassunto letto il 23/12/2026 (fonti-prove di linguistica); testo non letto per intero"
+ },
+ "tr:bilinguismo": {
+  "titolo": "Bilinguismo",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/bilinguismo/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "hartshorne-2018": {
+  "titolo": "A critical period for second language acquisition: Evidence from 2/3 million English speakers",
+  "autore": "Hartshorne",
+  "dove": "doi.org, 2018",
+  "url": "https://doi.org/10.1016/j.cognition.2018.04.007",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "riassunto letto il 23/12/2026 (fonti-prove di linguistica); testo non letto per intero"
+ },
+ "vanhove-2013": {
+  "titolo": "The critical period hypothesis in second language acquisition: a statistical critique and a reanalysis",
+  "autore": "Vanhove",
+  "dove": "doi.org, 2013",
+  "url": "https://doi.org/10.1371/journal.pone.0069172",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "riassunto letto il 23/12/2026 (fonti-prove di linguistica); testo non letto per intero"
+ },
+ "shain-2024": {
+  "titolo": "Large-scale evidence for logarithmic effects of word predictability on reading time",
+  "autore": "Shain",
+  "dove": "doi.org, 2024",
+  "url": "https://doi.org/10.1073/pnas.2307876121",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "riassunto letto il 23/12/2026 (fonti-prove di linguistica); testo non letto per intero"
+ },
+ "delong-2005": {
+  "titolo": "Probabilistic word pre-activation during language comprehension inferred from electrical brain activity",
+  "autore": "DeLong",
+  "dove": "doi.org, 2005",
+  "url": "https://doi.org/10.1038/nn1504",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "riassunto letto il 23/12/2026 (fonti-prove di linguistica); testo non letto per intero"
+ },
+ "nieuwland-2018": {
+  "titolo": "Large-scale replication study reveals a limit on probabilistic prediction in language comprehension",
+  "autore": "Nieuwland",
+  "dove": "doi.org, 2018",
+  "url": "https://doi.org/10.7554/elife.33468",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "riassunto letto il 23/12/2026 (fonti-prove di linguistica); testo non letto per intero"
+ },
+ "mahowald-2016": {
+  "titolo": "A meta-analysis of syntactic priming in language production",
+  "autore": "Mahowald",
+  "dove": "doi.org, 2016",
+  "url": "https://doi.org/10.1016/j.jml.2016.03.009",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "parti del riassunto lette il 23/12/2026 (fonti-prove di linguistica)"
+ },
+ "pickering-2008": {
+  "titolo": "Structural priming: a critical review",
+  "autore": "Pickering",
+  "dove": "doi.org, 2008",
+  "url": "https://doi.org/10.1037/0033-2909.134.3.427",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "riassunto letto il 23/12/2026 (fonti-prove di linguistica); testo non letto per intero"
+ },
+ "tr:lapsus": {
+  "titolo": "Lapsus",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/lapsus/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:afasia": {
+  "titolo": "Afasia",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/afasia/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:pierre-paul-broca": {
+  "titolo": "Broca, Pierre-Paul",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/pierre-paul-broca/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "gajardo-vidal-2021": {
+  "titolo": "Damage to Broca's area does not contribute to long-term speech production outcome after stroke",
+  "autore": "Gajardo-Vidal",
+  "dove": "doi.org, 2021",
+  "url": "https://doi.org/10.1093/brain/awaa460",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "riassunto letto il 23/12/2026 (fonti-prove di linguistica); testo non letto per intero"
+ },
+ "flinker-2015": {
+  "titolo": "Redefining the role of Broca's area in speech",
+  "autore": "Flinker",
+  "dove": "doi.org, 2015",
+  "url": "https://doi.org/10.1073/pnas.1414491112",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "riassunto letto il 23/12/2026 (fonti-prove di linguistica); testo non letto per intero"
+ },
+ "tr:logopedia": {
+  "titolo": "Logopedia",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/logopedia/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "ei:commutazione-di-codice": {
+  "titolo": "Commutazione di codice",
+  "autore": "Enciclopedia dell'Italiano",
+  "dove": "treccani.it, Enciclopedia dell'Italiano, 2010",
+  "url": "https://www.treccani.it/enciclopedia/commutazione-di-codice_(Enciclopedia-dell'Italiano)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "byers-heinlein-2013": {
+  "titolo": "Bilingualism in the Early Years: What the Science Says",
+  "autore": "Byers-Heinlein",
+  "dove": "doi.org, 2013",
+  "url": "https://doi.org/10.36510/learnland.v7i1.632",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "riassunto letto il 23/12/2026 (fonti-prove di linguistica); testo non letto per intero"
+ },
+ "mukadam-2017": {
+  "titolo": "The Relationship of Bilingualism Compared to Monolingualism to the Risk of Cognitive Decline or Dementia: A Systematic Review and Meta-Analysis",
+  "autore": "Mukadam",
+  "dove": "doi.org, 2017",
+  "url": "https://doi.org/10.3233/jad-170131",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "riassunto letto il 23/12/2026 (fonti-prove di linguistica); testo non letto per intero"
+ },
+ "anderson-2020": {
+  "titolo": "Does bilingualism protect against dementia? A meta-analysis",
+  "autore": "Anderson",
+  "dove": "doi.org, 2020",
+  "url": "https://doi.org/10.3758/s13423-020-01736-5",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "riassunto letto il 23/12/2026 (fonti-prove di linguistica); testo non letto per intero"
+ },
+ "circi-2021": {
+  "titolo": "The foreign language effect on decision-making: A meta-analysis",
+  "autore": "Circi",
+  "dove": "doi.org, 2021",
+  "url": "https://doi.org/10.3758/s13423-020-01871-z",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "riassunto letto il 23/12/2026 (fonti-prove di linguistica); testo non letto per intero"
+ },
+ "tr:interferenza": {
+  "titolo": "Interferenza",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/interferenza/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:uriel-weinreich": {
+  "titolo": "Weinreich, Uriel",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/uriel-weinreich/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:balbuzie": {
+  "titolo": "Balbuzie",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/balbuzie/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:autismo": {
+  "titolo": "Autismo",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/autismo/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "ei:registro": {
+  "titolo": "Registro",
+  "autore": "Enciclopedia dell'Italiano",
+  "dove": "treccani.it, Enciclopedia dell'Italiano, 2011",
+  "url": "https://www.treccani.it/enciclopedia/registro_(Enciclopedia-dell'Italiano)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "lev-ari-2010": {
+  "titolo": "Why don't we believe non-native speakers? The influence of accent on credibility",
+  "autore": "Lev-Ari",
+  "dove": "doi.org, 2010",
+  "url": "https://doi.org/10.1016/j.jesp.2010.05.025",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "solo scheda controllata su Crossref il 23/12/2026; testo non letto"
+ },
+ "boduch-grabka-2021": {
+  "titolo": "Exposing Individuals to Foreign Accent Increases their Trust in What Nonnative Speakers Say",
+  "autore": "Boduch-Grabka",
+  "dove": "doi.org, 2021",
+  "url": "https://doi.org/10.1111/cogs.13064",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "riassunto letto il 23/12/2026 (fonti-prove di linguistica); testo non letto per intero"
+ },
+ "tr:koine": {
+  "titolo": "Koinè",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/koine/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:purismo": {
+  "titolo": "Purismo",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/purismo/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "glim-2023": {
+  "titolo": "Early ERP indices of gender-biased processing elicited by generic masculine role nouns and the feminine-masculine pair form",
+  "autore": "Glim",
+  "dove": "doi.org, 2023",
+  "url": "https://doi.org/10.1016/j.bandl.2023.105290",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "riassunto letto il 23/12/2026 (fonti-prove di linguistica); testo non letto per intero"
+ },
+ "horvath-2015": {
+  "titolo": "Does Gender-Fair Language Pay Off? The Social Perception of Professions from a Cross-Linguistic Perspective",
+  "autore": "Horvath",
+  "dove": "doi.org, 2015",
+  "url": "https://doi.org/10.3389/fpsyg.2015.02018",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "riassunto letto il 23/12/2026 (fonti-prove di linguistica); testo non letto per intero"
+ },
+ "tr:diglossia": {
+  "titolo": "Diglossia",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/diglossia/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:imperialismo": {
+  "titolo": "Imperialismo",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/imperialismo/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:gallese": {
+  "titolo": "Gallese",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/gallese/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:colonialismo": {
+  "titolo": "Colonialismo",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/colonialismo/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:benjamin-lee-whorf": {
+  "titolo": "Whorf, Benjamin-Lee",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/benjamin-lee-whorf/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "regier-2017": {
+  "titolo": "The Sapir-Whorf hypothesis and inference under uncertainty",
+  "autore": "Regier",
+  "dove": "doi.org, 2017",
+  "url": "https://doi.org/10.1002/wcs.1440",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "riassunto letto il 23/12/2026 (fonti-prove di linguistica); testo non letto per intero"
+ },
+ "winawer-2007": {
+  "titolo": "Russian blues reveal effects of language on color discrimination",
+  "autore": "Winawer",
+  "dove": "doi.org, 2007",
+  "url": "https://doi.org/10.1073/pnas.0701644104",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "riassunto letto il 23/12/2026 (fonti-prove di linguistica); testo non letto per intero"
+ },
+ "martinovic-2020": {
+  "titolo": "Russian blues reveal the limits of language influencing colour discrimination",
+  "autore": "Martinovic",
+  "dove": "doi.org, 2020",
+  "url": "https://doi.org/10.1016/j.cognition.2020.104281",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "riassunto letto il 23/12/2026 (fonti-prove di linguistica); testo non letto per intero"
+ },
+ "chen-2007": {
+  "titolo": "Do Chinese and English speakers think about time differently? Failure of replicating Boroditsky (2001)",
+  "autore": "Chen",
+  "dove": "doi.org, 2007",
+  "url": "https://doi.org/10.1016/j.cognition.2006.09.012",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "riassunto letto il 23/12/2026 (fonti-prove di linguistica); testo non letto per intero"
+ },
+ "january-2007": {
+  "titolo": "Re-evaluating evidence for linguistic relativity: reply to Boroditsky (2001)",
+  "autore": "January",
+  "dove": "doi.org, 2007",
+  "url": "https://doi.org/10.1016/j.cognition.2006.07.008",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "riassunto letto il 23/12/2026 (fonti-prove di linguistica); testo non letto per intero"
+ },
+ "li-2002": {
+  "titolo": "Turning the tables: language and spatial reasoning",
+  "autore": "Li",
+  "dove": "doi.org, 2002",
+  "url": "https://doi.org/10.1016/s0010-0277(02)00009-4",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "riassunto letto il 23/12/2026 (fonti-prove di linguistica); testo non letto per intero"
+ },
+ "haun-2011": {
+  "titolo": "Plasticity of human spatial cognition: spatial language and cognition covary across cultures",
+  "autore": "Haun",
+  "dove": "doi.org, 2011",
+  "url": "https://doi.org/10.1016/j.cognition.2010.12.009",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "riassunto letto il 23/12/2026 (fonti-prove di linguistica); testo non letto per intero"
+ },
+ "samuel-2019": {
+  "titolo": "Grammatical gender and linguistic relativity: A systematic review",
+  "autore": "Samuel",
+  "dove": "doi.org, 2019",
+  "url": "https://doi.org/10.3758/s13423-019-01652-3",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "riassunto letto il 23/12/2026 (fonti-prove di linguistica); testo non letto per intero"
+ },
+ "roberts-2015": {
+  "titolo": "Future Tense and Economic Decisions: Controlling for Cultural Evolution",
+  "autore": "Roberts",
+  "dove": "doi.org, 2015",
+  "url": "https://doi.org/10.1371/journal.pone.0132145",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "riassunto letto il 23/12/2026 (fonti-prove di linguistica); testo non letto per intero"
+ },
+ "tr:antropologia": {
+  "titolo": "Antropologia",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/antropologia/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:epica": {
+  "titolo": "Èpica",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/epica/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:vedico": {
+  "titolo": "Vèdico",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/vedico/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:mito": {
+  "titolo": "Mito",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/mito/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:fiaba": {
+  "titolo": "Fiaba",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/fiaba/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:vladimir-jakovlevic-propp": {
+  "titolo": "Propp, Vladimir Jakovlevič",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/vladimir-jakovlevic-propp/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:musica": {
+  "titolo": "Musica",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/musica/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:latino": {
+  "titolo": "Latino",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/latino/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:avesta": {
+  "titolo": "Avesta",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/avesta/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:rito": {
+  "titolo": "Rito",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/rito/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:mantra": {
+  "titolo": "Mantra",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/mantra/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:preghiera": {
+  "titolo": "Preghiera",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/preghiera/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:salmo": {
+  "titolo": "Salmo",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/salmo/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:recitazione": {
+  "titolo": "Recitazione",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/recitazione/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:cabala": {
+  "titolo": "Cabala",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/cabala/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:glossolalia": {
+  "titolo": "Glossolalia",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/glossolalia/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:esegesi": {
+  "titolo": "Esegèsi",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/esegesi/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:allegoria": {
+  "titolo": "Allegoria",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/allegoria/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:kabir": {
+  "titolo": "Kabī´r",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/kabir/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:benedizione": {
+  "titolo": "Benedizione",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/benedizione/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:maledizione": {
+  "titolo": "Maledizione",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/maledizione/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:voto": {
+  "titolo": "Voto",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/voto/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:automa": {
+  "titolo": "Automa",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/automa/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:ontologia": {
+  "titolo": "Ontologia",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/ontologia/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:claude-elwood-shannon": {
+  "titolo": "Shannon, Claude Elwood",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/claude-elwood-shannon/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:entropia": {
+  "titolo": "Entropia",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/entropia/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "dentella-2023": {
+  "titolo": "Systematic testing of three Language Models reveals low language accuracy, absence of response stability, and a yes-response bias",
+  "autore": "Dentella",
+  "dove": "doi.org, 2023",
+  "url": "https://doi.org/10.1073/pnas.2309583120",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "riassunto letto il 23/12/2026 (fonti-prove di linguistica); testo non letto per intero"
+ },
+ "hu-2024": {
+  "titolo": "Language models align with human judgments on key grammatical constructions",
+  "autore": "Hu",
+  "dove": "doi.org, 2024",
+  "url": "https://doi.org/10.1073/pnas.2400917121",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "solo scheda controllata su Crossref il 23/12/2026; testo non letto"
+ },
+ "liang-2023": {
+  "titolo": "GPT detectors are biased against non-native English writers",
+  "autore": "Liang",
+  "dove": "doi.org, 2023",
+  "url": "https://doi.org/10.1016/j.patter.2023.100779",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "riassunto letto il 23/12/2026 (fonti-prove di linguistica); testo non letto per intero"
+ },
+ "jakesch-2023": {
+  "titolo": "Human heuristics for AI-generated language are flawed",
+  "autore": "Jakesch",
+  "dove": "doi.org, 2023",
+  "url": "https://doi.org/10.1073/pnas.2208839120",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "riassunto letto il 23/12/2026 (fonti-prove di linguistica); testo non letto per intero"
+ },
+ "tr:glottodidattica": {
+  "titolo": "Glottodidattica",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/glottodidattica/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "goo-2015": {
+  "titolo": "Implicit and explicit instruction in L2 learning",
+  "autore": "Goo",
+  "dove": "doi.org, 2015",
+  "url": "https://doi.org/10.1075/sibil.48.18goo",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "parti del riassunto lette il 23/12/2026 (fonti-prove di linguistica)"
+ },
+ "li-2010": {
+  "titolo": "The Effectiveness of Corrective Feedback in SLA: A Meta-Analysis",
+  "autore": "Li",
+  "dove": "doi.org, 2010",
+  "url": "https://doi.org/10.1111/j.1467-9922.2010.00561.x",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "parti del riassunto lette il 23/12/2026 (fonti-prove di linguistica)"
+ },
+ "hamada-2020": {
+  "titolo": "Using Meta-Analysis and Propensity Score Methods to Assess Treatment Effects Toward Evidence-Based Practice in Extensive Reading",
+  "autore": "Hamada",
+  "dove": "doi.org, 2020",
+  "url": "https://doi.org/10.3389/fpsyg.2020.00617",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "riassunto letto il 23/12/2026 (fonti-prove di linguistica); testo non letto per intero"
+ },
+ "nakanishi-2015": {
+  "titolo": "A Meta-Analysis of Extensive Reading Research",
+  "autore": "Nakanishi",
+  "dove": "doi.org, 2015",
+  "url": "https://doi.org/10.1002/tesq.157",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "parti del riassunto lette il 23/12/2026 (fonti-prove di linguistica)"
+ },
+ "tr:interpretazione": {
+  "titolo": "Interpretazione",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/interpretazione/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:doppiaggio": {
+  "titolo": "Doppiaggio",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/doppiaggio/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:geolinguistica": {
+  "titolo": "Geolinguistica",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/geolinguistica/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:teatro": {
+  "titolo": "Teatro",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/teatro/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
  }
 }
