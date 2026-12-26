@@ -265,6 +265,15 @@
   "lingua": "en",
   "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
  },
+ "astro": {
+  "titolo": "Astronomy 2e",
+  "autore": "Andrew Fraknoi, David Morrison, Sidney Wolff",
+  "dove": "OpenStax, manuale libero",
+  "url": "https://openstax.org/books/astronomy-2e/pages/preface",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
+ },
  "astrom-murray": {
   "titolo": "Feedback Systems, versione 2.10c",
   "autore": "Karl Åström, Richard Murray",
@@ -3512,6 +3521,24 @@
   "lingua": "en",
   "controllo": "già in pedagogia/fonti-prove.json; letto: riassunto"
  },
+ "fis1": {
+  "titolo": "University Physics, volume 1: meccanica, onde, suono",
+  "autore": "Samuel J. Ling, Jeff Sanny e altri",
+  "dove": "OpenStax, manuale libero",
+  "url": "https://openstax.org/books/university-physics-volume-1/pages/preface",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
+ },
+ "fis2": {
+  "titolo": "University Physics, volume 2: calore, elettricità, magnetismo",
+  "autore": "Samuel J. Ling, Jeff Sanny e altri",
+  "dove": "OpenStax, manuale libero",
+  "url": "https://openstax.org/books/university-physics-volume-2/pages/preface",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
+ },
  "fis3": {
   "titolo": "University Physics",
   "autore": "Samuel J. Ling, Jeff Sanny e altri",
@@ -4172,6 +4199,15 @@
   "lingua": "en",
   "controllo": "pagina trovata il 26/12/2026; testo non riletto"
  },
+ "judson": {
+  "titolo": "Abstract Algebra: Theory and Applications",
+  "autore": "Thomas W. Judson",
+  "dove": "manuale libero",
+  "url": "https://judsonbooks.org/abstract-algebra-theory-and-applications/",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
+ },
  "kay-2003": {
   "titolo": "Resolving the question of color naming universals",
   "autore": "Kay",
@@ -4710,6 +4746,15 @@
   "tipo": "manuale",
   "lingua": "en",
   "controllo": "pagina trovata il 26/12/2026; testo non riletto"
+ },
+ "mactutor": {
+  "titolo": "MacTutor: archivio di storia della matematica",
+  "autore": "John O'Connor, Edmund Robertson",
+  "dove": "University of St Andrews",
+  "url": "https://mathshistory.st-andrews.ac.uk/",
+  "tipo": "raccolta di biografie e saggi",
+  "lingua": "en",
+  "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
  },
  "mahowald-2016": {
   "titolo": "A meta-analysis of syntactic priming in language production",

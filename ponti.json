@@ -4,7 +4,7 @@
    "codice": "inf",
    "nome": "Informatica",
    "stato": "attiva",
-   "versione": "0.22.0",
+   "versione": "0.23.0",
    "cartella": ".",
    "gruppi": [
     {
@@ -891,7 +891,7 @@
    "stato": "attiva",
    "supporto": true,
    "famiglia": "scienze",
-   "versione": "0.3.1",
+   "versione": "0.4.0",
    "cartella": "saperi/matematica",
    "gruppi": [
     {
@@ -918,7 +918,8 @@
       "D": "Storia e idee della matematica"
      }
     }
-   ]
+   ],
+   "spiegazioni": true
   },
   "fisica": {
    "codice": "fis",
@@ -926,7 +927,7 @@
    "stato": "attiva",
    "supporto": true,
    "famiglia": "scienze",
-   "versione": "0.3.1",
+   "versione": "0.4.0",
    "cartella": "saperi/fisica",
    "gruppi": [
     {
@@ -953,7 +954,8 @@
       "D": "Cielo e cosmo"
      }
     }
-   ]
+   ],
+   "spiegazioni": true
   },
   "chimica": {
    "codice": "chi",
