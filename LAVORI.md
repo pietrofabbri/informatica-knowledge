@@ -6,7 +6,7 @@ Serve a non fare due volte la stessa cosa. **Chi comincia prenota qui, e pubblic
 
 | Che cosa | Chi | Da quando | Dove (ramo) |
 |---|---|---|---|
-| Spiegazioni di Sanscrito e pali (`san`), poi Lingue sinotibetane (`sin`) | Claude, sessione di Pietro | 26/12/2026 | `main` |
+| Spiegazioni di Lingue sinotibetane (`sin`), poi Studi contemplativi (`con`) | Claude, sessione di Pietro | 26/12/2026 | `main` |
 
 Il 26/12/2026 un'altra sessione ha riletto le spiegazioni di informatica (O–U), linguistica, pedagogia e teatro e ha tolto 59 finali a effetto (ramo `cantiere/spiegazioni`, unito). **Una sessione ancora aperta su quel ramo scelga un lavoro diverso da quello prenotato qui sopra.**
 
@@ -16,14 +16,14 @@ Una prenotazione ferma da più di tre giorni, senza commit, si considera libera:
 
 ### 1. Spiegazioni di tutti gli argomenti
 
-<!-- conteggio --> **8743 su 13433** argomenti spiegati, ne restano **4690** (26/12/2026).
+<!-- conteggio --> **9073 su 13433** argomenti spiegati, ne restano **4360** (26/12/2026).
 
 Ordine: le mappe principali che mancano, poi i saperi di supporto.
 
 - [x] informatica, logica, linguistica, psicologia, filosofia, etica, pedagogia, teatro e danza, archivi e biblioteche
 - [x] musica, fonti e spirito critico
 - [x] greco e latino
-- [ ] sanscrito e pali
+- [x] sanscrito e pali
 - [ ] lingue sinotibetane
 - [ ] studi contemplativi
 - [ ] matematica, fisica, chimica, biologia, medicina, geografia, tecnica

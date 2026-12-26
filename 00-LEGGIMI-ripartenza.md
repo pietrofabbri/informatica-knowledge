@@ -1,6 +1,6 @@
 # Knowledge tree dell'informatica: pacchetto di ripartenza
 
-**Data del pacchetto:** 26/12/2026 · **Autore:** Pietro Fabbri (con Claude) · **Versione della mappa:** 0.19.0
+**Data del pacchetto:** 26/12/2026 · **Autore:** Pietro Fabbri (con Claude) · **Versione della mappa:** 0.20.0
 **Il repository contiene più mappe.** Questo file riguarda soprattutto l'informatica; il progetto generale è in `PROGETTO.md`, la mappa della logica in `logica/mappa-logica.md`, quella degli studi contemplativi in `contemplativi/mappa-contemplativi.md`, quella della psicologia in `psicologia/mappa-psicologia.md`, quella della linguistica in `linguistica/mappa-linguistica.md`, quella della filosofia in `filosofia/mappa-filosofia.md`, quella di etica in `etica/mappa-etica.md`, quella di fonti e spirito critico in `critica/mappa-critica.md`, quella di archivi e biblioteche in `archivi/mappa-archivi.md`, quella di teatro e danza in `teatro/mappa-teatro.md`, quella di musica in `musica/mappa-musica.md`, quella di pedagogia in `pedagogia/mappa-pedagogia.md`, quelle dei saperi di supporto in `saperi/`, quella di lingue sinotibetane in `sinotibetane/mappa-sinotibetane.md`, quella di sanscrito e pali in `sanscrito/mappa-sanscrito.md`, quella di greco e latino in `classica/mappa-classica.md`.
 **Mappa interattiva:** <https://pietrofabbri.github.io/informatica-knowledge/> (rigenerata a ogni push) · **Licenze:** contenuti CC BY-SA 4.0, codice MIT
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge> (copia di riferimento; ogni versione è un commit)
@@ -241,6 +241,7 @@ Un itinerario è un elenco ordinato di argomenti, costruito nella pagina princip
 | 0.17.0 | 26/12/2026 | **Spiegazioni di informatica (O–V), linguistica, pedagogia, archivi e biblioteche, teatro e danza**: 2697 argomenti, scritti da un'altra sessione sul ramo `cantiere/spiegazioni` e uniti qui; per informatica H–N tenuti i testi già pubblicati, con 89 fonti in più. Nel repository anche gli strumenti di lavoro (`strumenti/`), la guida per continuare (`CONTRIBUIRE.md`) e il registro dei lavori (`LAVORI.md`). Spiegati 7475 argomenti su 13433. |
 | 0.18.0 | 26/12/2026 | **Spiegazioni di musica (378) e di fonti e spirito critico (307)**, con manuali liberi, documenti ufficiali e gli studi già indicati per le affermazioni `⚖`. Norme recenti su greenwashing, querele temerarie e disinformazione controllate sul web. Stima del lavoro che resta in `LAVORI.md`. |
 | 0.19.0 | 26/12/2026 | **Spiegazioni di greco e latino** (583), con i testi originali di Perseus, due grammatiche libere e gli studi già indicati per i giudizi sulle prove. `CITATION.cff` per citare il progetto; istruzioni per riprendere da un altro account e per il DOI in `CONTRIBUIRE.md`. |
+| 0.20.0 | 26/12/2026 | **Spiegazioni di sanscrito e pali** (330), con dizionari e grammatiche liberi, testi del canone pali e gli studi già indicati per i giudizi sulle prove. |
 
 Il videogioco "I 5 duchi" è un progetto separato che usa questa mappa. **Non fa parte di questo pacchetto.**
 

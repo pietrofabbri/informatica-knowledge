@@ -81,6 +81,7 @@ L'autore ha approvato tono e lunghezza il 25/12/2026. Chi continua li mantiene.
 | Musica | *Open Music Theory*, *Understanding Music*, *Resonances* (manuali liberi), *Sensing Sound and Music*, liste UNESCO |
 | Fonti e spirito critico | *Choosing and Using Sources*, *Verification Handbook*, *Dove sono le prove?*, *Debunking Handbook*, Stanford Encyclopedia, lavori con DOI |
 | Greco e latino | testi originali in Perseus, grammatiche di Allen e Greenough (latino) e Smyth (greco), OpenStax *World History*, Smarthistory, *Mythology Unbound*, lavori con DOI |
+| Sanscrito e pali | *Learn Sanskrit*, dizionari di Colonia, Macdonell (storia della letteratura, opera datata), Access to Insight, SuttaCentral, Stanford Encyclopedia |
 | Ancora da fare | per le mappe umanistiche partire da Treccani; per scienze e medicina da OpenStax, OMS, Istituto superiore di sanità, manuale MSD |
 
 ## Riprendere da un'altra chat o da un altro account

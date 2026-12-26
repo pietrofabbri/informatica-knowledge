@@ -274,6 +274,15 @@
   "lingua": "en",
   "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
  },
+ "ati": {
+  "titolo": "Access to Insight: testi del canone pali e strumenti per la lingua",
+  "autore": "Barre Center for Buddhist Studies",
+  "dove": "accesstoinsight.org",
+  "url": "https://accesstoinsight.org/lib/pali.html",
+  "tipo": "raccolta di testi",
+  "lingua": "en",
+  "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
+ },
  "atkinson-2011": {
   "titolo": "Phonemic diversity supports a serial founder effect model of language expansion from Africa",
   "autore": "Atkinson",
@@ -4470,6 +4479,15 @@
   "lingua": "en",
   "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
  },
+ "lsk": {
+  "titolo": "Learn Sanskrit: guida e risorse, con la grammatica di Whitney",
+  "autore": "learnsanskrit.org",
+  "dove": "lettura libera",
+  "url": "https://www.learnsanskrit.org/resources/",
+  "tipo": "corso e raccolta di risorse",
+  "lingua": "en",
+  "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
+ },
  "lupyan-2010": {
   "titolo": "Language structure is partly determined by social structure",
   "autore": "Lupyan",
@@ -4484,6 +4502,15 @@
   "autore": "Kevin Lynch, Frank Park",
   "dove": "hades.mech.northwestern.edu",
   "url": "https://hades.mech.northwestern.edu/index.php/Modern_Robotics",
+  "tipo": "libro",
+  "lingua": "en",
+  "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
+ },
+ "macd": {
+  "titolo": "A History of Sanskrit Literature",
+  "autore": "Arthur Anthony Macdonell",
+  "dove": "Project Gutenberg, lettura libera; opera del 1900, in parte superata",
+  "url": "https://gutenberg.org/ebooks/41563",
   "tipo": "libro",
   "lingua": "en",
   "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
@@ -4743,6 +4770,15 @@
   "tipo": "studio",
   "lingua": "en",
   "controllo": "riassunto letto il 23/12/2026 (fonti-prove di linguistica); testo non letto per intero"
+ },
+ "mw": {
+  "titolo": "Cologne Digital Sanskrit Dictionaries (Monier-Williams, Apte e altri)",
+  "autore": "Università di Colonia",
+  "dove": "sanskrit-lexicon.uni-koeln.de",
+  "url": "https://www.sanskrit-lexicon.uni-koeln.de/",
+  "tipo": "dizionari",
+  "lingua": "en",
+  "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
  },
  "myriad-2022": {
   "titolo": "School-based mindfulness training in early adolescence: what works, for whom and how in the MYRIAD trial?",
@@ -12417,6 +12453,76 @@
   "lingua": "en",
   "controllo": "riassunto letto il 23/12/2026 (fonti-prove di linguistica); testo non letto per intero"
  },
+ "san-g14": {
+  "titolo": "The formation of human populations in South and Central Asia",
+  "autore": "Narasimhan",
+  "dove": "doi.org",
+  "anno": 2019,
+  "url": "https://doi.org/10.1126/science.aat7487",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "già in sanscrito/fonti-prove.json; letto: riassunto"
+ },
+ "san-g14b": {
+  "titolo": "An Ancient Harappan Genome Lacks Ancestry from Steppe Pastoralists or Iranian Farmers",
+  "autore": "Shinde",
+  "dove": "doi.org",
+  "anno": 2019,
+  "url": "https://doi.org/10.1016/j.cell.2019.08.048",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "già in sanscrito/fonti-prove.json; letto: riassunto"
+ },
+ "san-g23": {
+  "titolo": "The language of early Buddhism",
+  "autore": "Levman",
+  "dove": "doi.org",
+  "anno": 2016,
+  "url": "https://doi.org/10.1515/jsall-2016-0001",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "già in sanscrito/fonti-prove.json; letto: estratto"
+ },
+ "san-h14": {
+  "titolo": "The Evolution of Conflict-Resolution Tools in the Early Pāṇinian Tradition",
+  "autore": "Rajpopat",
+  "dove": "doi.org",
+  "anno": 2023,
+  "url": "https://doi.org/10.30687/bhasha/2785-5953/2023/01/002",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "già in sanscrito/fonti-prove.json; letto: estratto"
+ },
+ "san-h18": {
+  "titolo": "Knowledge Representation in Sanskrit and Artificial Intelligence",
+  "autore": "Briggs",
+  "dove": "doi.org",
+  "anno": 1985,
+  "url": "https://doi.org/10.1609/aimag.v6i1.466",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "già in sanscrito/fonti-prove.json; letto: estratto"
+ },
+ "san-i28": {
+  "titolo": "The Bakhshālī Manuscript: A Response to the Bodleian Library's Radiocarbon Dating",
+  "autore": "Plofker",
+  "dove": "doi.org",
+  "anno": 2017,
+  "url": "https://doi.org/10.18732/h2xt07",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "già in sanscrito/fonti-prove.json; letto: scheda"
+ },
+ "san-p13": {
+  "titolo": "Brains of verbal memory specialists show anatomical differences in language, memory and visual systems",
+  "autore": "Hartzell",
+  "dove": "doi.org",
+  "anno": 2016,
+  "url": "https://doi.org/10.1016/j.neuroimage.2015.07.027",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "già in sanscrito/fonti-prove.json; letto: riassunto"
+ },
  "sandbank-2020": {
   "titolo": "Project AIM: Autism intervention meta-analysis for studies of young children",
   "autore": "Sandbank e altri",
@@ -12644,6 +12750,15 @@
   "tipo": "manuale",
   "lingua": "en",
   "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
+ },
+ "sutta": {
+  "titolo": "SuttaCentral: testi del buddhismo antico e paralleli",
+  "autore": "SuttaCentral",
+  "dove": "suttacentral.net",
+  "url": "https://suttacentral.net/",
+  "tipo": "raccolta di testi",
+  "lingua": "en",
+  "controllo": "pagina iniziale aperta il 26/12/2026: il sito esiste e raccoglie i testi antichi; singoli testi non riletti"
  },
  "sutton": {
   "titolo": "Reinforcement Learning: An Introduction, seconda edizione",
