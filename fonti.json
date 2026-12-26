@@ -373,6 +373,15 @@
   "lingua": "en",
   "controllo": "già in pedagogia/fonti-prove.json; letto: riassunto"
  },
+ "bias": {
+  "titolo": "Catalogue of Bias",
+  "autore": "Centre for Evidence-Based Medicine, Oxford",
+  "dove": "catalogofbias.org",
+  "url": "https://catalogofbias.org/about/",
+  "tipo": "repertorio",
+  "lingua": "en",
+  "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
+ },
  "biesta-2022": {
   "titolo": "Scritto di Biesta su qualificazione, socializzazione, soggettivazione",
   "autore": "Biesta",
@@ -769,6 +778,16 @@
   "lingua": "en",
   "controllo": "pagina trovata il 26/12/2026; testo non riletto"
  },
+ "debunk": {
+  "titolo": "The Debunking Handbook 2020",
+  "autore": "Stephan Lewandowsky, John Cook, Ullrich Ecker e altri 19",
+  "dove": "Boston University, lettura libera",
+  "url": "https://open.bu.edu/handle/2144/43031",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto",
+  "anno": 2020
+ },
  "dediu-2007": {
   "titolo": "Linguistic tone is related to the population frequency of the adaptive haplogroups of two brain size genes, ASPM and Microcephalin",
   "autore": "Dediu",
@@ -952,6 +971,246 @@
   "lingua": "en",
   "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
  },
+ "doi-e110": {
+  "titolo": "Quotation accuracy in medical journal articles—a systematic review and meta-analysis",
+  "autore": "",
+  "dove": "doi.org",
+  "url": "https://doi.org/10.7717/peerj.1364",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "già in critica/fonti-prove.json; letto: riassunto",
+  "anno": 2015
+ },
+ "doi-f13": {
+  "titolo": "Lateral reading on the open Internet: A district-wide field study in high school government classes",
+  "autore": "",
+  "dove": "doi.org",
+  "url": "https://doi.org/10.1037/edu0000740",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "già in critica/fonti-prove.json; letto: estratto",
+  "anno": 2022
+ },
+ "doi-f13b": {
+  "titolo": "Improving college students’ fact-checking strategies through lateral reading instruction in a general education civics course",
+  "autore": "",
+  "dove": "doi.org",
+  "url": "https://doi.org/10.1186/s41235-021-00291-4",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "già in critica/fonti-prove.json; letto: estratto",
+  "anno": 2021
+ },
+ "doi-f210": {
+  "titolo": "Human performance in detecting deepfakes: A systematic review and meta-analysis of 56 papers",
+  "autore": "",
+  "dove": "doi.org",
+  "url": "https://doi.org/10.1016/j.chbr.2024.100538",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "già in critica/fonti-prove.json; letto: estratto",
+  "anno": 2024
+ },
+ "doi-f214": {
+  "titolo": "Accuracy of Deception Judgments",
+  "autore": "",
+  "dove": "doi.org",
+  "url": "https://doi.org/10.1207/s15327957pspr1003_2",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "già in critica/fonti-prove.json; letto: riassunto",
+  "anno": 2006
+ },
+ "doi-g111": {
+  "titolo": "The spread of true and false news online",
+  "autore": "",
+  "dove": "doi.org",
+  "url": "https://doi.org/10.1126/science.aap9559",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "già in critica/fonti-prove.json; letto: riassunto",
+  "anno": 2018
+ },
+ "doi-g111b": {
+  "titolo": "Comparing information diffusion mechanisms by matching on cascade size",
+  "autore": "",
+  "dove": "doi.org",
+  "url": "https://doi.org/10.1073/pnas.2100786118",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "già in critica/fonti-prove.json; letto: estratto",
+  "anno": 2021
+ },
+ "doi-g21": {
+  "titolo": "The Truth About the Truth: A Meta-Analytic Review of the Truth Effect",
+  "autore": "",
+  "dove": "doi.org",
+  "url": "https://doi.org/10.1177/1088868309352251",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "già in critica/fonti-prove.json; letto: riassunto",
+  "anno": 2009
+ },
+ "doi-g22": {
+  "titolo": "Fact-Checking: A Meta-Analysis of What Works and for Whom",
+  "autore": "",
+  "dove": "doi.org",
+  "url": "https://doi.org/10.1080/10584609.2019.1668894",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "già in critica/fonti-prove.json; letto: estratto",
+  "anno": 2019
+ },
+ "doi-g22b": {
+  "titolo": "The global effectiveness of fact-checking: Evidence from simultaneous experiments in Argentina, Nigeria, South Africa, and the United Kingdom",
+  "autore": "",
+  "dove": "doi.org",
+  "url": "https://doi.org/10.1073/pnas.2104235118",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "già in critica/fonti-prove.json; letto: riassunto",
+  "anno": 2021
+ },
+ "doi-g22c": {
+  "titolo": "A meta-analysis of correction effects in science-relevant misinformation",
+  "autore": "",
+  "dove": "doi.org",
+  "url": "https://doi.org/10.1038/s41562-023-01623-8",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "già in critica/fonti-prove.json; letto: estratto",
+  "anno": 2023
+ },
+ "doi-g23": {
+  "titolo": "The Elusive Backfire Effect: Mass Attitudes’ Steadfast Factual Adherence",
+  "autore": "",
+  "dove": "doi.org",
+  "url": "https://doi.org/10.1007/s11109-018-9443-y",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "già in critica/fonti-prove.json; letto: estratto",
+  "anno": 2018
+ },
+ "doi-g23b": {
+  "titolo": "Searching for the backfire effect: Measurement and design considerations",
+  "autore": "",
+  "dove": "doi.org",
+  "url": "https://doi.org/10.1016/j.jarmac.2020.06.006",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "già in critica/fonti-prove.json; letto: riassunto",
+  "anno": 2020
+ },
+ "doi-g24": {
+  "titolo": "A Meta-Analytic Examination of the Continued Influence of Misinformation in the Face of Correction: How Powerful Is It, Why Does It Happen, and How to Stop It?",
+  "autore": "",
+  "dove": "doi.org",
+  "url": "https://doi.org/10.1177/0093650219854600",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "già in critica/fonti-prove.json; letto: estratto",
+  "anno": 2019
+ },
+ "doi-g27": {
+  "titolo": "Accuracy prompts are a replicable and generalizable approach for reducing the spread of misinformation",
+  "autore": "",
+  "dove": "doi.org",
+  "url": "https://doi.org/10.1038/s41467-022-30073-5",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "già in critica/fonti-prove.json; letto: riassunto",
+  "anno": 2022
+ },
+ "doi-g27b": {
+  "titolo": "How Accurate Are Accuracy-Nudge Interventions? A Preregistered Direct Replication of Pennycook et al. (2020)",
+  "autore": "",
+  "dove": "doi.org",
+  "url": "https://doi.org/10.1177/09567976211024535",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "già in critica/fonti-prove.json; letto: estratto",
+  "anno": 2021
+ },
+ "doi-g28": {
+  "titolo": "Media Literacy Interventions: A Meta-Analytic Review",
+  "autore": "",
+  "dove": "doi.org",
+  "url": "https://doi.org/10.1111/j.1460-2466.2012.01643.x",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "già in critica/fonti-prove.json; letto: riassunto",
+  "anno": 2012
+ },
+ "doi-g28b": {
+  "titolo": "A digital media literacy intervention increases discernment between mainstream and false news in the United States and India",
+  "autore": "",
+  "dove": "doi.org",
+  "url": "https://doi.org/10.1073/pnas.1920498117",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "già in critica/fonti-prove.json; letto: riassunto",
+  "anno": 2020
+ },
+ "doi-i116": {
+  "titolo": "The polarizing impact of science literacy and numeracy on perceived climate change risks",
+  "autore": "",
+  "dove": "doi.org",
+  "url": "https://doi.org/10.1038/nclimate1547",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "già in critica/fonti-prove.json; letto: estratto",
+  "anno": 2012
+ },
+ "doi-i116b": {
+  "titolo": "Motivated numeracy and active reasoning in a Western European sample",
+  "autore": "",
+  "dove": "doi.org",
+  "url": "https://doi.org/10.1017/bpp.2020.32",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "già in critica/fonti-prove.json; letto: estratto",
+  "anno": 2020
+ },
+ "doi-i23": {
+  "titolo": "Impact of interventions to improve the quality of peer review of biomedical journals: a systematic review and meta-analysis",
+  "autore": "",
+  "dove": "doi.org",
+  "url": "https://doi.org/10.1186/s12916-016-0631-5",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "già in critica/fonti-prove.json; letto: riassunto",
+  "anno": 2016
+ },
+ "doi-i26": {
+  "titolo": "Is the open access citation advantage real? A systematic review of the citation of open access and subscription-based articles",
+  "autore": "",
+  "dove": "doi.org",
+  "url": "https://doi.org/10.1371/journal.pone.0253129",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "già in critica/fonti-prove.json; letto: riassunto",
+  "anno": 2021
+ },
+ "doi-k23": {
+  "titolo": "Fabrication and errors in the bibliographic citations generated by ChatGPT",
+  "autore": "",
+  "dove": "doi.org",
+  "url": "https://doi.org/10.1038/s41598-023-41032-5",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "già in critica/fonti-prove.json; letto: riassunto",
+  "anno": 2023
+ },
+ "doi-k26": {
+  "titolo": "Testing of detection tools for AI-generated text",
+  "autore": "",
+  "dove": "doi.org",
+  "url": "https://doi.org/10.1007/s40979-023-00146-z",
+  "tipo": "studio",
+  "lingua": "en",
+  "controllo": "già in critica/fonti-prove.json; letto: estratto",
+  "anno": 2023
+ },
  "dpcm-60-cfu": {
   "titolo": "Percorsi formativi per l'abilitazione all'insegnamento nella scuola secondaria",
   "autore": "",
@@ -976,6 +1235,15 @@
   "dove": "consilium.europa.eu",
   "url": "https://www.consilium.europa.eu/it/policies/digital-services-act/",
   "tipo": "documento",
+  "lingua": "it",
+  "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
+ },
+ "dsacod": {
+  "titolo": "Codice di condotta sulla disinformazione",
+  "autore": "Commissione europea",
+  "dove": "digital-strategy.ec.europa.eu",
+  "url": "https://digital-strategy.ec.europa.eu/it/policies/code-conduct-disinformation",
+  "tipo": "documento ufficiale",
   "lingua": "it",
   "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
  },
@@ -2936,6 +3204,16 @@
   "lingua": "en",
   "controllo": "riassunto letto il 23/12/2026 (fonti-prove di linguistica); testo non letto per intero"
  },
+ "fontiosu": {
+  "titolo": "Choosing & Using Sources: A Guide to Academic Research",
+  "autore": "Ohio State University Libraries",
+  "dove": "Pressbooks, lettura libera",
+  "url": "https://ohiostate.pressbooks.pub/choosingsources/?p=514",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto",
+  "anno": 2015
+ },
  "formativa-kingston": {
   "titolo": "Studio sull'efficacia della valutazione formativa",
   "autore": "",
@@ -3098,6 +3376,16 @@
   "tipo": "studio",
   "lingua": "en",
   "controllo": "riassunto letto il 23/12/2026 (fonti-prove di linguistica); testo non letto per intero"
+ },
+ "greencl": {
+  "titolo": "Direttiva (UE) 2024/825: schema di decreto legislativo di attuazione, documentazione parlamentare",
+  "autore": "Senato della Repubblica",
+  "dove": "senato.it",
+  "url": "https://www.senato.it/service/PDF/PDFServer/BGT/1484383.pdf",
+  "tipo": "documento ufficiale",
+  "lingua": "it",
+  "anno": 2026,
+  "controllo": "estratto letto il 26/12/2026; il decreto è il d.lgs. 30/2026, il cui testo non è stato letto"
  },
  "grenoble-didactique": {
   "titolo": "Utilité et intérêt de la didactique",
@@ -3270,6 +3558,24 @@
   "url": "https://cms.law/it/ita/publication/intelligenza-artificiale-e-magistrati-limiti-rischi-e-usi-consentiti",
   "tipo": "articolo",
   "lingua": "it",
+  "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
+ },
+ "ich": {
+  "titolo": "Liste del patrimonio culturale immateriale",
+  "autore": "UNESCO",
+  "dove": "ich.unesco.org",
+  "url": "https://ich.unesco.org/en/RL",
+  "tipo": "elenco ufficiale",
+  "lingua": "en",
+  "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
+ },
+ "ifcn": {
+  "titolo": "Codice di principi della rete internazionale dei fact-checker",
+  "autore": "International Fact-Checking Network",
+  "dove": "Poynter Institute",
+  "url": "https://ifcncodeofprinciples.poynter.org/the-commitments",
+  "tipo": "documento ufficiale",
+  "lingua": "en",
   "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
  },
  "indicazioni-calendario": {
@@ -4433,6 +4739,15 @@
   "lingua": "en",
   "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
  },
+ "omt": {
+  "titolo": "Open Music Theory, versione 2",
+  "autore": "Mark Gotham, Kyle Gullings, Chelsey Hamm, Bryn Hughes, Brian Jarvis, Megan Lavengood, John Peterson",
+  "dove": "VIVA Pressbooks, lettura libera",
+  "url": "https://viva.pressbooks.pub/openmusictheory/",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
+ },
  "ooni": {
   "titolo": "OONI Explorer",
   "autore": "OONI",
@@ -4817,6 +5132,16 @@
   "lingua": "it",
   "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
  },
+ "prove": {
+  "titolo": "Dove sono le prove? Una migliore ricerca per una migliore assistenza sanitaria",
+  "autore": "Imogen Evans, Hazel Thornton, Iain Chalmers, Paul Glasziou",
+  "dove": "edizione italiana di «Testing Treatments», Istituto Mario Negri e Centro Cochrane Italiano, lettura libera",
+  "url": "https://training.cochrane.org/sites/training.cochrane.org/files/public/uploads/resources/downloadable_resources/testingtreatments/TT_IT_Dove-sono-le-prove.pdf",
+  "tipo": "libro",
+  "lingua": "it",
+  "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto",
+  "anno": 2013
+ },
  "psr": {
   "titolo": "PSR e PSD3 approvati dal Parlamento UE in via definitiva",
   "autore": "Diritto Bancario",
@@ -4967,6 +5292,16 @@
   "dove": "cnr.it",
   "url": "https://www.cnr.it/en/istituto/044/servizi",
   "tipo": "pagina",
+  "lingua": "en",
+  "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
+ },
+ "res": {
+  "titolo": "Resonances: Engaging Music in Its Cultural Context",
+  "autore": "Esther M. Morgan-Ellis (a cura di)",
+  "dove": "University of North Georgia Press, lettura libera",
+  "anno": 2020,
+  "url": "https://open.umn.edu/opentextbooks/textbooks/891",
+  "tipo": "manuale",
   "lingua": "en",
   "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
  },
@@ -11873,6 +12208,16 @@
   "lingua": "en",
   "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
  },
+ "slapp": {
+  "titolo": "Disciplina anti-SLAPP in Italia: che cosa prevede il D.lgs. 194/2026",
+  "autore": "Il Diritto",
+  "dove": "ildiritto.it",
+  "url": "https://ildiritto.it/?p=19319",
+  "tipo": "articolo",
+  "lingua": "it",
+  "controllo": "estratto letto il 26/12/2026; il testo del decreto non è stato letto",
+  "anno": 2026
+ },
  "slp3": {
   "titolo": "Speech and Language Processing, terza edizione (bozza)",
   "autore": "Dan Jurafsky, James Martin",
@@ -11971,6 +12316,15 @@
   "url": "https://www.avvenire.it/attualita/nelle-scuole-italiane-il-12-degli-studenti-non-ha-la-cittadinanza-italiana_94442",
   "tipo": "articolo",
   "lingua": "it",
+  "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
+ },
+ "suono": {
+  "titolo": "Sensing Sound and Music",
+  "autore": "Università di Oslo, corso MUS2640",
+  "dove": "libro di testo in rete",
+  "url": "https://alexarje.github.io/sensing",
+  "tipo": "manuale",
+  "lingua": "en",
   "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
  },
  "sutton": {
@@ -17435,6 +17789,16 @@
   "lingua": "it",
   "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
  },
+ "ump": {
+  "titolo": "Understanding Music: Past and Present",
+  "autore": "N. Alan Clark, Thomas Heflin, Jeffrey Kluball, Elizabeth Kramer",
+  "dove": "University of North Georgia Press, lettura libera",
+  "anno": 2015,
+  "url": "https://alg.manifoldapp.org/read/understanding-music-past-and-present",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
+ },
  "unesco-ia": {
   "titolo": "Recommendation on the Ethics of Artificial Intelligence",
   "autore": "UNESCO",
@@ -17507,6 +17871,16 @@
   "tipo": "articolo",
   "lingua": "it",
   "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
+ },
+ "verif": {
+  "titolo": "Verification Handbook for Disinformation and Media Manipulation",
+  "autore": "Craig Silverman (a cura di)",
+  "dove": "European Journalism Centre, lettura libera",
+  "url": "https://datajournalism.com/read/handbook/verification-3",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto",
+  "anno": 2020
  },
  "verkerk-2025": {
   "titolo": "Enduring constraints on grammar revealed by Bayesian spatiophylogenetic analyses",
@@ -17586,6 +17960,16 @@
   "tipo": "corso",
   "lingua": "it",
   "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
+ },
+ "webl": {
+  "titolo": "Web Literacy for Student Fact-Checkers",
+  "autore": "Mike Caulfield",
+  "dove": "Pressbooks, lettura libera",
+  "url": "https://pressbooks.pub/webliteracy/chapter/chapter-1/",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto",
+  "anno": 2017
  },
  "weiser": {
   "titolo": "The Computer for the 21st Century",

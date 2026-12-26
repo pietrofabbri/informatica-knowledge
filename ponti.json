@@ -4,7 +4,7 @@
    "codice": "inf",
    "nome": "Informatica",
    "stato": "attiva",
-   "versione": "0.17.0",
+   "versione": "0.18.0",
    "cartella": ".",
    "gruppi": [
     {
@@ -687,7 +687,7 @@
    "codice": "mus",
    "nome": "Musica",
    "stato": "attiva",
-   "versione": "0.3.1",
+   "versione": "0.4.0",
    "cartella": "musica",
    "gruppi": [
     {
@@ -727,7 +727,8 @@
       "M": "Suono, mente, società"
      }
     }
-   ]
+   ],
+   "spiegazioni": true
   },
   "teatro": {
    "codice": "tea",
@@ -831,7 +832,7 @@
    "codice": "cri",
    "nome": "Fonti e spirito critico",
    "stato": "attiva",
-   "versione": "0.1.1",
+   "versione": "0.2.0",
    "cartella": "critica",
    "gruppi": [
     {
@@ -877,7 +878,8 @@
       "M": "Informazione e società"
      }
     }
-   ]
+   ],
+   "spiegazioni": true
   },
   "matematica": {
    "codice": "mat",

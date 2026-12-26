@@ -158,7 +158,7 @@ def versione(*a):
 def valida(dove=None):
     male = []
     for k in M:
-        a = [sys.executable, f'{R}/valida-mappa.py', *sorted(glob.glob(f'{R}/{cart(k)}mappa-{k}-?.md')), '--esporta'] + (['--dettagli'] if dove else [])
+        a = [sys.executable, f'{R}/valida-mappa.py', *(sorted(os.path.basename(f) if not dove else f for f in glob.glob(f'{R}/{cart(k)}mappa-{k}-?.md'))), '--esporta']   + (['--dettagli'] if dove else [])   # nomi senza cartella: finiscono nel JSON
         r = subprocess.run(a, cwd=dove or f'{R}/{cart(k)}', capture_output=True, text=True)
         if r.returncode: male.append(k); print(r.stdout[-1500:], r.stderr[-500:])
     for o in ('--ponti', '--insieme') if dove else ('--ponti',):

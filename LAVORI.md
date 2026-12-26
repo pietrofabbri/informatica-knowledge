@@ -6,7 +6,7 @@ Serve a non fare due volte la stessa cosa. **Chi comincia prenota qui, e pubblic
 
 | Che cosa | Chi | Da quando | Dove (ramo) |
 |---|---|---|---|
-| Spiegazioni di Musica (`mus`) | Claude, sessione di Pietro | 26/12/2026 | `main` |
+| — | — | — | — |
 
 Una prenotazione ferma da più di tre giorni, senza commit, si considera libera: la si può prendere cambiando nome e data.
 
@@ -14,13 +14,12 @@ Una prenotazione ferma da più di tre giorni, senza commit, si considera libera:
 
 ### 1. Spiegazioni di tutti gli argomenti
 
-<!-- conteggio --> **7475 su 13433** argomenti spiegati, ne restano **5958** (26/12/2026).
+<!-- conteggio --> **8160 su 13433** argomenti spiegati, ne restano **5273** (26/12/2026).
 
 Ordine: le mappe principali che mancano, poi i saperi di supporto.
 
 - [x] informatica, logica, linguistica, psicologia, filosofia, etica, pedagogia, teatro e danza, archivi e biblioteche
-- [ ] musica
-- [ ] fonti e spirito critico
+- [x] musica, fonti e spirito critico
 - [ ] greco e latino
 - [ ] sanscrito e pali
 - [ ] lingue sinotibetane
@@ -60,6 +59,20 @@ Per citare una versione precisa e conservarla anche se il repository sparisse.
 - **Che cosa fare:** aggiungere `CITATION.cff`, pubblicare una *release* su GitHub, archiviarla su Zenodo e mettere il DOI nel README.
 - **Serve l'autore:** il collegamento tra GitHub e Zenodo si fa con il suo account.
 - **È finito quando:** il DOI porta all'archivio e il README dice come citare.
+
+## Quanto lavoro è
+
+Stima del 26/12/2026 per un modello Claude, in token **scritti**. Base: le 685 spiegazioni di musica e fonti, circa 90–100 token l'una. Ciò che il modello rilegge (contesto, elenchi, risultati di ricerca) si aggiunge e dipende da come si divide il lavoro.
+
+| Lavoro | Token scritti |
+|---|---|
+| Spiegazioni che restano (5273) | 500–600 mila |
+| Ricerca e controllo delle fonti, correzioni, pubblicazioni | 100–150 mila |
+| Verso dei collegamenti (2610) | 60–100 mila |
+| Profondità di M, T, V e dei rami poveri | 50–80 mila |
+| Ricerca nelle spiegazioni | 20–30 mila |
+| Archivio con DOI | circa 10 mila |
+| **Totale** | **circa 750 mila – 1 milione** |
 
 ## Non in coda
 
