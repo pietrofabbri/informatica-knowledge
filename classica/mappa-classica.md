@@ -1,6 +1,6 @@
 # Mappa: Greco e latino. Documento madre
 
-**Versione:** 0.3.2 (solo conoscenza) · **Data:** 25/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.4.0 (solo conoscenza) · **Data:** 26/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge>, cartella `classica/`. **Progetto generale:** `../PROGETTO.md`.
 
 ## Che cos'è
@@ -180,6 +180,7 @@ Titoli, livelli e prerequisiti vengono in gran parte da conoscenza generale di C
 
 ## Registro modifiche
 
+- **v0.4.0 (26/12/2026)**: **Spiegazioni di greco e latino** (583), con i testi originali di Perseus, due grammatiche libere e gli studi già indicati per i giudizi sulle prove. `CITATION.cff` per citare il progetto; istruzioni per riprendere da un altro account e per il DOI in `CONTRIBUIRE.md`.
 - **v0.3.2 (25/12/2026)**: i legami con l'etica puntano alla nuova mappa `etica/`. Nodi e codici invariati.
 - **v0.3.1 (24/12/2026)**: controllo dei legami con le altre mappe; cambiati: 9 (tolti, spostati o ridimensionati da `≈` e `⟶` a `⇄`); tolti i prerequisiti già compresi in un altro. Nodi e codici invariati. Elenco: [`controlli/legami-2026-12-24.md`](../controlli/legami-2026-12-24.md).
 - **v0.3.0 (24/12/2026)**: 23 nodi nuovi in coda ai rami che avevano pochi argomenti, scelti rileggendo ogni ramo con meno di sei nodi e scartando ciò che la mappa, o un'altra, aveva già. Codici esistenti invariati.

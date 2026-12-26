@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Se usi queste mappe, citale così."
+title: "Mappe della conoscenza collegate"
+abstract: "Trenta mappe delle propedeuticità, dall'informatica alla filosofia: per ogni argomento che cosa serve prima, che cosa si apre dopo e una spiegazione breve. In italiano. Una parte dei testi è stata scritta con l'aiuto di Claude (Anthropic)."
+type: dataset
+authors:
+  - family-names: Fabbri
+    given-names: Pietro
+repository-code: "https://github.com/pietrofabbri/informatica-knowledge"
+url: "https://pietrofabbri.github.io/informatica-knowledge/"
+license: CC-BY-SA-4.0
+keywords:
+  - knowledge graph
+  - propedeuticità
+  - informatica
+  - filosofia
+  - italiano
+version: 0.19.0
+date-released: 2026-12-26

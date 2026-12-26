@@ -79,7 +79,26 @@ L'autore ha approvato tono e lunghezza il 25/12/2026. Chi continua li mantiene.
 | Pedagogia, teatro, archivi | Treccani (`tr:`), documenti ufficiali (Ministero, UNESCO, OCSE), siti degli enti |
 | Musica | *Open Music Theory*, *Understanding Music*, *Resonances* (manuali liberi), *Sensing Sound and Music*, liste UNESCO |
 | Fonti e spirito critico | *Choosing and Using Sources*, *Verification Handbook*, *Dove sono le prove?*, *Debunking Handbook*, Stanford Encyclopedia, lavori con DOI |
+| Greco e latino | testi originali in Perseus, grammatiche di Allen e Greenough (latino) e Smyth (greco), OpenStax *World History*, Smarthistory, *Mythology Unbound*, lavori con DOI |
 | Ancora da fare | per le mappe umanistiche partire da Treccani; per scienze e medicina da OpenStax, OMS, Istituto superiore di sanità, manuale MSD |
+
+## Riprendere da un'altra chat o da un altro account
+
+Si apre una chat con un'AI che può usare Git e si incolla questo messaggio:
+
+> Lavora sul repository https://github.com/pietrofabbri/informatica-knowledge. Leggi AGENTS.md e i file che indica. Guarda lo stato con `python3 strumenti/progetto.py stato`, prendi il primo lavoro libero in LAVORI.md, prenotalo e portalo avanti fino alla pubblicazione. Salva spesso, una disciplina o un gruppo di aree alla volta. Alla fine dimmi che cosa hai fatto e che cosa resta.
+
+Se l'account non è tra i collaboratori, l'AI lavora su un *fork* e propone una *pull request*. Per aggiungere un collaboratore: *Settings → Collaborators → Add people* nel repository.
+
+I rami `cantiere/…` sono vecchi luoghi di lavoro già uniti a `main`: si lavora su `main`, o su un ramo nuovo creato da `main`.
+
+## Pubblicare una versione con DOI
+
+1. Una volta sola, l'autore entra in <https://zenodo.org> con il suo account GitHub, apre la pagina GitHub delle impostazioni (<https://zenodo.org/account/settings/github/>) e accende l'interruttore accanto a `informatica-knowledge`.
+2. Poi si pubblica una *release*: `gh api repos/pietrofabbri/informatica-knowledge/releases -f tag_name=v0.19.0 -f name='v0.19.0' -f body='…'`, oppure dalla pagina *Releases*. Le release fatte **prima** di accendere l'interruttore non vengono archiviate.
+3. Zenodo legge titolo, autore e licenza da `CITATION.cff` e assegna il DOI. Il DOI va messo nel README.
+
+Conviene una release per ogni tappa importante, non per ogni commit.
 
 ## Gli strumenti
 

@@ -45,6 +45,7 @@ def spiegazioni(k):
     o = {}
     for f in sorted(glob.glob(f'{cart(k)}spiegazioni-{k}-?.md')): o.update(in_testo(leggi(f)))
     return o
+TUTTI = '+refs/heads/*:refs/remotes/origin/*'   # tutti i rami, anche se il repository è stato clonato con un ramo solo
 def git(*a): return subprocess.run(['git', *a], capture_output=True, text=True)
 
 def stato():
@@ -54,7 +55,7 @@ def stato():
         n, s = nodi(k), spiegazioni(k); qui[k] = set(s); tot += len(n); fatti += len(s); manca = sorted({i[0] for i in n if i not in s})
         print(f"{k:<16}{M[k]['codice']:<5}{len(s):>9}{len(n):>6}{sum(bool(f) for _, f in s.values()):>11}  {'—' if not manca else 'tutte' if not s else ' '.join(manca)}")
     print(f'\nTotale: {fatti} su {tot}; ne restano {tot - fatti}.')
-    if git('fetch', '-q', 'origin').returncode: print('Attenzione: non riesco a leggere GitHub, i rami qui sotto possono essere vecchi.')
+    if git('fetch', '-q', '--prune', 'origin', TUTTI).returncode: print('Attenzione: non riesco a leggere GitHub, i rami qui sotto possono essere vecchi.')
     for b in git('for-each-ref', '--format=%(refname:short)', 'refs/remotes/origin').stdout.split():
         if b in ('origin', 'origin/HEAD'): continue
         extra = Counter()
@@ -151,6 +152,8 @@ def versione(*a):
     if 'informatica' in V:
         G = V['informatica']; s = leggi('mappa-informatica.md'); scrivi('mappa-informatica.md', re.sub(r'\(aggiornato alla v[\d.]+, [\d/]+\)', f'(aggiornato alla v{G}, {OGGI})', s))
         s = leggi('README.md'); s = re.sub(r'\*\*Versione [\d.]+ \([\d/]+\)', f'**Versione {G} ({OGGI})', s); scrivi('README.md', re.sub(r'propedeuticità, v[\d.]+, 2026', f'propedeuticità, v{G}, 2026', s))
+        if os.path.exists('CITATION.cff'):
+            s = leggi('CITATION.cff'); iso = '-'.join(reversed(OGGI.split('/'))); s = re.sub(r'^version: .*', f'version: {G}', s, flags=re.M); scrivi('CITATION.cff', re.sub(r'^date-released: .*', f'date-released: {iso}', s, flags=re.M))
         s = leggi('00-LEGGIMI-ripartenza.md'); s = re.sub(r'\*\*Data del pacchetto:\*\* [\d/]+', f'**Data del pacchetto:** {OGGI}', s); s = re.sub(r'\*\*Versione della mappa:\*\* [\d.]+', f'**Versione della mappa:** {G}', s)
         s = re.sub(rf'^\| {re.escape(G)} \|.*\n', '', s, flags=re.M); r = [m for m in re.finditer(r'^\| \d+\.\d+\.\d+ \|.*\n', s, flags=re.M)][-1]; scrivi('00-LEGGIMI-ripartenza.md', s[:r.end()] + f'| {G} | {OGGI} | {nota} |\n' + s[r.end():])
     print('Versioni:', dict(V))
@@ -203,7 +206,7 @@ def sito(c):
     if os.listdir(c) and not os.path.exists(c + '/mappe.js'): sys.exit(f'{c} non è vuota')
     valida(c); subprocess.run(['cp', '-r', f'{R}/sito/.', c], check=True); print(f'Sito pronto. Per aprirlo: python3 -m http.server 8767 -d {c}')
 def pubblica(msg):
-    if git('fetch', '-q', 'origin', 'main').returncode: sys.exit('Non riesco a leggere GitHub.')
+    if git('fetch', '-q', '--prune', 'origin', TUTTI).returncode: sys.exit('Non riesco a leggere GitHub.')
     if git('rev-parse', '--abbrev-ref', 'HEAD').stdout.strip() != 'main': sys.exit('Si pubblica dal ramo main: unire prima il ramo.')
     n = git('rev-list', '--count', 'HEAD..origin/main').stdout.strip()
     if n != '0': sys.exit(f'Su GitHub ci sono {n} commit che qui mancano. Prima: git pull, rigenera, e guardare LAVORI.md.')

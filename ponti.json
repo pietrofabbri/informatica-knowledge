@@ -4,7 +4,7 @@
    "codice": "inf",
    "nome": "Informatica",
    "stato": "attiva",
-   "versione": "0.18.0",
+   "versione": "0.19.0",
    "cartella": ".",
    "gruppi": [
     {
@@ -192,7 +192,7 @@
    "codice": "cla",
    "nome": "Greco e latino",
    "stato": "attiva",
-   "versione": "0.3.2",
+   "versione": "0.4.0",
    "cartella": "classica",
    "gruppi": [
     {
@@ -248,7 +248,8 @@
       "W": "Trasmissione e fortuna"
      }
     }
-   ]
+   ],
+   "spiegazioni": true
   },
   "sanscrito": {
    "codice": "san",
