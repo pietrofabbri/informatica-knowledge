@@ -73,6 +73,16 @@
   "lingua": "en",
   "controllo": "titolo, autori e DOI ricontrollati su PubMed il 25/12/2026; articolo non riletto per intero"
  },
+ "cra": {
+  "titolo": "Safer and more secure digital products",
+  "autore": "Commissione europea",
+  "dove": "comunicato dell'11 settembre",
+  "anno": 2026,
+  "url": "https://commission.europa.eu/news-and-media/news/safer-and-more-secure-digital-products-2026-09-11_en",
+  "tipo": "documento ufficiale",
+  "lingua": "en",
+  "controllo": "estratto letto il 26/12/2026"
+ },
  "csv": {
   "titolo": "Common Format and MIME Type for Comma-Separated Values (CSV) Files, bozza che aggiorna la RFC 4180",
   "autore": "Y. Shafranovich",
@@ -141,6 +151,16 @@
   "tipo": "articolo",
   "lingua": "en",
   "controllo": "titolo, autori e DOI ricontrollati su PubMed il 25/12/2026; articolo non riletto per intero"
+ },
+ "git": {
+  "titolo": "Pro Git",
+  "autore": "Scott Chacon, Ben Straub",
+  "dove": "Apress, libero in rete",
+  "anno": 2014,
+  "url": "https://git-scm.com/book/en/v2",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "pagina trovata il 26/12/2026; testo non riletto"
  },
  "helsinki": {
   "titolo": "Declaration of Helsinki",
@@ -288,6 +308,15 @@
   "lingua": "en",
   "controllo": "pagina trovata il 26/12/2026; testo non riletto"
  },
+ "mdn": {
+  "titolo": "MDN Web Docs: tecnologie del web",
+  "autore": "",
+  "dove": "Mozilla e comunità",
+  "url": "https://developer.mozilla.org/en-US/docs/Web",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "pagina trovata il 26/12/2026; testo non riletto"
+ },
  "mdnaud": {
   "titolo": "Media types and formats for image, audio, and video content",
   "autore": "",
@@ -358,6 +387,15 @@
   "lingua": "en",
   "controllo": "titolo, autori e DOI ricontrollati su PubMed il 25/12/2026; articolo non riletto per intero"
  },
+ "oc10": {
+  "titolo": "Introduction to Computer Science, capitolo 10: Enterprise and Solution Architectures Management",
+  "autore": "",
+  "dove": "OpenStax su LibreTexts, manuale universitario libero (CC BY 4.0)",
+  "url": "https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Introduction_to_Computer_Science_%28OpenStax%29/10%3A_Enterprise_and_Solution_Architectures_Management",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "capitolo presente nell'indice del manuale il 26/12/2026; testo non riletto"
+ },
  "oc11": {
   "titolo": "Introduction to Computer Science, capitolo 11: Web Applications Development",
   "autore": "",
@@ -372,6 +410,15 @@
   "autore": "",
   "dove": "OpenStax su LibreTexts, manuale universitario libero (CC BY 4.0)",
   "url": "https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Introduction_to_Computer_Science_%28OpenStax%29/12%3A_Cloud-Native_Applications_Development",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "capitolo presente nell'indice del manuale il 26/12/2026; testo non riletto"
+ },
+ "oc14": {
+  "titolo": "Introduction to Computer Science, capitolo 14: Cyber Resources Qualities and Cyber Computing Governance",
+  "autore": "",
+  "dove": "OpenStax su LibreTexts, manuale universitario libero (CC BY 4.0)",
+  "url": "https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Introduction_to_Computer_Science_%28OpenStax%29/14%3A_Cyber_Resources_Qualities_and_Cyber_Computing_Governance",
   "tipo": "manuale",
   "lingua": "en",
   "controllo": "capitolo presente nell'indice del manuale il 26/12/2026; testo non riletto"
@@ -412,6 +459,15 @@
   "lingua": "en",
   "controllo": "capitolo presente nell'indice del manuale il 26/12/2026; testo non riletto"
  },
+ "oc6": {
+  "titolo": "Introduction to Computer Science, capitolo 6: Infrastructure Abstraction Layer: Operating Systems",
+  "autore": "",
+  "dove": "OpenStax su LibreTexts, manuale universitario libero (CC BY 4.0)",
+  "url": "https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Introduction_to_Computer_Science_%28OpenStax%29/06%3A_Infrastructure_Abstraction_Layer-_Operating_Systems",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "capitolo presente nell'indice del manuale il 26/12/2026; testo non riletto"
+ },
  "oc7": {
   "titolo": "Introduction to Computer Science, capitolo 7: High-Level Programming Languages",
   "autore": "",
@@ -426,6 +482,15 @@
   "autore": "",
   "dove": "OpenStax su LibreTexts, manuale universitario libero (CC BY 4.0)",
   "url": "https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Introduction_to_Computer_Science_%28OpenStax%29/08%3A_Data_Management",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "capitolo presente nell'indice del manuale il 26/12/2026; testo non riletto"
+ },
+ "oc9": {
+  "titolo": "Introduction to Computer Science, capitolo 9: Software Engineering",
+  "autore": "",
+  "dove": "OpenStax su LibreTexts, manuale universitario libero (CC BY 4.0)",
+  "url": "https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Introduction_to_Computer_Science_%28OpenStax%29/09%3A_Software_Engineering",
   "tipo": "manuale",
   "lingua": "en",
   "controllo": "capitolo presente nell'indice del manuale il 26/12/2026; testo non riletto"
@@ -584,6 +649,25 @@
   "lingua": "en",
   "controllo": "capitolo presente nell'indice del manuale il 25/12/2026; testo non riletto"
  },
+ "ostep": {
+  "titolo": "Operating Systems: Three Easy Pieces",
+  "autore": "Remzi H. Arpaci-Dusseau, Andrea C. Arpaci-Dusseau",
+  "dove": "manuale libero in rete",
+  "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "pagina trovata il 26/12/2026; testo non riletto"
+ },
+ "owasp": {
+  "titolo": "OWASP Top 10:2025",
+  "autore": "",
+  "dove": "OWASP Foundation",
+  "anno": 2025,
+  "url": "https://owasp.org/Top10/2025/0x00_2025-Introduction/",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "pagina trovata il 26/12/2026; testo non riletto"
+ },
  "plai": {
   "titolo": "Programming Languages: Application and Interpretation",
   "autore": "Shriram Krishnamurthi",
@@ -629,6 +713,15 @@
   "dove": "Python Software Foundation",
   "url": "https://docs.python.org/3/",
   "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "pagina trovata il 26/12/2026; testo non riletto"
+ },
+ "reti": {
+  "titolo": "Computer Networks: A Systems Approach",
+  "autore": "Larry Peterson, Bruce Davie",
+  "dove": "manuale libero in rete (CC BY 4.0)",
+  "url": "https://book.systemsapproach.org",
+  "tipo": "manuale",
   "lingua": "en",
   "controllo": "pagina trovata il 26/12/2026; testo non riletto"
  },
@@ -2441,6 +2534,15 @@
   "lingua": "en",
   "controllo": "presente nell'indice dell'enciclopedia il 25/12/2026; voce non riletta"
  },
+ "s:ethics-computer": {
+  "titolo": "voce «ethics-computer»",
+  "autore": "",
+  "dove": "Stanford Encyclopedia of Philosophy",
+  "url": "https://plato.stanford.edu/entries/ethics-computer/",
+  "tipo": "enciclopedia",
+  "lingua": "en",
+  "controllo": "presente nell'indice dell'enciclopedia il 26/12/2026; voce non riletta"
+ },
  "s:ethics-cultural-heritage": {
   "titolo": "voce «ethics-cultural-heritage»",
   "autore": "",
@@ -3493,6 +3595,15 @@
   "tipo": "enciclopedia",
   "lingua": "en",
   "controllo": "presente nell'indice dell'enciclopedia il 25/12/2026; voce non riletta"
+ },
+ "s:it-privacy": {
+  "titolo": "voce «it-privacy»",
+  "autore": "",
+  "dove": "Stanford Encyclopedia of Philosophy",
+  "url": "https://plato.stanford.edu/entries/it-privacy/",
+  "tipo": "enciclopedia",
+  "lingua": "en",
+  "controllo": "presente nell'indice dell'enciclopedia il 26/12/2026; voce non riletta"
  },
  "s:jaina-philosophy": {
   "titolo": "voce «jaina-philosophy»",
@@ -5888,6 +5999,15 @@
   "lingua": "en",
   "controllo": "presente nell'indice dell'enciclopedia il 25/12/2026; voce non riletta"
  },
+ "s:qt-entangle": {
+  "titolo": "voce «qt-entangle»",
+  "autore": "",
+  "dove": "Stanford Encyclopedia of Philosophy",
+  "url": "https://plato.stanford.edu/entries/qt-entangle/",
+  "tipo": "enciclopedia",
+  "lingua": "en",
+  "controllo": "presente nell'indice dell'enciclopedia il 26/12/2026; voce non riletta"
+ },
  "s:qt-issues": {
   "titolo": "voce «qt-issues»",
   "autore": "",
@@ -7301,6 +7421,16 @@
   "lingua": "en",
   "controllo": "pagina trovata il 26/12/2026; testo non riletto"
  },
+ "sre": {
+  "titolo": "Site Reliability Engineering",
+  "autore": "Betsy Beyer, Chris Jones, Jennifer Petoff, Niall Richard Murphy (a cura di)",
+  "dove": "O'Reilly, libero in rete",
+  "anno": 2016,
+  "url": "https://sre.google/sre-book/table-of-contents/",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "pagina trovata il 26/12/2026; testo non riletto"
+ },
  "stat": {
   "titolo": "Introductory Statistics 2e",
   "autore": "",
@@ -7369,6 +7499,15 @@
   "dove": "Unicode Consortium",
   "url": "https://www.unicode.org/standard/WhatIsUnicode.html",
   "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "pagina trovata il 26/12/2026; testo non riletto"
+ },
+ "w3crdf": {
+  "titolo": "Standard del W3C, con RDF, OWL e SPARQL",
+  "autore": "",
+  "dove": "W3C",
+  "url": "https://www.w3.org/TR/tr-technology-stds",
+  "tipo": "standard",
   "lingua": "en",
   "controllo": "pagina trovata il 26/12/2026; testo non riletto"
  },
