@@ -83,6 +83,16 @@
   "lingua": "en",
   "controllo": "estratto letto il 26/12/2026"
  },
+ "crypto": {
+  "titolo": "A Graduate Course in Applied Cryptography",
+  "autore": "Dan Boneh, Victor Shoup",
+  "dove": "manuale libero in rete",
+  "anno": 2023,
+  "url": "https://toc.cryptobook.us/",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "pagina trovata il 26/12/2026; testo non riletto"
+ },
  "csv": {
   "titolo": "Common Format and MIME Type for Comma-Separated Values (CSV) Files, bozza che aggiorna la RFC 4180",
   "autore": "Y. Shafranovich",
@@ -101,6 +111,25 @@
   "lingua": "en",
   "controllo": "pagina trovata il 26/12/2026; testo non riletto"
  },
+ "dataact": {
+  "titolo": "Switching charge (Data Act, articolo 29)",
+  "autore": "Bundesnetzagentur",
+  "dove": "glossario dell'autorità tedesca",
+  "url": "https://www.bundesnetzagentur.de/SharedDocs/A_Z_Glossar_DataAct_ENG/S/switching-charge.html",
+  "tipo": "documento ufficiale",
+  "lingua": "en",
+  "controllo": "estratto letto il 26/12/2026"
+ },
+ "db": {
+  "titolo": "Database Design, 2ª edizione",
+  "autore": "Adrienne Watt, Nelson Eng",
+  "dove": "BCcampus, manuale libero (CC BY 4.0)",
+  "anno": 2014,
+  "url": "https://opentextbc.ca/dbdesign01/table-of-contents",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "pagina trovata il 26/12/2026; testo non riletto"
+ },
  "deneys-2022": {
   "titolo": "Advancing theorizing about fast-and-slow thinking",
   "autore": "De Neys",
@@ -112,6 +141,15 @@
   "tipo": "articolo",
   "lingua": "en",
   "controllo": "titolo, autori e DOI ricontrollati su PubMed il 25/12/2026; articolo non riletto per intero"
+ },
+ "dist": {
+  "titolo": "Distributed Systems",
+  "autore": "Maarten van Steen, Andrew S. Tanenbaum",
+  "dove": "manuale scaricabile dal sito dell'autore",
+  "url": "https://www.distributed-systems.net/index.php/books/ds3/",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "indirizzo trovato il 26/12/2026; testo non riletto"
  },
  "div": {
   "titolo": "Dive into Systems",
@@ -130,6 +168,16 @@
   "tipo": "servizio pubblico",
   "lingua": "it",
   "controllo": "indirizzo trovato il 25/12/2026; il numero verde viene da articoli di stampa del 2024"
+ },
+ "eurodig": {
+  "titolo": "EU Strikes Digital Euro Deal",
+  "autore": "",
+  "dove": "EU Insider",
+  "anno": 2026,
+  "url": "https://www.euinsider.eu/news/digital-euro-deal-council-parliament-2026",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "estratto letto il 26/12/2026"
  },
  "fis3": {
   "titolo": "University Physics",
@@ -181,6 +229,16 @@
   "tipo": "articolo",
   "lingua": "en",
   "controllo": "riassunto letto il 25/12/2026"
+ },
+ "ir": {
+  "titolo": "Introduction to Information Retrieval",
+  "autore": "Christopher D. Manning, Prabhakar Raghavan, Hinrich Schütze",
+  "dove": "Cambridge University Press, libero in rete",
+  "anno": 2008,
+  "url": "https://nlp.stanford.edu/IR-book/information-retrieval-book.html",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "pagina trovata il 26/12/2026; testo non riletto"
  },
  "jeffe": {
   "titolo": "Algorithms",
@@ -410,6 +468,15 @@
   "autore": "",
   "dove": "OpenStax su LibreTexts, manuale universitario libero (CC BY 4.0)",
   "url": "https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Introduction_to_Computer_Science_%28OpenStax%29/12%3A_Cloud-Native_Applications_Development",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "capitolo presente nell'indice del manuale il 26/12/2026; testo non riletto"
+ },
+ "oc13": {
+  "titolo": "Introduction to Computer Science, capitolo 13: Hybrid Multicloud Digital Solutions Development",
+  "autore": "",
+  "dove": "OpenStax su LibreTexts, manuale universitario libero (CC BY 4.0)",
+  "url": "https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Introduction_to_Computer_Science_%28OpenStax%29/13%3A_Hybrid_Multicloud_Digital_Solutions_Development",
   "tipo": "manuale",
   "lingua": "en",
   "controllo": "capitolo presente nell'indice del manuale il 26/12/2026; testo non riletto"
@@ -676,6 +743,26 @@
   "tipo": "manuale",
   "lingua": "en",
   "controllo": "pagina trovata il 26/12/2026; testo non riletto"
+ },
+ "pqc": {
+  "titolo": "Brief introduction to post-quantum cryptography in industrial applications",
+  "autore": "",
+  "dove": "arXiv 2611.12479, non ancora sottoposto a revisione",
+  "anno": 2026,
+  "url": "https://arxiv.org/pdf/2611.12479",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "estratto letto il 26/12/2026"
+ },
+ "pqcnews": {
+  "titolo": "Anthropic Lattice Attack: What It Means for ML-KEM",
+  "autore": "",
+  "dove": "postquantum.com",
+  "anno": 2026,
+  "url": "https://postquantum.com/post-quantum/anthropic-lattice-attack-ml-kem/",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "estratto letto il 26/12/2026"
  },
  "prado-2011": {
   "titolo": "The brain network for deductive reasoning: a quantitative meta-analysis of 28 neuroimaging studies",
@@ -6017,6 +6104,15 @@
   "lingua": "en",
   "controllo": "presente nell'indice dell'enciclopedia il 25/12/2026; voce non riletta"
  },
+ "s:qt-quantcomp": {
+  "titolo": "voce «qt-quantcomp»",
+  "autore": "",
+  "dove": "Stanford Encyclopedia of Philosophy",
+  "url": "https://plato.stanford.edu/entries/qt-quantcomp/",
+  "tipo": "enciclopedia",
+  "lingua": "en",
+  "controllo": "presente nell'indice dell'enciclopedia il 26/12/2026; voce non riletta"
+ },
  "s:qt-quantlog": {
   "titolo": "voce «qt-quantlog»",
   "autore": "",
@@ -7448,6 +7544,16 @@
   "tipo": "manuale",
   "lingua": "en",
   "controllo": "pagina trovata il 26/12/2026; testo non riletto"
+ },
+ "top500": {
+  "titolo": "TOP500, novembre 2026",
+  "autore": "",
+  "dove": "top500.org",
+  "anno": 2026,
+  "url": "https://www.top500.org/lists/top500/2026/11/",
+  "tipo": "classifica",
+  "lingua": "en",
+  "controllo": "estratto letto il 26/12/2026"
  },
  "toplak-2011": {
   "titolo": "The Cognitive Reflection Test as a predictor of performance on heuristics-and-biases tasks",
