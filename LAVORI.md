@@ -6,7 +6,7 @@ Serve a non fare due volte la stessa cosa. **Chi comincia prenota qui, e pubblic
 
 | Che cosa | Chi | Da quando | Dove (ramo) |
 |---|---|---|---|
-| Spiegazioni di Studi contemplativi (`con`) | Claude, sessione di Pietro | 26/12/2026 | `main` |
+| Spiegazioni di Studi contemplativi (`con`), aree J–W (A–I fatte) | Claude, sessione di Pietro | 26/12/2026 | `main` |
 
 Il 26/12/2026 un'altra sessione ha riletto le spiegazioni di informatica (O–U), linguistica, pedagogia e teatro e ha tolto 59 finali a effetto (ramo `cantiere/spiegazioni`, unito). **Una sessione ancora aperta su quel ramo scelga un lavoro diverso da quello prenotato qui sopra.**
 
@@ -16,7 +16,7 @@ Una prenotazione ferma da più di tre giorni, senza commit, si considera libera:
 
 ### 1. Spiegazioni di tutti gli argomenti
 
-<!-- conteggio --> **9395 su 13433** argomenti spiegati, ne restano **4038** (26/12/2026).
+<!-- conteggio --> **9900 su 13433** argomenti spiegati, ne restano **3533** (26/12/2026).
 
 Ordine: le mappe principali che mancano, poi i saperi di supporto.
 
