@@ -4,7 +4,7 @@
    "codice": "inf",
    "nome": "Informatica",
    "stato": "attiva",
-   "versione": "0.12.0",
+   "versione": "0.13.0",
    "cartella": ".",
    "gruppi": [
     {
@@ -59,7 +59,8 @@
       "U": "Società, etica, diritto"
      }
     }
-   ]
+   ],
+   "spiegazioni": true
   },
   "logica": {
    "codice": "log",

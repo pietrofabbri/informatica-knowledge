@@ -40,6 +40,15 @@
   "lingua": "en",
   "controllo": "pagina ufficiale trovata il 25/12/2026; testo non riletto per intero"
  },
+ "calc": {
+  "titolo": "Calculus, volumi 1–3",
+  "autore": "",
+  "dove": "OpenStax, manuali liberi: elenco dei libri di matematica",
+  "url": "https://openstax.org/new-subjects/math-books",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "pagina trovata il 26/12/2026; testo non riletto"
+ },
  "cheng-1985": {
   "titolo": "Pragmatic reasoning schemas",
   "autore": "Cheng e Holyoak",
@@ -64,6 +73,24 @@
   "lingua": "en",
   "controllo": "titolo, autori e DOI ricontrollati su PubMed il 25/12/2026; articolo non riletto per intero"
  },
+ "csv": {
+  "titolo": "Common Format and MIME Type for Comma-Separated Values (CSV) Files, bozza che aggiorna la RFC 4180",
+  "autore": "Y. Shafranovich",
+  "dove": "IETF",
+  "url": "https://datatracker.ietf.org/doc/html/draft-shafranovich-rfc4180-bis",
+  "tipo": "standard",
+  "lingua": "en",
+  "controllo": "pagina trovata il 26/12/2026; testo non riletto"
+ },
+ "d2l": {
+  "titolo": "Dive into Deep Learning",
+  "autore": "",
+  "dove": "manuale libero in rete: capitoli 2 e 12, appendice di matematica",
+  "url": "https://d2l.ai/",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "pagina trovata il 26/12/2026; testo non riletto"
+ },
  "deneys-2022": {
   "titolo": "Advancing theorizing about fast-and-slow thinking",
   "autore": "De Neys",
@@ -76,6 +103,15 @@
   "lingua": "en",
   "controllo": "titolo, autori e DOI ricontrollati su PubMed il 25/12/2026; articolo non riletto per intero"
  },
+ "div": {
+  "titolo": "Dive into Systems",
+  "autore": "Suzanne J. Matthews, Tia Newhall, Kevin C. Webb",
+  "dove": "manuale libero in rete",
+  "url": "https://diveintosystems.org/",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "pagina trovata il 26/12/2026; testo non riletto"
+ },
  "dna-iss": {
   "titolo": "Piattaforma sui disturbi della nutrizione e dell'alimentazione: mappa dei centri di cura",
   "autore": "Istituto Superiore di Sanità",
@@ -84,6 +120,15 @@
   "tipo": "servizio pubblico",
   "lingua": "it",
   "controllo": "indirizzo trovato il 25/12/2026; il numero verde viene da articoli di stampa del 2024"
+ },
+ "fis3": {
+  "titolo": "University Physics",
+  "autore": "Samuel J. Ling, Jeff Sanny e altri",
+  "dove": "OpenStax, manuale libero: volume 3, con l'indice dei tre volumi",
+  "url": "https://openstax.org/books/university-physics-volume-3/pages/preface",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "pagina trovata il 26/12/2026; testo non riletto"
  },
  "fleming-2014": {
   "titolo": "How to measure metacognition",
@@ -141,6 +186,16 @@
   "lingua": "en",
   "controllo": "titolo, autori e DOI ricontrollati su PubMed il 25/12/2026; articolo non riletto per intero"
  },
+ "json": {
+  "titolo": "The JavaScript Object Notation (JSON) Data Interchange Format, RFC 8259",
+  "autore": "T. Bray",
+  "dove": "IETF",
+  "anno": 2017,
+  "url": "https://rfc-editor.org/rfc/rfc8259",
+  "tipo": "standard",
+  "lingua": "en",
+  "controllo": "pagina trovata il 26/12/2026; testo non riletto"
+ },
  "khemlani-2012": {
   "titolo": "Theories of the syllogism: A meta-analysis",
   "autore": "Khemlani e Johnson-Laird",
@@ -176,6 +231,79 @@
   "tipo": "articolo",
   "lingua": "en",
   "controllo": "titolo, autori e DOI ricontrollati su PubMed il 25/12/2026; articolo non riletto per intero"
+ },
+ "kup": {
+  "titolo": "Lessons in Electric Circuits",
+  "autore": "Tony R. Kuphaldt",
+  "dove": "ibiblio, manuali liberi",
+  "url": "https://ibiblio.org/kuphaldt/electricCircuits",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "pagina trovata il 26/12/2026; testo non riletto"
+ },
+ "kup4": {
+  "titolo": "Electric Circuits IV: Digital Circuitry",
+  "autore": "Tony R. Kuphaldt",
+  "dove": "LibreTexts, manuale libero",
+  "url": "https://workforce.libretexts.org/Bookshelves/Electronics_Technology/Electric_Circuits_IV_-_Digital_Circuitry_%28Kuphaldt%29",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "pagina trovata il 26/12/2026; testo non riletto"
+ },
+ "kupfpga": {
+  "titolo": "Modular Electronics Learning: logica programmabile e FPGA",
+  "autore": "Tony R. Kuphaldt",
+  "dove": "ibiblio, dispense libere",
+  "url": "https://www.ibiblio.org/kuphaldt/socratic/model/mod_fpga.pdf",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "pagina trovata il 26/12/2026; testo non riletto"
+ },
+ "mackay": {
+  "titolo": "Information Theory, Inference, and Learning Algorithms",
+  "autore": "David J. C. MacKay",
+  "dove": "Cambridge University Press",
+  "anno": 2003,
+  "url": "https://www.cambridge.org/universitypress/subjects/computer-science/pattern-recognition-and-machine-learning/information-theory-inference-and-learning-algorithms",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "pagina trovata il 26/12/2026; testo non riletto"
+ },
+ "mcs": {
+  "titolo": "Mathematics for Computer Science",
+  "autore": "Eric Lehman, F. Thomson Leighton, Albert R. Meyer",
+  "dove": "MIT OpenCourseWare su LibreTexts, manuale libero",
+  "url": "https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Mathematics_for_Computer_Science_%28Lehman_Leighton_and_Meyer%29",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "pagina trovata il 26/12/2026; testo non riletto"
+ },
+ "mdnaud": {
+  "titolo": "Media types and formats for image, audio, and video content",
+  "autore": "",
+  "dove": "MDN Web Docs",
+  "url": "https://developer.mozilla.org/docs/Web/Media/Formats",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "pagina trovata il 26/12/2026; testo non riletto"
+ },
+ "mdnimg": {
+  "titolo": "Image file type and format guide",
+  "autore": "",
+  "dove": "MDN Web Docs",
+  "url": "https://developer.mozilla.org/docs/Web/Media/Guides/Formats/Image_types",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "pagina trovata il 26/12/2026; testo non riletto"
+ },
+ "mdnvid": {
+  "titolo": "Web video codec guide",
+  "autore": "",
+  "dove": "MDN Web Docs",
+  "url": "https://developer.mozilla.org/docs/Web/Media/Formats/Video_codecs",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "pagina trovata il 26/12/2026; testo non riletto"
  },
  "mercier-2011": {
   "titolo": "Why do humans reason? Arguments for an argumentative theory",
@@ -219,6 +347,42 @@
   "tipo": "articolo",
   "lingua": "en",
   "controllo": "titolo, autori e DOI ricontrollati su PubMed il 25/12/2026; articolo non riletto per intero"
+ },
+ "oc3": {
+  "titolo": "Introduction to Computer Science, capitolo 3: Data Structures and Algorithms",
+  "autore": "",
+  "dove": "OpenStax su LibreTexts, manuale universitario libero (CC BY 4.0)",
+  "url": "https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Introduction_to_Computer_Science_%28OpenStax%29/03%3A_Data_Structures_and_Algorithms",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "capitolo presente nell'indice del manuale il 26/12/2026; testo non riletto"
+ },
+ "oc4": {
+  "titolo": "Introduction to Computer Science, capitolo 4: Linguistic Realization of Algorithms: Low-Level Programming Languages",
+  "autore": "",
+  "dove": "OpenStax su LibreTexts, manuale universitario libero (CC BY 4.0)",
+  "url": "https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Introduction_to_Computer_Science_%28OpenStax%29/04%3A_Linguistic_Realization_of_Algorithms-_Low-Level_Programming_Languages",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "capitolo presente nell'indice del manuale il 26/12/2026; testo non riletto"
+ },
+ "oc5": {
+  "titolo": "Introduction to Computer Science, capitolo 5: Hardware Realizations of Algorithms: Computer Systems Design",
+  "autore": "",
+  "dove": "OpenStax su LibreTexts, manuale universitario libero (CC BY 4.0)",
+  "url": "https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Introduction_to_Computer_Science_%28OpenStax%29/05%3A_Hardware_Realizations_of_Algorithms-_Computer_Systems_Design",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "capitolo presente nell'indice del manuale il 26/12/2026; testo non riletto"
+ },
+ "oc8": {
+  "titolo": "Introduction to Computer Science, capitolo 8: Data Management",
+  "autore": "",
+  "dove": "OpenStax su LibreTexts, manuale universitario libero (CC BY 4.0)",
+  "url": "https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Introduction_to_Computer_Science_%28OpenStax%29/08%3A_Data_Management",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "capitolo presente nell'indice del manuale il 26/12/2026; testo non riletto"
  },
  "os1": {
   "titolo": "Introductory Psychology 2e, capitolo 1: Introduction to Psychology",
@@ -375,6 +539,24 @@
   "tipo": "articolo",
   "lingua": "en",
   "controllo": "titolo, autori e DOI ricontrollati su PubMed il 25/12/2026; articolo non riletto per intero"
+ },
+ "prec": {
+  "titolo": "Precalculus 2e",
+  "autore": "",
+  "dove": "OpenStax su LibreTexts, manuale libero (CC BY 4.0)",
+  "url": "https://math.libretexts.org/Bookshelves/Precalculus/Precalculus_2e_%28OpenStax%29",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "pagina trovata il 26/12/2026; testo non riletto"
+ },
+ "py": {
+  "titolo": "Floating-Point Arithmetic: Issues and Limitations",
+  "autore": "",
+  "dove": "documentazione di Python, tutorial",
+  "url": "https://docs.python.org/3/tutorial/floatingpoint",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "pagina trovata il 26/12/2026; testo non riletto"
  },
  "s:abduction": {
   "titolo": "voce «abduction»",
@@ -1239,6 +1421,15 @@
   "tipo": "enciclopedia",
   "lingua": "en",
   "controllo": "presente nell'indice dell'enciclopedia il 25/12/2026; voce non riletta"
+ },
+ "s:color": {
+  "titolo": "voce «color»",
+  "autore": "",
+  "dove": "Stanford Encyclopedia of Philosophy",
+  "url": "https://plato.stanford.edu/entries/color/",
+  "tipo": "enciclopedia",
+  "lingua": "en",
+  "controllo": "presente nell'indice dell'enciclopedia il 26/12/2026; voce non riletta"
  },
  "s:common-knowledge": {
   "titolo": "voce «common-knowledge»",
@@ -5029,6 +5220,15 @@
   "lingua": "en",
   "controllo": "presente nell'indice dell'enciclopedia il 25/12/2026; voce non riletta"
  },
+ "s:paradox-simpson": {
+  "titolo": "voce «paradox-simpson»",
+  "autore": "",
+  "dove": "Stanford Encyclopedia of Philosophy",
+  "url": "https://plato.stanford.edu/entries/paradox-simpson/",
+  "tipo": "enciclopedia",
+  "lingua": "en",
+  "controllo": "presente nell'indice dell'enciclopedia il 26/12/2026; voce non riletta"
+ },
  "s:paradox-skolem": {
   "titolo": "voce «paradox-skolem»",
   "autore": "",
@@ -5424,6 +5624,15 @@
   "tipo": "enciclopedia",
   "lingua": "en",
   "controllo": "presente nell'indice dell'enciclopedia il 25/12/2026; voce non riletta"
+ },
+ "s:prisoner-dilemma": {
+  "titolo": "voce «prisoner-dilemma»",
+  "autore": "",
+  "dove": "Stanford Encyclopedia of Philosophy",
+  "url": "https://plato.stanford.edu/entries/prisoner-dilemma/",
+  "tipo": "enciclopedia",
+  "lingua": "en",
+  "controllo": "presente nell'indice dell'enciclopedia il 26/12/2026; voce non riletta"
  },
  "s:privacy": {
   "titolo": "voce «privacy»",
@@ -6991,6 +7200,24 @@
   "lingua": "en",
   "controllo": "presente nell'indice dell'enciclopedia il 25/12/2026; voce non riletta"
  },
+ "semi3": {
+  "titolo": "Electric Circuits III: Semiconductors, capitolo 2",
+  "autore": "Tony R. Kuphaldt",
+  "dove": "LibreTexts, manuale libero",
+  "url": "https://workforce.libretexts.org/Bookshelves/Electronics_Technology/Electric_Circuits_III_-_Semiconductors_%28Kuphaldt%29/02%3A_Solid-state_Device_Theory",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "pagina trovata il 26/12/2026; testo non riletto"
+ },
+ "stat": {
+  "titolo": "Introductory Statistics 2e",
+  "autore": "",
+  "dove": "OpenStax, manuale libero (CC BY 4.0)",
+  "url": "https://openstax.org/books/introductory-statistics-2e/pages/preface",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "pagina trovata il 26/12/2026; testo non riletto"
+ },
  "toplak-2011": {
   "titolo": "The Cognitive Reflection Test as a predictor of performance on heuristics-and-biases tasks",
   "autore": "Toplak e altri",
@@ -7035,6 +7262,15 @@
   "lingua": "en",
   "controllo": "pagina ufficiale trovata il 25/12/2026; testo non riletto per intero"
  },
+ "unicode": {
+  "titolo": "What is Unicode?",
+  "autore": "",
+  "dove": "Unicode Consortium",
+  "url": "https://www.unicode.org/standard/WhatIsUnicode.html",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "pagina trovata il 26/12/2026; testo non riletto"
+ },
  "wason-1968": {
   "titolo": "Reasoning about a rule",
   "autore": "Wason",
@@ -7058,6 +7294,16 @@
   "tipo": "articolo",
   "lingua": "en",
   "controllo": "titolo, autori e DOI ricontrollati su PubMed il 25/12/2026; articolo non riletto per intero"
+ },
+ "wcag": {
+  "titolo": "Web Content Accessibility Guidelines (WCAG) 2.2",
+  "autore": "",
+  "dove": "W3C",
+  "anno": 2023,
+  "url": "https://w3.org/TR/WCAG/",
+  "tipo": "standard",
+  "lingua": "en",
+  "controllo": "pagina trovata il 26/12/2026; testo non riletto"
  },
  "wellman-2001": {
   "titolo": "Meta-analysis of theory-of-mind development: the truth about false belief",
