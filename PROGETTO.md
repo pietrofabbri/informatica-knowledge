@@ -11,7 +11,7 @@ Collegare informatica, logica, linguistica, greco e latino, sanscrito e pali, li
 
 | Disciplina | Codice | Stato | Dove |
 |---|---|---|---|
-| Informatica | `inf` | attiva, v0.13.0, 2476 nodi | cartella principale, `mappa-informatica.md` |
+| Informatica | `inf` | attiva, v0.14.0, 2476 nodi | cartella principale, `mappa-informatica.md` |
 | Logica | `log` | attiva, v0.4.0, 1047 nodi, da rivedere | `logica/`, `logica/mappa-logica.md` |
 | Linguistica | `lin` | attiva, v0.3.1, 905 nodi, da rivedere | `linguistica/`, `linguistica/mappa-linguistica.md` |
 | Greco e latino | `cla` | attiva, v0.3.2, 583 nodi, da rivedere | `classica/`, `classica/mappa-classica.md` |
@@ -58,9 +58,9 @@ Un nodo entra se aiuta a capire qualcosa in un'altra mappa o se è un tema che c
 
 ## Spiegazioni
 
-Ogni argomento può avere una spiegazione: due o tre frasi, un esempio, parole comuni. Dice di che cosa si tratta a chi non lo sa; non sostituisce lo studio. Fatte finora: `informatica` 583 su 2476, `logica/` 1047 su 1047, `psicologia/` 1067 su 1067, `filosofia/` 621 su 621, `etica/` 320 su 320. Totale 3638 su 13433.
+Ogni argomento può avere una spiegazione: due o tre frasi, un esempio, parole comuni. Dice di che cosa si tratta a chi non lo sa; non sostituisce lo studio. Fatte finora: `informatica` 1037 su 2476, `logica/` 1047 su 1047, `psicologia/` 1067 su 1067, `filosofia/` 621 su 621, `etica/` 320 su 320. Totale 4092 su 13433.
 
-- **Dove:** `<cartella>/spiegazioni-<nome>-<area>.md`, accanto alla mappa. Una riga per argomento: `- **C1.5** *Titolo* — testo · 📖 chiave1, chiave2`.
+- **Dove:** `<cartella>/spiegazioni-<nome>-<area>.md`, accanto alla mappa. Una riga per argomento: `- **C1.5** *Titolo* — testo · 📖 chiave1, chiave2`. Nel testo `_` e `*` si scrivono con la barra rovesciata davanti (`\_`, `\*`); il validatore la toglie. Una disciplina si può fare un'area alla volta, purché l'area sia intera.
 - **Fonti:** le chiavi rimandano a `fonti.json`, nella cartella principale: titolo, autore, indirizzo, lingua e **che cosa è stato controllato** (`controllo`). `s:nome` è la voce omonima della Stanford Encyclopedia of Philosophy.
 - **Che cosa garantisce la fonte:** che esista e tratti quel tema. Il testo viene da conoscenza generale di Claude e **non** è un riassunto della fonte, che non è stata riletta. Chi rivede parte da lì.
 - **Quando manca una fonte:** si lascia vuoto. Meglio nessuna fonte che una che non c'entra.

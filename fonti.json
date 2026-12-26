@@ -162,6 +162,16 @@
   "lingua": "en",
   "controllo": "riassunto letto il 25/12/2026"
  },
+ "jeffe": {
+  "titolo": "Algorithms",
+  "autore": "Jeff Erickson",
+  "dove": "manuale libero in rete",
+  "anno": 2019,
+  "url": "https://jeffe.cs.illinois.edu/teaching/algorithms/",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "pagina trovata il 26/12/2026; testo non riletto"
+ },
  "johnson-laird-1999": {
   "titolo": "Illusory inferences: a novel class of erroneous deductions",
   "autore": "Johnson-Laird e Savary",
@@ -348,6 +358,33 @@
   "lingua": "en",
   "controllo": "titolo, autori e DOI ricontrollati su PubMed il 25/12/2026; articolo non riletto per intero"
  },
+ "oc11": {
+  "titolo": "Introduction to Computer Science, capitolo 11: Web Applications Development",
+  "autore": "",
+  "dove": "OpenStax su LibreTexts, manuale universitario libero (CC BY 4.0)",
+  "url": "https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Introduction_to_Computer_Science_%28OpenStax%29/11%3A_Web_Applications_Development",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "capitolo presente nell'indice del manuale il 26/12/2026; testo non riletto"
+ },
+ "oc12": {
+  "titolo": "Introduction to Computer Science, capitolo 12: Cloud-Native Applications Development",
+  "autore": "",
+  "dove": "OpenStax su LibreTexts, manuale universitario libero (CC BY 4.0)",
+  "url": "https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Introduction_to_Computer_Science_%28OpenStax%29/12%3A_Cloud-Native_Applications_Development",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "capitolo presente nell'indice del manuale il 26/12/2026; testo non riletto"
+ },
+ "oc2": {
+  "titolo": "Introduction to Computer Science, capitolo 2: Computational Thinking and Design Reusability",
+  "autore": "",
+  "dove": "OpenStax su LibreTexts, manuale universitario libero (CC BY 4.0)",
+  "url": "https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Introduction_to_Computer_Science_%28OpenStax%29/02%3A_Computational_Thinking_and_Design_Reusability",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "capitolo presente nell'indice del manuale il 26/12/2026; testo non riletto"
+ },
  "oc3": {
   "titolo": "Introduction to Computer Science, capitolo 3: Data Structures and Algorithms",
   "autore": "",
@@ -375,6 +412,15 @@
   "lingua": "en",
   "controllo": "capitolo presente nell'indice del manuale il 26/12/2026; testo non riletto"
  },
+ "oc7": {
+  "titolo": "Introduction to Computer Science, capitolo 7: High-Level Programming Languages",
+  "autore": "",
+  "dove": "OpenStax su LibreTexts, manuale universitario libero (CC BY 4.0)",
+  "url": "https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Introduction_to_Computer_Science_%28OpenStax%29/07%3A_High-Level_Programming_Languages",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "capitolo presente nell'indice del manuale il 26/12/2026; testo non riletto"
+ },
  "oc8": {
   "titolo": "Introduction to Computer Science, capitolo 8: Data Management",
   "autore": "",
@@ -383,6 +429,16 @@
   "tipo": "manuale",
   "lingua": "en",
   "controllo": "capitolo presente nell'indice del manuale il 26/12/2026; testo non riletto"
+ },
+ "ods": {
+  "titolo": "Open Data Structures: An Introduction",
+  "autore": "Pat Morin",
+  "dove": "Athabasca University Press, manuale libero",
+  "anno": 2013,
+  "url": "https://open.umn.edu/opentextbooks/textbooks/open-data-structures-an-introduction",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "pagina trovata il 26/12/2026; testo non riletto"
  },
  "os1": {
   "titolo": "Introductory Psychology 2e, capitolo 1: Introduction to Psychology",
@@ -528,6 +584,15 @@
   "lingua": "en",
   "controllo": "capitolo presente nell'indice del manuale il 25/12/2026; testo non riletto"
  },
+ "plai": {
+  "titolo": "Programming Languages: Application and Interpretation",
+  "autore": "Shriram Krishnamurthi",
+  "dove": "manuale libero in rete",
+  "url": "https://plai.org/",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "pagina trovata il 26/12/2026; testo non riletto"
+ },
  "prado-2011": {
   "titolo": "The brain network for deductive reasoning: a quantitative meta-analysis of 28 neuroimaging studies",
   "autore": "Prado e altri",
@@ -554,6 +619,24 @@
   "autore": "",
   "dove": "documentazione di Python, tutorial",
   "url": "https://docs.python.org/3/tutorial/floatingpoint",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "pagina trovata il 26/12/2026; testo non riletto"
+ },
+ "pydoc": {
+  "titolo": "Documentazione ufficiale di Python 3",
+  "autore": "",
+  "dove": "Python Software Foundation",
+  "url": "https://docs.python.org/3/",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "pagina trovata il 26/12/2026; testo non riletto"
+ },
+ "rust": {
+  "titolo": "Rust Documentation, con il libro «The Rust Programming Language»",
+  "autore": "",
+  "dove": "sito ufficiale di Rust",
+  "url": "https://doc.rust-lang.org/",
   "tipo": "documentazione",
   "lingua": "en",
   "controllo": "pagina trovata il 26/12/2026; testo non riletto"
@@ -7209,11 +7292,29 @@
   "lingua": "en",
   "controllo": "pagina trovata il 26/12/2026; testo non riletto"
  },
+ "sf": {
+  "titolo": "Software Foundations, volume 2: Programming Language Foundations",
+  "autore": "Benjamin C. Pierce e altri",
+  "dove": "manuale libero in rete",
+  "url": "https://softwarefoundations.cis.upenn.edu/plf-6.3/Preface.html",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "pagina trovata il 26/12/2026; testo non riletto"
+ },
  "stat": {
   "titolo": "Introductory Statistics 2e",
   "autore": "",
   "dove": "OpenStax, manuale libero (CC BY 4.0)",
   "url": "https://openstax.org/books/introductory-statistics-2e/pages/preface",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "pagina trovata il 26/12/2026; testo non riletto"
+ },
+ "tcs": {
+  "titolo": "Introduction to Theoretical Computer Science",
+  "autore": "Boaz Barak",
+  "dove": "manuale libero in rete",
+  "url": "https://introtcs.org",
   "tipo": "manuale",
   "lingua": "en",
   "controllo": "pagina trovata il 26/12/2026; testo non riletto"

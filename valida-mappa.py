@@ -191,7 +191,7 @@ for f in sorted(glob.glob(os.path.join(QUI, CFG['cartella'], f'spiegazioni-{MAPP
         if t != nodes[i]['titolo']: sp_errate.append((i, 'titolo diverso dalla mappa'))
         if i in spiega: sp_errate.append((i, 'spiegato due volte'))
         sp_errate += [(i, f'fonte {x} non in fonti.json') for x in fo if x not in BIBLIO]
-        spiega[i] = {'testo': testo, 'fonti': fo}
+        spiega[i] = {'testo': re.sub(r'\\([_*])', r'\1', testo), 'fonti': fo}  # nei .md _ e * sono protetti da \
 missing = [(n, p) for n, d in nodes.items() for p in d['prereq'] if p[0] in areas and not expand(p)]
 bad_out = [(n, p) for n, d in nodes.items() for p in d['sblocca'] if p[0] in areas and not expand(p)]
 external = sorted({(n, p) for n, d in nodes.items() for p in d['prereq'] if p[0] not in areas})

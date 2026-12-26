@@ -1,6 +1,6 @@
 # Knowledge tree dell'informatica: pacchetto di ripartenza
 
-**Data del pacchetto:** 26/12/2026 · **Autore:** Pietro Fabbri (con Claude) · **Versione della mappa:** 0.13.0
+**Data del pacchetto:** 26/12/2026 · **Autore:** Pietro Fabbri (con Claude) · **Versione della mappa:** 0.14.0
 **Il repository contiene più mappe.** Questo file riguarda soprattutto l'informatica; il progetto generale è in `PROGETTO.md`, la mappa della logica in `logica/mappa-logica.md`, quella degli studi contemplativi in `contemplativi/mappa-contemplativi.md`, quella della psicologia in `psicologia/mappa-psicologia.md`, quella della linguistica in `linguistica/mappa-linguistica.md`, quella della filosofia in `filosofia/mappa-filosofia.md`, quella di etica in `etica/mappa-etica.md`, quella di fonti e spirito critico in `critica/mappa-critica.md`, quella di archivi e biblioteche in `archivi/mappa-archivi.md`, quella di teatro e danza in `teatro/mappa-teatro.md`, quella di musica in `musica/mappa-musica.md`, quella di pedagogia in `pedagogia/mappa-pedagogia.md`, quella di saperi di supporto in `supporto/mappa-supporto.md`, quella di lingue sinotibetane in `sinotibetane/mappa-sinotibetane.md`, quella di sanscrito e pali in `sanscrito/mappa-sanscrito.md`, quella di greco e latino in `classica/mappa-classica.md`.
 **Mappa interattiva:** <https://pietrofabbri.github.io/informatica-knowledge/> (rigenerata a ogni push) · **Licenze:** contenuti CC BY-SA 4.0, codice MIT
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge> (copia di riferimento; ogni versione è un commit)
@@ -234,6 +234,7 @@ Un itinerario è un elenco ordinato di argomenti, costruito nella pagina princip
 | 0.11.0 | 25/12/2026 | **Spiegazioni della filosofia**: una per ciascuno dei 621 argomenti. Spiegati 1988 argomenti su 13433. |
 | 0.12.0 | 25/12/2026 | **Spiegazioni della psicologia**: una per ciascuno dei 1067 argomenti; per le basi rimandano a un manuale universitario libero (OpenStax). Spiegati 3055 argomenti su 13433. |
 | 0.13.0 | 26/12/2026 | **Spiegazioni dell'informatica, prima parte**: aree A–D (matematica e logica, rappresentazione, elettronica, architettura), 583 argomenti, con manuali liberi e standard tecnici come fonti. Spiegati 3638 argomenti su 13433. |
+| 0.14.0 | 26/12/2026 | **Spiegazioni dell'informatica, seconda parte**: aree E–G (algoritmi e strutture dati, informatica teorica, linguaggi), 454 argomenti; fonti: manuali liberi e documentazione ufficiale. Spiegati 4092 argomenti su 13433. |
 
 Il videogioco "I 5 duchi" è un progetto separato che usa questa mappa. **Non fa parte di questo pacchetto.**
 
