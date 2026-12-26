@@ -6,7 +6,7 @@ Serve a non fare due volte la stessa cosa. **Chi comincia prenota qui, e pubblic
 
 | Che cosa | Chi | Da quando | Dove (ramo) |
 |---|---|---|---|
-| (niente di prenotato: il prossimo della coda è medicina) | | | |
+| Spiegazioni di Medicina (`med`) | Claude, sessione di Pietro | 26/12/2026 | `main` |
 
 Il 26/12/2026 un'altra sessione ha riletto le spiegazioni di informatica (O–U), linguistica, pedagogia e teatro e ha tolto 59 finali a effetto (ramo `cantiere/spiegazioni`, unito). **Una sessione ancora aperta su quel ramo scelga un lavoro diverso da quello prenotato qui sopra.**
 
