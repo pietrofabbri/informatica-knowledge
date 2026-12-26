@@ -6,7 +6,7 @@ Serve a non fare due volte la stessa cosa. **Chi comincia prenota qui, e pubblic
 
 | Che cosa | Chi | Da quando | Dove (ramo) |
 |---|---|---|---|
-| — | — | — | — |
+| Spiegazioni di Greco e latino (`cla`) | Claude, sessione di Pietro | 26/12/2026 | `main` |
 
 Una prenotazione ferma da più di tre giorni, senza commit, si considera libera: la si può prendere cambiando nome e data.
 
