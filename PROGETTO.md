@@ -58,7 +58,7 @@ Un nodo entra se aiuta a capire qualcosa in un'altra mappa o se è un tema che c
 
 ## Spiegazioni
 
-Ogni argomento può avere una spiegazione: due o tre frasi, un esempio, parole comuni. Dice di che cosa si tratta a chi non lo sa; non sostituisce lo studio. Fatte finora: `informatica` 2476 su 2476, `logica/` 1047 su 1047, `psicologia/` 1067 su 1067, `filosofia/` 621 su 621, `etica/` 320 su 320, `pedagogia/` 532 su 532, `linguistica/` 905 su 905. Totale 6968 su 13433.
+Ogni argomento può avere una spiegazione: due o tre frasi, un esempio, parole comuni. Dice di che cosa si tratta a chi non lo sa; non sostituisce lo studio. Fatte finora: `informatica` 2476 su 2476, `logica/` 1047 su 1047, `psicologia/` 1067 su 1067, `filosofia/` 621 su 621, `etica/` 320 su 320, `pedagogia/` 532 su 532, `linguistica/` 905 su 905, `archivi/` 250 su 250. Totale 7218 su 13433.
 
 - **Dove:** `<cartella>/spiegazioni-<nome>-<area>.md`, accanto alla mappa. Una riga per argomento: `- **C1.5** *Titolo* — testo · 📖 chiave1, chiave2`. Nel testo `_` e `*` si scrivono con la barra rovesciata davanti (`\_`, `\*`); il validatore la toglie. Una disciplina si può fare un'area alla volta, purché l'area sia intera.
 - **Fonti:** le chiavi rimandano a `fonti.json`, nella cartella principale: titolo, autore, indirizzo, lingua e **che cosa è stato controllato** (`controllo`). `s:nome` è la voce omonima della Stanford Encyclopedia of Philosophy. `ei:nome` è una voce della Enciclopedia dell'Italiano Treccani, `tr:nome` una voce della Treccani on line: aperte per controllare che esistano, non rilette.
