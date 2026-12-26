@@ -1,0 +1,20 @@
+# Lingue sinotibetane, area F: Frase — Spiegazioni
+
+**Data:** 26/12/2026 · **Autore:** Pietro Fabbri (con Claude). Una riga per argomento, stesso codice e titolo di `mappa-sinotibetane-F.md`. 📖 = dove verificare e approfondire (chiavi in `fonti.json`): le fonti servono a controllare, il testo non ne è un riassunto.
+
+## F1 Fondamenti
+- **F1.1** *Parole che non cambiano forma* — «Io andare», «ieri io andare», «lui andare»: in cinese il verbo «qù» resta uguale con ogni persona e in ogni tempo. I nomi non hanno plurale né genere. Ciò che altre lingue mettono nelle desinenze si esprime con l'ordine, con particelle o si lascia al contesto. · 📖 mitcn
+- **F1.2** *Soggetto, verbo, oggetto; tempo e luogo prima del verbo* — «Io domani a Pechino incontro amico»: prima chi, poi quando, poi dove, infine l'azione e l'oggetto. L'ordine è abbastanza rigido. Chi parla italiano tende a mettere tempo e luogo in fondo, e la frase suona subito straniera. · 📖 mitcn
+- **F1.3** *Shì, yǒu, zài: essere, avere, trovarsi* — «Shì» unisce due nomi: io sono studente. «Yǒu» vale avere ed esserci: c'è un libro. «Zài» colloca: il libro è sul tavolo. L'italiano usa «essere» per quasi tutto. Con gli aggettivi, invece, «shì» di solito non si mette. · 📖 mitcn
+- **F1.4** *Aggettivi che fanno da verbo* — «Tā hěn gāo», lui molto alto: l'aggettivo fa da verbo, senza «essere». La parola «hěn», molto, spesso non intensifica, serve solo a completare la frase. Senza di essa si intende un confronto: lui è alto, l'altro no. · 📖 mitcn
+- **F1.5** *Negare: bù e méi* — «Bù» nega il presente, le abitudini, la volontà: non mangio carne. «Méi» nega ciò che non è avvenuto e il verbo avere: non ho mangiato, non ho tempo. Con «yǒu» si usa solo «méi». La scelta dipende dal fatto, non da un tempo verbale. · 📖 mitcn
+- **F1.6** *Domande: ma, A-non-A, parole interrogative al loro posto* — Si aggiunge «ma» in fondo, oppure si mette il verbo prima affermativo e poi negativo: «andare non andare?». Con chi, che cosa, dove la parola resta al posto della risposta: «tu mangi che cosa?». Non c'è inversione. · 📖 mitcn
+- **F1.7** *Parlare del tempo senza tempi verbali* — «Ieri», «domani», «già», «ancora» dicono quando. Una volta stabilito il momento, non si ripete. Particelle come «le» indicano se l'azione è compiuta, non quando avviene, e possono comparire anche in una frase sul futuro. · 📖 mitcn
+
+## F2 Gruppo nominale
+- **F2.1** *Pronomi e plurale con men* — «Wǒ» io, «nǐ» tu, «tā» lui, lei, esso, scritti in tre modi ma pronunciati uguale. Con «men» si fa il plurale: «wǒmen», noi. «Men» si usa solo per le persone, e mai dopo un numero. «Nín» è il tu di cortesia. · 📖 mitcn
+- **F2.2** *Numeri, date, prezzi* — Undici è dieci-uno, venti due-dieci. Oltre il mille si conta per diecimila, «wàn»: centomila è dieci wàn, e all'inizio i conti si fanno con carta e penna. Le date vanno dal grande al piccolo, anno, mese, giorno. · 📖 mitcn
+- **F2.3** *Classificatori: tre "ge" non bastano* — Tra numero e nome serve una parola che dipende dal tipo di oggetto: «běn» per i libri, «zhāng» per le cose piatte, «zhī» per molti animali. L'italiano fa qualcosa di simile in «due fogli di carta». «Gè» è quello generico e nel dubbio si usa quello. · 📖 mitcn
+- **F2.4** *De tra modificatore e nome* — «Wǒ de shū», il mio libro; «hěn guì de shū», un libro molto caro. «De» unisce ciò che precisa a ciò che è precisato, in quest'ordine. Con i legami stretti cade: «wǒ māma», mia mamma. · 📖 mitcn
+- **F2.5** *Relative prima del nome* — «Ieri comprare de libro» è il libro comprato ieri. In cinese tutto ciò che descrive un nome lo precede, anche una frase intera. Quando la descrizione è lunga, chi ascolta deve aspettare la fine per sapere di che cosa si parla, e nella traduzione conviene riordinare. · 📖 mitcn
+- **F2.6** *Definito e indefinito senza articoli* — «Kèrén lái le» vuol dire che è arrivato l'ospite atteso, «lái kèrén le» che è arrivato un ospite. Senza articoli, decide in parte la posizione: prima del verbo ciò che è già noto, dopo ciò che è nuovo. Si possono anche usare «questo» e «un». · 📖 mitcn

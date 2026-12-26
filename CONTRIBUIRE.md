@@ -82,6 +82,7 @@ L'autore ha approvato tono e lunghezza il 25/12/2026. Chi continua li mantiene.
 | Fonti e spirito critico | *Choosing and Using Sources*, *Verification Handbook*, *Dove sono le prove?*, *Debunking Handbook*, Stanford Encyclopedia, lavori con DOI |
 | Greco e latino | testi originali in Perseus, grammatiche di Allen e Greenough (latino) e Smyth (greco), OpenStax *World History*, Smarthistory, *Mythology Unbound*, lavori con DOI |
 | Sanscrito e pali | *Learn Sanskrit*, dizionari di Colonia, Macdonell (storia della letteratura, opera datata), Access to Insight, SuttaCentral, Stanford Encyclopedia |
+| Lingue sinotibetane | *Learning Chinese* (MIT), *Introduction to Classical Chinese*, Chinese Text Project, Tibetan and Himalayan Library, Jäschke (grammatica, opera datata) |
 | Ancora da fare | per le mappe umanistiche partire da Treccani; per scienze e medicina da OpenStax, OMS, Istituto superiore di sanità, manuale MSD |
 
 ## Riprendere da un'altra chat o da un altro account
