@@ -11,14 +11,14 @@ Collegare informatica, logica, linguistica, greco e latino, sanscrito e pali, li
 
 | Disciplina | Codice | Stato | Dove |
 |---|---|---|---|
-| Informatica | `inf` | attiva, v0.21.0, 2476 nodi | cartella principale, `mappa-informatica.md` |
+| Informatica | `inf` | attiva, v0.22.0, 2476 nodi | cartella principale, `mappa-informatica.md` |
 | Logica | `log` | attiva, v0.4.0, 1047 nodi, da rivedere | `logica/`, `logica/mappa-logica.md` |
 | Linguistica | `lin` | attiva, v0.4.0, 905 nodi, da rivedere | `linguistica/`, `linguistica/mappa-linguistica.md` |
 | Greco e latino | `cla` | attiva, v0.4.0, 583 nodi, da rivedere | `classica/`, `classica/mappa-classica.md` |
 | Sanscrito e pali | `san` | attiva, v0.4.0, 330 nodi, da rivedere | `sanscrito/`, `sanscrito/mappa-sanscrito.md` |
 | Lingue sinotibetane | `sin` | attiva, v0.4.0, 322 nodi, da rivedere | `sinotibetane/`, `sinotibetane/mappa-sinotibetane.md` |
 | Psicologia | `psi` | attiva, v0.5.0, 1067 nodi, da rivedere | `psicologia/`, `psicologia/mappa-psicologia.md` |
-| Studi contemplativi | `con` | attiva, v0.4.1, 1303 nodi, da rivedere | `contemplativi/`, `contemplativi/mappa-contemplativi.md` |
+| Studi contemplativi | `con` | attiva, v0.5.0, 1303 nodi, da rivedere | `contemplativi/`, `contemplativi/mappa-contemplativi.md` |
 | Filosofia | `fil` | attiva, v0.4.0, 621 nodi, da rivedere | `filosofia/`, `filosofia/mappa-filosofia.md` |
 | Etica | `eti` | attiva, v0.1.0, 320 nodi, da rivedere | `etica/`, `etica/mappa-etica.md` |
 | Pedagogia | `ped` | attiva, v0.3.0, 532 nodi, da rivedere | `pedagogia/`, `pedagogia/mappa-pedagogia.md` |
@@ -58,7 +58,7 @@ Un nodo entra se aiuta a capire qualcosa in un'altra mappa o se è un tema che c
 
 ## Spiegazioni
 
-Ogni argomento può avere una spiegazione: due o tre frasi, un esempio, parole comuni. Dice di che cosa si tratta a chi non lo sa; non sostituisce lo studio. Fatte finora: `informatica` 2476 su 2476, `logica/` 1047 su 1047, `linguistica/` 905 su 905, `classica/` 583 su 583, `sanscrito/` 330 su 330, `sinotibetane/` 322 su 322, `psicologia/` 1067 su 1067, `contemplativi/` 810 su 1303, `filosofia/` 621 su 621, `etica/` 320 su 320, `pedagogia/` 532 su 532, `musica/` 378 su 378, `teatro/` 257 su 257, `archivi/` 250 su 250, `critica/` 307 su 307. Totale 10205 su 13433.
+Ogni argomento può avere una spiegazione: due o tre frasi, un esempio, parole comuni. Dice di che cosa si tratta a chi non lo sa; non sostituisce lo studio. Fatte finora: `informatica` 2476 su 2476, `logica/` 1047 su 1047, `linguistica/` 905 su 905, `classica/` 583 su 583, `sanscrito/` 330 su 330, `sinotibetane/` 322 su 322, `psicologia/` 1067 su 1067, `contemplativi/` 1303 su 1303, `filosofia/` 621 su 621, `etica/` 320 su 320, `pedagogia/` 532 su 532, `musica/` 378 su 378, `teatro/` 257 su 257, `archivi/` 250 su 250, `critica/` 307 su 307. Totale 10698 su 13433.
 
 - **Dove:** `<cartella>/spiegazioni-<nome>-<area>.md`, accanto alla mappa. Una riga per argomento: `- **C1.5** *Titolo* — testo · 📖 chiave1, chiave2`. Nel testo `_` e `*` si scrivono con la barra rovesciata davanti (`\_`, `\*`); il validatore la toglie. Una disciplina si può fare un'area alla volta, purché l'area sia intera.
 - **Fonti:** le chiavi rimandano a `fonti.json`, nella cartella principale: titolo, autore, indirizzo, lingua e **che cosa è stato controllato** (`controllo`). `s:nome` è la voce omonima della Stanford Encyclopedia of Philosophy, `ei:nome` una voce della Enciclopedia dell'Italiano Treccani, `tr:nome` una voce della Treccani in rete.

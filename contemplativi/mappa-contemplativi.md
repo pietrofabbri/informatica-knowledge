@@ -1,6 +1,6 @@
 # Mappa degli studi contemplativi: documento madre
 
-**Versione:** 0.4.1 (solo conoscenza) · **Data:** 24/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.5.0 (solo conoscenza) · **Data:** 26/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge>, cartella `contemplativi/`. **Progetto generale:** `../PROGETTO.md`.
 
 ## Che cos'è
@@ -190,6 +190,7 @@ Confronto con tre fonti. Un controllo del genere dice che i grandi temi ci sono,
 
 ## Registro modifiche
 
+- **v0.5.0 (26/12/2026)**: **Spiegazioni degli studi contemplativi** (1.303): tradizioni, pratiche, arti del corpo, ricerca scientifica, sicurezza ed etica. Per gli effetti sulla salute le fonti sono schede di enti pubblici e studi di cui si è letto il riassunto.
 - **v0.4.1 (24/12/2026)**: controllo dei legami con le altre mappe; cambiati: 22 (tolti, spostati o ridimensionati da `≈` e `⟶` a `⇄`); tolti i prerequisiti già compresi in un altro. Nodi e codici invariati. Elenco: [`controlli/legami-2026-12-24.md`](../controlli/legami-2026-12-24.md).
 - **v0.4.0 (24/12/2026)**: 7 nodi nuovi in coda ai rami che avevano pochi argomenti, scelti rileggendo ogni ramo con meno di sei nodi e scartando ciò che la mappa, o un'altra, aveva già. Codici esistenti invariati.
 - **v0.3.0 (24/12/2026)**: tolti i rami W2, W5, W6 e i nodi W1.5–W1.8, W9.7, S8.6, U8.8 (37 nodi): proposte da portare in classe. Restano la pedagogia contemplativa e le reti come fenomeni da studiare (W1.1–W1.4, W1.9). L'area W si chiama ora "Pratica e vita". Collegamenti che ora hanno un verso (`⟶`, aiuta a capire) verso altre mappe principali; livelli intesi come difficoltà. Codici tolti in `../id-ritirati.json`.
