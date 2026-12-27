@@ -4,7 +4,7 @@
    "codice": "inf",
    "nome": "Informatica",
    "stato": "attiva",
-   "versione": "0.26.0",
+   "versione": "0.27.0",
    "cartella": ".",
    "gruppi": [
     {
@@ -1095,7 +1095,7 @@
    "stato": "attiva",
    "supporto": true,
    "famiglia": "scienze",
-   "versione": "0.3.1",
+   "versione": "0.4.0",
    "cartella": "saperi/tecnica",
    "gruppi": [
     {
@@ -1116,7 +1116,8 @@
       "C": "Casa e vita quotidiana"
      }
     }
-   ]
+   ],
+   "spiegazioni": true
   },
   "antropologia": {
    "codice": "ant",

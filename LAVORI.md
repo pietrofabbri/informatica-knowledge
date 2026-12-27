@@ -6,7 +6,7 @@ Serve a non fare due volte la stessa cosa. **Chi comincia prenota qui, e pubblic
 
 | Che cosa | Chi | Da quando | Dove (ramo) |
 |---|---|---|---|
-| Spiegazioni di Tecnica (`tec`) | Claude, sessione di Pietro | 26/12/2026 | `main` |
+| Spiegazioni di Antropologia (`ant`) e Sociologia (`soc`) | Claude, sessione di Pietro | 27/12/2026 | `main` |
 
 Il 26/12/2026 un'altra sessione ha riletto le spiegazioni di informatica (O–U), linguistica, pedagogia e teatro e ha tolto 59 finali a effetto (ramo `cantiere/spiegazioni`, unito). **Una sessione ancora aperta su quel ramo scelga un lavoro diverso da quello prenotato qui sopra.**
 
@@ -16,7 +16,7 @@ Una prenotazione ferma da più di tre giorni, senza commit, si considera libera:
 
 ### 1. Spiegazioni di tutti gli argomenti
 
-<!-- conteggio --> **11902 su 13433** argomenti spiegati, ne restano **1531** (27/12/2026).
+<!-- conteggio --> **12101 su 13433** argomenti spiegati, ne restano **1332** (27/12/2026).
 
 Ordine: le mappe principali che mancano, poi i saperi di supporto.
 
@@ -29,7 +29,7 @@ Ordine: le mappe principali che mancano, poi i saperi di supporto.
 - [x] matematica, fisica, chimica, biologia
 - [x] medicina (v0.25.0; il 27/12/2026 C5.1, C5.5 e C5.8 confrontate con linee guida ERC 2025 e Manuale MSD). F3.3, F2.10 e F4.11 cambiano in fretta: situazione al 26/12/2026
 - [x] geografia (v0.26.0). Cambiano in fretta: A3.6, A3.8, A3.11, A4.11, A5.21, B4.26, B4.27, B5.12 (situazione al 27/12/2026)
-- [ ] tecnica
+- [x] tecnica (v0.27.0). Cambiano in fretta: A6.14, A8.13 (situazione al 27/12/2026)
 - [ ] antropologia, sociologia, economia, diritto
 - [ ] storia, religioni, letteratura, arte
 
