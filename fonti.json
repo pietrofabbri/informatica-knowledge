@@ -84,6 +84,15 @@
   "lingua": "en",
   "controllo": "riassunto letto il 23/12/2026 (fonti-prove di linguistica); testo non letto per intero"
  },
+ "amlit": {
+  "titolo": "Writing the Nation: American Literature 1865 to Present",
+  "autore": "Amy Berke, Robert Bleil, Jordan Cofer, Doug Davis",
+  "dove": "University of North Georgia Press, lettura libera",
+  "url": "https://pressbooks.nvcc.edu/writingthenation/",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "indice letto il 27/12/2026; testi non riletti"
+ },
  "anat": {
   "titolo": "Anatomy and Physiology 2e",
   "autore": "J. Gordon Betts, Kelly A. Young, James A. Wise e altri",
@@ -664,6 +673,24 @@
   "tipo": "studio",
   "lingua": "en",
   "controllo": "riassunto letto su PubMed il 26/12/2026; articolo intero non letto"
+ },
+ "brit1": {
+  "titolo": "British Literature I: Middle Ages to the Eighteenth Century",
+  "autore": "Bonnie J. Robinson, Laura J. Getty",
+  "dove": "University of North Georgia Press, lettura libera",
+  "url": "https://ung.edu/university-press/books/brit-lit-anthology.php",
+  "tipo": "antologia",
+  "lingua": "en",
+  "controllo": "indice visto in parte il 27/12/2026 (Chaucer, Milton, Defoe); testi non riletti"
+ },
+ "brit2": {
+  "titolo": "British Literature II: Romantic Era to the Twentieth Century",
+  "autore": "Bonnie J. Robinson",
+  "dove": "University of North Georgia Press, lettura libera",
+  "url": "https://ung.edu/UNIVERSITY-PRESS/books/brit-lit-romantic-era.php",
+  "tipo": "antologia",
+  "lingua": "en",
+  "controllo": "indice visto in parte il 27/12/2026 (Dickens, Wilde, Yeats, Woolf, Joyce, Eliot, Beckett, Heaney, Rushdie); testi non riletti"
  },
  "brodsky-2021": {
   "titolo": "Studio sull'insegnamento della lettura laterale",
@@ -5609,6 +5636,15 @@
   "tipo": "articolo",
   "lingua": "en",
   "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
+ },
+ "nobel-2026": {
+  "titolo": "Nobel 2026 per la letteratura ad Anne Carson",
+  "autore": "Il Sole 24 Ore",
+  "dove": "ilsole24ore.com",
+  "url": "https://www.ilsole24ore.com/art/nobel-2026-la-letteratura-ad-anne-carson-AJKyJCdB",
+  "tipo": "notizia",
+  "lingua": "it",
+  "controllo": "letta in estratto il 27/12/2026"
  },
  "normattiva": {
   "titolo": "Costituzione e codici",
@@ -14012,6 +14048,15 @@
   "lingua": "it",
   "controllo": "pagina aperta il 26/12/2026: la voce esiste e tratta il tema; testo non riletto per intero"
  },
+ "tr-bassani": {
+  "titolo": "Bassani, Giorgio",
+  "autore": "Istituto della Enciclopedia Italiana",
+  "dove": "Treccani",
+  "url": "https://www.treccani.it/enciclopedia/giorgio-bassani/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "letta in estratto il 27/12/2026: la voce esiste e tratta il tema"
+ },
  "tr-bell": {
   "titolo": "Bell, Andrew",
   "autore": "Istituto della Enciclopedia Italiana",
@@ -14057,6 +14102,15 @@
   "lingua": "it",
   "controllo": "pagina aperta il 26/12/2026: la voce esiste e tratta il tema; testo non riletto per intero"
  },
+ "tr-boiardo": {
+  "titolo": "Boiardo, Matteo Maria",
+  "autore": "Istituto della Enciclopedia Italiana",
+  "dove": "Treccani",
+  "url": "https://www.treccani.it/enciclopedia/matteo-maria-boiardo/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "letta in estratto il 27/12/2026: la voce esiste e tratta il tema"
+ },
  "tr-bottai": {
   "titolo": "Bottài, Giuseppe",
   "autore": "Istituto della Enciclopedia Italiana",
@@ -14092,6 +14146,15 @@
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "pagina aperta il 26/12/2026: la voce esiste e tratta il tema; testo non riletto per intero"
+ },
+ "tr-calvino": {
+  "titolo": "Calvino, Italo",
+  "autore": "Istituto della Enciclopedia Italiana",
+  "dove": "Treccani",
+  "url": "https://www.treccani.it/enciclopedia/italo-calvino/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "letta in estratto il 27/12/2026: la voce esiste e tratta il tema"
  },
  "tr-capitini": {
   "titolo": "Capitini, Aldo",
@@ -14435,11 +14498,29 @@
   "lingua": "it",
   "controllo": "pagina aperta il 26/12/2026: la voce esiste e tratta il tema; testo non riletto per intero"
  },
+ "tr-fantascienza": {
+  "titolo": "Fantascienza",
+  "autore": "Istituto della Enciclopedia Italiana",
+  "dove": "Treccani",
+  "url": "https://www.treccani.it/enciclopedia/fantascienza/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "letta in estratto il 27/12/2026: la voce esiste e tratta il tema"
+ },
  "tr-fascismo": {
   "titolo": "Fascismo",
   "autore": "Istituto della Enciclopedia Italiana",
   "dove": "Treccani",
   "url": "https://www.treccani.it/enciclopedia/fascismo/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "letta in estratto il 27/12/2026: la voce esiste e tratta il tema"
+ },
+ "tr-favola": {
+  "titolo": "Favola",
+  "autore": "Istituto della Enciclopedia Italiana",
+  "dove": "Treccani",
+  "url": "https://www.treccani.it/enciclopedia/favola/",
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "letta in estratto il 27/12/2026: la voce esiste e tratta il tema"
@@ -14489,6 +14570,15 @@
   "lingua": "it",
   "controllo": "pagina aperta il 26/12/2026: la voce esiste e tratta il tema; testo non riletto per intero"
  },
+ "tr-foscolo": {
+  "titolo": "Foscolo, Ugo",
+  "autore": "Istituto della Enciclopedia Italiana",
+  "dove": "Treccani",
+  "url": "https://www.treccani.it/enciclopedia/ugo-foscolo/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "letta in estratto il 27/12/2026: la voce esiste e tratta il tema"
+ },
  "tr-freinet": {
   "titolo": "Freinet, Célestin",
   "autore": "Istituto della Enciclopedia Italiana",
@@ -14515,6 +14605,15 @@
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "pagina aperta il 26/12/2026: la voce esiste e tratta il tema; testo non riletto per intero"
+ },
+ "tr-fumetto": {
+  "titolo": "Fumetto",
+  "autore": "Istituto della Enciclopedia Italiana",
+  "dove": "Treccani",
+  "url": "https://www.treccani.it/enciclopedia/fumetto/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "letta in estratto il 27/12/2026: la voce esiste e tratta il tema"
  },
  "tr-gagne": {
   "titolo": "Gagné, Robert Mills",
@@ -14741,6 +14840,15 @@
   "lingua": "it",
   "controllo": "pagina aperta il 26/12/2026: la voce esiste e tratta il tema; testo non riletto per intero"
  },
+ "tr-leopardi": {
+  "titolo": "Leopardi, Giacomo",
+  "autore": "Istituto della Enciclopedia Italiana",
+  "dove": "Treccani",
+  "url": "https://www.treccani.it/enciclopedia/giacomo-leopardi/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "letta in estratto il 27/12/2026: la voce esiste e tratta il tema"
+ },
  "tr-lewin": {
   "titolo": "Lewin, Kurt",
   "autore": "Istituto della Enciclopedia Italiana",
@@ -14821,6 +14929,15 @@
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "pagina aperta il 26/12/2026: la voce esiste e tratta il tema; testo non riletto per intero"
+ },
+ "tr-marino": {
+  "titolo": "Marino, Giambattista",
+  "autore": "Istituto della Enciclopedia Italiana",
+  "dove": "Treccani",
+  "url": "https://www.treccani.it/enciclopedia/giambattista-marino/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "letta in estratto il 27/12/2026: la voce esiste e tratta il tema"
  },
  "tr-maritain": {
   "titolo": "Maritain, Jacques",
@@ -14975,6 +15092,15 @@
   "lingua": "it",
   "controllo": "pagina aperta il 26/12/2026: la voce esiste e tratta il tema; testo non riletto per intero"
  },
+ "tr-novella": {
+  "titolo": "Novella",
+  "autore": "Istituto della Enciclopedia Italiana",
+  "dove": "Treccani",
+  "url": "https://www.treccani.it/enciclopedia/novella/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "letta in estratto il 27/12/2026: la voce esiste e tratta il tema"
+ },
  "tr-numismatica": {
   "titolo": "Numismatica",
   "autore": "Istituto della Enciclopedia Italiana",
@@ -15029,6 +15155,15 @@
   "lingua": "it",
   "controllo": "pagina aperta il 26/12/2026: la voce esiste e tratta il tema; testo non riletto per intero"
  },
+ "tr-pascoli": {
+  "titolo": "Pascoli, Giovanni",
+  "autore": "Istituto della Enciclopedia Italiana",
+  "dove": "Treccani",
+  "url": "https://www.treccani.it/enciclopedia/giovanni-pascoli/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "letta in estratto il 27/12/2026: la voce esiste e tratta il tema"
+ },
  "tr-pedagogia": {
   "titolo": "pedagogia",
   "autore": "Istituto della Enciclopedia Italiana",
@@ -15082,6 +15217,15 @@
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "pagina aperta il 26/12/2026: la voce esiste e tratta il tema; testo non riletto per intero"
+ },
+ "tr-primo-levi": {
+  "titolo": "Levi, Primo",
+  "autore": "Istituto della Enciclopedia Italiana",
+  "dove": "Treccani",
+  "url": "https://www.treccani.it/enciclopedia/primo-levi/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "letta in estratto il 27/12/2026: la voce esiste e tratta il tema"
  },
  "tr-problematicismo": {
   "titolo": "problematicismo",
@@ -15164,6 +15308,15 @@
   "lingua": "it",
   "controllo": "pagina aperta il 26/12/2026: la voce esiste e tratta il tema; testo non riletto per intero"
  },
+ "tr-romanzo": {
+  "titolo": "Romanzo",
+  "autore": "Istituto della Enciclopedia Italiana",
+  "dove": "Treccani",
+  "url": "https://www.treccani.it/enciclopedia/romanzo/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "letta in estratto il 27/12/2026: la voce esiste e tratta il tema"
+ },
  "tr-rousseau": {
   "titolo": "Rousseau, Jean-Jacques",
   "autore": "Istituto della Enciclopedia Italiana",
@@ -15178,6 +15331,15 @@
   "autore": "Istituto della Enciclopedia Italiana",
   "dove": "Treccani",
   "url": "https://www.treccani.it/enciclopedia/sacramento/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "letta in estratto il 27/12/2026: la voce esiste e tratta il tema"
+ },
+ "tr-scapigliatura": {
+  "titolo": "Scapigliatura",
+  "autore": "Istituto della Enciclopedia Italiana",
+  "dove": "Treccani",
+  "url": "https://www.treccani.it/enciclopedia/scapigliatura/",
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "letta in estratto il 27/12/2026: la voce esiste e tratta il tema"
@@ -15299,6 +15461,15 @@
   "lingua": "it",
   "controllo": "pagina aperta il 26/12/2026: la voce esiste e tratta il tema; testo non riletto per intero"
  },
+ "tr-sonetto": {
+  "titolo": "Sonetto",
+  "autore": "Istituto della Enciclopedia Italiana",
+  "dove": "Treccani",
+  "url": "https://www.treccani.it/enciclopedia/sonetto/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "letta in estratto il 27/12/2026: la voce esiste e tratta il tema"
+ },
  "tr-sparta": {
   "titolo": "Sparta",
   "autore": "Istituto della Enciclopedia Italiana",
@@ -15398,6 +15569,15 @@
   "lingua": "it",
   "controllo": "pagina aperta il 26/12/2026: la voce esiste e tratta il tema; testo non riletto per intero"
  },
+ "tr-ungaretti": {
+  "titolo": "Ungaretti, Giuseppe",
+  "autore": "Istituto della Enciclopedia Italiana",
+  "dove": "Treccani",
+  "url": "https://www.treccani.it/enciclopedia/giuseppe-ungaretti/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "letta in estratto il 27/12/2026: la voce esiste e tratta il tema"
+ },
  "tr-universita": {
   "titolo": "università",
   "autore": "Istituto della Enciclopedia Italiana",
@@ -15412,6 +15592,15 @@
   "autore": "Istituto della Enciclopedia Italiana",
   "dove": "Treccani",
   "url": "https://www.treccani.it/enciclopedia/valdesi/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "letta in estratto il 27/12/2026: la voce esiste e tratta il tema"
+ },
+ "tr-verga": {
+  "titolo": "Verga, Giovanni",
+  "autore": "Istituto della Enciclopedia Italiana",
+  "dove": "Treccani",
+  "url": "https://www.treccani.it/enciclopedia/giovanni-verga/",
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "letta in estratto il 27/12/2026: la voce esiste e tratta il tema"
@@ -19730,6 +19919,24 @@
   "tipo": "rassegna",
   "lingua": "en",
   "controllo": "già in pedagogia/fonti-prove.json; letto: riassunto"
+ },
+ "wlit1": {
+  "titolo": "Compact Anthology of World Literature, parti 1-3",
+  "autore": "Laura Getty, Kyounghye Kwon",
+  "dove": "University of North Georgia Press, lettura libera",
+  "url": "https://ung.edu/university-press/books/compact-anthology-world-literature.php",
+  "tipo": "antologia",
+  "lingua": "en",
+  "controllo": "indice letto il 27/12/2026; citata solo per autori presenti nell'indice; testi non riletti"
+ },
+ "wlit2": {
+  "titolo": "Compact Anthology of World Literature II, parti 4-6",
+  "autore": "Anita Turlington, Matthew Horton e altri",
+  "dove": "University of North Georgia Press, lettura libera",
+  "url": "https://alg.manifoldapp.org/projects/compact-anthology-of-world-literature-ii",
+  "tipo": "antologia",
+  "lingua": "en",
+  "controllo": "indice letto il 27/12/2026; citata solo per autori o movimenti presenti nell'indice; testi non riletti"
  },
  "wmo-2026": {
   "titolo": "State of the climate in 2026",

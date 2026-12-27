@@ -93,6 +93,7 @@ L'autore ha approvato tono e lunghezza il 25/12/2026. Chi continua li mantiene.
 | Economia e diritto | Principles of Economics 3e (OpenStax), Costituzione (Senato), Normattiva, Istat, Stanford Encyclopedia; per le norme recenti una fonte propria con la data |
 | Storia | World History 1 e 2 (OpenStax), Treccani per l'Italia, Enciclopedia dell'Olocausto, relazione italo-slovena, Atlante delle stragi; notizie datate per i fatti del 2026 |
 | Religioni | Pluralism Project (Harvard), Treccani, Stanford Encyclopedia, Pew Research per i numeri, dossier della Camera per le intese |
+| Letteratura | Treccani e Enciclopedia dell'italiano per gli italiani; antologie aperte di University of North Georgia Press per il resto, controllando prima nell'indice che l'autore ci sia |
 | Ancora da fare | per le mappe umanistiche partire da Treccani; per scienze e medicina da OpenStax, OMS, Istituto superiore di sanità, manuale MSD |
 
 ## Riprendere da un'altra chat o da un altro account

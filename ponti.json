@@ -4,7 +4,7 @@
    "codice": "inf",
    "nome": "Informatica",
    "stato": "attiva",
-   "versione": "0.31.0",
+   "versione": "0.32.0",
    "cartella": ".",
    "gruppi": [
     {
@@ -1300,7 +1300,7 @@
    "stato": "attiva",
    "supporto": true,
    "famiglia": "arti",
-   "versione": "0.3.1",
+   "versione": "0.4.0",
    "cartella": "saperi/letteratura",
    "gruppi": [
     {
@@ -1315,7 +1315,8 @@
       "B": "Autori e correnti"
      }
     }
-   ]
+   ],
+   "spiegazioni": true
   },
   "arte": {
    "codice": "art",
