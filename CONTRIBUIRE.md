@@ -92,6 +92,7 @@ L'autore ha approvato tono e lunghezza il 25/12/2026. Chi continua li mantiene.
 | Antropologia e sociologia | Manuali OpenStax (Introduction to Anthropology, Introduction to Sociology 3e), Stanford Encyclopedia, Treccani, Rapporto annuale Istat 2026 |
 | Economia e diritto | Principles of Economics 3e (OpenStax), Costituzione (Senato), Normattiva, Istat, Stanford Encyclopedia; per le norme recenti una fonte propria con la data |
 | Storia | World History 1 e 2 (OpenStax), Treccani per l'Italia, Enciclopedia dell'Olocausto, relazione italo-slovena, Atlante delle stragi; notizie datate per i fatti del 2026 |
+| Religioni | Pluralism Project (Harvard), Treccani, Stanford Encyclopedia, Pew Research per i numeri, dossier della Camera per le intese |
 | Ancora da fare | per le mappe umanistiche partire da Treccani; per scienze e medicina da OpenStax, OMS, Istituto superiore di sanità, manuale MSD |
 
 ## Riprendere da un'altra chat o da un altro account

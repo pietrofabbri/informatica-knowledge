@@ -8,7 +8,7 @@ Un progetto per collegare informatica, logica, linguistica, greco e latino, sans
 
 | Mappa | Argomenti | Prima e dopo | Atlante 3D | Documento madre |
 |---|---|---|---|---|
-| **Informatica** v0.30.0 | 2476 | [apri](https://pietrofabbri.github.io/informatica-knowledge/) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/) | [`mappa-informatica.md`](mappa-informatica.md) |
+| **Informatica** v0.31.0 | 2476 | [apri](https://pietrofabbri.github.io/informatica-knowledge/) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/) | [`mappa-informatica.md`](mappa-informatica.md) |
 | **Logica** v0.4.0 (prima stesura) | 1047 | [apri](https://pietrofabbri.github.io/informatica-knowledge/?mappa=logica) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=logica) | [`logica/mappa-logica.md`](logica/mappa-logica.md) |
 | **Linguistica** v0.4.0 (prima stesura, [fonti](linguistica/fonti-prove.md)) | 905 | [apri](https://pietrofabbri.github.io/informatica-knowledge/?mappa=linguistica) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=linguistica) | [`linguistica/mappa-linguistica.md`](linguistica/mappa-linguistica.md) |
 | **Greco e latino** v0.4.0 (prima stesura, [fonti](classica/fonti-prove.md)) | 583 | [apri](https://pietrofabbri.github.io/informatica-knowledge/?mappa=classica) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=classica) | [`classica/mappa-classica.md`](classica/mappa-classica.md) |
@@ -42,11 +42,11 @@ Una mappa completa dell'informatica e delle sue intersezioni con altre disciplin
 
 **Solo conoscenza.** Il progetto dice che cosa c'è da sapere e in quale ordine; non contiene lezioni o attività per insegnarlo.
 
-**Versione 0.30.0 (27/12/2026)** · 22 aree · 2476 nodi · 3842 archi · nessun ciclo · nessuna inversione di livello.
+**Versione 0.31.0 (27/12/2026)** · 22 aree · 2476 nodi · 3842 archi · nessun ciclo · nessuna inversione di livello.
 
 **Mappa interattiva:** <https://pietrofabbri.github.io/informatica-knowledge/>. Una sola regola a ogni scala: **a sinistra ciò che serve prima, al centro dove sei, a destra ciò che si apre dopo**. Si parte dalle discipline, un clic apre un'area, poi un ramo, poi un argomento; passando su un riquadro si accendono in blu ciò che gli serve e in arancione ciò che apre. Per ogni argomento c'è anche tutto il percorso dalle basi. Un argomento si può linkare: <https://pietrofabbri.github.io/informatica-knowledge/#inf:E5.2> (i vecchi indirizzi funzionano ancora). In più c'è l'[Atlante 3D](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=insieme).
 
-**Spiegazioni:** 12955 argomenti su 13433 hanno una spiegazione breve con un esempio; 10757 indicano anche dove verificare. Mappe complete: informatica (2476), logica (1047), linguistica (905), greco e latino (583), sanscrito e pali (330), lingue sinotibetane (322), psicologia (1067), studi contemplativi (1303), filosofia (621), etica (320), pedagogia (532), musica (378), teatro e danza (257), archivi e biblioteche (250), fonti e spirito critico (307), matematica (177), fisica e astronomia (211), chimica (121), biologia (217), medicina (311), geografia, Terra, clima (167), tecnica e vita pratica (199), antropologia (121), sociologia (141), economia (103), diritto e politica (199), storia (290). Come sono fatte e che cosa è stato controllato: [`PROGETTO.md`](PROGETTO.md#spiegazioni).
+**Spiegazioni:** 13103 argomenti su 13433 hanno una spiegazione breve con un esempio; 10903 indicano anche dove verificare. Mappe complete: informatica (2476), logica (1047), linguistica (905), greco e latino (583), sanscrito e pali (330), lingue sinotibetane (322), psicologia (1067), studi contemplativi (1303), filosofia (621), etica (320), pedagogia (532), musica (378), teatro e danza (257), archivi e biblioteche (250), fonti e spirito critico (307), matematica (177), fisica e astronomia (211), chimica (121), biologia (217), medicina (311), geografia, Terra, clima (167), tecnica e vita pratica (199), antropologia (121), sociologia (141), economia (103), diritto e politica (199), storia (290), religioni (148). Come sono fatte e che cosa è stato controllato: [`PROGETTO.md`](PROGETTO.md#spiegazioni).
 
 **Itinerari:** <https://pietrofabbri.github.io/informatica-knowledge/#itinerario>. Si parte da un argomento, si sceglie una meta, e la mappa mette in fila ciò che serve in mezzo, con tutte le basi oppure seguendo i collegamenti tra discipline. L'itinerario si riordina, si annota, si esporta e si riapre in JSON, si condivide con un indirizzo. Formato, schema ed esempi: [`sito/itinerari/`](sito/itinerari/README.md).
 
@@ -124,7 +124,7 @@ Pietro Fabbri, *Mappe della conoscenza collegate* (2026), con la versione e la d
 - **Contenuti della mappa** (file `.md` e grafo esportato): [Creative Commons Attribuzione – Condividi allo stesso modo 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.it), testo in [`LICENSE`](LICENSE). Si possono riusare e modificare, anche a fini commerciali, citando l'autore e rilasciando le opere derivate con la stessa licenza.
 - **Codice** (`valida-mappa.py`, `strumenti/`, `sito/`, workflow): licenza MIT, testo in [`LICENSE-codice`](LICENSE-codice).
 
-Citazione suggerita: *Pietro Fabbri, Mappa dell'informatica: grafo delle propedeuticità, v0.30.0, 2026, https://github.com/pietrofabbri/informatica-knowledge, CC BY-SA 4.0.*
+Citazione suggerita: *Pietro Fabbri, Mappa dell'informatica: grafo delle propedeuticità, v0.31.0, 2026, https://github.com/pietrofabbri/informatica-knowledge, CC BY-SA 4.0.*
 
 ## Autore
 

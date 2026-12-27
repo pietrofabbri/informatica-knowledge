@@ -6,7 +6,7 @@ Serve a non fare due volte la stessa cosa. **Chi comincia prenota qui, e pubblic
 
 | Che cosa | Chi | Da quando | Dove (ramo) |
 |---|---|---|---|
-| Spiegazioni di Religioni (`rel`) e Letteratura (`let`) | Claude, sessione di Pietro | 27/12/2026 | `main` |
+| Spiegazioni di Letteratura (`let`) e Arte | Claude, sessione di Pietro | 27/12/2026 | `main` |
 
 Il 26/12/2026 un'altra sessione ha riletto le spiegazioni di informatica (O–U), linguistica, pedagogia e teatro e ha tolto 59 finali a effetto (ramo `cantiere/spiegazioni`, unito). **Una sessione ancora aperta su quel ramo scelga un lavoro diverso da quello prenotato qui sopra.**
 
@@ -16,7 +16,7 @@ Una prenotazione ferma da più di tre giorni, senza commit, si considera libera:
 
 ### 1. Spiegazioni di tutti gli argomenti
 
-<!-- conteggio --> **12955 su 13433** argomenti spiegati, ne restano **478** (27/12/2026).
+<!-- conteggio --> **13103 su 13433** argomenti spiegati, ne restano **330** (27/12/2026).
 
 Ordine: le mappe principali che mancano, poi i saperi di supporto.
 
@@ -33,7 +33,8 @@ Ordine: le mappe principali che mancano, poi i saperi di supporto.
 - [x] antropologia, sociologia (v0.28.0). Cambiano in fretta: sociologia A3.10, A3.11, B3.1, B4.9, B4.29 (situazione al 27/12/2026)
 - [x] economia, diritto (v0.29.0). Situazione al 27/12/2026; cambiano in fretta: economia A2.12, A3.2, A3.8, B1.12, B3.12; diritto A1.12, A1.23, A2.11, A3.5, A3.8, A4.13, B1.19, B2.10, B2.13, B2.15, D1.7, D2.12, D3.3, D3.15. Le norme citate senza una fonte propria rimandano a Normattiva e non sono state rilette
 - [x] storia (v0.30.0). Situazione al 27/12/2026; cambiano in fretta: D2.4 (Israele e Palestina), D2.22 (Iran), D2.23 (Ucraina), D4.9 (Siria), D4.10 (Afghanistan), D4.18 (Stati Uniti), D4.27 (migrazioni). Le cifre delle vittime sono stime e i testi lo dicono. La voce «Stregoneria» di Treccani indica almeno un milione di vittime, molto oltre le stime correnti (40-60 mila): per C2.13 non è usata
-- [ ] religioni, letteratura, arte
+- [x] religioni (v0.31.0). Cambiano in fretta: A1.8 (percentuali del 2020), B1.26 (musulmani in Italia), B2.12 e B3.16 (intese), B4.6 (papa). Le voci descrivono le fedi senza giudicarne la verità: mantenere questo tono
+- [ ] letteratura, arte
 
 ### 2. Verso dei collegamenti tra discipline — [#1](https://github.com/pietrofabbri/informatica-knowledge/issues/1)
 
