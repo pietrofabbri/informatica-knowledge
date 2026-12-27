@@ -1,6 +1,6 @@
 # Medicina, area F: Età e popolazioni — Spiegazioni
 
-**Data:** 26/12/2026 · **Autore:** Pietro Fabbri (con Claude). Una riga per argomento, stesso codice e titolo di `mappa-medicina-F.md`. 📖 = dove verificare e approfondire (chiavi in `fonti.json`): le fonti servono a controllare, il testo non ne è un riassunto.
+**Data:** 27/12/2026 · **Autore:** Pietro Fabbri (con Claude). Una riga per argomento, stesso codice e titolo di `mappa-medicina-F.md`. 📖 = dove verificare e approfondire (chiavi in `fonti.json`): le fonti servono a controllare, il testo non ne è un riassunto.
 
 ## F1 Le età della vita
 - **F1.1** *Neonato: respirare, mangiare, adattarsi* — In pochi minuti i polmoni si riempiono d'aria e la circolazione cambia percorso. Il neonato mangia molte volte al giorno, perde un po' di peso e lo recupera. Dorme a pancia in su, senza cuscini, in una stanza senza fumo. Febbre, rifiuto del cibo o sonnolenza insolita vogliono subito il medico. · 📖 anat, iss

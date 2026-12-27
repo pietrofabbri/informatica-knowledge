@@ -1637,6 +1637,15 @@
   "lingua": "it",
   "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
  },
+ "earle": {
+  "titolo": "Physical Geology",
+  "autore": "Steven Earle",
+  "dove": "BCcampus",
+  "url": "https://opentextbc.ca/geology/",
+  "tipo": "manuale libero",
+  "lingua": "en",
+  "controllo": "trovata con una ricerca il 27/12/2026: il manuale esiste e copre rocce, placche, vulcani, coste, ghiacciai e clima; testo non riletto"
+ },
  "ecf": {
   "titolo": "e-Competence Framework (e-CF)",
   "autore": "CINI",
@@ -3715,6 +3724,15 @@
   "lingua": "it",
   "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
  },
+ "gcb-2026": {
+  "titolo": "Global Carbon Budget 2026",
+  "autore": "Pierre Friedlingstein e altri",
+  "dove": "essd.copernicus.org",
+  "url": "https://essd.copernicus.org/preprints/essd-2026-895/",
+  "tipo": "studio (preprint)",
+  "lingua": "en",
+  "controllo": "letta nel sommario il 27/12/2026: conferma concentrazione, emissioni e assorbimento"
+ },
  "gdpr-garante": {
   "titolo": "Principi fondamentali del trattamento",
   "autore": "Garante per la protezione dei dati personali",
@@ -3974,6 +3992,15 @@
   "lingua": "en",
   "controllo": "riassunto letto il 25/12/2026"
  },
+ "hormuz-2026": {
+  "titolo": "2026 Strait of Hormuz crisis",
+  "autore": "Wikipedia",
+  "dove": "en.wikipedia.org",
+  "url": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis",
+  "tipo": "enciclopedia libera",
+  "lingua": "en",
+  "controllo": "letta in estratto il 27/12/2026: conferma il blocco dal 28 febbraio 2026; situazione in corso"
+ },
  "horvath-2015": {
   "titolo": "Does Gender-Fair Language Pay Off? The Social Perception of Professions from a Cross-Linguistic Perspective",
   "autore": "Horvath",
@@ -4100,6 +4127,15 @@
   "tipo": "manuale",
   "lingua": "en",
   "controllo": "pagina trovata il 26/12/2026; testo non riletto"
+ },
+ "irc-12": {
+  "titolo": "Linee guida ERC 2025, capitolo 12: Primo soccorso",
+  "autore": "European Resuscitation Council, trad. Italian Resuscitation Council",
+  "dove": "ircouncil.it",
+  "url": "https://www.ircouncil.it/wp-content/uploads/2026/04/CAPITOLO_12-PRIMO-SOCCORSO_15.04.2026.pdf",
+  "tipo": "linee guida",
+  "lingua": "it",
+  "controllo": "aperta il 27/12/2026 e letta in sintesi automatica: conferma le manovre sull'adulto; per i lattanti rimanda al capitolo pediatrico; non tratta le ustioni"
  },
  "irc-bls": {
   "titolo": "Linee guida ERC 2025, capitolo 4: Basic Life Support (adulto)",
@@ -5083,6 +5119,24 @@
   "lingua": "en",
   "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
  },
+ "msd-avvelenamento": {
+  "titolo": "Panoramica sull'avvelenamento",
+  "autore": "Manuale MSD",
+  "dove": "msdmanuals.com",
+  "url": "https://www.msdmanuals.com/it/casa/lesioni-e-avvelenamento/avvelenamento/panoramica-sull-avvelenamento",
+  "tipo": "manuale medico",
+  "lingua": "it",
+  "controllo": "letta in estratto il 27/12/2026: tratta il tema e rimanda al centro antiveleni"
+ },
+ "msd-ustioni": {
+  "titolo": "Come sbrigliare e medicare una bruciatura",
+  "autore": "Manuale MSD, versione per professionisti",
+  "dove": "msdmanuals.com",
+  "url": "https://www.msdmanuals.com/it/professionale/traumi-avvelenamento/come-eseguire-procedure-chirurgiche-cutanee-dei-tessuti-molli-e-minori/come-sbrigliare-e-medicare-una-bruciatura",
+  "tipo": "manuale medico",
+  "lingua": "it",
+  "controllo": "letta in estratto il 27/12/2026: conferma il raffreddamento con acqua corrente, non gelata, nei primi 30 minuti"
+ },
  "mukadam-2017": {
   "titolo": "The Relationship of Bilingualism Compared to Monolingualism to the Risk of Cognitive Decline or Dementia: A Systematic Review and Meta-Analysis",
   "autore": "Mukadam",
@@ -5630,6 +5684,15 @@
   "lingua": "en",
   "controllo": "pagina trovata il 26/12/2026; testo non riletto"
  },
+ "ov-flegrei": {
+  "titolo": "Bollettino settimanale Campi Flegrei, 30 giugno 2026",
+  "autore": "INGV, Osservatorio Vesuviano",
+  "dove": "ov.ingv.it",
+  "url": "https://www.ov.ingv.it/index.php/monitoraggio-e-infrastrutture/bollettini-tutti/boll-sett-flegrei/anno-2026/1985-bollettino-flegrei-2026-06-30/file",
+  "tipo": "bollettino",
+  "lingua": "it",
+  "controllo": "letta in estratto il 27/12/2026; la velocità di sollevamento viene dal resoconto Geopop del bollettino di ottobre 2026"
+ },
  "owasp": {
   "titolo": "OWASP Top 10:2025",
   "autore": "",
@@ -5897,6 +5960,15 @@
   "tipo": "articolo",
   "lingua": "it",
   "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
+ },
+ "psu-geo": {
+  "titolo": "The Nature of Geographic Information",
+  "autore": "David DiBiase, Penn State",
+  "dove": "courses.ems.psu.edu",
+  "url": "https://courses.ems.psu.edu/natureofgeoinfo/web/",
+  "tipo": "manuale libero",
+  "lingua": "en",
+  "controllo": "trovata con una ricerca il 27/12/2026: il manuale esiste e tratta scale, proiezioni, GPS e telerilevamento; testo non riletto"
  },
  "pullum-1989": {
   "titolo": "The great Eskimo vocabulary hoax",
@@ -18954,6 +19026,15 @@
   "lingua": "en",
   "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
  },
+ "whc-2026": {
+  "titolo": "UNESCO World Heritage Sites by Country (2026)",
+  "autore": "Geography Worlds",
+  "dove": "geographyworlds.com",
+  "url": "https://geographyworlds.com/blog/unesco-world-heritage-sites-by-country/",
+  "tipo": "sito divulgativo",
+  "lingua": "en",
+  "controllo": "letta in estratto il 27/12/2026: 1.273 siti, 62 italiani"
+ },
  "whitfield-2022": {
   "titolo": "The Effect of Mindfulness-based Programs on Cognitive Function in Adults: A Systematic Review and Meta-analysis",
   "autore": "Whitfield e altri",
@@ -19002,6 +19083,15 @@
   "lingua": "en",
   "controllo": "già in pedagogia/fonti-prove.json; letto: riassunto"
  },
+ "wmo-2026": {
+  "titolo": "State of the climate in 2026",
+  "autore": "Organizzazione meteorologica mondiale",
+  "dove": "wmo.int",
+  "url": "https://wmo.int/news/media-centre/state-of-climate-2026-gives-new-meaning-phrase-charts",
+  "tipo": "comunicato e rapporto",
+  "lingua": "en",
+  "controllo": "letta in estratto il 27/12/2026: conferma temperature, El Niño e record recenti"
+ },
  "wong-2020": {
   "titolo": "ASPM-lexical tone association in speakers of a tone language: Direct evidence for the genetic-biasing hypothesis of language evolution",
   "autore": "Wong",
@@ -19037,6 +19127,24 @@
   "tipo": "rassegna",
   "lingua": "en",
   "controllo": "già in pedagogia/fonti-prove.json; letto: estratto"
+ },
+ "wrg": {
+  "titolo": "World Regional Geography: People, Places and Globalization",
+  "autore": "University of Minnesota Libraries",
+  "dove": "open.umn.edu",
+  "url": "https://open.umn.edu/opentextbooks/textbooks/world-regional-geography-people-places-and-globalization",
+  "tipo": "manuale libero",
+  "lingua": "en",
+  "controllo": "trovata con una ricerca il 27/12/2026: il manuale esiste e tratta le regioni del mondo; testo non riletto"
+ },
+ "wup-2025": {
+  "titolo": "World Urbanization Prospects 2025: comunicato",
+  "autore": "Nazioni Unite, DESA",
+  "dove": "un.org",
+  "url": "https://www.un.org/sustainabledevelopment/blog/2025/11/press-release-wup2025/",
+  "tipo": "comunicato",
+  "lingua": "en",
+  "controllo": "letta in estratto il 27/12/2026: conferma la quota urbana e la graduatoria delle città"
  },
  "yang-2013": {
   "titolo": "Ontogeny and phylogeny of language",

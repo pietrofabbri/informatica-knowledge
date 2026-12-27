@@ -87,6 +87,7 @@ L'autore ha approvato tono e lunghezza il 25/12/2026. Chi continua li mantiene.
 | Matematica e fisica | Manuali liberi OpenStax (Precalculus, Calculus, Statistics, University Physics, Astronomy), Judson (algebra), MacTutor (storia), Stanford Encyclopedia |
 | Chimica e biologia | Manuali liberi OpenStax (Chemistry, Biology, Anatomy and Physiology), Stanford Encyclopedia per i temi discussi |
 | Medicina | ISSalute ed EpiCentro (Istituto superiore di sanità), OMS, linee guida ERC 2025 in italiano per il primo soccorso, OpenStax, Stanford Encyclopedia per i temi discussi |
+| Geografia | Manuali liberi (Physical Geology, World Regional Geography, The Nature of Geographic Information), Organizzazione meteorologica mondiale, Global Carbon Budget, INGV, Nazioni Unite |
 | Ancora da fare | per le mappe umanistiche partire da Treccani; per scienze e medicina da OpenStax, OMS, Istituto superiore di sanità, manuale MSD |
 
 ## Riprendere da un'altra chat o da un altro account

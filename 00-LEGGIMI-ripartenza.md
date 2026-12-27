@@ -1,6 +1,6 @@
 # Knowledge tree dell'informatica: pacchetto di ripartenza
 
-**Data del pacchetto:** 26/12/2026 · **Autore:** Pietro Fabbri (con Claude) · **Versione della mappa:** 0.25.0
+**Data del pacchetto:** 27/12/2026 · **Autore:** Pietro Fabbri (con Claude) · **Versione della mappa:** 0.26.0
 **Il repository contiene più mappe.** Questo file riguarda soprattutto l'informatica; il progetto generale è in `PROGETTO.md`, la mappa della logica in `logica/mappa-logica.md`, quella degli studi contemplativi in `contemplativi/mappa-contemplativi.md`, quella della psicologia in `psicologia/mappa-psicologia.md`, quella della linguistica in `linguistica/mappa-linguistica.md`, quella della filosofia in `filosofia/mappa-filosofia.md`, quella di etica in `etica/mappa-etica.md`, quella di fonti e spirito critico in `critica/mappa-critica.md`, quella di archivi e biblioteche in `archivi/mappa-archivi.md`, quella di teatro e danza in `teatro/mappa-teatro.md`, quella di musica in `musica/mappa-musica.md`, quella di pedagogia in `pedagogia/mappa-pedagogia.md`, quelle dei saperi di supporto in `saperi/`, quella di lingue sinotibetane in `sinotibetane/mappa-sinotibetane.md`, quella di sanscrito e pali in `sanscrito/mappa-sanscrito.md`, quella di greco e latino in `classica/mappa-classica.md`.
 **Mappa interattiva:** <https://pietrofabbri.github.io/informatica-knowledge/> (rigenerata a ogni push) · **Licenze:** contenuti CC BY-SA 4.0, codice MIT
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge> (copia di riferimento; ogni versione è un commit)
@@ -102,7 +102,7 @@ Questo file serve a riprendere il lavoro in una nuova conversazione, con qualsia
 - **⟶** è facoltativo e indica gli sbocchi più significativi in altre aree.
 - I nodi aggiunti nella v0.5 come approfondimenti hanno in coda la dicitura `(v1.1, approfondimento)`; quelli aggiunti nella v0.6 la dicitura `(v1.2, aggiornamento 2026)`.
 
-## 5. Stato attuale (verificato il 26/12/2026)
+## 5. Stato attuale (verificato il 27/12/2026)
 
 Esito di `python3 valida-mappa.py mappa-informatica-?.md`:
 - 2476 nodi, 3842 archi di prerequisito (espansi);
@@ -247,6 +247,7 @@ Un itinerario è un elenco ordinato di argomenti, costruito nella pagina princip
 | 0.23.0 | 26/12/2026 | **Spiegazioni di matematica** (177) **e fisica** (211), con manuali universitari liberi e l'archivio di storia della matematica di St Andrews. |
 | 0.24.0 | 26/12/2026 | **Spiegazioni di chimica** (121) **e biologia** (217), con manuali universitari liberi. |
 | 0.25.0 | 26/12/2026 | **Spiegazioni di medicina** (311), con fonti dell'Istituto superiore di sanità, dell'OMS e delle linee guida ERC 2025; le pagine sono state controllate per esistenza e tema, non rilette tutte |
+| 0.26.0 | 27/12/2026 | **Spiegazioni di geografia** (167); tre voci di primo soccorso confrontate con linee guida ERC 2025 e Manuale MSD |
 
 Il videogioco "I 5 duchi" è un progetto separato che usa questa mappa. **Non fa parte di questo pacchetto.**
 

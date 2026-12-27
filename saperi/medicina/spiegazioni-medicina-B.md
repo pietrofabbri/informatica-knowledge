@@ -1,6 +1,6 @@
 # Medicina, area B: Ragionare in medicina — Spiegazioni
 
-**Data:** 26/12/2026 · **Autore:** Pietro Fabbri (con Claude). Una riga per argomento, stesso codice e titolo di `mappa-medicina-B.md`. 📖 = dove verificare e approfondire (chiavi in `fonti.json`): le fonti servono a controllare, il testo non ne è un riassunto.
+**Data:** 27/12/2026 · **Autore:** Pietro Fabbri (con Claude). Una riga per argomento, stesso codice e titolo di `mappa-medicina-B.md`. 📖 = dove verificare e approfondire (chiavi in `fonti.json`): le fonti servono a controllare, il testo non ne è un riassunto.
 
 ## B1 Dalla domanda alla diagnosi
 - **B1.1** *Raccontare e ascoltare un disturbo: l'anamnesi* — Quando è cominciato, com'è, che cosa lo peggiora, quali malattie e farmaci ci sono già: una buona parte delle diagnosi nasce da queste domande. Un medico interrompe spesso dopo pochi secondi. Arrivare con un appunto su sintomi, date e medicine aiuta entrambi.

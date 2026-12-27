@@ -1,6 +1,6 @@
 # Medicina, area D: Curare insieme — Spiegazioni
 
-**Data:** 26/12/2026 · **Autore:** Pietro Fabbri (con Claude). Una riga per argomento, stesso codice e titolo di `mappa-medicina-D.md`. 📖 = dove verificare e approfondire (chiavi in `fonti.json`): le fonti servono a controllare, il testo non ne è un riassunto.
+**Data:** 27/12/2026 · **Autore:** Pietro Fabbri (con Claude). Una riga per argomento, stesso codice e titolo di `mappa-medicina-D.md`. 📖 = dove verificare e approfondire (chiavi in `fonti.json`): le fonti servono a controllare, il testo non ne è un riassunto.
 
 ## D1 Persone e servizi
 - **D1.1** *Chi fa che cosa: medico, infermiere, psicologo, fisioterapista* — Il medico diagnostica e prescrive, l'infermiere assiste e sorveglia, lo psicologo lavora con colloqui e test e non prescrive farmaci, il fisioterapista recupera il movimento. Sono tutte professioni con laurea e albo, che si può consultare in rete: un modo semplice per difendersi da chi si improvvisa.

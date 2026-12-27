@@ -1,6 +1,6 @@
 # Medicina, area E: Malattie per apparato — Spiegazioni
 
-**Data:** 26/12/2026 · **Autore:** Pietro Fabbri (con Claude). Una riga per argomento, stesso codice e titolo di `mappa-medicina-E.md`. 📖 = dove verificare e approfondire (chiavi in `fonti.json`): le fonti servono a controllare, il testo non ne è un riassunto.
+**Data:** 27/12/2026 · **Autore:** Pietro Fabbri (con Claude). Una riga per argomento, stesso codice e titolo di `mappa-medicina-E.md`. 📖 = dove verificare e approfondire (chiavi in `fonti.json`): le fonti servono a controllare, il testo non ne è un riassunto.
 
 ## E1 Cuore, vasi, respiro
 - **E1.1** *Aterosclerosi* — Grassi e cellule infiammatorie si depositano nella parete delle arterie, a partire da giovani. La placca le restringe; se si rompe, il coagulo può chiuderle di colpo. Fumo, pressione, colesterolo e diabete accelerano. Dà pochi segni prima dei danni, e per questo si controllano i fattori di rischio. · 📖 anat, oms

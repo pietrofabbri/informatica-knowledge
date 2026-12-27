@@ -1,6 +1,6 @@
 # Medicina, area A: Il corpo — Spiegazioni
 
-**Data:** 26/12/2026 · **Autore:** Pietro Fabbri (con Claude). Una riga per argomento, stesso codice e titolo di `mappa-medicina-A.md`. 📖 = dove verificare e approfondire (chiavi in `fonti.json`): le fonti servono a controllare, il testo non ne è un riassunto.
+**Data:** 27/12/2026 · **Autore:** Pietro Fabbri (con Claude). Una riga per argomento, stesso codice e titolo di `mappa-medicina-A.md`. 📖 = dove verificare e approfondire (chiavi in `fonti.json`): le fonti servono a controllare, il testo non ne è un riassunto.
 
 ## A1 Organi e apparati
 - **A1.1** *Parole del corpo: davanti, dietro, vicino, lontano* — Per non confondersi si immagina sempre una persona in piedi, di fronte, con i palmi in avanti. Il gomito è «prossimale» al polso perché più vicino al tronco, il naso è «mediale» rispetto alle orecchie. Destra e sinistra sono quelle del paziente, non di chi guarda. · 📖 anat
