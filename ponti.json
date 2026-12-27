@@ -4,7 +4,7 @@
    "codice": "inf",
    "nome": "Informatica",
    "stato": "attiva",
-   "versione": "0.27.0",
+   "versione": "0.28.0",
    "cartella": ".",
    "gruppi": [
     {
@@ -1125,7 +1125,7 @@
    "stato": "attiva",
    "supporto": true,
    "famiglia": "societa",
-   "versione": "0.3.2",
+   "versione": "0.4.0",
    "cartella": "saperi/antropologia",
    "gruppi": [
     {
@@ -1146,7 +1146,8 @@
       "C": "Società e corpi"
      }
     }
-   ]
+   ],
+   "spiegazioni": true
   },
   "sociologia": {
    "codice": "soc",
@@ -1154,7 +1155,7 @@
    "stato": "attiva",
    "supporto": true,
    "famiglia": "societa",
-   "versione": "0.3.2",
+   "versione": "0.4.0",
    "cartella": "saperi/sociologia",
    "gruppi": [
     {
@@ -1169,7 +1170,8 @@
       "B": "Moderno e contemporaneo"
      }
     }
-   ]
+   ],
+   "spiegazioni": true
   },
   "economia": {
    "codice": "eco",

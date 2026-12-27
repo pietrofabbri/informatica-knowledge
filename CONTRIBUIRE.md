@@ -89,6 +89,7 @@ L'autore ha approvato tono e lunghezza il 25/12/2026. Chi continua li mantiene.
 | Medicina | ISSalute ed EpiCentro (Istituto superiore di sanità), OMS, linee guida ERC 2025 in italiano per il primo soccorso, OpenStax, Stanford Encyclopedia per i temi discussi |
 | Geografia | Manuali liberi (Physical Geology, World Regional Geography, The Nature of Geographic Information), Organizzazione meteorologica mondiale, Global Carbon Budget, INGV, Nazioni Unite |
 | Tecnica | Manuali OpenStax di fisica, chimica, biologia e storia, Stanford Encyclopedia, Istituto superiore di sanità per cibo e sicurezza; molte voci di storia materiale sono ancora senza fonte |
+| Antropologia e sociologia | Manuali OpenStax (Introduction to Anthropology, Introduction to Sociology 3e), Stanford Encyclopedia, Treccani, Rapporto annuale Istat 2026 |
 | Ancora da fare | per le mappe umanistiche partire da Treccani; per scienze e medicina da OpenStax, OMS, Istituto superiore di sanità, manuale MSD |
 
 ## Riprendere da un'altra chat o da un altro account
