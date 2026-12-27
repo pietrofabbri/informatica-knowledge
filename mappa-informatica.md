@@ -1,6 +1,6 @@
 # Mappa dell'informatica — alberatura propedeutica
 
-**Versione:** 0.28.0 · **Data:** 27/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.29.0 · **Data:** 27/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 **Stato:** alberatura di primo livello, confrontata con ACM CCS 2012, ACM/IEEE/AAAI CS2023, SWEBOK v4, categorie arXiv cs e proposta CINI (vedi §Verifica di copertura). In questo documento madre i prerequisiti sono indicati solo per i collegamenti principali; il grafo completo delle propedeuticità (un nodo per riga, con tutti i prerequisiti diretti) è nei 22 file di area ed è convalidato da `valida-mappa.py` (vedi §Stato del dettaglio e del grafo). Dal 22/12/2026 questa è una delle mappe di un progetto più ampio (`PROGETTO.md`), collegata alla mappa della logica (`logica/`). Repository: <https://github.com/pietrofabbri/informatica-knowledge>.
 
 ---
@@ -739,7 +739,7 @@ AI→O · AR→D · CC→F5 · CE→S1, S8, S15 · CG→E12 · CL→P · CR→N 
 
 ---
 
-## Stato del dettaglio e del grafo (aggiornato alla v0.28.0, 27/12/2026)
+## Stato del dettaglio e del grafo (aggiornato alla v0.29.0, 27/12/2026)
 
 Tutte le 22 aree hanno un file di dettaglio. Qui sopra resta l'alberatura sintetica; la versione di riferimento di ogni nodo è quella del file di area.
 
@@ -805,6 +805,7 @@ Controllo dei punti lasciati aperti dalla v0.6. Nodi nuovi, marcati `(v1.3, aggi
 **Da ricontrollare:** calendario rivisto del NIST; bozza di FIPS 206; pubblicazione delle Indicazioni per i licei; Linee guida per i tecnici.
 
 ## Registro modifiche
+- **v0.29.0 (27/12/2026)**: **Spiegazioni di economia** (103) **e diritto** (199), con le norme verificate al 27 dicembre 2026 dove cambiano in fretta
 - **v0.28.0 (27/12/2026)**: **Spiegazioni di antropologia** (121) **e sociologia** (141)
 - **v0.27.0 (27/12/2026)**: **Spiegazioni di tecnica** (199)
 - **v0.26.0 (27/12/2026)**: **Spiegazioni di geografia** (167); tre voci di primo soccorso confrontate con linee guida ERC 2025 e Manuale MSD

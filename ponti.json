@@ -4,7 +4,7 @@
    "codice": "inf",
    "nome": "Informatica",
    "stato": "attiva",
-   "versione": "0.28.0",
+   "versione": "0.29.0",
    "cartella": ".",
    "gruppi": [
     {
@@ -1179,7 +1179,7 @@
    "stato": "attiva",
    "supporto": true,
    "famiglia": "societa",
-   "versione": "0.3.2",
+   "versione": "0.4.0",
    "cartella": "saperi/economia",
    "gruppi": [
     {
@@ -1194,7 +1194,8 @@
       "B": "Economia e società"
      }
     }
-   ]
+   ],
+   "spiegazioni": true
   },
   "diritto": {
    "codice": "dir",
@@ -1202,7 +1203,7 @@
    "stato": "attiva",
    "supporto": true,
    "famiglia": "societa",
-   "versione": "0.3.2",
+   "versione": "0.4.0",
    "cartella": "saperi/diritto",
    "gruppi": [
     {
@@ -1230,7 +1231,8 @@
       "E": "Teoria e storia"
      }
     }
-   ]
+   ],
+   "spiegazioni": true
   },
   "storia": {
    "codice": "sto",

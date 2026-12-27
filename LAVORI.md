@@ -6,7 +6,7 @@ Serve a non fare due volte la stessa cosa. **Chi comincia prenota qui, e pubblic
 
 | Che cosa | Chi | Da quando | Dove (ramo) |
 |---|---|---|---|
-| Spiegazioni di Economia (`eco`) e Diritto (`dir`) | Claude, sessione di Pietro | 27/12/2026 | `main` |
+| Spiegazioni di Storia (`sto`) e Religioni (`rel`) | Claude, sessione di Pietro | 27/12/2026 | `main` |
 
 Il 26/12/2026 un'altra sessione ha riletto le spiegazioni di informatica (O–U), linguistica, pedagogia e teatro e ha tolto 59 finali a effetto (ramo `cantiere/spiegazioni`, unito). **Una sessione ancora aperta su quel ramo scelga un lavoro diverso da quello prenotato qui sopra.**
 
@@ -16,7 +16,7 @@ Una prenotazione ferma da più di tre giorni, senza commit, si considera libera:
 
 ### 1. Spiegazioni di tutti gli argomenti
 
-<!-- conteggio --> **12363 su 13433** argomenti spiegati, ne restano **1070** (27/12/2026).
+<!-- conteggio --> **12665 su 13433** argomenti spiegati, ne restano **768** (27/12/2026).
 
 Ordine: le mappe principali che mancano, poi i saperi di supporto.
 
@@ -31,7 +31,7 @@ Ordine: le mappe principali che mancano, poi i saperi di supporto.
 - [x] geografia (v0.26.0). Cambiano in fretta: A3.6, A3.8, A3.11, A4.11, A5.21, B4.26, B4.27, B5.12 (situazione al 27/12/2026)
 - [x] tecnica (v0.27.0). Cambiano in fretta: A6.14, A8.13 (situazione al 27/12/2026)
 - [x] antropologia, sociologia (v0.28.0). Cambiano in fretta: sociologia A3.10, A3.11, B3.1, B4.9, B4.29 (situazione al 27/12/2026)
-- [ ] economia, diritto
+- [x] economia, diritto (v0.29.0). Situazione al 27/12/2026; cambiano in fretta: economia A2.12, A3.2, A3.8, B1.12, B3.12; diritto A1.12, A1.23, A2.11, A3.5, A3.8, A4.13, B1.19, B2.10, B2.13, B2.15, D1.7, D2.12, D3.3, D3.15. Le norme citate senza una fonte propria rimandano a Normattiva e non sono state rilette
 - [ ] storia, religioni, letteratura, arte
 
 ### 2. Verso dei collegamenti tra discipline — [#1](https://github.com/pietrofabbri/informatica-knowledge/issues/1)
