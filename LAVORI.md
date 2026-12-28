@@ -6,7 +6,7 @@ Serve a non fare due volte la stessa cosa. **Chi comincia prenota qui, e pubblic
 
 | Che cosa | Chi | Da quando | Dove (ramo) |
 |---|---|---|---|
-| *(nessuna prenotazione)* | | | |
+| Spiegazioni di arte ([#5](https://github.com/pietrofabbri/informatica-knowledge/issues/5)), un gruppo alla volta; il grosso dal 2/1/2027 | Claude, progetto 2b | 28/12/2026 | `main` |
 
 Il 26/12/2026 un'altra sessione ha riletto le spiegazioni di informatica (O–U), linguistica, pedagogia e teatro e ha tolto 59 finali a effetto (ramo `cantiere/spiegazioni`, unito). **Si lavora su `main`: quel ramo è allineato e non serve più.**
 
