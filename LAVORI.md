@@ -6,9 +6,9 @@ Serve a non fare due volte la stessa cosa. **Chi comincia prenota qui, e pubblic
 
 | Che cosa | Chi | Da quando | Dove (ramo) |
 |---|---|---|---|
-| Spiegazioni di Arte | Claude, sessione di Pietro | 27/12/2026 | `main` |
+| *(nessuna prenotazione)* | | | |
 
-Il 26/12/2026 un'altra sessione ha riletto le spiegazioni di informatica (O–U), linguistica, pedagogia e teatro e ha tolto 59 finali a effetto (ramo `cantiere/spiegazioni`, unito). **Una sessione ancora aperta su quel ramo scelga un lavoro diverso da quello prenotato qui sopra.**
+Il 26/12/2026 un'altra sessione ha riletto le spiegazioni di informatica (O–U), linguistica, pedagogia e teatro e ha tolto 59 finali a effetto (ramo `cantiere/spiegazioni`, unito). **Si lavora su `main`: quel ramo è allineato e non serve più.**
 
 Una prenotazione ferma da più di tre giorni, senza commit, si considera libera: la si può prendere cambiando nome e data.
 
@@ -16,7 +16,7 @@ Una prenotazione ferma da più di tre giorni, senza commit, si considera libera:
 
 ### 1. Spiegazioni di tutti gli argomenti
 
-<!-- conteggio --> **13258 su 13433** argomenti spiegati, ne restano **175** (27/12/2026).
+<!-- conteggio --> **13258 su 13433** argomenti spiegati, ne restano **175** (28/12/2026).
 
 Ordine: le mappe principali che mancano, poi i saperi di supporto.
 
@@ -35,7 +35,7 @@ Ordine: le mappe principali che mancano, poi i saperi di supporto.
 - [x] storia (v0.30.0). Situazione al 27/12/2026; cambiano in fretta: D2.4 (Israele e Palestina), D2.22 (Iran), D2.23 (Ucraina), D4.9 (Siria), D4.10 (Afghanistan), D4.18 (Stati Uniti), D4.27 (migrazioni). Le cifre delle vittime sono stime e i testi lo dicono. La voce «Stregoneria» di Treccani indica almeno un milione di vittime, molto oltre le stime correnti (40-60 mila): per C2.13 non è usata
 - [x] religioni (v0.31.0). Cambiano in fretta: A1.8 (percentuali del 2020), B1.26 (musulmani in Italia), B2.12 e B3.16 (intese), B4.6 (papa). Le voci descrivono le fedi senza giudicarne la verità: mantenere questo tono
 - [x] letteratura (v0.32.0). Cambiano in fretta: A4.19 (scrittura con l'IA), A4.21 (premi, Nobel 2026), B1.22. Le antologie aperte sono citate solo per gli autori presenti nel loro indice; per molti autori del Novecento la fonte manca e va cercata
-- [ ] arte
+- [ ] arte — [#5](https://github.com/pietrofabbri/informatica-knowledge/issues/5)
 
 ### 2. Verso dei collegamenti tra discipline — [#1](https://github.com/pietrofabbri/informatica-knowledge/issues/1)
 
@@ -70,20 +70,50 @@ Per citare una versione precisa e conservarla anche se il repository sparisse.
 - **Serve l'autore:** il collegamento tra GitHub e Zenodo si fa con il suo account.
 - **È finito quando:** il DOI porta all'archivio e il README dice come citare.
 
+### 6. Fonti che mancano — [#6](https://github.com/pietrofabbri/informatica-knowledge/issues/6)
+
+Il 28/12/2026 2228 spiegazioni su 13258 non hanno una fonte. Elenchi: `python3 strumenti/fonti_extra.py senza` (conteggi) e `senza psi` (una mappa).
+
+- **Che cosa fare:** cercare una fonte affidabile, aprirla, aggiungerla. Se smentisce il testo, si corregge il testo.
+- **Attenzione:** meglio nessuna fonte che una che non parla di quel tema.
+- **È finito quando:** ogni voce è stata cercata e `controlli/` elenca quelle rimaste senza.
+
+### 7. Verifica periodica — [#7](https://github.com/pietrofabbri/informatica-knowledge/issues/7)
+
+Non finisce mai: si ripete. Le voci sono quelle segnate «cambiano in fretta» qui sopra, più informatica O, P, N, T, U e fonti e spirito critico F, G, K2. Frequenze nell'issue. **Prossimo giro: fine marzo 2027.**
+
+### 8. Revisione umana — [#8](https://github.com/pietrofabbri/informatica-knowledge/issues/8)
+
+Nessun esperto ha riletto i testi. Ordine consigliato in `PROGETTO.md`, «Ordine proposto». Un'AI può preparare gli elenchi, non segnare come rivista una mappa.
+
+## Serve l'autore
+
+Cose che un'AI non può fare:
+
+1. Accendere l'interruttore di `informatica-knowledge` su <https://zenodo.org/account/settings/github/> ([#4](https://github.com/pietrofabbri/informatica-knowledge/issues/4)).
+2. Eliminare il ramo `cantiere/kit-medie` dalla [pagina dei rami](https://github.com/pietrofabbri/informatica-knowledge/branches) ([#9](https://github.com/pietrofabbri/informatica-knowledge/issues/9)).
+3. Trovare persone che rileggano le mappe ([#8](https://github.com/pietrofabbri/informatica-knowledge/issues/8)).
+
+## Più sessioni insieme
+
+- Una sola sessione per lavoro, e la prenotazione si pubblica prima di scrivere.
+- I lavori 2 (verso dei collegamenti) e 3 (profondità) cambiano gli stessi file delle mappe: **non insieme sulla stessa mappa**.
+- Arte (1) e ricerca nelle spiegazioni (4) toccano file diversi e possono andare in parallelo tra loro e con il 2.
+- Se `pubblica` si ferma perché qualcuno ha già pubblicato: `git pull --rebase`, `progetto.py rigenera`, poi di nuovo `pubblica`.
+
 ## Quanto lavoro è
 
-Stima del 26/12/2026 per un modello Claude, in token **scritti**. Base: le 685 spiegazioni di musica e fonti, circa 90–100 token l'una. Ciò che il modello rilegge (contesto, elenchi, risultati di ricerca) si aggiunge e dipende da come si divide il lavoro.
+Stima del 28/12/2026 per un modello Claude, in token **scritti**. Base: le spiegazioni già fatte, circa 90–100 token l'una. Ciò che il modello rilegge si aggiunge e dipende da come si divide il lavoro.
 
 | Lavoro | Token scritti |
 |---|---|
-| Spiegazioni che restano (5273) | 500–600 mila |
-| Ricerca e controllo delle fonti, correzioni, pubblicazioni | 100–150 mila |
+| Spiegazioni di arte (175), con fonti | 20–30 mila |
 | Verso dei collegamenti (2610) | 60–100 mila |
 | Profondità di M, T, V e dei rami poveri | 50–80 mila |
 | Ricerca nelle spiegazioni | 20–30 mila |
 | Archivio con DOI | circa 10 mila |
-| **Totale** | **circa 750 mila – 1 milione** |
+| Fonti che mancano (2228) | non misurato: dipende da quante si trovano al primo tentativo |
 
 ## Non in coda
 
-Idee discusse il 26/12/2026 e lasciate da parte per ora: segno di revisione su ogni spiegazione, pulsante «Segnala un errore», «lo so già» in tutta la mappa. La revisione umana e gli aggiornamenti periodici restano nel piano generale: `PROGETTO.md`, «Ordine proposto», e `00-LEGGIMI-ripartenza.md`, §8.
+Idee discusse il 26/12/2026 e lasciate da parte per ora: segno di revisione su ogni spiegazione, pulsante «Segnala un errore», «lo so già» in tutta la mappa.

@@ -120,6 +120,7 @@ Conviene una release per ogni tappa importante, non per ogni commit.
 |---|---|
 | `valida-mappa.py` | controlla ed esporta; lo usa anche la GitHub Action |
 | `strumenti/progetto.py` | stato, testi, fonti, versioni, documenti, sito locale, pubblicazione. Senza argomenti mostra le istruzioni |
+| `strumenti/fonti_extra.py` | elenca le spiegazioni senza fonte; aggiunge schede a `fonti.json` |
 | `strumenti/prova-pagine.py` | prova il sito in un browser, su quattro larghezze di schermo |
 | `strumenti/modifica_mappe.py` | funzioni per cambiare le mappe da uno script |
 

@@ -1,6 +1,6 @@
 # Progetto: mappe della conoscenza collegate
 
-**Data:** 27/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Data:** 28/12/2026 · **Autore:** Pietro Fabbri (con Claude)
 Questo file spiega il disegno generale. Per riprendere il lavoro in pratica: `00-LEGGIMI-ripartenza.md`.
 
 ## Obiettivo
@@ -11,7 +11,7 @@ Collegare informatica, logica, linguistica, greco e latino, sanscrito e pali, li
 
 | Disciplina | Codice | Stato | Dove |
 |---|---|---|---|
-| Informatica | `inf` | attiva, v0.32.0, 2476 nodi | cartella principale, `mappa-informatica.md` |
+| Informatica | `inf` | attiva, v0.32.1, 2476 nodi | cartella principale, `mappa-informatica.md` |
 | Logica | `log` | attiva, v0.4.0, 1047 nodi, da rivedere | `logica/`, `logica/mappa-logica.md` |
 | Linguistica | `lin` | attiva, v0.4.0, 905 nodi, da rivedere | `linguistica/`, `linguistica/mappa-linguistica.md` |
 | Greco e latino | `cla` | attiva, v0.4.0, 583 nodi, da rivedere | `classica/`, `classica/mappa-classica.md` |
