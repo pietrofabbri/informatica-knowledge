@@ -4211,6 +4211,15 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "gh-alloytools-git-case-studies": {
+  "titolo": "case study applications (alloytools.github.io)",
+  "autore": "AlloyTools",
+  "dove": "github.com/AlloyTools/alloytools.github.io",
+  "url": "https://github.com/AlloyTools/alloytools.github.io/blob/HEAD/citations/case-studies.md",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "gh-alphafold-": {
   "titolo": "AlphaFold (alphafold)",
   "autore": "deepmind",
@@ -4324,6 +4333,15 @@
   "autore": "OWASP",
   "dove": "github.com/OWASP/CheatSheetSeries",
   "url": "https://github.com/OWASP/CheatSheetSeries/blob/HEAD/cheatsheets/Secure_Coding_with_AI_Cheat_Sheet.md",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "gh-cirq-": {
+  "titolo": "Features (documentazione di Cirq)",
+  "autore": "Google Quantum AI",
+  "dove": "github.com/quantumlib/Cirq",
+  "url": "https://github.com/quantumlib/Cirq/blob/HEAD/README.md",
   "tipo": "documentazione",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -4468,6 +4486,15 @@
   "autore": "Mozilla",
   "dove": "github.com/mdn/content",
   "url": "https://github.com/mdn/content/blob/HEAD/files/en-us/web/javascript/guide/inheritance_and_the_prototype_chain/index.md",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "gh-content-localization": {
+  "titolo": "Localization (MDN Web Docs)",
+  "autore": "Mozilla",
+  "dove": "github.com/mdn/content",
+  "url": "https://github.com/mdn/content/blob/HEAD/files/en-us/glossary/localization/index.md",
   "tipo": "documentazione",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -4859,12 +4886,30 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "gh-d2l-en-generalization-classification": {
+  "titolo": "Generalization in Classification (Dive into Deep Learning)",
+  "autore": "Zhang, Lipton, Li, Smola",
+  "dove": "github.com/d2l-ai/d2l-en",
+  "url": "https://github.com/d2l-ai/d2l-en/blob/HEAD/chapter_linear-classification/generalization-classification.md",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "gh-d2l-en-generalization-deep": {
   "titolo": "Generalization in Deep Learning (Dive into Deep Learning)",
   "autore": "Zhang, Lipton, Li, Smola",
   "dove": "github.com/d2l-ai/d2l-en",
   "url": "https://github.com/d2l-ai/d2l-en/blob/HEAD/chapter_multilayer-perceptrons/generalization-deep.md",
   "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "gh-data-science-f-18-low-code": {
+  "titolo": "Data Science in the Cloud: the Low-Code/No-Code way (Data Science for Beginners)",
+  "autore": "Microsoft",
+  "dove": "github.com/microsoft/Data-Science-For-Beginners",
+  "url": "https://github.com/microsoft/Data-Science-For-Beginners/blob/HEAD/5-Data-Science-In-Cloud/18-Low-Code/README.md",
+  "tipo": "corso",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
@@ -4909,6 +4954,33 @@
   "autore": "Arduino",
   "dove": "github.com/arduino/docs-content",
   "url": "https://github.com/arduino/docs-content/blob/HEAD/content/built-in-examples/02.digital/Button/Button.md",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "gh-docs-content-calibration": {
+  "titolo": "'Calibrate Sensor Input' (documentazione di Arduino)",
+  "autore": "Arduino",
+  "dove": "github.com/arduino/docs-content",
+  "url": "https://github.com/arduino/docs-content/blob/HEAD/content/built-in-examples/03.analog/Calibration/Calibration.md",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "gh-docs-content-digital-pins": {
+  "titolo": "'Digital Pins' (documentazione di Arduino)",
+  "autore": "Arduino",
+  "dove": "github.com/arduino/docs-content",
+  "url": "https://github.com/arduino/docs-content/blob/HEAD/content/learn/02.microcontrollers/01.digital-pins/digital-pins.md",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "gh-docs-content-low-power-wide-area-networks-101": {
+  "titolo": "'LPWAN (Low-Power Wide-Area Networks) 101' (documentazione di Arduino)",
+  "autore": "Arduino",
+  "dove": "github.com/arduino/docs-content",
+  "url": "https://github.com/arduino/docs-content/blob/HEAD/content/learn/05.communication/03.low-power-wide-area-networks-101/low-power-wide-area-networks-101.md",
   "tipo": "documentazione",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -5237,6 +5309,15 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "gh-generative-ai--10-building-low-code-ai-applications": {
+  "titolo": "Building Low Code AI Applications (Generative AI for Beginners)",
+  "autore": "Microsoft",
+  "dove": "github.com/microsoft/generative-ai-for-beginners",
+  "url": "https://github.com/microsoft/generative-ai-for-beginners/blob/HEAD/10-building-low-code-ai-applications/README.md",
+  "tipo": "corso",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "gh-generative-ai--16-open-source-models": {
   "titolo": "Introduction (Generative AI for Beginners)",
   "autore": "Microsoft",
@@ -5260,6 +5341,15 @@
   "autore": "Progetto Godot",
   "dove": "github.com/godotengine/godot-docs",
   "url": "https://github.com/godotengine/godot-docs/blob/HEAD/tutorials/2d/2d_antialiasing.rst",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "gh-godot-docs-class-image": {
+  "titolo": "Image (documentazione di Godot)",
+  "autore": "Progetto Godot",
+  "dove": "github.com/godotengine/godot-docs",
+  "url": "https://github.com/godotengine/godot-docs/blob/HEAD/classes/class_image.rst",
   "tipo": "documentazione",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -5296,6 +5386,15 @@
   "autore": "Progetto Godot",
   "dove": "github.com/godotengine/godot-docs",
   "url": "https://github.com/godotengine/godot-docs/blob/HEAD/tutorials/physics/physics_introduction.rst",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "gh-godot-docs-random-number-generation": {
+  "titolo": "Random number generation (documentazione di Godot)",
+  "autore": "Progetto Godot",
+  "dove": "github.com/godotengine/godot-docs",
+  "url": "https://github.com/godotengine/godot-docs/blob/HEAD/tutorials/math/random_number_generation.rst",
   "tipo": "documentazione",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -5399,6 +5498,24 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "gh-julia-noteworthy-differences": {
+  "titolo": "Noteworthy Differences from other Languages (manuale di Julia)",
+  "autore": "Progetto Julia",
+  "dove": "github.com/JuliaLang/julia",
+  "url": "https://github.com/JuliaLang/julia/blob/HEAD/doc/src/manual/noteworthy-differences.md",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "gh-jupyter-narrative-notebook": {
+  "titolo": "Notebook Narratives (documentazione di Jupyter)",
+  "autore": "Progetto Jupyter",
+  "dove": "github.com/jupyter/jupyter",
+  "url": "https://github.com/jupyter/jupyter/blob/HEAD/docs/source/use/use-cases/narrative-notebook.rst",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "gh-jupyter-what-is-jupyter": {
   "titolo": "What is Jupyter? (documentazione di Jupyter)",
   "autore": "Progetto Jupyter",
@@ -5413,6 +5530,15 @@
   "autore": "JetBrains",
   "dove": "github.com/JetBrains/kotlin-web-site",
   "url": "https://github.com/JetBrains/kotlin-web-site/blob/HEAD/docs/topics/android-overview.md",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "gh-kotlin-web-sit-java-to-kotlin-idioms-strings": {
+  "titolo": "Concatenate strings (documentazione di Kotlin)",
+  "autore": "JetBrains",
+  "dove": "github.com/JetBrains/kotlin-web-site",
+  "url": "https://github.com/JetBrains/kotlin-web-site/blob/HEAD/docs/topics/jvm/java-to-kotlin-idioms-strings.md",
   "tipo": "documentazione",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -5948,6 +6074,15 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "gh-opendsa-staticmainandexceptions": {
+  "titolo": "Static Members, Main Method, and Exception Handling (OpenDSA)",
+  "autore": "Progetto OpenDSA",
+  "dove": "github.com/OpenDSA/OpenDSA",
+  "url": "https://github.com/OpenDSA/OpenDSA/blob/HEAD/RST/en/IntroToSoftwareDesign/StaticMainAndExceptions.rst",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "gh-opendsa-turingextend": {
   "titolo": "Turing Machine Extensions (OpenDSA)",
   "autore": "Progetto OpenDSA",
@@ -6083,6 +6218,15 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "gh-processing-web-electronics": {
+  "titolo": "Electronics (sito di Processing)",
+  "autore": "Processing Foundation",
+  "dove": "github.com/processing/processing-website",
+  "url": "https://github.com/processing/processing-website/blob/HEAD/content/tutorials/text/electronics/index.mdx",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "gh-processing-web-overview": {
   "titolo": "Overview (sito di Processing)",
   "autore": "Processing Foundation",
@@ -6124,6 +6268,15 @@
   "autore": "Microsoft",
   "dove": "github.com/microsoft/pxt-microbit",
   "url": "https://github.com/microsoft/pxt-microbit/blob/HEAD/docs/reference/game/set.md",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "gh-pxt-microbit-v2": {
+  "titolo": "micro:bit v2 (documentazione di MakeCode)",
+  "autore": "Microsoft",
+  "dove": "github.com/microsoft/pxt-microbit",
+  "url": "https://github.com/microsoft/pxt-microbit/blob/HEAD/docs/device/v2.md",
   "tipo": "documentazione",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -6313,6 +6466,15 @@
   "autore": "SchedMD",
   "dove": "github.com/SchedMD/slurm",
   "url": "https://github.com/SchedMD/slurm/blob/HEAD/doc/html/quickstart.shtml",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "gh-smol-course-instruction-datasets": {
+  "titolo": "Generating Instruction Datasets (smol-course)",
+  "autore": "huggingface",
+  "dove": "github.com/huggingface/smol-course",
+  "url": "https://github.com/huggingface/smol-course/blob/HEAD/v1/6_synthetic_datasets/instruction_datasets.md",
   "tipo": "documentazione",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -6533,6 +6695,15 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "gh-web-dev-internationalization": {
+  "titolo": "Internationalization and localization (corsi di web.dev)",
+  "autore": "Google",
+  "dove": "github.com/GoogleChrome/web.dev",
+  "url": "https://github.com/GoogleChrome/web.dev/blob/HEAD/src/site/content/en/learn/forms/internationalization/index.md",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "gh-webgl-fundamen-webgl-fundamentals": {
   "titolo": "WebGL Hello World (WebGL Fundamentals)",
   "autore": "Gregg Tavares",
@@ -6601,6 +6772,15 @@
   "autore": "Progetto Zephyr",
   "dove": "github.com/zephyrproject-rtos/zephyr",
   "url": "https://github.com/zephyrproject-rtos/zephyr/blob/HEAD/doc/services/connectivity/modbus/index.rst",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "gh-zephyr-ota": {
+  "titolo": "Overview (documentazione di Zephyr)",
+  "autore": "Progetto Zephyr",
+  "dove": "github.com/zephyrproject-rtos/zephyr",
+  "url": "https://github.com/zephyrproject-rtos/zephyr/blob/HEAD/doc/services/device_mgmt/ota.rst",
   "tipo": "documentazione",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -23309,6 +23489,15 @@
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "tr-ascesi-fil": {
+  "titolo": "Ascesi",
+  "autore": "Treccani",
+  "dove": "treccani.it, Dizionario di filosofia",
+  "url": "https://www.treccani.it/enciclopedia/ascesi_(Dizionario-di-filosofia)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr-aspasia-eit": {
   "titolo": "Aspasia",
   "autore": "Treccani",
@@ -23714,6 +23903,15 @@
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "tr-buddhismo-eit-45e": {
+  "titolo": "Buddhismo",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia Italiana",
+  "url": "https://www.treccani.it/enciclopedia/buddhismo_res-45eeff7c-87ea-11dc-8e9d-0016357eee51_(Enciclopedia-Italiana)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr-buddhismo-sso": {
   "titolo": "Buddhismo",
   "autore": "Treccani",
@@ -23917,6 +24115,15 @@
   "autore": "Treccani",
   "dove": "treccani.it, Lessico del XXI Secolo",
   "url": "https://www.treccani.it/enciclopedia/carta-d-identita-elettronica_(Lessico-del-XXI-Secolo)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "tr-carta-di-peters-l21": {
+  "titolo": "Peters, carta di",
+  "autore": "Treccani",
+  "dove": "treccani.it, Lessico del XXI Secolo",
+  "url": "https://www.treccani.it/enciclopedia/carta-di-peters_(Lessico-del-XXI-Secolo)/",
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -24686,6 +24893,15 @@
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "tr-demografia-sso": {
+  "titolo": "Demografia",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia delle scienze sociali",
+  "url": "https://www.treccani.it/enciclopedia/demografia_(Enciclopedia-delle-scienze-sociali)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr-deontologia-giornalistica-l21": {
   "titolo": "Deontologia giornalistica",
   "autore": "Treccani",
@@ -24772,6 +24988,15 @@
   "autore": "Treccani",
   "dove": "treccani.it, Enciclopedia Italiana",
   "url": "https://www.treccani.it/enciclopedia/didattica_res-ae888459-9bbe-11e2-9d1b-00271042e8d9_(Enciclopedia-Italiana)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "tr-didattica-rag": {
+  "titolo": "Didattica",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia dei ragazzi",
+  "url": "https://www.treccani.it/enciclopedia/didattica_(Enciclopedia-dei-ragazzi)/",
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -25505,6 +25730,15 @@
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "tr-filosofia-eit-826": {
+  "titolo": "Filosofia",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia Italiana",
+  "url": "https://www.treccani.it/enciclopedia/filosofia_res-8262eb44-87ea-11dc-8e9d-0016357eee51_(Enciclopedia-Italiana)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr-filosofia-fil": {
   "titolo": "Filosofia",
   "autore": "Treccani",
@@ -25819,6 +26053,15 @@
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "pagina aperta il 26/12/2026: la voce esiste e tratta il tema; testo non riletto per intero"
+ },
+ "tr-gesuiti-ds": {
+  "titolo": "Gesuiti",
+  "autore": "Treccani",
+  "dove": "treccani.it, Dizionario di Storia",
+  "url": "https://www.treccani.it/enciclopedia/gesuiti_(Dizionario-di-Storia)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
  "tr-giacinto-scelsi-eit": {
   "titolo": "Scelsi, Giacinto",
@@ -26135,6 +26378,15 @@
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "tr-hasidismo-eit": {
+  "titolo": "Ḥasidismo",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia Italiana",
+  "url": "https://www.treccani.it/enciclopedia/hasidismo_(Enciclopedia-Italiana)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr-heinz-kohut-eit": {
   "titolo": "KOHUT, Heinz",
   "autore": "Treccani",
@@ -26297,6 +26549,15 @@
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "tr-il-pluralismo-religioso-tra-autonomie-litali": {
+  "titolo": "Il pluralismo religioso tra autonomie regionali e sperimentazioni localistiche",
+  "autore": "Treccani",
+  "dove": "treccani.it, L'Italia e le sue Regioni",
+  "url": "https://www.treccani.it/enciclopedia/il-pluralismo-religioso-tra-autonomie-regionali-e-sperimentazioni-localistiche_(L'Italia-e-le-sue-Regioni)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr-il-rinascimento-gli-ingegneri-del-rina-sci": {
   "titolo": "Il rinascimento. gli ingegneri del rinascimento: dalla tecnica alla tecnologia",
   "autore": "Treccani",
@@ -26405,6 +26666,15 @@
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "tr-induismo-eit-a68": {
+  "titolo": "Induismo",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia Italiana",
+  "url": "https://www.treccani.it/enciclopedia/induismo_res-a68800bf-87ea-11dc-8e9d-0016357eee51_(Enciclopedia-Italiana)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr-induismo-nov": {
   "titolo": "Induismo",
   "autore": "Treccani",
@@ -26428,6 +26698,15 @@
   "autore": "Treccani",
   "dove": "treccani.it, Universo del Corpo",
   "url": "https://www.treccani.it/enciclopedia/infanzia_(Universo-del-Corpo)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "tr-infanzia-sso": {
+  "titolo": "Infanzia",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia delle scienze sociali",
+  "url": "https://www.treccani.it/enciclopedia/infanzia_(Enciclopedia-delle-scienze-sociali)/",
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -26914,6 +27193,15 @@
   "autore": "Treccani",
   "dove": "treccani.it, Storia della civiltà europea a cura di Umberto Eco",
   "url": "https://www.treccani.it/enciclopedia/la-condizione-delle-musiche-di-tradizione-orale_(Storia-della-civiltà-europea-a-cura-di-Umberto-Eco)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "tr-la-cultura-dei-monasteri-e-la-letterat-storia": {
+  "titolo": "La cultura dei monasteri e la letteratura monastica",
+  "autore": "Treccani",
+  "dove": "treccani.it, Storia della civiltà europea a cura di Umberto Eco",
+  "url": "https://www.treccani.it/enciclopedia/la-cultura-dei-monasteri-e-la-letteratura-monastica_(Storia-della-civiltà-europea-a-cura-di-Umberto-Eco)/",
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -28709,6 +28997,15 @@
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "tr-postumano-l21": {
+  "titolo": "Postumano",
+  "autore": "Treccani",
+  "dove": "treccani.it, Lessico del XXI Secolo",
+  "url": "https://www.treccani.it/enciclopedia/postumano_(Lessico-del-XXI-Secolo)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr-pragmatica-della-comunicazione-med": {
   "titolo": "Pragmatica della comunicazione",
   "autore": "Treccani",
@@ -29438,6 +29735,15 @@
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "tr-samskara-fil": {
+  "titolo": "Saṃskāra",
+  "autore": "Treccani",
+  "dove": "treccani.it, Dizionario di filosofia",
+  "url": "https://www.treccani.it/enciclopedia/samskara_(Dizionario-di-filosofia)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr-san-colombano-eit": {
   "titolo": "COLOMBANO, san",
   "autore": "Treccani",
@@ -29654,6 +29960,15 @@
   "lingua": "it",
   "controllo": "pagina aperta il 26/12/2026: la voce esiste e tratta il tema; testo non riletto per intero"
  },
+ "tr-scuola-e-lingua-ei": {
+  "titolo": "Scuola e lingua",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia dell'Italiano",
+  "url": "https://www.treccani.it/enciclopedia/scuola-e-lingua_(Enciclopedia-dell'Italiano)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr-scuola-eit-1d4": {
   "titolo": "Scuola",
   "autore": "Treccani",
@@ -29779,6 +30094,15 @@
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "letta in estratto il 27/12/2026: la voce esiste e tratta il tema"
+ },
+ "tr-silenzio-eit": {
+  "titolo": "Silenzio",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia Italiana",
+  "url": "https://www.treccani.it/enciclopedia/silenzio_(Enciclopedia-Italiana)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
  "tr-sintesi-fis": {
   "titolo": "Sintesi",
@@ -30217,6 +30541,15 @@
   "autore": "Treccani",
   "dove": "treccani.it, Dizionario di Storia",
   "url": "https://www.treccani.it/enciclopedia/tanguti_(Dizionario-di-Storia)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "tr-tao-eit": {
+  "titolo": "Tao",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia Italiana",
+  "url": "https://www.treccani.it/enciclopedia/tao_(Enciclopedia-Italiana)/",
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -30724,6 +31057,24 @@
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "letta in estratto il 27/12/2026: la voce esiste e tratta il tema"
+ },
+ "tr-vicino-oriente-antico-conservazione-e-sci": {
+  "titolo": "Vicino oriente antico. conservazione e trasmissione",
+  "autore": "Treccani",
+  "dove": "treccani.it, Storia della Scienza",
+  "url": "https://www.treccani.it/enciclopedia/vicino-oriente-antico-conservazione-e-trasmissione_(Storia-della-Scienza)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "tr-vietnam-eit": {
+  "titolo": "Vietnam",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia Italiana",
+  "url": "https://www.treccani.it/enciclopedia/vietnam_(Enciclopedia-Italiana)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
  "tr-virgilio-eit": {
   "titolo": "Virgilio",

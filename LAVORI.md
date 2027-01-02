@@ -6,7 +6,7 @@ Serve a non fare due volte la stessa cosa. **Chi comincia prenota qui, e pubblic
 
 | Che cosa | Chi | Da quando | Dove (ramo) |
 |---|---|---|---|
-| Fonti che mancano ([#6](https://github.com/pietrofabbri/informatica-knowledge/issues/6)) | Claude, progetto 2b | 02/01/2027 | `main` |
+| Verso dei collegamenti tra discipline ([#1](https://github.com/pietrofabbri/informatica-knowledge/issues/1)) | Claude, progetto 2b | 02/01/2027 | `main` |
 
 Il 26/12/2026 un'altra sessione ha riletto le spiegazioni di informatica (O–U), linguistica, pedagogia e teatro e ha tolto 59 finali a effetto (ramo `cantiere/spiegazioni`, unito). **Si lavora su `main`: quel ramo è allineato e non serve più.**
 
@@ -68,11 +68,11 @@ Per citare una versione precisa e conservarla anche se il repository sparisse.
 
 ### 6. Fonti che mancano — [#6](https://github.com/pietrofabbri/informatica-knowledge/issues/6)
 
-Il 2/1/2027 366 spiegazioni su 13433 non hanno una fonte. Elenchi: `python3 strumenti/fonti_extra.py senza` (conteggi) e `senza psi` (una mappa).
+Il 2/1/2027 313 spiegazioni su 13433 non hanno una fonte. Elenchi: `python3 strumenti/fonti_extra.py senza` (conteggi) e `senza psi` (una mappa).
 
 - **Che cosa fare:** cercare una fonte affidabile, aprirla, aggiungerla. Se smentisce il testo, si corregge il testo.
 - **Attenzione:** meglio nessuna fonte che una che non parla di quel tema.
-- **È finito quando:** ogni voce è stata cercata e `controlli/` elenca quelle rimaste senza.
+- **È finito quando:** ogni voce è stata cercata e `controlli/` elenca quelle rimaste senza. **Primo giro finito il 2/1/2027:** l'elenco è in `controlli/fonti-mancanti-2027-01-02.md`, con i posti dove non si è ancora cercato. Non è più urgente.
 
 ### 7. Verifica periodica — [#7](https://github.com/pietrofabbri/informatica-knowledge/issues/7)
 
@@ -105,7 +105,7 @@ Stima del 28/12/2026 per un modello Claude, in token **scritti**. Base: le spieg
 | Verso dei collegamenti (2610) | 60–100 mila |
 | Profondità di M, T, V e dei rami poveri | 50–80 mila |
 | Archivio con DOI | circa 10 mila |
-| Fonti che mancano (366 il 2/1/2027) | non misurato: dipende da quante si trovano al primo tentativo |
+| Fonti che mancano (313 il 2/1/2027) | non misurato: dipende da quante si trovano al primo tentativo |
 
 ## Non in coda
 

@@ -71,7 +71,7 @@
 - **I8.3** *macOS* — Sotto l'aspetto levigato c'è uno Unix: il terminale capisce quasi tutto quello che capisce Linux. Gira ufficialmente solo sui computer di Apple, e proprio per questo hardware e sistema possono essere cuciti insieme. · 📖 tr-apple-l21
 - **I8.4** *Sistemi mobili (Android, iOS); permessi delle app* — Ogni app chiusa nella sua stanza, che bussa per avere foto, microfono, posizione. Una torcia che chiede i contatti è sospetta. Il primo usa Linux sotto, il secondo un parente di macOS. Le autorizzazioni si possono togliere anche dopo. · 📖 tr:android, tr-ios-l21
 - **I8.5** *Sistemi operativi real-time (FreeRTOS, Zephyr)* — Non il più veloce, il più puntuale: garantisce che il motore riceva il comando entro il tempo stabilito, ogni volta. Sta in pochi kilobyte, dentro lavatrici, droni, strumenti medici. Spesso è libero e si può leggere tutto. · 📖 gh-esp-idf-freertos
-- **I8.6** *Sistemi embedded e firmware* — Il programma che sta dentro la cosa: termostato, freno, tastiera. Nessuno lo vede finché funziona. Molti non si aggiornano mai, e restano in casa collegati alla rete con le falle di dieci anni prima.
+- **I8.6** *Sistemi embedded e firmware* — Il programma che sta dentro la cosa: termostato, freno, tastiera. Nessuno lo vede finché funziona. Molti non si aggiornano mai, e restano in casa collegati alla rete con le falle di dieci anni prima. · 📖 gh-zephyr-ota
 - **I8.7** *Sistemi operativi distribuiti e per il cloud* — Migliaia di macchine trattate come un solo computer: dove gira il lavoro non ti riguarda. Se una muore si riparte altrove. Il vecchio sogno di un sistema unico si è realizzato per un'altra strada, con strati sopra Linux. · 📖 oc12
 
 ## I9 Virtualizzazione e container
