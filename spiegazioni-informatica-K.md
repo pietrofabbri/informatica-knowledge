@@ -84,11 +84,11 @@
 
 ## K9 App mobili
 - **K9.1** *App native, ibride, web app progressive* — Fatta per quel telefono, o una pagina in una cornice, o un sito che si installa e funziona anche senza rete. La terza non passa dal negozio e costa meno; la prima arriva ovunque nell'apparecchio. Dipende da che cosa deve toccare. · 📖 oc11
-- **K9.2** *Sviluppo Android (Kotlin, Java)* — Kotlin è la strada consigliata, l'interfaccia si descrive e si aggiorna da sola. I telefoni sono migliaia di modelli, alcuni vecchi e lenti. Provare su uno da cento euro insegna più del simulatore.
-- **K9.3** *Sviluppo iOS (Swift)* — Serve un Mac, e un abbonamento per pubblicare. Pochi modelli, quindi meno sorprese. Swift è svelto e severo sui valori mancanti. Le regole estetiche della casa sono scritte, e a chi usa il telefono si sente se le ignori.
+- **K9.2** *Sviluppo Android (Kotlin, Java)* — Kotlin è la strada consigliata, l'interfaccia si descrive e si aggiorna da sola. I telefoni sono migliaia di modelli, alcuni vecchi e lenti. Provare su uno da cento euro insegna più del simulatore. · 📖 gh-kotlin-web-sit-android-overview, osx-ics-11-1
+- **K9.3** *Sviluppo iOS (Swift)* — Serve un Mac, e un abbonamento per pubblicare. Pochi modelli, quindi meno sorprese. Swift è svelto e severo sui valori mancanti. Le regole estetiche della casa sono scritte, e a chi usa il telefono si sente se le ignori. · 📖 osx-ics-11-1
 - **K9.4** *Framework multipiattaforma (Flutter, React Native)* — Si scrive una volta e gira su entrambi. Uno disegna ogni punto da sé, uguale dappertutto; l'altro usa i pezzi del sistema. Si risparmia molto, tranne quando serve proprio la cosa speciale di un telefono solo. · 📖 oc11
 - **K9.5** *Progettare per schermi piccoli e sensori* — Un pollice copre 9 millimetri e in alto non arriva. Una mano sola, sull'autobus, con il sole. Quindi una cosa per schermata, bottoni larghi, in basso quelli importanti. La posizione e la fotocamera evitano di scrivere, se le si chiede con garbo. · 📖 oc11
-- **K9.6** *Pubblicazione negli store e permessi* — Qualcuno controlla e può dire no. Foto, descrizione, una dichiarazione su che dati si raccolgono: deve essere vera. Trattengono una parte dei pagamenti, tema di processi in mezzo mondo. Poi arrivano i commenti, e non sono teneri.
+- **K9.6** *Pubblicazione negli store e permessi* — Qualcuno controlla e può dire no. Foto, descrizione, una dichiarazione su che dati si raccolgono: deve essere vera. Trattengono una parte dei pagamenti, tema di processi in mezzo mondo. Poi arrivano i commenti, e non sono teneri. · 📖 tr-app-store-l21
 
 ## K10 Web semantico e linked data
 - **K10.1** *Dati strutturati nelle pagine (schema.org, JSON-LD)* — «Questa è una ricetta, quaranta minuti, quattro persone», scritto in modo che lo capisca anche una macchina. Nella ricerca compare con foto e tempi. Un blocchetto di JSON in fondo alla pagina, e deve dire il vero. · 📖 w3crdf

@@ -11,7 +11,7 @@ Collegare informatica, logica, linguistica, greco e latino, sanscrito e pali, li
 
 | Disciplina | Codice | Stato | Dove |
 |---|---|---|---|
-| Informatica | `inf` | attiva, v0.41.0, 2476 nodi | cartella principale, `mappa-informatica.md` |
+| Informatica | `inf` | attiva, v0.42.0, 2476 nodi | cartella principale, `mappa-informatica.md` |
 | Logica | `log` | attiva, v0.4.0, 1047 nodi, da rivedere | `logica/`, `logica/mappa-logica.md` |
 | Linguistica | `lin` | attiva, v0.4.0, 905 nodi, da rivedere | `linguistica/`, `linguistica/mappa-linguistica.md` |
 | Greco e latino | `cla` | attiva, v0.4.0, 583 nodi, da rivedere | `classica/`, `classica/mappa-classica.md` |
