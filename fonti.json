@@ -4788,7 +4788,7 @@
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
  "gh-cs249r-book-02-system-paradigms": {
-  "titolo": "System Paradigms #sec-ml-systems (Machine Learning Systems)",
+  "titolo": "System Paradigms (Machine Learning Systems)",
   "autore": "Reddi e altri",
   "dove": "github.com/harvard-edge/cs249r_book",
   "url": "https://github.com/harvard-edge/cs249r_book/blob/HEAD/books/vol1/02_system_paradigms/02_system_paradigms.qmd",
@@ -4797,7 +4797,7 @@
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
  "gh-cs249r-book-05-nn-computation": {
-  "titolo": "Neural Computation #sec-neural-computation (Machine Learning Systems)",
+  "titolo": "Neural Computation (Machine Learning Systems)",
   "autore": "Reddi e altri",
   "dove": "github.com/harvard-edge/cs249r_book",
   "url": "https://github.com/harvard-edge/cs249r_book/blob/HEAD/books/vol1/05_nn_computation/05_nn_computation.qmd",
@@ -4806,7 +4806,7 @@
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
  "gh-cs249r-book-07-fault-tolerance": {
-  "titolo": "Fault Tolerance #sec-fault-tolerance-reliability (Machine Learning Systems)",
+  "titolo": "Fault Tolerance (Machine Learning Systems)",
   "autore": "Reddi e altri",
   "dove": "github.com/harvard-edge/cs249r_book",
   "url": "https://github.com/harvard-edge/cs249r_book/blob/HEAD/books/vol2/07_fault_tolerance/07_fault_tolerance.qmd",
@@ -4815,7 +4815,7 @@
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
  "gh-cs249r-book-11-hw-acceleration": {
-  "titolo": "Hardware Acceleration #sec-hardware-acceleration (Machine Learning Systems)",
+  "titolo": "Hardware Acceleration (Machine Learning Systems)",
   "autore": "Reddi e altri",
   "dove": "github.com/harvard-edge/cs249r_book",
   "url": "https://github.com/harvard-edge/cs249r_book/blob/HEAD/books/vol1/11_hw_acceleration/11_hw_acceleration.qmd",
@@ -4824,7 +4824,7 @@
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
  "gh-cs249r-book-15-sustainable-ai": {
-  "titolo": "Sustainable AI #sec-sustainable-ai (Machine Learning Systems)",
+  "titolo": "Sustainable AI (Machine Learning Systems)",
   "autore": "Reddi e altri",
   "dove": "github.com/harvard-edge/cs249r_book",
   "url": "https://github.com/harvard-edge/cs249r_book/blob/HEAD/books/vol2/15_sustainable_ai/15_sustainable_ai.qmd",
@@ -4833,7 +4833,7 @@
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
  "gh-cs249r-book-reliability": {
-  "titolo": "Reliability Foundations #sec-appdx-reliability-foundations (Machine Learning Systems)",
+  "titolo": "Reliability Foundations (Machine Learning Systems)",
   "autore": "Reddi e altri",
   "dove": "github.com/harvard-edge/cs249r_book",
   "url": "https://github.com/harvard-edge/cs249r_book/blob/HEAD/books/vol2/backmatter/appendix/reliability.qmd",
@@ -4842,7 +4842,7 @@
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
  "gh-cs249r-book-systems": {
-  "titolo": "Distributed State Foundations #sec-vol3-appendix-systems (Machine Learning Systems)",
+  "titolo": "Distributed State Foundations (Machine Learning Systems)",
   "autore": "Reddi e altri",
   "dove": "github.com/harvard-edge/cs249r_book",
   "url": "https://github.com/harvard-edge/cs249r_book/blob/HEAD/books/vol3/backmatter/appendix/systems.qmd",
@@ -5364,7 +5364,7 @@
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
  "gh-jekyll-introduction-to-stylometry-with-pyth": {
-  "titolo": "| (Programming Historian)",
+  "titolo": "Introduction to stylometry with Python (Programming Historian)",
   "autore": "Programming Historian",
   "dove": "github.com/programminghistorian/jekyll",
   "url": "https://github.com/programminghistorian/jekyll/blob/HEAD/en/lessons/introduction-to-stylometry-with-python.md",
@@ -6165,7 +6165,7 @@
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
  "gh-r4ds-data-visualize": {
-  "titolo": "Data visualization #sec-data-visualization (R for Data Science)",
+  "titolo": "Data visualization (R for Data Science)",
   "autore": "Wickham, Çetinkaya-Rundel, Grolemund",
   "dove": "github.com/hadley/r4ds",
   "url": "https://github.com/hadley/r4ds/blob/HEAD/data-visualize.qmd",
@@ -6174,7 +6174,7 @@
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
  "gh-r4ds-joins": {
-  "titolo": "Joins #sec-joins (R for Data Science)",
+  "titolo": "Joins (R for Data Science)",
   "autore": "Wickham, Çetinkaya-Rundel, Grolemund",
   "dove": "github.com/hadley/r4ds",
   "url": "https://github.com/hadley/r4ds/blob/HEAD/joins.qmd",
@@ -10194,6 +10194,15 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
  },
+ "pm-12699143": {
+  "titolo": "Auditory feedback and memory for music performance: sound evidence for an encoding effect",
+  "autore": "Finney e altri",
+  "dove": "Mem Cognit, 2003",
+  "url": "https://doi.org/10.3758/bf03196082",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
  "pm-12907229": {
   "titolo": "Development as a dynamic system",
   "autore": "Smith e altri",
@@ -10217,6 +10226,15 @@
   "autore": "Faulkner",
   "dove": "Behav Res Methods Instrum Comput, 2003",
   "url": "https://doi.org/10.3758/bf03195514",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
+ "pm-14998740": {
+  "titolo": "Cognitive defusion and self-relevant negative thoughts: examining the impact of a ninety year old technique",
+  "autore": "Masuda e altri",
+  "dove": "Behav Res Ther, 2004",
+  "url": "https://doi.org/10.1016/j.brat.2003.10.008",
   "tipo": "articolo",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
@@ -10253,6 +10271,24 @@
   "autore": "Chandran e altri",
   "dove": "Indian J Physiol Pharmacol, 2004",
   "url": "https://pubmed.ncbi.nlm.nih.gov/15521565/",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
+ "pm-15635400": {
+  "titolo": "Linguistic perception: neural processing of a whistled language",
+  "autore": "Carreiras e altri",
+  "dove": "Nature, 2005",
+  "url": "https://doi.org/10.1038/433031a",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
+ "pm-15658715": {
+  "titolo": "Rapid adaptation to foreign-accented English",
+  "autore": "Clarke e altri",
+  "dove": "J Acoust Soc Am, 2004",
+  "url": "https://doi.org/10.1121/1.1815131",
   "tipo": "articolo",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
@@ -10311,6 +10347,15 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
  },
+ "pm-16472309": {
+  "titolo": "Infants show a facilitation effect for native language phonetic perception between 6 and 12 months",
+  "autore": "Kuhl e altri",
+  "dove": "Dev Sci, 2006",
+  "url": "https://doi.org/10.1111/j.1467-7687.2006.00468.x",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
  "pm-16481605": {
   "titolo": "Toward meaningful learning in undergraduate medical education using concept maps in a PBL pathophysiology course",
   "autore": "Rendas e altri",
@@ -10365,6 +10410,15 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
  },
+ "pm-17238245": {
+  "titolo": "Similarity by compression",
+  "autore": "Melville e altri",
+  "dove": "J Chem Inf Model, 2007",
+  "url": "https://doi.org/10.1021/ci600384z",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
  "pm-17331789": {
   "titolo": "Can synaesthesia research inform cognitive science?",
   "autore": "Cohen-Kadosh e altri",
@@ -10379,6 +10433,15 @@
   "autore": "Kazdin",
   "dove": "Annu Rev Clin Psychol, 2007",
   "url": "https://doi.org/10.1146/annurev.clinpsy.3.022806.091432",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
+ "pm-17746875": {
+  "titolo": "Intelligent tutoring systems",
+  "autore": "Anderson e altri",
+  "dove": "Science, 1985",
+  "url": "https://doi.org/10.1126/science.228.4698.456",
   "tipo": "articolo",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
@@ -10437,11 +10500,29 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
  },
+ "pm-18667697": {
+  "titolo": "Cumulative cultural evolution in the laboratory: an experimental approach to the origins of structure in human language",
+  "autore": "Kirby e altri",
+  "dove": "Proc Natl Acad Sci U S A, 2008",
+  "url": "https://doi.org/10.1073/pnas.0707835105",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
  "pm-18760567": {
   "titolo": "A comparison of the social competence of children with moderate intellectual disability in inclusive versus segregated school settings",
   "autore": "Hardiman e altri",
   "dove": "Res Dev Disabil, 2009",
   "url": "https://doi.org/10.1016/j.ridd.2008.07.006",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
+ "pm-18851419": {
+  "titolo": "Price of anarchy in transportation networks: efficiency and optimality control",
+  "autore": "Youn e altri",
+  "dove": "Phys Rev Lett, 2008",
+  "url": "https://doi.org/10.1103/PhysRevLett.101.128701",
   "tipo": "articolo",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
@@ -10500,6 +10581,15 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
  },
+ "pm-19413429": {
+  "titolo": "Parental involvement in middle school: a meta-analytic assessment of the strategies that promote achievement",
+  "autore": "Hill e altri",
+  "dove": "Dev Psychol, 2009",
+  "url": "https://doi.org/10.1037/a0015362",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
  "pm-19575608": {
   "titolo": "A bridge over troubled water: reconsolidation as a link between cognitive and neuroscientific memory research traditions",
   "autore": "Hardt e altri",
@@ -10523,6 +10613,15 @@
   "autore": "Grusec",
   "dove": "Annu Rev Psychol, 2011",
   "url": "https://doi.org/10.1146/annurev.psych.121208.131650",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
+ "pm-21080041": {
+  "titolo": "Youth perspectives on street outreach workers: results from a community-based survey",
+  "autore": "Pollack e altri",
+  "dove": "J Community Health, 2011",
+  "url": "https://doi.org/10.1007/s10900-010-9329-3",
   "tipo": "articolo",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
@@ -10667,6 +10766,33 @@
   "autore": "Bjork e altri",
   "dove": "Annu Rev Psychol, 2013",
   "url": "https://doi.org/10.1146/annurev-psych-113011-143823",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
+ "pm-23202675": {
+  "titolo": "Risky play and children's safety: balancing priorities for optimal child development",
+  "autore": "Brussoni e altri",
+  "dove": "Int J Environ Res Public Health, 2012",
+  "url": "https://doi.org/10.3390/ijerph9093134",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
+ "pm-23336275": {
+  "titolo": "[Review of centennial development of Qigong]",
+  "autore": "Huang e altri",
+  "dove": "Zhonghua Yi Shi Za Zhi, 2012",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/23336275/",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
+ "pm-23440614": {
+  "titolo": "Sudarshan kriya yoga: Breathing for health",
+  "autore": "Zope e altri",
+  "dove": "Int J Yoga, 2013",
+  "url": "https://doi.org/10.4103/0973-6131.105935",
   "tipo": "articolo",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
@@ -10869,11 +10995,29 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
  },
+ "pm-24986855": {
+  "titolo": "Deliberate practice and performance in music, games, sports, education, and professions: a meta-analysis",
+  "autore": "Macnamara e altri",
+  "dove": "Psychol Sci, 2014",
+  "url": "https://doi.org/10.1177/0956797614535810",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
  "pm-25024459": {
   "titolo": "Psychosocial care and the role of clinical psychologists in palliative care",
   "autore": "Fan e altri",
   "dove": "Am J Hosp Palliat Care, 2015",
   "url": "https://doi.org/10.1177/1049909114543492",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
+ "pm-25119233": {
+  "titolo": "Limits on fundamental limits to computation",
+  "autore": "Markov",
+  "dove": "Nature, 2014",
+  "url": "https://doi.org/10.1038/nature13570",
   "tipo": "articolo",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
@@ -11265,6 +11409,24 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
  },
+ "pm-27194598": {
+  "titolo": "A Special Font for People with Dyslexia: Does it Work and, if so, why?",
+  "autore": "Marinus e altri",
+  "dove": "Dyslexia, 2016",
+  "url": "https://doi.org/10.1002/dys.1527",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
+ "pm-27300884": {
+  "titolo": "Order-to-chaos transition in the hardness of random Boolean satisfiability problems",
+  "autore": "Varga e altri",
+  "dove": "Phys Rev E, 2016",
+  "url": "https://doi.org/10.1103/PhysRevE.93.052211",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
  "pm-27366205": {
   "titolo": "Do school teachers and primary contacts in residential youth care institutions recognize mental health problems in adolescents?",
   "autore": "Undheim e altri",
@@ -11306,6 +11468,15 @@
   "autore": "Logan e altri",
   "dove": "J Urban Aff, 2016",
   "url": "https://doi.org/10.1111/juaf.12246",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
+ "pm-27648988": {
+  "titolo": "Learning from Errors",
+  "autore": "Metcalfe",
+  "dove": "Annu Rev Psychol, 2017",
+  "url": "https://doi.org/10.1146/annurev-psych-010416-044022",
   "tipo": "articolo",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
@@ -11445,6 +11616,15 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
  },
+ "pm-28395037": {
+  "titolo": "Moral Panic and Social Justice: A Guide for Analyzing Social Problems",
+  "autore": "Eversman e altri",
+  "dove": "Soc Work, 2017",
+  "url": "https://doi.org/10.1093/sw/sww068",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
  "pm-28485886": {
   "titolo": "False confessions",
   "autore": "Kassin",
@@ -11468,6 +11648,24 @@
   "autore": "Panadero",
   "dove": "Front Psychol, 2017",
   "url": "https://doi.org/10.3389/fpsyg.2017.00422",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
+ "pm-28512308": {
+  "titolo": "Quantum key distribution with hacking countermeasures and long term field trial",
+  "autore": "Dixon e altri",
+  "dove": "Sci Rep, 2017",
+  "url": "https://doi.org/10.1038/s41598-017-01884-0",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
+ "pm-28524358": {
+  "titolo": "Kripalu Yoga for Military Veterans With PTSD: A Randomized Trial",
+  "autore": "Reinhardt e altri",
+  "dove": "J Clin Psychol, 2018",
+  "url": "https://doi.org/10.1002/jclp.22483",
   "tipo": "articolo",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
@@ -11522,6 +11720,15 @@
   "autore": "Mesagno e altri",
   "dove": "Curr Opin Psychol, 2017",
   "url": "https://doi.org/10.1016/j.copsyc.2017.05.015",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
+ "pm-28905917": {
+  "titolo": "Quantum machine learning",
+  "autore": "Biamonte e altri",
+  "dove": "Nature, 2017",
+  "url": "https://doi.org/10.1038/nature23474",
   "tipo": "articolo",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
@@ -11697,6 +11904,15 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
  },
+ "pm-29450080": {
+  "titolo": "Residential schools and the effects on Indigenous health and well-being in Canada-a scoping review",
+  "autore": "Wilk e altri",
+  "dove": "Public Health Rev, 2017",
+  "url": "https://doi.org/10.1186/s40985-017-0055-6",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
  "pm-29485384": {
   "titolo": "Academic interventions for academic procrastination: A review of the literature",
   "autore": "Zacks e altri",
@@ -11819,6 +12035,15 @@
   "autore": "Zaccaro e altri",
   "dove": "Front Hum Neurosci, 2018",
   "url": "https://doi.org/10.3389/fnhum.2018.00353",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
+ "pm-30261056": {
+  "titolo": "The effectiveness of Realistic Mathematics Education approach: The role of mathematical representation as mediator between mathematical belief and problem solving",
+  "autore": "Yuanita e altri",
+  "dove": "PLoS One, 2018",
+  "url": "https://doi.org/10.1371/journal.pone.0204847",
   "tipo": "articolo",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
@@ -12102,6 +12327,15 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
  },
+ "pm-31445278": {
+  "titolo": "Eye-tracking retrospective think-aloud as a novel approach for a usability evaluation",
+  "autore": "Cho e altri",
+  "dove": "Int J Med Inform, 2019",
+  "url": "https://doi.org/10.1016/j.ijmedinf.2019.07.010",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
  "pm-31454589": {
   "titolo": "Adverse childhood experiences and associated health outcomes: A systematic review and meta-analysis",
   "autore": "Petruccelli e altri",
@@ -12255,11 +12489,29 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
  },
+ "pm-32192390": {
+  "titolo": "Rapid adaptation to fully intelligible nonnative-accented speech reduces listening effort",
+  "autore": "Brown e altri",
+  "dove": "Q J Exp Psychol (Hove), 2020",
+  "url": "https://doi.org/10.1177/1747021820916726",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
  "pm-32196399": {
   "titolo": "Compassion focused therapy: a systematic review of its effectiveness and acceptability in clinical populations",
   "autore": "Craig e altri",
   "dove": "Expert Rev Neurother, 2020",
   "url": "https://doi.org/10.1080/14737175.2020.1746184",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
+ "pm-32231270": {
+  "titolo": "Memory devices and applications for in-memory computing",
+  "autore": "Sebastian e altri",
+  "dove": "Nat Nanotechnol, 2020",
+  "url": "https://doi.org/10.1038/s41565-020-0655-z",
   "tipo": "articolo",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
@@ -12413,6 +12665,15 @@
   "autore": "Schlichthorst e altri",
   "dove": "Int J Ment Health Syst, 2020",
   "url": "https://doi.org/10.1186/s13033-020-00396-1",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
+ "pm-32843107": {
+  "titolo": "Origins of music in credible signaling",
+  "autore": "Mehr e altri",
+  "dove": "Behav Brain Sci, 2020",
+  "url": "https://doi.org/10.1017/S0140525X20000345",
   "tipo": "articolo",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
@@ -12651,6 +12912,15 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
  },
+ "pm-33573307": {
+  "titolo": "Quantum Hacking on an Integrated Continuous-Variable Quantum Key Distribution System via Power Analysis",
+  "autore": "Zheng e altri",
+  "dove": "Entropy (Basel), 2021",
+  "url": "https://doi.org/10.3390/e23020176",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
  "pm-33581775": {
   "titolo": "How leisure activities affect health: a narrative review and multi-level theoretical framework of mechanisms of action",
   "autore": "Fancourt e altri",
@@ -12804,6 +13074,15 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
  },
+ "pm-34013086": {
+  "titolo": "A meta-analysis of Geogebra software decade of assisted mathematics learning: what to learn and where to go?",
+  "autore": "Juandi e altri",
+  "dove": "Heliyon, 2021",
+  "url": "https://doi.org/10.1016/j.heliyon.2021.e06953",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
  "pm-34025522": {
   "titolo": "Cross-Cultural Analysis of Spiritual Bypass: A Comparison Between Spain and Honduras",
   "autore": "Motiño e altri",
@@ -12836,6 +13115,24 @@
   "autore": "Frampton e altri",
   "dove": "Perspect Behav Sci, 2021",
   "url": "https://doi.org/10.1007/s40614-021-00292-0",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
+ "pm-34128894": {
+  "titolo": "The effect of three-circle post standing (Zhanzhuang) qigong on the physical and psychological well-being of college students: A randomized controlled trial",
+  "autore": "Lyu e altri",
+  "dove": "Medicine (Baltimore), 2021",
+  "url": "https://doi.org/10.1097/MD.0000000000026368",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
+ "pm-34152185": {
+  "titolo": "Measurement-Based Variational Quantum Eigensolver",
+  "autore": "Ferguson e altri",
+  "dove": "Phys Rev Lett, 2021",
+  "url": "https://doi.org/10.1103/PhysRevLett.126.220501",
   "tipo": "articolo",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
@@ -12890,6 +13187,15 @@
   "autore": "Powietrzynska e altri",
   "dove": "Cult Stud Sci Educ, 2021",
   "url": "https://doi.org/10.1007/s11422-021-10035-x",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
+ "pm-34260998": {
+  "titolo": "Conscious dance: Perceived benefits and psychological well-being of participants",
+  "autore": "Laird e altri",
+  "dove": "Complement Ther Clin Pract, 2021",
+  "url": "https://doi.org/10.1016/j.ctcp.2021.101440",
   "tipo": "articolo",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
@@ -12984,6 +13290,15 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
  },
+ "pm-34744830": {
+  "titolo": "The Effect of Yijinjing on the Cognitive Function of Patients With Chronic Schizophrenia",
+  "autore": "Gao e altri",
+  "dove": "Front Psychiatry, 2021",
+  "url": "https://doi.org/10.3389/fpsyt.2021.739364",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
  "pm-34769951": {
   "titolo": "Hospital School Program: The Right to Education for Long-Term Care Children",
   "autore": "Caggiano e altri",
@@ -13007,6 +13322,15 @@
   "autore": "Li e altri",
   "dove": "Sci Educ (Dordr), 2023",
   "url": "https://doi.org/10.1007/s11191-021-00288-x",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
+ "pm-34810255": {
+  "titolo": "Gender stereotypes about interests start early and cause gender disparities in computer science and engineering",
+  "autore": "Master e altri",
+  "dove": "Proc Natl Acad Sci U S A, 2021",
+  "url": "https://doi.org/10.1073/pnas.2100030118",
   "tipo": "articolo",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
@@ -13061,6 +13385,15 @@
   "autore": "Biller e altri",
   "dove": "Sleep Med Rev, 2022",
   "url": "https://doi.org/10.1016/j.smrv.2021.101582",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
+ "pm-34969837": {
+  "titolo": "Deepfake detection by human crowds, machines, and machine-informed crowds",
+  "autore": "Groh e altri",
+  "dove": "Proc Natl Acad Sci U S A, 2022",
+  "url": "https://doi.org/10.1073/pnas.2110013119",
   "tipo": "articolo",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
@@ -13218,6 +13551,15 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
  },
+ "pm-35817100": {
+  "titolo": "A review of omics-based PFAS exposure studies reveals common biochemical response pathways",
+  "autore": "Beale e altri",
+  "dove": "Sci Total Environ, 2022",
+  "url": "https://doi.org/10.1016/j.scitotenv.2022.157255",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
  "pm-35820992": {
   "titolo": "Effectiveness and cost-effectiveness of universal school-based mindfulness training compared with normal school provision in reducing risk of mental health problems and promoting well-being in adolescence: the MYRIAD cluster randomised controlled trial",
   "autore": "Kuyken e altri",
@@ -13245,6 +13587,15 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
  },
+ "pm-35980732": {
+  "titolo": "System Usability Scale Benchmarking for Digital Health Apps: Meta-analysis",
+  "autore": "Hyzy e altri",
+  "dove": "JMIR Mhealth Uhealth, 2022",
+  "url": "https://doi.org/10.2196/37290",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
  "pm-35991709": {
   "titolo": "Writing Instruction Improves Students' Writing Skills Differentially Depending on Focal Instruction and Children: A Meta-Analysis for Primary Grade Students",
   "autore": "Kim e altri",
@@ -13259,6 +13610,15 @@
   "autore": "Monroy e altri",
   "dove": "Perspect Psychol Sci, 2023",
   "url": "https://doi.org/10.1177/17456916221094856",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
+ "pm-36002485": {
+  "titolo": "Quantum error correction with silicon spin qubits",
+  "autore": "Takeda e altri",
+  "dove": "Nature, 2022",
+  "url": "https://doi.org/10.1038/s41586-022-04986-6",
   "tipo": "articolo",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
@@ -13335,6 +13695,15 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
  },
+ "pm-36315005": {
+  "titolo": "Efficient Probabilistic Computing with Stochastic Perovskite Nickelates",
+  "autore": "Park e altri",
+  "dove": "Nano Lett, 2022",
+  "url": "https://doi.org/10.1021/acs.nanolett.2c03223",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
  "pm-36325301": {
   "titolo": "I Doubt It Is Safe: A Meta-analysis of Self-reported Intolerance of Uncertainty and Threat Extinction Training",
   "autore": "Morriss e altri",
@@ -13407,6 +13776,15 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
  },
+ "pm-36576932": {
+  "titolo": "Value-added scores show limited stability over time in primary school",
+  "autore": "Emslander e altri",
+  "dove": "PLoS One, 2022",
+  "url": "https://doi.org/10.1371/journal.pone.0279255",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
  "pm-36641833": {
   "titolo": "Nostalgia: An impactful social emotion",
   "autore": "Juhl e altri",
@@ -13470,6 +13848,15 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
  },
+ "pm-36872944": {
+  "titolo": "A review of memristor: material and structure design, device performance, applications and prospects",
+  "autore": "Xiao e altri",
+  "dove": "Sci Technol Adv Mater, 2023",
+  "url": "https://doi.org/10.1080/14686996.2022.2162323",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
  "pm-36923139": {
   "titolo": "New insights into the behavioral structure of Pikler educators: An application of T-pattern detection and analysis with THEME",
   "autore": "Belza e altri",
@@ -13524,6 +13911,15 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
  },
+ "pm-37146601": {
+  "titolo": "Machine learning for observational cosmology",
+  "autore": "Moriwaki e altri",
+  "dove": "Rep Prog Phys, 2023",
+  "url": "https://doi.org/10.1088/1361-6633/acd2ea",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
  "pm-37166937": {
   "titolo": "Chairwork in individual psychotherapy: Meta-analyses of intervention effects",
   "autore": "Pascual-Leone e altri",
@@ -13569,11 +13965,29 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
  },
+ "pm-37299766": {
+  "titolo": "Formulating Cybersecurity Requirements for Autonomous Ships Using the SQUARE Methodology",
+  "autore": "Yoo e altri",
+  "dove": "Sensors (Basel), 2023",
+  "url": "https://doi.org/10.3390/s23115033",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
  "pm-37301568": {
   "titolo": "Increased relaxation, less boredom, and a faster passage of time during a period of silence in the forest",
   "autore": "Pfeifer e altri",
   "dove": "Prog Brain Res, 2023",
   "url": "https://doi.org/10.1016/bs.pbr.2022.12.010",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
+ "pm-37333593": {
+  "titolo": "Do toddlers' levels of cortisol and the perceptions of parents and professional caregivers tell the same story about transition from home to childcare? A mixed method study",
+  "autore": "Drugli e altri",
+  "dove": "Front Psychol, 2023",
+  "url": "https://doi.org/10.3389/fpsyg.2023.1165788",
   "tipo": "articolo",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
@@ -13619,6 +14033,15 @@
   "autore": "Cipriano e altri",
   "dove": "Child Dev, 2023",
   "url": "https://doi.org/10.1111/cdev.13968",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
+ "pm-37463426": {
+  "titolo": "Preliminary Analysis of Simple Novelty Search",
+  "autore": "Wiegand",
+  "dove": "Evol Comput, 2024",
+  "url": "https://doi.org/10.1162/evco_a_00340",
   "tipo": "articolo",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
@@ -13695,6 +14118,15 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
  },
+ "pm-37849478": {
+  "titolo": "Teaching programming and computational thinking in early childhood education: a case study of content knowledge and pedagogical knowledge",
+  "autore": "Zeng e altri",
+  "dove": "Front Psychol, 2023",
+  "url": "https://doi.org/10.3389/fpsyg.2023.1252718",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
  "pm-37876838": {
   "titolo": "Examining the effectiveness of gamification as a tool promoting teaching and learning in educational settings: a meta-analysis",
   "autore": "Li e altri",
@@ -13745,6 +14177,15 @@
   "autore": "Powell e altri",
   "dove": "Soc Sci Med, 2024",
   "url": "https://doi.org/10.1016/j.socscimed.2023.116472",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
+ "pm-38141692": {
+  "titolo": "A review of psychological and neuroscientific research on musical groove",
+  "autore": "Etani e altri",
+  "dove": "Neurosci Biobehav Rev, 2024",
+  "url": "https://doi.org/10.1016/j.neubiorev.2023.105522",
   "tipo": "articolo",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
@@ -13866,6 +14307,15 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
  },
+ "pm-38481844": {
+  "titolo": "Prevalence and risk factors of musculoskeletal injuries in modern and contemporary dancers: a systematic review and meta-analysis",
+  "autore": "Sun e altri",
+  "dove": "Front Public Health, 2024",
+  "url": "https://doi.org/10.3389/fpubh.2024.1325536",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
  "pm-38527391": {
   "titolo": "Academic dishonesty in university nursing students: A scoping review",
   "autore": "He e altri",
@@ -13911,6 +14361,15 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
  },
+ "pm-38668191": {
+  "titolo": "Exploring Types of Photonic Neural Networks for Imaging and Computing-A Review",
+  "autore": "Khonina e altri",
+  "dove": "Nanomaterials (Basel), 2024",
+  "url": "https://doi.org/10.3390/nano14080697",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
  "pm-38679934": {
   "titolo": "The 'curse of knowledge': when medical expertise can sometimes be a liability",
   "autore": "Kapur",
@@ -13934,6 +14393,15 @@
   "autore": "Santos e altri",
   "dove": "Front Public Health, 2024",
   "url": "https://doi.org/10.3389/fpubh.2024.1334880",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
+ "pm-38763572": {
+  "titolo": "Effect of Eutony, Holistic Gymnastics and Pilates on hamstring flexibility and back pain in pre-adolescent girls: Randomized clinical trial",
+  "autore": "Niaradi e altri",
+  "dove": "J Bodyw Mov Ther, 2024",
+  "url": "https://doi.org/10.1016/j.jbmt.2024.01.017",
   "tipo": "articolo",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
@@ -13992,6 +14460,15 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
  },
+ "pm-39102165": {
+  "titolo": "Does authentic assessment undermine authentic learning?",
+  "autore": "Hatala e altri",
+  "dove": "Adv Health Sci Educ Theory Pract, 2024",
+  "url": "https://doi.org/10.1007/s10459-024-10361-z",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
  "pm-39194191": {
   "titolo": "Image perception and reception in wordless picture books: Eye movements of children with intellectual disabilities",
   "autore": "Sarimski e altri",
@@ -14006,6 +14483,15 @@
   "autore": "Jamey e altri",
   "dove": "Cognition, 2024",
   "url": "https://doi.org/10.1016/j.cognition.2024.105913",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
+ "pm-39223110": {
+  "titolo": "Human detection of political speech deepfakes across transcripts, audio, and video",
+  "autore": "Groh e altri",
+  "dove": "Nat Commun, 2024",
+  "url": "https://doi.org/10.1038/s41467-024-51998-z",
   "tipo": "articolo",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
@@ -14046,11 +14532,29 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
  },
+ "pm-39601530": {
+  "titolo": "The Intergenerational Legacy of Indian Residential Schools",
+  "autore": "Jones",
+  "dove": "Demography, 2024",
+  "url": "https://doi.org/10.1215/00703370-11679677",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
  "pm-39624337": {
   "titolo": "Effectiveness of narrative therapy for depressive symptoms in adults with somatic disorders: A systematic review and meta-analysis",
   "autore": "Hu e altri",
   "dove": "Int J Clin Health Psychol, 2024",
   "url": "https://doi.org/10.1016/j.ijchp.2024.100520",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
+ "pm-39686503": {
+  "titolo": "The impact of the \"treasure game\" on geometric thinking and post-learning mood in first-grade children",
+  "autore": "Chikha e altri",
+  "dove": "Medicine (Baltimore), 2024",
+  "url": "https://doi.org/10.1097/MD.0000000000040695",
   "tipo": "articolo",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
@@ -14091,11 +14595,29 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
  },
+ "pm-40001769": {
+  "titolo": "Therapeutic Interventions for Music Performance Anxiety: A Systematic Review and Narrative Synthesis",
+  "autore": "Kinney e altri",
+  "dove": "Behav Sci (Basel), 2025",
+  "url": "https://doi.org/10.3390/bs15020138",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
  "pm-40026988": {
   "titolo": "Digital Detox Strategies and Mental Health: A Comprehensive Scoping Review of Why, Where, and How",
   "autore": "Setia e altri",
   "dove": "Cureus, 2025",
   "url": "https://doi.org/10.7759/cureus.78250",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
+ "pm-40031136": {
+  "titolo": "Earworms as 'mental habits': Involuntary musical imagery is associated with a wide range of habitual behaviors",
+  "autore": "Dodds",
+  "dove": "Conscious Cogn, 2025",
+  "url": "https://doi.org/10.1016/j.concog.2025.103834",
   "tipo": "articolo",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
@@ -14118,6 +14640,15 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
  },
+ "pm-40309210": {
+  "titolo": "A review of music performance anxiety in the lens of stress models",
+  "autore": "Twitchell e altri",
+  "dove": "Front Psychol, 2025",
+  "url": "https://doi.org/10.3389/fpsyg.2025.1576391",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
  "pm-40498885": {
   "titolo": "Systematic Review on the Aftereffects of Near-Death Experiences",
   "autore": "Miquel-Sendra e altri",
@@ -14136,6 +14667,33 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
  },
+ "pm-40765644": {
+  "titolo": "Quality-checked species records from the German citizen science platform ArtenFinder",
+  "autore": "Engel e altri",
+  "dove": "Biodivers Data J, 2025",
+  "url": "https://doi.org/10.3897/BDJ.13.e150687",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
+ "pm-40826175": {
+  "titolo": "Steering towards safe self-driving laboratories",
+  "autore": "Leong e altri",
+  "dove": "Nat Rev Chem, 2025",
+  "url": "https://doi.org/10.1038/s41570-025-00747-x",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
+ "pm-40881163": {
+  "titolo": "Not just species recording: the potential of citizen science for habitat monitoring",
+  "autore": "Barnes e altri",
+  "dove": "Landsc Ecol, 2025",
+  "url": "https://doi.org/10.1007/s10980-025-02155-4",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
  "pm-40966290": {
   "titolo": "Community notes reduce engagement with and diffusion of false information online",
   "autore": "Slaughter e altri",
@@ -14145,11 +14703,29 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
  },
+ "pm-41095613": {
+  "titolo": "Therapeutic Goals of One-on-One Viniyoga: A Qualitative Study of Practitioner Perspectives and Case Applications",
+  "autore": "Vasquez e altri",
+  "dove": "Healthcare (Basel), 2025",
+  "url": "https://doi.org/10.3390/healthcare13192527",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
  "pm-41595058": {
   "titolo": "The Museum as a Mindful Space: Reducing Visitors' Stress and Anxiety Levels Through the ASBA Protocol",
   "autore": "Banzi e altri",
   "dove": "Behav Sci (Basel), 2026",
   "url": "https://doi.org/10.3390/bs16010116",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
+ "pm-41728696": {
+  "titolo": "Intelligent Tutoring Systems for Adaptive Learning Pathways in Healthcare Training",
+  "autore": "Eckelt e altri",
+  "dove": "Stud Health Technol Inform, 2025",
+  "url": "https://doi.org/10.3233/SHTI251434",
   "tipo": "articolo",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
@@ -14195,6 +14771,51 @@
   "autore": "Zhang e altri",
   "dove": "BMC Psychol, 2026",
   "url": "https://doi.org/10.1186/s40359-026-05011-5",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
+ "pm-42536336": {
+  "titolo": "Does font improve reading in dyslexic children?: meta-analysis of dyslexia-friendly fonts and dyslexic children's reading performance",
+  "autore": "Azzarello e altri",
+  "dove": "Ann Dyslexia, 2026",
+  "url": "https://doi.org/10.1007/s11881-026-00389-8",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
+ "pm-42723914": {
+  "titolo": "Contact, agency, and haptic experience in sport: a conceptual analysis of embodied skill, interpersonal touch, and digital mediation",
+  "autore": "Tan e altri",
+  "dove": "Front Psychol, 2026",
+  "url": "https://doi.org/10.3389/fpsyg.2026.1914946",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
+ "pm-42827681": {
+  "titolo": "Wearable biosensors characterize Baguazhang exercise intensity, trunk acceleration, and cardiovascular autonomic adaptations in postmenopausal women",
+  "autore": "Cao e altri",
+  "dove": "Front Physiol, 2026",
+  "url": "https://doi.org/10.3389/fphys.2026.1922459",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
+ "pm-42845830": {
+  "titolo": "Diffractive Optical Neural Networks: Pathways Toward Intelligent and Scalable Photonic Computing",
+  "autore": "Wang e altri",
+  "dove": "Nanophotonics, 2026",
+  "url": "https://doi.org/10.1002/nap2.70098",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
+ "pm-43170664": {
+  "titolo": "Mechanistic interpretability of antibody language models using sparse autoencoders",
+  "autore": "Haque e altri",
+  "dove": "Bioinformatics, 2026",
+  "url": "https://doi.org/10.1093/bioinformatics/btag923",
   "tipo": "articolo",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
@@ -14262,11 +14883,29 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
  },
+ "pm-9450375": {
+  "titolo": "The phonological loop as a language learning device",
+  "autore": "Baddeley e altri",
+  "dove": "Psychol Rev, 1998",
+  "url": "https://doi.org/10.1037/0033-295x.105.1.158",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
  "pm-9611574": {
   "titolo": "Spirituality through centering prayer in school nursing",
   "autore": "Mauk",
   "dove": "J Sch Nurs, 1998",
   "url": "https://pubmed.ncbi.nlm.nih.gov/9611574/",
+  "tipo": "articolo",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
+ },
+ "pm-9729974": {
+  "titolo": "Spiritual abuse",
+  "autore": "Purcell",
+  "dove": "Am J Hosp Palliat Care, 1998",
+  "url": "https://doi.org/10.1177/104990919801500409",
   "tipo": "articolo",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il riassunto su PubMed, in estratto"
@@ -14773,6 +15412,15 @@
   "tipo": "enciclopedia",
   "lingua": "en",
   "controllo": "presente nell'indice dell'enciclopedia il 25/12/2026; voce non riletta"
+ },
+ "s:africana": {
+  "titolo": "voce «africana»",
+  "autore": "",
+  "dove": "Stanford Encyclopedia of Philosophy",
+  "url": "https://plato.stanford.edu/entries/africana/",
+  "tipo": "enciclopedia",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
  "s:afterlife": {
   "titolo": "voce «afterlife»",
@@ -20552,6 +21200,15 @@
   "lingua": "en",
   "controllo": "presente nell'indice dell'enciclopedia il 25/12/2026; voce non riletta"
  },
+ "s:science-theory-observation": {
+  "titolo": "voce «science-theory-observation»",
+  "autore": "",
+  "dove": "Stanford Encyclopedia of Philosophy",
+  "url": "https://plato.stanford.edu/entries/science-theory-observation/",
+  "tipo": "enciclopedia",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "s:scientific-explanation-20th": {
   "titolo": "voce «scientific-explanation-20th»",
   "autore": "",
@@ -22373,6 +23030,24 @@
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "tr-amusia-med": {
+  "titolo": "Amusia",
+  "autore": "Treccani",
+  "dove": "treccani.it, Dizionario di Medicina",
+  "url": "https://www.treccani.it/enciclopedia/amusia_(Dizionario-di-Medicina)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "tr-anacronismo-eit": {
+  "titolo": "Anacronismo",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia Italiana",
+  "url": "https://www.treccani.it/enciclopedia/anacronismo_(Enciclopedia-Italiana)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr-analisi-funzionale-mat": {
   "titolo": "Analisi funzionale",
   "autore": "Treccani",
@@ -22580,6 +23255,15 @@
   "lingua": "it",
   "controllo": "pagina aperta il 26/12/2026: la voce esiste e tratta il tema; testo non riletto per intero"
  },
+ "tr-aristotele-rag": {
+  "titolo": "Aristotele",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia dei ragazzi",
+  "url": "https://www.treccani.it/enciclopedia/aristotele_(Enciclopedia-dei-ragazzi)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr-arredamento-corpo": {
   "titolo": "Arredamento",
   "autore": "Treccani",
@@ -22747,6 +23431,15 @@
   "autore": "Treccani",
   "dove": "treccani.it, Enciclopedia Italiana",
   "url": "https://www.treccani.it/enciclopedia/banchetto_(Enciclopedia-Italiana)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "tr-banda-eit": {
+  "titolo": "Banda",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia Italiana",
+  "url": "https://www.treccani.it/enciclopedia/banda_(Enciclopedia-Italiana)/",
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -23026,6 +23719,15 @@
   "autore": "Treccani",
   "dove": "treccani.it, Enciclopedia delle scienze sociali",
   "url": "https://www.treccani.it/enciclopedia/buddhismo_(Enciclopedia-delle-scienze-sociali)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "tr-bufala-mediatica-l21": {
+  "titolo": "Bufala mediatica",
+  "autore": "Treccani",
+  "dove": "treccani.it, Lessico del XXI Secolo",
+  "url": "https://www.treccani.it/enciclopedia/bufala-mediatica_(Lessico-del-XXI-Secolo)/",
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -23885,6 +24587,15 @@
   "lingua": "it",
   "controllo": "pagina aperta il 26/12/2026: la voce esiste e tratta il tema; testo non riletto per intero"
  },
+ "tr-dandin-eit": {
+  "titolo": "Daṇḍin",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia Italiana",
+  "url": "https://www.treccani.it/enciclopedia/dandin_(Enciclopedia-Italiana)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr-daniel-pennac-rag": {
   "titolo": "Pennac, Daniel",
   "autore": "Treccani",
@@ -23894,11 +24605,29 @@
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "tr-danza-corpo": {
+  "titolo": "Danza",
+  "autore": "Treccani",
+  "dove": "treccani.it, Universo del Corpo",
+  "url": "https://www.treccani.it/enciclopedia/danza_(Universo-del-Corpo)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr-danzaterapia-med": {
   "titolo": "Danzaterapia",
   "autore": "Treccani",
   "dove": "treccani.it, Dizionario di Medicina",
   "url": "https://www.treccani.it/enciclopedia/danzaterapia_(Dizionario-di-Medicina)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "tr-dao-fil": {
+  "titolo": "Dao",
+  "autore": "Treccani",
+  "dove": "treccani.it, Dizionario di filosofia",
+  "url": "https://www.treccani.it/enciclopedia/dao_(Dizionario-di-filosofia)/",
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -23962,6 +24691,15 @@
   "autore": "Treccani",
   "dove": "treccani.it, Lessico del XXI Secolo",
   "url": "https://www.treccani.it/enciclopedia/deontologia-giornalistica_(Lessico-del-XXI-Secolo)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "tr-derek-walcott-eit": {
+  "titolo": "WALCOTT, Derek",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia Italiana",
+  "url": "https://www.treccani.it/enciclopedia/derek-walcott_(Enciclopedia-Italiana)/",
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -24115,6 +24853,15 @@
   "autore": "Treccani",
   "dove": "treccani.it, Diritto on line",
   "url": "https://www.treccani.it/enciclopedia/diritto-del-mare_(Diritto-on-line)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "tr-diritto-penale-dei-beni-culturali-diritt": {
+  "titolo": "Diritto penale dei beni culturali",
+  "autore": "Treccani",
+  "dove": "treccani.it, Diritto on line",
+  "url": "https://www.treccani.it/enciclopedia/diritto-penale-dei-beni-culturali_(Diritto-on-line)/",
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -24704,6 +25451,15 @@
   "lingua": "it",
   "controllo": "pagina aperta il 26/12/2026: la voce esiste e tratta il tema; testo non riletto per intero"
  },
+ "tr-ferrara-eit": {
+  "titolo": "Ferrara",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia Italiana",
+  "url": "https://www.treccani.it/enciclopedia/ferrara_(Enciclopedia-Italiana)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr-ferriere": {
   "titolo": "Ferrière, Adolphe",
   "autore": "Istituto della Enciclopedia Italiana",
@@ -24727,6 +25483,33 @@
   "autore": "Treccani",
   "dove": "treccani.it, Enciclopedia del Cinema",
   "url": "https://www.treccani.it/enciclopedia/film-storico_(Enciclopedia-del-Cinema)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "tr-filologia-musicale-e-prassi-esecutive-eit": {
+  "titolo": "Filologia musicale e prassi esecutive",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia Italiana",
+  "url": "https://www.treccani.it/enciclopedia/filologia-musicale-e-prassi-esecutive_(Enciclopedia-Italiana)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "tr-filosofia-della-mente-med": {
+  "titolo": "mente, filosofia della",
+  "autore": "Treccani",
+  "dove": "treccani.it, Dizionario di Medicina",
+  "url": "https://www.treccani.it/enciclopedia/filosofia-della-mente_(Dizionario-di-Medicina)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "tr-filosofia-fil": {
+  "titolo": "Filosofia",
+  "autore": "Treccani",
+  "dove": "treccani.it, Dizionario di filosofia",
+  "url": "https://www.treccani.it/enciclopedia/filosofia_(Dizionario-di-filosofia)/",
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -24956,6 +25739,24 @@
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "tr-gao-xingjian-eit": {
+  "titolo": "Gao xingjian",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia Italiana",
+  "url": "https://www.treccani.it/enciclopedia/gao-xingjian_(Enciclopedia-Italiana)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "tr-genere-mat": {
+  "titolo": "Genere",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia della Matematica",
+  "url": "https://www.treccani.it/enciclopedia/genere_(Enciclopedia-della-Matematica)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr-genocidio-eit": {
   "titolo": "Genocidio",
   "autore": "Treccani",
@@ -25172,6 +25973,15 @@
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "tr-glottodidattica-eit-7ef": {
+  "titolo": "Glottodidattica",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia Italiana",
+  "url": "https://www.treccani.it/enciclopedia/glottodidattica_res-7efe0b38-87e9-11dc-8e9d-0016357eee51_(Enciclopedia-Italiana)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr-gnosticismo": {
   "titolo": "Gnosticismo",
   "autore": "Istituto della Enciclopedia Italiana",
@@ -25204,6 +26014,15 @@
   "autore": "Treccani",
   "dove": "treccani.it, Dizionario di Storia",
   "url": "https://www.treccani.it/enciclopedia/gorakhnath_(Dizionario-di-Storia)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "tr-grafica-e-design-multimediale-eit": {
+  "titolo": "Grafica e design multimediale",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia Italiana",
+  "url": "https://www.treccani.it/enciclopedia/grafica-e-design-multimediale_(Enciclopedia-Italiana)/",
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -25388,6 +26207,15 @@
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "tr-i-compositori-e-la-politica-storia": {
+  "titolo": "I compositori e la politica",
+  "autore": "Treccani",
+  "dove": "treccani.it, Storia della civiltà europea a cura di Umberto Eco",
+  "url": "https://www.treccani.it/enciclopedia/i-compositori-e-la-politica_(Storia-della-civiltà-europea-a-cura-di-Umberto-Eco)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr-i-padri-cappadoci-storia": {
   "titolo": "I padri cappadoci",
   "autore": "Treccani",
@@ -25478,6 +26306,15 @@
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "tr-il-violino-storia": {
+  "titolo": "Il violino",
+  "autore": "Treccani",
+  "dove": "treccani.it, Storia della civiltà europea a cura di Umberto Eco",
+  "url": "https://www.treccani.it/enciclopedia/il-violino_(Storia-della-civiltà-europea-a-cura-di-Umberto-Eco)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr-ildegarda-di-bingen-encicl": {
   "titolo": "Ildegarda di bingen",
   "autore": "Treccani",
@@ -25528,6 +26365,15 @@
   "autore": "Treccani",
   "dove": "treccani.it, Enciclopedia Italiana",
   "url": "https://www.treccani.it/enciclopedia/immagine_(Enciclopedia-Italiana)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "tr-impact-factor-l21": {
+  "titolo": "Impact factor",
+  "autore": "Treccani",
+  "dove": "treccani.it, Lessico del XXI Secolo",
+  "url": "https://www.treccani.it/enciclopedia/impact-factor_(Lessico-del-XXI-Secolo)/",
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -25595,11 +26441,29 @@
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "tr-infobesity-x": {
+  "titolo": "Infobesity",
+  "autore": "Treccani",
+  "dove": "treccani.it, Treccani",
+  "url": "https://www.treccani.it/enciclopedia/infobesity_(altro)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr-informatica-giuridica-sso": {
   "titolo": "Informatica giuridica",
   "autore": "Treccani",
   "dove": "treccani.it, Enciclopedia delle scienze sociali",
   "url": "https://www.treccani.it/enciclopedia/informatica-giuridica_(Enciclopedia-delle-scienze-sociali)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "tr-informatica-musicale-eit": {
+  "titolo": "Informatica musicale",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia Italiana",
+  "url": "https://www.treccani.it/enciclopedia/informatica-musicale_(Enciclopedia-Italiana)/",
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -25775,6 +26639,15 @@
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "tr-islamismo-eit": {
+  "titolo": "Islamismo",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia Italiana",
+  "url": "https://www.treccani.it/enciclopedia/islamismo_(Enciclopedia-Italiana)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr-isocrate": {
   "titolo": "Isòcrate",
   "autore": "Istituto della Enciclopedia Italiana",
@@ -25798,6 +26671,15 @@
   "autore": "Treccani",
   "dove": "treccani.it, Enciclopedia Italiana",
   "url": "https://www.treccani.it/enciclopedia/istituzioni-parascolastiche_res-93e8afb0-87e6-11dc-8e9d-0016357eee51_(Enciclopedia-Italiana)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "tr-istituzioni-sanitarie-sso": {
+  "titolo": "Sanitarie, istituzioni",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia delle scienze sociali",
+  "url": "https://www.treccani.it/enciclopedia/istituzioni-sanitarie_(Enciclopedia-delle-scienze-sociali)/",
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -25991,6 +26873,15 @@
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "tr-la-canzone-d-autore-storia": {
+  "titolo": "La canzone d’autore",
+  "autore": "Treccani",
+  "dove": "treccani.it, Storia della civiltà europea a cura di Umberto Eco",
+  "url": "https://www.treccani.it/enciclopedia/la-canzone-d-autore_(Storia-della-civiltà-europea-a-cura-di-Umberto-Eco)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr-la-canzone-napoletana-storia": {
   "titolo": "La canzone napoletana",
   "autore": "Treccani",
@@ -26018,11 +26909,38 @@
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "tr-la-condizione-delle-musiche-di-tradizi-storia": {
+  "titolo": "La condizione delle musiche di tradizione orale",
+  "autore": "Treccani",
+  "dove": "treccani.it, Storia della civiltà europea a cura di Umberto Eco",
+  "url": "https://www.treccani.it/enciclopedia/la-condizione-delle-musiche-di-tradizione-orale_(Storia-della-civiltà-europea-a-cura-di-Umberto-Eco)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr-la-formazione-dell-attore-storia": {
   "titolo": "La formazione dell’attore",
   "autore": "Treccani",
   "dove": "treccani.it, Storia della civiltà europea a cura di Umberto Eco",
   "url": "https://www.treccani.it/enciclopedia/la-formazione-dell-attore_(Storia-della-civiltà-europea-a-cura-di-Umberto-Eco)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "tr-la-grande-scienza-neuropsicologia-del-sci": {
+  "titolo": "La grande scienza. neuropsicologia del linguaggio",
+  "autore": "Treccani",
+  "dove": "treccani.it, Storia della Scienza",
+  "url": "https://www.treccani.it/enciclopedia/la-grande-scienza-neuropsicologia-del-linguaggio_(Storia-della-Scienza)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "tr-la-letteratura-cinese-tra-passato-e-gl-s21": {
+  "titolo": "La letteratura cinese tra passato e globalizzazione",
+  "autore": "Treccani",
+  "dove": "treccani.it, XXI Secolo",
+  "url": "https://www.treccani.it/enciclopedia/la-letteratura-cinese-tra-passato-e-globalizzazione_(XXI-Secolo)/",
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -26068,6 +26986,15 @@
   "autore": "Treccani",
   "dove": "treccani.it, Storia della civiltà europea a cura di Umberto Eco",
   "url": "https://www.treccani.it/enciclopedia/la-musica-nelle-culture-mesopotamiche_(Storia-della-civiltà-europea-a-cura-di-Umberto-Eco)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "tr-la-poesia-neolatina-storia": {
+  "titolo": "La poesia neolatina",
+  "autore": "Treccani",
+  "dove": "treccani.it, Storia della civiltà europea a cura di Umberto Eco",
+  "url": "https://www.treccani.it/enciclopedia/la-poesia-neolatina_(Storia-della-civiltà-europea-a-cura-di-Umberto-Eco)/",
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -26189,6 +27116,15 @@
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "tr-le-paleoscienze-le-origini-delle-attiv-sci": {
+  "titolo": "Le paleoscienze. le origini delle attività cognitive",
+  "autore": "Treccani",
+  "dove": "treccani.it, Storia della Scienza",
+  "url": "https://www.treccani.it/enciclopedia/le-paleoscienze-le-origini-delle-attivita-cognitive_(Storia-della-Scienza)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr-le-scommesse-della-cosiddetta-buona-sc-illibr": {
   "titolo": "Le scommesse della cosiddetta buona scuola",
   "autore": "Treccani",
@@ -26252,6 +27188,15 @@
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "tr-letteratura-e-tradizione-classica-eit": {
+  "titolo": "Letteratura e tradizione classica",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia Italiana",
+  "url": "https://www.treccani.it/enciclopedia/letteratura-e-tradizione-classica_(Enciclopedia-Italiana)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr-lewin": {
   "titolo": "Lewin, Kurt",
   "autore": "Istituto della Enciclopedia Italiana",
@@ -26270,11 +27215,29 @@
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "tr-lingua-latina-eit": {
+  "titolo": "LATINA, LINGUA",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia Italiana",
+  "url": "https://www.treccani.it/enciclopedia/lingua-latina_(Enciclopedia-Italiana)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr-linguaggio-java-tec": {
   "titolo": "Linguaggio java",
   "autore": "Treccani",
   "dove": "treccani.it, Enciclopedia della Scienza e della Tecnica",
   "url": "https://www.treccani.it/enciclopedia/linguaggio-java_(Enciclopedia-della-Scienza-e-della-Tecnica)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "tr-linguaggio-med": {
+  "titolo": "Linguaggio",
+  "autore": "Treccani",
+  "dove": "treccani.it, Dizionario di Medicina",
+  "url": "https://www.treccani.it/enciclopedia/linguaggio_(Dizionario-di-Medicina)/",
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -26324,6 +27287,24 @@
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "tr-lirica-eit": {
+  "titolo": "Lirica",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia Italiana",
+  "url": "https://www.treccani.it/enciclopedia/lirica_(Enciclopedia-Italiana)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "tr-liturgia-nov": {
+  "titolo": "Liturgia",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia del Novecento",
+  "url": "https://www.treccani.it/enciclopedia/liturgia_(Enciclopedia-del-Novecento)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr-liuto-eit": {
   "titolo": "Liuto",
   "autore": "Treccani",
@@ -26341,6 +27322,15 @@
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "pagina aperta il 26/12/2026: la voce esiste e tratta il tema; testo non riletto per intero"
+ },
+ "tr-logica-e-processi-cognitivi-eit": {
+  "titolo": "Logica e processi cognitivi",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia Italiana",
+  "url": "https://www.treccani.it/enciclopedia/logica-e-processi-cognitivi_(Enciclopedia-Italiana)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
  "tr-logistica-eco": {
   "titolo": "Logistica",
@@ -26518,6 +27508,15 @@
   "autore": "Treccani",
   "dove": "treccani.it, Enciclopedia Italiana",
   "url": "https://www.treccani.it/enciclopedia/manicheismo_(Enciclopedia-Italiana)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "tr-manoscritto-eit": {
+  "titolo": "Manoscritto",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia Italiana",
+  "url": "https://www.treccani.it/enciclopedia/manoscritto_(Enciclopedia-Italiana)/",
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -26728,6 +27727,15 @@
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "pagina aperta il 26/12/2026: la voce esiste e tratta il tema; testo non riletto per intero"
+ },
+ "tr-michel-foucault-storia": {
+  "titolo": "Michel foucault",
+  "autore": "Treccani",
+  "dove": "treccani.it, Storia della civiltà europea a cura di Umberto Eco",
+  "url": "https://www.treccani.it/enciclopedia/michel-foucault_(Storia-della-civiltà-europea-a-cura-di-Umberto-Eco)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
  "tr-microarray-tec": {
   "titolo": "Microarray",
@@ -27026,6 +28034,24 @@
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "tr-nascita-della-tragedia-la-fil": {
+  "titolo": "Nascita della tragedia, La (Die Geburt der Tragodie aus dem Geiste der Musik)",
+  "autore": "Treccani",
+  "dove": "treccani.it, Dizionario di filosofia",
+  "url": "https://www.treccani.it/enciclopedia/nascita-della-tragedia-la_(Dizionario-di-filosofia)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "tr-nastro-di-mobius-mat": {
+  "titolo": "Mobius, nastro di",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia della Matematica",
+  "url": "https://www.treccani.it/enciclopedia/nastro-di-mobius_(Enciclopedia-della-Matematica)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr-nato-l21": {
   "titolo": "Nato",
   "autore": "Treccani",
@@ -27043,6 +28069,15 @@
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "pagina aperta il 26/12/2026: la voce esiste e tratta il tema; testo non riletto per intero"
+ },
+ "tr-natura-e-cultura-nel-linguaggio-fronti": {
+  "titolo": "Natura e cultura nel linguaggio",
+  "autore": "Treccani",
+  "dove": "treccani.it, Frontiere della Vita",
+  "url": "https://www.treccani.it/enciclopedia/natura-e-cultura-nel-linguaggio_(Frontiere-della-Vita)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
  "tr-neglect-med": {
   "titolo": "Neglect",
@@ -27187,6 +28222,15 @@
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "letta in estratto il 27/12/2026: la voce esiste e tratta il tema"
+ },
+ "tr-nuove-religioni-eit": {
+  "titolo": "Nuove religioni",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia Italiana",
+  "url": "https://www.treccani.it/enciclopedia/nuove-religioni_(Enciclopedia-Italiana)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
  "tr-nuove-teorie-etiche-storia": {
   "titolo": "Nuove teorie etiche",
@@ -27647,6 +28691,15 @@
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "tr-popular-band-storia": {
+  "titolo": "Popular band",
+  "autore": "Treccani",
+  "dove": "treccani.it, Storia della civiltà europea a cura di Umberto Eco",
+  "url": "https://www.treccani.it/enciclopedia/popular-band_(Storia-della-civiltà-europea-a-cura-di-Umberto-Eco)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr-possessione-corpo": {
   "titolo": "Possessione",
   "autore": "Treccani",
@@ -27832,6 +28885,15 @@
   "autore": "Treccani",
   "dove": "treccani.it, Enciclopedia Italiana",
   "url": "https://www.treccani.it/enciclopedia/psicologia-clinica_(Enciclopedia-Italiana)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "tr-psicologia-del-ragionamento-eit": {
+  "titolo": "Ragionamento, psicologia del",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia Italiana",
+  "url": "https://www.treccani.it/enciclopedia/psicologia-del-ragionamento_(Enciclopedia-Italiana)/",
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -28061,6 +29123,15 @@
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "tr-recitazione-eit": {
+  "titolo": "Recitazione",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia Italiana",
+  "url": "https://www.treccani.it/enciclopedia/recitazione_(Enciclopedia-Italiana)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr-reddie": {
   "titolo": "Reddie, Cecil",
   "autore": "Istituto della Enciclopedia Italiana",
@@ -28111,6 +29182,15 @@
   "autore": "Treccani",
   "dove": "treccani.it, Enciclopedia delle scienze sociali",
   "url": "https://www.treccani.it/enciclopedia/religioni-primitive_(Enciclopedia-delle-scienze-sociali)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "tr-repubblica-ds": {
+  "titolo": "Repubblica",
+  "autore": "Treccani",
+  "dove": "treccani.it, Dizionario di Storia",
+  "url": "https://www.treccani.it/enciclopedia/repubblica_(Dizionario-di-Storia)/",
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -28277,6 +29357,15 @@
   "lingua": "it",
   "controllo": "letta in estratto il 27/12/2026: la voce esiste e tratta il tema"
  },
+ "tr-rosa-eit": {
+  "titolo": "Rosa",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia Italiana",
+  "url": "https://www.treccani.it/enciclopedia/rosa_(Enciclopedia-Italiana)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr-rosacee-rag": {
   "titolo": "Rosacee",
   "autore": "Treccani",
@@ -28354,6 +29443,15 @@
   "autore": "Treccani",
   "dove": "treccani.it, Enciclopedia Italiana",
   "url": "https://www.treccani.it/enciclopedia/san-colombano_(Enciclopedia-Italiana)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "tr-sanita-pubblica-e-privata-diritt": {
+  "titolo": "Sanità pubblica e privata",
+  "autore": "Treccani",
+  "dove": "treccani.it, Diritto on line",
+  "url": "https://www.treccani.it/enciclopedia/sanita-pubblica-e-privata_(Diritto-on-line)/",
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -28457,6 +29555,15 @@
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "tr-scienza-indiana-i-professionisti-della-sci": {
+  "titolo": "Scienza indiana. i professionisti della scienza e la loro formazione",
+  "autore": "Treccani",
+  "dove": "treccani.it, Storia della Scienza",
+  "url": "https://www.treccani.it/enciclopedia/scienza-indiana-i-professionisti-della-scienza-e-la-loro-formazione_(Storia-della-Scienza)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr-scienza-indiana-periodo-classico-archi-sci": {
   "titolo": "Scienza indiana: periodo classico. Architettura, arti e tecnica",
   "autore": "Treccani",
@@ -28528,6 +29635,15 @@
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "pagina aperta il 26/12/2026: la voce esiste e tratta il tema; testo non riletto per intero"
+ },
+ "tr-scrittura-sso": {
+  "titolo": "Scrittura",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia delle scienze sociali",
+  "url": "https://www.treccani.it/enciclopedia/scrittura_(Enciclopedia-delle-scienze-sociali)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
  "tr-scuola": {
   "titolo": "scuola",
@@ -28682,6 +29798,24 @@
   "lingua": "it",
   "controllo": "pagina aperta il 26/12/2026: la voce esiste e tratta il tema; testo non riletto per intero"
  },
+ "tr-sir-aurel-stein-eit": {
+  "titolo": "STEIN, Sir Aurel",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia Italiana",
+  "url": "https://www.treccani.it/enciclopedia/sir-aurel-stein_(Enciclopedia-Italiana)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "tr-sir-harold-walter-bailey-eit": {
+  "titolo": "BAILEY, Sir Harold Walter",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia Italiana",
+  "url": "https://www.treccani.it/enciclopedia/sir-harold-walter-bailey_(Enciclopedia-Italiana)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr-sistematica-eit": {
   "titolo": "Sistematica",
   "autore": "Treccani",
@@ -28723,6 +29857,15 @@
   "autore": "Treccani",
   "dove": "treccani.it, Lessico del XXI Secolo",
   "url": "https://www.treccani.it/enciclopedia/smartphone_(Lessico-del-XXI-Secolo)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "tr-sociologia-della-comunicazione-eit": {
+  "titolo": "Sociologia della comunicazione",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia Italiana",
+  "url": "https://www.treccani.it/enciclopedia/sociologia-della-comunicazione_(Enciclopedia-Italiana)/",
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -29069,11 +30212,29 @@
   "lingua": "it",
   "controllo": "letta in estratto il 27/12/2026: la voce esiste e tratta il tema"
  },
+ "tr-tanguti-ds": {
+  "titolo": "Tanguti",
+  "autore": "Treccani",
+  "dove": "treccani.it, Dizionario di Storia",
+  "url": "https://www.treccani.it/enciclopedia/tanguti_(Dizionario-di-Storia)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr-tassellazione-mat": {
   "titolo": "Tassellazione",
   "autore": "Treccani",
   "dove": "treccani.it, Enciclopedia della Matematica",
   "url": "https://www.treccani.it/enciclopedia/tassellazione_(Enciclopedia-della-Matematica)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "tr-te-rag": {
+  "titolo": "Tè",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia dei ragazzi",
+  "url": "https://www.treccani.it/enciclopedia/te_(Enciclopedia-dei-ragazzi)/",
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -29092,6 +30253,15 @@
   "autore": "Treccani",
   "dove": "treccani.it, Enciclopedia Italiana",
   "url": "https://www.treccani.it/enciclopedia/teatro_res-36566cc4-87eb-11dc-8e9d-0016357eee51_(Enciclopedia-Italiana)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "tr-teatro-rag": {
+  "titolo": "Teatro",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia dei ragazzi",
+  "url": "https://www.treccani.it/enciclopedia/teatro_(Enciclopedia-dei-ragazzi)/",
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -29321,6 +30491,24 @@
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "tr-traduzione-eit": {
+  "titolo": "Traduzione",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia Italiana",
+  "url": "https://www.treccani.it/enciclopedia/traduzione_(Enciclopedia-Italiana)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "tr-tragedia-eit": {
+  "titolo": "Tragedia",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia Italiana",
+  "url": "https://www.treccani.it/enciclopedia/tragedia_(Enciclopedia-Italiana)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr-training-autogeno-corpo": {
   "titolo": "Training autogeno",
   "autore": "Treccani",
@@ -29425,6 +30613,15 @@
   "autore": "Treccani",
   "dove": "treccani.it, Enciclopedia Italiana",
   "url": "https://www.treccani.it/enciclopedia/ugo-di-san-vittore_(Enciclopedia-Italiana)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "tr-uiguri-ds": {
+  "titolo": "Uiguri",
+  "autore": "Treccani",
+  "dove": "treccani.it, Dizionario di Storia",
+  "url": "https://www.treccani.it/enciclopedia/uiguri_(Dizionario-di-Storia)/",
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -29699,6 +30896,15 @@
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "tr-zingari-eit": {
+  "titolo": "Zingari",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia Italiana",
+  "url": "https://www.treccani.it/enciclopedia/zingari_(Enciclopedia-Italiana)/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr-zohar-eit": {
   "titolo": "Zōhar",
   "autore": "Treccani",
@@ -29875,6 +31081,15 @@
   "autore": "Treccani",
   "dove": "treccani.it, Enciclopedia on line",
   "url": "https://www.treccani.it/enciclopedia/adriana-cavarero/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "tr:aerenchima": {
+  "titolo": "Aerenchima",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/aerenchima/",
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -30680,6 +31895,15 @@
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: la pagina esiste e tratta il tema; testo non riletto"
  },
+ "tr:atlante": {
+  "titolo": "Atlante",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/atlante/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr:atticismo": {
   "titolo": "Atticismo",
   "autore": "Treccani",
@@ -31247,6 +32471,15 @@
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: la pagina esiste e tratta il tema; testo non riletto"
  },
+ "tr:bulbo": {
+  "titolo": "Bulbo",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/bulbo/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr:bunraku": {
   "titolo": "Bunraku",
   "autore": "Treccani",
@@ -31319,6 +32552,15 @@
   "lingua": "it",
   "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
  },
+ "tr:cacuminale": {
+  "titolo": "Cacuminale",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/cacuminale/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr:calce": {
   "titolo": "Calce",
   "autore": "Treccani",
@@ -31387,6 +32629,15 @@
   "autore": "Treccani",
   "dove": "treccani.it, Enciclopedia on line",
   "url": "https://www.treccani.it/enciclopedia/cantautore/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "tr:canto": {
+  "titolo": "Canto",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/canto/",
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -32462,6 +33713,15 @@
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: la pagina esiste e tratta il tema; testo non riletto"
  },
+ "tr:didgeridoo": {
+  "titolo": "Didgeridoo",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/didgeridoo/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr:diego-carpitella": {
   "titolo": "Carpitèlla, Diego",
   "autore": "Treccani",
@@ -32701,6 +33961,15 @@
   "autore": "Treccani",
   "dove": "treccani.it, Enciclopedia on line",
   "url": "https://www.treccani.it/enciclopedia/donald-knuth/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "tr:dono": {
+  "titolo": "Dono",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/dono/",
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -33091,6 +34360,15 @@
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:escursionismo": {
+  "titolo": "Escursionismo",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/escursionismo/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
  "tr:esegesi": {
   "titolo": "Esegèsi",
@@ -33979,6 +35257,15 @@
   "autore": "Treccani",
   "dove": "treccani.it, Enciclopedia on line",
   "url": "https://www.treccani.it/enciclopedia/giava/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "tr:giga": {
+  "titolo": "Giga",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/giga/",
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -35297,6 +36584,15 @@
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "tr:jules-marouzeau": {
+  "titolo": "Marouzeau, Jules",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/jules-marouzeau/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr:julia-robinson": {
   "titolo": "Robinson, Julia",
   "autore": "Treccani",
@@ -35449,6 +36745,15 @@
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "aperta il 28/12/2026: la pagina esiste e tratta il tema; testo non riletto"
+ },
+ "tr:klas-bernhard-johannes-karlgren": {
+  "titolo": "Karlgren, Klas Bernhard Johannes",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/klas-bernhard-johannes-karlgren/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
  "tr:klezmer": {
   "titolo": "Klezmer",
@@ -35819,6 +37124,24 @@
   "lingua": "it",
   "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
  },
+ "tr:lingue-sinotibetane": {
+  "titolo": "sinotibetane, lingue",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/lingue-sinotibetane/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "tr:lingue-tibeto-birmane": {
+  "titolo": "tibeto-birmane, lingue",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/lingue-tibeto-birmane/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr:linguistica": {
   "titolo": "Linguistica",
   "autore": "Treccani",
@@ -35833,6 +37156,15 @@
   "autore": "Treccani",
   "dove": "treccani.it, Enciclopedia on line",
   "url": "https://www.treccani.it/enciclopedia/lisp/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "tr:litfiba": {
+  "titolo": "Litfiba",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/litfiba/",
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -36890,6 +38222,15 @@
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "tr:musnad": {
+  "titolo": "Musnad",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/musnad/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr:naga": {
   "titolo": "Naga",
   "autore": "Treccani",
@@ -37114,6 +38455,15 @@
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: la pagina esiste e tratta il tema; testo non riletto"
+ },
+ "tr:nomadelfia": {
+  "titolo": "Nomadelfia",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/nomadelfia/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
  "tr:nomenclatura": {
   "titolo": "Nomenclatura",
@@ -38213,6 +39563,15 @@
   "lingua": "it",
   "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
  },
+ "tr:psy": {
+  "titolo": "Psy",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/psy/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr:pubblicita": {
   "titolo": "Pubblicità",
   "autore": "Treccani",
@@ -38527,6 +39886,15 @@
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:ritornello": {
+  "titolo": "Ritornello",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/ritornello/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
  "tr:ritratto": {
   "titolo": "Ritratto",
@@ -39248,6 +40616,15 @@
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: la pagina esiste e tratta il tema; testo non riletto"
  },
+ "tr:solfeggio": {
+  "titolo": "Solfeggio",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/solfeggio/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr:sonorita": {
   "titolo": "Sonorità",
   "autore": "Treccani",
@@ -39815,6 +41192,15 @@
   "lingua": "it",
   "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
  },
+ "tr:topologia": {
+  "titolo": "Topologia",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/topologia/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr:toponomastica": {
   "titolo": "Toponomastica",
   "autore": "Treccani",
@@ -39878,6 +41264,15 @@
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "tr:traslitterazione": {
+  "titolo": "Traslitterazione",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/traslitterazione/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "tr:trattore": {
   "titolo": "Trattore",
   "autore": "Treccani",
@@ -39895,6 +41290,24 @@
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "aperta il 26/12/2026: la voce esiste e il titolo corrisponde; testo non riletto"
+ },
+ "tr:trucco": {
+  "titolo": "Trucco",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/trucco/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "tr:tulipano": {
+  "titolo": "Tulipano",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/tulipano/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
  "tr:tullio-de-mauro": {
   "titolo": "De Màuro, Tullio",
@@ -39928,6 +41341,15 @@
   "autore": "Treccani",
   "dove": "treccani.it, Enciclopedia on line",
   "url": "https://www.treccani.it/enciclopedia/turismo/",
+  "tipo": "enciclopedia",
+  "lingua": "it",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "tr:ukulele": {
+  "titolo": "Ukulele",
+  "autore": "Treccani",
+  "dove": "treccani.it, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/ukulele/",
   "tipo": "enciclopedia",
   "lingua": "it",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"

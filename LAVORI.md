@@ -68,7 +68,7 @@ Per citare una versione precisa e conservarla anche se il repository sparisse.
 
 ### 6. Fonti che mancano — [#6](https://github.com/pietrofabbri/informatica-knowledge/issues/6)
 
-Il 2/1/2027 525 spiegazioni su 13433 non hanno una fonte. Elenchi: `python3 strumenti/fonti_extra.py senza` (conteggi) e `senza psi` (una mappa).
+Il 2/1/2027 366 spiegazioni su 13433 non hanno una fonte. Elenchi: `python3 strumenti/fonti_extra.py senza` (conteggi) e `senza psi` (una mappa).
 
 - **Che cosa fare:** cercare una fonte affidabile, aprirla, aggiungerla. Se smentisce il testo, si corregge il testo.
 - **Attenzione:** meglio nessuna fonte che una che non parla di quel tema.
@@ -105,7 +105,7 @@ Stima del 28/12/2026 per un modello Claude, in token **scritti**. Base: le spieg
 | Verso dei collegamenti (2610) | 60–100 mila |
 | Profondità di M, T, V e dei rami poveri | 50–80 mila |
 | Archivio con DOI | circa 10 mila |
-| Fonti che mancano (525 il 2/1/2027) | non misurato: dipende da quante si trovano al primo tentativo |
+| Fonti che mancano (366 il 2/1/2027) | non misurato: dipende da quante si trovano al primo tentativo |
 
 ## Non in coda
 

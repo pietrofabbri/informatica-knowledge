@@ -14,7 +14,7 @@
 ## K2 Tradizioni abramitiche
 - **K2.1** *Etica ebraica: comandamenti, giustizia, discussione* — La Legge non è solo limite ma risposta a un'alleanza, e si interpreta discutendo: il Talmud conserva anche i pareri di minoranza. Salvare una vita ha la precedenza su quasi ogni precetto. Riparare il mondo è un'immagine ripresa in tempi moderni. · 📖 s:religion-morality
 - **K2.2** *Etica cristiana: amore del prossimo e coscienza* — Il comandamento dell'amore si estende ai nemici, e nella parabola il prossimo è lo straniero che si ferma ad aiutare. Le tradizioni danno pesi diversi a Scrittura, legge naturale, coscienza individuale. · 📖 s:religion-morality
-- **K2.3** *Etica islamica: intenzione, giustizia, misericordia* — Un detto molto citato del Profeta afferma che le azioni valgono per le intenzioni. Gli atti si dispongono da obbligatorio a vietato, con gradi intermedi. Filosofi come Miskawayh unirono Aristotele alla formazione del carattere.
+- **K2.3** *Etica islamica: intenzione, giustizia, misericordia* — Un detto molto citato del Profeta afferma che le azioni valgono per le intenzioni. Gli atti si dispongono da obbligatorio a vietato, con gradi intermedi. Filosofi come Miskawayh unirono Aristotele alla formazione del carattere. · 📖 tr-islamismo-eit
 
 ## K3 Africa, Americhe, mondo
 - **K3.1** *Ubuntu: persona attraverso altre persone* — In varie lingue dell'Africa australe si dice che una persona è tale grazie alle altre. È una virtù, umanità, e un'idea di comunità. Desmond Tutu la richiamò nel percorso di riconciliazione del Sudafrica. L'uso come slogan ne semplifica la ricchezza. · 📖 s:african-ethics
