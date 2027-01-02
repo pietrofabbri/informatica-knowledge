@@ -2,7 +2,7 @@
  "mappa": "diritto",
  "nome": "Diritto e politica",
  "codice": "dir",
- "versione": "0.4.0",
+ "versione": "0.5.0",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -2877,6 +2877,29 @@
     "con:V4.3",
     "mus:M2.8"
    ]
+  },
+  {
+   "id": "B3.5",
+   "area": "B",
+   "titolo": "Nomi di luoghi e prodotti: le indicazioni geografiche",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "B3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-diritto-B.md",
+   "prereq_espansi": [
+    "B3.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "pratica",
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "C1.1",

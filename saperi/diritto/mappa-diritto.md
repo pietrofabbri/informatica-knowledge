@@ -1,6 +1,6 @@
 # Mappa: Diritto e politica. Documento madre
 
-**Versione:** 0.4.0 (prima stesura, ampliata due volte) · **Data:** 27/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.5.0 (prima stesura, ampliata due volte) · **Data:** 02/01/2027 · **Autore:** Pietro Fabbri (con Claude)
 **Gruppo:** Società · **Codice:** `dir` · **Regole comuni:** [`../README.md`](../README.md) · **Progetto:** `../../PROGETTO.md`
 
 **Ambito:** Stato, Costituzione, organizzazioni internazionali, processo, diritto privato, pubblico e penale, teoria e storia, scienza politica. Serve per orientarsi, non sostituisce un avvocato.
@@ -35,6 +35,7 @@ Sono materie che cambiano: da ricontrollare almeno una volta l'anno.
 
 ## Registro modifiche
 
+- **v0.5.0 (02/01/2027)**: **Rami con pochi argomenti**: 7 argomenti nuovi in etica, diritto e geografia, tutti con una fonte; gli altri rami corti restano così, con il motivo in `controlli/profondita-2027-01-02.md`. Finito il lavoro sulla profondità.
 - **v0.4.0 (27/12/2026)**: **Spiegazioni di economia** (103) **e diritto** (199), con le norme verificate al 27 dicembre 2026 dove cambiano in fretta
 - **v0.3.2 (25/12/2026)**: i legami con l'etica puntano alla nuova mappa `etica/`. Nodi e codici invariati.
 - **v0.3.1 (24/12/2026)**: controllo dei legami con le altre mappe; cambiati: 6 (tolti, spostati o ridimensionati da `≈` e `⟶` a `⇄`); tolti i prerequisiti già compresi in un altro. Nodi e codici invariati. Elenco: [`controlli/legami-2026-12-24.md`](../../controlli/legami-2026-12-24.md).

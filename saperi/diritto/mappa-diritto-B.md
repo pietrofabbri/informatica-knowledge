@@ -49,3 +49,4 @@
 - **B3.2** Licenze aperte e pubblico dominio · [1–2] · ⟵ B3.1 · ⟶ inf:U4.3, inf:U4.5, ped:K1.8 · ▸ pratica
 - **B3.3** Diritti dei popoli, patrimonio culturale, restituzioni · [2] · ⟵ A3.1, ant:C1.8, ant:A2.7 · ⟶ abi:H1.14, cla:V3.11, con:V4.3, con:V6.3, lin:S5.5 · ▸ pratica
 - **B3.4** Appropriazione culturale: i termini del dibattito · [2–3] · ⟵ B3.3, ant:A1.4 · ⟶ con:V4.3, mus:M2.8 · ▸ pratica
+- **B3.5** Nomi di luoghi e prodotti: le indicazioni geografiche · [2] · ⟵ B3.1 · ▸ pratica

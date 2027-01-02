@@ -25,3 +25,5 @@
 ## M3 Cervello e tecnologie
 - **M3.1** Neurotecnologie e privacy della mente · [2–3] · ⟵ M2.2 · ⇄ inf:S3.5 · ▸ teoria
 - **M3.2** Droghe, psichedelici, stati alterati: domande etiche · [2] · ⟵ M2.2 · ⟶ con:T4.4 · ⇄ psi:F5.4 · ▸ teoria
+- **M3.3** Immagini del cervello e responsabilità · [2–3] · ⟵ M3.1, G3.1 · ▸ teoria
+- **M3.4** Stimolare il cervello: sono ancora io? · [3] · ⟵ M3.1 · ▸ teoria

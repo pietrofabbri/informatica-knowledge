@@ -30,3 +30,4 @@
 - **D3.3** Doveri verso sé stessi · [2] · ⟵ D1.4 · ▸ teoria
 - **D3.4** Doveri speciali: figli, amici, concittadini · [2] · ⟵ D1.6 · ⇄ dir:C1.5 · ▸ teoria
 - **D3.5** Obiezione di coscienza · [2] · ⟵ D1.6 · ▸ teoria
+- **D3.6** Promesse: perché impegnano · [2] · ⟵ D3.1 · ▸ teoria

@@ -2,7 +2,7 @@
  "mappa": "geografia",
  "nome": "Geografia, Terra, clima",
  "codice": "geo",
- "versione": "0.4.0",
+ "versione": "0.5.0",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -462,6 +462,31 @@
     "cla:T4.3",
     "cla:T4.5"
    ]
+  },
+  {
+   "id": "A2.6",
+   "area": "A",
+   "titolo": "Datare sabbia e grotte: luminescenza e uranio",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "A2.2",
+    "A2.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-geografia-A.md",
+   "prereq_espansi": [
+    "A2.2",
+    "A2.3"
+   ],
+   "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
   },
   {
    "id": "A3.1",

@@ -67,3 +67,30 @@ Lavoro e profondità di un calcolo (E11.1), modelli di memoria (D11.6, F13.6), N
 ## Fonti
 
 Dei 41 argomenti nuovi, 37 hanno una fonte aperta e letta nel passo che riguarda l'argomento. Ne sono senza: anagrafiche uniche, costo totale di possesso, strumenti usati senza permesso, controlli e revisione dei sistemi.
+
+# Rami con meno di sei argomenti
+
+I rami poveri erano 88 nelle altre mappe (su 1.469 rami in tutto il progetto, informatica compresa), più i sotto-rami dell'informatica, di cui si sono guardati quelli con meno di quattro argomenti. Si sono letti tutti i titoli; dove sembrava mancare qualcosa, lo si è cercato nei titoli e nei testi di tutte le mappe. Quasi sempre il ramo è corto perché il tema è corto, o perché il resto sta in un'altra mappa.
+
+## Aggiunti (7)
+
+- **eti:D3.6** Promesse: perché impegnano
+- **eti:E3.4** Giustizia dentro la famiglia
+- **eti:M3.3** Immagini del cervello e responsabilità
+- **eti:M3.4** Stimolare il cervello: sono ancora io?
+- **eti:N2.6** Etica della terra (Leopold)
+- **dir:B3.5** Nomi di luoghi e prodotti: le indicazioni geografiche
+- **geo:A2.6** Datare sabbia e grotte: luminescenza e uranio
+
+Tutti e sette hanno una fonte aperta nel passo che riguarda l'argomento.
+
+## Proposti e scartati perché c'erano già
+
+Doppio effetto (eti:D2.4), intervento umanitario (eti:P2.5), potenziamento umano (eti:M2.2), intersezionalità (fil:T3.6), corruzione (dir:D2.8) e conflitti di interesse (eti:Q2.4), segreto commerciale (inf:U4.6), manicheismo, mandei e yazidi (con:M4.5, con:M4.6, rel:B4.25), Kalevala (rel:B5.16), Shugendō (con:I2.12), nudge (psi:I4.10), fortuna morale (eti:G3.2), debolezza della volontà (eti:G1.6), goroutine e canali (inf:G3.7.6), Reed-Solomon (inf:B10.3.3), rilevamento di oggetti (inf:Q5.5).
+
+## Lasciati corti di proposito
+
+- **Logica, latino e greco, sanscrito, cinese e tibetano:** i rami corti sono capitoli di grammatica o di storia già completi nei titoli; il seguito sta nei rami accanto (per il cinese, G1 e G2).
+- **Chi studia latino (cla:W3):** ha due argomenti perché altri due sono stati ritirati in passato. Non si sono rimessi.
+- **Informatica:** i sotto-rami con due o tre argomenti sono divisioni fini di rami lunghi (per esempio A8.3 dentro A8).
+- **Da guardare con chi conosce la materia:** le lingue classiche e asiatiche, dove qui si è confrontato solo per titoli e non con un manuale.

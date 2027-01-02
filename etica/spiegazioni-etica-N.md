@@ -17,6 +17,7 @@
 - **N2.3** *Vite singole o specie ed ecosistemi?* — Per salvare un'isola dai topi introdotti bisogna ucciderli. Chi mette al centro gli individui e chi mette al centro gli ecosistemi arrivano a conclusioni opposte, pur dicendosi entrambi dalla parte della natura. · 📖 s:ethics-environmental
 - **N2.4** *Principio di precauzione* — Se un danno può essere grave e irreversibile, la mancanza di certezza non è una scusa per non agire. Preso alla lettera bloccherebbe tutto, perché anche non agire ha rischi. Funziona meglio come invito a chi propone di fornire prove. · 📖 s:risk
 - **N2.5** *Restaurare la natura* — Una zona umida ricostruita ha lo stesso valore dell'originale? Robert Elliot parla di falso, come in arte. Per altri riparare è un dovere e un modo di ricostruire il rapporto con un luogo. La promessa di restauro non deve autorizzare la distruzione. · 📖 s:ethics-environmental
+- **N2.6** *Etica della terra (Leopold)* — Un guardaboschi americano, Aldo Leopold, propone nel 1949 di allargare la comunità morale a suoli, acque, piante e animali. Non padroni, ma membri. È giusto ciò che mantiene intera la comunità dei viventi. L'obiezione: e se per salvarla si dovesse sacrificare qualcuno? · 📖 s:ethics-environmental
 
 ## N3 Clima e futuro
 - **N3.1** *Clima e giustizia tra generazioni* — Chi ha emesso di più non è chi subirà di più. Si propone di far pagare chi ha inquinato, chi ne ha tratto beneficio o chi può permetterselo. I criteri portano a conti diversi e sono al centro delle trattative tra Stati. · 📖 s:justice-climate

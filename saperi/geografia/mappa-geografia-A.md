@@ -26,6 +26,7 @@
 - **A2.3** Radiocarbonio e altri metodi per datare · [2] · ⟵ chi:A1.5, A2.1, A2.2 · ⟶ cla:S1.3, cla:V3.10, lin:N2.12, san:I2.8 · ▸ teoria
 - **A2.4** Correggere le date: la calibrazione · [2–3] · ⟵ A2.3 · ⟶ cla:S1.3 · ▸ teoria
 - **A2.5** Archivi naturali: ghiacci, anelli degli alberi, pollini · [2] · ⟵ A2.3 · ⟶ cla:S1.4, cla:T4.3, cla:T4.5 · ▸ teoria
+- **A2.6** Datare sabbia e grotte: luminescenza e uranio · [2–3] · ⟵ A2.2, A2.3 · ▸ teoria
 
 ## A3 Aria, acqua, clima
 - **A3.1** Fiumi, laghi, falde · [1] · ⟵ — · ▸ teoria

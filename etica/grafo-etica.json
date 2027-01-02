@@ -2,7 +2,7 @@
  "mappa": "etica",
  "nome": "Etica",
  "codice": "eti",
- "versione": "0.1.0",
+ "versione": "0.2.0",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -2358,6 +2358,29 @@
    "sostiene": []
   },
   {
+   "id": "D3.6",
+   "area": "D",
+   "titolo": "Promesse: perché impegnano",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "D3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-etica-D.md",
+   "prereq_espansi": [
+    "D3.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "E1.1",
    "area": "E",
    "titolo": "Virtù e carattere",
@@ -2759,6 +2782,31 @@
     "A3.5"
    ],
    "profondita": 3,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "E3.4",
+   "area": "E",
+   "titolo": "Giustizia dentro la famiglia",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "E3.1",
+    "E2.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-etica-E.md",
+   "prereq_espansi": [
+    "E2.1",
+    "E3.1"
+   ],
+   "profondita": 6,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -6259,6 +6307,54 @@
    ]
   },
   {
+   "id": "M3.3",
+   "area": "M",
+   "titolo": "Immagini del cervello e responsabilità",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "M3.1",
+    "G3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-etica-M.md",
+   "prereq_espansi": [
+    "G3.1",
+    "M3.1"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M3.4",
+   "area": "M",
+   "titolo": "Stimolare il cervello: sono ancora io?",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "M3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-etica-M.md",
+   "prereq_espansi": [
+    "M3.1"
+   ],
+   "profondita": 12,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "N1.1",
    "area": "N",
    "titolo": "Che cosa dobbiamo agli animali?",
@@ -6570,6 +6666,29 @@
     "N2.1"
    ],
    "profondita": 4,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "teoria",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "N2.6",
+   "area": "N",
+   "titolo": "Etica della terra (Leopold)",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "N2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-etica-N.md",
+   "prereq_espansi": [
+    "N2.2"
+   ],
+   "profondita": 5,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],

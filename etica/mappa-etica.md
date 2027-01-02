@@ -1,6 +1,6 @@
 # Mappa: Etica. Documento madre
 
-**Versione:** 0.1.0 (prima stesura) · **Data:** 25/12/2026 · **Autore:** Pietro Fabbri (con Claude) · **Fonti:** `fonti-prove.md`, `../fonti.json`
+**Versione:** 0.2.0 (prima stesura) · **Data:** 02/01/2027 · **Autore:** Pietro Fabbri (con Claude) · **Fonti:** `fonti-prove.md`, `../fonti.json`
 **Codice:** `eti` · **Repository:** <https://github.com/pietrofabbri/informatica-knowledge>, cartella `etica/`. **Progetto generale:** `../PROGETTO.md`.
 
 ## Che cos'è
@@ -104,4 +104,5 @@ Confronto con le voci di etica nell'indice della Stanford Encyclopedia of Philos
 
 ## Registro modifiche
 
+- **v0.2.0 (02/01/2027)**: **Rami con pochi argomenti**: 7 argomenti nuovi in etica, diritto e geografia, tutti con una fonte; gli altri rami corti restano così, con il motivo in `controlli/profondita-2027-01-02.md`. Finito il lavoro sulla profondità.
 - **v0.1.0 (25/12/2026)**: nasce la mappa, su richiesta dell'autore (320 nodi, tutti con una spiegazione).

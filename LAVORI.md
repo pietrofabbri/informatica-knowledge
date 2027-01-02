@@ -6,7 +6,6 @@ Serve a non fare due volte la stessa cosa. **Chi comincia prenota qui, e pubblic
 
 | Che cosa | Chi | Da quando | Dove (ramo) |
 |---|---|---|---|
-| Profondità più uniforme ([#2](https://github.com/pietrofabbri/informatica-knowledge/issues/2)) | Claude, progetto 2b | 02/01/2027 | `main` |
 
 Il 26/12/2026 un'altra sessione ha riletto le spiegazioni di informatica (O–U), linguistica, pedagogia e teatro e ha tolto 59 finali a effetto (ramo `cantiere/spiegazioni`, unito). **Si lavora su `main`: quel ramo è allineato e non serve più.**
 
@@ -16,7 +15,7 @@ Una prenotazione ferma da più di tre giorni, senza commit, si considera libera:
 
 ### 1. Spiegazioni di tutti gli argomenti
 
-<!-- conteggio --> **13474 su 13474** argomenti spiegati, ne restano **0** (02/01/2027).
+<!-- conteggio --> **13481 su 13481** argomenti spiegati, ne restano **0** (02/01/2027).
 
 Ordine: le mappe principali che mancano, poi i saperi di supporto.
 
@@ -47,7 +46,7 @@ Ordine: le mappe principali che mancano, poi i saperi di supporto.
 
 ### 3. Profondità più uniforme — [#2](https://github.com/pietrofabbri/informatica-knowledge/issues/2)
 
-**M, T e V fatte il 02/01/2027 (v0.46.0):** 41 argomenti nuovi, confronto in [`controlli/profondita-2027-01-02.md`](controlli/profondita-2027-01-02.md). Resta il controllo sui rami con meno di sei argomenti.
+**M, T e V fatte il 02/01/2027 (v0.46.0):** 41 argomenti nuovi, confronto in [`controlli/profondita-2027-01-02.md`](controlli/profondita-2027-01-02.md). **Rami con meno di sei argomenti fatti lo stesso giorno (v0.47.0):** 7 argomenti nuovi, gli altri lasciati corti con il motivo. Un secondo giro, per chi conosce la materia, può partire dagli esclusi elencati lì.
 
 - **Che cosa fare:** confrontarle con tassonomie e manuali aggiornati, aggiungere ciò che manca in coda ai rami, con prerequisiti e spiegazione. Poi lo stesso controllo sui rami con meno di sei argomenti delle altre mappe.
 - **Attenzione:** si aggiunge ciò che manca davvero, non per pareggiare i numeri.
@@ -68,7 +67,7 @@ Per citare una versione precisa e conservarla anche se il repository sparisse.
 
 ### 6. Fonti che mancano — [#6](https://github.com/pietrofabbri/informatica-knowledge/issues/6)
 
-Il 2/1/2027 317 spiegazioni su 13474 non hanno una fonte. Elenchi: `python3 strumenti/fonti_extra.py senza` (conteggi) e `senza psi` (una mappa).
+Il 2/1/2027 317 spiegazioni su 13481 non hanno una fonte. Elenchi: `python3 strumenti/fonti_extra.py senza` (conteggi) e `senza psi` (una mappa).
 
 - **Che cosa fare:** cercare una fonte affidabile, aprirla, aggiungerla. Se smentisce il testo, si corregge il testo.
 - **Attenzione:** meglio nessuna fonte che una che non parla di quel tema.
@@ -102,7 +101,7 @@ Stima del 28/12/2026 per un modello Claude, in token **scritti**. Base: le spieg
 
 | Lavoro | Token scritti |
 |---|---|
-| Profondità di M, T, V e dei rami poveri | 50–80 mila |
+| Profondità di M, T, V e dei rami poveri | fatta |
 | Archivio con DOI | circa 10 mila |
 | Fonti che mancano (317 il 2/1/2027) | non misurato: dipende da quante si trovano al primo tentativo |
 

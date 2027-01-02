@@ -1,6 +1,6 @@
 # Mappa: Geografia, Terra, clima. Documento madre
 
-**Versione:** 0.4.0 (prima stesura, ampliata due volte) · **Data:** 27/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.5.0 (prima stesura, ampliata due volte) · **Data:** 02/01/2027 · **Autore:** Pietro Fabbri (con Claude)
 **Gruppo:** Scienze e tecnica · **Codice:** `geo` · **Regole comuni:** [`../README.md`](../README.md) · **Progetto:** `../../PROGETTO.md`
 
 **Ambito:** rocce, forme del terreno, tempo profondo, aria e acqua, clima, carte, regioni del mondo, geografia umana.
@@ -22,6 +22,7 @@ Copre i temi principali della disciplina, non tutti: è meno fitta delle mappe p
 
 ## Registro modifiche
 
+- **v0.5.0 (02/01/2027)**: **Rami con pochi argomenti**: 7 argomenti nuovi in etica, diritto e geografia, tutti con una fonte; gli altri rami corti restano così, con il motivo in `controlli/profondita-2027-01-02.md`. Finito il lavoro sulla profondità.
 - **v0.4.0 (27/12/2026)**: **Spiegazioni di geografia** (167); tre voci di primo soccorso confrontate con linee guida ERC 2025 e Manuale MSD
 - **v0.3.2 (25/12/2026)**: i legami con l'etica puntano alla nuova mappa `etica/`. Nodi e codici invariati.
 - **v0.3.1 (24/12/2026)**: controllo dei legami con le altre mappe; cambiati: 3 (tolti, spostati o ridimensionati da `≈` e `⟶` a `⇄`); tolti i prerequisiti già compresi in un altro. Nodi e codici invariati. Elenco: [`controlli/legami-2026-12-24.md`](../../controlli/legami-2026-12-24.md).

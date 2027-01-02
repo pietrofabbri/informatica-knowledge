@@ -27,3 +27,4 @@
 - **E3.1** Chi parla quando si dice «l'uomo»? · [2] · ⟵ E2.1 · ▸ teoria
 - **E3.2** Oppressione e privilegio come problemi morali · [2] · ⟵ E3.1 · ⇄ fil:T3.5, fil:T3.6 · ▸ teoria
 - **E3.3** Autonomia nelle relazioni · [2–3] · ⟵ A3.5 · ▸ teoria
+- **E3.4** Giustizia dentro la famiglia · [2] · ⟵ E3.1, E2.1 · ▸ teoria

@@ -89,6 +89,7 @@ D3.2,D,Dovere implica potere?,2,3,7,D1.6
 D3.3,D,Doveri verso sé stessi,2,2,8,D1.4
 D3.4,D,"Doveri speciali: figli, amici, concittadini",2,2,7,D1.6
 D3.5,D,Obiezione di coscienza,2,2,7,D1.6
+D3.6,D,Promesse: perché impegnano,2,2,8,D3.1
 E1.1,E,Virtù e carattere,2,2,3,B1.1
 E1.2,E,Il giusto mezzo: né troppo né troppo poco,2,2,4,E1.1
 E1.3,E,Saggezza pratica: vedere che cosa conta qui,2,2,5,E1.2
@@ -106,6 +107,7 @@ E2.5,E,"Critiche: cura, sacrificio, sfruttamento",2,2,6,E2.2
 E3.1,E,Chi parla quando si dice «l'uomo»?,2,2,5,E2.1
 E3.2,E,Oppressione e privilegio come problemi morali,2,2,6,E3.1
 E3.3,E,Autonomia nelle relazioni,2,3,3,A3.5
+E3.4,E,Giustizia dentro la famiglia,2,2,6,E3.1 E2.1
 F1.1,F,Morale come patto conveniente: da Hobbes a Gauthier,2,2,4,B3.1
 F1.2,F,Contrattualismo: regole che nessuno può rifiutare,3,3,5,F1.1
 F1.3,F,Il velo d'ignoranza,2,2,5,F1.1
@@ -244,6 +246,8 @@ M2.6,M,Organismi modificati e agricoltura,2,2,10,M2.1
 M2.7,M,Dati genetici: di chi sono?,2,2,10,M2.1
 M3.1,M,Neurotecnologie e privacy della mente,2,3,11,M2.2
 M3.2,M,"Droghe, psichedelici, stati alterati: domande etiche",2,2,11,M2.2
+M3.3,M,Immagini del cervello e responsabilità,2,3,12,M3.1 G3.1
+M3.4,M,Stimolare il cervello: sono ancora io?,3,3,12,M3.1
 N1.1,N,Che cosa dobbiamo agli animali?,1,2,3,B1.1
 N1.2,N,Chi sente? Dai mammiferi agli insetti,2,2,4,N1.1
 N1.3,N,Mangiare animali,1,2,4,N1.1
@@ -256,6 +260,7 @@ N2.2,N,Ecologia profonda e altre etiche ambientali,2,2,4,N2.1
 N2.3,N,Vite singole o specie ed ecosistemi?,2,3,5,N2.2
 N2.4,N,Principio di precauzione,2,2,4,N2.1
 N2.5,N,Restaurare la natura,2,2,4,N2.1
+N2.6,N,Etica della terra (Leopold),2,2,5,N2.2
 N3.1,N,Clima e giustizia tra generazioni,1,2,4,N2.1
 N3.2,N,Che cosa dobbiamo a chi non è ancora nato?,2,2,5,N3.1
 N3.3,N,Quanto vale il futuro: scontare i danni lontani,3,3,6,N3.2

@@ -20,6 +20,7 @@
 - **N2.3** Vite singole o specie ed ecosistemi? · [2–3] · ⟵ N2.2 · ⇄ bio:C1.10 · ▸ teoria
 - **N2.4** Principio di precauzione · [2] · ⟵ N2.1 · ≈ fil:S1.5 · ▸ teoria
 - **N2.5** Restaurare la natura · [2] · ⟵ N2.1 · ▸ teoria
+- **N2.6** Etica della terra (Leopold) · [2] · ⟵ N2.2 · ▸ teoria
 
 ## N3 Clima e futuro
 - **N3.1** Clima e giustizia tra generazioni · [1–2] · ⟵ N2.1 · ⇄ geo:A5.21 · ▸ teoria
