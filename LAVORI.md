@@ -6,7 +6,7 @@ Serve a non fare due volte la stessa cosa. **Chi comincia prenota qui, e pubblic
 
 | Che cosa | Chi | Da quando | Dove (ramo) |
 |---|---|---|---|
-| Spiegazioni di arte, area B (122; la A è pubblicata) ([#5](https://github.com/pietrofabbri/informatica-knowledge/issues/5)) | Claude, progetto 2b | 28/12/2026, riprende il 2/1/2027 | `main` |
+| Ricerca dentro le spiegazioni ([#3](https://github.com/pietrofabbri/informatica-knowledge/issues/3)) e fonti che mancano ([#6](https://github.com/pietrofabbri/informatica-knowledge/issues/6)) | Claude, progetto 2b | 02/01/2027 | `main` |
 
 Il 26/12/2026 un'altra sessione ha riletto le spiegazioni di informatica (O–U), linguistica, pedagogia e teatro e ha tolto 59 finali a effetto (ramo `cantiere/spiegazioni`, unito). **Si lavora su `main`: quel ramo è allineato e non serve più.**
 
@@ -16,7 +16,7 @@ Una prenotazione ferma da più di tre giorni, senza commit, si considera libera:
 
 ### 1. Spiegazioni di tutti gli argomenti
 
-<!-- conteggio --> **13311 su 13433** argomenti spiegati, ne restano **122** (28/12/2026).
+<!-- conteggio --> **13433 su 13433** argomenti spiegati, ne restano **0** (02/01/2027).
 
 Ordine: le mappe principali che mancano, poi i saperi di supporto.
 
@@ -35,7 +35,7 @@ Ordine: le mappe principali che mancano, poi i saperi di supporto.
 - [x] storia (v0.30.0). Situazione al 27/12/2026; cambiano in fretta: D2.4 (Israele e Palestina), D2.22 (Iran), D2.23 (Ucraina), D4.9 (Siria), D4.10 (Afghanistan), D4.18 (Stati Uniti), D4.27 (migrazioni). Le cifre delle vittime sono stime e i testi lo dicono. La voce «Stregoneria» di Treccani indica almeno un milione di vittime, molto oltre le stime correnti (40-60 mila): per C2.13 non è usata
 - [x] religioni (v0.31.0). Cambiano in fretta: A1.8 (percentuali del 2020), B1.26 (musulmani in Italia), B2.12 e B3.16 (intese), B4.6 (papa). Le voci descrivono le fedi senza giudicarne la verità: mantenere questo tono
 - [x] letteratura (v0.32.0). Cambiano in fretta: A4.19 (scrittura con l'IA), A4.21 (premi, Nobel 2026), B1.22. Le antologie aperte sono citate solo per gli autori presenti nel loro indice; per molti autori del Novecento la fonte manca e va cercata
-- [ ] arte: fatta l'area A (v0.33.0), resta la B — [#5](https://github.com/pietrofabbri/informatica-knowledge/issues/5). Cambia in fretta: A2.11 (arte e IA)
+- [x] arte (v0.34.0). Cambia in fretta: A2.11 (arte e IA)
 
 ### 2. Verso dei collegamenti tra discipline — [#1](https://github.com/pietrofabbri/informatica-knowledge/issues/1)
 
@@ -107,7 +107,7 @@ Stima del 28/12/2026 per un modello Claude, in token **scritti**. Base: le spieg
 
 | Lavoro | Token scritti |
 |---|---|
-| Spiegazioni di arte, area B (122), con fonti | 15–20 mila |
+| Ricerca dentro le spiegazioni ([#3](https://github.com/pietrofabbri/informatica-knowledge/issues/3)) e fonti che mancano ([#6](https://github.com/pietrofabbri/informatica-knowledge/issues/6)) | Claude, progetto 2b | 02/01/2027 | `main` |
 | Verso dei collegamenti (2610) | 60–100 mila |
 | Profondità di M, T, V e dei rami poveri | 50–80 mila |
 | Ricerca nelle spiegazioni | 20–30 mila |

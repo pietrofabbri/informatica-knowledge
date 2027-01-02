@@ -1,6 +1,6 @@
 # Mappa: Arte e immagine. Documento madre
 
-**Versione:** 0.4.0 (prima stesura, ampliata due volte) · **Data:** 28/12/2026 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.5.0 (prima stesura, ampliata due volte) · **Data:** 02/01/2027 · **Autore:** Pietro Fabbri (con Claude)
 **Gruppo:** Storia, arti, religioni · **Codice:** `art` · **Regole comuni:** [`../README.md`](../README.md) · **Progetto:** `../../PROGETTO.md`
 
 **Ambito:** guardare un'opera, generi, tecniche, arti applicate, storia dell'arte, fotografia, cinema, architettura, moda.
@@ -21,6 +21,7 @@ Copre i temi principali della disciplina, non tutti: è meno fitta delle mappe p
 
 ## Registro modifiche
 
+- **v0.5.0 (02/01/2027)**: spiegazioni di arte complete (175): area B e fonti per l'area A; tutti gli argomenti del progetto hanno una spiegazione
 - **v0.4.0 (28/12/2026)**: spiegazioni di arte, area A (53)
 - **v0.3.1 (24/12/2026)**: controllo dei legami con le altre mappe; cambiati: 3 (tolti, spostati o ridimensionati da `≈` e `⟶` a `⇄`); tolti i prerequisiti già compresi in un altro. Nodi e codici invariati. Elenco: [`controlli/legami-2026-12-24.md`](../../controlli/legami-2026-12-24.md).
 - **v0.3.0 (24/12/2026)**: 93 nodi nuovi, scelti confrontando la mappa con le liste di voci fondamentali di Wikipedia (livelli 3–5, dati del 15/10/2026) e scartando i doppioni. Codici esistenti invariati.
