@@ -1563,6 +1563,8 @@ M2.6,M,"Schemi paralleli: map, reduce, pipeline, stencil",3,3,13,M1.5 E11.2
 M2.7,M,Debugging e profilazione di programmi paralleli,3,4,16,M2.1 I12.2
 M2.8,M,"Addestramento distribuito: parallelismo di dati, di modello e di pipeline",4,4,19,M2.6 O5.1.8
 M2.9,M,"Programmare gli acceleratori da Python ad alto livello (JAX, Triton)",4,4,17,M2.4 M2.5
+M2.10,M,Località e falsa condivisione della cache,3,4,16,M2.1 D8.3
+M2.11,M,Strutture dati senza blocchi (lock-free),4,4,16,M2.1 I3.3
 M3.1,M,"Sistemi distribuiti: definizione, obiettivi, trasparenze",3,3,5,J2.5
 M3.2,M,Modelli di guasto e ipotesi di sincronia,3,4,6,M3.1
 M3.3,M,"Il tempo: orologi fisici, orologi logici di Lamport, orologi vettoriali",3,4,13,M3.1 J7.9
@@ -1574,6 +1576,12 @@ M3.8,M,Mutua esclusione ed elezione distribuite,4,4,14,M3.3 E11.4 I3.2
 M3.9,M,Tabelle hash distribuite e reti sovrapposte,4,4,14,M3.1 E6.5.1 J10.6
 M3.10,M,Code di messaggi e sistemi publish-subscribe,3,3,14,M3.1 G3.6.4
 M3.11,M,Elaborazione di flussi di dati (stream processing),3,4,15,M3.10
+M3.13,M,Quorum: quanti devono rispondere,3,4,10,M3.4
+M3.14,M,Trovare i servizi: registri e nomi,3,3,13,M3.1 J7.1
+M3.15,M,Riprovare senza fare danni: idempotenza e attese crescenti,3,3,6,M3.1
+M3.16,M,Accorgersi che un nodo è caduto,3,4,7,M3.2
+M3.17,M,Blocchi con scadenza (lease),4,4,15,M3.8
+M3.18,M,Protocolli a pettegolezzo (gossip),4,4,7,M3.1 M3.2
 M4.1,M,"Il cloud: caratteristiche e modelli di servizio (IaaS, PaaS, SaaS)",2,2,7,J2.5 I9.1
 M4.2,M,"Modelli di distribuzione: pubblico, privato, ibrido",2,2,8,M4.1
 M4.3,M,"Servizi di base: calcolo, archiviazione a oggetti, rete",3,3,8,M4.1
@@ -1585,12 +1593,16 @@ M4.9,M,Infrastruttura come codice nel cloud,3,4,21,M4.3 H7.6
 M4.10,M,Kubernetes gestito e architetture cloud-native,3,4,17,M4.3 I9.5
 M4.11,M,"Affidabilità dei servizi cloud: zone di disponibilità, backup, interruzioni su larga scala",3,3,21,M4.4 H14.1
 M4.12,M,Cloud sovrano e regole europee sul cambio di fornitore (Data Act),3,3,10,M4.7 U4.9
+M4.13,M,Sicurezza nel cloud: chi risponde di che cosa,3,3,8,M4.1
+M4.14,M,Molti clienti sulla stessa macchina (multi-tenancy),3,3,9,M4.3
 M5.1,M,Supercalcolatori: cluster e interconnessioni,3,3,14,M2.3
 M5.2,M,La classifica TOP500; FLOPS e benchmark LINPACK,2,3,11,M1.1
 M5.3,M,Code di lavoro e schedulatori (Slurm),3,4,15,M5.1 I2.6
 M5.4,M,"Il supercalcolo in Italia e in Europa (Leonardo, EuroHPC)",2,2,12,M5.2
 M5.5,M,Calcolo exascale e sfide energetiche,4,4,15,M5.1 C13.4
 M5.6,M,Fabbriche di IA europee e supercalcolo per l'IA,3,3,15,M5.4 M5.1
+M5.7,M,File system paralleli,4,4,15,M5.1
+M5.8,M,Salvare lo stato e ripartire nei calcoli lunghi,3,4,16,M5.3 I12.6
 M6.1,M,Dal cloud al bordo della rete: edge e fog computing,3,3,8,M4.1
 M6.2,M,Elaborare vicino ai sensori: latenza e privacy,3,3,9,M6.1
 M6.3,M,"IA sui dispositivi (edge AI, TinyML)",3,4,18,M6.2 O5.1.7
@@ -1603,6 +1615,11 @@ M7.4,M,Meccanismi di consenso: proof of work e proof of stake,3,3,13,M7.2 M3.1
 M7.5,M,Contratti intelligenti,3,4,14,M7.4 G1.8
 M7.6,M,"Limiti: scalabilità, consumo energetico, usi impropri",2,3,13,M7.2
 M7.7,M,"Stablecoin, valute digitali delle banche centrali, euro digitale",3,3,16,M7.3 U5.7
+M7.8,M,Alberi di Merkle,3,3,13,M7.2
+M7.9,M,Oracoli: portare nella catena dati dal mondo,3,4,15,M7.5
+M7.10,M,Secondo livello: raccogliere molte operazioni in una (rollup),4,4,15,M7.6 M7.5
+M7.11,M,Errori nei contratti intelligenti,4,4,15,M7.5
+M7.12,M,Gettoni unici (NFT),3,3,15,M7.3 M7.5
 M8.1,M,Consumo energetico del calcolo: misure e stime,2,3,10,C13.1
 M8.2,M,Algoritmi e software efficienti dal punto di vista energetico,3,3,11,M8.1 E9.3
 M8.3,M,"Data center efficienti: raffreddamento, energie rinnovabili, PUE",3,3,11,C13.4
@@ -2266,12 +2283,16 @@ T2.4,T,La misura e la regola di Born,4,4,14,T2.2 T1.3
 T2.5,T,Più qubit e prodotto tensoriale,4,4,14,T2.2 A5.4.4
 T2.6,T,Entanglement e stati di Bell,4,4,15,T2.5
 T2.7,T,Teorema di non clonazione,4,4,15,T2.2 A5.4.3
+T2.8,T,Stati misti e operatore densità,4,4,15,T2.4 T2.5
+T2.9,T,Misurare in basi diverse,4,4,16,T2.4 T3.2
+T2.10,T,Disuguaglianze di Bell,4,4,16,T2.6
 T3.1,T,Calcolo reversibile; porte classiche reversibili (Toffoli),3,3,7,D2.1 A3.3.2
 T3.2,T,"Porte a un qubit: X, Z, H, di fase",4,4,15,T2.3 A5.4.3
 T3.3,T,Porte a due qubit: CNOT,4,4,16,T3.2 T2.5
 T3.4,T,Circuiti quantistici e loro simulazione,4,4,17,T3.3
 T3.5,T,Universalità degli insiemi di porte quantistiche,4,4,17,T3.3
 T3.6,T,Teletrasporto quantistico e codifica superdensa,4,4,17,T3.3 T2.6
+T3.7,T,Circuiti di Clifford: quando basta un computer normale,4,4,18,T3.5
 T4.1,T,Parallelismo quantistico e interferenza,4,4,18,T3.4
 T4.2,T,Algoritmi di Deutsch e Deutsch-Jozsa,4,4,19,T4.1
 T4.3,T,Algoritmi di Bernstein-Vazirani e di Simon,4,4,20,T4.2
@@ -2281,6 +2302,10 @@ T4.6,T,Algoritmo di Shor,4,4,20,T4.5 A11.2
 T4.7,T,"Algoritmi variazionali (VQE, QAOA)",4,4,19,T4.1 A9.2.1
 T4.8,T,Simulazione di sistemi quantistici,4,4,20,T4.5
 T4.9,T,Apprendimento automatico quantistico,4,4,20,T4.7 O4.1.2
+T4.10,T,Ritorno di fase (phase kickback),4,4,19,T4.1 T3.3
+T4.11,T,Passeggiate quantistiche,4,4,19,T4.1 A7.5.3
+T4.12,T,Ricottura quantistica e calcolo adiabatico,4,4,14,T1.4 A9.3.2
+T4.13,T,Calcolare soltanto misurando,4,4,18,T2.6 T3.5
 T5.1,T,La classe BQP,4,4,20,T4.2 F5.2
 T5.2,T,Vantaggio quantistico: esperimenti e controversie,4,4,21,T5.1
 T5.3,T,Che cosa i computer quantistici sanno (e non sanno) fare: miti e realtà,2,3,12,T2.1
@@ -2288,6 +2313,7 @@ T5.4,T,Calcolo ibrido quantistico-classico e integrazione con il supercalcolo,4,
 T5.5,T,Oracoli: separare le classi contando le domande,4,4,21,T5.1
 T5.6,T,QMA: la NP quantistica,4,4,21,T5.1
 T5.7,T,Algoritmi classici ispirati a quelli quantistici,4,4,22,T5.2
+T5.8,T,Stimare le risorse di un algoritmo quantistico,4,4,20,T7.4
 T6.1,T,I requisiti di DiVincenzo,4,4,18,T3.4
 T6.2,T,Qubit superconduttori,4,4,19,T6.1
 T6.3,T,Ioni intrappolati e atomi neutri,4,4,19,T6.1
@@ -2300,12 +2326,15 @@ T7.2,T,Codici a ripetizione quantistici e codice di Shor,4,4,17,T7.1 B10.3.2
 T7.3,T,Codici di superficie e qubit logici,4,4,18,T7.2
 T7.4,T,Calcolo tollerante ai guasti e teorema della soglia,4,4,19,T7.3
 T7.5,T,Codici qLDPC e correzione degli errori sotto soglia negli esperimenti recenti,4,4,20,T7.4
+T7.6,T,Stati magici e fabbriche di porte T,4,4,20,T7.4 T3.5
 T8.1,T,"Editor visuali e simulatori di circuiti (Quirk, IBM Quantum Composer)",2,3,12,T2.1 D1.2
 T8.2,T,Programmare con Qiskit o Cirq,4,4,18,T3.4 G2.2.10
 T8.3,T,Eseguire su hardware reale nel cloud,4,4,19,T8.2 T6.5
 T8.4,T,"Compilazione dei circuiti quantistici: mappatura sui qubit fisici, ottimizzazione",4,4,19,T8.2 T3.5
 T8.5,T,Ridurre gli errori senza correggerli,4,4,20,T8.3
 T8.6,T,Linguaggi e formati per circuiti: OpenQASM,4,4,19,T8.2
+T8.7,T,Misurare quanto vale un computer quantistico,4,4,20,T8.3 T6.5
+T8.8,T,Simulare circuiti con reti tensoriali,4,4,18,T3.4 T2.6
 T9.1,T,Distribuzione quantistica delle chiavi: protocollo BB84,4,4,16,T2.4 T2.7 N3.3.1
 T9.2,T,Protocolli basati sull'entanglement (E91),4,4,17,T9.1 T2.6
 T9.3,T,Reti quantistiche e ripetitori,4,4,18,T9.2 T3.6
@@ -2432,18 +2461,25 @@ V1.2,V,Sistema informativo e sistema informatico,2,2,4,V1.1
 V1.3,V,"Livelli decisionali: operativo, tattico, strategico",2,2,5,V1.2
 V1.4,V,Flussi informativi e documentali,2,2,5,V1.2
 V1.5,V,"Ruoli: responsabile dei sistemi informativi, analisti, utenti chiave",2,2,5,V1.2
+V1.6,V,Conservare documenti e conoscenze di chi lavora,2,2,6,V1.4
 V2.1,V,"Processo aziendale: attività, ingressi, uscite",2,2,4,V1.1
 V2.2,V,La notazione BPMN,2,3,16,V2.1 H3.4
 V2.3,V,Analisi e reingegnerizzazione dei processi,3,3,17,V2.2
 V2.4,V,"Automazione dei processi: flussi di lavoro, RPA",3,3,17,V2.2
 V2.5,V,Process mining,4,4,17,V2.2 L9.4
 V2.6,V,Automazione dei processi con agenti di IA,3,4,18,V2.4 O6.7
+V2.7,V,Regole di decisione scritte in tabella (DMN),3,3,17,V2.2
 V3.1,V,ERP: moduli e integrazione,2,3,8,V1.2 L4.3
 V3.2,V,CRM,2,3,9,V3.1
 V3.3,V,Gestione della catena di fornitura e del magazzino,2,3,9,V3.1
 V3.4,V,Contabilità e fatturazione elettronica (Sistema di Interscambio),2,2,9,V1.4 B11.3
 V3.5,V,Scegliere e introdurre un gestionale,3,3,16,V3.1 H16.2
 V3.6,V,Gestionali in cloud e integrazione tramite API,3,3,14,V3.1 M4.1 K7.3
+V3.7,V,"Acquisti: richiesta, offerte, ordine",2,3,9,V3.1
+V3.8,V,Produzione: distinta base e ordini di lavoro,3,3,9,V3.1
+V3.9,V,"Personale: presenze, ferie, stipendi",2,3,9,V3.1
+V3.10,V,Scambio di documenti tra aziende (EDI),3,3,10,V3.3
+V3.11,V,Anagrafiche uniche di clienti e prodotti (master data),3,3,9,V3.1 L10.3
 V4.1,V,Indicatori di prestazione (KPI) e cruscotti,2,2,6,V1.3 L2.4
 V4.2,V,Business intelligence,3,3,11,V4.1 L8.3
 V4.3,V,Sistemi di supporto alle decisioni,3,3,12,V4.2 A9.1.1
@@ -2455,6 +2491,7 @@ V5.3,V,"Pagamenti digitali: carte, portafogli elettronici, circuiti",2,2,15,V5.1
 V5.4,V,"Sicurezza dei pagamenti (PSD2, autenticazione forte)",3,3,16,V5.3 N5.3
 V5.5,V,Logistica e marketing digitale,2,2,15,V5.1
 V5.6,V,"Bonifici istantanei, euro digitale e nuovi strumenti di pagamento",2,3,16,V5.3
+V5.7,V,"Cassa, magazzino e negozio online collegati",2,3,16,V5.2 V3.3
 V6.1,V,Servizi pubblici digitali; il piano triennale per l'informatica nella PA,2,2,14,U4.10
 V6.3,V,PagoPA e app IO,1,2,5,N5.5
 V6.4,V,"Interoperabilità fra amministrazioni (API, piattaforma PDND)",3,3,15,V6.1 K7.3
@@ -2468,6 +2505,10 @@ V7.3,V,Gestione dei servizi IT (ITIL),3,3,21,V7.1 H14.1
 V7.4,V,Governance IT (COBIT); portafoglio dei progetti,3,4,9,V7.1 H9.1
 V7.5,V,"Esternalizzazione, contratti, livelli di servizio",3,3,22,V7.3
 V7.6,V,Resilienza operativa digitale e rischio dei fornitori ICT (regolamento DORA),3,4,23,V7.5 N14.1
+V7.7,V,Costo totale di possesso,3,3,7,V7.1
+V7.8,V,"Inventario di macchine, programmi e licenze",3,3,22,V7.3
+V7.9,V,Strumenti usati senza permesso (shadow IT),3,3,7,V7.1
+V7.10,V,Controlli e revisione dei sistemi (audit),3,4,10,V7.4
 V8.1,V,La trasformazione digitale: che cosa cambia nelle organizzazioni,2,2,4,V1.1
 V8.2,V,Gestione del cambiamento e formazione degli utenti,3,3,5,V8.1
 V8.3,V,Innovazione e modelli di business digitali,3,3,14,V8.1 U5.2

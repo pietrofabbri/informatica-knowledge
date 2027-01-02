@@ -2,7 +2,7 @@
  "mappa": "informatica",
  "nome": "Informatica",
  "codice": "inf",
- "versione": "0.45.0",
+ "versione": "0.46.0",
  "formato": "nodi con prerequisiti diretti ed espansi; gerarchia gruppi > aree > rami > nodi",
  "gruppi": [
   {
@@ -32737,12 +32737,15 @@
    "prereq_espansi": [
     "J13.1",
     "T2.1",
+    "T2.10",
     "T2.2",
     "T2.3",
     "T2.4",
     "T2.5",
     "T2.6",
-    "T2.7"
+    "T2.7",
+    "T2.8",
+    "T2.9"
    ],
    "profondita": 20,
    "corrisponde": [],
@@ -38530,6 +38533,56 @@
    "sostiene": []
   },
   {
+   "id": "M2.10",
+   "area": "M",
+   "titolo": "Località e falsa condivisione della cache",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "M2.1",
+    "D8.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-M.md",
+   "prereq_espansi": [
+    "D8.3",
+    "M2.1"
+   ],
+   "profondita": 16,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M2.11",
+   "area": "M",
+   "titolo": "Strutture dati senza blocchi (lock-free)",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "M2.1",
+    "I3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-M.md",
+   "prereq_espansi": [
+    "I3.3",
+    "M2.1"
+   ],
+   "profondita": 16,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "M3.1",
    "area": "M",
    "titolo": "Sistemi distribuiti: definizione, obiettivi, trasparenze",
@@ -38792,6 +38845,148 @@
     "M3.10"
    ],
    "profondita": 15,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M3.13",
+   "area": "M",
+   "titolo": "Quorum: quanti devono rispondere",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "M3.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-M.md",
+   "prereq_espansi": [
+    "M3.4"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M3.14",
+   "area": "M",
+   "titolo": "Trovare i servizi: registri e nomi",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "M3.1",
+    "J7.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-M.md",
+   "prereq_espansi": [
+    "J7.1",
+    "M3.1"
+   ],
+   "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M3.15",
+   "area": "M",
+   "titolo": "Riprovare senza fare danni: idempotenza e attese crescenti",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "M3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-M.md",
+   "prereq_espansi": [
+    "M3.1"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M3.16",
+   "area": "M",
+   "titolo": "Accorgersi che un nodo è caduto",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "M3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-M.md",
+   "prereq_espansi": [
+    "M3.2"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M3.17",
+   "area": "M",
+   "titolo": "Blocchi con scadenza (lease)",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "M3.8"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-M.md",
+   "prereq_espansi": [
+    "M3.8"
+   ],
+   "profondita": 15,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M3.18",
+   "area": "M",
+   "titolo": "Protocolli a pettegolezzo (gossip)",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "M3.1",
+    "M3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-M.md",
+   "prereq_espansi": [
+    "M3.1",
+    "M3.2"
+   ],
+   "profondita": 7,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -39068,6 +39263,52 @@
    "sostiene": []
   },
   {
+   "id": "M4.13",
+   "area": "M",
+   "titolo": "Sicurezza nel cloud: chi risponde di che cosa",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "M4.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-M.md",
+   "prereq_espansi": [
+    "M4.1"
+   ],
+   "profondita": 8,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M4.14",
+   "area": "M",
+   "titolo": "Molti clienti sulla stessa macchina (multi-tenancy)",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "M4.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-M.md",
+   "prereq_espansi": [
+    "M4.3"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "M5.1",
    "area": "M",
    "titolo": "Supercalcolatori: cluster e interconnessioni",
@@ -39203,6 +39444,54 @@
     "M5.4"
    ],
    "profondita": 15,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M5.7",
+   "area": "M",
+   "titolo": "File system paralleli",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "M5.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-M.md",
+   "prereq_espansi": [
+    "M5.1"
+   ],
+   "profondita": 15,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M5.8",
+   "area": "M",
+   "titolo": "Salvare lo stato e ripartire nei calcoli lunghi",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "M5.3",
+    "I12.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-M.md",
+   "prereq_espansi": [
+    "I12.6",
+    "M5.3"
+   ],
+   "profondita": 16,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -39493,6 +39782,125 @@
     "U5.7"
    ],
    "profondita": 16,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M7.8",
+   "area": "M",
+   "titolo": "Alberi di Merkle",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "M7.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-M.md",
+   "prereq_espansi": [
+    "M7.2"
+   ],
+   "profondita": 13,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M7.9",
+   "area": "M",
+   "titolo": "Oracoli: portare nella catena dati dal mondo",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "M7.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-M.md",
+   "prereq_espansi": [
+    "M7.5"
+   ],
+   "profondita": 15,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M7.10",
+   "area": "M",
+   "titolo": "Secondo livello: raccogliere molte operazioni in una (rollup)",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "M7.6",
+    "M7.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-M.md",
+   "prereq_espansi": [
+    "M7.5",
+    "M7.6"
+   ],
+   "profondita": 15,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M7.11",
+   "area": "M",
+   "titolo": "Errori nei contratti intelligenti",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "M7.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-M.md",
+   "prereq_espansi": [
+    "M7.5"
+   ],
+   "profondita": 15,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "M7.12",
+   "area": "M",
+   "titolo": "Gettoni unici (NFT)",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "M7.3",
+    "M7.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-M.md",
+   "prereq_espansi": [
+    "M7.3",
+    "M7.5"
+   ],
+   "profondita": 15,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -55616,6 +56024,79 @@
    "sostiene": []
   },
   {
+   "id": "T2.8",
+   "area": "T",
+   "titolo": "Stati misti e operatore densità",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "T2.4",
+    "T2.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-T.md",
+   "prereq_espansi": [
+    "T2.4",
+    "T2.5"
+   ],
+   "profondita": 15,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "T2.9",
+   "area": "T",
+   "titolo": "Misurare in basi diverse",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "T2.4",
+    "T3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-T.md",
+   "prereq_espansi": [
+    "T2.4",
+    "T3.2"
+   ],
+   "profondita": 16,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "T2.10",
+   "area": "T",
+   "titolo": "Disuguaglianze di Bell",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "T2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-T.md",
+   "prereq_espansi": [
+    "T2.6"
+   ],
+   "profondita": 16,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "T3.1",
    "area": "T",
    "titolo": "Calcolo reversibile; porte classiche reversibili (Toffoli)",
@@ -55753,6 +56234,29 @@
     "T3.3"
    ],
    "profondita": 17,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "T3.7",
+   "area": "T",
+   "titolo": "Circuiti di Clifford: quando basta un computer normale",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "T3.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-T.md",
+   "prereq_espansi": [
+    "T3.5"
+   ],
+   "profondita": 18,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -55979,6 +56483,106 @@
    "sostiene": []
   },
   {
+   "id": "T4.10",
+   "area": "T",
+   "titolo": "Ritorno di fase (phase kickback)",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "T4.1",
+    "T3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-T.md",
+   "prereq_espansi": [
+    "T3.3",
+    "T4.1"
+   ],
+   "profondita": 19,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "T4.11",
+   "area": "T",
+   "titolo": "Passeggiate quantistiche",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "T4.1",
+    "A7.5.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-T.md",
+   "prereq_espansi": [
+    "A7.5.3",
+    "T4.1"
+   ],
+   "profondita": 19,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "T4.12",
+   "area": "T",
+   "titolo": "Ricottura quantistica e calcolo adiabatico",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "T1.4",
+    "A9.3.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-T.md",
+   "prereq_espansi": [
+    "A9.3.2",
+    "T1.4"
+   ],
+   "profondita": 14,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "T4.13",
+   "area": "T",
+   "titolo": "Calcolare soltanto misurando",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "T2.6",
+    "T3.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-T.md",
+   "prereq_espansi": [
+    "T2.6",
+    "T3.5"
+   ],
+   "profondita": 18,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "T5.1",
    "area": "T",
    "titolo": "La classe BQP",
@@ -56135,6 +56739,29 @@
     "T5.2"
    ],
    "profondita": 22,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "T5.8",
+   "area": "T",
+   "titolo": "Stimare le risorse di un algoritmo quantistico",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "T7.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-T.md",
+   "prereq_espansi": [
+    "T7.4"
+   ],
+   "profondita": 20,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -56426,6 +57053,31 @@
    "sostiene": []
   },
   {
+   "id": "T7.6",
+   "area": "T",
+   "titolo": "Stati magici e fabbriche di porte T",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "T7.4",
+    "T3.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-T.md",
+   "prereq_espansi": [
+    "T3.5",
+    "T7.4"
+   ],
+   "profondita": 20,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "T8.1",
    "area": "T",
    "titolo": "Editor visuali e simulatori di circuiti (Quirk, IBM Quantum Composer)",
@@ -56563,6 +57215,56 @@
     "T8.2"
    ],
    "profondita": 19,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "T8.7",
+   "area": "T",
+   "titolo": "Misurare quanto vale un computer quantistico",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "T8.3",
+    "T6.5"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-T.md",
+   "prereq_espansi": [
+    "T6.5",
+    "T8.3"
+   ],
+   "profondita": 20,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "T8.8",
+   "area": "T",
+   "titolo": "Simulare circuiti con reti tensoriali",
+   "liv_min": 4,
+   "liv_max": 4,
+   "prereq": [
+    "T3.4",
+    "T2.6"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-T.md",
+   "prereq_espansi": [
+    "T2.6",
+    "T3.4"
+   ],
+   "profondita": 18,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -59557,6 +60259,29 @@
    "sostiene": []
   },
   {
+   "id": "V1.6",
+   "area": "V",
+   "titolo": "Conservare documenti e conoscenze di chi lavora",
+   "liv_min": 2,
+   "liv_max": 2,
+   "prereq": [
+    "V1.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-V.md",
+   "prereq_espansi": [
+    "V1.4"
+   ],
+   "profondita": 6,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
    "id": "V2.1",
    "area": "V",
    "titolo": "Processo aziendale: attività, ingressi, uscite",
@@ -59692,6 +60417,29 @@
     "V2.4"
    ],
    "profondita": 18,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "V2.7",
+   "area": "V",
+   "titolo": "Regole di decisione scritte in tabella (DMN)",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "V2.2"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-V.md",
+   "prereq_espansi": [
+    "V2.2"
+   ],
+   "profondita": 17,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -59840,6 +60588,123 @@
     "V3.1"
    ],
    "profondita": 14,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "V3.7",
+   "area": "V",
+   "titolo": "Acquisti: richiesta, offerte, ordine",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "V3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-V.md",
+   "prereq_espansi": [
+    "V3.1"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "V3.8",
+   "area": "V",
+   "titolo": "Produzione: distinta base e ordini di lavoro",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "V3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-V.md",
+   "prereq_espansi": [
+    "V3.1"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "V3.9",
+   "area": "V",
+   "titolo": "Personale: presenze, ferie, stipendi",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "V3.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-V.md",
+   "prereq_espansi": [
+    "V3.1"
+   ],
+   "profondita": 9,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "V3.10",
+   "area": "V",
+   "titolo": "Scambio di documenti tra aziende (EDI)",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "V3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-V.md",
+   "prereq_espansi": [
+    "V3.3"
+   ],
+   "profondita": 10,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "V3.11",
+   "area": "V",
+   "titolo": "Anagrafiche uniche di clienti e prodotti (master data)",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "V3.1",
+    "L10.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-V.md",
+   "prereq_espansi": [
+    "L10.3",
+    "V3.1"
+   ],
+   "profondita": 9,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
@@ -60105,6 +60970,31 @@
    "file": "mappa-informatica-V.md",
    "prereq_espansi": [
     "V5.3"
+   ],
+   "profondita": 16,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "V5.7",
+   "area": "V",
+   "titolo": "Cassa, magazzino e negozio online collegati",
+   "liv_min": 2,
+   "liv_max": 3,
+   "prereq": [
+    "V5.2",
+    "V3.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-V.md",
+   "prereq_espansi": [
+    "V3.3",
+    "V5.2"
    ],
    "profondita": 16,
    "corrisponde": [],
@@ -60414,6 +61304,98 @@
     "V7.5"
    ],
    "profondita": 23,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "V7.7",
+   "area": "V",
+   "titolo": "Costo totale di possesso",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "V7.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-V.md",
+   "prereq_espansi": [
+    "V7.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "V7.8",
+   "area": "V",
+   "titolo": "Inventario di macchine, programmi e licenze",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "V7.3"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-V.md",
+   "prereq_espansi": [
+    "V7.3"
+   ],
+   "profondita": 22,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "V7.9",
+   "area": "V",
+   "titolo": "Strumenti usati senza permesso (shadow IT)",
+   "liv_min": 3,
+   "liv_max": 3,
+   "prereq": [
+    "V7.1"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-V.md",
+   "prereq_espansi": [
+    "V7.1"
+   ],
+   "profondita": 7,
+   "corrisponde": [],
+   "richiede": [],
+   "agganci": [],
+   "vicini": [],
+   "tipo": "",
+   "prove": "",
+   "sostiene": []
+  },
+  {
+   "id": "V7.10",
+   "area": "V",
+   "titolo": "Controlli e revisione dei sistemi (audit)",
+   "liv_min": 3,
+   "liv_max": 4,
+   "prereq": [
+    "V7.4"
+   ],
+   "sblocca": [],
+   "file": "mappa-informatica-V.md",
+   "prereq_espansi": [
+    "V7.4"
+   ],
+   "profondita": 10,
    "corrisponde": [],
    "richiede": [],
    "agganci": [],

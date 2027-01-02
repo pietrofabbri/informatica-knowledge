@@ -16,7 +16,7 @@ Una prenotazione ferma da più di tre giorni, senza commit, si considera libera:
 
 ### 1. Spiegazioni di tutti gli argomenti
 
-<!-- conteggio --> **13433 su 13433** argomenti spiegati, ne restano **0** (02/01/2027).
+<!-- conteggio --> **13474 su 13474** argomenti spiegati, ne restano **0** (02/01/2027).
 
 Ordine: le mappe principali che mancano, poi i saperi di supporto.
 
@@ -47,7 +47,7 @@ Ordine: le mappe principali che mancano, poi i saperi di supporto.
 
 ### 3. Profondità più uniforme — [#2](https://github.com/pietrofabbri/informatica-knowledge/issues/2)
 
-Nell'informatica M (calcolo distribuito, 61 argomenti), T (quantistica, 68) e V (sistemi informativi, 48) sono le meno dettagliate.
+**M, T e V fatte il 02/01/2027 (v0.46.0):** 41 argomenti nuovi, confronto in [`controlli/profondita-2027-01-02.md`](controlli/profondita-2027-01-02.md). Resta il controllo sui rami con meno di sei argomenti.
 
 - **Che cosa fare:** confrontarle con tassonomie e manuali aggiornati, aggiungere ciò che manca in coda ai rami, con prerequisiti e spiegazione. Poi lo stesso controllo sui rami con meno di sei argomenti delle altre mappe.
 - **Attenzione:** si aggiunge ciò che manca davvero, non per pareggiare i numeri.
@@ -68,7 +68,7 @@ Per citare una versione precisa e conservarla anche se il repository sparisse.
 
 ### 6. Fonti che mancano — [#6](https://github.com/pietrofabbri/informatica-knowledge/issues/6)
 
-Il 2/1/2027 313 spiegazioni su 13433 non hanno una fonte. Elenchi: `python3 strumenti/fonti_extra.py senza` (conteggi) e `senza psi` (una mappa).
+Il 2/1/2027 317 spiegazioni su 13474 non hanno una fonte. Elenchi: `python3 strumenti/fonti_extra.py senza` (conteggi) e `senza psi` (una mappa).
 
 - **Che cosa fare:** cercare una fonte affidabile, aprirla, aggiungerla. Se smentisce il testo, si corregge il testo.
 - **Attenzione:** meglio nessuna fonte che una che non parla di quel tema.
@@ -104,7 +104,7 @@ Stima del 28/12/2026 per un modello Claude, in token **scritti**. Base: le spieg
 |---|---|
 | Profondità di M, T, V e dei rami poveri | 50–80 mila |
 | Archivio con DOI | circa 10 mila |
-| Fonti che mancano (313 il 2/1/2027) | non misurato: dipende da quante si trovano al primo tentativo |
+| Fonti che mancano (317 il 2/1/2027) | non misurato: dipende da quante si trovano al primo tentativo |
 
 ## Non in coda
 

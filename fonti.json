@@ -4319,11 +4319,29 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "gh-camunda-docs-dmn": {
+  "titolo": "Modeling with DMN (documentazione di Camunda)",
+  "autore": "Camunda",
+  "dove": "github.com/camunda/camunda-docs",
+  "url": "https://github.com/camunda/camunda-docs/blob/HEAD/docs/components/modeler/dmn/dmn.md",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "gh-camunda-docs-orchestration-cluster": {
   "titolo": "About the Orchestration Cluster (documentazione di Camunda)",
   "autore": "Camunda",
   "dove": "github.com/camunda/camunda-docs",
   "url": "https://github.com/camunda/camunda-docs/blob/HEAD/docs/components/orchestration-cluster.md",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "gh-cheatsheetseri-secure-cloud-architecture-cheat-shee": {
+  "titolo": "Cloud Architecture Security Cheat Sheet (OWASP Cheat Sheet Series)",
+  "autore": "OWASP",
+  "dove": "github.com/OWASP/CheatSheetSeries",
+  "url": "https://github.com/OWASP/CheatSheetSeries/blob/HEAD/cheatsheets/Secure_Cloud_Architecture_Cheat_Sheet.md",
   "tipo": "documentazione",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -4337,6 +4355,15 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "gh-cheatsheetseri-webhook-security-cheat-sheet": {
+  "titolo": "Webhook Security Cheat Sheet (OWASP Cheat Sheet Series)",
+  "autore": "OWASP",
+  "dove": "github.com/OWASP/CheatSheetSeries",
+  "url": "https://github.com/OWASP/CheatSheetSeries/blob/HEAD/cheatsheets/Webhook_Security_Cheat_Sheet.md",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "gh-cirq-": {
   "titolo": "Features (documentazione di Cirq)",
   "autore": "Google Quantum AI",
@@ -4346,11 +4373,38 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "gh-cirq-quantum-walks": {
+  "titolo": "quantum_walks.ipynb (documentazione di Cirq)",
+  "autore": "Google Quantum AI",
+  "dove": "github.com/quantumlib/Cirq",
+  "url": "https://github.com/quantumlib/Cirq/blob/HEAD/docs/experiments/quantum_walks.ipynb",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "gh-cirq-textbook-algorithms": {
+  "titolo": "textbook_algorithms.ipynb (documentazione di Cirq)",
+  "autore": "Google Quantum AI",
+  "dove": "github.com/quantumlib/Cirq",
+  "url": "https://github.com/quantumlib/Cirq/blob/HEAD/docs/experiments/textbook_algorithms.ipynb",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "gh-cirq-transformers": {
   "titolo": "transformers.ipynb (documentazione di Cirq)",
   "autore": "Google Quantum AI",
   "dove": "github.com/quantumlib/Cirq",
   "url": "https://github.com/quantumlib/Cirq/blob/HEAD/docs/transform/transformers.ipynb",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "gh-cirq-xeb-theory": {
+  "titolo": "xeb_theory.ipynb (documentazione di Cirq)",
+  "autore": "Google Quantum AI",
+  "dove": "github.com/quantumlib/Cirq",
+  "url": "https://github.com/quantumlib/Cirq/blob/HEAD/docs/noise/qcvv/xeb_theory.ipynb",
   "tipo": "documentazione",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -4823,6 +4877,15 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "gh-cs249r-book-04-data-storage": {
+  "titolo": "Storage Systems #sec-data-storage (Machine Learning Systems)",
+  "autore": "Reddi e altri",
+  "dove": "github.com/harvard-edge/cs249r_book",
+  "url": "https://github.com/harvard-edge/cs249r_book/blob/HEAD/books/vol2/04_data_storage/04_data_storage.qmd",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "gh-cs249r-book-05-nn-computation": {
   "titolo": "Neural Computation (Machine Learning Systems)",
   "autore": "Reddi e altri",
@@ -4850,11 +4913,38 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "gh-cs249r-book-12-failure-recovery": {
+  "titolo": "Failure Recovery #sec-vol3-failure-recovery (Machine Learning Systems)",
+  "autore": "Reddi e altri",
+  "dove": "github.com/harvard-edge/cs249r_book",
+  "url": "https://github.com/harvard-edge/cs249r_book/blob/HEAD/books/vol3/12_failure_recovery/12_failure_recovery.qmd",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "gh-cs249r-book-15-sustainable-ai": {
   "titolo": "Sustainable AI (Machine Learning Systems)",
   "autore": "Reddi e altri",
   "dove": "github.com/harvard-edge/cs249r_book",
   "url": "https://github.com/harvard-edge/cs249r_book/blob/HEAD/books/vol2/15_sustainable_ai/15_sustainable_ai.qmd",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "gh-cs249r-book-fleet": {
+  "titolo": "Fleet Foundations #sec-appdx-fleet-foundations (Machine Learning Systems)",
+  "autore": "Reddi e altri",
+  "dove": "github.com/harvard-edge/cs249r_book",
+  "url": "https://github.com/harvard-edge/cs249r_book/blob/HEAD/books/vol2/backmatter/appendix/fleet.qmd",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "gh-cs249r-book-glossary": {
+  "titolo": "Glossary #sec-glossary .unnumbered (Machine Learning Systems)",
+  "autore": "Reddi e altri",
+  "dove": "github.com/harvard-edge/cs249r_book",
+  "url": "https://github.com/harvard-edge/cs249r_book/blob/HEAD/books/vol2/backmatter/glossary/glossary.qmd",
   "tipo": "manuale",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -4945,6 +5035,15 @@
   "autore": "Redis",
   "dove": "github.com/redis/docs",
   "url": "https://github.com/redis/docs/blob/HEAD/content/operate/oss_and_stack/stack-with-enterprise/bloom/_index.md",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "gh-docs-cluster-spec": {
+  "titolo": "Redis cluster specification (documentazione di Redis)",
+  "autore": "Redis",
+  "dove": "github.com/redis/docs",
+  "url": "https://github.com/redis/docs/blob/HEAD/content/operate/oss_and_stack/reference/cluster-spec.md",
   "tipo": "documentazione",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -5057,6 +5156,15 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "gh-docs-distributed-locks": {
+  "titolo": "Distributed Locks with Redis (documentazione di Redis)",
+  "autore": "Redis",
+  "dove": "github.com/redis/docs",
+  "url": "https://github.com/redis/docs/blob/HEAD/content/develop/clients/patterns/distributed-locks.md",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "gh-docs-hyperloglogs": {
   "titolo": "HyperLogLog (documentazione di Redis)",
   "autore": "Redis",
@@ -5084,11 +5192,65 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "gh-docs-sentinel": {
+  "titolo": "High availability with Redis Sentinel (documentazione di Redis)",
+  "autore": "Redis",
+  "dove": "github.com/redis/docs",
+  "url": "https://github.com/redis/docs/blob/HEAD/content/operate/oss_and_stack/management/sentinel.md",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "gh-documentation-bill-configuration": {
+  "titolo": "Bill of materials (documentazione di Odoo)",
+  "autore": "Odoo",
+  "dove": "github.com/odoo/documentation",
+  "url": "https://github.com/odoo/documentation/blob/HEAD/content/applications/inventory_and_mrp/manufacturing/basic_setup/bill_configuration.rst",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "gh-documentation-calls-for-tenders": {
+  "titolo": "Call for tenders (documentazione di Odoo)",
+  "autore": "Odoo",
+  "dove": "github.com/odoo/documentation",
+  "url": "https://github.com/odoo/documentation/blob/HEAD/content/applications/inventory_and_mrp/purchase/manage_deals/calls_for_tenders.rst",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "gh-documentation-configuring": {
   "titolo": "Configuration (documentazione di Raspberry Pi)",
   "autore": "Raspberry Pi",
   "dove": "github.com/raspberrypi/documentation",
   "url": "https://github.com/raspberrypi/documentation/blob/HEAD/documentation/asciidoc/computers/getting-started/configuring.adoc",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "gh-documentation-edi": {
+  "titolo": "EDI purchase-to-sales order import (documentazione di Odoo)",
+  "autore": "Odoo",
+  "dove": "github.com/odoo/documentation",
+  "url": "https://github.com/odoo/documentation/blob/HEAD/content/applications/inventory_and_mrp/purchase/advanced/edi.rst",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "gh-documentation-knowledge": {
+  "titolo": "Knowledge (documentazione di Odoo)",
+  "autore": "Odoo",
+  "dove": "github.com/odoo/documentation",
+  "url": "https://github.com/odoo/documentation/blob/HEAD/content/applications/productivity/knowledge.rst",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "gh-documentation-new-employee": {
+  "titolo": "New employees (documentazione di Odoo)",
+  "autore": "Odoo",
+  "dove": "github.com/odoo/documentation",
+  "url": "https://github.com/odoo/documentation/blob/HEAD/content/applications/hr/employees/new_employee.rst",
   "tipo": "documentazione",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -5134,6 +5296,15 @@
   "autore": "Raspberry Pi",
   "dove": "github.com/raspberrypi/documentation",
   "url": "https://github.com/raspberrypi/documentation/blob/HEAD/documentation/asciidoc/security/security-architecture.adoc",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "gh-documentation-shipping": {
+  "titolo": "Deliveries (documentazione di Odoo)",
+  "autore": "Odoo",
+  "dove": "github.com/odoo/documentation",
+  "url": "https://github.com/odoo/documentation/blob/HEAD/content/applications/websites/ecommerce/shipping.rst",
   "tipo": "documentazione",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -5246,11 +5417,65 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "gh-ethereum-org-w-erc-721": {
+  "titolo": "ERC-721 Non-Fungible Token Standard (documentazione di Ethereum)",
+  "autore": "ethereum.org",
+  "dove": "github.com/ethereum/ethereum-org-website",
+  "url": "https://github.com/ethereum/ethereum-org-website/blob/HEAD/public/content/developers/docs/standards/tokens/erc-721/index.md",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "gh-ethereum-org-w-merkle-proofs-for-offline-data-integ": {
+  "titolo": "Merkle proofs for offline data integrity (documentazione di Ethereum)",
+  "autore": "ethereum.org",
+  "dove": "github.com/ethereum/ethereum-org-website",
+  "url": "https://github.com/ethereum/ethereum-org-website/blob/HEAD/public/content/developers/tutorials/merkle-proofs-for-offline-data-integrity/index.md",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "gh-ethereum-org-w-oracles": {
+  "titolo": "Oracles (documentazione di Ethereum)",
+  "autore": "ethereum.org",
+  "dove": "github.com/ethereum/ethereum-org-website",
+  "url": "https://github.com/ethereum/ethereum-org-website/blob/HEAD/public/content/developers/docs/oracles/index.md",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "gh-ethereum-org-w-scaling": {
+  "titolo": "Scaling (documentazione di Ethereum)",
+  "autore": "ethereum.org",
+  "dove": "github.com/ethereum/ethereum-org-website",
+  "url": "https://github.com/ethereum/ethereum-org-website/blob/HEAD/public/content/developers/docs/scaling/index.md",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "gh-ethereum-org-w-security": {
+  "titolo": "Smart contract security (documentazione di Ethereum)",
+  "autore": "ethereum.org",
+  "dove": "github.com/ethereum/ethereum-org-website",
+  "url": "https://github.com/ethereum/ethereum-org-website/blob/HEAD/public/content/developers/docs/smart-contracts/security/index.md",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "gh-ethereum-org-w-smart-contracts": {
   "titolo": "Introduction to smart contracts (documentazione di Ethereum)",
   "autore": "ethereum.org",
   "dove": "github.com/ethereum/ethereum-org-website",
   "url": "https://github.com/ethereum/ethereum-org-website/blob/HEAD/public/content/developers/docs/smart-contracts/index.md",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "gh-ethereum-org-w-zk-rollups": {
+  "titolo": "Zero-knowledge rollups (documentazione di Ethereum)",
+  "autore": "ethereum.org",
+  "dove": "github.com/ethereum/ethereum-org-website",
+  "url": "https://github.com/ethereum/ethereum-org-website/blob/HEAD/public/content/developers/docs/scaling/zk-rollups/index.md",
   "tipo": "documentazione",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -5624,6 +5849,15 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "gh-linux-false-sharing": {
+  "titolo": "False Sharing (documentazione del kernel Linux)",
+  "autore": "Sviluppatori del kernel Linux",
+  "dove": "github.com/torvalds/linux",
+  "url": "https://github.com/torvalds/linux/blob/HEAD/Documentation/kernel-hacking/false-sharing.rst",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "gh-linux-memory-barriers": {
   "titolo": "DISCLAIMER (documentazione del kernel Linux)",
   "autore": "Sviluppatori del kernel Linux",
@@ -5849,6 +6083,24 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "gh-mitiq-benchmarking-circuits": {
+  "titolo": "Benchmarking Circuits (documentazione di Mitiq)",
+  "autore": "Unitary Foundation",
+  "dove": "github.com/unitaryfoundation/mitiq",
+  "url": "https://github.com/unitaryfoundation/mitiq/blob/HEAD/docs/source/guide/benchmarking-circuits.md",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "gh-mitiq-cdr-4-low-level": {
+  "titolo": "What happens when I use CDR? (documentazione di Mitiq)",
+  "autore": "Unitary Foundation",
+  "dove": "github.com/unitaryfoundation/mitiq",
+  "url": "https://github.com/unitaryfoundation/mitiq/blob/HEAD/docs/source/guide/cdr-4-low-level.md",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "gh-mitiq-error-mitigation": {
   "titolo": "About Error Mitigation (documentazione di Mitiq)",
   "autore": "Unitary Foundation",
@@ -6061,6 +6313,15 @@
   "autore": "Progetto OpenDSA",
   "dove": "github.com/OpenDSA/OpenDSA",
   "url": "https://github.com/OpenDSA/OpenDSA/blob/HEAD/RST/en/SeniorAlgAnal/Matrix.rst",
+  "tipo": "manuale",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "gh-opendsa-merkletrees": {
+  "titolo": "Merkle Trees (OpenDSA)",
+  "autore": "Progetto OpenDSA",
+  "dove": "github.com/OpenDSA/OpenDSA",
+  "url": "https://github.com/OpenDSA/OpenDSA/blob/HEAD/RST/en/Blockchain/MerkleTrees.rst",
   "tipo": "manuale",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -6295,6 +6556,51 @@
   "autore": "Progetto QMK",
   "dove": "github.com/qmk/qmk_firmware",
   "url": "https://github.com/qmk/qmk_firmware/blob/HEAD/docs/how_a_matrix_works.md",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "gh-quantum-docs-backend-simulators": {
+  "titolo": "Simulators from Quantum Providers (documentazione di Azure Quantum)",
+  "autore": "Microsoft",
+  "dove": "github.com/MicrosoftDocs/quantum-docs",
+  "url": "https://github.com/MicrosoftDocs/quantum-docs/blob/HEAD/articles/backend-simulators.md",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "gh-quantum-docs-concepts-dirac-notation": {
+  "titolo": "Dirac Notation in Quantum Computing (documentazione di Azure Quantum)",
+  "autore": "Microsoft",
+  "dove": "github.com/MicrosoftDocs/quantum-docs",
+  "url": "https://github.com/MicrosoftDocs/quantum-docs/blob/HEAD/articles/concepts-dirac-notation.md",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "gh-quantum-docs-concepts-pauli-measurements": {
+  "titolo": "Pauli Measurements in Quantum Computing (documentazione di Azure Quantum)",
+  "autore": "Microsoft",
+  "dove": "github.com/MicrosoftDocs/quantum-docs",
+  "url": "https://github.com/MicrosoftDocs/quantum-docs/blob/HEAD/articles/concepts-pauli-measurements.md",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "gh-quantum-docs-concepts-tfactories": {
+  "titolo": "T gates & T factories (documentazione di Azure Quantum)",
+  "autore": "Microsoft",
+  "dove": "github.com/MicrosoftDocs/quantum-docs",
+  "url": "https://github.com/MicrosoftDocs/quantum-docs/blob/HEAD/articles/concepts-tfactories.md",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "gh-quantum-docs-intro-to-resource-estimation": {
+  "titolo": "Introduction to the resource estimator (documentazione di Azure Quantum)",
+  "autore": "Microsoft",
+  "dove": "github.com/MicrosoftDocs/quantum-docs",
+  "url": "https://github.com/MicrosoftDocs/quantum-docs/blob/HEAD/articles/intro-to-resource-estimation.md",
   "tipo": "documentazione",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -6713,6 +7019,15 @@
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
+ "gh-website-coredns": {
+  "titolo": "Using CoreDNS for Service Discovery (documentazione di Kubernetes)",
+  "autore": "Progetto Kubernetes",
+  "dove": "github.com/kubernetes/website",
+  "url": "https://github.com/kubernetes/website/blob/HEAD/content/en/docs/tasks/administer-cluster/coredns.md",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
  "gh-website-faq": {
   "titolo": "Frequently Asked Questions (FAQ) (sito di Go)",
   "autore": "Progetto Go",
@@ -6727,6 +7042,15 @@
   "autore": "Progetto Go",
   "dove": "github.com/golang/website",
   "url": "https://github.com/golang/website/blob/HEAD/_content/blog/image.md",
+  "tipo": "documentazione",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
+ },
+ "gh-website-multi-tenancy": {
+  "titolo": "Multi-tenancy (documentazione di Kubernetes)",
+  "autore": "Progetto Kubernetes",
+  "dove": "github.com/kubernetes/website",
+  "url": "https://github.com/kubernetes/website/blob/HEAD/content/en/docs/concepts/security/multi-tenancy.md",
   "tipo": "documentazione",
   "lingua": "en",
   "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
@@ -9227,6 +9551,15 @@
   "tipo": "documento",
   "lingua": "en",
   "controllo": "trovata con una ricerca il 26/12/2026: la pagina esiste e tratta il tema; testo non riletto"
+ },
+ "nist-sp1800-5": {
+  "titolo": "SP 1800-5, IT Asset Management",
+  "autore": "NIST",
+  "dove": "csrc.nist.gov",
+  "url": "https://csrc.nist.gov/pubs/sp/1800/5/final",
+  "tipo": "guida",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
  "nma-papunya": {
   "titolo": "Papunya Tula",
@@ -15988,6 +16321,15 @@
   "tipo": "enciclopedia",
   "lingua": "en",
   "controllo": "presente nell'indice dell'enciclopedia il 25/12/2026; voce non riletta"
+ },
+ "s:bell-theorem": {
+  "titolo": "voce «bell-theorem»",
+  "autore": "",
+  "dove": "Stanford Encyclopedia of Philosophy",
+  "url": "https://plato.stanford.edu/entries/bell-theorem/",
+  "tipo": "enciclopedia",
+  "lingua": "en",
+  "controllo": "aperta il 02/01/2027: letto il passo che riguarda l'argomento, non tutta la pagina"
  },
  "s:benjamin": {
   "titolo": "voce «benjamin»",

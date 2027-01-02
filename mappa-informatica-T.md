@@ -22,6 +22,9 @@
 - **T2.5** Più qubit e prodotto tensoriale · [4] · ⟵ T2.2, A5.4.4
 - **T2.6** Entanglement e stati di Bell · [4] · ⟵ T2.5
 - **T2.7** Teorema di non clonazione · [4] · ⟵ T2.2, A5.4.3
+- **T2.8** Stati misti e operatore densità · [4] · ⟵ T2.4, T2.5
+- **T2.9** Misurare in basi diverse · [4] · ⟵ T2.4, T3.2
+- **T2.10** Disuguaglianze di Bell · [4] · ⟵ T2.6
 
 ## T3 Circuiti quantistici
 - **T3.1** Calcolo reversibile; porte classiche reversibili (Toffoli) · [3] · ⟵ D2.1, A3.3.2
@@ -30,6 +33,7 @@
 - **T3.4** Circuiti quantistici e loro simulazione · [4] · ⟵ T3.3
 - **T3.5** Universalità degli insiemi di porte quantistiche · [4] · ⟵ T3.3
 - **T3.6** Teletrasporto quantistico e codifica superdensa · [4] · ⟵ T3.3, T2.6
+- **T3.7** Circuiti di Clifford: quando basta un computer normale · [4] · ⟵ T3.5
 
 ## T4 Algoritmi quantistici
 - **T4.1** Parallelismo quantistico e interferenza · [4] · ⟵ T3.4
@@ -41,6 +45,10 @@
 - **T4.7** Algoritmi variazionali (VQE, QAOA) · [4] · ⟵ T4.1, A9.2.1
 - **T4.8** Simulazione di sistemi quantistici · [4] · ⟵ T4.5 · ⟶ S4.3
 - **T4.9** Apprendimento automatico quantistico · [4] · ⟵ T4.7, O4.1.2
+- **T4.10** Ritorno di fase (phase kickback) · [4] · ⟵ T4.1, T3.3
+- **T4.11** Passeggiate quantistiche · [4] · ⟵ T4.1, A7.5.3
+- **T4.12** Ricottura quantistica e calcolo adiabatico · [4] · ⟵ T1.4, A9.3.2
+- **T4.13** Calcolare soltanto misurando · [4] · ⟵ T2.6, T3.5
 
 ## T5 Complessità quantistica
 - **T5.1** La classe BQP · [4] · ⟵ T4.2, F5.2
@@ -50,6 +58,7 @@
 - **T5.5** Oracoli: separare le classi contando le domande · [4] · ⟵ T5.1
 - **T5.6** QMA: la NP quantistica · [4] · ⟵ T5.1
 - **T5.7** Algoritmi classici ispirati a quelli quantistici · [4] · ⟵ T5.2
+- **T5.8** Stimare le risorse di un algoritmo quantistico · [4] · ⟵ T7.4
 
 ## T6 Hardware quantistico
 - **T6.1** I requisiti di DiVincenzo · [4] · ⟵ T3.4
@@ -66,6 +75,7 @@
 - **T7.3** Codici di superficie e qubit logici · [4] · ⟵ T7.2
 - **T7.4** Calcolo tollerante ai guasti e teorema della soglia · [4] · ⟵ T7.3
 - **T7.5** Codici qLDPC e correzione degli errori sotto soglia negli esperimenti recenti · [4] · ⟵ T7.4 · (v1.2, aggiornamento 2026)
+- **T7.6** Stati magici e fabbriche di porte T · [4] · ⟵ T7.4, T3.5
 
 ## T8 Programmazione quantistica
 - **T8.1** Editor visuali e simulatori di circuiti (Quirk, IBM Quantum Composer) · [2–3] · ⟵ T2.1, D1.2
@@ -74,6 +84,8 @@
 - **T8.4** Compilazione dei circuiti quantistici: mappatura sui qubit fisici, ottimizzazione · [4] · ⟵ T8.2, T3.5 · (v1.2, aggiornamento 2026)
 - **T8.5** Ridurre gli errori senza correggerli · [4] · ⟵ T8.3
 - **T8.6** Linguaggi e formati per circuiti: OpenQASM · [4] · ⟵ T8.2
+- **T8.7** Misurare quanto vale un computer quantistico · [4] · ⟵ T8.3, T6.5
+- **T8.8** Simulare circuiti con reti tensoriali · [4] · ⟵ T3.4, T2.6
 
 ## T9 Comunicazione quantistica
 - **T9.1** Distribuzione quantistica delle chiavi: protocollo BB84 · [4] · ⟵ T2.4, T2.7, N3.3.1

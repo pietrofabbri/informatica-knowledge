@@ -12,6 +12,7 @@
 - **V1.3** Livelli decisionali: operativo, tattico, strategico · [2] · ⟵ V1.2
 - **V1.4** Flussi informativi e documentali · [2] · ⟵ V1.2
 - **V1.5** Ruoli: responsabile dei sistemi informativi, analisti, utenti chiave · [2] · ⟵ V1.2
+- **V1.6** Conservare documenti e conoscenze di chi lavora · [2] · ⟵ V1.4
 
 ## V2 Processi aziendali
 - **V2.1** Processo aziendale: attività, ingressi, uscite · [2] · ⟵ V1.1
@@ -20,6 +21,7 @@
 - **V2.4** Automazione dei processi: flussi di lavoro, RPA · [3] · ⟵ V2.2
 - **V2.5** Process mining · [4] · ⟵ V2.2, L9.4
 - **V2.6** Automazione dei processi con agenti di IA · [3–4] · ⟵ V2.4, O6.7 · (v1.2, aggiornamento 2026)
+- **V2.7** Regole di decisione scritte in tabella (DMN) · [3] · ⟵ V2.2
 
 ## V3 Sistemi gestionali
 - **V3.1** ERP: moduli e integrazione · [2–3] · ⟵ V1.2, L4.3
@@ -28,6 +30,11 @@
 - **V3.4** Contabilità e fatturazione elettronica (Sistema di Interscambio) · [2] · ⟵ V1.4, B11.3
 - **V3.5** Scegliere e introdurre un gestionale · [3] · ⟵ V3.1, H16.2
 - **V3.6** Gestionali in cloud e integrazione tramite API · [3] · ⟵ V3.1, M4.1, K7.3 · (v1.2, aggiornamento 2026)
+- **V3.7** Acquisti: richiesta, offerte, ordine · [2–3] · ⟵ V3.1
+- **V3.8** Produzione: distinta base e ordini di lavoro · [3] · ⟵ V3.1
+- **V3.9** Personale: presenze, ferie, stipendi · [2–3] · ⟵ V3.1
+- **V3.10** Scambio di documenti tra aziende (EDI) · [3] · ⟵ V3.3
+- **V3.11** Anagrafiche uniche di clienti e prodotti (master data) · [3] · ⟵ V3.1, L10.3
 
 ## V4 Business intelligence e supporto alle decisioni
 - **V4.1** Indicatori di prestazione (KPI) e cruscotti · [2] · ⟵ V1.3, L2.4
@@ -43,6 +50,7 @@
 - **V5.4** Sicurezza dei pagamenti (PSD2, autenticazione forte) · [3] · ⟵ V5.3, N5.3
 - **V5.5** Logistica e marketing digitale · [2] · ⟵ V5.1
 - **V5.6** Bonifici istantanei, euro digitale e nuovi strumenti di pagamento · [2–3] · ⟵ V5.3 · (v1.2, aggiornamento 2026)
+- **V5.7** Cassa, magazzino e negozio online collegati · [2–3] · ⟵ V5.2, V3.3
 
 ## V6 Pubblica amministrazione digitale
 - **V6.1** Servizi pubblici digitali; il piano triennale per l'informatica nella PA · [2] · ⟵ U4.10
@@ -60,6 +68,10 @@
 - **V7.4** Governance IT (COBIT); portafoglio dei progetti · [3–4] · ⟵ V7.1, H9.1
 - **V7.5** Esternalizzazione, contratti, livelli di servizio · [3] · ⟵ V7.3
 - **V7.6** Resilienza operativa digitale e rischio dei fornitori ICT (regolamento DORA) · [3–4] · ⟵ V7.5, N14.1 · (v1.2, aggiornamento 2026)
+- **V7.7** Costo totale di possesso · [3] · ⟵ V7.1
+- **V7.8** Inventario di macchine, programmi e licenze · [3] · ⟵ V7.3
+- **V7.9** Strumenti usati senza permesso (shadow IT) · [3] · ⟵ V7.1
+- **V7.10** Controlli e revisione dei sistemi (audit) · [3–4] · ⟵ V7.4
 
 ## V8 Trasformazione digitale e innovazione
 - **V8.1** La trasformazione digitale: che cosa cambia nelle organizzazioni · [2] · ⟵ V1.1

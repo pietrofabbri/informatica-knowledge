@@ -1,6 +1,6 @@
 # Knowledge tree dell'informatica: pacchetto di ripartenza
 
-**Data del pacchetto:** 02/01/2027 · **Autore:** Pietro Fabbri (con Claude) · **Versione della mappa:** 0.45.0
+**Data del pacchetto:** 02/01/2027 · **Autore:** Pietro Fabbri (con Claude) · **Versione della mappa:** 0.46.0
 **Il repository contiene più mappe.** Questo file riguarda soprattutto l'informatica; il progetto generale è in `PROGETTO.md`, la mappa della logica in `logica/mappa-logica.md`, quella degli studi contemplativi in `contemplativi/mappa-contemplativi.md`, quella della psicologia in `psicologia/mappa-psicologia.md`, quella della linguistica in `linguistica/mappa-linguistica.md`, quella della filosofia in `filosofia/mappa-filosofia.md`, quella di etica in `etica/mappa-etica.md`, quella di fonti e spirito critico in `critica/mappa-critica.md`, quella di archivi e biblioteche in `archivi/mappa-archivi.md`, quella di teatro e danza in `teatro/mappa-teatro.md`, quella di musica in `musica/mappa-musica.md`, quella di pedagogia in `pedagogia/mappa-pedagogia.md`, quelle dei saperi di supporto in `saperi/`, quella di lingue sinotibetane in `sinotibetane/mappa-sinotibetane.md`, quella di sanscrito e pali in `sanscrito/mappa-sanscrito.md`, quella di greco e latino in `classica/mappa-classica.md`.
 **Mappa interattiva:** <https://pietrofabbri.github.io/informatica-knowledge/> (rigenerata a ogni push) · **Licenze:** contenuti CC BY-SA 4.0, codice MIT
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge> (copia di riferimento; ogni versione è un commit)
@@ -105,7 +105,7 @@ Questo file serve a riprendere il lavoro in una nuova conversazione, con qualsia
 ## 5. Stato attuale (verificato il 02/01/2027)
 
 Esito di `python3 valida-mappa.py mappa-informatica-?.md`:
-- 2476 nodi, 3842 archi di prerequisito (espansi);
+- 2517 nodi, 3842 archi di prerequisito (espansi);
 - nessun duplicato, nessun prerequisito inesistente, nessun riferimento "sblocca" rotto;
 - **nessun ciclo**;
 - nessuna inversione di livello (nessun nodo ha un livello più basso di un suo prerequisito);
@@ -269,6 +269,7 @@ Un itinerario è un elenco ordinato di argomenti, costruito nella pagina princip
 | 0.43.0 | 02/01/2027 | Fonti che mancavano: 159 spiegazioni in sedici mappe. Ne restano 366 senza. |
 | 0.44.0 | 02/01/2027 | Ultimo giro di fonti per 53 argomenti ed elenco di quelli rimasti senza. Ne restano 313 senza. |
 | 0.45.0 | 02/01/2027 | Verso dei collegamenti: lette 2638 coppie di temi vicini, 909 dicono ora quale aiuta a capire l'altro. |
+| 0.46.0 | 02/01/2027 | **Profondità di calcolo distribuito, quantistica e sistemi informativi**: 41 argomenti nuovi in fondo ai rami di M, T e V, ognuno con spiegazione e 37 con una fonte; il confronto è in `controlli/profondita-2027-01-02.md`. |
 
 Il videogioco "I 5 duchi" è un progetto separato che usa questa mappa. **Non fa parte di questo pacchetto.**
 

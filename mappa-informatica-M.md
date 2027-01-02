@@ -24,6 +24,8 @@
 - **M2.7** Debugging e profilazione di programmi paralleli · [3–4] · ⟵ M2.1, I12.2
 - **M2.8** Addestramento distribuito: parallelismo di dati, di modello e di pipeline · [4] · ⟵ M2.6, O5.1.8 · (v1.2, aggiornamento 2026)
 - **M2.9** Programmare gli acceleratori da Python ad alto livello (JAX, Triton) · [4] · ⟵ M2.4, M2.5 · (v1.2, aggiornamento 2026)
+- **M2.10** Località e falsa condivisione della cache · [3–4] · ⟵ M2.1, D8.3
+- **M2.11** Strutture dati senza blocchi (lock-free) · [4] · ⟵ M2.1, I3.3
 
 ## M3 Sistemi distribuiti
 - **M3.1** Sistemi distribuiti: definizione, obiettivi, trasparenze · [3] · ⟵ J2.5
@@ -37,6 +39,12 @@
 - **M3.9** Tabelle hash distribuite e reti sovrapposte · [4] · ⟵ M3.1, E6.5.1, J10.6
 - **M3.10** Code di messaggi e sistemi publish-subscribe · [3] · ⟵ M3.1, G3.6.4
 - **M3.11** Elaborazione di flussi di dati (stream processing) · [3–4] · ⟵ M3.10 · (v1.2, aggiornamento 2026)
+- **M3.13** Quorum: quanti devono rispondere · [3–4] · ⟵ M3.4
+- **M3.14** Trovare i servizi: registri e nomi · [3] · ⟵ M3.1, J7.1
+- **M3.15** Riprovare senza fare danni: idempotenza e attese crescenti · [3] · ⟵ M3.1
+- **M3.16** Accorgersi che un nodo è caduto · [3–4] · ⟵ M3.2
+- **M3.17** Blocchi con scadenza (lease) · [4] · ⟵ M3.8
+- **M3.18** Protocolli a pettegolezzo (gossip) · [4] · ⟵ M3.1, M3.2
 
 ## M4 Cloud computing
 - **M4.1** Il cloud: caratteristiche e modelli di servizio (IaaS, PaaS, SaaS) · [2] · ⟵ J2.5, I9.1
@@ -50,6 +58,8 @@
 - **M4.10** Kubernetes gestito e architetture cloud-native · [3–4] · ⟵ M4.3, I9.5 · (v1.2, aggiornamento 2026)
 - **M4.11** Affidabilità dei servizi cloud: zone di disponibilità, backup, interruzioni su larga scala · [3] · ⟵ M4.4, H14.1 · (v1.2, aggiornamento 2026)
 - **M4.12** Cloud sovrano e regole europee sul cambio di fornitore (Data Act) · [3] · ⟵ M4.7, U4.9 · (v1.2, aggiornamento 2026)
+- **M4.13** Sicurezza nel cloud: chi risponde di che cosa · [3] · ⟵ M4.1
+- **M4.14** Molti clienti sulla stessa macchina (multi-tenancy) · [3] · ⟵ M4.3
 
 ## M5 Supercalcolo (HPC)
 - **M5.1** Supercalcolatori: cluster e interconnessioni · [3] · ⟵ M2.3
@@ -58,6 +68,8 @@
 - **M5.4** Il supercalcolo in Italia e in Europa (Leonardo, EuroHPC) · [2] · ⟵ M5.2
 - **M5.5** Calcolo exascale e sfide energetiche · [4] · ⟵ M5.1, C13.4
 - **M5.6** Fabbriche di IA europee e supercalcolo per l'IA · [3] · ⟵ M5.4, M5.1 · (v1.2, aggiornamento 2026)
+- **M5.7** File system paralleli · [4] · ⟵ M5.1
+- **M5.8** Salvare lo stato e ripartire nei calcoli lunghi · [3–4] · ⟵ M5.3, I12.6
 
 ## M6 Edge e fog computing
 - **M6.1** Dal cloud al bordo della rete: edge e fog computing · [3] · ⟵ M4.1
@@ -74,6 +86,11 @@
 - **M7.5** Contratti intelligenti · [3–4] · ⟵ M7.4, G1.8
 - **M7.6** Limiti: scalabilità, consumo energetico, usi impropri · [2–3] · ⟵ M7.2
 - **M7.7** Stablecoin, valute digitali delle banche centrali, euro digitale · [3] · ⟵ M7.3, U5.7 · (v1.2, aggiornamento 2026)
+- **M7.8** Alberi di Merkle · [3] · ⟵ M7.2
+- **M7.9** Oracoli: portare nella catena dati dal mondo · [3–4] · ⟵ M7.5
+- **M7.10** Secondo livello: raccogliere molte operazioni in una (rollup) · [4] · ⟵ M7.6, M7.5
+- **M7.11** Errori nei contratti intelligenti · [4] · ⟵ M7.5
+- **M7.12** Gettoni unici (NFT) · [3] · ⟵ M7.3, M7.5
 
 ## M8 Calcolo sostenibile (green computing)
 - **M8.1** Consumo energetico del calcolo: misure e stime · [2–3] · ⟵ C13.1
