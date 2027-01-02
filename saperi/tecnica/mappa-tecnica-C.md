@@ -65,7 +65,7 @@
 ## C5 Nascere, crescere, stare insieme
 - **C5.1** Giocattoli: bambola, trottola, aquilone, mattoncini · [1] · ⟵ A1.11 · ▸ descrizione
 - **C5.2** Parco giochi e luna park · [1] · ⟵ C5.1 · ▸ descrizione
-- **C5.3** Rompicapi: tangram, puzzle, cubo di Rubik · [1] · ⟵ C5.1 · ⇄ mat:B3.8 · ▸ descrizione
+- **C5.3** Rompicapi: tangram, puzzle, cubo di Rubik · [1] · ⟵ C5.1 · ⟶ mat:B3.8 · ▸ descrizione
 - **C5.4** Collezionismo e modellismo · [1] · ⟵ C5.1 · ▸ descrizione
 - **C5.5** Zoo, acquari, orti botanici · [1] · ⟵ C5.1 · ▸ descrizione
 - **C5.6** Radioamatori, maker, fab lab · [1–2] · ⟵ A1.7 · ▸ descrizione

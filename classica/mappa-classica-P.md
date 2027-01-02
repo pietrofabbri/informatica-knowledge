@@ -17,7 +17,7 @@
 
 ## P2 Tarda repubblica
 - **P2.1** Catullo e i poeti nuovi · [2] · ⟵ P1.3 · ▸ storia
-- **P2.2** Lucrezio: la fisica in versi · [2] · ⟵ P1.2 · ⇄ fil:B4.3 · ▸ storia
+- **P2.2** Lucrezio: la fisica in versi · [2] · ⟵ P1.2 · ▸ storia
 - **P2.3** Cesare: raccontare la propria guerra · [2] · ⟵ P1.3, T2.4 · ▸ storia
 - **P2.4** Sallustio: crisi e congiure · [2] · ⟵ P2.3 · ▸ storia
 - **P2.5** Varrone e l'erudizione · [2–3] · ⟵ P1.6 · ⇄ lin:B1.7 · ▸ storia

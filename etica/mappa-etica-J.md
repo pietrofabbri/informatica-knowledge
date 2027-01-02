@@ -28,8 +28,8 @@
 - **J3.5** Mary Wollstonecraft e i diritti delle donne · [2] · ⟵ J3.3 · ≈ fil:D2.8 · ▸ storia
 
 ## J4 Novecento e oggi
-- **J4.1** Esistenzialismo: condannati a scegliere · [2] · ⟵ J3.4 · ⇄ fil:F1.6, fil:F1.7 · ▸ storia
+- **J4.1** Esistenzialismo: condannati a scegliere · [2] · ⟵ J3.4 · ⇄ fil:F1.7 · ▸ storia
 - **J4.2** Levinas: il volto dell'altro · [3] · ⟵ J4.1 · ≈ fil:F1.15 · ▸ storia
-- **J4.3** Moore, Ross, Ayer, Hare: l'etica analitica · [3] · ⟵ B1.5 · ⇄ fil:F2.1 · ▸ storia
+- **J4.3** Moore, Ross, Ayer, Hare: l'etica analitica · [3] · ⟵ B1.5 · ▸ storia
 - **J4.4** Ritorno alla pratica: Singer, Thomson, Foot · [3] · ⟵ J4.3 · ▸ storia
 - **J4.5** Hans Jonas e il principio responsabilità · [2] · ⟵ D1.6 · ≈ fil:F3.11 · ▸ storia

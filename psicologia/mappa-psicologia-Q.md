@@ -13,7 +13,7 @@
 - **Q1.4** Pensiero olistico e analitico · [3] · ⟵ Q1.1 · ≈ log:U3.8 · ⇄ log:S3.6 · ▸ ricerca · ⚖ discussa
 - **Q1.5** Contatto culturale e acculturazione · [2] · ⟵ Q1.1 · ▸ ricerca
 - **Q1.6** Psicologia delle migrazioni · [2–3] · ⟵ Q1.5 · ▸ ricerca
-- **Q1.7** Etnopsichiatria e sindromi culturali · [3] · ⟵ Q1.1, U1.1 · ⇄ con:R5.2, con:R4.9, con:L2.9, con:L4.10 · ▸ ricerca
+- **Q1.7** Etnopsichiatria e sindromi culturali · [3] · ⟵ Q1.1, U1.1 · ⟶ con:L2.9, con:R4.9 · ⇄ con:R5.2, con:L4.10 · ▸ ricerca
 - **Q1.8** Psicologie indigene · [3] · ⟵ Q1.1 · ▸ ricerca
 - **Q1.9** Comunicazione interculturale · [1–2] · ⟵ J4.1 · ▸ ricerca
 
@@ -32,7 +32,7 @@
 - **Q3.3** Empowerment · [2–3] · ⟵ Q3.2 · ▸ pratica
 - **Q3.4** Prevenzione: universale, selettiva, indicata · [2–3] · ⟵ Q3.1 · ▸ pratica
 - **Q3.5** Mutuo aiuto · [2] · ⟵ Q3.1 · ▸ pratica
-- **Q3.6** Disuguaglianze e salute mentale · [2–3] · ⟵ Q3.1 · ⇄ con:V8.7 · ▸ pratica
+- **Q3.6** Disuguaglianze e salute mentale · [2–3] · ⟵ Q3.1 · ⟶ con:V8.7 · ▸ pratica
 - **Q3.7** Emergenze e catastrofi: primo soccorso psicologico · [2–3] · ⟵ Q3.1 · ▸ pratica
 - **Q3.8** Carcere · [3] · ⟵ Q3.1 · ⇄ con:V4.10 · ▸ pratica
 - **Q3.9** Quartieri, periferie, servizi · [2] · ⟵ Q3.1 · ▸ pratica
@@ -40,8 +40,8 @@
 
 ## Q4 Ambiente
 - **Q4.1** Psicologia ambientale · [2] · ⟵ A1.4 · ▸ ricerca
-- **Q4.2** Folla, rumore, spazio personale · [1–2] · ⟵ A1.1 · ⇄ con:S8.1 · ▸ ricerca
-- **Q4.3** Natura e benessere · [2] · ⟵ Q4.1 · ≈ con:U9.3 · ⇄ con:K2.3, con:L7.3, con:S7.5 · ▸ ricerca
+- **Q4.2** Folla, rumore, spazio personale · [1–2] · ⟵ A1.1 · ⟶ con:S8.1 · ▸ ricerca
+- **Q4.3** Natura e benessere · [2] · ⟵ Q4.1 · ⟶ con:S7.5 · ≈ con:U9.3 · ⇄ con:K2.3, con:L7.3 · ▸ ricerca
 - **Q4.4** Attaccamento ai luoghi · [2] · ⟵ Q4.1 · ▸ ricerca
 - **Q4.5** Comportamenti a favore dell'ambiente · [2] · ⟵ Q4.1 · ▸ ricerca
 - **Q4.6** Ansia climatica · [2] · ⟵ Q4.1 · ≈ con:S7.8 · ▸ ricerca

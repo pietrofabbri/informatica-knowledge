@@ -66,4 +66,4 @@
 - **Q6.7** Autoformalizzazione: dal testo matematico al codice formale · [4] · ⟵ Q5.7, Q6.4 · ⇄ inf:S12.6
 - **Q6.8** Dimostratori basati su apprendimento e verifica formale (AlphaProof e successori) · [4] · ⟵ Q6.7
 - **Q6.9** Risultati nuovi ottenuti con IA e verificati formalmente · [4] · ⟵ Q6.8
-- **Q6.10** Spiegare una decisione automatica con la logica · [3–4] · ⟵ Q6.1 · ⇄ inf:O10.3
+- **Q6.10** Spiegare una decisione automatica con la logica · [3–4] · ⟵ Q6.1

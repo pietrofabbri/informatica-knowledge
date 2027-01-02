@@ -7,7 +7,7 @@
 ---
 
 ## L1 Necessità e possibilità
-- **L1.1** Possibile, necessario, contingente · [2] · ⟵ A2.2
+- **L1.1** Possibile, necessario, contingente · [2] · ⟵ A2.2 · ⟶ lin:K3.7
 - **L1.2** Quadrato delle modalità · [2] · ⟵ L1.1, E2.1
 - **L1.3** Operatori □ e ◇: linguaggio modale · [3] · ⟵ L1.1, C1.7 · ≈ inf:A2.6.3
 - **L1.4** Tipi di modalità: logica, fisica, morale, epistemica · [2–3] · ⟵ L1.1
@@ -16,7 +16,7 @@
 - **L1.7** Implicazione stretta (Lewis) · [3] · ⟵ L1.3, C2.4
 
 ## L2 Semantica dei mondi possibili
-- **L2.1** Mondi, accessibilità, verità in un mondo (Kripke) · [3] · ⟵ L1.3, J2.1 · ≈ inf:A2.6.3
+- **L2.1** Mondi, accessibilità, verità in un mondo (Kripke) · [3] · ⟵ L1.3, J2.1 · ⟶ lin:K3.8 · ≈ inf:A2.6.3
 - **L2.2** Validità in un modello e in una cornice · [3] · ⟵ L2.1
 - **L2.3** Proprietà di accessibilità e formule corrispondenti · [3–4] · ⟵ L2.2
 - **L2.4** Che cosa sono i mondi possibili · [3–4] · ⟵ L2.1

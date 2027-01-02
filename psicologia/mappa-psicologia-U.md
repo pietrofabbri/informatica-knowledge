@@ -19,7 +19,7 @@
 - **U1.10** Sintomi come reti · [4] · ⟵ U1.6, C1.14 · ≈ con:U7.8 · ▸ teoria · ⚖ discussa
 - **U1.11** Epidemiologia dei disturbi mentali · [3] · ⟵ U1.5 · ▸ teoria
 - **U1.12** Comorbilità · [3] · ⟵ U1.5 · ▸ teoria
-- **U1.13** Cercarsi una diagnosi in rete: aiuti e trappole · [1–2] · ⟵ U1.4 · ⇄ inf:U7.3 · ▸ teoria
+- **U1.13** Cercarsi una diagnosi in rete: aiuti e trappole · [1–2] · ⟵ U1.4 · ▸ teoria
 - **U1.14** Formulazione del caso · [3–4] · ⟵ U1.8 · ▸ teoria
 - **U1.15** "Un disagio per tutto": medicalizzare la vita · [3] · ⟵ U1.8 · ▸ teoria
 - **U1.16** Dove si cura: ambulatorio, ospedale, comunità, domicilio · [2] · ⟵ U1.3 · ▸ teoria
@@ -50,7 +50,7 @@
 ## U4 Psicosi e altri quadri
 - **U4.1** Psicosi: esperienze e disturbi · [2] · ⟵ U1.1 · ⟶ con:U10.4 · ▸ clinica
 - **U4.2** Schizofrenia · [2–3] · ⟵ U4.1 · ▸ clinica
-- **U4.3** Voci e credenze insolite nella popolazione · [3] · ⟵ U4.2 · ⇄ con:T4.8 · ▸ clinica
+- **U4.3** Voci e credenze insolite nella popolazione · [3] · ⟵ U4.2 · ⟶ con:T4.8 · ▸ clinica
 - **U4.4** Disturbi dissociativi · [3–4] · ⟵ F5.7 · ▸ clinica
 - **U4.5** Disturbi di personalità · [3] · ⟵ N1.3, U1.5 · ▸ clinica
 - **U4.6** Disturbo borderline · [3] · ⟵ U4.5 · ▸ clinica

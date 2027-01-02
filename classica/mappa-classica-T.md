@@ -22,7 +22,7 @@
 - **T2.3** Spartaco e le guerre servili · [1–2] · ⟵ T2.2 · ▸ storia
 - **T2.4** Cesare · [1–2] · ⟵ T2.2 · ▸ storia
 - **T2.5** Idi di marzo: tiranno o riformatore? · [2] · ⟵ T2.4 · ▸ storia
-- **T2.6** Perché cadde la repubblica: spiegazioni a confronto · [2–3] · ⟵ T2.5 · ⇄ fil:P3.11 · ▸ storia
+- **T2.6** Perché cadde la repubblica: spiegazioni a confronto · [2–3] · ⟵ T2.5 · ▸ storia
 
 ## T3 Impero
 - **T3.1** Augusto: un nuovo potere con parole antiche · [1–2] · ⟵ T2.4 · ▸ storia

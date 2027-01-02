@@ -12,7 +12,7 @@
 - **L1.3** La piramide di Maslow e le critiche · [2] · ⟵ L1.2 · ▸ teoria · ⚖ ridimensionata
 - **L1.4** Motivazione intrinseca ed estrinseca · [1–2] · ⟵ L1.1 · ⟶ con:A5.8 · ▸ teoria
 - **L1.5** Autodeterminazione: autonomia, competenza, relazione · [2] · ⟵ L1.4 · ▸ teoria · ⚖ replicata
-- **L1.6** Quando il premio toglie la voglia · [2] · ⟵ L1.4 · ⇄ con:S9.3 · ▸ teoria · ⚖ discussa
+- **L1.6** Quando il premio toglie la voglia · [2] · ⟵ L1.4 · ⟶ con:S9.3 · ▸ teoria · ⚖ discussa
 - **L1.7** Aspettativa e valore · [2–3] · ⟵ L1.1 · ▸ teoria
 - **L1.8** Bisogno di riuscita e paura di fallire · [2] · ⟵ L1.1 · ▸ teoria
 - **L1.9** Curiosità e interesse · [1–2] · ⟵ L1.1 · ⟶ ped:G2.8 · ⇄ con:B10.3 · ▸ teoria
@@ -27,7 +27,7 @@
 - **L2.6** Dal proposito al comportamento · [2] · ⟵ L2.1, G4.3 · ⇄ con:T7.4, con:T7.5 · ▸ ricerca
 - **L2.7** Attribuzioni di successo e fallimento · [2] · ⟵ L2.1 · ▸ ricerca
 - **L2.8** Lasciar perdere un obiettivo · [2–3] · ⟵ L2.1 · ⇄ con:B1.7 · ▸ ricerca
-- **L2.9** Intenzione e pianificazione · [2–3] · ⟵ L2.6 · ⇄ log:M5.3 · ▸ ricerca
+- **L2.9** Intenzione e pianificazione · [2–3] · ⟵ L2.6 · ⟶ log:M5.3 · ▸ ricerca
 
 ## L3 Motivazioni specifiche
 - **L3.1** Fame e alimentazione · [2] · ⟵ L1.2 · ▸ ricerca

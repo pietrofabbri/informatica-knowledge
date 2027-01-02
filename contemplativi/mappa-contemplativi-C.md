@@ -7,7 +7,7 @@
 ---
 
 ## C1 Radici vediche
-- **C1.1** Veda: inni, rito, veggenti (ṛṣi) · [2] · ⟵ A1.6 · ▸ storia
+- **C1.1** Veda: inni, rito, veggenti (ṛṣi) · [2] · ⟵ A1.6 · ⟶ lin:B1.3 · ▸ storia
 - **C1.2** Calore ascetico (tapas) e silenzio (mauna) · [2–3] · ⟵ C1.1 · ▸ storia
 - **C1.3** Upaniṣad: interiorizzare il rito · [2–3] · ⟵ C1.1 · ▸ storia
 - **C1.4** Ātman e brahman · [3] · ⟵ C1.3 · ▸ storia
@@ -42,10 +42,10 @@
 - **C3.7** Guṇa: tre qualità dell'agire · [2] · ⟵ C3.1 · ⇄ san:K4.7 · ▸ dottrina
 
 ## C4 Vedānta
-- **C4.1** I testi fondativi e i Brahmasūtra · [3] · ⟵ C1.4 · ▸ tradizione
+- **C4.1** I testi fondativi e i Brahmasūtra · [3] · ⟵ C1.4 · ⟶ fil:G2.1 · ▸ tradizione
 - **C4.2** Advaita Vedānta: Gauḍapāda e Śaṅkara · [3] · ⟵ C4.1 · ⇄ log:S6.7 · ▸ tradizione
 - **C4.3** Ascolto, riflessione, contemplazione profonda · [3] · ⟵ C4.2 · ▸ tradizione
-- **C4.4** "Non questo, non questo" (neti neti) · [2–3] · ⟵ C1.3 · ⇄ log:V6.5 · ▸ tradizione
+- **C4.4** "Non questo, non questo" (neti neti) · [2–3] · ⟵ C1.3 · ⟶ fil:G2.1 · ⇄ log:V6.5 · ▸ tradizione
 - **C4.5** Viśiṣṭādvaita di Rāmānuja · [3–4] · ⟵ C4.1 · ▸ tradizione
 - **C4.6** Dvaita di Madhva · [3–4] · ⟵ C4.1 · ▸ tradizione
 - **C4.7** Bhedābheda e altre scuole · [4] · ⟵ C4.1 · ▸ tradizione

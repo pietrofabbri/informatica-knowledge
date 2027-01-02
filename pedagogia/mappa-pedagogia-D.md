@@ -39,7 +39,7 @@
 - **D2.16** Critiche all'attivismo: Hessen, Maritain, Gramsci · [2–3] · ⟵ D2.5 · ▸ storia
 
 ## D3 Dopo il 1945
-- **D3.1** Freire: educazione depositaria e coscienza critica · [2] · ⟵ A1.7 · ▸ storia
+- **D3.1** Freire: educazione depositaria e coscienza critica · [2] · ⟵ A1.7 · ⟶ tea:G2.3 · ▸ storia
 - **D3.2** Don Milani: Lettera a una professoressa · [2] · ⟵ A1.7 · ▸ storia
 - **D3.3** Mario Lodi, Bruno Ciari, Movimento di cooperazione educativa · [2] · ⟵ A1.8 · ▸ storia
 - **D3.4** Gianni Rodari: fantasia come diritto · [2] · ⟵ D3.3 · ▸ storia

@@ -6,7 +6,7 @@
 ---
 
 ## A1 Che cosa vuol dire
-- **A1.1** Spirito critico: chiedersi «come lo sai?» · [1] · ⟵ — · ⇄ ped:C3.12 · ▸ teoria
+- **A1.1** Spirito critico: chiedersi «come lo sai?» · [1] · ⟵ — · ⟶ eti:R3.1 · ⇄ ped:C3.12 · ▸ teoria
 - **A1.2** Criticare, giudicare, polemizzare: differenze · [1] · ⟵ A1.1 · ▸ teoria
 - **A1.3** Fatto, interpretazione, opinione, valore · [1] · ⟵ A1.1 · ≈ log:B7.1 · ▸ teoria
 - **A1.4** Affermazione, ragioni, prove · [1] · ⟵ A1.3 · ≈ log:B1.1 · ▸ teoria
@@ -21,7 +21,7 @@
 - **A1.13** Assenza di prove e prova di assenza · [2] · ⟵ A1.10 · ▸ teoria
 - **A1.14** Principio di carità: capire la versione migliore · [2] · ⟵ A1.2 · ▸ teoria
 - **A1.15** Critica come esame dei limiti: Kant · [3] · ⟵ A1.2 · ⇄ fil:D2.7 · ▸ teoria
-- **A1.16** Critica sociale: smascherare ciò che pare naturale · [3] · ⟵ A1.15 · ⇄ fil:F3.1 · ▸ teoria
+- **A1.16** Critica sociale: smascherare ciò che pare naturale · [3] · ⟵ A1.15 · ▸ teoria
 - **A1.17** Pensiero critico: definizioni a confronto, da Dewey a Ennis · [2–3] · ⟵ A1.1 · ⇄ psi:I5.7 · ▸ teoria
 - **A1.18** Quando fidarsi è ragionevole · [1–2] · ⟵ A1.6 · ≈ fil:L3.5 · ▸ teoria
 - **A1.19** Buone domande: chi, che cosa, quando, come, perché, a chi conviene · [1] · ⟵ A1.1 · ▸ teoria

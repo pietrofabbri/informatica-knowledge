@@ -19,7 +19,7 @@
 - **G2.3** Complementi di possibilità: ascoltare e non capire · [2] · ⟵ G2.1 · ▸ descrizione
 - **G2.4** Complemento di grado con de · [1–2] · ⟵ F1.4 · ▸ descrizione
 - **G2.5** Bǎ: che cosa si fa di un oggetto · [2] · ⟵ G2.1 · ▸ descrizione
-- **G2.6** Bèi: subire · [2] · ⟵ G2.5 · ⇄ lin:H2.7 · ▸ descrizione
+- **G2.6** Bèi: subire · [2] · ⟵ G2.5 · ▸ descrizione
 - **G2.7** Verbi in serie · [2] · ⟵ F1.2 · ≈ lin:P2.7 · ▸ descrizione
 - **G2.8** Shì… de: mettere a fuoco un dettaglio · [2] · ⟵ G1.1 · ⇄ lin:I4.5 · ▸ descrizione
 - **G2.9** Tema e commento · [2] · ⟵ F1.2 · ≈ lin:I4.4 · ▸ descrizione

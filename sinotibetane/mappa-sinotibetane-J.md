@@ -9,10 +9,10 @@
 ## J1 Ricostruire
 - **J1.1** Perché i caratteri nascondono i suoni antichi · [2] · ⟵ D1.7, A1.5 · ▸ teoria
 - **J1.2** Rime e dizionari di rime: il Qieyun · [3] · ⟵ J1.1 · ⇄ lin:B1.10 · ▸ teoria
-- **J1.3** Cinese medio: una pronuncia ricostruita · [3] · ⟵ J1.2 · ⇄ lin:N2.3 · ▸ teoria
+- **J1.3** Cinese medio: una pronuncia ricostruita · [3] · ⟵ J1.2 · ▸ teoria
 - **J1.4** Tavole delle rime · [3–4] · ⟵ J1.3 · ▸ teoria
-- **J1.5** Indizi da prestiti: giapponese, coreano, vietnamita · [3] · ⟵ J1.3 · ⇄ lin:N2.4 · ▸ teoria
-- **J1.6** Nomi stranieri trascritti: indizi dal sanscrito · [3] · ⟵ J1.3 · ⇄ san:M2.1 · ▸ teoria
+- **J1.5** Indizi da prestiti: giapponese, coreano, vietnamita · [3] · ⟵ J1.3 · ▸ teoria
+- **J1.6** Nomi stranieri trascritti: indizi dal sanscrito · [3] · ⟵ J1.3 · ▸ teoria
 
 ## J2 Cinese antico
 - **J2.1** Rime del Libro delle odi · [3] · ⟵ J1.2, M1.1 · ▸ teoria

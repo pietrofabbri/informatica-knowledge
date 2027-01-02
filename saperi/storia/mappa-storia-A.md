@@ -29,7 +29,7 @@
 - **A2.6** Biografia · [1–2] · ⟵ A1.2 · ▸ metodo
 - **A2.7** Storia militare · [2] · ⟵ A1.5 · ⇄ psi:W3.2 · ▸ metodo
 - **A2.8** Storia economica e sociale · [2] · ⟵ A1.5 · ▸ metodo
-- **A2.9** Storia delle mentalità e delle emozioni · [2–3] · ⟵ A1.10 · ⇄ psi:K1.11 · ▸ metodo
+- **A2.9** Storia delle mentalità e delle emozioni · [2–3] · ⟵ A1.10 · ▸ metodo
 - **A2.10** Storia dal basso: Thompson, subaltern studies · [2–3] · ⟵ A1.10 · ▸ metodo
 - **A2.11** Erodoto, Ibn Khaldūn, Sima Qian, Ranke: scrivere storia · [2] · ⟵ A1.2 · ▸ metodo
 - **A2.12** Scrivere una ricerca storica: domande e note · [1–2] · ⟵ A1.2 · ▸ metodo

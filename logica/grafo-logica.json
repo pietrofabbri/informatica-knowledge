@@ -850,7 +850,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "fil:N2.5"
+   ]
   },
   {
    "id": "A4.1",
@@ -919,7 +921,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "fil:L5.3"
+   ]
   },
   {
    "id": "A4.4",
@@ -1016,7 +1020,8 @@
    "tipo": "",
    "prove": "",
    "sostiene": [
-    "fil:A2.9"
+    "fil:A2.9",
+    "lin:U1.6"
    ]
   },
   {
@@ -1060,9 +1065,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:A3.1.1"
-   ],
+   "vicini": [],
    "tipo": "",
    "prove": "",
    "sostiene": []
@@ -1111,7 +1114,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:A7.8"
+   ]
   },
   {
    "id": "A5.4",
@@ -1253,7 +1258,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:G3.8"
+   ]
   },
   {
    "id": "A6.1",
@@ -1656,7 +1663,11 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:T6.8",
+    "con:V5.3",
+    "psi:V1.8"
+   ]
   },
   {
    "id": "B2.3",
@@ -2163,7 +2174,8 @@
    "tipo": "",
    "prove": "",
    "sostiene": [
-    "psi:I3.2"
+    "psi:I3.2",
+    "psi:B1.6"
    ]
   },
   {
@@ -2502,7 +2514,10 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:V8.8",
+    "con:W8.5"
+   ]
   },
   {
    "id": "B5.8",
@@ -2740,7 +2755,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:V5.6"
+   ]
   },
   {
    "id": "B7.3",
@@ -2765,7 +2782,10 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:V8.6",
+    "psi:C1.6"
+   ]
   },
   {
    "id": "B7.4",
@@ -2788,7 +2808,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "psi:I5.7"
+   ]
   },
   {
    "id": "B7.5",
@@ -2836,7 +2858,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:A5.5"
+   ]
   },
   {
    "id": "B7.7",
@@ -2858,12 +2882,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:S16.4"
-   ],
+   "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "inf:S16.4"
+   ]
   },
   {
    "id": "B7.8",
@@ -2888,7 +2912,10 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:U1.6",
+    "psi:B4.1"
+   ]
   },
   {
    "id": "B7.9",
@@ -3312,9 +3339,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:A4.3.3"
-   ],
+   "vicini": [],
    "tipo": "",
    "prove": "",
    "sostiene": []
@@ -3397,7 +3422,8 @@
    "tipo": "",
    "prove": "",
    "sostiene": [
-    "lin:L4.6"
+    "lin:L4.6",
+    "lin:U1.6"
    ]
   },
   {
@@ -3475,7 +3501,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "psi:I2.4"
+   ]
   },
   {
    "id": "C2.5",
@@ -3795,9 +3823,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:A4.1.1"
-   ],
+   "vicini": [],
    "tipo": "",
    "prove": "",
    "sostiene": []
@@ -4143,7 +4169,8 @@
    "tipo": "",
    "prove": "",
    "sostiene": [
-    "psi:I2.4"
+    "psi:I2.4",
+    "eti:B1.7"
    ]
   },
   {
@@ -4866,9 +4893,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:F14.1"
-   ],
+   "vicini": [],
    "tipo": "",
    "prove": "",
    "sostiene": []
@@ -4996,7 +5021,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "lin:K3.2"
+   ]
   },
   {
    "id": "D1.5",
@@ -5095,9 +5122,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:F6.1"
-   ],
+   "vicini": [],
    "tipo": "",
    "prove": "",
    "sostiene": []
@@ -5150,7 +5175,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "lin:K3.12"
+   ]
   },
   {
    "id": "D1.11",
@@ -5198,7 +5225,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "lin:K3.2"
+   ]
   },
   {
    "id": "D2.2",
@@ -5248,7 +5277,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "lin:K3.12"
+   ]
   },
   {
    "id": "D2.4",
@@ -6117,7 +6148,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "fil:O2.7"
+   ]
   },
   {
    "id": "D5.8",
@@ -6411,7 +6444,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "fil:O1.12"
+   ]
   },
   {
    "id": "D7.2",
@@ -6479,9 +6514,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:F1.4"
-   ],
+   "vicini": [],
    "tipo": "",
    "prove": "",
    "sostiene": []
@@ -6552,9 +6585,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:F6.6"
-   ],
+   "vicini": [],
    "tipo": "",
    "prove": "",
    "sostiene": []
@@ -6719,9 +6750,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:A3.1.1"
-   ],
+   "vicini": [],
    "tipo": "",
    "prove": "",
    "sostiene": []
@@ -7085,7 +7114,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "psi:I2.5"
+   ]
   },
   {
    "id": "E3.9",
@@ -7525,7 +7556,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "ped:T1.8"
+   ]
   },
   {
    "id": "F2.2",
@@ -7648,7 +7681,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "fil:O2.3"
+   ]
   },
   {
    "id": "F2.7",
@@ -8165,7 +8200,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "ped:T1.6"
+   ]
   },
   {
    "id": "F5.2",
@@ -8332,7 +8369,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "fil:O3.3"
+   ]
   },
   {
    "id": "F6.2",
@@ -8377,12 +8416,13 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:S12.5"
-   ],
+   "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "inf:S12.5",
+    "mat:C5.13"
+   ]
   },
   {
    "id": "F6.4",
@@ -8499,7 +8539,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "fil:O2.4"
+   ]
   },
   {
    "id": "G1.3",
@@ -10747,9 +10789,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:F5.2"
-   ],
+   "vicini": [],
    "tipo": "",
    "prove": "",
    "sostiene": []
@@ -10818,9 +10858,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:L4.9"
-   ],
+   "vicini": [],
    "tipo": "",
    "prove": "",
    "sostiene": []
@@ -11248,9 +11286,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:F4.4"
-   ],
+   "vicini": [],
    "tipo": "",
    "prove": "",
    "sostiene": []
@@ -11668,7 +11704,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "fil:O2.4"
+   ]
   },
   {
    "id": "I5.5",
@@ -12243,7 +12281,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "fil:O2.7"
+   ]
   },
   {
    "id": "J2.1",
@@ -12898,7 +12938,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "fil:O2.7"
+   ]
   },
   {
    "id": "J5.6",
@@ -13857,9 +13899,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:T2.1"
-   ],
+   "vicini": [],
    "tipo": "",
    "prove": "",
    "sostiene": []
@@ -13909,9 +13949,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:L4.5"
-   ],
+   "vicini": [],
    "tipo": "",
    "prove": "",
    "sostiene": []
@@ -14327,7 +14365,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "lin:K3.7"
+   ]
   },
   {
    "id": "L1.2",
@@ -14504,7 +14544,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "lin:K3.8"
+   ]
   },
   {
    "id": "L2.2",
@@ -15648,7 +15690,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "lin:K3.6"
+   ]
   },
   {
    "id": "M3.2",
@@ -15844,7 +15888,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:I3.9"
+   ]
   },
   {
    "id": "M4.1",
@@ -16056,9 +16102,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:S16.2"
-   ],
+   "vicini": [],
    "tipo": "",
    "prove": "",
    "sostiene": []
@@ -16081,9 +16125,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:F8.4"
-   ],
+   "vicini": [],
    "tipo": "",
    "prove": "",
    "sostiene": []
@@ -16221,9 +16263,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:A9.4.1"
-   ],
+   "vicini": [],
    "tipo": "",
    "prove": "",
    "sostiene": []
@@ -16386,9 +16426,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:A8.1.1"
-   ],
+   "vicini": [],
    "tipo": "",
    "prove": "",
    "sostiene": []
@@ -16439,7 +16477,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "fil:O2.3"
+   ]
   },
   {
    "id": "N1.2",
@@ -16825,7 +16865,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "fil:O1.10"
+   ]
   },
   {
    "id": "N3.2",
@@ -16989,9 +17031,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:P2.4"
-   ],
+   "vicini": [],
    "tipo": "",
    "prove": "",
    "sostiene": []
@@ -17085,9 +17125,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:F8.4"
-   ],
+   "vicini": [],
    "tipo": "",
    "prove": "",
    "sostiene": []
@@ -18001,7 +18039,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "fil:O1.11"
+   ]
   },
   {
    "id": "O5.4",
@@ -18097,7 +18137,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "psi:I2.4"
+   ]
   },
   {
    "id": "P1.2",
@@ -18143,7 +18185,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "psi:I2.11"
+   ]
   },
   {
    "id": "P1.4",
@@ -18309,9 +18353,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:A7.1.6"
-   ],
+   "vicini": [],
    "tipo": "",
    "prove": "",
    "sostiene": []
@@ -18482,9 +18524,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:O2.3.1"
-   ],
+   "vicini": [],
    "tipo": "",
    "prove": "",
    "sostiene": []
@@ -18656,7 +18696,12 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:A4.3",
+    "con:U1.10",
+    "psi:A5.7",
+    "psi:B1.8"
+   ]
   },
   {
    "id": "P3.6",
@@ -18702,7 +18747,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:A5.6"
+   ]
   },
   {
    "id": "P3.8",
@@ -18779,7 +18826,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "psi:C1.12"
+   ]
   },
   {
    "id": "P4.3",
@@ -18920,9 +18969,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:O3.1"
-   ],
+   "vicini": [],
    "tipo": "",
    "prove": "",
    "sostiene": []
@@ -18947,9 +18994,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:O3.2"
-   ],
+   "vicini": [],
    "tipo": "",
    "prove": "",
    "sostiene": []
@@ -19023,7 +19068,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "psi:C1.15"
+   ]
   },
   {
    "id": "P5.3",
@@ -19070,9 +19117,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:O2.3.2"
-   ],
+   "vicini": [],
    "tipo": "",
    "prove": "",
    "sostiene": []
@@ -20349,9 +20394,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:O10.3"
-   ],
+   "vicini": [],
    "tipo": "",
    "prove": "",
    "sostiene": []
@@ -20677,7 +20720,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "fil:O3.5"
+   ]
   },
   {
    "id": "R3.2",
@@ -20869,7 +20914,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "fil:O3.5"
+   ]
   },
   {
    "id": "R4.3",
@@ -21620,7 +21667,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "fil:O1.7"
+   ]
   },
   {
    "id": "S3.5",
@@ -21810,7 +21859,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:A6.13"
+   ]
   },
   {
    "id": "S4.7",
@@ -22092,7 +22143,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:T3.5"
+   ]
   },
   {
    "id": "S6.4",
@@ -22360,9 +22413,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:P6.5"
-   ],
+   "vicini": [],
    "tipo": "",
    "prove": "",
    "sostiene": []
@@ -22958,7 +23009,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "ped:U2.4"
+   ]
   },
   {
    "id": "U1.2",
@@ -23196,7 +23249,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:T5.5"
+   ]
   },
   {
    "id": "U1.12",
@@ -23292,7 +23347,11 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:L7.9",
+    "con:U3.8",
+    "con:W8.4"
+   ]
   },
   {
    "id": "U2.4",
@@ -23912,7 +23971,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "san:E3.4"
+   ]
   },
   {
    "id": "V1.2",
@@ -23958,7 +24019,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:G3.6"
+   ]
   },
   {
    "id": "V1.4",
@@ -24104,7 +24167,10 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:G3.6",
+    "san:M1.6"
+   ]
   },
   {
    "id": "V2.3",
@@ -24321,7 +24387,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "sin:P2.5"
+   ]
   },
   {
    "id": "V2.12",
@@ -25315,7 +25383,10 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "fil:O2.2",
+    "mat:D2.8"
+   ]
   },
   {
    "id": "W3.2",
@@ -25528,7 +25599,9 @@
    "vicini": [],
    "tipo": "",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "fil:O2.7"
+   ]
   },
   {
    "id": "W3.11",

@@ -290,7 +290,8 @@
     "cla:V4.3",
     "cla:V4.4",
     "con:R6.6",
-    "inf:S6.1"
+    "inf:S6.1",
+    "tec:A6.3"
    ]
   },
   {
@@ -3109,12 +3110,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:A6.1.1"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "inf:A6.1.1"
+   ]
   },
   {
    "id": "C4.2",
@@ -3558,9 +3559,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:A7.5.3"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
    "sostiene": []
@@ -3585,9 +3584,7 @@
    ],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "med:F2.3"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
    "sostiene": []
@@ -3610,13 +3607,13 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "soc:A1.11",
-    "inf:S14.3"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "inf:S14.3",
+    "soc:A1.11"
+   ]
   },
   {
    "id": "C5.9",
@@ -3659,9 +3656,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "geo:B1.3"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
    "sostiene": []
@@ -3732,9 +3727,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "log:F6.3"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
    "sostiene": []
@@ -4158,12 +4151,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "log:W3.1"
-   ],
+   "vicini": [],
    "tipo": "storia",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "log:W3.1"
+   ]
   },
   {
    "id": "D2.8",
@@ -4183,9 +4176,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "log:W3.1"
-   ],
+   "vicini": [],
    "tipo": "storia",
    "prove": "",
    "sostiene": []

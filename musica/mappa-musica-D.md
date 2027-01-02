@@ -33,7 +33,7 @@
 - **D2.1** Estensione e registri: soprano, contralto, tenore, basso · [1] · ⟵ A1.7 · ▸ descrizione
 - **D2.2** Belcanto e tecnica lirica · [2] · ⟵ D2.1 · ▸ descrizione
 - **D2.3** Vibrato, falsetto, voce mista · [2] · ⟵ D2.1 · ▸ descrizione
-- **D2.4** Canto difonico: due suoni da una gola · [2] · ⟵ D2.1 · ⇄ fis:B1.4 · ▸ descrizione
+- **D2.4** Canto difonico: due suoni da una gola · [2] · ⟵ D2.1 · ▸ descrizione
 - **D2.5** Yodel, growl, scat: usare la voce in altri modi · [1–2] · ⟵ D2.1 · ▸ descrizione
 - **D2.6** Voce al microfono: cantare senza proiettare · [1–2] · ⟵ D2.1 · ▸ descrizione
 - **D2.7** Coro: voci pari, miste, bianche · [1] · ⟵ A2.12 · ▸ descrizione

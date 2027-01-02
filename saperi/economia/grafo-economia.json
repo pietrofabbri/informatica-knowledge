@@ -243,7 +243,9 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "eti:Q1.2"
+   ]
   },
   {
    "id": "A1.10",
@@ -438,7 +440,8 @@
     "con:V8.3",
     "eti:N3.1",
     "inf:U6.1",
-    "psi:P3.14"
+    "psi:P3.14",
+    "bio:C3.14"
    ]
   },
   {
@@ -585,9 +588,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "psi:I3.1"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
    "sostiene": []
@@ -759,7 +760,9 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "eti:N3.3"
+   ]
   },
   {
    "id": "A3.4",
@@ -1098,7 +1101,9 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "eti:Q1.6"
+   ]
   },
   {
    "id": "A4.5",
@@ -1384,7 +1389,8 @@
     "fil:T1.3",
     "ped:F2.13",
     "psi:K4.2",
-    "psi:Q3.6"
+    "psi:Q3.6",
+    "eti:Q1.5"
    ]
   },
   {
@@ -1540,7 +1546,8 @@
    "tipo": "teoria",
    "prove": "",
    "sostiene": [
-    "inf:U5.6"
+    "inf:U5.6",
+    "eti:G3.6"
    ]
   },
   {
@@ -2165,12 +2172,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:U5.7"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "inf:U5.7"
+   ]
   },
   {
    "id": "B3.8",
@@ -2425,7 +2432,9 @@
    "vicini": [],
    "tipo": "descrizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "eti:O3.2"
+   ]
   },
   {
    "id": "B3.19",
@@ -2491,9 +2500,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:A7.1.5"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
    "sostiene": []

@@ -11,7 +11,7 @@
 - **S1.3** Comprensione del testo: strategie e conoscenze · [2] · ⟵ S1.1, G2.7 · ▸ ricerca
 - **S1.4** Scrittura: processo, revisione, generi · [2] · ⟵ S1.1 · ▸ ricerca
 - **S1.5** Insegnare grammatica: serve a scrivere meglio? · [2–3] · ⟵ S1.4 · ▸ ricerca
-- **S1.6** Grammatica valenziale a scuola: storia di una proposta · [2–3] · ⟵ S1.5 · ⇄ lin:I1.5 · ▸ ricerca
+- **S1.6** Grammatica valenziale a scuola: storia di una proposta · [2–3] · ⟵ S1.5 · ▸ ricerca
 - **S1.7** Dieci tesi per l'educazione linguistica democratica · [2] · ⟵ D3.3 · ▸ ricerca
 - **S1.8** Parlare e ascoltare come abilità da insegnare · [2] · ⟵ S1.1 · ▸ ricerca
 - **S1.9** Leggere e scrivere in ogni materia · [2] · ⟵ S1.3 · ▸ ricerca
@@ -23,7 +23,7 @@
 - **S2.3** Approccio comunicativo · [2] · ⟵ S2.2 · ⇄ lin:V1.7 · ▸ storia
 - **S2.4** Compiti, progetti, CLIL · [2] · ⟵ S2.3 · ▸ storia
 - **S2.6** Traduzione e lingua madre: ritorno discusso · [2–3] · ⟵ S2.3 · ▸ storia
-- **S2.7** Certificazioni linguistiche · [2] · ⟵ S2.3 · ⇄ lin:V1.8 · ▸ storia
+- **S2.7** Certificazioni linguistiche · [2] · ⟵ S2.3 · ▸ storia
 - **S2.8** Lingue lontane: insegnare scritture non alfabetiche · [2–3] · ⟵ S2.3 · ⇄ sin:D1.1 · ▸ storia
 
 ## S3 Letteratura, latino e greco

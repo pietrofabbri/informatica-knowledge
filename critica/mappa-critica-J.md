@@ -20,7 +20,7 @@
 - **J1.12** Ascoltare la posizione migliore dell'altro · [1–2] · ⟵ J1.11 · ▸ teoria
 - **J1.13** Pensare in gruppo: quando aiuta, quando peggiora · [2] · ⟵ J1.11 · ▸ teoria
 - **J1.14** Avvocato del diavolo e squadra rossa · [2] · ⟵ J1.13 · ▸ teoria
-- **J1.15** Disaccordo tra persone ragionevoli · [2–3] · ⟵ J1.11 · ⇄ fil:L4.1 · ▸ teoria
+- **J1.15** Disaccordo tra persone ragionevoli · [2–3] · ⟵ J1.11 · ▸ teoria
 - **J1.16** Falso equilibrio: due opinioni non valgono sempre uguale · [1–2] · ⟵ J1.11 · ▸ teoria
 - **J1.17** Decidere con prove incomplete · [2] · ⟵ A1.9 · ▸ teoria
 - **J1.18** Tenere un diario delle previsioni · [2] · ⟵ J1.17 · ▸ teoria

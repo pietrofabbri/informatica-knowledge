@@ -48,7 +48,7 @@
 - **N4.5** Niggun: melodia senza parole · [1–2] · ⟵ B5.2 · ▸ tradizione
 - **N4.6** Kalonymus Shapira: meditazione nel ghetto · [3] · ⟵ N4.2 · ▸ tradizione
 - **N4.7** Musar: lavorare sul carattere · [2] · ⟵ N1.4 · ▸ tradizione
-- **N4.8** Buber e il dialogo io-tu · [2–3] · ⟵ N4.1 · ▸ tradizione
+- **N4.8** Buber e il dialogo io-tu · [2–3] · ⟵ N4.1 · ⟶ psi:O3.13 · ▸ tradizione
 - **N4.9** Mitnagdim e la critica allo ḥasidismo · [3–4] · ⟵ N4.1 · ▸ tradizione
 
 ## N5 Oggi

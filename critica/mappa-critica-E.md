@@ -9,7 +9,7 @@
 - **E1.1** Perché si cita: riconoscere, far controllare, dialogare · [1] · ⟵ B1.1 · ▸ metodo
 - **E1.2** Citare parola per parola, parafrasare, riassumere · [1] · ⟵ E1.1 · ≈ lin:M1.9 · ▸ metodo
 - **E1.3** Note e bibliografia: gli elementi che servono sempre · [1] · ⟵ E1.1 · ▸ metodo
-- **E1.4** Stili di citazione: APA, Chicago, MLA · [1–2] · ⟵ E1.3 · ▸ metodo
+- **E1.4** Stili di citazione: APA, Chicago, MLA · [1–2] · ⟵ E1.3 · ⟶ abi:C2.11 · ▸ metodo
 - **E1.5** Programmi per gestire riferimenti: Zotero · [1–2] · ⟵ E1.3 · ▸ metodo
 - **E1.6** Plagio: che cos'è, che cosa non è · [1–2] · ⟵ E1.2 · ≈ ped:J2.12, lin:V4.5 · ▸ metodo
 - **E1.7** Citazione fuori contesto · [1–2] · ⟵ E1.2 · ▸ metodo

@@ -29,7 +29,7 @@
 - **I2.7** Disco · [1] · ⟵ I2.6 · ▸ storia
 - **I2.8** Michael Jackson, Madonna, Prince · [1] · ⟵ I2.7 · ▸ storia
 - **I2.9** Hip hop: Bronx 1973 · [2] · ⟵ H1.6 · ⇄ tea:H2.15 · ▸ storia
-- **I2.10** Rap: metrica, rima, flow · [2] · ⟵ I2.9 · ⇄ let:A2.8 · ▸ storia
+- **I2.10** Rap: metrica, rima, flow · [2] · ⟵ I2.9 · ▸ storia
 - **I2.11** Trap, drill e rap italiano · [2] · ⟵ I2.10 · ▸ storia
 - **I2.12** K-pop e pop globale · [1] · ⟵ I2.8 · ▸ storia
 - **I2.13** Come è fatta una canzone di successo · [2] · ⟵ E3.1 · ▸ storia

@@ -29,8 +29,8 @@
 - **O2.2.4** Ricerca ad albero Monte Carlo · [3–4] · ⟵ O2.2.2, A7.3.4
 
 ### O2.3 Rappresentazione della conoscenza
-- **O2.3.1** Regole, frame, reti semantiche · [2–3] · ⟵ A2.2.2
-- **O2.3.2** Inferenza in avanti e all'indietro · [3] · ⟵ O2.3.1, A2.1.7
+- **O2.3.1** Regole, frame, reti semantiche · [2–3] · ⟵ A2.2.2 · ⟶ log:P2.7
+- **O2.3.2** Inferenza in avanti e all'indietro · [3] · ⟵ O2.3.1, A2.1.7 · ⟶ log:P5.4
 - **O2.3.3** Ontologie e grafi di conoscenza · [3–4] · ⟵ O2.3.1
 - **O2.3.4** Ragionamento di senso comune e suoi limiti · [3] · ⟵ O2.3.1
 
@@ -41,8 +41,8 @@
 - **O2.5** Soddisfacimento di vincoli e ragionamento automatico nell'IA · [3] · ⟵ F14.4, O2.1.1
 
 ## O3 Ragionamento in condizioni di incertezza
-- **O3.1** Rappresentare l'incertezza con la probabilità · [3] · ⟵ A7.2.4
-- **O3.2** Reti bayesiane · [3–4] · ⟵ O3.1, A4.3.4
+- **O3.1** Rappresentare l'incertezza con la probabilità · [3] · ⟵ A7.2.4 · ⟶ log:P4.8
+- **O3.2** Reti bayesiane · [3–4] · ⟵ O3.1, A4.3.4 · ⟶ log:P4.9
 - **O3.3** Inferenza esatta e approssimata · [4] · ⟵ O3.2
 - **O3.4** Modelli temporali: HMM, filtro di Kalman, filtri a particelle · [4] · ⟵ O3.2, A7.5.6
 - **O3.5** Logica fuzzy e controllo fuzzy · [3] · ⟵ A2.6.2
@@ -122,8 +122,8 @@
 - **O6.2** Grandi modelli linguistici: pre-addestramento, scala, capacità emergenti · [3–4] · ⟵ O6.1, O5.4.2
 - **O6.3** Messa a punto e allineamento (istruzioni, RLHF) · [4] · ⟵ O6.2, O4.4.1
 - **O6.4** Usare i modelli: prompt, contesto, esempi · [1–2] · ⟵ O1.6
-- **O6.5** Allucinazioni, limiti, verifica delle risposte · [1–2] · ⟵ O6.4, U7.3 · ⟶ log:B7.9, ped:T3.9
-- **O6.6** Generazione aumentata dal recupero (RAG) · [3] · ⟵ O6.2, L11.3
+- **O6.5** Allucinazioni, limiti, verifica delle risposte · [1–2] · ⟵ O6.4, U7.3 · ⟶ log:B7.9, ped:T3.9, cri:D1.18
+- **O6.6** Generazione aumentata dal recupero (RAG) · [3] · ⟵ O6.2, L11.3 · ⟶ abi:G2.17
 - **O6.7** Agenti e uso di strumenti · [3] · ⟵ O6.2, O1.5
 - **O6.8** Modelli di diffusione per immagini, audio, video · [4] · ⟵ O5.2.1, A7.3.3
 - **O6.9** Autoencoder variazionali e reti generative avversarie · [4] · ⟵ O5.1.5, A8.4.2
@@ -166,14 +166,14 @@
 
 ## O10 Etica e diritto dell'IA
 - **O10.1** Rischi e benefici dell'IA per la società · [1–2] · ⟵ O1.6
-- **O10.3** Trasparenza e responsabilità dei sistemi di IA · [2–3] · ⟵ O10.1, U3.3
+- **O10.3** Trasparenza e responsabilità dei sistemi di IA · [2–3] · ⟵ O10.1, U3.3 · ⟶ log:Q6.10
 - **O10.4** L'AI Act in pratica: classificare un sistema · [3] · ⟵ U4.8
 - **O10.5** IA, lavoro, creatività, diritto d'autore · [2–3] · ⟵ O10.1, U4.3
 - **O10.6** Rischi estremi dell'IA: posizioni a confronto · [3] · ⟵ O10.1
 - **O10.7** Compagni artificiali: attaccamento e tutele · [2] · ⟵ O10.1
 
 ## O11 IA, apprendimento, conoscenza
-- **O11.2** Integrità accademica e uso trasparente · [1–2] · ⟵ O6.4 · ⟶ ped:J2.13
+- **O11.2** Integrità accademica e uso trasparente · [1–2] · ⟵ O6.4 · ⟶ ped:J2.13, ped:T3.10
 - **O11.3** Sistemi di tutoraggio intelligenti e apprendimento adattivo · [3] · ⟵ O6.4, O4.1.2
 - **O11.4** Analisi dei dati di apprendimento (learning analytics) · [3] · ⟵ L9.4
 - **O11.6** Alfabetizzazione all'IA come obbligo (attenuato dal Digital Omnibus) e come diritto (AI Act art. 4, legge 132/2025) · [2–3] · ⟵ O11.2, O10.1, U4.8 · (v1.2, aggiornamento 2026)
@@ -183,7 +183,7 @@
 - **O12.1** Agenti autonomi e loro interazione · [3] · ⟵ O1.5
 - **O12.2** Coordinamento e cooperazione · [3–4] · ⟵ O12.1
 - **O12.3** Negoziazione e aste fra agenti · [4] · ⟵ O12.1, F11.5
-- **O12.4** Simulazioni ad agenti · [3] · ⟵ O12.1 · ⟶ S1
+- **O12.4** Simulazioni ad agenti · [3] · ⟵ O12.1 · ⟶ S1, con:U7.7
 - **O12.5** Più modelli linguistici che collaborano · [4] · ⟵ O12.2, O6.7
 
 ## O13 Affective computing

@@ -12,7 +12,7 @@
 - **J1.4** Catarsi dopo Aristotele · [2] · ⟵ D1.10 · ≈ cla:N1.6 · ▸ teoria
 - **J1.5** Comico, tragico, grottesco · [2] · ⟵ A1.9 · ▸ teoria
 - **J1.6** Censura e teatro · [1–2] · ⟵ A1.9 · ▸ teoria
-- **J1.7** Teatro e politica: agit-prop, teatro civile · [2] · ⟵ A1.8 · ⇄ sto:D1.4 · ▸ teoria
+- **J1.7** Teatro e politica: agit-prop, teatro civile · [2] · ⟵ A1.8 · ▸ teoria
 - **J1.8** Attrici, attori, status sociale · [1–2] · ⟵ E2.7 · ▸ teoria
 - **J1.9** Chi paga il teatro: impresari, stabili, fondi pubblici · [2] · ⟵ F2.12 · ▸ teoria
 - **J1.10** Critica teatrale · [2] · ⟵ A1.16 · ▸ teoria

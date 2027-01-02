@@ -25,7 +25,7 @@
 - **H3.2** Finali e completive · [1–2] · ⟵ F4.4 · ▸ descrizione
 - **H3.3** Dichiarative con hoti e hos · [1] · ⟵ H2.4 · ▸ descrizione
 - **H3.4** Consecutive con hoste · [1–2] · ⟵ H3.3 · ▸ descrizione
-- **H3.5** Periodo ipotetico greco · [2] · ⟵ H3.1 · ⇄ log:P1.1 · ▸ descrizione
+- **H3.5** Periodo ipotetico greco · [2] · ⟵ H3.1 · ⟶ log:P1.1 · ▸ descrizione
 - **H3.6** Temporali e relative con an · [2] · ⟵ H3.5 · ▸ descrizione
 - **H3.7** Ottativo obliquo · [2] · ⟵ H3.6 · ▸ descrizione
 - **H3.8** Verbi di timore · [2] · ⟵ H3.2 · ▸ descrizione

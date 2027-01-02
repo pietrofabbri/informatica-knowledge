@@ -15,7 +15,7 @@
 - **A1.7** Triangoli simili: misurare ciò che non si raggiunge · [1] · ⟵ A1.3, inf:A1.1.3 · ▸ teoria
 - **A1.8** Similitudine, proporzioni, rapporto aureo · [1] · ⟵ A1.7 · ⟶ cla:V3.1, con:S8.1, inf:A4.2.5, inf:Q2.3 · ▸ teoria
 - **A1.9** Circonferenza, cerchio e pi greco · [1] · ⟵ A1.5 · ▸ teoria
-- **A1.10** Cerchio, sfera, longitudine e latitudine · [1] · ⟵ A1.9 · ⟶ cla:V4.3, cla:V4.4, con:R6.6, inf:S6.1 · ▸ teoria
+- **A1.10** Cerchio, sfera, longitudine e latitudine · [1] · ⟵ A1.9 · ⟶ cla:V4.3, cla:V4.4, con:R6.6, inf:S6.1, tec:A6.3 · ▸ teoria
 - **A1.11** Volumi: prismi, coni, sfera · [1] · ⟵ A1.9 · ⟶ cla:V4.2 · ▸ teoria
 - **A1.12** Coniche: ellisse, parabola, iperbole · [2] · ⟵ A1.9, A2.1 · ▸ teoria
 - **A1.13** Seno, coseno, tangente: dai triangoli alle onde · [2] · ⟵ A1.7, A1.6 · ⟶ inf:S5.5 · ▸ teoria

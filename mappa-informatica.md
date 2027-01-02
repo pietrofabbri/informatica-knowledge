@@ -1,6 +1,6 @@
 # Mappa dell'informatica — alberatura propedeutica
 
-**Versione:** 0.44.0 · **Data:** 02/01/2027 · **Autore:** Pietro Fabbri (con Claude)
+**Versione:** 0.45.0 · **Data:** 02/01/2027 · **Autore:** Pietro Fabbri (con Claude)
 **Stato:** alberatura di primo livello, confrontata con ACM CCS 2012, ACM/IEEE/AAAI CS2023, SWEBOK v4, categorie arXiv cs e proposta CINI (vedi §Verifica di copertura). In questo documento madre i prerequisiti sono indicati solo per i collegamenti principali; il grafo completo delle propedeuticità (un nodo per riga, con tutti i prerequisiti diretti) è nei 22 file di area ed è convalidato da `valida-mappa.py` (vedi §Stato del dettaglio e del grafo). Dal 22/12/2026 questa è una delle mappe di un progetto più ampio (`PROGETTO.md`), collegata alla mappa della logica (`logica/`). Repository: <https://github.com/pietrofabbri/informatica-knowledge>.
 
 ---
@@ -739,7 +739,7 @@ AI→O · AR→D · CC→F5 · CE→S1, S8, S15 · CG→E12 · CL→P · CR→N 
 
 ---
 
-## Stato del dettaglio e del grafo (aggiornato alla v0.44.0, 02/01/2027)
+## Stato del dettaglio e del grafo (aggiornato alla v0.45.0, 02/01/2027)
 
 Tutte le 22 aree hanno un file di dettaglio. Qui sopra resta l'alberatura sintetica; la versione di riferimento di ogni nodo è quella del file di area.
 
@@ -805,6 +805,7 @@ Controllo dei punti lasciati aperti dalla v0.6. Nodi nuovi, marcati `(v1.3, aggi
 **Da ricontrollare:** calendario rivisto del NIST; bozza di FIPS 206; pubblicazione delle Indicazioni per i licei; Linee guida per i tecnici.
 
 ## Registro modifiche
+- **v0.45.0 (02/01/2027)**: Verso dei collegamenti: lette 2638 coppie di temi vicini, 909 dicono ora quale aiuta a capire l'altro.
 - **v0.44.0 (02/01/2027)**: Ultimo giro di fonti per 53 argomenti ed elenco di quelli rimasti senza. Ne restano 313 senza.
 - **v0.43.0 (02/01/2027)**: Fonti che mancavano: 159 spiegazioni in sedici mappe. Ne restano 366 senza.
 - **v0.42.0 (02/01/2027)**: Fonti che mancavano: 461 spiegazioni di informatica. Ne restano 525 senza.

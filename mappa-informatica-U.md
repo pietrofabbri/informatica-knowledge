@@ -7,10 +7,10 @@
 ---
 
 ## U1 Storia dell'informatica
-- **U1.1** Contare e calcolare prima delle macchine: dita, tacche, abaco, sistemi di numerazione · [1] · ⟵ —
+- **U1.1** Contare e calcolare prima delle macchine: dita, tacche, abaco, sistemi di numerazione · [1] · ⟵ — · ⟶ san:I2.7
 - **U1.2** Algoritmi antichi: Euclide, al-Khwārizmī (origine della parola "algoritmo") · [1] · ⟵ U1.1
 - **U1.3** Calcolatrici meccaniche: Schickard, Pascal, Leibniz · [1] · ⟵ U1.1 · ⟶ log:W2.1
-- **U1.4** Il telaio Jacquard e le schede perforate · [1] · ⟵ U1.3
+- **U1.4** Il telaio Jacquard e le schede perforate · [1] · ⟵ U1.3 · ⟶ tec:A5.14
 - **U1.5** Babbage (macchina differenziale e analitica) e Ada Lovelace · [1] · ⟵ U1.4
 - **U1.6** Boole e la logica algebrica · [1–2] · ⟵ U1.1, A2.1.2
 - **U1.7** Hollerith e il censimento statunitense; nascita di IBM · [1] · ⟵ U1.4
@@ -32,7 +32,7 @@
 - **U2.1** Che cos'è l'informazione: prospettive filosofiche · [2] · ⟵ B1.1
 - **U2.2** Che cos'è calcolare; la tesi di Church-Turing come tesi filosofica · [3] · ⟵ F3
 - **U2.3** Il test di Turing e l'argomento della stanza cinese · [2] · ⟵ O1
-- **U2.4** Mente e macchina: funzionalismo, coscienza artificiale · [3] · ⟵ U2.3
+- **U2.4** Mente e macchina: funzionalismo, coscienza artificiale · [3] · ⟵ U2.3 · ⟶ con:S2.11, con:V6.7
 - **U2.5** Limiti della conoscenza computabile: incompletezza, indecidibilità e loro portata filosofica · [4] · ⟵ A2.5.2, U2.2
 - **U2.6** Epistemologia della simulazione e dei dati · [3–4] · ⟵ U2.1, S1.6
 - **U2.7** Filosofia della tecnologia; l'infosfera (Floridi) · [2–3] · ⟵ U2.1
@@ -41,7 +41,7 @@
 
 ## U3 Etica
 - **U3.1** Tecnologia e valori: la tecnologia non è neutrale · [1] · ⟵ —
-- **U3.2** Bias, discriminazione ed equità algoritmica · [2–3] · ⟵ U3.1, A7.1.6
+- **U3.2** Bias, discriminazione ed equità algoritmica · [2–3] · ⟵ U3.1, A7.1.6 · ⟶ psi:W2.8
 - **U3.3** Trasparenza, spiegabilità, diritto alla spiegazione · [2–3] · ⟵ U3.2
 - **U3.4** Responsabilità: chi risponde degli errori di un sistema automatico · [2] · ⟵ U3.1
 - **U3.5** Sorveglianza e "capitalismo della sorveglianza" · [2] · ⟵ U3.1, U5.1
@@ -49,10 +49,10 @@
 - **U3.7** Armi autonome e tecnologie a duplice uso · [3] · ⟵ U3.4
 - **U3.8** Etica della ricerca informatica e trattamento di dati sensibili · [3] · ⟵ U4.1
 - **U3.9** Hacking etico e divulgazione responsabile delle vulnerabilità · [2–3] · ⟵ U3.1, N1.3
-- **U3.10** Chatbot di compagnia: relazioni, dipendenza, tutela dei minori · [1–2] · ⟵ U7.6, O6.4 · (v1.2, aggiornamento 2026)
+- **U3.10** Chatbot di compagnia: relazioni, dipendenza, tutela dei minori · [1–2] · ⟵ U7.6, O6.4 · (v1.2, aggiornamento 2026) · ⟶ con:S4.13
 
 ## U4 Diritto
-- **U4.1** Protezione dei dati personali: GDPR, principi, basi giuridiche, diritti dell'interessato · [1–2] · ⟵ U3.1 · ⟶ psi:B5.7
+- **U4.1** Protezione dei dati personali: GDPR, principi, basi giuridiche, diritti dell'interessato · [1–2] · ⟵ U3.1 · ⟶ psi:B5.7, con:V4.9, abi:H1.6, abi:H1.7, dir:D3.15, eti:M2.7
 - **U4.2** Dati personali e tutela dei minori in rete · [1] · ⟵ U4.1
 - **U4.3** Diritto d'autore e opere digitali · [1–2] · ⟵ —
 - **U4.4** Licenze software: proprietarie, copyleft (GPL), permissive (MIT, Apache) · [2] · ⟵ U4.3, U1.15
@@ -92,12 +92,12 @@
 - **U6.8** Data center per l'IA: energia, acqua, territorio · [2] · ⟵ U6.2 · (v1.2, aggiornamento 2026)
 
 ## U7 Cittadinanza digitale
-- **U7.1** Identità digitale e reputazione online · [1] · ⟵ — · ⟶ ped:K2.5
-- **U7.2** Impronta digitale e tracciamento · [1] · ⟵ U7.1
-- **U7.3** Valutare le fonti; disinformazione e misinformazione · [1] · ⟵ — · ⟶ psi:P2.7 · ⇄ lin:W4.3
-- **U7.4** Bolle di filtro e algoritmi di raccomandazione (livello divulgativo) · [1–2] · ⟵ U7.3 · ⟶ psi:P6.2
+- **U7.1** Identità digitale e reputazione online · [1] · ⟵ — · ⟶ ped:K2.5, ped:Q3.5
+- **U7.2** Impronta digitale e tracciamento · [1] · ⟵ U7.1 · ⟶ con:V4.9
+- **U7.3** Valutare le fonti; disinformazione e misinformazione · [1] · ⟵ — · ⟶ psi:P2.7, psi:U1.13, con:W4.2, lin:W4.3
+- **U7.4** Bolle di filtro e algoritmi di raccomandazione (livello divulgativo) · [1–2] · ⟵ U7.3 · ⟶ psi:P6.2, mus:M2.11
 - **U7.5** Deepfake e contenuti generati dall'IA · [1–2] · ⟵ U7.3
-- **U7.6** Benessere digitale, uso problematico, design persuasivo · [1] · ⟵ U7.1 · ⟶ psi:M3.8, psi:U5.3
+- **U7.6** Benessere digitale, uso problematico, design persuasivo · [1] · ⟵ U7.1 · ⟶ psi:M3.8, psi:U5.3, eti:R1.3
 - **U7.7** Cyberbullismo, comportamento online, netiquette · [1] · ⟵ U7.1
 - **U7.8** Divario digitale (di accesso e di competenze) · [1–2] · ⟵ —
 - **U7.9** Partecipazione civica digitale · [2] · ⟵ U7.3
@@ -106,7 +106,7 @@
 ## U8 Inclusione e questione di genere
 - **U8.1** Il divario di genere nelle STEM e nell'informatica · [1] · ⟵ U1.19
 - **U8.2** Stereotipi e percezione della disciplina · [1] · ⟵ U8.1
-- **U8.3** Accessibilità come diritto; disabilità e tecnologie assistive · [1–2] · ⟵ — · ⟶ K5, Q8
+- **U8.3** Accessibilità come diritto; disabilità e tecnologie assistive · [1–2] · ⟵ — · ⟶ K5, Q8, tec:A7.13
 - **U8.4** Progettazione inclusiva · [2] · ⟵ U8.3
 - **U8.5** Diversità culturale e linguistica nel software · [2] · ⟵ U8.4, B4.4
 

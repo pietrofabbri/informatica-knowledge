@@ -17,7 +17,7 @@
 - **O1.8** Codici per le lingue: ISO 639, Glottocode · [2] · ⟵ O1.1 · ▸ descrizione
 
 ## O2 Europa e Asia
-- **O2.1** Lingue indoeuropee · [1–2] · ⟵ O1.5 · ⟶ cla:K2.1 · ▸ descrizione
+- **O2.1** Lingue indoeuropee · [1–2] · ⟵ O1.5 · ⟶ cla:K2.1, cla:A1.7 · ▸ descrizione
 - **O2.2** Lingue romanze · [1] · ⟵ O2.1 · ▸ descrizione
 - **O2.3** Lingue germaniche, slave, celtiche, baltiche · [1–2] · ⟵ O2.1 · ▸ descrizione
 - **O2.4** Greco, albanese, armeno · [2] · ⟵ O2.1 · ⇄ con:O3.6 · ▸ descrizione
@@ -61,7 +61,7 @@
 - **O5.3** Come nascono i creoli: le teorie · [3] · ⟵ O5.2 · ▸ descrizione
 - **O5.4** Creoli di base inglese, francese, portoghese · [2] · ⟵ O5.2 · ⇄ con:R4.10 · ▸ descrizione
 - **O5.5** Lingue miste: michif, media lengua · [3] · ⟵ O5.1 · ▸ descrizione
-- **O5.6** Lingue inventate: esperanto, volapük, interlingua · [1] · ⟵ A1.2 · ⇄ log:T4.3 · ▸ descrizione
+- **O5.6** Lingue inventate: esperanto, volapük, interlingua · [1] · ⟵ A1.2 · ⟶ log:T4.3 · ▸ descrizione
 - **O5.7** Lingue per la finzione: elfico, klingon, dothraki · [1] · ⟵ O5.6 · ▸ descrizione
 - **O5.8** Lojban e lingue logiche · [2–3] · ⟵ O5.6 · ≈ log:T4.3 · ▸ descrizione
 - **O5.9** Inventare una lingua: un progetto · [1–2] · ⟵ O5.7 · ▸ descrizione

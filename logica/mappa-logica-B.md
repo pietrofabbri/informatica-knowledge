@@ -19,7 +19,7 @@
 
 ## B2 Schemi argomentativi
 - **B2.1** Schemi argomentativi e domande critiche (Walton) · [2–3] · ⟵ B1.5
-- **B2.2** Argomento di autorità e quando è legittimo · [2] · ⟵ B1.5
+- **B2.2** Argomento di autorità e quando è legittimo · [2] · ⟵ B1.5 · ⟶ con:T6.8, con:V5.3, psi:V1.8
 - **B2.3** Argomento per analogia: valutarlo · [2] · ⟵ A3.4, B1.5
 - **B2.4** Argomento dalle conseguenze · [2] · ⟵ B1.5
 - **B2.5** Argomento causale; correlazione e causa · [2] · ⟵ A3.2, B1.5 · ≈ inf:A7.1.6
@@ -44,7 +44,7 @@
 - **B4.5** Petizione di principio e circolarità · [2] · ⟵ B3.1
 - **B4.6** Appello alla maggioranza, alla tradizione, all'ignoranza · [1–2] · ⟵ B3.1
 - **B4.7** Appello alle emozioni: quando è fallace e quando no · [2] · ⟵ B3.1
-- **B4.8** Generalizzazione indebita e casi scelti apposta · [1–2] · ⟵ B3.1, A3.2 · ⟶ psi:I3.2
+- **B4.8** Generalizzazione indebita e casi scelti apposta · [1–2] · ⟵ B3.1, A3.2 · ⟶ psi:I3.2, psi:B1.6
 - **B4.9** Post hoc ergo propter hoc · [1–2] · ⟵ B3.1 · ⟶ psi:I6.8
 - **B4.10** Equivocazione e anfibolia · [2] · ⟵ B3.1, A4.8
 - **B4.11** Composizione e divisione · [2–3] · ⟵ B3.1
@@ -60,7 +60,7 @@
 - **B5.4** Dialettica aristotelica: opinioni accreditate e luoghi · [3] · ⟵ B5.3
 - **B5.5** Tenere un dibattito regolamentato (debate) · [1–2] · ⟵ B1.8
 - **B5.6** Costruire la versione più forte della tesi avversa · [2] · ⟵ B1.4, B4.2
-- **B5.7** Ascolto e discussione non violenta: criticare la tesi, non la persona · [1–2] · ⟵ B4.1
+- **B5.7** Ascolto e discussione non violenta: criticare la tesi, non la persona · [1–2] · ⟵ B4.1 · ⟶ con:V8.8, con:W8.5
 - **B5.8** Disaccordo profondo e disaccordo tra pari · [3–4] · ⟵ B5.2
 - **B5.9** Commitment store e sistemi dialogici formali (Hamblin) · [4] · ⟵ B5.2, D4.2
 
@@ -74,13 +74,13 @@
 
 ## B7 Pensiero critico
 - **B7.1** Fatti, opinioni, giudizi di valore · [1] · ⟵ A1.2
-- **B7.2** Valutare fonti e testimonianze · [1–2] · ⟵ B7.1 · ≈ inf:U7.3
-- **B7.3** Leggere statistiche e grafici in un argomento · [2] · ⟵ B1.5 · ≈ inf:Q9.3
-- **B7.4** Disposizioni del pensiero critico: curiosità, umiltà, apertura attiva · [2] · ⟵ B1.8
+- **B7.2** Valutare fonti e testimonianze · [1–2] · ⟵ B7.1 · ⟶ con:V5.6 · ≈ inf:U7.3
+- **B7.3** Leggere statistiche e grafici in un argomento · [2] · ⟵ B1.5 · ⟶ con:V8.6, psi:C1.6 · ≈ inf:Q9.3
+- **B7.4** Disposizioni del pensiero critico: curiosità, umiltà, apertura attiva · [2] · ⟵ B1.8 · ⟶ psi:I5.7
 - **B7.5** Teorie del complotto e argomenti non confutabili · [2] · ⟵ B2.5, B4.8
-- **B7.6** Argomenti morali: dal fatto al valore (il problema è-deve) · [2–3] · ⟵ B7.1
-- **B7.7** Argomentazione nel diritto: precedenti, interpretazione, prova · [3] · ⟵ B2.3, B1.7 · ⇄ inf:S16.4
-- **B7.8** Argomentazione nella scienza: ipotesi, prove, revisione · [2] · ⟵ A3.3, B1.8
+- **B7.6** Argomenti morali: dal fatto al valore (il problema è-deve) · [2–3] · ⟵ B7.1 · ⟶ con:A5.5
+- **B7.7** Argomentazione nel diritto: precedenti, interpretazione, prova · [3] · ⟵ B2.3, B1.7 · ⟶ inf:S16.4
+- **B7.8** Argomentazione nella scienza: ipotesi, prove, revisione · [2] · ⟵ A3.3, B1.8 · ⟶ con:U1.6, psi:B4.1
 - **B7.9** Riconoscere ragionamenti plausibili ma errati prodotti da un'IA · [2] · ⟵ B3.1, B7.2
 
 ## B8 Argomentazione formale e computazionale

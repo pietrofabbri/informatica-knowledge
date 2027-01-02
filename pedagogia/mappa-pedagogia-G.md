@@ -8,8 +8,8 @@
 ## G1 Come si pensa che si impari
 - **G1.1** Apprendere: definizioni e modelli · [2] · ⟵ A1.1 · ▸ teoria
 - **G1.2** Comportamentismo e istruzione programmata · [2] · ⟵ G1.1 · ▸ teoria
-- **G1.3** Cognitivismo: la mente che elabora · [2] · ⟵ G1.1 · ⇄ psi:A4.1 · ▸ teoria
-- **G1.4** Costruttivismo: conoscere è costruire · [2] · ⟵ G1.1 · ⇄ psi:M2.5 · ▸ teoria
+- **G1.3** Cognitivismo: la mente che elabora · [2] · ⟵ G1.1 · ▸ teoria
+- **G1.4** Costruttivismo: conoscere è costruire · [2] · ⟵ G1.1 · ▸ teoria
 - **G1.5** Vygotskij: zona di sviluppo prossimale · [2] · ⟵ G1.4 · ⇄ psi:M2.6 · ▸ teoria
 - **G1.6** Bruner: scaffolding e spirale · [2] · ⟵ G1.5, D3.11 · ▸ teoria
 - **G1.7** Ausubel: apprendimento significativo e mappe concettuali · [2] · ⟵ G1.3 · ▸ teoria

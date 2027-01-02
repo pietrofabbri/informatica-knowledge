@@ -26,7 +26,7 @@
 
 ## B2 Le prove
 - **B2.1** "Con me ha funzionato": perché non basta · [2] · ⟵ mat:C2.4 · ▸ metodo
-- **B2.2** Gruppo di controllo, sorteggio, cieco · [2] · ⟵ B2.1 · ⟶ ped:R2.4 · ▸ metodo
+- **B2.2** Gruppo di controllo, sorteggio, cieco · [2] · ⟵ B2.1 · ⟶ ped:R2.4, eti:M1.3 · ▸ metodo
 - **B2.3** Come si prova che una cura funziona: le fasi degli studi · [2] · ⟵ B1.2, psi:B2.2, B2.2 · ⟶ con:U1.1, con:U4.8, psi:V1.5, psi:V1.6 · ▸ metodo
 - **B2.4** Studi che osservano: coorti e casi-controllo · [2–3] · ⟵ B2.2, inf:A7.1.6 · ▸ metodo
 - **B2.5** Rischio relativo e assoluto; numero da trattare · [2–3] · ⟵ B2.3, C2.5 · ⟶ con:U4.1, cri:H1.3, psi:B4.11, psi:I3.15 · ▸ metodo

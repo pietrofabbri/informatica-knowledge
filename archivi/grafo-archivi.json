@@ -357,9 +357,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "cri:B1.6"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
    "sostiene": []
@@ -704,9 +702,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "fil:F3.5"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
    "sostiene": []
@@ -984,9 +980,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:B13.8"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
    "sostiene": []
@@ -1428,9 +1422,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:B11.3"
-   ],
+   "vicini": [],
    "tipo": "metodo",
    "prove": "",
    "sostiene": []
@@ -1522,9 +1514,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "cri:E1.4"
-   ],
+   "vicini": [],
    "tipo": "metodo",
    "prove": "",
    "sostiene": []
@@ -2107,9 +2097,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "sto:C2.9"
-   ],
+   "vicini": [],
    "tipo": "storia",
    "prove": "",
    "sostiene": []
@@ -2713,9 +2701,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "cri:D1.1"
-   ],
+   "vicini": [],
    "tipo": "metodo",
    "prove": "",
    "sostiene": []
@@ -3158,9 +3144,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:K10.4"
-   ],
+   "vicini": [],
    "tipo": "metodo",
    "prove": "",
    "sostiene": []
@@ -3815,12 +3799,13 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "cri:I2.8",
     "inf:P4.3"
    ],
    "tipo": "metodo",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "cri:I2.8"
+   ]
   },
   {
    "id": "F1.7",
@@ -3888,10 +3873,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "cla:W1.5",
-    "lin:N2.11"
-   ],
+   "vicini": [],
    "tipo": "metodo",
    "prove": "",
    "sostiene": []
@@ -4379,7 +4361,6 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "sin:T1.3",
     "san:P2.3"
    ],
    "tipo": "storia",
@@ -4666,7 +4647,9 @@
    "vicini": [],
    "tipo": "metodo",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "chi:C1.6"
+   ]
   },
   {
    "id": "G1.2",
@@ -4920,9 +4903,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:B6.2"
-   ],
+   "vicini": [],
    "tipo": "metodo",
    "prove": "",
    "sostiene": []
@@ -4945,9 +4926,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:L13.2"
-   ],
+   "vicini": [],
    "tipo": "metodo",
    "prove": "",
    "sostiene": []
@@ -5281,9 +5260,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:O6.6"
-   ],
+   "vicini": [],
    "tipo": "metodo",
    "prove": "",
    "sostiene": []
@@ -5424,9 +5401,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:U4.1"
-   ],
+   "vicini": [],
    "tipo": "dottrina",
    "prove": "",
    "sostiene": []
@@ -5449,9 +5424,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:U4.1"
-   ],
+   "vicini": [],
    "tipo": "dottrina",
    "prove": "",
    "sostiene": []
@@ -5867,9 +5840,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "fil:T1.6"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
    "sostiene": []
@@ -5917,9 +5888,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:C13.1"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
    "sostiene": []

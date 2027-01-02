@@ -7,7 +7,7 @@
 ---
 
 ## K1 Metrica
-- **K1.1** Lo śloka: otto sillabe che si ricordano · [1–2] · ⟵ B1.8 · ⇄ cla:L1.1, lin:M4.7 · ▸ metodo
+- **K1.1** Lo śloka: otto sillabe che si ricordano · [1–2] · ⟵ B1.8 · ⇄ cla:L1.1 · ▸ metodo
 - **K1.2** Metri vedici: gāyatrī, triṣṭubh · [2–3] · ⟵ K1.1 · ▸ metodo
 - **K1.3** Metri classici a schema fisso: vasantatilakā, mandākrāntā · [2–3] · ⟵ K1.1 · ▸ metodo
 - **K1.4** Āryā e versi a more · [3] · ⟵ K1.3 · ▸ metodo
@@ -16,7 +16,7 @@
 
 ## K2 Kāvya
 - **K2.1** Che cos'è il kāvya · [2] · ⟵ J1.4, E1.5 · ▸ storia
-- **K2.2** Aśvaghoṣa: la vita del Buddha in versi · [2–3] · ⟵ K2.1 · ⇄ con:F1.1 · ▸ storia
+- **K2.2** Aśvaghoṣa: la vita del Buddha in versi · [2–3] · ⟵ K2.1 · ▸ storia
 - **K2.3** Kālidāsa: La nuvola messaggera · [2] · ⟵ K2.1 · ▸ storia
 - **K2.4** Grandi poemi: Bhāravi, Māgha · [3] · ⟵ K2.3 · ▸ storia
 - **K2.5** Lirica d'amore e di distacco: Bhartṛhari, Amaru · [2] · ⟵ K2.3 · ▸ storia
@@ -28,13 +28,13 @@
 ## K3 Teatro
 - **K3.1** Il Nāṭyaśāstra · [2–3] · ⟵ K2.1 · ⇄ cla:N1.6 · ▸ storia
 - **K3.2** Śakuntalā · [2] · ⟵ K3.1 · ▸ storia
-- **K3.3** Lingue in scena: chi parla sanscrito, chi pracrito · [2–3] · ⟵ K3.2, G2.1 · ⇄ lin:S4.2 · ▸ storia
+- **K3.3** Lingue in scena: chi parla sanscrito, chi pracrito · [2–3] · ⟵ K3.2, G2.1 · ▸ storia
 - **K3.4** Il carretto d'argilla: città, amore, giustizia · [2–3] · ⟵ K3.2 · ▸ storia
 - **K3.5** Teatro sanscrito vivo: il kūṭiyāṭṭam · [2] · ⟵ K3.1 · ⇄ cla:N1.9 · ▸ storia
 
 ## K4 Teoria della poesia
 - **K4.1** Figure: upamā, rūpaka · [2–3] · ⟵ K2.1 · ▸ teoria
-- **K4.2** Rasa · [2–3] · ⟵ K3.1 · ≈ fil:G2.6, lin:M4.14 · ⇄ con:D2.8 · ▸ teoria
+- **K4.2** Rasa · [2–3] · ⟵ K3.1 · ⟶ con:D2.8 · ≈ fil:G2.6, lin:M4.14 · ▸ teoria
 - **K4.3** Dhvani: ciò che il verso fa risuonare · [3] · ⟵ K4.2 · ⇄ lin:L2.1 · ▸ teoria
 - **K4.4** Il lettore dal cuore simile (sahṛdaya) · [3] · ⟵ K4.3 · ⇄ fil:U1.3 · ▸ teoria
 - **K4.5** Bhāmaha e Daṇḍin: che cosa fa bella una frase · [3] · ⟵ K4.1 · ▸ teoria

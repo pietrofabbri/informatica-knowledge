@@ -14,7 +14,7 @@
 - **A1.6** Quanto cambia la domanda se cambia il prezzo · [2] · ⟵ A1.5 · ⟶ psi:S2.3 · ▸ teoria
 - **A1.7** Concorrenza, monopolio, piattaforme · [2] · ⟵ A1.5 · ⟶ inf:V5.1 · ▸ teoria
 - **A1.8** Perché conviene scambiare: vantaggi comparati · [2] · ⟵ A1.5 · ▸ teoria
-- **A1.9** Equilibrio di mercato e interventi sui prezzi · [2] · ⟵ A1.5 · ▸ teoria
+- **A1.9** Equilibrio di mercato e interventi sui prezzi · [2] · ⟵ A1.5 · ⟶ eti:Q1.2 · ▸ teoria
 - **A1.10** Costi, ricavi, profitto · [1–2] · ⟵ A1.2 · ▸ teoria
 - **A1.11** Disoccupazione: tipi e misure · [1–2] · ⟵ A1.4 · ▸ teoria
 - **A1.12** Salari e potere contrattuale · [2] · ⟵ A1.11 · ⟶ soc:B1.7 · ▸ teoria
@@ -24,13 +24,13 @@
 - **A2.1** Incentivi · [1–2] · ⟵ A1.2 · ⟶ psi:I4.10, psi:L1.6 · ▸ teoria
 - **A2.2** Informazione asimmetrica: chi sa di più · [2–3] · ⟵ A2.1 · ▸ teoria
 - **A2.3** Spinte gentili: aiutare o manipolare? · [2] · ⟵ A2.2 · ⟶ psi:I4.10 · ▸ teoria
-- **A2.4** Beni comuni, beni pubblici, esternalità · [1–2] · ⟵ A2.1 · ⟶ con:V8.3, eti:N3.1, inf:U6.1, psi:P3.14 · ▸ teoria
+- **A2.4** Beni comuni, beni pubblici, esternalità · [1–2] · ⟵ A2.1 · ⟶ con:V8.3, eti:N3.1, inf:U6.1, psi:P3.14, bio:C3.14 · ▸ teoria
 - **A2.5** Ostrom: governare insieme un bene comune · [2] · ⟵ A2.4 · ⟶ con:V8.3 · ▸ teoria
 - **A2.6** A che cosa servono le tasse · [1] · ⟵ A2.4 · ▸ teoria
 - **A2.7** Costi ed effetti di un servizio pubblico · [2–3] · ⟵ A2.6 · ⟶ con:U10.8, ped:Q2.5, psi:S2.6 · ▸ teoria
 - **A2.8** Capitale umano e rendimento della scuola · [2–3] · ⟵ A2.1 · ⟶ ped:Q2.10, psi:R2.8 · ▸ teoria
 - **A2.9** Teoria dei giochi in economia · [2–3] · ⟵ A2.1, inf:A9.4.2 · ▸ teoria
-- **A2.10** Economia comportamentale: Kahneman, Thaler e i dubbi · [2–3] · ⟵ A2.3 · ⇄ psi:I3.1 · ▸ teoria
+- **A2.10** Economia comportamentale: Kahneman, Thaler e i dubbi · [2–3] · ⟵ A2.3 · ▸ teoria
 - **A2.11** Tassare chi inquina: imposte e permessi · [2] · ⟵ A2.4 · ▸ teoria
 - **A2.12** Tasse progressive, IVA, evasione · [1–2] · ⟵ A2.6 · ▸ teoria
 - **A2.13** Debito pubblico · [2] · ⟵ A2.6, A3.3 · ▸ teoria
@@ -39,7 +39,7 @@
 ## A3 Denaro
 - **A3.1** Dal baratto alla moneta: una storia discussa · [2] · ⟵ A1.5, ant:B2.1 · ⟶ fil:K1.11 · ▸ teoria
 - **A3.2** Moneta, credito, inflazione · [1–2] · ⟵ A1.5 · ⟶ cla:V1.9, fil:K1.11, inf:U5.7 · ▸ teoria
-- **A3.3** Interesse semplice e composto · [2] · ⟵ mat:C3.3 · ▸ teoria
+- **A3.3** Interesse semplice e composto · [2] · ⟵ mat:C3.3 · ⟶ eti:N3.3 · ▸ teoria
 - **A3.4** Che cosa fa una banca · [2] · ⟵ A3.2, A3.3 · ⟶ inf:S8.4 · ▸ teoria
 - **A3.5** Bilancio personale: entrate, uscite, imprevisti · [1] · ⟵ mat:B1.4 · ⟶ ped:Q2.13, ped:V1.9 · ▸ teoria
 - **A3.6** Rischio e assicurazione · [1–2] · ⟵ A1.2, mat:C2.2, A3.5 · ⟶ con:V5.5, inf:S8.2, psi:I4.2 · ▸ teoria
@@ -55,7 +55,7 @@
 - **A4.1** Che cos'è un'impresa · [1] · ⟵ A1.10 · ▸ teoria
 - **A4.2** Forme d'impresa: individuale, società, cooperativa · [1–2] · ⟵ A4.1 · ▸ teoria
 - **A4.3** Organizzare: gerarchia, funzioni, processi · [2] · ⟵ A4.2 · ⇄ inf:V1.1 · ▸ teoria
-- **A4.4** Marketing: mercato, prodotto, prezzo · [2] · ⟵ A1.13 · ▸ teoria
+- **A4.4** Marketing: mercato, prodotto, prezzo · [2] · ⟵ A1.13 · ⟶ eti:Q1.6 · ▸ teoria
 - **A4.5** Contabilità: bilancio, costi, partita doppia · [2] · ⟵ A1.10 · ▸ teoria
 - **A4.6** Finanziare un'impresa · [2] · ⟵ A3.9 · ⇄ mat:C5.9 · ▸ teoria
 - **A4.7** Startup e innovazione: Schumpeter · [2] · ⟵ A4.1 · ▸ teoria

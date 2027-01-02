@@ -7,7 +7,7 @@
 ---
 
 ## U1 Compiti e fenomeni
-- **U1.1** Quanto siamo bravi a ragionare? Competenza e prestazione · [1–2] · ⟵ A1.1
+- **U1.1** Quanto siamo bravi a ragionare? Competenza e prestazione · [1–2] · ⟵ A1.1 · ⟶ ped:U2.4
 - **U1.2** Compito di selezione di Wason · [1–2] · ⟵ C5.2 · ⇄ inf:S13.1
 - **U1.3** Effetti del contenuto e del contesto; regole deontiche · [2] · ⟵ U1.2, M4.1
 - **U1.4** Effetto della credenza: accettare una conclusione perché credibile · [2] · ⟵ A2.2
@@ -17,13 +17,13 @@
 - **U1.8** Compito 2-4-6 e ricerca di conferme · [1–2] · ⟵ A3.2
 - **U1.9** Fallacia della congiunzione (il problema di Linda) · [2] · ⟵ C1.3, P4.1
 - **U1.10** Trascurare la frequenza di base · [2–3] · ⟵ P4.2
-- **U1.11** Ragionamento controfattuale e rimpianto · [3] · ⟵ P1.3
+- **U1.11** Ragionamento controfattuale e rimpianto · [3] · ⟵ P1.3 · ⟶ con:T5.5
 - **U1.12** Errori pratici con la negazione · [2] · ⟵ C4.1
 
 ## U2 Teorie
 - **U2.1** Logica mentale: regole nella mente · [3] · ⟵ U1.6, C5.4
 - **U2.2** Modelli mentali (Johnson-Laird) · [3] · ⟵ U1.5, C3.7
-- **U2.3** Processi doppi: intuitivo e deliberato · [2–3] · ⟵ U1.4
+- **U2.3** Processi doppi: intuitivo e deliberato · [2–3] · ⟵ U1.4 · ⟶ con:L7.9, con:U3.8, con:W8.4
 - **U2.4** Intuizioni logiche: revisioni dei modelli a processi doppi · [3–4] · ⟵ U2.3
 - **U2.5** Nuovo paradigma bayesiano · [3–4] · ⟵ P1.2, U1.6, P4.1 · ≈ inf:S13.5
 - **U2.6** Teoria argomentativa della ragione (Mercier e Sperber) · [3] · ⟵ B1.8, U1.8

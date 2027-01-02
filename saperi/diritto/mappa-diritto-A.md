@@ -9,8 +9,8 @@
 - **A1.1** Che cosa rende giuridica una regola · [1] · ⟵ — · ⟶ ped:U1.7 · ▸ teoria
 - **A1.2** Costituzione italiana: principi e diritti · [1] · ⟵ A1.1 · ⟶ con:V4.5, ped:A1.2, ped:Q3.5, ped:E2.1 · ▸ teoria
 - **A1.3** Come nacque la Costituzione · [1] · ⟵ sto:D1.4 · ▸ teoria
-- **A1.4** Uguaglianza formale e sostanziale (articolo 3) · [1–2] · ⟵ A1.2 · ⟶ ped:Q2.1 · ▸ teoria
-- **A1.5** Libertà di pensiero e i suoi limiti · [1–2] · ⟵ A1.2 · ⟶ cri:M2.1 · ▸ teoria
+- **A1.4** Uguaglianza formale e sostanziale (articolo 3) · [1–2] · ⟵ A1.2 · ⟶ ped:Q2.1, eti:O1.6 · ▸ teoria
+- **A1.5** Libertà di pensiero e i suoi limiti · [1–2] · ⟵ A1.2 · ⟶ cri:M2.1, eti:O2.3 · ▸ teoria
 - **A1.6** Che cos'è uno Stato; forme di governo · [1] · ⟵ A1.2, sto:C2.4 · ⟶ cla:S2.6, cla:T1.4, eti:P2.1, fil:T1.1 · ▸ teoria
 - **A1.7** Divisione dei poteri e controlli · [1–2] · ⟵ A1.6, sto:C2.8 · ⟶ cla:W2.4, fil:D2.3 · ▸ teoria
 - **A1.8** Corte costituzionale · [2] · ⟵ A1.7 · ▸ teoria
@@ -23,7 +23,7 @@
 - **A1.15** Presidente della Repubblica · [1–2] · ⟵ A1.7 · ▸ teoria
 - **A1.16** Magistratura e Consiglio superiore · [2] · ⟵ A1.7 · ▸ teoria
 - **A1.17** Doveri: tasse, difesa, solidarietà · [1] · ⟵ A1.2 · ▸ teoria
-- **A1.18** Ambiente e animali negli articoli 9 e 41 (2022) · [1–2] · ⟵ A1.2 · ▸ teoria
+- **A1.18** Ambiente e animali negli articoli 9 e 41 (2022) · [1–2] · ⟵ A1.2 · ⟶ eti:N1.7 · ▸ teoria
 - **A1.19** Libertà personale e habeas corpus · [2] · ⟵ A1.2 · ▸ teoria
 - **A1.20** Riunirsi, associarsi, scioperare · [1–2] · ⟵ A1.2 · ▸ teoria
 - **A1.21** Costituzioni a confronto: Stati Uniti, Francia, Germania · [2] · ⟵ A1.6 · ▸ teoria
@@ -33,7 +33,7 @@
 ## A2 Democrazia e consenso
 - **A2.1** Elezioni, partiti, rappresentanza · [1] · ⟵ A1.6 · ⟶ fil:T1.6, inf:U7.9, ped:V1.1, psi:P4.9 · ▸ teoria
 - **A2.2** Sistemi elettorali: stessi voti, eletti diversi · [2] · ⟵ A2.1 · ⟶ inf:U7.9 · ▸ teoria
-- **A2.3** Gruppi di interesse e trasparenza · [2] · ⟵ A2.1 · ▸ teoria
+- **A2.3** Gruppi di interesse e trasparenza · [2] · ⟵ A2.1 · ⟶ eti:Q2.4 · ▸ teoria
 - **A2.4** Propaganda e consenso · [1–2] · ⟵ A2.1 · ⟶ cla:V3.7, lin:M3.3, psi:P2.7 · ▸ teoria
 - **A2.5** Notizie false in politica: tecniche ricorrenti · [1–2] · ⟵ A2.4 · ⟶ cri:F1.14, lin:M3.3 · ▸ teoria
 - **A2.6** Totalitarismi: come funzionavano · [1–2] · ⟵ A1.6 · ⟶ cla:W2.5, fil:T1.11, lin:Q1.8, psi:P4.5 · ▸ teoria
@@ -53,7 +53,7 @@
 - **A3.3** Nazioni Unite: che cosa possono e che cosa no · [1–2] · ⟵ A3.1 · ▸ teoria
 - **A3.4** Diritto nei conflitti armati · [2] · ⟵ A3.3 · ⟶ eti:P2.1 · ▸ teoria
 - **A3.5** Asilo e protezione internazionale · [2] · ⟵ A3.1 · ▸ teoria
-- **A3.6** Pena di morte, tortura: divieti e realtà · [1–2] · ⟵ A3.1 · ⟶ eti:P1.1 · ▸ teoria
+- **A3.6** Pena di morte, tortura: divieti e realtà · [1–2] · ⟵ A3.1 · ⟶ eti:P1.1, eti:F3.5 · ▸ teoria
 - **A3.7** Trattati e consuetudine: come nasce il diritto internazionale · [2] · ⟵ A3.1 · ▸ teoria
 - **A3.8** Corte internazionale di giustizia e Corte penale internazionale · [2] · ⟵ A3.7 · ▸ teoria
 - **A3.9** Consiglio d'Europa e Corte di Strasburgo · [2] · ⟵ A3.1 · ▸ teoria
@@ -73,7 +73,7 @@
 - **A4.3** Federalismo e Stati unitari · [1–2] · ⟵ A1.9 · ▸ teoria
 - **A4.4** Dittature e autoritarismi contemporanei · [2] · ⟵ A2.6 · ▸ teoria
 - **A4.5** Diritti civili, politici, sociali · [1–2] · ⟵ A1.2 · ▸ teoria
-- **A4.6** Anarchismo · [2] · ⟵ A1.6 · ⇄ fil:T1.1 · ▸ teoria
+- **A4.6** Anarchismo · [2] · ⟵ A1.6 · ▸ teoria
 - **A4.7** Comunismo, socialdemocrazia · [2] · ⟵ E3.2 · ▸ teoria
 - **A4.8** Nazionalismo e sovranismo · [2] · ⟵ E3.2 · ▸ teoria
 - **A4.9** Fascismi: definire un termine · [2] · ⟵ A2.6 · ▸ teoria

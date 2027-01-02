@@ -7,7 +7,7 @@
 ---
 
 ## B1 Classificare le pratiche
-- **B1.1** Attenzione focalizzata e monitoraggio aperto · [2] · ⟵ A1.2 · ▸ metodo
+- **B1.1** Attenzione focalizzata e monitoraggio aperto · [2] · ⟵ A1.2 · ⟶ psi:F5.2 · ▸ metodo
 - **B1.2** Famiglie attentive, costruttive, decostruttive (Dahl, Lutz, Davidson) · [3] · ⟵ B1.1 · ▸ metodo
 - **B1.3** Pratiche catafatiche e apofatiche: con immagini o senza · [3] · ⟵ B1.1 · ▸ metodo
 - **B1.4** Classificazione empirica delle tecniche (Matko e Sedlmeier) · [3–4] · ⟵ B1.2 · ▸ metodo
@@ -18,10 +18,10 @@
 
 ## B2 Attenzione e quiete
 - **B2.1** Stare seduti in silenzio per pochi minuti · [1] · ⟵ A1.2 · ▸ pratica
-- **B2.2** Attenzione al respiro naturale · [1] · ⟵ B2.1 · ▸ pratica
+- **B2.2** Attenzione al respiro naturale · [1] · ⟵ B2.1 · ⟶ psi:F5.2 · ▸ pratica
 - **B2.3** Contare i respiri · [1] · ⟵ B2.2 · ▸ pratica
-- **B2.4** Accorgersi della distrazione e tornare · [1] · ⟵ B2.2 · ▸ pratica
-- **B2.5** Scansione del corpo · [1] · ⟵ B2.2 · ▸ pratica
+- **B2.4** Accorgersi della distrazione e tornare · [1] · ⟵ B2.2 · ⟶ psi:F3.4 · ▸ pratica
+- **B2.5** Scansione del corpo · [1] · ⟵ B2.2 · ⟶ psi:F5.2 · ▸ pratica
 - **B2.6** Attenzione a un oggetto visivo · [1–2] · ⟵ B2.1 · ▸ pratica
 - **B2.7** Ascolto dei suoni · [1] · ⟵ B2.1 · ▸ pratica
 - **B2.8** Assorbimento: quando l'attenzione si unifica · [3] · ⟵ B2.4 · ▸ pratica
@@ -48,7 +48,7 @@
 - **B4.8** Servizio come pratica · [1–2] · ⟵ A1.5 · ▸ pratica
 
 ## B5 Parola, suono, immagine
-- **B5.1** Ripetizione di una parola o formula · [1–2] · ⟵ B2.2 · ▸ pratica
+- **B5.1** Ripetizione di una parola o formula · [1–2] · ⟵ B2.2 · ⟶ psi:F5.2 · ▸ pratica
 - **B5.2** Canto e salmodia · [1] · ⟵ A1.5 · ▸ pratica
 - **B5.3** Lettura meditativa · [1–2] · ⟵ A1.1 · ▸ pratica
 - **B5.4** Scrittura contemplativa e diario · [1] · ⟵ A1.5 · ▸ pratica

@@ -23,7 +23,7 @@
 ## G2 Africa, Americhe, altri mondi
 - **G2.1** Maschere e danze in Africa occidentale · [1–2] · ⟵ A1.5 · ▸ tradizione
 - **G2.2** Soyinka e il teatro africano contemporaneo · [2] · ⟵ G2.1 · ▸ tradizione
-- **G2.3** Boal: teatro dell'oppresso in Brasile · [2] · ⟵ A1.8 · ⇄ ped:D3.1 · ▸ tradizione
+- **G2.3** Boal: teatro dell'oppresso in Brasile · [2] · ⟵ A1.8 · ▸ tradizione
 - **G2.4** Teatro campesino e chicano · [2] · ⟵ A1.8 · ▸ tradizione
 - **G2.5** Teatro yiddish · [2] · ⟵ F1.7 · ▸ tradizione
 - **G2.6** Teatro indigeno e decoloniale · [2–3] · ⟵ G2.1 · ▸ tradizione

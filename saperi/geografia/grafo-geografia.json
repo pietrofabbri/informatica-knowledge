@@ -1892,7 +1892,8 @@
    "sostiene": [
     "abi:C3.17",
     "cri:H1.15",
-    "inf:S6.1"
+    "inf:S6.1",
+    "mat:C5.10"
    ]
   },
   {
@@ -2340,7 +2341,10 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "art:B4.32",
+    "sto:B5.18"
+   ]
   },
   {
    "id": "B2.11",
@@ -2386,7 +2390,9 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "med:C4.17"
+   ]
   },
   {
    "id": "B3.1",
@@ -2413,7 +2419,8 @@
     "lin:S5.3",
     "ped:Q1.7",
     "ped:W1.10",
-    "psi:M4.1"
+    "psi:M4.1",
+    "eti:N3.5"
    ]
   },
   {
@@ -2754,12 +2761,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "cla:A2.4"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "cla:A2.4"
+   ]
   },
   {
    "id": "B4.2",
@@ -2918,12 +2925,13 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "tea:H2.7",
-    "sto:B6.17"
+    "tea:H2.7"
    ],
    "tipo": "descrizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "sto:B6.17"
+   ]
   },
   {
    "id": "B4.9",
@@ -2943,12 +2951,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "sto:B1.12"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "sto:B1.12"
+   ]
   },
   {
    "id": "B4.10",
@@ -3037,13 +3045,13 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "sto:B3.9",
-    "con:K3.9"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:K3.9",
+    "sto:B3.9"
+   ]
   },
   {
    "id": "B4.14",
@@ -3064,12 +3072,13 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "sto:D4.15",
     "sin:A2.5"
    ],
    "tipo": "descrizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "sto:D4.15"
+   ]
   },
   {
    "id": "B4.15",
@@ -3851,9 +3860,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "med:F2.1"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
    "sostiene": []
@@ -3924,12 +3931,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:S6.5"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "inf:S6.5"
+   ]
   },
   {
    "id": "B5.10",

@@ -15,7 +15,7 @@
 - **B1.7** Verga e il verismo · [1–2] · ⟵ B1.6 · ▸ storia
 - **B1.8** Pirandello, Svevo, Ungaretti, Montale · [1–2] · ⟵ B1.7 · ⟶ tea:F2.3 · ▸ storia
 - **B1.9** Levi, Calvino, Morante, Pasolini · [1–2] · ⟵ B1.8, sto:D1.6 · ⟶ lin:Q1.9 · ▸ storia
-- **B1.10** Scrivere in dialetto · [2] · ⟵ B1.6 · ⇄ lin:Q4.13 · ▸ storia
+- **B1.10** Scrivere in dialetto · [2] · ⟵ B1.6 · ▸ storia
 - **B1.11** Scuola siciliana e stilnovo · [1–2] · ⟵ B1.1 · ▸ storia
 - **B1.12** Francesco d'Assisi e la poesia religiosa · [1–2] · ⟵ B1.1 · ⟶ con:P2.3, lin:Q1.3 · ▸ storia
 - **B1.13** Boccaccio: il Decameron · [1–2] · ⟵ B1.3 · ▸ storia

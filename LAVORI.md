@@ -6,7 +6,7 @@ Serve a non fare due volte la stessa cosa. **Chi comincia prenota qui, e pubblic
 
 | Che cosa | Chi | Da quando | Dove (ramo) |
 |---|---|---|---|
-| Verso dei collegamenti tra discipline ([#1](https://github.com/pietrofabbri/informatica-knowledge/issues/1)) | Claude, progetto 2b | 02/01/2027 | `main` |
+| Profondità più uniforme ([#2](https://github.com/pietrofabbri/informatica-knowledge/issues/2)) | Claude, progetto 2b | 02/01/2027 | `main` |
 
 Il 26/12/2026 un'altra sessione ha riletto le spiegazioni di informatica (O–U), linguistica, pedagogia e teatro e ha tolto 59 finali a effetto (ramo `cantiere/spiegazioni`, unito). **Si lavora su `main`: quel ramo è allineato e non serve più.**
 
@@ -39,7 +39,7 @@ Ordine: le mappe principali che mancano, poi i saperi di supporto.
 
 ### 2. Verso dei collegamenti tra discipline — [#1](https://github.com/pietrofabbri/informatica-knowledge/issues/1)
 
-2610 collegamenti sono `⇄`: dicono che due temi sono vicini, non quale conviene conoscere prima (conteggio del 26/12/2026).
+**Finito il 2/1/2027.** Lette tutte le 2638 coppie `⇄`: 909 sono diventate `⟶`, 1729 restano `⇄` per scelta. Elenco in `controlli/versi-2027-01-02.md`. Si riapre solo per correggere un verso sbagliato o per una mappa nuova.
 
 - **Che cosa fare:** leggere le coppie una per una. Se il primo argomento è più facile **e** serve davvero al secondo, il segno diventa `⟶`. Se servono a vicenda, o sono solo da confrontare, resta `⇄`. I criteri già usati sono in `controlli/legami-2026-12-24.md`.
 - **Attenzione:** mai un verso scelto per riempire. Nessun ciclo tra mappe.
@@ -102,7 +102,6 @@ Stima del 28/12/2026 per un modello Claude, in token **scritti**. Base: le spieg
 
 | Lavoro | Token scritti |
 |---|---|
-| Verso dei collegamenti (2610) | 60–100 mila |
 | Profondità di M, T, V e dei rami poveri | 50–80 mila |
 | Archivio con DOI | circa 10 mila |
 | Fonti che mancano (313 il 2/1/2027) | non misurato: dipende da quante si trovano al primo tentativo |

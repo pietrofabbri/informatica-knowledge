@@ -49,7 +49,7 @@
 - **A4.4** Sole: fotovoltaico e termico · [1–2] · ⟵ A1.2 · ▸ descrizione
 - **A4.5** Geotermia e biomasse · [1–2] · ⟵ A1.2 · ▸ descrizione
 - **A4.6** Rete elettrica: equilibrio a ogni istante · [2] · ⟵ A1.10 · ▸ descrizione
-- **A4.7** Accumulare energia: pompaggi, batterie, idrogeno · [2] · ⟵ A4.6 · ⇄ chi:B1.9 · ▸ descrizione
+- **A4.7** Accumulare energia: pompaggi, batterie, idrogeno · [2] · ⟵ A4.6 · ▸ descrizione
 - **A4.8** Reattori nucleari: come funzionano · [2] · ⟵ A1.2 · ▸ descrizione
 - **A4.9** Efficienza e consumi: leggere una bolletta · [2] · ⟵ A4.6 · ▸ descrizione
 - **A4.10** Motore a scoppio e diesel · [1–2] · ⟵ A1.2 · ▸ descrizione
@@ -69,13 +69,13 @@
 - **A5.11** Officina: tolleranze e misura · [2] · ⟵ A1.6 · ▸ descrizione
 - **A5.12** Fibre naturali: lana, lino, cotone, seta · [1] · ⟵ A3.6 · ▸ descrizione
 - **A5.13** Fibre artificiali e sintetiche · [1–2] · ⟵ A5.12 · ▸ descrizione
-- **A5.14** Telaio: da quello a pesi a Jacquard · [1–2] · ⟵ A3.6 · ⇄ inf:U1.4 · ▸ descrizione
+- **A5.14** Telaio: da quello a pesi a Jacquard · [1–2] · ⟵ A3.6 · ▸ descrizione
 - **A5.15** Maglia, feltro, ricamo, merletto · [1] · ⟵ A3.6 · ▸ descrizione
 
 ## A6 Trasporti e spazio
 - **A6.1** Ruota e carro · [2] · ⟵ A1.8 · ▸ storia
 - **A6.2** Barche, vele, timone · [2] · ⟵ A1.8 · ▸ storia
-- **A6.3** Navigare senza GPS: astrolabio, sestante, cronometro · [2] · ⟵ A6.2 · ⇄ fis:D1.2, mat:A1.10 · ▸ storia
+- **A6.3** Navigare senza GPS: astrolabio, sestante, cronometro · [2] · ⟵ A6.2 · ▸ storia
 - **A6.4** Ferrovia: vapore, elettrico, alta velocità · [2] · ⟵ A1.8 · ▸ storia
 - **A6.5** Automobile: come è fatta · [2] · ⟵ A1.8 · ▸ storia
 - **A6.6** Bicicletta: storia ed equilibrio · [2] · ⟵ A1.8 · ▸ storia
@@ -96,14 +96,14 @@
 - **A7.3** Radio: Marconi · [1–2] · ⟵ A7.2 · ▸ storia
 - **A7.4** Televisione · [1–2] · ⟵ A7.3 · ▸ storia
 - **A7.5** Lampadina, LED, luce nelle case · [1] · ⟵ A1.10 · ▸ storia
-- **A7.6** Resistenze, condensatori, transistor: leggere uno schema · [2] · ⟵ A1.10 · ⇄ inf:C4.1 · ▸ storia
+- **A7.6** Resistenze, condensatori, transistor: leggere uno schema · [2] · ⟵ A1.10 · ▸ storia
 - **A7.7** Circuiti integrati: come si fabbrica un chip · [2–3] · ⟵ A7.6 · ⇄ inf:C8.3 · ▸ storia
-- **A7.8** Sensori e attuatori · [2] · ⟵ A7.6 · ⇄ inf:R5.4, inf:R1.1 · ▸ storia
+- **A7.8** Sensori e attuatori · [2] · ⟵ A7.6 · ⇄ inf:R5.4 · ▸ storia
 - **A7.9** Automazione industriale e PLC · [2–3] · ⟵ A7.8 · ⇄ inf:R5.1 · ▸ storia
 - **A7.10** Robot: dai bracci agli umanoidi · [2] · ⟵ A7.9 · ⇄ inf:R6.1.1 · ▸ storia
 - **A7.11** Fotografia: dalla lastra al sensore · [2] · ⟵ A3.5 · ▸ storia
 - **A7.12** Elettrodomestici: come hanno cambiato la casa · [2] · ⟵ A1.9 · ▸ storia
-- **A7.13** Tecnologia assistiva: ausili e accessibilità · [2] · ⟵ A1.12 · ⇄ inf:U8.3, ped:N1.16 · ▸ storia
+- **A7.13** Tecnologia assistiva: ausili e accessibilità · [2] · ⟵ A1.12 · ⇄ ped:N1.16 · ▸ storia
 
 ## A8 Pensare la tecnica
 - **A8.1** Che cos'è un'invenzione; che cos'è un'innovazione · [1–2] · ⟵ A1.11 · ▸ teoria

@@ -12,7 +12,7 @@
 - **D1.4** Unità di tempo, luogo, azione · [1–2] · ⟵ D1.3 · ▸ teoria
 - **D1.5** Drammaturgia dell'attore, della scena, dello spettatore · [2–3] · ⟵ D1.3 · ▸ teoria
 - **D1.6** Adattare un testo · [2] · ⟵ D1.3 · ▸ teoria
-- **D1.7** Tradurre per il teatro · [2] · ⟵ D1.6 · ⇄ lin:V2.2 · ▸ teoria
+- **D1.7** Tradurre per il teatro · [2] · ⟵ D1.6 · ▸ teoria
 - **D1.8** Drammaturgia postdrammatica: Lehmann · [3] · ⟵ D1.5 · ▸ teoria
 - **D1.9** Provare: tavolino, piedi, filata, generale · [1–2] · ⟵ A1.17 · ▸ teoria
 - **D1.10** Aristotele: la Poetica e il teatro · [2] · ⟵ D1.3 · ⇄ fil:B3.8 · ▸ teoria

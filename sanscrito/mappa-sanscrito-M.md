@@ -12,12 +12,12 @@
 - **M1.3** Sūtra del Cuore: leggere le parole · [1–2] · ⟵ A1.3 · ⟶ sin:L2.5 · ▸ tradizione
 - **M1.4** Nāgārjuna in versi · [3] · ⟵ M1.1 · ≈ con:G2.3, fil:G3.6 · ▸ tradizione
 - **M1.5** Śāntideva: Bodhicaryāvatāra · [3] · ⟵ M1.1 · ≈ con:G1.4, fil:G3.15 · ▸ tradizione
-- **M1.6** Trattati di logica buddhista · [4] · ⟵ M1.4 · ⇄ log:V2.2, fil:G3.11 · ▸ tradizione
+- **M1.6** Trattati di logica buddhista · [4] · ⟵ M1.4 · ⇄ fil:G3.11 · ▸ tradizione
 
 ## M2 Tradurre un'intera tradizione
-- **M2.1** Dal sanscrito al cinese: squadre di traduttori · [3] · ⟵ M1.2 · ≈ con:G4.6 · ▸ storia
+- **M2.1** Dal sanscrito al cinese: squadre di traduttori · [3] · ⟵ M1.2 · ⟶ sin:J1.6 · ≈ con:G4.6 · ▸ storia
 - **M2.2** Dal sanscrito al tibetano: un vocabolario ufficiale · [3] · ⟵ M2.1 · ▸ storia
-- **M2.3** Testi perduti in sanscrito, conservati altrove · [3] · ⟵ M2.2 · ⇄ cla:W1.9 · ▸ storia
+- **M2.3** Testi perduti in sanscrito, conservati altrove · [3] · ⟵ M2.2 · ⟶ sin:P1.5 · ⇄ cla:W1.9 · ▸ storia
 - **M2.4** Traduzioni in uiguro, khotanese, mongolo · [3] · ⟵ M2.3 · ▸ storia
 
 ## M3 Testi jaina

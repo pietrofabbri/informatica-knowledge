@@ -38,7 +38,7 @@
 - **B2.11** Giornalismo: verifica, fonti, crisi · [1–2] · ⟵ B2.1 · ⟶ cri:B1.17 · ▸ teoria
 
 ## B3 Muoversi e abitare
-- **B3.1** Migrazioni: perché si parte, come ci si inserisce · [1–2] · ⟵ A3.1, geo:B3.1, geo:B3.8, sto:C3.4 · ⟶ fil:T1.10, lin:S4.5, psi:Q1.6, psi:R3.8 · ▸ teoria
+- **B3.1** Migrazioni: perché si parte, come ci si inserisce · [1–2] · ⟵ A3.1, geo:B3.1, geo:B3.8, sto:C3.4 · ⟶ fil:T1.10, lin:S4.5, psi:Q1.6, psi:R3.8, sto:D4.27 · ▸ teoria
 - **B3.2** Assimilazione, integrazione, multiculturalismo · [2] · ⟵ B3.1, dir:A3.5 · ⟶ fil:T1.10, ped:N2.1 · ▸ teoria
 - **B3.3** Figli di migranti a scuola · [1–2] · ⟵ B3.1 · ⟶ ped:N2.2, psi:R3.8 · ▸ teoria
 - **B3.4** Quartieri: chi arriva, chi deve andarsene · [2] · ⟵ geo:B3.4, A3.1 · ⟶ ped:Q2.6, psi:Q4.10 · ▸ teoria
@@ -50,13 +50,13 @@
 - **B4.1** Libri, giornali, radio, tv: una storia dei media · [1–2] · ⟵ B2.1 · ▸ teoria
 - **B4.2** Storia della pubblicità · [2] · ⟵ B2.8 · ≈ psi:P2.6 · ▸ teoria
 - **B4.3** Cultura di massa e cultura alta · [2] · ⟵ B2.8 · ▸ teoria
-- **B4.4** Industria culturale · [2] · ⟵ B4.3 · ⇄ fil:F3.1 · ▸ teoria
+- **B4.4** Industria culturale · [2] · ⟵ B4.3 · ⟶ mus:M2.5 · ⇄ fil:F3.1 · ▸ teoria
 - **B4.5** Sottoculture: punk, mod, hip hop · [2] · ⟵ B2.5 · ▸ teoria
 - **B4.6** Fan e fandom · [2] · ⟵ B4.5 · ▸ teoria
 - **B4.7** Meme · [2] · ⟵ B2.5 · ▸ teoria
 - **B4.8** Podcast e newsletter · [1] · ⟵ B2.1 · ▸ teoria
 - **B4.9** Libertà di stampa · [1–2] · ⟵ B2.11 · ⇄ dir:A1.5 · ▸ teoria
-- **B4.10** Fotogiornalismo · [1–2] · ⟵ B2.11 · ⟶ cri:M1.12 · ⇄ art:B3.1 · ▸ teoria
+- **B4.10** Fotogiornalismo · [1–2] · ⟵ B2.11 · ⟶ cri:M1.12 · ▸ teoria
 - **B4.11** Moda e status · [2] · ⟵ B1.8 · ⇄ art:B3.14 · ▸ teoria
 - **B4.12** Gioco: Huizinga e Caillois · [2] · ⟵ B1.17 · ▸ teoria
 - **B4.13** Carte, scacchi, go, giochi da tavolo · [2] · ⟵ B4.12 · ▸ teoria

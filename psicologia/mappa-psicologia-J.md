@@ -14,16 +14,16 @@
 - **J1.5** Capire le frasi: ambiguità e attese · [3] · ⟵ J1.4 · ▸ ricerca
 - **J1.6** Capire un testo · [2] · ⟵ J1.2 · ▸ ricerca
 - **J1.7** Produrre il linguaggio: lapsus ed errori · [2–3] · ⟵ J1.2 · ▸ ricerca
-- **J1.8** Pragmatica: capire le intenzioni · [2] · ⟵ J1.2 · ⟶ log:T3.6 · ⇄ log:T2.3 · ▸ ricerca
-- **J1.9** Metafora e ironia · [2–3] · ⟵ J1.8 · ≈ log:T2.10 · ⇄ con:T1.6 · ▸ ricerca
+- **J1.8** Pragmatica: capire le intenzioni · [2] · ⟵ J1.2 · ⟶ log:T3.6, lin:L2.9 · ⇄ log:T2.3 · ▸ ricerca
+- **J1.9** Metafora e ironia · [2–3] · ⟵ J1.8 · ⟶ con:T1.6 · ≈ log:T2.10 · ▸ ricerca
 - **J1.10** Linguaggio e cervello · [3] · ⟵ J1.2, D1.6 · ▸ ricerca
 - **J1.11** Lingua e pensiero: l'ipotesi di Sapir-Whorf · [2] · ⟵ J1.1 · ⟶ con:A3.2 · ▸ ricerca · ⚖ discussa
 - **J1.12** Linguaggio interiore · [2–3] · ⟵ J1.1 · ▸ ricerca
-- **J1.13** Bilinguismo: effetti e miti · [2] · ⟵ J1.1 · ▸ ricerca · ⚖ ridimensionata
+- **J1.13** Bilinguismo: effetti e miti · [2] · ⟵ J1.1 · ⟶ lin:R4.4 · ▸ ricerca · ⚖ ridimensionata
 
 ## J2 Acquisire il linguaggio
 - **J2.1** Tappe del linguaggio infantile · [1–2] · ⟵ J1.1 · ▸ ricerca
-- **J2.2** Innato o appreso: Chomsky, Skinner, Tomasello · [2] · ⟵ J2.1 · ▸ ricerca
+- **J2.2** Innato o appreso: Chomsky, Skinner, Tomasello · [2] · ⟵ J2.1 · ⟶ lin:B4.9, lin:G3.3, lin:I5.3, lin:R1.10 · ▸ ricerca
 - **J2.3** Periodo critico · [2] · ⟵ J2.1 · ▸ ricerca
 - **J2.4** Parlare ai bambini · [1] · ⟵ J2.1 · ▸ ricerca
 - **J2.5** Lingue dei segni · [2] · ⟵ J1.1 · ▸ ricerca
@@ -45,8 +45,8 @@
 - **J4.3** Comunicazione non verbale · [1] · ⟵ J4.1 · ▸ ricerca
 - **J4.4** "Il 93% della comunicazione è non verbale": un malinteso · [1] · ⟵ J4.3 · ▸ ricerca · ⚖ smentita
 - **J4.5** Smascherare le bugie: quanto siamo bravi · [2] · ⟵ J4.3 · ▸ ricerca · ⚖ replicata
-- **J4.6** Ascolto attivo · [1] · ⟵ J4.1 · ⇄ con:B4.6, log:B5.7 · ▸ ricerca
-- **J4.7** Conflitto e comunicazione non violenta · [1–2] · ⟵ J4.6 · ⇄ log:B5.7, con:W8.5 · ▸ ricerca
+- **J4.6** Ascolto attivo · [1] · ⟵ J4.1 · ⟶ con:B4.6, log:B5.7 · ▸ ricerca
+- **J4.7** Conflitto e comunicazione non violenta · [1–2] · ⟵ J4.6 · ⟶ con:W8.5 · ⇄ log:B5.7 · ▸ ricerca
 - **J4.8** Comunicazione mediata dal computer · [1–2] · ⟵ J4.1 · ⇄ inf:Q13.1 · ▸ ricerca
 - **J4.9** Silenzio e turni di parola · [2] · ⟵ J4.3 · ⇄ con:B8.4, ped:I2.7, con:B8.1, con:U9.1 · ▸ ricerca
 - **J4.10** Narrazioni e identità · [2–3] · ⟵ J4.1 · ▸ ricerca

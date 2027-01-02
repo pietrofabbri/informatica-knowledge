@@ -7,13 +7,13 @@
 
 ## B1 Misurare e distribuire
 - **B1.1** PIL: che cosa conta e che cosa lascia fuori · [1–2] · ⟵ A1.5 · ▸ teoria
-- **B1.2** Misurare ricchezza e disuguaglianza · [1–2] · ⟵ soc:A1.6, B1.1 · ⟶ fil:T1.3, ped:F2.13, psi:K4.2, psi:Q3.6 · ▸ teoria
+- **B1.2** Misurare ricchezza e disuguaglianza · [1–2] · ⟵ soc:A1.6, B1.1 · ⟶ fil:T1.3, ped:F2.13, psi:K4.2, psi:Q3.6, eti:Q1.5 · ▸ teoria
 - **B1.3** Povertà assoluta e relativa · [2] · ⟵ B1.2 · ⟶ fil:T1.3, ped:O1.9 · ▸ teoria
 - **B1.4** Reddito e felicità: che cosa dicono i dati · [2] · ⟵ B1.2 · ⟶ psi:K4.2, psi:S2.2 · ▸ teoria
 - **B1.5** Crisi economiche: 1929, 2008 · [2] · ⟵ A3.4 · ⟶ inf:S8.2 · ▸ teoria
 - **B1.6** Capitalismo, socialismo, economie miste · [2] · ⟵ A3.2 · ⟶ fil:E1.7, eti:Q1.1, fil:T1.5 · ▸ teoria
 - **B1.7** Stato sociale: nascita e modelli · [2] · ⟵ B1.6 · ⟶ psi:Q3.6 · ▸ teoria
-- **B1.8** Globalizzazione: catene di produzione · [2] · ⟵ A1.8, geo:B3.5 · ⟶ inf:U5.6 · ▸ teoria
+- **B1.8** Globalizzazione: catene di produzione · [2] · ⟵ A1.8, geo:B3.5 · ⟶ inf:U5.6, eti:G3.6 · ▸ teoria
 - **B1.9** Crescita: perché alcuni paesi sono ricchi · [2–3] · ⟵ B1.1 · ▸ teoria
 - **B1.10** Commercio internazionale, dazi · [2] · ⟵ B1.8 · ▸ teoria
 - **B1.11** Politiche fiscali e monetarie · [2–3] · ⟵ B1.5, A3.8 · ▸ teoria
@@ -43,7 +43,7 @@
 - **B3.4** Bretton Woods e la sua fine · [2] · ⟵ B3.3 · ▸ descrizione
 - **B3.5** Borse: come funzionano · [2] · ⟵ A3.9 · ▸ descrizione
 - **B3.6** Derivati e crisi del 2008 · [3] · ⟵ B3.5 · ▸ descrizione
-- **B3.7** Criptovalute · [2] · ⟵ A3.2 · ⇄ inf:U5.7 · ▸ descrizione
+- **B3.7** Criptovalute · [2] · ⟵ A3.2 · ⟶ inf:U5.7 · ▸ descrizione
 - **B3.8** Inflazione e iperinflazione: Weimar, Zimbabwe · [1–2] · ⟵ A3.2 · ▸ descrizione
 - **B3.9** Paradisi fiscali · [2] · ⟵ A2.12 · ▸ descrizione
 - **B3.10** Economia del lavoro · [2] · ⟵ A1.12 · ▸ descrizione
@@ -54,8 +54,8 @@
 - **B3.15** Economia della casa e delle città · [2] · ⟵ A1.5 · ⇄ soc:B3.5 · ▸ descrizione
 - **B3.16** Economia dell'ambiente: quanto vale un bosco · [2] · ⟵ A2.4 · ▸ descrizione
 - **B3.17** Economia della conoscenza e dell'attenzione · [2] · ⟵ A2.2 · ▸ descrizione
-- **B3.18** Aiuti allo sviluppo · [2] · ⟵ B1.9 · ▸ descrizione
+- **B3.18** Aiuti allo sviluppo · [2] · ⟵ B1.9 · ⟶ eti:O3.2 · ▸ descrizione
 - **B3.19** Marx economista: valore, plusvalore, crisi · [2–3] · ⟵ B2.6 · ▸ descrizione
 - **B3.20** Polanyi, Sraffa, scuola istituzionalista · [3] · ⟵ B2.6 · ▸ descrizione
-- **B3.21** Econometria · [3–4] · ⟵ A1.6 · ⇄ inf:A7.1.5 · ▸ descrizione
+- **B3.21** Econometria · [3–4] · ⟵ A1.6 · ▸ descrizione
 - **B3.22** Tigri asiatiche e Cina: due vie allo sviluppo · [2] · ⟵ B1.9 · ▸ descrizione

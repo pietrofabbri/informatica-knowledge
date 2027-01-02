@@ -8,13 +8,13 @@
 
 ## E1 Idealismo e reazioni
 - **E1.1** Fichte e Schelling: io e natura · [2–3] · ⟵ D3.3 · ▸ storia
-- **E1.2** Hegel: dialettica, spirito, storia · [2–3] · ⟵ E1.1 · ▸ storia
+- **E1.2** Hegel: dialettica, spirito, storia · [2–3] · ⟵ E1.1 · ⟶ cla:N1.8, eti:D1.7 · ▸ storia
 - **E1.3** Servo e padrone: il riconoscimento · [2–3] · ⟵ E1.2 · ▸ storia
-- **E1.4** Schopenhauer: volontà, compassione, arte · [2] · ⟵ D3.3 · ⇄ con:F1.3 · ▸ storia
+- **E1.4** Schopenhauer: volontà, compassione, arte · [2] · ⟵ D3.3 · ⟶ eti:D1.7 · ⇄ con:F1.3 · ▸ storia
 - **E1.5** Kierkegaard: scelta, angoscia, fede · [2] · ⟵ E1.2 · ▸ storia
 - **E1.6** Feuerbach: Dio a immagine dell'uomo · [2] · ⟵ E1.2 · ▸ storia
 - **E1.7** Marx: lavoro, alienazione, storia · [2] · ⟵ E1.2 · ▸ storia
-- **E1.8** Nietzsche: morte di Dio, volontà di potenza, lentezza · [2] · ⟵ E1.4 · ⟶ con:A6.7 · ▸ storia
+- **E1.8** Nietzsche: morte di Dio, volontà di potenza, lentezza · [2] · ⟵ E1.4 · ⟶ con:A6.7, cla:N1.8 · ▸ storia
 
 ## E2 Scienza, società, spirito
 - **E2.1** Comte e il positivismo · [2] · ⟵ D2.7 · ▸ storia

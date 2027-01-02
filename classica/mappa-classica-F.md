@@ -33,7 +33,7 @@
 ## F4 Particelle e preposizioni
 - **F4.1** Preposizioni con uno, due, tre casi · [1] · ⟵ F2.2 · ▸ descrizione
 - **F4.2** Men e de: pensare per coppie · [1] · ⟵ F4.1 · ▸ descrizione
-- **F4.3** Gar, oun, ara, ge: le particelle come segnali del discorso · [2] · ⟵ F4.2 · ⇄ lin:M1.4 · ▸ descrizione
+- **F4.3** Gar, oun, ara, ge: le particelle come segnali del discorso · [2] · ⟵ F4.2 · ▸ descrizione
 - **F4.4** Le due negazioni: ou e me · [1–2] · ⟵ F4.2 · ▸ descrizione
 - **F4.5** Preverbi: come una preposizione cambia un verbo · [2] · ⟵ F4.1 · ▸ descrizione
 - **F4.6** An: la particella del possibile · [2–3] · ⟵ F4.3 · ▸ descrizione

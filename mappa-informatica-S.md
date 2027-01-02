@@ -104,7 +104,7 @@
 - **S7.2** Immagini mediche: formato DICOM ed elaborazione · [3] · ⟵ Q4.1
 - **S7.3** Diagnosi assistita dall'IA · [3–4] · ⟵ S7.2, O5.2.3
 - **S7.4** Telemedicina e dispositivi indossabili per la salute · [2] · ⟵ S7.1
-- **S7.5** Privacy e sicurezza dei dati sanitari · [2–3] · ⟵ S7.1, U4.1
+- **S7.5** Privacy e sicurezza dei dati sanitari · [2–3] · ⟵ S7.1, U4.1 · ⟶ con:V6.4
 - **S7.6** Epidemiologia computazionale · [3–4] · ⟵ S14.4
 
 ## S8 Economia e finanza
@@ -151,15 +151,15 @@
 ## S13 Scienze cognitive e psicologia computazionale
 - **S13.1** Le scienze cognitive: la mente come elaborazione di informazione · [2–3] · ⟵ Q8.2
 - **S13.2** Architetture cognitive (ACT-R, SOAR) · [4] · ⟵ S13.1, O2.3.1
-- **S13.3** Modelli computazionali di percezione, memoria, apprendimento · [4] · ⟵ S13.1, O5.1.3
+- **S13.3** Modelli computazionali di percezione, memoria, apprendimento · [4] · ⟵ S13.1, O5.1.3 · ⟶ con:U7.4
 - **S13.4** Psicometria computazionale e test adattivi · [3–4] · ⟵ A7.4.3
-- **S13.5** Modelli bayesiani della cognizione · [4] · ⟵ S13.1, A7.4.4
+- **S13.5** Modelli bayesiani della cognizione · [4] · ⟵ S13.1, A7.4.4 · ⟶ con:U2.7, con:U7.2
 - **S13.6** Mente e tecnologia: effetti su memoria, attenzione, apprendimento · [2–3] · ⟵ S13.1 · ⟶ U7.6
 
 ## S14 Sistemi complessi e scienza delle reti
-- **S14.1** Sistemi complessi: emergenza e non linearità · [2–3] · ⟵ —
+- **S14.1** Sistemi complessi: emergenza e non linearità · [2–3] · ⟵ — · ⟶ con:U7.6
 - **S14.2** Caos deterministico (mappa logistica) · [3] · ⟵ S14.1, A4.2.1
-- **S14.3** Reti complesse: piccolo mondo, invarianza di scala, dinamiche sulle reti · [3–4] · ⟵ S14.1, A4.3.2
+- **S14.3** Reti complesse: piccolo mondo, invarianza di scala, dinamiche sulle reti · [3–4] · ⟵ S14.1, A4.3.2 · ⟶ psi:C1.14, con:U7.8
 - **S14.4** Modelli epidemici (SIR) · [3] · ⟵ S14.1, S1.4
 - **S14.5** Frattali e dimensione frattale · [2–3] · ⟵ S14.1, A1.2.5
 
@@ -172,7 +172,7 @@
 
 ## S16 Informatica giuridica
 - **S16.1** Informatica giuridica e diritto dell'informatica: la distinzione · [2–3] · ⟵ U4.1
-- **S16.2** Banche dati giuridiche e norme in formato digitale (Normattiva, Akoma Ntoso) · [3] · ⟵ S16.1, B11.3
+- **S16.2** Banche dati giuridiche e norme in formato digitale (Normattiva, Akoma Ntoso) · [3] · ⟵ S16.1, B11.3 · ⟶ log:M4.9
 - **S16.3** Processo telematico e firma digitale degli atti · [3] · ⟵ S16.1, N3.4.4
 - **S16.4** Analisi automatica dei testi giuridici · [4] · ⟵ S16.2, P8.4
 - **S16.5** Contratti intelligenti e diritto · [4] · ⟵ M7.5, S16.1

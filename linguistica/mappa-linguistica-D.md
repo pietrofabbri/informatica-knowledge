@@ -24,7 +24,7 @@
 - **D2.3** Trascrizione larga e stretta · [2] · ⟵ D2.2 · ▸ metodo
 - **D2.4** Trascrivere l'italiano · [1–2] · ⟵ D2.2 · ▸ metodo
 - **D2.5** Segni diacritici, lunghezza, accento, tono · [2–3] · ⟵ D2.3 · ▸ metodo
-- **D2.6** Trascrizione traslitterata e pronuncia adattata · [2] · ⟵ D2.1 · ⇄ con:W4.1 · ▸ metodo
+- **D2.6** Trascrizione traslitterata e pronuncia adattata · [2] · ⟵ D2.1 · ⟶ con:W4.1 · ▸ metodo
 
 ## D3 Il suono come onda
 - **D3.1** Frequenza, ampiezza, durata nel parlato · [2] · ⟵ D1.2 · ⟶ inf:P9.1 · ▸ ricerca
@@ -33,8 +33,8 @@
 - **D3.4** Praat: analizzare la propria voce · [2] · ⟵ D3.1 · ▸ ricerca
 - **D3.5** Il tempo di attacco della voce (VOT) · [3] · ⟵ D3.3, D1.4 · ▸ ricerca
 - **D3.6** Il modello sorgente-filtro · [3] · ⟵ D3.2 · ▸ ricerca
-- **D3.7** Voce e identità: che cosa rivela una voce · [2–3] · ⟵ D3.2 · ⇄ inf:P9.5 · ▸ ricerca
-- **D3.8** Riconoscimento e sintesi del parlato visti dal linguista · [2–3] · ⟵ D3.3 · ≈ inf:P9.2, inf:P9.3 · ⇄ inf:P9.4, inf:P9.6 · ▸ ricerca
+- **D3.7** Voce e identità: che cosa rivela una voce · [2–3] · ⟵ D3.2 · ⟶ inf:P9.5 · ▸ ricerca
+- **D3.8** Riconoscimento e sintesi del parlato visti dal linguista · [2–3] · ⟵ D3.3 · ⟶ inf:P9.6 · ≈ inf:P9.2, inf:P9.3 · ⇄ inf:P9.4 · ▸ ricerca
 
 ## D4 Sentire i suoni
 - **D4.1** Percepire il parlato: un segnale continuo, unità separate · [2] · ⟵ D3.1 · ≈ psi:J1.3 · ▸ ricerca

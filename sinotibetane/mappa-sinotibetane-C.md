@@ -20,7 +20,7 @@
 - **C2.3** I cambi di tono di yī e bù · [1] · ⟵ C2.2 · ▸ descrizione
 - **C2.4** Accento di frase e tono: come convivono · [2] · ⟵ C2.1 · ⇄ lin:E4.4 · ▸ descrizione
 - **C2.5** Allenare l'orecchio e la voce · [1] · ⟵ C2.1 · ▸ descrizione
-- **C2.6** Molti omofoni: come ci si capisce lo stesso? · [1–2] · ⟵ C2.1 · ⇄ lin:J2.5 · ▸ descrizione
+- **C2.6** Molti omofoni: come ci si capisce lo stesso? · [1–2] · ⟵ C2.1 · ▸ descrizione
 - **C2.7** Cantare in cinese: che fine fanno i toni? · [2] · ⟵ C2.1 · ≈ lin:E4.8 · ▸ descrizione
 - **C2.8** Lingue tonali e orecchio assoluto · [2–3] · ⟵ C2.1 · ⇄ lin:E4.6 · ▸ descrizione · ⚖ discussa
 - **C2.9** Erhua e pronunce regionali · [1–2] · ⟵ C1.4 · ▸ descrizione

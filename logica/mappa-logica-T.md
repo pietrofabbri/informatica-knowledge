@@ -13,7 +13,7 @@
 - **T1.4** Intensioni: funzioni dai mondi ai valori · [4] · ⟵ L2.1, T1.1
 - **T1.5** Tipi semantici ed entità, valori di verità, funzioni · [3–4] · ⟵ T1.2
 - **T1.6** Grammatica categoriale: la sintassi come deduzione · [4] · ⟵ T1.5, N4.2 · ≈ inf:P2.4
-- **T1.7** Semantica vettoriale e semantica logica a confronto · [3–4] · ⟵ T1.1 · ⇄ inf:P6.5
+- **T1.7** Semantica vettoriale e semantica logica a confronto · [3–4] · ⟵ T1.1
 
 ## T2 Fenomeni
 - **T2.1** Articoli, plurali, nomi massa · [3–4] · ⟵ D2.7

@@ -19,7 +19,7 @@
 - **A1.11** DNA, RNA, proteine: dal codice alla forma · [2] · ⟵ A2.3, A1.10 · ⟶ inf:S2.1.1 · ▸ teoria
 - **A1.12** Segnali tra cellule · [2–3] · ⟵ A1.4 · ▸ teoria
 - **A1.13** Morte cellulare programmata · [2–3] · ⟵ A1.7 · ▸ teoria
-- **A1.14** Cellule staminali e differenziamento · [2] · ⟵ A1.9 · ▸ teoria
+- **A1.14** Cellule staminali e differenziamento · [2] · ⟵ A1.9 · ⟶ eti:M2.5 · ▸ teoria
 - **A1.15** Virus: vivi o no? · [1–2] · ⟵ A3.3 · ▸ teoria
 
 ## A2 Ereditare
@@ -77,7 +77,7 @@
 - **A5.10** Alberi: età, legno, foresta · [1–2] · ⟵ A5.4 · ▸ descrizione
 - **A5.11** Graminacee e cereali · [1–2] · ⟵ A5.3 · ▸ descrizione
 - **A5.12** Leguminose e fissazione dell'azoto · [2] · ⟵ A5.3, C1.12 · ▸ descrizione
-- **A5.13** Piante medicinali e aromatiche · [1–2] · ⟵ A3.13 · ⇄ med:C3.2, ant:B3.10 · ▸ descrizione
+- **A5.13** Piante medicinali e aromatiche · [1–2] · ⟵ A3.13 · ⟶ ant:B3.10, med:C3.2 · ▸ descrizione
 - **A5.14** Alberi da frutto · [1] · ⟵ A5.3 · ▸ descrizione
 - **A5.15** Solanacee: pomodoro, patata, tabacco · [1–2] · ⟵ A5.3 · ▸ descrizione
 - **A5.16** Rosacee, composite, orchidee: famiglie da riconoscere · [1–2] · ⟵ A5.3 · ▸ descrizione
@@ -140,13 +140,13 @@
 - **A8.2** Codice genetico · [2] · ⟵ A8.1 · ⇄ inf:S2.2.2 · ▸ metodo
 - **A8.3** Replicare il DNA · [2–3] · ⟵ A1.11 · ▸ metodo
 - **A8.4** Regolare i geni: l'operone · [3] · ⟵ A8.1 · ▸ metodo
-- **A8.5** Ripiegamento delle proteine e AlphaFold · [3] · ⟵ A1.11 · ⇄ inf:S2.6.2 · ▸ metodo
+- **A8.5** Ripiegamento delle proteine e AlphaFold · [3] · ⟵ A1.11 · ⟶ inf:S2.6.2 · ▸ metodo
 - **A8.6** ATP, glicolisi, ciclo di Krebs · [3] · ⟵ A1.6 · ▸ metodo
 - **A8.7** Citoscheletro e motori molecolari · [3] · ⟵ A1.10 · ▸ metodo
 - **A8.8** Mitocondri e cloroplasti: ex batteri · [2] · ⟵ A1.10 · ▸ metodo
 - **A8.9** Cancro come problema cellulare · [2] · ⟵ A2.4 · ▸ metodo
 - **A8.10** PCR · [2] · ⟵ A8.3 · ▸ metodo
-- **A8.11** Sequenziare · [2–3] · ⟵ A8.10 · ⇄ inf:S2.4.1 · ▸ metodo
+- **A8.11** Sequenziare · [2–3] · ⟵ A8.10 · ⟶ inf:S2.4.1 · ▸ metodo
 - **A8.12** Clonare: Dolly e dopo · [2] · ⟵ A1.14 · ⇄ eti:L1.1 · ▸ metodo
 - **A8.13** Biologia sintetica · [3] · ⟵ A2.11 · ▸ metodo
 - **A8.14** Organismi modello: moscerino, lievito, topo, Arabidopsis · [2] · ⟵ A2.3 · ▸ metodo

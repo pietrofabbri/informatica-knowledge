@@ -19,9 +19,9 @@
 
 ## D2 Imparare i caratteri
 - **D2.1** Quanti ne servono? · [1] · ⟵ D1.3 · ⇄ inf:P4.3 · ▸ metodo
-- **D2.2** Ripassare a intervalli e per componenti · [1] · ⟵ D1.2 · ⇄ psi:G3.2 · ▸ metodo
+- **D2.2** Ripassare a intervalli e per componenti · [1] · ⟵ D1.2 · ▸ metodo
 - **D2.3** Scrivere a mano aiuta a leggere? · [1–2] · ⟵ D1.1 · ▸ metodo · ⚖ discussa
 - **D2.4** Digitare in pinyin fa dimenticare i caratteri? · [2] · ⟵ D2.3 · ▸ metodo · ⚖ discussa
 - **D2.5** Storielle per ricordare: utili, ma non sono etimologie · [1] · ⟵ D2.2 · ⇄ lin:J4.2 · ▸ metodo
 - **D2.6** Leggere cinese e leggere alfabeti: cervelli diversi? · [2–3] · ⟵ D2.1 · ▸ metodo · ⚖ discussa
-- **D2.7** Dislessia in cinese · [2–3] · ⟵ D2.6 · ⇄ lin:R5.2, psi:R3.2 · ▸ metodo
+- **D2.7** Dislessia in cinese · [2–3] · ⟵ D2.6 · ▸ metodo

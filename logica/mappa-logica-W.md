@@ -27,7 +27,7 @@
 - **W2.8** Lewis Carroll: giochi e diagrammi · [1–2] · ⟵ E1.5
 
 ## W3 Il Novecento
-- **W3.1** La crisi dei fondamenti · [3] · ⟵ J1.7, W2.6
+- **W3.1** La crisi dei fondamenti · [3] · ⟵ J1.7, W2.6 · ⟶ fil:O2.2, mat:D2.8
 - **W3.2** Russell, Whitehead e i Principia · [3] · ⟵ W3.1
 - **W3.3** Hilbert e la metamatematica · [3] · ⟵ W3.1, G1.2
 - **W3.4** Brouwer, Weyl e la polemica sull'infinito · [3] · ⟵ W3.1, N1.2
@@ -36,7 +36,7 @@
 - **W3.7** Gödel · [3] · ⟵ I5.13
 - **W3.8** Turing e Church · [2–3] · ⟵ I1.3 · ≈ inf:U1.8
 - **W3.9** Kripke e la svolta modale · [3] · ⟵ L2.1
-- **W3.10** Cohen e il forcing: una storia · [3–4] · ⟵ J6.1
+- **W3.10** Cohen e il forcing: una storia · [3–4] · ⟵ J6.1 · ⟶ fil:O2.7
 - **W3.11** Donne nella storia della logica: Ladd-Franklin, Langer, Péter, Barcan Marcus, Rasiowa, J. Robinson · [2–3] · ⟵ D1.4
 - **W3.12** Dalla logica al computer · [2] · ⟵ W2.4, I1.3
 - **W3.13** La logica in Italia nel Novecento · [3] · ⟵ W2.7

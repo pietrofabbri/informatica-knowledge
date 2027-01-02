@@ -16,7 +16,7 @@
 - **N1.7** Teoria socio-cognitiva · [2–3] · ⟵ N1.1, G2.3 · ▸ teoria
 - **N1.8** Quanto è stabile la personalità · [2] · ⟵ N1.3 · ⟶ con:T3.7 · ▸ teoria
 - **N1.9** Si può cambiare carattere? · [2] · ⟵ N1.8 · ⇄ con:N4.7 · ▸ teoria
-- **N1.10** Il dibattito persona-situazione (Mischel) · [2–3] · ⟵ N1.2, A5.3 · ▸ teoria
+- **N1.10** Il dibattito persona-situazione (Mischel) · [2–3] · ⟵ N1.2, A5.3 · ⟶ eti:E1.8 · ▸ teoria
 - **N1.11** Biologia della personalità · [3] · ⟵ N1.3, D1.11 · ▸ teoria
 - **N1.12** Personalità negli animali · [2] · ⟵ N1.3 · ▸ teoria
 - **N1.13** Tratti oscuri: narcisismo, machiavellismo, psicopatia · [3] · ⟵ N1.3 · ⇄ con:U3.7 · ▸ teoria
@@ -42,7 +42,7 @@
 - **N3.2** Valori · [2] · ⟵ N1.1 · ⇄ log:B7.1 · ▸ ricerca
 - **N3.3** Interessi e vocazioni · [1–2] · ⟵ N1.1 · ▸ ricerca
 - **N3.4** Stili cognitivi · [3] · ⟵ N1.2 · ▸ ricerca · ⚖ discussa
-- **N3.5** Neurodiversità: un cambio di prospettiva · [2] · ⟵ N1.1 · ⇄ con:V7.2 · ▸ ricerca
+- **N3.5** Neurodiversità: un cambio di prospettiva · [2] · ⟵ N1.1 · ⟶ con:V7.2 · ▸ ricerca
 - **N3.6** Persone altamente sensibili: costrutto e dibattito · [3] · ⟵ N1.3 · ▸ ricerca · ⚖ discussa
 - **N3.7** Mancinismo · [2] · ⟵ D1.7 · ▸ ricerca
 - **N3.8** Quanto spiegano le differenze individuali · [3] · ⟵ N1.8, C1.4 · ⇄ con:U3.11 · ▸ ricerca

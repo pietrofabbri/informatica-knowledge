@@ -10,7 +10,7 @@
 - **H1.2** Posizioni e passi: la tecnica accademica · [1–2] · ⟵ H1.1 · ▸ storia
 - **H1.3** Balletto romantico: Giselle · [1–2] · ⟵ H1.1 · ▸ storia
 - **H1.4** Petipa e Čajkovskij: Il lago dei cigni · [1] · ⟵ H1.3 · ▸ storia
-- **H1.5** Ballets Russes: Djagilev, Nižinskij · [1–2] · ⟵ H1.4 · ▸ storia
+- **H1.5** Ballets Russes: Djagilev, Nižinskij · [1–2] · ⟵ H1.4 · ⟶ mus:G2.7 · ▸ storia
 - **H1.6** Balanchine e il balletto astratto · [2] · ⟵ H1.5 · ▸ storia
 - **H1.7** Fuller, Duncan, St. Denis · [1–2] · ⟵ B1.3 · ▸ storia
 - **H1.8** Martha Graham: contrazione e rilascio · [2] · ⟵ H1.7 · ▸ storia
@@ -56,7 +56,7 @@
 - **H3.3** Danza e rito · [2] · ⟵ B1.4 · ▸ teoria
 - **H3.4** Anatomia per chi danza · [1–2] · ⟵ B1.1 · ▸ teoria
 - **H3.5** Infortuni di chi danza · [1–2] · ⟵ H3.4 · ▸ teoria
-- **H3.6** Danzaterapia e danzamovimentoterapia · [2] · ⟵ B1.2 · ⇄ psi:S4.9 · ▸ teoria
+- **H3.6** Danzaterapia e danzamovimentoterapia · [2] · ⟵ B1.2 · ▸ teoria
 - **H3.7** Danza e disabilità · [2] · ⟵ H3.6 · ▸ teoria
 - **H3.8** Filosofia della danza · [3] · ⟵ B1.1 · ▸ teoria
 - **H3.9** Danza sullo schermo · [1–2] · ⟵ B1.3 · ▸ teoria

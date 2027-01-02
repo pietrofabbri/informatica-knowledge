@@ -680,13 +680,13 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "dir:D1.9",
-    "geo:B1.10"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "dir:D1.9",
+    "geo:B1.10"
+   ]
   },
   {
    "id": "A3.3",
@@ -2381,7 +2381,8 @@
     "cri:B1.8",
     "cri:F2.3",
     "inf:U7.5",
-    "ped:U1.3"
+    "ped:U1.3",
+    "soc:B4.10"
    ]
   },
   {
@@ -3492,9 +3493,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "geo:B2.10"
-   ],
+   "vicini": [],
    "tipo": "storia",
    "prove": "",
    "sostiene": []

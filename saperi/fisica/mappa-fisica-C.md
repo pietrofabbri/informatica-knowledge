@@ -31,14 +31,14 @@
 - **C3.1** Modelli dell'atomo: Thomson, Rutherford, Bohr · [2] · ⟵ C1.2 · ▸ teoria
 - **C3.2** Quantizzazione: Planck · [2–3] · ⟵ A4.10 · ▸ teoria
 - **C3.3** Onde di materia: de Broglie · [2–3] · ⟵ C2.1 · ▸ teoria
-- **C3.4** Equazione di Schrödinger · [3–4] · ⟵ C3.3 · ⇄ inf:C15.5 · ▸ teoria
-- **C3.5** Spin e principio di Pauli · [3] · ⟵ C2.2 · ⇄ inf:C15.4 · ▸ teoria
+- **C3.4** Equazione di Schrödinger · [3–4] · ⟵ C3.3 · ⟶ inf:C15.5 · ▸ teoria
+- **C3.5** Spin e principio di Pauli · [3] · ⟵ C2.2 · ⟶ inf:C15.4 · ▸ teoria
 - **C3.6** Effetto tunnel · [3] · ⟵ C3.4 · ▸ teoria
 - **C3.7** Bosoni e fermioni; condensato di Bose-Einstein · [3–4] · ⟵ C3.5 · ▸ teoria
 - **C3.8** Decoerenza · [3–4] · ⟵ C2.3 · ▸ teoria
 - **C3.9** Decadimenti alfa, beta, gamma · [2] · ⟵ C1.3 · ▸ teoria
 - **C3.10** Energia di legame e curva dei nuclei · [3] · ⟵ C1.2 · ▸ teoria
-- **C3.11** Progetto Manhattan: scienza e responsabilità · [2] · ⟵ C1.4 · ⇄ fil:P2.5 · ▸ storia
+- **C3.11** Progetto Manhattan: scienza e responsabilità · [2] · ⟵ C1.4 · ⟶ eti:M1.6, fil:P2.5 · ▸ storia
 - **C3.12** Fusione controllata: tokamak e laser · [2–3] · ⟵ C1.4 · ▸ teoria
 - **C3.13** Rivelatori: camera a nebbia, Geiger, scintillatori · [2] · ⟵ C1.3 · ▸ teoria
 
@@ -54,4 +54,4 @@
 - **C4.9** Simmetrie e loro rottura · [3–4] · ⟵ A5.6 · ▸ teoria
 - **C4.10** Supersimmetria, stringhe, gravità a loop: ipotesi senza conferme · [4] · ⟵ C2.10 · ▸ teoria
 - **C4.11** Fisica al CERN: che cosa si fa a LHC · [3] · ⟵ C2.8 · ▸ teoria
-- **C4.12** Solidi: bande, elettroni, isolanti topologici · [4] · ⟵ B3.13 · ⇄ inf:C3.1 · ▸ teoria
+- **C4.12** Solidi: bande, elettroni, isolanti topologici · [4] · ⟵ B3.13 · ▸ teoria

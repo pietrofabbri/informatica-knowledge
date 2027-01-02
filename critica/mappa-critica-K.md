@@ -6,15 +6,15 @@
 ---
 
 ## K1 Autorità e competenza
-- **K1.1** Riconoscere un esperto: di che cosa, secondo chi · [1–2] · ⟵ A1.18 · ≈ psi:P2.10 · ▸ teoria
+- **K1.1** Riconoscere un esperto: di che cosa, secondo chi · [1–2] · ⟵ A1.18 · ⟶ eti:B4.3 · ≈ psi:P2.10 · ▸ teoria
 - **K1.2** Esperti fuori dal loro campo: sindrome del Nobel · [1–2] · ⟵ K1.1 · ▸ teoria
-- **K1.3** Quando gli esperti sono in disaccordo · [2] · ⟵ K1.1 · ⇄ fil:L4.1 · ▸ teoria
+- **K1.3** Quando gli esperti sono in disaccordo · [2] · ⟵ K1.1 · ▸ teoria
 - **K1.4** «Ho fatto le mie ricerche»: possibilità e limiti · [1–2] · ⟵ K1.1 · ▸ teoria
 - **K1.5** Sapere d'esperienza: pazienti, artigiani, comunità · [2] · ⟵ K1.1 · ⇄ fil:L4.3 · ▸ teoria
 - **K1.6** Istituzioni della conoscenza: università, riviste, tribunali, stampa · [2] · ⟵ K1.1 · ▸ teoria
 - **K1.7** Fiducia perduta e fiducia meritata · [2] · ⟵ K1.6 · ▸ teoria
 - **K1.8** Guru, influencer, venditori di certezze · [1–2] · ⟵ K1.1 · ⇄ rel:A2.9 · ▸ teoria
-- **K1.9** Leggere un'autorità spirituale o terapeutica con occhio critico · [2] · ⟵ K1.8 · ⇄ con:A4.2 · ▸ teoria
+- **K1.9** Leggere un'autorità spirituale o terapeutica con occhio critico · [2] · ⟵ K1.8 · ▸ teoria
 
 ## K2 Macchine che rispondono
 - **K2.1** Un testo scorrevole non è un testo vero · [1] · ⟵ A1.4 · ≈ inf:O6.5 · ▸ teoria

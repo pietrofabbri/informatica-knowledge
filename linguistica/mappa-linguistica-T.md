@@ -7,7 +7,7 @@
 ---
 
 ## T1 Relatività linguistica
-- **T1.1** L'ipotesi di Sapir-Whorf: versione forte e versione debole · [2] · ⟵ B3.5 · ⟶ con:A3.2 · ≈ psi:J1.11 · ▸ ricerca · ⚖ discussa
+- **T1.1** L'ipotesi di Sapir-Whorf: versione forte e versione debole · [2] · ⟵ B3.5 · ⟶ con:A3.2, cla:I2.12 · ≈ psi:J1.11 · ▸ ricerca · ⚖ discussa
 - **T1.2** Colori: i russi e i due azzurri · [2–3] · ⟵ T1.1, P2.10 · ▸ ricerca · ⚖ discussa
 - **T1.3** Il tempo in verticale: parlanti cinesi e inglesi · [3] · ⟵ T1.1 · ▸ ricerca · ⚖ non confermata
 - **T1.4** Destra e sinistra, nord e sud: orientarsi con la lingua · [2] · ⟵ T1.1 · ▸ ricerca · ⚖ discussa
@@ -27,9 +27,9 @@
 - **T2.7** Comunicazione tra culture · [1–2] · ⟵ A4.7 · ≈ psi:Q1.9 · ▸ ricerca
 
 ## T3 Oralità
-- **T3.1** Tradizione orale e memoria · [2] · ⟵ F2.11 · ⇄ con:F2.1, con:B5.8 · ▸ tradizione
+- **T3.1** Tradizione orale e memoria · [2] · ⟵ F2.11 · ⟶ con:F2.1 · ⇄ con:B5.8 · ▸ tradizione
 - **T3.2** Formule e improvvisazione: Parry, Lord · [2–3] · ⟵ T3.1 · ▸ tradizione
-- **T3.3** Epica, fiaba, mito · [1–2] · ⟵ A1.4 · ▸ tradizione
+- **T3.3** Epica, fiaba, mito · [1–2] · ⟵ A1.4 · ⟶ san:J1.6 · ▸ tradizione
 - **T3.4** Canto e parola: lamenti, joik, canti di lavoro · [2] · ⟵ T3.1 · ⇄ con:R5.6, con:R6.3, con:P4.12, con:R2.3 · ▸ tradizione
 - **T3.5** Dibattere e ragionare a voce · [2] · ⟵ T3.1 · ≈ log:V6.2 · ⇄ con:R4.10 · ▸ tradizione
 - **T3.6** Storie personali e memoria collettiva · [1–2] · ⟵ M1.6 · ⇄ con:F2.6 · ▸ tradizione

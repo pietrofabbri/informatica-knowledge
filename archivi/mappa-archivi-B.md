@@ -17,7 +17,7 @@
 - **B1.9** Fondo, serie, fascicolo, unità documentaria · [2] · ⟵ B1.2 · ▸ teoria
 - **B1.10** Archivio proprio, archivio aggregato, raccolta · [2] · ⟵ B1.9 · ▸ teoria
 - **B1.11** Jenkinson e Schellenberg: due idee di archivista · [2–3] · ⟵ B1.8 · ▸ teoria
-- **B1.12** Archivi e potere: svolta archivistica, Derrida, Foucault · [3] · ⟵ B1.11 · ⇄ fil:F3.5 · ▸ teoria
+- **B1.12** Archivi e potere: svolta archivistica, Derrida, Foucault · [3] · ⟵ B1.11 · ▸ teoria
 - **B1.13** Archivi di comunità e archivi partecipati · [2] · ⟵ B1.3 · ▸ teoria
 - **B1.14** Decolonizzare gli archivi · [2–3] · ⟵ B1.13 · ▸ teoria
 
@@ -31,4 +31,4 @@
 - **B2.7** Mabillon: nasce la critica dei documenti · [2] · ⟵ B2.4 · ▸ teoria
 - **B2.8** Date difficili: indizioni, stili, calendari · [2] · ⟵ B2.2 · ▸ teoria
 - **B2.9** Diplomatica del documento digitale: InterPARES · [3] · ⟵ B2.4 · ▸ teoria
-- **B2.10** Firma, marca temporale, impronta: che cosa provano · [3] · ⟵ B2.9 · ⇄ inf:B13.8 · ▸ teoria
+- **B2.10** Firma, marca temporale, impronta: che cosa provano · [3] · ⟵ B2.9 · ▸ teoria

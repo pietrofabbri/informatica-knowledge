@@ -31,7 +31,7 @@
 - **T3.2** Dissoluzione del sé: descrizioni a confronto · [3] · ⟵ T3.1, B3.4 · ▸ dottrina
 - **T3.3** Unione, comunione, non dualità, isolamento: mete diverse · [2–3] · ⟵ A3.4 · ⇄ log:S6.7 · ▸ dottrina
 - **T3.4** Coscienza senza contenuto · [4] · ⟵ A3.3 · ▸ dottrina
-- **T3.5** Libero arbitrio e non sé · [3] · ⟵ F1.6 · ⇄ log:S6.3 · ▸ dottrina
+- **T3.5** Libero arbitrio e non sé · [3] · ⟵ F1.6 · ▸ dottrina
 - **T3.6** Risveglio: una parola, molti significati · [2–3] · ⟵ T3.3 · ▸ dottrina
 - **T3.7** Esperienza e trasformazione stabile (stati e tratti) · [3] · ⟵ T3.6 · ▸ dottrina
 
@@ -50,19 +50,19 @@
 - **T5.2** Desiderio e attaccamento: le tradizioni a confronto · [2–3] · ⟵ F1.3, M2.1 · ▸ dottrina
 - **T5.3** Dolore fisico e sofferenza · [2–3] · ⟵ B3.1 · ▸ dottrina
 - **T5.4** Compassione: affetto, motivazione, virtù · [2–3] · ⟵ B4.2 · ▸ dottrina
-- **T5.5** Rimpianto, colpa, pentimento · [3] · ⟵ B4.4 · ⇄ log:U1.11 · ▸ dottrina
+- **T5.5** Rimpianto, colpa, pentimento · [3] · ⟵ B4.4 · ▸ dottrina
 - **T5.6** Cambiare idea e lasciar andare · [2] · ⟵ B3.6 · ⇄ log:M2.4 · ▸ dottrina
 - **T5.7** Saggezza: si può studiare? · [3] · ⟵ T5.4 · ▸ dottrina
 
 ## T6 Coscienza: teorie e problemi
 - **T6.1** Il problema difficile della coscienza · [3] · ⟵ T3.1 · ⇄ inf:U2.4 · ▸ ricerca
 - **T6.2** Spazio di lavoro globale e pratiche dell'attenzione · [3–4] · ⟵ T6.1 · ▸ ricerca
-- **T6.3** Informazione integrata: teoria e critiche · [4] · ⟵ T6.1 · ⇄ inf:A8.1.3 · ▸ ricerca
+- **T6.3** Informazione integrata: teoria e critiche · [4] · ⟵ T6.1 · ▸ ricerca
 - **T6.4** Teorie di ordine superiore e meta-consapevolezza · [3–4] · ⟵ T6.1, T2.2 · ▸ ricerca
 - **T6.5** Esperienza fenomenica minima: la proposta di Metzinger · [4] · ⟵ T3.4 · ▸ ricerca
 - **T6.6** Illusionismo sulla coscienza e resoconti contemplativi · [4] · ⟵ T6.1 · ▸ ricerca
 - **T6.7** Mente incarnata, situata, enattiva · [3] · ⟵ A2.1 · ▸ ricerca
-- **T6.8** I meditatori come osservatori esperti: quanto fidarsi · [3–4] · ⟵ T1.4 · ⇄ log:B2.2 · ◇ psi · ▸ ricerca
+- **T6.8** I meditatori come osservatori esperti: quanto fidarsi · [3–4] · ⟵ T1.4 · ◇ psi · ▸ ricerca
 - **T6.9** Panpsichismo e idealismo: perché tornano · [4] · ⟵ T6.1 · ▸ ricerca
 - **T6.10** Livelli e contenuti di coscienza · [3] · ⟵ T6.1 · ▸ ricerca
 

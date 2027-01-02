@@ -7,7 +7,7 @@
 ---
 
 ## N1 Concetti di base
-- **N1.1** Sicurezza informatica: riservatezza, integrità, disponibilità · [1] · ⟵ —
+- **N1.1** Sicurezza informatica: riservatezza, integrità, disponibilità · [1] · ⟵ — · ⟶ dir:D3.7
 - **N1.2** Autenticità, non ripudio, responsabilità · [2] · ⟵ N1.1
 - **N1.3** Minacce, vulnerabilità, attacchi, rischio · [1–2] · ⟵ N1.1
 - **N1.4** Chi attacca e perché · [2] · ⟵ N1.3

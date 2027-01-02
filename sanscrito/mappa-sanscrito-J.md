@@ -12,7 +12,7 @@
 - **J1.3** Savitrī, Nala, Śakuntalā: racconti nel racconto · [1–2] · ⟵ J1.1 · ▸ storia
 - **J1.4** Rāmāyaṇa · [1–2] · ⟵ J1.1 · ⇄ cla:M1.2 · ▸ storia
 - **J1.5** Molti Rāmāyaṇa: versioni buddhiste, jaina, tamil, del Sud-est asiatico · [2] · ⟵ J1.4 · ▸ storia
-- **J1.6** Come nascono i poemi: bardi, strati, edizione critica · [3] · ⟵ J1.1 · ⇄ cla:M1.5, lin:T3.3 · ▸ storia
+- **J1.6** Come nascono i poemi: bardi, strati, edizione critica · [3] · ⟵ J1.1 · ▸ storia
 - **J1.7** Guerra e dubbio morale: Yudhiṣṭhira, Karṇa, Gāndhārī · [2] · ⟵ J1.1 · ⇄ eti:F3.3 · ▸ storia
 
 ## J2 Purāṇa e raccolte

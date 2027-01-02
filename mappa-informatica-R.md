@@ -7,7 +7,7 @@
 ---
 
 ## R1 Sensori e attuatori
-- **R1.1** Sistemi che percepiscono e agiscono: sensori, controllore, attuatori · [1] · ⟵ —
+- **R1.1** Sistemi che percepiscono e agiscono: sensori, controllore, attuatori · [1] · ⟵ — · ⟶ tec:A7.8
 - **R1.2** Sensori digitali e analogici · [1] · ⟵ R1.1, B1.2
 - **R1.3** Sensori comuni: luce, temperatura, distanza (ultrasuoni, infrarossi), pulsanti · [1] · ⟵ R1.2
 - **R1.4** Sensori avanzati: accelerometro, giroscopio, unità inerziali, encoder, telecamera, LIDAR · [2–3] · ⟵ R1.3

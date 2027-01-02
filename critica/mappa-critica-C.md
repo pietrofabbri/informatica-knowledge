@@ -10,7 +10,7 @@
 - **C1.2** Critica interna: che cosa dice, che cosa poteva sapere · [1–2] · ⟵ C1.1 · ▸ metodo
 - **C1.3** Contestualizzare: leggere una fonte nel suo tempo · [1–2] · ⟵ C1.2 · ▸ metodo
 - **C1.4** Confrontare: concordanze, contraddizioni, silenzi · [1–2] · ⟵ C1.2 · ▸ metodo
-- **C1.5** Fonti che si copiano: dieci testimoni possono valerne uno · [2] · ⟵ C1.4 · ⇄ cla:W1.5 · ▸ metodo
+- **C1.5** Fonti che si copiano: dieci testimoni possono valerne uno · [2] · ⟵ C1.4 · ⟶ cla:W1.5 · ▸ metodo
 - **C1.6** Intenzione, pubblico, genere · [2] · ⟵ C1.2 · ▸ metodo
 - **C1.7** Paradigma indiziario: Ginzburg · [2–3] · ⟵ C1.4 · ▸ metodo
 - **C1.8** Prova e verosimiglianza nella ricostruzione storica · [2–3] · ⟵ C1.4 · ▸ metodo

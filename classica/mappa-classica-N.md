@@ -14,7 +14,7 @@
 - **N1.5** Euripide: Medea, Troiane, Baccanti · [2] · ⟵ N1.4 · ▸ storia
 - **N1.6** Catarsi: che cosa voleva dire Aristotele · [2–3] · ⟵ N1.2 · ≈ fil:B3.8 · ▸ storia
 - **N1.7** Attori, maschere, macchine, musica · [2] · ⟵ N1.1 · ▸ storia
-- **N1.8** Leggere la tragedia oggi: Hegel, Nietzsche, Vernant · [3] · ⟵ N1.4 · ⇄ fil:E1.8, fil:E1.2 · ▸ storia
+- **N1.8** Leggere la tragedia oggi: Hegel, Nietzsche, Vernant · [3] · ⟵ N1.4 · ▸ storia
 - **N1.9** Mettere in scena un classico · [2] · ⟵ N1.7 · ⇄ con:S6.5 · ▸ storia
 
 ## N2 Commedia
@@ -30,7 +30,7 @@
 - **N3.3** Tucidide: cause, potere, natura umana · [2] · ⟵ N3.1 · ⇄ fil:P3.11 · ▸ storia
 - **N3.4** I discorsi in Tucidide; il dialogo dei Melii · [2] · ⟵ N3.3 · ⇄ eti:P2.1 · ▸ storia
 - **N3.5** Senofonte · [2] · ⟵ N3.4 · ▸ storia
-- **N3.6** Come lavora uno storico antico: fonti, verità, stile · [2–3] · ⟵ N3.3 · ⇄ fil:P3.11 · ▸ storia
+- **N3.6** Come lavora uno storico antico: fonti, verità, stile · [2–3] · ⟵ N3.3 · ▸ storia
 
 ## N4 Oratoria
 - **N4.1** Tribunali ateniesi e logografi: Lisia · [2] · ⟵ L3.1 · ▸ storia

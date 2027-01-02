@@ -21,7 +21,7 @@
 ## B2 Rappresentazione dei numeri
 
 ### B2.1 Sistemi posizionali e conversioni
-- **B2.1.1** Sistemi additivi (numeri romani) e posizionali; la base · [1] · ⟵ A1.2.1
+- **B2.1.1** Sistemi additivi (numeri romani) e posizionali; la base · [1] · ⟵ A1.2.1 · ⟶ san:I2.8
 - **B2.1.2** Numerazione binaria: contare in binario · [1] · ⟵ B2.1.1, A1.2.2
 - **B2.1.3** Conversione binario → decimale (somma di potenze) · [1] · ⟵ B2.1.2
 - **B2.1.4** Conversione decimale → binario (divisioni successive) · [1] · ⟵ B2.1.2, A1.3.1
@@ -77,7 +77,7 @@
 - **B4.1** Caratteri, glifi, codici: l'idea di tabella di codifica · [1] · ⟵ B1.4
 - **B4.2** ASCII a 7 bit; caratteri di controllo; fine riga (LF, CR LF) · [1] · ⟵ B4.1, B2.1.4
 - **B4.3** ASCII esteso e code page (Latin-1, Windows-1252); il problema delle lettere accentate · [1] · ⟵ B4.2
-- **B4.4** Unicode: punti di codice, piani, repertorio universale · [1–2] · ⟵ B4.3, B2.2.1
+- **B4.4** Unicode: punti di codice, piani, repertorio universale · [1–2] · ⟵ B4.3, B2.2.1 · ⟶ sin:E2.11, sin:T2.2
 - **B4.5** UTF-8: codifica a lunghezza variabile, compatibilità con ASCII · [2] · ⟵ B4.4, B2.3.5
 - **B4.6** UTF-16 e UTF-32; il BOM · [2] · ⟵ B4.5, B2.6.4
 - **B4.7** Mojibake: errori di decodifica e come diagnosticarli · [2] · ⟵ B4.5
@@ -113,7 +113,7 @@
 
 ## B6 Immagini
 - **B6.1** Pixel; l'immagine raster come griglia · [1] · ⟵ B5.3.1
-- **B6.2** Risoluzione, PPI/DPI, dimensioni fisiche · [1] · ⟵ B6.1
+- **B6.2** Risoluzione, PPI/DPI, dimensioni fisiche · [1] · ⟵ B6.1 · ⟶ abi:G2.2
 - **B6.3** Peso di un'immagine non compressa (larghezza × altezza × profondità) · [1] · ⟵ B6.1, B3.2
 - **B6.4** Immagini vettoriali: primitive geometriche, scalabilità · [1] · ⟵ B6.1
 - **B6.5** Raster e vettoriale a confronto; rasterizzazione e vettorializzazione · [1–2] · ⟵ B6.4
@@ -124,7 +124,7 @@
 - **B6.10** Pixel art e sprite per videogiochi · [1–2] · ⟵ B6.6 · (v1.1, approfondimento)
 
 ## B7 Audio
-- **B7.1** Il suono: onda, frequenza, ampiezza, campo udibile · [1] · ⟵ — · ⟶ psi:E3.1
+- **B7.1** Il suono: onda, frequenza, ampiezza, campo udibile · [1] · ⟵ — · ⟶ psi:E3.1, con:S8.5
 - **B7.2** Campionamento e frequenza di campionamento · [1] · ⟵ B7.1, B1.3
 - **B7.3** Quantizzazione: profondità in bit, rumore di quantizzazione · [1] · ⟵ B7.2, B3.1
 - **B7.4** Teorema di Nyquist-Shannon e aliasing (intuitivo; formale in A6.5.7) · [2] · ⟵ B7.2, A6.1.2
@@ -183,7 +183,7 @@
 ## B11 Dati strutturati
 - **B11.1** Dati tabellari: record e campi · [1] · ⟵ B1.1
 - **B11.2** CSV: separatori, virgolette, problemi comuni · [1] · ⟵ B11.1, B4.2
-- **B11.3** Dati gerarchici: XML, tag e attributi; documento ben formato e valido · [2] · ⟵ B11.1, A4.3.3
+- **B11.3** Dati gerarchici: XML, tag e attributi; documento ben formato e valido · [2] · ⟵ B11.1, A4.3.3 · ⟶ abi:C2.7
 - **B11.4** JSON: oggetti, array, tipi · [2] · ⟵ B11.1
 - **B11.5** YAML, TOML e file di configurazione · [2] · ⟵ B11.4
 - **B11.6** Metadati · [1] · ⟵ B1.1
@@ -207,7 +207,7 @@
 - **B13.5** Markup leggero: Markdown · [1] · ⟵ B13.1 · ⟶ K2
 - **B13.6** Composizione tipografica con LaTeX · [2–3] · ⟵ B13.5
 - **B13.7** Accessibilità dei documenti · [2] · ⟵ B13.4 · ⟶ K5
-- **B13.8** Firma digitale dei documenti; PDF/A per l'archiviazione · [2–3] · ⟵ B13.4, N3.4.1 · ⟶ L13
+- **B13.8** Firma digitale dei documenti; PDF/A per l'archiviazione · [2–3] · ⟵ B13.4, N3.4.1 · ⟶ L13, abi:B2.10
 - **B13.9** Revisione e collaborazione sui documenti: commenti, revisioni, versioni · [1] · ⟵ B13.1 · (v1.1, approfondimento)
 - **B13.10** Wiki e markup per la scrittura collaborativa · [2] · ⟵ B13.5 · (v1.1, approfondimento)
 - **B13.11** Storia della tipografia: da Gutenberg ai caratteri digitali · [1–2] · ⟵ B13.2 · (v1.1, approfondimento)

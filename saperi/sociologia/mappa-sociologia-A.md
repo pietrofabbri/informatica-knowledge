@@ -34,10 +34,10 @@
 - **A2.13** Sociologhe dimenticate: Martineau, Addams, Du Bois e gli esclusi · [2] · ⟵ A2.1 · ▸ teoria
 
 ## A3 Differenze e potere
-- **A3.1** Classi, disuguaglianza, mobilità · [1–2] · ⟵ A1.4, A1.6 · ⟶ con:V7.5, fil:T3.5, lin:S1.4, ped:A2.9, ped:F1.14, ped:W1.5, psi:N2.7 · ▸ teoria
+- **A3.1** Classi, disuguaglianza, mobilità · [1–2] · ⟵ A1.4, A1.6 · ⟶ con:V7.5, fil:T3.5, lin:S1.4, ped:A2.9, ped:F1.14, ped:W1.5, psi:N2.7, eti:O1.5 · ▸ teoria
 - **A3.2** Capitale culturale, habitus: Bourdieu · [2–3] · ⟵ A3.1 · ⟶ lin:S1.5, mus:M2.6, ped:F2.10, ped:S3.6, psi:R2.8 · ▸ teoria
 - **A3.3** Quanto conta la famiglia di partenza · [2] · ⟵ A3.1, eco:B1.7 · ⟶ ped:D3.2, ped:M1.3, ped:Q2.3, psi:R2.8 · ▸ teoria
-- **A3.4** Genere e lavoro di cura · [1–2] · ⟵ A1.2, eco:A1.4 · ⟶ ped:P1.12 · ▸ teoria
+- **A3.4** Genere e lavoro di cura · [1–2] · ⟵ A1.2, eco:A1.4 · ⟶ ped:P1.12, eti:E2.2, eti:E2.5 · ▸ teoria
 - **A3.5** Disuguaglianze che si incrociano · [2–3] · ⟵ A3.1, A3.4 · ⟶ fil:T3.2 · ▸ teoria
 - **A3.6** Devianza, etichette, stigma: Goffman · [1–2] · ⟵ A1.2 · ⟶ ped:N1.9, psi:O1.7, psi:O2.8, psi:U1.4, psi:W2.14 · ▸ teoria
 - **A3.7** La vita quotidiana come scena · [2] · ⟵ A1.2 · ⟶ tea:J1.3 · ▸ teoria
@@ -65,7 +65,7 @@
 - **A4.12** Solitudine come problema pubblico · [2] · ⟵ A1.9 · ≈ psi:O3.10 · ▸ teoria
 - **A4.13** Fiducia · [2] · ⟵ A1.9 · ⟶ cri:K1.7 · ⇄ psi:I3.6 · ▸ teoria
 - **A4.14** Sociologia economica · [2–3] · ⟵ A2.5 · ▸ teoria
-- **A4.15** Organizzazioni · [2] · ⟵ A2.6 · ⇄ psi:S1.11 · ▸ teoria
+- **A4.15** Organizzazioni · [2] · ⟵ A2.6 · ⟶ psi:S1.11 · ▸ teoria
 - **A4.16** Volontariato e associazionismo · [2] · ⟵ A1.9 · ⇄ dir:B2.8 · ▸ teoria
 - **A4.17** Corteggiamento, convivenza, coppie dello stesso sesso · [1–2] · ⟵ A4.1 · ▸ teoria
 - **A4.18** Fratelli, nonni, famiglie allargate · [1] · ⟵ B1.13 · ▸ teoria

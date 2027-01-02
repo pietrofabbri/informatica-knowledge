@@ -27,7 +27,7 @@
 - **A1.19** Preghiera, sacrificio, rito: parole comuni · [1–2] · ⟵ A1.4 · ⟶ con:W9.3, mus:M3.7 · ▸ metodo
 
 ## A2 Miti e credenze
-- **A2.1** Mitologia comparata: confrontare senza appiattire · [2] · ⟵ A1.2 · ⇄ ant:B2.5, cla:U1.1 · ▸ tradizione
+- **A2.1** Mitologia comparata: confrontare senza appiattire · [2] · ⟵ A1.2 · ⇄ ant:B2.5 · ▸ tradizione
 - **A2.2** Miti di creazione · [2] · ⟵ A2.1 · ▸ tradizione
 - **A2.3** Diluvi · [2] · ⟵ A2.2 · ▸ tradizione
 - **A2.4** Fine del mondo: escatologie · [2] · ⟵ A2.1 · ▸ tradizione
@@ -36,7 +36,7 @@
 - **A2.7** Draghi, sirene, fenici: creature leggendarie · [2] · ⟵ A2.1 · ▸ tradizione
 - **A2.8** Eroi e tricksters · [2] · ⟵ A2.1 · ▸ tradizione
 - **A2.9** Profeti e profezie · [1–2] · ⟵ A1.5 · ▸ tradizione
-- **A2.10** Miracoli · [1–2] · ⟵ A1.4 · ▸ tradizione
+- **A2.10** Miracoli · [1–2] · ⟵ A1.4 · ⟶ cri:L1.17 · ▸ tradizione
 - **A2.11** Divinazione: tarocchi, rune, I Ching · [1–2] · ⟵ A1.19 · ▸ tradizione
 - **A2.12** Superstizioni · [1] · ⟵ A1.4 · ⇄ psi:I6.8 · ▸ tradizione
 - **A2.13** Simboli religiosi: croce, stella, mezzaluna, ruota · [2] · ⟵ A1.12 · ▸ tradizione
@@ -48,4 +48,4 @@
 - **A2.19** Religione ed ecologia · [2] · ⟵ A1.16 · ▸ tradizione
 - **A2.20** Missioni e conversioni · [1–2] · ⟵ A1.9 · ⇄ psi:Q2.3 · ▸ tradizione
 - **A2.21** Eresie e ortodossie · [2] · ⟵ A1.5 · ▸ tradizione
-- **A2.22** Monachesimi a confronto · [1–2] · ⟵ A1.19 · ⇄ con:P1.6, con:O3.3 · ▸ tradizione
+- **A2.22** Monachesimi a confronto · [1–2] · ⟵ A1.19 · ⟶ con:O3.3, con:P1.6 · ▸ tradizione

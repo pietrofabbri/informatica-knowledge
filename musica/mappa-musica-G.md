@@ -28,4 +28,4 @@
 - **G2.4** Rock opera: Hair, Jesus Christ Superstar · [2] · ⟵ G2.2 · ▸ storia
 - **G2.5** Commedia musicale italiana: Garinei e Giovannini · [2] · ⟵ G2.2 · ▸ storia
 - **G2.6** Musica per balletto: Čajkovskij, Stravinskij · [2] · ⟵ F2.11 · ⇄ tea:H1.4 · ▸ storia
-- **G2.7** La sagra della primavera: lo scandalo del 1913 · [2] · ⟵ G2.6 · ⇄ tea:H1.5 · ▸ storia
+- **G2.7** La sagra della primavera: lo scandalo del 1913 · [2] · ⟵ G2.6 · ▸ storia

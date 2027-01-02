@@ -10,7 +10,7 @@
 - **L1.1** Tre canestri: Tipiṭaka · [1] · ⟵ A2.4 · ⟶ sin:P1.3 · ≈ con:F2.1 · ▸ tradizione
 - **L1.2** Vinaya: regole con la loro storia · [2] · ⟵ L1.1 · ⟶ con:F2.7 · ▸ tradizione
 - **L1.3** Cinque raccolte di discorsi · [1–2] · ⟵ L1.1 · ▸ tradizione
-- **L1.4** Abhidhamma: elenchi e matrici · [3] · ⟵ L1.3 · ⇄ con:F2.4 · ▸ tradizione
+- **L1.4** Abhidhamma: elenchi e matrici · [3] · ⟵ L1.3 · ⟶ con:F2.4 · ▸ tradizione
 - **L1.5** Che cosa vuol dire "canone" qui · [2–3] · ⟵ L1.1 · ▸ tradizione
 
 ## L2 Libri da conoscere

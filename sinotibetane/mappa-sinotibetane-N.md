@@ -16,8 +16,8 @@
 - **N1.7** Sillabare ad alta voce come nei monasteri · [1–2] · ⟵ N1.3 · ▸ descrizione
 
 ## N2 Pronuncia
-- **N2.1** Perché si scrive brgyad e si dice "ghié" · [1–2] · ⟵ N1.3 · ⇄ lin:F3.1 · ▸ descrizione
+- **N2.1** Perché si scrive brgyad e si dice "ghié" · [1–2] · ⟵ N1.3 · ▸ descrizione
 - **N2.2** Regole di lettura per il tibetano centrale · [2] · ⟵ N2.1 · ▸ descrizione
-- **N2.3** Toni nati da consonanti cadute · [2–3] · ⟵ N2.2 · ⇄ lin:N1.3 · ▸ descrizione
+- **N2.3** Toni nati da consonanti cadute · [2–3] · ⟵ N2.2 · ▸ descrizione
 - **N2.4** Pronuncia in Amdo: più vicina alla scrittura · [3] · ⟵ N2.1 · ▸ descrizione
 - **N2.5** Trascrizioni semplificate: a che cosa servono · [1–2] · ⟵ N1.5 · ⇄ lin:D2.6 · ▸ descrizione

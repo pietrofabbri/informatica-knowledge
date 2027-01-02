@@ -6,10 +6,10 @@
 ---
 
 ## J1 Fondamenti
-- **J1.1** Valutare, misurare, giudicare · [2] · ⟵ H1.1 · ⇄ J2.3 · ▸ teoria
+- **J1.1** Valutare, misurare, giudicare · [2] · ⟵ H1.1 · ⟶ psi:R1.6 · ⇄ J2.3 · ▸ teoria
 - **J1.2** Valutazione diagnostica, formativa, sommativa · [2] · ⟵ J1.1 · ⇄ psi:R1.6 · ▸ teoria
 - **J1.3** Valutazione per l'apprendimento: Black e Wiliam · [2–3] · ⟵ J1.2 · ▸ teoria
-- **J1.4** Validità e attendibilità di una prova · [2–3] · ⟵ J1.1 · ⇄ psi:C2.3 · ▸ teoria
+- **J1.4** Validità e attendibilità di una prova · [2–3] · ⟵ J1.1 · ⟶ psi:C2.3 · ▸ teoria
 - **J1.5** Docimologia: nascita di una disciplina · [2] · ⟵ J1.1 · ▸ teoria
 - **J1.6** Effetto alone, contrasto, severità: errori di chi valuta · [2] · ⟵ J1.5 · ▸ teoria
 - **J1.7** Norma, criterio, progresso: rispetto a che cosa si valuta · [2] · ⟵ J1.1 · ▸ teoria

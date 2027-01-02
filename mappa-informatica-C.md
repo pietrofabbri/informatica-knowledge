@@ -26,14 +26,14 @@
 - **C2.5** Breadboard e montaggio di circuiti · [1] · ⟵ C1.6, C2.1
 
 ## C3 Semiconduttori
-- **C3.1** Bande di energia: conduttori, isolanti, semiconduttori · [2] · ⟵ C1.2
+- **C3.1** Bande di energia: conduttori, isolanti, semiconduttori · [2] · ⟵ C1.2 · ⟶ fis:C4.12
 - **C3.2** Silicio; drogaggio di tipo N e P · [2] · ⟵ C3.1
 - **C3.3** Giunzione PN; diodo e raddrizzamento · [2] · ⟵ C3.2, C1.8
 - **C3.4** LED e fotodiodi · [2] · ⟵ C3.3 · ⟶ R1
 - **C3.5** Celle fotovoltaiche · [2] · ⟵ C3.3
 
 ## C4 Transistor
-- **C4.1** Il transistor come interruttore comandato (idea intuitiva) · [1] · ⟵ C1.3
+- **C4.1** Il transistor come interruttore comandato (idea intuitiva) · [1] · ⟵ C1.3 · ⟶ fis:B3.13, tec:A7.6
 - **C4.2** Transistor bipolare (BJT): funzionamento di base · [2] · ⟵ C3.3
 - **C4.3** MOSFET: canale, gate, tensione di soglia · [2–3] · ⟵ C3.2, C4.1
 - **C4.4** Il transistor come amplificatore · [2–3] · ⟵ C4.2
@@ -105,7 +105,7 @@
 - **C12.5** FPGA come acceleratori · [4] · ⟵ C12.2, D12
 
 ## C13 Energia e calore
-- **C13.1** Consumo di un dispositivo: potenza, energia, capacità delle batterie (mAh, Wh) · [1] · ⟵ C1.5
+- **C13.1** Consumo di un dispositivo: potenza, energia, capacità delle batterie (mAh, Wh) · [1] · ⟵ C1.5 · ⟶ abi:H2.12
 - **C13.2** Dissipazione termica: dissipatori, ventole, raffreddamento a liquido · [1–2] · ⟵ C13.1
 - **C13.3** Gestione dinamica di tensione e frequenza (DVFS) · [3] · ⟵ C5.5
 - **C13.4** Consumi dei data center; indicatore PUE · [2–3] · ⟵ C13.1 · ⟶ M8, U6

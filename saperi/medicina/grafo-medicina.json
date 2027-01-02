@@ -1633,12 +1633,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "psi:D5.2"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "psi:D5.2"
+   ]
   },
   {
    "id": "A4.15",
@@ -2171,7 +2171,8 @@
    "tipo": "metodo",
    "prove": "",
    "sostiene": [
-    "ped:R2.4"
+    "ped:R2.4",
+    "eti:M1.3"
    ]
   },
   {
@@ -3284,7 +3285,8 @@
    "tipo": "clinica",
    "prove": "",
    "sostiene": [
-    "psi:T1.10"
+    "psi:T1.10",
+    "eti:L3.7"
    ]
   },
   {
@@ -3313,7 +3315,8 @@
    "tipo": "clinica",
    "prove": "",
    "sostiene": [
-    "psi:T1.10"
+    "psi:T1.10",
+    "eti:L3.7"
    ]
   },
   {
@@ -4832,9 +4835,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "geo:B2.12"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
    "sostiene": []
@@ -5245,7 +5246,9 @@
    "vicini": [],
    "tipo": "pratica",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "dir:D3.14"
+   ]
   },
   {
    "id": "D1.6",
@@ -6915,7 +6918,8 @@
    "tipo": "ricerca",
    "prove": "",
    "sostiene": [
-    "geo:B3.1"
+    "geo:B3.1",
+    "geo:B5.6"
    ]
   },
   {
@@ -6962,7 +6966,9 @@
    "vicini": [],
    "tipo": "ricerca",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "mat:C5.7"
+   ]
   },
   {
    "id": "F2.4",
@@ -7606,12 +7612,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "psi:V4.16"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "psi:V4.16"
+   ]
   },
   {
    "id": "F4.12",

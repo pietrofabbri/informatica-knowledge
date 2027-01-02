@@ -11,10 +11,10 @@
 - **F1.3** Bibliografia nazionale italiana · [2] · ⟵ F1.1 · ▸ metodo
 - **F1.4** Gessner e la bibliografia universale · [2] · ⟵ F1.1 · ▸ metodo
 - **F1.5** Repertori e banche dati per disciplina · [1–2] · ⟵ F1.1 · ⇄ cla:A3.7 · ▸ metodo
-- **F1.6** Bibliometria: contare citazioni · [2–3] · ⟵ F1.1 · ⇄ cri:I2.8, inf:P4.3 · ▸ metodo
+- **F1.6** Bibliometria: contare citazioni · [2–3] · ⟵ F1.1 · ⟶ cri:I2.8 · ⇄ inf:P4.3 · ▸ metodo
 - **F1.7** Leggi di Bradford, Lotka, Zipf · [3] · ⟵ F1.6 · ≈ lin:J1.12 · ▸ metodo
 - **F1.8** Bibliografia analitica: il libro come prova di sé · [3] · ⟵ F1.1 · ▸ metodo
-- **F1.9** Filologia dei testi a stampa · [3] · ⟵ F1.8 · ⇄ cla:W1.5, lin:N2.11 · ▸ metodo
+- **F1.9** Filologia dei testi a stampa · [3] · ⟵ F1.8 · ▸ metodo
 - **F1.10** Bibliofilia e bibliomania · [1] · ⟵ F1.1 · ▸ metodo
 
 ## F2 Il libro come oggetto
@@ -39,7 +39,7 @@
 - **F3.1** Assurbanipal, Alessandria, Pergamo · [1–2] · ⟵ D1.1 · ⇄ cla:O1.1 · ▸ storia
 - **F3.2** Biblioteche monastiche e scriptoria · [1–2] · ⟵ F3.1 · ▸ storia
 - **F3.3** Casa della sapienza e biblioteche islamiche · [1–2] · ⟵ F3.1 · ▸ storia
-- **F3.4** Dunhuang, Nālandā, biblioteche dell'Asia · [2] · ⟵ F3.1 · ⇄ sin:T1.3, san:P2.3 · ▸ storia
+- **F3.4** Dunhuang, Nālandā, biblioteche dell'Asia · [2] · ⟵ F3.1 · ⇄ san:P2.3 · ▸ storia
 - **F3.5** Timbuctù · [1–2] · ⟵ F3.3 · ▸ storia
 - **F3.6** Biblioteche di principi e umanisti · [2] · ⟵ F3.2 · ▸ storia
 - **F3.7** Stampa e rivoluzione del leggere · [2] · ⟵ F3.6 · ▸ storia

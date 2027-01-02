@@ -38,28 +38,28 @@
 - **A3.4** Analogia: da somiglianze note ad altre somiglianze · [1–2] · ⟵ A1.4
 - **A3.5** Deduzione, induzione e abduzione a confronto (Peirce) · [2–3] · ⟵ A3.1, A3.2, A3.3
 - **A3.6** Forza di un argomento non deduttivo: gradi, non sì o no · [2] · ⟵ A3.2
-- **A3.7** Inferenza materiale: validità che dipende dal significato delle parole (è scapolo, quindi non è sposato) · [3] · ⟵ A2.5
+- **A3.7** Inferenza materiale: validità che dipende dal significato delle parole (è scapolo, quindi non è sposato) · [3] · ⟵ A2.5 · ⟶ fil:N2.5
 
 ## A4 Linguaggio e metalinguaggio
 - **A4.1** Uso e menzione: Roma è una città, "Roma" ha quattro lettere · [1–2] · ⟵ A1.2
 - **A4.2** Tipo e occorrenza di un segno · [2–3] · ⟵ A4.1
-- **A4.3** Linguaggio oggetto e metalinguaggio · [2–3] · ⟵ A4.1
+- **A4.3** Linguaggio oggetto e metalinguaggio · [2–3] · ⟵ A4.1 · ⟶ fil:L5.3
 - **A4.4** Sintassi, semantica e pragmatica · [2] · ⟵ A1.2
 - **A4.5** Linguaggi naturali e linguaggi formali · [2] · ⟵ A4.4 · ⇄ inf:F2.1
 - **A4.6** Variabili schematiche: parlare di tutti gli enunciati di una certa forma · [3] · ⟵ A4.3, A2.5
-- **A4.7** Perché formalizzare: che cosa si guadagna e che cosa si perde · [2] · ⟵ A4.5 · ⟶ fil:A2.9
+- **A4.7** Perché formalizzare: che cosa si guadagna e che cosa si perde · [2] · ⟵ A4.5 · ⟶ fil:A2.9, lin:U1.6
 - **A4.8** Ambiguità lessicale, sintattica e di portata · [1–2] · ⟵ A1.2
 
 ## A5 Concetti e definizioni
-- **A5.1** Concetto, intensione ed estensione · [2] · ⟵ A1.2 · ⇄ inf:A3.1.1
+- **A5.1** Concetto, intensione ed estensione · [2] · ⟵ A1.2
 - **A5.2** Definire: genere prossimo e differenza specifica · [2] · ⟵ A5.1
-- **A5.3** Definizione nominale, reale, stipulativa, esplicativa · [2–3] · ⟵ A5.2
+- **A5.3** Definizione nominale, reale, stipulativa, esplicativa · [2–3] · ⟵ A5.2 · ⟶ con:A7.8
 - **A5.4** Difetti delle definizioni: circolari, troppo ampie, troppo strette, oscure · [2] · ⟵ A5.2
 - **A5.5** Definizioni esplicite, implicite e contestuali · [3] · ⟵ A5.3
 - **A5.6** Definizioni ricorsive: caso base e passo · [2–3] · ⟵ A5.2 · ≈ inf:A3.5
 - **A5.7** Classificare: divisione, partizione, criteri · [1–2] · ⟵ A1.2 · ⟶ psi:U1.6
 - **A5.8** Concetti senza confini netti: prototipi e somiglianze di famiglia · [3] · ⟵ A5.1
-- **A5.9** Concetto e designazione: come le etichette ritagliano l'esperienza · [3] · ⟵ A5.1
+- **A5.9** Concetto e designazione: come le etichette ritagliano l'esperienza · [3] · ⟵ A5.1 · ⟶ con:G3.8
 
 ## A6 Principi logici generali
 - **A6.1** Principio di identità · [2] · ⟵ A1.2

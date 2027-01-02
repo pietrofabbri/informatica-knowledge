@@ -27,4 +27,4 @@
 - **E2.8** Semplificazioni ritirate: il secondo schema del 1977 · [2–3] · ⟵ E2.3 · ▸ descrizione
 - **E2.9** Identità e dibattito pubblico sui caratteri · [2] · ⟵ E2.2 · ⇄ lin:S5.5 · ▸ descrizione
 - **E2.10** Caratteri inventati per dialetti, nomi, scienze · [2–3] · ⟵ E2.3 · ▸ descrizione
-- **E2.11** Convertire in automatico: perché non basta una tabella · [2] · ⟵ E2.4 · ⇄ inf:B4.4 · ▸ descrizione
+- **E2.11** Convertire in automatico: perché non basta una tabella · [2] · ⟵ E2.4 · ▸ descrizione

@@ -13,7 +13,7 @@
 - **J1.4** Diagrammi di Venn · [1] · ⟵ J1.3 · ≈ inf:A3.1.1
 - **J1.5** Insieme delle parti · [1–2] · ⟵ J1.2 · ≈ inf:A3.1.2
 - **J1.6** Definire un insieme con una proprietà · [1–2] · ⟵ J1.1 · ≈ inf:A3.1.1
-- **J1.7** Antinomia di Russell · [2–3] · ⟵ J1.6, F2.3
+- **J1.7** Antinomia di Russell · [2–3] · ⟵ J1.6, F2.3 · ⟶ fil:O2.7
 
 ## J2 Relazioni e funzioni
 - **J2.1** Coppie ordinate, prodotto cartesiano, relazioni · [1–2] · ⟵ J1.3 · ≈ inf:A3.2.1
@@ -48,7 +48,7 @@
 - **J5.2** Assiomi di Zermelo-Fraenkel · [3] · ⟵ J5.1, D6.1
 - **J5.3** Separazione e rimpiazzamento · [3] · ⟵ J5.2
 - **J5.4** Costruire i numeri dentro gli insiemi · [3] · ⟵ J5.2
-- **J5.5** Assioma di scelta · [3] · ⟵ J5.2
+- **J5.5** Assioma di scelta · [3] · ⟵ J5.2 · ⟶ fil:O2.7
 - **J5.6** Lemma di Zorn, buon ordinamento e altri equivalenti · [3–4] · ⟵ J5.5, J4.1
 - **J5.7** Conseguenze sorprendenti: Banach-Tarski · [3–4] · ⟵ J5.5
 - **J5.8** Assioma di fondazione e gerarchia cumulativa · [3–4] · ⟵ J4.4

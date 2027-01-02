@@ -23,11 +23,11 @@
 - **E2.2** Cancellazione, inserzione, elisione, troncamento · [2] · ⟵ E2.1 · ▸ teoria
 - **E2.3** Raddoppiamento fonosintattico · [2] · ⟵ E2.2 · ▸ teoria
 - **E2.4** Armonia vocalica · [2–3] · ⟵ E2.1 · ▸ teoria
-- **E2.5** Regole ordinate e rappresentazioni soggiacenti · [3] · ⟵ E2.1 · ▸ teoria
+- **E2.5** Regole ordinate e rappresentazioni soggiacenti · [3] · ⟵ E2.1 · ⟶ san:H1.4 · ▸ teoria
 - **E2.6** Fonologia autosegmentale · [4] · ⟵ E2.5 · ▸ teoria
 - **E2.7** Teoria dell'ottimalità: vincoli in competizione · [3–4] · ⟵ E2.5 · ▸ teoria
 - **E2.8** Naturalità e frequenza: perché certi processi ricorrono · [3] · ⟵ E2.1 · ▸ teoria
-- **E2.9** Fonologia degli esemplari · [4] · ⟵ E2.8 · ⇄ psi:I1.2 · ▸ teoria
+- **E2.9** Fonologia degli esemplari · [4] · ⟵ E2.8 · ▸ teoria
 
 ## E3 Sillaba, accento, ritmo
 - **E3.1** La sillaba: attacco, nucleo, coda · [1–2] · ⟵ E1.1 · ▸ teoria

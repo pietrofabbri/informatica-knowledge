@@ -18,7 +18,7 @@
 - **U2.1** Insegnare filosofia: per storia o per problemi · [2] · ⟵ H1.6 · ⇄ fil:A3.6 · ▸ teoria
 - **U2.2** Filosofia con i bambini: Lipman · [2] · ⟵ U2.1 · ▸ teoria
 - **U2.3** Discutere di filosofia: effetti misurati · [3] · ⟵ U2.2 · ▸ ricerca · ⚖ discussa
-- **U2.4** Insegnare l'argomentazione e la logica · [2] · ⟵ U2.1 · ⇄ log:U1.1 · ▸ teoria
+- **U2.4** Insegnare l'argomentazione e la logica · [2] · ⟵ U2.1 · ▸ teoria
 - **U2.5** Studiare le religioni a scuola: modelli europei · [2] · ⟵ H1.6 · ▸ teoria
 
 ## U3 Arti e corpo

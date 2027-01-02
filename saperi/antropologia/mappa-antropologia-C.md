@@ -40,17 +40,17 @@
 - **C3.4** Yoruba, Igbo, Zulu · [2] · ⟵ C1.11 · ▸ descrizione
 - **C3.5** Amazzonia: Yanomami, Kayapó · [1–2] · ⟵ C1.8 · ▸ descrizione
 - **C3.6** Navajo, Lakota, Haudenosaunee · [1–2] · ⟵ C1.8 · ▸ descrizione
-- **C3.7** Quechua, Aymara, Mapuche · [1–2] · ⟵ C1.8 · ⇄ lin:O4.8, con:R3.10 · ▸ descrizione
-- **C3.8** Aborigeni australiani e Tempo del sogno · [1–2] · ⟵ C1.8 · ⇄ art:B1.24, lin:O4.3 · ▸ descrizione
+- **C3.7** Quechua, Aymara, Mapuche · [1–2] · ⟵ C1.8 · ⟶ con:R3.10 · ⇄ lin:O4.8 · ▸ descrizione
+- **C3.8** Aborigeni australiani e Tempo del sogno · [1–2] · ⟵ C1.8 · ⟶ art:B1.24 · ⇄ lin:O4.3 · ▸ descrizione
 - **C3.9** Maori e Polinesiani · [1–2] · ⟵ C1.8 · ▸ descrizione
-- **C3.10** Ainu e popoli della Siberia · [1–2] · ⟵ C1.8 · ⇄ con:R2.5 · ▸ descrizione
+- **C3.10** Ainu e popoli della Siberia · [1–2] · ⟵ C1.8 · ⟶ con:R2.5 · ▸ descrizione
 - **C3.11** Rom, Sinti, Camminanti · [1–2] · ⟵ C1.10 · ⇄ ped:N2.4 · ▸ descrizione
-- **C3.12** Adivasi dell'India · [2] · ⟵ C1.8 · ⇄ con:E3.3 · ▸ descrizione
+- **C3.12** Adivasi dell'India · [2] · ⟵ C1.8 · ⟶ con:E3.3 · ▸ descrizione
 - **C3.13** Curdi, Berberi, popoli senza Stato · [2] · ⟵ C1.11 · ▸ descrizione
 - **C3.14** Diaspore indiana, cinese, africana · [2] · ⟵ C1.13 · ⇄ sin:U1.5 · ▸ descrizione
 - **C3.15** Antropologia fisica e forense · [2] · ⟵ A3.1 · ⇄ bio:B2.2 · ▸ descrizione
 - **C3.16** Archeologia sperimentale · [1–2] · ⟵ A2.11 · ▸ descrizione
 - **C3.17** Antropologia economica · [2] · ⟵ B2.1 · ⇄ eco:A3.1 · ▸ descrizione
-- **C3.18** Antropologia delle emozioni · [2] · ⟵ A1.2 · ⇄ psi:K1.1, psi:K1.11 · ▸ descrizione
+- **C3.18** Antropologia delle emozioni · [2] · ⟵ A1.2 · ⇄ psi:K1.11 · ▸ descrizione
 - **C3.19** Antropologia visiva e dei sensi · [2] · ⟵ A2.4 · ▸ descrizione
 - **C3.20** Graeber: debito, lavori inutili, inizi · [2] · ⟵ B2.10 · ▸ descrizione

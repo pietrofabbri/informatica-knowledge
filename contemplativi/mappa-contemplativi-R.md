@@ -68,7 +68,7 @@
 - **R6.7** Melanesia e Papua · [3–4] · ⟵ R1.4 · ▸ tradizione
 
 ## R7 Iran e Vicino Oriente antico
-- **R7.1** Zoroastrismo: pensieri, parole, azioni · [2] · ⟵ A1.6 · ▸ tradizione
+- **R7.1** Zoroastrismo: pensieri, parole, azioni · [2] · ⟵ A1.6 · ⟶ san:G1.3 · ▸ tradizione
 - **R7.2** Zurvanismo e mitologia iranica · [4] · ⟵ R7.1 · ▸ tradizione
 - **R7.3** Mesopotamia: lamento, preghiera, sogno · [3] · ⟵ A3.9 · ▸ tradizione
 - **R7.4** Religioni anatoliche e cananee · [4] · ⟵ A3.9 · ▸ tradizione

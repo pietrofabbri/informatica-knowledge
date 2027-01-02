@@ -26,6 +26,6 @@
 - **C3.2** Comparativi: -tara, -īyas · [2] · ⟵ C3.1 · ▸ descrizione
 - **C3.3** Pronomi personali: aham, tvam · [1–2] · ⟵ C1.3 · ▸ descrizione
 - **C3.4** Tad, etad, idam · [1–2] · ⟵ C3.3 · ▸ descrizione
-- **C3.5** Relativo e correlativo: chi... quello · [2] · ⟵ C3.4 · ⇄ lin:I3.3 · ▸ descrizione
+- **C3.5** Relativo e correlativo: chi... quello · [2] · ⟵ C3.4 · ▸ descrizione
 - **C3.6** Numerali · [1] · ⟵ C3.1 · ▸ descrizione
 - **C3.7** Indeclinabili: ca, eva, iva, api, tu · [1–2] · ⟵ C2.1 · ▸ descrizione

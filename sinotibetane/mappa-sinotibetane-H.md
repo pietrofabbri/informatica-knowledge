@@ -10,7 +10,7 @@
 - **H1.1** Parole di due sillabe · [1] · ⟵ F1.1, D1.3 · ⇄ lin:H3.3 · ▸ descrizione
 - **H1.2** Dove finisce una parola? Non ci sono spazi · [2] · ⟵ H1.1 · ⇄ inf:P3.3 · ▸ descrizione
 - **H1.3** Chengyu: quattro caratteri e una storia · [1–2] · ⟵ H1.1 · ▸ descrizione
-- **H1.4** Prestiti: suono, senso, o entrambi · [1–2] · ⟵ H1.1 · ⇄ lin:J4.3 · ▸ descrizione
+- **H1.4** Prestiti: suono, senso, o entrambi · [1–2] · ⟵ H1.1 · ▸ descrizione
 - **H1.5** Parole tornate dal Giappone · [2] · ⟵ H1.4 · ▸ descrizione
 - **H1.6** Numeri che portano parole: sigle e scherzi in rete · [1–2] · ⟵ C2.6 · ⇄ lin:M4.15 · ▸ descrizione
 - **H1.7** Nomi propri e modi di chiamarsi · [1] · ⟵ H1.1 · ▸ descrizione

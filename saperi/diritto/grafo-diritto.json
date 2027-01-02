@@ -141,7 +141,8 @@
    "tipo": "teoria",
    "prove": "",
    "sostiene": [
-    "ped:Q2.1"
+    "ped:Q2.1",
+    "eti:O1.6"
    ]
   },
   {
@@ -166,7 +167,8 @@
    "tipo": "teoria",
    "prove": "",
    "sostiene": [
-    "cri:M2.1"
+    "cri:M2.1",
+    "eti:O2.3"
    ]
   },
   {
@@ -487,7 +489,9 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "eti:N1.7"
+   ]
   },
   {
    "id": "A1.19",
@@ -680,7 +684,9 @@
    "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "eti:Q2.4"
+   ]
   },
   {
    "id": "A2.4",
@@ -1122,7 +1128,8 @@
    "tipo": "teoria",
    "prove": "",
    "sostiene": [
-    "eti:P1.1"
+    "eti:P1.1",
+    "eti:F3.5"
    ]
   },
   {
@@ -1540,9 +1547,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "fil:T1.1"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
    "sostiene": []
@@ -3988,9 +3993,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:N1.1"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
    "sostiene": []
@@ -4107,12 +4110,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "psi:W2.7"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "psi:W2.7"
+   ]
   },
   {
    "id": "D3.13",
@@ -4155,9 +4158,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "med:D1.5"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
    "sostiene": []
@@ -4180,9 +4181,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:U4.1"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
    "sostiene": [
@@ -4212,7 +4211,9 @@
    ],
    "tipo": "descrizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "eti:N1.7"
+   ]
   },
   {
    "id": "D3.17",
@@ -4232,9 +4233,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "cla:V2.1"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
    "sostiene": []

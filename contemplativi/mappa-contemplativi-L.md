@@ -52,8 +52,8 @@
 - **L4.10** Danza e trance nel Mediterraneo: tarantismo · [2–3] · ⟵ R5.2 · ▸ pratica
 
 ## L5 Metodi somatici
-- **L5.1** Feldenkrais · [2] · ⟵ B6.3 · ▸ pratica
-- **L5.2** Tecnica Alexander · [2] · ⟵ B6.3 · ▸ pratica
+- **L5.1** Feldenkrais · [2] · ⟵ B6.3 · ⟶ tea:C2.9 · ▸ pratica
+- **L5.2** Tecnica Alexander · [2] · ⟵ B6.3 · ⟶ tea:C2.9 · ▸ pratica
 - **L5.3** Eutonia di Gerda Alexander · [3] · ⟵ B2.5 · ▸ pratica
 - **L5.4** Sensory Awareness: Gindler e Selver · [3] · ⟵ B2.5 · ▸ pratica
 - **L5.5** Body-Mind Centering · [3] · ⟵ L5.4 · ▸ pratica
@@ -82,4 +82,4 @@
 - **L7.6** Cucinare e mangiare con attenzione · [1] · ⟵ B6.7 · ▸ pratica
 - **L7.7** Suonare uno strumento: ripetizione e ascolto · [1–2] · ⟵ B2.7 · ▸ pratica
 - **L7.8** Ballare in coppia: ascolto attraverso il contatto · [2] · ⟵ B4.7 · ▸ pratica
-- **L7.9** Abilità, automatismo, presenza · [3] · ⟵ L7.4 · ⇄ log:U2.3 · ▸ pratica
+- **L7.9** Abilità, automatismo, presenza · [3] · ⟵ L7.4 · ▸ pratica

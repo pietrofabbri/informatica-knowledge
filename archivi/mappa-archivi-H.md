@@ -11,8 +11,8 @@
 - **H1.3** Consultabilità: limiti di quaranta e settant'anni · [2] · ⟵ H1.1 · ▸ dottrina
 - **H1.4** Trasparenza e accesso agli atti: tre strade · [2] · ⟵ H1.3 · ⇄ inf:V6.6, dir:D1.2 · ▸ dottrina
 - **H1.5** Segreto di Stato e declassificazione · [2] · ⟵ H1.3 · ▸ dottrina
-- **H1.6** Riservatezza e ricerca storica · [2–3] · ⟵ H1.3 · ⇄ inf:U4.1 · ▸ dottrina
-- **H1.7** Diritto all'oblio e memoria · [2–3] · ⟵ H1.6 · ⇄ inf:U4.1 · ▸ dottrina
+- **H1.6** Riservatezza e ricerca storica · [2–3] · ⟵ H1.3 · ▸ dottrina
+- **H1.7** Diritto all'oblio e memoria · [2–3] · ⟵ H1.6 · ▸ dottrina
 - **H1.8** Deposito legale · [1–2] · ⟵ D1.5 · ▸ dottrina
 - **H1.9** Diritto d'autore in biblioteca: fotocopie, prestito, scansioni · [2] · ⟵ D2.4 · ▸ dottrina
 - **H1.10** Opere orfane e fuori commercio · [3] · ⟵ H1.9 · ▸ dottrina
@@ -32,6 +32,6 @@
 - **H2.7** Libertà di leggere senza essere osservati · [2] · ⟵ H2.5 · ▸ teoria
 - **H2.8** ICA, IFLA, ANAI, AIB: associazioni · [2] · ⟵ H2.1 · ▸ teoria
 - **H2.9** Ferraris, Barbieri, Serrai, Carucci: voci italiane · [3] · ⟵ H2.8 · ▸ teoria
-- **H2.10** Archivi e biblioteche come infrastruttura della democrazia · [2] · ⟵ H2.7 · ⇄ fil:T1.6 · ▸ teoria
+- **H2.10** Archivi e biblioteche come infrastruttura della democrazia · [2] · ⟵ H2.7 · ▸ teoria
 - **H2.11** Volontari, utenti, trascrizioni collettive · [2] · ⟵ H2.1 · ⇄ inf:Q13.3 · ▸ teoria
-- **H2.12** Quanta energia consuma la memoria digitale? · [2–3] · ⟵ G2.8 · ⇄ inf:C13.1 · ▸ teoria
+- **H2.12** Quanta energia consuma la memoria digitale? · [2–3] · ⟵ G2.8 · ▸ teoria

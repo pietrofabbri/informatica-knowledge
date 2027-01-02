@@ -21,7 +21,7 @@
 - **E2.2** Costruzione passiva: "da me è stato detto" · [1–2] · ⟵ D4.1 · ▸ descrizione
 - **E2.3** Locativo assoluto e genitivo assoluto · [2] · ⟵ D4.2 · ⇄ cla:E2.3, cla:H2.2 · ▸ descrizione
 - **E2.4** Iti: chiudere una citazione · [1–2] · ⟵ E2.1 · ▸ descrizione
-- **E2.5** Ordine delle parole · [2] · ⟵ E2.2 · ⇄ cla:E1.2, lin:P2.1 · ▸ descrizione
+- **E2.5** Ordine delle parole · [2] · ⟵ E2.2 · ⇄ cla:E1.2 · ▸ descrizione
 - **E2.6** Relative con correlativo · [2] · ⟵ C3.5 · ▸ descrizione
 - **E2.7** Yathā, yadi, yadā: come, se, quando · [2] · ⟵ E2.6 · ⇄ cla:E3.9 · ▸ descrizione
 - **E2.8** Negare: na, mā, a- · [1–2] · ⟵ E2.1 · ⇄ log:V2.8 · ▸ descrizione
@@ -30,5 +30,5 @@
 - **E3.1** Stile verbale e stile nominale · [2–3] · ⟵ E2.3, E1.7 · ▸ descrizione
 - **E3.2** Lo stile dei sūtra: dire il massimo con il minimo · [2] · ⟵ E3.1 · ▸ descrizione
 - **E3.3** Lo stile dei commenti: parola per parola · [3] · ⟵ E3.2 · ▸ descrizione
-- **E3.4** Lo stile delle dispute: obiezione e risposta · [3] · ⟵ E3.3 · ⇄ log:V1.1 · ▸ descrizione
+- **E3.4** Lo stile delle dispute: obiezione e risposta · [3] · ⟵ E3.3 · ▸ descrizione
 - **E3.5** Sanscrito epico: licenze e irregolarità · [2–3] · ⟵ E3.1 · ▸ descrizione

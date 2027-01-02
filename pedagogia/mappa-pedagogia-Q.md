@@ -37,7 +37,7 @@
 - **Q3.2** Licei, tecnici, professionali, IeFP: mappa degli indirizzi · [1–2] · ⟵ A2.2 · ▸ descrizione
 - **Q3.3** Piano triennale, autovalutazione, piano di miglioramento · [2–3] · ⟵ A2.3 · ▸ descrizione
 - **Q3.4** Contratto, orario, ruoli del personale · [2] · ⟵ A2.3 · ▸ descrizione
-- **Q3.5** Educazione civica: legge 92/2019, temi, linee guida · [2] · ⟵ A2.4 · ⇄ V1.8, inf:U7.1 · ▸ descrizione
+- **Q3.5** Educazione civica: legge 92/2019, temi, linee guida · [2] · ⟵ A2.4 · ⇄ V1.8 · ▸ descrizione
 - **Q3.6** Religione cattolica e attività alternativa · [2] · ⟵ A2.2 · ▸ descrizione
 - **Q3.7** Maturità: dal 1923 alla riforma del 2025 · [2] · ⟵ E1.7, J2.10 · ▸ descrizione
 - **Q3.8** Statuto degli studenti e sanzioni · [2] · ⟵ A2.3 · ▸ descrizione

@@ -29,7 +29,7 @@
 - **D2.3** Revisione e scarto: il metodo SMUSI · [2] · ⟵ D2.1 · ▸ metodo
 - **D2.4** Prestito, prestito interbibliotecario, fornitura di articoli · [1] · ⟵ D1.1 · ▸ metodo
 - **D2.5** Prestito digitale: MLOL, licenze, limiti · [1–2] · ⟵ D2.4 · ▸ metodo
-- **D2.6** Reference: dalla domanda detta alla domanda vera · [1–2] · ⟵ D1.2 · ⇄ cri:D1.1 · ▸ metodo
+- **D2.6** Reference: dalla domanda detta alla domanda vera · [1–2] · ⟵ D1.2 · ▸ metodo
 - **D2.7** Colloquio di reference · [2] · ⟵ D2.6 · ▸ metodo
 - **D2.8** Educare all'uso dell'informazione · [2] · ⟵ D2.6 · ▸ metodo
 - **D2.9** Scaffale aperto e magazzino · [1] · ⟵ D1.11 · ▸ metodo

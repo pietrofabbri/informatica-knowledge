@@ -27,7 +27,7 @@
 
 ## I3 Indecidibilità
 - **I3.1** Il problema della fermata · [3] · ⟵ I2.1, F4.3 · ≈ inf:F4.2
-- **I3.2** Riduzioni e indecidibilità della logica del primo ordine · [3–4] · ⟵ I3.1, D3.4 · ⇄ inf:F4.4
+- **I3.2** Riduzioni e indecidibilità della logica del primo ordine · [3–4] · ⟵ I3.1, D3.4
 - **I3.3** Teorema di Rice · [3–4] · ⟵ I3.1 · ≈ inf:F4.5
 - **I3.4** Problema della parola per i gruppi · [4] · ⟵ I3.2 · ≈ inf:F4.6
 - **I3.5** Decimo problema di Hilbert (teorema MRDP) · [4] · ⟵ I3.2 · ≈ inf:F4.6
@@ -48,7 +48,7 @@
 - **I5.1** Rappresentare le funzioni calcolabili nell'aritmetica · [3–4] · ⟵ D6.3, I1.5
 - **I5.2** Aritmetizzazione della sintassi (numeri di Gödel) · [3–4] · ⟵ I2.5, I5.1
 - **I5.3** Indecidibilità essenziale dell'aritmetica di Robinson · [4] · ⟵ I5.1, I3.2
-- **I5.4** Primo teorema di incompletezza · [3–4] · ⟵ I5.6 · ≈ inf:A2.5.2
+- **I5.4** Primo teorema di incompletezza · [3–4] · ⟵ I5.6 · ⟶ fil:O2.4 · ≈ inf:A2.5.2
 - **I5.5** Variante di Rosser · [4] · ⟵ I5.4
 - **I5.6** Lemma di diagonalizzazione · [3–4] · ⟵ I5.2, S2.1, F4.3
 - **I5.7** Indefinibilità della verità (Tarski) · [3–4] · ⟵ I5.6 · ◇ lin

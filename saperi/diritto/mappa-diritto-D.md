@@ -39,15 +39,15 @@
 - **D3.4** Molestie, stalking, revenge porn · [2] · ⟵ D2.5 · ▸ descrizione
 - **D3.5** Tratta e sfruttamento · [2] · ⟵ D2.5 · ▸ descrizione
 - **D3.6** Riciclaggio e reati finanziari · [2–3] · ⟵ D2.8 · ▸ descrizione
-- **D3.7** Reati informatici · [2] · ⟵ D2.1 · ⇄ inf:N1.1 · ▸ descrizione
+- **D3.7** Reati informatici · [2] · ⟵ D2.1 · ▸ descrizione
 - **D3.8** Reati ambientali ed ecomafie · [2] · ⟵ D1.8 · ▸ descrizione
 - **D3.9** Crimini d'odio · [2] · ⟵ D2.10 · ⟶ cri:M2.9 · ▸ descrizione
 - **D3.10** Indagini: polizia giudiziaria, intercettazioni · [2] · ⟵ B1.5 · ▸ descrizione
 - **D3.11** Giuria popolare e Corte d'assise · [2] · ⟵ B1.14 · ▸ descrizione
-- **D3.12** Vittime: diritti e sostegno · [2] · ⟵ B1.10 · ⇄ psi:W2.7 · ▸ descrizione
+- **D3.12** Vittime: diritti e sostegno · [2] · ⟵ B1.10 · ⟶ psi:W2.7 · ▸ descrizione
 - **D3.13** Abolire il carcere? Il dibattito · [2–3] · ⟵ D2.12 · ▸ descrizione
-- **D3.14** Diritto sanitario · [2] · ⟵ D1.6 · ⇄ med:D1.5 · ▸ descrizione
-- **D3.15** Diritto dell'informatica e delle piattaforme · [2–3] · ⟵ B2.14 · ⟶ cri:G2.12 · ⇄ inf:U4.1 · ▸ descrizione
-- **D3.16** Diritto degli animali · [2] · ⟵ A1.18 · ⇄ med:F3.6 · ▸ descrizione
-- **D3.17** Diritto romano: eredità · [2] · ⟵ E2.2 · ⇄ cla:V2.1 · ▸ descrizione
+- **D3.14** Diritto sanitario · [2] · ⟵ D1.6 · ▸ descrizione
+- **D3.15** Diritto dell'informatica e delle piattaforme · [2–3] · ⟵ B2.14 · ⟶ cri:G2.12 · ▸ descrizione
+- **D3.16** Diritto degli animali · [2] · ⟵ A1.18 · ⟶ eti:N1.7 · ⇄ med:F3.6 · ▸ descrizione
+- **D3.17** Diritto romano: eredità · [2] · ⟵ E2.2 · ▸ descrizione
 - **D3.18** Diritto cinese, indiano, africano: altre tradizioni · [3] · ⟵ B1.12 · ▸ descrizione

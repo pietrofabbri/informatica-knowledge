@@ -24,7 +24,7 @@
 - **M2.6** Il padiglione delle peonie · [2] · ⟵ M2.4 · ▸ storia
 
 ## M3 Novecento e oggi
-- **M3.1** Dal classico alla lingua parlata: il Quattro maggio · [2] · ⟵ K1.1 · ⇄ lin:S2.5 · ▸ storia
+- **M3.1** Dal classico alla lingua parlata: il Quattro maggio · [2] · ⟵ K1.1 · ▸ storia
 - **M3.2** Lu Xun · [2] · ⟵ M3.1 · ▸ storia
 - **M3.3** Eileen Chang, Shen Congwen · [2–3] · ⟵ M3.2 · ▸ storia
 - **M3.4** Letteratura di Taiwan, Hong Kong, diaspora · [2–3] · ⟵ M3.3 · ▸ storia

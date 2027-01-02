@@ -78,7 +78,7 @@
 - **B5.15** Olmechi, Teotihuacan, Toltechi · [1–2] · ⟵ C1.3 · ▸ storia
 - **B5.16** Nazca, Moche, Tiwanaku · [1–2] · ⟵ C1.3 · ▸ storia
 - **B5.17** Cahokia, Pueblo · [1–2] · ⟵ C1.10 · ▸ storia
-- **B5.18** Popolare il Pacifico · [1–2] · ⟵ B1.1 · ⇄ geo:B2.10 · ▸ storia
+- **B5.18** Popolare il Pacifico · [1–2] · ⟵ B1.1 · ▸ storia
 - **B5.19** Kushana, Chola, Vijayanagara · [2] · ⟵ B2.2 · ▸ storia
 - **B5.20** Gengis Khan e la pace mongola · [2] · ⟵ B3.7 · ▸ storia
 - **B5.21** Tamerlano · [2] · ⟵ B5.20 · ▸ storia

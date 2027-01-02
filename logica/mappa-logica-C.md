@@ -15,15 +15,15 @@
 - **C1.6** Bicondizionale · [1–2] · ⟵ C1.5 · ≈ inf:A2.1.3
 - **C1.7** Alfabeto e formule ben formate · [2] · ⟵ C1.2, C1.3, C1.4, C1.5, A4.5 · ≈ inf:A2.4.1
 - **C1.8** Parentesi, priorità, connettivo principale · [1–2] · ⟵ C1.3, C1.4, C1.5
-- **C1.9** Albero sintattico di una formula; sottoformule · [2–3] · ⟵ C1.7 · ⇄ inf:A4.3.3
+- **C1.9** Albero sintattico di una formula; sottoformule · [2–3] · ⟵ C1.7
 - **C1.10** Notazione polacca e altre notazioni · [3] · ⟵ C1.9
 - **C1.11** Induzione strutturale sulle formule · [3] · ⟵ C1.9, F3.5 · ≈ inf:A2.3.5
 
 ## C2 Tradurre dal linguaggio naturale
-- **C2.1** Tradurre e, o, non, se... allora · [1–2] · ⟵ C1.2, C1.3, C1.4, C1.5 · ⟶ lin:L4.6
+- **C2.1** Tradurre e, o, non, se... allora · [1–2] · ⟵ C1.2, C1.3, C1.4, C1.5 · ⟶ lin:L4.6, lin:U1.6
 - **C2.2** Ma, sebbene, a meno che, solo se, né... né · [2] · ⟵ C2.1 · ⟶ lin:L2.4
 - **C2.3** Solo se, se, se e solo se · [2] · ⟵ C2.1, A2.11, C1.6
-- **C2.4** I paradossi dell'implicazione materiale · [2–3] · ⟵ C1.5, C3.2
+- **C2.4** I paradossi dell'implicazione materiale · [2–3] · ⟵ C1.5, C3.2 · ⟶ psi:I2.4
 - **C2.5** Che cosa la traduzione perde: tempo, causa, contrasto · [2–3] · ⟵ C2.2
 - **C2.6** O inclusivo o esclusivo: significato o implicatura? · [3] · ⟵ C1.4, T2.3
 
@@ -38,7 +38,7 @@
 - **C3.8** Ricerca abbreviata di un controesempio · [2] · ⟵ C3.7
 - **C3.9** Teorema di deduzione semantico · [3] · ⟵ C3.7
 - **C3.10** Verofunzionalità: il valore del tutto dipende solo dai valori delle parti · [2–3] · ⟵ C3.3
-- **C3.11** Dimensione delle tavole: 2 alla n righe · [1–2] · ⟵ C3.3 · ⇄ inf:A4.1.1
+- **C3.11** Dimensione delle tavole: 2 alla n righe · [1–2] · ⟵ C3.3
 
 ## C4 Equivalenze e forme normali
 - **C4.1** Leggi di De Morgan e doppia negazione · [1–2] · ⟵ C3.6 · ≈ inf:A2.1.5
@@ -56,7 +56,7 @@
 
 ## C5 Deduzione naturale
 - **C5.1** Regola di inferenza: passare da premesse a conclusione guardando solo la forma · [2] · ⟵ C3.7 · ≈ inf:A2.1.7
-- **C5.2** Modus ponens e modus tollens · [1–2] · ⟵ C1.5, A2.2 · ⟶ psi:I2.4 · ≈ inf:A2.1.7
+- **C5.2** Modus ponens e modus tollens · [1–2] · ⟵ C1.5, A2.2 · ⟶ psi:I2.4, eti:B1.7 · ≈ inf:A2.1.7
 - **C5.3** Sillogismo disgiuntivo e sillogismo ipotetico · [1–2] · ⟵ C5.2, C1.4
 - **C5.4** Regole di introduzione ed eliminazione · [2–3] · ⟵ C5.1, C5.2 · ⇄ inf:A2.1.7
 - **C5.5** Assunzioni temporanee e loro scarico · [2–3] · ⟵ C5.4, A1.10
@@ -91,5 +91,5 @@
 - **C8.3** Circuiti logici come formule · [1–2] · ⟵ C3.3 · ≈ inf:D1.2
 - **C8.4** Condizioni composte nei programmi · [1–2] · ⟵ C3.3 · ≈ inf:E4.3
 - **C8.5** Filtri e ricerche con operatori booleani · [1] · ⟵ C1.3, C1.4
-- **C8.6** Sudoku e colorazioni codificati come formule · [3] · ⟵ C4.7, C3.5 · ⇄ inf:F14.1
+- **C8.6** Sudoku e colorazioni codificati come formule · [3] · ⟵ C4.7, C3.5
 - **C8.7** Leggere regolamenti e contratti come formule · [2] · ⟵ C2.2

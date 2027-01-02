@@ -7,7 +7,7 @@
 
 ## D1 Guardare il cielo
 - **D1.1** Giorno, notte, orizzonte · [1] · ⟵ — · ▸ teoria
-- **D1.2** Costellazioni e punti di riferimento · [1] · ⟵ D1.1 · ⟶ cla:V4.4 · ▸ teoria
+- **D1.2** Costellazioni e punti di riferimento · [1] · ⟵ D1.1 · ⟶ cla:V4.4, tec:A6.3 · ▸ teoria
 - **D1.3** Il moto apparente del cielo; stagioni · [1] · ⟵ mat:A1.10, D1.1 · ⟶ cla:A2.2, cla:V4.4, con:S7.4, san:I2.9 · ▸ teoria
 - **D1.4** Fasi lunari, maree, eclissi · [1] · ⟵ D1.3, B2.1 · ▸ teoria
 - **D1.5** Precessione: il cielo antico non era il nostro · [2] · ⟵ D1.3 · ⟶ san:I2.9 · ▸ teoria

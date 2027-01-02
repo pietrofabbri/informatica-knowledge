@@ -7,9 +7,9 @@
 ---
 
 ## C1 Il sistema dei casi
-- **C1.1** Che cosa cambia rispetto all'italiano: le desinenze parlano · [1] · ⟵ B2.5 · ⟶ lin:H2.4 · ▸ descrizione
+- **C1.1** Che cosa cambia rispetto all'italiano: le desinenze parlano · [1] · ⟵ B2.5 · ⟶ lin:H2.4, sin:V3.5 · ▸ descrizione
 - **C1.2** Radice, tema, desinenza · [1] · ⟵ C1.1 · ≈ lin:H1.3 · ▸ descrizione
-- **C1.3** Genere, numero, caso · [1] · ⟵ C1.1 · ⇄ lin:H2.2 · ▸ descrizione
+- **C1.3** Genere, numero, caso · [1] · ⟵ C1.1 · ▸ descrizione
 - **C1.4** I sei casi e le loro funzioni di base · [1] · ⟵ C1.3 · ▸ descrizione
 - **C1.5** L'accusativo: oggetto, direzione, durata · [1] · ⟵ C1.4 · ▸ descrizione
 - **C1.6** Genitivo e dativo: appartenenza, vantaggio, interesse · [1] · ⟵ C1.4 · ▸ descrizione

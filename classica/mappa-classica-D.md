@@ -17,7 +17,7 @@
 ## D2 Forme
 - **D2.1** Presente, imperfetto, futuro indicativo · [1] · ⟵ D1.2 · ▸ descrizione
 - **D2.2** Perfetto e i tempi derivati · [1] · ⟵ D1.3 · ▸ descrizione
-- **D2.3** Come si forma il perfetto: -v-, -s-, raddoppiamento · [2] · ⟵ D2.2 · ⇄ lin:H3.6 · ▸ descrizione
+- **D2.3** Come si forma il perfetto: -v-, -s-, raddoppiamento · [2] · ⟵ D2.2 · ▸ descrizione
 - **D2.4** Il passivo e il complemento d'agente · [1] · ⟵ D2.1 · ⇄ lin:H2.7 · ▸ descrizione
 - **D2.5** Congiuntivo: quattro tempi · [1] · ⟵ D2.2 · ▸ descrizione
 - **D2.6** Imperativo ed esortazioni · [1] · ⟵ D2.1 · ▸ descrizione

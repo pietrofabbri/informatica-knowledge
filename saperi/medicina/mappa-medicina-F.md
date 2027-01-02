@@ -21,9 +21,9 @@
 - **F1.13** Morte cerebrale: criteri e discussioni · [2–3] · ⟵ F1.12, C3.5 · ▸ clinica
 
 ## F2 Salute pubblica
-- **F2.1** Speranza di vita e mortalità infantile · [2] · ⟵ C1.6 · ⟶ geo:B3.1 · ▸ ricerca
+- **F2.1** Speranza di vita e mortalità infantile · [2] · ⟵ C1.6 · ⟶ geo:B3.1, geo:B5.6 · ▸ ricerca
 - **F2.2** Incidenza e prevalenza · [2] · ⟵ C1.6 · ▸ ricerca
-- **F2.3** Come cresce un'epidemia: R0, picco, immunità · [2] · ⟵ C1.6 · ▸ ricerca
+- **F2.3** Come cresce un'epidemia: R0, picco, immunità · [2] · ⟵ C1.6 · ⟶ mat:C5.7 · ▸ ricerca
 - **F2.4** Cause e correlazioni in epidemiologia: criteri di Hill · [2–3] · ⟵ B2.4 · ▸ ricerca
 - **F2.5** Fumo e cancro: come si arrivò alla prova · [2] · ⟵ F2.4 · ▸ ricerca
 - **F2.6** Aria inquinata e salute · [2] · ⟵ A1.10, D1.8 · ▸ ricerca
@@ -54,7 +54,7 @@
 - **F4.8** Caffeina · [1] · ⟵ C3.1 · ▸ descrizione
 - **F4.9** Oppioidi: cura e crisi · [2] · ⟵ C3.4 · ▸ descrizione
 - **F4.10** Cannabis, stimolanti, allucinogeni: effetti e rischi · [2] · ⟵ C3.4 · ⇄ psi:U5.1 · ▸ descrizione
-- **F4.11** Terapie assistite da psichedelici: a che punto è la ricerca · [2–3] · ⟵ F4.10 · ⇄ psi:V4.16 · ▸ descrizione
+- **F4.11** Terapie assistite da psichedelici: a che punto è la ricerca · [2–3] · ⟵ F4.10 · ⟶ psi:V4.16 · ▸ descrizione
 - **F4.12** Sedentarietà e movimento · [1] · ⟵ A3.8 · ▸ descrizione
 - **F4.13** Igiene quotidiana · [1] · ⟵ C1.2 · ▸ descrizione
 - **F4.14** Medicina dello sport e doping · [2] · ⟵ A3.15 · ▸ descrizione

@@ -14,7 +14,7 @@
 - **B1.6** pH: misurare l'acidità · [1–2] · ⟵ B1.2 · ▸ teoria
 - **B1.7** Equilibrio chimico · [2–3] · ⟵ B1.4 · ▸ teoria
 - **B1.8** Velocità di una reazione · [2] · ⟵ B1.4 · ▸ teoria
-- **B1.9** Elettrochimica: batterie, elettrolisi, idrogeno · [2] · ⟵ B1.3 · ▸ teoria
+- **B1.9** Elettrochimica: batterie, elettrolisi, idrogeno · [2] · ⟵ B1.3 · ⟶ tec:A4.7 · ▸ teoria
 - **B1.10** Ammoniaca e fertilizzanti: Haber · [2] · ⟵ B1.7 · ▸ teoria
 
 ## B2 Chimica della vita
@@ -51,7 +51,7 @@
 - **B4.4** Precipitare, titolare · [2] · ⟵ B1.6 · ▸ teoria
 - **B4.5** Fotochimica · [2–3] · ⟵ B1.4 · ▸ teoria
 - **B4.6** Reazioni a catena e radicali · [2–3] · ⟵ B1.8 · ▸ teoria
-- **B4.7** Energia di attivazione · [2] · ⟵ B1.4 · ⇄ bio:A1.5 · ▸ teoria
+- **B4.7** Energia di attivazione · [2] · ⟵ B1.4 · ⟶ bio:A1.5 · ▸ teoria
 - **B4.8** Polimerizzazione · [2] · ⟵ C1.4 · ▸ teoria
 - **B4.9** Corrosione e protezione dei metalli · [1–2] · ⟵ B1.3 · ▸ teoria
 - **B4.10** Chimica quantistica e calcolo delle molecole · [4] · ⟵ A1.9 · ▸ teoria

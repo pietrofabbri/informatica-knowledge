@@ -29,11 +29,11 @@
 
 ## W4 Risorse
 - **W4.1** Leggere un testo classico in traduzione · [2] · ⟵ A1.3 · ▸ metodo
-- **W4.2** Riconoscere una fonte affidabile sulla meditazione · [2] · ⟵ A4.2 · ⇄ inf:U7.3 · ▸ metodo
+- **W4.2** Riconoscere una fonte affidabile sulla meditazione · [2] · ⟵ A4.2 · ▸ metodo
 - **W4.3** Citare e rispettare le tradizioni · [2] · ⟵ R1.1 · ▸ metodo
 - **W4.4** Musei, archivi, luoghi visitabili in Italia · [1] · ⟵ B7.6 · ▸ metodo
 - **W4.5** Archivi digitali: SuttaCentral, 84000, BDRC, Sefaria · [2] · ⟵ A2.6 · ⇄ inf:P10.5 · ▸ metodo
-- **W4.6** Traduzione automatica dei testi contemplativi: aiuti ed errori · [3] · ⟵ W4.1 · ⇄ inf:P8.8 · ▸ metodo
+- **W4.6** Traduzione automatica dei testi contemplativi: aiuti ed errori · [3] · ⟵ W4.1 · ▸ metodo
 
 ## W7 Età della vita
 - **W7.1** Infanzia: gioco, natura, storie · [1–2] · ⟵ B9.5 · ▸ metodo
@@ -48,8 +48,8 @@
 - **W8.1** Pause e transizioni nella giornata di lavoro · [1] · ⟵ W3.9 · ▸ metodo
 - **W8.2** Riunioni con un momento di silenzio · [1–2] · ⟵ B2.9 · ▸ metodo
 - **W8.3** Cura e professioni d'aiuto · [2–3] · ⟵ T9.7 · ▸ metodo
-- **W8.4** Decidere sotto pressione · [2–3] · ⟵ W8.3, L3.9 · ⇄ log:U2.3 · ▸ metodo
-- **W8.5** Giustizia, mediazione, conflitto · [3] · ⟵ B4.6 · ⇄ log:B5.7 · ▸ metodo
+- **W8.4** Decidere sotto pressione · [2–3] · ⟵ W8.3, L3.9 · ▸ metodo
+- **W8.5** Giustizia, mediazione, conflitto · [3] · ⟵ B4.6 · ▸ metodo
 - **W8.6** Informatici e lavoro concentrato · [2] · ⟵ W3.9 · ▸ metodo
 - **W8.7** Artisti, artigiani, musicisti · [2] · ⟵ L7.5 · ▸ metodo
 - **W8.8** Quando il problema è l'organizzazione e non chi lavora · [2] · ⟵ V8.7 · ▸ metodo

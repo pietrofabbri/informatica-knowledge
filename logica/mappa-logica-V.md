@@ -7,9 +7,9 @@
 ---
 
 ## V1 India classica
-- **V1.1** Dibattito pubblico e regole della discussione nell'India antica · [2–3] · ⟵ B5.1 · ◇ con
+- **V1.1** Dibattito pubblico e regole della discussione nell'India antica · [2–3] · ⟵ B5.1 · ⟶ san:E3.4 · ◇ con
 - **V1.2** I mezzi di conoscenza (pramāṇa) · [3] · ⟵ A3.1
-- **V1.3** L'inferenza a cinque membri del Nyāya · [3] · ⟵ V1.2
+- **V1.3** L'inferenza a cinque membri del Nyāya · [3] · ⟵ V1.2 · ⟶ con:G3.6
 - **V1.4** Vyāpti: la concomitanza tra ragione e conseguenza · [3] · ⟵ V1.3, A3.2
 - **V1.5** Ragioni apparenti e fallacie nel Nyāya · [3–4] · ⟵ V1.3, B3.1
 - **V1.6** Navya-Nyāya: un linguaggio tecnico per relazioni e assenze · [4] · ⟵ V1.4, D1.3
@@ -17,7 +17,7 @@
 
 ## V2 Logica buddhista
 - **V2.1** Kathāvatthu e i primi dibattiti · [3–4] · ⟵ V1.1
-- **V2.2** Le tre caratteristiche della ragione (Dignāga) · [3] · ⟵ V1.4
+- **V2.2** Le tre caratteristiche della ragione (Dignāga) · [3] · ⟵ V1.4 · ⟶ con:G3.6, san:M1.6
 - **V2.3** La ruota delle ragioni · [3–4] · ⟵ V2.2
 - **V2.4** Dharmakīrti: inferenza e connessione necessaria · [4] · ⟵ V2.2
 - **V2.5** Percezione e concettualizzazione · [3] · ⟵ V1.2, A5.9
@@ -26,7 +26,7 @@
 - **V2.8** Nāgārjuna: negazione implicativa e non implicativa · [3–4] · ⟵ V2.7
 - **V2.9** Prasaṅga: confutare senza sostenere una tesi · [3] · ⟵ V2.7, B2.7
 - **V2.10** Letture formali del tetralemma: FDE, quinto valore, critiche · [4] · ⟵ V2.8, O3.3
-- **V2.11** Il dibattito monastico tibetano come pratica · [2–3] · ⟵ V1.1
+- **V2.11** Il dibattito monastico tibetano come pratica · [2–3] · ⟵ V1.1 · ⟶ sin:P2.5
 - **V2.12** Logica e meditazione analitica · [3] · ⟵ V2.9 · ◇ psi
 - **V2.13** Vacuità e autoconfutazione: "non ho nessuna tesi" · [3–4] · ⟵ V2.9, S2.1
 

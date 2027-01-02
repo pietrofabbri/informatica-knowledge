@@ -9,8 +9,8 @@
 - **C1.1** Conseguenze: massimizzare il bene · [1–2] · ⟵ B1.1 · ≈ inf:U10.1 · ▸ teoria
 - **C1.2** Bentham: contare piaceri e dolori · [1–2] · ⟵ C1.1 · ▸ teoria
 - **C1.3** Mill: qualità dei piaceri e libertà · [2] · ⟵ C1.2 · ≈ fil:E2.2 · ▸ teoria
-- **C1.4** Che cosa massimizzare: piacere, preferenze, benessere · [2] · ⟵ C1.1 · ⇄ psi:K4.1, fil:V1.1 · ▸ teoria
-- **C1.5** La macchina dell'esperienza (Nozick) · [2] · ⟵ C1.4 · ⇄ fil:V1.2 · ▸ teoria
+- **C1.4** Che cosa massimizzare: piacere, preferenze, benessere · [2] · ⟵ C1.1 · ⇄ psi:K4.1 · ▸ teoria
+- **C1.5** La macchina dell'esperienza (Nozick) · [2] · ⟵ C1.4 · ▸ teoria
 - **C1.6** Utilitarismo prima e dopo Bentham · [2–3] · ⟵ C1.2 · ▸ teoria
 
 ## C2 Varianti

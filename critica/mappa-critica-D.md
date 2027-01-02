@@ -6,7 +6,7 @@
 ---
 
 ## D1 Dalla domanda alla ricerca
-- **D1.1** Capire che cosa si vuole sapere · [1] · ⟵ A1.19 · ▸ metodo
+- **D1.1** Capire che cosa si vuole sapere · [1] · ⟵ A1.19 · ⟶ abi:D2.6 · ▸ metodo
 - **D1.2** Saper cercare, valutare, usare: l'information literacy · [1–2] · ⟵ D1.1 · ▸ metodo
 - **D1.3** Parole chiave, sinonimi, lingue diverse · [1] · ⟵ D1.1 · ▸ metodo
 - **D1.4** Operatori: virgolette, AND, OR, meno · [1–2] · ⟵ D1.3 · ▸ metodo
@@ -23,4 +23,4 @@
 - **D1.15** Cercare anche ciò che ci smentisce · [2] · ⟵ D1.10 · ≈ psi:I3.7 · ▸ metodo
 - **D1.16** Ricerca sistematica: protocollo, criteri, riproducibilità · [3] · ⟵ D1.8 · ▸ metodo
 - **D1.17** Serendipità: trovare ciò che non si cercava · [1–2] · ⟵ D1.7 · ▸ metodo
-- **D1.18** Cercare con un assistente di IA · [1–2] · ⟵ D1.5 · ⇄ inf:O6.5 · ▸ metodo
+- **D1.18** Cercare con un assistente di IA · [1–2] · ⟵ D1.5 · ▸ metodo

@@ -11,7 +11,7 @@
 - **E1.2** Le quattro forme: A, E, I, O · [1–2] · ⟵ E1.1
 - **E1.3** Quantità e qualità · [1–2] · ⟵ E1.2
 - **E1.4** Distribuzione dei termini · [2] · ⟵ E1.3
-- **E1.5** Rappresentare le forme con diagrammi di Venn · [1–2] · ⟵ E1.2, J1.4 · ⇄ inf:A3.1.1
+- **E1.5** Rappresentare le forme con diagrammi di Venn · [1–2] · ⟵ E1.2, J1.4
 - **E1.6** Diagrammi di Eulero e confronto con Venn · [2] · ⟵ E1.5
 - **E1.7** Singolari e indefiniti nella logica tradizionale · [2–3] · ⟵ E1.2
 
@@ -30,7 +30,7 @@
 - **E3.5** I modi validi e i nomi medievali (Barbara, Celarent...) · [2] · ⟵ E3.3
 - **E3.6** Riduzione alla prima figura · [3] · ⟵ E3.5, E2.2
 - **E3.7** Dimostrare che un modo è invalido per controesempio · [2] · ⟵ E3.2, A2.3
-- **E3.8** Sillogismi con premesse in lingua ordinaria · [2] · ⟵ E3.1
+- **E3.8** Sillogismi con premesse in lingua ordinaria · [2] · ⟵ E3.1 · ⟶ psi:I2.5
 - **E3.9** Soriti e catene di sillogismi · [2] · ⟵ E3.1, A1.9
 
 ## E4 Oltre la sillogistica classica

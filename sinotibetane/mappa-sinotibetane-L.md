@@ -12,7 +12,7 @@
 - **L1.3** Mencio: argomentare con storie · [2] · ⟵ L1.2 · ≈ fil:H1.3 · ⇄ con:K1.3 · ▸ tradizione
 - **L1.4** Daodejing: un testo, cento letture · [2] · ⟵ K1.7 · ≈ fil:H2.1, con:J1.2 · ▸ tradizione
 - **L1.5** Zhuangzi: lo stile · [2–3] · ⟵ L1.4 · ⇄ fil:H2.3, con:J1.3 · ▸ tradizione
-- **L1.6** I moisti e i ragionamenti · [3] · ⟵ L1.3 · ≈ log:V4.1 · ⇄ fil:H1.4 · ▸ tradizione
+- **L1.6** I moisti e i ragionamenti · [3] · ⟵ L1.3 · ≈ log:V4.1 · ▸ tradizione
 - **L1.7** Memorie di uno storico: Sima Qian · [2–3] · ⟵ L1.1 · ⇄ cla:N3.6 · ▸ tradizione
 - **L1.8** Arte della guerra: che cosa dice e che cosa le si fa dire · [1–2] · ⟵ L1.1 · ▸ tradizione
 

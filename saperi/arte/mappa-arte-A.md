@@ -35,7 +35,7 @@
 
 ## A3 Generi e saperi
 - **A3.1** Ritratto e autoritratto · [1] · ⟵ A1.2 · ⇄ cla:V3.7 · ▸ descrizione
-- **A3.2** Paesaggio · [1] · ⟵ A1.2 · ⇄ dir:D1.9, geo:B1.10 · ▸ descrizione
+- **A3.2** Paesaggio · [1] · ⟵ A1.2 · ⟶ dir:D1.9, geo:B1.10 · ▸ descrizione
 - **A3.3** Natura morta · [1] · ⟵ A1.2 · ▸ descrizione
 - **A3.4** Nudo e figura umana · [1–2] · ⟵ A1.2 · ▸ descrizione
 - **A3.5** Pittura di storia e di genere · [1–2] · ⟵ A1.2 · ▸ descrizione

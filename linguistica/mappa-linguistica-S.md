@@ -19,11 +19,11 @@
 - **S1.10** Costruire un'identità parlando · [2] · ⟵ S1.5 · ⇄ psi:J4.10 · ▸ ricerca
 
 ## S2 Atteggiamenti e giudizi
-- **S2.1** Accenti: che cosa pensiamo di chi li ha · [1–2] · ⟵ S1.2 · ⇄ psi:P1.4 · ▸ ricerca
+- **S2.1** Accenti: che cosa pensiamo di chi li ha · [1–2] · ⟵ S1.2 · ▸ ricerca
 - **S2.2** Discriminazione linguistica · [1–2] · ⟵ S2.1 · ▸ ricerca
 - **S2.3** Un accento straniero rende meno credibili? · [2–3] · ⟵ S2.1 · ▸ ricerca · ⚖ discussa
 - **S2.4** Norma, errore, uso · [1–2] · ⟵ A1.1 · ▸ ricerca
-- **S2.5** Standardizzazione: come nasce una lingua comune · [2] · ⟵ S2.4 · ▸ ricerca
+- **S2.5** Standardizzazione: come nasce una lingua comune · [2] · ⟵ S2.4 · ⟶ sin:M3.1, sin:U1.1, sin:U2.3 · ▸ ricerca
 - **S2.6** Purismo · [1–2] · ⟵ S2.4 · ▸ ricerca
 - **S2.7** Ideologie linguistiche · [3] · ⟵ S2.5 · ▸ ricerca
 - **S2.8** Riconoscere l'origine di chi parla: usi e abusi · [2–3] · ⟵ S2.1 · ▸ ricerca
@@ -38,9 +38,9 @@
 
 ## S4 Lingue in contatto
 - **S4.1** Contatto linguistico · [1–2] · ⟵ J4.3 · ▸ ricerca
-- **S4.2** Diglossia: una lingua alta e una bassa · [2] · ⟵ S4.1 · ▸ ricerca
-- **S4.3** Commutazione di codice: scelta, non confusione · [2] · ⟵ S4.1, R4.2 · ▸ ricerca
-- **S4.4** Interferenza, convergenza, leghe linguistiche · [3] · ⟵ S4.1 · ▸ ricerca
+- **S4.2** Diglossia: una lingua alta e una bassa · [2] · ⟵ S4.1 · ⟶ san:K3.3 · ▸ ricerca
+- **S4.3** Commutazione di codice: scelta, non confusione · [2] · ⟵ S4.1, R4.2 · ⟶ sin:I2.4 · ▸ ricerca
+- **S4.4** Interferenza, convergenza, leghe linguistiche · [3] · ⟵ S4.1 · ⟶ cla:K1.6, san:G1.7 · ▸ ricerca
 - **S4.5** Lingue delle migrazioni · [1–2] · ⟵ S4.1 · ⇄ psi:R3.8 · ▸ ricerca
 - **S4.6** L'inglese lingua globale: varietà e discussioni · [1–2] · ⟵ O1.7 · ▸ ricerca
 - **S4.7** Paesaggio linguistico: leggere le scritte di una città · [1] · ⟵ S4.1 · ▸ ricerca
@@ -50,7 +50,7 @@
 - **S5.2** Lingue in pericolo · [1–2] · ⟵ O1.3 · ▸ pratica
 - **S5.3** Quante lingue spariranno? · [2] · ⟵ S5.2 · ▸ pratica
 - **S5.4** Rivitalizzare una lingua: māori, hawaiano, gallese · [2] · ⟵ S5.2 · ⇄ con:R6.4 · ▸ pratica
-- **S5.5** Diritti linguistici · [2] · ⟵ S5.1 · ▸ pratica
+- **S5.5** Diritti linguistici · [2] · ⟵ S5.1 · ⟶ sin:Q2.3, sin:U1.3, sin:U2.1 · ▸ pratica
 - **S5.6** Lingue nell'Unione europea · [1–2] · ⟵ O1.7 · ▸ pratica
 - **S5.7** Colonialismo e lingue · [2] · ⟵ S5.1 · ⇄ con:R1.2 · ▸ pratica
 - **S5.8** Lingue poco rappresentate nella tecnologia · [2] · ⟵ S5.2 · ≈ inf:P7.5 · ▸ pratica

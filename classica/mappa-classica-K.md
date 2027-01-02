@@ -12,7 +12,7 @@
 - **K1.3** I dialetti: ionico, attico, dorico, eolico · [2] · ⟵ K1.1 · ▸ storia
 - **K1.4** Le lingue letterarie: ogni genere ha il suo dialetto · [2] · ⟵ K1.3 · ▸ storia
 - **K1.5** La koinè · [2] · ⟵ K1.3 · ▸ storia
-- **K1.6** Greco e lingue vicine: ebraico, egiziano, latino · [3] · ⟵ K1.5 · ⇄ lin:S4.4 · ▸ storia
+- **K1.6** Greco e lingue vicine: ebraico, egiziano, latino · [3] · ⟵ K1.5 · ▸ storia
 - **K1.7** Greco bizantino e neogreco · [2–3] · ⟵ K1.5 · ▸ storia
 - **K1.8** Griko e grecanico in Italia · [2] · ⟵ K1.7 · ≈ lin:Q4.10 · ▸ storia
 

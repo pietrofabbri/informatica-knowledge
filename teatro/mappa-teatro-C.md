@@ -28,7 +28,7 @@
 - **C2.6** Mimo e pantomima: Decroux, Marceau · [1–2] · ⟵ A1.5 · ▸ metodo
 - **C2.7** Maschera neutra · [2] · ⟵ C1.10 · ▸ metodo
 - **C2.8** Combattimento scenico · [1–2] · ⟵ C2.1 · ▸ metodo
-- **C2.9** Tecnica Alexander e Feldenkrais per chi sta in scena · [2] · ⟵ C2.1 · ⇄ con:L5.1, con:L5.2 · ▸ metodo
+- **C2.9** Tecnica Alexander e Feldenkrais per chi sta in scena · [2] · ⟵ C2.1 · ▸ metodo
 
 ## C3 Improvvisazione
 - **C3.1** Viola Spolin e i giochi teatrali · [1–2] · ⟵ A1.7 · ▸ metodo

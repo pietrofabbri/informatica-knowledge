@@ -6,7 +6,7 @@
 ---
 
 ## M1 Giornali e giornalismo
-- **M1.1** Che cosa fa di un fatto una notizia · [1–2] · ⟵ B1.1 · ⇄ soc:B2.11 · ▸ descrizione
+- **M1.1** Che cosa fa di un fatto una notizia · [1–2] · ⟵ B1.1 · ⟶ eti:Q2.2 · ⇄ soc:B2.11 · ▸ descrizione
 - **M1.2** Dentro un giornale: cronaca, commento, inchiesta, pubblicità · [1] · ⟵ M1.1 · ▸ descrizione
 - **M1.3** Oggettività: ideale, metodo, critica · [2] · ⟵ M1.1 · ▸ descrizione
 - **M1.4** Agenzie di stampa · [1–2] · ⟵ M1.1 · ▸ descrizione
@@ -30,7 +30,7 @@
 - **M2.7** Querele temerarie · [2] · ⟵ M2.2 · ▸ teoria
 - **M2.8** Giornalisti uccisi · [2] · ⟵ M2.2 · ▸ teoria
 - **M2.9** Parole d'odio: dove finisce la critica · [2] · ⟵ M2.1 · ▸ teoria
-- **M2.10** Democrazia e informazione affidabile · [2] · ⟵ M2.5 · ⇄ fil:T1.6 · ▸ teoria
+- **M2.10** Democrazia e informazione affidabile · [2] · ⟵ M2.5 · ▸ teoria
 - **M2.11** Spazio pubblico nell'epoca delle piattaforme · [2–3] · ⟵ M2.10 · ▸ teoria
 - **M2.12** Revisionismo, memoria, uso pubblico della storia · [2–3] · ⟵ M2.10 · ▸ teoria
 - **M2.13** Statue, nomi di strade, anniversari: discutere il passato · [2] · ⟵ M2.12 · ▸ teoria

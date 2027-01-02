@@ -52,7 +52,7 @@
 - **B2.18** Street art · [2] · ⟵ B2.8 · ▸ storia
 
 ## B3 Fotografia, cinema, architettura, grafica
-- **B3.1** Fotografia: scegliere, inquadrare, credere · [1–2] · ⟵ A1.2 · ⟶ con:S4.8, cri:B1.8, cri:F2.3, inf:U7.5, ped:U1.3 · ▸ storia
+- **B3.1** Fotografia: scegliere, inquadrare, credere · [1–2] · ⟵ A1.2 · ⟶ con:S4.8, cri:B1.8, cri:F2.3, inf:U7.5, ped:U1.3, soc:B4.10 · ▸ storia
 - **B3.2** Fotografie famose e la loro verità · [1–2] · ⟵ B3.1 · ⟶ inf:U7.5 · ▸ storia
 - **B3.3** Cinema: inquadratura, montaggio, durata · [1–2] · ⟵ B3.1, let:A1.3 · ⟶ cla:W2.7, con:S4.10, psi:S4.10, tea:I1.13 · ▸ storia
 - **B3.4** Muto, neorealismo, animazione · [1–2] · ⟵ B3.3 · ⟶ cla:W2.7 · ▸ storia
@@ -101,7 +101,7 @@
 - **B4.29** Land art: Smithson, Christo · [2] · ⟵ B2.8 · ▸ storia
 - **B4.30** Arte cinese: Song, letterati, porcellane · [1–2] · ⟵ B1.9 · ▸ storia
 - **B4.31** Arte persiana e mughal · [2] · ⟵ B1.21 · ▸ storia
-- **B4.32** Arte di Oceania · [2] · ⟵ B1.24 · ⇄ geo:B2.10 · ▸ storia
+- **B4.32** Arte di Oceania · [2] · ⟵ B1.24 · ▸ storia
 - **B4.33** Bronzi del Benin · [2] · ⟵ B1.11 · ▸ storia
 
 ## B5 Architettura, cinema, fotografia

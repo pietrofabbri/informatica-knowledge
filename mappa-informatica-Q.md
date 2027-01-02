@@ -79,13 +79,13 @@
 - **Q8.1** L'interazione uomo-macchina: definizione e storia delle interfacce · [2] · ⟵ I7.2
 - **Q8.2** Basi di psicologia cognitiva: percezione, attenzione, memoria, modelli mentali · [2] · ⟵ —
 - **Q8.3** Principi di usabilità ed euristiche di Nielsen · [2] · ⟵ Q8.1, Q8.2
-- **Q8.4** Progettazione centrata sull'utente: personas e scenari · [2–3] · ⟵ Q8.3
+- **Q8.4** Progettazione centrata sull'utente: personas e scenari · [2–3] · ⟵ Q8.3 · ⟶ con:S9.2
 - **Q8.5** Prototipazione: dagli schizzi ai prototipi interattivi (Figma) · [2] · ⟵ Q8.4
 - **Q8.6** Principi di design visivo: gerarchia, allineamento, colore · [1–2] · ⟵ B5.2.1
-- **Q8.7** Accessibilità e progettazione inclusiva · [2] · ⟵ Q8.3, U8.3
+- **Q8.7** Accessibilità e progettazione inclusiva · [2] · ⟵ Q8.3, U8.3 · ⟶ con:V7.1
 - **Q8.8** Interfacce conversazionali e vocali · [3] · ⟵ Q8.3
 - **Q8.9** Leggi dell'interazione: Fitts e Hick · [3] · ⟵ Q8.2, A1.2.5
-- **Q8.10** Design persuasivo e dark pattern · [2] · ⟵ Q8.3 · ⟶ U7.6
+- **Q8.10** Design persuasivo e dark pattern · [2] · ⟵ Q8.3 · ⟶ U7.6, con:S9.3, eti:R1.3
 
 ## Q9 Visualizzazione dei dati
 - **Q9.1** Scegliere il grafico adatto ai dati · [1–2] · ⟵ A7.1.2
@@ -108,22 +108,22 @@
 - **Q11.5** Scansione 3D e nuvole di punti · [4] · ⟵ Q11.2, Q5.3
 
 ## Q12 Calcolo ubiquo, indossabile e interfacce tangibili
-- **Q12.1** Calcolo ubiquo e pervasivo: la visione di Weiser · [2] · ⟵ Q8.1
-- **Q12.2** Dispositivi indossabili · [2–3] · ⟵ Q12.1, R1
+- **Q12.1** Calcolo ubiquo e pervasivo: la visione di Weiser · [2] · ⟵ Q8.1 · ⟶ con:S9.1
+- **Q12.2** Dispositivi indossabili · [2–3] · ⟵ Q12.1, R1 · ⟶ con:S4.12
 - **Q12.3** Interfacce tangibili · [3] · ⟵ Q12.1, R2
-- **Q12.4** Ambienti intelligenti e sensibili al contesto · [3] · ⟵ Q12.1, R10
+- **Q12.4** Ambienti intelligenti e sensibili al contesto · [3] · ⟵ Q12.1, R10 · ⟶ con:S9.8
 - **Q12.5** Tecnologia calma: chiedere poca attenzione · [2–3] · ⟵ Q12.1
 
 ## Q13 Lavoro cooperativo e social computing
 - **Q13.1** Strumenti di collaborazione: documenti condivisi, videoconferenza · [1] · ⟵ —
-- **Q13.2** Comunità online e piattaforme sociali · [2] · ⟵ Q13.1
+- **Q13.2** Comunità online e piattaforme sociali · [2] · ⟵ Q13.1 · ⟶ con:S9.9
 - **Q13.3** Crowdsourcing e scienza partecipata (Wikipedia, Zooniverse) · [2] · ⟵ Q13.2
 - **Q13.4** Tecniche di modifica collaborativa in tempo reale (CRDT) · [4] · ⟵ Q13.1, M3.4
 - **Q13.5** Moderazione dei contenuti · [2–3] · ⟵ Q13.2, U7.7
 
 ## Q14 Creatività computazionale e arte generativa
-- **Q14.1** Creative coding: Processing, p5.js · [1–2] · ⟵ Q1.2, G1.7
-- **Q14.2** Arte generativa: casualità, regole, rumore di Perlin · [2–3] · ⟵ Q14.1, E7.5.2
+- **Q14.1** Creative coding: Processing, p5.js · [1–2] · ⟵ Q1.2, G1.7 · ⟶ mus:J1.8
+- **Q14.2** Arte generativa: casualità, regole, rumore di Perlin · [2–3] · ⟵ Q14.1, E7.5.2 · ⟶ con:S6.9
 - **Q14.3** Arte e musica con l'IA · [3] · ⟵ Q14.2, O6.4
 - **Q14.4** Una macchina può essere creativa? · [3] · ⟵ Q14.3, U2.4
 - **Q14.5** Installazioni interattive e arte digitale · [2–3] · ⟵ Q14.1, R2

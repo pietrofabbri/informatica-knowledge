@@ -26,11 +26,11 @@
 - **C2.4** Norma ISAD(G): sette aree per descrivere · [2–3] · ⟵ C2.2 · ▸ metodo
 - **C2.5** Norma ISAAR(CPF): descrivere persone, famiglie, enti · [3] · ⟵ C2.4 · ▸ metodo
 - **C2.6** Records in Contexts: descrivere una rete di relazioni · [3–4] · ⟵ C2.5 · ⇄ inf:K10.4, inf:K10.3 · ▸ metodo
-- **C2.7** EAD ed EAC: inventari leggibili dalle macchine · [3] · ⟵ C2.4 · ⇄ inf:B11.3 · ▸ metodo
+- **C2.7** EAD ed EAC: inventari leggibili dalle macchine · [3] · ⟵ C2.4 · ▸ metodo
 - **C2.8** Soggetti, luoghi, voci d'autorità · [2–3] · ⟵ C2.4 · ▸ metodo
 - **C2.9** Storia archivistica: passaggi di mano, dispersioni, riordini · [2] · ⟵ C2.1 · ▸ metodo
 - **C2.10** Consultare: richiesta, sala studio, segnatura · [2] · ⟵ C2.3 · ▸ metodo
-- **C2.11** Citare un documento d'archivio · [2] · ⟵ C2.10 · ⇄ cri:E1.4 · ▸ metodo
+- **C2.11** Citare un documento d'archivio · [2] · ⟵ C2.10 · ▸ metodo
 - **C2.12** Leggere scritture antiche: da dove cominciare · [2] · ⟵ C2.10 · ▸ metodo
 - **C2.13** Riconoscere la scrittura a mano con l'IA: Transkribus · [2–3] · ⟵ C2.12 · ≈ inf:S10.5 · ▸ metodo
 
@@ -59,7 +59,7 @@
 - **C4.2** Archivi in Grecia e a Roma: Metroon, Tabularium · [2] · ⟵ C4.1 · ▸ storia
 - **C4.3** Cancellerie medievali · [2] · ⟵ C4.2 · ▸ storia
 - **C4.4** Simancas: l'archivio di uno Stato moderno · [2] · ⟵ C4.3 · ▸ storia
-- **C4.5** Rivoluzione francese: gli archivi diventano dei cittadini · [2] · ⟵ C4.4 · ⇄ sto:C2.9 · ▸ storia
+- **C4.5** Rivoluzione francese: gli archivi diventano dei cittadini · [2] · ⟵ C4.4 · ▸ storia
 - **C4.6** Manuale degli olandesi, 1898 · [2–3] · ⟵ B1.5 · ▸ storia
 - **C4.7** Dagli archivi preunitari al sistema italiano · [2] · ⟵ C4.5 · ▸ storia
 - **C4.8** Guerre, alluvioni, terremoti: archivi feriti e salvati · [2] · ⟵ C4.7 · ▸ storia

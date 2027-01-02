@@ -641,7 +641,8 @@
     "ped:A2.9",
     "ped:F1.14",
     "ped:W1.5",
-    "psi:N2.7"
+    "psi:N2.7",
+    "eti:O1.5"
    ]
   },
   {
@@ -727,7 +728,9 @@
    "tipo": "teoria",
    "prove": "",
    "sostiene": [
-    "ped:P1.12"
+    "ped:P1.12",
+    "eti:E2.2",
+    "eti:E2.5"
    ]
   },
   {
@@ -1356,12 +1359,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "psi:S1.11"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "psi:S1.11"
+   ]
   },
   {
    "id": "A4.16",
@@ -2301,7 +2304,8 @@
     "fil:T1.10",
     "lin:S4.5",
     "psi:Q1.6",
-    "psi:R3.8"
+    "psi:R3.8",
+    "sto:D4.27"
    ]
   },
   {
@@ -2547,7 +2551,9 @@
    ],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "mus:M2.5"
+   ]
   },
   {
    "id": "B4.5",
@@ -2684,9 +2690,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "art:B3.1"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
    "sostiene": [

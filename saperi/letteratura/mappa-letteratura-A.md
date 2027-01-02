@@ -29,7 +29,7 @@
 - **A2.5** Metafora, similitudine, metonimia · [1] · ⟵ A1.2 · ⟶ lin:M4.7 · ▸ metodo
 - **A2.6** Sillabe, accenti, rima: la metrica italiana · [1–2] · ⟵ A2.4 · ⟶ cla:L1.9, tea:C2.4 · ▸ metodo
 - **A2.7** Haiku e poesia breve · [1] · ⟵ A2.4 · ⟶ con:S4.7 · ▸ metodo
-- **A2.8** Poesia a voce: aedi, trovatori, rapper · [1–2] · ⟵ A2.4 · ⟶ lin:T4.4, tea:I1.12 · ▸ metodo
+- **A2.8** Poesia a voce: aedi, trovatori, rapper · [1–2] · ⟵ A2.4 · ⟶ lin:T4.4, tea:I1.12, mus:I2.10 · ▸ metodo
 - **A2.9** Saggio e reportage · [2] · ⟵ A2.1 · ▸ metodo
 - **A2.10** Sonetto · [1–2] · ⟵ A2.6 · ▸ metodo
 - **A2.11** Verso libero · [2] · ⟵ A2.6 · ▸ metodo

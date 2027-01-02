@@ -11,7 +11,7 @@
 - **L1.3** Diteggiatura, postura, gesto · [1–2] · ⟵ A2.5 · ▸ metodo
 - **L1.4** Interpretazione storicamente informata · [2–3] · ⟵ F1.17 · ▸ metodo
 - **L1.5** Ansia da palcoscenico · [1–2] · ⟵ A2.6 · ⇄ psi:S4.1 · ▸ metodo
-- **L1.6** Imparare a memoria un brano · [1–2] · ⟵ A2.5 · ⇄ psi:H4.1 · ▸ metodo
+- **L1.6** Imparare a memoria un brano · [1–2] · ⟵ A2.5 · ▸ metodo
 - **L1.7** Dirigere: gesto e prova · [2] · ⟵ A2.12 · ▸ metodo
 - **L1.8** Arrangiare un brano · [2] · ⟵ A2.9 · ▸ metodo
 - **L1.9** Scrivere una canzone · [1–2] · ⟵ E3.1 · ▸ metodo

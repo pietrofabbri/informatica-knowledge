@@ -9,7 +9,7 @@
 - **L1.1** Immagini di bambino: vaso, seme, competente · [2] · ⟵ C3.13 · ▸ teoria
 - **L1.2** Nido e sistema integrato 0-6 · [2] · ⟵ E2.4 · ▸ descrizione
 - **L1.3** Scuola dell'infanzia: campi di esperienza · [2] · ⟵ E2.4 · ▸ teoria
-- **L1.4** Ambientamento e distacco · [2] · ⟵ L1.2 · ⇄ psi:M2.10 · ▸ teoria
+- **L1.4** Ambientamento e distacco · [2] · ⟵ L1.2 · ▸ teoria
 - **L1.5** Gioco: teorie pedagogiche · [2] · ⟵ D1.2 · ▸ teoria
 - **L1.6** Atelier e linguaggi espressivi · [2] · ⟵ D3.5 · ▸ teoria
 - **L1.7** Documentare: osservare per capire · [2] · ⟵ D3.5 · ▸ teoria

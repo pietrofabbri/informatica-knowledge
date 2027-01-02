@@ -2346,9 +2346,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "fis:B1.4"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
    "sostiene": []
@@ -3286,7 +3284,6 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "rel:B3.11",
     "mat:D1.1"
    ],
    "tipo": "storia",
@@ -4958,9 +4955,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "tea:H1.5"
-   ],
+   "vicini": [],
    "tipo": "storia",
    "prove": "",
    "sostiene": []
@@ -5903,9 +5898,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "let:A2.8"
-   ],
+   "vicini": [],
    "tipo": "storia",
    "prove": "",
    "sostiene": []
@@ -6182,8 +6175,7 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "inf:Q6.6",
-    "inf:Q14.1"
+    "inf:Q6.6"
    ],
    "tipo": "storia",
    "prove": "",
@@ -7791,9 +7783,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "psi:H4.1"
-   ],
+   "vicini": [],
    "tipo": "metodo",
    "prove": "",
    "sostiene": []
@@ -7982,7 +7972,6 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "fis:B1.4",
     "inf:A6.5.1"
    ],
    "tipo": "ricerca",
@@ -8076,9 +8065,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "psi:E3.1"
-   ],
+   "vicini": [],
    "tipo": "ricerca",
    "prove": "",
    "sostiene": []
@@ -8147,9 +8134,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "psi:K1.1"
-   ],
+   "vicini": [],
    "tipo": "ricerca",
    "prove": "",
    "sostiene": []
@@ -8410,10 +8395,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "fil:F3.1",
-    "soc:B4.4"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
    "sostiene": []
@@ -8554,9 +8536,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:U7.4"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
    "sostiene": []
@@ -8723,9 +8703,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "fil:U1.12"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
    "sostiene": []
@@ -8889,7 +8867,6 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "con:D4.5",
     "con:E2.3"
    ],
    "tipo": "teoria",

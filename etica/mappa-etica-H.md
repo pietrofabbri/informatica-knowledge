@@ -16,7 +16,7 @@
 ## H2 Legami
 - **H2.1** Parzialità: amici, famiglia, estranei · [2] · ⟵ D1.6 · ▸ teoria
 - **H2.2** Amicizia · [2] · ⟵ H2.1 · ⇄ fil:V1.8, psi:O3.1 · ▸ teoria
-- **H2.3** Amore e rispetto della libertà dell'altro · [2] · ⟵ H2.2 · ⇄ fil:V1.8, psi:O3.3 · ▸ teoria
+- **H2.3** Amore e rispetto della libertà dell'altro · [2] · ⟵ H2.2 · ⇄ psi:O3.3 · ▸ teoria
 - **H2.4** Che cosa devono i genitori ai figli, e i figli ai genitori · [2] · ⟵ D3.4 · ⇄ dir:C1.5 · ▸ teoria
 - **H2.5** Diritti dei bambini · [2] · ⟵ H2.4 · ▸ teoria
 - **H2.6** Etica del sesso: consenso e rispetto · [2] · ⟵ H2.3 · ⇄ psi:L3.2 · ▸ teoria

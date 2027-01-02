@@ -13,7 +13,7 @@
 - **J1.5** Drum and bass, dubstep, garage · [2] · ⟵ J1.4 · ▸ storia
 - **J1.6** Ambient: Eno · [2] · ⟵ J1.2 · ▸ storia
 - **J1.7** Campionare: arte e diritto · [2] · ⟵ I2.9 · ▸ storia
-- **J1.8** Musica con il computer: Csound, Max, live coding · [2–3] · ⟵ J1.2 · ⇄ inf:Q6.6, inf:Q14.1 · ▸ storia
+- **J1.8** Musica con il computer: Csound, Max, live coding · [2–3] · ⟵ J1.2 · ⇄ inf:Q6.6 · ▸ storia
 - **J1.9** Generare musica con l'IA · [2] · ⟵ J1.8 · ⇄ inf:O6.8 · ▸ storia
 
 ## J2 Registrare e produrre

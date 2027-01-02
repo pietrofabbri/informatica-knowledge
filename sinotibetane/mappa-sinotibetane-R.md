@@ -13,7 +13,7 @@
 - **R1.4** Qì 氣 · [1–2] · ⟵ R1.3 · ⟶ con:J3.4 · ▸ descrizione
 - **R1.5** Yīn yáng 陰陽 · [1–2] · ⟵ R1.4 · ⟶ fil:H2.4 · ≈ con:J1.9 · ▸ descrizione
 - **R1.6** Wúwéi 無為, zìrán 自然 · [2] · ⟵ R1.1 · ≈ con:J1.4 · ⇄ fil:H2.2 · ▸ descrizione
-- **R1.7** Kōng 空, wú 無 · [2] · ⟵ R1.1 · ⟶ con:G2.2 · ⇄ san:N2.10 · ▸ descrizione
+- **R1.7** Kōng 空, wú 無 · [2] · ⟵ R1.1 · ⟶ con:G2.2 · ▸ descrizione
 - **R1.8** Chán 禪: il viaggio di una parola · [1–2] · ⟵ A1.2 · ⟶ con:I1.7 · ≈ san:N2.3 · ▸ descrizione
 - **R1.9** Niàn 念: ricordare, recitare, essere presenti · [2] · ⟵ R1.3 · ⇄ san:N2.2, con:I1.6 · ▸ descrizione
 - **R1.10** Tiān 天, mìng 命 · [2] · ⟵ R1.2 · ▸ descrizione
@@ -23,7 +23,7 @@
 ## R2 Tibetano
 - **R2.1** Lama, rinpoche, tulku · [1–2] · ⟵ A1.7 · ⟶ con:H1.8 · ▸ descrizione
 - **R2.2** Sem, rigpa, yeshe: parole per la mente · [2–3] · ⟵ R2.1 · ⇄ con:H3.7 · ▸ descrizione
-- **R2.3** Gom: abituarsi · [2] · ⟵ R2.1 · ⇄ con:A1.3, san:N2.5 · ▸ descrizione
+- **R2.3** Gom: abituarsi · [2] · ⟵ R2.1 · ⇄ con:A1.3 · ▸ descrizione
 - **R2.4** Nyingje: la parola tradotta con compassione · [2] · ⟵ R2.3 · ⇄ eti:G1.2, con:T5.4 · ▸ descrizione
 - **R2.5** Tongpanyi: vacuità · [2–3] · ⟵ R2.2 · ≈ con:G2.2, san:N2.10 · ▸ descrizione
 - **R2.6** Tendrel: connessione, buon segno · [2–3] · ⟵ R2.1 · ⇄ con:F1.7 · ▸ descrizione

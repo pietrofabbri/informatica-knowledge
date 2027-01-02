@@ -36,7 +36,7 @@
 - **S3.1** C'è una sola logica corretta? · [3–4] · ⟵ N1.4, O3.1
 - **S3.2** Pluralismo di Beall e Restall · [4] · ⟵ S3.1
 - **S3.3** Cambiare logica è cambiare argomento? (Quine) · [4] · ⟵ S3.1
-- **S3.4** Tolleranza di Carnap · [3–4] · ⟵ S3.1
+- **S3.4** Tolleranza di Carnap · [3–4] · ⟵ S3.1 · ⟶ fil:O1.7
 - **S3.5** Scegliere una teoria logica: criteri abduttivi · [4] · ⟵ S3.1, P3.7
 - **S3.6** Principi logici in culture diverse: universali o locali? · [3–4] · ⟵ S3.1
 
@@ -46,7 +46,7 @@
 - **S4.3** Impegno ontologico: esistere è essere valore di una variabile · [3] · ⟵ D1.4
 - **S4.4** Attribuzioni di credenza e contesti opachi · [3–4] · ⟵ S4.1, M1.1
 - **S4.5** Significato come uso; giochi linguistici · [3] · ⟵ A4.4
-- **S4.6** Dire e mostrare: i limiti del linguaggio (Wittgenstein) · [3] · ⟵ C3.4
+- **S4.6** Dire e mostrare: i limiti del linguaggio (Wittgenstein) · [3] · ⟵ C3.4 · ⟶ con:A6.13
 - **S4.7** Proposizioni: che cosa sono · [3–4] · ⟵ A1.2
 - **S4.8** Analitico e sintetico · [3] · ⟵ A3.7
 
@@ -62,7 +62,7 @@
 ## S6 Logica e metafisica
 - **S6.1** Esistenza e quantificatore: l'esistenza è un predicato? · [3] · ⟵ D1.4
 - **S6.2** Identità, mutamento, persistenza · [3] · ⟵ D1.9
-- **S6.3** Determinismo e argomenti fatalisti · [3] · ⟵ M3.2
+- **S6.3** Determinismo e argomenti fatalisti · [3] · ⟵ M3.2 · ⟶ con:T3.5
 - **S6.4** Vuoto, nulla, negazione · [3] · ⟵ A6.2, C1.2
 - **S6.5** Fondazione metafisica: logica del "in virtù di" · [4] · ⟵ A1.6, L3.1
 - **S6.6** Relazioni e interdipendenza: esistono termini senza relazioni? · [3] · ⟵ D1.3

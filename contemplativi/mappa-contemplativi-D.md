@@ -18,7 +18,7 @@
 ## D2 Śivaismi
 - **D2.1** Pāśupata · [4] · ⟵ C1.6 · ▸ tradizione
 - **D2.2** Śaiva Siddhānta · [3–4] · ⟵ D1.1 · ▸ tradizione
-- **D2.3** Śivaismo del Kashmir: panoramica · [3] · ⟵ D1.1 · ▸ tradizione
+- **D2.3** Śivaismo del Kashmir: panoramica · [3] · ⟵ D1.1 · ⟶ fil:G2.4 · ▸ tradizione
 - **D2.4** Riconoscimento (Pratyabhijñā): Utpaladeva e Abhinavagupta · [4] · ⟵ D2.3 · ▸ tradizione
 - **D2.5** Spanda: la vibrazione della coscienza · [4] · ⟵ D2.3 · ▸ tradizione
 - **D2.6** Trika e Krama · [4] · ⟵ D2.3 · ▸ tradizione
@@ -41,7 +41,7 @@
 - **D4.2** Śrīvaiṣṇava · [3–4] · ⟵ D4.1, C4.5 · ▸ tradizione
 - **D4.3** Bhāgavatapurāṇa e nove forme di bhakti · [2–3] · ⟵ C3.4 · ▸ tradizione
 - **D4.4** Caitanya e il vaiṣṇavismo gauḍīya · [3] · ⟵ D4.3 · ▸ tradizione
-- **D4.5** Japa e kīrtana del nome · [1–2] · ⟵ B5.1 · ▸ tradizione
+- **D4.5** Japa e kīrtana del nome · [1–2] · ⟵ B5.1 · ⟶ mus:M3.10 · ▸ tradizione
 - **D4.6** Rasa e amore divino · [3–4] · ⟵ D4.4 · ▸ tradizione
 - **D4.7** Vallabha e la via della grazia · [4] · ⟵ D4.3 · ▸ tradizione
 - **D4.8** ISKCON · [2–3] · ⟵ D4.5 · ▸ tradizione

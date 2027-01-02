@@ -14,7 +14,7 @@
 - **V1.5** Come si valuta una psicoterapia · [3] · ⟵ B2.15 · ▸ teoria
 - **V1.6** Trattamenti con prove di efficacia · [3] · ⟵ V1.5 · ▸ teoria
 - **V1.7** Effetti negativi delle terapie · [3] · ⟵ V1.6 · ⇄ con:V1.3, con:V1.1, con:V1.2, con:T7.7, con:F4.4 · ▸ teoria
-- **V1.8** Terapie senza prove: riconoscerle · [2] · ⟵ V1.1 · ⇄ log:B2.2 · ▸ teoria
+- **V1.8** Terapie senza prove: riconoscerle · [2] · ⟵ V1.1 · ▸ teoria
 - **V1.9** Quando e come chiedere aiuto · [1] · ⟵ A1.3 · ⟶ con:U4.8 · ⇄ con:V1.6 · ▸ teoria
 - **V1.10** Farmaci e psicoterapia · [3] · ⟵ V1.6, D5.6 · ▸ teoria
 - **V1.11** Terapia in rete e a distanza · [3] · ⟵ V1.6 · ▸ teoria · ⚖ replicata
@@ -26,9 +26,9 @@
 - **V2.1** Esposizione · [2–3] · ⟵ G1.3, V1.1 · ▸ pratica · ⚖ replicata
 - **V2.2** Attivazione comportamentale · [3] · ⟵ G1.5, V1.1 · ▸ pratica
 - **V2.3** Terapia cognitiva di Beck · [2–3] · ⟵ V1.1, I3.2 · ≈ log:U4.5 · ▸ pratica
-- **V2.4** Terapia razionale-emotiva di Ellis · [2–3] · ⟵ V1.1 · ⇄ con:M2.8 · ▸ pratica
+- **V2.4** Terapia razionale-emotiva di Ellis · [2–3] · ⟵ V1.1 · ⟶ con:M2.8 · ▸ pratica
 - **V2.5** Distorsioni cognitive · [2] · ⟵ I3.2 · ≈ log:U4.5 · ▸ pratica
-- **V2.6** Terapia dialettico-comportamentale · [3] · ⟵ V2.3 · ⇄ con:S1.6 · ▸ pratica
+- **V2.6** Terapia dialettico-comportamentale · [3] · ⟵ V2.3 · ⟶ con:S1.6 · ▸ pratica
 - **V2.7** ACT: accettazione e impegno · [3] · ⟵ V2.3, K3.4 · ≈ con:S1.6 · ▸ pratica
 - **V2.8** MBCT · [3] · ⟵ V2.3 · ≈ con:S1.3 · ⇄ con:S1.5 · ▸ pratica
 - **V2.9** Schema therapy · [3–4] · ⟵ V2.3 · ▸ pratica
@@ -60,7 +60,7 @@
 - **V4.8** Terapia interpersonale · [3] · ⟵ V1.6 · ▸ pratica
 - **V4.9** Terapie narrative e costruttiviste · [3–4] · ⟵ J4.10, V1.1 · ▸ pratica
 - **V4.10** Terapie corporee e bioenergetica: prove disponibili · [3–4] · ⟵ V4.2 · ⇄ con:L5.6, con:L5.4 · ▸ pratica · ⚖ discussa
-- **V4.11** Arteterapia, musicoterapia, danza · [2–3] · ⟵ V1.1 · ⇄ con:L4.8 · ▸ pratica
+- **V4.11** Arteterapia, musicoterapia, danza · [2–3] · ⟵ V1.1 · ⟶ con:L4.8 · ▸ pratica
 - **V4.12** Naikan e Morita · [3] · ⟵ V1.1 · ≈ con:I2.11, con:K2.5 · ▸ pratica
 - **V4.13** Psicosintesi · [3–4] · ⟵ V1.1 · ≈ con:S2.4 · ▸ pratica
 - **V4.14** Integrazione tra approcci · [4] · ⟵ V1.4 · ▸ pratica

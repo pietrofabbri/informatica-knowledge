@@ -39,7 +39,7 @@
 - **I2.13** Conflitti di interesse e finanziatori · [2] · ⟵ I2.1 · ⇄ med:B2.11 · ▸ descrizione
 - **I2.14** Crisi della replicabilità · [2–3] · ⟵ I2.12 · ≈ psi:B4.1, con:U1.6 · ⇄ lin:C3.9 · ▸ descrizione
 - **I2.15** Preregistrare, condividere dati e codice · [2–3] · ⟵ I2.14 · ⇄ psi:B4.5 · ▸ descrizione
-- **I2.16** Dati FAIR · [3] · ⟵ I2.15 · ⇄ inf:L10.1 · ▸ descrizione
+- **I2.16** Dati FAIR · [3] · ⟵ I2.15 · ▸ descrizione
 - **I2.17** Scienza aperta e cittadini · [2] · ⟵ I2.5 · ≈ inf:Q13.3 · ▸ descrizione
 - **I2.18** Scienza in quali lingue, da quali paesi? · [2–3] · ⟵ I2.1 · ▸ descrizione
 - **I2.19** Pirateria accademica: Sci-Hub, un dibattito · [2–3] · ⟵ I2.5 · ▸ descrizione

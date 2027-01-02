@@ -24,7 +24,7 @@
 - **R2.3** Istruzione basata su prove: argomenti pro e contro · [3] · ⟵ R2.1 · ⇄ psi:R1.14 · ▸ ricerca
 - **R2.4** Cartwright: ha funzionato là, funzionerà qui? · [3] · ⟵ R2.3 · ▸ ricerca
 - **R2.5** Centri che riassumono le prove: EEF, What Works Clearinghouse, Campbell · [3] · ⟵ R2.3 · ▸ ricerca
-- **R2.6** Replicare in educazione: quante volte si fa · [3] · ⟵ R2.3 · ⇄ psi:B4.1 · ▸ ricerca
+- **R2.6** Replicare in educazione: quante volte si fa · [3] · ⟵ R2.3 · ▸ ricerca
 - **R2.7** Come nasce una moda pedagogica · [3] · ⟵ R2.3 · ▸ ricerca
 - **R2.8** Piramide dell'apprendimento: numeri inventati · [2] · ⟵ G2.10 · ▸ ricerca
 - **R2.9** Dalla ricerca alla classe: perché è un passaggio difficile · [3] · ⟵ R2.3 · ▸ ricerca

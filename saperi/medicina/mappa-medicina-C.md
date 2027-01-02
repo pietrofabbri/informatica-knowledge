@@ -9,8 +9,8 @@
 - **C1.1** Infezioni e contagio · [1] · ⟵ B3.2 · ⟶ cla:S2.10, cla:T4.3, inf:S14.4 · ▸ clinica
 - **C1.2** Mani, acqua, aria: prevenire il contagio · [1] · ⟵ C1.1 · ▸ clinica
 - **C1.3** Antibiotici e batteri resistenti · [1–2] · ⟵ C1.1, bio:B1.4 · ▸ clinica
-- **C1.4** Vaccini · [2] · ⟵ C1.1, A2.4 · ⟶ psi:T1.10 · ▸ clinica
-- **C1.5** Proteggere anche chi non può vaccinarsi · [2] · ⟵ C1.4, C1.6, C1.2 · ⟶ psi:T1.10 · ▸ clinica
+- **C1.4** Vaccini · [2] · ⟵ C1.1, A2.4 · ⟶ psi:T1.10, eti:L3.7 · ▸ clinica
+- **C1.5** Proteggere anche chi non può vaccinarsi · [2] · ⟵ C1.4, C1.6, C1.2 · ⟶ psi:T1.10, eti:L3.7 · ▸ clinica
 - **C1.6** Epidemiologia: contare la malattia in una popolazione · [2] · ⟵ C1.1, mat:C2.5, mat:C3.3, B2.4 · ⟶ con:V1.3, inf:S7.6, psi:U1.11 · ▸ clinica
 - **C1.7** Epidemie nella storia: peste, colera, influenza, Covid-19 · [1–2] · ⟵ C1.1, sto:B4.9 · ⟶ cla:T4.3 · ▸ clinica
 - **C1.8** Come fanno ammalare batteri, virus, funghi, parassiti · [1] · ⟵ C1.1 · ▸ clinica
@@ -78,7 +78,7 @@
 - **C4.14** Herpes e mononucleosi · [1–2] · ⟵ C1.8 · ▸ descrizione
 - **C4.15** Vermi, scabbia, pidocchi · [1] · ⟵ C1.8 · ▸ descrizione
 - **C4.16** Infezioni prese in ospedale · [2] · ⟵ C1.3 · ▸ descrizione
-- **C4.17** Ittero, colera, malaria nella Ferrara delle paludi · [2] · ⟵ C1.12 · ⇄ geo:B2.12 · ▸ descrizione
+- **C4.17** Ittero, colera, malaria nella Ferrara delle paludi · [2] · ⟵ C1.12 · ▸ descrizione
 - **C4.18** Micosi: piede d'atleta, candida · [1] · ⟵ C1.8 · ▸ descrizione
 - **C4.19** Bronchiolite e virus respiratori dei bambini · [1–2] · ⟵ C1.9 · ▸ descrizione
 

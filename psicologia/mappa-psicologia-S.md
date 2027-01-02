@@ -13,7 +13,7 @@
 - **S1.4** Valutazione delle prestazioni · [3] · ⟵ S1.1 · ▸ ricerca
 - **S1.5** Soddisfazione e impegno · [2] · ⟵ L3.8 · ▸ ricerca
 - **S1.6** Progettare il lavoro: richieste e risorse · [3] · ⟵ S1.1 · ▸ ricerca
-- **S1.7** Stress lavoro-correlato · [2] · ⟵ T2.1 · ⇄ con:W8.8, con:V6.5 · ▸ ricerca
+- **S1.7** Stress lavoro-correlato · [2] · ⟵ T2.1 · ⟶ con:W8.8 · ⇄ con:V6.5 · ▸ ricerca
 - **S1.8** Burnout · [2] · ⟵ S1.7 · ⟶ con:U10.7 · ▸ ricerca
 - **S1.9** Gruppi di lavoro e sicurezza psicologica · [2] · ⟵ P3.13 · ▸ ricerca
 - **S1.10** Leadership nelle organizzazioni · [2] · ⟵ P3.10 · ▸ ricerca
@@ -41,12 +41,12 @@
 - **S3.2** Errore umano: modelli · [2–3] · ⟵ S3.1 · ▸ ricerca
 - **S3.3** Aviazione, sanità, imparare dagli errori · [2–3] · ⟵ S3.2 · ▸ ricerca
 - **S3.4** Usabilità · [2] · ⟵ S3.1 · ⇄ inf:Q8.3 · ▸ ricerca
-- **S3.5** Fidarsi delle macchine · [2–3] · ⟵ S3.1 · ⇄ inf:O7.6, log:Q6.10 · ▸ ricerca
+- **S3.5** Fidarsi delle macchine · [2–3] · ⟵ S3.1 · ⟶ inf:O7.6 · ⇄ log:Q6.10 · ▸ ricerca
 - **S3.6** Guidare e distrarsi · [1] · ⟵ F1.6 · ▸ ricerca
-- **S3.7** Interfacce che rispettano l'attenzione · [2–3] · ⟵ S3.4 · ⇄ con:S9.1, con:S9.2 · ▸ ricerca
+- **S3.7** Interfacce che rispettano l'attenzione · [2–3] · ⟵ S3.4 · ⟶ con:S9.2 · ⇄ con:S9.1 · ▸ ricerca
 - **S3.8** Psicologia e sicurezza informatica · [2] · ⟵ P2.4 · ▸ ricerca
 - **S3.9** Robot sociali · [3] · ⟵ S3.5 · ≈ inf:R8.2 · ▸ ricerca
-- **S3.10** Antropomorfismo: vedere menti nelle cose · [2] · ⟵ I6.2 · ⇄ inf:O13.3 · ▸ ricerca
+- **S3.10** Antropomorfismo: vedere menti nelle cose · [2] · ⟵ I6.2 · ⟶ inf:O13.3 · ▸ ricerca
 - **S3.11** Usare modelli linguistici come soggetti o come misure · [4] · ⟵ C3.10 · ⇄ log:Q6.4, log:Q6.5 · ▸ ricerca · ⚖ discussa
 - **S3.12** Gamification · [2] · ⟵ L1.6 · ⇄ inf:Q8.10 · ▸ ricerca
 
@@ -59,7 +59,7 @@
 - **S4.6** Psicologia della musica · [2] · ⟵ E3.2 · ⟶ con:U9.4 · ▸ ricerca
 - **S4.7** "Effetto Mozart" · [1] · ⟵ A1.6 · ▸ ricerca · ⚖ smentita in parte
 - **S4.8** Studiare musica rende più intelligenti? · [2] · ⟵ S4.6 · ⇄ con:L7.7 · ▸ ricerca · ⚖ ridimensionata
-- **S4.9** Danza e movimento espressivo · [2] · ⟵ E5.3 · ⇄ con:L7.8, con:L4.8 · ▸ ricerca
+- **S4.9** Danza e movimento espressivo · [2] · ⟵ E5.3 · ⟶ con:L4.8, tea:H3.6 · ⇄ con:L7.8 · ▸ ricerca
 - **S4.10** Cinema, letteratura, immedesimazione · [2] · ⟵ P1.11 · ▸ ricerca · ⚖ discussa
 - **S4.11** Psicologia del viaggio e del turismo · [2] · ⟵ Q4.1 · ▸ ricerca
 - **S4.12** Tempo libero e ricreazione · [1–2] · ⟵ K4.9 · ⇄ con:S4.16 · ▸ ricerca

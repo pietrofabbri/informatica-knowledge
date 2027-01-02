@@ -43,17 +43,17 @@
 - **V4.6** Libertà religiosa e minoranze · [2–3] · ⟵ V4.5 · ▸ ricerca
 - **V4.7** Turismo spirituale · [2–3] · ⟵ V4.1 · ▸ ricerca
 - **V4.8** Contemplazione e politica: ritiro o resistenza? · [3] · ⟵ V4.1 · ▸ ricerca
-- **V4.9** Dati personali e app di meditazione · [2] · ⟵ S1.7 · ⇄ inf:U4.1, inf:U7.2 · ▸ ricerca
+- **V4.9** Dati personali e app di meditazione · [2] · ⟵ S1.7 · ▸ ricerca
 - **V4.10** Meditazione e yoga in carcere · [3] · ⟵ V4.4 · ▸ ricerca
 - **V4.11** Chi medita? Diffusione e dati demografici · [2–3] · ⟵ V4.1 · ▸ ricerca
 
 ## V5 Professioni, norme, istituzioni
 - **V5.1** Formazione di chi insegna meditazione: standard e lacune · [2–3] · ⟵ A1.6 · ▸ metodo
 - **V5.2** Supervisione e aggiornamento · [3] · ⟵ V5.1 · ▸ metodo
-- **V5.3** Titoli, certificati, attestati: che cosa garantiscono · [2] · ⟵ V5.1 · ⇄ log:B2.2 · ▸ metodo
+- **V5.3** Titoli, certificati, attestati: che cosa garantiscono · [2] · ⟵ V5.1 · ▸ metodo
 - **V5.4** Professioni sanitarie e insegnamento di pratiche: i confini · [2–3] · ⟵ V5.1, U4.8 · ▸ metodo
 - **V5.5** Assicurazione e responsabilità · [3] · ⟵ V5.1 · ▸ metodo
-- **V5.6** Pubblicità onesta di corsi e ritiri · [2] · ⟵ V5.3 · ⇄ log:B7.2 · ▸ metodo
+- **V5.6** Pubblicità onesta di corsi e ritiri · [2] · ⟵ V5.3 · ▸ metodo
 - **V5.7** Consenso informato per una pratica · [2–3] · ⟵ V1.8 · ▸ metodo
 - **V5.8** Insegnare in un'associazione, in palestra, a scuola · [2] · ⟵ V5.1 · ▸ metodo
 
@@ -61,13 +61,13 @@
 - **V6.1** Studiare esperienze intime senza invaderle · [3] · ⟵ U1.1 · ⇄ inf:U3.8 · ▸ dottrina
 - **V6.2** Restituire i risultati a chi ha partecipato · [3] · ⟵ V6.1, U8.9 · ▸ dottrina
 - **V6.3** Brevettare o registrare pratiche tradizionali · [3] · ⟵ V4.3 · ⇄ inf:U4.4 · ▸ dottrina
-- **V6.4** Dati su respiro, sonno, umore: a chi servono · [2–3] · ⟵ V4.9 · ⇄ inf:S7.5 · ▸ dottrina
+- **V6.4** Dati su respiro, sonno, umore: a chi servono · [2–3] · ⟵ V4.9 · ▸ dottrina
 - **V6.5** Pratiche come strumenti di produttività o di controllo · [2–3] · ⟵ V4.1 · ▸ dottrina
 - **V6.6** Potenziare la mente: chi decide che cosa è meglio · [3–4] · ⟵ V6.5 · ▸ dottrina
-- **V6.7** Coscienza artificiale e contemplazione: domande premature? · [3–4] · ⟵ T6.1 · ⇄ inf:U2.4 · ▸ dottrina
+- **V6.7** Coscienza artificiale e contemplazione: domande premature? · [3–4] · ⟵ T6.1 · ▸ dottrina
 
 ## V7 Corpi, differenze, accessibilità
-- **V7.1** Pratiche accessibili: movimento, vista, udito · [2] · ⟵ B10.9 · ⇄ inf:Q8.7 · ▸ metodo
+- **V7.1** Pratiche accessibili: movimento, vista, udito · [2] · ⟵ B10.9 · ▸ metodo
 - **V7.2** Neurodivergenza e istruzioni flessibili · [2–3] · ⟵ V7.1 · ▸ metodo
 - **V7.3** Linguaggio inclusivo nelle istruzioni · [2] · ⟵ B10.4 · ▸ metodo
 - **V7.4** Genere: chi insegna, chi pratica, chi è citato · [2–3] · ⟵ V4.11 · ▸ metodo
@@ -82,9 +82,9 @@
 - **V8.3** Attenzione come bene comune · [2–3] · ⟵ V8.1 · ▸ ricerca
 - **V8.4** Diritto alla disconnessione · [2] · ⟵ V8.1 · ▸ ricerca
 - **V8.5** Come si diffonde una pratica: mode, reti, istituzioni · [3] · ⟵ V4.1 · ⇄ inf:S14.3 · ▸ ricerca
-- **V8.6** Mezzi di comunicazione e immagine della meditazione · [2] · ⟵ V4.1 · ⇄ log:B7.3 · ▸ ricerca
+- **V8.6** Mezzi di comunicazione e immagine della meditazione · [2] · ⟵ V4.1 · ▸ ricerca
 - **V8.7** Benessere individuale e cause sociali del disagio · [2–3] · ⟵ V4.1 · ▸ ricerca
-- **V8.8** Contemplazione, democrazia, disaccordo · [3] · ⟵ V8.3 · ⇄ log:B5.7 · ▸ ricerca
+- **V8.8** Contemplazione, democrazia, disaccordo · [3] · ⟵ V8.3 · ▸ ricerca
 
 ## V9 Grandi domande
 - **V9.1** Morte: pensarci senza evitarla · [2–3] · ⟵ B3.7 · ▸ dottrina

@@ -951,9 +951,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "chi:B1.9"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
    "sostiene": []
@@ -1367,9 +1365,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:U1.4"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
    "sostiene": []
@@ -1461,10 +1457,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "fis:D1.2",
-    "mat:A1.10"
-   ],
+   "vicini": [],
    "tipo": "storia",
    "prove": "",
    "sostiene": []
@@ -1901,9 +1894,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:C4.1"
-   ],
+   "vicini": [],
    "tipo": "storia",
    "prove": "",
    "sostiene": []
@@ -1952,8 +1943,7 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "inf:R5.4",
-    "inf:R1.1"
+    "inf:R5.4"
    ],
    "tipo": "storia",
    "prove": "",
@@ -2074,7 +2064,6 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "inf:U8.3",
     "ped:N1.16"
    ],
    "tipo": "storia",
@@ -4619,12 +4608,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "mat:B3.8"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "mat:B3.8"
+   ]
   },
   {
    "id": "C5.4",

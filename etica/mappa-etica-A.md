@@ -13,12 +13,12 @@
 - **A1.5** Domande morali e domande di gusto · [1] · ⟵ A1.1 · ▸ teoria
 
 ## A2 Etica e altre regole
-- **A2.1** Etica e diritto: legale non vuol dire giusto · [1] · ⟵ A1.1 · ⇄ fil:T2.1 · ▸ teoria
-- **A2.2** Etica e costume: buone maniere, usanze, tabù · [1] · ⟵ A1.1 · ⇄ ant:A1.5 · ▸ teoria
+- **A2.1** Etica e diritto: legale non vuol dire giusto · [1] · ⟵ A1.1 · ⟶ fil:T2.1 · ▸ teoria
+- **A2.2** Etica e costume: buone maniere, usanze, tabù · [1] · ⟵ A1.1 · ⟶ ant:A1.5 · ▸ teoria
 - **A2.3** Etica e religione: serve Dio per essere buoni? · [1–2] · ⟵ A1.1 · ▸ teoria
 - **A2.4** Il dilemma di Eutifrone: bene perché voluto o voluto perché bene? · [2] · ⟵ A2.3 · ⇄ cla:N5.2 · ▸ teoria
 - **A2.5** Etica e interesse: conviene essere onesti? · [1–2] · ⟵ A1.1 · ▸ teoria
-- **A2.6** Etica professionale e codici deontologici · [1–2] · ⟵ A2.1 · ⇄ psi:W1.5, abi:H2.4 · ▸ teoria
+- **A2.6** Etica professionale e codici deontologici · [1–2] · ⟵ A2.1 · ⟶ psi:W1.5, abi:H2.4 · ▸ teoria
 
 ## A3 Le parole della morale
 - **A3.1** Bene, giusto, dovere: tre parole, tre domande · [1–2] · ⟵ A1.1 · ▸ teoria
@@ -32,9 +32,9 @@
 
 ## A4 Ragionare di etica
 - **A4.1** Dare ragioni invece che opinioni · [1] · ⟵ A1.5 · ⇄ cri:A1.1 · ▸ metodo
-- **A4.2** La regola d'oro e i suoi limiti · [1] · ⟵ A4.1 · ⇄ ped:V2.1 · ▸ metodo
+- **A4.2** La regola d'oro e i suoi limiti · [1] · ⟵ A4.1 · ⟶ ped:V2.1 · ▸ metodo
 - **A4.3** Coerenza: casi simili, giudizi simili · [1–2] · ⟵ A4.1 · ▸ metodo
-- **A4.4** Esperimenti mentali morali · [1–2] · ⟵ A4.1 · ⇄ fil:A2.7 · ▸ metodo
+- **A4.4** Esperimenti mentali morali · [1–2] · ⟵ A4.1 · ▸ metodo
 - **A4.5** Equilibrio riflessivo: aggiustare principi e giudizi · [2–3] · ⟵ A4.3 · ⇄ fil:F3.8 · ▸ metodo
 - **A4.6** Fatti che servono prima di giudicare · [1–2] · ⟵ A4.1 · ⇄ cri:A1.1 · ▸ metodo
 - **A4.7** Decidere quando non si sa quale teoria sia giusta · [3] · ⟵ A4.5 · ▸ metodo

@@ -73,7 +73,7 @@
 - **A4.11** Seno: anatomia e controlli · [1–2] · ⟵ A1.19 · ⇄ med:C2.5 · ▸ descrizione
 - **A4.12** Pancreas e insulina · [1–2] · ⟵ A2.2 · ▸ descrizione
 - **A4.13** Surreni e risposta allo stress · [2] · ⟵ A2.2 · ⇄ psi:T2.1 · ▸ descrizione
-- **A4.14** Ipofisi e ipotalamo · [2] · ⟵ A2.2 · ⇄ psi:D5.2 · ▸ descrizione
+- **A4.14** Ipofisi e ipotalamo · [2] · ⟵ A2.2 · ⟶ psi:D5.2 · ▸ descrizione
 - **A4.15** Midollo osseo e produzione del sangue · [2] · ⟵ A1.12 · ▸ descrizione
 - **A4.16** Gruppi sanguigni · [1–2] · ⟵ A1.12 · ▸ descrizione
 - **A4.17** Fasce e tessuto connettivo: che cosa si sa · [2] · ⟵ A1.5 · ▸ descrizione

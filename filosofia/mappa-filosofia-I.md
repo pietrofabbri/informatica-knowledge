@@ -8,7 +8,7 @@
 
 ## I1 Filosofia nel mondo islamico
 - **I1.1** La traduzione dei Greci: Baghdad · [2] · ⟵ B3.4 · ⇄ log:V5.1 · ▸ tradizione
-- **I1.2** Kalām: teologia che argomenta · [2–3] · ⟵ I1.1 · ⇄ log:V5.4 · ▸ tradizione
+- **I1.2** Kalām: teologia che argomenta · [2–3] · ⟵ I1.1 · ⟶ log:V5.4 · ▸ tradizione
 - **I1.3** Al-Kindī e al-Fārābī · [2–3] · ⟵ I1.1 · ▸ tradizione
 - **I1.4** Avicenna: essenza, esistenza, l'uomo sospeso · [2–3] · ⟵ I1.3 · ⇄ log:V5.2 · ▸ tradizione
 - **I1.5** Al-Ghazālī: dubbio, cause, limiti della ragione · [2–3] · ⟵ I1.4 · ≈ con:Q2.8, log:V5.6 · ▸ tradizione
@@ -19,7 +19,7 @@
 - **I1.10** Mullā Ṣadrā: l'esistenza prima di tutto · [4] · ⟵ I1.8 · ≈ con:Q6.2 · ⇄ con:Q6.1 · ▸ tradizione
 - **I1.11** Ibn Khaldūn: spiegare la storia · [2] · ⟵ I1.6 · ▸ tradizione
 - **I1.12** "Io sono il Vero": pensare l'annullamento di sé · [3] · ⟵ I1.5 · ≈ con:Q2.4 · ⇄ con:Q2.5 · ▸ tradizione
-- **I1.13** Pensiero islamico moderno · [2–3] · ⟵ I1.6 · ▸ tradizione
+- **I1.13** Pensiero islamico moderno · [2–3] · ⟵ I1.6 · ⟶ rel:B4.24 · ▸ tradizione
 
 ## I2 Filosofia ebraica
 - **I2.1** Interpretare la Legge: argomenti e regole · [2] · ⟵ A2.6 · ≈ log:V6.1 · ⇄ con:N1.3 · ▸ tradizione

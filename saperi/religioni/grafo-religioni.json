@@ -518,8 +518,7 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "ant:B2.5",
-    "cla:U1.1"
+    "ant:B2.5"
    ],
    "tipo": "tradizione",
    "prove": "",
@@ -730,7 +729,9 @@
    "vicini": [],
    "tipo": "tradizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "cri:L1.17"
+   ]
   },
   {
    "id": "A2.11",
@@ -1013,13 +1014,13 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:P1.6",
-    "con:O3.3"
-   ],
+   "vicini": [],
    "tipo": "tradizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:O3.3",
+    "con:P1.6"
+   ]
   },
   {
    "id": "B1.1",
@@ -1046,7 +1047,8 @@
     "cla:T3.6",
     "con:N1.1",
     "con:N1.2",
-    "fil:I2.1"
+    "fil:I2.1",
+    "eti:K2.1"
    ]
   },
   {
@@ -1183,7 +1185,8 @@
     "cla:T3.7",
     "con:O1.1",
     "con:P1.4",
-    "fil:C1.1"
+    "fil:C1.1",
+    "eti:K2.2"
    ]
   },
   {
@@ -1343,7 +1346,8 @@
     "con:Q1.2",
     "con:Q6.1",
     "cri:L1.7",
-    "fil:I1.2"
+    "fil:I1.2",
+    "eti:K2.3"
    ]
   },
   {
@@ -2322,7 +2326,9 @@
    "vicini": [],
    "tipo": "tradizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "mus:F1.2"
+   ]
   },
   {
    "id": "B3.12",
@@ -2667,12 +2673,13 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "con:P5.11",
     "fil:U2.13"
    ],
    "tipo": "tradizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:P5.11"
+   ]
   },
   {
    "id": "B4.13",
@@ -2949,9 +2956,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "fil:I1.13"
-   ],
+   "vicini": [],
    "tipo": "tradizione",
    "prove": "",
    "sostiene": []
@@ -3526,12 +3531,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:S3.8"
-   ],
+   "vicini": [],
    "tipo": "tradizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:S3.8"
+   ]
   },
   {
    "id": "B5.25",

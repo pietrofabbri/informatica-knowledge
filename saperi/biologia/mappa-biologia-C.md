@@ -10,7 +10,7 @@
 - **C1.2** Ecosistemi e reti alimentari · [1] · ⟵ A1.3 · ⟶ con:S7.9, eti:N2.1, lin:O1.4 · ▸ teoria
 - **C1.3** Cicli dell'acqua e del carbonio · [2] · ⟵ C1.2, C1.1 · ▸ teoria
 - **C1.4** Popolazioni: crescita e limiti · [2] · ⟵ C1.2, mat:C3.3 · ⟶ inf:S14.4 · ▸ teoria
-- **C1.5** Biodiversità ed estinzioni · [1–2] · ⟵ C1.2, geo:A1.7 · ⟶ con:S7.8, eti:N2.2, lin:O1.4 · ▸ teoria
+- **C1.5** Biodiversità ed estinzioni · [1–2] · ⟵ C1.2, geo:A1.7 · ⟶ con:S7.8, eti:N2.2, lin:O1.4, eti:N2.3 · ▸ teoria
 - **C1.6** Proteggere specie e luoghi · [1–2] · ⟵ C1.5 · ⟶ con:S7.8 · ▸ teoria
 - **C1.7** Nicchia, competizione, simbiosi · [2] · ⟵ C1.2 · ▸ teoria
 - **C1.8** Successione: come ricresce un bosco · [1–2] · ⟵ C1.2 · ▸ teoria
@@ -47,7 +47,7 @@
 - **C3.11** Specie chiave e cascate trofiche: i lupi di Yellowstone · [2] · ⟵ C1.2 · ▸ descrizione
 - **C3.12** Rewilding e restauro · [2] · ⟵ C1.6 · ▸ descrizione
 - **C3.13** Aree protette e corridoi · [1–2] · ⟵ C1.6 · ⇄ psi:Q4.1 · ▸ descrizione
-- **C3.14** Servizi ecosistemici: contare la natura? · [2] · ⟵ C1.5 · ⇄ eco:A2.4 · ▸ descrizione
+- **C3.14** Servizi ecosistemici: contare la natura? · [2] · ⟵ C1.5 · ▸ descrizione
 - **C3.15** Flusso di energia e piramidi · [2] · ⟵ C1.1 · ▸ descrizione
 - **C3.16** Censire: transetti, trappole, DNA ambientale · [2] · ⟵ C1.4 · ▸ descrizione
 - **C3.17** Citizen science naturalistica · [2] · ⟵ C3.16 · ▸ descrizione

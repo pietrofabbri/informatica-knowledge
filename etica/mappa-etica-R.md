@@ -7,8 +7,8 @@
 
 ## R1 Tecnologia e valori
 - **R1.1** La tecnica è neutrale? · [1–2] · ⟵ A1.4 · ≈ fil:S1.1, inf:U3.1 · ▸ teoria
-- **R1.2** Progettare con valori: privacy, accessibilità, sicurezza · [2] · ⟵ R1.1 · ⇄ inf:K11.6, inf:Q8.7 · ▸ teoria
-- **R1.3** Piattaforme, attenzione, dipendenza · [2] · ⟵ H1.6 · ⇄ inf:Q8.10, inf:U7.6 · ▸ teoria
+- **R1.2** Progettare con valori: privacy, accessibilità, sicurezza · [2] · ⟵ R1.1 · ⟶ inf:K11.6 · ⇄ inf:Q8.7 · ▸ teoria
+- **R1.3** Piattaforme, attenzione, dipendenza · [2] · ⟵ H1.6 · ▸ teoria
 - **R1.4** Sorveglianza: sicurezza contro libertà? · [2] · ⟵ O2.4 · ⇄ inf:U3.5 · ▸ teoria
 
 ## R2 Intelligenza artificiale
@@ -22,7 +22,7 @@
 - **R2.8** Lavoro, arte e saperi usati per addestrare · [2] · ⟵ R2.1 · ⇄ inf:O10.5 · ▸ teoria
 
 ## R3 Informazione
-- **R3.1** Etica della conoscenza: è sbagliato credere senza prove? · [2] · ⟵ A4.6 · ⇄ cri:A1.1 · ▸ teoria
+- **R3.1** Etica della conoscenza: è sbagliato credere senza prove? · [2] · ⟵ A4.6 · ▸ teoria
 - **R3.2** Condividere senza verificare · [2] · ⟵ R3.1 · ⇄ cri:G1.11, cri:F1.1 · ▸ teoria
 - **R3.3** Riconoscimento facciale e città osservate · [2] · ⟵ R1.4 · ≈ inf:Q5.6 · ▸ teoria
-- **R3.4** Eredità digitale e voce dei morti · [2] · ⟵ R3.1 · ⇄ inf:U4.16, psi:K2.13 · ▸ teoria
+- **R3.4** Eredità digitale e voce dei morti · [2] · ⟵ R3.1 · ⇄ inf:U4.16 · ▸ teoria

@@ -6,18 +6,18 @@
 ---
 
 ## B1 Tradizioni abramitiche
-- **B1.1** Ebraismo: patto, Torah, sinagoga · [1] · ⟵ A1.1 · ⟶ cla:T3.6, con:N1.1, con:N1.2, fil:I2.1 · ▸ tradizione
+- **B1.1** Ebraismo: patto, Torah, sinagoga · [1] · ⟵ A1.1 · ⟶ cla:T3.6, con:N1.1, con:N1.2, fil:I2.1, eti:K2.1 · ▸ tradizione
 - **B1.2** Shabbat e feste ebraiche · [1] · ⟵ B1.1, A1.7 · ⟶ con:N1.2 · ▸ tradizione
 - **B1.3** Diaspore: ashkenaziti, sefarditi e altri · [1–2] · ⟵ B1.1 · ⟶ cla:T3.6 · ▸ tradizione
 - **B1.4** Mishnah e Talmud: discutere come forma di studio · [2] · ⟵ B1.1 · ⟶ con:N1.9, log:V6.1 · ▸ tradizione
 - **B1.5** Bibbia: come è composta · [1–2] · ⟵ B1.1, sto:B1.7 · ⟶ cla:O3.1, con:N1.6, con:P1.5, fil:I2.2 · ▸ tradizione
-- **B1.6** Cristianesimo: Gesù, chiese, sacramenti · [1] · ⟵ B1.7 · ⟶ cla:O3.3, cla:T3.7, con:O1.1, con:P1.4, fil:C1.1 · ▸ tradizione
+- **B1.6** Cristianesimo: Gesù, chiese, sacramenti · [1] · ⟵ B1.7 · ⟶ cla:O3.3, cla:T3.7, con:O1.1, con:P1.4, fil:C1.1, eti:K2.2 · ▸ tradizione
 - **B1.7** I Vangeli: quattro racconti · [1] · ⟵ B1.5 · ▸ tradizione
 - **B1.8** Concili ed eresie; Oriente e Occidente · [2] · ⟵ B1.6, sto:B4.2, sto:B4.6 · ⟶ con:O2.16, con:O2.2, con:O3.3, fil:C1.5 · ▸ tradizione
 - **B1.9** Cattolici, ortodossi, protestanti · [1] · ⟵ B1.6, sto:C2.2 · ⟶ con:P4.1 · ▸ tradizione
 - **B1.10** Ordini religiosi: benedettini, francescani, gesuiti · [1–2] · ⟵ B1.6 · ⟶ con:P1.4 · ▸ tradizione
 - **B1.11** Il Concilio Vaticano II · [2] · ⟵ B1.9 · ⟶ cla:K2.7 · ▸ tradizione
-- **B1.12** Islam: cinque pilastri, Corano, sunniti e sciiti · [1] · ⟵ A1.1 · ⟶ con:Q1.1, con:Q1.2, con:Q6.1, cri:L1.7, fil:I1.2 · ▸ tradizione
+- **B1.12** Islam: cinque pilastri, Corano, sunniti e sciiti · [1] · ⟵ A1.1 · ⟶ con:Q1.1, con:Q1.2, con:Q6.1, cri:L1.7, fil:I1.2, eti:K2.3 · ▸ tradizione
 - **B1.13** Vita di Muhammad e prima comunità · [1] · ⟵ B1.12 · ⟶ con:Q1.2 · ▸ tradizione
 - **B1.14** Che cosa vuol dire sharia · [2] · ⟵ B1.12 · ⟶ fil:I1.7 · ▸ tradizione
 - **B1.15** Islam nel mondo: dall'Indonesia al Senegal · [1–2] · ⟵ B1.12, geo:B1.5 · ⟶ con:Q5.3 · ▸ tradizione
@@ -60,7 +60,7 @@
 - **B3.8** Religioni nate in età moderna · [2] · ⟵ A1.1, sto:C3.11 · ⟶ con:K2.4, con:P4.11, con:Q6.6, con:V3.7 · ▸ tradizione
 - **B3.9** "Spirituale ma non religioso" · [2] · ⟵ B3.8 · ⟶ con:A1.7 · ▸ tradizione
 - **B3.10** Abusi nei gruppi religiosi: riconoscerli · [2] · ⟵ B3.8 · ⟶ con:V3.7 · ▸ tradizione
-- **B3.11** Religioni di Mesopotamia ed Egitto · [1–2] · ⟵ B3.4 · ▸ tradizione
+- **B3.11** Religioni di Mesopotamia ed Egitto · [1–2] · ⟵ B3.4 · ⟶ mus:F1.2 · ▸ tradizione
 - **B3.12** Religioni precolombiane · [1–2] · ⟵ B3.4 · ▸ tradizione
 - **B3.13** Mitologia nordica e celtica · [1] · ⟵ B3.4 · ▸ tradizione
 - **B3.16** Testimoni di Geova, mormoni, avventisti · [2] · ⟵ B3.8 · ▸ tradizione
@@ -77,7 +77,7 @@
 - **B4.9** Valdesi · [1–2] · ⟵ B1.9 · ▸ tradizione
 - **B4.10** Ortodossia: liturgia, icone, Athos · [1–2] · ⟵ B1.9 · ▸ tradizione
 - **B4.11** Ecumenismo · [2] · ⟵ B1.9 · ▸ tradizione
-- **B4.12** Teologia della liberazione · [2] · ⟵ B1.11 · ⇄ con:P5.11, fil:U2.13 · ▸ tradizione
+- **B4.12** Teologia della liberazione · [2] · ⟵ B1.11 · ⟶ con:P5.11 · ⇄ fil:U2.13 · ▸ tradizione
 - **B4.13** Teologia femminista · [2–3] · ⟵ A1.18 · ▸ tradizione
 - **B4.14** Padri della Chiesa · [2] · ⟵ B1.8 · ⇄ con:O1.2 · ▸ tradizione
 - **B4.15** Apocrifi e Nag Hammadi · [2–3] · ⟵ B1.7 · ▸ tradizione
@@ -89,7 +89,7 @@
 - **B4.21** Sciiti: duodecimani, ismailiti, zaiditi · [2] · ⟵ B1.12 · ▸ tradizione
 - **B4.22** Moschea, imam, comunità · [1] · ⟵ B1.12 · ▸ tradizione
 - **B4.23** Kalām: teologia islamica · [3] · ⟵ B1.23 · ≈ fil:I1.2 · ▸ tradizione
-- **B4.24** Riforma e pensiero islamico contemporaneo · [3] · ⟵ B4.23 · ⇄ fil:I1.13 · ▸ tradizione
+- **B4.24** Riforma e pensiero islamico contemporaneo · [3] · ⟵ B4.23 · ▸ tradizione
 - **B4.25** Drusi, aleviti, yazidi · [2] · ⟵ B1.12 · ▸ tradizione
 
 ## B5 Asia, antichi, altri mondi
@@ -116,7 +116,7 @@
 - **B5.21** Mandei e altre minoranze del Vicino Oriente · [2] · ⟵ B3.5 · ▸ tradizione
 - **B5.22** Gnosticismo · [2] · ⟵ B3.4 · ▸ tradizione
 - **B5.23** Ermetismo, alchimia, cabala cristiana · [2–3] · ⟵ B5.22 · ▸ tradizione
-- **B5.24** Rosacroce, massoneria, occultismo · [2] · ⟵ B5.23 · ⇄ con:S3.8 · ▸ tradizione
+- **B5.24** Rosacroce, massoneria, occultismo · [2] · ⟵ B5.23 · ⟶ con:S3.8 · ▸ tradizione
 - **B5.25** Satanismo: storia di un'accusa e di un movimento · [2] · ⟵ B3.8 · ▸ tradizione
 - **B5.26** UFO e credenze di oggi · [2] · ⟵ B3.9 · ▸ tradizione
 - **B5.27** Rastafari · [2] · ⟵ B3.8 · ▸ tradizione

@@ -8,7 +8,7 @@
 
 ## G1 Le prove come oggetti
 - **G1.1** Le derivazioni come oggetti matematici · [3] · ⟵ C5.9
-- **G1.2** Il programma di Hilbert · [3] · ⟵ F1.8, G1.1
+- **G1.2** Il programma di Hilbert · [3] · ⟵ F1.8, G1.1 · ⟶ fil:O2.4
 - **G1.3** Prove di coerenza relativa · [4] · ⟵ G1.1, D6.6
 - **G1.4** Regole ammissibili e regole derivabili · [3–4] · ⟵ G1.1
 - **G1.5** Calcoli dei sequenti classico (LK) e intuizionista (LJ) · [3–4] · ⟵ C6.4, N1.4

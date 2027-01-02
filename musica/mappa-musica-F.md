@@ -7,7 +7,7 @@
 
 ## F1 Dalle origini al Barocco
 - **F1.1** Musica nella preistoria: flauti d'osso · [1] · ⟵ — · ▸ storia
-- **F1.2** Musica in Mesopotamia ed Egitto: gli inni hurriti · [2] · ⟵ F1.1 · ⇄ rel:B3.11, mat:D1.1 · ▸ storia
+- **F1.2** Musica in Mesopotamia ed Egitto: gli inni hurriti · [2] · ⟵ F1.1 · ⇄ mat:D1.1 · ▸ storia
 - **F1.3** Musica greca e romana · [2] · ⟵ F1.2 · ⇄ cla:V4.9 · ▸ storia
 - **F1.4** Guido d'Arezzo e il rigo · [1–2] · ⟵ B1.1 · ▸ storia
 - **F1.5** Trovatori, trovieri, Minnesänger · [1–2] · ⟵ B1.1 · ▸ storia

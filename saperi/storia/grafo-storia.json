@@ -575,9 +575,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "psi:K1.11"
-   ],
+   "vicini": [],
    "tipo": "metodo",
    "prove": "",
    "sostiene": []
@@ -2250,9 +2248,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "geo:B2.10"
-   ],
+   "vicini": [],
    "tipo": "storia",
    "prove": "",
    "sostiene": []
@@ -3032,7 +3028,9 @@
    "vicini": [],
    "tipo": "storia",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "eti:B2.5"
+   ]
   },
   {
    "id": "C1.7",
@@ -3382,7 +3380,8 @@
    "tipo": "storia",
    "prove": "",
    "sostiene": [
-    "fil:D2.7"
+    "fil:D2.7",
+    "abi:C4.5"
    ]
   },
   {
@@ -3679,7 +3678,8 @@
     "fil:J3.2",
     "lin:S5.7",
     "ped:C3.14",
-    "san:Q2.1"
+    "san:Q2.1",
+    "eti:O3.4"
    ]
   },
   {
@@ -3704,7 +3704,8 @@
    "tipo": "storia",
    "prove": "",
    "sostiene": [
-    "cla:W2.6"
+    "cla:W2.6",
+    "eti:O3.4"
    ]
   },
   {
@@ -4503,12 +4504,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "dir:E2.6"
-   ],
+   "vicini": [],
    "tipo": "storia",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "dir:E2.6"
+   ]
   },
   {
    "id": "C5.1",
@@ -5028,7 +5029,8 @@
     "cla:W2.5",
     "fil:F1.12",
     "lin:Q1.8",
-    "ped:E1.9"
+    "ped:E1.9",
+    "tea:J1.7"
    ]
   },
   {
@@ -5207,7 +5209,9 @@
    "vicini": [],
    "tipo": "storia",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "tea:F2.5"
+   ]
   },
   {
    "id": "D1.12",
@@ -5300,7 +5304,8 @@
    "tipo": "storia",
    "prove": "",
    "sostiene": [
-    "dir:E2.9"
+    "dir:E2.9",
+    "eti:P2.2"
    ]
   },
   {
@@ -5356,7 +5361,8 @@
     "con:S5.1",
     "fil:G2.8",
     "fil:J1.6",
-    "fil:J1.7"
+    "fil:J1.7",
+    "eti:P2.3"
    ]
   },
   {
@@ -5519,7 +5525,8 @@
     "con:S5.2",
     "fil:F3.9",
     "fil:T3.2",
-    "psi:W2.12"
+    "psi:W2.12",
+    "eti:P2.3"
    ]
   },
   {
@@ -5650,7 +5657,8 @@
    "tipo": "storia",
    "prove": "",
    "sostiene": [
-    "inf:U3.5"
+    "inf:U3.5",
+    "eti:P2.4"
    ]
   },
   {
@@ -5814,7 +5822,9 @@
    "vicini": [],
    "tipo": "storia",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "eti:P1.4"
+   ]
   },
   {
    "id": "D2.21",
@@ -6881,7 +6891,8 @@
    "tipo": "storia",
    "prove": "",
    "sostiene": [
-    "cri:G1.16"
+    "cri:G1.16",
+    "eti:P2.5"
    ]
   },
   {
@@ -7018,7 +7029,6 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "soc:B3.1",
     "lin:S4.5",
     "psi:Q1.6"
    ],

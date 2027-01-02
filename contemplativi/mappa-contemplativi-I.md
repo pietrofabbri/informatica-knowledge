@@ -48,7 +48,7 @@
 - **I3.6** Kenshō e satori · [3] · ⟵ I3.5, F4.5 · ⇄ log:F5.5 · ▸ tradizione
 - **I3.7** Sesshin e vita in monastero · [2–3] · ⟵ I3.4, B7.2 · ▸ tradizione
 - **I3.8** Dōgen: pratica e risveglio sono uno · [3–4] · ⟵ I3.2 · ▸ tradizione
-- **I3.9** Essere-tempo (uji) · [4] · ⟵ I3.8 · ⇄ log:M3.9 · ▸ tradizione
+- **I3.9** Essere-tempo (uji) · [4] · ⟵ I3.8 · ▸ tradizione
 - **I3.10** Sanbō Kyōdan e zen per laici · [3] · ⟵ I3.1, I3.2 · ▸ tradizione
 - **I3.11** D. T. Suzuki e lo zen in Occidente · [2–3] · ⟵ I3.1, A3.7 · ▸ tradizione
 - **I3.12** Shunryu Suzuki, Deshimaru, Aitken · [2–3] · ⟵ I3.2 · ▸ tradizione

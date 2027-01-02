@@ -2,13 +2,13 @@
 
 Un progetto per collegare informatica, logica, linguistica, greco e latino, sanscrito e pali, lingue sinotibetane, psicologia, studi contemplativi, filosofia, etica, pedagogia, musica, teatro e danza, archivi e biblioteche, fonti e spirito critico. Il disegno generale è in [`PROGETTO.md`](PROGETTO.md).
 
-**[Mappa complessiva](https://pietrofabbri.github.io/informatica-knowledge/insieme/)**: tutte le discipline e i collegamenti tra loro (13433 argomenti, 5796 collegamenti). La stessa cosa **[in 3D](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=insieme)**.
+**[Mappa complessiva](https://pietrofabbri.github.io/informatica-knowledge/insieme/)**: tutte le discipline e i collegamenti tra loro (13433 argomenti, 5793 collegamenti). La stessa cosa **[in 3D](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=insieme)**.
 
 **[Temi comuni](https://pietrofabbri.github.io/informatica-knowledge/insieme/#temi)**: gli argomenti che uniscono più discipline. Più un tema è vicino al centro, più discipline unisce.
 
 | Mappa | Argomenti | Prima e dopo | Atlante 3D | Documento madre |
 |---|---|---|---|---|
-| **Informatica** v0.44.0 | 2476 | [apri](https://pietrofabbri.github.io/informatica-knowledge/) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/) | [`mappa-informatica.md`](mappa-informatica.md) |
+| **Informatica** v0.45.0 | 2476 | [apri](https://pietrofabbri.github.io/informatica-knowledge/) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/) | [`mappa-informatica.md`](mappa-informatica.md) |
 | **Logica** v0.4.0 (prima stesura) | 1047 | [apri](https://pietrofabbri.github.io/informatica-knowledge/?mappa=logica) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=logica) | [`logica/mappa-logica.md`](logica/mappa-logica.md) |
 | **Linguistica** v0.4.0 (prima stesura, [fonti](linguistica/fonti-prove.md)) | 905 | [apri](https://pietrofabbri.github.io/informatica-knowledge/?mappa=linguistica) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=linguistica) | [`linguistica/mappa-linguistica.md`](linguistica/mappa-linguistica.md) |
 | **Greco e latino** v0.4.0 (prima stesura, [fonti](classica/fonti-prove.md)) | 583 | [apri](https://pietrofabbri.github.io/informatica-knowledge/?mappa=classica) | [apri](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=classica) | [`classica/mappa-classica.md`](classica/mappa-classica.md) |
@@ -42,7 +42,7 @@ Una mappa completa dell'informatica e delle sue intersezioni con altre disciplin
 
 **Solo conoscenza.** Il progetto dice che cosa c'è da sapere e in quale ordine; non contiene lezioni o attività per insegnarlo.
 
-**Versione 0.44.0 (02/01/2027)** · 22 aree · 2476 nodi · 3842 archi · nessun ciclo · nessuna inversione di livello.
+**Versione 0.45.0 (02/01/2027)** · 22 aree · 2476 nodi · 3842 archi · nessun ciclo · nessuna inversione di livello.
 
 **Mappa interattiva:** <https://pietrofabbri.github.io/informatica-knowledge/>. Una sola regola a ogni scala: **a sinistra ciò che serve prima, al centro dove sei, a destra ciò che si apre dopo**. Si parte dalle discipline, un clic apre un'area, poi un ramo, poi un argomento; passando su un riquadro si accendono in blu ciò che gli serve e in arancione ciò che apre. Per ogni argomento c'è anche tutto il percorso dalle basi. Un argomento si può linkare: <https://pietrofabbri.github.io/informatica-knowledge/#inf:E5.2> (i vecchi indirizzi funzionano ancora). In più c'è l'[Atlante 3D](https://pietrofabbri.github.io/informatica-knowledge/atlante/?mappa=insieme).
 
@@ -124,7 +124,7 @@ Pietro Fabbri, *Mappe della conoscenza collegate* (2026), con la versione e la d
 - **Contenuti della mappa** (file `.md` e grafo esportato): [Creative Commons Attribuzione – Condividi allo stesso modo 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.it), testo in [`LICENSE`](LICENSE). Si possono riusare e modificare, anche a fini commerciali, citando l'autore e rilasciando le opere derivate con la stessa licenza.
 - **Codice** (`valida-mappa.py`, `strumenti/`, `sito/`, workflow): licenza MIT, testo in [`LICENSE-codice`](LICENSE-codice).
 
-Citazione suggerita: *Pietro Fabbri, Mappa dell'informatica: grafo delle propedeuticità, v0.44.0, 2026, https://github.com/pietrofabbri/informatica-knowledge, CC BY-SA 4.0.*
+Citazione suggerita: *Pietro Fabbri, Mappa dell'informatica: grafo delle propedeuticità, v0.45.0, 2026, https://github.com/pietrofabbri/informatica-knowledge, CC BY-SA 4.0.*
 
 ## Autore
 

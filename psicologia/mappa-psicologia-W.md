@@ -30,12 +30,12 @@
 - **W2.5** Affidamento dei figli · [3] · ⟵ M5.4 · ▸ pratica
 - **W2.6** Profilo criminale: cinema e realtà · [2] · ⟵ W2.1 · ▸ pratica · ⚖ ridimensionata
 - **W2.7** Vittimologia · [3] · ⟵ W2.1 · ▸ pratica
-- **W2.8** Valutazione del rischio di recidiva · [3–4] · ⟵ W2.1, C2.3 · ⇄ inf:U3.2 · ▸ pratica
-- **W2.9** Giustizia riparativa · [2–3] · ⟵ W2.1 · ⇄ con:W8.5 · ▸ pratica
+- **W2.8** Valutazione del rischio di recidiva · [3–4] · ⟵ W2.1, C2.3 · ▸ pratica
+- **W2.9** Giustizia riparativa · [2–3] · ⟵ W2.1 · ⟶ con:W8.5 · ▸ pratica
 - **W2.10** Macchina della verità · [1–2] · ⟵ A1.6 · ▸ pratica · ⚖ non confermata
 - **W2.11** Radicalizzazione · [3] · ⟵ P4.5 · ▸ pratica
 - **W2.12** Psicologia e diritti civili · [3] · ⟵ W2.1 · ▸ pratica
-- **W2.13** Mediazione e risoluzione dei conflitti · [2–3] · ⟵ W2.1, J4.7 · ⇄ con:W8.5 · ▸ pratica
+- **W2.13** Mediazione e risoluzione dei conflitti · [2–3] · ⟵ W2.1, J4.7 · ⟶ con:W8.5 · ▸ pratica
 - **W2.14** Prevenire il crimine · [3] · ⟵ W2.8 · ▸ pratica
 - **W2.15** Psicologia della polizia e degli operatori della giustizia · [3] · ⟵ W2.1 · ▸ pratica
 

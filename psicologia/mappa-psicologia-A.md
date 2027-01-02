@@ -14,7 +14,7 @@
 - **A1.5** Livelli di spiegazione: biologico, cognitivo, sociale · [1–2] · ⟵ A1.1 · ▸ metodo
 - **A1.6** Miti comuni sulla psicologia · [1] · ⟵ A1.2 · ⇄ con:W4.2 · ▸ metodo
 - **A1.7** Psicologia e discipline vicine: biologia, sociologia, filosofia, linguistica · [2] · ⟵ A1.4 · ▸ metodo
-- **A1.8** Mente e corpo: le posizioni di fondo · [2–3] · ⟵ A1.5 · ⇄ inf:U2.4, con:T6.1, con:T6.5 · ▸ metodo
+- **A1.8** Mente e corpo: le posizioni di fondo · [2–3] · ⟵ A1.5 · ⟶ con:T6.1, inf:U2.4 · ⇄ con:T6.5 · ▸ metodo
 
 ## A2 Radici e nascita
 - **A2.1** L'anima da Aristotele al Medioevo · [2–3] · ⟵ A1.7 · ⇄ con:P1.1 · ▸ storia
@@ -32,38 +32,38 @@
 ## A3 Scuole classiche
 - **A3.1** Psicologia della Gestalt · [1–2] · ⟵ A2.4 · ▸ teoria
 - **A3.2** Comportamentismo di Watson · [1–2] · ⟵ A2.4 · ▸ teoria
-- **A3.3** Comportamentismo radicale di Skinner · [2] · ⟵ A3.2 · ▸ teoria
-- **A3.4** Psicoanalisi: l'inconscio di Freud · [1–2] · ⟵ A1.1 · ⟶ con:S2.2, fil:F1.16 · ▸ teoria
+- **A3.3** Comportamentismo radicale di Skinner · [2] · ⟵ A3.2 · ⟶ fil:M1.2 · ▸ teoria
+- **A3.4** Psicoanalisi: l'inconscio di Freud · [1–2] · ⟵ A1.1 · ⟶ con:S2.2, fil:F1.16, cla:U1.8, cla:W2.8 · ▸ teoria
 - **A3.5** Psicologia analitica di Jung · [2] · ⟵ A3.4 · ⟶ con:S2.3 · ▸ teoria
 - **A3.6** Psicologia individuale di Adler · [2] · ⟵ A3.4 · ▸ teoria
 - **A3.7** Scuola storico-culturale: Vygotskij, Lurija, Leont'ev · [2] · ⟵ A2.4 · ▸ teoria
 - **A3.8** Piaget e l'epistemologia genetica · [2] · ⟵ A2.4 · ⟶ log:U3.2 · ▸ teoria
 - **A3.9** Kurt Lewin e la teoria del campo · [2] · ⟵ A3.1 · ▸ teoria
 - **A3.10** Psicologia umanistica: Maslow, Rogers · [1–2] · ⟵ A1.1 · ⟶ con:S2.5, fil:V1.9 · ▸ teoria
-- **A3.11** Psicologia fenomenologica ed esistenziale · [3] · ⟵ A3.10 · ⇄ con:S2.10 · ▸ teoria
+- **A3.11** Psicologia fenomenologica ed esistenziale · [3] · ⟵ A3.10 · ▸ teoria
 - **A3.12** Psicologia transpersonale: proposte e critiche · [3] · ⟵ A3.10 · ≈ con:S2.6 · ▸ teoria
 
 ## A4 Svolta cognitiva e oltre
-- **A4.1** La rivoluzione cognitiva: la mente elabora informazione · [2] · ⟵ A3.2 · ≈ inf:S13.1 · ▸ teoria
-- **A4.2** Mente come calcolatore: la metafora e i suoi limiti · [2–3] · ⟵ A4.1 · ⇄ inf:S3.6, log:I5.15, log:I3.7, log:Q6.1 · ▸ teoria
+- **A4.1** La rivoluzione cognitiva: la mente elabora informazione · [2] · ⟵ A3.2 · ⟶ ped:G1.3 · ≈ inf:S13.1 · ▸ teoria
+- **A4.2** Mente come calcolatore: la metafora e i suoi limiti · [2–3] · ⟵ A4.1 · ⟶ log:I3.7, log:I5.15 · ⇄ inf:S3.6, log:Q6.1 · ▸ teoria
 - **A4.3** Neisser e la psicologia cognitiva · [2] · ⟵ A4.1 · ▸ teoria
 - **A4.4** Modularità della mente (Fodor) · [3] · ⟵ A4.1 · ▸ teoria
 - **A4.5** Connessionismo · [3] · ⟵ A4.2 · ⇄ inf:S3.6, log:P2.8 · ▸ teoria
-- **A4.6** Mente incarnata, situata, estesa, enattiva · [3] · ⟵ A4.2 · ≈ con:T6.7 · ⇄ con:S2.11 · ▸ teoria
-- **A4.7** Psicologia evoluzionistica: ipotesi e critiche · [2–3] · ⟵ A2.8 · ⇄ log:U2.7 · ▸ teoria
+- **A4.6** Mente incarnata, situata, estesa, enattiva · [3] · ⟵ A4.2 · ⟶ con:S2.11 · ≈ con:T6.7 · ▸ teoria
+- **A4.7** Psicologia evoluzionistica: ipotesi e critiche · [2–3] · ⟵ A2.8 · ⟶ log:U2.7 · ▸ teoria
 - **A4.8** Prospettiva biopsicosociale · [2] · ⟵ A1.5 · ▸ teoria
 - **A4.9** Costruzionismo e psicologia discorsiva · [3] · ⟵ A3.7 · ▸ teoria
 - **A4.10** Psicologia critica e femminista · [3] · ⟵ A4.9 · ▸ teoria
-- **A4.11** Cervello come macchina di previsione · [3] · ⟵ A4.2 · ⇄ inf:S13.5, con:U2.7 · ▸ teoria
+- **A4.11** Cervello come macchina di previsione · [3] · ⟵ A4.2 · ⟶ con:U2.7, inf:S13.5 · ▸ teoria
 - **A4.12** Architetture cognitive · [3–4] · ⟵ A4.1 · ≈ inf:S13.2 · ▸ teoria
 
 ## A5 Questioni di fondo
 - **A5.1** Natura e cultura: una falsa alternativa · [1–2] · ⟵ A1.5 · ▸ teoria
 - **A5.2** Libertà e determinismo in psicologia · [2–3] · ⟵ A3.3 · ⇄ con:T3.5, log:S6.3 · ▸ teoria
-- **A5.3** Persona o situazione · [2–3] · ⟵ A1.5 · ▸ teoria
+- **A5.3** Persona o situazione · [2–3] · ⟵ A1.5 · ⟶ eti:E1.8 · ▸ teoria
 - **A5.4** Spiegare o comprendere · [3] · ⟵ A1.7 · ▸ teoria
 - **A5.5** Riduzionismo: la mente è solo il cervello? · [2–3] · ⟵ A1.8 · ▸ teoria
 - **A5.6** Costrutti psicologici: esistono o sono etichette? · [3] · ⟵ A1.2 · ⇄ log:A5.9, log:S4.3 · ▸ teoria
-- **A5.7** La psicologia è una scienza? Statuto e dibattiti · [2–3] · ⟵ A1.2 · ⇄ log:P3.5 · ▸ teoria
+- **A5.7** La psicologia è una scienza? Statuto e dibattiti · [2–3] · ⟵ A1.2 · ▸ teoria
 - **A5.8** Pluralismo teorico: perché non c'è una teoria sola · [3] · ⟵ A5.7 · ▸ teoria
 - **A5.9** Il soggetto della ricerca: campioni WEIRD · [2] · ⟵ A1.4 · ⟶ con:U3.9, log:U3.8 · ▸ teoria

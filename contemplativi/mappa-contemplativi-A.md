@@ -7,7 +7,7 @@
 ---
 
 ## A1 Parole e definizioni
-- **A1.1** Contemplare, meditare, pregare, riflettere: parole vicine, non sinonimi · [1] · ⟵ — · ▸ metodo
+- **A1.1** Contemplare, meditare, pregare, riflettere: parole vicine, non sinonimi · [1] · ⟵ — · ⟶ fil:J3.6, ped:V2.8 · ▸ metodo
 - **A1.2** Attenzione e presenza: il minimo comune delle pratiche · [1] · ⟵ A1.1 · ▸ metodo
 - **A1.3** Contemplatio, theōria, dhyāna, bhāvanā, muraqaba: che cosa si perde traducendo · [2–3] · ⟵ A1.1 · ▸ metodo
 - **A1.4** Perché definire la meditazione è difficile · [2–3] · ⟵ A1.2 · ⇄ log:A5.8 · ▸ metodo
@@ -41,8 +41,8 @@
 
 ## A4 Distinguere le affermazioni
 - **A4.1** Racconto di un'esperienza e interpretazione dell'esperienza · [1–2] · ⟵ A1.2 · ≈ log:U4.7 · ▸ metodo
-- **A4.2** Dottrina, istruzione pratica, testimonianza, risultato di ricerca · [2] · ⟵ A4.1 · ▸ metodo
-- **A4.3** Affermazioni verificabili e affermazioni di senso · [2–3] · ⟵ A4.2 · ⇄ log:P3.5 · ▸ metodo
+- **A4.2** Dottrina, istruzione pratica, testimonianza, risultato di ricerca · [2] · ⟵ A4.1 · ⟶ cri:K1.9 · ▸ metodo
+- **A4.3** Affermazioni verificabili e affermazioni di senso · [2–3] · ⟵ A4.2 · ▸ metodo
 - **A4.4** Ineffabilità: dire che non si può dire · [2–3] · ⟵ A4.1 · ⇄ log:S4.6 · ▸ metodo
 - **A4.5** Paradosso come strumento, non come errore · [2–3] · ⟵ A4.4 · ⇄ log:S2.12 · ▸ metodo
 - **A4.6** Carità interpretativa e critica insieme · [2] · ⟵ A4.2 · ≈ log:B1.4 · ▸ metodo
@@ -52,8 +52,8 @@
 - **A5.2** Che cosa si può conoscere contemplando · [3] · ⟵ A5.1 · ⇄ log:S1.9 · ▸ dottrina
 - **A5.3** Il paradosso dell'autocoscienza: osservare chi osserva · [3] · ⟵ T1.4, B3.4 · ⇄ log:M1.3 · ▸ dottrina
 - **A5.4** Contemplazione e verità: corrispondenza, coerenza, trasformazione · [3] · ⟵ A5.2 · ▸ dottrina
-- **A5.5** Meditare rende migliori? Contemplazione e virtù · [2–3] · ⟵ A4.3 · ⇄ log:B7.6 · ▸ dottrina
-- **A5.6** Metafisica dell'esperienza contemplativa: che cosa se ne può dedurre · [3–4] · ⟵ A5.2 · ⇄ log:P3.7 · ▸ dottrina
+- **A5.5** Meditare rende migliori? Contemplazione e virtù · [2–3] · ⟵ A4.3 · ▸ dottrina
+- **A5.6** Metafisica dell'esperienza contemplativa: che cosa se ne può dedurre · [3–4] · ⟵ A5.2 · ▸ dottrina
 - **A5.7** Attenzione e libertà: scegliere a che cosa badare · [2–3] · ⟵ A1.2 · ▸ dottrina
 - **A5.8** Valore del contemplare: fine in sé o mezzo? · [2–3] · ⟵ A1.5 · ▸ dottrina
 - **A5.9** Contemplazione e vita buona · [2–3] · ⟵ A5.8 · ▸ dottrina
@@ -72,7 +72,7 @@
 - **A6.10** Hannah Arendt: pensare, agire, fermarsi · [3] · ⟵ A6.2 · ▸ storia
 - **A6.11** María Zambrano: ragione poetica · [3] · ⟵ A6.2 · ▸ storia
 - **A6.12** Laicizzazione della contemplazione dall'Ottocento a oggi · [2–3] · ⟵ A6.2, A1.7 · ▸ storia
-- **A6.13** Wittgenstein: meraviglia che il mondo esista · [3] · ⟵ A6.2 · ⇄ log:S4.6 · ▸ storia
+- **A6.13** Wittgenstein: meraviglia che il mondo esista · [3] · ⟵ A6.2 · ▸ storia
 
 ## A7 Vocabolario comune
 - **A7.1** Presenza, consapevolezza, vigilanza · [2] · ⟵ A1.2 · ▸ metodo
@@ -82,5 +82,5 @@
 - **A7.5** Equanimità, distacco, indifferenza: non confonderli · [2] · ⟵ A7.1 · ▸ metodo
 - **A7.6** Accettazione e rassegnazione · [2] · ⟵ A7.5 · ▸ metodo
 - **A7.7** Trascendenza, autotrascendenza, immanenza · [3] · ⟵ A1.8 · ▸ metodo
-- **A7.8** Costruire un glossario tra lingue e discipline · [3] · ⟵ A1.3, A7.1 · ⇄ inf:K10.3, log:A5.3 · ▸ metodo
+- **A7.8** Costruire un glossario tra lingue e discipline · [3] · ⟵ A1.3, A7.1 · ⇄ inf:K10.3 · ▸ metodo
 - **A7.9** "Profondo", "sottile", "alto": metafore spaziali dell'interiorità · [2–3] · ⟵ T1.6 · ⇄ log:T2.10 · ▸ metodo

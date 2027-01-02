@@ -15,7 +15,7 @@
 - **P1.6** Parentela, contatto, caso: separare le cause · [3–4] · ⟵ P1.2, N2.1 · ▸ metodo
 
 ## P2 Parametri di variazione
-- **P2.1** Ordine di soggetto, verbo e oggetto nel mondo · [2] · ⟵ P1.1, I4.1 · ▸ descrizione
+- **P2.1** Ordine di soggetto, verbo e oggetto nel mondo · [2] · ⟵ P1.1, I4.1 · ⟶ san:E2.5 · ▸ descrizione
 - **P2.2** Lingue con la testa all'inizio o alla fine · [2–3] · ⟵ P2.1, I2.2 · ▸ descrizione
 - **P2.3** Allineamento: accusativo, ergativo, attivo · [3] · ⟵ P1.1, I1.7 · ▸ descrizione
 - **P2.4** Marcare la testa o il dipendente · [3] · ⟵ P2.2 · ▸ descrizione
@@ -32,6 +32,6 @@
 - **P3.2** Gli universali di Greenberg alla prova dei dati · [3] · ⟵ P3.1, P2.1 · ▸ teoria · ⚖ ridimensionata
 - **P3.3** "Il mito degli universali": diversità contro grammatica universale · [3] · ⟵ P3.1, I5.3 · ▸ teoria · ⚖ discussa
 - **P3.4** Spiegazioni: innatismo, elaborazione, storia, uso · [3] · ⟵ P3.1 · ▸ teoria
-- **P3.5** Le lingue sono efficienti? · [3] · ⟵ P3.4, I2.7 · ⇄ inf:A8.1.2 · ▸ teoria
+- **P3.5** Le lingue sono efficienti? · [3] · ⟵ P3.4, I2.7 · ▸ teoria
 - **P3.6** Società grandi, grammatiche semplici? · [3] · ⟵ P3.4, A2.9 · ▸ teoria · ⚖ discussa
-- **P3.7** Universali semantici: colori, parentela, numeri · [3] · ⟵ P3.4, P2.10 · ⇄ log:T3.4 · ▸ teoria
+- **P3.7** Universali semantici: colori, parentela, numeri · [3] · ⟵ P3.4, P2.10 · ⟶ log:T3.4 · ▸ teoria

@@ -10,8 +10,8 @@
 - **M1.1** Iliade: l'ira, la guerra, la pietà · [1] · ⟵ A2.1 · ▸ storia
 - **M1.2** Odissea: ritorno, racconti, riconoscimenti · [1] · ⟵ M1.1 · ▸ storia
 - **M1.3** Formule ed epiteti · [1–2] · ⟵ M1.1 · ⟶ lin:T3.2 · ▸ storia
-- **M1.4** Poesia orale: Parry, Lord e gli aedi · [2] · ⟵ M1.3 · ≈ lin:T3.2 · ▸ storia
-- **M1.5** La questione omerica · [2] · ⟵ M1.4 · ▸ storia
+- **M1.4** Poesia orale: Parry, Lord e gli aedi · [2] · ⟵ M1.3 · ⟶ san:R1.4 · ≈ lin:T3.2 · ▸ storia
+- **M1.5** La questione omerica · [2] · ⟵ M1.4 · ⟶ san:J1.6 · ▸ storia
 - **M1.6** Datare Omero con la statistica · [3] · ⟵ M1.5 · ⇄ lin:N2.6 · ▸ storia · ⚖ discussa
 - **M1.7** La società omerica: dono, onore, vergogna · [2] · ⟵ M1.2 · ▸ storia
 - **M1.8** Dèi e uomini in Omero · [1–2] · ⟵ M1.1 · ▸ storia
@@ -35,7 +35,7 @@
 - **M3.5** Alceo e Anacreonte · [2] · ⟵ M3.4 · ▸ storia
 - **M3.6** Lirica corale: Alcmane, Stesicoro, Simonide · [2–3] · ⟵ M3.1 · ▸ storia
 - **M3.7** Pindaro e Bacchilide: cantare una vittoria · [2–3] · ⟵ M3.6 · ▸ storia
-- **M3.8** Il simposio: vino, canto, politica · [2] · ⟵ M3.1 · ⇄ fil:B2.7 · ▸ storia
+- **M3.8** Il simposio: vino, canto, politica · [2] · ⟵ M3.1 · ⟶ fil:B2.7 · ▸ storia
 - **M3.9** Io poetico e persona reale · [3] · ⟵ M3.4 · ▸ storia
 
 ## M4 Prime prose e favole

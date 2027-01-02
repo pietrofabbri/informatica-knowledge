@@ -1574,7 +1574,9 @@
     "lin:D3.2",
     "mus:A1.11",
     "mus:A1.4",
-    "mus:A1.6"
+    "mus:A1.6",
+    "mus:D2.4",
+    "mus:M1.1"
    ]
   },
   {
@@ -1955,12 +1957,12 @@
    ],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:C3.1"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "inf:C3.1"
+   ]
   },
   {
    "id": "B3.3",
@@ -2215,8 +2217,7 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "inf:C3.3",
-    "inf:C4.1"
+    "inf:C3.3"
    ],
    "tipo": "teoria",
    "prove": "",
@@ -3085,12 +3086,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:C15.5"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "inf:C15.5"
+   ]
   },
   {
    "id": "C3.5",
@@ -3110,12 +3111,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:C15.4"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "inf:C15.4"
+   ]
   },
   {
    "id": "C3.6",
@@ -3250,12 +3251,13 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "fil:P2.5"
-   ],
+   "vicini": [],
    "tipo": "storia",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "eti:M1.6",
+    "fil:P2.5"
+   ]
   },
   {
    "id": "C3.12",
@@ -3574,9 +3576,7 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "inf:C3.1"
-   ],
+   "vicini": [],
    "tipo": "teoria",
    "prove": "",
    "sostiene": []
@@ -3622,7 +3622,8 @@
    "tipo": "teoria",
    "prove": "",
    "sostiene": [
-    "cla:V4.4"
+    "cla:V4.4",
+    "tec:A6.3"
    ]
   },
   {

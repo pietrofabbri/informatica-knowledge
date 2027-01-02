@@ -7,7 +7,7 @@
 ---
 
 ## F1 Dal sanscrito al pali, senza dire "derivazione"
-- **F1.1** Pali e sanscrito come sorelle, non madre e figlia · [1–2] · ⟵ B1.7 · ⇄ lin:N2.1 · ▸ descrizione
+- **F1.1** Pali e sanscrito come sorelle, non madre e figlia · [1–2] · ⟵ B1.7 · ▸ descrizione
 - **F1.2** Suoni semplificati: dhamma, kamma, nibbāna · [1–2] · ⟵ F1.1 · ▸ descrizione
 - **F1.3** Una sola sibilante; niente ṛ · [1–2] · ⟵ F1.2 · ⇄ lin:N1.3 · ▸ descrizione
 - **F1.4** Legge delle due more · [3] · ⟵ F1.3 · ▸ descrizione

@@ -13,7 +13,7 @@
 - **C1.4** Lavoro sul campo: lavorare con chi parla la lingua · [2–3] · ⟵ C1.1 · ▸ metodo
 - **C1.5** Elicitare: domande, traduzioni, racconti, stimoli visivi · [3] · ⟵ C1.4 · ▸ metodo
 - **C1.6** Il paradosso dell'osservatore · [2] · ⟵ C1.4 · ⇄ psi:B3.5 · ▸ metodo
-- **C1.7** Trascrivere il parlato: scelte e convenzioni · [2] · ⟵ C1.1 · ⇄ con:U8.3 · ▸ metodo
+- **C1.7** Trascrivere il parlato: scelte e convenzioni · [2] · ⟵ C1.1 · ⟶ con:U8.3 · ▸ metodo
 - **C1.8** Glossare: traduzione parola per parola con etichette (Leipzig) · [2–3] · ⟵ C1.7 · ▸ metodo
 - **C1.9** Descrivere una lingua: grammatica, testi, dizionario · [3] · ⟵ C1.4, C1.8 · ▸ metodo
 - **C1.10** Documentare una lingua a rischio: archivi e formati · [3] · ⟵ C1.9 · ⇄ con:W4.5 · ▸ metodo
@@ -27,16 +27,16 @@
 - **C2.4** Frequenza, liste di parole, parole chiave · [1–2] · ⟵ C2.1 · ≈ inf:P4.2 · ▸ metodo
 - **C2.5** Collocazioni: parole che stanno bene insieme · [2] · ⟵ C2.4 · ≈ inf:P4.4 · ▸ metodo
 - **C2.6** Lemma, forma, occorrenza · [1–2] · ⟵ C2.1 · ≈ log:A4.2, inf:P3.5 · ▸ metodo
-- **C2.7** Annotare: parti del discorso, sintassi, senso · [2–3] · ⟵ C2.6, I1.1 · ≈ inf:P4.5 · ▸ metodo
+- **C2.7** Annotare: parti del discorso, sintassi, senso · [2–3] · ⟵ C2.6, I1.1 · ⟶ cla:W1.12 · ≈ inf:P4.5 · ▸ metodo
 - **C2.8** Accordo tra annotatori · [3] · ⟵ C2.7 · ≈ inf:P4.6 · ▸ metodo
-- **C2.9** Universal Dependencies: un'annotazione per molte lingue · [3] · ⟵ C2.7 · ⇄ inf:P4.5 · ▸ metodo
+- **C2.9** Universal Dependencies: un'annotazione per molte lingue · [3] · ⟵ C2.7 · ▸ metodo
 - **C2.10** Corpora di parlato e corpora paralleli · [2–3] · ⟵ C2.1 · ▸ metodo
 - **C2.11** Corpora italiani: CORIS, itWaC, KIParla, LIP · [2] · ⟵ C2.1 · ▸ metodo
 - **C2.12** Il web come corpus: vantaggi e trappole · [2] · ⟵ C2.2 · ▸ metodo
 
 ## C3 Misurare e sperimentare
 - **C3.1** Variabili linguistiche: contare varianti · [2] · ⟵ C1.1 · ▸ metodo
-- **C3.2** Statistica per dati linguistici: idee di base · [2] · ⟵ C3.1 · ⇄ psi:C1.1 · ▸ metodo
+- **C3.2** Statistica per dati linguistici: idee di base · [2] · ⟵ C3.1 · ▸ metodo
 - **C3.3** Modelli misti: parlanti e parole come fonti di variazione · [3–4] · ⟵ C3.2 · ▸ metodo
 - **C3.4** Esperimenti di accettabilità · [3] · ⟵ C1.2, C3.2 · ▸ metodo
 - **C3.5** Tempi di lettura e movimenti oculari · [3] · ⟵ C3.2 · ⇄ psi:J1.5 · ▸ metodo

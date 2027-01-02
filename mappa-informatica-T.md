@@ -15,7 +15,7 @@
 - **T1.6** Fraintendimenti sul calcolo quantistico · [2] · ⟵ T1.1
 
 ## T2 Il qubit
-- **T2.1** Dal bit al qubit: la sovrapposizione (visione intuitiva) · [2] · ⟵ B1.5, T1.1 · ⟶ log:O5.1
+- **T2.1** Dal bit al qubit: la sovrapposizione (visione intuitiva) · [2] · ⟵ B1.5, T1.1 · ⟶ log:O5.1, log:K2.5
 - **T2.2** Il qubit come vettore; notazione di Dirac · [4] · ⟵ T2.1, T1.2
 - **T2.3** La sfera di Bloch · [4] · ⟵ T2.2
 - **T2.4** La misura e la regola di Born · [4] · ⟵ T2.2, T1.3

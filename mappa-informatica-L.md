@@ -39,11 +39,11 @@
 - **L4.2** Chiavi: superchiave, chiave candidata, primaria, esterna · [2] · ⟵ L4.1
 - **L4.3** Vincoli di integrità: di dominio, di entità, referenziale · [2] · ⟵ L4.2
 - **L4.4** Traduzione dal modello E/R al modello relazionale · [2] · ⟵ L4.3, L3.4
-- **L4.5** Algebra relazionale: selezione, proiezione, join, unione, differenza · [2–3] · ⟵ L4.1
+- **L4.5** Algebra relazionale: selezione, proiezione, join, unione, differenza · [2–3] · ⟵ L4.1 · ⟶ log:K2.7
 - **L4.6** Dipendenze funzionali · [2–3] · ⟵ L4.2
 - **L4.7** Normalizzazione: 1NF, 2NF, 3NF, BCNF · [2–3] · ⟵ L4.6, L4.3
 - **L4.8** Denormalizzazione consapevole · [3] · ⟵ L4.7
-- **L4.9** Calcolo relazionale · [3–4] · ⟵ L4.5, A2.2.2
+- **L4.9** Calcolo relazionale · [3–4] · ⟵ L4.5, A2.2.2 · ⟶ log:H8.8
 - **L4.10** Codd e la nascita del modello relazionale · [2] · ⟵ L4.1 · (v1.1, approfondimento)
 - **L4.11** Generare lo schema con uno strumento di progettazione · [3] · ⟵ L4.4 · (v1.1, approfondimento)
 - **L4.12** Schemi di database reali: negozio online, social network · [3] · ⟵ L4.4 · (v1.1, approfondimento)
@@ -114,7 +114,7 @@
 - **L9.10** Cruscotti costruiti sui dati di un database · [3] · ⟵ L5.5 · (v1.1, approfondimento)
 
 ## L10 Open data, governance e qualità dei dati
-- **L10.1** Open data: definizione, licenze, portali nazionali · [1–2] · ⟵ L1.1, U4.5
+- **L10.1** Open data: definizione, licenze, portali nazionali · [1–2] · ⟵ L1.1, U4.5 · ⟶ psi:B4.8, con:U8.2, cri:I2.16
 - **L10.2** Scala a cinque stelle degli open data · [2] · ⟵ L10.1
 - **L10.3** Governance dei dati: ruoli, responsabilità, politiche · [3] · ⟵ L1.3
 - **L10.4** Metadati e cataloghi di dati · [2–3] · ⟵ L10.1, B11.6
@@ -140,7 +140,7 @@
 
 ## L13 Biblioteche digitali, archivi e conservazione digitale
 - **L13.1** Biblioteche e archivi digitali · [2] · ⟵ L1.2
-- **L13.2** Metadati descrittivi: Dublin Core · [2–3] · ⟵ L13.1, B11.6
+- **L13.2** Metadati descrittivi: Dublin Core · [2–3] · ⟵ L13.1, B11.6 · ⟶ abi:G2.3
 - **L13.3** Identificatori persistenti: DOI, ORCID, handle · [2–3] · ⟵ L13.1
 - **L13.4** Conservazione a lungo termine: obsolescenza dei formati, migrazione, emulazione · [3] · ⟵ L13.1, B11.9
 - **L13.5** Archivi del web · [2] · ⟵ L13.1

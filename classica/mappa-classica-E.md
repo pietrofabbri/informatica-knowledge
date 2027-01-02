@@ -8,7 +8,7 @@
 
 ## E1 Frase semplice
 - **E1.1** Partire dal verbo: la valenza · [1] · ⟵ D2.1, C1.4 · ≈ lin:I1.5 · ▸ descrizione
-- **E1.2** Ordine delle parole: libero ma non casuale · [1–2] · ⟵ E1.1 · ⇄ lin:I4.1 · ▸ descrizione
+- **E1.2** Ordine delle parole: libero ma non casuale · [1–2] · ⟵ E1.1 · ▸ descrizione
 - **E1.3** Complementi: luogo, tempo, causa, mezzo, fine · [1] · ⟵ C1.9 · ▸ descrizione
 - **E1.4** Doppio nominativo e doppio accusativo · [1] · ⟵ E1.1 · ▸ descrizione
 - **E1.5** Dativo di possesso; doppio dativo · [1] · ⟵ E1.4 · ▸ descrizione
@@ -32,7 +32,7 @@
 - **E3.6** Cum e congiuntivo: tempo, causa, concessione · [1] · ⟵ E3.3 · ▸ descrizione
 - **E3.7** Interrogative indirette · [1] · ⟵ E3.3 · ▸ descrizione
 - **E3.8** Verba timendi, impediendi, dubitandi · [2] · ⟵ E3.4 · ▸ descrizione
-- **E3.9** Periodo ipotetico: tre tipi · [1–2] · ⟵ E3.3 · ⇄ log:P1.1 · ▸ descrizione
+- **E3.9** Periodo ipotetico: tre tipi · [1–2] · ⟵ E3.3 · ⟶ log:P1.1 · ▸ descrizione
 - **E3.10** Periodo ipotetico dipendente · [2–3] · ⟵ E3.9 · ▸ descrizione
 - **E3.11** Concessive, comparative, temporali · [2] · ⟵ E3.6 · ▸ descrizione
 - **E3.12** Discorso indiretto · [2] · ⟵ E2.1, E3.7 · ▸ descrizione
@@ -43,4 +43,4 @@
 - **E4.2** Il periodo ciceroniano · [2] · ⟵ E3.12 · ▸ descrizione
 - **E4.3** Brevità e asimmetria: Sallustio, Tacito · [2] · ⟵ E4.2 · ▸ descrizione
 - **E4.4** Sintassi del latino parlato e tardo · [3] · ⟵ E4.2, K2.4 · ▸ descrizione
-- **E4.5** Latino e linguistica moderna: grammatica generativa, funzionale, dipendenze · [3–4] · ⟵ E3.1 · ⇄ lin:I5.3, inf:P2.4 · ▸ descrizione
+- **E4.5** Latino e linguistica moderna: grammatica generativa, funzionale, dipendenze · [3–4] · ⟵ E3.1 · ⇄ inf:P2.4 · ▸ descrizione

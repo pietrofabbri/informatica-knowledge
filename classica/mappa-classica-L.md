@@ -20,18 +20,18 @@
 
 ## L2 Figure e stile
 - **L2.1** Figure di suono: allitterazione, onomatopea · [1] · ⟵ I1.1 · ▸ metodo
-- **L2.2** Figure di ordine: chiasmo, iperbato, anafora · [1] · ⟵ L2.1 · ⇄ lin:M4.2 · ▸ metodo
-- **L2.3** Figure di senso: metafora, metonimia, ossimoro · [1–2] · ⟵ L2.2 · ⇄ lin:K4.2 · ▸ metodo
+- **L2.2** Figure di ordine: chiasmo, iperbato, anafora · [1] · ⟵ L2.1 · ▸ metodo
+- **L2.3** Figure di senso: metafora, metonimia, ossimoro · [1–2] · ⟵ L2.2 · ⟶ lin:K4.2 · ▸ metodo
 - **L2.4** Similitudini epiche · [1–2] · ⟵ L2.3 · ▸ metodo
 - **L2.5** Tre stili: umile, medio, sublime · [2] · ⟵ L2.2 · ⇄ fil:U1.4 · ▸ metodo
 - **L2.6** Riconoscere un autore dallo stile · [2–3] · ⟵ L2.5 · ⇄ lin:M4.5, inf:P10.3 · ▸ metodo
 
 ## L3 Retorica
 - **L3.1** Persuadere nelle assemblee e nei tribunali · [1–2] · ⟵ A1.2 · ≈ lin:M4.1 · ▸ teoria
-- **L3.2** Gorgia e la forza della parola · [2] · ⟵ L3.1 · ⇄ fil:B1.9 · ▸ teoria
-- **L3.3** Aristotele: ethos, pathos, logos · [2] · ⟵ L3.2 · ⇄ log:B5.4 · ▸ teoria
+- **L3.2** Gorgia e la forza della parola · [2] · ⟵ L3.1 · ▸ teoria
+- **L3.3** Aristotele: ethos, pathos, logos · [2] · ⟵ L3.2 · ⟶ log:B5.4 · ▸ teoria
 - **L3.4** Le parti del discorso e le cinque operazioni dell'oratore · [2] · ⟵ L3.1 · ▸ teoria
 - **L3.5** Memoria: il metodo dei luoghi · [1–2] · ⟵ L3.1 · ≈ psi:H4.1 · ▸ teoria · ⚖ replicata
 - **L3.6** Cicerone: l'oratore e il sapere · [2] · ⟵ L3.4 · ▸ teoria
 - **L3.7** Quintiliano: educare chi parla · [2] · ⟵ L3.6 · ▸ teoria
-- **L3.8** Retorica e verità: la critica di Platone · [2] · ⟵ L3.3 · ⇄ fil:B1.9 · ▸ teoria
+- **L3.8** Retorica e verità: la critica di Platone · [2] · ⟵ L3.3 · ▸ teoria

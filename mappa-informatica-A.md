@@ -119,7 +119,7 @@ Ogni nodo è una riga con questo formato, pensato per essere estratto automatica
 ## A3 Insiemi, relazioni, funzioni
 
 ### A3.1 Insiemi
-- **A3.1.1** Insieme e appartenenza; rappresentazioni per elencazione, per proprietà, con diagrammi di Venn · [1] · ⟵ —
+- **A3.1.1** Insieme e appartenenza; rappresentazioni per elencazione, per proprietà, con diagrammi di Venn · [1] · ⟵ — · ⟶ log:A5.1, log:E1.5
 - **A3.1.2** Sottoinsiemi, insieme vuoto, insieme delle parti · [1] · ⟵ A3.1.1 · ⟶ A4.1.1
 - **A3.1.3** Unione, intersezione, differenza, complemento; corrispondenza con i connettivi logici · [1] · ⟵ A3.1.1, A2.1.2 · ⟶ L4
 - **A3.1.4** Prodotto cartesiano; coppie e n-uple · [1–2] · ⟵ A3.1.3 · ⟶ L4
@@ -151,7 +151,7 @@ Ogni nodo è una riga con questo formato, pensato per essere estratto automatica
 ## A4 Matematica discreta
 
 ### A4.1 Combinatoria
-- **A4.1.1** Principi della somma e del prodotto; configurazioni possibili con n bit (2ⁿ) · [1] · ⟵ A1.2.1, A3.1.2 · ⟶ B2.1, B3
+- **A4.1.1** Principi della somma e del prodotto; configurazioni possibili con n bit (2ⁿ) · [1] · ⟵ A1.2.1, A3.1.2 · ⟶ B2.1, B3, log:C3.11
 - **A4.1.2** Permutazioni, disposizioni, combinazioni · [2] · ⟵ A4.1.1, A3.3.5
 - **A4.1.3** Coefficienti binomiali, triangolo di Tartaglia · [2] · ⟵ A4.1.2
 - **A4.1.4** Principio dei cassetti · [2] · ⟵ A4.1.1 · ⟶ E6.5 (collisioni), B9 (limiti della compressione)
@@ -168,7 +168,7 @@ Ogni nodo è una riga con questo formato, pensato per essere estratto automatica
 ### A4.3 Teoria dei grafi
 - **A4.3.1** Grafo: nodi, archi; orientato e non orientato; pesato · [1–2] · ⟵ A3.2.1 · ⟶ E6.6
 - **A4.3.2** Grado, cammini, cicli, connessione (i ponti di Königsberg) · [2] · ⟵ A4.3.1
-- **A4.3.3** Alberi: radice, foglie, altezza; alberi ricoprenti · [2] · ⟵ A4.3.2 · ⟶ E6.4
+- **A4.3.3** Alberi: radice, foglie, altezza; alberi ricoprenti · [2] · ⟵ A4.3.2 · ⟶ E6.4, log:C1.9
 - **A4.3.4** Grafi orientati aciclici (DAG) e ordinamento topologico · [2–3] · ⟵ A4.3.2, A3.2.4 · ⟶ H7, E7.3 (è anche la struttura di questa mappa)
 - **A4.3.5** Grafi bipartiti e abbinamenti (matching) · [3] · ⟵ A4.3.2
 - **A4.3.6** Grafi planari e colorazione · [3] · ⟵ A4.3.2 · ⟶ G7.2 (allocazione dei registri)
@@ -265,8 +265,8 @@ Ogni nodo è una riga con questo formato, pensato per essere estratto automatica
 - **A7.1.2** Distribuzioni di frequenza; tabelle e grafici · [1] · ⟵ A7.1.1 · ⟶ L2, Q9
 - **A7.1.3** Media, mediana, moda · [1] · ⟵ A7.1.2
 - **A7.1.4** Varianza, deviazione standard, quartili · [1–2] · ⟵ A7.1.3, A1.2.3
-- **A7.1.5** Correlazione e regressione lineare semplice · [2] · ⟵ A7.1.4 · ⟶ O4.1
-- **A7.1.6** Correlazione e causalità; paradosso di Simpson · [2] · ⟵ A7.1.5 · ⟶ U3, L9, log:P5.2
+- **A7.1.5** Correlazione e regressione lineare semplice · [2] · ⟵ A7.1.4 · ⟶ O4.1, eco:B3.21
+- **A7.1.6** Correlazione e causalità; paradosso di Simpson · [2] · ⟵ A7.1.5 · ⟶ U3, L9, log:P5.2, log:P1.10
 
 ### A7.2 Probabilità
 - **A7.2.1** Esperimento aleatorio, spazio campionario, eventi · [1–2] · ⟵ A3.1.3
@@ -295,7 +295,7 @@ Ogni nodo è una riga con questo formato, pensato per essere estratto automatica
 ### A7.5 Processi stocastici
 - **A7.5.1** Catene di Markov: stati e matrice di transizione · [3] · ⟵ A7.2.3, A5.1.6 · ⟶ P5
 - **A7.5.2** Distribuzione stazionaria · [3] · ⟵ A7.5.1, A5.3.3
-- **A7.5.3** Passeggiate aleatorie · [3] · ⟵ A7.5.1 · ⟶ L11
+- **A7.5.3** Passeggiate aleatorie · [3] · ⟵ A7.5.1 · ⟶ L11, mat:C5.6
 - **A7.5.4** Processi di Poisson e teoria delle code (M/M/1) · [3] · ⟵ A7.5.1, A7.3.3 · ⟶ I12, J6
 - **A7.5.5** Processi decisionali di Markov (MDP) · [3–4] · ⟵ A7.5.1, A7.3.2 · ⟶ O4.4
 - **A7.5.6** Modelli di Markov nascosti (HMM) · [4] · ⟵ A7.5.1, A7.4.3 · ⟶ P6, P9, S2.4
@@ -305,9 +305,9 @@ Ogni nodo è una riga con questo formato, pensato per essere estratto automatica
 ## A8 Teoria dell'informazione
 
 ### A8.1 Informazione ed entropia
-- **A8.1.1** Quantità di informazione di un evento (−log₂ p); il bit come unità di misura · [2] · ⟵ A1.2.5, A7.2.2 · ⟶ B1
-- **A8.1.2** Entropia di una sorgente · [2–3] · ⟵ A8.1.1, A7.3.2
-- **A8.1.3** Entropia congiunta e condizionata; informazione mutua · [3] · ⟵ A8.1.2 · ⟶ O4.1 (alberi di decisione)
+- **A8.1.1** Quantità di informazione di un evento (−log₂ p); il bit come unità di misura · [2] · ⟵ A1.2.5, A7.2.2 · ⟶ B1, log:M6.6
+- **A8.1.2** Entropia di una sorgente · [2–3] · ⟵ A8.1.1, A7.3.2 · ⟶ lin:P3.5, lin:U2.2
+- **A8.1.3** Entropia congiunta e condizionata; informazione mutua · [3] · ⟵ A8.1.2 · ⟶ O4.1, con:T6.3
 - **A8.1.4** Ridondanza del linguaggio naturale (esperimento di Shannon) · [2–3] · ⟵ A8.1.2 · ⟶ P4, N2
 
 ### A8.2 Codifica di sorgente
@@ -350,7 +350,7 @@ Ogni nodo è una riga con questo formato, pensato per essere estratto automatica
 - **A9.3.4** Ottimizzazione multi-obiettivo; frontiera di Pareto · [3–4] · ⟵ A9.1.1, A3.2.4
 
 ### A9.4 Decisioni e giochi (base) *(nuovo in v1.0)*
-- **A9.4.1** Decisioni in condizioni di incertezza; utilità attesa · [2–3] · ⟵ A7.3.2
+- **A9.4.1** Decisioni in condizioni di incertezza; utilità attesa · [2–3] · ⟵ A7.3.2 · ⟶ log:M5.7
 - **A9.4.2** Giochi in forma normale; dilemma del prigioniero; equilibrio di Nash · [2–3] · ⟵ A9.4.1 · ⟶ F11, O12
 - **A9.4.3** Giochi a somma zero e strategia minimax · [2–3] · ⟵ A9.4.2 · ⟶ O2.2
 

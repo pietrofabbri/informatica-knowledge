@@ -7,13 +7,13 @@
 ---
 
 ## G1 Prima del sanscrito classico
-- **G1.1** Parenti lontani: sanscrito, greco, latino · [2] · ⟵ A1.3 · ≈ cla:K3.1 · ⇄ lin:N3.1 · ▸ storia
+- **G1.1** Parenti lontani: sanscrito, greco, latino · [2] · ⟵ A1.3 · ≈ cla:K3.1 · ▸ storia
 - **G1.2** William Jones e la scoperta della parentela · [2] · ⟵ G1.1 · ≈ lin:B2.8 · ▸ storia
-- **G1.3** Iranico e indiano: Avesta e Veda · [2–3] · ⟵ G1.2 · ⇄ con:R7.1 · ▸ storia
-- **G1.4** Arrivo delle lingue indoarie: lingua e DNA · [3] · ⟵ G1.3 · ⇄ lin:N3.2 · ▸ storia · ⚖ replicata
+- **G1.3** Iranico e indiano: Avesta e Veda · [2–3] · ⟵ G1.2 · ▸ storia
+- **G1.4** Arrivo delle lingue indoarie: lingua e DNA · [3] · ⟵ G1.3 · ▸ storia · ⚖ replicata
 - **G1.5** Scrittura e lingua dell'Indo: che cosa non sappiamo · [2] · ⟵ A2.2 · ⇄ lin:F2.9 · ▸ storia
 - **G1.6** Vedico e sanscrito classico: che cosa cambia · [2–3] · ⟵ G1.1 · ▸ storia
-- **G1.7** Parole dravidiche e munda nei Veda · [3] · ⟵ G1.6 · ⇄ lin:S4.4 · ▸ storia
+- **G1.7** Parole dravidiche e munda nei Veda · [3] · ⟵ G1.6 · ▸ storia
 
 ## G2 Lingue medie
 - **G2.1** Pracriti: ardhamāgadhī, māhārāṣṭrī, śaurasenī · [2] · ⟵ F1.1 · ▸ storia

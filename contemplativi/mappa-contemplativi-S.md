@@ -31,8 +31,8 @@
 - **S2.7** Flow di Csikszentmihalyi · [2] · ⟵ A1.2 · ▸ storia
 - **S2.8** Psicoanalisi e buddhismo · [3] · ⟵ F1.6 · ▸ storia
 - **S2.9** Gestalt: qui e ora · [2–3] · ⟵ B3.1 · ▸ storia
-- **S2.10** Fenomenologia: epoché e meditazione · [3] · ⟵ A2.1 · ▸ storia
-- **S2.11** Varela e la neurofenomenologia · [3–4] · ⟵ S2.10 · ⇄ inf:U2.4 · ▸ storia
+- **S2.10** Fenomenologia: epoché e meditazione · [3] · ⟵ A2.1 · ⟶ psi:A3.11 · ▸ storia
+- **S2.11** Varela e la neurofenomenologia · [3–4] · ⟵ S2.10 · ▸ storia
 - **S2.12** Trattamenti basati sulla compassione (CFT) · [3] · ⟵ B4.2 · ▸ storia
 
 ## S3 Esoterismi e nuovi movimenti
@@ -59,8 +59,8 @@
 - **S4.9** Disegno e mandala · [2] · ⟵ B5.6 · ▸ pratica
 - **S4.10** Cinema lento: Tarkovskij, Ozu, Bresson · [2] · ⟵ S4.4 · ▸ pratica
 - **S4.11** Realtà virtuale e ambienti immersivi · [3] · ⟵ B5.5 · ⇄ inf:Q7.5 · ▸ pratica
-- **S4.12** Biofeedback e sensori: misurare per praticare? · [3] · ⟵ B2.2 · ⇄ inf:Q12.2, inf:S3.5 · ▸ pratica
-- **S4.13** Chatbot e maestri artificiali · [2–3] · ⟵ V3.1 · ⇄ inf:U3.10, inf:O13.3 · ▸ pratica
+- **S4.12** Biofeedback e sensori: misurare per praticare? · [3] · ⟵ B2.2 · ⇄ inf:S3.5 · ▸ pratica
+- **S4.13** Chatbot e maestri artificiali · [2–3] · ⟵ V3.1 · ⇄ inf:O13.3 · ▸ pratica
 - **S4.14** Attenzione nell'epoca degli schermi · [1–2] · ⟵ A1.2 · ⇄ inf:Q8.10, inf:S13.6 · ▸ pratica
 - **S4.15** Programmare come pratica di attenzione · [2] · ⟵ S4.14 · ⇄ inf:Q14.1 · ▸ pratica
 - **S4.16** Ozio, noia, lentezza · [1–2] · ⟵ A1.2 · ▸ pratica
@@ -82,7 +82,7 @@
 - **S6.6** Scultura, vuoto, materia · [2] · ⟵ S6.1 · ▸ pratica
 - **S6.7** Romanzo e saggio: attenzione nella prosa · [2] · ⟵ S4.7 · ▸ pratica
 - **S6.8** Diari e quaderni come forma letteraria · [2] · ⟵ B5.4 · ▸ pratica
-- **S6.9** Arte generativa e contemplazione di processi · [2–3] · ⟵ S6.1 · ⇄ inf:Q14.2 · ▸ pratica
+- **S6.9** Arte generativa e contemplazione di processi · [2–3] · ⟵ S6.1 · ▸ pratica
 - **S6.10** Mostrare il sacro in un museo · [3] · ⟵ S6.1 · ⇄ inf:S10.1 · ▸ pratica
 - **S6.11** Ascoltare musica senza fare altro · [1] · ⟵ B2.7 · ▸ pratica
 
@@ -103,17 +103,17 @@
 - **S8.2** Architetture contemplative del Novecento · [2–3] · ⟵ S8.1 · ▸ storia
 - **S8.3** Stanze del silenzio in ospedali, aeroporti, scuole · [2] · ⟵ S8.1 · ▸ storia
 - **S8.4** Biblioteche, musei, cimiteri · [2] · ⟵ S8.1 · ▸ storia
-- **S8.5** Inquinamento acustico e diritto al silenzio · [2] · ⟵ B8.6 · ⇄ inf:B7.1 · ▸ storia
+- **S8.5** Inquinamento acustico e diritto al silenzio · [2] · ⟵ B8.6 · ▸ storia
 - **S8.7** Architettura e cervello: che cosa si può misurare · [3] · ⟵ S8.1 · ▸ storia
 
 ## S9 Tecnologia contemplativa
-- **S9.1** Tecnologia calma: progettare per non interrompere · [2–3] · ⟵ S4.14 · ⇄ inf:Q12.1 · ▸ ricerca
-- **S9.2** Progettare un'app che si lascia chiudere · [2–3] · ⟵ S9.1, S1.7 · ⇄ inf:Q8.4 · ▸ ricerca
-- **S9.3** Notifiche, serie, punti: incentivi e pratica · [2] · ⟵ S1.7 · ⇄ inf:Q8.10 · ▸ ricerca
+- **S9.1** Tecnologia calma: progettare per non interrompere · [2–3] · ⟵ S4.14 · ▸ ricerca
+- **S9.2** Progettare un'app che si lascia chiudere · [2–3] · ⟵ S9.1, S1.7 · ▸ ricerca
+- **S9.3** Notifiche, serie, punti: incentivi e pratica · [2] · ⟵ S1.7 · ▸ ricerca
 - **S9.4** Meditazione guidata da un'IA: qualità, errori, rischi · [2–3] · ⟵ S4.13 · ⇄ inf:U3.10 · ▸ ricerca
 - **S9.5** Neurofeedback: prove e limiti · [3] · ⟵ S4.12 · ⇄ inf:S3.5 · ▸ ricerca
 - **S9.6** Stimolazione cerebrale e meditazione: ricerca e cautele · [4] · ⟵ S9.5, V1.2 · ▸ ricerca
 - **S9.7** Riconoscere stati mentali da segnali: che cosa non si può dedurre · [3] · ⟵ S4.12 · ⇄ inf:O13.2 · ▸ ricerca
-- **S9.8** Ambienti sensibili alla presenza · [3] · ⟵ S9.1 · ⇄ inf:Q12.4 · ▸ ricerca
-- **S9.9** Comunità di pratica in rete · [2] · ⟵ S1.7 · ⇄ inf:Q13.2 · ▸ ricerca
+- **S9.8** Ambienti sensibili alla presenza · [3] · ⟵ S9.1 · ▸ ricerca
+- **S9.9** Comunità di pratica in rete · [2] · ⟵ S1.7 · ▸ ricerca
 - **S9.10** Lentezza e strumenti digitali: scrivere, leggere, studiare · [1–2] · ⟵ S4.14 · ⇄ inf:S13.6 · ▸ ricerca

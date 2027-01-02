@@ -24,7 +24,7 @@
 - **F2.2** Futuristi e dadaisti in scena · [2] · ⟵ F2.1 · ▸ storia
 - **F2.3** Pirandello: Sei personaggi, Enrico IV · [1–2] · ⟵ A1.18 · ▸ storia
 - **F2.4** Artaud: teatro della crudeltà · [2–3] · ⟵ A1.10 · ▸ storia
-- **F2.5** Brecht: Madre Coraggio, Galileo · [2] · ⟵ C1.7 · ⇄ sto:D1.11 · ▸ storia
+- **F2.5** Brecht: Madre Coraggio, Galileo · [2] · ⟵ C1.7 · ▸ storia
 - **F2.6** García Lorca · [2] · ⟵ F1.5 · ▸ storia
 - **F2.7** O'Neill, Miller, Williams · [2] · ⟵ F1.9 · ▸ storia
 - **F2.8** Eduardo De Filippo · [1] · ⟵ F1.6 · ▸ storia

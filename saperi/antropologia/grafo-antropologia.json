@@ -2718,12 +2718,13 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "lin:O4.8",
-    "con:R3.10"
+    "lin:O4.8"
    ],
    "tipo": "descrizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:R3.10"
+   ]
   },
   {
    "id": "C3.8",
@@ -2744,12 +2745,13 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "art:B1.24",
     "lin:O4.3"
    ],
    "tipo": "descrizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "art:B1.24"
+   ]
   },
   {
    "id": "C3.9",
@@ -2792,12 +2794,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:R2.5"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:R2.5"
+   ]
   },
   {
    "id": "C3.11",
@@ -2842,12 +2844,12 @@
    "corrisponde": [],
    "richiede": [],
    "agganci": [],
-   "vicini": [
-    "con:E3.3"
-   ],
+   "vicini": [],
    "tipo": "descrizione",
    "prove": "",
-   "sostiene": []
+   "sostiene": [
+    "con:E3.3"
+   ]
   },
   {
    "id": "C3.13",
@@ -2989,7 +2991,6 @@
    "richiede": [],
    "agganci": [],
    "vicini": [
-    "psi:K1.1",
     "psi:K1.11"
    ],
    "tipo": "descrizione",

@@ -7,16 +7,16 @@
 ---
 
 ## F1 Il Buddha e l'insegnamento
-- **F1.1** Vita di Siddhattha Gotama: storia e leggenda · [1] · ⟵ A1.6 · ▸ dottrina
+- **F1.1** Vita di Siddhattha Gotama: storia e leggenda · [1] · ⟵ A1.6 · ⟶ san:K2.2 · ▸ dottrina
 - **F1.2** La via di mezzo · [1–2] · ⟵ F1.1 · ▸ dottrina
 - **F1.3** Le quattro nobili verità · [1–2] · ⟵ F1.2 · ▸ dottrina
 - **F1.4** Il nobile ottuplice sentiero · [2] · ⟵ F1.3 · ▸ dottrina
-- **F1.5** Tre caratteristiche: impermanenza, insoddisfazione, non sé · [2] · ⟵ F1.3 · ⇄ log:M3.9 · ▸ dottrina
+- **F1.5** Tre caratteristiche: impermanenza, insoddisfazione, non sé · [2] · ⟵ F1.3 · ⟶ log:M3.9 · ▸ dottrina
 - **F1.6** Non sé (anattā) · [2–3] · ⟵ F1.5 · ⇄ log:S6.2 · ▸ dottrina
 - **F1.7** Originazione dipendente · [3] · ⟵ F1.3 · ≈ log:P5.5 · ▸ dottrina
 - **F1.8** I cinque aggregati · [2–3] · ⟵ F1.6 · ▸ dottrina
 - **F1.9** Karma e rinascita: interpretazioni · [2–3] · ⟵ F1.3 · ▸ dottrina
-- **F1.10** Nibbāna · [3] · ⟵ F1.5 · ▸ dottrina
+- **F1.10** Nibbāna · [3] · ⟵ F1.5 · ⟶ fil:V3.5 · ▸ dottrina
 - **F1.11** Le domande lasciate senza risposta · [2–3] · ⟵ F1.1 · ⇄ log:M6.4 · ▸ dottrina
 - **F1.12** I cinque precetti · [2] · ⟵ F1.4 · ▸ dottrina
 - **F1.13** Kālāma Sutta: mettere alla prova gli insegnamenti · [1–2] · ⟵ F1.1 · ⇄ log:B7.4, log:U1.4 · ▸ dottrina

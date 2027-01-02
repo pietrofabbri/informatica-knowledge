@@ -11,10 +11,10 @@
 - **V1.2** Input comprensibile e uso: le ipotesi di Krashen e le critiche · [2–3] · ⟵ V1.1 · ▸ pratica
 - **V1.3** Spiegare la grammatica serve? · [2–3] · ⟵ V1.2 · ▸ pratica · ⚖ replicata
 - **V1.4** Correggere gli errori: quando e come · [2] · ⟵ V1.3 · ▸ pratica · ⚖ replicata
-- **V1.5** Imparare vocaboli: quanti e come · [1–2] · ⟵ V1.1 · ⇄ psi:G3.2 · ▸ pratica
+- **V1.5** Imparare vocaboli: quanti e come · [1–2] · ⟵ V1.1 · ▸ pratica
 - **V1.6** Leggere molto per imparare una lingua · [1–2] · ⟵ V1.5 · ▸ pratica · ⚖ replicata
 - **V1.7** Metodi: traduzione, audio-orale, comunicativo, per compiti · [2] · ⟵ V1.2 · ▸ pratica
-- **V1.8** Quadro comune europeo: da A1 a C2 · [1–2] · ⟵ V1.1 · ▸ pratica
+- **V1.8** Quadro comune europeo: da A1 a C2 · [1–2] · ⟵ V1.1 · ⟶ ped:S2.7 · ▸ pratica
 - **V1.11** Intercomprensione tra lingue parenti · [2] · ⟵ V1.1, N3.3 · ▸ pratica
 - **V1.12** Attitudine per le lingue: esiste? · [2–3] · ⟵ V1.1 · ▸ pratica
 - **V1.13** Italiano come seconda lingua · [2] · ⟵ V1.7, Q3.7 · ⇄ psi:R3.8 · ▸ pratica
@@ -23,13 +23,13 @@
 
 ## V2 Tradurre
 - **V2.1** Che cosa vuol dire tradurre · [1–2] · ⟵ K1.3 · ▸ pratica
-- **V2.2** Equivalenza, fedeltà, adattamento · [2] · ⟵ V2.1 · ⟶ sin:L2.4 · ▸ pratica
-- **V2.3** Che cosa si perde: suono, doppi sensi, cultura · [2] · ⟵ V2.2 · ≈ con:A1.3 · ⇄ con:Q3.6 · ▸ pratica
-- **V2.4** Tradurre testi antichi e sacri · [2–3] · ⟵ V2.2, T4.1 · ≈ con:W4.1 · ⇄ con:G4.6, con:Q3.6 · ▸ pratica
-- **V2.5** Tradurre concetti senza equivalente · [2–3] · ⟵ V2.3 · ⇄ con:J1.3, con:G1.8, con:R6.2 · ▸ pratica
+- **V2.2** Equivalenza, fedeltà, adattamento · [2] · ⟵ V2.1 · ⟶ sin:L2.4, fil:A3.5, tea:D1.7 · ▸ pratica
+- **V2.3** Che cosa si perde: suono, doppi sensi, cultura · [2] · ⟵ V2.2 · ⟶ con:Q3.6 · ≈ con:A1.3 · ▸ pratica
+- **V2.4** Tradurre testi antichi e sacri · [2–3] · ⟵ V2.2, T4.1 · ⟶ con:G4.6, cri:B1.13 · ≈ con:W4.1 · ⇄ con:Q3.6 · ▸ pratica
+- **V2.5** Tradurre concetti senza equivalente · [2–3] · ⟵ V2.3 · ⟶ con:R6.2 · ⇄ con:J1.3, con:G1.8 · ▸ pratica
 - **V2.6** Interpretare: simultanea, consecutiva, in ambito sociale · [2] · ⟵ V2.1 · ▸ pratica
 - **V2.7** Sottotitoli, doppiaggio, audiodescrizione · [1–2] · ⟵ V2.1 · ▸ pratica
-- **V2.8** Traduzione automatica: che cosa sa fare · [2] · ⟵ V2.1, U3.1 · ≈ inf:P8.1, con:W4.6 · ▸ pratica
+- **V2.8** Traduzione automatica: che cosa sa fare · [2] · ⟵ V2.1, U3.1 · ⟶ san:O2.6 · ≈ inf:P8.1, con:W4.6 · ▸ pratica
 - **V2.9** Usarla con giudizio: rivedere e correggere · [2] · ⟵ V2.8 · ≈ inf:P8.8 · ▸ pratica
 - **V2.10** Valutare una traduzione · [2–3] · ⟵ V2.2 · ≈ inf:P8.9 · ▸ pratica
 - **V2.11** Localizzare siti, programmi, giochi · [2] · ⟵ V2.2 · ▸ pratica
