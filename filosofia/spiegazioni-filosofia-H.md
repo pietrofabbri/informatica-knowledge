@@ -12,7 +12,7 @@
 - **H1.7** *Zhu Xi: principio e investigazione delle cose* — Nel XII secolo Zhu Xi vede in ogni cosa un principio che la rende ciò che è, e un'energia che le dà corpo. Studiando le cose una dopo l'altra si arriva a cogliere l'insieme. I suoi commenti formarono i funzionari per secoli. · 📖 s:zhu-xi
 - **H1.8** *Wang Yangming: conoscere e agire sono uno* — Chi dice di sapere che cos'è la pietà filiale e non la pratica, non lo sa. La conoscenza morale è già in noi e si compie agendo. Si racconta che Wang fissò dei bambù per giorni cercandone il principio, e si ammalò. · 📖 s:wang-yangming
 - **H1.9** *Corea e Giappone confuciani: Yi Hwang, Yi I* — In Corea, nel Cinquecento, Yi Hwang e Yi I discutono se le emozioni buone nascano dal principio o dall'energia: una disputa finissima che dura secoli. In Giappone il confucianesimo si intreccia con l'etica dei samurai. · 📖 s:korean-confucianism
-- **H1.10** *Nuovo confucianesimo e Cina contemporanea* — Dal Novecento alcuni pensatori mettono in dialogo Confucio con Kant e la democrazia. Oggi il richiamo a Confucio in Cina è anche politico: distinguere filosofia e uso ufficiale non è semplice.
+- **H1.10** *Nuovo confucianesimo e Cina contemporanea* — Dal Novecento alcuni pensatori mettono in dialogo Confucio con Kant e la democrazia. Oggi il richiamo a Confucio in Cina è anche politico: distinguere filosofia e uso ufficiale non è semplice. · 📖 s:confucianism-modern, tr-confucianesimo-eit
 
 ## H2 Cina: daoismo e buddhismo
 - **H2.1** *Laozi: il dao che si può dire* — «Il dao che si può dire non è il dao costante», comincia il libro attribuito a Laozi. Le immagini sono l'acqua, la valle, il neonato: il debole che vince il forte. Che Laozi sia esistito è incerto. · 📖 s:laozi

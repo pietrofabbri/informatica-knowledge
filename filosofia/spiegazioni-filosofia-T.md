@@ -14,7 +14,7 @@
 - **T1.9** *Teoria ideale o ingiustizie reali?* — Per migliorare serve prima il disegno della società perfetta? Amartya Sen risponde di no: per confrontare due montagne non occorre l'Everest. Altri: senza una meta non si sa se un passo avvicina. · 📖 s:justice
 - **T1.10** *Popolo, nazione, cittadinanza, migrazioni* — Un popolo è lingua, storia, volontà di stare insieme, un documento? E può scegliere chi entra? C'è chi difende il diritto di una comunità a decidere e chi nota che dove si nasce è una lotteria. · 📖 s:citizenship
 - **T1.11** *Potere, violenza, totalitarismo* — Per Arendt il potere nasce quando si agisce insieme, la violenza quando il potere manca. Il totalitarismo vuole di più: rendere le persone superflue e la verità irriconoscibile. · 📖 s:arendt
-- **T1.12** *Contemplazione e impegno politico* — Ritirarsi per pensare è fuga o preparazione? Marco Aurelio governava e si esaminava; monaci hanno protestato e monaci hanno taciuto. Il silenzio può servire l'azione, o fornirle un alibi.
+- **T1.12** *Contemplazione e impegno politico* — Ritirarsi per pensare è fuga o preparazione? Marco Aurelio governava e si esaminava; monaci hanno protestato e monaci hanno taciuto. Il silenzio può servire l'azione, o fornirle un alibi. · 📖 tr:thomas-merton, s:simone-weil
 
 ## T2 Diritto
 - **T2.1** *Che cos'è una legge? Diritto e morale* — Una legge ingiusta è una legge? Il giuspositivista: sì, ed è bene dirlo, per poterla criticare. Il giusnaturalista: oltre un certo limite no. Dopo il nazismo la domanda fu posta in un'aula di tribunale. · 📖 s:lawphil-nature
