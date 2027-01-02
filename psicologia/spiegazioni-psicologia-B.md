@@ -34,10 +34,10 @@
 - **B3.2** *Analisi tematica* — Si leggono e rileggono i testi, si segnano passaggi con etichette, le etichette si raggruppano in temi. Non sono «emersi» da soli: li ha costruiti chi analizza, e deve mostrare come. · 📖 pm-32356468
 - **B3.3** *Teoria fondata (grounded theory)* — Si comincia senza una teoria già pronta e si raccolgono nuovi casi in base a ciò che si va capendo, finché non aggiungono più molto. Alla fine c'è un modello, radicato nei dati. · 📖 pm-30637106, pm-32446420
 - **B3.4** *Analisi fenomenologica interpretativa* — Poche persone, ascoltate a fondo, per capire che senso ha per loro un'esperienza come una diagnosi. Il ricercatore interpreta chi sta già interpretando sé stesso, e lo dichiara. · 📖 s:phenomenology
-- **B3.5** *Analisi del discorso e della conversazione* — Come si comincia e si chiude una telefonata? Che cosa si ottiene dicendo «non per criticare, ma»? Si guardano le parole come azioni, turno per turno, con trascrizioni minuziose.
+- **B3.5** *Analisi del discorso e della conversazione* — Come si comincia e si chiude una telefonata? Che cosa si ottiene dicendo «non per criticare, ma»? Si guardano le parole come azioni, turno per turno, con trascrizioni minuziose. · 📖 ei:conversazione
 - **B3.6** *Etnografia e osservazione partecipante* — Vivere per mesi in un reparto o in una squadra, partecipando e prendendo appunti, fa vedere ciò che nessuno direbbe in un'intervista. Bisogna gestire la vicinanza, e il consenso di chi c'è. · 📖 osx-is3-2-2
-- **B3.7** *Ricerca-azione* — Chi vive il problema fa parte della ricerca: insieme si prova un cambiamento, si guarda che cosa succede, si riprova. Produce sapere locale, da trasferire altrove con prudenza.
-- **B3.8** *Rigore nella ricerca qualitativa* — Non si misura con un valore p. Si chiede: i passaggi sono tracciabili? Sono stati cercati i casi contrari? Chi ha partecipato si riconosce? Il ricercatore ha detto da dove guarda?
+- **B3.7** *Ricerca-azione* — Chi vive il problema fa parte della ricerca: insieme si prova un cambiamento, si guarda che cosa succede, si riprova. Produce sapere locale, da trasferire altrove con prudenza. · 📖 pm-16973531
+- **B3.8** *Rigore nella ricerca qualitativa* — Non si misura con un valore p. Si chiede: i passaggi sono tracciabili? Sono stati cercati i casi contrari? Chi ha partecipato si riconosce? Il ricercatore ha detto da dove guarda? · 📖 pm-29202616
 - **B3.9** *Metodi misti* — Il questionario dice che metà degli studenti si annoia, le interviste perché. Messi insieme bene si illuminano; giustapposti danno due studi mediocri invece di uno buono. · 📖 pm-24279835
 
 ## B4 Affidabilità della ricerca

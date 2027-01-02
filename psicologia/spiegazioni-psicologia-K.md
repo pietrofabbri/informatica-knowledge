@@ -26,13 +26,13 @@
 - **K2.5** *Disgusto* — Nasce davanti a cibo guasto e malattie, e si estende a persone e idee. Per questo è pericoloso: chi vuole far odiare un gruppo lo descrive come sporco o come insetti. · 📖 os10
 - **K2.6** *Vergogna, colpa, orgoglio* — «Ho fatto una cosa brutta» spinge a riparare; «sono una brutta persona» a nascondersi. Sono colpa e vergogna. L'orgoglio per un lavoro riuscito è diverso da quello di sentirsi superiori. · 📖 os10
 - **K2.7** *Invidia e gelosia* — Invidio ciò che ha un altro; sono geloso quando temo di perdere ciò che ho. L'invidia può spingere a migliorarsi o a rovinare. La gelosia non misura l'amore, e non giustifica mai il controllo. · 📖 os10
-- **K2.8** *Stupore* — Un cielo pieno di stelle, una cattedrale: qualcosa di così vasto che le nostre idee non bastano. Ci si sente piccoli, e di solito non dispiace. Alcuni studi lo legano a più generosità.
+- **K2.8** *Stupore* — Un cielo pieno di stelle, una cattedrale: qualcosa di così vasto che le nostre idee non bastano. Ci si sente piccoli, e di solito non dispiace. Alcuni studi lo legano a più generosità. · 📖 pm-35994778, pm-29715721
 - **K2.9** *Gratitudine* — Accorgersi che un bene è venuto anche da altri. Rafforza i legami. Non va chiesta a chi ha subito un torto, e non è un debito da pagare. · 📖 os10
 - **K2.10** *Compassione* — Sentire il dolore di un altro e volere che finisca. Diversa dall'empatia, che può sommergere: chi cura regge meglio se, oltre a sentire, può fare qualcosa. Si può coltivare. · 📖 s:empathy
 - **K2.11** *Nostalgia* — Un dolceamaro per ciò che è passato. Per secoli fu considerata una malattia dei soldati lontani da casa. Oggi si trova che spesso scalda e dà continuità, purché non diventi un posto dove vivere. · 📖 pm-36641833
 - **K2.12** *Elevazione morale* — Vedere qualcuno fare una cosa davvero buona e sentire un calore nel petto, la voglia di essere migliori. È il contrario del disgusto morale. Se poi ci si comporti meglio, dipende. · 📖 pm-16953797
 - **K2.13** *Lutto* — Non segue tappe in ordine. Va a ondate, con giorni normali in mezzo, e può convivere con una risata. Non si «supera» chi si è perso: si impara a portarlo con sé. · 📖 os10
-- **K2.14** *Serenità ed equanimità* — Non è non sentire: è sentire senza essere trascinati. Molte tradizioni la coltivano. Da non confondere con chi si è spento per proteggersi.
+- **K2.14** *Serenità ed equanimità* — Non è non sentire: è sentire senza essere trascinati. Molte tradizioni la coltivano. Da non confondere con chi si è spento per proteggersi. · 📖 pm-25750687
 
 ## K3 Regolare le emozioni
 - **K3.1** *Riconoscere e nominare ciò che si prova* — «Sto male» dice poco; «sono deluso e un po' in colpa» indica che cosa fare. Trovare la parola precisa tende ad attenuare. Chi ha molti nomi per ciò che prova sembra cavarsela meglio. · 📖 os10
@@ -56,6 +56,6 @@
 - **K4.6** *Resilienza* — Tornare in piedi dopo un urto è più comune di quanto si creda. Dipende molto da altri: qualcuno che crede in te, una scuola, uno stipendio. Non è una dote da pretendere da chi soffre. · 📖 os14
 - **K4.7** *Senso della vita* — Sentire che la vita si capisce, ha direzione, conta per qualcuno. Chi lo prova sta in media meglio. Non arriva pensandoci intensamente la notte: più spesso facendo cose per altri. · 📖 s:life-meaning
 - **K4.8** *Esercizi di gratitudine e altri interventi: effetti medi* — Scrivere tre cose buone della giornata costa poco e a molti piace. In media il guadagno è piccolo. Se diventa un dovere, o copre un problema che va risolto, si può lasciar perdere. · 📖 os14
-- **K4.9** *Assaporare* — Fermarsi sul caffè mentre lo si beve, raccontare a qualcuno una bella notizia. I piaceri durano di più se ci si accorge di averli. È l'opposto di fotografarli per dopo.
+- **K4.9** *Assaporare* — Fermarsi sul caffè mentre lo si beve, raccontare a qualcuno una bella notizia. I piaceri durano di più se ci si accorge di averli. È l'opposto di fotografarli per dopo. · 📖 pm-34970196
 - **K4.10** *Umorismo* — Vedere il ridicolo della situazione toglie peso, e ridere insieme avvicina. Diverso è usarlo per ferire sé o altri. A chi sta male non si offre una battuta al posto dell'ascolto. · 📖 os14
-- **K4.11** *Benessere imposto e positività tossica* — «Pensa positivo!» a chi ha perso il lavoro fa sentire anche in colpa. Le emozioni sgradevoli hanno un compito. Obbligare alla felicità è un modo di non voler sentire.
+- **K4.11** *Benessere imposto e positività tossica* — «Pensa positivo!» a chi ha perso il lavoro fa sentire anche in colpa. Le emozioni sgradevoli hanno un compito. Obbligare alla felicità è un modo di non voler sentire. · 📖 pm-38243659

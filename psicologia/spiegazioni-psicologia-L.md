@@ -11,7 +11,7 @@
 - **L1.6** *Quando il premio toglie la voglia* — Paghi un bambino perché disegni e, finiti i soldi, disegna meno. Succede con premi materiali, promessi prima, per cose che già piacevano. Un apprezzamento sincero invece di solito fa bene. · 📖 os10
 - **L1.7** *Aspettativa e valore* — Ci provo se penso di farcela e se mi importa. Se uno dei due è zero non parto. Dire «impegnati» senza chiedersi quale manchi serve poco. · 📖 os10
 - **L1.8** *Bisogno di riuscita e paura di fallire* — C'è chi va verso il successo e chi si muove per non fallire. Il secondo sceglie compiti facilissimi, o impossibili, così nessuno può giudicare. Un ambiente dove si può sbagliare cambia molto. · 📖 os10
-- **L1.9** *Curiosità e interesse* — Nasce da un vuoto a portata di mano: so qualcosa, non tutto. Troppo poco e non mi accorgo che manca, troppo e mi annoio. L'interesse vero cresce tornandoci sopra, con qualcuno che lo condivide.
+- **L1.9** *Curiosità e interesse* — Nasce da un vuoto a portata di mano: so qualcosa, non tutto. Troppo poco e non mi accorgo che manca, troppo e mi annoio. L'interesse vero cresce tornandoci sopra, con qualcuno che lo condivide. · 📖 pm-38413257
 - **L1.10** *Attivazione ottimale* — Troppo tranquilli si sbadiglia, troppo agitati ci si blocca: in mezzo si rende meglio. Per i compiti difficili il punto è più basso. La curva famosa è una buona immagine più che una legge precisa. · 📖 os10
 
 ## L2 Obiettivi e azione
@@ -22,7 +22,7 @@
 - **L2.5** *Procrastinazione* — Non è gestione del tempo ma dell'umore: rimando ciò che mi fa sentire incapace, e sto meglio per un'ora. Aiuta cominciare da cinque minuti ridicoli, e non insultarsi per ieri. · 📖 pm-36981941, pm-29485384
 - **L2.6** *Dal proposito al comportamento* — Tra «dovrei» e «faccio» c'è un fossato. Lo riempiono un piano concreto, un ambiente che aiuta, qualcuno che aspetta. L'intenzione da sola spiega solo una parte di ciò che poi accade. · 📖 os10
 - **L2.7** *Attribuzioni di successo e fallimento* — «Sono negato» o «ho studiato male»? La prima causa non si cambia, la seconda sì. Contano le spiegazioni che ci diamo, purché siano vere: a volte il compito era ingiusto. · 📖 os12
-- **L2.8** *Lasciar perdere un obiettivo* — Smettere non è sempre arrendersi. Chi sa lasciare un obiettivo irraggiungibile e trovarne un altro in media sta meglio. Il difficile è distinguere un momento duro da una strada chiusa.
+- **L2.8** *Lasciar perdere un obiettivo* — Smettere non è sempre arrendersi. Chi sa lasciare un obiettivo irraggiungibile e trovarne un altro in media sta meglio. Il difficile è distinguere un momento duro da una strada chiusa. · 📖 pm-35420834
 - **L2.9** *Intenzione e pianificazione* — Decidere non è fare: bisogna ricordarsene, cominciare, proteggerlo da ciò che capita. I piani sono sempre troppo ottimisti: conviene guardare quanto ci è voluto l'altra volta. · 📖 s:intention
 
 ## L3 Motivazioni specifiche
