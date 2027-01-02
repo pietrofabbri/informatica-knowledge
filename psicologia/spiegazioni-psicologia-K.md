@@ -29,8 +29,8 @@
 - **K2.8** *Stupore* — Un cielo pieno di stelle, una cattedrale: qualcosa di così vasto che le nostre idee non bastano. Ci si sente piccoli, e di solito non dispiace. Alcuni studi lo legano a più generosità.
 - **K2.9** *Gratitudine* — Accorgersi che un bene è venuto anche da altri. Rafforza i legami. Non va chiesta a chi ha subito un torto, e non è un debito da pagare. · 📖 os10
 - **K2.10** *Compassione* — Sentire il dolore di un altro e volere che finisca. Diversa dall'empatia, che può sommergere: chi cura regge meglio se, oltre a sentire, può fare qualcosa. Si può coltivare. · 📖 s:empathy
-- **K2.11** *Nostalgia* — Un dolceamaro per ciò che è passato. Per secoli fu considerata una malattia dei soldati lontani da casa. Oggi si trova che spesso scalda e dà continuità, purché non diventi un posto dove vivere.
-- **K2.12** *Elevazione morale* — Vedere qualcuno fare una cosa davvero buona e sentire un calore nel petto, la voglia di essere migliori. È il contrario del disgusto morale. Se poi ci si comporti meglio, dipende.
+- **K2.11** *Nostalgia* — Un dolceamaro per ciò che è passato. Per secoli fu considerata una malattia dei soldati lontani da casa. Oggi si trova che spesso scalda e dà continuità, purché non diventi un posto dove vivere. · 📖 pm-36641833
+- **K2.12** *Elevazione morale* — Vedere qualcuno fare una cosa davvero buona e sentire un calore nel petto, la voglia di essere migliori. È il contrario del disgusto morale. Se poi ci si comporti meglio, dipende. · 📖 pm-16953797
 - **K2.13** *Lutto* — Non segue tappe in ordine. Va a ondate, con giorni normali in mezzo, e può convivere con una risata. Non si «supera» chi si è perso: si impara a portarlo con sé. · 📖 os10
 - **K2.14** *Serenità ed equanimità* — Non è non sentire: è sentire senza essere trascinati. Molte tradizioni la coltivano. Da non confondere con chi si è spento per proteggersi.
 
@@ -41,11 +41,11 @@
 - **K3.4** *Accettazione* — Lasciare che l'ansia ci sia, come un rumore di fondo, e intanto fare ciò che conta. Non è rassegnarsi alla situazione: è smettere di combattere la sensazione. · 📖 os16
 - **K3.5** *Sfogare la rabbia la fa passare?* — Prendere a pugni un cuscino pensando a chi ti ha offeso tiene accesa la rabbia, non la svuota. Meglio far scendere l'attivazione, camminare, respirare, e parlare dopo. · 📖 os10
 - **K3.6** *Intelligenza emotiva: concetto e misura* — Riconoscere, capire e gestire le emozioni è utile. Che conti più dell'intelligenza nel lavoro, come si legge in copertina, no. I questionari misurano in parte tratti già noti con un altro nome. · 📖 os10
-- **K3.7** *Alessitimia* — C'è chi sente una stretta allo stomaco e non sa se è fame, paura o tristezza. Non è freddezza. Parlarne con calma, collegando corpo e situazioni, può aiutare a costruire un vocabolario.
+- **K3.7** *Alessitimia* — C'è chi sente una stretta allo stomaco e non sa se è fame, paura o tristezza. Non è freddezza. Parlarne con calma, collegando corpo e situazioni, può aiutare a costruire un vocabolario. · 📖 tr-alessitimia-med
 - **K3.8** *Lavoro emotivo* — Sorridere per contratto otto ore. Fingere in superficie stanca più che provare davvero a mettersi nei panni del cliente. È lavoro, benché di rado compaia in busta paga. · 📖 os13
 - **K3.9** *Regolarsi insieme agli altri* — Un bambino si calma in braccio, un adulto con una telefonata. Prima che da soli, ci si regola in due. Anche l'agitazione si trasmette: chi vuole calmare cominci da sé. · 📖 os9
-- **K3.10** *Autocompassione* — Parlarsi come si parlerebbe a un amico che ha sbagliato. Non è farsi sconti: chi è meno crudele con sé tende a riprovare di più. Per alcuni è difficile, e all'inizio persino doloroso.
-- **K3.11** *Educazione emotiva a scuola* — Imparare a nominare, ascoltare, risolvere un litigio. I programmi curati, dentro la vita della classe, danno risultati; un'ora ogni tanto poco. Non si può chiedere a nessuno di raccontarsi per forza.
+- **K3.10** *Autocompassione* — Parlarsi come si parlerebbe a un amico che ha sbagliato. Non è farsi sconti: chi è meno crudele con sé tende a riprovare di più. Per alcuni è difficile, e all'inizio persino doloroso. · 📖 pm-26311196, pm-37362192, pm-35961039
+- **K3.11** *Educazione emotiva a scuola* — Imparare a nominare, ascoltare, risolvere un litigio. I programmi curati, dentro la vita della classe, danno risultati; un'ora ogni tanto poco. Non si può chiedere a nessuno di raccontarsi per forza. · 📖 pm-21291449
 
 ## K4 Benessere
 - **K4.1** *Felicità: piacere e significato* — Una serata con amici, anni passati a crescere un figlio: la prima piace, i secondi danno senso anche quando pesano. Una vita buona di solito contiene entrambe, in proporzioni personali. · 📖 s:happiness

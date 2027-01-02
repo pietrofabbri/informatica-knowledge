@@ -33,7 +33,7 @@
 - **E3.6** *Equilibrio e propriocezione* — Chiudi gli occhi e toccati il naso: sai dov'è la mano senza guardarla. Muscoli, articolazioni e orecchio interno lo dicono di continuo. In barca occhi e orecchio non concordano, e viene la nausea. · 📖 os5
 - **E3.7** *Integrazione tra i sensi* — Guardando una bocca che dice «ga» e ascoltando «ba» molti sentono «da». I sensi si fondono presto e senza chiedere permesso. Il ventriloquo ne vive. · 📖 os5
 - **E3.8** *Sinestesia* — Per alcune persone le lettere hanno colori, o i suoni forme, sempre gli stessi. Non è fantasia né malattia: è un'associazione automatica e stabile, spesso presente in più membri di una famiglia.
-- **E3.9** *Sostituzione sensoriale* — Una telecamera trasforma le immagini in vibrazioni sulla schiena o in suoni, e con l'esercizio chi non vede si orienta. Se sia «vedere» divide gli studiosi.
+- **E3.9** *Sostituzione sensoriale* — Una telecamera trasforma le immagini in vibrazioni sulla schiena o in suoni, e con l'esercizio chi non vede si orienta. Se sia «vedere» divide gli studiosi. · 📖 pm-36254278
 - **E3.10** *Deprivazione sensoriale* — Poche ore senza luce, suoni, contatti e la mente comincia a produrre da sé immagini. In vasca, per scelta e per poco, può rilassare. Imposta e prolungata, come nell'isolamento, è una violenza.
 - **E3.11** *Disabilità visive e uditive: percezione e adattamento* — Chi non vede non ha «un udito migliore» per magia: lo usa di più e con più attenzione. Un ambiente ben fatto, segnali tattili, sottotitoli, toglie molti ostacoli che attribuiamo alla persona. · 📖 os5
 
@@ -48,9 +48,9 @@
 ## E5 Azione
 - **E5.1** *Controllo motorio* — Prendere un bicchiere pieno d'acqua richiede previsioni: peso, distanza, forza. Il cervello confronta l'atteso con ciò che arriva e corregge. Ci sembra facile perché la fatica è nascosta. · 📖 os3
 - **E5.2** *Percezione e azione: due vie* — Una donna non sapeva dire se la fessura fosse orizzontale o verticale, ma vi infilava bene una lettera. Una via serve a riconoscere, una a agire. La separazione è meno netta di come fu raccontata. · 📖 os5
-- **E5.3** *Imparare un movimento* — All'inizio si pensa a ogni gesto, poi si fa e basta. Variare gli esercizi peggiora l'allenamento e migliora ciò che resta. Le correzioni aiutano, ma non a ogni tentativo.
+- **E5.3** *Imparare un movimento* — All'inizio si pensa a ogni gesto, poi si fa e basta. Variare gli esercizi peggiora l'allenamento e migliora ciò che resta. Le correzioni aiutano, ma non a ogni tentativo. · 📖 tr-apprendimento-e-controllo-degli-atti-m-fronti
 - **E5.4** *Automatismo e abilità esperta* — Chi guida da anni chiacchiera e cambia marcia. L'automatismo libera attenzione e toglie controllo: si parte per il mare e si arriva al lavoro. L'esperto vero sa anche quando rallentare.
-- **E5.5** *Blocco sotto pressione* — Il rigore decisivo tirato male da chi non sbaglia mai. Sotto pressione si pensa ai propri gesti, che funzionavano da soli, o si è distratti dalla paura. Provare in condizioni simili aiuta.
+- **E5.5** *Blocco sotto pressione* — Il rigore decisivo tirato male da chi non sbaglia mai. Sotto pressione si pensa ai propri gesti, che funzionavano da soli, o si è distratti dalla paura. Provare in condizioni simili aiuta. · 📖 pm-28813345, pm-33406149
 - **E5.6** *Agentività: sentirsi autori delle proprie azioni* — Premo e la luce si accende: l'ho fatto io. Quando l'effetto tarda o è diverso, il senso di esserne autori cala. In certe esperienze psicotiche i propri gesti sembrano di altri. · 📖 s:self-consciousness-phenomenological
 - **E5.7** *Legge di Fitts* — Colpire un bersaglio piccolo e lontano richiede più tempo di uno grande e vicino, secondo una formula precisa. Ecco perché i pulsanti importanti sono grandi e gli angoli dello schermo comodi.
 - **E5.8** *Esperimenti di Libet e volontà* — Il segnale di preparazione nel cervello comincia prima che ci si senta decisi. Le letture vanno da «la volontà è un'illusione» a «è rumore che si accumula». Sul passaggio cruciale gli studi sono pochi e incerti. · 📖 s:freewill

@@ -44,7 +44,7 @@
 - **M3.8** *Social media e benessere: che cosa dicono gli studi* — Su centinaia di migliaia di ragazzi il legame medio è minuscolo. La media però nasconde chi ci sta molto male e chi ci trova sostegno. Conta che cosa si fa, a che ora, e che cosa si smette di fare. · 📖 os9
 - **M3.9** *"Adolescenza difficile per forza": realtà e stereotipo* — Più litigi e sbalzi che in altre età sì, tempesta obbligatoria no: molti la attraversano abbastanza bene. Credere che stare malissimo sia normale fa correre un rischio: non accorgersi di chi ha bisogno di aiuto. · 📖 os9
 - **M3.10** *Scelte scolastiche e orientamento* — A tredici anni si chiede di scegliere una strada. Spesso pesano amici, vicinanza, voti, e il titolo dei genitori più delle capacità. Visitare, provare, parlare con chi la fa vale più di un test. · 📖 os9
-- **M3.11** *Ritiro sociale (hikikomori)* — Alcuni ragazzi si chiudono in camera per mesi. Il nome viene dal Giappone, il fenomeno c'è anche qui. Forzare la porta di solito peggiora: serve pazienza, un filo che non si spezzi, e un aiuto specialistico.
+- **M3.11** *Ritiro sociale (hikikomori)* — Alcuni ragazzi si chiudono in camera per mesi. Il nome viene dal Giappone, il fenomeno c'è anche qui. Forzare la porta di solito peggiora: serve pazienza, un filo che non si spezzi, e un aiuto specialistico. · 📖 tr-hikikomori-l21
 
 ## M4 Età adulta e vecchiaia
 - **M4.1** *Diventare adulti oggi* — Finire gli studi, lavorare, andare a vivere fuori, avere figli: un tempo arrivavano vicini, ora si allungano e si scambiano. Dipende da stipendi e affitti almeno quanto dal carattere. · 📖 os9
@@ -52,16 +52,16 @@
 - **M4.3** *Genitorialità* — Dà senso e toglie sonno. La soddisfazione della coppia spesso cala nei primi anni, e molto dipende da come si divide il lavoro e da chi aiuta. Non sentirsi subito innamorati del neonato è più comune di quanto si dica. · 📖 os9
 - **M4.4** *Lavoro e transizioni* — Cambiare mestiere, fermarsi per un genitore malato, ricominciare. La carriera in linea retta è sempre più rara. Contano gli appoggi, i risparmi, e poter raccontare il cambiamento come una scelta. · 📖 os13
 - **M4.5** *Invecchiamento cognitivo* — Si diventa più lenti e si dimenticano nomi; vocabolario ed esperienza tengono. Le differenze tra coetanei crescono con l'età. Un calo improvviso, invece, non è «la vecchiaia»: va controllato. · 📖 os9
-- **M4.6** *Riserva cognitiva* — Due persone con lo stesso danno cerebrale: una ha sintomi, l'altra no. Istruzione, lavori complessi, relazioni, movimento sembrano dare un margine. Non impedisce la malattia, ne ritarda i segni.
+- **M4.6** *Riserva cognitiva* — Due persone con lo stesso danno cerebrale: una ha sintomi, l'altra no. Istruzione, lavori complessi, relazioni, movimento sembrano dare un margine. Non impedisce la malattia, ne ritarda i segni. · 📖 pm-33415533, pm-34952208
 - **M4.7** *Selettività socio-emotiva* — Quando il tempo davanti appare breve si scelgono le persone care e si lascia il resto. Così molti anziani hanno meno contatti e più serenità. Capita anche ai giovani prima di un addio. · 📖 os9
 - **M4.8** *Pensionamento* — Per qualcuno liberazione, per altri perdita di orari, colleghi, ruolo. Va meglio se si è scelto, se la salute e i soldi reggono, e se c'è qualcosa verso cui andare oltre che da cui andarsene. · 📖 os9
-- **M4.9** *Bilancio di vita e reminiscenza* — Raccontare la propria vita, rimettere in fila, a volte fare pace. Guidato con cura può alleviare la tristezza. Ascoltare un nonno non è solo gentilezza: serve a entrambi.
+- **M4.9** *Bilancio di vita e reminiscenza* — Raccontare la propria vita, rimettere in fila, a volte fare pace. Guidato con cura può alleviare la tristezza. Ascoltare un nonno non è solo gentilezza: serve a entrambi. · 📖 osx-ld-16-1, pm-35348260
 - **M4.10** *Morire: accompagnamento e fasi discusse* — Negazione, rabbia, patteggiamento, depressione, accettazione: Kübler-Ross ascoltò i morenti quando nessuno lo faceva, ma le tappe non sono una scala obbligata. Contano sollievo dal dolore, presenza, verità detta quanto è chiesta. · 📖 os9
-- **M4.11** *Lutto: modelli attuali* — Si oscilla tra il dolore e la vita che continua, e va bene così. Il legame non si taglia, si trasforma. Oggi si parla meno di fasi e più di compiti, diversi per ognuno.
+- **M4.11** *Lutto: modelli attuali* — Si oscilla tra il dolore e la vita che continua, e va bene così. Il legame non si taglia, si trasforma. Oggi si parla meno di fasi e più di compiti, diversi per ognuno. · 📖 tr-lutto-med, osx-ld-17-3
 - **M4.12** *Solitudine negli anziani* — Vivere soli non è sentirsi soli. Pesano lutti, gambe che non portano, autobus che mancano. Una telefonata a orario fisso, un centro, un vicino valgono quanto molte medicine. · 📖 os9
 
 ## M5 Famiglia
-- **M5.1** *Famiglia come sistema* — Se uno cambia, tutti si spostano, come in un mobile appeso. Un sintomo di un figlio a volte parla di qualcosa tra i genitori. Guardare i rapporti non significa cercare un colpevole.
+- **M5.1** *Famiglia come sistema* — Se uno cambia, tutti si spostano, come in un mobile appeso. Un sintomo di un figlio a volte parla di qualcosa tra i genitori. Guardare i rapporti non significa cercare un colpevole. · 📖 tr-terapia-familiare-med, pm-20731599
 - **M5.2** *Stili educativi* — Molto affetto con regole chiare e spiegate va in media meglio di regole senza affetto o affetto senza regole. Ma anche i figli modellano i genitori, e ciò che funziona dipende dal contesto. · 📖 os9
 - **M5.3** *Fratelli e ordine di nascita* — Il primogenito responsabile, l'ultimo ribelle: su centinaia di migliaia di persone la differenza di carattere non c'è. In casa i ruoli esistono, e da fuori sembrano personalità. · 📖 os9
 - **M5.4** *Separazione e divorzio* — I primi due anni sono spesso duri, poi la maggior parte dei figli sta bene. Fa più danno il conflitto davanti a loro che la separazione in sé. Non vanno usati come messaggeri né come giudici. · 📖 os9

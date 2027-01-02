@@ -14,7 +14,7 @@
 - **J1.9** *Metafora e ironia* — «Che bella giornata!» sotto la grandine. Per capire l'ironia bisogna sapere che l'altro sa che sappiamo. I bambini la afferrano solo verso la scuola elementare; scritta senza tono confonde tutti. · 📖 s:metaphor
 - **J1.10** *Linguaggio e cervello* — Broca e Wernicke non sono «centri» isolati ma nodi di una rete larga, di solito più a sinistra. Anche le lingue dei segni la usano: conta il linguaggio, non il suono. · 📖 os3
 - **J1.11** *Lingua e pensiero: l'ipotesi di Sapir-Whorf* — La lingua che parli ti impedisce certi pensieri? La versione forte è stata abbandonata. In versione debole sì: orienta attenzione e memoria, un po', in certi compiti. Quanto, si discute. · 📖 os7
-- **J1.12** *Linguaggio interiore* — Una voce che commenta, incoraggia, prepara le risposte. Vygotskij la vedeva nascere dal parlare ad alta voce dei bambini. Non tutti l'hanno: alcuni pensano soprattutto per immagini o sensazioni.
+- **J1.12** *Linguaggio interiore* — Una voce che commenta, incoraggia, prepara le risposte. Vygotskij la vedeva nascere dal parlare ad alta voce dei bambini. Non tutti l'hanno: alcuni pensano soprattutto per immagini o sensazioni. · 📖 pm-26011789
 - **J1.13** *Bilinguismo: effetti e miti* — Non confonde i bambini e non li rallenta in modo duraturo. Che renda più intelligenti o più concentrati, negli adulti, non è confermato. Il vantaggio certo è parlare con più persone. · 📖 os7
 
 ## J2 Acquisire il linguaggio
@@ -25,19 +25,19 @@
 - **J2.5** *Lingue dei segni* — Sono lingue vere, con grammatica, poesia, dialetti, non mimica. Ce ne sono centinaia. Un bambino sordo che le incontra presto sviluppa il linguaggio con i tempi degli altri. In Italia la LIS è riconosciuta dal 2021. · 📖 s:linguistics
 - **J2.6** *Comunicazione animale* — Le api danzano la distanza del cibo, certi scimmiotti hanno allarmi diversi per aquila e serpente. Alcune scimmie hanno imparato decine di segni. Che li combinassero come frasi, dopo tante analisi, non risulta. · 📖 s:cognition-animal
 - **J2.7** *Quantificatori e negazione nei bambini* — «Tutti i bambini hanno un palloncino?» con un palloncino in più: molti piccoli dicono no. E «non è vero che non» li perde. Prima di concludere che non sanno ragionare, conviene cambiare la domanda.
-- **J2.8** *Imparare una seconda lingua* — Ascoltare molto a un livello appena sopra il proprio, parlare presto senza vergogna, ripassare le parole distanziate. Gli adulti all'inizio sono più veloci dei bambini, che poi li superano perché hanno più tempo.
+- **J2.8** *Imparare una seconda lingua* — Ascoltare molto a un livello appena sopra il proprio, parlare presto senza vergogna, ripassare le parole distanziate. Gli adulti all'inizio sono più veloci dei bambini, che poi li superano perché hanno più tempo. · 📖 tr:bilinguismo
 
 ## J3 Leggere e scrivere
-- **J3.1** *Come il cervello impara a leggere* — Nessuno nasce lettore: la scrittura ha qualche millennio. Il cervello ricicla un'area che riconosce forme e la collega ai suoni della lingua. In chi legge risponde alle lettere, in chi non sa leggere no.
+- **J3.1** *Come il cervello impara a leggere* — Nessuno nasce lettore: la scrittura ha qualche millennio. Il cervello ricicla un'area che riconosce forme e la collega ai suoni della lingua. In chi legge risponde alle lettere, in chi non sa leggere no. · 📖 tr-neuropsicologia-del-linguaggio-s21
 - **J3.2** *Metodi per insegnare a leggere* — Insegnare in modo sistematico il rapporto tra lettere e suoni funziona meglio che lasciarlo indovinare dal contesto. L'italiano, dove si legge quasi come si scrive, rende il passaggio rapido. Le storie belle servono comunque.
-- **J3.3** *Comprensione del testo a scuola* — Leggere veloce non è capire. Conta quante parole si conoscono e quanto si sa dell'argomento, più dei trucchi. Chiedere di prevedere, riassumere, fare domande aiuta, se il testo ha qualcosa da dire.
+- **J3.3** *Comprensione del testo a scuola* — Leggere veloce non è capire. Conta quante parole si conoscono e quanto si sa dell'argomento, più dei trucchi. Chiedere di prevedere, riassumere, fare domande aiuta, se il testo ha qualcosa da dire. · 📖 pm-30034511
 - **J3.4** *Leggere su carta e su schermo* — A parità di tempo, sulla carta si capisce un po' di più, soprattutto i testi informativi; per i romanzi non c'è differenza. Forse sullo schermo si scorre. Rallentare, o prendere appunti, riduce lo scarto.
 - **J3.5** *Scrivere per pensare* — Finché un'idea è in testa sembra chiara. Scriverla mostra il buco. Una scaletta brutta, poi una prima versione brutta, poi si taglia: scrivere è soprattutto riscrivere.
 - **J3.6** *Scrittura espressiva* — Scrivere per qualche giorno di ciò che ci ha ferito: i primi studi promettevano molto, i successivi molto meno. Ad alcuni fa bene. Se peggiora le cose si smette, e per un trauma non sostituisce un aiuto.
 
 ## J4 Comunicare
-- **J4.1** *Modelli della comunicazione* — Qualcuno manda, qualcuno riceve, e in mezzo c'è rumore. Lo schema nacque per i telefoni. Tra persone chi ascolta interpreta, risponde con la faccia, e così cambia ciò che l'altro sta dicendo.
-- **J4.2** *Gli assiomi della scuola di Palo Alto* — «Non si può non comunicare»: anche il silenzio dice. E ogni frase porta un contenuto e un messaggio sul rapporto: «chiudi la porta» può voler dire «qui comando io». Sono intuizioni utili, non leggi dimostrate.
+- **J4.1** *Modelli della comunicazione* — Qualcuno manda, qualcuno riceve, e in mezzo c'è rumore. Lo schema nacque per i telefoni. Tra persone chi ascolta interpreta, risponde con la faccia, e così cambia ciò che l'altro sta dicendo. · 📖 tr-comunicazione-eit, tr-comunicazione-e-cognizione-s21
+- **J4.2** *Gli assiomi della scuola di Palo Alto* — «Non si può non comunicare»: anche il silenzio dice. E ogni frase porta un contenuto e un messaggio sul rapporto: «chiudi la porta» può voler dire «qui comando io». Sono intuizioni utili, non leggi dimostrate. · 📖 tr-pragmatica-della-comunicazione-med
 - **J4.3** *Comunicazione non verbale* — Sguardo, distanza, tono, mani. Accompagnano e a volte contraddicono le parole. Non sono un codice da decifrare: braccia incrociate possono voler dire chiusura, o freddo. · 📖 os12
 - **J4.4** *"Il 93% della comunicazione è non verbale": un malinteso* — La cifra nasce da esperimenti in cui si diceva una sola parola con tono e volto in contrasto, per capire se piaceva. Mehrabian stesso chiese di non generalizzarla. Prova a spiegare una ricetta senza parole. · 📖 os12
 - **J4.5** *Smascherare le bugie: quanto siamo bravi* — Poco meglio che a testa o croce, poliziotti compresi. Non esiste un «naso di Pinocchio». Chi mente bene guarda negli occhi. Meglio controllare i fatti e chiedere dettagli verificabili. · 📖 os12

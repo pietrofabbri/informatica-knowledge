@@ -23,12 +23,12 @@
 - **P2.3** *Due vie della persuasione* — Se m'importa peso gli argomenti, se no mi basta la faccia di chi parla o quanti sono d'accordo. La prima via convince più a lungo. La stessa persona usa entrambe nella stessa ora. · 📖 os12
 - **P2.4** *I principi di Cialdini* — Restituire un favore, essere coerenti, fare come gli altri, fidarsi dell'esperto, di chi ci piace, temere che finisca. Riconoscerli nel momento in cui agiscono è metà della difesa: «perché adesso ho fretta?». · 📖 os12
 - **P2.5** *Appello alla paura* — La foto del polmone nero smuove se insieme si dice che cosa fare e che ci si può riuscire. Altrimenti si gira la testa. La paura senza una via d'uscita produce soprattutto negazione.
-- **P2.6** *Pubblicità* — Raramente convince in un colpo: rende familiare, associa a cose belle, ci fa trovare la marca quando siamo stanchi al supermercato. Tutti credono che funzioni sugli altri.
+- **P2.6** *Pubblicità* — Raramente convince in un colpo: rende familiare, associa a cose belle, ci fa trovare la marca quando siamo stanchi al supermercato. Tutti credono che funzioni sugli altri. · 📖 tr:pubblicita
 - **P2.7** *Propaganda e disinformazione* — Una bugia semplice, un nemico, un'emozione forte, ripetuti. Spesso lo scopo non è far credere una cosa ma far dubitare di tutto. Contro questo servono fonti di cui ci si fida, prima che smentite. · 📖 s:ethics-manipulation
 - **P2.8** *Vaccinare le menti contro la disinformazione* — Mostrare in piccolo i trucchi, prima di incontrarli davvero, aiuta a riconoscerli. Funziona in modo misurabile; quanto duri, e se cambi ciò che si condivide, è meno sicuro. Va ripetuto, come i vaccini.
 - **P2.9** *L'effetto boomerang delle correzioni: raro* — Si temeva che smentire rafforzasse la bufala. È raro: di solito la correzione aiuta un po', specie se dà una spiegazione alternativa. Poi l'effetto sbiadisce, e la vecchia idea può tornare.
 - **P2.10** *Autorevolezza e fonti* — Un camice convince anche in uno spot. Di un esperto chiediamo due cose: sa? È sincero? Dopo qualche settimana spesso si ricorda la frase e si dimentica chi l'aveva detta. · 📖 s:testimony-episprob
-- **P2.11** *Resistere alla persuasione* — Prendere tempo, chiedersi chi ci guadagna, pensare prima a come rispondere. Aver difeso un'idea contro una piccola critica la rende più salda. Dire «ci dormo su» è perfettamente legittimo.
+- **P2.11** *Resistere alla persuasione* — Prendere tempo, chiedersi chi ci guadagna, pensare prima a come rispondere. Aver difeso un'idea contro una piccola critica la rende più salda. Dire «ci dormo su» è perfettamente legittimo. · 📖 osx-p2-12-3
 
 ## P3 Influenza e gruppi
 - **P3.1** *Norme sociali* — «La maggior parte degli ospiti riusa gli asciugamani» funziona più di «salviamo il pianeta». Guardiamo che cosa fanno gli altri e che cosa approvano. Attenzione: denunciare che tutti lo fanno può invitare a farlo. · 📖 os12
@@ -42,8 +42,8 @@
 - **P3.9** *Polarizzazione di gruppo* — Dopo aver discusso tra persone già d'accordo si esce più estremi di come si era entrati. Si sentono nuovi argomenti dalla stessa parte e si vuole essere buoni membri. Serve qualcuno che dissenta davvero. · 📖 os12
 - **P3.10** *Leadership* — Non esiste il capo nato: conta come persona, gruppo e compito si combinano. Chi è sicuro di sé viene scelto più spesso; che poi guidi meglio è un'altra faccenda. · 📖 os13
 - **P3.11** *Effervescenza collettiva e fusione d'identità* — Cantare allo stadio, marciare, pregare insieme: per un po' il confine tra me e noi si scioglie. Durkheim ci vide la sorgente della religione. Può portare a donarsi, o a morire e uccidere per il gruppo.
-- **P3.12** *Fascino dei gruppi chiusi e dinamiche settarie* — Ti accolgono con calore, poi chiedono sempre di più, ti staccano da chi avevi, spiegano ogni dubbio come tua debolezza. Ci cascano persone intelligenti in un momento fragile. Per chi resta fuori: tenere aperta la porta.
-- **P3.13** *Dinamiche di piccolo gruppo* — Ci si annusa, ci si scontra, si trovano regole, si lavora: succede spesso, non sempre in quest'ordine. Conta chi parla, chi tace, chi viene interrotto. Un giro in cui ognuno dice la sua cambia una riunione.
+- **P3.12** *Fascino dei gruppi chiusi e dinamiche settarie* — Ti accolgono con calore, poi chiedono sempre di più, ti staccano da chi avevi, spiegano ogni dubbio come tua debolezza. Ci cascano persone intelligenti in un momento fragile. Per chi resta fuori: tenere aperta la porta. · 📖 osx-is3-15-2
+- **P3.13** *Dinamiche di piccolo gruppo* — Ci si annusa, ci si scontra, si trovano regole, si lavora: succede spesso, non sempre in quest'ordine. Conta chi parla, chi tace, chi viene interrotto. Un giro in cui ognuno dice la sua cambia una riunione. · 📖 tr-gruppo-corpo, pm-23751035
 - **P3.14** *Cooperare e fidarsi* — Se tutti collaborano conviene a tutti, ma ognuno è tentato di approfittarne. Aiutano rivedersi, conoscersi, poter punire chi bara. Cominciare fidandosi un po', e rispondere a ciò che si riceve, spesso funziona. · 📖 s:game-theory
 
 ## P4 Rapporti tra gruppi
@@ -51,11 +51,11 @@
 - **P4.2** *Conflitto realistico: la Caverna dei ladri* — Due gruppi di ragazzi in campeggio, gare con premi, e in pochi giorni insulti e furti. Li riavvicinò un problema da risolvere insieme. Gli sperimentatori però avevano soffiato sul fuoco più di quanto si raccontò. · 📖 os12
 - **P4.3** *Ipotesi del contatto* — Conoscersi riduce il pregiudizio, su centinaia di studi. Meglio se si è alla pari, con uno scopo comune e il sostegno di chi conta. Non è magia: un cattivo incontro può peggiorare. · 📖 os12
 - **P4.4** *Deumanizzazione* — «Bestie», «invasione», «parassiti»: quando a un gruppo si tolgono sentimenti e volti diventa più facile fargli male. Comincia dalle parole. Raccontare una persona, con nome e storia, va nella direzione opposta. · 📖 s:hate-speech
-- **P4.5** *Autoritarismo e dominanza sociale* — Alcuni vogliono ordine, obbedienza, punizioni; altri trovano giusto che i gruppi stiano in gerarchia. Insieme predicono bene il pregiudizio. Crescono quando ci si sente minacciati, e non stanno da una parte sola.
+- **P4.5** *Autoritarismo e dominanza sociale* — Alcuni vogliono ordine, obbedienza, punizioni; altri trovano giusto che i gruppi stiano in gerarchia. Insieme predicono bene il pregiudizio. Crescono quando ci si sente minacciati, e non stanno da una parte sola. · 📖 tr-personalita-e-societa-sso
 - **P4.6** *Giustificazione del sistema* — A volte chi sta peggio difende le regole che lo svantaggiano: pensare che il mondo sia giusto rassicura. Che lo faccia più degli altri, però, i dati recenti non lo confermano. · 📖 os12
 - **P4.7** *Riconciliazione* — Dire la verità, riconoscere il torto, riparare, incontrarsi. Chi ha subito vuole riavere dignità, chi ha fatto del male essere riaccettato: servono gesti diversi. Forzare i tempi delle vittime è un'altra offesa. · 📖 s:justice-transitional
 - **P4.8** *Discriminazione vissuta e salute* — Sguardi, controlli, battute, porte chiuse: un'attesa continua che logora corpo e umore. Anche tenendo conto del reddito, resta un prezzo sulla salute. Non si cura solo insegnando a sopportare. · 📖 os14
-- **P4.9** *Polarizzazione politica* — Non è solo pensarla diversamente: è non sopportare gli altri, non volerli come vicini. Spesso li immaginiamo più estremi di quanto siano. Accorgersene riduce un po' la distanza.
+- **P4.9** *Polarizzazione politica* — Non è solo pensarla diversamente: è non sopportare gli altri, non volerli come vicini. Spesso li immaginiamo più estremi di quanto siano. Accorgersene riduce un po' la distanza. · 📖 osx-p2-12-4, pm-39237099
 - **P4.10** *Genocidi: spiegazioni psicologiche e limiti* — Paura, obbedienza, gruppo, propaganda, interesse, passo dopo passo: spiegano come persone comuni vi partecipano. Non scusano, e non bastano: servono Stati, armi, decisioni. E ci fu chi disse no, da studiare altrettanto. · 📖 s:concept-evil
 
 ## P5 Aiutare e nuocere
@@ -64,9 +64,9 @@
 - **P5.3** *Aggressività: teorie* — Istinto, frustrazione, imitazione, un caldo pomeriggio, un insulto davanti agli amici. Nessuna causa da sola. Chi la vede funzionare la impara, e chi impara altri modi la usa meno. · 📖 os12
 - **P5.4** *Videogiochi e violenza: lo stato delle prove* — Dopo una partita violenta si può essere più agitati. Che i giochi rendano violenti nella vita non risulta: negli studi migliori il legame è quasi zero. Quanto si gioca, e che cosa si trascura, merita più attenzione. · 📖 os12
 - **P5.5** *Bullismo e cyberbullismo* — Una prepotenza che si ripete contro chi non può difendersi. In rete non finisce al suono della campanella. Chi lo subisce non deve cavarsela da solo; chi guarda può spostare molto, anche solo sedendosi accanto. · 📖 os12
-- **P5.6** *Bullismo: che cosa funziona per prevenirlo* — Regole chiare, adulti che intervengono, famiglie, lavoro con chi assiste: programmi così lo riducono di circa un quinto. Una conferenza una volta l'anno no. Mettere faccia a faccia vittima e bullo può peggiorare.
+- **P5.6** *Bullismo: che cosa funziona per prevenirlo* — Regole chiare, adulti che intervengono, famiglie, lavoro con chi assiste: programmi così lo riducono di circa un quinto. Una conferenza una volta l'anno no. Mettere faccia a faccia vittima e bullo può peggiorare. · 📖 pm-37131921, pm-23937767
 - **P5.7** *Giudizio morale e intuizioni* — Spesso sentiamo che è sbagliato e poi cerchiamo perché. Haidt parlò di una coda emotiva che scodinzola il cane razionale. Però ragionare con altri a volte ci cambia davvero. · 📖 s:moral-psych-emp
-- **P5.8** *Fondamenti morali* — Cura, giustizia, lealtà, autorità, purezza: chi si dice progressista peserebbe le prime due, chi si dice conservatore tutte. L'idea aiuta a capirsi. Il questionario però non trova sempre quei cinque.
+- **P5.8** *Fondamenti morali* — Cura, giustizia, lealtà, autorità, purezza: chi si dice progressista peserebbe le prime due, chi si dice conservatore tutte. L'idea aiuta a capirsi. Il questionario però non trova sempre quei cinque. · 📖 pm-16953797, pm-32886588
 - **P5.9** *Giustizia e reciprocità* — Se mi offri un euro su dieci preferisco che nessuno prenda niente. Rifiutare costa, e lo facciamo lo stesso. Il senso del giusto compare presto nei bambini, prima quando ricevono meno loro. · 📖 s:justice
 
 ## P6 Vita sociale digitale
@@ -76,4 +76,4 @@
 - **P6.4** *Anonimato e disinibizione* — Dietro uno schermo si insulta e si confida di più. Non vedere l'altro, poter sparire, non aspettare risposta. Chi è gentile lo diventa di più, chi è crudele pure. · 📖 s:ethics-social-networking
 - **P6.5** *Uso problematico di internet e videogiochi* — Il problema non sono le ore: è non riuscire a fermarsi anche se studio, sonno, amici vanno a rotoli. Riguarda una minoranza. Spesso sotto c'è altro, ansia, solitudine, e si parte da lì. · 📖 os15
 - **P6.6** *Reputazione, visibilità, approvazione* — Un numero sotto una foto dice quanto valgo? È facile cominciare a crederlo. La visibilità che piace porta anche giudizio continuo. Molti giovani risolvono con profili per pochi amici. · 📖 s:ethics-social-networking
-- **P6.7** *Disconnettersi: effetti misurati* — Una settimana senza social e starai meglio: mettendo insieme gli studi non risulta. Ad alcuni fa bene, ad altri manca la compagnia. Meglio chiedersi quale uso pesa e cambiare quello.
+- **P6.7** *Disconnettersi: effetti misurati* — Una settimana senza social e starai meglio: mettendo insieme gli studi non risulta. Ad alcuni fa bene, ad altri manca la compagnia. Meglio chiedersi quale uso pesa e cambiare quello. · 📖 pm-40026988
