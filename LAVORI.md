@@ -6,7 +6,7 @@ Serve a non fare due volte la stessa cosa. **Chi comincia prenota qui, e pubblic
 
 | Che cosa | Chi | Da quando | Dove (ramo) |
 |---|---|---|---|
-| Ricerca dentro le spiegazioni ([#3](https://github.com/pietrofabbri/informatica-knowledge/issues/3)) e fonti che mancano ([#6](https://github.com/pietrofabbri/informatica-knowledge/issues/6)) | Claude, progetto 2b | 02/01/2027 | `main` |
+| Fonti che mancano ([#6](https://github.com/pietrofabbri/informatica-knowledge/issues/6)) | Claude, progetto 2b | 02/01/2027 | `main` |
 
 Il 26/12/2026 un'altra sessione ha riletto le spiegazioni di informatica (O–U), linguistica, pedagogia e teatro e ha tolto 59 finali a effetto (ramo `cantiere/spiegazioni`, unito). **Si lavora su `main`: quel ramo è allineato e non serve più.**
 
@@ -55,11 +55,7 @@ Nell'informatica M (calcolo distribuito, 61 argomenti), T (quantistica, 68) e V 
 
 ### 4. Ricerca dentro le spiegazioni — [#3](https://github.com/pietrofabbri/informatica-knowledge/issues/3)
 
-La ricerca guarda solo titoli e codici.
-
-- **Che cosa fare:** cercare anche nel testo, mostrando la frase trovata. I titoli vengono prima. Accenti e maiuscole non contano.
-- **Attenzione:** le spiegazioni pesano. L'indice si scarica solo quando si cerca, non all'apertura; va misurato su telefono.
-- **È finito quando:** «frigorifero» trova gli argomenti che lo usano come esempio, su computer e telefono, senza rallentare l'apertura della pagina.
+**Fatto il 02/01/2027 (v0.35.0).** Sotto i titoli compare «Nelle spiegazioni», con la frase trovata. Com'è fatta: `00-LEGGIMI-ripartenza.md`, §6-quater.
 
 ### 5. Archivio permanente con DOI — [#4](https://github.com/pietrofabbri/informatica-knowledge/issues/4)
 
@@ -98,7 +94,6 @@ Cose che un'AI non può fare:
 
 - Una sola sessione per lavoro, e la prenotazione si pubblica prima di scrivere.
 - I lavori 2 (verso dei collegamenti) e 3 (profondità) cambiano gli stessi file delle mappe: **non insieme sulla stessa mappa**.
-- Arte (1) e ricerca nelle spiegazioni (4) toccano file diversi e possono andare in parallelo tra loro e con il 2.
 - Se `pubblica` si ferma perché qualcuno ha già pubblicato: `git pull --rebase`, `progetto.py rigenera`, poi di nuovo `pubblica`.
 
 ## Quanto lavoro è
@@ -107,10 +102,8 @@ Stima del 28/12/2026 per un modello Claude, in token **scritti**. Base: le spieg
 
 | Lavoro | Token scritti |
 |---|---|
-| Ricerca dentro le spiegazioni ([#3](https://github.com/pietrofabbri/informatica-knowledge/issues/3)) e fonti che mancano ([#6](https://github.com/pietrofabbri/informatica-knowledge/issues/6)) | Claude, progetto 2b | 02/01/2027 | `main` |
 | Verso dei collegamenti (2610) | 60–100 mila |
 | Profondità di M, T, V e dei rami poveri | 50–80 mila |
-| Ricerca nelle spiegazioni | 20–30 mila |
 | Archivio con DOI | circa 10 mila |
 | Fonti che mancano (2228) | non misurato: dipende da quante si trovano al primo tentativo |
 

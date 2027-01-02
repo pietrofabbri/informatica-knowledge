@@ -1,6 +1,6 @@
 # Knowledge tree dell'informatica: pacchetto di ripartenza
 
-**Data del pacchetto:** 02/01/2027 · **Autore:** Pietro Fabbri (con Claude) · **Versione della mappa:** 0.34.0
+**Data del pacchetto:** 02/01/2027 · **Autore:** Pietro Fabbri (con Claude) · **Versione della mappa:** 0.35.0
 **Il repository contiene più mappe.** Questo file riguarda soprattutto l'informatica; il progetto generale è in `PROGETTO.md`, la mappa della logica in `logica/mappa-logica.md`, quella degli studi contemplativi in `contemplativi/mappa-contemplativi.md`, quella della psicologia in `psicologia/mappa-psicologia.md`, quella della linguistica in `linguistica/mappa-linguistica.md`, quella della filosofia in `filosofia/mappa-filosofia.md`, quella di etica in `etica/mappa-etica.md`, quella di fonti e spirito critico in `critica/mappa-critica.md`, quella di archivi e biblioteche in `archivi/mappa-archivi.md`, quella di teatro e danza in `teatro/mappa-teatro.md`, quella di musica in `musica/mappa-musica.md`, quella di pedagogia in `pedagogia/mappa-pedagogia.md`, quelle dei saperi di supporto in `saperi/`, quella di lingue sinotibetane in `sinotibetane/mappa-sinotibetane.md`, quella di sanscrito e pali in `sanscrito/mappa-sanscrito.md`, quella di greco e latino in `classica/mappa-classica.md`.
 **Mappa interattiva:** <https://pietrofabbri.github.io/informatica-knowledge/> (rigenerata a ogni push) · **Licenze:** contenuti CC BY-SA 4.0, codice MIT
 **Repository:** <https://github.com/pietrofabbri/informatica-knowledge> (copia di riferimento; ogni versione è un commit)
@@ -187,6 +187,7 @@ Due viste dello stesso grafo unito, che la Action genera con `valida-mappa.py --
 - **Numeri sulle carte:** `←2 5→` = quanti argomenti servono subito prima e quanti se ne aprono subito dopo, contando tutta la mappa e solo i prerequisiti pieni.
 - **Colonne numerate:** "passo" tra argomenti (esatto), "fascia" tra aree e discipline (verso prevalente).
 - **Fili nascosti:** tra pezzi grandi a riposo si disegna solo il legame più forte in arrivo su ciascuno, più uno in uscita per chi resterebbe senza; gli altri compaiono passandoci sopra. La riga in basso lo dice.
+- **Ricerca:** prima i titoli, poi «Nelle spiegazioni» con la frase trovata; servono tutte le parole scritte, accenti e maiuscole non contano, basta l'inizio della parola. `valida-mappa.py --insieme` scrive `cerca/<due lettere>.json` (parola → posizioni in `grafo-insieme.json`) e `cerca/testi/<codice>-<area>.json`: esistono solo nel sito. La pagina li scarica quando si cerca, solo i pezzi che servono. Misura del 02/01/2027, compressi: «frigorifero» 5 kB di indice e sette pezzi di testo da 3-20 kB; il pezzo più pesante è `co`, 65 kB; risposta in 0,3 secondi in locale, di cui 0,25 di attesa voluta dopo l'ultimo tasto.
 - **Indirizzi:** `#inf:E3.1`, `#inf:E`, `#inf`, `#inf:E3.1/tutto`. Restano validi `?mappa=logica#A2.5`, `#E3.1` (informatica) e i codici ritirati.
 - **Colori:** variabili in cima a `index.html`; i colori delle discipline sono in `mappe.js` (`COLORE`), `insieme/index.html` (`--c-xxx`) e `atlante.js` (`TINTE`, `posto`): una mappa principale nuova va aggiunta in tutti e tre.
 - **Telefono:** fino a 900 px di larghezza si legge dall'alto in basso e le frecce diventano parole: `segni()` scrive su ogni carta "↑ dopo …", con ciò che la precede tra quanto è in vista. Un tocco accende la catena, il secondo apre; nella riga in basso i nomi si toccano. Bersagli di almeno 40 px, campi a 16 px perché il telefono non ingrandisca la pagina da solo. Le stesse misure valgono per ruota, strati e Atlante.
@@ -257,6 +258,7 @@ Un itinerario è un elenco ordinato di argomenti, costruito nella pagina princip
 | 0.32.1 | 28/12/2026 | Coda completa su GitHub (issue #1–#9) e in `LAVORI.md`; nuovo strumento `fonti_extra.py`; prenotazione di arte liberata |
 | 0.33.0 | 28/12/2026 | spiegazioni di arte, area A (53) |
 | 0.34.0 | 02/01/2027 | spiegazioni di arte complete (175): area B e fonti per l'area A; tutti gli argomenti del progetto hanno una spiegazione |
+| 0.35.0 | 02/01/2027 | **Ricerca dentro le spiegazioni**: sotto i titoli compaiono gli argomenti che usano quelle parole nel testo, con la frase trovata. L'indice si scarica solo quando si cerca. |
 
 Il videogioco "I 5 duchi" è un progetto separato che usa questa mappa. **Non fa parte di questo pacchetto.**
 

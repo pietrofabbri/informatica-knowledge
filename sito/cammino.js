@@ -295,7 +295,35 @@
     return r.sort((a, b) => a[1] - b[1]).slice(0, 60).map(x => x[0]);
   }
   const voci = (L, dato) => L.slice(0, 40).map((x, i) => `<button ${dato}="${x}" ${i ? '' : 'class="su"'}>${esc(nomeSolo(x))}<small>${esc(x.length > 3 ? su(x).slice(0, -1).map(nomeSolo).slice(0, 2).join(', ') : 'disciplina')}</small></button>`).join('') || '<small style="padding:8px 10px">Nessun argomento con queste parole.</small>';
-  cerca.oninput = () => { sug.innerHTML = piatto(cerca.value.trim()).length < 2 ? '' : voci(trova(cerca.value), 'data-vai'); };
+  // dentro le spiegazioni: si scaricano solo i pezzi di indice con le iniziali delle parole cercate (cerca/fr.json), poi i testi dei risultati mostrati
+  const PEZZI = {}, pezzo = f => PEZZI[f] ??= fetch(`cerca/${f}.json`).then(r => { if (r.ok) return r.json(); if (r.status === 404) return {}; throw 0; }).catch(() => { delete PEZZI[f]; return null; });
+  async function trovaTesti(s) {
+    const w = (piatto(s).match(/[\p{L}\p{N}]+/gu) || []).filter(z => z.length > 2); if (!w.length) return [];
+    const I = await Promise.all(w.map(z => pezzo(/^[a-z0-9]{2}/.test(z) ? z.slice(0, 2) : '_'))); if (I.includes(null)) return null;
+    let voti; w.forEach((z, k) => { const m = new Map(); for (const p in I[k]) if (p.startsWith(z)) for (const n of I[k][p]) m.set(n, Math.max(m.get(n) || 0, z.length / p.length)); voti = voti ? new Map([...voti].filter(([n]) => m.has(n)).map(([n, v]) => [n, v + m.get(n)])) : m; });
+    return [...voti].sort((a, b) => b[1] - a[1] || a[0] - b[0]).map(([n]) => d.nodi[n].id);
+  }
+  // la frase che contiene la parola, con la parola in evidenza; la lunghezza cambia togliendo gli accenti, quindi si confronta lettera per lettera
+  function frammento(t, s) {
+    const w = (piatto(s).match(/[\p{L}\p{N}]+/gu) || []).filter(z => z.length > 2); let q = '', pos = []; [...t].reduce((i, c) => { for (const z of piatto(c)) { q += z; pos.push(i); } return i + c.length; }, 0); pos.push(t.length);
+    const S = []; for (const z of w) for (let i = -1; (i = q.indexOf(z, i + 1)) >= 0;) if (!i || !/[\p{L}\p{N}]/u.test(q[i - 1])) S.push([pos[i], pos[i + z.length]]); S.sort((a, b) => a[0] - b[0]); if (!S.length) return esc(t.slice(0, 120));
+    let da = Math.max(...['. ', '? ', '! '].map(x => t.lastIndexOf(x, S[0][0]) + 2).filter(i => i > 1), 0), a = t.slice(S[0][1]).search(/[.?!](\s|$)/); a = a < 0 ? t.length : S[0][1] + a + 1;
+    if (S[0][0] - da > 70) da = t.indexOf(' ', S[0][0] - 60) + 1; if (a - da > 170) a = Math.max(S[0][1], t.lastIndexOf(' ', da + 165));
+    let h = da && !/[.?!] $/.test(t.slice(0, da)) ? '… ' : '', i = da; for (const [x, y] of S) if (x >= i && y <= a) { h += esc(t.slice(i, x)) + '<mark>' + esc(t.slice(x, y)) + '</mark>'; i = y; }
+    return h + esc(t.slice(i, a)) + (a < t.length && !/[.?!]$/.test(t.slice(0, a)) ? ' …' : '');
+  }
+  let giro = 0, attesa;
+  async function anche(s, gia, quanti = 8) {
+    const io = giro, vivo = () => io === giro && sug.querySelector('#testi'); let L = await trovaTesti(s); if (!vivo()) return;
+    if (!L) { $('#testi').innerHTML = '<small class="n">Non riesco a cercare nelle spiegazioni: manca la connessione?</small>'; return; }
+    L = L.filter(x => !gia.has(x)); const M = L.slice(0, quanti), T = Object.assign({}, ...await Promise.all([...new Set(M.map(x => `${cod(x)}-${x[4]}`))].map(f => pezzo('testi/' + f)))); if (!vivo()) return;
+    $('#testi').innerHTML = L.length ? `<b class="t">Nelle spiegazioni (${L.length})</b>` + M.map(x => `<button data-vai="${x}">${esc(nomeSolo(x))}<small>${esc(DISC[cod(x)].nome)}</small><q>${frammento(T[x] || '', s)}</q></button>`).join('') + (L.length > quanti ? `<button id="ancora">Mostra altri ${Math.min(20, L.length - quanti)}</button>` : '') : gia.size ? '' : '<small class="n">Nemmeno nelle spiegazioni.</small>';
+    const b = $('#ancora'); if (b) b.onclick = e => { e.stopPropagation(); anche(s, gia, quanti + 20); };
+  }
+  cerca.oninput = () => {
+    const s = cerca.value, q = piatto(s.trim()); giro++; clearTimeout(attesa); if (q.length < 2) { sug.innerHTML = ''; return; }
+    const L = trova(s); sug.innerHTML = voci(L, 'data-vai') + (q.length > 2 ? '<div id="testi" aria-live="polite"></div>' : ''); if (q.length > 2) attesa = setTimeout(() => anche(s, new Set(L)), 250);
+  };
   cerca.onkeydown = e => { const L = [...sug.querySelectorAll('button')], i = L.findIndex(b => b.classList.contains('su')); if (e.key === 'Enter' && L[i]) { L[i].click(); cerca.blur(); cerca.value = ''; } else if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); const j = Math.max(0, Math.min(L.length - 1, i + (e.key === 'ArrowDown' ? 1 : -1))); L[i]?.classList.remove('su'); L[j]?.classList.add('su'); L[j]?.scrollIntoView({ block: 'nearest' }); } else if (e.key === 'Escape') { sug.innerHTML = ''; } };
   window.Cammino = { I, N, PRE, DOPO, W: () => W, vai, FIGLI, PADRE, su }; daIndirizzo();
 })();

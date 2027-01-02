@@ -3,7 +3,7 @@
 Uso:  python3 valida-mappa.py mappa-informatica-?.md [--esporta]
       python3 valida-mappa.py logica/mappa-logica-?.md [--esporta]
       python3 valida-mappa.py --ponti      (scrive ponti.json: collegamenti tra tutte le mappe attive)
-      python3 valida-mappa.py --insieme    (scrive grafo-insieme.json: tutte le mappe attive in un solo grafo, ID con il codice)
+      python3 valida-mappa.py --insieme    (scrive grafo-insieme.json: tutte le mappe attive in un solo grafo, ID con il codice; e cerca/, l'indice delle spiegazioni)
       python3 valida-mappa.py --elenco     (nome e cartella delle mappe attive)
       python3 valida-mappa.py --itinerario file.json ...  (controlla itinerari esportati dalla pagina: codici, ordine, prerequisiti mancanti)
 Versione, gruppi e nomi brevi delle aree di ogni mappa stanno in mappe.json, accanto a questo script.
@@ -126,6 +126,22 @@ if '--itinerario' in sys.argv:
                 elif a not in vivi and a not in noti: note.append(f'manca {a}, che serve a {x}')
         print(f"{f}: {len(ids)} passi, {'da correggere' if err else 'in ordine'}{f', {len(note)} prerequisiti mancanti' if note else ''}"); [print('  PROBLEMA', e) for e in err]; [print('  nota:', e) for e in note]; male += bool(err)
     sys.exit(1 if male else 0)
+def indice_testi(nodi):
+    """Per cercare dentro le spiegazioni senza scaricarle tutte. Scrive cerca/<due lettere>.json (parola -> posizioni in grafo-insieme.json)
+    e cerca/testi/<codice>-<area>.json (i testi di un'area). La pagina prende solo i pezzi che servono alla parola cercata."""
+    import unicodedata
+    testi = {f"{d['codice']}:{i}": v['testo'] for f in sorted(glob.glob('spiegazioni-*.json')) for d in [json.load(open(f, encoding='utf-8'))] for i, v in d['spiegazioni'].items()}
+    os.makedirs('cerca/testi', exist_ok=True); pezzi, aree = {}, {}
+    for n, x in enumerate(v['id'] for v in nodi):
+        if x not in testi: continue
+        aree.setdefault(x[:3] + '-' + x[4], {})[x] = testi[x]
+        piatto = ''.join(c for c in unicodedata.normalize('NFD', testi[x]) if not unicodedata.category(c).startswith('M')).lower()
+        for w in {w for w in re.findall(r'[^\W_]+', piatto) if len(w) > 2}:
+            pezzi.setdefault(w[:2] if re.fullmatch('[a-z0-9]{2}', w[:2]) else '_', {}).setdefault(w, []).append(n)
+    scrivi = lambda f, d: json.dump(d, open(f, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'), sort_keys=True)
+    for k, d in pezzi.items(): scrivi(f'cerca/{k}.json', d)
+    for k, d in aree.items(): scrivi(f'cerca/testi/{k}.json', d)
+    print(f'cerca/: {len(testi)} spiegazioni, {sum(map(len, pezzi.values()))} parole in {len(pezzi)} pezzi')
 if '--insieme' in sys.argv:
     # Unisce i grafi già esportati nella cartella corrente. Gruppi = discipline; ogni ID prende davanti il codice della mappa (inf:A2.1.4).
     nodi, rami, gruppi = [], {}, []
@@ -140,7 +156,7 @@ if '--insieme' in sys.argv:
             nodi.append({**{q: n[q] for q in ('titolo', 'liv_min', 'liv_max', 'profondita', 'agganci', 'tipo', 'prove', 'fonti', 'giudizio') if q in n}, 'id': c + n['id'], 'area': c + n['area'], 'prereq': est(n['prereq']), 'prereq_espansi': est(n['prereq_espansi'])})
     json.dump({'mappa': 'insieme', 'nome': 'Tutte le discipline', 'codice': '', 'versione': ' + '.join(f"{v['nome'].lower()} {v['versione']}" for v in MAPPE.values() if v['stato'] == 'attiva'),
                'gruppi': gruppi, 'rami': rami, 'nodi': nodi}, open('grafo-insieme.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-    print(f'grafo-insieme.json: {len(nodi)} nodi, {len(gruppi)} discipline'); sys.exit(0)
+    print(f'grafo-insieme.json: {len(nodi)} nodi, {len(gruppi)} discipline'); indice_testi(nodi); sys.exit(0)
 files = [f for f in sys.argv[1:] if not f.startswith('--')]
 export = '--esporta' in sys.argv
 MAPPA = re.match(r'mappa-(\w+)-', os.path.basename(files[0])).group(1); CFG = MAPPE[MAPPA]

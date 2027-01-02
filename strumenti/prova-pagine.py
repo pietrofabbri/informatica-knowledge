@@ -45,6 +45,8 @@ async def main():
         for x in ('inf', 'inf:E', 'inf:E3', 'inf:E3.1'): await g.click(f'.c[data-x="{x}"]')
         dove = lambda: g.evaluate('location.hash')
         prova('si scende fino a un argomento', await dove() == '#inf:E3.1', await dove()); await g.go_back(); prova('tasto indietro', await dove() == '#inf:E3', await dove())
+        pezzi = []; g.on('request', lambda r: pezzi.append(r.url) if '/cerca/' in r.url else None); await g.reload(); await g.wait_for_function('window.Cammino'); prima = len(pezzi)
+        await g.fill('#cerca', 'FRIGORIFERO'); await g.wait_for_selector('#testi button mark'); t = await g.eval_on_selector_all('#testi button mark', 'L => L.map(x => x.textContent.toLowerCase())'); await foto(g, 'ricerca-testi'); prova('ricerca nelle spiegazioni', len(t) > 2 and set(t) == {'frigorifero'} and not prima, f'{len(t)} frasi, {prima} pezzi prima di cercare')
         await g.fill('#cerca', 'dijkstra'); await g.press('#cerca', 'Enter'); prova('ricerca', (await dove()).startswith('#inf:E'), await dove())
         await g.goto(U + '#itinerario'); await g.wait_for_function('window.Cammino'); await g.click('[data-esempio] >> nth=0'); await g.wait_for_function('Cammino.I.it().passi.length>0'); n = await g.evaluate('Cammino.I.it().passi.length'); await foto(g, 'itinerario')
         async with g.expect_download() as d: await g.click('[data-it=esporta]')
